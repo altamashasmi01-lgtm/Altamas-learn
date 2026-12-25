@@ -1,0 +1,594 @@
+{
+  "classNumber": 12,
+  "subjectKey": "pe",
+  "adhyayNumber": 4,
+  "labelHi": "अध्याय 4",
+  "labelEn": "Chapter 4",
+  "bookHi": "शारीरिक शिक्षा (कोड 048)",
+  "bookEn": "Physical Education (Code 048)",
+  "sectionHi": "शारीरिक शिक्षा पाठ्यक्रम",
+  "sectionEn": "Physical Education Syllabus",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "दिव्यांगों (CWSN) के लिए शारीरिक शिक्षा एवं खेल",
+  "titleEn": "Physical Education & Sports for CWSN",
+  "subtitleHi": "पैरालंपिक, डेफलिंपिक्स, स्पेशल ओलंपिक्स और समावेशी खेल रणनीतियाँ",
+  "subtitleEn": "Paralympics, Deaflympics, Special Olympics and inclusion strategies",
+  "summaryHi": "पैरालंपिक (शारीरिक दिव्यांगता), डेफलिंपिक्स (श्रवण बाधित) और स्पेशल ओलंपिक्स (बौद्धिक दिव्यांगता) जैसे मंच वैश्विक स्तर पर समान अवसर व खेल गौरव प्रदान करते हैं। सीबीएसई शारीरिक शिक्षा (कोड 048) के अंतर्गत 'दिव्यांगों (CWSN) के लिए शारीरिक शिक्षा एवं खेल' अध्याय खिलाड़ी के वैज्ञानिक प्रशिक्षण, स्वास्थ्य सुरक्षा और श्रेष्ठ प्रदर्शन से जुड़ा है। इसमें पैरालंपिक, डेफलिंपिक्स, स्पेशल ओलंपिक्स तथा क्लासिफिकेशन की विस्तृत व्याख्या की गई है।",
+  "summaryEn": "Paralympics, Deaflympics, and Special Olympics celebrate global athletic excellence and inclusion across physical, hearing, and intellectual disabilities. Under CBSE Physical Education (Code 048), 'Physical Education & Sports for CWSN' connects scientific training, injury prevention, and peak athletic performance through Paralympics, Deaflympics, Special Olympics, and Classification.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "पैरालंपिक",
+      "termEn": "Paralympics",
+      "meaningHi": "शारीरिक दिव्यांग खिलाड़ियों का सर्वोच्च अंतर्राष्ट्रीय खेल महाकुंभ",
+      "meaningEn": "Premier international games for athletes with physical impairments"
+    },
+    {
+      "termHi": "डेफलिंपिक्स",
+      "termEn": "Deaflympics",
+      "meaningHi": "1924 से श्रवण बाधित एथलीटों हेतु आयोजित वैश्विक खेल",
+      "meaningEn": "Global multi-sport event for deaf athletes since 1924"
+    },
+    {
+      "termHi": "स्पेशल ओलंपिक्स",
+      "termEn": "Special Olympics",
+      "meaningHi": "1968 में यूनिस कैनेडी श्राइवर द्वारा बौद्धिक दिव्यांग खिलाड़ियों हेतु स्थापित",
+      "meaningEn": "Founded in 1968 empowering athletes with intellectual disabilities"
+    },
+    {
+      "termHi": "क्लासिफिकेशन",
+      "termEn": "Classification",
+      "meaningHi": "समान क्षमता के खिलाड़ियों में निष्पक्ष प्रतिस्पर्धा हेतु वर्गीकरण",
+      "meaningEn": "Grouping athletes by functional ability for fair play"
+    },
+    {
+      "termHi": "सुलभता (Accessibility)",
+      "termEn": "Accessibility",
+      "meaningHi": "रैंप, सहायक उपकरण व सुरक्षित मैदानों की व्यवस्था",
+      "meaningEn": "Barrier-free ramps, tactile cues, and adaptive gear"
+    },
+    {
+      "termHi": "सामाजिक समावेशन",
+      "termEn": "Social Inclusion",
+      "meaningHi": "दिव्यांग खिलाड़ियों को टीम व समाज में बराबर सम्मान दिलाना",
+      "meaningEn": "Integrating CWSN proudly in mainstream sports"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अवधारणा, अर्थ एवं शारीरिक शिक्षा में महत्व",
+      "headingEn": "1. Concept, Meaning & Role in Physical Education",
+      "pointsHi": [
+        "पैरालंपिक (शारीरिक दिव्यांगता), डेफलिंपिक्स (श्रवण बाधित) और स्पेशल ओलंपिक्स (बौद्धिक दिव्यांगता) जैसे मंच वैश्विक स्तर पर समान अवसर व खेल गौरव प्रदान करते हैं। सीबीएसई शारीरिक शिक्षा (कोड 048) के अंतर्गत 'दिव्यांगों (CWSN) के लिए शारीरिक शिक्षा एवं खेल' अध्याय खिलाड़ी के वैज्ञानिक प्रशिक्षण, स्वास्थ्य सुरक्षा और श्रेष्ठ प्रदर्शन से जुड़ा है। इसमें पैरालंपिक, डेफलिंपिक्स, स्पेशल ओलंपिक्स तथा क्लासिफिकेशन की विस्तृत व्याख्या की गई है।",
+        "मूल सिद्धांत: पैरालंपिक — शारीरिक दिव्यांग खिलाड़ियों का सर्वोच्च अंतर्राष्ट्रीय खेल महाकुंभ।",
+        "व्यावहारिक उद्देश्य: खिलाड़ी की शारीरिक क्षमता, सहनशक्ति, लचीलापन और मानसिक एकाग्रता का वैज्ञानिक विकास करना।",
+        "पूरक अवधारणा: डेफलिंपिक्स — 1924 से श्रवण बाधित एथलीटों हेतु आयोजित वैश्विक खेल।"
+      ],
+      "pointsEn": [
+        "Paralympics, Deaflympics, and Special Olympics celebrate global athletic excellence and inclusion across physical, hearing, and intellectual disabilities. Under CBSE Physical Education (Code 048), 'Physical Education & Sports for CWSN' connects scientific training, injury prevention, and peak athletic performance through Paralympics, Deaflympics, Special Olympics, and Classification.",
+        "Core principle: Paralympics — Premier international games for athletes with physical impairments.",
+        "Practical goal: Scientifically build strength, endurance, flexibility, and mental focus while preventing injury.",
+        "Complementary element: Deaflympics — Global multi-sport event for deaf athletes since 1924."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख विधियाँ, नियम, परीक्षण एवं तकनीकी घटक",
+      "headingEn": "2. Key Methods, Rules, Tests & Technical Components",
+      "pointsHi": [
+        "स्पेशल ओलंपिक्स: 1968 में यूनिस कैनेडी श्राइवर द्वारा बौद्धिक दिव्यांग खिलाड़ियों हेतु स्थापित — अभ्यास या आयोजन के दौरान इसका पालन अनिवार्य है।",
+        "क्लासिफिकेशन: समान क्षमता के खिलाड़ियों में निष्पक्ष प्रतिस्पर्धा हेतु वर्गीकरण — प्रदर्शन मूल्यांकन व सुधार में उपयोगी।",
+        "सुलभता (Accessibility): रैंप, सहायक उपकरण व सुरक्षित मैदानों की व्यवस्था — खेल विज्ञान में इसका विशेष स्थान है।",
+        "तालिका सारांश व सूत्र: पैरालंपिक — शारीरिक अक्षमता — IPC द्वारा संचालित; डेफलिंपिक्स — श्रवण बाधित — 1924 पेरिस से शुरू; स्पेशल ओलंपिक्स — बौद्धिक अक्षमता — वर्ष भर प्रशिक्षण; डिवीज़निंग — क्षमता समूह — निष्पक्ष मुकाबला"
+      ],
+      "pointsEn": [
+        "Special Olympics: Founded in 1968 empowering athletes with intellectual disabilities — essential during structured practice or competition.",
+        "Classification: Grouping athletes by functional ability for fair play — helps measure and refine performance.",
+        "Accessibility: Barrier-free ramps, tactile cues, and adaptive gear — plays a key role in modern sports science.",
+        "Formula & table quick-check: Paralympics — Physical impairments — Governed by IPC; Deaflympics — Hearing impairments — Started Paris 1924; Special Olympics — Intellectual disability — Year-round play; Divisioning — Skill grouping — Fair competition"
+      ]
+    },
+    {
+      "headingHi": "3. शरीर-क्रियात्मक प्रभाव, लाभ एवं सावधानियाँ",
+      "headingEn": "3. Physiological Benefits, Effects & Precautions",
+      "pointsHi": [
+        "हृदय-श्वसन (Cardio-respiratory) प्रभाव: नियमित व सही तकनीक से VO2 max, हृदय पंप क्षमता और रिकवरी गति में सुधार होता है।",
+        "मांसपेशीय एवं अस्थि लाभ: जोड़ों की स्थिरता बढ़ती है, मांसपेशियों में समन्वय बेहतर होता है तथा थकान देर से आती है।",
+        "मानसिक लाभ: तनाव प्रबंधन, आत्मविश्वास, टीम-भावना और दबाव में सही निर्णय लेने की क्षमता विकसित होती है।",
+        "सावधानियाँ: वार्म-अप, उपयुक्त खेल उपकरण, पर्याप्त जल-पोषण और कूलिंग डाउन की अनदेखी कभी न करें।"
+      ],
+      "pointsEn": [
+        "Cardio-respiratory gains: Proper technique boosts VO2 max, stroke volume, and post-exercise recovery.",
+        "Musculoskeletal health: Strengthens joint stability, neuromuscular coordination, and fatigue resistance.",
+        "Psychological edge: Sharpens focus, confidence, teamwork, and composure under competitive pressure.",
+        "Safety rules: Never skip proper warm-up, protective gear, hydration, or cool-down."
+      ]
+    },
+    {
+      "headingHi": "4. प्रमुख पारिभाषिक शब्द एवं अवधारणाएँ",
+      "headingEn": "4. Essential Terminology & Definitions",
+      "pointsHi": [
+        "पैरालंपिक — शारीरिक दिव्यांग खिलाड़ियों का सर्वोच्च अंतर्राष्ट्रीय खेल महाकुंभ।",
+        "डेफलिंपिक्स — 1924 से श्रवण बाधित एथलीटों हेतु आयोजित वैश्विक खेल।",
+        "स्पेशल ओलंपिक्स — 1968 में यूनिस कैनेडी श्राइवर द्वारा बौद्धिक दिव्यांग खिलाड़ियों हेतु स्थापित।",
+        "क्लासिफिकेशन — समान क्षमता के खिलाड़ियों में निष्पक्ष प्रतिस्पर्धा हेतु वर्गीकरण।",
+        "सुलभता (Accessibility) — रैंप, सहायक उपकरण व सुरक्षित मैदानों की व्यवस्था।",
+        "सामाजिक समावेशन — दिव्यांग खिलाड़ियों को टीम व समाज में बराबर सम्मान दिलाना।"
+      ],
+      "pointsEn": [
+        "Paralympics — Premier international games for athletes with physical impairments.",
+        "Deaflympics — Global multi-sport event for deaf athletes since 1924.",
+        "Special Olympics — Founded in 1968 empowering athletes with intellectual disabilities.",
+        "Classification — Grouping athletes by functional ability for fair play.",
+        "Accessibility — Barrier-free ramps, tactile cues, and adaptive gear.",
+        "Social Inclusion — Integrating CWSN proudly in mainstream sports."
+      ]
+    },
+    {
+      "headingHi": "5. बोर्ड परीक्षा (Code 048) विशेष तैयारी बिंदु",
+      "headingEn": "5. CBSE Board Exam (Code 048) Scoring Tips",
+      "pointsHi": [
+        "फिक्स्चर, टेस्ट या योग आसन वाले प्रश्नों में क्रमबद्ध चरण, सूत्र और लाभ व निषेध (Contraindications) स्पष्ट लिखें।",
+        "अध्याय 'दिव्यांगों (CWSN) के लिए शारीरिक शिक्षा एवं खेल' के मुख्य मानकों, माप पद्धतियों अथवा गणना सूत्रों को बॉक्स में रेखांकित करने से अच्छे अंक मिलते हैं।",
+        "केस-स्टडी (Case Study) प्रश्नों में व्यावहारिक खेल परिस्थिति से जोड़कर सटीक समाधान लिखें।",
+        "सभी मुख्य पदों के अंग्रेज़ी व हिंदी दोनों नाम ध्यान में रखें ताकि MCQ विकल्प पहचानने में कोई भ्रम न हो।"
+      ],
+      "pointsEn": [
+        "For fixtures, fitness tests, or yoga asanas, write step-by-step procedures, formulas, benefits, and contraindications clearly.",
+        "Highlight numerical norms, scoring scales, or calculation steps linked to 'Physical Education & Sports for CWSN'.",
+        "In case-study questions, apply theory directly to the athlete's or school's scenario.",
+        "Remember both English and Hindi terms for effortless accuracy in MCQ questions."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "अध्याय 4: बोर्ड परीक्षा त्वरित सारणी",
+      "titleEn": "Chapter 4: Quick Revision Table",
+      "headersHi": [
+        "तत्व / विधि",
+        "मुख्य विशेषता",
+        "उपयोग / लाभ"
+      ],
+      "headersEn": [
+        "Method / Concept",
+        "Feature",
+        "Benefit / Formula"
+      ],
+      "rowsHi": [
+        [
+          "पैरालंपिक",
+          "शारीरिक अक्षमता",
+          "IPC द्वारा संचालित"
+        ],
+        [
+          "डेफलिंपिक्स",
+          "श्रवण बाधित",
+          "1924 पेरिस से शुरू"
+        ],
+        [
+          "स्पेशल ओलंपिक्स",
+          "बौद्धिक अक्षमता",
+          "वर्ष भर प्रशिक्षण"
+        ],
+        [
+          "डिवीज़निंग",
+          "क्षमता समूह",
+          "निष्पक्ष मुकाबला"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Paralympics",
+          "Physical impairments",
+          "Governed by IPC"
+        ],
+        [
+          "Deaflympics",
+          "Hearing impairments",
+          "Started Paris 1924"
+        ],
+        [
+          "Special Olympics",
+          "Intellectual disability",
+          "Year-round play"
+        ],
+        [
+          "Divisioning",
+          "Skill grouping",
+          "Fair competition"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'पैरालंपिक' का क्या अर्थ या ऐतिहासिक/विषयगत महत्व है?",
+      "questionEn": "Define 'Paralympics' in the context of 'Physical Education & Sports for CWSN'.",
+      "answerHi": "पैरालंपिक: शारीरिक दिव्यांग खिलाड़ियों का सर्वोच्च अंतर्राष्ट्रीय खेल महाकुंभ।",
+      "answerEn": "Paralympics: Premier international games for athletes with physical impairments."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'दिव्यांगों (CWSN) के लिए शारीरिक शिक्षा एवं खेल' अध्याय में 'डेफलिंपिक्स' से क्या तात्पर्य है?",
+      "questionEn": "What does 'Deaflympics' refer to in 'Physical Education & Sports for CWSN'?",
+      "answerHi": "1924 से श्रवण बाधित एथलीटों हेतु आयोजित वैश्विक खेल।",
+      "answerEn": "Global multi-sport event for deaf athletes since 1924."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'स्पेशल ओलंपिक्स' की मुख्य विशेषता एक वाक्य में लिखिए।",
+      "questionEn": "State the key point about 'Special Olympics' in one sentence.",
+      "answerHi": "1968 में यूनिस कैनेडी श्राइवर द्वारा बौद्धिक दिव्यांग खिलाड़ियों हेतु स्थापित।",
+      "answerEn": "Founded in 1968 empowering athletes with intellectual disabilities."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'दिव्यांगों (CWSN) के लिए शारीरिक शिक्षा एवं खेल' में 'क्लासिफिकेशन' किससे संबंधित है?",
+      "questionEn": "What is 'Classification' associated with in 'Physical Education & Sports for CWSN'?",
+      "answerHi": "क्लासिफिकेशन: समान क्षमता के खिलाड़ियों में निष्पक्ष प्रतिस्पर्धा हेतु वर्गीकरण।",
+      "answerEn": "Classification: Grouping athletes by functional ability for fair play."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'दिव्यांगों (CWSN) के लिए शारीरिक शिक्षा एवं खेल' में 'पैरालंपिक' और 'डेफलिंपिक्स' के अंतर्संबंध की व्याख्या कीजिए।",
+      "questionEn": "Explain the relationship between 'Paralympics' and 'Deaflympics' in 'Physical Education & Sports for CWSN'.",
+      "answerHi": "(1) पैरालंपिक: शारीरिक दिव्यांग खिलाड़ियों का सर्वोच्च अंतर्राष्ट्रीय खेल महाकुंभ। (2) डेफलिंपिक्स: 1924 से श्रवण बाधित एथलीटों हेतु आयोजित वैश्विक खेल। (3) ये दोनों मिलकर 'दिव्यांगों (CWSN) के लिए शारीरिक शिक्षा एवं खेल' की मूल विषय-वस्तु और व्यावहारिक महत्व को स्पष्ट करते हैं।",
+      "answerEn": "(1) Paralympics: Premier international games for athletes with physical impairments. (2) Deaflympics: Global multi-sport event for deaf athletes since 1924. (3) Together they establish the core framework and practical insight of 'Physical Education & Sports for CWSN'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'स्पेशल ओलंपिक्स' तथा 'क्लासिफिकेशन' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Special Olympics' and 'Classification'.",
+      "answerHi": "(1) स्पेशल ओलंपिक्स के अंतर्गत 1968 में यूनिस कैनेडी श्राइवर द्वारा बौद्धिक दिव्यांग खिलाड़ियों हेतु स्थापित। (2) क्लासिफिकेशन से स्पष्ट होता है कि समान क्षमता के खिलाड़ियों में निष्पक्ष प्रतिस्पर्धा हेतु वर्गीकरण। (3) 'दिव्यांगों (CWSN) के लिए शारीरिक शिक्षा एवं खेल' में यह दोनों तत्व प्रणाली/भाव को सुदृढ़ आधार प्रदान करते हैं।",
+      "answerEn": "(1) Special Olympics highlights that Founded in 1968 empowering athletes with intellectual disabilities. (2) Classification demonstrates Grouping athletes by functional ability for fair play. (3) Both factors shape the central structure of 'Physical Education & Sports for CWSN'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'दिव्यांगों (CWSN) के लिए शारीरिक शिक्षा एवं खेल' के अध्ययन में 'सुलभता (Accessibility)' और 'सामाजिक समावेशन' की भूमिका स्पष्ट कीजिए।",
+      "questionEn": "Clarify the role of 'Accessibility' and 'Social Inclusion' in 'Physical Education & Sports for CWSN'.",
+      "answerHi": "(1) सुलभता (Accessibility): रैंप, सहायक उपकरण व सुरक्षित मैदानों की व्यवस्था। (2) सामाजिक समावेशन: दिव्यांग खिलाड़ियों को टीम व समाज में बराबर सम्मान दिलाना। (3) इन दोनों तत्वों का अध्ययन 'दिव्यांगों (CWSN) के लिए शारीरिक शिक्षा एवं खेल' के समग्र विश्लेषण के लिए अनिवार्य है।",
+      "answerEn": "(1) Accessibility: Barrier-free ramps, tactile cues, and adaptive gear. (2) Social Inclusion: Integrating CWSN proudly in mainstream sports. (3) Understanding both is crucial for evaluating 'Physical Education & Sports for CWSN' completely."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'दिव्यांगों (CWSN) के लिए शारीरिक शिक्षा एवं खेल' में वर्णित तुलनात्मक तथ्यों/सारणी से तीन प्रमुख निष्कर्ष निकालिए।",
+      "questionEn": "Draw three key conclusions from the comparative facts in 'Physical Education & Sports for CWSN'.",
+      "answerHi": "प्रमुख तथ्य: पैरालंपिक — शारीरिक अक्षमता — IPC द्वारा संचालित; डेफलिंपिक्स — श्रवण बाधित — 1924 पेरिस से शुरू; स्पेशल ओलंपिक्स — बौद्धिक अक्षमता — वर्ष भर प्रशिक्षण; डिवीज़निंग — क्षमता समूह — निष्पक्ष मुकाबला। इससे स्पष्ट होता है कि 'पैरालंपिक' से लेकर 'सामाजिक समावेशन' तक प्रत्येक चरण का अपना विशिष्ट योगदान व महत्व रहा है।",
+      "answerEn": "Key facts: Paralympics — Physical impairments — Governed by IPC; Deaflympics — Hearing impairments — Started Paris 1924; Special Olympics — Intellectual disability — Year-round play; Divisioning — Skill grouping — Fair competition. These clearly show how developments from Paralympics to Social Inclusion contributed distinctly to the topic."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'दिव्यांगों (CWSN) के लिए शारीरिक शिक्षा एवं खेल' अध्याय के मूल सिद्धांत, प्रमुख घटनाओं/तथ्यों और केंद्रीय निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive account of the core themes, milestones, and conclusions of 'Physical Education & Sports for CWSN'.",
+      "answerHi": "पैरालंपिक (शारीरिक दिव्यांगता), डेफलिंपिक्स (श्रवण बाधित) और स्पेशल ओलंपिक्स (बौद्धिक दिव्यांगता) जैसे मंच वैश्विक स्तर पर समान अवसर व खेल गौरव प्रदान करते हैं। सीबीएसई शारीरिक शिक्षा (कोड 048) के अंतर्गत 'दिव्यांगों (CWSN) के लिए शारीरिक शिक्षा एवं खेल' अध्याय खिलाड़ी के वैज्ञानिक प्रशिक्षण, स्वास्थ्य सुरक्षा और श्रेष्ठ प्रदर्शन से जुड़ा है। इसमें पैरालंपिक, डेफलिंपिक्स, स्पेशल ओलंपिक्स तथा क्लासिफिकेशन की विस्तृत व्याख्या की गई है। मुख्य बिंदु: (1) पैरालंपिक: शारीरिक दिव्यांग खिलाड़ियों का सर्वोच्च अंतर्राष्ट्रीय खेल महाकुंभ (2) डेफलिंपिक्स: 1924 से श्रवण बाधित एथलीटों हेतु आयोजित वैश्विक खेल (3) स्पेशल ओलंपिक्स: 1968 में यूनिस कैनेडी श्राइवर द्वारा बौद्धिक दिव्यांग खिलाड़ियों हेतु स्थापित (4) क्लासिफिकेशन: समान क्षमता के खिलाड़ियों में निष्पक्ष प्रतिस्पर्धा हेतु वर्गीकरण (5) सुलभता (Accessibility): रैंप, सहायक उपकरण व सुरक्षित मैदानों की व्यवस्था। निष्कर्षतः 'दिव्यांगों (CWSN) के लिए शारीरिक शिक्षा एवं खेल' परीक्षा तथा व्यावहारिक समझ दोनों दृष्टियों से अत्यंत महत्वपूर्ण अध्याय है।",
+      "answerEn": "Paralympics, Deaflympics, and Special Olympics celebrate global athletic excellence and inclusion across physical, hearing, and intellectual disabilities. Under CBSE Physical Education (Code 048), 'Physical Education & Sports for CWSN' connects scientific training, injury prevention, and peak athletic performance through Paralympics, Deaflympics, Special Olympics, and Classification. Core pillars: (1) Paralympics: Premier international games for athletes with physical impairments (2) Deaflympics: Global multi-sport event for deaf athletes since 1924 (3) Special Olympics: Founded in 1968 empowering athletes with intellectual disabilities (4) Classification: Grouping athletes by functional ability for fair play (5) Accessibility: Barrier-free ramps, tactile cues, and adaptive gear. Overall, 'Physical Education & Sports for CWSN' provides essential conceptual mastery for both board exams and real-world understanding."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'दिव्यांगों (CWSN) के लिए शारीरिक शिक्षा एवं खेल' में 'पैरालंपिक', 'स्पेशल ओलंपिक्स' और 'सुलभता (Accessibility)' की भूमिका का समालोचनात्मक मूल्यांकन कीजिए।",
+      "questionEn": "Critically evaluate the roles of 'Paralympics', 'Special Olympics', and 'Accessibility' in 'Physical Education & Sports for CWSN'.",
+      "answerHi": "प्रतिपाद्य: पैरालंपिक (शारीरिक दिव्यांगता), डेफलिंपिक्स (श्रवण बाधित) और स्पेशल ओलंपिक्स (बौद्धिक दिव्यांगता) जैसे मंच वैश्विक स्तर पर समान अवसर व खेल गौरव प्रदान करते हैं। सीबीएसई शारीरिक शिक्षा (कोड 048) के अंतर्गत 'दिव्यांगों (CWSN) के लिए शारीरिक शिक्षा एवं खेल' अध्याय खिलाड़ी के वैज्ञानिक प्रशिक्षण, स्वास्थ्य सुरक्षा और श्रेष्ठ प्रदर्शन से जुड़ा है। इसमें पैरालंपिक, डेफलिंपिक्स, स्पेशल ओलंपिक्स तथा क्लासिफिकेशन की विस्तृत व्याख्या की गई है। प्रमुख पक्ष: (1) पैरालंपिक — शारीरिक दिव्यांग खिलाड़ियों का सर्वोच्च अंतर्राष्ट्रीय खेल महाकुंभ। (2) डेफलिंपिक्स — 1924 से श्रवण बाधित एथलीटों हेतु आयोजित वैश्विक खेल। (3) क्लासिफिकेशन — समान क्षमता के खिलाड़ियों में निष्पक्ष प्रतिस्पर्धा हेतु वर्गीकरण। (4) सामाजिक समावेशन — दिव्यांग खिलाड़ियों को टीम व समाज में बराबर सम्मान दिलाना।",
+      "answerEn": "Core analysis: Paralympics, Deaflympics, and Special Olympics celebrate global athletic excellence and inclusion across physical, hearing, and intellectual disabilities. Under CBSE Physical Education (Code 048), 'Physical Education & Sports for CWSN' connects scientific training, injury prevention, and peak athletic performance through Paralympics, Deaflympics, Special Olympics, and Classification. Key aspects: (1) Paralympics — Premier international games for athletes with physical impairments. (2) Deaflympics — Global multi-sport event for deaf athletes since 1924. (3) Classification — Grouping athletes by functional ability for fair play. (4) Social Inclusion — Integrating CWSN proudly in mainstream sports."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'दिव्यांगों (CWSN) के लिए शारीरिक शिक्षा एवं खेल' की प्रमुख विधियों, शारीरिक लाभों और सावधानियों का विस्तार से वर्णन कीजिए।",
+      "questionEn": "Explain in detail the methods, physiological benefits, and safety precautions in 'Physical Education & Sports for CWSN'.",
+      "answerHi": "(1) आधारभूत अवधारणा: पैरालंपिक (शारीरिक दिव्यांग खिलाड़ियों का सर्वोच्च अंतर्राष्ट्रीय खेल महाकुंभ) तथा डेफलिंपिक्स (1924 से श्रवण बाधित एथलीटों हेतु आयोजित वैश्विक खेल)। (2) कार्यप्रणाली व विस्तार: स्पेशल ओलंपिक्स (1968 में यूनिस कैनेडी श्राइवर द्वारा बौद्धिक दिव्यांग खिलाड़ियों हेतु स्थापित) एवं क्लासिफिकेशन (समान क्षमता के खिलाड़ियों में निष्पक्ष प्रतिस्पर्धा हेतु वर्गीकरण)। (3) विशिष्ट तथ्य: पैरालंपिक — शारीरिक अक्षमता — IPC द्वारा संचालित; डेफलिंपिक्स — श्रवण बाधित — 1924 पेरिस से शुरू; स्पेशल ओलंपिक्स — बौद्धिक अक्षमता — वर्ष भर प्रशिक्षण; डिवीज़निंग — क्षमता समूह — निष्पक्ष मुकाबला। (4) निष्कर्ष व प्रासंगिकता: सामाजिक समावेशन — दिव्यांग खिलाड़ियों को टीम व समाज में बराबर सम्मान दिलाना आज भी विद्यार्थियों और समाज के लिए मार्गदर्शक है।",
+      "answerEn": "(1) Core foundation: Paralympics (Premier international games for athletes with physical impairments) and Deaflympics (Global multi-sport event for deaf athletes since 1924). (2) Process and impact: Special Olympics (Founded in 1968 empowering athletes with intellectual disabilities) along with Classification (Grouping athletes by functional ability for fair play). (3) Supporting evidence: Paralympics — Physical impairments — Governed by IPC; Deaflympics — Hearing impairments — Started Paris 1924; Special Olympics — Intellectual disability — Year-round play; Divisioning — Skill grouping — Fair competition. (4) Conclusion & relevance: Social Inclusion (Integrating CWSN proudly in mainstream sports) remains vital in modern study and practice."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'दिव्यांगों (CWSN) के लिए शारीरिक शिक्षा एवं खेल' अध्याय के सभी प्रमुख बिंदुओं को परीक्षा-उपयोगी सारांश के रूप में व्यवस्थित कीजिए।",
+      "questionEn": "Organise all key concepts of 'Physical Education & Sports for CWSN' into a structured board-exam summary.",
+      "answerHi": "अध्याय 'दिव्यांगों (CWSN) के लिए शारीरिक शिक्षा एवं खेल' (शारीरिक शिक्षा (कोड 048)) का त्वरित परीक्षा सार: (1) पैरालंपिक: शारीरिक दिव्यांग खिलाड़ियों का सर्वोच्च अंतर्राष्ट्रीय खेल महाकुंभ (2) डेफलिंपिक्स: 1924 से श्रवण बाधित एथलीटों हेतु आयोजित वैश्विक खेल (3) स्पेशल ओलंपिक्स: 1968 में यूनिस कैनेडी श्राइवर द्वारा बौद्धिक दिव्यांग खिलाड़ियों हेतु स्थापित (4) क्लासिफिकेशन: समान क्षमता के खिलाड़ियों में निष्पक्ष प्रतिस्पर्धा हेतु वर्गीकरण (5) सुलभता (Accessibility): रैंप, सहायक उपकरण व सुरक्षित मैदानों की व्यवस्था (6) सामाजिक समावेशन: दिव्यांग खिलाड़ियों को टीम व समाज में बराबर सम्मान दिलाना। मुख्य तुलनात्मक बिंदु: पैरालंपिक — शारीरिक अक्षमता — IPC द्वारा संचालित; डेफलिंपिक्स — श्रवण बाधित — 1924 पेरिस से शुरू; स्पेशल ओलंपिक्स — बौद्धिक अक्षमता — वर्ष भर प्रशिक्षण; डिवीज़निंग — क्षमता समूह — निष्पक्ष मुकाबला।",
+      "answerEn": "Exam revision summary for 'Physical Education & Sports for CWSN' (Physical Education (Code 048)): (1) Paralympics: Premier international games for athletes with physical impairments (2) Deaflympics: Global multi-sport event for deaf athletes since 1924 (3) Special Olympics: Founded in 1968 empowering athletes with intellectual disabilities (4) Classification: Grouping athletes by functional ability for fair play (5) Accessibility: Barrier-free ramps, tactile cues, and adaptive gear (6) Social Inclusion: Integrating CWSN proudly in mainstream sports. Key comparative table highlights: Paralympics — Physical impairments — Governed by IPC; Deaflympics — Hearing impairments — Started Paris 1924; Special Olympics — Intellectual disability — Year-round play; Divisioning — Skill grouping — Fair competition."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'दिव्यांगों (CWSN) के लिए शारीरिक शिक्षा एवं खेल' के संदर्भ में निम्न में से किसका अर्थ \"शारीरिक दिव्यांग खिलाड़ियों का सर्वोच्च अंतर्राष्ट्रीय खेल महाकुंभ\" है?",
+      "questionEn": "In the context of 'Physical Education & Sports for CWSN', which of the following matches \"Premier international games for athletes with physical impairments\"?",
+      "optionsHi": [
+        "डेफलिंपिक्स",
+        "पैरालंपिक",
+        "स्पेशल ओलंपिक्स",
+        "क्लासिफिकेशन"
+      ],
+      "optionsEn": [
+        "Deaflympics",
+        "Paralympics",
+        "Special Olympics",
+        "Classification"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "पैरालंपिक: शारीरिक दिव्यांग खिलाड़ियों का सर्वोच्च अंतर्राष्ट्रीय खेल महाकुंभ।",
+      "explanationEn": "Paralympics: Premier international games for athletes with physical impairments."
+    },
+    {
+      "id": 2,
+      "questionHi": "'दिव्यांगों (CWSN) के लिए शारीरिक शिक्षा एवं खेल' के संदर्भ में निम्न में से किसका अर्थ \"1924 से श्रवण बाधित एथलीटों हेतु आयोजित वैश्विक खेल\" है?",
+      "questionEn": "In the context of 'Physical Education & Sports for CWSN', which of the following matches \"Global multi-sport event for deaf athletes since 1924\"?",
+      "optionsHi": [
+        "स्पेशल ओलंपिक्स",
+        "क्लासिफिकेशन",
+        "डेफलिंपिक्स",
+        "सुलभता (Accessibility)"
+      ],
+      "optionsEn": [
+        "Special Olympics",
+        "Classification",
+        "Deaflympics",
+        "Accessibility"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "डेफलिंपिक्स: 1924 से श्रवण बाधित एथलीटों हेतु आयोजित वैश्विक खेल।",
+      "explanationEn": "Deaflympics: Global multi-sport event for deaf athletes since 1924."
+    },
+    {
+      "id": 3,
+      "questionHi": "'दिव्यांगों (CWSN) के लिए शारीरिक शिक्षा एवं खेल' के संदर्भ में निम्न में से किसका अर्थ \"1968 में यूनिस कैनेडी श्राइवर द्वारा बौद्धिक दिव्यांग खिलाड़ियों हेतु स्थापित\" है?",
+      "questionEn": "In the context of 'Physical Education & Sports for CWSN', which of the following matches \"Founded in 1968 empowering athletes with intellectual disabilities\"?",
+      "optionsHi": [
+        "क्लासिफिकेशन",
+        "सुलभता (Accessibility)",
+        "सामाजिक समावेशन",
+        "स्पेशल ओलंपिक्स"
+      ],
+      "optionsEn": [
+        "Classification",
+        "Accessibility",
+        "Social Inclusion",
+        "Special Olympics"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "स्पेशल ओलंपिक्स: 1968 में यूनिस कैनेडी श्राइवर द्वारा बौद्धिक दिव्यांग खिलाड़ियों हेतु स्थापित।",
+      "explanationEn": "Special Olympics: Founded in 1968 empowering athletes with intellectual disabilities."
+    },
+    {
+      "id": 4,
+      "questionHi": "'दिव्यांगों (CWSN) के लिए शारीरिक शिक्षा एवं खेल' के संदर्भ में निम्न में से किसका अर्थ \"समान क्षमता के खिलाड़ियों में निष्पक्ष प्रतिस्पर्धा हेतु वर्गीकरण\" है?",
+      "questionEn": "In the context of 'Physical Education & Sports for CWSN', which of the following matches \"Grouping athletes by functional ability for fair play\"?",
+      "optionsHi": [
+        "क्लासिफिकेशन",
+        "सुलभता (Accessibility)",
+        "सामाजिक समावेशन",
+        "पैरालंपिक"
+      ],
+      "optionsEn": [
+        "Classification",
+        "Accessibility",
+        "Social Inclusion",
+        "Paralympics"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "क्लासिफिकेशन: समान क्षमता के खिलाड़ियों में निष्पक्ष प्रतिस्पर्धा हेतु वर्गीकरण।",
+      "explanationEn": "Classification: Grouping athletes by functional ability for fair play."
+    },
+    {
+      "id": 5,
+      "questionHi": "'दिव्यांगों (CWSN) के लिए शारीरिक शिक्षा एवं खेल' के संदर्भ में निम्न में से किसका अर्थ \"रैंप, सहायक उपकरण व सुरक्षित मैदानों की व्यवस्था\" है?",
+      "questionEn": "In the context of 'Physical Education & Sports for CWSN', which of the following matches \"Barrier-free ramps, tactile cues, and adaptive gear\"?",
+      "optionsHi": [
+        "सामाजिक समावेशन",
+        "सुलभता (Accessibility)",
+        "पैरालंपिक",
+        "डेफलिंपिक्स"
+      ],
+      "optionsEn": [
+        "Social Inclusion",
+        "Accessibility",
+        "Paralympics",
+        "Deaflympics"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सुलभता (Accessibility): रैंप, सहायक उपकरण व सुरक्षित मैदानों की व्यवस्था।",
+      "explanationEn": "Accessibility: Barrier-free ramps, tactile cues, and adaptive gear."
+    },
+    {
+      "id": 6,
+      "questionHi": "'दिव्यांगों (CWSN) के लिए शारीरिक शिक्षा एवं खेल' के संदर्भ में निम्न में से किसका अर्थ \"दिव्यांग खिलाड़ियों को टीम व समाज में बराबर सम्मान दिलाना\" है?",
+      "questionEn": "In the context of 'Physical Education & Sports for CWSN', which of the following matches \"Integrating CWSN proudly in mainstream sports\"?",
+      "optionsHi": [
+        "पैरालंपिक",
+        "डेफलिंपिक्स",
+        "सामाजिक समावेशन",
+        "स्पेशल ओलंपिक्स"
+      ],
+      "optionsEn": [
+        "Paralympics",
+        "Deaflympics",
+        "Social Inclusion",
+        "Special Olympics"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सामाजिक समावेशन: दिव्यांग खिलाड़ियों को टीम व समाज में बराबर सम्मान दिलाना।",
+      "explanationEn": "Social Inclusion: Integrating CWSN proudly in mainstream sports."
+    },
+    {
+      "id": 7,
+      "questionHi": "'पैरालंपिक' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Paralympics'?",
+      "optionsHi": [
+        "1924 से श्रवण बाधित एथलीटों हेतु आयोजित वैश्विक खेल",
+        "1968 में यूनिस कैनेडी श्राइवर द्वारा बौद्धिक दिव्यांग खिलाड़ियों हेतु स्थापित",
+        "समान क्षमता के खिलाड़ियों में निष्पक्ष प्रतिस्पर्धा हेतु वर्गीकरण",
+        "शारीरिक दिव्यांग खिलाड़ियों का सर्वोच्च अंतर्राष्ट्रीय खेल महाकुंभ"
+      ],
+      "optionsEn": [
+        "Global multi-sport event for deaf athletes since 1924",
+        "Founded in 1968 empowering athletes with intellectual disabilities",
+        "Grouping athletes by functional ability for fair play",
+        "Premier international games for athletes with physical impairments"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: शारीरिक दिव्यांग खिलाड़ियों का सर्वोच्च अंतर्राष्ट्रीय खेल महाकुंभ।",
+      "explanationEn": "Correct answer: Premier international games for athletes with physical impairments."
+    },
+    {
+      "id": 8,
+      "questionHi": "'डेफलिंपिक्स' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Deaflympics'?",
+      "optionsHi": [
+        "1924 से श्रवण बाधित एथलीटों हेतु आयोजित वैश्विक खेल",
+        "1968 में यूनिस कैनेडी श्राइवर द्वारा बौद्धिक दिव्यांग खिलाड़ियों हेतु स्थापित",
+        "समान क्षमता के खिलाड़ियों में निष्पक्ष प्रतिस्पर्धा हेतु वर्गीकरण",
+        "रैंप, सहायक उपकरण व सुरक्षित मैदानों की व्यवस्था"
+      ],
+      "optionsEn": [
+        "Global multi-sport event for deaf athletes since 1924",
+        "Founded in 1968 empowering athletes with intellectual disabilities",
+        "Grouping athletes by functional ability for fair play",
+        "Barrier-free ramps, tactile cues, and adaptive gear"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: 1924 से श्रवण बाधित एथलीटों हेतु आयोजित वैश्विक खेल।",
+      "explanationEn": "Correct answer: Global multi-sport event for deaf athletes since 1924."
+    },
+    {
+      "id": 9,
+      "questionHi": "'स्पेशल ओलंपिक्स' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Special Olympics'?",
+      "optionsHi": [
+        "समान क्षमता के खिलाड़ियों में निष्पक्ष प्रतिस्पर्धा हेतु वर्गीकरण",
+        "1968 में यूनिस कैनेडी श्राइवर द्वारा बौद्धिक दिव्यांग खिलाड़ियों हेतु स्थापित",
+        "रैंप, सहायक उपकरण व सुरक्षित मैदानों की व्यवस्था",
+        "दिव्यांग खिलाड़ियों को टीम व समाज में बराबर सम्मान दिलाना"
+      ],
+      "optionsEn": [
+        "Grouping athletes by functional ability for fair play",
+        "Founded in 1968 empowering athletes with intellectual disabilities",
+        "Barrier-free ramps, tactile cues, and adaptive gear",
+        "Integrating CWSN proudly in mainstream sports"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर है: 1968 में यूनिस कैनेडी श्राइवर द्वारा बौद्धिक दिव्यांग खिलाड़ियों हेतु स्थापित।",
+      "explanationEn": "Correct answer: Founded in 1968 empowering athletes with intellectual disabilities."
+    },
+    {
+      "id": 10,
+      "questionHi": "'क्लासिफिकेशन' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Classification'?",
+      "optionsHi": [
+        "रैंप, सहायक उपकरण व सुरक्षित मैदानों की व्यवस्था",
+        "दिव्यांग खिलाड़ियों को टीम व समाज में बराबर सम्मान दिलाना",
+        "समान क्षमता के खिलाड़ियों में निष्पक्ष प्रतिस्पर्धा हेतु वर्गीकरण",
+        "शारीरिक दिव्यांग खिलाड़ियों का सर्वोच्च अंतर्राष्ट्रीय खेल महाकुंभ"
+      ],
+      "optionsEn": [
+        "Barrier-free ramps, tactile cues, and adaptive gear",
+        "Integrating CWSN proudly in mainstream sports",
+        "Grouping athletes by functional ability for fair play",
+        "Premier international games for athletes with physical impairments"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर है: समान क्षमता के खिलाड़ियों में निष्पक्ष प्रतिस्पर्धा हेतु वर्गीकरण।",
+      "explanationEn": "Correct answer: Grouping athletes by functional ability for fair play."
+    },
+    {
+      "id": 11,
+      "questionHi": "'सुलभता (Accessibility)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Accessibility'?",
+      "optionsHi": [
+        "दिव्यांग खिलाड़ियों को टीम व समाज में बराबर सम्मान दिलाना",
+        "शारीरिक दिव्यांग खिलाड़ियों का सर्वोच्च अंतर्राष्ट्रीय खेल महाकुंभ",
+        "1924 से श्रवण बाधित एथलीटों हेतु आयोजित वैश्विक खेल",
+        "रैंप, सहायक उपकरण व सुरक्षित मैदानों की व्यवस्था"
+      ],
+      "optionsEn": [
+        "Integrating CWSN proudly in mainstream sports",
+        "Premier international games for athletes with physical impairments",
+        "Global multi-sport event for deaf athletes since 1924",
+        "Barrier-free ramps, tactile cues, and adaptive gear"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: रैंप, सहायक उपकरण व सुरक्षित मैदानों की व्यवस्था।",
+      "explanationEn": "Correct answer: Barrier-free ramps, tactile cues, and adaptive gear."
+    },
+    {
+      "id": 12,
+      "questionHi": "'सामाजिक समावेशन' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Social Inclusion'?",
+      "optionsHi": [
+        "दिव्यांग खिलाड़ियों को टीम व समाज में बराबर सम्मान दिलाना",
+        "शारीरिक दिव्यांग खिलाड़ियों का सर्वोच्च अंतर्राष्ट्रीय खेल महाकुंभ",
+        "1924 से श्रवण बाधित एथलीटों हेतु आयोजित वैश्विक खेल",
+        "1968 में यूनिस कैनेडी श्राइवर द्वारा बौद्धिक दिव्यांग खिलाड़ियों हेतु स्थापित"
+      ],
+      "optionsEn": [
+        "Integrating CWSN proudly in mainstream sports",
+        "Premier international games for athletes with physical impairments",
+        "Global multi-sport event for deaf athletes since 1924",
+        "Founded in 1968 empowering athletes with intellectual disabilities"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: दिव्यांग खिलाड़ियों को टीम व समाज में बराबर सम्मान दिलाना।",
+      "explanationEn": "Correct answer: Integrating CWSN proudly in mainstream sports."
+    },
+    {
+      "id": 13,
+      "questionHi": "परीक्षा में \"Premier international games for athletes with physical impairments\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Physical Education & Sports for CWSN' relates most closely to: Premier international games for athletes with physical impairments?",
+      "optionsHi": [
+        "डेफलिंपिक्स",
+        "पैरालंपिक",
+        "स्पेशल ओलंपिक्स",
+        "क्लासिफिकेशन"
+      ],
+      "optionsEn": [
+        "Deaflympics",
+        "Paralympics",
+        "Special Olympics",
+        "Classification"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "यह अवधारणा 'पैरालंपिक' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Paralympics'."
+    },
+    {
+      "id": 14,
+      "questionHi": "परीक्षा में \"Global multi-sport event for deaf athletes since 1924\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Physical Education & Sports for CWSN' relates most closely to: Global multi-sport event for deaf athletes since 1924?",
+      "optionsHi": [
+        "स्पेशल ओलंपिक्स",
+        "क्लासिफिकेशन",
+        "डेफलिंपिक्स",
+        "सुलभता (Accessibility)"
+      ],
+      "optionsEn": [
+        "Special Olympics",
+        "Classification",
+        "Deaflympics",
+        "Accessibility"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "यह अवधारणा 'डेफलिंपिक्स' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Deaflympics'."
+    },
+    {
+      "id": 15,
+      "questionHi": "परीक्षा में \"Founded in 1968 empowering athletes with intellectual disabilities\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Physical Education & Sports for CWSN' relates most closely to: Founded in 1968 empowering athletes with intellectual disabilities?",
+      "optionsHi": [
+        "क्लासिफिकेशन",
+        "सुलभता (Accessibility)",
+        "सामाजिक समावेशन",
+        "स्पेशल ओलंपिक्स"
+      ],
+      "optionsEn": [
+        "Classification",
+        "Accessibility",
+        "Social Inclusion",
+        "Special Olympics"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "यह अवधारणा 'स्पेशल ओलंपिक्स' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Special Olympics'."
+    }
+  ]
+}

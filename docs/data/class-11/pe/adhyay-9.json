@@ -1,0 +1,594 @@
+{
+  "classNumber": 11,
+  "subjectKey": "pe",
+  "adhyayNumber": 9,
+  "labelHi": "अध्याय 9",
+  "labelEn": "Chapter 9",
+  "bookHi": "शारीरिक शिक्षा (कोड 048)",
+  "bookEn": "Physical Education (Code 048)",
+  "sectionHi": "शारीरिक शिक्षा पाठ्यक्रम",
+  "sectionEn": "Physical Education Syllabus",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "मनोविज्ञान और खेल",
+  "titleEn": "Psychology and Sports",
+  "subtitleHi": "वृद्धि एवं विकास, किशोरावस्था की समस्याएँ और टीम सामंजस्य",
+  "subtitleEn": "Growth & development, adolescent challenges and team cohesion",
+  "summaryHi": "खेल मनोविज्ञान खिलाड़ी के एकाग्रता, तनाव प्रबंधन, आत्मविश्वास और टीम तालमेल को सुदृढ़ करता है। किशोरावस्था में शारीरिक व भावनात्मक बदलावों का सही मार्गदर्शन आवश्यक है। सीबीएसई शारीरिक शिक्षा (कोड 048) के अंतर्गत 'मनोविज्ञान और खेल' अध्याय खिलाड़ी के वैज्ञानिक प्रशिक्षण, स्वास्थ्य सुरक्षा और श्रेष्ठ प्रदर्शन से जुड़ा है। इसमें वृद्धि (Growth), विकास (Development), किशोरावस्था तथा टीम सामंजस्य की विस्तृत व्याख्या की गई है।",
+  "summaryEn": "Sports psychology sharpens focus, confidence, emotional control, and team cohesion while supporting healthy development during adolescence. Under CBSE Physical Education (Code 048), 'Psychology and Sports' connects scientific training, injury prevention, and peak athletic performance through Growth, Development, Adolescence, and Team Cohesion.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "वृद्धि (Growth)",
+      "termEn": "Growth",
+      "meaningHi": "लंबाई, भार व आकार में मात्रात्मक और मापने योग्य परिवर्तन",
+      "meaningEn": "Quantitative, measurable increase in height, weight, and size"
+    },
+    {
+      "termHi": "विकास (Development)",
+      "termEn": "Development",
+      "meaningHi": "क्षमता, कौशल, व्यवहार और परिपक्वता में गुणात्मक परिवर्तन",
+      "meaningEn": "Qualitative maturation in skills, intellect, and behaviour"
+    },
+    {
+      "termHi": "किशोरावस्था",
+      "termEn": "Adolescence",
+      "meaningHi": "13–19 वर्ष का तीव्र शारीरिक, मानसिक व संवेगात्मक परिवर्तन काल",
+      "meaningEn": "Transition period (13–19 yrs) marked by rapid changes"
+    },
+    {
+      "termHi": "टीम सामंजस्य",
+      "termEn": "Team Cohesion",
+      "meaningHi": "साझा लक्ष्य हेतु खिलाड़ियों के बीच एकता और परस्पर विश्वास",
+      "meaningEn": "Unity and trust among teammates pursuing a common goal"
+    },
+    {
+      "termHi": "अभिप्रेरणा (Motivation)",
+      "termEn": "Motivation",
+      "meaningHi": "लक्ष्य प्राप्ति हेतु आंतरिक या बाह्य प्रेरक शक्ति",
+      "meaningEn": "Internal or external drive pushing goal-directed effort"
+    },
+    {
+      "termHi": "भावनात्मक संतुलन",
+      "termEn": "Emotional Control",
+      "meaningHi": "दबाव और हार-जीत में धैर्य व संयम बनाए रखना",
+      "meaningEn": "Staying composed under competitive pressure"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अवधारणा, अर्थ एवं शारीरिक शिक्षा में महत्व",
+      "headingEn": "1. Concept, Meaning & Role in Physical Education",
+      "pointsHi": [
+        "खेल मनोविज्ञान खिलाड़ी के एकाग्रता, तनाव प्रबंधन, आत्मविश्वास और टीम तालमेल को सुदृढ़ करता है। किशोरावस्था में शारीरिक व भावनात्मक बदलावों का सही मार्गदर्शन आवश्यक है। सीबीएसई शारीरिक शिक्षा (कोड 048) के अंतर्गत 'मनोविज्ञान और खेल' अध्याय खिलाड़ी के वैज्ञानिक प्रशिक्षण, स्वास्थ्य सुरक्षा और श्रेष्ठ प्रदर्शन से जुड़ा है। इसमें वृद्धि (Growth), विकास (Development), किशोरावस्था तथा टीम सामंजस्य की विस्तृत व्याख्या की गई है।",
+        "मूल सिद्धांत: वृद्धि (Growth) — लंबाई, भार व आकार में मात्रात्मक और मापने योग्य परिवर्तन।",
+        "व्यावहारिक उद्देश्य: खिलाड़ी की शारीरिक क्षमता, सहनशक्ति, लचीलापन और मानसिक एकाग्रता का वैज्ञानिक विकास करना।",
+        "पूरक अवधारणा: विकास (Development) — क्षमता, कौशल, व्यवहार और परिपक्वता में गुणात्मक परिवर्तन।"
+      ],
+      "pointsEn": [
+        "Sports psychology sharpens focus, confidence, emotional control, and team cohesion while supporting healthy development during adolescence. Under CBSE Physical Education (Code 048), 'Psychology and Sports' connects scientific training, injury prevention, and peak athletic performance through Growth, Development, Adolescence, and Team Cohesion.",
+        "Core principle: Growth — Quantitative, measurable increase in height, weight, and size.",
+        "Practical goal: Scientifically build strength, endurance, flexibility, and mental focus while preventing injury.",
+        "Complementary element: Development — Qualitative maturation in skills, intellect, and behaviour."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख विधियाँ, नियम, परीक्षण एवं तकनीकी घटक",
+      "headingEn": "2. Key Methods, Rules, Tests & Technical Components",
+      "pointsHi": [
+        "किशोरावस्था: 13–19 वर्ष का तीव्र शारीरिक, मानसिक व संवेगात्मक परिवर्तन काल — अभ्यास या आयोजन के दौरान इसका पालन अनिवार्य है।",
+        "टीम सामंजस्य: साझा लक्ष्य हेतु खिलाड़ियों के बीच एकता और परस्पर विश्वास — प्रदर्शन मूल्यांकन व सुधार में उपयोगी।",
+        "अभिप्रेरणा (Motivation): लक्ष्य प्राप्ति हेतु आंतरिक या बाह्य प्रेरक शक्ति — खेल विज्ञान में इसका विशेष स्थान है।",
+        "तालिका सारांश व सूत्र: शैशवावस्था — 0–5 वर्ष — तेज़ प्रारंभिक वृद्धि; बाल्यावस्था — 6–12 वर्ष — कौशल निर्माण व मित्रता; किशोरावस्था — 13–19 वर्ष — पहचान व हार्मोनल बदलाव; प्रौढ़ावस्था — 19+ वर्ष — परिपक्वता व स्थायित्व"
+      ],
+      "pointsEn": [
+        "Adolescence: Transition period (13–19 yrs) marked by rapid changes — essential during structured practice or competition.",
+        "Team Cohesion: Unity and trust among teammates pursuing a common goal — helps measure and refine performance.",
+        "Motivation: Internal or external drive pushing goal-directed effort — plays a key role in modern sports science.",
+        "Formula & table quick-check: Infancy — 0–5 yrs — Rapid early growth; Childhood — 6–12 yrs — Motor skill & play; Adolescence — 13–19 yrs — Identity & hormonal shifts; Adulthood — 19+ yrs — Maturity & stability"
+      ]
+    },
+    {
+      "headingHi": "3. शरीर-क्रियात्मक प्रभाव, लाभ एवं सावधानियाँ",
+      "headingEn": "3. Physiological Benefits, Effects & Precautions",
+      "pointsHi": [
+        "हृदय-श्वसन (Cardio-respiratory) प्रभाव: नियमित व सही तकनीक से VO2 max, हृदय पंप क्षमता और रिकवरी गति में सुधार होता है।",
+        "मांसपेशीय एवं अस्थि लाभ: जोड़ों की स्थिरता बढ़ती है, मांसपेशियों में समन्वय बेहतर होता है तथा थकान देर से आती है।",
+        "मानसिक लाभ: तनाव प्रबंधन, आत्मविश्वास, टीम-भावना और दबाव में सही निर्णय लेने की क्षमता विकसित होती है।",
+        "सावधानियाँ: वार्म-अप, उपयुक्त खेल उपकरण, पर्याप्त जल-पोषण और कूलिंग डाउन की अनदेखी कभी न करें।"
+      ],
+      "pointsEn": [
+        "Cardio-respiratory gains: Proper technique boosts VO2 max, stroke volume, and post-exercise recovery.",
+        "Musculoskeletal health: Strengthens joint stability, neuromuscular coordination, and fatigue resistance.",
+        "Psychological edge: Sharpens focus, confidence, teamwork, and composure under competitive pressure.",
+        "Safety rules: Never skip proper warm-up, protective gear, hydration, or cool-down."
+      ]
+    },
+    {
+      "headingHi": "4. प्रमुख पारिभाषिक शब्द एवं अवधारणाएँ",
+      "headingEn": "4. Essential Terminology & Definitions",
+      "pointsHi": [
+        "वृद्धि (Growth) — लंबाई, भार व आकार में मात्रात्मक और मापने योग्य परिवर्तन।",
+        "विकास (Development) — क्षमता, कौशल, व्यवहार और परिपक्वता में गुणात्मक परिवर्तन।",
+        "किशोरावस्था — 13–19 वर्ष का तीव्र शारीरिक, मानसिक व संवेगात्मक परिवर्तन काल।",
+        "टीम सामंजस्य — साझा लक्ष्य हेतु खिलाड़ियों के बीच एकता और परस्पर विश्वास।",
+        "अभिप्रेरणा (Motivation) — लक्ष्य प्राप्ति हेतु आंतरिक या बाह्य प्रेरक शक्ति।",
+        "भावनात्मक संतुलन — दबाव और हार-जीत में धैर्य व संयम बनाए रखना।"
+      ],
+      "pointsEn": [
+        "Growth — Quantitative, measurable increase in height, weight, and size.",
+        "Development — Qualitative maturation in skills, intellect, and behaviour.",
+        "Adolescence — Transition period (13–19 yrs) marked by rapid changes.",
+        "Team Cohesion — Unity and trust among teammates pursuing a common goal.",
+        "Motivation — Internal or external drive pushing goal-directed effort.",
+        "Emotional Control — Staying composed under competitive pressure."
+      ]
+    },
+    {
+      "headingHi": "5. बोर्ड परीक्षा (Code 048) विशेष तैयारी बिंदु",
+      "headingEn": "5. CBSE Board Exam (Code 048) Scoring Tips",
+      "pointsHi": [
+        "फिक्स्चर, टेस्ट या योग आसन वाले प्रश्नों में क्रमबद्ध चरण, सूत्र और लाभ व निषेध (Contraindications) स्पष्ट लिखें।",
+        "अध्याय 'मनोविज्ञान और खेल' के मुख्य मानकों, माप पद्धतियों अथवा गणना सूत्रों को बॉक्स में रेखांकित करने से अच्छे अंक मिलते हैं।",
+        "केस-स्टडी (Case Study) प्रश्नों में व्यावहारिक खेल परिस्थिति से जोड़कर सटीक समाधान लिखें।",
+        "सभी मुख्य पदों के अंग्रेज़ी व हिंदी दोनों नाम ध्यान में रखें ताकि MCQ विकल्प पहचानने में कोई भ्रम न हो।"
+      ],
+      "pointsEn": [
+        "For fixtures, fitness tests, or yoga asanas, write step-by-step procedures, formulas, benefits, and contraindications clearly.",
+        "Highlight numerical norms, scoring scales, or calculation steps linked to 'Psychology and Sports'.",
+        "In case-study questions, apply theory directly to the athlete's or school's scenario.",
+        "Remember both English and Hindi terms for effortless accuracy in MCQ questions."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "अध्याय 9: त्वरित पुनरावृत्ति तालिका",
+      "titleEn": "Chapter 9: Quick Revision Table",
+      "headersHi": [
+        "घटक/श्रेणी",
+        "पहचान/उदाहरण",
+        "प्रभाव/महत्व"
+      ],
+      "headersEn": [
+        "Component",
+        "Example/Range",
+        "Significance"
+      ],
+      "rowsHi": [
+        [
+          "शैशवावस्था",
+          "0–5 वर्ष",
+          "तेज़ प्रारंभिक वृद्धि"
+        ],
+        [
+          "बाल्यावस्था",
+          "6–12 वर्ष",
+          "कौशल निर्माण व मित्रता"
+        ],
+        [
+          "किशोरावस्था",
+          "13–19 वर्ष",
+          "पहचान व हार्मोनल बदलाव"
+        ],
+        [
+          "प्रौढ़ावस्था",
+          "19+ वर्ष",
+          "परिपक्वता व स्थायित्व"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Infancy",
+          "0–5 yrs",
+          "Rapid early growth"
+        ],
+        [
+          "Childhood",
+          "6–12 yrs",
+          "Motor skill & play"
+        ],
+        [
+          "Adolescence",
+          "13–19 yrs",
+          "Identity & hormonal shifts"
+        ],
+        [
+          "Adulthood",
+          "19+ yrs",
+          "Maturity & stability"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'वृद्धि (Growth)' का क्या अर्थ या ऐतिहासिक/विषयगत महत्व है?",
+      "questionEn": "Define 'Growth' in the context of 'Psychology and Sports'.",
+      "answerHi": "वृद्धि (Growth): लंबाई, भार व आकार में मात्रात्मक और मापने योग्य परिवर्तन।",
+      "answerEn": "Growth: Quantitative, measurable increase in height, weight, and size."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'मनोविज्ञान और खेल' अध्याय में 'विकास (Development)' से क्या तात्पर्य है?",
+      "questionEn": "What does 'Development' refer to in 'Psychology and Sports'?",
+      "answerHi": "क्षमता, कौशल, व्यवहार और परिपक्वता में गुणात्मक परिवर्तन।",
+      "answerEn": "Qualitative maturation in skills, intellect, and behaviour."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'किशोरावस्था' की मुख्य विशेषता एक वाक्य में लिखिए।",
+      "questionEn": "State the key point about 'Adolescence' in one sentence.",
+      "answerHi": "13–19 वर्ष का तीव्र शारीरिक, मानसिक व संवेगात्मक परिवर्तन काल।",
+      "answerEn": "Transition period (13–19 yrs) marked by rapid changes."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'मनोविज्ञान और खेल' में 'टीम सामंजस्य' किससे संबंधित है?",
+      "questionEn": "What is 'Team Cohesion' associated with in 'Psychology and Sports'?",
+      "answerHi": "टीम सामंजस्य: साझा लक्ष्य हेतु खिलाड़ियों के बीच एकता और परस्पर विश्वास।",
+      "answerEn": "Team Cohesion: Unity and trust among teammates pursuing a common goal."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'मनोविज्ञान और खेल' में 'वृद्धि (Growth)' और 'विकास (Development)' के अंतर्संबंध की व्याख्या कीजिए।",
+      "questionEn": "Explain the relationship between 'Growth' and 'Development' in 'Psychology and Sports'.",
+      "answerHi": "(1) वृद्धि (Growth): लंबाई, भार व आकार में मात्रात्मक और मापने योग्य परिवर्तन। (2) विकास (Development): क्षमता, कौशल, व्यवहार और परिपक्वता में गुणात्मक परिवर्तन। (3) ये दोनों मिलकर 'मनोविज्ञान और खेल' की मूल विषय-वस्तु और व्यावहारिक महत्व को स्पष्ट करते हैं।",
+      "answerEn": "(1) Growth: Quantitative, measurable increase in height, weight, and size. (2) Development: Qualitative maturation in skills, intellect, and behaviour. (3) Together they establish the core framework and practical insight of 'Psychology and Sports'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'किशोरावस्था' तथा 'टीम सामंजस्य' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Adolescence' and 'Team Cohesion'.",
+      "answerHi": "(1) किशोरावस्था के अंतर्गत 13–19 वर्ष का तीव्र शारीरिक, मानसिक व संवेगात्मक परिवर्तन काल। (2) टीम सामंजस्य से स्पष्ट होता है कि साझा लक्ष्य हेतु खिलाड़ियों के बीच एकता और परस्पर विश्वास। (3) 'मनोविज्ञान और खेल' में यह दोनों तत्व प्रणाली/भाव को सुदृढ़ आधार प्रदान करते हैं।",
+      "answerEn": "(1) Adolescence highlights that Transition period (13–19 yrs) marked by rapid changes. (2) Team Cohesion demonstrates Unity and trust among teammates pursuing a common goal. (3) Both factors shape the central structure of 'Psychology and Sports'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'मनोविज्ञान और खेल' के अध्ययन में 'अभिप्रेरणा (Motivation)' और 'भावनात्मक संतुलन' की भूमिका स्पष्ट कीजिए।",
+      "questionEn": "Clarify the role of 'Motivation' and 'Emotional Control' in 'Psychology and Sports'.",
+      "answerHi": "(1) अभिप्रेरणा (Motivation): लक्ष्य प्राप्ति हेतु आंतरिक या बाह्य प्रेरक शक्ति। (2) भावनात्मक संतुलन: दबाव और हार-जीत में धैर्य व संयम बनाए रखना। (3) इन दोनों तत्वों का अध्ययन 'मनोविज्ञान और खेल' के समग्र विश्लेषण के लिए अनिवार्य है।",
+      "answerEn": "(1) Motivation: Internal or external drive pushing goal-directed effort. (2) Emotional Control: Staying composed under competitive pressure. (3) Understanding both is crucial for evaluating 'Psychology and Sports' completely."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'मनोविज्ञान और खेल' में वर्णित तुलनात्मक तथ्यों/सारणी से तीन प्रमुख निष्कर्ष निकालिए।",
+      "questionEn": "Draw three key conclusions from the comparative facts in 'Psychology and Sports'.",
+      "answerHi": "प्रमुख तथ्य: शैशवावस्था — 0–5 वर्ष — तेज़ प्रारंभिक वृद्धि; बाल्यावस्था — 6–12 वर्ष — कौशल निर्माण व मित्रता; किशोरावस्था — 13–19 वर्ष — पहचान व हार्मोनल बदलाव; प्रौढ़ावस्था — 19+ वर्ष — परिपक्वता व स्थायित्व। इससे स्पष्ट होता है कि 'वृद्धि (Growth)' से लेकर 'भावनात्मक संतुलन' तक प्रत्येक चरण का अपना विशिष्ट योगदान व महत्व रहा है।",
+      "answerEn": "Key facts: Infancy — 0–5 yrs — Rapid early growth; Childhood — 6–12 yrs — Motor skill & play; Adolescence — 13–19 yrs — Identity & hormonal shifts; Adulthood — 19+ yrs — Maturity & stability. These clearly show how developments from Growth to Emotional Control contributed distinctly to the topic."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'मनोविज्ञान और खेल' अध्याय के मूल सिद्धांत, प्रमुख घटनाओं/तथ्यों और केंद्रीय निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive account of the core themes, milestones, and conclusions of 'Psychology and Sports'.",
+      "answerHi": "खेल मनोविज्ञान खिलाड़ी के एकाग्रता, तनाव प्रबंधन, आत्मविश्वास और टीम तालमेल को सुदृढ़ करता है। किशोरावस्था में शारीरिक व भावनात्मक बदलावों का सही मार्गदर्शन आवश्यक है। सीबीएसई शारीरिक शिक्षा (कोड 048) के अंतर्गत 'मनोविज्ञान और खेल' अध्याय खिलाड़ी के वैज्ञानिक प्रशिक्षण, स्वास्थ्य सुरक्षा और श्रेष्ठ प्रदर्शन से जुड़ा है। इसमें वृद्धि (Growth), विकास (Development), किशोरावस्था तथा टीम सामंजस्य की विस्तृत व्याख्या की गई है। मुख्य बिंदु: (1) वृद्धि (Growth): लंबाई, भार व आकार में मात्रात्मक और मापने योग्य परिवर्तन (2) विकास (Development): क्षमता, कौशल, व्यवहार और परिपक्वता में गुणात्मक परिवर्तन (3) किशोरावस्था: 13–19 वर्ष का तीव्र शारीरिक, मानसिक व संवेगात्मक परिवर्तन काल (4) टीम सामंजस्य: साझा लक्ष्य हेतु खिलाड़ियों के बीच एकता और परस्पर विश्वास (5) अभिप्रेरणा (Motivation): लक्ष्य प्राप्ति हेतु आंतरिक या बाह्य प्रेरक शक्ति। निष्कर्षतः 'मनोविज्ञान और खेल' परीक्षा तथा व्यावहारिक समझ दोनों दृष्टियों से अत्यंत महत्वपूर्ण अध्याय है।",
+      "answerEn": "Sports psychology sharpens focus, confidence, emotional control, and team cohesion while supporting healthy development during adolescence. Under CBSE Physical Education (Code 048), 'Psychology and Sports' connects scientific training, injury prevention, and peak athletic performance through Growth, Development, Adolescence, and Team Cohesion. Core pillars: (1) Growth: Quantitative, measurable increase in height, weight, and size (2) Development: Qualitative maturation in skills, intellect, and behaviour (3) Adolescence: Transition period (13–19 yrs) marked by rapid changes (4) Team Cohesion: Unity and trust among teammates pursuing a common goal (5) Motivation: Internal or external drive pushing goal-directed effort. Overall, 'Psychology and Sports' provides essential conceptual mastery for both board exams and real-world understanding."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'मनोविज्ञान और खेल' में 'वृद्धि (Growth)', 'किशोरावस्था' और 'अभिप्रेरणा (Motivation)' की भूमिका का समालोचनात्मक मूल्यांकन कीजिए।",
+      "questionEn": "Critically evaluate the roles of 'Growth', 'Adolescence', and 'Motivation' in 'Psychology and Sports'.",
+      "answerHi": "प्रतिपाद्य: खेल मनोविज्ञान खिलाड़ी के एकाग्रता, तनाव प्रबंधन, आत्मविश्वास और टीम तालमेल को सुदृढ़ करता है। किशोरावस्था में शारीरिक व भावनात्मक बदलावों का सही मार्गदर्शन आवश्यक है। सीबीएसई शारीरिक शिक्षा (कोड 048) के अंतर्गत 'मनोविज्ञान और खेल' अध्याय खिलाड़ी के वैज्ञानिक प्रशिक्षण, स्वास्थ्य सुरक्षा और श्रेष्ठ प्रदर्शन से जुड़ा है। इसमें वृद्धि (Growth), विकास (Development), किशोरावस्था तथा टीम सामंजस्य की विस्तृत व्याख्या की गई है। प्रमुख पक्ष: (1) वृद्धि (Growth) — लंबाई, भार व आकार में मात्रात्मक और मापने योग्य परिवर्तन। (2) विकास (Development) — क्षमता, कौशल, व्यवहार और परिपक्वता में गुणात्मक परिवर्तन। (3) टीम सामंजस्य — साझा लक्ष्य हेतु खिलाड़ियों के बीच एकता और परस्पर विश्वास। (4) भावनात्मक संतुलन — दबाव और हार-जीत में धैर्य व संयम बनाए रखना।",
+      "answerEn": "Core analysis: Sports psychology sharpens focus, confidence, emotional control, and team cohesion while supporting healthy development during adolescence. Under CBSE Physical Education (Code 048), 'Psychology and Sports' connects scientific training, injury prevention, and peak athletic performance through Growth, Development, Adolescence, and Team Cohesion. Key aspects: (1) Growth — Quantitative, measurable increase in height, weight, and size. (2) Development — Qualitative maturation in skills, intellect, and behaviour. (3) Team Cohesion — Unity and trust among teammates pursuing a common goal. (4) Emotional Control — Staying composed under competitive pressure."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'मनोविज्ञान और खेल' की प्रमुख विधियों, शारीरिक लाभों और सावधानियों का विस्तार से वर्णन कीजिए।",
+      "questionEn": "Explain in detail the methods, physiological benefits, and safety precautions in 'Psychology and Sports'.",
+      "answerHi": "(1) आधारभूत अवधारणा: वृद्धि (Growth) (लंबाई, भार व आकार में मात्रात्मक और मापने योग्य परिवर्तन) तथा विकास (Development) (क्षमता, कौशल, व्यवहार और परिपक्वता में गुणात्मक परिवर्तन)। (2) कार्यप्रणाली व विस्तार: किशोरावस्था (13–19 वर्ष का तीव्र शारीरिक, मानसिक व संवेगात्मक परिवर्तन काल) एवं टीम सामंजस्य (साझा लक्ष्य हेतु खिलाड़ियों के बीच एकता और परस्पर विश्वास)। (3) विशिष्ट तथ्य: शैशवावस्था — 0–5 वर्ष — तेज़ प्रारंभिक वृद्धि; बाल्यावस्था — 6–12 वर्ष — कौशल निर्माण व मित्रता; किशोरावस्था — 13–19 वर्ष — पहचान व हार्मोनल बदलाव; प्रौढ़ावस्था — 19+ वर्ष — परिपक्वता व स्थायित्व। (4) निष्कर्ष व प्रासंगिकता: भावनात्मक संतुलन — दबाव और हार-जीत में धैर्य व संयम बनाए रखना आज भी विद्यार्थियों और समाज के लिए मार्गदर्शक है।",
+      "answerEn": "(1) Core foundation: Growth (Quantitative, measurable increase in height, weight, and size) and Development (Qualitative maturation in skills, intellect, and behaviour). (2) Process and impact: Adolescence (Transition period (13–19 yrs) marked by rapid changes) along with Team Cohesion (Unity and trust among teammates pursuing a common goal). (3) Supporting evidence: Infancy — 0–5 yrs — Rapid early growth; Childhood — 6–12 yrs — Motor skill & play; Adolescence — 13–19 yrs — Identity & hormonal shifts; Adulthood — 19+ yrs — Maturity & stability. (4) Conclusion & relevance: Emotional Control (Staying composed under competitive pressure) remains vital in modern study and practice."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'मनोविज्ञान और खेल' अध्याय के सभी प्रमुख बिंदुओं को परीक्षा-उपयोगी सारांश के रूप में व्यवस्थित कीजिए।",
+      "questionEn": "Organise all key concepts of 'Psychology and Sports' into a structured board-exam summary.",
+      "answerHi": "अध्याय 'मनोविज्ञान और खेल' (शारीरिक शिक्षा (कोड 048)) का त्वरित परीक्षा सार: (1) वृद्धि (Growth): लंबाई, भार व आकार में मात्रात्मक और मापने योग्य परिवर्तन (2) विकास (Development): क्षमता, कौशल, व्यवहार और परिपक्वता में गुणात्मक परिवर्तन (3) किशोरावस्था: 13–19 वर्ष का तीव्र शारीरिक, मानसिक व संवेगात्मक परिवर्तन काल (4) टीम सामंजस्य: साझा लक्ष्य हेतु खिलाड़ियों के बीच एकता और परस्पर विश्वास (5) अभिप्रेरणा (Motivation): लक्ष्य प्राप्ति हेतु आंतरिक या बाह्य प्रेरक शक्ति (6) भावनात्मक संतुलन: दबाव और हार-जीत में धैर्य व संयम बनाए रखना। मुख्य तुलनात्मक बिंदु: शैशवावस्था — 0–5 वर्ष — तेज़ प्रारंभिक वृद्धि; बाल्यावस्था — 6–12 वर्ष — कौशल निर्माण व मित्रता; किशोरावस्था — 13–19 वर्ष — पहचान व हार्मोनल बदलाव; प्रौढ़ावस्था — 19+ वर्ष — परिपक्वता व स्थायित्व।",
+      "answerEn": "Exam revision summary for 'Psychology and Sports' (Physical Education (Code 048)): (1) Growth: Quantitative, measurable increase in height, weight, and size (2) Development: Qualitative maturation in skills, intellect, and behaviour (3) Adolescence: Transition period (13–19 yrs) marked by rapid changes (4) Team Cohesion: Unity and trust among teammates pursuing a common goal (5) Motivation: Internal or external drive pushing goal-directed effort (6) Emotional Control: Staying composed under competitive pressure. Key comparative table highlights: Infancy — 0–5 yrs — Rapid early growth; Childhood — 6–12 yrs — Motor skill & play; Adolescence — 13–19 yrs — Identity & hormonal shifts; Adulthood — 19+ yrs — Maturity & stability."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'मनोविज्ञान और खेल' के संदर्भ में निम्न में से किसका अर्थ \"लंबाई, भार व आकार में मात्रात्मक और मापने योग्य परिवर्तन\" है?",
+      "questionEn": "In the context of 'Psychology and Sports', which of the following matches \"Quantitative, measurable increase in height, weight, and size\"?",
+      "optionsHi": [
+        "विकास (Development)",
+        "वृद्धि (Growth)",
+        "किशोरावस्था",
+        "टीम सामंजस्य"
+      ],
+      "optionsEn": [
+        "Development",
+        "Growth",
+        "Adolescence",
+        "Team Cohesion"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "वृद्धि (Growth): लंबाई, भार व आकार में मात्रात्मक और मापने योग्य परिवर्तन।",
+      "explanationEn": "Growth: Quantitative, measurable increase in height, weight, and size."
+    },
+    {
+      "id": 2,
+      "questionHi": "'मनोविज्ञान और खेल' के संदर्भ में निम्न में से किसका अर्थ \"क्षमता, कौशल, व्यवहार और परिपक्वता में गुणात्मक परिवर्तन\" है?",
+      "questionEn": "In the context of 'Psychology and Sports', which of the following matches \"Qualitative maturation in skills, intellect, and behaviour\"?",
+      "optionsHi": [
+        "किशोरावस्था",
+        "टीम सामंजस्य",
+        "विकास (Development)",
+        "अभिप्रेरणा (Motivation)"
+      ],
+      "optionsEn": [
+        "Adolescence",
+        "Team Cohesion",
+        "Development",
+        "Motivation"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "विकास (Development): क्षमता, कौशल, व्यवहार और परिपक्वता में गुणात्मक परिवर्तन।",
+      "explanationEn": "Development: Qualitative maturation in skills, intellect, and behaviour."
+    },
+    {
+      "id": 3,
+      "questionHi": "'मनोविज्ञान और खेल' के संदर्भ में निम्न में से किसका अर्थ \"13–19 वर्ष का तीव्र शारीरिक, मानसिक व संवेगात्मक परिवर्तन काल\" है?",
+      "questionEn": "In the context of 'Psychology and Sports', which of the following matches \"Transition period (13–19 yrs) marked by rapid changes\"?",
+      "optionsHi": [
+        "टीम सामंजस्य",
+        "अभिप्रेरणा (Motivation)",
+        "भावनात्मक संतुलन",
+        "किशोरावस्था"
+      ],
+      "optionsEn": [
+        "Team Cohesion",
+        "Motivation",
+        "Emotional Control",
+        "Adolescence"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "किशोरावस्था: 13–19 वर्ष का तीव्र शारीरिक, मानसिक व संवेगात्मक परिवर्तन काल।",
+      "explanationEn": "Adolescence: Transition period (13–19 yrs) marked by rapid changes."
+    },
+    {
+      "id": 4,
+      "questionHi": "'मनोविज्ञान और खेल' के संदर्भ में निम्न में से किसका अर्थ \"साझा लक्ष्य हेतु खिलाड़ियों के बीच एकता और परस्पर विश्वास\" है?",
+      "questionEn": "In the context of 'Psychology and Sports', which of the following matches \"Unity and trust among teammates pursuing a common goal\"?",
+      "optionsHi": [
+        "टीम सामंजस्य",
+        "अभिप्रेरणा (Motivation)",
+        "भावनात्मक संतुलन",
+        "वृद्धि (Growth)"
+      ],
+      "optionsEn": [
+        "Team Cohesion",
+        "Motivation",
+        "Emotional Control",
+        "Growth"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "टीम सामंजस्य: साझा लक्ष्य हेतु खिलाड़ियों के बीच एकता और परस्पर विश्वास।",
+      "explanationEn": "Team Cohesion: Unity and trust among teammates pursuing a common goal."
+    },
+    {
+      "id": 5,
+      "questionHi": "'मनोविज्ञान और खेल' के संदर्भ में निम्न में से किसका अर्थ \"लक्ष्य प्राप्ति हेतु आंतरिक या बाह्य प्रेरक शक्ति\" है?",
+      "questionEn": "In the context of 'Psychology and Sports', which of the following matches \"Internal or external drive pushing goal-directed effort\"?",
+      "optionsHi": [
+        "भावनात्मक संतुलन",
+        "अभिप्रेरणा (Motivation)",
+        "वृद्धि (Growth)",
+        "विकास (Development)"
+      ],
+      "optionsEn": [
+        "Emotional Control",
+        "Motivation",
+        "Growth",
+        "Development"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "अभिप्रेरणा (Motivation): लक्ष्य प्राप्ति हेतु आंतरिक या बाह्य प्रेरक शक्ति।",
+      "explanationEn": "Motivation: Internal or external drive pushing goal-directed effort."
+    },
+    {
+      "id": 6,
+      "questionHi": "'मनोविज्ञान और खेल' के संदर्भ में निम्न में से किसका अर्थ \"दबाव और हार-जीत में धैर्य व संयम बनाए रखना\" है?",
+      "questionEn": "In the context of 'Psychology and Sports', which of the following matches \"Staying composed under competitive pressure\"?",
+      "optionsHi": [
+        "वृद्धि (Growth)",
+        "विकास (Development)",
+        "भावनात्मक संतुलन",
+        "किशोरावस्था"
+      ],
+      "optionsEn": [
+        "Growth",
+        "Development",
+        "Emotional Control",
+        "Adolescence"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "भावनात्मक संतुलन: दबाव और हार-जीत में धैर्य व संयम बनाए रखना।",
+      "explanationEn": "Emotional Control: Staying composed under competitive pressure."
+    },
+    {
+      "id": 7,
+      "questionHi": "'वृद्धि (Growth)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Growth'?",
+      "optionsHi": [
+        "क्षमता, कौशल, व्यवहार और परिपक्वता में गुणात्मक परिवर्तन",
+        "13–19 वर्ष का तीव्र शारीरिक, मानसिक व संवेगात्मक परिवर्तन काल",
+        "साझा लक्ष्य हेतु खिलाड़ियों के बीच एकता और परस्पर विश्वास",
+        "लंबाई, भार व आकार में मात्रात्मक और मापने योग्य परिवर्तन"
+      ],
+      "optionsEn": [
+        "Qualitative maturation in skills, intellect, and behaviour",
+        "Transition period (13–19 yrs) marked by rapid changes",
+        "Unity and trust among teammates pursuing a common goal",
+        "Quantitative, measurable increase in height, weight, and size"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: लंबाई, भार व आकार में मात्रात्मक और मापने योग्य परिवर्तन।",
+      "explanationEn": "Correct answer: Quantitative, measurable increase in height, weight, and size."
+    },
+    {
+      "id": 8,
+      "questionHi": "'विकास (Development)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Development'?",
+      "optionsHi": [
+        "क्षमता, कौशल, व्यवहार और परिपक्वता में गुणात्मक परिवर्तन",
+        "13–19 वर्ष का तीव्र शारीरिक, मानसिक व संवेगात्मक परिवर्तन काल",
+        "साझा लक्ष्य हेतु खिलाड़ियों के बीच एकता और परस्पर विश्वास",
+        "लक्ष्य प्राप्ति हेतु आंतरिक या बाह्य प्रेरक शक्ति"
+      ],
+      "optionsEn": [
+        "Qualitative maturation in skills, intellect, and behaviour",
+        "Transition period (13–19 yrs) marked by rapid changes",
+        "Unity and trust among teammates pursuing a common goal",
+        "Internal or external drive pushing goal-directed effort"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: क्षमता, कौशल, व्यवहार और परिपक्वता में गुणात्मक परिवर्तन।",
+      "explanationEn": "Correct answer: Qualitative maturation in skills, intellect, and behaviour."
+    },
+    {
+      "id": 9,
+      "questionHi": "'किशोरावस्था' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Adolescence'?",
+      "optionsHi": [
+        "साझा लक्ष्य हेतु खिलाड़ियों के बीच एकता और परस्पर विश्वास",
+        "13–19 वर्ष का तीव्र शारीरिक, मानसिक व संवेगात्मक परिवर्तन काल",
+        "लक्ष्य प्राप्ति हेतु आंतरिक या बाह्य प्रेरक शक्ति",
+        "दबाव और हार-जीत में धैर्य व संयम बनाए रखना"
+      ],
+      "optionsEn": [
+        "Unity and trust among teammates pursuing a common goal",
+        "Transition period (13–19 yrs) marked by rapid changes",
+        "Internal or external drive pushing goal-directed effort",
+        "Staying composed under competitive pressure"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर है: 13–19 वर्ष का तीव्र शारीरिक, मानसिक व संवेगात्मक परिवर्तन काल।",
+      "explanationEn": "Correct answer: Transition period (13–19 yrs) marked by rapid changes."
+    },
+    {
+      "id": 10,
+      "questionHi": "'टीम सामंजस्य' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Team Cohesion'?",
+      "optionsHi": [
+        "लक्ष्य प्राप्ति हेतु आंतरिक या बाह्य प्रेरक शक्ति",
+        "दबाव और हार-जीत में धैर्य व संयम बनाए रखना",
+        "साझा लक्ष्य हेतु खिलाड़ियों के बीच एकता और परस्पर विश्वास",
+        "लंबाई, भार व आकार में मात्रात्मक और मापने योग्य परिवर्तन"
+      ],
+      "optionsEn": [
+        "Internal or external drive pushing goal-directed effort",
+        "Staying composed under competitive pressure",
+        "Unity and trust among teammates pursuing a common goal",
+        "Quantitative, measurable increase in height, weight, and size"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर है: साझा लक्ष्य हेतु खिलाड़ियों के बीच एकता और परस्पर विश्वास।",
+      "explanationEn": "Correct answer: Unity and trust among teammates pursuing a common goal."
+    },
+    {
+      "id": 11,
+      "questionHi": "'अभिप्रेरणा (Motivation)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Motivation'?",
+      "optionsHi": [
+        "दबाव और हार-जीत में धैर्य व संयम बनाए रखना",
+        "लंबाई, भार व आकार में मात्रात्मक और मापने योग्य परिवर्तन",
+        "क्षमता, कौशल, व्यवहार और परिपक्वता में गुणात्मक परिवर्तन",
+        "लक्ष्य प्राप्ति हेतु आंतरिक या बाह्य प्रेरक शक्ति"
+      ],
+      "optionsEn": [
+        "Staying composed under competitive pressure",
+        "Quantitative, measurable increase in height, weight, and size",
+        "Qualitative maturation in skills, intellect, and behaviour",
+        "Internal or external drive pushing goal-directed effort"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: लक्ष्य प्राप्ति हेतु आंतरिक या बाह्य प्रेरक शक्ति।",
+      "explanationEn": "Correct answer: Internal or external drive pushing goal-directed effort."
+    },
+    {
+      "id": 12,
+      "questionHi": "'भावनात्मक संतुलन' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Emotional Control'?",
+      "optionsHi": [
+        "दबाव और हार-जीत में धैर्य व संयम बनाए रखना",
+        "लंबाई, भार व आकार में मात्रात्मक और मापने योग्य परिवर्तन",
+        "क्षमता, कौशल, व्यवहार और परिपक्वता में गुणात्मक परिवर्तन",
+        "13–19 वर्ष का तीव्र शारीरिक, मानसिक व संवेगात्मक परिवर्तन काल"
+      ],
+      "optionsEn": [
+        "Staying composed under competitive pressure",
+        "Quantitative, measurable increase in height, weight, and size",
+        "Qualitative maturation in skills, intellect, and behaviour",
+        "Transition period (13–19 yrs) marked by rapid changes"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: दबाव और हार-जीत में धैर्य व संयम बनाए रखना।",
+      "explanationEn": "Correct answer: Staying composed under competitive pressure."
+    },
+    {
+      "id": 13,
+      "questionHi": "परीक्षा में \"Quantitative, measurable increase in height, weight, and size\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Psychology and Sports' relates most closely to: Quantitative, measurable increase in height, weight, and size?",
+      "optionsHi": [
+        "विकास (Development)",
+        "वृद्धि (Growth)",
+        "किशोरावस्था",
+        "टीम सामंजस्य"
+      ],
+      "optionsEn": [
+        "Development",
+        "Growth",
+        "Adolescence",
+        "Team Cohesion"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "यह अवधारणा 'वृद्धि (Growth)' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Growth'."
+    },
+    {
+      "id": 14,
+      "questionHi": "परीक्षा में \"Qualitative maturation in skills, intellect, and behaviour\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Psychology and Sports' relates most closely to: Qualitative maturation in skills, intellect, and behaviour?",
+      "optionsHi": [
+        "किशोरावस्था",
+        "टीम सामंजस्य",
+        "विकास (Development)",
+        "अभिप्रेरणा (Motivation)"
+      ],
+      "optionsEn": [
+        "Adolescence",
+        "Team Cohesion",
+        "Development",
+        "Motivation"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "यह अवधारणा 'विकास (Development)' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Development'."
+    },
+    {
+      "id": 15,
+      "questionHi": "परीक्षा में \"Transition period (13–19 yrs) marked by rapid changes\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Psychology and Sports' relates most closely to: Transition period (13–19 yrs) marked by rapid changes?",
+      "optionsHi": [
+        "टीम सामंजस्य",
+        "अभिप्रेरणा (Motivation)",
+        "भावनात्मक संतुलन",
+        "किशोरावस्था"
+      ],
+      "optionsEn": [
+        "Team Cohesion",
+        "Motivation",
+        "Emotional Control",
+        "Adolescence"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "यह अवधारणा 'किशोरावस्था' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Adolescence'."
+    }
+  ]
+}

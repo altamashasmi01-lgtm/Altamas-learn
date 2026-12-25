@@ -1,0 +1,592 @@
+{
+  "classNumber": 11,
+  "subjectKey": "polsci",
+  "adhyayNumber": 10,
+  "labelHi": "अध्याय 10",
+  "labelEn": "Chapter 10",
+  "bookHi": "भारत का संविधान: सिद्धांत और व्यवहार",
+  "bookEn": "Indian Constitution at Work",
+  "sectionHi": "संविधान खंड",
+  "sectionEn": "Constitution Book",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "संविधान का राजनीतिक दर्शन",
+  "titleEn": "The Philosophy of the Constitution",
+  "subtitleHi": "व्यक्तिगत स्वतंत्रता, सामाजिक न्याय, धर्मनिरपेक्षता और संघीय भावना",
+  "subtitleEn": "Liberty, social justice, secularism and constitutional morality",
+  "summaryHi": "भारतीय संविधान केवल नियमों का संग्रह नहीं, बल्कि स्वतंत्रता, समता, धर्मनिरपेक्षता (सर्वधर्म समभाव), सामाजिक न्याय और बहुसांस्कृतिक सम्मान का नैतिक घोषणापत्र है। 'भारत का संविधान: सिद्धांत और व्यवहार' पुस्तक के अंतर्गत 'संविधान का राजनीतिक दर्शन' अध्याय संवैधानिक मूल्यों, संस्थागत संतुलन और लोकतांत्रिक व्यवहार की गहन समझ देता है। इसमें व्यक्तिगत स्वतंत्रता, सामाजिक न्याय, धर्मनिरपेक्षता व सार्वभौम मताधिकार जैसे महत्वपूर्ण सिद्धांत शामिल हैं।",
+  "summaryEn": "India's Constitution embodies a moral philosophy uniting individual liberty, social justice, principled secularism, universal franchise, and national unity. In 'Indian Constitution at Work', 'The Philosophy of the Constitution' builds deep conceptual clarity on constitutional values, institutional balance, and democratic practice across Individual Freedom, Social Justice, Secularism, and Universal Franchise.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "व्यक्तिगत स्वतंत्रता",
+      "termEn": "Individual Freedom",
+      "meaningHi": "अभिव्यक्ति और सम्मानजनक जीवन की संवैधानिक गारंटी",
+      "meaningEn": "Protection of speech, conscience and personal dignity"
+    },
+    {
+      "termHi": "सामाजिक न्याय",
+      "termEn": "Social Justice",
+      "meaningHi": "आरक्षण व पिछड़े वर्गों के उत्थान से वास्तविक समानता लाना",
+      "meaningEn": "Substantive equality via affirmative protections"
+    },
+    {
+      "termHi": "धर्मनिरपेक्षता",
+      "termEn": "Secularism",
+      "meaningHi": "राज्य का कोई धर्म नहीं, किंतु सभी धर्मों के प्रति सम्मान व सुधार",
+      "meaningEn": "Principled distance keeping equal respect for all faiths"
+    },
+    {
+      "termHi": "सार्वभौम मताधिकार",
+      "termEn": "Universal Franchise",
+      "meaningHi": "आज़ादी के साथ बिना शिक्षा/संपत्ति शर्त के सबको वोट का हक",
+      "meaningEn": "Bold democratic equality from day one"
+    },
+    {
+      "termHi": "सैद्धांतिक दूरी",
+      "termEn": "Principled Distance",
+      "meaningHi": "धार्मिक कुरीतियों में हस्तक्षेप किंतु आस्था की स्वतंत्रता",
+      "meaningEn": "State intervenes only to uphold justice and equality"
+    },
+    {
+      "termHi": "संवैधानिक नैतिकता",
+      "termEn": "Constitutional Morality",
+      "meaningHi": "सत्ता और समाज द्वारा संविधान के मूल्यों का ईमानदार पालन",
+      "meaningEn": "Commitment to democratic norms over narrow bias"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. सैद्धांतिक आधार एवं संवैधानिक संदर्भ",
+      "headingEn": "1. Theoretical Foundation & Constitutional Context",
+      "pointsHi": [
+        "भारतीय संविधान केवल नियमों का संग्रह नहीं, बल्कि स्वतंत्रता, समता, धर्मनिरपेक्षता (सर्वधर्म समभाव), सामाजिक न्याय और बहुसांस्कृतिक सम्मान का नैतिक घोषणापत्र है। 'भारत का संविधान: सिद्धांत और व्यवहार' पुस्तक के अंतर्गत 'संविधान का राजनीतिक दर्शन' अध्याय संवैधानिक मूल्यों, संस्थागत संतुलन और लोकतांत्रिक व्यवहार की गहन समझ देता है। इसमें व्यक्तिगत स्वतंत्रता, सामाजिक न्याय, धर्मनिरपेक्षता व सार्वभौम मताधिकार जैसे महत्वपूर्ण सिद्धांत शामिल हैं।",
+        "यह अध्याय 'भारत का संविधान: सिद्धांत और व्यवहार' के अंतर्गत नागरिक अधिकारों, शासन प्रणाली और राजनीतिक प्रक्रियाओं को स्पष्ट करता है।",
+        "मूल संकल्पना: व्यक्तिगत स्वतंत्रता — अभिव्यक्ति और सम्मानजनक जीवन की संवैधानिक गारंटी।",
+        "सहयोगी सिद्धांत: सामाजिक न्याय — आरक्षण व पिछड़े वर्गों के उत्थान से वास्तविक समानता लाना।"
+      ],
+      "pointsEn": [
+        "India's Constitution embodies a moral philosophy uniting individual liberty, social justice, principled secularism, universal franchise, and national unity. In 'Indian Constitution at Work', 'The Philosophy of the Constitution' builds deep conceptual clarity on constitutional values, institutional balance, and democratic practice across Individual Freedom, Social Justice, Secularism, and Universal Franchise.",
+        "Within 'Indian Constitution at Work', this chapter examines how institutions, citizen rights, and political principles operate in practice.",
+        "Core pillar: Individual Freedom — Protection of speech, conscience and personal dignity.",
+        "Supporting concept: Social Justice — Substantive equality via affirmative protections."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख प्रावधान, प्रक्रियाएँ एवं संस्थागत भूमिका",
+      "headingEn": "2. Key Provisions, Mechanisms & Institutional Roles",
+      "pointsHi": [
+        "धर्मनिरपेक्षता: राज्य का कोई धर्म नहीं, किंतु सभी धर्मों के प्रति सम्मान व सुधार — यह व्यवस्था के संतुलन को बनाए रखता है।",
+        "सार्वभौम मताधिकार: आज़ादी के साथ बिना शिक्षा/संपत्ति शर्त के सबको वोट का हक — इसके द्वारा नीति-निर्माण और जनहित को दिशा मिलती है।",
+        "सैद्धांतिक दूरी: धार्मिक कुरीतियों में हस्तक्षेप किंतु आस्था की स्वतंत्रता — व्यावहारिक राजनीति में इसकी निर्णायक भूमिका रही है।",
+        "संवैधानिक नैतिकता: सत्ता और समाज द्वारा संविधान के मूल्यों का ईमानदार पालन — आधुनिक लोकतंत्र में इसका महत्व निरंतर बढ़ा है।"
+      ],
+      "pointsEn": [
+        "Secularism: Principled distance keeping equal respect for all faiths — preserves balance and accountability.",
+        "Universal Franchise: Bold democratic equality from day one — guides policy outcomes and public welfare.",
+        "Principled Distance: State intervenes only to uphold justice and equality — plays a decisive role in real-world politics.",
+        "Constitutional Morality: Commitment to democratic norms over narrow bias — holds growing significance in contemporary democracy."
+      ]
+    },
+    {
+      "headingHi": "3. समकालीन चुनौतियाँ, वाद-विवाद एवं लोकतांत्रिक प्रभाव",
+      "headingEn": "3. Challenges, Debates & Democratic Significance",
+      "pointsHi": [
+        "सत्ता और उत्तरदायित्व के बीच संतुलन: 'संविधान का राजनीतिक दर्शन' यह दर्शाता है कि संस्थाओं की स्वतंत्रता के साथ जन-जवाबदेही आवश्यक है।",
+        "असमानता एवं समावेशन: हाशिये के वर्गों को समान अवसर, प्रतिनिधित्व और न्याय सुनिश्चित करना प्रमुख संवैधानिक लक्ष्य है।",
+        "वैश्विक/राष्ट्रीय संदर्भ: व्यक्तिगत स्वतंत्रता — अभिव्यक्ति और सम्मानजनक जीवन की संवैधानिक गारंटी; सामाजिक न्याय — आरक्षण व पिछड़े वर्गों के उत्थान से वास्तविक समानता लाना; धर्मनिरपेक्षता — राज्य का कोई धर्म नहीं, किंतु सभी धर्मों के प्रति सम्मान व सुधार; सार्वभौम मताधिकार — आज़ादी के साथ बिना शिक्षा/संपत्ति शर्त के सबको वोट का हक",
+        "नागरिक भागीदारी: जागरूक मतदाता, स्वतंत्र मीडिया और न्यायपालिका लोकतांत्रिक व्यवस्था को सशक्त बनाते हैं।"
+      ],
+      "pointsEn": [
+        "Balancing authority and accountability: 'The Philosophy of the Constitution' highlights why independent institutions must remain answerable to citizens.",
+        "Inclusion and equity: Ensuring fair representation, rights, and opportunity for marginalised groups remains vital.",
+        "Key data highlights: Individual Freedom — Protection of speech, conscience and personal dignity; Social Justice — Substantive equality via affirmative protections; Secularism — Principled distance keeping equal respect for all faiths; Universal Franchise — Bold democratic equality from day one",
+        "Civic engagement: Informed citizens, free press, and an impartial judiciary keep democracy vibrant."
+      ]
+    },
+    {
+      "headingHi": "4. प्रमुख अवधारणाएँ एवं शब्दावली सार",
+      "headingEn": "4. Core Concepts & Terminology Digest",
+      "pointsHi": [
+        "व्यक्तिगत स्वतंत्रता — अभिव्यक्ति और सम्मानजनक जीवन की संवैधानिक गारंटी।",
+        "सामाजिक न्याय — आरक्षण व पिछड़े वर्गों के उत्थान से वास्तविक समानता लाना।",
+        "धर्मनिरपेक्षता — राज्य का कोई धर्म नहीं, किंतु सभी धर्मों के प्रति सम्मान व सुधार।",
+        "सार्वभौम मताधिकार — आज़ादी के साथ बिना शिक्षा/संपत्ति शर्त के सबको वोट का हक।",
+        "सैद्धांतिक दूरी — धार्मिक कुरीतियों में हस्तक्षेप किंतु आस्था की स्वतंत्रता।",
+        "संवैधानिक नैतिकता — सत्ता और समाज द्वारा संविधान के मूल्यों का ईमानदार पालन।"
+      ],
+      "pointsEn": [
+        "Individual Freedom — Protection of speech, conscience and personal dignity.",
+        "Social Justice — Substantive equality via affirmative protections.",
+        "Secularism — Principled distance keeping equal respect for all faiths.",
+        "Universal Franchise — Bold democratic equality from day one.",
+        "Principled Distance — State intervenes only to uphold justice and equality.",
+        "Constitutional Morality — Commitment to democratic norms over narrow bias."
+      ]
+    },
+    {
+      "headingHi": "5. बोर्ड परीक्षा विशेष बिंदु एवं उत्तर-लेखन युक्तियाँ",
+      "headingEn": "5. Board Exam High-Yield Takeaways & Strategy",
+      "pointsHi": [
+        "उत्तर में संबंधित संवैधानिक अनुच्छेद, संशोधन वर्ष, संधि अथवा राजनीतिक विचारक का नाम अवश्य लिखें।",
+        "तुलनात्मक प्रश्नों (जैसे दो मॉडलों या व्यवस्थाओं के अंतर) को दो स्तंभों या स्पष्ट बिंदुओं में प्रस्तुत करें।",
+        "कार्टून एवं गद्यांश आधारित प्रश्नों में 'व्यक्तिगत स्वतंत्रता' और 'धर्मनिरपेक्षता' के मूल तर्क पर ध्यान दें।",
+        "निष्कर्ष में हमेशा संवैधानिक मूल्यों—स्वतंत्रता, समानता, न्याय व बंधुत्व—से संतुलित समापन करें।"
+      ],
+      "pointsEn": [
+        "Quote exact constitutional articles, amendment years, treaties, or theorists wherever relevant.",
+        "Present comparative questions clearly using parallel points or structured contrasts.",
+        "For cartoon/passage questions, focus on the core logic of Individual Freedom and Secularism.",
+        "Conclude 5-mark answers by tying back to liberty, equality, justice, and democratic accountability."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "अध्याय 10: संक्षिप्त अवधारणा सारणी",
+      "titleEn": "Chapter 10: Concept Matrix",
+      "headersHi": [
+        "अवधारणा",
+        "व्याख्या"
+      ],
+      "headersEn": [
+        "Concept",
+        "Explanation"
+      ],
+      "rowsHi": [
+        [
+          "व्यक्तिगत स्वतंत्रता",
+          "अभिव्यक्ति और सम्मानजनक जीवन की संवैधानिक गारंटी"
+        ],
+        [
+          "सामाजिक न्याय",
+          "आरक्षण व पिछड़े वर्गों के उत्थान से वास्तविक समानता लाना"
+        ],
+        [
+          "धर्मनिरपेक्षता",
+          "राज्य का कोई धर्म नहीं, किंतु सभी धर्मों के प्रति सम्मान व सुधार"
+        ],
+        [
+          "सार्वभौम मताधिकार",
+          "आज़ादी के साथ बिना शिक्षा/संपत्ति शर्त के सबको वोट का हक"
+        ],
+        [
+          "सैद्धांतिक दूरी",
+          "धार्मिक कुरीतियों में हस्तक्षेप किंतु आस्था की स्वतंत्रता"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Individual Freedom",
+          "Protection of speech, conscience and personal dignity"
+        ],
+        [
+          "Social Justice",
+          "Substantive equality via affirmative protections"
+        ],
+        [
+          "Secularism",
+          "Principled distance keeping equal respect for all faiths"
+        ],
+        [
+          "Universal Franchise",
+          "Bold democratic equality from day one"
+        ],
+        [
+          "Principled Distance",
+          "State intervenes only to uphold justice and equality"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'व्यक्तिगत स्वतंत्रता' का क्या अर्थ या ऐतिहासिक/विषयगत महत्व है?",
+      "questionEn": "Define 'Individual Freedom' in the context of 'The Philosophy of the Constitution'.",
+      "answerHi": "व्यक्तिगत स्वतंत्रता: अभिव्यक्ति और सम्मानजनक जीवन की संवैधानिक गारंटी।",
+      "answerEn": "Individual Freedom: Protection of speech, conscience and personal dignity."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'संविधान का राजनीतिक दर्शन' अध्याय में 'सामाजिक न्याय' से क्या तात्पर्य है?",
+      "questionEn": "What does 'Social Justice' refer to in 'The Philosophy of the Constitution'?",
+      "answerHi": "आरक्षण व पिछड़े वर्गों के उत्थान से वास्तविक समानता लाना।",
+      "answerEn": "Substantive equality via affirmative protections."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'धर्मनिरपेक्षता' की मुख्य विशेषता एक वाक्य में लिखिए।",
+      "questionEn": "State the key point about 'Secularism' in one sentence.",
+      "answerHi": "राज्य का कोई धर्म नहीं, किंतु सभी धर्मों के प्रति सम्मान व सुधार।",
+      "answerEn": "Principled distance keeping equal respect for all faiths."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'संविधान का राजनीतिक दर्शन' में 'सार्वभौम मताधिकार' किससे संबंधित है?",
+      "questionEn": "What is 'Universal Franchise' associated with in 'The Philosophy of the Constitution'?",
+      "answerHi": "सार्वभौम मताधिकार: आज़ादी के साथ बिना शिक्षा/संपत्ति शर्त के सबको वोट का हक।",
+      "answerEn": "Universal Franchise: Bold democratic equality from day one."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'संविधान का राजनीतिक दर्शन' में 'व्यक्तिगत स्वतंत्रता' और 'सामाजिक न्याय' के अंतर्संबंध की व्याख्या कीजिए।",
+      "questionEn": "Explain the relationship between 'Individual Freedom' and 'Social Justice' in 'The Philosophy of the Constitution'.",
+      "answerHi": "(1) व्यक्तिगत स्वतंत्रता: अभिव्यक्ति और सम्मानजनक जीवन की संवैधानिक गारंटी। (2) सामाजिक न्याय: आरक्षण व पिछड़े वर्गों के उत्थान से वास्तविक समानता लाना। (3) ये दोनों मिलकर 'संविधान का राजनीतिक दर्शन' की मूल विषय-वस्तु और व्यावहारिक महत्व को स्पष्ट करते हैं।",
+      "answerEn": "(1) Individual Freedom: Protection of speech, conscience and personal dignity. (2) Social Justice: Substantive equality via affirmative protections. (3) Together they establish the core framework and practical insight of 'The Philosophy of the Constitution'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'धर्मनिरपेक्षता' तथा 'सार्वभौम मताधिकार' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Secularism' and 'Universal Franchise'.",
+      "answerHi": "(1) धर्मनिरपेक्षता के अंतर्गत राज्य का कोई धर्म नहीं, किंतु सभी धर्मों के प्रति सम्मान व सुधार। (2) सार्वभौम मताधिकार से स्पष्ट होता है कि आज़ादी के साथ बिना शिक्षा/संपत्ति शर्त के सबको वोट का हक। (3) 'संविधान का राजनीतिक दर्शन' में यह दोनों तत्व प्रणाली/भाव को सुदृढ़ आधार प्रदान करते हैं।",
+      "answerEn": "(1) Secularism highlights that Principled distance keeping equal respect for all faiths. (2) Universal Franchise demonstrates Bold democratic equality from day one. (3) Both factors shape the central structure of 'The Philosophy of the Constitution'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'संविधान का राजनीतिक दर्शन' के अध्ययन में 'सैद्धांतिक दूरी' और 'संवैधानिक नैतिकता' की भूमिका स्पष्ट कीजिए।",
+      "questionEn": "Clarify the role of 'Principled Distance' and 'Constitutional Morality' in 'The Philosophy of the Constitution'.",
+      "answerHi": "(1) सैद्धांतिक दूरी: धार्मिक कुरीतियों में हस्तक्षेप किंतु आस्था की स्वतंत्रता। (2) संवैधानिक नैतिकता: सत्ता और समाज द्वारा संविधान के मूल्यों का ईमानदार पालन। (3) इन दोनों तत्वों का अध्ययन 'संविधान का राजनीतिक दर्शन' के समग्र विश्लेषण के लिए अनिवार्य है।",
+      "answerEn": "(1) Principled Distance: State intervenes only to uphold justice and equality. (2) Constitutional Morality: Commitment to democratic norms over narrow bias. (3) Understanding both is crucial for evaluating 'The Philosophy of the Constitution' completely."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'संविधान का राजनीतिक दर्शन' में वर्णित तुलनात्मक तथ्यों/सारणी से तीन प्रमुख निष्कर्ष निकालिए।",
+      "questionEn": "Draw three key conclusions from the comparative facts in 'The Philosophy of the Constitution'.",
+      "answerHi": "प्रमुख तथ्य: व्यक्तिगत स्वतंत्रता — अभिव्यक्ति और सम्मानजनक जीवन की संवैधानिक गारंटी; सामाजिक न्याय — आरक्षण व पिछड़े वर्गों के उत्थान से वास्तविक समानता लाना; धर्मनिरपेक्षता — राज्य का कोई धर्म नहीं, किंतु सभी धर्मों के प्रति सम्मान व सुधार; सार्वभौम मताधिकार — आज़ादी के साथ बिना शिक्षा/संपत्ति शर्त के सबको वोट का हक। इससे स्पष्ट होता है कि 'व्यक्तिगत स्वतंत्रता' से लेकर 'संवैधानिक नैतिकता' तक प्रत्येक चरण का अपना विशिष्ट योगदान व महत्व रहा है।",
+      "answerEn": "Key facts: Individual Freedom — Protection of speech, conscience and personal dignity; Social Justice — Substantive equality via affirmative protections; Secularism — Principled distance keeping equal respect for all faiths; Universal Franchise — Bold democratic equality from day one. These clearly show how developments from Individual Freedom to Constitutional Morality contributed distinctly to the topic."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'संविधान का राजनीतिक दर्शन' अध्याय के मूल सिद्धांत, प्रमुख घटनाओं/तथ्यों और केंद्रीय निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive account of the core themes, milestones, and conclusions of 'The Philosophy of the Constitution'.",
+      "answerHi": "भारतीय संविधान केवल नियमों का संग्रह नहीं, बल्कि स्वतंत्रता, समता, धर्मनिरपेक्षता (सर्वधर्म समभाव), सामाजिक न्याय और बहुसांस्कृतिक सम्मान का नैतिक घोषणापत्र है। 'भारत का संविधान: सिद्धांत और व्यवहार' पुस्तक के अंतर्गत 'संविधान का राजनीतिक दर्शन' अध्याय संवैधानिक मूल्यों, संस्थागत संतुलन और लोकतांत्रिक व्यवहार की गहन समझ देता है। इसमें व्यक्तिगत स्वतंत्रता, सामाजिक न्याय, धर्मनिरपेक्षता व सार्वभौम मताधिकार जैसे महत्वपूर्ण सिद्धांत शामिल हैं। मुख्य बिंदु: (1) व्यक्तिगत स्वतंत्रता: अभिव्यक्ति और सम्मानजनक जीवन की संवैधानिक गारंटी (2) सामाजिक न्याय: आरक्षण व पिछड़े वर्गों के उत्थान से वास्तविक समानता लाना (3) धर्मनिरपेक्षता: राज्य का कोई धर्म नहीं, किंतु सभी धर्मों के प्रति सम्मान व सुधार (4) सार्वभौम मताधिकार: आज़ादी के साथ बिना शिक्षा/संपत्ति शर्त के सबको वोट का हक (5) सैद्धांतिक दूरी: धार्मिक कुरीतियों में हस्तक्षेप किंतु आस्था की स्वतंत्रता। निष्कर्षतः 'संविधान का राजनीतिक दर्शन' परीक्षा तथा व्यावहारिक समझ दोनों दृष्टियों से अत्यंत महत्वपूर्ण अध्याय है।",
+      "answerEn": "India's Constitution embodies a moral philosophy uniting individual liberty, social justice, principled secularism, universal franchise, and national unity. In 'Indian Constitution at Work', 'The Philosophy of the Constitution' builds deep conceptual clarity on constitutional values, institutional balance, and democratic practice across Individual Freedom, Social Justice, Secularism, and Universal Franchise. Core pillars: (1) Individual Freedom: Protection of speech, conscience and personal dignity (2) Social Justice: Substantive equality via affirmative protections (3) Secularism: Principled distance keeping equal respect for all faiths (4) Universal Franchise: Bold democratic equality from day one (5) Principled Distance: State intervenes only to uphold justice and equality. Overall, 'The Philosophy of the Constitution' provides essential conceptual mastery for both board exams and real-world understanding."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'संविधान का राजनीतिक दर्शन' में 'व्यक्तिगत स्वतंत्रता', 'धर्मनिरपेक्षता' और 'सैद्धांतिक दूरी' की भूमिका का समालोचनात्मक मूल्यांकन कीजिए।",
+      "questionEn": "Critically evaluate the roles of 'Individual Freedom', 'Secularism', and 'Principled Distance' in 'The Philosophy of the Constitution'.",
+      "answerHi": "प्रतिपाद्य: भारतीय संविधान केवल नियमों का संग्रह नहीं, बल्कि स्वतंत्रता, समता, धर्मनिरपेक्षता (सर्वधर्म समभाव), सामाजिक न्याय और बहुसांस्कृतिक सम्मान का नैतिक घोषणापत्र है। 'भारत का संविधान: सिद्धांत और व्यवहार' पुस्तक के अंतर्गत 'संविधान का राजनीतिक दर्शन' अध्याय संवैधानिक मूल्यों, संस्थागत संतुलन और लोकतांत्रिक व्यवहार की गहन समझ देता है। इसमें व्यक्तिगत स्वतंत्रता, सामाजिक न्याय, धर्मनिरपेक्षता व सार्वभौम मताधिकार जैसे महत्वपूर्ण सिद्धांत शामिल हैं। प्रमुख पक्ष: (1) व्यक्तिगत स्वतंत्रता — अभिव्यक्ति और सम्मानजनक जीवन की संवैधानिक गारंटी। (2) सामाजिक न्याय — आरक्षण व पिछड़े वर्गों के उत्थान से वास्तविक समानता लाना। (3) सार्वभौम मताधिकार — आज़ादी के साथ बिना शिक्षा/संपत्ति शर्त के सबको वोट का हक। (4) संवैधानिक नैतिकता — सत्ता और समाज द्वारा संविधान के मूल्यों का ईमानदार पालन।",
+      "answerEn": "Core analysis: India's Constitution embodies a moral philosophy uniting individual liberty, social justice, principled secularism, universal franchise, and national unity. In 'Indian Constitution at Work', 'The Philosophy of the Constitution' builds deep conceptual clarity on constitutional values, institutional balance, and democratic practice across Individual Freedom, Social Justice, Secularism, and Universal Franchise. Key aspects: (1) Individual Freedom — Protection of speech, conscience and personal dignity. (2) Social Justice — Substantive equality via affirmative protections. (3) Universal Franchise — Bold democratic equality from day one. (4) Constitutional Morality — Commitment to democratic norms over narrow bias."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'संविधान का राजनीतिक दर्शन' के अंतर्गत आने वाली चुनौतियों, संस्थागत संतुलन और लोकतांत्रिक प्रासंगिकता पर चर्चा कीजिए।",
+      "questionEn": "Examine the key challenges, institutional balance, and democratic relevance of 'The Philosophy of the Constitution'.",
+      "answerHi": "(1) आधारभूत अवधारणा: व्यक्तिगत स्वतंत्रता (अभिव्यक्ति और सम्मानजनक जीवन की संवैधानिक गारंटी) तथा सामाजिक न्याय (आरक्षण व पिछड़े वर्गों के उत्थान से वास्तविक समानता लाना)। (2) कार्यप्रणाली व विस्तार: धर्मनिरपेक्षता (राज्य का कोई धर्म नहीं, किंतु सभी धर्मों के प्रति सम्मान व सुधार) एवं सार्वभौम मताधिकार (आज़ादी के साथ बिना शिक्षा/संपत्ति शर्त के सबको वोट का हक)। (3) विशिष्ट तथ्य: व्यक्तिगत स्वतंत्रता — अभिव्यक्ति और सम्मानजनक जीवन की संवैधानिक गारंटी; सामाजिक न्याय — आरक्षण व पिछड़े वर्गों के उत्थान से वास्तविक समानता लाना; धर्मनिरपेक्षता — राज्य का कोई धर्म नहीं, किंतु सभी धर्मों के प्रति सम्मान व सुधार; सार्वभौम मताधिकार — आज़ादी के साथ बिना शिक्षा/संपत्ति शर्त के सबको वोट का हक। (4) निष्कर्ष व प्रासंगिकता: संवैधानिक नैतिकता — सत्ता और समाज द्वारा संविधान के मूल्यों का ईमानदार पालन आज भी विद्यार्थियों और समाज के लिए मार्गदर्शक है।",
+      "answerEn": "(1) Core foundation: Individual Freedom (Protection of speech, conscience and personal dignity) and Social Justice (Substantive equality via affirmative protections). (2) Process and impact: Secularism (Principled distance keeping equal respect for all faiths) along with Universal Franchise (Bold democratic equality from day one). (3) Supporting evidence: Individual Freedom — Protection of speech, conscience and personal dignity; Social Justice — Substantive equality via affirmative protections; Secularism — Principled distance keeping equal respect for all faiths; Universal Franchise — Bold democratic equality from day one. (4) Conclusion & relevance: Constitutional Morality (Commitment to democratic norms over narrow bias) remains vital in modern study and practice."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'संविधान का राजनीतिक दर्शन' अध्याय के सभी प्रमुख बिंदुओं को परीक्षा-उपयोगी सारांश के रूप में व्यवस्थित कीजिए।",
+      "questionEn": "Organise all key concepts of 'The Philosophy of the Constitution' into a structured board-exam summary.",
+      "answerHi": "अध्याय 'संविधान का राजनीतिक दर्शन' (भारत का संविधान: सिद्धांत और व्यवहार) का त्वरित परीक्षा सार: (1) व्यक्तिगत स्वतंत्रता: अभिव्यक्ति और सम्मानजनक जीवन की संवैधानिक गारंटी (2) सामाजिक न्याय: आरक्षण व पिछड़े वर्गों के उत्थान से वास्तविक समानता लाना (3) धर्मनिरपेक्षता: राज्य का कोई धर्म नहीं, किंतु सभी धर्मों के प्रति सम्मान व सुधार (4) सार्वभौम मताधिकार: आज़ादी के साथ बिना शिक्षा/संपत्ति शर्त के सबको वोट का हक (5) सैद्धांतिक दूरी: धार्मिक कुरीतियों में हस्तक्षेप किंतु आस्था की स्वतंत्रता (6) संवैधानिक नैतिकता: सत्ता और समाज द्वारा संविधान के मूल्यों का ईमानदार पालन। मुख्य तुलनात्मक बिंदु: व्यक्तिगत स्वतंत्रता — अभिव्यक्ति और सम्मानजनक जीवन की संवैधानिक गारंटी; सामाजिक न्याय — आरक्षण व पिछड़े वर्गों के उत्थान से वास्तविक समानता लाना; धर्मनिरपेक्षता — राज्य का कोई धर्म नहीं, किंतु सभी धर्मों के प्रति सम्मान व सुधार; सार्वभौम मताधिकार — आज़ादी के साथ बिना शिक्षा/संपत्ति शर्त के सबको वोट का हक।",
+      "answerEn": "Exam revision summary for 'The Philosophy of the Constitution' (Indian Constitution at Work): (1) Individual Freedom: Protection of speech, conscience and personal dignity (2) Social Justice: Substantive equality via affirmative protections (3) Secularism: Principled distance keeping equal respect for all faiths (4) Universal Franchise: Bold democratic equality from day one (5) Principled Distance: State intervenes only to uphold justice and equality (6) Constitutional Morality: Commitment to democratic norms over narrow bias. Key comparative table highlights: Individual Freedom — Protection of speech, conscience and personal dignity; Social Justice — Substantive equality via affirmative protections; Secularism — Principled distance keeping equal respect for all faiths; Universal Franchise — Bold democratic equality from day one."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'संविधान का राजनीतिक दर्शन' के संदर्भ में निम्न में से किसका अर्थ \"अभिव्यक्ति और सम्मानजनक जीवन की संवैधानिक गारंटी\" है?",
+      "questionEn": "In the context of 'The Philosophy of the Constitution', which of the following matches \"Protection of speech, conscience and personal dignity\"?",
+      "optionsHi": [
+        "सामाजिक न्याय",
+        "व्यक्तिगत स्वतंत्रता",
+        "धर्मनिरपेक्षता",
+        "सार्वभौम मताधिकार"
+      ],
+      "optionsEn": [
+        "Social Justice",
+        "Individual Freedom",
+        "Secularism",
+        "Universal Franchise"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "व्यक्तिगत स्वतंत्रता: अभिव्यक्ति और सम्मानजनक जीवन की संवैधानिक गारंटी।",
+      "explanationEn": "Individual Freedom: Protection of speech, conscience and personal dignity."
+    },
+    {
+      "id": 2,
+      "questionHi": "'संविधान का राजनीतिक दर्शन' के संदर्भ में निम्न में से किसका अर्थ \"आरक्षण व पिछड़े वर्गों के उत्थान से वास्तविक समानता लाना\" है?",
+      "questionEn": "In the context of 'The Philosophy of the Constitution', which of the following matches \"Substantive equality via affirmative protections\"?",
+      "optionsHi": [
+        "धर्मनिरपेक्षता",
+        "सार्वभौम मताधिकार",
+        "सामाजिक न्याय",
+        "सैद्धांतिक दूरी"
+      ],
+      "optionsEn": [
+        "Secularism",
+        "Universal Franchise",
+        "Social Justice",
+        "Principled Distance"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सामाजिक न्याय: आरक्षण व पिछड़े वर्गों के उत्थान से वास्तविक समानता लाना।",
+      "explanationEn": "Social Justice: Substantive equality via affirmative protections."
+    },
+    {
+      "id": 3,
+      "questionHi": "'संविधान का राजनीतिक दर्शन' के संदर्भ में निम्न में से किसका अर्थ \"राज्य का कोई धर्म नहीं, किंतु सभी धर्मों के प्रति सम्मान व सुधार\" है?",
+      "questionEn": "In the context of 'The Philosophy of the Constitution', which of the following matches \"Principled distance keeping equal respect for all faiths\"?",
+      "optionsHi": [
+        "सार्वभौम मताधिकार",
+        "सैद्धांतिक दूरी",
+        "संवैधानिक नैतिकता",
+        "धर्मनिरपेक्षता"
+      ],
+      "optionsEn": [
+        "Universal Franchise",
+        "Principled Distance",
+        "Constitutional Morality",
+        "Secularism"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "धर्मनिरपेक्षता: राज्य का कोई धर्म नहीं, किंतु सभी धर्मों के प्रति सम्मान व सुधार।",
+      "explanationEn": "Secularism: Principled distance keeping equal respect for all faiths."
+    },
+    {
+      "id": 4,
+      "questionHi": "'संविधान का राजनीतिक दर्शन' के संदर्भ में निम्न में से किसका अर्थ \"आज़ादी के साथ बिना शिक्षा/संपत्ति शर्त के सबको वोट का हक\" है?",
+      "questionEn": "In the context of 'The Philosophy of the Constitution', which of the following matches \"Bold democratic equality from day one\"?",
+      "optionsHi": [
+        "सार्वभौम मताधिकार",
+        "सैद्धांतिक दूरी",
+        "संवैधानिक नैतिकता",
+        "व्यक्तिगत स्वतंत्रता"
+      ],
+      "optionsEn": [
+        "Universal Franchise",
+        "Principled Distance",
+        "Constitutional Morality",
+        "Individual Freedom"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सार्वभौम मताधिकार: आज़ादी के साथ बिना शिक्षा/संपत्ति शर्त के सबको वोट का हक।",
+      "explanationEn": "Universal Franchise: Bold democratic equality from day one."
+    },
+    {
+      "id": 5,
+      "questionHi": "'संविधान का राजनीतिक दर्शन' के संदर्भ में निम्न में से किसका अर्थ \"धार्मिक कुरीतियों में हस्तक्षेप किंतु आस्था की स्वतंत्रता\" है?",
+      "questionEn": "In the context of 'The Philosophy of the Constitution', which of the following matches \"State intervenes only to uphold justice and equality\"?",
+      "optionsHi": [
+        "संवैधानिक नैतिकता",
+        "सैद्धांतिक दूरी",
+        "व्यक्तिगत स्वतंत्रता",
+        "सामाजिक न्याय"
+      ],
+      "optionsEn": [
+        "Constitutional Morality",
+        "Principled Distance",
+        "Individual Freedom",
+        "Social Justice"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सैद्धांतिक दूरी: धार्मिक कुरीतियों में हस्तक्षेप किंतु आस्था की स्वतंत्रता।",
+      "explanationEn": "Principled Distance: State intervenes only to uphold justice and equality."
+    },
+    {
+      "id": 6,
+      "questionHi": "'संविधान का राजनीतिक दर्शन' के संदर्भ में निम्न में से किसका अर्थ \"सत्ता और समाज द्वारा संविधान के मूल्यों का ईमानदार पालन\" है?",
+      "questionEn": "In the context of 'The Philosophy of the Constitution', which of the following matches \"Commitment to democratic norms over narrow bias\"?",
+      "optionsHi": [
+        "व्यक्तिगत स्वतंत्रता",
+        "सामाजिक न्याय",
+        "संवैधानिक नैतिकता",
+        "धर्मनिरपेक्षता"
+      ],
+      "optionsEn": [
+        "Individual Freedom",
+        "Social Justice",
+        "Constitutional Morality",
+        "Secularism"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "संवैधानिक नैतिकता: सत्ता और समाज द्वारा संविधान के मूल्यों का ईमानदार पालन।",
+      "explanationEn": "Constitutional Morality: Commitment to democratic norms over narrow bias."
+    },
+    {
+      "id": 7,
+      "questionHi": "'व्यक्तिगत स्वतंत्रता' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Individual Freedom'?",
+      "optionsHi": [
+        "आरक्षण व पिछड़े वर्गों के उत्थान से वास्तविक समानता लाना",
+        "राज्य का कोई धर्म नहीं, किंतु सभी धर्मों के प्रति सम्मान व सुधार",
+        "आज़ादी के साथ बिना शिक्षा/संपत्ति शर्त के सबको वोट का हक",
+        "अभिव्यक्ति और सम्मानजनक जीवन की संवैधानिक गारंटी"
+      ],
+      "optionsEn": [
+        "Substantive equality via affirmative protections",
+        "Principled distance keeping equal respect for all faiths",
+        "Bold democratic equality from day one",
+        "Protection of speech, conscience and personal dignity"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: अभिव्यक्ति और सम्मानजनक जीवन की संवैधानिक गारंटी।",
+      "explanationEn": "Correct answer: Protection of speech, conscience and personal dignity."
+    },
+    {
+      "id": 8,
+      "questionHi": "'सामाजिक न्याय' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Social Justice'?",
+      "optionsHi": [
+        "आरक्षण व पिछड़े वर्गों के उत्थान से वास्तविक समानता लाना",
+        "राज्य का कोई धर्म नहीं, किंतु सभी धर्मों के प्रति सम्मान व सुधार",
+        "आज़ादी के साथ बिना शिक्षा/संपत्ति शर्त के सबको वोट का हक",
+        "धार्मिक कुरीतियों में हस्तक्षेप किंतु आस्था की स्वतंत्रता"
+      ],
+      "optionsEn": [
+        "Substantive equality via affirmative protections",
+        "Principled distance keeping equal respect for all faiths",
+        "Bold democratic equality from day one",
+        "State intervenes only to uphold justice and equality"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: आरक्षण व पिछड़े वर्गों के उत्थान से वास्तविक समानता लाना।",
+      "explanationEn": "Correct answer: Substantive equality via affirmative protections."
+    },
+    {
+      "id": 9,
+      "questionHi": "'धर्मनिरपेक्षता' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Secularism'?",
+      "optionsHi": [
+        "आज़ादी के साथ बिना शिक्षा/संपत्ति शर्त के सबको वोट का हक",
+        "राज्य का कोई धर्म नहीं, किंतु सभी धर्मों के प्रति सम्मान व सुधार",
+        "धार्मिक कुरीतियों में हस्तक्षेप किंतु आस्था की स्वतंत्रता",
+        "सत्ता और समाज द्वारा संविधान के मूल्यों का ईमानदार पालन"
+      ],
+      "optionsEn": [
+        "Bold democratic equality from day one",
+        "Principled distance keeping equal respect for all faiths",
+        "State intervenes only to uphold justice and equality",
+        "Commitment to democratic norms over narrow bias"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर है: राज्य का कोई धर्म नहीं, किंतु सभी धर्मों के प्रति सम्मान व सुधार।",
+      "explanationEn": "Correct answer: Principled distance keeping equal respect for all faiths."
+    },
+    {
+      "id": 10,
+      "questionHi": "'सार्वभौम मताधिकार' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Universal Franchise'?",
+      "optionsHi": [
+        "धार्मिक कुरीतियों में हस्तक्षेप किंतु आस्था की स्वतंत्रता",
+        "सत्ता और समाज द्वारा संविधान के मूल्यों का ईमानदार पालन",
+        "आज़ादी के साथ बिना शिक्षा/संपत्ति शर्त के सबको वोट का हक",
+        "अभिव्यक्ति और सम्मानजनक जीवन की संवैधानिक गारंटी"
+      ],
+      "optionsEn": [
+        "State intervenes only to uphold justice and equality",
+        "Commitment to democratic norms over narrow bias",
+        "Bold democratic equality from day one",
+        "Protection of speech, conscience and personal dignity"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर है: आज़ादी के साथ बिना शिक्षा/संपत्ति शर्त के सबको वोट का हक।",
+      "explanationEn": "Correct answer: Bold democratic equality from day one."
+    },
+    {
+      "id": 11,
+      "questionHi": "'सैद्धांतिक दूरी' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Principled Distance'?",
+      "optionsHi": [
+        "सत्ता और समाज द्वारा संविधान के मूल्यों का ईमानदार पालन",
+        "अभिव्यक्ति और सम्मानजनक जीवन की संवैधानिक गारंटी",
+        "आरक्षण व पिछड़े वर्गों के उत्थान से वास्तविक समानता लाना",
+        "धार्मिक कुरीतियों में हस्तक्षेप किंतु आस्था की स्वतंत्रता"
+      ],
+      "optionsEn": [
+        "Commitment to democratic norms over narrow bias",
+        "Protection of speech, conscience and personal dignity",
+        "Substantive equality via affirmative protections",
+        "State intervenes only to uphold justice and equality"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: धार्मिक कुरीतियों में हस्तक्षेप किंतु आस्था की स्वतंत्रता।",
+      "explanationEn": "Correct answer: State intervenes only to uphold justice and equality."
+    },
+    {
+      "id": 12,
+      "questionHi": "'संवैधानिक नैतिकता' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Constitutional Morality'?",
+      "optionsHi": [
+        "सत्ता और समाज द्वारा संविधान के मूल्यों का ईमानदार पालन",
+        "अभिव्यक्ति और सम्मानजनक जीवन की संवैधानिक गारंटी",
+        "आरक्षण व पिछड़े वर्गों के उत्थान से वास्तविक समानता लाना",
+        "राज्य का कोई धर्म नहीं, किंतु सभी धर्मों के प्रति सम्मान व सुधार"
+      ],
+      "optionsEn": [
+        "Commitment to democratic norms over narrow bias",
+        "Protection of speech, conscience and personal dignity",
+        "Substantive equality via affirmative protections",
+        "Principled distance keeping equal respect for all faiths"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: सत्ता और समाज द्वारा संविधान के मूल्यों का ईमानदार पालन।",
+      "explanationEn": "Correct answer: Commitment to democratic norms over narrow bias."
+    },
+    {
+      "id": 13,
+      "questionHi": "परीक्षा में \"Protection of speech, conscience and personal dignity\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'The Philosophy of the Constitution' relates most closely to: Protection of speech, conscience and personal dignity?",
+      "optionsHi": [
+        "सामाजिक न्याय",
+        "व्यक्तिगत स्वतंत्रता",
+        "धर्मनिरपेक्षता",
+        "सार्वभौम मताधिकार"
+      ],
+      "optionsEn": [
+        "Social Justice",
+        "Individual Freedom",
+        "Secularism",
+        "Universal Franchise"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "यह अवधारणा 'व्यक्तिगत स्वतंत्रता' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Individual Freedom'."
+    },
+    {
+      "id": 14,
+      "questionHi": "परीक्षा में \"Substantive equality via affirmative protections\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'The Philosophy of the Constitution' relates most closely to: Substantive equality via affirmative protections?",
+      "optionsHi": [
+        "धर्मनिरपेक्षता",
+        "सार्वभौम मताधिकार",
+        "सामाजिक न्याय",
+        "सैद्धांतिक दूरी"
+      ],
+      "optionsEn": [
+        "Secularism",
+        "Universal Franchise",
+        "Social Justice",
+        "Principled Distance"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "यह अवधारणा 'सामाजिक न्याय' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Social Justice'."
+    },
+    {
+      "id": 15,
+      "questionHi": "परीक्षा में \"Principled distance keeping equal respect for all faiths\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'The Philosophy of the Constitution' relates most closely to: Principled distance keeping equal respect for all faiths?",
+      "optionsHi": [
+        "सार्वभौम मताधिकार",
+        "सैद्धांतिक दूरी",
+        "संवैधानिक नैतिकता",
+        "धर्मनिरपेक्षता"
+      ],
+      "optionsEn": [
+        "Universal Franchise",
+        "Principled Distance",
+        "Constitutional Morality",
+        "Secularism"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "यह अवधारणा 'धर्मनिरपेक्षता' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Secularism'."
+    }
+  ]
+}

@@ -24,47 +24,89 @@ jobs:
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
 
-      - name: Prepare release keystore and env file
+      - name: Prepare keystores and env file
+        env:
+          SECRET_KEYSTORE_B64: ${{ secrets.RELEASE_KEYSTORE_BASE64 }}
+          SECRET_STORE_PASSWORD: ${{ secrets.STORE_PASSWORD }}
+          SECRET_KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
         run: |
-          if [ ! -f release.keystore ]; then
-            keytool -genkeypair -v \
-              -keystore release.keystore \
-              -storepass altamash2026 \
-              -alias altamashkey \
-              -keypass altamash2026 \
-              -keyalg RSA \
-              -keysize 2048 \
-              -validity 10000 \
-              -dname "CN=Altamas,O=AltamasLearn,C=IN"
+          if [ ! -f debug.keystore ]; then
+            if [ -f debug.keystore.base64 ]; then
+              base64 -d debug.keystore.base64 > debug.keystore
+            else
+              keytool -genkeypair -v \
+                -keystore debug.keystore \
+                -storepass android \
+                -alias androiddebugkey \
+                -keypass android \
+                -keyalg RSA \
+                -keysize 2048 \
+                -validity 10000 \
+                -dname "CN=Android Debug,O=Android,C=US"
+            fi
           fi
+
           if [ ! -f .env ] && [ -f .env.example ]; then
             cp .env.example .env
           fi
 
+          KEYSTORE_FILE="${{ github.workspace }}/my-upload-key.jks"
+          if [ -n "$SECRET_KEYSTORE_B64" ] && [ -n "$SECRET_STORE_PASSWORD" ] && [ -n "$SECRET_KEY_PASSWORD" ]; then
+            echo "$SECRET_KEYSTORE_B64" | base64 -d > "$KEYSTORE_FILE"
+            STORE_PASS="$SECRET_STORE_PASSWORD"
+            KEY_PASS="$SECRET_KEY_PASSWORD"
+          else
+            GENERATED_PASS="$(openssl rand -hex 16)"
+            echo "::add-mask::$GENERATED_PASS"
+            STORE_PASS="$GENERATED_PASS"
+            KEY_PASS="$GENERATED_PASS"
+            keytool -genkeypair -v \
+              -keystore "$KEYSTORE_FILE" \
+              -storepass "$STORE_PASS" \
+              -alias upload \
+              -keypass "$KEY_PASS" \
+              -keyalg RSA \
+              -keysize 2048 \
+              -validity 10000 \
+              -dname "CN=Altamash Learn,O=Altamash Learn,C=IN"
+          fi
+
+          {
+            echo "KEYSTORE_PATH=$KEYSTORE_FILE"
+            echo "STORE_PASSWORD=$STORE_PASS"
+            echo "KEY_PASSWORD=$KEY_PASS"
+          } >> "$GITHUB_ENV"
+
       - name: Grant execute permission for gradlew
         run: chmod +x ./gradlew
 
-      - name: Build and Sign Release APK
-        run: |
-          ./gradlew :app:assembleRelease --no-daemon --stacktrace
-          APK_IN=$(find app/build/outputs/apk/release -name "*.apk" | head -n 1)
-          BUILD_TOOLS=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -n 1)
-          "$BUILD_TOOLS/zipalign" -f 4 "$APK_IN" app-release-aligned.apk
-          "$BUILD_TOOLS/apksigner" sign \
-            --ks release.keystore \
-            --ks-pass pass:altamash2026 \
-            --ks-key-alias altamashkey \
-            --key-pass pass:altamash2026 \
-            --v1-signing-enabled true \
-            --v2-signing-enabled true \
-            --v3-signing-enabled true \
-            --out app-release.apk \
-            app-release-aligned.apk
+      - name: Build Release APK, Release AAB, and Debug APK
+        run: ./gradlew :app:assembleRelease :app:bundleRelease :app:assembleDebug --no-daemon --stacktrace
 
-      - name: Upload Release APK artifact
+      - name: Upload Release APK (for Indus Appstore / Direct Install)
         uses: actions/upload-artifact@v4
         with:
           name: Altamash-Learn-Release-APK
-          path: app-release.apk
+          path: app/build/outputs/apk/release/app-release.apk
           if-no-files-found: error
           retention-days: 30
+
+      - name: Upload Release AAB (for App Stores)
+        uses: actions/upload-artifact@v4
+        with:
+          name: Altamash-Learn-Release-AAB
+          path: app/build/outputs/bundle/release/app-release.aab
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Upload Debug APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: Altamash-Learn-Debug-APK
+          path: app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Clean up generated release keystore
+        if: always()
+        run: rm -f "${{ github.workspace }}/my-upload-key.jks"

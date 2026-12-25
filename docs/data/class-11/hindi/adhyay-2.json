@@ -1,0 +1,641 @@
+{
+  "classNumber": 11,
+  "subjectKey": "hindi",
+  "adhyayNumber": 2,
+  "labelHi": "अध्याय 2",
+  "labelEn": "Chapter 2",
+  "bookHi": "अंतरा भाग 1",
+  "bookEn": "Antra Part 1",
+  "sectionHi": "गद्य खंड",
+  "sectionEn": "Prose Section",
+  "authorHi": "अमरकांत",
+  "authorEn": "Amarkant",
+  "titleHi": "दोपहर का भोजन",
+  "titleEn": "Dopahar ka Bhojan",
+  "subtitleHi": "निम्न-मध्यमवर्गीय परिवार की गरीबी, बेरोज़गारी और माँ के मौन त्याग की कथा",
+  "subtitleEn": "Realism of lower-middle-class scarcity, unemployment, and a mother's quiet endurance",
+  "summaryHi": "अमरकांत की यथार्थवादी कहानी 'दोपहर का भोजन' बेरोज़गार मुंशी चंद्रिका प्रसाद के घर के एक दोपहर के भोजन प्रसंग के ज़रिए पूरे परिवार की आर्थिक तंगी और मानसिक वेदना को उजागर करती है। गृहिणी सिद्धेश्वरी के पास सीमित रोटी, पतली दाल और चने की तरकारी है, फिर भी वह हर सदस्य को झूठ और स्नेह से भरपेट खाने का आभास देकर परिवार को टूटने से बचाती है।",
+  "summaryEn": "Amarkant's realistic masterpiece 'Dopahar ka Bhojan' follows one noon meal in the home of unemployed Munshi Chandrika Prasad. Working with scarce rotis, watery dal, and dry gram curry, homemaker Siddheshwari weaves gentle white lies and encouragement to feed her husband and three sons while preserving their dignity and bond.",
+  "bhavarthHi": "यह कहानी भूख का शोरगुल नहीं, बल्कि भूख के बीच बचाए जाने वाले स्वाभिमान और पारिवारिक मर्यादा की मूक गाथा है। घर का हर सदस्य दूसरे से अपनी तकलीफ़ छुपाता है — रामचंद्र बेरोज़गारी की पीड़ा, मोहन परीक्षा की उदासी और मुंशी जी नौकरी छूटने की ग्लानि को मौन रहकर झेलते हैं। सिद्धेश्वरी उस धुरी की भाँति है जो खुद आधी रोटी और जरा-सी दाल खाकर पूरे घर को आशा के सूत्र में बाँधे रखती है। उसकी आँखों से अंत में टपका एक आँसू पूरे अभावग्रस्त मध्यमवर्ग की व्यथा बन जाता है।",
+  "bhavarthEn": "Rather than dramatising hunger loudly, the story captures the hushed dignity with which a struggling family shields each other's pride. Ramchandra hides exhaustion, Mohan hides insecurity, and Munshi Chandrika Prasad masks despair over joblessness. Siddheshwari anchors them all—surviving on half a roti and thin dal while knitting hope through caring conversation. Her single tear at the end speaks for countless silent homemakers.",
+  "shabdarth": [
+    {
+      "word": "इत्मीनान",
+      "meaningHi": "संतोष, तसल्ली और मानसिक शांति",
+      "meaningEn": "Relief / reassurance"
+    },
+    {
+      "word": "विवशता",
+      "meaningHi": "मजबूरी और लाचारी",
+      "meaningEn": "Helplessness / compulsion"
+    },
+    {
+      "word": "ग्लानि",
+      "meaningHi": "अंदरूनी खेद, लज्जा या पछतावा",
+      "meaningEn": "Remorse / inner shame"
+    },
+    {
+      "word": "मृतप्राय",
+      "meaningHi": "लगभग निष्प्राण या अत्यंत थका हुआ",
+      "meaningEn": "Nearly lifeless / drained"
+    },
+    {
+      "word": "प्रफुल्लता",
+      "meaningHi": "खुशी और उत्साह",
+      "meaningEn": "Cheerfulness"
+    },
+    {
+      "word": "आश्वस्त",
+      "meaningHi": "चिंता से मुक्त / निश्चिंत",
+      "meaningEn": "Reassured"
+    },
+    {
+      "word": "गगरी",
+      "meaningHi": "छोटा घड़ा या पानी का बर्तन",
+      "meaningEn": "Small water pitcher"
+    },
+    {
+      "word": "अधैर्य",
+      "meaningHi": "धीरज का अभाव",
+      "meaningEn": "Impatience"
+    },
+    {
+      "word": "संतुलन",
+      "meaningHi": "सही अनुपात या सामंजस्य",
+      "meaningEn": "Balance / harmony"
+    },
+    {
+      "word": "उदासीन",
+      "meaningHi": "खिन्न या रुचिहीन",
+      "meaningEn": "Indifferent / low-spirited"
+    }
+  ],
+  "keyDefinitions": [
+    {
+      "termHi": "सिद्धेश्वरी",
+      "termEn": "Siddheshwari",
+      "meaningHi": "धैर्यवान, त्यागशील और परिवार को एकसूत्र में बाँधने वाली गृहिणी व मुख्य पात्र",
+      "meaningEn": "Devoted mother anchoring the struggling household with white lies and grace"
+    },
+    {
+      "termHi": "मुंशी चंद्रिका प्रसाद",
+      "termEn": "Munshi Chandrika Prasad",
+      "meaningHi": "मकान किराया नियंत्रण विभाग की नौकरी से हटाए गए हताश किंतु स्नेही गृहस्वामी",
+      "meaningEn": "Unemployed clerk quietly carrying shame over losing his job"
+    },
+    {
+      "termHi": "रामचंद्र",
+      "termEn": "Ramchandra",
+      "meaningHi": "इंटर पास बड़ा बेटा जो अखबार में प्रूफ रीडिंग का काम सीख रहा है",
+      "meaningEn": "Eldest son interning as a newspaper proofreader"
+    },
+    {
+      "termHi": "मोहन",
+      "termEn": "Mohan",
+      "meaningHi": "मँझला बेटा जो हाईस्कूल की प्राइवेट परीक्षा की तैयारी कर रहा है",
+      "meaningEn": "Middle son preparing privately for high school exams"
+    },
+    {
+      "termHi": "प्रमोद",
+      "termEn": "Pramod",
+      "meaningHi": "छह साल का सबसे छोटा बच्चा जो कमजोरी से खाट पर सो रहा है",
+      "meaningEn": "Six-year-old youngest child resting weakened by hunger"
+    },
+    {
+      "termHi": "आधी रोटी का अंत",
+      "termEn": "Half-Roti Ending",
+      "meaningHi": "कहानी की सबसे मार्मिक परिणति जो माँ के निःस्वार्थ समर्पण को दर्शाती है",
+      "meaningEn": "Poignant closing image revealing Siddheshwari's hidden sacrifice"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अभावग्रस्त घर का सजीव वातावरण",
+      "headingEn": "1. Realistic Setting of a Struggling Home",
+      "pointsHi": [
+        "दोपहर के समय ओसारे में फूटे-टूटे सामान, मक्खियों की भिनभिनाहट और सोते हुए दुबले-पतले बालक प्रमोद का दृश्य गरीबी को बिना किसी बनावट के दिखाता है।",
+        "पके हुए भोजन में केवल कुछ मोटी रोटियाँ, पतली दाल और चने की तरकारी है।",
+        "अमरकांत ने छोटी-छोटी घरेलू विवरणों के सहारे निम्न-मध्यमवर्गीय जीवन का यथार्थ रचा है।"
+      ],
+      "pointsEn": [
+        "Buzzing flies, bare earthen utensils, and little Pramod sleeping thinly on a worn cot evoke scarcity authentically.",
+        "The entire noon meal consists of coarse rotis, watery dal, and dry chickpea curry.",
+        "Amarkant relies on quiet everyday details instead of loud melodrama."
+      ]
+    },
+    {
+      "headingHi": "2. सिद्धेश्वरी के 'सफेद झूठ' और एकता बचाने की कला",
+      "headingEn": "2. Siddheshwari's Gentle White Lies",
+      "pointsHi": [
+        "वह रामचंद्र से कहती है कि मोहन उसकी बहुत प्रशंसा करता है और मुंशी जी को बताती है कि रामचंद्र उन्हें देवता मानता है।",
+        "इन छोटे-छोटे झूठों का उद्देश्य किसी को धोखा देना नहीं, बल्कि बेरोज़गारी से टूटते परिवार में आपसी सम्मान और स्नेह बनाए रखना है।",
+        "वह हर सदस्य से और रोटी लेने का आग्रह करती है पर अपनी भूख को पूरी तरह छिपा लेती है।"
+      ],
+      "pointsEn": [
+        "She tells Ramchandra that Mohan admires him, and assures Munshi ji that Ramchandra reveres him.",
+        "Her white lies protect family cohesion and lift sagging spirits amid unemployment.",
+        "She urges everyone to take another roti while quietly setting aside her own hunger."
+      ]
+    },
+    {
+      "headingHi": "3. मौन तनाव और अंत की करुणा",
+      "headingEn": "3. Unspoken Tension and Poignant Finale",
+      "pointsHi": [
+        "रामचंद्र, मोहन और मुंशी जी — तीनों खाना खाते समय असल सच जानते हैं कि घर में पर्याप्त खाना नहीं है, इसलिए वे बहाना बनाकर उठ जाते हैं।",
+        "सभी के खा लेने के बाद थाली में केवल आधी रोटी और जरा-सी पतली दाल बचती है।",
+        "सिद्धेश्वरी वही रोटी खाती है और एक आँसू थाली में गिरता है, फिर भी वह भीतर ही भीतर धैर्य संजोती है।"
+      ],
+      "pointsEn": [
+        "Each man senses there isn't enough food, pretending to be full so others can eat.",
+        "After everyone leaves, only half a roti and thin dal remain for Siddheshwari.",
+        "Eating quietly, she sheds one silent tear—embodying enduring maternal strength."
+      ]
+    },
+    {
+      "headingHi": "4. नई कहानी आंदोलन और भाषा-शैली",
+      "headingEn": "4. Nayi Kahani Ethos and Style",
+      "pointsHi": [
+        "यह 'नई कहानी' आंदोलन की प्रमुख रचना है जो गाँव के बजाय शहरी निम्न-मध्यमवर्गीय संघर्ष पर केंद्रित है।",
+        "सरल, संयत और संवादात्मक भाषा पाठक को पात्रों के मौन दर्द से तुरंत जोड़ती है।"
+      ],
+      "pointsEn": [
+        "A landmark of the 'Nayi Kahani' movement exploring urban lower-middle-class resilience.",
+        "Restrained, conversational prose turns quiet silences into powerful emotion."
+      ]
+    },
+    {
+      "headingHi": "4. बोर्ड परीक्षा व्याख्या एवं उत्तर-लेखन रणनीति",
+      "headingEn": "4. Board Exam Explanation & Answer Writing Tips",
+      "pointsHi": [
+        "सप्रसंग व्याख्या में हमेशा पाठ का नाम ('दोपहर का भोजन'), पुस्तक (अंतरा भाग 1) और रचनाकार (अमरकांत) का स्पष्ट उल्लेख करें।",
+        "साहित्यिक विशेषताओं के अंतर्गत प्रमोद और आधी रोटी का अंत को बिंदुवार लिखने से पूरे अंक मिलते हैं।",
+        "मूल्यपरक (5 अंक) प्रश्नों में पाठ की घटनाओं को वर्तमान सामाजिक संदर्भ से जोड़कर निष्कर्ष लिखें।",
+        "कठिन शब्दों (शब्दार्थ) तथा प्रमुख पात्रों/प्रतीकों की भूमिका को दोहराना MCQ व 1-अंक प्रश्नों में अत्यंत उपयोगी है।"
+      ],
+      "pointsEn": [
+        "In reference-to-context answers, always state the chapter title ('Dopahar ka Bhojan'), book (Antra Part 1), and author (Amarkant).",
+        "Highlight literary features like Pramod and Half-Roti Ending in bullet points for full marks.",
+        "For 5-mark evaluative questions, connect the lesson's moral insights to contemporary society.",
+        "Revise glossary meanings and symbolic roles thoroughly to score 100% in MCQs and 1-mark questions."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "परिवार के सदस्य और उनकी आर्थिक/मानसिक स्थिति",
+      "titleEn": "Family Members and Their Reality",
+      "headersHi": [
+        "सदस्य",
+        "भूमिका / अवस्था",
+        "मौन संघर्ष"
+      ],
+      "headersEn": [
+        "Member",
+        "Role / Stage",
+        "Silent Struggle"
+      ],
+      "rowsHi": [
+        [
+          "सिद्धेश्वरी",
+          "गृहिणी और माँ",
+          "अपनी भूख छुपाकर सबकी एकता और हौसला बचाना"
+        ],
+        [
+          "मुंशी चंद्रिका प्रसाद",
+          "बेरोज़गार पिता",
+          "नौकरी छिनने की ग्लानि व परिवार पालने की चिंता"
+        ],
+        [
+          "रामचंद्र",
+          "बड़ा बेटा (लगभग 21 वर्ष)",
+          "प्रूफ रीडिंग सीखना व नौकरी न होने की हताशा"
+        ],
+        [
+          "मोहन",
+          "मँझला बेटा (लगभग 18 वर्ष)",
+          "प्राइवेट परीक्षा की तैयारी व सीमित संसाधन"
+        ],
+        [
+          "प्रमोद",
+          "छोटा बेटा (6 वर्ष)",
+          "कमजोरी व कुपोषण से बेसुध नींद"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Siddheshwari",
+          "Homemaker & mother",
+          "Hides own hunger to keep harmony"
+        ],
+        [
+          "Munshi Chandrika Prasad",
+          "Unemployed father",
+          "Guilt over job loss and provider burden"
+        ],
+        [
+          "Ramchandra",
+          "Eldest son (~21 yrs)",
+          "Newspaper apprenticeship without pay"
+        ],
+        [
+          "Mohan",
+          "Middle son (~18 yrs)",
+          "Studying privately amid tight means"
+        ],
+        [
+          "Pramod",
+          "Youngest (~6 yrs)",
+          "Sleeping weakly from undernourishment"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "मुंशी चंद्रिका प्रसाद पहले किस विभाग में काम करते थे?",
+      "questionEn": "In which office did Munshi Chandrika Prasad previously work?",
+      "answerHi": "वे मकान किराया नियंत्रण विभाग में क्लर्की करते थे, जहाँ से उनकी छँटनी हो गई थी।",
+      "answerEn": "He worked as a clerk in the House Rent Control Department before being laid off."
+    },
+    {
+      "marks": 1,
+      "questionHi": "रामचंद्र किस कार्य में प्रयासरत था?",
+      "questionEn": "What work was eldest son Ramchandra pursuing?",
+      "answerHi": "वह एक स्थानीय अखबार के दफ़्तर में प्रूफ रीडिंग का काम सीख रहा था।",
+      "answerEn": "He was learning proofreading at a local newspaper press."
+    },
+    {
+      "marks": 1,
+      "questionHi": "अंत में सिद्धेश्वरी के हिस्से में कितना भोजन बचा?",
+      "questionEn": "How much food remained for Siddheshwari at the very end?",
+      "answerHi": "केवल आधी रोटी और थोड़ी-सी पतली दाल।",
+      "answerEn": "Only half a roti and a little watery dal."
+    },
+    {
+      "marks": 1,
+      "questionHi": "दोपहर के भोजन में उस दिन क्या-क्या बना था?",
+      "questionEn": "What dishes were cooked for that afternoon meal?",
+      "answerHi": "मोटी रोटियाँ, पतली दाल और चने की तरकारी।",
+      "answerEn": "Coarse rotis, thin watery dal, and dry chickpea (chana) curry."
+    },
+    {
+      "marks": 3,
+      "questionHi": "सिद्धेश्वरी ने पति और बेटों से छोटे-छोटे झूठ क्यों बोले?",
+      "questionEn": "Why did Siddheshwari tell gentle white lies to her husband and sons?",
+      "answerHi": "गरीबी और बेरोज़गारी से परिवार में निराशा और दूरी न बढ़े, इसके लिए उसने हर सदस्य के सामने दूसरे की तारीफ़ की। उसका उद्देश्य आपसी प्रेम, सम्मान और जीने की उम्मीद बचाए रखना था।",
+      "answerEn": "To keep poverty and joblessness from breeding resentment or despair, she praised each family member to the others, protecting mutual dignity and hope."
+    },
+    {
+      "marks": 3,
+      "questionHi": "मुंशी चंद्रिका प्रसाद ने अपनी डेढ़ रोटी खाने के बाद और रोटी लेने से मना क्यों किया?",
+      "questionEn": "Why did Munshi Chandrika Prasad decline extra roti after eating just one and a half?",
+      "answerHi": "वे जानते थे कि घर में आटा और रोटियाँ बहुत कम हैं। अपनी भूख दबाते हुए उन्होंने कह दिया कि उन्हें जरा कम भूख है और वे अब भारी खाना पचा नहीं पाते, ताकि बच्चों और पत्नी के लिए भोजन बचे।",
+      "answerEn": "Knowing flour and rotis were scarce, he masked his hunger by claiming a weak appetite so his wife and children might have more to eat."
+    },
+    {
+      "marks": 3,
+      "questionHi": "कहानी के अंत में रोटी खाते हुए सिद्धेश्वरी की आँख से आँसू क्यों गिर पड़ा?",
+      "questionEn": "Why did a tear fall from Siddheshwari's eyes as she ate her half roti?",
+      "answerHi": "परिवार को तो उसने साहस और झूठ से सँभाल लिया, पर अकेले बैठकर जब उसने आधी रोटी और दुबले-पतले सोते बेटे प्रमोद को देखा, तो पूरे परिवार की लाचारी और भूख की सच्चाई उसकी आँख से आँसू बनकर बह निकली।",
+      "answerEn": "Once alone with only half a roti beside sleeping, frail Pramod, the weight of hiding everyone's suffering finally surfaced in a single silent tear."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'दोपहर का भोजन' में 'सिद्धेश्वरी' और 'मुंशी चंद्रिका प्रसाद' के अंतर्संबंध की व्याख्या कीजिए।",
+      "questionEn": "Explain the relationship between 'Siddheshwari' and 'Munshi Chandrika Prasad' in 'Dopahar ka Bhojan'.",
+      "answerHi": "(1) सिद्धेश्वरी: धैर्यवान, त्यागशील और परिवार को एकसूत्र में बाँधने वाली गृहिणी व मुख्य पात्र। (2) मुंशी चंद्रिका प्रसाद: मकान किराया नियंत्रण विभाग की नौकरी से हटाए गए हताश किंतु स्नेही गृहस्वामी। (3) ये दोनों मिलकर 'दोपहर का भोजन' की मूल विषय-वस्तु और व्यावहारिक महत्व को स्पष्ट करते हैं।",
+      "answerEn": "(1) Siddheshwari: Devoted mother anchoring the struggling household with white lies and grace. (2) Munshi Chandrika Prasad: Unemployed clerk quietly carrying shame over losing his job. (3) Together they establish the core framework and practical insight of 'Dopahar ka Bhojan'."
+    },
+    {
+      "marks": 5,
+      "questionHi": "सिद्धेश्वरी का चरित्र-चित्रण करते हुए स्पष्ट कीजिए कि वह पूरे परिवार की धुरी क्यों है।",
+      "questionEn": "Sketch Siddheshwari's character and explain why she is the pillar of her household.",
+      "answerHi": "सिद्धेश्वरी सहनशीलता, त्याग, समझदारी और मातृत्व की सजीव प्रतिमा है। वह सीमित भोजन को चतुराई से सबमें बाँटती है, बेरोज़गार पति के आत्मसम्मान की रक्षा करती है, बेटों में परस्पर सम्मान बढ़ाती है और स्वयं भूखी रहकर भी घर में किसी को टूटने नहीं देती। इसीलिए वह अभावग्रस्त परिवार की सबसे मज़बूत धुरी है।",
+      "answerEn": "Siddheshwari exemplifies endurance, quiet intelligence, and selfless motherhood. She stretches scarce food with grace, protects her unemployed husband's pride, nurtures respect between her sons, and bears her own hunger silently so the family stays unbroken."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'दोपहर का भोजन' कहानी में बेरोज़गारी से उत्पन्न निम्न-मध्यमवर्गीय त्रासदी का विश्लेषण कीजिए।",
+      "questionEn": "Analyse how 'Dopahar ka Bhojan' exposes the tragedy of urban unemployment.",
+      "answerHi": "अमरकांत दिखाते हैं कि बेरोज़गारी केवल आर्थिक संकट नहीं बल्कि मनोवैज्ञानिक और सामाजिक पीड़ा है। शिक्षित युवा रामचंद्र बिना वेतन काम सीखने को मजबूर है, मुंशी जी लज्जा में समय से पहले बूढ़े लग रहे हैं और छोटा प्रमोद कुपोषण का शिकार है। बावजूद इसके वे भीख नहीं माँगते बल्कि स्वाभिमान और प्रेम से दिन गुज़ारते हैं — यही कहानी की यथार्थवादी शक्ति है।",
+      "answerEn": "Amarkant reveals that joblessness damages morale and health as deeply as finances. Educated Ramchandra interns without wages, Munshi ji ages under quiet shame, and little Pramod suffers undernourishment—yet the family refuses to surrender dignity or warmth."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'दोपहर का भोजन' अध्याय के मूल सिद्धांत, प्रमुख घटनाओं/तथ्यों और केंद्रीय निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive account of the core themes, milestones, and conclusions of 'Dopahar ka Bhojan'.",
+      "answerHi": "अमरकांत की यथार्थवादी कहानी 'दोपहर का भोजन' बेरोज़गार मुंशी चंद्रिका प्रसाद के घर के एक दोपहर के भोजन प्रसंग के ज़रिए पूरे परिवार की आर्थिक तंगी और मानसिक वेदना को उजागर करती है। गृहिणी सिद्धेश्वरी के पास सीमित रोटी, पतली दाल और चने की तरकारी है, फिर भी वह हर सदस्य को झूठ और स्नेह से भरपेट खाने का आभास देकर परिवार को टूटने से बचाती है। मुख्य बिंदु: (1) सिद्धेश्वरी: धैर्यवान, त्यागशील और परिवार को एकसूत्र में बाँधने वाली गृहिणी व मुख्य पात्र (2) मुंशी चंद्रिका प्रसाद: मकान किराया नियंत्रण विभाग की नौकरी से हटाए गए हताश किंतु स्नेही गृहस्वामी (3) रामचंद्र: इंटर पास बड़ा बेटा जो अखबार में प्रूफ रीडिंग का काम सीख रहा है (4) मोहन: मँझला बेटा जो हाईस्कूल की प्राइवेट परीक्षा की तैयारी कर रहा है (5) प्रमोद: छह साल का सबसे छोटा बच्चा जो कमजोरी से खाट पर सो रहा है। निष्कर्षतः 'दोपहर का भोजन' परीक्षा तथा व्यावहारिक समझ दोनों दृष्टियों से अत्यंत महत्वपूर्ण अध्याय है।",
+      "answerEn": "Amarkant's realistic masterpiece 'Dopahar ka Bhojan' follows one noon meal in the home of unemployed Munshi Chandrika Prasad. Working with scarce rotis, watery dal, and dry gram curry, homemaker Siddheshwari weaves gentle white lies and encouragement to feed her husband and three sons while preserving their dignity and bond. Core pillars: (1) Siddheshwari: Devoted mother anchoring the struggling household with white lies and grace (2) Munshi Chandrika Prasad: Unemployed clerk quietly carrying shame over losing his job (3) Ramchandra: Eldest son interning as a newspaper proofreader (4) Mohan: Middle son preparing privately for high school exams (5) Pramod: Six-year-old youngest child resting weakened by hunger. Overall, 'Dopahar ka Bhojan' provides essential conceptual mastery for both board exams and real-world understanding."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'दोपहर का भोजन' पाठ का प्रतिपाद्य (मूल संदेश) और प्रमुख पात्रों/भावों का विश्लेषण कीजिए।",
+      "questionEn": "Analyse the central theme, characters/emotions, and message of 'Dopahar ka Bhojan'.",
+      "answerHi": "प्रतिपाद्य: यह कहानी भूख का शोरगुल नहीं, बल्कि भूख के बीच बचाए जाने वाले स्वाभिमान और पारिवारिक मर्यादा की मूक गाथा है। घर का हर सदस्य दूसरे से अपनी तकलीफ़ छुपाता है — रामचंद्र बेरोज़गारी की पीड़ा, मोहन परीक्षा की उदासी और मुंशी जी नौकरी छूटने की ग्लानि को मौन रहकर झेलते हैं। सिद्धेश्वरी उस धुरी की भाँति है जो खुद आधी रोटी और जरा-सी दाल खाकर पूरे घर को आशा के सूत्र में बाँधे रखती है। उसकी आँखों से अंत में टपका एक आँसू पूरे अभावग्रस्त मध्यमवर्ग की व्यथा बन जाता है। प्रमुख पक्ष: (1) सिद्धेश्वरी — धैर्यवान, त्यागशील और परिवार को एकसूत्र में बाँधने वाली गृहिणी व मुख्य पात्र। (2) मुंशी चंद्रिका प्रसाद — मकान किराया नियंत्रण विभाग की नौकरी से हटाए गए हताश किंतु स्नेही गृहस्वामी। (3) मोहन — मँझला बेटा जो हाईस्कूल की प्राइवेट परीक्षा की तैयारी कर रहा है। (4) आधी रोटी का अंत — कहानी की सबसे मार्मिक परिणति जो माँ के निःस्वार्थ समर्पण को दर्शाती है।",
+      "answerEn": "Core analysis: Rather than dramatising hunger loudly, the story captures the hushed dignity with which a struggling family shields each other's pride. Ramchandra hides exhaustion, Mohan hides insecurity, and Munshi Chandrika Prasad masks despair over joblessness. Siddheshwari anchors them all—surviving on half a roti and thin dal while knitting hope through caring conversation. Her single tear at the end speaks for countless silent homemakers. Key aspects: (1) Siddheshwari — Devoted mother anchoring the struggling household with white lies and grace. (2) Munshi Chandrika Prasad — Unemployed clerk quietly carrying shame over losing his job. (3) Mohan — Middle son preparing privately for high school exams. (4) Half-Roti Ending — Poignant closing image revealing Siddheshwari's hidden sacrifice."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'दोपहर का भोजन' कहानी किस साहित्यकार की रचना है?",
+      "questionEn": "Who wrote the story 'Dopahar ka Bhojan'?",
+      "optionsHi": [
+        "प्रेमचंद",
+        "अमरकांत",
+        "हरिशंकर परसाई",
+        "ओमप्रकाश वाल्मीकि"
+      ],
+      "optionsEn": [
+        "Premchand",
+        "Amarkant",
+        "Harishankar Parsai",
+        "Omprakash Valmiki"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "अमरकांत 'नई कहानी' आंदोलन के प्रमुख यथार्थवादी कथाकार थे।",
+      "explanationEn": "Amarkant is a leading realist author of the Nayi Kahani movement."
+    },
+    {
+      "id": 2,
+      "questionHi": "कहानी की मुख्य महिला पात्र कौन है?",
+      "questionEn": "Who is the central female protagonist of the story?",
+      "optionsHi": [
+        "चमेली",
+        "जानकी",
+        "सिद्धेश्वरी",
+        "अमीना"
+      ],
+      "optionsEn": [
+        "Chameli",
+        "Janki",
+        "Siddheshwari",
+        "Amina"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सिद्धेश्वरी पूरी कहानी में परिवार को धैर्य और स्नेह से बाँधे रखती है।",
+      "explanationEn": "Siddheshwari quietly anchors the family through patience and care."
+    },
+    {
+      "id": 3,
+      "questionHi": "मुंशी चंद्रिका प्रसाद किस विभाग की नौकरी से हटाए गए थे?",
+      "questionEn": "Which department had Munshi Chandrika Prasad been laid off from?",
+      "optionsHi": [
+        "रेलवे विभाग",
+        "मकान किराया नियंत्रण विभाग",
+        "डाक विभाग",
+        "शिक्षा विभाग"
+      ],
+      "optionsEn": [
+        "Railways",
+        "House Rent Control Department",
+        "Postal Department",
+        "Education Board"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "डेढ़ माह पहले मकान किराया नियंत्रण विभाग की क्लर्की से उनकी छँटनी हुई थी।",
+      "explanationEn": "He had lost his clerk's job at the House Rent Control Department weeks earlier."
+    },
+    {
+      "id": 4,
+      "questionHi": "परिवार का सबसे बड़ा बेटा कौन है?",
+      "questionEn": "Who is the eldest son in the family?",
+      "optionsHi": [
+        "मोहन",
+        "प्रमोद",
+        "रामचंद्र",
+        "दीपक"
+      ],
+      "optionsEn": [
+        "Mohan",
+        "Pramod",
+        "Ramchandra",
+        "Deepak"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "लगभग 21 वर्षीय रामचंद्र इंटर पास करके प्रूफ रीडिंग सीख रहा है।",
+      "explanationEn": "Eldest son Ramchandra (~21) is learning proofreading after Intermediate."
+    },
+    {
+      "id": 5,
+      "questionHi": "रामचंद्र कहाँ काम सीख रहा था?",
+      "questionEn": "Where was Ramchandra training as an apprentice?",
+      "optionsHi": [
+        "बैंक में",
+        "कपड़ा मिल में",
+        "अखबार के दफ़्तर में प्रूफ रीडिंग",
+        "सरकारी अस्पताल में"
+      ],
+      "optionsEn": [
+        "A bank",
+        "A textile mill",
+        "A newspaper press (proofreading)",
+        "A clinic"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "वह स्थानीय दैनिक समाचार-पत्र में प्रूफ रीडिंग का काम सीखता था।",
+      "explanationEn": "He trained daily as a proofreader at a local newspaper office."
+    },
+    {
+      "id": 6,
+      "questionHi": "मँझला बेटा मोहन किस परीक्षा की तैयारी कर रहा था?",
+      "questionEn": "Which exam was middle son Mohan preparing for?",
+      "optionsHi": [
+        "बी.ए.",
+        "हाईस्कूल की प्राइवेट परीक्षा",
+        "डिप्लोमा",
+        "पुलिस भर्ती"
+      ],
+      "optionsEn": [
+        "B.A.",
+        "Private High School exam",
+        "Diploma",
+        "Police exam"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "मोहन प्राइवेट तौर पर हाईस्कूल की परीक्षा की तैयारी कर रहा था।",
+      "explanationEn": "Mohan was studying privately for his High School examinations."
+    },
+    {
+      "id": 7,
+      "questionHi": "घर में सोते हुए सबसे छोटे बेटे का नाम क्या था?",
+      "questionEn": "What was the name of the youngest child sleeping indoors?",
+      "optionsHi": [
+        "प्रमोद",
+        "रोहित",
+        "सुमित",
+        "अरविंद"
+      ],
+      "optionsEn": [
+        "Pramod",
+        "Rohit",
+        "Sumit",
+        "Arvind"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "छह साल का प्रमोद अत्यधिक दुबला-पतला था और कमजोरी से सो रहा था।",
+      "explanationEn": "Six-year-old Pramod lay asleep, visibly frail from scarcity."
+    },
+    {
+      "id": 8,
+      "questionHi": "सिद्धेश्वरी ने उस दोपहर भोजन में कौन-सी सब्जी/तरकारी बनाई थी?",
+      "questionEn": "Which curry did Siddheshwari prepare alongside dal and rotis?",
+      "optionsHi": [
+        "आलू-गोभी",
+        "मटर-पनीर",
+        "चने की तरकारी",
+        "भिंडी"
+      ],
+      "optionsEn": [
+        "Aloo-gobhi",
+        "Matar-paneer",
+        "Chickpea (chana) curry",
+        "Okra"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "दोपहर के भोजन में रोटियों, पतली दाल के साथ केवल चने की तरकारी बनी थी।",
+      "explanationEn": "The sparse meal consisted of rotis, thin dal, and chickpea curry."
+    },
+    {
+      "id": 9,
+      "questionHi": "रामचंद्र के भोजन करने के बाद सिद्धेश्वरी ने उसकी थाली के बारे में क्या महसूस किया?",
+      "questionEn": "What did Siddheshwari do regarding family unity while serving Ramchandra?",
+      "optionsHi": [
+        "मोहन की शिकायत की",
+        "मोहन की पढ़ाई की तारीफ़ की",
+        "उसे घर छोड़ने को कहा",
+        "खर्च माँग लिया"
+      ],
+      "optionsEn": [
+        "Complained about Mohan",
+        "Praised Mohan lovingly",
+        "Told him to move out",
+        "Demanded wages"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "वह झूठ बोलकर भी एक भाई के प्रति दूसरे भाई के मन में आदर जगाती रही।",
+      "explanationEn": "She used gentle praise to keep affection strong between her sons."
+    },
+    {
+      "id": 10,
+      "questionHi": "मुंशी चंद्रिका प्रसाद ने किस कारण और रोटी खाने से मना किया?",
+      "questionEn": "Why did Munshi ji refuse an extra roti from his wife?",
+      "optionsHi": [
+        "रोटी जली थी",
+        "डॉक्टर ने मना किया था",
+        "घर में सीमित रोटियाँ देख भूख छिपाई",
+        "उन्हें बाहर जाना था"
+      ],
+      "optionsEn": [
+        "It was burnt",
+        "Doctor forbade it",
+        "He hid his hunger knowing food was scarce",
+        "He was rushing out"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "वे नहीं चाहते थे कि उनके अधिक खाने से परिवार के अन्य सदस्य भूखे रह जाएँ।",
+      "explanationEn": "He silently shielded the family's tiny remaining share."
+    },
+    {
+      "id": 11,
+      "questionHi": "अंत में सिद्धेश्वरी के लिए थाली में कितनी रोटियाँ बचीं?",
+      "questionEn": "How many rotis remained when Siddheshwari finally sat down to eat?",
+      "optionsHi": [
+        "आधी रोटी",
+        "दो रोटियाँ",
+        "तीन रोटियाँ",
+        "चार रोटियाँ"
+      ],
+      "optionsEn": [
+        "Half a roti",
+        "Two rotis",
+        "Three rotis",
+        "Four rotis"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सबके खा चुकने के बाद उसके लिए केवल आधी रोटी और जरा-सी पतली दाल बची।",
+      "explanationEn": "Only half a roti and watered-down dal were left for her."
+    },
+    {
+      "id": 12,
+      "questionHi": "खाना खाते समय सिद्धेश्वरी ने आधी रोटी किसे देखकर एक आँसू बहाया?",
+      "questionEn": "Looking at whom did Siddheshwari shed a quiet tear at the end?",
+      "optionsHi": [
+        "पड़ोसिन को",
+        "कमज़ोर सोते बेटे प्रमोद को",
+        "डाकिए को",
+        "अखबार वाले को"
+      ],
+      "optionsEn": [
+        "A neighbour",
+        "Her thin sleeping son Pramod",
+        "The postman",
+        "The vendor"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "दुबले-पतले सोते प्रमोद की हालत देखकर उसका दबा हुआ दर्द आँसू बनकर टपका।",
+      "explanationEn": "Seeing frail little Pramod asleep stirred her suppressed sorrow."
+    },
+    {
+      "id": 13,
+      "questionHi": "'दोपहर का भोजन' कहानी में परिवार के किस वर्ग की स्थिति का चित्रण है?",
+      "questionEn": "Which social class is vividly depicted in 'Dopahar ka Bhojan'?",
+      "optionsHi": [
+        "उच्च पूँजीपति वर्ग",
+        "सामंती जमींदार वर्ग",
+        "निम्न-मध्यमवर्गीय शहरी परिवार",
+        "राजपरिवार"
+      ],
+      "optionsEn": [
+        "Wealthy industrialists",
+        "Feudal landlords",
+        "Lower-middle-class urban family",
+        "Royalty"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "यह कहानी शहरी निम्न-मध्यमवर्ग की बेरोज़गारी और स्वाभिमान की सच्ची तस्वीर है।",
+      "explanationEn": "It captures the silent resilience of a struggling lower-middle-class home."
+    },
+    {
+      "id": 14,
+      "questionHi": "सिद्धेश्वरी के 'झूठ बोलने' की प्रवृत्ति को कहानी में किस रूप में देखा जाना चाहिए?",
+      "questionEn": "How should Siddheshwari's 'white lies' be interpreted?",
+      "optionsHi": [
+        "स्वार्थपूर्ण छल",
+        "परिवार की एकता व मनोबल बचाने का उपाय",
+        "लापरवाही",
+        "आलस्य"
+      ],
+      "optionsEn": [
+        "Selfish deceit",
+        "A compassionate way to preserve morale and unity",
+        "Carelessness",
+        "Laziness"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "वे झूठ किसी को हानि पहुँचाने नहीं बल्कि टूटे हौसलों को जोड़ने के लिए थे।",
+      "explanationEn": "They protected mutual respect and hope during hard times."
+    },
+    {
+      "id": 15,
+      "questionHi": "अमरकांत की इस कहानी की भाषा-शैली की मुख्य विशेषता क्या है?",
+      "questionEn": "What defines Amarkant's narrative style in this story?",
+      "optionsHi": [
+        "अति-अलंकारिक संस्कृत शैली",
+        "सरल, संयत और यथार्थवादी भाषा",
+        "पूरी तरह व्यंग्य कविता",
+        "राजसी दरबारी शब्दावली"
+      ],
+      "optionsEn": [
+        "Ornate Sanskrit style",
+        "Restrained, lucid, realistic prose",
+        "Purely satirical verse",
+        "Courtly vocabulary"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "छोटे घरेलू संवाद और सहज भाषा कहानी को अत्यंत मार्मिक बनाते हैं।",
+      "explanationEn": "Everyday speech and quiet restraint heighten emotional truth."
+    }
+  ]
+}

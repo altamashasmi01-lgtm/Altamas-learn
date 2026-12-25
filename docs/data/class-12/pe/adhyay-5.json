@@ -1,0 +1,594 @@
+{
+  "classNumber": 12,
+  "subjectKey": "pe",
+  "adhyayNumber": 5,
+  "labelHi": "अध्याय 5",
+  "labelEn": "Chapter 5",
+  "bookHi": "शारीरिक शिक्षा (कोड 048)",
+  "bookEn": "Physical Education (Code 048)",
+  "sectionHi": "शारीरिक शिक्षा पाठ्यक्रम",
+  "sectionEn": "Physical Education Syllabus",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "खेल एवं पोषण",
+  "titleEn": "Sports & Nutrition",
+  "subtitleHi": "संतुलित आहार, मैक्रो/माइक्रो पोषक तत्व और आहार के मिथक",
+  "subtitleEn": "Balanced diet, macro/micronutrients and nutrition myths",
+  "summaryHi": "खिलाड़ियों की ऊर्जा और रिकवरी के लिए कार्बोहाइड्रेट, प्रोटीन, वसा (मैक्रो पोषक तत्व) तथा विटामिन, खनिज और जल (माइक्रो/गैर-पोषक घटक) का संतुलन अनिवार्य है। सीबीएसई शारीरिक शिक्षा (कोड 048) के अंतर्गत 'खेल एवं पोषण' अध्याय खिलाड़ी के वैज्ञानिक प्रशिक्षण, स्वास्थ्य सुरक्षा और श्रेष्ठ प्रदर्शन से जुड़ा है। इसमें संतुलित आहार, कार्बोहाइड्रेट, प्रोटीन तथा वसा (Fats) की विस्तृत व्याख्या की गई है।",
+  "summaryEn": "Athletes thrive on balanced macronutrients (carbs, proteins, fats), micronutrients (vitamins, minerals), hydration, and fibre rather than dieting myths. Under CBSE Physical Education (Code 048), 'Sports & Nutrition' connects scientific training, injury prevention, and peak athletic performance through Balanced Diet, Carbohydrates, Protein, and Fats.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "संतुलित आहार",
+      "termEn": "Balanced Diet",
+      "meaningHi": "ऐसा भोजन जिसमें सभी पोषक तत्व आयु व गतिविधि के सही अनुपात में हों",
+      "meaningEn": "Diet supplying every nutrient in proper proportion"
+    },
+    {
+      "termHi": "कार्बोहाइड्रेट",
+      "termEn": "Carbohydrates",
+      "meaningHi": "शरीर व खेलों के लिए ऊर्जा का त्वरित एवं प्रमुख स्रोत (4 kcal/g)",
+      "meaningEn": "Primary quick-energy fuel yielding 4 kcal per gram"
+    },
+    {
+      "termHi": "प्रोटीन",
+      "termEn": "Protein",
+      "meaningHi": "मांसपेशियों की मरम्मत और निर्माण के लिए आवश्यक (4 kcal/g)",
+      "meaningEn": "Essential nutrient repairing and building muscle tissue"
+    },
+    {
+      "termHi": "वसा (Fats)",
+      "termEn": "Fats",
+      "meaningHi": "ऊर्जा भंडार और अंगों की सुरक्षा (9 kcal/g)",
+      "meaningEn": "Energy-dense nutrient providing 9 kcal per gram"
+    },
+    {
+      "termHi": "विटामिन व खनिज",
+      "termEn": "Vitamins & Minerals",
+      "meaningHi": "रोग प्रतिरोधक क्षमता, हड्डी मजबूती व चयापचय के नियंत्रक",
+      "meaningEn": "Protective micronutrients vital for immunity and bones"
+    },
+    {
+      "termHi": "आहार संबंधी मिथक",
+      "termEn": "Dieting Myths",
+      "meaningHi": "जैसे 'कार्बोहाइड्रेट मोटापा बढ़ाता है' या 'भूखे रहने से वजन घटता है'",
+      "meaningEn": "False beliefs like skipping meals speeds healthy fat loss"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अवधारणा, अर्थ एवं शारीरिक शिक्षा में महत्व",
+      "headingEn": "1. Concept, Meaning & Role in Physical Education",
+      "pointsHi": [
+        "खिलाड़ियों की ऊर्जा और रिकवरी के लिए कार्बोहाइड्रेट, प्रोटीन, वसा (मैक्रो पोषक तत्व) तथा विटामिन, खनिज और जल (माइक्रो/गैर-पोषक घटक) का संतुलन अनिवार्य है। सीबीएसई शारीरिक शिक्षा (कोड 048) के अंतर्गत 'खेल एवं पोषण' अध्याय खिलाड़ी के वैज्ञानिक प्रशिक्षण, स्वास्थ्य सुरक्षा और श्रेष्ठ प्रदर्शन से जुड़ा है। इसमें संतुलित आहार, कार्बोहाइड्रेट, प्रोटीन तथा वसा (Fats) की विस्तृत व्याख्या की गई है।",
+        "मूल सिद्धांत: संतुलित आहार — ऐसा भोजन जिसमें सभी पोषक तत्व आयु व गतिविधि के सही अनुपात में हों।",
+        "व्यावहारिक उद्देश्य: खिलाड़ी की शारीरिक क्षमता, सहनशक्ति, लचीलापन और मानसिक एकाग्रता का वैज्ञानिक विकास करना।",
+        "पूरक अवधारणा: कार्बोहाइड्रेट — शरीर व खेलों के लिए ऊर्जा का त्वरित एवं प्रमुख स्रोत (4 kcal/g)।"
+      ],
+      "pointsEn": [
+        "Athletes thrive on balanced macronutrients (carbs, proteins, fats), micronutrients (vitamins, minerals), hydration, and fibre rather than dieting myths. Under CBSE Physical Education (Code 048), 'Sports & Nutrition' connects scientific training, injury prevention, and peak athletic performance through Balanced Diet, Carbohydrates, Protein, and Fats.",
+        "Core principle: Balanced Diet — Diet supplying every nutrient in proper proportion.",
+        "Practical goal: Scientifically build strength, endurance, flexibility, and mental focus while preventing injury.",
+        "Complementary element: Carbohydrates — Primary quick-energy fuel yielding 4 kcal per gram."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख विधियाँ, नियम, परीक्षण एवं तकनीकी घटक",
+      "headingEn": "2. Key Methods, Rules, Tests & Technical Components",
+      "pointsHi": [
+        "प्रोटीन: मांसपेशियों की मरम्मत और निर्माण के लिए आवश्यक (4 kcal/g) — अभ्यास या आयोजन के दौरान इसका पालन अनिवार्य है।",
+        "वसा (Fats): ऊर्जा भंडार और अंगों की सुरक्षा (9 kcal/g) — प्रदर्शन मूल्यांकन व सुधार में उपयोगी।",
+        "विटामिन व खनिज: रोग प्रतिरोधक क्षमता, हड्डी मजबूती व चयापचय के नियंत्रक — खेल विज्ञान में इसका विशेष स्थान है।",
+        "तालिका सारांश व सूत्र: कार्बोहाइड्रेट — अनाज, फल, आलू — त्वरित ऊर्जा; प्रोटीन — दालें, अंडा, पनीर — ऊतक निर्माण; वसा — मेवे, घी, तेल — ऊर्जा संचय (9 kcal); जल व फाइबर — पानी, सलाद, फल — ताप नियंत्रण व पाचन"
+      ],
+      "pointsEn": [
+        "Protein: Essential nutrient repairing and building muscle tissue — essential during structured practice or competition.",
+        "Fats: Energy-dense nutrient providing 9 kcal per gram — helps measure and refine performance.",
+        "Vitamins & Minerals: Protective micronutrients vital for immunity and bones — plays a key role in modern sports science.",
+        "Formula & table quick-check: Carbohydrates — Grains, fruits — Fast energy (4 kcal); Proteins — Lentils, eggs, paneer — Muscle repair; Fats — Nuts, oils — Stored fuel (9 kcal); Water & Fibre — Water, greens — Hydration & digestion"
+      ]
+    },
+    {
+      "headingHi": "3. शरीर-क्रियात्मक प्रभाव, लाभ एवं सावधानियाँ",
+      "headingEn": "3. Physiological Benefits, Effects & Precautions",
+      "pointsHi": [
+        "हृदय-श्वसन (Cardio-respiratory) प्रभाव: नियमित व सही तकनीक से VO2 max, हृदय पंप क्षमता और रिकवरी गति में सुधार होता है।",
+        "मांसपेशीय एवं अस्थि लाभ: जोड़ों की स्थिरता बढ़ती है, मांसपेशियों में समन्वय बेहतर होता है तथा थकान देर से आती है।",
+        "मानसिक लाभ: तनाव प्रबंधन, आत्मविश्वास, टीम-भावना और दबाव में सही निर्णय लेने की क्षमता विकसित होती है।",
+        "सावधानियाँ: वार्म-अप, उपयुक्त खेल उपकरण, पर्याप्त जल-पोषण और कूलिंग डाउन की अनदेखी कभी न करें।"
+      ],
+      "pointsEn": [
+        "Cardio-respiratory gains: Proper technique boosts VO2 max, stroke volume, and post-exercise recovery.",
+        "Musculoskeletal health: Strengthens joint stability, neuromuscular coordination, and fatigue resistance.",
+        "Psychological edge: Sharpens focus, confidence, teamwork, and composure under competitive pressure.",
+        "Safety rules: Never skip proper warm-up, protective gear, hydration, or cool-down."
+      ]
+    },
+    {
+      "headingHi": "4. प्रमुख पारिभाषिक शब्द एवं अवधारणाएँ",
+      "headingEn": "4. Essential Terminology & Definitions",
+      "pointsHi": [
+        "संतुलित आहार — ऐसा भोजन जिसमें सभी पोषक तत्व आयु व गतिविधि के सही अनुपात में हों।",
+        "कार्बोहाइड्रेट — शरीर व खेलों के लिए ऊर्जा का त्वरित एवं प्रमुख स्रोत (4 kcal/g)।",
+        "प्रोटीन — मांसपेशियों की मरम्मत और निर्माण के लिए आवश्यक (4 kcal/g)।",
+        "वसा (Fats) — ऊर्जा भंडार और अंगों की सुरक्षा (9 kcal/g)।",
+        "विटामिन व खनिज — रोग प्रतिरोधक क्षमता, हड्डी मजबूती व चयापचय के नियंत्रक।",
+        "आहार संबंधी मिथक — जैसे 'कार्बोहाइड्रेट मोटापा बढ़ाता है' या 'भूखे रहने से वजन घटता है'।"
+      ],
+      "pointsEn": [
+        "Balanced Diet — Diet supplying every nutrient in proper proportion.",
+        "Carbohydrates — Primary quick-energy fuel yielding 4 kcal per gram.",
+        "Protein — Essential nutrient repairing and building muscle tissue.",
+        "Fats — Energy-dense nutrient providing 9 kcal per gram.",
+        "Vitamins & Minerals — Protective micronutrients vital for immunity and bones.",
+        "Dieting Myths — False beliefs like skipping meals speeds healthy fat loss."
+      ]
+    },
+    {
+      "headingHi": "5. बोर्ड परीक्षा (Code 048) विशेष तैयारी बिंदु",
+      "headingEn": "5. CBSE Board Exam (Code 048) Scoring Tips",
+      "pointsHi": [
+        "फिक्स्चर, टेस्ट या योग आसन वाले प्रश्नों में क्रमबद्ध चरण, सूत्र और लाभ व निषेध (Contraindications) स्पष्ट लिखें।",
+        "अध्याय 'खेल एवं पोषण' के मुख्य मानकों, माप पद्धतियों अथवा गणना सूत्रों को बॉक्स में रेखांकित करने से अच्छे अंक मिलते हैं।",
+        "केस-स्टडी (Case Study) प्रश्नों में व्यावहारिक खेल परिस्थिति से जोड़कर सटीक समाधान लिखें।",
+        "सभी मुख्य पदों के अंग्रेज़ी व हिंदी दोनों नाम ध्यान में रखें ताकि MCQ विकल्प पहचानने में कोई भ्रम न हो।"
+      ],
+      "pointsEn": [
+        "For fixtures, fitness tests, or yoga asanas, write step-by-step procedures, formulas, benefits, and contraindications clearly.",
+        "Highlight numerical norms, scoring scales, or calculation steps linked to 'Sports & Nutrition'.",
+        "In case-study questions, apply theory directly to the athlete's or school's scenario.",
+        "Remember both English and Hindi terms for effortless accuracy in MCQ questions."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "अध्याय 5: बोर्ड परीक्षा त्वरित सारणी",
+      "titleEn": "Chapter 5: Quick Revision Table",
+      "headersHi": [
+        "तत्व / विधि",
+        "मुख्य विशेषता",
+        "उपयोग / लाभ"
+      ],
+      "headersEn": [
+        "Method / Concept",
+        "Feature",
+        "Benefit / Formula"
+      ],
+      "rowsHi": [
+        [
+          "कार्बोहाइड्रेट",
+          "अनाज, फल, आलू",
+          "त्वरित ऊर्जा"
+        ],
+        [
+          "प्रोटीन",
+          "दालें, अंडा, पनीर",
+          "ऊतक निर्माण"
+        ],
+        [
+          "वसा",
+          "मेवे, घी, तेल",
+          "ऊर्जा संचय (9 kcal)"
+        ],
+        [
+          "जल व फाइबर",
+          "पानी, सलाद, फल",
+          "ताप नियंत्रण व पाचन"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Carbohydrates",
+          "Grains, fruits",
+          "Fast energy (4 kcal)"
+        ],
+        [
+          "Proteins",
+          "Lentils, eggs, paneer",
+          "Muscle repair"
+        ],
+        [
+          "Fats",
+          "Nuts, oils",
+          "Stored fuel (9 kcal)"
+        ],
+        [
+          "Water & Fibre",
+          "Water, greens",
+          "Hydration & digestion"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'संतुलित आहार' का क्या अर्थ या ऐतिहासिक/विषयगत महत्व है?",
+      "questionEn": "Define 'Balanced Diet' in the context of 'Sports & Nutrition'.",
+      "answerHi": "संतुलित आहार: ऐसा भोजन जिसमें सभी पोषक तत्व आयु व गतिविधि के सही अनुपात में हों।",
+      "answerEn": "Balanced Diet: Diet supplying every nutrient in proper proportion."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'खेल एवं पोषण' अध्याय में 'कार्बोहाइड्रेट' से क्या तात्पर्य है?",
+      "questionEn": "What does 'Carbohydrates' refer to in 'Sports & Nutrition'?",
+      "answerHi": "शरीर व खेलों के लिए ऊर्जा का त्वरित एवं प्रमुख स्रोत (4 kcal/g)।",
+      "answerEn": "Primary quick-energy fuel yielding 4 kcal per gram."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'प्रोटीन' की मुख्य विशेषता एक वाक्य में लिखिए।",
+      "questionEn": "State the key point about 'Protein' in one sentence.",
+      "answerHi": "मांसपेशियों की मरम्मत और निर्माण के लिए आवश्यक (4 kcal/g)।",
+      "answerEn": "Essential nutrient repairing and building muscle tissue."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'खेल एवं पोषण' में 'वसा (Fats)' किससे संबंधित है?",
+      "questionEn": "What is 'Fats' associated with in 'Sports & Nutrition'?",
+      "answerHi": "वसा (Fats): ऊर्जा भंडार और अंगों की सुरक्षा (9 kcal/g)।",
+      "answerEn": "Fats: Energy-dense nutrient providing 9 kcal per gram."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'खेल एवं पोषण' में 'संतुलित आहार' और 'कार्बोहाइड्रेट' के अंतर्संबंध की व्याख्या कीजिए।",
+      "questionEn": "Explain the relationship between 'Balanced Diet' and 'Carbohydrates' in 'Sports & Nutrition'.",
+      "answerHi": "(1) संतुलित आहार: ऐसा भोजन जिसमें सभी पोषक तत्व आयु व गतिविधि के सही अनुपात में हों। (2) कार्बोहाइड्रेट: शरीर व खेलों के लिए ऊर्जा का त्वरित एवं प्रमुख स्रोत (4 kcal/g)। (3) ये दोनों मिलकर 'खेल एवं पोषण' की मूल विषय-वस्तु और व्यावहारिक महत्व को स्पष्ट करते हैं।",
+      "answerEn": "(1) Balanced Diet: Diet supplying every nutrient in proper proportion. (2) Carbohydrates: Primary quick-energy fuel yielding 4 kcal per gram. (3) Together they establish the core framework and practical insight of 'Sports & Nutrition'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'प्रोटीन' तथा 'वसा (Fats)' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Protein' and 'Fats'.",
+      "answerHi": "(1) प्रोटीन के अंतर्गत मांसपेशियों की मरम्मत और निर्माण के लिए आवश्यक (4 kcal/g)। (2) वसा (Fats) से स्पष्ट होता है कि ऊर्जा भंडार और अंगों की सुरक्षा (9 kcal/g)। (3) 'खेल एवं पोषण' में यह दोनों तत्व प्रणाली/भाव को सुदृढ़ आधार प्रदान करते हैं।",
+      "answerEn": "(1) Protein highlights that Essential nutrient repairing and building muscle tissue. (2) Fats demonstrates Energy-dense nutrient providing 9 kcal per gram. (3) Both factors shape the central structure of 'Sports & Nutrition'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'खेल एवं पोषण' के अध्ययन में 'विटामिन व खनिज' और 'आहार संबंधी मिथक' की भूमिका स्पष्ट कीजिए।",
+      "questionEn": "Clarify the role of 'Vitamins & Minerals' and 'Dieting Myths' in 'Sports & Nutrition'.",
+      "answerHi": "(1) विटामिन व खनिज: रोग प्रतिरोधक क्षमता, हड्डी मजबूती व चयापचय के नियंत्रक। (2) आहार संबंधी मिथक: जैसे 'कार्बोहाइड्रेट मोटापा बढ़ाता है' या 'भूखे रहने से वजन घटता है'। (3) इन दोनों तत्वों का अध्ययन 'खेल एवं पोषण' के समग्र विश्लेषण के लिए अनिवार्य है।",
+      "answerEn": "(1) Vitamins & Minerals: Protective micronutrients vital for immunity and bones. (2) Dieting Myths: False beliefs like skipping meals speeds healthy fat loss. (3) Understanding both is crucial for evaluating 'Sports & Nutrition' completely."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'खेल एवं पोषण' में वर्णित तुलनात्मक तथ्यों/सारणी से तीन प्रमुख निष्कर्ष निकालिए।",
+      "questionEn": "Draw three key conclusions from the comparative facts in 'Sports & Nutrition'.",
+      "answerHi": "प्रमुख तथ्य: कार्बोहाइड्रेट — अनाज, फल, आलू — त्वरित ऊर्जा; प्रोटीन — दालें, अंडा, पनीर — ऊतक निर्माण; वसा — मेवे, घी, तेल — ऊर्जा संचय (9 kcal); जल व फाइबर — पानी, सलाद, फल — ताप नियंत्रण व पाचन। इससे स्पष्ट होता है कि 'संतुलित आहार' से लेकर 'आहार संबंधी मिथक' तक प्रत्येक चरण का अपना विशिष्ट योगदान व महत्व रहा है।",
+      "answerEn": "Key facts: Carbohydrates — Grains, fruits — Fast energy (4 kcal); Proteins — Lentils, eggs, paneer — Muscle repair; Fats — Nuts, oils — Stored fuel (9 kcal); Water & Fibre — Water, greens — Hydration & digestion. These clearly show how developments from Balanced Diet to Dieting Myths contributed distinctly to the topic."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'खेल एवं पोषण' अध्याय के मूल सिद्धांत, प्रमुख घटनाओं/तथ्यों और केंद्रीय निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive account of the core themes, milestones, and conclusions of 'Sports & Nutrition'.",
+      "answerHi": "खिलाड़ियों की ऊर्जा और रिकवरी के लिए कार्बोहाइड्रेट, प्रोटीन, वसा (मैक्रो पोषक तत्व) तथा विटामिन, खनिज और जल (माइक्रो/गैर-पोषक घटक) का संतुलन अनिवार्य है। सीबीएसई शारीरिक शिक्षा (कोड 048) के अंतर्गत 'खेल एवं पोषण' अध्याय खिलाड़ी के वैज्ञानिक प्रशिक्षण, स्वास्थ्य सुरक्षा और श्रेष्ठ प्रदर्शन से जुड़ा है। इसमें संतुलित आहार, कार्बोहाइड्रेट, प्रोटीन तथा वसा (Fats) की विस्तृत व्याख्या की गई है। मुख्य बिंदु: (1) संतुलित आहार: ऐसा भोजन जिसमें सभी पोषक तत्व आयु व गतिविधि के सही अनुपात में हों (2) कार्बोहाइड्रेट: शरीर व खेलों के लिए ऊर्जा का त्वरित एवं प्रमुख स्रोत (4 kcal/g) (3) प्रोटीन: मांसपेशियों की मरम्मत और निर्माण के लिए आवश्यक (4 kcal/g) (4) वसा (Fats): ऊर्जा भंडार और अंगों की सुरक्षा (9 kcal/g) (5) विटामिन व खनिज: रोग प्रतिरोधक क्षमता, हड्डी मजबूती व चयापचय के नियंत्रक। निष्कर्षतः 'खेल एवं पोषण' परीक्षा तथा व्यावहारिक समझ दोनों दृष्टियों से अत्यंत महत्वपूर्ण अध्याय है।",
+      "answerEn": "Athletes thrive on balanced macronutrients (carbs, proteins, fats), micronutrients (vitamins, minerals), hydration, and fibre rather than dieting myths. Under CBSE Physical Education (Code 048), 'Sports & Nutrition' connects scientific training, injury prevention, and peak athletic performance through Balanced Diet, Carbohydrates, Protein, and Fats. Core pillars: (1) Balanced Diet: Diet supplying every nutrient in proper proportion (2) Carbohydrates: Primary quick-energy fuel yielding 4 kcal per gram (3) Protein: Essential nutrient repairing and building muscle tissue (4) Fats: Energy-dense nutrient providing 9 kcal per gram (5) Vitamins & Minerals: Protective micronutrients vital for immunity and bones. Overall, 'Sports & Nutrition' provides essential conceptual mastery for both board exams and real-world understanding."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'खेल एवं पोषण' में 'संतुलित आहार', 'प्रोटीन' और 'विटामिन व खनिज' की भूमिका का समालोचनात्मक मूल्यांकन कीजिए।",
+      "questionEn": "Critically evaluate the roles of 'Balanced Diet', 'Protein', and 'Vitamins & Minerals' in 'Sports & Nutrition'.",
+      "answerHi": "प्रतिपाद्य: खिलाड़ियों की ऊर्जा और रिकवरी के लिए कार्बोहाइड्रेट, प्रोटीन, वसा (मैक्रो पोषक तत्व) तथा विटामिन, खनिज और जल (माइक्रो/गैर-पोषक घटक) का संतुलन अनिवार्य है। सीबीएसई शारीरिक शिक्षा (कोड 048) के अंतर्गत 'खेल एवं पोषण' अध्याय खिलाड़ी के वैज्ञानिक प्रशिक्षण, स्वास्थ्य सुरक्षा और श्रेष्ठ प्रदर्शन से जुड़ा है। इसमें संतुलित आहार, कार्बोहाइड्रेट, प्रोटीन तथा वसा (Fats) की विस्तृत व्याख्या की गई है। प्रमुख पक्ष: (1) संतुलित आहार — ऐसा भोजन जिसमें सभी पोषक तत्व आयु व गतिविधि के सही अनुपात में हों। (2) कार्बोहाइड्रेट — शरीर व खेलों के लिए ऊर्जा का त्वरित एवं प्रमुख स्रोत (4 kcal/g)। (3) वसा (Fats) — ऊर्जा भंडार और अंगों की सुरक्षा (9 kcal/g)। (4) आहार संबंधी मिथक — जैसे 'कार्बोहाइड्रेट मोटापा बढ़ाता है' या 'भूखे रहने से वजन घटता है'।",
+      "answerEn": "Core analysis: Athletes thrive on balanced macronutrients (carbs, proteins, fats), micronutrients (vitamins, minerals), hydration, and fibre rather than dieting myths. Under CBSE Physical Education (Code 048), 'Sports & Nutrition' connects scientific training, injury prevention, and peak athletic performance through Balanced Diet, Carbohydrates, Protein, and Fats. Key aspects: (1) Balanced Diet — Diet supplying every nutrient in proper proportion. (2) Carbohydrates — Primary quick-energy fuel yielding 4 kcal per gram. (3) Fats — Energy-dense nutrient providing 9 kcal per gram. (4) Dieting Myths — False beliefs like skipping meals speeds healthy fat loss."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'खेल एवं पोषण' की प्रमुख विधियों, शारीरिक लाभों और सावधानियों का विस्तार से वर्णन कीजिए।",
+      "questionEn": "Explain in detail the methods, physiological benefits, and safety precautions in 'Sports & Nutrition'.",
+      "answerHi": "(1) आधारभूत अवधारणा: संतुलित आहार (ऐसा भोजन जिसमें सभी पोषक तत्व आयु व गतिविधि के सही अनुपात में हों) तथा कार्बोहाइड्रेट (शरीर व खेलों के लिए ऊर्जा का त्वरित एवं प्रमुख स्रोत (4 kcal/g))। (2) कार्यप्रणाली व विस्तार: प्रोटीन (मांसपेशियों की मरम्मत और निर्माण के लिए आवश्यक (4 kcal/g)) एवं वसा (Fats) (ऊर्जा भंडार और अंगों की सुरक्षा (9 kcal/g))। (3) विशिष्ट तथ्य: कार्बोहाइड्रेट — अनाज, फल, आलू — त्वरित ऊर्जा; प्रोटीन — दालें, अंडा, पनीर — ऊतक निर्माण; वसा — मेवे, घी, तेल — ऊर्जा संचय (9 kcal); जल व फाइबर — पानी, सलाद, फल — ताप नियंत्रण व पाचन। (4) निष्कर्ष व प्रासंगिकता: आहार संबंधी मिथक — जैसे 'कार्बोहाइड्रेट मोटापा बढ़ाता है' या 'भूखे रहने से वजन घटता है' आज भी विद्यार्थियों और समाज के लिए मार्गदर्शक है।",
+      "answerEn": "(1) Core foundation: Balanced Diet (Diet supplying every nutrient in proper proportion) and Carbohydrates (Primary quick-energy fuel yielding 4 kcal per gram). (2) Process and impact: Protein (Essential nutrient repairing and building muscle tissue) along with Fats (Energy-dense nutrient providing 9 kcal per gram). (3) Supporting evidence: Carbohydrates — Grains, fruits — Fast energy (4 kcal); Proteins — Lentils, eggs, paneer — Muscle repair; Fats — Nuts, oils — Stored fuel (9 kcal); Water & Fibre — Water, greens — Hydration & digestion. (4) Conclusion & relevance: Dieting Myths (False beliefs like skipping meals speeds healthy fat loss) remains vital in modern study and practice."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'खेल एवं पोषण' अध्याय के सभी प्रमुख बिंदुओं को परीक्षा-उपयोगी सारांश के रूप में व्यवस्थित कीजिए।",
+      "questionEn": "Organise all key concepts of 'Sports & Nutrition' into a structured board-exam summary.",
+      "answerHi": "अध्याय 'खेल एवं पोषण' (शारीरिक शिक्षा (कोड 048)) का त्वरित परीक्षा सार: (1) संतुलित आहार: ऐसा भोजन जिसमें सभी पोषक तत्व आयु व गतिविधि के सही अनुपात में हों (2) कार्बोहाइड्रेट: शरीर व खेलों के लिए ऊर्जा का त्वरित एवं प्रमुख स्रोत (4 kcal/g) (3) प्रोटीन: मांसपेशियों की मरम्मत और निर्माण के लिए आवश्यक (4 kcal/g) (4) वसा (Fats): ऊर्जा भंडार और अंगों की सुरक्षा (9 kcal/g) (5) विटामिन व खनिज: रोग प्रतिरोधक क्षमता, हड्डी मजबूती व चयापचय के नियंत्रक (6) आहार संबंधी मिथक: जैसे 'कार्बोहाइड्रेट मोटापा बढ़ाता है' या 'भूखे रहने से वजन घटता है'। मुख्य तुलनात्मक बिंदु: कार्बोहाइड्रेट — अनाज, फल, आलू — त्वरित ऊर्जा; प्रोटीन — दालें, अंडा, पनीर — ऊतक निर्माण; वसा — मेवे, घी, तेल — ऊर्जा संचय (9 kcal); जल व फाइबर — पानी, सलाद, फल — ताप नियंत्रण व पाचन।",
+      "answerEn": "Exam revision summary for 'Sports & Nutrition' (Physical Education (Code 048)): (1) Balanced Diet: Diet supplying every nutrient in proper proportion (2) Carbohydrates: Primary quick-energy fuel yielding 4 kcal per gram (3) Protein: Essential nutrient repairing and building muscle tissue (4) Fats: Energy-dense nutrient providing 9 kcal per gram (5) Vitamins & Minerals: Protective micronutrients vital for immunity and bones (6) Dieting Myths: False beliefs like skipping meals speeds healthy fat loss. Key comparative table highlights: Carbohydrates — Grains, fruits — Fast energy (4 kcal); Proteins — Lentils, eggs, paneer — Muscle repair; Fats — Nuts, oils — Stored fuel (9 kcal); Water & Fibre — Water, greens — Hydration & digestion."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'खेल एवं पोषण' के संदर्भ में निम्न में से किसका अर्थ \"ऐसा भोजन जिसमें सभी पोषक तत्व आयु व गतिविधि के सही अनुपात में हों\" है?",
+      "questionEn": "In the context of 'Sports & Nutrition', which of the following matches \"Diet supplying every nutrient in proper proportion\"?",
+      "optionsHi": [
+        "कार्बोहाइड्रेट",
+        "संतुलित आहार",
+        "प्रोटीन",
+        "वसा (Fats)"
+      ],
+      "optionsEn": [
+        "Carbohydrates",
+        "Balanced Diet",
+        "Protein",
+        "Fats"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "संतुलित आहार: ऐसा भोजन जिसमें सभी पोषक तत्व आयु व गतिविधि के सही अनुपात में हों।",
+      "explanationEn": "Balanced Diet: Diet supplying every nutrient in proper proportion."
+    },
+    {
+      "id": 2,
+      "questionHi": "'खेल एवं पोषण' के संदर्भ में निम्न में से किसका अर्थ \"शरीर व खेलों के लिए ऊर्जा का त्वरित एवं प्रमुख स्रोत (4 kcal/g)\" है?",
+      "questionEn": "In the context of 'Sports & Nutrition', which of the following matches \"Primary quick-energy fuel yielding 4 kcal per gram\"?",
+      "optionsHi": [
+        "प्रोटीन",
+        "वसा (Fats)",
+        "कार्बोहाइड्रेट",
+        "विटामिन व खनिज"
+      ],
+      "optionsEn": [
+        "Protein",
+        "Fats",
+        "Carbohydrates",
+        "Vitamins & Minerals"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "कार्बोहाइड्रेट: शरीर व खेलों के लिए ऊर्जा का त्वरित एवं प्रमुख स्रोत (4 kcal/g)।",
+      "explanationEn": "Carbohydrates: Primary quick-energy fuel yielding 4 kcal per gram."
+    },
+    {
+      "id": 3,
+      "questionHi": "'खेल एवं पोषण' के संदर्भ में निम्न में से किसका अर्थ \"मांसपेशियों की मरम्मत और निर्माण के लिए आवश्यक (4 kcal/g)\" है?",
+      "questionEn": "In the context of 'Sports & Nutrition', which of the following matches \"Essential nutrient repairing and building muscle tissue\"?",
+      "optionsHi": [
+        "वसा (Fats)",
+        "विटामिन व खनिज",
+        "आहार संबंधी मिथक",
+        "प्रोटीन"
+      ],
+      "optionsEn": [
+        "Fats",
+        "Vitamins & Minerals",
+        "Dieting Myths",
+        "Protein"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "प्रोटीन: मांसपेशियों की मरम्मत और निर्माण के लिए आवश्यक (4 kcal/g)।",
+      "explanationEn": "Protein: Essential nutrient repairing and building muscle tissue."
+    },
+    {
+      "id": 4,
+      "questionHi": "'खेल एवं पोषण' के संदर्भ में निम्न में से किसका अर्थ \"ऊर्जा भंडार और अंगों की सुरक्षा (9 kcal/g)\" है?",
+      "questionEn": "In the context of 'Sports & Nutrition', which of the following matches \"Energy-dense nutrient providing 9 kcal per gram\"?",
+      "optionsHi": [
+        "वसा (Fats)",
+        "विटामिन व खनिज",
+        "आहार संबंधी मिथक",
+        "संतुलित आहार"
+      ],
+      "optionsEn": [
+        "Fats",
+        "Vitamins & Minerals",
+        "Dieting Myths",
+        "Balanced Diet"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "वसा (Fats): ऊर्जा भंडार और अंगों की सुरक्षा (9 kcal/g)।",
+      "explanationEn": "Fats: Energy-dense nutrient providing 9 kcal per gram."
+    },
+    {
+      "id": 5,
+      "questionHi": "'खेल एवं पोषण' के संदर्भ में निम्न में से किसका अर्थ \"रोग प्रतिरोधक क्षमता, हड्डी मजबूती व चयापचय के नियंत्रक\" है?",
+      "questionEn": "In the context of 'Sports & Nutrition', which of the following matches \"Protective micronutrients vital for immunity and bones\"?",
+      "optionsHi": [
+        "आहार संबंधी मिथक",
+        "विटामिन व खनिज",
+        "संतुलित आहार",
+        "कार्बोहाइड्रेट"
+      ],
+      "optionsEn": [
+        "Dieting Myths",
+        "Vitamins & Minerals",
+        "Balanced Diet",
+        "Carbohydrates"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "विटामिन व खनिज: रोग प्रतिरोधक क्षमता, हड्डी मजबूती व चयापचय के नियंत्रक।",
+      "explanationEn": "Vitamins & Minerals: Protective micronutrients vital for immunity and bones."
+    },
+    {
+      "id": 6,
+      "questionHi": "'खेल एवं पोषण' के संदर्भ में निम्न में से किसका अर्थ \"जैसे 'कार्बोहाइड्रेट मोटापा बढ़ाता है' या 'भूखे रहने से वजन घटता है'\" है?",
+      "questionEn": "In the context of 'Sports & Nutrition', which of the following matches \"False beliefs like skipping meals speeds healthy fat loss\"?",
+      "optionsHi": [
+        "संतुलित आहार",
+        "कार्बोहाइड्रेट",
+        "आहार संबंधी मिथक",
+        "प्रोटीन"
+      ],
+      "optionsEn": [
+        "Balanced Diet",
+        "Carbohydrates",
+        "Dieting Myths",
+        "Protein"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "आहार संबंधी मिथक: जैसे 'कार्बोहाइड्रेट मोटापा बढ़ाता है' या 'भूखे रहने से वजन घटता है'।",
+      "explanationEn": "Dieting Myths: False beliefs like skipping meals speeds healthy fat loss."
+    },
+    {
+      "id": 7,
+      "questionHi": "'संतुलित आहार' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Balanced Diet'?",
+      "optionsHi": [
+        "शरीर व खेलों के लिए ऊर्जा का त्वरित एवं प्रमुख स्रोत (4 kcal/g)",
+        "मांसपेशियों की मरम्मत और निर्माण के लिए आवश्यक (4 kcal/g)",
+        "ऊर्जा भंडार और अंगों की सुरक्षा (9 kcal/g)",
+        "ऐसा भोजन जिसमें सभी पोषक तत्व आयु व गतिविधि के सही अनुपात में हों"
+      ],
+      "optionsEn": [
+        "Primary quick-energy fuel yielding 4 kcal per gram",
+        "Essential nutrient repairing and building muscle tissue",
+        "Energy-dense nutrient providing 9 kcal per gram",
+        "Diet supplying every nutrient in proper proportion"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: ऐसा भोजन जिसमें सभी पोषक तत्व आयु व गतिविधि के सही अनुपात में हों।",
+      "explanationEn": "Correct answer: Diet supplying every nutrient in proper proportion."
+    },
+    {
+      "id": 8,
+      "questionHi": "'कार्बोहाइड्रेट' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Carbohydrates'?",
+      "optionsHi": [
+        "शरीर व खेलों के लिए ऊर्जा का त्वरित एवं प्रमुख स्रोत (4 kcal/g)",
+        "मांसपेशियों की मरम्मत और निर्माण के लिए आवश्यक (4 kcal/g)",
+        "ऊर्जा भंडार और अंगों की सुरक्षा (9 kcal/g)",
+        "रोग प्रतिरोधक क्षमता, हड्डी मजबूती व चयापचय के नियंत्रक"
+      ],
+      "optionsEn": [
+        "Primary quick-energy fuel yielding 4 kcal per gram",
+        "Essential nutrient repairing and building muscle tissue",
+        "Energy-dense nutrient providing 9 kcal per gram",
+        "Protective micronutrients vital for immunity and bones"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: शरीर व खेलों के लिए ऊर्जा का त्वरित एवं प्रमुख स्रोत (4 kcal/g)।",
+      "explanationEn": "Correct answer: Primary quick-energy fuel yielding 4 kcal per gram."
+    },
+    {
+      "id": 9,
+      "questionHi": "'प्रोटीन' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Protein'?",
+      "optionsHi": [
+        "ऊर्जा भंडार और अंगों की सुरक्षा (9 kcal/g)",
+        "मांसपेशियों की मरम्मत और निर्माण के लिए आवश्यक (4 kcal/g)",
+        "रोग प्रतिरोधक क्षमता, हड्डी मजबूती व चयापचय के नियंत्रक",
+        "जैसे 'कार्बोहाइड्रेट मोटापा बढ़ाता है' या 'भूखे रहने से वजन घटता है'"
+      ],
+      "optionsEn": [
+        "Energy-dense nutrient providing 9 kcal per gram",
+        "Essential nutrient repairing and building muscle tissue",
+        "Protective micronutrients vital for immunity and bones",
+        "False beliefs like skipping meals speeds healthy fat loss"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर है: मांसपेशियों की मरम्मत और निर्माण के लिए आवश्यक (4 kcal/g)।",
+      "explanationEn": "Correct answer: Essential nutrient repairing and building muscle tissue."
+    },
+    {
+      "id": 10,
+      "questionHi": "'वसा (Fats)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Fats'?",
+      "optionsHi": [
+        "रोग प्रतिरोधक क्षमता, हड्डी मजबूती व चयापचय के नियंत्रक",
+        "जैसे 'कार्बोहाइड्रेट मोटापा बढ़ाता है' या 'भूखे रहने से वजन घटता है'",
+        "ऊर्जा भंडार और अंगों की सुरक्षा (9 kcal/g)",
+        "ऐसा भोजन जिसमें सभी पोषक तत्व आयु व गतिविधि के सही अनुपात में हों"
+      ],
+      "optionsEn": [
+        "Protective micronutrients vital for immunity and bones",
+        "False beliefs like skipping meals speeds healthy fat loss",
+        "Energy-dense nutrient providing 9 kcal per gram",
+        "Diet supplying every nutrient in proper proportion"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर है: ऊर्जा भंडार और अंगों की सुरक्षा (9 kcal/g)।",
+      "explanationEn": "Correct answer: Energy-dense nutrient providing 9 kcal per gram."
+    },
+    {
+      "id": 11,
+      "questionHi": "'विटामिन व खनिज' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Vitamins & Minerals'?",
+      "optionsHi": [
+        "जैसे 'कार्बोहाइड्रेट मोटापा बढ़ाता है' या 'भूखे रहने से वजन घटता है'",
+        "ऐसा भोजन जिसमें सभी पोषक तत्व आयु व गतिविधि के सही अनुपात में हों",
+        "शरीर व खेलों के लिए ऊर्जा का त्वरित एवं प्रमुख स्रोत (4 kcal/g)",
+        "रोग प्रतिरोधक क्षमता, हड्डी मजबूती व चयापचय के नियंत्रक"
+      ],
+      "optionsEn": [
+        "False beliefs like skipping meals speeds healthy fat loss",
+        "Diet supplying every nutrient in proper proportion",
+        "Primary quick-energy fuel yielding 4 kcal per gram",
+        "Protective micronutrients vital for immunity and bones"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: रोग प्रतिरोधक क्षमता, हड्डी मजबूती व चयापचय के नियंत्रक।",
+      "explanationEn": "Correct answer: Protective micronutrients vital for immunity and bones."
+    },
+    {
+      "id": 12,
+      "questionHi": "'आहार संबंधी मिथक' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Dieting Myths'?",
+      "optionsHi": [
+        "जैसे 'कार्बोहाइड्रेट मोटापा बढ़ाता है' या 'भूखे रहने से वजन घटता है'",
+        "ऐसा भोजन जिसमें सभी पोषक तत्व आयु व गतिविधि के सही अनुपात में हों",
+        "शरीर व खेलों के लिए ऊर्जा का त्वरित एवं प्रमुख स्रोत (4 kcal/g)",
+        "मांसपेशियों की मरम्मत और निर्माण के लिए आवश्यक (4 kcal/g)"
+      ],
+      "optionsEn": [
+        "False beliefs like skipping meals speeds healthy fat loss",
+        "Diet supplying every nutrient in proper proportion",
+        "Primary quick-energy fuel yielding 4 kcal per gram",
+        "Essential nutrient repairing and building muscle tissue"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: जैसे 'कार्बोहाइड्रेट मोटापा बढ़ाता है' या 'भूखे रहने से वजन घटता है'।",
+      "explanationEn": "Correct answer: False beliefs like skipping meals speeds healthy fat loss."
+    },
+    {
+      "id": 13,
+      "questionHi": "परीक्षा में \"Diet supplying every nutrient in proper proportion\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Sports & Nutrition' relates most closely to: Diet supplying every nutrient in proper proportion?",
+      "optionsHi": [
+        "कार्बोहाइड्रेट",
+        "संतुलित आहार",
+        "प्रोटीन",
+        "वसा (Fats)"
+      ],
+      "optionsEn": [
+        "Carbohydrates",
+        "Balanced Diet",
+        "Protein",
+        "Fats"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "यह अवधारणा 'संतुलित आहार' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Balanced Diet'."
+    },
+    {
+      "id": 14,
+      "questionHi": "परीक्षा में \"Primary quick-energy fuel yielding 4 kcal per gram\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Sports & Nutrition' relates most closely to: Primary quick-energy fuel yielding 4 kcal per gram?",
+      "optionsHi": [
+        "प्रोटीन",
+        "वसा (Fats)",
+        "कार्बोहाइड्रेट",
+        "विटामिन व खनिज"
+      ],
+      "optionsEn": [
+        "Protein",
+        "Fats",
+        "Carbohydrates",
+        "Vitamins & Minerals"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "यह अवधारणा 'कार्बोहाइड्रेट' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Carbohydrates'."
+    },
+    {
+      "id": 15,
+      "questionHi": "परीक्षा में \"Essential nutrient repairing and building muscle tissue\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Sports & Nutrition' relates most closely to: Essential nutrient repairing and building muscle tissue?",
+      "optionsHi": [
+        "वसा (Fats)",
+        "विटामिन व खनिज",
+        "आहार संबंधी मिथक",
+        "प्रोटीन"
+      ],
+      "optionsEn": [
+        "Fats",
+        "Vitamins & Minerals",
+        "Dieting Myths",
+        "Protein"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "यह अवधारणा 'प्रोटीन' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Protein'."
+    }
+  ]
+}

@@ -1,0 +1,592 @@
+{
+  "classNumber": 11,
+  "subjectKey": "polsci",
+  "adhyayNumber": 7,
+  "labelHi": "अध्याय 7",
+  "labelEn": "Chapter 7",
+  "bookHi": "भारत का संविधान: सिद्धांत और व्यवहार",
+  "bookEn": "Indian Constitution at Work",
+  "sectionHi": "संविधान खंड",
+  "sectionEn": "Constitution Book",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "संघवाद",
+  "titleEn": "Federalism",
+  "subtitleHi": "केंद्र-राज्य संबंध, तीन सूचियाँ और सहकारी संघवाद",
+  "subtitleEn": "Centre-State relations, three lists and federalism",
+  "summaryHi": "भारत 'राज्यों का संघ' है। संविधान ने संघ सूची, राज्य सूची और समवर्ती सूची के माध्यम से शक्तियों का बँटवारा किया है तथा मजबूत केंद्र के साथ राज्यों की स्वायत्तता रखी है। 'भारत का संविधान: सिद्धांत और व्यवहार' पुस्तक के अंतर्गत 'संघवाद' अध्याय संवैधानिक मूल्यों, संस्थागत संतुलन और लोकतांत्रिक व्यवहार की गहन समझ देता है। इसमें संघ सूची, राज्य सूची, समवर्ती सूची व अवशिष्ट शक्तियाँ जैसे महत्वपूर्ण सिद्धांत शामिल हैं।",
+  "summaryEn": "India is a 'Union of States' balancing a strong Centre with state autonomy through Union, State, and Concurrent Legislative Lists. In 'Indian Constitution at Work', 'Federalism' builds deep conceptual clarity on constitutional values, institutional balance, and democratic practice across Union List, State List, Concurrent List, and Residuary Powers.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "संघ सूची",
+      "termEn": "Union List",
+      "meaningHi": "रक्षा, विदेश, मुद्रा, रेलवे जैसे राष्ट्रीय विषय (केंद्र द्वारा कानून)",
+      "meaningEn": "Defence, currency, foreign affairs—exclusive to Parliament"
+    },
+    {
+      "termHi": "राज्य सूची",
+      "termEn": "State List",
+      "meaningHi": "पुलिस, कृषि, स्वास्थ्य, स्थानीय शासन (राज्य विधानमंडल द्वारा)",
+      "meaningEn": "Police, agriculture, public health—handled by states"
+    },
+    {
+      "termHi": "समवर्ती सूची",
+      "termEn": "Concurrent List",
+      "meaningHi": "शिक्षा, वन, विवाह (केंद्र व राज्य दोनों कानून बना सकते हैं)",
+      "meaningEn": "Education, forests, marriage—shared legislative power"
+    },
+    {
+      "termHi": "अवशिष्ट शक्तियाँ",
+      "termEn": "Residuary Powers",
+      "meaningHi": "सूचियों में शामिल न होने वाले विषय (भारत में केंद्र को प्राप्त)",
+      "meaningEn": "Unlisted subjects (like cyber law) vested in Parliament"
+    },
+    {
+      "termHi": "अनुच्छेद 356",
+      "termEn": "Article 356",
+      "meaningHi": "राज्य में संवैधानिक विफलता पर राष्ट्रपति शासन का प्रावधान",
+      "meaningEn": "Emergency provision for President's Rule in a state"
+    },
+    {
+      "termHi": "अंतर-राज्य परिषद",
+      "termEn": "Inter-State Council",
+      "meaningHi": "केंद्र और राज्यों के बीच समन्वय व संवाद का मंच",
+      "meaningEn": "Forum resolving policy issues across Indian states"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. सैद्धांतिक आधार एवं संवैधानिक संदर्भ",
+      "headingEn": "1. Theoretical Foundation & Constitutional Context",
+      "pointsHi": [
+        "भारत 'राज्यों का संघ' है। संविधान ने संघ सूची, राज्य सूची और समवर्ती सूची के माध्यम से शक्तियों का बँटवारा किया है तथा मजबूत केंद्र के साथ राज्यों की स्वायत्तता रखी है। 'भारत का संविधान: सिद्धांत और व्यवहार' पुस्तक के अंतर्गत 'संघवाद' अध्याय संवैधानिक मूल्यों, संस्थागत संतुलन और लोकतांत्रिक व्यवहार की गहन समझ देता है। इसमें संघ सूची, राज्य सूची, समवर्ती सूची व अवशिष्ट शक्तियाँ जैसे महत्वपूर्ण सिद्धांत शामिल हैं।",
+        "यह अध्याय 'भारत का संविधान: सिद्धांत और व्यवहार' के अंतर्गत नागरिक अधिकारों, शासन प्रणाली और राजनीतिक प्रक्रियाओं को स्पष्ट करता है।",
+        "मूल संकल्पना: संघ सूची — रक्षा, विदेश, मुद्रा, रेलवे जैसे राष्ट्रीय विषय (केंद्र द्वारा कानून)।",
+        "सहयोगी सिद्धांत: राज्य सूची — पुलिस, कृषि, स्वास्थ्य, स्थानीय शासन (राज्य विधानमंडल द्वारा)।"
+      ],
+      "pointsEn": [
+        "India is a 'Union of States' balancing a strong Centre with state autonomy through Union, State, and Concurrent Legislative Lists. In 'Indian Constitution at Work', 'Federalism' builds deep conceptual clarity on constitutional values, institutional balance, and democratic practice across Union List, State List, Concurrent List, and Residuary Powers.",
+        "Within 'Indian Constitution at Work', this chapter examines how institutions, citizen rights, and political principles operate in practice.",
+        "Core pillar: Union List — Defence, currency, foreign affairs—exclusive to Parliament.",
+        "Supporting concept: State List — Police, agriculture, public health—handled by states."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख प्रावधान, प्रक्रियाएँ एवं संस्थागत भूमिका",
+      "headingEn": "2. Key Provisions, Mechanisms & Institutional Roles",
+      "pointsHi": [
+        "समवर्ती सूची: शिक्षा, वन, विवाह (केंद्र व राज्य दोनों कानून बना सकते हैं) — यह व्यवस्था के संतुलन को बनाए रखता है।",
+        "अवशिष्ट शक्तियाँ: सूचियों में शामिल न होने वाले विषय (भारत में केंद्र को प्राप्त) — इसके द्वारा नीति-निर्माण और जनहित को दिशा मिलती है।",
+        "अनुच्छेद 356: राज्य में संवैधानिक विफलता पर राष्ट्रपति शासन का प्रावधान — व्यावहारिक राजनीति में इसकी निर्णायक भूमिका रही है।",
+        "अंतर-राज्य परिषद: केंद्र और राज्यों के बीच समन्वय व संवाद का मंच — आधुनिक लोकतंत्र में इसका महत्व निरंतर बढ़ा है।"
+      ],
+      "pointsEn": [
+        "Concurrent List: Education, forests, marriage—shared legislative power — preserves balance and accountability.",
+        "Residuary Powers: Unlisted subjects (like cyber law) vested in Parliament — guides policy outcomes and public welfare.",
+        "Article 356: Emergency provision for President's Rule in a state — plays a decisive role in real-world politics.",
+        "Inter-State Council: Forum resolving policy issues across Indian states — holds growing significance in contemporary democracy."
+      ]
+    },
+    {
+      "headingHi": "3. समकालीन चुनौतियाँ, वाद-विवाद एवं लोकतांत्रिक प्रभाव",
+      "headingEn": "3. Challenges, Debates & Democratic Significance",
+      "pointsHi": [
+        "सत्ता और उत्तरदायित्व के बीच संतुलन: 'संघवाद' यह दर्शाता है कि संस्थाओं की स्वतंत्रता के साथ जन-जवाबदेही आवश्यक है।",
+        "असमानता एवं समावेशन: हाशिये के वर्गों को समान अवसर, प्रतिनिधित्व और न्याय सुनिश्चित करना प्रमुख संवैधानिक लक्ष्य है।",
+        "वैश्विक/राष्ट्रीय संदर्भ: संघ सूची — रक्षा, विदेश, मुद्रा, रेलवे जैसे राष्ट्रीय विषय (केंद्र द्वारा कानून); राज्य सूची — पुलिस, कृषि, स्वास्थ्य, स्थानीय शासन (राज्य विधानमंडल द्वारा); समवर्ती सूची — शिक्षा, वन, विवाह (केंद्र व राज्य दोनों कानून बना सकते हैं); अवशिष्ट शक्तियाँ — सूचियों में शामिल न होने वाले विषय (भारत में केंद्र को प्राप्त)",
+        "नागरिक भागीदारी: जागरूक मतदाता, स्वतंत्र मीडिया और न्यायपालिका लोकतांत्रिक व्यवस्था को सशक्त बनाते हैं।"
+      ],
+      "pointsEn": [
+        "Balancing authority and accountability: 'Federalism' highlights why independent institutions must remain answerable to citizens.",
+        "Inclusion and equity: Ensuring fair representation, rights, and opportunity for marginalised groups remains vital.",
+        "Key data highlights: Union List — Defence, currency, foreign affairs—exclusive to Parliament; State List — Police, agriculture, public health—handled by states; Concurrent List — Education, forests, marriage—shared legislative power; Residuary Powers — Unlisted subjects (like cyber law) vested in Parliament",
+        "Civic engagement: Informed citizens, free press, and an impartial judiciary keep democracy vibrant."
+      ]
+    },
+    {
+      "headingHi": "4. प्रमुख अवधारणाएँ एवं शब्दावली सार",
+      "headingEn": "4. Core Concepts & Terminology Digest",
+      "pointsHi": [
+        "संघ सूची — रक्षा, विदेश, मुद्रा, रेलवे जैसे राष्ट्रीय विषय (केंद्र द्वारा कानून)।",
+        "राज्य सूची — पुलिस, कृषि, स्वास्थ्य, स्थानीय शासन (राज्य विधानमंडल द्वारा)।",
+        "समवर्ती सूची — शिक्षा, वन, विवाह (केंद्र व राज्य दोनों कानून बना सकते हैं)।",
+        "अवशिष्ट शक्तियाँ — सूचियों में शामिल न होने वाले विषय (भारत में केंद्र को प्राप्त)।",
+        "अनुच्छेद 356 — राज्य में संवैधानिक विफलता पर राष्ट्रपति शासन का प्रावधान।",
+        "अंतर-राज्य परिषद — केंद्र और राज्यों के बीच समन्वय व संवाद का मंच।"
+      ],
+      "pointsEn": [
+        "Union List — Defence, currency, foreign affairs—exclusive to Parliament.",
+        "State List — Police, agriculture, public health—handled by states.",
+        "Concurrent List — Education, forests, marriage—shared legislative power.",
+        "Residuary Powers — Unlisted subjects (like cyber law) vested in Parliament.",
+        "Article 356 — Emergency provision for President's Rule in a state.",
+        "Inter-State Council — Forum resolving policy issues across Indian states."
+      ]
+    },
+    {
+      "headingHi": "5. बोर्ड परीक्षा विशेष बिंदु एवं उत्तर-लेखन युक्तियाँ",
+      "headingEn": "5. Board Exam High-Yield Takeaways & Strategy",
+      "pointsHi": [
+        "उत्तर में संबंधित संवैधानिक अनुच्छेद, संशोधन वर्ष, संधि अथवा राजनीतिक विचारक का नाम अवश्य लिखें।",
+        "तुलनात्मक प्रश्नों (जैसे दो मॉडलों या व्यवस्थाओं के अंतर) को दो स्तंभों या स्पष्ट बिंदुओं में प्रस्तुत करें।",
+        "कार्टून एवं गद्यांश आधारित प्रश्नों में 'संघ सूची' और 'समवर्ती सूची' के मूल तर्क पर ध्यान दें।",
+        "निष्कर्ष में हमेशा संवैधानिक मूल्यों—स्वतंत्रता, समानता, न्याय व बंधुत्व—से संतुलित समापन करें।"
+      ],
+      "pointsEn": [
+        "Quote exact constitutional articles, amendment years, treaties, or theorists wherever relevant.",
+        "Present comparative questions clearly using parallel points or structured contrasts.",
+        "For cartoon/passage questions, focus on the core logic of Union List and Concurrent List.",
+        "Conclude 5-mark answers by tying back to liberty, equality, justice, and democratic accountability."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "अध्याय 7: संक्षिप्त अवधारणा सारणी",
+      "titleEn": "Chapter 7: Concept Matrix",
+      "headersHi": [
+        "अवधारणा",
+        "व्याख्या"
+      ],
+      "headersEn": [
+        "Concept",
+        "Explanation"
+      ],
+      "rowsHi": [
+        [
+          "संघ सूची",
+          "रक्षा, विदेश, मुद्रा, रेलवे जैसे राष्ट्रीय विषय (केंद्र द्वारा कानून)"
+        ],
+        [
+          "राज्य सूची",
+          "पुलिस, कृषि, स्वास्थ्य, स्थानीय शासन (राज्य विधानमंडल द्वारा)"
+        ],
+        [
+          "समवर्ती सूची",
+          "शिक्षा, वन, विवाह (केंद्र व राज्य दोनों कानून बना सकते हैं)"
+        ],
+        [
+          "अवशिष्ट शक्तियाँ",
+          "सूचियों में शामिल न होने वाले विषय (भारत में केंद्र को प्राप्त)"
+        ],
+        [
+          "अनुच्छेद 356",
+          "राज्य में संवैधानिक विफलता पर राष्ट्रपति शासन का प्रावधान"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Union List",
+          "Defence, currency, foreign affairs—exclusive to Parliament"
+        ],
+        [
+          "State List",
+          "Police, agriculture, public health—handled by states"
+        ],
+        [
+          "Concurrent List",
+          "Education, forests, marriage—shared legislative power"
+        ],
+        [
+          "Residuary Powers",
+          "Unlisted subjects (like cyber law) vested in Parliament"
+        ],
+        [
+          "Article 356",
+          "Emergency provision for President's Rule in a state"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'संघ सूची' का क्या अर्थ या ऐतिहासिक/विषयगत महत्व है?",
+      "questionEn": "Define 'Union List' in the context of 'Federalism'.",
+      "answerHi": "संघ सूची: रक्षा, विदेश, मुद्रा, रेलवे जैसे राष्ट्रीय विषय (केंद्र द्वारा कानून)।",
+      "answerEn": "Union List: Defence, currency, foreign affairs—exclusive to Parliament."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'संघवाद' अध्याय में 'राज्य सूची' से क्या तात्पर्य है?",
+      "questionEn": "What does 'State List' refer to in 'Federalism'?",
+      "answerHi": "पुलिस, कृषि, स्वास्थ्य, स्थानीय शासन (राज्य विधानमंडल द्वारा)।",
+      "answerEn": "Police, agriculture, public health—handled by states."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'समवर्ती सूची' की मुख्य विशेषता एक वाक्य में लिखिए।",
+      "questionEn": "State the key point about 'Concurrent List' in one sentence.",
+      "answerHi": "शिक्षा, वन, विवाह (केंद्र व राज्य दोनों कानून बना सकते हैं)।",
+      "answerEn": "Education, forests, marriage—shared legislative power."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'संघवाद' में 'अवशिष्ट शक्तियाँ' किससे संबंधित है?",
+      "questionEn": "What is 'Residuary Powers' associated with in 'Federalism'?",
+      "answerHi": "अवशिष्ट शक्तियाँ: सूचियों में शामिल न होने वाले विषय (भारत में केंद्र को प्राप्त)।",
+      "answerEn": "Residuary Powers: Unlisted subjects (like cyber law) vested in Parliament."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'संघवाद' में 'संघ सूची' और 'राज्य सूची' के अंतर्संबंध की व्याख्या कीजिए।",
+      "questionEn": "Explain the relationship between 'Union List' and 'State List' in 'Federalism'.",
+      "answerHi": "(1) संघ सूची: रक्षा, विदेश, मुद्रा, रेलवे जैसे राष्ट्रीय विषय (केंद्र द्वारा कानून)। (2) राज्य सूची: पुलिस, कृषि, स्वास्थ्य, स्थानीय शासन (राज्य विधानमंडल द्वारा)। (3) ये दोनों मिलकर 'संघवाद' की मूल विषय-वस्तु और व्यावहारिक महत्व को स्पष्ट करते हैं।",
+      "answerEn": "(1) Union List: Defence, currency, foreign affairs—exclusive to Parliament. (2) State List: Police, agriculture, public health—handled by states. (3) Together they establish the core framework and practical insight of 'Federalism'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'समवर्ती सूची' तथा 'अवशिष्ट शक्तियाँ' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Concurrent List' and 'Residuary Powers'.",
+      "answerHi": "(1) समवर्ती सूची के अंतर्गत शिक्षा, वन, विवाह (केंद्र व राज्य दोनों कानून बना सकते हैं)। (2) अवशिष्ट शक्तियाँ से स्पष्ट होता है कि सूचियों में शामिल न होने वाले विषय (भारत में केंद्र को प्राप्त)। (3) 'संघवाद' में यह दोनों तत्व प्रणाली/भाव को सुदृढ़ आधार प्रदान करते हैं।",
+      "answerEn": "(1) Concurrent List highlights that Education, forests, marriage—shared legislative power. (2) Residuary Powers demonstrates Unlisted subjects (like cyber law) vested in Parliament. (3) Both factors shape the central structure of 'Federalism'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'संघवाद' के अध्ययन में 'अनुच्छेद 356' और 'अंतर-राज्य परिषद' की भूमिका स्पष्ट कीजिए।",
+      "questionEn": "Clarify the role of 'Article 356' and 'Inter-State Council' in 'Federalism'.",
+      "answerHi": "(1) अनुच्छेद 356: राज्य में संवैधानिक विफलता पर राष्ट्रपति शासन का प्रावधान। (2) अंतर-राज्य परिषद: केंद्र और राज्यों के बीच समन्वय व संवाद का मंच। (3) इन दोनों तत्वों का अध्ययन 'संघवाद' के समग्र विश्लेषण के लिए अनिवार्य है।",
+      "answerEn": "(1) Article 356: Emergency provision for President's Rule in a state. (2) Inter-State Council: Forum resolving policy issues across Indian states. (3) Understanding both is crucial for evaluating 'Federalism' completely."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'संघवाद' में वर्णित तुलनात्मक तथ्यों/सारणी से तीन प्रमुख निष्कर्ष निकालिए।",
+      "questionEn": "Draw three key conclusions from the comparative facts in 'Federalism'.",
+      "answerHi": "प्रमुख तथ्य: संघ सूची — रक्षा, विदेश, मुद्रा, रेलवे जैसे राष्ट्रीय विषय (केंद्र द्वारा कानून); राज्य सूची — पुलिस, कृषि, स्वास्थ्य, स्थानीय शासन (राज्य विधानमंडल द्वारा); समवर्ती सूची — शिक्षा, वन, विवाह (केंद्र व राज्य दोनों कानून बना सकते हैं); अवशिष्ट शक्तियाँ — सूचियों में शामिल न होने वाले विषय (भारत में केंद्र को प्राप्त)। इससे स्पष्ट होता है कि 'संघ सूची' से लेकर 'अंतर-राज्य परिषद' तक प्रत्येक चरण का अपना विशिष्ट योगदान व महत्व रहा है।",
+      "answerEn": "Key facts: Union List — Defence, currency, foreign affairs—exclusive to Parliament; State List — Police, agriculture, public health—handled by states; Concurrent List — Education, forests, marriage—shared legislative power; Residuary Powers — Unlisted subjects (like cyber law) vested in Parliament. These clearly show how developments from Union List to Inter-State Council contributed distinctly to the topic."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'संघवाद' अध्याय के मूल सिद्धांत, प्रमुख घटनाओं/तथ्यों और केंद्रीय निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive account of the core themes, milestones, and conclusions of 'Federalism'.",
+      "answerHi": "भारत 'राज्यों का संघ' है। संविधान ने संघ सूची, राज्य सूची और समवर्ती सूची के माध्यम से शक्तियों का बँटवारा किया है तथा मजबूत केंद्र के साथ राज्यों की स्वायत्तता रखी है। 'भारत का संविधान: सिद्धांत और व्यवहार' पुस्तक के अंतर्गत 'संघवाद' अध्याय संवैधानिक मूल्यों, संस्थागत संतुलन और लोकतांत्रिक व्यवहार की गहन समझ देता है। इसमें संघ सूची, राज्य सूची, समवर्ती सूची व अवशिष्ट शक्तियाँ जैसे महत्वपूर्ण सिद्धांत शामिल हैं। मुख्य बिंदु: (1) संघ सूची: रक्षा, विदेश, मुद्रा, रेलवे जैसे राष्ट्रीय विषय (केंद्र द्वारा कानून) (2) राज्य सूची: पुलिस, कृषि, स्वास्थ्य, स्थानीय शासन (राज्य विधानमंडल द्वारा) (3) समवर्ती सूची: शिक्षा, वन, विवाह (केंद्र व राज्य दोनों कानून बना सकते हैं) (4) अवशिष्ट शक्तियाँ: सूचियों में शामिल न होने वाले विषय (भारत में केंद्र को प्राप्त) (5) अनुच्छेद 356: राज्य में संवैधानिक विफलता पर राष्ट्रपति शासन का प्रावधान। निष्कर्षतः 'संघवाद' परीक्षा तथा व्यावहारिक समझ दोनों दृष्टियों से अत्यंत महत्वपूर्ण अध्याय है।",
+      "answerEn": "India is a 'Union of States' balancing a strong Centre with state autonomy through Union, State, and Concurrent Legislative Lists. In 'Indian Constitution at Work', 'Federalism' builds deep conceptual clarity on constitutional values, institutional balance, and democratic practice across Union List, State List, Concurrent List, and Residuary Powers. Core pillars: (1) Union List: Defence, currency, foreign affairs—exclusive to Parliament (2) State List: Police, agriculture, public health—handled by states (3) Concurrent List: Education, forests, marriage—shared legislative power (4) Residuary Powers: Unlisted subjects (like cyber law) vested in Parliament (5) Article 356: Emergency provision for President's Rule in a state. Overall, 'Federalism' provides essential conceptual mastery for both board exams and real-world understanding."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'संघवाद' में 'संघ सूची', 'समवर्ती सूची' और 'अनुच्छेद 356' की भूमिका का समालोचनात्मक मूल्यांकन कीजिए।",
+      "questionEn": "Critically evaluate the roles of 'Union List', 'Concurrent List', and 'Article 356' in 'Federalism'.",
+      "answerHi": "प्रतिपाद्य: भारत 'राज्यों का संघ' है। संविधान ने संघ सूची, राज्य सूची और समवर्ती सूची के माध्यम से शक्तियों का बँटवारा किया है तथा मजबूत केंद्र के साथ राज्यों की स्वायत्तता रखी है। 'भारत का संविधान: सिद्धांत और व्यवहार' पुस्तक के अंतर्गत 'संघवाद' अध्याय संवैधानिक मूल्यों, संस्थागत संतुलन और लोकतांत्रिक व्यवहार की गहन समझ देता है। इसमें संघ सूची, राज्य सूची, समवर्ती सूची व अवशिष्ट शक्तियाँ जैसे महत्वपूर्ण सिद्धांत शामिल हैं। प्रमुख पक्ष: (1) संघ सूची — रक्षा, विदेश, मुद्रा, रेलवे जैसे राष्ट्रीय विषय (केंद्र द्वारा कानून)। (2) राज्य सूची — पुलिस, कृषि, स्वास्थ्य, स्थानीय शासन (राज्य विधानमंडल द्वारा)। (3) अवशिष्ट शक्तियाँ — सूचियों में शामिल न होने वाले विषय (भारत में केंद्र को प्राप्त)। (4) अंतर-राज्य परिषद — केंद्र और राज्यों के बीच समन्वय व संवाद का मंच।",
+      "answerEn": "Core analysis: India is a 'Union of States' balancing a strong Centre with state autonomy through Union, State, and Concurrent Legislative Lists. In 'Indian Constitution at Work', 'Federalism' builds deep conceptual clarity on constitutional values, institutional balance, and democratic practice across Union List, State List, Concurrent List, and Residuary Powers. Key aspects: (1) Union List — Defence, currency, foreign affairs—exclusive to Parliament. (2) State List — Police, agriculture, public health—handled by states. (3) Residuary Powers — Unlisted subjects (like cyber law) vested in Parliament. (4) Inter-State Council — Forum resolving policy issues across Indian states."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'संघवाद' के अंतर्गत आने वाली चुनौतियों, संस्थागत संतुलन और लोकतांत्रिक प्रासंगिकता पर चर्चा कीजिए।",
+      "questionEn": "Examine the key challenges, institutional balance, and democratic relevance of 'Federalism'.",
+      "answerHi": "(1) आधारभूत अवधारणा: संघ सूची (रक्षा, विदेश, मुद्रा, रेलवे जैसे राष्ट्रीय विषय (केंद्र द्वारा कानून)) तथा राज्य सूची (पुलिस, कृषि, स्वास्थ्य, स्थानीय शासन (राज्य विधानमंडल द्वारा))। (2) कार्यप्रणाली व विस्तार: समवर्ती सूची (शिक्षा, वन, विवाह (केंद्र व राज्य दोनों कानून बना सकते हैं)) एवं अवशिष्ट शक्तियाँ (सूचियों में शामिल न होने वाले विषय (भारत में केंद्र को प्राप्त))। (3) विशिष्ट तथ्य: संघ सूची — रक्षा, विदेश, मुद्रा, रेलवे जैसे राष्ट्रीय विषय (केंद्र द्वारा कानून); राज्य सूची — पुलिस, कृषि, स्वास्थ्य, स्थानीय शासन (राज्य विधानमंडल द्वारा); समवर्ती सूची — शिक्षा, वन, विवाह (केंद्र व राज्य दोनों कानून बना सकते हैं); अवशिष्ट शक्तियाँ — सूचियों में शामिल न होने वाले विषय (भारत में केंद्र को प्राप्त)। (4) निष्कर्ष व प्रासंगिकता: अंतर-राज्य परिषद — केंद्र और राज्यों के बीच समन्वय व संवाद का मंच आज भी विद्यार्थियों और समाज के लिए मार्गदर्शक है।",
+      "answerEn": "(1) Core foundation: Union List (Defence, currency, foreign affairs—exclusive to Parliament) and State List (Police, agriculture, public health—handled by states). (2) Process and impact: Concurrent List (Education, forests, marriage—shared legislative power) along with Residuary Powers (Unlisted subjects (like cyber law) vested in Parliament). (3) Supporting evidence: Union List — Defence, currency, foreign affairs—exclusive to Parliament; State List — Police, agriculture, public health—handled by states; Concurrent List — Education, forests, marriage—shared legislative power; Residuary Powers — Unlisted subjects (like cyber law) vested in Parliament. (4) Conclusion & relevance: Inter-State Council (Forum resolving policy issues across Indian states) remains vital in modern study and practice."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'संघवाद' अध्याय के सभी प्रमुख बिंदुओं को परीक्षा-उपयोगी सारांश के रूप में व्यवस्थित कीजिए।",
+      "questionEn": "Organise all key concepts of 'Federalism' into a structured board-exam summary.",
+      "answerHi": "अध्याय 'संघवाद' (भारत का संविधान: सिद्धांत और व्यवहार) का त्वरित परीक्षा सार: (1) संघ सूची: रक्षा, विदेश, मुद्रा, रेलवे जैसे राष्ट्रीय विषय (केंद्र द्वारा कानून) (2) राज्य सूची: पुलिस, कृषि, स्वास्थ्य, स्थानीय शासन (राज्य विधानमंडल द्वारा) (3) समवर्ती सूची: शिक्षा, वन, विवाह (केंद्र व राज्य दोनों कानून बना सकते हैं) (4) अवशिष्ट शक्तियाँ: सूचियों में शामिल न होने वाले विषय (भारत में केंद्र को प्राप्त) (5) अनुच्छेद 356: राज्य में संवैधानिक विफलता पर राष्ट्रपति शासन का प्रावधान (6) अंतर-राज्य परिषद: केंद्र और राज्यों के बीच समन्वय व संवाद का मंच। मुख्य तुलनात्मक बिंदु: संघ सूची — रक्षा, विदेश, मुद्रा, रेलवे जैसे राष्ट्रीय विषय (केंद्र द्वारा कानून); राज्य सूची — पुलिस, कृषि, स्वास्थ्य, स्थानीय शासन (राज्य विधानमंडल द्वारा); समवर्ती सूची — शिक्षा, वन, विवाह (केंद्र व राज्य दोनों कानून बना सकते हैं); अवशिष्ट शक्तियाँ — सूचियों में शामिल न होने वाले विषय (भारत में केंद्र को प्राप्त)।",
+      "answerEn": "Exam revision summary for 'Federalism' (Indian Constitution at Work): (1) Union List: Defence, currency, foreign affairs—exclusive to Parliament (2) State List: Police, agriculture, public health—handled by states (3) Concurrent List: Education, forests, marriage—shared legislative power (4) Residuary Powers: Unlisted subjects (like cyber law) vested in Parliament (5) Article 356: Emergency provision for President's Rule in a state (6) Inter-State Council: Forum resolving policy issues across Indian states. Key comparative table highlights: Union List — Defence, currency, foreign affairs—exclusive to Parliament; State List — Police, agriculture, public health—handled by states; Concurrent List — Education, forests, marriage—shared legislative power; Residuary Powers — Unlisted subjects (like cyber law) vested in Parliament."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'संघवाद' के संदर्भ में निम्न में से किसका अर्थ \"रक्षा, विदेश, मुद्रा, रेलवे जैसे राष्ट्रीय विषय (केंद्र द्वारा कानून)\" है?",
+      "questionEn": "In the context of 'Federalism', which of the following matches \"Defence, currency, foreign affairs—exclusive to Parliament\"?",
+      "optionsHi": [
+        "राज्य सूची",
+        "संघ सूची",
+        "समवर्ती सूची",
+        "अवशिष्ट शक्तियाँ"
+      ],
+      "optionsEn": [
+        "State List",
+        "Union List",
+        "Concurrent List",
+        "Residuary Powers"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "संघ सूची: रक्षा, विदेश, मुद्रा, रेलवे जैसे राष्ट्रीय विषय (केंद्र द्वारा कानून)।",
+      "explanationEn": "Union List: Defence, currency, foreign affairs—exclusive to Parliament."
+    },
+    {
+      "id": 2,
+      "questionHi": "'संघवाद' के संदर्भ में निम्न में से किसका अर्थ \"पुलिस, कृषि, स्वास्थ्य, स्थानीय शासन (राज्य विधानमंडल द्वारा)\" है?",
+      "questionEn": "In the context of 'Federalism', which of the following matches \"Police, agriculture, public health—handled by states\"?",
+      "optionsHi": [
+        "समवर्ती सूची",
+        "अवशिष्ट शक्तियाँ",
+        "राज्य सूची",
+        "अनुच्छेद 356"
+      ],
+      "optionsEn": [
+        "Concurrent List",
+        "Residuary Powers",
+        "State List",
+        "Article 356"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "राज्य सूची: पुलिस, कृषि, स्वास्थ्य, स्थानीय शासन (राज्य विधानमंडल द्वारा)।",
+      "explanationEn": "State List: Police, agriculture, public health—handled by states."
+    },
+    {
+      "id": 3,
+      "questionHi": "'संघवाद' के संदर्भ में निम्न में से किसका अर्थ \"शिक्षा, वन, विवाह (केंद्र व राज्य दोनों कानून बना सकते हैं)\" है?",
+      "questionEn": "In the context of 'Federalism', which of the following matches \"Education, forests, marriage—shared legislative power\"?",
+      "optionsHi": [
+        "अवशिष्ट शक्तियाँ",
+        "अनुच्छेद 356",
+        "अंतर-राज्य परिषद",
+        "समवर्ती सूची"
+      ],
+      "optionsEn": [
+        "Residuary Powers",
+        "Article 356",
+        "Inter-State Council",
+        "Concurrent List"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "समवर्ती सूची: शिक्षा, वन, विवाह (केंद्र व राज्य दोनों कानून बना सकते हैं)।",
+      "explanationEn": "Concurrent List: Education, forests, marriage—shared legislative power."
+    },
+    {
+      "id": 4,
+      "questionHi": "'संघवाद' के संदर्भ में निम्न में से किसका अर्थ \"सूचियों में शामिल न होने वाले विषय (भारत में केंद्र को प्राप्त)\" है?",
+      "questionEn": "In the context of 'Federalism', which of the following matches \"Unlisted subjects (like cyber law) vested in Parliament\"?",
+      "optionsHi": [
+        "अवशिष्ट शक्तियाँ",
+        "अनुच्छेद 356",
+        "अंतर-राज्य परिषद",
+        "संघ सूची"
+      ],
+      "optionsEn": [
+        "Residuary Powers",
+        "Article 356",
+        "Inter-State Council",
+        "Union List"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "अवशिष्ट शक्तियाँ: सूचियों में शामिल न होने वाले विषय (भारत में केंद्र को प्राप्त)।",
+      "explanationEn": "Residuary Powers: Unlisted subjects (like cyber law) vested in Parliament."
+    },
+    {
+      "id": 5,
+      "questionHi": "'संघवाद' के संदर्भ में निम्न में से किसका अर्थ \"राज्य में संवैधानिक विफलता पर राष्ट्रपति शासन का प्रावधान\" है?",
+      "questionEn": "In the context of 'Federalism', which of the following matches \"Emergency provision for President's Rule in a state\"?",
+      "optionsHi": [
+        "अंतर-राज्य परिषद",
+        "अनुच्छेद 356",
+        "संघ सूची",
+        "राज्य सूची"
+      ],
+      "optionsEn": [
+        "Inter-State Council",
+        "Article 356",
+        "Union List",
+        "State List"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "अनुच्छेद 356: राज्य में संवैधानिक विफलता पर राष्ट्रपति शासन का प्रावधान।",
+      "explanationEn": "Article 356: Emergency provision for President's Rule in a state."
+    },
+    {
+      "id": 6,
+      "questionHi": "'संघवाद' के संदर्भ में निम्न में से किसका अर्थ \"केंद्र और राज्यों के बीच समन्वय व संवाद का मंच\" है?",
+      "questionEn": "In the context of 'Federalism', which of the following matches \"Forum resolving policy issues across Indian states\"?",
+      "optionsHi": [
+        "संघ सूची",
+        "राज्य सूची",
+        "अंतर-राज्य परिषद",
+        "समवर्ती सूची"
+      ],
+      "optionsEn": [
+        "Union List",
+        "State List",
+        "Inter-State Council",
+        "Concurrent List"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "अंतर-राज्य परिषद: केंद्र और राज्यों के बीच समन्वय व संवाद का मंच।",
+      "explanationEn": "Inter-State Council: Forum resolving policy issues across Indian states."
+    },
+    {
+      "id": 7,
+      "questionHi": "'संघ सूची' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Union List'?",
+      "optionsHi": [
+        "पुलिस, कृषि, स्वास्थ्य, स्थानीय शासन (राज्य विधानमंडल द्वारा)",
+        "शिक्षा, वन, विवाह (केंद्र व राज्य दोनों कानून बना सकते हैं)",
+        "सूचियों में शामिल न होने वाले विषय (भारत में केंद्र को प्राप्त)",
+        "रक्षा, विदेश, मुद्रा, रेलवे जैसे राष्ट्रीय विषय (केंद्र द्वारा कानून)"
+      ],
+      "optionsEn": [
+        "Police, agriculture, public health—handled by states",
+        "Education, forests, marriage—shared legislative power",
+        "Unlisted subjects (like cyber law) vested in Parliament",
+        "Defence, currency, foreign affairs—exclusive to Parliament"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: रक्षा, विदेश, मुद्रा, रेलवे जैसे राष्ट्रीय विषय (केंद्र द्वारा कानून)।",
+      "explanationEn": "Correct answer: Defence, currency, foreign affairs—exclusive to Parliament."
+    },
+    {
+      "id": 8,
+      "questionHi": "'राज्य सूची' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'State List'?",
+      "optionsHi": [
+        "पुलिस, कृषि, स्वास्थ्य, स्थानीय शासन (राज्य विधानमंडल द्वारा)",
+        "शिक्षा, वन, विवाह (केंद्र व राज्य दोनों कानून बना सकते हैं)",
+        "सूचियों में शामिल न होने वाले विषय (भारत में केंद्र को प्राप्त)",
+        "राज्य में संवैधानिक विफलता पर राष्ट्रपति शासन का प्रावधान"
+      ],
+      "optionsEn": [
+        "Police, agriculture, public health—handled by states",
+        "Education, forests, marriage—shared legislative power",
+        "Unlisted subjects (like cyber law) vested in Parliament",
+        "Emergency provision for President's Rule in a state"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: पुलिस, कृषि, स्वास्थ्य, स्थानीय शासन (राज्य विधानमंडल द्वारा)।",
+      "explanationEn": "Correct answer: Police, agriculture, public health—handled by states."
+    },
+    {
+      "id": 9,
+      "questionHi": "'समवर्ती सूची' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Concurrent List'?",
+      "optionsHi": [
+        "सूचियों में शामिल न होने वाले विषय (भारत में केंद्र को प्राप्त)",
+        "शिक्षा, वन, विवाह (केंद्र व राज्य दोनों कानून बना सकते हैं)",
+        "राज्य में संवैधानिक विफलता पर राष्ट्रपति शासन का प्रावधान",
+        "केंद्र और राज्यों के बीच समन्वय व संवाद का मंच"
+      ],
+      "optionsEn": [
+        "Unlisted subjects (like cyber law) vested in Parliament",
+        "Education, forests, marriage—shared legislative power",
+        "Emergency provision for President's Rule in a state",
+        "Forum resolving policy issues across Indian states"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर है: शिक्षा, वन, विवाह (केंद्र व राज्य दोनों कानून बना सकते हैं)।",
+      "explanationEn": "Correct answer: Education, forests, marriage—shared legislative power."
+    },
+    {
+      "id": 10,
+      "questionHi": "'अवशिष्ट शक्तियाँ' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Residuary Powers'?",
+      "optionsHi": [
+        "राज्य में संवैधानिक विफलता पर राष्ट्रपति शासन का प्रावधान",
+        "केंद्र और राज्यों के बीच समन्वय व संवाद का मंच",
+        "सूचियों में शामिल न होने वाले विषय (भारत में केंद्र को प्राप्त)",
+        "रक्षा, विदेश, मुद्रा, रेलवे जैसे राष्ट्रीय विषय (केंद्र द्वारा कानून)"
+      ],
+      "optionsEn": [
+        "Emergency provision for President's Rule in a state",
+        "Forum resolving policy issues across Indian states",
+        "Unlisted subjects (like cyber law) vested in Parliament",
+        "Defence, currency, foreign affairs—exclusive to Parliament"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर है: सूचियों में शामिल न होने वाले विषय (भारत में केंद्र को प्राप्त)।",
+      "explanationEn": "Correct answer: Unlisted subjects (like cyber law) vested in Parliament."
+    },
+    {
+      "id": 11,
+      "questionHi": "'अनुच्छेद 356' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Article 356'?",
+      "optionsHi": [
+        "केंद्र और राज्यों के बीच समन्वय व संवाद का मंच",
+        "रक्षा, विदेश, मुद्रा, रेलवे जैसे राष्ट्रीय विषय (केंद्र द्वारा कानून)",
+        "पुलिस, कृषि, स्वास्थ्य, स्थानीय शासन (राज्य विधानमंडल द्वारा)",
+        "राज्य में संवैधानिक विफलता पर राष्ट्रपति शासन का प्रावधान"
+      ],
+      "optionsEn": [
+        "Forum resolving policy issues across Indian states",
+        "Defence, currency, foreign affairs—exclusive to Parliament",
+        "Police, agriculture, public health—handled by states",
+        "Emergency provision for President's Rule in a state"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: राज्य में संवैधानिक विफलता पर राष्ट्रपति शासन का प्रावधान।",
+      "explanationEn": "Correct answer: Emergency provision for President's Rule in a state."
+    },
+    {
+      "id": 12,
+      "questionHi": "'अंतर-राज्य परिषद' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Inter-State Council'?",
+      "optionsHi": [
+        "केंद्र और राज्यों के बीच समन्वय व संवाद का मंच",
+        "रक्षा, विदेश, मुद्रा, रेलवे जैसे राष्ट्रीय विषय (केंद्र द्वारा कानून)",
+        "पुलिस, कृषि, स्वास्थ्य, स्थानीय शासन (राज्य विधानमंडल द्वारा)",
+        "शिक्षा, वन, विवाह (केंद्र व राज्य दोनों कानून बना सकते हैं)"
+      ],
+      "optionsEn": [
+        "Forum resolving policy issues across Indian states",
+        "Defence, currency, foreign affairs—exclusive to Parliament",
+        "Police, agriculture, public health—handled by states",
+        "Education, forests, marriage—shared legislative power"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: केंद्र और राज्यों के बीच समन्वय व संवाद का मंच।",
+      "explanationEn": "Correct answer: Forum resolving policy issues across Indian states."
+    },
+    {
+      "id": 13,
+      "questionHi": "परीक्षा में \"Defence, currency, foreign affairs—exclusive to Parliament\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Federalism' relates most closely to: Defence, currency, foreign affairs—exclusive to Parliament?",
+      "optionsHi": [
+        "राज्य सूची",
+        "संघ सूची",
+        "समवर्ती सूची",
+        "अवशिष्ट शक्तियाँ"
+      ],
+      "optionsEn": [
+        "State List",
+        "Union List",
+        "Concurrent List",
+        "Residuary Powers"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "यह अवधारणा 'संघ सूची' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Union List'."
+    },
+    {
+      "id": 14,
+      "questionHi": "परीक्षा में \"Police, agriculture, public health—handled by states\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Federalism' relates most closely to: Police, agriculture, public health—handled by states?",
+      "optionsHi": [
+        "समवर्ती सूची",
+        "अवशिष्ट शक्तियाँ",
+        "राज्य सूची",
+        "अनुच्छेद 356"
+      ],
+      "optionsEn": [
+        "Concurrent List",
+        "Residuary Powers",
+        "State List",
+        "Article 356"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "यह अवधारणा 'राज्य सूची' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'State List'."
+    },
+    {
+      "id": 15,
+      "questionHi": "परीक्षा में \"Education, forests, marriage—shared legislative power\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Federalism' relates most closely to: Education, forests, marriage—shared legislative power?",
+      "optionsHi": [
+        "अवशिष्ट शक्तियाँ",
+        "अनुच्छेद 356",
+        "अंतर-राज्य परिषद",
+        "समवर्ती सूची"
+      ],
+      "optionsEn": [
+        "Residuary Powers",
+        "Article 356",
+        "Inter-State Council",
+        "Concurrent List"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "यह अवधारणा 'समवर्ती सूची' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Concurrent List'."
+    }
+  ]
+}

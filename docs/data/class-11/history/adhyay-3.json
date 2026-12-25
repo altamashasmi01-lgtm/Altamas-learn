@@ -1,0 +1,610 @@
+{
+  "classNumber": 11,
+  "subjectKey": "history",
+  "adhyayNumber": 3,
+  "labelHi": "अध्याय 3",
+  "labelEn": "Chapter 3",
+  "bookHi": "विश्व इतिहास के कुछ विषय",
+  "bookEn": "Themes in World History",
+  "sectionHi": "साम्राज्य",
+  "sectionEn": "Empires",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "यायावर साम्राज्य",
+  "titleEn": "Nomadic Empires",
+  "subtitleHi": "चंगेज़ ख़ान, मंगोल साम्राज्य और यास कानून संहिता",
+  "subtitleEn": "Genghis Khan, the Mongol Empire and the Yasa code",
+  "summaryHi": "तेरहवीं शताब्दी में चंगेज़ ख़ान के नेतृत्व में मध्य एशिया की स्टेपी जनजातियों ने एक विशाल महाद्वीपीय साम्राज्य स्थापित किया। दशमलव सैन्य संगठन, तेज़ डाक प्रणाली (यम), और 'यास' कानून व्यवस्था ने इसे अद्वितीय बनाया। विश्व इतिहास के कुछ विषय (साम्राज्य) के इस अध्याय 'यायावर साम्राज्य' में ऐतिहासिक स्रोतों, सामाजिक-आर्थिक ढाँचे तथा शासन व्यवस्था के क्रमिक परिवर्तन का गहन विश्लेषण किया गया है। इसमें तेमुजिन, कुरिलताई, तुमन एवं नोयान प्रमुख अध्ययन बिंदु हैं।",
+  "summaryEn": "In the 13th century, Genghis Khan united Central Asian steppe tribes into the largest contiguous land empire, powered by decimal military organisation, the Yam courier relay, and the Yasa legal code. Part of Themes in World History (Empires), 'Nomadic Empires' examines primary historical sources, social-economic structures, and political transformations centred on Temujin, Quriltai, Tumen, and Noyan.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "तेमुजिन",
+      "termEn": "Temujin",
+      "meaningHi": "चंगेज़ ख़ान का मूल नाम, जिसका जन्म लगभग 1162 ई. में ओनोन नदी के पास हुआ",
+      "meaningEn": "Birth name of Genghis Khan, born c. 1162 near the Onon River"
+    },
+    {
+      "termHi": "कुरिलताई",
+      "termEn": "Quriltai",
+      "meaningHi": "मंगोल सरदारों की सभा जहाँ महत्वपूर्ण राजनीतिक व सैन्य निर्णय लिए जाते थे",
+      "meaningEn": "Assembly of Mongol chieftains deciding succession, campaigns, and policy"
+    },
+    {
+      "termHi": "तुमन",
+      "termEn": "Tumen",
+      "meaningHi": "मंगोल सेना की 10,000 सैनिकों वाली सबसे बड़ी सैन्य टुकड़ी",
+      "meaningEn": "Largest Mongol military division comprising 10,000 cavalry soldiers"
+    },
+    {
+      "termHi": "नोयान",
+      "termEn": "Noyan",
+      "meaningHi": "मंगोल सेनापति और अभिजात वर्ग के अधिकारी जिन्हें कबीलाई व्यवस्था तोड़कर नियुक्त किया गया",
+      "meaningEn": "Military commanders and nobles appointed across reshaped decimal brigades"
+    },
+    {
+      "termHi": "यम (Yam)",
+      "termEn": "Yam",
+      "meaningHi": "मंगोल साम्राज्य में तीव्र संदेशवाहक हरकारा डाक प्रणाली",
+      "meaningEn": "Rapid horse-relay postal and intelligence system spanning the Mongol Empire"
+    },
+    {
+      "termHi": "कुबकर कर",
+      "termEn": "Qubcur Tax",
+      "meaningHi": "हरकारा पद्धति के संचालन के लिए यायावरों से अपने पशुओं का दसवाँ हिस्सा लिया जाने वाला कर",
+      "meaningEn": "Tenth-share livestock levy funding the imperial Yam courier system"
+    },
+    {
+      "termHi": "यास (Yasa)",
+      "termEn": "Yasa",
+      "meaningHi": "चंगेज़ ख़ान द्वारा जारी कानून संहिता जो परंपराओं और अनुशासन पर आधारित थी",
+      "meaningEn": "Legal code attributed to Genghis Khan preserving steppe customs and discipline"
+    },
+    {
+      "termHi": "पैक्स मोंगोलिका",
+      "termEn": "Pax Mongolica",
+      "meaningHi": "मंगोल शासन के अधीन रेशम मार्ग पर व्यापार और सांस्कृतिक आदान-प्रदान की शांति अवधि",
+      "meaningEn": "Period of Eurasian trade safety and connectivity under Mongol rule"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. ऐतिहासिक पृष्ठभूमि एवं कालक्रम परिचय",
+      "headingEn": "1. Historical Background & Chronological Context",
+      "pointsHi": [
+        "तेरहवीं शताब्दी में चंगेज़ ख़ान के नेतृत्व में मध्य एशिया की स्टेपी जनजातियों ने एक विशाल महाद्वीपीय साम्राज्य स्थापित किया। दशमलव सैन्य संगठन, तेज़ डाक प्रणाली (यम), और 'यास' कानून व्यवस्था ने इसे अद्वितीय बनाया। विश्व इतिहास के कुछ विषय (साम्राज्य) के इस अध्याय 'यायावर साम्राज्य' में ऐतिहासिक स्रोतों, सामाजिक-आर्थिक ढाँचे तथा शासन व्यवस्था के क्रमिक परिवर्तन का गहन विश्लेषण किया गया है। इसमें तेमुजिन, कुरिलताई, तुमन एवं नोयान प्रमुख अध्ययन बिंदु हैं।",
+        "अध्ययन क्षेत्र: विश्व इतिहास के कुछ विषय के 'साम्राज्य' खंड के अंतर्गत 'यायावर साम्राज्य' तत्कालीन समाज व राज्य के परिवर्तन को दर्शाता है।",
+        "प्रारंभिक आधार: तेमुजिन — चंगेज़ ख़ान का मूल नाम, जिसका जन्म लगभग 1162 ई. में ओनोन नदी के पास हुआ।",
+        "अध्ययन क्षेत्र: विश्व इतिहास के कुछ विषय के 'साम्राज्य' खंड के अंतर्गत 'यायावर साम्राज्य' तत्कालीन समाज व राज्य के परिवर्तन को दर्शाता है।"
+      ],
+      "pointsEn": [
+        "In the 13th century, Genghis Khan united Central Asian steppe tribes into the largest contiguous land empire, powered by decimal military organisation, the Yam courier relay, and the Yasa legal code. Part of Themes in World History (Empires), 'Nomadic Empires' examines primary historical sources, social-economic structures, and political transformations centred on Temujin, Quriltai, Tumen, and Noyan.",
+        "Scope: Within Themes in World History (Empires), 'Nomadic Empires' traces major transitions in society and governance.",
+        "Foundational anchor: Temujin — Birth name of Genghis Khan, born c. 1162 near the Onon River.",
+        "Scope: Within Themes in World History (Empires), 'Nomadic Empires' traces major transitions in society and governance."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख घटनाएँ, संस्थाएँ एवं परिवर्तन",
+      "headingEn": "2. Key Developments, Institutions & Transformations",
+      "pointsHi": [
+        "कुरिलताई: मंगोल सरदारों की सभा जहाँ महत्वपूर्ण राजनीतिक व सैन्य निर्णय लिए जाते थे — इससे तत्कालीन संगठन व कार्यप्रणाली का पता चलता है।",
+        "तुमन: मंगोल सेना की 10,000 सैनिकों वाली सबसे बड़ी सैन्य टुकड़ी — यह अर्थव्यवस्था और समाज के स्वरूप को समझने में सहायक है।",
+        "नोयान: मंगोल सेनापति और अभिजात वर्ग के अधिकारी जिन्हें कबीलाई व्यवस्था तोड़कर नियुक्त किया गया — इतिहासकार इसे महत्वपूर्ण मोड़ मानते हैं।",
+        "यम (Yam): मंगोल साम्राज्य में तीव्र संदेशवाहक हरकारा डाक प्रणाली — इसने क्षेत्रीय व वैश्विक संबंधों को प्रभावित किया।"
+      ],
+      "pointsEn": [
+        "Quriltai: Assembly of Mongol chieftains deciding succession, campaigns, and policy — illuminates organisation and institutional practices.",
+        "Tumen: Largest Mongol military division comprising 10,000 cavalry soldiers — reveals core patterns of economy and society.",
+        "Noyan: Military commanders and nobles appointed across reshaped decimal brigades — marks a decisive turning point analysed by historians.",
+        "Yam: Rapid horse-relay postal and intelligence system spanning the Mongol Empire — shaped wider regional and cultural interactions."
+      ]
+    },
+    {
+      "headingHi": "3. सामाजिक, आर्थिक एवं सांस्कृतिक आयाम",
+      "headingEn": "3. Social, Economic & Cultural Dimensions",
+      "pointsHi": [
+        "सामाजिक संरचना: वर्ग, श्रम-विभाजन, आस्थाओं और सामुदायिक परंपराओं का प्रभाव कुरिलताई व तुमन में स्पष्ट दिखता है।",
+        "आर्थिक आधार: कृषि, शिल्प उत्पादन, कर प्रणाली एवं लंबी दूरी के व्यापार से नगरों और राज्यों का विकास हुआ।",
+        "सांस्कृतिक अभिव्यक्ति: कला, स्थापत्य, लिपि/साहित्य और धार्मिक विचारधाराओं ने जनजीवन को दिशा दी।",
+        "प्रमुख तुलनात्मक तथ्य: जोची का उलूस — गोल्डन होर्ड — रूसी स्टेपी क्षेत्र; चग़ताई का उलूस — चग़ताई वंश — मध्य एशिया व ट्रांसऑक्सियाना; तोलोई / कुबलई — युआन वंश — चीन और मंगोलिया; हलाकू का उलूस — इलखानी राज्य — ईरान और मेसोपोटामिया"
+      ],
+      "pointsEn": [
+        "Social order: Hierarchy, labour division, beliefs, and community norms surface clearly in Quriltai and Tumen.",
+        "Economic base: Agriculture, specialised crafts, taxation, and long-distance trade sustained urban and political growth.",
+        "Cultural life: Architecture, scripts, chronicles, and religious traditions shaped everyday attitudes.",
+        "Comparative summary: Jochi's Ulus — Golden Horde — Russian steppes; Chagatai's Ulus — Chagatai line — Central Asia & Transoxiana; Tolui / Kublai — Yuan Dynasty — China and Mongolia; Hulegu's Ulus — Ilkhanate — Iran and Mesopotamia"
+      ]
+    },
+    {
+      "headingHi": "4. प्रमुख ऐतिहासिक स्रोत एवं शब्दावली",
+      "headingEn": "4. Primary Historical Sources & Key Terms",
+      "pointsHi": [
+        "तेमुजिन — चंगेज़ ख़ान का मूल नाम, जिसका जन्म लगभग 1162 ई. में ओनोन नदी के पास हुआ।",
+        "कुरिलताई — मंगोल सरदारों की सभा जहाँ महत्वपूर्ण राजनीतिक व सैन्य निर्णय लिए जाते थे।",
+        "तुमन — मंगोल सेना की 10,000 सैनिकों वाली सबसे बड़ी सैन्य टुकड़ी।",
+        "नोयान — मंगोल सेनापति और अभिजात वर्ग के अधिकारी जिन्हें कबीलाई व्यवस्था तोड़कर नियुक्त किया गया।",
+        "यम (Yam) — मंगोल साम्राज्य में तीव्र संदेशवाहक हरकारा डाक प्रणाली।",
+        "कुबकर कर — हरकारा पद्धति के संचालन के लिए यायावरों से अपने पशुओं का दसवाँ हिस्सा लिया जाने वाला कर।",
+        "यास (Yasa) — चंगेज़ ख़ान द्वारा जारी कानून संहिता जो परंपराओं और अनुशासन पर आधारित थी।",
+        "पैक्स मोंगोलिका — मंगोल शासन के अधीन रेशम मार्ग पर व्यापार और सांस्कृतिक आदान-प्रदान की शांति अवधि।"
+      ],
+      "pointsEn": [
+        "Temujin — Birth name of Genghis Khan, born c. 1162 near the Onon River.",
+        "Quriltai — Assembly of Mongol chieftains deciding succession, campaigns, and policy.",
+        "Tumen — Largest Mongol military division comprising 10,000 cavalry soldiers.",
+        "Noyan — Military commanders and nobles appointed across reshaped decimal brigades.",
+        "Yam — Rapid horse-relay postal and intelligence system spanning the Mongol Empire.",
+        "Qubcur Tax — Tenth-share livestock levy funding the imperial Yam courier system.",
+        "Yasa — Legal code attributed to Genghis Khan preserving steppe customs and discipline.",
+        "Pax Mongolica — Period of Eurasian trade safety and connectivity under Mongol rule."
+      ]
+    },
+    {
+      "headingHi": "5. बोर्ड परीक्षा विशेष बिंदु एवं स्रोत-आधारित रणनीति",
+      "headingEn": "5. Board Exam High-Yield Points & Source Tips",
+      "pointsHi": [
+        "तिथियों, शासकों/व्यक्तित्वों, पुरातात्विक स्थलों और समकालीन ग्रंथों के नाम बिल्कुल सटीक लिखें।",
+        "स्रोत-आधारित प्रश्नों (Source-based) में पुरातत्व अवशेष, अभिलेख, यात्रा-वृत्तांत तथा राजकीय दस्तावेज़ों की सीमाओं का भी उल्लेख करें।",
+        "मानचित्र अभ्यास (Map Work) के लिए 'यायावर साम्राज्य' से जुड़े प्रमुख नगरों व स्थलों (तेमुजिन, नोयान) की स्थिति अवश्य याद रखें।",
+        "5-अंकीय दीर्घ उत्तरों को शीर्षक एवं 4–5 क्रमांकित बिंदुओं में लिखने से मूल्यांकन में श्रेष्ठ अंक प्राप्त होते हैं।"
+      ],
+      "pointsEn": [
+        "Cite exact periods, rulers/thinkers, archaeological sites, and contemporary chronicles accurately.",
+        "In source-based questions, mention both strengths and limitations of inscriptions, relics, and travelogues.",
+        "For map work, locate key centres tied to 'Nomadic Empires' such as Temujin and Noyan.",
+        "Structure 5-mark essays with clear subheadings and 4–5 numbered points."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "मंगोल साम्राज्य की चार प्रमुख खानतें (उलूस)",
+      "titleEn": "Four Major Mongol Ulus (Khanates)",
+      "headersHi": [
+        "उलूस",
+        "शासक/वंश",
+        "क्षेत्र"
+      ],
+      "headersEn": [
+        "Ulus",
+        "Lineage",
+        "Region"
+      ],
+      "rowsHi": [
+        [
+          "जोची का उलूस",
+          "गोल्डन होर्ड",
+          "रूसी स्टेपी क्षेत्र"
+        ],
+        [
+          "चग़ताई का उलूस",
+          "चग़ताई वंश",
+          "मध्य एशिया व ट्रांसऑक्सियाना"
+        ],
+        [
+          "तोलोई / कुबलई",
+          "युआन वंश",
+          "चीन और मंगोलिया"
+        ],
+        [
+          "हलाकू का उलूस",
+          "इलखानी राज्य",
+          "ईरान और मेसोपोटामिया"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Jochi's Ulus",
+          "Golden Horde",
+          "Russian steppes"
+        ],
+        [
+          "Chagatai's Ulus",
+          "Chagatai line",
+          "Central Asia & Transoxiana"
+        ],
+        [
+          "Tolui / Kublai",
+          "Yuan Dynasty",
+          "China and Mongolia"
+        ],
+        [
+          "Hulegu's Ulus",
+          "Ilkhanate",
+          "Iran and Mesopotamia"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'तेमुजिन' का क्या अर्थ या ऐतिहासिक/विषयगत महत्व है?",
+      "questionEn": "Define 'Temujin' in the context of 'Nomadic Empires'.",
+      "answerHi": "तेमुजिन: चंगेज़ ख़ान का मूल नाम, जिसका जन्म लगभग 1162 ई. में ओनोन नदी के पास हुआ।",
+      "answerEn": "Temujin: Birth name of Genghis Khan, born c. 1162 near the Onon River."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'यायावर साम्राज्य' अध्याय में 'कुरिलताई' से क्या तात्पर्य है?",
+      "questionEn": "What does 'Quriltai' refer to in 'Nomadic Empires'?",
+      "answerHi": "मंगोल सरदारों की सभा जहाँ महत्वपूर्ण राजनीतिक व सैन्य निर्णय लिए जाते थे।",
+      "answerEn": "Assembly of Mongol chieftains deciding succession, campaigns, and policy."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'तुमन' की मुख्य विशेषता एक वाक्य में लिखिए।",
+      "questionEn": "State the key point about 'Tumen' in one sentence.",
+      "answerHi": "मंगोल सेना की 10,000 सैनिकों वाली सबसे बड़ी सैन्य टुकड़ी।",
+      "answerEn": "Largest Mongol military division comprising 10,000 cavalry soldiers."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'यायावर साम्राज्य' में 'नोयान' किससे संबंधित है?",
+      "questionEn": "What is 'Noyan' associated with in 'Nomadic Empires'?",
+      "answerHi": "नोयान: मंगोल सेनापति और अभिजात वर्ग के अधिकारी जिन्हें कबीलाई व्यवस्था तोड़कर नियुक्त किया गया।",
+      "answerEn": "Noyan: Military commanders and nobles appointed across reshaped decimal brigades."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'यायावर साम्राज्य' में 'तेमुजिन' और 'कुरिलताई' के अंतर्संबंध की व्याख्या कीजिए।",
+      "questionEn": "Explain the relationship between 'Temujin' and 'Quriltai' in 'Nomadic Empires'.",
+      "answerHi": "(1) तेमुजिन: चंगेज़ ख़ान का मूल नाम, जिसका जन्म लगभग 1162 ई. में ओनोन नदी के पास हुआ। (2) कुरिलताई: मंगोल सरदारों की सभा जहाँ महत्वपूर्ण राजनीतिक व सैन्य निर्णय लिए जाते थे। (3) ये दोनों मिलकर 'यायावर साम्राज्य' की मूल विषय-वस्तु और व्यावहारिक महत्व को स्पष्ट करते हैं।",
+      "answerEn": "(1) Temujin: Birth name of Genghis Khan, born c. 1162 near the Onon River. (2) Quriltai: Assembly of Mongol chieftains deciding succession, campaigns, and policy. (3) Together they establish the core framework and practical insight of 'Nomadic Empires'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'तुमन' तथा 'नोयान' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Tumen' and 'Noyan'.",
+      "answerHi": "(1) तुमन के अंतर्गत मंगोल सेना की 10,000 सैनिकों वाली सबसे बड़ी सैन्य टुकड़ी। (2) नोयान से स्पष्ट होता है कि मंगोल सेनापति और अभिजात वर्ग के अधिकारी जिन्हें कबीलाई व्यवस्था तोड़कर नियुक्त किया गया। (3) 'यायावर साम्राज्य' में यह दोनों तत्व प्रणाली/भाव को सुदृढ़ आधार प्रदान करते हैं।",
+      "answerEn": "(1) Tumen highlights that Largest Mongol military division comprising 10,000 cavalry soldiers. (2) Noyan demonstrates Military commanders and nobles appointed across reshaped decimal brigades. (3) Both factors shape the central structure of 'Nomadic Empires'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'यायावर साम्राज्य' के अध्ययन में 'यम (Yam)' और 'कुबकर कर' की भूमिका स्पष्ट कीजिए।",
+      "questionEn": "Clarify the role of 'Yam' and 'Qubcur Tax' in 'Nomadic Empires'.",
+      "answerHi": "(1) यम (Yam): मंगोल साम्राज्य में तीव्र संदेशवाहक हरकारा डाक प्रणाली। (2) कुबकर कर: हरकारा पद्धति के संचालन के लिए यायावरों से अपने पशुओं का दसवाँ हिस्सा लिया जाने वाला कर। (3) इन दोनों तत्वों का अध्ययन 'यायावर साम्राज्य' के समग्र विश्लेषण के लिए अनिवार्य है।",
+      "answerEn": "(1) Yam: Rapid horse-relay postal and intelligence system spanning the Mongol Empire. (2) Qubcur Tax: Tenth-share livestock levy funding the imperial Yam courier system. (3) Understanding both is crucial for evaluating 'Nomadic Empires' completely."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'यायावर साम्राज्य' में वर्णित तुलनात्मक तथ्यों/सारणी से तीन प्रमुख निष्कर्ष निकालिए।",
+      "questionEn": "Draw three key conclusions from the comparative facts in 'Nomadic Empires'.",
+      "answerHi": "प्रमुख तथ्य: जोची का उलूस — गोल्डन होर्ड — रूसी स्टेपी क्षेत्र; चग़ताई का उलूस — चग़ताई वंश — मध्य एशिया व ट्रांसऑक्सियाना; तोलोई / कुबलई — युआन वंश — चीन और मंगोलिया; हलाकू का उलूस — इलखानी राज्य — ईरान और मेसोपोटामिया। इससे स्पष्ट होता है कि 'तेमुजिन' से लेकर 'पैक्स मोंगोलिका' तक प्रत्येक चरण का अपना विशिष्ट योगदान व महत्व रहा है।",
+      "answerEn": "Key facts: Jochi's Ulus — Golden Horde — Russian steppes; Chagatai's Ulus — Chagatai line — Central Asia & Transoxiana; Tolui / Kublai — Yuan Dynasty — China and Mongolia; Hulegu's Ulus — Ilkhanate — Iran and Mesopotamia. These clearly show how developments from Temujin to Pax Mongolica contributed distinctly to the topic."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'यायावर साम्राज्य' अध्याय के मूल सिद्धांत, प्रमुख घटनाओं/तथ्यों और केंद्रीय निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive account of the core themes, milestones, and conclusions of 'Nomadic Empires'.",
+      "answerHi": "तेरहवीं शताब्दी में चंगेज़ ख़ान के नेतृत्व में मध्य एशिया की स्टेपी जनजातियों ने एक विशाल महाद्वीपीय साम्राज्य स्थापित किया। दशमलव सैन्य संगठन, तेज़ डाक प्रणाली (यम), और 'यास' कानून व्यवस्था ने इसे अद्वितीय बनाया। विश्व इतिहास के कुछ विषय (साम्राज्य) के इस अध्याय 'यायावर साम्राज्य' में ऐतिहासिक स्रोतों, सामाजिक-आर्थिक ढाँचे तथा शासन व्यवस्था के क्रमिक परिवर्तन का गहन विश्लेषण किया गया है। इसमें तेमुजिन, कुरिलताई, तुमन एवं नोयान प्रमुख अध्ययन बिंदु हैं। मुख्य बिंदु: (1) तेमुजिन: चंगेज़ ख़ान का मूल नाम, जिसका जन्म लगभग 1162 ई. में ओनोन नदी के पास हुआ (2) कुरिलताई: मंगोल सरदारों की सभा जहाँ महत्वपूर्ण राजनीतिक व सैन्य निर्णय लिए जाते थे (3) तुमन: मंगोल सेना की 10,000 सैनिकों वाली सबसे बड़ी सैन्य टुकड़ी (4) नोयान: मंगोल सेनापति और अभिजात वर्ग के अधिकारी जिन्हें कबीलाई व्यवस्था तोड़कर नियुक्त किया गया (5) यम (Yam): मंगोल साम्राज्य में तीव्र संदेशवाहक हरकारा डाक प्रणाली। निष्कर्षतः 'यायावर साम्राज्य' परीक्षा तथा व्यावहारिक समझ दोनों दृष्टियों से अत्यंत महत्वपूर्ण अध्याय है।",
+      "answerEn": "In the 13th century, Genghis Khan united Central Asian steppe tribes into the largest contiguous land empire, powered by decimal military organisation, the Yam courier relay, and the Yasa legal code. Part of Themes in World History (Empires), 'Nomadic Empires' examines primary historical sources, social-economic structures, and political transformations centred on Temujin, Quriltai, Tumen, and Noyan. Core pillars: (1) Temujin: Birth name of Genghis Khan, born c. 1162 near the Onon River (2) Quriltai: Assembly of Mongol chieftains deciding succession, campaigns, and policy (3) Tumen: Largest Mongol military division comprising 10,000 cavalry soldiers (4) Noyan: Military commanders and nobles appointed across reshaped decimal brigades (5) Yam: Rapid horse-relay postal and intelligence system spanning the Mongol Empire. Overall, 'Nomadic Empires' provides essential conceptual mastery for both board exams and real-world understanding."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'यायावर साम्राज्य' में 'तेमुजिन', 'तुमन' और 'यम (Yam)' की भूमिका का समालोचनात्मक मूल्यांकन कीजिए।",
+      "questionEn": "Critically evaluate the roles of 'Temujin', 'Tumen', and 'Yam' in 'Nomadic Empires'.",
+      "answerHi": "प्रतिपाद्य: तेरहवीं शताब्दी में चंगेज़ ख़ान के नेतृत्व में मध्य एशिया की स्टेपी जनजातियों ने एक विशाल महाद्वीपीय साम्राज्य स्थापित किया। दशमलव सैन्य संगठन, तेज़ डाक प्रणाली (यम), और 'यास' कानून व्यवस्था ने इसे अद्वितीय बनाया। विश्व इतिहास के कुछ विषय (साम्राज्य) के इस अध्याय 'यायावर साम्राज्य' में ऐतिहासिक स्रोतों, सामाजिक-आर्थिक ढाँचे तथा शासन व्यवस्था के क्रमिक परिवर्तन का गहन विश्लेषण किया गया है। इसमें तेमुजिन, कुरिलताई, तुमन एवं नोयान प्रमुख अध्ययन बिंदु हैं। प्रमुख पक्ष: (1) तेमुजिन — चंगेज़ ख़ान का मूल नाम, जिसका जन्म लगभग 1162 ई. में ओनोन नदी के पास हुआ। (2) कुरिलताई — मंगोल सरदारों की सभा जहाँ महत्वपूर्ण राजनीतिक व सैन्य निर्णय लिए जाते थे। (3) नोयान — मंगोल सेनापति और अभिजात वर्ग के अधिकारी जिन्हें कबीलाई व्यवस्था तोड़कर नियुक्त किया गया। (4) कुबकर कर — हरकारा पद्धति के संचालन के लिए यायावरों से अपने पशुओं का दसवाँ हिस्सा लिया जाने वाला कर।",
+      "answerEn": "Core analysis: In the 13th century, Genghis Khan united Central Asian steppe tribes into the largest contiguous land empire, powered by decimal military organisation, the Yam courier relay, and the Yasa legal code. Part of Themes in World History (Empires), 'Nomadic Empires' examines primary historical sources, social-economic structures, and political transformations centred on Temujin, Quriltai, Tumen, and Noyan. Key aspects: (1) Temujin — Birth name of Genghis Khan, born c. 1162 near the Onon River. (2) Quriltai — Assembly of Mongol chieftains deciding succession, campaigns, and policy. (3) Noyan — Military commanders and nobles appointed across reshaped decimal brigades. (4) Qubcur Tax — Tenth-share livestock levy funding the imperial Yam courier system."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'यायावर साम्राज्य' के ऐतिहासिक स्रोतों, सामाजिक-आर्थिक प्रभावों एवं दीर्घकालिक महत्व पर निबंध लिखिए।",
+      "questionEn": "Discuss the sources, socio-economic impact, and long-term significance of 'Nomadic Empires'.",
+      "answerHi": "(1) आधारभूत अवधारणा: तेमुजिन (चंगेज़ ख़ान का मूल नाम, जिसका जन्म लगभग 1162 ई. में ओनोन नदी के पास हुआ) तथा कुरिलताई (मंगोल सरदारों की सभा जहाँ महत्वपूर्ण राजनीतिक व सैन्य निर्णय लिए जाते थे)। (2) कार्यप्रणाली व विस्तार: तुमन (मंगोल सेना की 10,000 सैनिकों वाली सबसे बड़ी सैन्य टुकड़ी) एवं नोयान (मंगोल सेनापति और अभिजात वर्ग के अधिकारी जिन्हें कबीलाई व्यवस्था तोड़कर नियुक्त किया गया)। (3) विशिष्ट तथ्य: जोची का उलूस — गोल्डन होर्ड — रूसी स्टेपी क्षेत्र; चग़ताई का उलूस — चग़ताई वंश — मध्य एशिया व ट्रांसऑक्सियाना; तोलोई / कुबलई — युआन वंश — चीन और मंगोलिया; हलाकू का उलूस — इलखानी राज्य — ईरान और मेसोपोटामिया। (4) निष्कर्ष व प्रासंगिकता: कुबकर कर — हरकारा पद्धति के संचालन के लिए यायावरों से अपने पशुओं का दसवाँ हिस्सा लिया जाने वाला कर आज भी विद्यार्थियों और समाज के लिए मार्गदर्शक है।",
+      "answerEn": "(1) Core foundation: Temujin (Birth name of Genghis Khan, born c. 1162 near the Onon River) and Quriltai (Assembly of Mongol chieftains deciding succession, campaigns, and policy). (2) Process and impact: Tumen (Largest Mongol military division comprising 10,000 cavalry soldiers) along with Noyan (Military commanders and nobles appointed across reshaped decimal brigades). (3) Supporting evidence: Jochi's Ulus — Golden Horde — Russian steppes; Chagatai's Ulus — Chagatai line — Central Asia & Transoxiana; Tolui / Kublai — Yuan Dynasty — China and Mongolia; Hulegu's Ulus — Ilkhanate — Iran and Mesopotamia. (4) Conclusion & relevance: Qubcur Tax (Tenth-share livestock levy funding the imperial Yam courier system) remains vital in modern study and practice."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'यायावर साम्राज्य' अध्याय के सभी प्रमुख बिंदुओं को परीक्षा-उपयोगी सारांश के रूप में व्यवस्थित कीजिए।",
+      "questionEn": "Organise all key concepts of 'Nomadic Empires' into a structured board-exam summary.",
+      "answerHi": "अध्याय 'यायावर साम्राज्य' (विश्व इतिहास के कुछ विषय) का त्वरित परीक्षा सार: (1) तेमुजिन: चंगेज़ ख़ान का मूल नाम, जिसका जन्म लगभग 1162 ई. में ओनोन नदी के पास हुआ (2) कुरिलताई: मंगोल सरदारों की सभा जहाँ महत्वपूर्ण राजनीतिक व सैन्य निर्णय लिए जाते थे (3) तुमन: मंगोल सेना की 10,000 सैनिकों वाली सबसे बड़ी सैन्य टुकड़ी (4) नोयान: मंगोल सेनापति और अभिजात वर्ग के अधिकारी जिन्हें कबीलाई व्यवस्था तोड़कर नियुक्त किया गया (5) यम (Yam): मंगोल साम्राज्य में तीव्र संदेशवाहक हरकारा डाक प्रणाली (6) कुबकर कर: हरकारा पद्धति के संचालन के लिए यायावरों से अपने पशुओं का दसवाँ हिस्सा लिया जाने वाला कर (7) यास (Yasa): चंगेज़ ख़ान द्वारा जारी कानून संहिता जो परंपराओं और अनुशासन पर आधारित थी (8) पैक्स मोंगोलिका: मंगोल शासन के अधीन रेशम मार्ग पर व्यापार और सांस्कृतिक आदान-प्रदान की शांति अवधि। मुख्य तुलनात्मक बिंदु: जोची का उलूस — गोल्डन होर्ड — रूसी स्टेपी क्षेत्र; चग़ताई का उलूस — चग़ताई वंश — मध्य एशिया व ट्रांसऑक्सियाना; तोलोई / कुबलई — युआन वंश — चीन और मंगोलिया; हलाकू का उलूस — इलखानी राज्य — ईरान और मेसोपोटामिया।",
+      "answerEn": "Exam revision summary for 'Nomadic Empires' (Themes in World History): (1) Temujin: Birth name of Genghis Khan, born c. 1162 near the Onon River (2) Quriltai: Assembly of Mongol chieftains deciding succession, campaigns, and policy (3) Tumen: Largest Mongol military division comprising 10,000 cavalry soldiers (4) Noyan: Military commanders and nobles appointed across reshaped decimal brigades (5) Yam: Rapid horse-relay postal and intelligence system spanning the Mongol Empire (6) Qubcur Tax: Tenth-share livestock levy funding the imperial Yam courier system (7) Yasa: Legal code attributed to Genghis Khan preserving steppe customs and discipline (8) Pax Mongolica: Period of Eurasian trade safety and connectivity under Mongol rule. Key comparative table highlights: Jochi's Ulus — Golden Horde — Russian steppes; Chagatai's Ulus — Chagatai line — Central Asia & Transoxiana; Tolui / Kublai — Yuan Dynasty — China and Mongolia; Hulegu's Ulus — Ilkhanate — Iran and Mesopotamia."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'यायावर साम्राज्य' के संदर्भ में निम्न में से किसका अर्थ \"चंगेज़ ख़ान का मूल नाम, जिसका जन्म लगभग 1162 ई. में ओनोन नदी के पास हुआ\" है?",
+      "questionEn": "In the context of 'Nomadic Empires', which of the following matches \"Birth name of Genghis Khan, born c. 1162 near the Onon River\"?",
+      "optionsHi": [
+        "कुरिलताई",
+        "तेमुजिन",
+        "तुमन",
+        "नोयान"
+      ],
+      "optionsEn": [
+        "Quriltai",
+        "Temujin",
+        "Tumen",
+        "Noyan"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "तेमुजिन: चंगेज़ ख़ान का मूल नाम, जिसका जन्म लगभग 1162 ई. में ओनोन नदी के पास हुआ।",
+      "explanationEn": "Temujin: Birth name of Genghis Khan, born c. 1162 near the Onon River."
+    },
+    {
+      "id": 2,
+      "questionHi": "'यायावर साम्राज्य' के संदर्भ में निम्न में से किसका अर्थ \"मंगोल सरदारों की सभा जहाँ महत्वपूर्ण राजनीतिक व सैन्य निर्णय लिए जाते थे\" है?",
+      "questionEn": "In the context of 'Nomadic Empires', which of the following matches \"Assembly of Mongol chieftains deciding succession, campaigns, and policy\"?",
+      "optionsHi": [
+        "तुमन",
+        "नोयान",
+        "कुरिलताई",
+        "यम (Yam)"
+      ],
+      "optionsEn": [
+        "Tumen",
+        "Noyan",
+        "Quriltai",
+        "Yam"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "कुरिलताई: मंगोल सरदारों की सभा जहाँ महत्वपूर्ण राजनीतिक व सैन्य निर्णय लिए जाते थे।",
+      "explanationEn": "Quriltai: Assembly of Mongol chieftains deciding succession, campaigns, and policy."
+    },
+    {
+      "id": 3,
+      "questionHi": "'यायावर साम्राज्य' के संदर्भ में निम्न में से किसका अर्थ \"मंगोल सेना की 10,000 सैनिकों वाली सबसे बड़ी सैन्य टुकड़ी\" है?",
+      "questionEn": "In the context of 'Nomadic Empires', which of the following matches \"Largest Mongol military division comprising 10,000 cavalry soldiers\"?",
+      "optionsHi": [
+        "नोयान",
+        "यम (Yam)",
+        "कुबकर कर",
+        "तुमन"
+      ],
+      "optionsEn": [
+        "Noyan",
+        "Yam",
+        "Qubcur Tax",
+        "Tumen"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "तुमन: मंगोल सेना की 10,000 सैनिकों वाली सबसे बड़ी सैन्य टुकड़ी।",
+      "explanationEn": "Tumen: Largest Mongol military division comprising 10,000 cavalry soldiers."
+    },
+    {
+      "id": 4,
+      "questionHi": "'यायावर साम्राज्य' के संदर्भ में निम्न में से किसका अर्थ \"मंगोल सेनापति और अभिजात वर्ग के अधिकारी जिन्हें कबीलाई व्यवस्था तोड़कर नियुक्त किया गया\" है?",
+      "questionEn": "In the context of 'Nomadic Empires', which of the following matches \"Military commanders and nobles appointed across reshaped decimal brigades\"?",
+      "optionsHi": [
+        "नोयान",
+        "यम (Yam)",
+        "कुबकर कर",
+        "यास (Yasa)"
+      ],
+      "optionsEn": [
+        "Noyan",
+        "Yam",
+        "Qubcur Tax",
+        "Yasa"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "नोयान: मंगोल सेनापति और अभिजात वर्ग के अधिकारी जिन्हें कबीलाई व्यवस्था तोड़कर नियुक्त किया गया।",
+      "explanationEn": "Noyan: Military commanders and nobles appointed across reshaped decimal brigades."
+    },
+    {
+      "id": 5,
+      "questionHi": "'यायावर साम्राज्य' के संदर्भ में निम्न में से किसका अर्थ \"मंगोल साम्राज्य में तीव्र संदेशवाहक हरकारा डाक प्रणाली\" है?",
+      "questionEn": "In the context of 'Nomadic Empires', which of the following matches \"Rapid horse-relay postal and intelligence system spanning the Mongol Empire\"?",
+      "optionsHi": [
+        "कुबकर कर",
+        "यम (Yam)",
+        "यास (Yasa)",
+        "पैक्स मोंगोलिका"
+      ],
+      "optionsEn": [
+        "Qubcur Tax",
+        "Yam",
+        "Yasa",
+        "Pax Mongolica"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "यम (Yam): मंगोल साम्राज्य में तीव्र संदेशवाहक हरकारा डाक प्रणाली।",
+      "explanationEn": "Yam: Rapid horse-relay postal and intelligence system spanning the Mongol Empire."
+    },
+    {
+      "id": 6,
+      "questionHi": "'यायावर साम्राज्य' के संदर्भ में निम्न में से किसका अर्थ \"हरकारा पद्धति के संचालन के लिए यायावरों से अपने पशुओं का दसवाँ हिस्सा लिया जाने वाला कर\" है?",
+      "questionEn": "In the context of 'Nomadic Empires', which of the following matches \"Tenth-share livestock levy funding the imperial Yam courier system\"?",
+      "optionsHi": [
+        "यास (Yasa)",
+        "पैक्स मोंगोलिका",
+        "कुबकर कर",
+        "तेमुजिन"
+      ],
+      "optionsEn": [
+        "Yasa",
+        "Pax Mongolica",
+        "Qubcur Tax",
+        "Temujin"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "कुबकर कर: हरकारा पद्धति के संचालन के लिए यायावरों से अपने पशुओं का दसवाँ हिस्सा लिया जाने वाला कर।",
+      "explanationEn": "Qubcur Tax: Tenth-share livestock levy funding the imperial Yam courier system."
+    },
+    {
+      "id": 7,
+      "questionHi": "'यायावर साम्राज्य' के संदर्भ में निम्न में से किसका अर्थ \"चंगेज़ ख़ान द्वारा जारी कानून संहिता जो परंपराओं और अनुशासन पर आधारित थी\" है?",
+      "questionEn": "In the context of 'Nomadic Empires', which of the following matches \"Legal code attributed to Genghis Khan preserving steppe customs and discipline\"?",
+      "optionsHi": [
+        "पैक्स मोंगोलिका",
+        "तेमुजिन",
+        "कुरिलताई",
+        "यास (Yasa)"
+      ],
+      "optionsEn": [
+        "Pax Mongolica",
+        "Temujin",
+        "Quriltai",
+        "Yasa"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "यास (Yasa): चंगेज़ ख़ान द्वारा जारी कानून संहिता जो परंपराओं और अनुशासन पर आधारित थी।",
+      "explanationEn": "Yasa: Legal code attributed to Genghis Khan preserving steppe customs and discipline."
+    },
+    {
+      "id": 8,
+      "questionHi": "'यायावर साम्राज्य' के संदर्भ में निम्न में से किसका अर्थ \"मंगोल शासन के अधीन रेशम मार्ग पर व्यापार और सांस्कृतिक आदान-प्रदान की शांति अवधि\" है?",
+      "questionEn": "In the context of 'Nomadic Empires', which of the following matches \"Period of Eurasian trade safety and connectivity under Mongol rule\"?",
+      "optionsHi": [
+        "पैक्स मोंगोलिका",
+        "तेमुजिन",
+        "कुरिलताई",
+        "तुमन"
+      ],
+      "optionsEn": [
+        "Pax Mongolica",
+        "Temujin",
+        "Quriltai",
+        "Tumen"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "पैक्स मोंगोलिका: मंगोल शासन के अधीन रेशम मार्ग पर व्यापार और सांस्कृतिक आदान-प्रदान की शांति अवधि।",
+      "explanationEn": "Pax Mongolica: Period of Eurasian trade safety and connectivity under Mongol rule."
+    },
+    {
+      "id": 9,
+      "questionHi": "'तेमुजिन' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Temujin'?",
+      "optionsHi": [
+        "मंगोल सरदारों की सभा जहाँ महत्वपूर्ण राजनीतिक व सैन्य निर्णय लिए जाते थे",
+        "चंगेज़ ख़ान का मूल नाम, जिसका जन्म लगभग 1162 ई. में ओनोन नदी के पास हुआ",
+        "मंगोल सेना की 10,000 सैनिकों वाली सबसे बड़ी सैन्य टुकड़ी",
+        "मंगोल सेनापति और अभिजात वर्ग के अधिकारी जिन्हें कबीलाई व्यवस्था तोड़कर नियुक्त किया गया"
+      ],
+      "optionsEn": [
+        "Assembly of Mongol chieftains deciding succession, campaigns, and policy",
+        "Birth name of Genghis Khan, born c. 1162 near the Onon River",
+        "Largest Mongol military division comprising 10,000 cavalry soldiers",
+        "Military commanders and nobles appointed across reshaped decimal brigades"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर है: चंगेज़ ख़ान का मूल नाम, जिसका जन्म लगभग 1162 ई. में ओनोन नदी के पास हुआ।",
+      "explanationEn": "Correct answer: Birth name of Genghis Khan, born c. 1162 near the Onon River."
+    },
+    {
+      "id": 10,
+      "questionHi": "'कुरिलताई' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Quriltai'?",
+      "optionsHi": [
+        "मंगोल सेना की 10,000 सैनिकों वाली सबसे बड़ी सैन्य टुकड़ी",
+        "मंगोल सेनापति और अभिजात वर्ग के अधिकारी जिन्हें कबीलाई व्यवस्था तोड़कर नियुक्त किया गया",
+        "मंगोल सरदारों की सभा जहाँ महत्वपूर्ण राजनीतिक व सैन्य निर्णय लिए जाते थे",
+        "मंगोल साम्राज्य में तीव्र संदेशवाहक हरकारा डाक प्रणाली"
+      ],
+      "optionsEn": [
+        "Largest Mongol military division comprising 10,000 cavalry soldiers",
+        "Military commanders and nobles appointed across reshaped decimal brigades",
+        "Assembly of Mongol chieftains deciding succession, campaigns, and policy",
+        "Rapid horse-relay postal and intelligence system spanning the Mongol Empire"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर है: मंगोल सरदारों की सभा जहाँ महत्वपूर्ण राजनीतिक व सैन्य निर्णय लिए जाते थे।",
+      "explanationEn": "Correct answer: Assembly of Mongol chieftains deciding succession, campaigns, and policy."
+    },
+    {
+      "id": 11,
+      "questionHi": "'तुमन' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Tumen'?",
+      "optionsHi": [
+        "मंगोल सेनापति और अभिजात वर्ग के अधिकारी जिन्हें कबीलाई व्यवस्था तोड़कर नियुक्त किया गया",
+        "मंगोल साम्राज्य में तीव्र संदेशवाहक हरकारा डाक प्रणाली",
+        "हरकारा पद्धति के संचालन के लिए यायावरों से अपने पशुओं का दसवाँ हिस्सा लिया जाने वाला कर",
+        "मंगोल सेना की 10,000 सैनिकों वाली सबसे बड़ी सैन्य टुकड़ी"
+      ],
+      "optionsEn": [
+        "Military commanders and nobles appointed across reshaped decimal brigades",
+        "Rapid horse-relay postal and intelligence system spanning the Mongol Empire",
+        "Tenth-share livestock levy funding the imperial Yam courier system",
+        "Largest Mongol military division comprising 10,000 cavalry soldiers"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: मंगोल सेना की 10,000 सैनिकों वाली सबसे बड़ी सैन्य टुकड़ी।",
+      "explanationEn": "Correct answer: Largest Mongol military division comprising 10,000 cavalry soldiers."
+    },
+    {
+      "id": 12,
+      "questionHi": "'नोयान' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Noyan'?",
+      "optionsHi": [
+        "मंगोल सेनापति और अभिजात वर्ग के अधिकारी जिन्हें कबीलाई व्यवस्था तोड़कर नियुक्त किया गया",
+        "मंगोल साम्राज्य में तीव्र संदेशवाहक हरकारा डाक प्रणाली",
+        "हरकारा पद्धति के संचालन के लिए यायावरों से अपने पशुओं का दसवाँ हिस्सा लिया जाने वाला कर",
+        "चंगेज़ ख़ान द्वारा जारी कानून संहिता जो परंपराओं और अनुशासन पर आधारित थी"
+      ],
+      "optionsEn": [
+        "Military commanders and nobles appointed across reshaped decimal brigades",
+        "Rapid horse-relay postal and intelligence system spanning the Mongol Empire",
+        "Tenth-share livestock levy funding the imperial Yam courier system",
+        "Legal code attributed to Genghis Khan preserving steppe customs and discipline"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: मंगोल सेनापति और अभिजात वर्ग के अधिकारी जिन्हें कबीलाई व्यवस्था तोड़कर नियुक्त किया गया।",
+      "explanationEn": "Correct answer: Military commanders and nobles appointed across reshaped decimal brigades."
+    },
+    {
+      "id": 13,
+      "questionHi": "'यम (Yam)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Yam'?",
+      "optionsHi": [
+        "हरकारा पद्धति के संचालन के लिए यायावरों से अपने पशुओं का दसवाँ हिस्सा लिया जाने वाला कर",
+        "मंगोल साम्राज्य में तीव्र संदेशवाहक हरकारा डाक प्रणाली",
+        "चंगेज़ ख़ान द्वारा जारी कानून संहिता जो परंपराओं और अनुशासन पर आधारित थी",
+        "मंगोल शासन के अधीन रेशम मार्ग पर व्यापार और सांस्कृतिक आदान-प्रदान की शांति अवधि"
+      ],
+      "optionsEn": [
+        "Tenth-share livestock levy funding the imperial Yam courier system",
+        "Rapid horse-relay postal and intelligence system spanning the Mongol Empire",
+        "Legal code attributed to Genghis Khan preserving steppe customs and discipline",
+        "Period of Eurasian trade safety and connectivity under Mongol rule"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर है: मंगोल साम्राज्य में तीव्र संदेशवाहक हरकारा डाक प्रणाली।",
+      "explanationEn": "Correct answer: Rapid horse-relay postal and intelligence system spanning the Mongol Empire."
+    },
+    {
+      "id": 14,
+      "questionHi": "'कुबकर कर' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Qubcur Tax'?",
+      "optionsHi": [
+        "चंगेज़ ख़ान द्वारा जारी कानून संहिता जो परंपराओं और अनुशासन पर आधारित थी",
+        "मंगोल शासन के अधीन रेशम मार्ग पर व्यापार और सांस्कृतिक आदान-प्रदान की शांति अवधि",
+        "हरकारा पद्धति के संचालन के लिए यायावरों से अपने पशुओं का दसवाँ हिस्सा लिया जाने वाला कर",
+        "चंगेज़ ख़ान का मूल नाम, जिसका जन्म लगभग 1162 ई. में ओनोन नदी के पास हुआ"
+      ],
+      "optionsEn": [
+        "Legal code attributed to Genghis Khan preserving steppe customs and discipline",
+        "Period of Eurasian trade safety and connectivity under Mongol rule",
+        "Tenth-share livestock levy funding the imperial Yam courier system",
+        "Birth name of Genghis Khan, born c. 1162 near the Onon River"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर है: हरकारा पद्धति के संचालन के लिए यायावरों से अपने पशुओं का दसवाँ हिस्सा लिया जाने वाला कर।",
+      "explanationEn": "Correct answer: Tenth-share livestock levy funding the imperial Yam courier system."
+    },
+    {
+      "id": 15,
+      "questionHi": "'यास (Yasa)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Yasa'?",
+      "optionsHi": [
+        "मंगोल शासन के अधीन रेशम मार्ग पर व्यापार और सांस्कृतिक आदान-प्रदान की शांति अवधि",
+        "चंगेज़ ख़ान का मूल नाम, जिसका जन्म लगभग 1162 ई. में ओनोन नदी के पास हुआ",
+        "मंगोल सरदारों की सभा जहाँ महत्वपूर्ण राजनीतिक व सैन्य निर्णय लिए जाते थे",
+        "चंगेज़ ख़ान द्वारा जारी कानून संहिता जो परंपराओं और अनुशासन पर आधारित थी"
+      ],
+      "optionsEn": [
+        "Period of Eurasian trade safety and connectivity under Mongol rule",
+        "Birth name of Genghis Khan, born c. 1162 near the Onon River",
+        "Assembly of Mongol chieftains deciding succession, campaigns, and policy",
+        "Legal code attributed to Genghis Khan preserving steppe customs and discipline"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: चंगेज़ ख़ान द्वारा जारी कानून संहिता जो परंपराओं और अनुशासन पर आधारित थी।",
+      "explanationEn": "Correct answer: Legal code attributed to Genghis Khan preserving steppe customs and discipline."
+    }
+  ]
+}

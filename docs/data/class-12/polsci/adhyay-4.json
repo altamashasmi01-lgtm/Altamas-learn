@@ -1,0 +1,592 @@
+{
+  "classNumber": 12,
+  "subjectKey": "polsci",
+  "adhyayNumber": 4,
+  "labelHi": "अध्याय 4",
+  "labelEn": "Chapter 4",
+  "bookHi": "समकालीन विश्व राजनीति",
+  "bookEn": "Contemporary World Politics",
+  "sectionHi": "विश्व राजनीति खंड",
+  "sectionEn": "World Politics",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "समकालीन विश्व में सुरक्षा",
+  "titleEn": "Security in the Contemporary World",
+  "subtitleHi": "पारंपरिक व अपारंपरिक सुरक्षा, आतंकवाद, जलवायु संकट और मानव सुरक्षा",
+  "subtitleEn": "Traditional vs non-traditional security and human safety",
+  "summaryHi": "आधुनिक सुरक्षा केवल युद्ध व सीमाओं तक सीमित नहीं, बल्कि आतंकवाद, महामारी, गरीबी, प्रवासन और जलवायु परिवर्तन जैसी अपारंपरिक चुनौतियों से मानव जीवन की रक्षा भी है। 'समकालीन विश्व राजनीति' पुस्तक के अंतर्गत 'समकालीन विश्व में सुरक्षा' अध्याय संवैधानिक मूल्यों, संस्थागत संतुलन और लोकतांत्रिक व्यवहार की गहन समझ देता है। इसमें पारंपरिक सुरक्षा, अपारंपरिक सुरक्षा, शक्ति संतुलन व निरस्त्रीकरण जैसे महत्वपूर्ण सिद्धांत शामिल हैं।",
+  "summaryEn": "Modern security extends past military defence to non-traditional threats like terrorism, pandemics, climate change, poverty, and human rights. In 'Contemporary World Politics', 'Security in the Contemporary World' builds deep conceptual clarity on constitutional values, institutional balance, and democratic practice across Traditional Security, Non-Traditional, Balance of Power, and Disarmament.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "पारंपरिक सुरक्षा",
+      "termEn": "Traditional Security",
+      "meaningHi": "सैन्य खतरों से राष्ट्रीय संप्रभुता, एकता और सीमा की रक्षा",
+      "meaningEn": "Defence of territory and sovereignty against force"
+    },
+    {
+      "termHi": "अपारंपरिक सुरक्षा",
+      "termEn": "Non-Traditional",
+      "meaningHi": "भूख, रोग, आतंकवाद, आपदा और जलवायु संकट से रक्षा",
+      "meaningEn": "Broad protection encompassing ecology and human welfare"
+    },
+    {
+      "termHi": "शक्ति संतुलन",
+      "termEn": "Balance of Power",
+      "meaningHi": "आक्रमण रोकने हेतु पड़ोसी शक्तियों के बराबर सामर्थ्य रखना",
+      "meaningEn": "Preventing domination through aligned capability"
+    },
+    {
+      "termHi": "निरस्त्रीकरण",
+      "termEn": "Disarmament",
+      "meaningHi": "NPT, CWC व BWC संधियों द्वारा घातक हथियारों पर नियंत्रण",
+      "meaningEn": "Treaties curbing nuclear, chemical & biological arms"
+    },
+    {
+      "termHi": "मानव सुरक्षा",
+      "termEn": "Human Security",
+      "meaningHi": "राज्य से अधिक सामान्य नागरिक के जीवन व गरिमा को केंद्र बनाना",
+      "meaningEn": "Prioritising individual well-being over state arms"
+    },
+    {
+      "termHi": "सहकारी सुरक्षा",
+      "termEn": "Cooperative Security",
+      "meaningHi": "महामारी व आतंकवाद से निपटने हेतु वैश्विक साझेदारी",
+      "meaningEn": "Collective international problem-solving"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. सैद्धांतिक आधार एवं संवैधानिक संदर्भ",
+      "headingEn": "1. Theoretical Foundation & Constitutional Context",
+      "pointsHi": [
+        "आधुनिक सुरक्षा केवल युद्ध व सीमाओं तक सीमित नहीं, बल्कि आतंकवाद, महामारी, गरीबी, प्रवासन और जलवायु परिवर्तन जैसी अपारंपरिक चुनौतियों से मानव जीवन की रक्षा भी है। 'समकालीन विश्व राजनीति' पुस्तक के अंतर्गत 'समकालीन विश्व में सुरक्षा' अध्याय संवैधानिक मूल्यों, संस्थागत संतुलन और लोकतांत्रिक व्यवहार की गहन समझ देता है। इसमें पारंपरिक सुरक्षा, अपारंपरिक सुरक्षा, शक्ति संतुलन व निरस्त्रीकरण जैसे महत्वपूर्ण सिद्धांत शामिल हैं।",
+        "यह अध्याय 'समकालीन विश्व राजनीति' के अंतर्गत नागरिक अधिकारों, शासन प्रणाली और राजनीतिक प्रक्रियाओं को स्पष्ट करता है।",
+        "मूल संकल्पना: पारंपरिक सुरक्षा — सैन्य खतरों से राष्ट्रीय संप्रभुता, एकता और सीमा की रक्षा।",
+        "सहयोगी सिद्धांत: अपारंपरिक सुरक्षा — भूख, रोग, आतंकवाद, आपदा और जलवायु संकट से रक्षा।"
+      ],
+      "pointsEn": [
+        "Modern security extends past military defence to non-traditional threats like terrorism, pandemics, climate change, poverty, and human rights. In 'Contemporary World Politics', 'Security in the Contemporary World' builds deep conceptual clarity on constitutional values, institutional balance, and democratic practice across Traditional Security, Non-Traditional, Balance of Power, and Disarmament.",
+        "Within 'Contemporary World Politics', this chapter examines how institutions, citizen rights, and political principles operate in practice.",
+        "Core pillar: Traditional Security — Defence of territory and sovereignty against force.",
+        "Supporting concept: Non-Traditional — Broad protection encompassing ecology and human welfare."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख प्रावधान, प्रक्रियाएँ एवं संस्थागत भूमिका",
+      "headingEn": "2. Key Provisions, Mechanisms & Institutional Roles",
+      "pointsHi": [
+        "शक्ति संतुलन: आक्रमण रोकने हेतु पड़ोसी शक्तियों के बराबर सामर्थ्य रखना — यह व्यवस्था के संतुलन को बनाए रखता है।",
+        "निरस्त्रीकरण: NPT, CWC व BWC संधियों द्वारा घातक हथियारों पर नियंत्रण — इसके द्वारा नीति-निर्माण और जनहित को दिशा मिलती है।",
+        "मानव सुरक्षा: राज्य से अधिक सामान्य नागरिक के जीवन व गरिमा को केंद्र बनाना — व्यावहारिक राजनीति में इसकी निर्णायक भूमिका रही है।",
+        "सहकारी सुरक्षा: महामारी व आतंकवाद से निपटने हेतु वैश्विक साझेदारी — आधुनिक लोकतंत्र में इसका महत्व निरंतर बढ़ा है।"
+      ],
+      "pointsEn": [
+        "Balance of Power: Preventing domination through aligned capability — preserves balance and accountability.",
+        "Disarmament: Treaties curbing nuclear, chemical & biological arms — guides policy outcomes and public welfare.",
+        "Human Security: Prioritising individual well-being over state arms — plays a decisive role in real-world politics.",
+        "Cooperative Security: Collective international problem-solving — holds growing significance in contemporary democracy."
+      ]
+    },
+    {
+      "headingHi": "3. समकालीन चुनौतियाँ, वाद-विवाद एवं लोकतांत्रिक प्रभाव",
+      "headingEn": "3. Challenges, Debates & Democratic Significance",
+      "pointsHi": [
+        "सत्ता और उत्तरदायित्व के बीच संतुलन: 'समकालीन विश्व में सुरक्षा' यह दर्शाता है कि संस्थाओं की स्वतंत्रता के साथ जन-जवाबदेही आवश्यक है।",
+        "असमानता एवं समावेशन: हाशिये के वर्गों को समान अवसर, प्रतिनिधित्व और न्याय सुनिश्चित करना प्रमुख संवैधानिक लक्ष्य है।",
+        "वैश्विक/राष्ट्रीय संदर्भ: पारंपरिक सुरक्षा — सैन्य खतरों से राष्ट्रीय संप्रभुता, एकता और सीमा की रक्षा; अपारंपरिक सुरक्षा — भूख, रोग, आतंकवाद, आपदा और जलवायु संकट से रक्षा; शक्ति संतुलन — आक्रमण रोकने हेतु पड़ोसी शक्तियों के बराबर सामर्थ्य रखना; निरस्त्रीकरण — NPT, CWC व BWC संधियों द्वारा घातक हथियारों पर नियंत्रण",
+        "नागरिक भागीदारी: जागरूक मतदाता, स्वतंत्र मीडिया और न्यायपालिका लोकतांत्रिक व्यवस्था को सशक्त बनाते हैं।"
+      ],
+      "pointsEn": [
+        "Balancing authority and accountability: 'Security in the Contemporary World' highlights why independent institutions must remain answerable to citizens.",
+        "Inclusion and equity: Ensuring fair representation, rights, and opportunity for marginalised groups remains vital.",
+        "Key data highlights: Traditional Security — Defence of territory and sovereignty against force; Non-Traditional — Broad protection encompassing ecology and human welfare; Balance of Power — Preventing domination through aligned capability; Disarmament — Treaties curbing nuclear, chemical & biological arms",
+        "Civic engagement: Informed citizens, free press, and an impartial judiciary keep democracy vibrant."
+      ]
+    },
+    {
+      "headingHi": "4. प्रमुख अवधारणाएँ एवं शब्दावली सार",
+      "headingEn": "4. Core Concepts & Terminology Digest",
+      "pointsHi": [
+        "पारंपरिक सुरक्षा — सैन्य खतरों से राष्ट्रीय संप्रभुता, एकता और सीमा की रक्षा।",
+        "अपारंपरिक सुरक्षा — भूख, रोग, आतंकवाद, आपदा और जलवायु संकट से रक्षा।",
+        "शक्ति संतुलन — आक्रमण रोकने हेतु पड़ोसी शक्तियों के बराबर सामर्थ्य रखना।",
+        "निरस्त्रीकरण — NPT, CWC व BWC संधियों द्वारा घातक हथियारों पर नियंत्रण।",
+        "मानव सुरक्षा — राज्य से अधिक सामान्य नागरिक के जीवन व गरिमा को केंद्र बनाना।",
+        "सहकारी सुरक्षा — महामारी व आतंकवाद से निपटने हेतु वैश्विक साझेदारी।"
+      ],
+      "pointsEn": [
+        "Traditional Security — Defence of territory and sovereignty against force.",
+        "Non-Traditional — Broad protection encompassing ecology and human welfare.",
+        "Balance of Power — Preventing domination through aligned capability.",
+        "Disarmament — Treaties curbing nuclear, chemical & biological arms.",
+        "Human Security — Prioritising individual well-being over state arms.",
+        "Cooperative Security — Collective international problem-solving."
+      ]
+    },
+    {
+      "headingHi": "5. बोर्ड परीक्षा विशेष बिंदु एवं उत्तर-लेखन युक्तियाँ",
+      "headingEn": "5. Board Exam High-Yield Takeaways & Strategy",
+      "pointsHi": [
+        "उत्तर में संबंधित संवैधानिक अनुच्छेद, संशोधन वर्ष, संधि अथवा राजनीतिक विचारक का नाम अवश्य लिखें।",
+        "तुलनात्मक प्रश्नों (जैसे दो मॉडलों या व्यवस्थाओं के अंतर) को दो स्तंभों या स्पष्ट बिंदुओं में प्रस्तुत करें।",
+        "कार्टून एवं गद्यांश आधारित प्रश्नों में 'पारंपरिक सुरक्षा' और 'शक्ति संतुलन' के मूल तर्क पर ध्यान दें।",
+        "निष्कर्ष में हमेशा संवैधानिक मूल्यों—स्वतंत्रता, समानता, न्याय व बंधुत्व—से संतुलित समापन करें।"
+      ],
+      "pointsEn": [
+        "Quote exact constitutional articles, amendment years, treaties, or theorists wherever relevant.",
+        "Present comparative questions clearly using parallel points or structured contrasts.",
+        "For cartoon/passage questions, focus on the core logic of Traditional Security and Balance of Power.",
+        "Conclude 5-mark answers by tying back to liberty, equality, justice, and democratic accountability."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "अध्याय 4: महत्वपूर्ण तथ्य एवं घटनाक्रम",
+      "titleEn": "Chapter 4: Key Facts Table",
+      "headersHi": [
+        "विषय / घटना",
+        "महत्वपूर्ण विवरण"
+      ],
+      "headersEn": [
+        "Event / Concept",
+        "Significance"
+      ],
+      "rowsHi": [
+        [
+          "पारंपरिक सुरक्षा",
+          "सैन्य खतरों से राष्ट्रीय संप्रभुता, एकता और सीमा की रक्षा"
+        ],
+        [
+          "अपारंपरिक सुरक्षा",
+          "भूख, रोग, आतंकवाद, आपदा और जलवायु संकट से रक्षा"
+        ],
+        [
+          "शक्ति संतुलन",
+          "आक्रमण रोकने हेतु पड़ोसी शक्तियों के बराबर सामर्थ्य रखना"
+        ],
+        [
+          "निरस्त्रीकरण",
+          "NPT, CWC व BWC संधियों द्वारा घातक हथियारों पर नियंत्रण"
+        ],
+        [
+          "मानव सुरक्षा",
+          "राज्य से अधिक सामान्य नागरिक के जीवन व गरिमा को केंद्र बनाना"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Traditional Security",
+          "Defence of territory and sovereignty against force"
+        ],
+        [
+          "Non-Traditional",
+          "Broad protection encompassing ecology and human welfare"
+        ],
+        [
+          "Balance of Power",
+          "Preventing domination through aligned capability"
+        ],
+        [
+          "Disarmament",
+          "Treaties curbing nuclear, chemical & biological arms"
+        ],
+        [
+          "Human Security",
+          "Prioritising individual well-being over state arms"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'पारंपरिक सुरक्षा' का क्या अर्थ या ऐतिहासिक/विषयगत महत्व है?",
+      "questionEn": "Define 'Traditional Security' in the context of 'Security in the Contemporary World'.",
+      "answerHi": "पारंपरिक सुरक्षा: सैन्य खतरों से राष्ट्रीय संप्रभुता, एकता और सीमा की रक्षा।",
+      "answerEn": "Traditional Security: Defence of territory and sovereignty against force."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'समकालीन विश्व में सुरक्षा' अध्याय में 'अपारंपरिक सुरक्षा' से क्या तात्पर्य है?",
+      "questionEn": "What does 'Non-Traditional' refer to in 'Security in the Contemporary World'?",
+      "answerHi": "भूख, रोग, आतंकवाद, आपदा और जलवायु संकट से रक्षा।",
+      "answerEn": "Broad protection encompassing ecology and human welfare."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'शक्ति संतुलन' की मुख्य विशेषता एक वाक्य में लिखिए।",
+      "questionEn": "State the key point about 'Balance of Power' in one sentence.",
+      "answerHi": "आक्रमण रोकने हेतु पड़ोसी शक्तियों के बराबर सामर्थ्य रखना।",
+      "answerEn": "Preventing domination through aligned capability."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'समकालीन विश्व में सुरक्षा' में 'निरस्त्रीकरण' किससे संबंधित है?",
+      "questionEn": "What is 'Disarmament' associated with in 'Security in the Contemporary World'?",
+      "answerHi": "निरस्त्रीकरण: NPT, CWC व BWC संधियों द्वारा घातक हथियारों पर नियंत्रण।",
+      "answerEn": "Disarmament: Treaties curbing nuclear, chemical & biological arms."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'समकालीन विश्व में सुरक्षा' में 'पारंपरिक सुरक्षा' और 'अपारंपरिक सुरक्षा' के अंतर्संबंध की व्याख्या कीजिए।",
+      "questionEn": "Explain the relationship between 'Traditional Security' and 'Non-Traditional' in 'Security in the Contemporary World'.",
+      "answerHi": "(1) पारंपरिक सुरक्षा: सैन्य खतरों से राष्ट्रीय संप्रभुता, एकता और सीमा की रक्षा। (2) अपारंपरिक सुरक्षा: भूख, रोग, आतंकवाद, आपदा और जलवायु संकट से रक्षा। (3) ये दोनों मिलकर 'समकालीन विश्व में सुरक्षा' की मूल विषय-वस्तु और व्यावहारिक महत्व को स्पष्ट करते हैं।",
+      "answerEn": "(1) Traditional Security: Defence of territory and sovereignty against force. (2) Non-Traditional: Broad protection encompassing ecology and human welfare. (3) Together they establish the core framework and practical insight of 'Security in the Contemporary World'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'शक्ति संतुलन' तथा 'निरस्त्रीकरण' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Balance of Power' and 'Disarmament'.",
+      "answerHi": "(1) शक्ति संतुलन के अंतर्गत आक्रमण रोकने हेतु पड़ोसी शक्तियों के बराबर सामर्थ्य रखना। (2) निरस्त्रीकरण से स्पष्ट होता है कि NPT, CWC व BWC संधियों द्वारा घातक हथियारों पर नियंत्रण। (3) 'समकालीन विश्व में सुरक्षा' में यह दोनों तत्व प्रणाली/भाव को सुदृढ़ आधार प्रदान करते हैं।",
+      "answerEn": "(1) Balance of Power highlights that Preventing domination through aligned capability. (2) Disarmament demonstrates Treaties curbing nuclear, chemical & biological arms. (3) Both factors shape the central structure of 'Security in the Contemporary World'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'समकालीन विश्व में सुरक्षा' के अध्ययन में 'मानव सुरक्षा' और 'सहकारी सुरक्षा' की भूमिका स्पष्ट कीजिए।",
+      "questionEn": "Clarify the role of 'Human Security' and 'Cooperative Security' in 'Security in the Contemporary World'.",
+      "answerHi": "(1) मानव सुरक्षा: राज्य से अधिक सामान्य नागरिक के जीवन व गरिमा को केंद्र बनाना। (2) सहकारी सुरक्षा: महामारी व आतंकवाद से निपटने हेतु वैश्विक साझेदारी। (3) इन दोनों तत्वों का अध्ययन 'समकालीन विश्व में सुरक्षा' के समग्र विश्लेषण के लिए अनिवार्य है।",
+      "answerEn": "(1) Human Security: Prioritising individual well-being over state arms. (2) Cooperative Security: Collective international problem-solving. (3) Understanding both is crucial for evaluating 'Security in the Contemporary World' completely."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'समकालीन विश्व में सुरक्षा' में वर्णित तुलनात्मक तथ्यों/सारणी से तीन प्रमुख निष्कर्ष निकालिए।",
+      "questionEn": "Draw three key conclusions from the comparative facts in 'Security in the Contemporary World'.",
+      "answerHi": "प्रमुख तथ्य: पारंपरिक सुरक्षा — सैन्य खतरों से राष्ट्रीय संप्रभुता, एकता और सीमा की रक्षा; अपारंपरिक सुरक्षा — भूख, रोग, आतंकवाद, आपदा और जलवायु संकट से रक्षा; शक्ति संतुलन — आक्रमण रोकने हेतु पड़ोसी शक्तियों के बराबर सामर्थ्य रखना; निरस्त्रीकरण — NPT, CWC व BWC संधियों द्वारा घातक हथियारों पर नियंत्रण। इससे स्पष्ट होता है कि 'पारंपरिक सुरक्षा' से लेकर 'सहकारी सुरक्षा' तक प्रत्येक चरण का अपना विशिष्ट योगदान व महत्व रहा है।",
+      "answerEn": "Key facts: Traditional Security — Defence of territory and sovereignty against force; Non-Traditional — Broad protection encompassing ecology and human welfare; Balance of Power — Preventing domination through aligned capability; Disarmament — Treaties curbing nuclear, chemical & biological arms. These clearly show how developments from Traditional Security to Cooperative Security contributed distinctly to the topic."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'समकालीन विश्व में सुरक्षा' अध्याय के मूल सिद्धांत, प्रमुख घटनाओं/तथ्यों और केंद्रीय निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive account of the core themes, milestones, and conclusions of 'Security in the Contemporary World'.",
+      "answerHi": "आधुनिक सुरक्षा केवल युद्ध व सीमाओं तक सीमित नहीं, बल्कि आतंकवाद, महामारी, गरीबी, प्रवासन और जलवायु परिवर्तन जैसी अपारंपरिक चुनौतियों से मानव जीवन की रक्षा भी है। 'समकालीन विश्व राजनीति' पुस्तक के अंतर्गत 'समकालीन विश्व में सुरक्षा' अध्याय संवैधानिक मूल्यों, संस्थागत संतुलन और लोकतांत्रिक व्यवहार की गहन समझ देता है। इसमें पारंपरिक सुरक्षा, अपारंपरिक सुरक्षा, शक्ति संतुलन व निरस्त्रीकरण जैसे महत्वपूर्ण सिद्धांत शामिल हैं। मुख्य बिंदु: (1) पारंपरिक सुरक्षा: सैन्य खतरों से राष्ट्रीय संप्रभुता, एकता और सीमा की रक्षा (2) अपारंपरिक सुरक्षा: भूख, रोग, आतंकवाद, आपदा और जलवायु संकट से रक्षा (3) शक्ति संतुलन: आक्रमण रोकने हेतु पड़ोसी शक्तियों के बराबर सामर्थ्य रखना (4) निरस्त्रीकरण: NPT, CWC व BWC संधियों द्वारा घातक हथियारों पर नियंत्रण (5) मानव सुरक्षा: राज्य से अधिक सामान्य नागरिक के जीवन व गरिमा को केंद्र बनाना। निष्कर्षतः 'समकालीन विश्व में सुरक्षा' परीक्षा तथा व्यावहारिक समझ दोनों दृष्टियों से अत्यंत महत्वपूर्ण अध्याय है।",
+      "answerEn": "Modern security extends past military defence to non-traditional threats like terrorism, pandemics, climate change, poverty, and human rights. In 'Contemporary World Politics', 'Security in the Contemporary World' builds deep conceptual clarity on constitutional values, institutional balance, and democratic practice across Traditional Security, Non-Traditional, Balance of Power, and Disarmament. Core pillars: (1) Traditional Security: Defence of territory and sovereignty against force (2) Non-Traditional: Broad protection encompassing ecology and human welfare (3) Balance of Power: Preventing domination through aligned capability (4) Disarmament: Treaties curbing nuclear, chemical & biological arms (5) Human Security: Prioritising individual well-being over state arms. Overall, 'Security in the Contemporary World' provides essential conceptual mastery for both board exams and real-world understanding."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'समकालीन विश्व में सुरक्षा' में 'पारंपरिक सुरक्षा', 'शक्ति संतुलन' और 'मानव सुरक्षा' की भूमिका का समालोचनात्मक मूल्यांकन कीजिए।",
+      "questionEn": "Critically evaluate the roles of 'Traditional Security', 'Balance of Power', and 'Human Security' in 'Security in the Contemporary World'.",
+      "answerHi": "प्रतिपाद्य: आधुनिक सुरक्षा केवल युद्ध व सीमाओं तक सीमित नहीं, बल्कि आतंकवाद, महामारी, गरीबी, प्रवासन और जलवायु परिवर्तन जैसी अपारंपरिक चुनौतियों से मानव जीवन की रक्षा भी है। 'समकालीन विश्व राजनीति' पुस्तक के अंतर्गत 'समकालीन विश्व में सुरक्षा' अध्याय संवैधानिक मूल्यों, संस्थागत संतुलन और लोकतांत्रिक व्यवहार की गहन समझ देता है। इसमें पारंपरिक सुरक्षा, अपारंपरिक सुरक्षा, शक्ति संतुलन व निरस्त्रीकरण जैसे महत्वपूर्ण सिद्धांत शामिल हैं। प्रमुख पक्ष: (1) पारंपरिक सुरक्षा — सैन्य खतरों से राष्ट्रीय संप्रभुता, एकता और सीमा की रक्षा। (2) अपारंपरिक सुरक्षा — भूख, रोग, आतंकवाद, आपदा और जलवायु संकट से रक्षा। (3) निरस्त्रीकरण — NPT, CWC व BWC संधियों द्वारा घातक हथियारों पर नियंत्रण। (4) सहकारी सुरक्षा — महामारी व आतंकवाद से निपटने हेतु वैश्विक साझेदारी।",
+      "answerEn": "Core analysis: Modern security extends past military defence to non-traditional threats like terrorism, pandemics, climate change, poverty, and human rights. In 'Contemporary World Politics', 'Security in the Contemporary World' builds deep conceptual clarity on constitutional values, institutional balance, and democratic practice across Traditional Security, Non-Traditional, Balance of Power, and Disarmament. Key aspects: (1) Traditional Security — Defence of territory and sovereignty against force. (2) Non-Traditional — Broad protection encompassing ecology and human welfare. (3) Disarmament — Treaties curbing nuclear, chemical & biological arms. (4) Cooperative Security — Collective international problem-solving."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'समकालीन विश्व में सुरक्षा' के अंतर्गत आने वाली चुनौतियों, संस्थागत संतुलन और लोकतांत्रिक प्रासंगिकता पर चर्चा कीजिए।",
+      "questionEn": "Examine the key challenges, institutional balance, and democratic relevance of 'Security in the Contemporary World'.",
+      "answerHi": "(1) आधारभूत अवधारणा: पारंपरिक सुरक्षा (सैन्य खतरों से राष्ट्रीय संप्रभुता, एकता और सीमा की रक्षा) तथा अपारंपरिक सुरक्षा (भूख, रोग, आतंकवाद, आपदा और जलवायु संकट से रक्षा)। (2) कार्यप्रणाली व विस्तार: शक्ति संतुलन (आक्रमण रोकने हेतु पड़ोसी शक्तियों के बराबर सामर्थ्य रखना) एवं निरस्त्रीकरण (NPT, CWC व BWC संधियों द्वारा घातक हथियारों पर नियंत्रण)। (3) विशिष्ट तथ्य: पारंपरिक सुरक्षा — सैन्य खतरों से राष्ट्रीय संप्रभुता, एकता और सीमा की रक्षा; अपारंपरिक सुरक्षा — भूख, रोग, आतंकवाद, आपदा और जलवायु संकट से रक्षा; शक्ति संतुलन — आक्रमण रोकने हेतु पड़ोसी शक्तियों के बराबर सामर्थ्य रखना; निरस्त्रीकरण — NPT, CWC व BWC संधियों द्वारा घातक हथियारों पर नियंत्रण। (4) निष्कर्ष व प्रासंगिकता: सहकारी सुरक्षा — महामारी व आतंकवाद से निपटने हेतु वैश्विक साझेदारी आज भी विद्यार्थियों और समाज के लिए मार्गदर्शक है।",
+      "answerEn": "(1) Core foundation: Traditional Security (Defence of territory and sovereignty against force) and Non-Traditional (Broad protection encompassing ecology and human welfare). (2) Process and impact: Balance of Power (Preventing domination through aligned capability) along with Disarmament (Treaties curbing nuclear, chemical & biological arms). (3) Supporting evidence: Traditional Security — Defence of territory and sovereignty against force; Non-Traditional — Broad protection encompassing ecology and human welfare; Balance of Power — Preventing domination through aligned capability; Disarmament — Treaties curbing nuclear, chemical & biological arms. (4) Conclusion & relevance: Cooperative Security (Collective international problem-solving) remains vital in modern study and practice."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'समकालीन विश्व में सुरक्षा' अध्याय के सभी प्रमुख बिंदुओं को परीक्षा-उपयोगी सारांश के रूप में व्यवस्थित कीजिए।",
+      "questionEn": "Organise all key concepts of 'Security in the Contemporary World' into a structured board-exam summary.",
+      "answerHi": "अध्याय 'समकालीन विश्व में सुरक्षा' (समकालीन विश्व राजनीति) का त्वरित परीक्षा सार: (1) पारंपरिक सुरक्षा: सैन्य खतरों से राष्ट्रीय संप्रभुता, एकता और सीमा की रक्षा (2) अपारंपरिक सुरक्षा: भूख, रोग, आतंकवाद, आपदा और जलवायु संकट से रक्षा (3) शक्ति संतुलन: आक्रमण रोकने हेतु पड़ोसी शक्तियों के बराबर सामर्थ्य रखना (4) निरस्त्रीकरण: NPT, CWC व BWC संधियों द्वारा घातक हथियारों पर नियंत्रण (5) मानव सुरक्षा: राज्य से अधिक सामान्य नागरिक के जीवन व गरिमा को केंद्र बनाना (6) सहकारी सुरक्षा: महामारी व आतंकवाद से निपटने हेतु वैश्विक साझेदारी। मुख्य तुलनात्मक बिंदु: पारंपरिक सुरक्षा — सैन्य खतरों से राष्ट्रीय संप्रभुता, एकता और सीमा की रक्षा; अपारंपरिक सुरक्षा — भूख, रोग, आतंकवाद, आपदा और जलवायु संकट से रक्षा; शक्ति संतुलन — आक्रमण रोकने हेतु पड़ोसी शक्तियों के बराबर सामर्थ्य रखना; निरस्त्रीकरण — NPT, CWC व BWC संधियों द्वारा घातक हथियारों पर नियंत्रण।",
+      "answerEn": "Exam revision summary for 'Security in the Contemporary World' (Contemporary World Politics): (1) Traditional Security: Defence of territory and sovereignty against force (2) Non-Traditional: Broad protection encompassing ecology and human welfare (3) Balance of Power: Preventing domination through aligned capability (4) Disarmament: Treaties curbing nuclear, chemical & biological arms (5) Human Security: Prioritising individual well-being over state arms (6) Cooperative Security: Collective international problem-solving. Key comparative table highlights: Traditional Security — Defence of territory and sovereignty against force; Non-Traditional — Broad protection encompassing ecology and human welfare; Balance of Power — Preventing domination through aligned capability; Disarmament — Treaties curbing nuclear, chemical & biological arms."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'समकालीन विश्व में सुरक्षा' के संदर्भ में निम्न में से किसका अर्थ \"सैन्य खतरों से राष्ट्रीय संप्रभुता, एकता और सीमा की रक्षा\" है?",
+      "questionEn": "In the context of 'Security in the Contemporary World', which of the following matches \"Defence of territory and sovereignty against force\"?",
+      "optionsHi": [
+        "अपारंपरिक सुरक्षा",
+        "पारंपरिक सुरक्षा",
+        "शक्ति संतुलन",
+        "निरस्त्रीकरण"
+      ],
+      "optionsEn": [
+        "Non-Traditional",
+        "Traditional Security",
+        "Balance of Power",
+        "Disarmament"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "पारंपरिक सुरक्षा: सैन्य खतरों से राष्ट्रीय संप्रभुता, एकता और सीमा की रक्षा।",
+      "explanationEn": "Traditional Security: Defence of territory and sovereignty against force."
+    },
+    {
+      "id": 2,
+      "questionHi": "'समकालीन विश्व में सुरक्षा' के संदर्भ में निम्न में से किसका अर्थ \"भूख, रोग, आतंकवाद, आपदा और जलवायु संकट से रक्षा\" है?",
+      "questionEn": "In the context of 'Security in the Contemporary World', which of the following matches \"Broad protection encompassing ecology and human welfare\"?",
+      "optionsHi": [
+        "शक्ति संतुलन",
+        "निरस्त्रीकरण",
+        "अपारंपरिक सुरक्षा",
+        "मानव सुरक्षा"
+      ],
+      "optionsEn": [
+        "Balance of Power",
+        "Disarmament",
+        "Non-Traditional",
+        "Human Security"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "अपारंपरिक सुरक्षा: भूख, रोग, आतंकवाद, आपदा और जलवायु संकट से रक्षा।",
+      "explanationEn": "Non-Traditional: Broad protection encompassing ecology and human welfare."
+    },
+    {
+      "id": 3,
+      "questionHi": "'समकालीन विश्व में सुरक्षा' के संदर्भ में निम्न में से किसका अर्थ \"आक्रमण रोकने हेतु पड़ोसी शक्तियों के बराबर सामर्थ्य रखना\" है?",
+      "questionEn": "In the context of 'Security in the Contemporary World', which of the following matches \"Preventing domination through aligned capability\"?",
+      "optionsHi": [
+        "निरस्त्रीकरण",
+        "मानव सुरक्षा",
+        "सहकारी सुरक्षा",
+        "शक्ति संतुलन"
+      ],
+      "optionsEn": [
+        "Disarmament",
+        "Human Security",
+        "Cooperative Security",
+        "Balance of Power"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "शक्ति संतुलन: आक्रमण रोकने हेतु पड़ोसी शक्तियों के बराबर सामर्थ्य रखना।",
+      "explanationEn": "Balance of Power: Preventing domination through aligned capability."
+    },
+    {
+      "id": 4,
+      "questionHi": "'समकालीन विश्व में सुरक्षा' के संदर्भ में निम्न में से किसका अर्थ \"NPT, CWC व BWC संधियों द्वारा घातक हथियारों पर नियंत्रण\" है?",
+      "questionEn": "In the context of 'Security in the Contemporary World', which of the following matches \"Treaties curbing nuclear, chemical & biological arms\"?",
+      "optionsHi": [
+        "निरस्त्रीकरण",
+        "मानव सुरक्षा",
+        "सहकारी सुरक्षा",
+        "पारंपरिक सुरक्षा"
+      ],
+      "optionsEn": [
+        "Disarmament",
+        "Human Security",
+        "Cooperative Security",
+        "Traditional Security"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "निरस्त्रीकरण: NPT, CWC व BWC संधियों द्वारा घातक हथियारों पर नियंत्रण।",
+      "explanationEn": "Disarmament: Treaties curbing nuclear, chemical & biological arms."
+    },
+    {
+      "id": 5,
+      "questionHi": "'समकालीन विश्व में सुरक्षा' के संदर्भ में निम्न में से किसका अर्थ \"राज्य से अधिक सामान्य नागरिक के जीवन व गरिमा को केंद्र बनाना\" है?",
+      "questionEn": "In the context of 'Security in the Contemporary World', which of the following matches \"Prioritising individual well-being over state arms\"?",
+      "optionsHi": [
+        "सहकारी सुरक्षा",
+        "मानव सुरक्षा",
+        "पारंपरिक सुरक्षा",
+        "अपारंपरिक सुरक्षा"
+      ],
+      "optionsEn": [
+        "Cooperative Security",
+        "Human Security",
+        "Traditional Security",
+        "Non-Traditional"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "मानव सुरक्षा: राज्य से अधिक सामान्य नागरिक के जीवन व गरिमा को केंद्र बनाना।",
+      "explanationEn": "Human Security: Prioritising individual well-being over state arms."
+    },
+    {
+      "id": 6,
+      "questionHi": "'समकालीन विश्व में सुरक्षा' के संदर्भ में निम्न में से किसका अर्थ \"महामारी व आतंकवाद से निपटने हेतु वैश्विक साझेदारी\" है?",
+      "questionEn": "In the context of 'Security in the Contemporary World', which of the following matches \"Collective international problem-solving\"?",
+      "optionsHi": [
+        "पारंपरिक सुरक्षा",
+        "अपारंपरिक सुरक्षा",
+        "सहकारी सुरक्षा",
+        "शक्ति संतुलन"
+      ],
+      "optionsEn": [
+        "Traditional Security",
+        "Non-Traditional",
+        "Cooperative Security",
+        "Balance of Power"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सहकारी सुरक्षा: महामारी व आतंकवाद से निपटने हेतु वैश्विक साझेदारी।",
+      "explanationEn": "Cooperative Security: Collective international problem-solving."
+    },
+    {
+      "id": 7,
+      "questionHi": "'पारंपरिक सुरक्षा' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Traditional Security'?",
+      "optionsHi": [
+        "भूख, रोग, आतंकवाद, आपदा और जलवायु संकट से रक्षा",
+        "आक्रमण रोकने हेतु पड़ोसी शक्तियों के बराबर सामर्थ्य रखना",
+        "NPT, CWC व BWC संधियों द्वारा घातक हथियारों पर नियंत्रण",
+        "सैन्य खतरों से राष्ट्रीय संप्रभुता, एकता और सीमा की रक्षा"
+      ],
+      "optionsEn": [
+        "Broad protection encompassing ecology and human welfare",
+        "Preventing domination through aligned capability",
+        "Treaties curbing nuclear, chemical & biological arms",
+        "Defence of territory and sovereignty against force"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: सैन्य खतरों से राष्ट्रीय संप्रभुता, एकता और सीमा की रक्षा।",
+      "explanationEn": "Correct answer: Defence of territory and sovereignty against force."
+    },
+    {
+      "id": 8,
+      "questionHi": "'अपारंपरिक सुरक्षा' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Non-Traditional'?",
+      "optionsHi": [
+        "भूख, रोग, आतंकवाद, आपदा और जलवायु संकट से रक्षा",
+        "आक्रमण रोकने हेतु पड़ोसी शक्तियों के बराबर सामर्थ्य रखना",
+        "NPT, CWC व BWC संधियों द्वारा घातक हथियारों पर नियंत्रण",
+        "राज्य से अधिक सामान्य नागरिक के जीवन व गरिमा को केंद्र बनाना"
+      ],
+      "optionsEn": [
+        "Broad protection encompassing ecology and human welfare",
+        "Preventing domination through aligned capability",
+        "Treaties curbing nuclear, chemical & biological arms",
+        "Prioritising individual well-being over state arms"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: भूख, रोग, आतंकवाद, आपदा और जलवायु संकट से रक्षा।",
+      "explanationEn": "Correct answer: Broad protection encompassing ecology and human welfare."
+    },
+    {
+      "id": 9,
+      "questionHi": "'शक्ति संतुलन' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Balance of Power'?",
+      "optionsHi": [
+        "NPT, CWC व BWC संधियों द्वारा घातक हथियारों पर नियंत्रण",
+        "आक्रमण रोकने हेतु पड़ोसी शक्तियों के बराबर सामर्थ्य रखना",
+        "राज्य से अधिक सामान्य नागरिक के जीवन व गरिमा को केंद्र बनाना",
+        "महामारी व आतंकवाद से निपटने हेतु वैश्विक साझेदारी"
+      ],
+      "optionsEn": [
+        "Treaties curbing nuclear, chemical & biological arms",
+        "Preventing domination through aligned capability",
+        "Prioritising individual well-being over state arms",
+        "Collective international problem-solving"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर है: आक्रमण रोकने हेतु पड़ोसी शक्तियों के बराबर सामर्थ्य रखना।",
+      "explanationEn": "Correct answer: Preventing domination through aligned capability."
+    },
+    {
+      "id": 10,
+      "questionHi": "'निरस्त्रीकरण' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Disarmament'?",
+      "optionsHi": [
+        "राज्य से अधिक सामान्य नागरिक के जीवन व गरिमा को केंद्र बनाना",
+        "महामारी व आतंकवाद से निपटने हेतु वैश्विक साझेदारी",
+        "NPT, CWC व BWC संधियों द्वारा घातक हथियारों पर नियंत्रण",
+        "सैन्य खतरों से राष्ट्रीय संप्रभुता, एकता और सीमा की रक्षा"
+      ],
+      "optionsEn": [
+        "Prioritising individual well-being over state arms",
+        "Collective international problem-solving",
+        "Treaties curbing nuclear, chemical & biological arms",
+        "Defence of territory and sovereignty against force"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर है: NPT, CWC व BWC संधियों द्वारा घातक हथियारों पर नियंत्रण।",
+      "explanationEn": "Correct answer: Treaties curbing nuclear, chemical & biological arms."
+    },
+    {
+      "id": 11,
+      "questionHi": "'मानव सुरक्षा' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Human Security'?",
+      "optionsHi": [
+        "महामारी व आतंकवाद से निपटने हेतु वैश्विक साझेदारी",
+        "सैन्य खतरों से राष्ट्रीय संप्रभुता, एकता और सीमा की रक्षा",
+        "भूख, रोग, आतंकवाद, आपदा और जलवायु संकट से रक्षा",
+        "राज्य से अधिक सामान्य नागरिक के जीवन व गरिमा को केंद्र बनाना"
+      ],
+      "optionsEn": [
+        "Collective international problem-solving",
+        "Defence of territory and sovereignty against force",
+        "Broad protection encompassing ecology and human welfare",
+        "Prioritising individual well-being over state arms"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: राज्य से अधिक सामान्य नागरिक के जीवन व गरिमा को केंद्र बनाना।",
+      "explanationEn": "Correct answer: Prioritising individual well-being over state arms."
+    },
+    {
+      "id": 12,
+      "questionHi": "'सहकारी सुरक्षा' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Cooperative Security'?",
+      "optionsHi": [
+        "महामारी व आतंकवाद से निपटने हेतु वैश्विक साझेदारी",
+        "सैन्य खतरों से राष्ट्रीय संप्रभुता, एकता और सीमा की रक्षा",
+        "भूख, रोग, आतंकवाद, आपदा और जलवायु संकट से रक्षा",
+        "आक्रमण रोकने हेतु पड़ोसी शक्तियों के बराबर सामर्थ्य रखना"
+      ],
+      "optionsEn": [
+        "Collective international problem-solving",
+        "Defence of territory and sovereignty against force",
+        "Broad protection encompassing ecology and human welfare",
+        "Preventing domination through aligned capability"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: महामारी व आतंकवाद से निपटने हेतु वैश्विक साझेदारी।",
+      "explanationEn": "Correct answer: Collective international problem-solving."
+    },
+    {
+      "id": 13,
+      "questionHi": "परीक्षा में \"Defence of territory and sovereignty against force\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Security in the Contemporary World' relates most closely to: Defence of territory and sovereignty against force?",
+      "optionsHi": [
+        "अपारंपरिक सुरक्षा",
+        "पारंपरिक सुरक्षा",
+        "शक्ति संतुलन",
+        "निरस्त्रीकरण"
+      ],
+      "optionsEn": [
+        "Non-Traditional",
+        "Traditional Security",
+        "Balance of Power",
+        "Disarmament"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "यह अवधारणा 'पारंपरिक सुरक्षा' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Traditional Security'."
+    },
+    {
+      "id": 14,
+      "questionHi": "परीक्षा में \"Broad protection encompassing ecology and human welfare\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Security in the Contemporary World' relates most closely to: Broad protection encompassing ecology and human welfare?",
+      "optionsHi": [
+        "शक्ति संतुलन",
+        "निरस्त्रीकरण",
+        "अपारंपरिक सुरक्षा",
+        "मानव सुरक्षा"
+      ],
+      "optionsEn": [
+        "Balance of Power",
+        "Disarmament",
+        "Non-Traditional",
+        "Human Security"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "यह अवधारणा 'अपारंपरिक सुरक्षा' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Non-Traditional'."
+    },
+    {
+      "id": 15,
+      "questionHi": "परीक्षा में \"Preventing domination through aligned capability\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Security in the Contemporary World' relates most closely to: Preventing domination through aligned capability?",
+      "optionsHi": [
+        "निरस्त्रीकरण",
+        "मानव सुरक्षा",
+        "सहकारी सुरक्षा",
+        "शक्ति संतुलन"
+      ],
+      "optionsEn": [
+        "Disarmament",
+        "Human Security",
+        "Cooperative Security",
+        "Balance of Power"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "यह अवधारणा 'शक्ति संतुलन' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Balance of Power'."
+    }
+  ]
+}

@@ -1,0 +1,623 @@
+{
+  "classNumber": 12,
+  "subjectKey": "hindi",
+  "adhyayNumber": 1,
+  "labelHi": "अध्याय 1",
+  "labelEn": "Chapter 1",
+  "bookHi": "अंतरा भाग 2",
+  "bookEn": "Antra Part 2",
+  "sectionHi": "काव्य खंड",
+  "sectionEn": "Poetry Section",
+  "authorHi": "जयशंकर प्रसाद",
+  "authorEn": "Jaishankar Prasad",
+  "titleHi": "देवसेना का गीत / कार्नेलिया का गीत",
+  "titleEn": "Devsena ka Geet / Cornelia ka Geet",
+  "subtitleHi": "स्कंदगुप्त व चंद्रगुप्त नाटक के प्रसिद्ध गीत: वेदना और भारत-गौरव",
+  "subtitleEn": "Iconic songs of devotion, sacrifice and India's radiance",
+  "summaryHi": "छायावाद के आधार स्तंभ जयशंकर प्रसाद के दोनों गीत भारतीय नाट्य-काव्य की उत्कृष्ट धरोहर हैं। अंतरा भाग 2 (काव्य खंड) के अंतर्गत जयशंकर प्रसाद की यह रचना 'देवसेना का गीत / कार्नेलिया का गीत' मानवीय संवेदना, सामाजिक यथार्थ और भाषा-शैली की उत्कृष्ट मिसाल है। इस पाठ में देवसेना, कार्नेलिया तथा अरुण यह मधुमय देश जैसे तत्व केंद्रीय भूमिका निभाते हैं।",
+  "summaryEn": "Two timeless dramatic songs by Jaishankar Prasad evoking poignant sacrifice and lyrical praise of India. Included in Antra Part 2 (Poetry Section), 'Devsena ka Geet / Cornelia ka Geet' by Jaishankar Prasad blends deep human sensitivity, social insight, and expressive craft around key ideas such as Devsena, Cornelia, and Golden Dawn India.",
+  "bhavarthHi": "'देवसेना का गीत' में जीवन के अंतिम क्षणों में देवसेना अपने अधूरे प्रेम की वेदना व स्वाभिमान को संजोए विदा लेती है। 'कार्नेलिया का गीत' ('अरुण यह मधुमय देश हमारा') में विदेशी राजकुमारी भारत के प्राकृतिक सौंदर्य, उदारता और करुणा का गुणगान करती है।",
+  "bhavarthEn": "Devsena accepts life's bittersweet longing with quiet dignity, while Greek princess Cornelia celebrates India's golden dawn, warmth, and hospitality.",
+  "shabdarth": [
+    {
+      "word": "वेदना",
+      "meaningHi": "गहरी पीड़ा",
+      "meaningEn": "Deep anguish"
+    },
+    {
+      "word": "मधुमय",
+      "meaningHi": "मधुर व सुखद",
+      "meaningEn": "Sweet / blessed"
+    },
+    {
+      "word": "अरुण",
+      "meaningHi": "लाल / उषा कालीन",
+      "meaningEn": "Crimson dawn"
+    },
+    {
+      "word": "क्षितिज",
+      "meaningHi": "जहाँ धरती-आकाश मिलें",
+      "meaningEn": "Horizon"
+    },
+    {
+      "word": "विहाग",
+      "meaningHi": "रात्रि का राग",
+      "meaningEn": "Night raga"
+    },
+    {
+      "word": "करुणा",
+      "meaningHi": "दया व सहानुभूति",
+      "meaningEn": "Compassion"
+    }
+  ],
+  "keyDefinitions": [
+    {
+      "termHi": "देवसेना",
+      "termEn": "Devsena",
+      "meaningHi": "मालवा की राजकुमारी जो स्कंदगुप्त के प्रेम में जीवन समर्पित कर देती है",
+      "meaningEn": "Princess embodying dignified sacrifice"
+    },
+    {
+      "termHi": "कार्नेलिया",
+      "termEn": "Cornelia",
+      "meaningHi": "सेल्यूकस की पुत्री जो भारत को अपना आत्मीय देश मानती है",
+      "meaningEn": "Greek princess admiring India's harmony"
+    },
+    {
+      "termHi": "अरुण यह मधुमय देश",
+      "termEn": "Golden Dawn India",
+      "meaningHi": "प्राकृतिक सौंदर्य व सांस्कृतिक उदारता का गीत",
+      "meaningEn": "Hymn praising India's warmth and shelter"
+    },
+    {
+      "termHi": "स्कंदगुप्त नाटक",
+      "termEn": "Skandagupta Play",
+      "meaningHi": "देवसेना का गीत जिस ऐतिहासिक नाटक से लिया गया है",
+      "meaningEn": "Historical drama framing Devsena's song"
+    },
+    {
+      "termHi": "छायावादी शैली",
+      "termEn": "Chhayavad Diction",
+      "meaningHi": "तत्सम, संगीतमय और कोमल बिंब प्रधान भाषा",
+      "meaningEn": "Musical Sanskritised imagery"
+    },
+    {
+      "termHi": "त्याग व स्वाभिमान",
+      "termEn": "Dignity in Loss",
+      "meaningHi": "प्रेम की अस्वीकृति के बाद भी आत्मसम्मान की रक्षा",
+      "meaningEn": "Maintaining grace amid sorrow"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. रचनाकार परिचय, विधा एवं मूल संवेदना",
+      "headingEn": "1. Author Context, Genre & Central Theme",
+      "pointsHi": [
+        "रचना 'देवसेना का गीत / कार्नेलिया का गीत' (अंतरा भाग 2 — काव्य खंड) के रचनाकार जयशंकर प्रसाद हैं, जिनकी लेखनी में यथार्थ और संवेदना का गहरा संगम मिलता है।",
+        "केंद्रीय विषय: छायावाद के आधार स्तंभ जयशंकर प्रसाद के दोनों गीत भारतीय नाट्य-काव्य की उत्कृष्ट धरोहर हैं। अंतरा भाग 2 (काव्य खंड) के अंतर्गत जयशंकर प्रसाद की यह रचना 'देवसेना का गीत / कार्नेलिया का गीत' मानवीय संवेदना, सामाजिक यथार्थ और भाषा-शैली की उत्कृष्ट मिसाल है। इस पाठ में देवसेना, कार्नेलिया तथा अरुण यह मधुमय देश जैसे तत्व केंद्रीय भूमिका निभाते हैं।",
+        "पाठ का प्रारंभ देवसेना की स्थिति से होता है, जो आगे चलकर कार्नेलिया से जुड़ती है।",
+        "प्रमुख संदेश: सामाजिक रूढ़ियों व स्वार्थ से ऊपर उठकर त्याग व स्वाभिमान को अपनाना ही इस पाठ का मूल उद्देश्य है।"
+      ],
+      "pointsEn": [
+        "Written by Jaishankar Prasad, 'Devsena ka Geet / Cornelia ka Geet' belongs to Antra Part 2 (Poetry Section) and reflects keen social and psychological insight.",
+        "Core theme: Two timeless dramatic songs by Jaishankar Prasad evoking poignant sacrifice and lyrical praise of India. Included in Antra Part 2 (Poetry Section), 'Devsena ka Geet / Cornelia ka Geet' by Jaishankar Prasad blends deep human sensitivity, social insight, and expressive craft around key ideas such as Devsena, Cornelia, and Golden Dawn India.",
+        "The narrative/poem opens with Devsena, gradually deepening through Cornelia.",
+        "Central takeaway: Upholding Dignity in Loss over narrow self-interest forms the moral backbone of the work."
+      ]
+    },
+    {
+      "headingHi": "2. विषय-वस्तु एवं प्रमुख प्रसंगों का विस्तृत विश्लेषण",
+      "headingEn": "2. Detailed Breakdown of Core Episodes & Ideas",
+      "pointsHi": [
+        "देवसेना: मालवा की राजकुमारी जो स्कंदगुप्त के प्रेम में जीवन समर्पित कर देती है — यह प्रसंग रचना की दिशा तय करता है।",
+        "कार्नेलिया: सेल्यूकस की पुत्री जो भारत को अपना आत्मीय देश मानती है — इसके द्वारा लेखक ने पात्रों/भावों की गहराई को उभारा है।",
+        "अरुण यह मधुमय देश: प्राकृतिक सौंदर्य व सांस्कृतिक उदारता का गीत — यह भाग मुख्य द्वंद्व और विचार को स्पष्ट करता है।",
+        "स्कंदगुप्त नाटक: देवसेना का गीत जिस ऐतिहासिक नाटक से लिया गया है — पाठ के मध्य में यह तथ्य कथानक/भाव को गति प्रदान करता है।"
+      ],
+      "pointsEn": [
+        "Devsena: Princess embodying dignified sacrifice — sets the foundational tone of the lesson.",
+        "Cornelia: Greek princess admiring India's harmony — deepens emotional and thematic resonance.",
+        "Golden Dawn India: Hymn praising India's warmth and shelter — illuminates the central conflict and perspective.",
+        "Skandagupta Play: Historical drama framing Devsena's song — propels the turning point in meaning."
+      ]
+    },
+    {
+      "headingHi": "3. भाषा-शैली, काव्य-सौंदर्य एवं शिल्प वैशिष्ट्य",
+      "headingEn": "3. Language, Literary Style & Narrative Craft",
+      "pointsHi": [
+        "छायावादी शैली: तत्सम, संगीतमय और कोमल बिंब प्रधान भाषा — यह रचना के कलात्मक पक्ष को विशेष आकर्षण देता है।",
+        "भाषा-प्रयोग: जयशंकर प्रसाद ने प्रसंगानुकूल तत्सम, तद्भव एवं सजीव बोलचाल की शब्दावली का सहज प्रयोग किया है।",
+        "प्रभावोत्पादकता: संवादों, बिंबों और प्रतीकों के कारण पाठ अत्यंत पठनीय और हृदयस्पर्शी बन पड़ा है।",
+        "संक्षिप्त सारणी बिंदु: देवसेना — मालवा की राजकुमारी जो स्कंदगुप्त के प्रेम में जीवन समर्पित कर देती है; कार्नेलिया — सेल्यूकस की पुत्री जो भारत को अपना आत्मीय देश मानती है; अरुण यह मधुमय देश — प्राकृतिक सौंदर्य व सांस्कृतिक उदारता का गीत; स्कंदगुप्त नाटक — देवसेना का गीत जिस ऐतिहासिक नाटक से लिया गया है"
+      ],
+      "pointsEn": [
+        "Chhayavad Diction: Musical Sanskritised imagery — shapes the artistic distinction of the piece.",
+        "Diction: Jaishankar Prasad selects natural idioms, vivid imagery, and culturally rooted phrasing suited to the theme.",
+        "Impact: Expressive dialogue and symbolic layering make the lesson engaging and memorable.",
+        "Quick table summary: Devsena — Princess embodying dignified sacrifice; Cornelia — Greek princess admiring India's harmony; Golden Dawn India — Hymn praising India's warmth and shelter; Skandagupta Play — Historical drama framing Devsena's song"
+      ]
+    },
+    {
+      "headingHi": "4. प्रमुख तत्व, पात्र व प्रतीकों का तुलनात्मक अध्ययन",
+      "headingEn": "4. Comparative Notes on Key Terms & Symbols",
+      "pointsHi": [
+        "देवसेना — मालवा की राजकुमारी जो स्कंदगुप्त के प्रेम में जीवन समर्पित कर देती है।",
+        "कार्नेलिया — सेल्यूकस की पुत्री जो भारत को अपना आत्मीय देश मानती है।",
+        "अरुण यह मधुमय देश — प्राकृतिक सौंदर्य व सांस्कृतिक उदारता का गीत।",
+        "स्कंदगुप्त नाटक — देवसेना का गीत जिस ऐतिहासिक नाटक से लिया गया है।",
+        "छायावादी शैली — तत्सम, संगीतमय और कोमल बिंब प्रधान भाषा।",
+        "त्याग व स्वाभिमान — प्रेम की अस्वीकृति के बाद भी आत्मसम्मान की रक्षा।"
+      ],
+      "pointsEn": [
+        "Devsena — Princess embodying dignified sacrifice.",
+        "Cornelia — Greek princess admiring India's harmony.",
+        "Golden Dawn India — Hymn praising India's warmth and shelter.",
+        "Skandagupta Play — Historical drama framing Devsena's song.",
+        "Chhayavad Diction — Musical Sanskritised imagery.",
+        "Dignity in Loss — Maintaining grace amid sorrow."
+      ]
+    },
+    {
+      "headingHi": "4. बोर्ड परीक्षा व्याख्या एवं उत्तर-लेखन रणनीति",
+      "headingEn": "4. Board Exam Explanation & Answer Writing Tips",
+      "pointsHi": [
+        "सप्रसंग व्याख्या में हमेशा पाठ का नाम ('देवसेना का गीत / कार्नेलिया का गीत'), पुस्तक (अंतरा भाग 2) और रचनाकार (जयशंकर प्रसाद) का स्पष्ट उल्लेख करें।",
+        "साहित्यिक विशेषताओं के अंतर्गत छायावादी शैली और त्याग व स्वाभिमान को बिंदुवार लिखने से पूरे अंक मिलते हैं।",
+        "मूल्यपरक (5 अंक) प्रश्नों में पाठ की घटनाओं को वर्तमान सामाजिक संदर्भ से जोड़कर निष्कर्ष लिखें।",
+        "कठिन शब्दों (शब्दार्थ) तथा प्रमुख पात्रों/प्रतीकों की भूमिका को दोहराना MCQ व 1-अंक प्रश्नों में अत्यंत उपयोगी है।"
+      ],
+      "pointsEn": [
+        "In reference-to-context answers, always state the chapter title ('Devsena ka Geet / Cornelia ka Geet'), book (Antra Part 2), and author (Jaishankar Prasad).",
+        "Highlight literary features like Chhayavad Diction and Dignity in Loss in bullet points for full marks.",
+        "For 5-mark evaluative questions, connect the lesson's moral insights to contemporary society.",
+        "Revise glossary meanings and symbolic roles thoroughly to score 100% in MCQs and 1-mark questions."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "'देवसेना का गीत / कार्नेलिया का गीत' — मुख्य पात्र/बिंदु सारणी",
+      "titleEn": "'Devsena ka Geet / Cornelia ka Geet' — Key Points Table",
+      "headersHi": [
+        "तत्व / पात्र",
+        "महत्व"
+      ],
+      "headersEn": [
+        "Element / Character",
+        "Significance"
+      ],
+      "rowsHi": [
+        [
+          "देवसेना",
+          "मालवा की राजकुमारी जो स्कंदगुप्त के प्रेम में जीवन समर्पित कर देती है"
+        ],
+        [
+          "कार्नेलिया",
+          "सेल्यूकस की पुत्री जो भारत को अपना आत्मीय देश मानती है"
+        ],
+        [
+          "अरुण यह मधुमय देश",
+          "प्राकृतिक सौंदर्य व सांस्कृतिक उदारता का गीत"
+        ],
+        [
+          "स्कंदगुप्त नाटक",
+          "देवसेना का गीत जिस ऐतिहासिक नाटक से लिया गया है"
+        ],
+        [
+          "छायावादी शैली",
+          "तत्सम, संगीतमय और कोमल बिंब प्रधान भाषा"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Devsena",
+          "Princess embodying dignified sacrifice"
+        ],
+        [
+          "Cornelia",
+          "Greek princess admiring India's harmony"
+        ],
+        [
+          "Golden Dawn India",
+          "Hymn praising India's warmth and shelter"
+        ],
+        [
+          "Skandagupta Play",
+          "Historical drama framing Devsena's song"
+        ],
+        [
+          "Chhayavad Diction",
+          "Musical Sanskritised imagery"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'देवसेना' का क्या अर्थ या ऐतिहासिक/विषयगत महत्व है?",
+      "questionEn": "Define 'Devsena' in the context of 'Devsena ka Geet / Cornelia ka Geet'.",
+      "answerHi": "देवसेना: मालवा की राजकुमारी जो स्कंदगुप्त के प्रेम में जीवन समर्पित कर देती है।",
+      "answerEn": "Devsena: Princess embodying dignified sacrifice."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'देवसेना का गीत / कार्नेलिया का गीत' अध्याय में 'कार्नेलिया' से क्या तात्पर्य है?",
+      "questionEn": "What does 'Cornelia' refer to in 'Devsena ka Geet / Cornelia ka Geet'?",
+      "answerHi": "सेल्यूकस की पुत्री जो भारत को अपना आत्मीय देश मानती है।",
+      "answerEn": "Greek princess admiring India's harmony."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'अरुण यह मधुमय देश' की मुख्य विशेषता एक वाक्य में लिखिए।",
+      "questionEn": "State the key point about 'Golden Dawn India' in one sentence.",
+      "answerHi": "प्राकृतिक सौंदर्य व सांस्कृतिक उदारता का गीत।",
+      "answerEn": "Hymn praising India's warmth and shelter."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'देवसेना का गीत / कार्नेलिया का गीत' पाठ किस पुस्तक से संकलित है और इसके रचनाकार कौन हैं?",
+      "questionEn": "Which book contains 'Devsena ka Geet / Cornelia ka Geet' and who is its author/poet?",
+      "answerHi": "यह पाठ 'अंतरा भाग 2' में संकलित है तथा इसके रचनाकार जयशंकर प्रसाद हैं।",
+      "answerEn": "It is included in 'Antra Part 2' and authored by Jaishankar Prasad."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'देवसेना का गीत / कार्नेलिया का गीत' में 'देवसेना' और 'कार्नेलिया' के अंतर्संबंध की व्याख्या कीजिए।",
+      "questionEn": "Explain the relationship between 'Devsena' and 'Cornelia' in 'Devsena ka Geet / Cornelia ka Geet'.",
+      "answerHi": "(1) देवसेना: मालवा की राजकुमारी जो स्कंदगुप्त के प्रेम में जीवन समर्पित कर देती है। (2) कार्नेलिया: सेल्यूकस की पुत्री जो भारत को अपना आत्मीय देश मानती है। (3) ये दोनों मिलकर 'देवसेना का गीत / कार्नेलिया का गीत' की मूल विषय-वस्तु और व्यावहारिक महत्व को स्पष्ट करते हैं।",
+      "answerEn": "(1) Devsena: Princess embodying dignified sacrifice. (2) Cornelia: Greek princess admiring India's harmony. (3) Together they establish the core framework and practical insight of 'Devsena ka Geet / Cornelia ka Geet'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'अरुण यह मधुमय देश' तथा 'स्कंदगुप्त नाटक' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Golden Dawn India' and 'Skandagupta Play'.",
+      "answerHi": "(1) अरुण यह मधुमय देश के अंतर्गत प्राकृतिक सौंदर्य व सांस्कृतिक उदारता का गीत। (2) स्कंदगुप्त नाटक से स्पष्ट होता है कि देवसेना का गीत जिस ऐतिहासिक नाटक से लिया गया है। (3) 'देवसेना का गीत / कार्नेलिया का गीत' में यह दोनों तत्व प्रणाली/भाव को सुदृढ़ आधार प्रदान करते हैं।",
+      "answerEn": "(1) Golden Dawn India highlights that Hymn praising India's warmth and shelter. (2) Skandagupta Play demonstrates Historical drama framing Devsena's song. (3) Both factors shape the central structure of 'Devsena ka Geet / Cornelia ka Geet'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'देवसेना का गीत / कार्नेलिया का गीत' पाठ की भाषा-शैली एवं साहित्यिक विशेषताओं पर तीन बिंदु लिखिए।",
+      "questionEn": "State three literary and stylistic features of 'Devsena ka Geet / Cornelia ka Geet'.",
+      "answerHi": "(1) प्रसंग के अनुरूप सजीव, प्रवाहमयी एवं भावपूर्ण भाषा का प्रयोग हुआ है। (2) छायावादी शैली (तत्सम, संगीतमय और कोमल बिंब प्रधान भाषा) रचना को कलात्मक गहराई देता है। (3) त्याग व स्वाभिमान (प्रेम की अस्वीकृति के बाद भी आत्मसम्मान की रक्षा) द्वारा पाठ का उद्देश्य प्रभावी ढंग से सामने आता है।",
+      "answerEn": "(1) The language is vivid, expressive, and suited to the emotional tone. (2) Chhayavad Diction (Musical Sanskritised imagery) deepens its artistic appeal. (3) Dignity in Loss (Maintaining grace amid sorrow) sharpens the central message."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'देवसेना का गीत / कार्नेलिया का गीत' में वर्णित तुलनात्मक तथ्यों/सारणी से तीन प्रमुख निष्कर्ष निकालिए।",
+      "questionEn": "Draw three key conclusions from the comparative facts in 'Devsena ka Geet / Cornelia ka Geet'.",
+      "answerHi": "प्रमुख तथ्य: देवसेना — मालवा की राजकुमारी जो स्कंदगुप्त के प्रेम में जीवन समर्पित कर देती है; कार्नेलिया — सेल्यूकस की पुत्री जो भारत को अपना आत्मीय देश मानती है; अरुण यह मधुमय देश — प्राकृतिक सौंदर्य व सांस्कृतिक उदारता का गीत; स्कंदगुप्त नाटक — देवसेना का गीत जिस ऐतिहासिक नाटक से लिया गया है। इससे स्पष्ट होता है कि 'देवसेना' से लेकर 'त्याग व स्वाभिमान' तक प्रत्येक चरण का अपना विशिष्ट योगदान व महत्व रहा है।",
+      "answerEn": "Key facts: Devsena — Princess embodying dignified sacrifice; Cornelia — Greek princess admiring India's harmony; Golden Dawn India — Hymn praising India's warmth and shelter; Skandagupta Play — Historical drama framing Devsena's song. These clearly show how developments from Devsena to Dignity in Loss contributed distinctly to the topic."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'देवसेना का गीत / कार्नेलिया का गीत' अध्याय के मूल सिद्धांत, प्रमुख घटनाओं/तथ्यों और केंद्रीय निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive account of the core themes, milestones, and conclusions of 'Devsena ka Geet / Cornelia ka Geet'.",
+      "answerHi": "छायावाद के आधार स्तंभ जयशंकर प्रसाद के दोनों गीत भारतीय नाट्य-काव्य की उत्कृष्ट धरोहर हैं। अंतरा भाग 2 (काव्य खंड) के अंतर्गत जयशंकर प्रसाद की यह रचना 'देवसेना का गीत / कार्नेलिया का गीत' मानवीय संवेदना, सामाजिक यथार्थ और भाषा-शैली की उत्कृष्ट मिसाल है। इस पाठ में देवसेना, कार्नेलिया तथा अरुण यह मधुमय देश जैसे तत्व केंद्रीय भूमिका निभाते हैं। मुख्य बिंदु: (1) देवसेना: मालवा की राजकुमारी जो स्कंदगुप्त के प्रेम में जीवन समर्पित कर देती है (2) कार्नेलिया: सेल्यूकस की पुत्री जो भारत को अपना आत्मीय देश मानती है (3) अरुण यह मधुमय देश: प्राकृतिक सौंदर्य व सांस्कृतिक उदारता का गीत (4) स्कंदगुप्त नाटक: देवसेना का गीत जिस ऐतिहासिक नाटक से लिया गया है (5) छायावादी शैली: तत्सम, संगीतमय और कोमल बिंब प्रधान भाषा। निष्कर्षतः 'देवसेना का गीत / कार्नेलिया का गीत' परीक्षा तथा व्यावहारिक समझ दोनों दृष्टियों से अत्यंत महत्वपूर्ण अध्याय है।",
+      "answerEn": "Two timeless dramatic songs by Jaishankar Prasad evoking poignant sacrifice and lyrical praise of India. Included in Antra Part 2 (Poetry Section), 'Devsena ka Geet / Cornelia ka Geet' by Jaishankar Prasad blends deep human sensitivity, social insight, and expressive craft around key ideas such as Devsena, Cornelia, and Golden Dawn India. Core pillars: (1) Devsena: Princess embodying dignified sacrifice (2) Cornelia: Greek princess admiring India's harmony (3) Golden Dawn India: Hymn praising India's warmth and shelter (4) Skandagupta Play: Historical drama framing Devsena's song (5) Chhayavad Diction: Musical Sanskritised imagery. Overall, 'Devsena ka Geet / Cornelia ka Geet' provides essential conceptual mastery for both board exams and real-world understanding."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'देवसेना का गीत / कार्नेलिया का गीत' पाठ का प्रतिपाद्य (मूल संदेश) और प्रमुख पात्रों/भावों का विश्लेषण कीजिए।",
+      "questionEn": "Analyse the central theme, characters/emotions, and message of 'Devsena ka Geet / Cornelia ka Geet'.",
+      "answerHi": "प्रतिपाद्य: 'देवसेना का गीत' में जीवन के अंतिम क्षणों में देवसेना अपने अधूरे प्रेम की वेदना व स्वाभिमान को संजोए विदा लेती है। 'कार्नेलिया का गीत' ('अरुण यह मधुमय देश हमारा') में विदेशी राजकुमारी भारत के प्राकृतिक सौंदर्य, उदारता और करुणा का गुणगान करती है। प्रमुख पक्ष: (1) देवसेना — मालवा की राजकुमारी जो स्कंदगुप्त के प्रेम में जीवन समर्पित कर देती है। (2) कार्नेलिया — सेल्यूकस की पुत्री जो भारत को अपना आत्मीय देश मानती है। (3) स्कंदगुप्त नाटक — देवसेना का गीत जिस ऐतिहासिक नाटक से लिया गया है। (4) त्याग व स्वाभिमान — प्रेम की अस्वीकृति के बाद भी आत्मसम्मान की रक्षा।",
+      "answerEn": "Core analysis: Devsena accepts life's bittersweet longing with quiet dignity, while Greek princess Cornelia celebrates India's golden dawn, warmth, and hospitality. Key aspects: (1) Devsena — Princess embodying dignified sacrifice. (2) Cornelia — Greek princess admiring India's harmony. (3) Skandagupta Play — Historical drama framing Devsena's song. (4) Dignity in Loss — Maintaining grace amid sorrow."
+    },
+    {
+      "marks": 5,
+      "questionHi": "जयशंकर प्रसाद द्वारा रचित 'देवसेना का गीत / कार्नेलिया का गीत' के कला-पक्ष एवं समकालीन प्रासंगिकता की विवेचना कीजिए।",
+      "questionEn": "Evaluate the literary craft and contemporary relevance of 'Devsena ka Geet / Cornelia ka Geet' by Jaishankar Prasad.",
+      "answerHi": "(1) आधारभूत अवधारणा: देवसेना (मालवा की राजकुमारी जो स्कंदगुप्त के प्रेम में जीवन समर्पित कर देती है) तथा कार्नेलिया (सेल्यूकस की पुत्री जो भारत को अपना आत्मीय देश मानती है)। (2) कार्यप्रणाली व विस्तार: अरुण यह मधुमय देश (प्राकृतिक सौंदर्य व सांस्कृतिक उदारता का गीत) एवं स्कंदगुप्त नाटक (देवसेना का गीत जिस ऐतिहासिक नाटक से लिया गया है)। (3) विशिष्ट तथ्य: देवसेना — मालवा की राजकुमारी जो स्कंदगुप्त के प्रेम में जीवन समर्पित कर देती है; कार्नेलिया — सेल्यूकस की पुत्री जो भारत को अपना आत्मीय देश मानती है; अरुण यह मधुमय देश — प्राकृतिक सौंदर्य व सांस्कृतिक उदारता का गीत; स्कंदगुप्त नाटक — देवसेना का गीत जिस ऐतिहासिक नाटक से लिया गया है। (4) निष्कर्ष व प्रासंगिकता: त्याग व स्वाभिमान — प्रेम की अस्वीकृति के बाद भी आत्मसम्मान की रक्षा आज भी विद्यार्थियों और समाज के लिए मार्गदर्शक है।",
+      "answerEn": "(1) Core foundation: Devsena (Princess embodying dignified sacrifice) and Cornelia (Greek princess admiring India's harmony). (2) Process and impact: Golden Dawn India (Hymn praising India's warmth and shelter) along with Skandagupta Play (Historical drama framing Devsena's song). (3) Supporting evidence: Devsena — Princess embodying dignified sacrifice; Cornelia — Greek princess admiring India's harmony; Golden Dawn India — Hymn praising India's warmth and shelter; Skandagupta Play — Historical drama framing Devsena's song. (4) Conclusion & relevance: Dignity in Loss (Maintaining grace amid sorrow) remains vital in modern study and practice."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'देवसेना का गीत / कार्नेलिया का गीत' अध्याय के सभी प्रमुख बिंदुओं को परीक्षा-उपयोगी सारांश के रूप में व्यवस्थित कीजिए।",
+      "questionEn": "Organise all key concepts of 'Devsena ka Geet / Cornelia ka Geet' into a structured board-exam summary.",
+      "answerHi": "अध्याय 'देवसेना का गीत / कार्नेलिया का गीत' (अंतरा भाग 2) का त्वरित परीक्षा सार: (1) देवसेना: मालवा की राजकुमारी जो स्कंदगुप्त के प्रेम में जीवन समर्पित कर देती है (2) कार्नेलिया: सेल्यूकस की पुत्री जो भारत को अपना आत्मीय देश मानती है (3) अरुण यह मधुमय देश: प्राकृतिक सौंदर्य व सांस्कृतिक उदारता का गीत (4) स्कंदगुप्त नाटक: देवसेना का गीत जिस ऐतिहासिक नाटक से लिया गया है (5) छायावादी शैली: तत्सम, संगीतमय और कोमल बिंब प्रधान भाषा (6) त्याग व स्वाभिमान: प्रेम की अस्वीकृति के बाद भी आत्मसम्मान की रक्षा। मुख्य तुलनात्मक बिंदु: देवसेना — मालवा की राजकुमारी जो स्कंदगुप्त के प्रेम में जीवन समर्पित कर देती है; कार्नेलिया — सेल्यूकस की पुत्री जो भारत को अपना आत्मीय देश मानती है; अरुण यह मधुमय देश — प्राकृतिक सौंदर्य व सांस्कृतिक उदारता का गीत; स्कंदगुप्त नाटक — देवसेना का गीत जिस ऐतिहासिक नाटक से लिया गया है।",
+      "answerEn": "Exam revision summary for 'Devsena ka Geet / Cornelia ka Geet' (Antra Part 2): (1) Devsena: Princess embodying dignified sacrifice (2) Cornelia: Greek princess admiring India's harmony (3) Golden Dawn India: Hymn praising India's warmth and shelter (4) Skandagupta Play: Historical drama framing Devsena's song (5) Chhayavad Diction: Musical Sanskritised imagery (6) Dignity in Loss: Maintaining grace amid sorrow. Key comparative table highlights: Devsena — Princess embodying dignified sacrifice; Cornelia — Greek princess admiring India's harmony; Golden Dawn India — Hymn praising India's warmth and shelter; Skandagupta Play — Historical drama framing Devsena's song."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'देवसेना का गीत / कार्नेलिया का गीत' के संदर्भ में निम्न में से किसका अर्थ \"मालवा की राजकुमारी जो स्कंदगुप्त के प्रेम में जीवन समर्पित कर देती है\" है?",
+      "questionEn": "In the context of 'Devsena ka Geet / Cornelia ka Geet', which of the following matches \"Princess embodying dignified sacrifice\"?",
+      "optionsHi": [
+        "कार्नेलिया",
+        "देवसेना",
+        "अरुण यह मधुमय देश",
+        "स्कंदगुप्त नाटक"
+      ],
+      "optionsEn": [
+        "Cornelia",
+        "Devsena",
+        "Golden Dawn India",
+        "Skandagupta Play"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "देवसेना: मालवा की राजकुमारी जो स्कंदगुप्त के प्रेम में जीवन समर्पित कर देती है।",
+      "explanationEn": "Devsena: Princess embodying dignified sacrifice."
+    },
+    {
+      "id": 2,
+      "questionHi": "'देवसेना का गीत / कार्नेलिया का गीत' के संदर्भ में निम्न में से किसका अर्थ \"सेल्यूकस की पुत्री जो भारत को अपना आत्मीय देश मानती है\" है?",
+      "questionEn": "In the context of 'Devsena ka Geet / Cornelia ka Geet', which of the following matches \"Greek princess admiring India's harmony\"?",
+      "optionsHi": [
+        "अरुण यह मधुमय देश",
+        "स्कंदगुप्त नाटक",
+        "कार्नेलिया",
+        "छायावादी शैली"
+      ],
+      "optionsEn": [
+        "Golden Dawn India",
+        "Skandagupta Play",
+        "Cornelia",
+        "Chhayavad Diction"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "कार्नेलिया: सेल्यूकस की पुत्री जो भारत को अपना आत्मीय देश मानती है।",
+      "explanationEn": "Cornelia: Greek princess admiring India's harmony."
+    },
+    {
+      "id": 3,
+      "questionHi": "'देवसेना का गीत / कार्नेलिया का गीत' के संदर्भ में निम्न में से किसका अर्थ \"प्राकृतिक सौंदर्य व सांस्कृतिक उदारता का गीत\" है?",
+      "questionEn": "In the context of 'Devsena ka Geet / Cornelia ka Geet', which of the following matches \"Hymn praising India's warmth and shelter\"?",
+      "optionsHi": [
+        "स्कंदगुप्त नाटक",
+        "छायावादी शैली",
+        "त्याग व स्वाभिमान",
+        "अरुण यह मधुमय देश"
+      ],
+      "optionsEn": [
+        "Skandagupta Play",
+        "Chhayavad Diction",
+        "Dignity in Loss",
+        "Golden Dawn India"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "अरुण यह मधुमय देश: प्राकृतिक सौंदर्य व सांस्कृतिक उदारता का गीत।",
+      "explanationEn": "Golden Dawn India: Hymn praising India's warmth and shelter."
+    },
+    {
+      "id": 4,
+      "questionHi": "'देवसेना का गीत / कार्नेलिया का गीत' के संदर्भ में निम्न में से किसका अर्थ \"देवसेना का गीत जिस ऐतिहासिक नाटक से लिया गया है\" है?",
+      "questionEn": "In the context of 'Devsena ka Geet / Cornelia ka Geet', which of the following matches \"Historical drama framing Devsena's song\"?",
+      "optionsHi": [
+        "स्कंदगुप्त नाटक",
+        "छायावादी शैली",
+        "त्याग व स्वाभिमान",
+        "देवसेना"
+      ],
+      "optionsEn": [
+        "Skandagupta Play",
+        "Chhayavad Diction",
+        "Dignity in Loss",
+        "Devsena"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "स्कंदगुप्त नाटक: देवसेना का गीत जिस ऐतिहासिक नाटक से लिया गया है।",
+      "explanationEn": "Skandagupta Play: Historical drama framing Devsena's song."
+    },
+    {
+      "id": 5,
+      "questionHi": "'देवसेना का गीत / कार्नेलिया का गीत' के संदर्भ में निम्न में से किसका अर्थ \"तत्सम, संगीतमय और कोमल बिंब प्रधान भाषा\" है?",
+      "questionEn": "In the context of 'Devsena ka Geet / Cornelia ka Geet', which of the following matches \"Musical Sanskritised imagery\"?",
+      "optionsHi": [
+        "त्याग व स्वाभिमान",
+        "छायावादी शैली",
+        "देवसेना",
+        "कार्नेलिया"
+      ],
+      "optionsEn": [
+        "Dignity in Loss",
+        "Chhayavad Diction",
+        "Devsena",
+        "Cornelia"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "छायावादी शैली: तत्सम, संगीतमय और कोमल बिंब प्रधान भाषा।",
+      "explanationEn": "Chhayavad Diction: Musical Sanskritised imagery."
+    },
+    {
+      "id": 6,
+      "questionHi": "'देवसेना का गीत / कार्नेलिया का गीत' के संदर्भ में निम्न में से किसका अर्थ \"प्रेम की अस्वीकृति के बाद भी आत्मसम्मान की रक्षा\" है?",
+      "questionEn": "In the context of 'Devsena ka Geet / Cornelia ka Geet', which of the following matches \"Maintaining grace amid sorrow\"?",
+      "optionsHi": [
+        "देवसेना",
+        "कार्नेलिया",
+        "त्याग व स्वाभिमान",
+        "अरुण यह मधुमय देश"
+      ],
+      "optionsEn": [
+        "Devsena",
+        "Cornelia",
+        "Dignity in Loss",
+        "Golden Dawn India"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "त्याग व स्वाभिमान: प्रेम की अस्वीकृति के बाद भी आत्मसम्मान की रक्षा।",
+      "explanationEn": "Dignity in Loss: Maintaining grace amid sorrow."
+    },
+    {
+      "id": 7,
+      "questionHi": "'देवसेना' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Devsena'?",
+      "optionsHi": [
+        "सेल्यूकस की पुत्री जो भारत को अपना आत्मीय देश मानती है",
+        "प्राकृतिक सौंदर्य व सांस्कृतिक उदारता का गीत",
+        "देवसेना का गीत जिस ऐतिहासिक नाटक से लिया गया है",
+        "मालवा की राजकुमारी जो स्कंदगुप्त के प्रेम में जीवन समर्पित कर देती है"
+      ],
+      "optionsEn": [
+        "Greek princess admiring India's harmony",
+        "Hymn praising India's warmth and shelter",
+        "Historical drama framing Devsena's song",
+        "Princess embodying dignified sacrifice"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: मालवा की राजकुमारी जो स्कंदगुप्त के प्रेम में जीवन समर्पित कर देती है।",
+      "explanationEn": "Correct answer: Princess embodying dignified sacrifice."
+    },
+    {
+      "id": 8,
+      "questionHi": "'कार्नेलिया' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Cornelia'?",
+      "optionsHi": [
+        "सेल्यूकस की पुत्री जो भारत को अपना आत्मीय देश मानती है",
+        "प्राकृतिक सौंदर्य व सांस्कृतिक उदारता का गीत",
+        "देवसेना का गीत जिस ऐतिहासिक नाटक से लिया गया है",
+        "तत्सम, संगीतमय और कोमल बिंब प्रधान भाषा"
+      ],
+      "optionsEn": [
+        "Greek princess admiring India's harmony",
+        "Hymn praising India's warmth and shelter",
+        "Historical drama framing Devsena's song",
+        "Musical Sanskritised imagery"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: सेल्यूकस की पुत्री जो भारत को अपना आत्मीय देश मानती है।",
+      "explanationEn": "Correct answer: Greek princess admiring India's harmony."
+    },
+    {
+      "id": 9,
+      "questionHi": "'अरुण यह मधुमय देश' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Golden Dawn India'?",
+      "optionsHi": [
+        "देवसेना का गीत जिस ऐतिहासिक नाटक से लिया गया है",
+        "प्राकृतिक सौंदर्य व सांस्कृतिक उदारता का गीत",
+        "तत्सम, संगीतमय और कोमल बिंब प्रधान भाषा",
+        "प्रेम की अस्वीकृति के बाद भी आत्मसम्मान की रक्षा"
+      ],
+      "optionsEn": [
+        "Historical drama framing Devsena's song",
+        "Hymn praising India's warmth and shelter",
+        "Musical Sanskritised imagery",
+        "Maintaining grace amid sorrow"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर है: प्राकृतिक सौंदर्य व सांस्कृतिक उदारता का गीत।",
+      "explanationEn": "Correct answer: Hymn praising India's warmth and shelter."
+    },
+    {
+      "id": 10,
+      "questionHi": "'स्कंदगुप्त नाटक' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Skandagupta Play'?",
+      "optionsHi": [
+        "तत्सम, संगीतमय और कोमल बिंब प्रधान भाषा",
+        "प्रेम की अस्वीकृति के बाद भी आत्मसम्मान की रक्षा",
+        "देवसेना का गीत जिस ऐतिहासिक नाटक से लिया गया है",
+        "मालवा की राजकुमारी जो स्कंदगुप्त के प्रेम में जीवन समर्पित कर देती है"
+      ],
+      "optionsEn": [
+        "Musical Sanskritised imagery",
+        "Maintaining grace amid sorrow",
+        "Historical drama framing Devsena's song",
+        "Princess embodying dignified sacrifice"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर है: देवसेना का गीत जिस ऐतिहासिक नाटक से लिया गया है।",
+      "explanationEn": "Correct answer: Historical drama framing Devsena's song."
+    },
+    {
+      "id": 11,
+      "questionHi": "'छायावादी शैली' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Chhayavad Diction'?",
+      "optionsHi": [
+        "प्रेम की अस्वीकृति के बाद भी आत्मसम्मान की रक्षा",
+        "मालवा की राजकुमारी जो स्कंदगुप्त के प्रेम में जीवन समर्पित कर देती है",
+        "सेल्यूकस की पुत्री जो भारत को अपना आत्मीय देश मानती है",
+        "तत्सम, संगीतमय और कोमल बिंब प्रधान भाषा"
+      ],
+      "optionsEn": [
+        "Maintaining grace amid sorrow",
+        "Princess embodying dignified sacrifice",
+        "Greek princess admiring India's harmony",
+        "Musical Sanskritised imagery"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: तत्सम, संगीतमय और कोमल बिंब प्रधान भाषा।",
+      "explanationEn": "Correct answer: Musical Sanskritised imagery."
+    },
+    {
+      "id": 12,
+      "questionHi": "'त्याग व स्वाभिमान' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Dignity in Loss'?",
+      "optionsHi": [
+        "प्रेम की अस्वीकृति के बाद भी आत्मसम्मान की रक्षा",
+        "मालवा की राजकुमारी जो स्कंदगुप्त के प्रेम में जीवन समर्पित कर देती है",
+        "सेल्यूकस की पुत्री जो भारत को अपना आत्मीय देश मानती है",
+        "प्राकृतिक सौंदर्य व सांस्कृतिक उदारता का गीत"
+      ],
+      "optionsEn": [
+        "Maintaining grace amid sorrow",
+        "Princess embodying dignified sacrifice",
+        "Greek princess admiring India's harmony",
+        "Hymn praising India's warmth and shelter"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: प्रेम की अस्वीकृति के बाद भी आत्मसम्मान की रक्षा।",
+      "explanationEn": "Correct answer: Maintaining grace amid sorrow."
+    },
+    {
+      "id": 13,
+      "questionHi": "परीक्षा में \"Princess embodying dignified sacrifice\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Devsena ka Geet / Cornelia ka Geet' relates most closely to: Princess embodying dignified sacrifice?",
+      "optionsHi": [
+        "कार्नेलिया",
+        "देवसेना",
+        "अरुण यह मधुमय देश",
+        "स्कंदगुप्त नाटक"
+      ],
+      "optionsEn": [
+        "Cornelia",
+        "Devsena",
+        "Golden Dawn India",
+        "Skandagupta Play"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "यह अवधारणा 'देवसेना' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Devsena'."
+    },
+    {
+      "id": 14,
+      "questionHi": "परीक्षा में \"Greek princess admiring India's harmony\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Devsena ka Geet / Cornelia ka Geet' relates most closely to: Greek princess admiring India's harmony?",
+      "optionsHi": [
+        "अरुण यह मधुमय देश",
+        "स्कंदगुप्त नाटक",
+        "कार्नेलिया",
+        "छायावादी शैली"
+      ],
+      "optionsEn": [
+        "Golden Dawn India",
+        "Skandagupta Play",
+        "Cornelia",
+        "Chhayavad Diction"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "यह अवधारणा 'कार्नेलिया' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Cornelia'."
+    },
+    {
+      "id": 15,
+      "questionHi": "परीक्षा में \"Hymn praising India's warmth and shelter\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Devsena ka Geet / Cornelia ka Geet' relates most closely to: Hymn praising India's warmth and shelter?",
+      "optionsHi": [
+        "स्कंदगुप्त नाटक",
+        "छायावादी शैली",
+        "त्याग व स्वाभिमान",
+        "अरुण यह मधुमय देश"
+      ],
+      "optionsEn": [
+        "Skandagupta Play",
+        "Chhayavad Diction",
+        "Dignity in Loss",
+        "Golden Dawn India"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "यह अवधारणा 'अरुण यह मधुमय देश' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Golden Dawn India'."
+    }
+  ]
+}

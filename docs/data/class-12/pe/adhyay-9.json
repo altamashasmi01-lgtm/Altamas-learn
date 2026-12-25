@@ -1,0 +1,594 @@
+{
+  "classNumber": 12,
+  "subjectKey": "pe",
+  "adhyayNumber": 9,
+  "labelHi": "अध्याय 9",
+  "labelEn": "Chapter 9",
+  "bookHi": "शारीरिक शिक्षा (कोड 048)",
+  "bookEn": "Physical Education (Code 048)",
+  "sectionHi": "शारीरिक शिक्षा पाठ्यक्रम",
+  "sectionEn": "Physical Education Syllabus",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "मनोविज्ञान और खेल",
+  "titleEn": "Psychology and Sports",
+  "subtitleHi": "व्यक्तित्व (OCEAN), अभिप्रेरणा, आक्रामकता और आत्म-चर्चा रणनीतियाँ",
+  "subtitleEn": "Personality traits, motivation, aggression and self-talk",
+  "summaryHi": "बिग फाइव व्यक्तित्व गुण, आंतरिक व बाह्य अभिप्रेरणा, लक्ष्य निर्धारण, मानसिक कल्पना (Imagery) और आत्म-चर्चा खिलाड़ी के आत्मविश्वास को शीर्ष पर ले जाते हैं। सीबीएसई शारीरिक शिक्षा (कोड 048) के अंतर्गत 'मनोविज्ञान और खेल' अध्याय खिलाड़ी के वैज्ञानिक प्रशिक्षण, स्वास्थ्य सुरक्षा और श्रेष्ठ प्रदर्शन से जुड़ा है। इसमें बिग फाइव सिद्धांत, आंतरिक अभिप्रेरणा, बाह्य अभिप्रेरणा तथा लक्ष्य निर्धारण की विस्तृत व्याख्या की गई है।",
+  "summaryEn": "Understanding personality (Big Five), motivation, aggression control, goal setting, and self-talk unlocks peak poise under match pressure. Under CBSE Physical Education (Code 048), 'Psychology and Sports' connects scientific training, injury prevention, and peak athletic performance through Big Five (OCEAN), Intrinsic Motivation, Extrinsic Motivation, and Goal Setting.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "बिग फाइव सिद्धांत",
+      "termEn": "Big Five (OCEAN)",
+      "meaningHi": "Openness, Conscientiousness, Extraversion, Agreeableness, Neuroticism",
+      "meaningEn": "Five broad dimensions mapping athlete personality"
+    },
+    {
+      "termHi": "आंतरिक अभिप्रेरणा",
+      "termEn": "Intrinsic Motivation",
+      "meaningHi": "आनंद, संतोष व आत्म-सुधार के लिए भीतर से मिलने वाली प्रेरणा",
+      "meaningEn": "Drive fuelled by inner joy and mastery"
+    },
+    {
+      "termHi": "बाह्य अभिप्रेरणा",
+      "termEn": "Extrinsic Motivation",
+      "meaningHi": "पदक, ट्रॉफी, धन या प्रशंसा जैसे बाहरी पुरस्कारों से प्रेरणा",
+      "meaningEn": "Drive sparked by awards, praise, or prizes"
+    },
+    {
+      "termHi": "लक्ष्य निर्धारण",
+      "termEn": "Goal Setting",
+      "meaningHi": "SMART स्पष्ट लक्ष्यों द्वारा खिलाड़ी के ध्यान व प्रयास को दिशा देना",
+      "meaningEn": "Structured milestones keeping training focused"
+    },
+    {
+      "termHi": "मानसिक कल्पना",
+      "termEn": "Mental Imagery",
+      "meaningHi": "प्रदर्शन से पहले मन में सफल कौशल का स्पष्ट अभ्यास करना",
+      "meaningEn": "Visualising crisp execution before competing"
+    },
+    {
+      "termHi": "आत्म-चर्चा (Self-talk)",
+      "termEn": "Self-Talk",
+      "meaningHi": "दबाव में आत्मविश्वास बढ़ाने वाले सकारात्मक आंतरिक वाक्य",
+      "meaningEn": "Positive internal cues calming match anxiety"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अवधारणा, अर्थ एवं शारीरिक शिक्षा में महत्व",
+      "headingEn": "1. Concept, Meaning & Role in Physical Education",
+      "pointsHi": [
+        "बिग फाइव व्यक्तित्व गुण, आंतरिक व बाह्य अभिप्रेरणा, लक्ष्य निर्धारण, मानसिक कल्पना (Imagery) और आत्म-चर्चा खिलाड़ी के आत्मविश्वास को शीर्ष पर ले जाते हैं। सीबीएसई शारीरिक शिक्षा (कोड 048) के अंतर्गत 'मनोविज्ञान और खेल' अध्याय खिलाड़ी के वैज्ञानिक प्रशिक्षण, स्वास्थ्य सुरक्षा और श्रेष्ठ प्रदर्शन से जुड़ा है। इसमें बिग फाइव सिद्धांत, आंतरिक अभिप्रेरणा, बाह्य अभिप्रेरणा तथा लक्ष्य निर्धारण की विस्तृत व्याख्या की गई है।",
+        "मूल सिद्धांत: बिग फाइव सिद्धांत — Openness, Conscientiousness, Extraversion, Agreeableness, Neuroticism।",
+        "व्यावहारिक उद्देश्य: खिलाड़ी की शारीरिक क्षमता, सहनशक्ति, लचीलापन और मानसिक एकाग्रता का वैज्ञानिक विकास करना।",
+        "पूरक अवधारणा: आंतरिक अभिप्रेरणा — आनंद, संतोष व आत्म-सुधार के लिए भीतर से मिलने वाली प्रेरणा।"
+      ],
+      "pointsEn": [
+        "Understanding personality (Big Five), motivation, aggression control, goal setting, and self-talk unlocks peak poise under match pressure. Under CBSE Physical Education (Code 048), 'Psychology and Sports' connects scientific training, injury prevention, and peak athletic performance through Big Five (OCEAN), Intrinsic Motivation, Extrinsic Motivation, and Goal Setting.",
+        "Core principle: Big Five (OCEAN) — Five broad dimensions mapping athlete personality.",
+        "Practical goal: Scientifically build strength, endurance, flexibility, and mental focus while preventing injury.",
+        "Complementary element: Intrinsic Motivation — Drive fuelled by inner joy and mastery."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख विधियाँ, नियम, परीक्षण एवं तकनीकी घटक",
+      "headingEn": "2. Key Methods, Rules, Tests & Technical Components",
+      "pointsHi": [
+        "बाह्य अभिप्रेरणा: पदक, ट्रॉफी, धन या प्रशंसा जैसे बाहरी पुरस्कारों से प्रेरणा — अभ्यास या आयोजन के दौरान इसका पालन अनिवार्य है।",
+        "लक्ष्य निर्धारण: SMART स्पष्ट लक्ष्यों द्वारा खिलाड़ी के ध्यान व प्रयास को दिशा देना — प्रदर्शन मूल्यांकन व सुधार में उपयोगी।",
+        "मानसिक कल्पना: प्रदर्शन से पहले मन में सफल कौशल का स्पष्ट अभ्यास करना — खेल विज्ञान में इसका विशेष स्थान है।",
+        "तालिका सारांश व सूत्र: शत्रुतापूर्ण आक्रामकता — हानि पहुँचाने का इरादा — खेल नियमों के विरुद्ध; साधन आक्रामकता — अंक/विजय लक्ष्य — कड़ी लेकिन वैध प्रतिस्पर्धा; आंतरिक प्रेरणा — खेल का आनंद — दीर्घकालिक स्थायित्व; बाह्य प्रेरणा — ट्रॉफी/पदक — तात्कालिक उत्साह"
+      ],
+      "pointsEn": [
+        "Extrinsic Motivation: Drive sparked by awards, praise, or prizes — essential during structured practice or competition.",
+        "Goal Setting: Structured milestones keeping training focused — helps measure and refine performance.",
+        "Mental Imagery: Visualising crisp execution before competing — plays a key role in modern sports science.",
+        "Formula & table quick-check: Hostile Aggression — Intent to harm — Violates sportsmanship; Instrumental — Win within rules — Controlled intensity; Intrinsic — Love of mastery — Long-term grit; Extrinsic — Trophies & fame — Short-term spark"
+      ]
+    },
+    {
+      "headingHi": "3. शरीर-क्रियात्मक प्रभाव, लाभ एवं सावधानियाँ",
+      "headingEn": "3. Physiological Benefits, Effects & Precautions",
+      "pointsHi": [
+        "हृदय-श्वसन (Cardio-respiratory) प्रभाव: नियमित व सही तकनीक से VO2 max, हृदय पंप क्षमता और रिकवरी गति में सुधार होता है।",
+        "मांसपेशीय एवं अस्थि लाभ: जोड़ों की स्थिरता बढ़ती है, मांसपेशियों में समन्वय बेहतर होता है तथा थकान देर से आती है।",
+        "मानसिक लाभ: तनाव प्रबंधन, आत्मविश्वास, टीम-भावना और दबाव में सही निर्णय लेने की क्षमता विकसित होती है।",
+        "सावधानियाँ: वार्म-अप, उपयुक्त खेल उपकरण, पर्याप्त जल-पोषण और कूलिंग डाउन की अनदेखी कभी न करें।"
+      ],
+      "pointsEn": [
+        "Cardio-respiratory gains: Proper technique boosts VO2 max, stroke volume, and post-exercise recovery.",
+        "Musculoskeletal health: Strengthens joint stability, neuromuscular coordination, and fatigue resistance.",
+        "Psychological edge: Sharpens focus, confidence, teamwork, and composure under competitive pressure.",
+        "Safety rules: Never skip proper warm-up, protective gear, hydration, or cool-down."
+      ]
+    },
+    {
+      "headingHi": "4. प्रमुख पारिभाषिक शब्द एवं अवधारणाएँ",
+      "headingEn": "4. Essential Terminology & Definitions",
+      "pointsHi": [
+        "बिग फाइव सिद्धांत — Openness, Conscientiousness, Extraversion, Agreeableness, Neuroticism।",
+        "आंतरिक अभिप्रेरणा — आनंद, संतोष व आत्म-सुधार के लिए भीतर से मिलने वाली प्रेरणा।",
+        "बाह्य अभिप्रेरणा — पदक, ट्रॉफी, धन या प्रशंसा जैसे बाहरी पुरस्कारों से प्रेरणा।",
+        "लक्ष्य निर्धारण — SMART स्पष्ट लक्ष्यों द्वारा खिलाड़ी के ध्यान व प्रयास को दिशा देना।",
+        "मानसिक कल्पना — प्रदर्शन से पहले मन में सफल कौशल का स्पष्ट अभ्यास करना।",
+        "आत्म-चर्चा (Self-talk) — दबाव में आत्मविश्वास बढ़ाने वाले सकारात्मक आंतरिक वाक्य।"
+      ],
+      "pointsEn": [
+        "Big Five (OCEAN) — Five broad dimensions mapping athlete personality.",
+        "Intrinsic Motivation — Drive fuelled by inner joy and mastery.",
+        "Extrinsic Motivation — Drive sparked by awards, praise, or prizes.",
+        "Goal Setting — Structured milestones keeping training focused.",
+        "Mental Imagery — Visualising crisp execution before competing.",
+        "Self-Talk — Positive internal cues calming match anxiety."
+      ]
+    },
+    {
+      "headingHi": "5. बोर्ड परीक्षा (Code 048) विशेष तैयारी बिंदु",
+      "headingEn": "5. CBSE Board Exam (Code 048) Scoring Tips",
+      "pointsHi": [
+        "फिक्स्चर, टेस्ट या योग आसन वाले प्रश्नों में क्रमबद्ध चरण, सूत्र और लाभ व निषेध (Contraindications) स्पष्ट लिखें।",
+        "अध्याय 'मनोविज्ञान और खेल' के मुख्य मानकों, माप पद्धतियों अथवा गणना सूत्रों को बॉक्स में रेखांकित करने से अच्छे अंक मिलते हैं।",
+        "केस-स्टडी (Case Study) प्रश्नों में व्यावहारिक खेल परिस्थिति से जोड़कर सटीक समाधान लिखें।",
+        "सभी मुख्य पदों के अंग्रेज़ी व हिंदी दोनों नाम ध्यान में रखें ताकि MCQ विकल्प पहचानने में कोई भ्रम न हो।"
+      ],
+      "pointsEn": [
+        "For fixtures, fitness tests, or yoga asanas, write step-by-step procedures, formulas, benefits, and contraindications clearly.",
+        "Highlight numerical norms, scoring scales, or calculation steps linked to 'Psychology and Sports'.",
+        "In case-study questions, apply theory directly to the athlete's or school's scenario.",
+        "Remember both English and Hindi terms for effortless accuracy in MCQ questions."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "अध्याय 9: बोर्ड परीक्षा त्वरित सारणी",
+      "titleEn": "Chapter 9: Quick Revision Table",
+      "headersHi": [
+        "तत्व / विधि",
+        "मुख्य विशेषता",
+        "उपयोग / लाभ"
+      ],
+      "headersEn": [
+        "Method / Concept",
+        "Feature",
+        "Benefit / Formula"
+      ],
+      "rowsHi": [
+        [
+          "शत्रुतापूर्ण आक्रामकता",
+          "हानि पहुँचाने का इरादा",
+          "खेल नियमों के विरुद्ध"
+        ],
+        [
+          "साधन आक्रामकता",
+          "अंक/विजय लक्ष्य",
+          "कड़ी लेकिन वैध प्रतिस्पर्धा"
+        ],
+        [
+          "आंतरिक प्रेरणा",
+          "खेल का आनंद",
+          "दीर्घकालिक स्थायित्व"
+        ],
+        [
+          "बाह्य प्रेरणा",
+          "ट्रॉफी/पदक",
+          "तात्कालिक उत्साह"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Hostile Aggression",
+          "Intent to harm",
+          "Violates sportsmanship"
+        ],
+        [
+          "Instrumental",
+          "Win within rules",
+          "Controlled intensity"
+        ],
+        [
+          "Intrinsic",
+          "Love of mastery",
+          "Long-term grit"
+        ],
+        [
+          "Extrinsic",
+          "Trophies & fame",
+          "Short-term spark"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'बिग फाइव सिद्धांत' का क्या अर्थ या ऐतिहासिक/विषयगत महत्व है?",
+      "questionEn": "Define 'Big Five (OCEAN)' in the context of 'Psychology and Sports'.",
+      "answerHi": "बिग फाइव सिद्धांत: Openness, Conscientiousness, Extraversion, Agreeableness, Neuroticism।",
+      "answerEn": "Big Five (OCEAN): Five broad dimensions mapping athlete personality."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'मनोविज्ञान और खेल' अध्याय में 'आंतरिक अभिप्रेरणा' से क्या तात्पर्य है?",
+      "questionEn": "What does 'Intrinsic Motivation' refer to in 'Psychology and Sports'?",
+      "answerHi": "आनंद, संतोष व आत्म-सुधार के लिए भीतर से मिलने वाली प्रेरणा।",
+      "answerEn": "Drive fuelled by inner joy and mastery."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'बाह्य अभिप्रेरणा' की मुख्य विशेषता एक वाक्य में लिखिए।",
+      "questionEn": "State the key point about 'Extrinsic Motivation' in one sentence.",
+      "answerHi": "पदक, ट्रॉफी, धन या प्रशंसा जैसे बाहरी पुरस्कारों से प्रेरणा।",
+      "answerEn": "Drive sparked by awards, praise, or prizes."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'मनोविज्ञान और खेल' में 'लक्ष्य निर्धारण' किससे संबंधित है?",
+      "questionEn": "What is 'Goal Setting' associated with in 'Psychology and Sports'?",
+      "answerHi": "लक्ष्य निर्धारण: SMART स्पष्ट लक्ष्यों द्वारा खिलाड़ी के ध्यान व प्रयास को दिशा देना।",
+      "answerEn": "Goal Setting: Structured milestones keeping training focused."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'मनोविज्ञान और खेल' में 'बिग फाइव सिद्धांत' और 'आंतरिक अभिप्रेरणा' के अंतर्संबंध की व्याख्या कीजिए।",
+      "questionEn": "Explain the relationship between 'Big Five (OCEAN)' and 'Intrinsic Motivation' in 'Psychology and Sports'.",
+      "answerHi": "(1) बिग फाइव सिद्धांत: Openness, Conscientiousness, Extraversion, Agreeableness, Neuroticism। (2) आंतरिक अभिप्रेरणा: आनंद, संतोष व आत्म-सुधार के लिए भीतर से मिलने वाली प्रेरणा। (3) ये दोनों मिलकर 'मनोविज्ञान और खेल' की मूल विषय-वस्तु और व्यावहारिक महत्व को स्पष्ट करते हैं।",
+      "answerEn": "(1) Big Five (OCEAN): Five broad dimensions mapping athlete personality. (2) Intrinsic Motivation: Drive fuelled by inner joy and mastery. (3) Together they establish the core framework and practical insight of 'Psychology and Sports'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'बाह्य अभिप्रेरणा' तथा 'लक्ष्य निर्धारण' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Extrinsic Motivation' and 'Goal Setting'.",
+      "answerHi": "(1) बाह्य अभिप्रेरणा के अंतर्गत पदक, ट्रॉफी, धन या प्रशंसा जैसे बाहरी पुरस्कारों से प्रेरणा। (2) लक्ष्य निर्धारण से स्पष्ट होता है कि SMART स्पष्ट लक्ष्यों द्वारा खिलाड़ी के ध्यान व प्रयास को दिशा देना। (3) 'मनोविज्ञान और खेल' में यह दोनों तत्व प्रणाली/भाव को सुदृढ़ आधार प्रदान करते हैं।",
+      "answerEn": "(1) Extrinsic Motivation highlights that Drive sparked by awards, praise, or prizes. (2) Goal Setting demonstrates Structured milestones keeping training focused. (3) Both factors shape the central structure of 'Psychology and Sports'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'मनोविज्ञान और खेल' के अध्ययन में 'मानसिक कल्पना' और 'आत्म-चर्चा (Self-talk)' की भूमिका स्पष्ट कीजिए।",
+      "questionEn": "Clarify the role of 'Mental Imagery' and 'Self-Talk' in 'Psychology and Sports'.",
+      "answerHi": "(1) मानसिक कल्पना: प्रदर्शन से पहले मन में सफल कौशल का स्पष्ट अभ्यास करना। (2) आत्म-चर्चा (Self-talk): दबाव में आत्मविश्वास बढ़ाने वाले सकारात्मक आंतरिक वाक्य। (3) इन दोनों तत्वों का अध्ययन 'मनोविज्ञान और खेल' के समग्र विश्लेषण के लिए अनिवार्य है।",
+      "answerEn": "(1) Mental Imagery: Visualising crisp execution before competing. (2) Self-Talk: Positive internal cues calming match anxiety. (3) Understanding both is crucial for evaluating 'Psychology and Sports' completely."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'मनोविज्ञान और खेल' में वर्णित तुलनात्मक तथ्यों/सारणी से तीन प्रमुख निष्कर्ष निकालिए।",
+      "questionEn": "Draw three key conclusions from the comparative facts in 'Psychology and Sports'.",
+      "answerHi": "प्रमुख तथ्य: शत्रुतापूर्ण आक्रामकता — हानि पहुँचाने का इरादा — खेल नियमों के विरुद्ध; साधन आक्रामकता — अंक/विजय लक्ष्य — कड़ी लेकिन वैध प्रतिस्पर्धा; आंतरिक प्रेरणा — खेल का आनंद — दीर्घकालिक स्थायित्व; बाह्य प्रेरणा — ट्रॉफी/पदक — तात्कालिक उत्साह। इससे स्पष्ट होता है कि 'बिग फाइव सिद्धांत' से लेकर 'आत्म-चर्चा (Self-talk)' तक प्रत्येक चरण का अपना विशिष्ट योगदान व महत्व रहा है।",
+      "answerEn": "Key facts: Hostile Aggression — Intent to harm — Violates sportsmanship; Instrumental — Win within rules — Controlled intensity; Intrinsic — Love of mastery — Long-term grit; Extrinsic — Trophies & fame — Short-term spark. These clearly show how developments from Big Five (OCEAN) to Self-Talk contributed distinctly to the topic."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'मनोविज्ञान और खेल' अध्याय के मूल सिद्धांत, प्रमुख घटनाओं/तथ्यों और केंद्रीय निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive account of the core themes, milestones, and conclusions of 'Psychology and Sports'.",
+      "answerHi": "बिग फाइव व्यक्तित्व गुण, आंतरिक व बाह्य अभिप्रेरणा, लक्ष्य निर्धारण, मानसिक कल्पना (Imagery) और आत्म-चर्चा खिलाड़ी के आत्मविश्वास को शीर्ष पर ले जाते हैं। सीबीएसई शारीरिक शिक्षा (कोड 048) के अंतर्गत 'मनोविज्ञान और खेल' अध्याय खिलाड़ी के वैज्ञानिक प्रशिक्षण, स्वास्थ्य सुरक्षा और श्रेष्ठ प्रदर्शन से जुड़ा है। इसमें बिग फाइव सिद्धांत, आंतरिक अभिप्रेरणा, बाह्य अभिप्रेरणा तथा लक्ष्य निर्धारण की विस्तृत व्याख्या की गई है। मुख्य बिंदु: (1) बिग फाइव सिद्धांत: Openness, Conscientiousness, Extraversion, Agreeableness, Neuroticism (2) आंतरिक अभिप्रेरणा: आनंद, संतोष व आत्म-सुधार के लिए भीतर से मिलने वाली प्रेरणा (3) बाह्य अभिप्रेरणा: पदक, ट्रॉफी, धन या प्रशंसा जैसे बाहरी पुरस्कारों से प्रेरणा (4) लक्ष्य निर्धारण: SMART स्पष्ट लक्ष्यों द्वारा खिलाड़ी के ध्यान व प्रयास को दिशा देना (5) मानसिक कल्पना: प्रदर्शन से पहले मन में सफल कौशल का स्पष्ट अभ्यास करना। निष्कर्षतः 'मनोविज्ञान और खेल' परीक्षा तथा व्यावहारिक समझ दोनों दृष्टियों से अत्यंत महत्वपूर्ण अध्याय है।",
+      "answerEn": "Understanding personality (Big Five), motivation, aggression control, goal setting, and self-talk unlocks peak poise under match pressure. Under CBSE Physical Education (Code 048), 'Psychology and Sports' connects scientific training, injury prevention, and peak athletic performance through Big Five (OCEAN), Intrinsic Motivation, Extrinsic Motivation, and Goal Setting. Core pillars: (1) Big Five (OCEAN): Five broad dimensions mapping athlete personality (2) Intrinsic Motivation: Drive fuelled by inner joy and mastery (3) Extrinsic Motivation: Drive sparked by awards, praise, or prizes (4) Goal Setting: Structured milestones keeping training focused (5) Mental Imagery: Visualising crisp execution before competing. Overall, 'Psychology and Sports' provides essential conceptual mastery for both board exams and real-world understanding."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'मनोविज्ञान और खेल' में 'बिग फाइव सिद्धांत', 'बाह्य अभिप्रेरणा' और 'मानसिक कल्पना' की भूमिका का समालोचनात्मक मूल्यांकन कीजिए।",
+      "questionEn": "Critically evaluate the roles of 'Big Five (OCEAN)', 'Extrinsic Motivation', and 'Mental Imagery' in 'Psychology and Sports'.",
+      "answerHi": "प्रतिपाद्य: बिग फाइव व्यक्तित्व गुण, आंतरिक व बाह्य अभिप्रेरणा, लक्ष्य निर्धारण, मानसिक कल्पना (Imagery) और आत्म-चर्चा खिलाड़ी के आत्मविश्वास को शीर्ष पर ले जाते हैं। सीबीएसई शारीरिक शिक्षा (कोड 048) के अंतर्गत 'मनोविज्ञान और खेल' अध्याय खिलाड़ी के वैज्ञानिक प्रशिक्षण, स्वास्थ्य सुरक्षा और श्रेष्ठ प्रदर्शन से जुड़ा है। इसमें बिग फाइव सिद्धांत, आंतरिक अभिप्रेरणा, बाह्य अभिप्रेरणा तथा लक्ष्य निर्धारण की विस्तृत व्याख्या की गई है। प्रमुख पक्ष: (1) बिग फाइव सिद्धांत — Openness, Conscientiousness, Extraversion, Agreeableness, Neuroticism। (2) आंतरिक अभिप्रेरणा — आनंद, संतोष व आत्म-सुधार के लिए भीतर से मिलने वाली प्रेरणा। (3) लक्ष्य निर्धारण — SMART स्पष्ट लक्ष्यों द्वारा खिलाड़ी के ध्यान व प्रयास को दिशा देना। (4) आत्म-चर्चा (Self-talk) — दबाव में आत्मविश्वास बढ़ाने वाले सकारात्मक आंतरिक वाक्य।",
+      "answerEn": "Core analysis: Understanding personality (Big Five), motivation, aggression control, goal setting, and self-talk unlocks peak poise under match pressure. Under CBSE Physical Education (Code 048), 'Psychology and Sports' connects scientific training, injury prevention, and peak athletic performance through Big Five (OCEAN), Intrinsic Motivation, Extrinsic Motivation, and Goal Setting. Key aspects: (1) Big Five (OCEAN) — Five broad dimensions mapping athlete personality. (2) Intrinsic Motivation — Drive fuelled by inner joy and mastery. (3) Goal Setting — Structured milestones keeping training focused. (4) Self-Talk — Positive internal cues calming match anxiety."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'मनोविज्ञान और खेल' की प्रमुख विधियों, शारीरिक लाभों और सावधानियों का विस्तार से वर्णन कीजिए।",
+      "questionEn": "Explain in detail the methods, physiological benefits, and safety precautions in 'Psychology and Sports'.",
+      "answerHi": "(1) आधारभूत अवधारणा: बिग फाइव सिद्धांत (Openness, Conscientiousness, Extraversion, Agreeableness, Neuroticism) तथा आंतरिक अभिप्रेरणा (आनंद, संतोष व आत्म-सुधार के लिए भीतर से मिलने वाली प्रेरणा)। (2) कार्यप्रणाली व विस्तार: बाह्य अभिप्रेरणा (पदक, ट्रॉफी, धन या प्रशंसा जैसे बाहरी पुरस्कारों से प्रेरणा) एवं लक्ष्य निर्धारण (SMART स्पष्ट लक्ष्यों द्वारा खिलाड़ी के ध्यान व प्रयास को दिशा देना)। (3) विशिष्ट तथ्य: शत्रुतापूर्ण आक्रामकता — हानि पहुँचाने का इरादा — खेल नियमों के विरुद्ध; साधन आक्रामकता — अंक/विजय लक्ष्य — कड़ी लेकिन वैध प्रतिस्पर्धा; आंतरिक प्रेरणा — खेल का आनंद — दीर्घकालिक स्थायित्व; बाह्य प्रेरणा — ट्रॉफी/पदक — तात्कालिक उत्साह। (4) निष्कर्ष व प्रासंगिकता: आत्म-चर्चा (Self-talk) — दबाव में आत्मविश्वास बढ़ाने वाले सकारात्मक आंतरिक वाक्य आज भी विद्यार्थियों और समाज के लिए मार्गदर्शक है।",
+      "answerEn": "(1) Core foundation: Big Five (OCEAN) (Five broad dimensions mapping athlete personality) and Intrinsic Motivation (Drive fuelled by inner joy and mastery). (2) Process and impact: Extrinsic Motivation (Drive sparked by awards, praise, or prizes) along with Goal Setting (Structured milestones keeping training focused). (3) Supporting evidence: Hostile Aggression — Intent to harm — Violates sportsmanship; Instrumental — Win within rules — Controlled intensity; Intrinsic — Love of mastery — Long-term grit; Extrinsic — Trophies & fame — Short-term spark. (4) Conclusion & relevance: Self-Talk (Positive internal cues calming match anxiety) remains vital in modern study and practice."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'मनोविज्ञान और खेल' अध्याय के सभी प्रमुख बिंदुओं को परीक्षा-उपयोगी सारांश के रूप में व्यवस्थित कीजिए।",
+      "questionEn": "Organise all key concepts of 'Psychology and Sports' into a structured board-exam summary.",
+      "answerHi": "अध्याय 'मनोविज्ञान और खेल' (शारीरिक शिक्षा (कोड 048)) का त्वरित परीक्षा सार: (1) बिग फाइव सिद्धांत: Openness, Conscientiousness, Extraversion, Agreeableness, Neuroticism (2) आंतरिक अभिप्रेरणा: आनंद, संतोष व आत्म-सुधार के लिए भीतर से मिलने वाली प्रेरणा (3) बाह्य अभिप्रेरणा: पदक, ट्रॉफी, धन या प्रशंसा जैसे बाहरी पुरस्कारों से प्रेरणा (4) लक्ष्य निर्धारण: SMART स्पष्ट लक्ष्यों द्वारा खिलाड़ी के ध्यान व प्रयास को दिशा देना (5) मानसिक कल्पना: प्रदर्शन से पहले मन में सफल कौशल का स्पष्ट अभ्यास करना (6) आत्म-चर्चा (Self-talk): दबाव में आत्मविश्वास बढ़ाने वाले सकारात्मक आंतरिक वाक्य। मुख्य तुलनात्मक बिंदु: शत्रुतापूर्ण आक्रामकता — हानि पहुँचाने का इरादा — खेल नियमों के विरुद्ध; साधन आक्रामकता — अंक/विजय लक्ष्य — कड़ी लेकिन वैध प्रतिस्पर्धा; आंतरिक प्रेरणा — खेल का आनंद — दीर्घकालिक स्थायित्व; बाह्य प्रेरणा — ट्रॉफी/पदक — तात्कालिक उत्साह।",
+      "answerEn": "Exam revision summary for 'Psychology and Sports' (Physical Education (Code 048)): (1) Big Five (OCEAN): Five broad dimensions mapping athlete personality (2) Intrinsic Motivation: Drive fuelled by inner joy and mastery (3) Extrinsic Motivation: Drive sparked by awards, praise, or prizes (4) Goal Setting: Structured milestones keeping training focused (5) Mental Imagery: Visualising crisp execution before competing (6) Self-Talk: Positive internal cues calming match anxiety. Key comparative table highlights: Hostile Aggression — Intent to harm — Violates sportsmanship; Instrumental — Win within rules — Controlled intensity; Intrinsic — Love of mastery — Long-term grit; Extrinsic — Trophies & fame — Short-term spark."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'मनोविज्ञान और खेल' के संदर्भ में निम्न में से किसका अर्थ \"Openness, Conscientiousness, Extraversion, Agreeableness, Neuroticism\" है?",
+      "questionEn": "In the context of 'Psychology and Sports', which of the following matches \"Five broad dimensions mapping athlete personality\"?",
+      "optionsHi": [
+        "आंतरिक अभिप्रेरणा",
+        "बिग फाइव सिद्धांत",
+        "बाह्य अभिप्रेरणा",
+        "लक्ष्य निर्धारण"
+      ],
+      "optionsEn": [
+        "Intrinsic Motivation",
+        "Big Five (OCEAN)",
+        "Extrinsic Motivation",
+        "Goal Setting"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "बिग फाइव सिद्धांत: Openness, Conscientiousness, Extraversion, Agreeableness, Neuroticism।",
+      "explanationEn": "Big Five (OCEAN): Five broad dimensions mapping athlete personality."
+    },
+    {
+      "id": 2,
+      "questionHi": "'मनोविज्ञान और खेल' के संदर्भ में निम्न में से किसका अर्थ \"आनंद, संतोष व आत्म-सुधार के लिए भीतर से मिलने वाली प्रेरणा\" है?",
+      "questionEn": "In the context of 'Psychology and Sports', which of the following matches \"Drive fuelled by inner joy and mastery\"?",
+      "optionsHi": [
+        "बाह्य अभिप्रेरणा",
+        "लक्ष्य निर्धारण",
+        "आंतरिक अभिप्रेरणा",
+        "मानसिक कल्पना"
+      ],
+      "optionsEn": [
+        "Extrinsic Motivation",
+        "Goal Setting",
+        "Intrinsic Motivation",
+        "Mental Imagery"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "आंतरिक अभिप्रेरणा: आनंद, संतोष व आत्म-सुधार के लिए भीतर से मिलने वाली प्रेरणा।",
+      "explanationEn": "Intrinsic Motivation: Drive fuelled by inner joy and mastery."
+    },
+    {
+      "id": 3,
+      "questionHi": "'मनोविज्ञान और खेल' के संदर्भ में निम्न में से किसका अर्थ \"पदक, ट्रॉफी, धन या प्रशंसा जैसे बाहरी पुरस्कारों से प्रेरणा\" है?",
+      "questionEn": "In the context of 'Psychology and Sports', which of the following matches \"Drive sparked by awards, praise, or prizes\"?",
+      "optionsHi": [
+        "लक्ष्य निर्धारण",
+        "मानसिक कल्पना",
+        "आत्म-चर्चा (Self-talk)",
+        "बाह्य अभिप्रेरणा"
+      ],
+      "optionsEn": [
+        "Goal Setting",
+        "Mental Imagery",
+        "Self-Talk",
+        "Extrinsic Motivation"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "बाह्य अभिप्रेरणा: पदक, ट्रॉफी, धन या प्रशंसा जैसे बाहरी पुरस्कारों से प्रेरणा।",
+      "explanationEn": "Extrinsic Motivation: Drive sparked by awards, praise, or prizes."
+    },
+    {
+      "id": 4,
+      "questionHi": "'मनोविज्ञान और खेल' के संदर्भ में निम्न में से किसका अर्थ \"SMART स्पष्ट लक्ष्यों द्वारा खिलाड़ी के ध्यान व प्रयास को दिशा देना\" है?",
+      "questionEn": "In the context of 'Psychology and Sports', which of the following matches \"Structured milestones keeping training focused\"?",
+      "optionsHi": [
+        "लक्ष्य निर्धारण",
+        "मानसिक कल्पना",
+        "आत्म-चर्चा (Self-talk)",
+        "बिग फाइव सिद्धांत"
+      ],
+      "optionsEn": [
+        "Goal Setting",
+        "Mental Imagery",
+        "Self-Talk",
+        "Big Five (OCEAN)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "लक्ष्य निर्धारण: SMART स्पष्ट लक्ष्यों द्वारा खिलाड़ी के ध्यान व प्रयास को दिशा देना।",
+      "explanationEn": "Goal Setting: Structured milestones keeping training focused."
+    },
+    {
+      "id": 5,
+      "questionHi": "'मनोविज्ञान और खेल' के संदर्भ में निम्न में से किसका अर्थ \"प्रदर्शन से पहले मन में सफल कौशल का स्पष्ट अभ्यास करना\" है?",
+      "questionEn": "In the context of 'Psychology and Sports', which of the following matches \"Visualising crisp execution before competing\"?",
+      "optionsHi": [
+        "आत्म-चर्चा (Self-talk)",
+        "मानसिक कल्पना",
+        "बिग फाइव सिद्धांत",
+        "आंतरिक अभिप्रेरणा"
+      ],
+      "optionsEn": [
+        "Self-Talk",
+        "Mental Imagery",
+        "Big Five (OCEAN)",
+        "Intrinsic Motivation"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "मानसिक कल्पना: प्रदर्शन से पहले मन में सफल कौशल का स्पष्ट अभ्यास करना।",
+      "explanationEn": "Mental Imagery: Visualising crisp execution before competing."
+    },
+    {
+      "id": 6,
+      "questionHi": "'मनोविज्ञान और खेल' के संदर्भ में निम्न में से किसका अर्थ \"दबाव में आत्मविश्वास बढ़ाने वाले सकारात्मक आंतरिक वाक्य\" है?",
+      "questionEn": "In the context of 'Psychology and Sports', which of the following matches \"Positive internal cues calming match anxiety\"?",
+      "optionsHi": [
+        "बिग फाइव सिद्धांत",
+        "आंतरिक अभिप्रेरणा",
+        "आत्म-चर्चा (Self-talk)",
+        "बाह्य अभिप्रेरणा"
+      ],
+      "optionsEn": [
+        "Big Five (OCEAN)",
+        "Intrinsic Motivation",
+        "Self-Talk",
+        "Extrinsic Motivation"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "आत्म-चर्चा (Self-talk): दबाव में आत्मविश्वास बढ़ाने वाले सकारात्मक आंतरिक वाक्य।",
+      "explanationEn": "Self-Talk: Positive internal cues calming match anxiety."
+    },
+    {
+      "id": 7,
+      "questionHi": "'बिग फाइव सिद्धांत' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Big Five (OCEAN)'?",
+      "optionsHi": [
+        "आनंद, संतोष व आत्म-सुधार के लिए भीतर से मिलने वाली प्रेरणा",
+        "पदक, ट्रॉफी, धन या प्रशंसा जैसे बाहरी पुरस्कारों से प्रेरणा",
+        "SMART स्पष्ट लक्ष्यों द्वारा खिलाड़ी के ध्यान व प्रयास को दिशा देना",
+        "Openness, Conscientiousness, Extraversion, Agreeableness, Neuroticism"
+      ],
+      "optionsEn": [
+        "Drive fuelled by inner joy and mastery",
+        "Drive sparked by awards, praise, or prizes",
+        "Structured milestones keeping training focused",
+        "Five broad dimensions mapping athlete personality"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: Openness, Conscientiousness, Extraversion, Agreeableness, Neuroticism।",
+      "explanationEn": "Correct answer: Five broad dimensions mapping athlete personality."
+    },
+    {
+      "id": 8,
+      "questionHi": "'आंतरिक अभिप्रेरणा' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Intrinsic Motivation'?",
+      "optionsHi": [
+        "आनंद, संतोष व आत्म-सुधार के लिए भीतर से मिलने वाली प्रेरणा",
+        "पदक, ट्रॉफी, धन या प्रशंसा जैसे बाहरी पुरस्कारों से प्रेरणा",
+        "SMART स्पष्ट लक्ष्यों द्वारा खिलाड़ी के ध्यान व प्रयास को दिशा देना",
+        "प्रदर्शन से पहले मन में सफल कौशल का स्पष्ट अभ्यास करना"
+      ],
+      "optionsEn": [
+        "Drive fuelled by inner joy and mastery",
+        "Drive sparked by awards, praise, or prizes",
+        "Structured milestones keeping training focused",
+        "Visualising crisp execution before competing"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: आनंद, संतोष व आत्म-सुधार के लिए भीतर से मिलने वाली प्रेरणा।",
+      "explanationEn": "Correct answer: Drive fuelled by inner joy and mastery."
+    },
+    {
+      "id": 9,
+      "questionHi": "'बाह्य अभिप्रेरणा' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Extrinsic Motivation'?",
+      "optionsHi": [
+        "SMART स्पष्ट लक्ष्यों द्वारा खिलाड़ी के ध्यान व प्रयास को दिशा देना",
+        "पदक, ट्रॉफी, धन या प्रशंसा जैसे बाहरी पुरस्कारों से प्रेरणा",
+        "प्रदर्शन से पहले मन में सफल कौशल का स्पष्ट अभ्यास करना",
+        "दबाव में आत्मविश्वास बढ़ाने वाले सकारात्मक आंतरिक वाक्य"
+      ],
+      "optionsEn": [
+        "Structured milestones keeping training focused",
+        "Drive sparked by awards, praise, or prizes",
+        "Visualising crisp execution before competing",
+        "Positive internal cues calming match anxiety"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर है: पदक, ट्रॉफी, धन या प्रशंसा जैसे बाहरी पुरस्कारों से प्रेरणा।",
+      "explanationEn": "Correct answer: Drive sparked by awards, praise, or prizes."
+    },
+    {
+      "id": 10,
+      "questionHi": "'लक्ष्य निर्धारण' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Goal Setting'?",
+      "optionsHi": [
+        "प्रदर्शन से पहले मन में सफल कौशल का स्पष्ट अभ्यास करना",
+        "दबाव में आत्मविश्वास बढ़ाने वाले सकारात्मक आंतरिक वाक्य",
+        "SMART स्पष्ट लक्ष्यों द्वारा खिलाड़ी के ध्यान व प्रयास को दिशा देना",
+        "Openness, Conscientiousness, Extraversion, Agreeableness, Neuroticism"
+      ],
+      "optionsEn": [
+        "Visualising crisp execution before competing",
+        "Positive internal cues calming match anxiety",
+        "Structured milestones keeping training focused",
+        "Five broad dimensions mapping athlete personality"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर है: SMART स्पष्ट लक्ष्यों द्वारा खिलाड़ी के ध्यान व प्रयास को दिशा देना।",
+      "explanationEn": "Correct answer: Structured milestones keeping training focused."
+    },
+    {
+      "id": 11,
+      "questionHi": "'मानसिक कल्पना' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Mental Imagery'?",
+      "optionsHi": [
+        "दबाव में आत्मविश्वास बढ़ाने वाले सकारात्मक आंतरिक वाक्य",
+        "Openness, Conscientiousness, Extraversion, Agreeableness, Neuroticism",
+        "आनंद, संतोष व आत्म-सुधार के लिए भीतर से मिलने वाली प्रेरणा",
+        "प्रदर्शन से पहले मन में सफल कौशल का स्पष्ट अभ्यास करना"
+      ],
+      "optionsEn": [
+        "Positive internal cues calming match anxiety",
+        "Five broad dimensions mapping athlete personality",
+        "Drive fuelled by inner joy and mastery",
+        "Visualising crisp execution before competing"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: प्रदर्शन से पहले मन में सफल कौशल का स्पष्ट अभ्यास करना।",
+      "explanationEn": "Correct answer: Visualising crisp execution before competing."
+    },
+    {
+      "id": 12,
+      "questionHi": "'आत्म-चर्चा (Self-talk)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Self-Talk'?",
+      "optionsHi": [
+        "दबाव में आत्मविश्वास बढ़ाने वाले सकारात्मक आंतरिक वाक्य",
+        "Openness, Conscientiousness, Extraversion, Agreeableness, Neuroticism",
+        "आनंद, संतोष व आत्म-सुधार के लिए भीतर से मिलने वाली प्रेरणा",
+        "पदक, ट्रॉफी, धन या प्रशंसा जैसे बाहरी पुरस्कारों से प्रेरणा"
+      ],
+      "optionsEn": [
+        "Positive internal cues calming match anxiety",
+        "Five broad dimensions mapping athlete personality",
+        "Drive fuelled by inner joy and mastery",
+        "Drive sparked by awards, praise, or prizes"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: दबाव में आत्मविश्वास बढ़ाने वाले सकारात्मक आंतरिक वाक्य।",
+      "explanationEn": "Correct answer: Positive internal cues calming match anxiety."
+    },
+    {
+      "id": 13,
+      "questionHi": "परीक्षा में \"Five broad dimensions mapping athlete personality\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Psychology and Sports' relates most closely to: Five broad dimensions mapping athlete personality?",
+      "optionsHi": [
+        "आंतरिक अभिप्रेरणा",
+        "बिग फाइव सिद्धांत",
+        "बाह्य अभिप्रेरणा",
+        "लक्ष्य निर्धारण"
+      ],
+      "optionsEn": [
+        "Intrinsic Motivation",
+        "Big Five (OCEAN)",
+        "Extrinsic Motivation",
+        "Goal Setting"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "यह अवधारणा 'बिग फाइव सिद्धांत' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Big Five (OCEAN)'."
+    },
+    {
+      "id": 14,
+      "questionHi": "परीक्षा में \"Drive fuelled by inner joy and mastery\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Psychology and Sports' relates most closely to: Drive fuelled by inner joy and mastery?",
+      "optionsHi": [
+        "बाह्य अभिप्रेरणा",
+        "लक्ष्य निर्धारण",
+        "आंतरिक अभिप्रेरणा",
+        "मानसिक कल्पना"
+      ],
+      "optionsEn": [
+        "Extrinsic Motivation",
+        "Goal Setting",
+        "Intrinsic Motivation",
+        "Mental Imagery"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "यह अवधारणा 'आंतरिक अभिप्रेरणा' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Intrinsic Motivation'."
+    },
+    {
+      "id": 15,
+      "questionHi": "परीक्षा में \"Drive sparked by awards, praise, or prizes\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Psychology and Sports' relates most closely to: Drive sparked by awards, praise, or prizes?",
+      "optionsHi": [
+        "लक्ष्य निर्धारण",
+        "मानसिक कल्पना",
+        "आत्म-चर्चा (Self-talk)",
+        "बाह्य अभिप्रेरणा"
+      ],
+      "optionsEn": [
+        "Goal Setting",
+        "Mental Imagery",
+        "Self-Talk",
+        "Extrinsic Motivation"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "यह अवधारणा 'बाह्य अभिप्रेरणा' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Extrinsic Motivation'."
+    }
+  ]
+}

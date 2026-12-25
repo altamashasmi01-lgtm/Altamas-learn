@@ -1,0 +1,600 @@
+{
+  "classNumber": 11,
+  "subjectKey": "history",
+  "adhyayNumber": 7,
+  "labelHi": "अध्याय 7",
+  "labelEn": "Chapter 7",
+  "bookHi": "विश्व इतिहास के कुछ विषय",
+  "bookEn": "Themes in World History",
+  "sectionHi": "आधुनिकीकरण की ओर",
+  "sectionEn": "Towards Modernisation",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "आधुनिकीकरण के रास्ते",
+  "titleEn": "Paths to Modernisation",
+  "subtitleHi": "जापान, चीन, ताइवान और कोरिया का आधुनिक रूपांतरण",
+  "subtitleEn": "Modern transformation of Japan, China, Taiwan and Korea",
+  "summaryHi": "उन्नीसवीं-बीसवीं सदी में पूर्वी एशिया ने दो अलग रास्ते चुने: जापान ने मेइजी पुनर्स्थापना से पूँजीवादी औद्योगीकरण अपनाया, जबकि चीन ने क्रांतियों व साम्यवाद से होते हुए बाद में बाज़ार सुधार लागू किए। विश्व इतिहास के कुछ विषय (आधुनिकीकरण की ओर) के इस अध्याय 'आधुनिकीकरण के रास्ते' में ऐतिहासिक स्रोतों, सामाजिक-आर्थिक ढाँचे तथा शासन व्यवस्था के क्रमिक परिवर्तन का गहन विश्लेषण किया गया है। इसमें मेइजी पुनर्स्थापना, फुकोकु क्योहेई, ज़ायबात्सु एवं सुन यात-सेन प्रमुख अध्ययन बिंदु हैं।",
+  "summaryEn": "In the 19th–20th centuries, East Asia pursued distinct paths: Japan embraced rapid state-led capitalist industrialisation via the Meiji Restoration, while China moved from republicanism to Communist revolution and later market reforms. Part of Themes in World History (Towards Modernisation), 'Paths to Modernisation' examines primary historical sources, social-economic structures, and political transformations centred on Meiji Restoration, Fukoku Kyohei, Zaibatsu, and Sun Yat-sen.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "मेइजी पुनर्स्थापना",
+      "termEn": "Meiji Restoration",
+      "meaningHi": "1868 ई. में जापान में शोगुन शासन का अंत और सम्राट की शक्ति की पुनर्स्थापना",
+      "meaningEn": "1868 political shift ending Shogunate rule and restoring the Japanese Emperor"
+    },
+    {
+      "termHi": "फुकोकु क्योहेई",
+      "termEn": "Fukoku Kyohei",
+      "meaningHi": "मेइजी जापान का नारा: 'समृद्ध देश, शक्तिशाली सेना'",
+      "meaningEn": "Meiji Japan's slogan meaning 'Enrich the country, strengthen the military'"
+    },
+    {
+      "termHi": "ज़ायबात्सु",
+      "termEn": "Zaibatsu",
+      "meaningHi": "जापान में अर्थव्यवस्था पर नियंत्रण रखने वाले बड़े पारिवारिक औद्योगिक घराने",
+      "meaningEn": "Large family-controlled industrial conglomerates dominating pre-war Japanese economy"
+    },
+    {
+      "termHi": "सुन यात-सेन",
+      "termEn": "Sun Yat-sen",
+      "meaningHi": "आधुनिक चीन के संस्थापक, जिन्होंने 'तीन सिद्धांत' (राष्ट्रवाद, लोकतंत्र, समाजवाद) दिए",
+      "meaningEn": "Founder of the Chinese Republic advocating the Three Principles"
+    },
+    {
+      "termHi": "लॉन्ग मार्च",
+      "termEn": "Long March",
+      "meaningHi": "1934–35 ई. में माओ ज़ेदोंग के नेतृत्व में चीनी कम्युनिस्ट सेना की 6000 मील लंबी कठिन यात्रा",
+      "meaningEn": "Epic 1934–35 retreat of Mao Zedong's Communists building grassroots support"
+    },
+    {
+      "termHi": "ग्रेट लीप फॉरवर्ड",
+      "termEn": "Great Leap Forward",
+      "meaningHi": "1958 ई. में चीन में तेज़ औद्योगीकरण और सामूहिक कम्यून अभियान",
+      "meaningEn": "1958 Chinese campaign for rapid industrialisation and rural communes"
+    },
+    {
+      "termHi": "सांस्कृतिक क्रांति",
+      "termEn": "Cultural Revolution",
+      "meaningHi": "1965–76 ई. में माओ द्वारा पुराने विचारों व संस्थाओं के विरुद्ध चलाया गया आंदोलन",
+      "meaningEn": "1965–76 campaign launched by Mao targeting 'old culture' and party rivals"
+    },
+    {
+      "termHi": "डेंग ज़ियाओपिंग",
+      "termEn": "Deng Xiaoping",
+      "meaningHi": "1978 के बाद चीन में आर्थिक उदारीकरण और 'चार आधुनिकीकरण' लाने वाले नेता",
+      "meaningEn": "Leader who launched China's post-1978 Four Modernisations and market reforms"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. ऐतिहासिक पृष्ठभूमि एवं कालक्रम परिचय",
+      "headingEn": "1. Historical Background & Chronological Context",
+      "pointsHi": [
+        "उन्नीसवीं-बीसवीं सदी में पूर्वी एशिया ने दो अलग रास्ते चुने: जापान ने मेइजी पुनर्स्थापना से पूँजीवादी औद्योगीकरण अपनाया, जबकि चीन ने क्रांतियों व साम्यवाद से होते हुए बाद में बाज़ार सुधार लागू किए। विश्व इतिहास के कुछ विषय (आधुनिकीकरण की ओर) के इस अध्याय 'आधुनिकीकरण के रास्ते' में ऐतिहासिक स्रोतों, सामाजिक-आर्थिक ढाँचे तथा शासन व्यवस्था के क्रमिक परिवर्तन का गहन विश्लेषण किया गया है। इसमें मेइजी पुनर्स्थापना, फुकोकु क्योहेई, ज़ायबात्सु एवं सुन यात-सेन प्रमुख अध्ययन बिंदु हैं।",
+        "अध्ययन क्षेत्र: विश्व इतिहास के कुछ विषय के 'आधुनिकीकरण की ओर' खंड के अंतर्गत 'आधुनिकीकरण के रास्ते' तत्कालीन समाज व राज्य के परिवर्तन को दर्शाता है।",
+        "प्रारंभिक आधार: मेइजी पुनर्स्थापना — 1868 ई. में जापान में शोगुन शासन का अंत और सम्राट की शक्ति की पुनर्स्थापना।",
+        "अध्ययन क्षेत्र: विश्व इतिहास के कुछ विषय के 'आधुनिकीकरण की ओर' खंड के अंतर्गत 'आधुनिकीकरण के रास्ते' तत्कालीन समाज व राज्य के परिवर्तन को दर्शाता है।"
+      ],
+      "pointsEn": [
+        "In the 19th–20th centuries, East Asia pursued distinct paths: Japan embraced rapid state-led capitalist industrialisation via the Meiji Restoration, while China moved from republicanism to Communist revolution and later market reforms. Part of Themes in World History (Towards Modernisation), 'Paths to Modernisation' examines primary historical sources, social-economic structures, and political transformations centred on Meiji Restoration, Fukoku Kyohei, Zaibatsu, and Sun Yat-sen.",
+        "Scope: Within Themes in World History (Towards Modernisation), 'Paths to Modernisation' traces major transitions in society and governance.",
+        "Foundational anchor: Meiji Restoration — 1868 political shift ending Shogunate rule and restoring the Japanese Emperor.",
+        "Scope: Within Themes in World History (Towards Modernisation), 'Paths to Modernisation' traces major transitions in society and governance."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख घटनाएँ, संस्थाएँ एवं परिवर्तन",
+      "headingEn": "2. Key Developments, Institutions & Transformations",
+      "pointsHi": [
+        "फुकोकु क्योहेई: मेइजी जापान का नारा: 'समृद्ध देश, शक्तिशाली सेना' — इससे तत्कालीन संगठन व कार्यप्रणाली का पता चलता है।",
+        "ज़ायबात्सु: जापान में अर्थव्यवस्था पर नियंत्रण रखने वाले बड़े पारिवारिक औद्योगिक घराने — यह अर्थव्यवस्था और समाज के स्वरूप को समझने में सहायक है।",
+        "सुन यात-सेन: आधुनिक चीन के संस्थापक, जिन्होंने 'तीन सिद्धांत' (राष्ट्रवाद, लोकतंत्र, समाजवाद) दिए — इतिहासकार इसे महत्वपूर्ण मोड़ मानते हैं।",
+        "लॉन्ग मार्च: 1934–35 ई. में माओ ज़ेदोंग के नेतृत्व में चीनी कम्युनिस्ट सेना की 6000 मील लंबी कठिन यात्रा — इसने क्षेत्रीय व वैश्विक संबंधों को प्रभावित किया।"
+      ],
+      "pointsEn": [
+        "Fukoku Kyohei: Meiji Japan's slogan meaning 'Enrich the country, strengthen the military' — illuminates organisation and institutional practices.",
+        "Zaibatsu: Large family-controlled industrial conglomerates dominating pre-war Japanese economy — reveals core patterns of economy and society.",
+        "Sun Yat-sen: Founder of the Chinese Republic advocating the Three Principles — marks a decisive turning point analysed by historians.",
+        "Long March: Epic 1934–35 retreat of Mao Zedong's Communists building grassroots support — shaped wider regional and cultural interactions."
+      ]
+    },
+    {
+      "headingHi": "3. सामाजिक, आर्थिक एवं सांस्कृतिक आयाम",
+      "headingEn": "3. Social, Economic & Cultural Dimensions",
+      "pointsHi": [
+        "सामाजिक संरचना: वर्ग, श्रम-विभाजन, आस्थाओं और सामुदायिक परंपराओं का प्रभाव फुकोकु क्योहेई व ज़ायबात्सु में स्पष्ट दिखता है।",
+        "आर्थिक आधार: कृषि, शिल्प उत्पादन, कर प्रणाली एवं लंबी दूरी के व्यापार से नगरों और राज्यों का विकास हुआ।",
+        "सांस्कृतिक अभिव्यक्ति: कला, स्थापत्य, लिपि/साहित्य और धार्मिक विचारधाराओं ने जनजीवन को दिशा दी।",
+        "प्रमुख तुलनात्मक तथ्य: प्रारंभिक बिंदु — 1868 मेइजी पुनर्स्थापना — 1911 क्रांति व 1949 साम्यवादी विजय; आर्थिक मॉडल — राज्य-समर्थित पूँजीवाद व निर्यात — समाजवादी योजना से 1978 के बाज़ार सुधार; मुख्य ताकत — शिक्षा, तकनीक व गुणवत्ता — विशाल श्रमशक्ति व उत्पादन केंद्र"
+      ],
+      "pointsEn": [
+        "Social order: Hierarchy, labour division, beliefs, and community norms surface clearly in Fukoku Kyohei and Zaibatsu.",
+        "Economic base: Agriculture, specialised crafts, taxation, and long-distance trade sustained urban and political growth.",
+        "Cultural life: Architecture, scripts, chronicles, and religious traditions shaped everyday attitudes.",
+        "Comparative summary: Turning Point — 1868 Meiji Restoration — 1911 Revolution & 1949 PRC; Economic Model — State-guided capitalism & exports — Planned socialism to 1978 market reforms; Core Strength — Education, tech & quality — Vast workforce & manufacturing scale"
+      ]
+    },
+    {
+      "headingHi": "4. प्रमुख ऐतिहासिक स्रोत एवं शब्दावली",
+      "headingEn": "4. Primary Historical Sources & Key Terms",
+      "pointsHi": [
+        "मेइजी पुनर्स्थापना — 1868 ई. में जापान में शोगुन शासन का अंत और सम्राट की शक्ति की पुनर्स्थापना।",
+        "फुकोकु क्योहेई — मेइजी जापान का नारा: 'समृद्ध देश, शक्तिशाली सेना'।",
+        "ज़ायबात्सु — जापान में अर्थव्यवस्था पर नियंत्रण रखने वाले बड़े पारिवारिक औद्योगिक घराने।",
+        "सुन यात-सेन — आधुनिक चीन के संस्थापक, जिन्होंने 'तीन सिद्धांत' (राष्ट्रवाद, लोकतंत्र, समाजवाद) दिए।",
+        "लॉन्ग मार्च — 1934–35 ई. में माओ ज़ेदोंग के नेतृत्व में चीनी कम्युनिस्ट सेना की 6000 मील लंबी कठिन यात्रा।",
+        "ग्रेट लीप फॉरवर्ड — 1958 ई. में चीन में तेज़ औद्योगीकरण और सामूहिक कम्यून अभियान।",
+        "सांस्कृतिक क्रांति — 1965–76 ई. में माओ द्वारा पुराने विचारों व संस्थाओं के विरुद्ध चलाया गया आंदोलन।",
+        "डेंग ज़ियाओपिंग — 1978 के बाद चीन में आर्थिक उदारीकरण और 'चार आधुनिकीकरण' लाने वाले नेता।"
+      ],
+      "pointsEn": [
+        "Meiji Restoration — 1868 political shift ending Shogunate rule and restoring the Japanese Emperor.",
+        "Fukoku Kyohei — Meiji Japan's slogan meaning 'Enrich the country, strengthen the military'.",
+        "Zaibatsu — Large family-controlled industrial conglomerates dominating pre-war Japanese economy.",
+        "Sun Yat-sen — Founder of the Chinese Republic advocating the Three Principles.",
+        "Long March — Epic 1934–35 retreat of Mao Zedong's Communists building grassroots support.",
+        "Great Leap Forward — 1958 Chinese campaign for rapid industrialisation and rural communes.",
+        "Cultural Revolution — 1965–76 campaign launched by Mao targeting 'old culture' and party rivals.",
+        "Deng Xiaoping — Leader who launched China's post-1978 Four Modernisations and market reforms."
+      ]
+    },
+    {
+      "headingHi": "5. बोर्ड परीक्षा विशेष बिंदु एवं स्रोत-आधारित रणनीति",
+      "headingEn": "5. Board Exam High-Yield Points & Source Tips",
+      "pointsHi": [
+        "तिथियों, शासकों/व्यक्तित्वों, पुरातात्विक स्थलों और समकालीन ग्रंथों के नाम बिल्कुल सटीक लिखें।",
+        "स्रोत-आधारित प्रश्नों (Source-based) में पुरातत्व अवशेष, अभिलेख, यात्रा-वृत्तांत तथा राजकीय दस्तावेज़ों की सीमाओं का भी उल्लेख करें।",
+        "मानचित्र अभ्यास (Map Work) के लिए 'आधुनिकीकरण के रास्ते' से जुड़े प्रमुख नगरों व स्थलों (मेइजी पुनर्स्थापना, सुन यात-सेन) की स्थिति अवश्य याद रखें।",
+        "5-अंकीय दीर्घ उत्तरों को शीर्षक एवं 4–5 क्रमांकित बिंदुओं में लिखने से मूल्यांकन में श्रेष्ठ अंक प्राप्त होते हैं।"
+      ],
+      "pointsEn": [
+        "Cite exact periods, rulers/thinkers, archaeological sites, and contemporary chronicles accurately.",
+        "In source-based questions, mention both strengths and limitations of inscriptions, relics, and travelogues.",
+        "For map work, locate key centres tied to 'Paths to Modernisation' such as Meiji Restoration and Sun Yat-sen.",
+        "Structure 5-mark essays with clear subheadings and 4–5 numbered points."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "जापान और चीन के आधुनिकीकरण की तुलना",
+      "titleEn": "Comparison: Japan vs China",
+      "headersHi": [
+        "पहलू",
+        "जापान",
+        "चीन"
+      ],
+      "headersEn": [
+        "Aspect",
+        "Japan",
+        "China"
+      ],
+      "rowsHi": [
+        [
+          "प्रारंभिक बिंदु",
+          "1868 मेइजी पुनर्स्थापना",
+          "1911 क्रांति व 1949 साम्यवादी विजय"
+        ],
+        [
+          "आर्थिक मॉडल",
+          "राज्य-समर्थित पूँजीवाद व निर्यात",
+          "समाजवादी योजना से 1978 के बाज़ार सुधार"
+        ],
+        [
+          "मुख्य ताकत",
+          "शिक्षा, तकनीक व गुणवत्ता",
+          "विशाल श्रमशक्ति व उत्पादन केंद्र"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Turning Point",
+          "1868 Meiji Restoration",
+          "1911 Revolution & 1949 PRC"
+        ],
+        [
+          "Economic Model",
+          "State-guided capitalism & exports",
+          "Planned socialism to 1978 market reforms"
+        ],
+        [
+          "Core Strength",
+          "Education, tech & quality",
+          "Vast workforce & manufacturing scale"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'मेइजी पुनर्स्थापना' का क्या अर्थ या ऐतिहासिक/विषयगत महत्व है?",
+      "questionEn": "Define 'Meiji Restoration' in the context of 'Paths to Modernisation'.",
+      "answerHi": "मेइजी पुनर्स्थापना: 1868 ई. में जापान में शोगुन शासन का अंत और सम्राट की शक्ति की पुनर्स्थापना।",
+      "answerEn": "Meiji Restoration: 1868 political shift ending Shogunate rule and restoring the Japanese Emperor."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'आधुनिकीकरण के रास्ते' अध्याय में 'फुकोकु क्योहेई' से क्या तात्पर्य है?",
+      "questionEn": "What does 'Fukoku Kyohei' refer to in 'Paths to Modernisation'?",
+      "answerHi": "मेइजी जापान का नारा: 'समृद्ध देश, शक्तिशाली सेना'।",
+      "answerEn": "Meiji Japan's slogan meaning 'Enrich the country, strengthen the military'."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'ज़ायबात्सु' की मुख्य विशेषता एक वाक्य में लिखिए।",
+      "questionEn": "State the key point about 'Zaibatsu' in one sentence.",
+      "answerHi": "जापान में अर्थव्यवस्था पर नियंत्रण रखने वाले बड़े पारिवारिक औद्योगिक घराने।",
+      "answerEn": "Large family-controlled industrial conglomerates dominating pre-war Japanese economy."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'आधुनिकीकरण के रास्ते' में 'सुन यात-सेन' किससे संबंधित है?",
+      "questionEn": "What is 'Sun Yat-sen' associated with in 'Paths to Modernisation'?",
+      "answerHi": "सुन यात-सेन: आधुनिक चीन के संस्थापक, जिन्होंने 'तीन सिद्धांत' (राष्ट्रवाद, लोकतंत्र, समाजवाद) दिए।",
+      "answerEn": "Sun Yat-sen: Founder of the Chinese Republic advocating the Three Principles."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'आधुनिकीकरण के रास्ते' में 'मेइजी पुनर्स्थापना' और 'फुकोकु क्योहेई' के अंतर्संबंध की व्याख्या कीजिए।",
+      "questionEn": "Explain the relationship between 'Meiji Restoration' and 'Fukoku Kyohei' in 'Paths to Modernisation'.",
+      "answerHi": "(1) मेइजी पुनर्स्थापना: 1868 ई. में जापान में शोगुन शासन का अंत और सम्राट की शक्ति की पुनर्स्थापना। (2) फुकोकु क्योहेई: मेइजी जापान का नारा: 'समृद्ध देश, शक्तिशाली सेना'। (3) ये दोनों मिलकर 'आधुनिकीकरण के रास्ते' की मूल विषय-वस्तु और व्यावहारिक महत्व को स्पष्ट करते हैं।",
+      "answerEn": "(1) Meiji Restoration: 1868 political shift ending Shogunate rule and restoring the Japanese Emperor. (2) Fukoku Kyohei: Meiji Japan's slogan meaning 'Enrich the country, strengthen the military'. (3) Together they establish the core framework and practical insight of 'Paths to Modernisation'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'ज़ायबात्सु' तथा 'सुन यात-सेन' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Zaibatsu' and 'Sun Yat-sen'.",
+      "answerHi": "(1) ज़ायबात्सु के अंतर्गत जापान में अर्थव्यवस्था पर नियंत्रण रखने वाले बड़े पारिवारिक औद्योगिक घराने। (2) सुन यात-सेन से स्पष्ट होता है कि आधुनिक चीन के संस्थापक, जिन्होंने 'तीन सिद्धांत' (राष्ट्रवाद, लोकतंत्र, समाजवाद) दिए। (3) 'आधुनिकीकरण के रास्ते' में यह दोनों तत्व प्रणाली/भाव को सुदृढ़ आधार प्रदान करते हैं।",
+      "answerEn": "(1) Zaibatsu highlights that Large family-controlled industrial conglomerates dominating pre-war Japanese economy. (2) Sun Yat-sen demonstrates Founder of the Chinese Republic advocating the Three Principles. (3) Both factors shape the central structure of 'Paths to Modernisation'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'आधुनिकीकरण के रास्ते' के अध्ययन में 'लॉन्ग मार्च' और 'ग्रेट लीप फॉरवर्ड' की भूमिका स्पष्ट कीजिए।",
+      "questionEn": "Clarify the role of 'Long March' and 'Great Leap Forward' in 'Paths to Modernisation'.",
+      "answerHi": "(1) लॉन्ग मार्च: 1934–35 ई. में माओ ज़ेदोंग के नेतृत्व में चीनी कम्युनिस्ट सेना की 6000 मील लंबी कठिन यात्रा। (2) ग्रेट लीप फॉरवर्ड: 1958 ई. में चीन में तेज़ औद्योगीकरण और सामूहिक कम्यून अभियान। (3) इन दोनों तत्वों का अध्ययन 'आधुनिकीकरण के रास्ते' के समग्र विश्लेषण के लिए अनिवार्य है।",
+      "answerEn": "(1) Long March: Epic 1934–35 retreat of Mao Zedong's Communists building grassroots support. (2) Great Leap Forward: 1958 Chinese campaign for rapid industrialisation and rural communes. (3) Understanding both is crucial for evaluating 'Paths to Modernisation' completely."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'आधुनिकीकरण के रास्ते' में वर्णित तुलनात्मक तथ्यों/सारणी से तीन प्रमुख निष्कर्ष निकालिए।",
+      "questionEn": "Draw three key conclusions from the comparative facts in 'Paths to Modernisation'.",
+      "answerHi": "प्रमुख तथ्य: प्रारंभिक बिंदु — 1868 मेइजी पुनर्स्थापना — 1911 क्रांति व 1949 साम्यवादी विजय; आर्थिक मॉडल — राज्य-समर्थित पूँजीवाद व निर्यात — समाजवादी योजना से 1978 के बाज़ार सुधार; मुख्य ताकत — शिक्षा, तकनीक व गुणवत्ता — विशाल श्रमशक्ति व उत्पादन केंद्र। इससे स्पष्ट होता है कि 'मेइजी पुनर्स्थापना' से लेकर 'डेंग ज़ियाओपिंग' तक प्रत्येक चरण का अपना विशिष्ट योगदान व महत्व रहा है।",
+      "answerEn": "Key facts: Turning Point — 1868 Meiji Restoration — 1911 Revolution & 1949 PRC; Economic Model — State-guided capitalism & exports — Planned socialism to 1978 market reforms; Core Strength — Education, tech & quality — Vast workforce & manufacturing scale. These clearly show how developments from Meiji Restoration to Deng Xiaoping contributed distinctly to the topic."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'आधुनिकीकरण के रास्ते' अध्याय के मूल सिद्धांत, प्रमुख घटनाओं/तथ्यों और केंद्रीय निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive account of the core themes, milestones, and conclusions of 'Paths to Modernisation'.",
+      "answerHi": "उन्नीसवीं-बीसवीं सदी में पूर्वी एशिया ने दो अलग रास्ते चुने: जापान ने मेइजी पुनर्स्थापना से पूँजीवादी औद्योगीकरण अपनाया, जबकि चीन ने क्रांतियों व साम्यवाद से होते हुए बाद में बाज़ार सुधार लागू किए। विश्व इतिहास के कुछ विषय (आधुनिकीकरण की ओर) के इस अध्याय 'आधुनिकीकरण के रास्ते' में ऐतिहासिक स्रोतों, सामाजिक-आर्थिक ढाँचे तथा शासन व्यवस्था के क्रमिक परिवर्तन का गहन विश्लेषण किया गया है। इसमें मेइजी पुनर्स्थापना, फुकोकु क्योहेई, ज़ायबात्सु एवं सुन यात-सेन प्रमुख अध्ययन बिंदु हैं। मुख्य बिंदु: (1) मेइजी पुनर्स्थापना: 1868 ई. में जापान में शोगुन शासन का अंत और सम्राट की शक्ति की पुनर्स्थापना (2) फुकोकु क्योहेई: मेइजी जापान का नारा: 'समृद्ध देश, शक्तिशाली सेना' (3) ज़ायबात्सु: जापान में अर्थव्यवस्था पर नियंत्रण रखने वाले बड़े पारिवारिक औद्योगिक घराने (4) सुन यात-सेन: आधुनिक चीन के संस्थापक, जिन्होंने 'तीन सिद्धांत' (राष्ट्रवाद, लोकतंत्र, समाजवाद) दिए (5) लॉन्ग मार्च: 1934–35 ई. में माओ ज़ेदोंग के नेतृत्व में चीनी कम्युनिस्ट सेना की 6000 मील लंबी कठिन यात्रा। निष्कर्षतः 'आधुनिकीकरण के रास्ते' परीक्षा तथा व्यावहारिक समझ दोनों दृष्टियों से अत्यंत महत्वपूर्ण अध्याय है।",
+      "answerEn": "In the 19th–20th centuries, East Asia pursued distinct paths: Japan embraced rapid state-led capitalist industrialisation via the Meiji Restoration, while China moved from republicanism to Communist revolution and later market reforms. Part of Themes in World History (Towards Modernisation), 'Paths to Modernisation' examines primary historical sources, social-economic structures, and political transformations centred on Meiji Restoration, Fukoku Kyohei, Zaibatsu, and Sun Yat-sen. Core pillars: (1) Meiji Restoration: 1868 political shift ending Shogunate rule and restoring the Japanese Emperor (2) Fukoku Kyohei: Meiji Japan's slogan meaning 'Enrich the country, strengthen the military' (3) Zaibatsu: Large family-controlled industrial conglomerates dominating pre-war Japanese economy (4) Sun Yat-sen: Founder of the Chinese Republic advocating the Three Principles (5) Long March: Epic 1934–35 retreat of Mao Zedong's Communists building grassroots support. Overall, 'Paths to Modernisation' provides essential conceptual mastery for both board exams and real-world understanding."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'आधुनिकीकरण के रास्ते' में 'मेइजी पुनर्स्थापना', 'ज़ायबात्सु' और 'लॉन्ग मार्च' की भूमिका का समालोचनात्मक मूल्यांकन कीजिए।",
+      "questionEn": "Critically evaluate the roles of 'Meiji Restoration', 'Zaibatsu', and 'Long March' in 'Paths to Modernisation'.",
+      "answerHi": "प्रतिपाद्य: उन्नीसवीं-बीसवीं सदी में पूर्वी एशिया ने दो अलग रास्ते चुने: जापान ने मेइजी पुनर्स्थापना से पूँजीवादी औद्योगीकरण अपनाया, जबकि चीन ने क्रांतियों व साम्यवाद से होते हुए बाद में बाज़ार सुधार लागू किए। विश्व इतिहास के कुछ विषय (आधुनिकीकरण की ओर) के इस अध्याय 'आधुनिकीकरण के रास्ते' में ऐतिहासिक स्रोतों, सामाजिक-आर्थिक ढाँचे तथा शासन व्यवस्था के क्रमिक परिवर्तन का गहन विश्लेषण किया गया है। इसमें मेइजी पुनर्स्थापना, फुकोकु क्योहेई, ज़ायबात्सु एवं सुन यात-सेन प्रमुख अध्ययन बिंदु हैं। प्रमुख पक्ष: (1) मेइजी पुनर्स्थापना — 1868 ई. में जापान में शोगुन शासन का अंत और सम्राट की शक्ति की पुनर्स्थापना। (2) फुकोकु क्योहेई — मेइजी जापान का नारा: 'समृद्ध देश, शक्तिशाली सेना'। (3) सुन यात-सेन — आधुनिक चीन के संस्थापक, जिन्होंने 'तीन सिद्धांत' (राष्ट्रवाद, लोकतंत्र, समाजवाद) दिए। (4) ग्रेट लीप फॉरवर्ड — 1958 ई. में चीन में तेज़ औद्योगीकरण और सामूहिक कम्यून अभियान।",
+      "answerEn": "Core analysis: In the 19th–20th centuries, East Asia pursued distinct paths: Japan embraced rapid state-led capitalist industrialisation via the Meiji Restoration, while China moved from republicanism to Communist revolution and later market reforms. Part of Themes in World History (Towards Modernisation), 'Paths to Modernisation' examines primary historical sources, social-economic structures, and political transformations centred on Meiji Restoration, Fukoku Kyohei, Zaibatsu, and Sun Yat-sen. Key aspects: (1) Meiji Restoration — 1868 political shift ending Shogunate rule and restoring the Japanese Emperor. (2) Fukoku Kyohei — Meiji Japan's slogan meaning 'Enrich the country, strengthen the military'. (3) Sun Yat-sen — Founder of the Chinese Republic advocating the Three Principles. (4) Great Leap Forward — 1958 Chinese campaign for rapid industrialisation and rural communes."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'आधुनिकीकरण के रास्ते' के ऐतिहासिक स्रोतों, सामाजिक-आर्थिक प्रभावों एवं दीर्घकालिक महत्व पर निबंध लिखिए।",
+      "questionEn": "Discuss the sources, socio-economic impact, and long-term significance of 'Paths to Modernisation'.",
+      "answerHi": "(1) आधारभूत अवधारणा: मेइजी पुनर्स्थापना (1868 ई. में जापान में शोगुन शासन का अंत और सम्राट की शक्ति की पुनर्स्थापना) तथा फुकोकु क्योहेई (मेइजी जापान का नारा: 'समृद्ध देश, शक्तिशाली सेना')। (2) कार्यप्रणाली व विस्तार: ज़ायबात्सु (जापान में अर्थव्यवस्था पर नियंत्रण रखने वाले बड़े पारिवारिक औद्योगिक घराने) एवं सुन यात-सेन (आधुनिक चीन के संस्थापक, जिन्होंने 'तीन सिद्धांत' (राष्ट्रवाद, लोकतंत्र, समाजवाद) दिए)। (3) विशिष्ट तथ्य: प्रारंभिक बिंदु — 1868 मेइजी पुनर्स्थापना — 1911 क्रांति व 1949 साम्यवादी विजय; आर्थिक मॉडल — राज्य-समर्थित पूँजीवाद व निर्यात — समाजवादी योजना से 1978 के बाज़ार सुधार; मुख्य ताकत — शिक्षा, तकनीक व गुणवत्ता — विशाल श्रमशक्ति व उत्पादन केंद्र। (4) निष्कर्ष व प्रासंगिकता: ग्रेट लीप फॉरवर्ड — 1958 ई. में चीन में तेज़ औद्योगीकरण और सामूहिक कम्यून अभियान आज भी विद्यार्थियों और समाज के लिए मार्गदर्शक है।",
+      "answerEn": "(1) Core foundation: Meiji Restoration (1868 political shift ending Shogunate rule and restoring the Japanese Emperor) and Fukoku Kyohei (Meiji Japan's slogan meaning 'Enrich the country, strengthen the military'). (2) Process and impact: Zaibatsu (Large family-controlled industrial conglomerates dominating pre-war Japanese economy) along with Sun Yat-sen (Founder of the Chinese Republic advocating the Three Principles). (3) Supporting evidence: Turning Point — 1868 Meiji Restoration — 1911 Revolution & 1949 PRC; Economic Model — State-guided capitalism & exports — Planned socialism to 1978 market reforms; Core Strength — Education, tech & quality — Vast workforce & manufacturing scale. (4) Conclusion & relevance: Great Leap Forward (1958 Chinese campaign for rapid industrialisation and rural communes) remains vital in modern study and practice."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'आधुनिकीकरण के रास्ते' अध्याय के सभी प्रमुख बिंदुओं को परीक्षा-उपयोगी सारांश के रूप में व्यवस्थित कीजिए।",
+      "questionEn": "Organise all key concepts of 'Paths to Modernisation' into a structured board-exam summary.",
+      "answerHi": "अध्याय 'आधुनिकीकरण के रास्ते' (विश्व इतिहास के कुछ विषय) का त्वरित परीक्षा सार: (1) मेइजी पुनर्स्थापना: 1868 ई. में जापान में शोगुन शासन का अंत और सम्राट की शक्ति की पुनर्स्थापना (2) फुकोकु क्योहेई: मेइजी जापान का नारा: 'समृद्ध देश, शक्तिशाली सेना' (3) ज़ायबात्सु: जापान में अर्थव्यवस्था पर नियंत्रण रखने वाले बड़े पारिवारिक औद्योगिक घराने (4) सुन यात-सेन: आधुनिक चीन के संस्थापक, जिन्होंने 'तीन सिद्धांत' (राष्ट्रवाद, लोकतंत्र, समाजवाद) दिए (5) लॉन्ग मार्च: 1934–35 ई. में माओ ज़ेदोंग के नेतृत्व में चीनी कम्युनिस्ट सेना की 6000 मील लंबी कठिन यात्रा (6) ग्रेट लीप फॉरवर्ड: 1958 ई. में चीन में तेज़ औद्योगीकरण और सामूहिक कम्यून अभियान (7) सांस्कृतिक क्रांति: 1965–76 ई. में माओ द्वारा पुराने विचारों व संस्थाओं के विरुद्ध चलाया गया आंदोलन (8) डेंग ज़ियाओपिंग: 1978 के बाद चीन में आर्थिक उदारीकरण और 'चार आधुनिकीकरण' लाने वाले नेता। मुख्य तुलनात्मक बिंदु: प्रारंभिक बिंदु — 1868 मेइजी पुनर्स्थापना — 1911 क्रांति व 1949 साम्यवादी विजय; आर्थिक मॉडल — राज्य-समर्थित पूँजीवाद व निर्यात — समाजवादी योजना से 1978 के बाज़ार सुधार; मुख्य ताकत — शिक्षा, तकनीक व गुणवत्ता — विशाल श्रमशक्ति व उत्पादन केंद्र।",
+      "answerEn": "Exam revision summary for 'Paths to Modernisation' (Themes in World History): (1) Meiji Restoration: 1868 political shift ending Shogunate rule and restoring the Japanese Emperor (2) Fukoku Kyohei: Meiji Japan's slogan meaning 'Enrich the country, strengthen the military' (3) Zaibatsu: Large family-controlled industrial conglomerates dominating pre-war Japanese economy (4) Sun Yat-sen: Founder of the Chinese Republic advocating the Three Principles (5) Long March: Epic 1934–35 retreat of Mao Zedong's Communists building grassroots support (6) Great Leap Forward: 1958 Chinese campaign for rapid industrialisation and rural communes (7) Cultural Revolution: 1965–76 campaign launched by Mao targeting 'old culture' and party rivals (8) Deng Xiaoping: Leader who launched China's post-1978 Four Modernisations and market reforms. Key comparative table highlights: Turning Point — 1868 Meiji Restoration — 1911 Revolution & 1949 PRC; Economic Model — State-guided capitalism & exports — Planned socialism to 1978 market reforms; Core Strength — Education, tech & quality — Vast workforce & manufacturing scale."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'आधुनिकीकरण के रास्ते' के संदर्भ में निम्न में से किसका अर्थ \"1868 ई. में जापान में शोगुन शासन का अंत और सम्राट की शक्ति की पुनर्स्थापना\" है?",
+      "questionEn": "In the context of 'Paths to Modernisation', which of the following matches \"1868 political shift ending Shogunate rule and restoring the Japanese Emperor\"?",
+      "optionsHi": [
+        "फुकोकु क्योहेई",
+        "मेइजी पुनर्स्थापना",
+        "ज़ायबात्सु",
+        "सुन यात-सेन"
+      ],
+      "optionsEn": [
+        "Fukoku Kyohei",
+        "Meiji Restoration",
+        "Zaibatsu",
+        "Sun Yat-sen"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "मेइजी पुनर्स्थापना: 1868 ई. में जापान में शोगुन शासन का अंत और सम्राट की शक्ति की पुनर्स्थापना।",
+      "explanationEn": "Meiji Restoration: 1868 political shift ending Shogunate rule and restoring the Japanese Emperor."
+    },
+    {
+      "id": 2,
+      "questionHi": "'आधुनिकीकरण के रास्ते' के संदर्भ में निम्न में से किसका अर्थ \"मेइजी जापान का नारा: 'समृद्ध देश, शक्तिशाली सेना'\" है?",
+      "questionEn": "In the context of 'Paths to Modernisation', which of the following matches \"Meiji Japan's slogan meaning 'Enrich the country, strengthen the military'\"?",
+      "optionsHi": [
+        "ज़ायबात्सु",
+        "सुन यात-सेन",
+        "फुकोकु क्योहेई",
+        "लॉन्ग मार्च"
+      ],
+      "optionsEn": [
+        "Zaibatsu",
+        "Sun Yat-sen",
+        "Fukoku Kyohei",
+        "Long March"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "फुकोकु क्योहेई: मेइजी जापान का नारा: 'समृद्ध देश, शक्तिशाली सेना'।",
+      "explanationEn": "Fukoku Kyohei: Meiji Japan's slogan meaning 'Enrich the country, strengthen the military'."
+    },
+    {
+      "id": 3,
+      "questionHi": "'आधुनिकीकरण के रास्ते' के संदर्भ में निम्न में से किसका अर्थ \"जापान में अर्थव्यवस्था पर नियंत्रण रखने वाले बड़े पारिवारिक औद्योगिक घराने\" है?",
+      "questionEn": "In the context of 'Paths to Modernisation', which of the following matches \"Large family-controlled industrial conglomerates dominating pre-war Japanese economy\"?",
+      "optionsHi": [
+        "सुन यात-सेन",
+        "लॉन्ग मार्च",
+        "ग्रेट लीप फॉरवर्ड",
+        "ज़ायबात्सु"
+      ],
+      "optionsEn": [
+        "Sun Yat-sen",
+        "Long March",
+        "Great Leap Forward",
+        "Zaibatsu"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "ज़ायबात्सु: जापान में अर्थव्यवस्था पर नियंत्रण रखने वाले बड़े पारिवारिक औद्योगिक घराने।",
+      "explanationEn": "Zaibatsu: Large family-controlled industrial conglomerates dominating pre-war Japanese economy."
+    },
+    {
+      "id": 4,
+      "questionHi": "'आधुनिकीकरण के रास्ते' के संदर्भ में निम्न में से किसका अर्थ \"आधुनिक चीन के संस्थापक, जिन्होंने 'तीन सिद्धांत' (राष्ट्रवाद, लोकतंत्र, समाजवाद) दिए\" है?",
+      "questionEn": "In the context of 'Paths to Modernisation', which of the following matches \"Founder of the Chinese Republic advocating the Three Principles\"?",
+      "optionsHi": [
+        "सुन यात-सेन",
+        "लॉन्ग मार्च",
+        "ग्रेट लीप फॉरवर्ड",
+        "सांस्कृतिक क्रांति"
+      ],
+      "optionsEn": [
+        "Sun Yat-sen",
+        "Long March",
+        "Great Leap Forward",
+        "Cultural Revolution"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सुन यात-सेन: आधुनिक चीन के संस्थापक, जिन्होंने 'तीन सिद्धांत' (राष्ट्रवाद, लोकतंत्र, समाजवाद) दिए।",
+      "explanationEn": "Sun Yat-sen: Founder of the Chinese Republic advocating the Three Principles."
+    },
+    {
+      "id": 5,
+      "questionHi": "'आधुनिकीकरण के रास्ते' के संदर्भ में निम्न में से किसका अर्थ \"1934–35 ई. में माओ ज़ेदोंग के नेतृत्व में चीनी कम्युनिस्ट सेना की 6000 मील लंबी कठिन यात्रा\" है?",
+      "questionEn": "In the context of 'Paths to Modernisation', which of the following matches \"Epic 1934–35 retreat of Mao Zedong's Communists building grassroots support\"?",
+      "optionsHi": [
+        "ग्रेट लीप फॉरवर्ड",
+        "लॉन्ग मार्च",
+        "सांस्कृतिक क्रांति",
+        "डेंग ज़ियाओपिंग"
+      ],
+      "optionsEn": [
+        "Great Leap Forward",
+        "Long March",
+        "Cultural Revolution",
+        "Deng Xiaoping"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "लॉन्ग मार्च: 1934–35 ई. में माओ ज़ेदोंग के नेतृत्व में चीनी कम्युनिस्ट सेना की 6000 मील लंबी कठिन यात्रा।",
+      "explanationEn": "Long March: Epic 1934–35 retreat of Mao Zedong's Communists building grassroots support."
+    },
+    {
+      "id": 6,
+      "questionHi": "'आधुनिकीकरण के रास्ते' के संदर्भ में निम्न में से किसका अर्थ \"1958 ई. में चीन में तेज़ औद्योगीकरण और सामूहिक कम्यून अभियान\" है?",
+      "questionEn": "In the context of 'Paths to Modernisation', which of the following matches \"1958 Chinese campaign for rapid industrialisation and rural communes\"?",
+      "optionsHi": [
+        "सांस्कृतिक क्रांति",
+        "डेंग ज़ियाओपिंग",
+        "ग्रेट लीप फॉरवर्ड",
+        "मेइजी पुनर्स्थापना"
+      ],
+      "optionsEn": [
+        "Cultural Revolution",
+        "Deng Xiaoping",
+        "Great Leap Forward",
+        "Meiji Restoration"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "ग्रेट लीप फॉरवर्ड: 1958 ई. में चीन में तेज़ औद्योगीकरण और सामूहिक कम्यून अभियान।",
+      "explanationEn": "Great Leap Forward: 1958 Chinese campaign for rapid industrialisation and rural communes."
+    },
+    {
+      "id": 7,
+      "questionHi": "'आधुनिकीकरण के रास्ते' के संदर्भ में निम्न में से किसका अर्थ \"1965–76 ई. में माओ द्वारा पुराने विचारों व संस्थाओं के विरुद्ध चलाया गया आंदोलन\" है?",
+      "questionEn": "In the context of 'Paths to Modernisation', which of the following matches \"1965–76 campaign launched by Mao targeting 'old culture' and party rivals\"?",
+      "optionsHi": [
+        "डेंग ज़ियाओपिंग",
+        "मेइजी पुनर्स्थापना",
+        "फुकोकु क्योहेई",
+        "सांस्कृतिक क्रांति"
+      ],
+      "optionsEn": [
+        "Deng Xiaoping",
+        "Meiji Restoration",
+        "Fukoku Kyohei",
+        "Cultural Revolution"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सांस्कृतिक क्रांति: 1965–76 ई. में माओ द्वारा पुराने विचारों व संस्थाओं के विरुद्ध चलाया गया आंदोलन।",
+      "explanationEn": "Cultural Revolution: 1965–76 campaign launched by Mao targeting 'old culture' and party rivals."
+    },
+    {
+      "id": 8,
+      "questionHi": "'आधुनिकीकरण के रास्ते' के संदर्भ में निम्न में से किसका अर्थ \"1978 के बाद चीन में आर्थिक उदारीकरण और 'चार आधुनिकीकरण' लाने वाले नेता\" है?",
+      "questionEn": "In the context of 'Paths to Modernisation', which of the following matches \"Leader who launched China's post-1978 Four Modernisations and market reforms\"?",
+      "optionsHi": [
+        "डेंग ज़ियाओपिंग",
+        "मेइजी पुनर्स्थापना",
+        "फुकोकु क्योहेई",
+        "ज़ायबात्सु"
+      ],
+      "optionsEn": [
+        "Deng Xiaoping",
+        "Meiji Restoration",
+        "Fukoku Kyohei",
+        "Zaibatsu"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "डेंग ज़ियाओपिंग: 1978 के बाद चीन में आर्थिक उदारीकरण और 'चार आधुनिकीकरण' लाने वाले नेता।",
+      "explanationEn": "Deng Xiaoping: Leader who launched China's post-1978 Four Modernisations and market reforms."
+    },
+    {
+      "id": 9,
+      "questionHi": "'मेइजी पुनर्स्थापना' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Meiji Restoration'?",
+      "optionsHi": [
+        "मेइजी जापान का नारा: 'समृद्ध देश, शक्तिशाली सेना'",
+        "1868 ई. में जापान में शोगुन शासन का अंत और सम्राट की शक्ति की पुनर्स्थापना",
+        "जापान में अर्थव्यवस्था पर नियंत्रण रखने वाले बड़े पारिवारिक औद्योगिक घराने",
+        "आधुनिक चीन के संस्थापक, जिन्होंने 'तीन सिद्धांत' (राष्ट्रवाद, लोकतंत्र, समाजवाद) दिए"
+      ],
+      "optionsEn": [
+        "Meiji Japan's slogan meaning 'Enrich the country, strengthen the military'",
+        "1868 political shift ending Shogunate rule and restoring the Japanese Emperor",
+        "Large family-controlled industrial conglomerates dominating pre-war Japanese economy",
+        "Founder of the Chinese Republic advocating the Three Principles"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर है: 1868 ई. में जापान में शोगुन शासन का अंत और सम्राट की शक्ति की पुनर्स्थापना।",
+      "explanationEn": "Correct answer: 1868 political shift ending Shogunate rule and restoring the Japanese Emperor."
+    },
+    {
+      "id": 10,
+      "questionHi": "'फुकोकु क्योहेई' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Fukoku Kyohei'?",
+      "optionsHi": [
+        "जापान में अर्थव्यवस्था पर नियंत्रण रखने वाले बड़े पारिवारिक औद्योगिक घराने",
+        "आधुनिक चीन के संस्थापक, जिन्होंने 'तीन सिद्धांत' (राष्ट्रवाद, लोकतंत्र, समाजवाद) दिए",
+        "मेइजी जापान का नारा: 'समृद्ध देश, शक्तिशाली सेना'",
+        "1934–35 ई. में माओ ज़ेदोंग के नेतृत्व में चीनी कम्युनिस्ट सेना की 6000 मील लंबी कठिन यात्रा"
+      ],
+      "optionsEn": [
+        "Large family-controlled industrial conglomerates dominating pre-war Japanese economy",
+        "Founder of the Chinese Republic advocating the Three Principles",
+        "Meiji Japan's slogan meaning 'Enrich the country, strengthen the military'",
+        "Epic 1934–35 retreat of Mao Zedong's Communists building grassroots support"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर है: मेइजी जापान का नारा: 'समृद्ध देश, शक्तिशाली सेना'।",
+      "explanationEn": "Correct answer: Meiji Japan's slogan meaning 'Enrich the country, strengthen the military'."
+    },
+    {
+      "id": 11,
+      "questionHi": "'ज़ायबात्सु' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Zaibatsu'?",
+      "optionsHi": [
+        "आधुनिक चीन के संस्थापक, जिन्होंने 'तीन सिद्धांत' (राष्ट्रवाद, लोकतंत्र, समाजवाद) दिए",
+        "1934–35 ई. में माओ ज़ेदोंग के नेतृत्व में चीनी कम्युनिस्ट सेना की 6000 मील लंबी कठिन यात्रा",
+        "1958 ई. में चीन में तेज़ औद्योगीकरण और सामूहिक कम्यून अभियान",
+        "जापान में अर्थव्यवस्था पर नियंत्रण रखने वाले बड़े पारिवारिक औद्योगिक घराने"
+      ],
+      "optionsEn": [
+        "Founder of the Chinese Republic advocating the Three Principles",
+        "Epic 1934–35 retreat of Mao Zedong's Communists building grassroots support",
+        "1958 Chinese campaign for rapid industrialisation and rural communes",
+        "Large family-controlled industrial conglomerates dominating pre-war Japanese economy"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: जापान में अर्थव्यवस्था पर नियंत्रण रखने वाले बड़े पारिवारिक औद्योगिक घराने।",
+      "explanationEn": "Correct answer: Large family-controlled industrial conglomerates dominating pre-war Japanese economy."
+    },
+    {
+      "id": 12,
+      "questionHi": "'सुन यात-सेन' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Sun Yat-sen'?",
+      "optionsHi": [
+        "आधुनिक चीन के संस्थापक, जिन्होंने 'तीन सिद्धांत' (राष्ट्रवाद, लोकतंत्र, समाजवाद) दिए",
+        "1934–35 ई. में माओ ज़ेदोंग के नेतृत्व में चीनी कम्युनिस्ट सेना की 6000 मील लंबी कठिन यात्रा",
+        "1958 ई. में चीन में तेज़ औद्योगीकरण और सामूहिक कम्यून अभियान",
+        "1965–76 ई. में माओ द्वारा पुराने विचारों व संस्थाओं के विरुद्ध चलाया गया आंदोलन"
+      ],
+      "optionsEn": [
+        "Founder of the Chinese Republic advocating the Three Principles",
+        "Epic 1934–35 retreat of Mao Zedong's Communists building grassroots support",
+        "1958 Chinese campaign for rapid industrialisation and rural communes",
+        "1965–76 campaign launched by Mao targeting 'old culture' and party rivals"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: आधुनिक चीन के संस्थापक, जिन्होंने 'तीन सिद्धांत' (राष्ट्रवाद, लोकतंत्र, समाजवाद) दिए।",
+      "explanationEn": "Correct answer: Founder of the Chinese Republic advocating the Three Principles."
+    },
+    {
+      "id": 13,
+      "questionHi": "'लॉन्ग मार्च' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Long March'?",
+      "optionsHi": [
+        "1958 ई. में चीन में तेज़ औद्योगीकरण और सामूहिक कम्यून अभियान",
+        "1934–35 ई. में माओ ज़ेदोंग के नेतृत्व में चीनी कम्युनिस्ट सेना की 6000 मील लंबी कठिन यात्रा",
+        "1965–76 ई. में माओ द्वारा पुराने विचारों व संस्थाओं के विरुद्ध चलाया गया आंदोलन",
+        "1978 के बाद चीन में आर्थिक उदारीकरण और 'चार आधुनिकीकरण' लाने वाले नेता"
+      ],
+      "optionsEn": [
+        "1958 Chinese campaign for rapid industrialisation and rural communes",
+        "Epic 1934–35 retreat of Mao Zedong's Communists building grassroots support",
+        "1965–76 campaign launched by Mao targeting 'old culture' and party rivals",
+        "Leader who launched China's post-1978 Four Modernisations and market reforms"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर है: 1934–35 ई. में माओ ज़ेदोंग के नेतृत्व में चीनी कम्युनिस्ट सेना की 6000 मील लंबी कठिन यात्रा।",
+      "explanationEn": "Correct answer: Epic 1934–35 retreat of Mao Zedong's Communists building grassroots support."
+    },
+    {
+      "id": 14,
+      "questionHi": "'ग्रेट लीप फॉरवर्ड' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Great Leap Forward'?",
+      "optionsHi": [
+        "1965–76 ई. में माओ द्वारा पुराने विचारों व संस्थाओं के विरुद्ध चलाया गया आंदोलन",
+        "1978 के बाद चीन में आर्थिक उदारीकरण और 'चार आधुनिकीकरण' लाने वाले नेता",
+        "1958 ई. में चीन में तेज़ औद्योगीकरण और सामूहिक कम्यून अभियान",
+        "1868 ई. में जापान में शोगुन शासन का अंत और सम्राट की शक्ति की पुनर्स्थापना"
+      ],
+      "optionsEn": [
+        "1965–76 campaign launched by Mao targeting 'old culture' and party rivals",
+        "Leader who launched China's post-1978 Four Modernisations and market reforms",
+        "1958 Chinese campaign for rapid industrialisation and rural communes",
+        "1868 political shift ending Shogunate rule and restoring the Japanese Emperor"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर है: 1958 ई. में चीन में तेज़ औद्योगीकरण और सामूहिक कम्यून अभियान।",
+      "explanationEn": "Correct answer: 1958 Chinese campaign for rapid industrialisation and rural communes."
+    },
+    {
+      "id": 15,
+      "questionHi": "'सांस्कृतिक क्रांति' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Cultural Revolution'?",
+      "optionsHi": [
+        "1978 के बाद चीन में आर्थिक उदारीकरण और 'चार आधुनिकीकरण' लाने वाले नेता",
+        "1868 ई. में जापान में शोगुन शासन का अंत और सम्राट की शक्ति की पुनर्स्थापना",
+        "मेइजी जापान का नारा: 'समृद्ध देश, शक्तिशाली सेना'",
+        "1965–76 ई. में माओ द्वारा पुराने विचारों व संस्थाओं के विरुद्ध चलाया गया आंदोलन"
+      ],
+      "optionsEn": [
+        "Leader who launched China's post-1978 Four Modernisations and market reforms",
+        "1868 political shift ending Shogunate rule and restoring the Japanese Emperor",
+        "Meiji Japan's slogan meaning 'Enrich the country, strengthen the military'",
+        "1965–76 campaign launched by Mao targeting 'old culture' and party rivals"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: 1965–76 ई. में माओ द्वारा पुराने विचारों व संस्थाओं के विरुद्ध चलाया गया आंदोलन।",
+      "explanationEn": "Correct answer: 1965–76 campaign launched by Mao targeting 'old culture' and party rivals."
+    }
+  ]
+}

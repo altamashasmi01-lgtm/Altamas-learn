@@ -1,0 +1,592 @@
+{
+  "classNumber": 11,
+  "subjectKey": "polsci",
+  "adhyayNumber": 8,
+  "labelHi": "अध्याय 8",
+  "labelEn": "Chapter 8",
+  "bookHi": "भारत का संविधान: सिद्धांत और व्यवहार",
+  "bookEn": "Indian Constitution at Work",
+  "sectionHi": "संविधान खंड",
+  "sectionEn": "Constitution Book",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "स्थानीय शासन",
+  "titleEn": "Local Governments",
+  "subtitleHi": "73वाँ व 74वाँ संविधान संशोधन: पंचायती राज और नगरपालिकाएँ",
+  "subtitleEn": "73rd & 74th Amendments: Panchayats and Municipalities",
+  "summaryHi": "1992 के 73वें (ग्रामीण) और 74वें (शहरी) संशोधनों ने भारत में त्रि-स्तरीय स्थानीय स्वशासन को संवैधानिक दर्जा दिया और महिलाओं के लिए कम से कम एक-तिहाई आरक्षण सुनिश्चित किया। 'भारत का संविधान: सिद्धांत और व्यवहार' पुस्तक के अंतर्गत 'स्थानीय शासन' अध्याय संवैधानिक मूल्यों, संस्थागत संतुलन और लोकतांत्रिक व्यवहार की गहन समझ देता है। इसमें 73वाँ संशोधन (1992), 74वाँ संशोधन (1992), ग्राम सभा व महिला आरक्षण जैसे महत्वपूर्ण सिद्धांत शामिल हैं।",
+  "summaryEn": "The 73rd and 74th Constitutional Amendments (1992) gave constitutional status to Panchayati Raj and Urban Local Bodies, reserving at least one-third seats for women. In 'Indian Constitution at Work', 'Local Governments' builds deep conceptual clarity on constitutional values, institutional balance, and democratic practice across 73rd Amendment, 74th Amendment, Gram Sabha, and Women's Reservation.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "73वाँ संशोधन (1992)",
+      "termEn": "73rd Amendment",
+      "meaningHi": "त्रि-स्तरीय पंचायती राज (ग्राम, ब्लॉक, जिला) को संवैधानिक दर्जा",
+      "meaningEn": "Constitutional status to three-tier Panchayati Raj"
+    },
+    {
+      "termHi": "74वाँ संशोधन (1992)",
+      "termEn": "74th Amendment",
+      "meaningHi": "शहरी निकायों (नगर पंचायत, पालिका, निगम) को संवैधानिक दर्जा",
+      "meaningEn": "Constitutional framework for urban local bodies"
+    },
+    {
+      "termHi": "ग्राम सभा",
+      "termEn": "Gram Sabha",
+      "meaningHi": "पंचायत क्षेत्र के सभी पंजीकृत मतदाताओं की प्रत्यक्ष लोकतांत्रिक सभा",
+      "meaningEn": "Assembly of all adult voters in a village panchayat"
+    },
+    {
+      "termHi": "महिला आरक्षण",
+      "termEn": "Women's Reservation",
+      "meaningHi": "स्थानीय निकायों में महिलाओं के लिए न्यूनतम 33% सीटें आरक्षित",
+      "meaningEn": "Minimum one-third seats reserved for women leaders"
+    },
+    {
+      "termHi": "11वीं अनुसूची",
+      "termEn": "11th Schedule",
+      "meaningHi": "पंचायतों के अधीन 29 विकास व कल्याण विषय",
+      "meaningEn": "29 rural development subjects entrusted to Panchayats"
+    },
+    {
+      "termHi": "राज्य चुनाव आयोग",
+      "termEn": "State Election Comm.",
+      "meaningHi": "स्वतंत्र रूप से स्थानीय निकाय चुनाव कराने वाली संस्था",
+      "meaningEn": "Body conducting regular local body polls"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. सैद्धांतिक आधार एवं संवैधानिक संदर्भ",
+      "headingEn": "1. Theoretical Foundation & Constitutional Context",
+      "pointsHi": [
+        "1992 के 73वें (ग्रामीण) और 74वें (शहरी) संशोधनों ने भारत में त्रि-स्तरीय स्थानीय स्वशासन को संवैधानिक दर्जा दिया और महिलाओं के लिए कम से कम एक-तिहाई आरक्षण सुनिश्चित किया। 'भारत का संविधान: सिद्धांत और व्यवहार' पुस्तक के अंतर्गत 'स्थानीय शासन' अध्याय संवैधानिक मूल्यों, संस्थागत संतुलन और लोकतांत्रिक व्यवहार की गहन समझ देता है। इसमें 73वाँ संशोधन (1992), 74वाँ संशोधन (1992), ग्राम सभा व महिला आरक्षण जैसे महत्वपूर्ण सिद्धांत शामिल हैं।",
+        "यह अध्याय 'भारत का संविधान: सिद्धांत और व्यवहार' के अंतर्गत नागरिक अधिकारों, शासन प्रणाली और राजनीतिक प्रक्रियाओं को स्पष्ट करता है।",
+        "मूल संकल्पना: 73वाँ संशोधन (1992) — त्रि-स्तरीय पंचायती राज (ग्राम, ब्लॉक, जिला) को संवैधानिक दर्जा।",
+        "सहयोगी सिद्धांत: 74वाँ संशोधन (1992) — शहरी निकायों (नगर पंचायत, पालिका, निगम) को संवैधानिक दर्जा।"
+      ],
+      "pointsEn": [
+        "The 73rd and 74th Constitutional Amendments (1992) gave constitutional status to Panchayati Raj and Urban Local Bodies, reserving at least one-third seats for women. In 'Indian Constitution at Work', 'Local Governments' builds deep conceptual clarity on constitutional values, institutional balance, and democratic practice across 73rd Amendment, 74th Amendment, Gram Sabha, and Women's Reservation.",
+        "Within 'Indian Constitution at Work', this chapter examines how institutions, citizen rights, and political principles operate in practice.",
+        "Core pillar: 73rd Amendment — Constitutional status to three-tier Panchayati Raj.",
+        "Supporting concept: 74th Amendment — Constitutional framework for urban local bodies."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख प्रावधान, प्रक्रियाएँ एवं संस्थागत भूमिका",
+      "headingEn": "2. Key Provisions, Mechanisms & Institutional Roles",
+      "pointsHi": [
+        "ग्राम सभा: पंचायत क्षेत्र के सभी पंजीकृत मतदाताओं की प्रत्यक्ष लोकतांत्रिक सभा — यह व्यवस्था के संतुलन को बनाए रखता है।",
+        "महिला आरक्षण: स्थानीय निकायों में महिलाओं के लिए न्यूनतम 33% सीटें आरक्षित — इसके द्वारा नीति-निर्माण और जनहित को दिशा मिलती है।",
+        "11वीं अनुसूची: पंचायतों के अधीन 29 विकास व कल्याण विषय — व्यावहारिक राजनीति में इसकी निर्णायक भूमिका रही है।",
+        "राज्य चुनाव आयोग: स्वतंत्र रूप से स्थानीय निकाय चुनाव कराने वाली संस्था — आधुनिक लोकतंत्र में इसका महत्व निरंतर बढ़ा है।"
+      ],
+      "pointsEn": [
+        "Gram Sabha: Assembly of all adult voters in a village panchayat — preserves balance and accountability.",
+        "Women's Reservation: Minimum one-third seats reserved for women leaders — guides policy outcomes and public welfare.",
+        "11th Schedule: 29 rural development subjects entrusted to Panchayats — plays a decisive role in real-world politics.",
+        "State Election Comm.: Body conducting regular local body polls — holds growing significance in contemporary democracy."
+      ]
+    },
+    {
+      "headingHi": "3. समकालीन चुनौतियाँ, वाद-विवाद एवं लोकतांत्रिक प्रभाव",
+      "headingEn": "3. Challenges, Debates & Democratic Significance",
+      "pointsHi": [
+        "सत्ता और उत्तरदायित्व के बीच संतुलन: 'स्थानीय शासन' यह दर्शाता है कि संस्थाओं की स्वतंत्रता के साथ जन-जवाबदेही आवश्यक है।",
+        "असमानता एवं समावेशन: हाशिये के वर्गों को समान अवसर, प्रतिनिधित्व और न्याय सुनिश्चित करना प्रमुख संवैधानिक लक्ष्य है।",
+        "वैश्विक/राष्ट्रीय संदर्भ: 73वाँ संशोधन (1992) — त्रि-स्तरीय पंचायती राज (ग्राम, ब्लॉक, जिला) को संवैधानिक दर्जा; 74वाँ संशोधन (1992) — शहरी निकायों (नगर पंचायत, पालिका, निगम) को संवैधानिक दर्जा; ग्राम सभा — पंचायत क्षेत्र के सभी पंजीकृत मतदाताओं की प्रत्यक्ष लोकतांत्रिक सभा; महिला आरक्षण — स्थानीय निकायों में महिलाओं के लिए न्यूनतम 33% सीटें आरक्षित",
+        "नागरिक भागीदारी: जागरूक मतदाता, स्वतंत्र मीडिया और न्यायपालिका लोकतांत्रिक व्यवस्था को सशक्त बनाते हैं।"
+      ],
+      "pointsEn": [
+        "Balancing authority and accountability: 'Local Governments' highlights why independent institutions must remain answerable to citizens.",
+        "Inclusion and equity: Ensuring fair representation, rights, and opportunity for marginalised groups remains vital.",
+        "Key data highlights: 73rd Amendment — Constitutional status to three-tier Panchayati Raj; 74th Amendment — Constitutional framework for urban local bodies; Gram Sabha — Assembly of all adult voters in a village panchayat; Women's Reservation — Minimum one-third seats reserved for women leaders",
+        "Civic engagement: Informed citizens, free press, and an impartial judiciary keep democracy vibrant."
+      ]
+    },
+    {
+      "headingHi": "4. प्रमुख अवधारणाएँ एवं शब्दावली सार",
+      "headingEn": "4. Core Concepts & Terminology Digest",
+      "pointsHi": [
+        "73वाँ संशोधन (1992) — त्रि-स्तरीय पंचायती राज (ग्राम, ब्लॉक, जिला) को संवैधानिक दर्जा।",
+        "74वाँ संशोधन (1992) — शहरी निकायों (नगर पंचायत, पालिका, निगम) को संवैधानिक दर्जा।",
+        "ग्राम सभा — पंचायत क्षेत्र के सभी पंजीकृत मतदाताओं की प्रत्यक्ष लोकतांत्रिक सभा।",
+        "महिला आरक्षण — स्थानीय निकायों में महिलाओं के लिए न्यूनतम 33% सीटें आरक्षित।",
+        "11वीं अनुसूची — पंचायतों के अधीन 29 विकास व कल्याण विषय।",
+        "राज्य चुनाव आयोग — स्वतंत्र रूप से स्थानीय निकाय चुनाव कराने वाली संस्था।"
+      ],
+      "pointsEn": [
+        "73rd Amendment — Constitutional status to three-tier Panchayati Raj.",
+        "74th Amendment — Constitutional framework for urban local bodies.",
+        "Gram Sabha — Assembly of all adult voters in a village panchayat.",
+        "Women's Reservation — Minimum one-third seats reserved for women leaders.",
+        "11th Schedule — 29 rural development subjects entrusted to Panchayats.",
+        "State Election Comm. — Body conducting regular local body polls."
+      ]
+    },
+    {
+      "headingHi": "5. बोर्ड परीक्षा विशेष बिंदु एवं उत्तर-लेखन युक्तियाँ",
+      "headingEn": "5. Board Exam High-Yield Takeaways & Strategy",
+      "pointsHi": [
+        "उत्तर में संबंधित संवैधानिक अनुच्छेद, संशोधन वर्ष, संधि अथवा राजनीतिक विचारक का नाम अवश्य लिखें।",
+        "तुलनात्मक प्रश्नों (जैसे दो मॉडलों या व्यवस्थाओं के अंतर) को दो स्तंभों या स्पष्ट बिंदुओं में प्रस्तुत करें।",
+        "कार्टून एवं गद्यांश आधारित प्रश्नों में '73वाँ संशोधन (1992)' और 'ग्राम सभा' के मूल तर्क पर ध्यान दें।",
+        "निष्कर्ष में हमेशा संवैधानिक मूल्यों—स्वतंत्रता, समानता, न्याय व बंधुत्व—से संतुलित समापन करें।"
+      ],
+      "pointsEn": [
+        "Quote exact constitutional articles, amendment years, treaties, or theorists wherever relevant.",
+        "Present comparative questions clearly using parallel points or structured contrasts.",
+        "For cartoon/passage questions, focus on the core logic of 73rd Amendment and Gram Sabha.",
+        "Conclude 5-mark answers by tying back to liberty, equality, justice, and democratic accountability."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "अध्याय 8: संक्षिप्त अवधारणा सारणी",
+      "titleEn": "Chapter 8: Concept Matrix",
+      "headersHi": [
+        "अवधारणा",
+        "व्याख्या"
+      ],
+      "headersEn": [
+        "Concept",
+        "Explanation"
+      ],
+      "rowsHi": [
+        [
+          "73वाँ संशोधन (1992)",
+          "त्रि-स्तरीय पंचायती राज (ग्राम, ब्लॉक, जिला) को संवैधानिक दर्जा"
+        ],
+        [
+          "74वाँ संशोधन (1992)",
+          "शहरी निकायों (नगर पंचायत, पालिका, निगम) को संवैधानिक दर्जा"
+        ],
+        [
+          "ग्राम सभा",
+          "पंचायत क्षेत्र के सभी पंजीकृत मतदाताओं की प्रत्यक्ष लोकतांत्रिक सभा"
+        ],
+        [
+          "महिला आरक्षण",
+          "स्थानीय निकायों में महिलाओं के लिए न्यूनतम 33% सीटें आरक्षित"
+        ],
+        [
+          "11वीं अनुसूची",
+          "पंचायतों के अधीन 29 विकास व कल्याण विषय"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "73rd Amendment",
+          "Constitutional status to three-tier Panchayati Raj"
+        ],
+        [
+          "74th Amendment",
+          "Constitutional framework for urban local bodies"
+        ],
+        [
+          "Gram Sabha",
+          "Assembly of all adult voters in a village panchayat"
+        ],
+        [
+          "Women's Reservation",
+          "Minimum one-third seats reserved for women leaders"
+        ],
+        [
+          "11th Schedule",
+          "29 rural development subjects entrusted to Panchayats"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'73वाँ संशोधन (1992)' का क्या अर्थ या ऐतिहासिक/विषयगत महत्व है?",
+      "questionEn": "Define '73rd Amendment' in the context of 'Local Governments'.",
+      "answerHi": "73वाँ संशोधन (1992): त्रि-स्तरीय पंचायती राज (ग्राम, ब्लॉक, जिला) को संवैधानिक दर्जा।",
+      "answerEn": "73rd Amendment: Constitutional status to three-tier Panchayati Raj."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'स्थानीय शासन' अध्याय में '74वाँ संशोधन (1992)' से क्या तात्पर्य है?",
+      "questionEn": "What does '74th Amendment' refer to in 'Local Governments'?",
+      "answerHi": "शहरी निकायों (नगर पंचायत, पालिका, निगम) को संवैधानिक दर्जा।",
+      "answerEn": "Constitutional framework for urban local bodies."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'ग्राम सभा' की मुख्य विशेषता एक वाक्य में लिखिए।",
+      "questionEn": "State the key point about 'Gram Sabha' in one sentence.",
+      "answerHi": "पंचायत क्षेत्र के सभी पंजीकृत मतदाताओं की प्रत्यक्ष लोकतांत्रिक सभा।",
+      "answerEn": "Assembly of all adult voters in a village panchayat."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'स्थानीय शासन' में 'महिला आरक्षण' किससे संबंधित है?",
+      "questionEn": "What is 'Women's Reservation' associated with in 'Local Governments'?",
+      "answerHi": "महिला आरक्षण: स्थानीय निकायों में महिलाओं के लिए न्यूनतम 33% सीटें आरक्षित।",
+      "answerEn": "Women's Reservation: Minimum one-third seats reserved for women leaders."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'स्थानीय शासन' में '73वाँ संशोधन (1992)' और '74वाँ संशोधन (1992)' के अंतर्संबंध की व्याख्या कीजिए।",
+      "questionEn": "Explain the relationship between '73rd Amendment' and '74th Amendment' in 'Local Governments'.",
+      "answerHi": "(1) 73वाँ संशोधन (1992): त्रि-स्तरीय पंचायती राज (ग्राम, ब्लॉक, जिला) को संवैधानिक दर्जा। (2) 74वाँ संशोधन (1992): शहरी निकायों (नगर पंचायत, पालिका, निगम) को संवैधानिक दर्जा। (3) ये दोनों मिलकर 'स्थानीय शासन' की मूल विषय-वस्तु और व्यावहारिक महत्व को स्पष्ट करते हैं।",
+      "answerEn": "(1) 73rd Amendment: Constitutional status to three-tier Panchayati Raj. (2) 74th Amendment: Constitutional framework for urban local bodies. (3) Together they establish the core framework and practical insight of 'Local Governments'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'ग्राम सभा' तथा 'महिला आरक्षण' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Gram Sabha' and 'Women's Reservation'.",
+      "answerHi": "(1) ग्राम सभा के अंतर्गत पंचायत क्षेत्र के सभी पंजीकृत मतदाताओं की प्रत्यक्ष लोकतांत्रिक सभा। (2) महिला आरक्षण से स्पष्ट होता है कि स्थानीय निकायों में महिलाओं के लिए न्यूनतम 33% सीटें आरक्षित। (3) 'स्थानीय शासन' में यह दोनों तत्व प्रणाली/भाव को सुदृढ़ आधार प्रदान करते हैं।",
+      "answerEn": "(1) Gram Sabha highlights that Assembly of all adult voters in a village panchayat. (2) Women's Reservation demonstrates Minimum one-third seats reserved for women leaders. (3) Both factors shape the central structure of 'Local Governments'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'स्थानीय शासन' के अध्ययन में '11वीं अनुसूची' और 'राज्य चुनाव आयोग' की भूमिका स्पष्ट कीजिए।",
+      "questionEn": "Clarify the role of '11th Schedule' and 'State Election Comm.' in 'Local Governments'.",
+      "answerHi": "(1) 11वीं अनुसूची: पंचायतों के अधीन 29 विकास व कल्याण विषय। (2) राज्य चुनाव आयोग: स्वतंत्र रूप से स्थानीय निकाय चुनाव कराने वाली संस्था। (3) इन दोनों तत्वों का अध्ययन 'स्थानीय शासन' के समग्र विश्लेषण के लिए अनिवार्य है।",
+      "answerEn": "(1) 11th Schedule: 29 rural development subjects entrusted to Panchayats. (2) State Election Comm.: Body conducting regular local body polls. (3) Understanding both is crucial for evaluating 'Local Governments' completely."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'स्थानीय शासन' में वर्णित तुलनात्मक तथ्यों/सारणी से तीन प्रमुख निष्कर्ष निकालिए।",
+      "questionEn": "Draw three key conclusions from the comparative facts in 'Local Governments'.",
+      "answerHi": "प्रमुख तथ्य: 73वाँ संशोधन (1992) — त्रि-स्तरीय पंचायती राज (ग्राम, ब्लॉक, जिला) को संवैधानिक दर्जा; 74वाँ संशोधन (1992) — शहरी निकायों (नगर पंचायत, पालिका, निगम) को संवैधानिक दर्जा; ग्राम सभा — पंचायत क्षेत्र के सभी पंजीकृत मतदाताओं की प्रत्यक्ष लोकतांत्रिक सभा; महिला आरक्षण — स्थानीय निकायों में महिलाओं के लिए न्यूनतम 33% सीटें आरक्षित। इससे स्पष्ट होता है कि '73वाँ संशोधन (1992)' से लेकर 'राज्य चुनाव आयोग' तक प्रत्येक चरण का अपना विशिष्ट योगदान व महत्व रहा है।",
+      "answerEn": "Key facts: 73rd Amendment — Constitutional status to three-tier Panchayati Raj; 74th Amendment — Constitutional framework for urban local bodies; Gram Sabha — Assembly of all adult voters in a village panchayat; Women's Reservation — Minimum one-third seats reserved for women leaders. These clearly show how developments from 73rd Amendment to State Election Comm. contributed distinctly to the topic."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'स्थानीय शासन' अध्याय के मूल सिद्धांत, प्रमुख घटनाओं/तथ्यों और केंद्रीय निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive account of the core themes, milestones, and conclusions of 'Local Governments'.",
+      "answerHi": "1992 के 73वें (ग्रामीण) और 74वें (शहरी) संशोधनों ने भारत में त्रि-स्तरीय स्थानीय स्वशासन को संवैधानिक दर्जा दिया और महिलाओं के लिए कम से कम एक-तिहाई आरक्षण सुनिश्चित किया। 'भारत का संविधान: सिद्धांत और व्यवहार' पुस्तक के अंतर्गत 'स्थानीय शासन' अध्याय संवैधानिक मूल्यों, संस्थागत संतुलन और लोकतांत्रिक व्यवहार की गहन समझ देता है। इसमें 73वाँ संशोधन (1992), 74वाँ संशोधन (1992), ग्राम सभा व महिला आरक्षण जैसे महत्वपूर्ण सिद्धांत शामिल हैं। मुख्य बिंदु: (1) 73वाँ संशोधन (1992): त्रि-स्तरीय पंचायती राज (ग्राम, ब्लॉक, जिला) को संवैधानिक दर्जा (2) 74वाँ संशोधन (1992): शहरी निकायों (नगर पंचायत, पालिका, निगम) को संवैधानिक दर्जा (3) ग्राम सभा: पंचायत क्षेत्र के सभी पंजीकृत मतदाताओं की प्रत्यक्ष लोकतांत्रिक सभा (4) महिला आरक्षण: स्थानीय निकायों में महिलाओं के लिए न्यूनतम 33% सीटें आरक्षित (5) 11वीं अनुसूची: पंचायतों के अधीन 29 विकास व कल्याण विषय। निष्कर्षतः 'स्थानीय शासन' परीक्षा तथा व्यावहारिक समझ दोनों दृष्टियों से अत्यंत महत्वपूर्ण अध्याय है।",
+      "answerEn": "The 73rd and 74th Constitutional Amendments (1992) gave constitutional status to Panchayati Raj and Urban Local Bodies, reserving at least one-third seats for women. In 'Indian Constitution at Work', 'Local Governments' builds deep conceptual clarity on constitutional values, institutional balance, and democratic practice across 73rd Amendment, 74th Amendment, Gram Sabha, and Women's Reservation. Core pillars: (1) 73rd Amendment: Constitutional status to three-tier Panchayati Raj (2) 74th Amendment: Constitutional framework for urban local bodies (3) Gram Sabha: Assembly of all adult voters in a village panchayat (4) Women's Reservation: Minimum one-third seats reserved for women leaders (5) 11th Schedule: 29 rural development subjects entrusted to Panchayats. Overall, 'Local Governments' provides essential conceptual mastery for both board exams and real-world understanding."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'स्थानीय शासन' में '73वाँ संशोधन (1992)', 'ग्राम सभा' और '11वीं अनुसूची' की भूमिका का समालोचनात्मक मूल्यांकन कीजिए।",
+      "questionEn": "Critically evaluate the roles of '73rd Amendment', 'Gram Sabha', and '11th Schedule' in 'Local Governments'.",
+      "answerHi": "प्रतिपाद्य: 1992 के 73वें (ग्रामीण) और 74वें (शहरी) संशोधनों ने भारत में त्रि-स्तरीय स्थानीय स्वशासन को संवैधानिक दर्जा दिया और महिलाओं के लिए कम से कम एक-तिहाई आरक्षण सुनिश्चित किया। 'भारत का संविधान: सिद्धांत और व्यवहार' पुस्तक के अंतर्गत 'स्थानीय शासन' अध्याय संवैधानिक मूल्यों, संस्थागत संतुलन और लोकतांत्रिक व्यवहार की गहन समझ देता है। इसमें 73वाँ संशोधन (1992), 74वाँ संशोधन (1992), ग्राम सभा व महिला आरक्षण जैसे महत्वपूर्ण सिद्धांत शामिल हैं। प्रमुख पक्ष: (1) 73वाँ संशोधन (1992) — त्रि-स्तरीय पंचायती राज (ग्राम, ब्लॉक, जिला) को संवैधानिक दर्जा। (2) 74वाँ संशोधन (1992) — शहरी निकायों (नगर पंचायत, पालिका, निगम) को संवैधानिक दर्जा। (3) महिला आरक्षण — स्थानीय निकायों में महिलाओं के लिए न्यूनतम 33% सीटें आरक्षित। (4) राज्य चुनाव आयोग — स्वतंत्र रूप से स्थानीय निकाय चुनाव कराने वाली संस्था।",
+      "answerEn": "Core analysis: The 73rd and 74th Constitutional Amendments (1992) gave constitutional status to Panchayati Raj and Urban Local Bodies, reserving at least one-third seats for women. In 'Indian Constitution at Work', 'Local Governments' builds deep conceptual clarity on constitutional values, institutional balance, and democratic practice across 73rd Amendment, 74th Amendment, Gram Sabha, and Women's Reservation. Key aspects: (1) 73rd Amendment — Constitutional status to three-tier Panchayati Raj. (2) 74th Amendment — Constitutional framework for urban local bodies. (3) Women's Reservation — Minimum one-third seats reserved for women leaders. (4) State Election Comm. — Body conducting regular local body polls."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'स्थानीय शासन' के अंतर्गत आने वाली चुनौतियों, संस्थागत संतुलन और लोकतांत्रिक प्रासंगिकता पर चर्चा कीजिए।",
+      "questionEn": "Examine the key challenges, institutional balance, and democratic relevance of 'Local Governments'.",
+      "answerHi": "(1) आधारभूत अवधारणा: 73वाँ संशोधन (1992) (त्रि-स्तरीय पंचायती राज (ग्राम, ब्लॉक, जिला) को संवैधानिक दर्जा) तथा 74वाँ संशोधन (1992) (शहरी निकायों (नगर पंचायत, पालिका, निगम) को संवैधानिक दर्जा)। (2) कार्यप्रणाली व विस्तार: ग्राम सभा (पंचायत क्षेत्र के सभी पंजीकृत मतदाताओं की प्रत्यक्ष लोकतांत्रिक सभा) एवं महिला आरक्षण (स्थानीय निकायों में महिलाओं के लिए न्यूनतम 33% सीटें आरक्षित)। (3) विशिष्ट तथ्य: 73वाँ संशोधन (1992) — त्रि-स्तरीय पंचायती राज (ग्राम, ब्लॉक, जिला) को संवैधानिक दर्जा; 74वाँ संशोधन (1992) — शहरी निकायों (नगर पंचायत, पालिका, निगम) को संवैधानिक दर्जा; ग्राम सभा — पंचायत क्षेत्र के सभी पंजीकृत मतदाताओं की प्रत्यक्ष लोकतांत्रिक सभा; महिला आरक्षण — स्थानीय निकायों में महिलाओं के लिए न्यूनतम 33% सीटें आरक्षित। (4) निष्कर्ष व प्रासंगिकता: राज्य चुनाव आयोग — स्वतंत्र रूप से स्थानीय निकाय चुनाव कराने वाली संस्था आज भी विद्यार्थियों और समाज के लिए मार्गदर्शक है।",
+      "answerEn": "(1) Core foundation: 73rd Amendment (Constitutional status to three-tier Panchayati Raj) and 74th Amendment (Constitutional framework for urban local bodies). (2) Process and impact: Gram Sabha (Assembly of all adult voters in a village panchayat) along with Women's Reservation (Minimum one-third seats reserved for women leaders). (3) Supporting evidence: 73rd Amendment — Constitutional status to three-tier Panchayati Raj; 74th Amendment — Constitutional framework for urban local bodies; Gram Sabha — Assembly of all adult voters in a village panchayat; Women's Reservation — Minimum one-third seats reserved for women leaders. (4) Conclusion & relevance: State Election Comm. (Body conducting regular local body polls) remains vital in modern study and practice."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'स्थानीय शासन' अध्याय के सभी प्रमुख बिंदुओं को परीक्षा-उपयोगी सारांश के रूप में व्यवस्थित कीजिए।",
+      "questionEn": "Organise all key concepts of 'Local Governments' into a structured board-exam summary.",
+      "answerHi": "अध्याय 'स्थानीय शासन' (भारत का संविधान: सिद्धांत और व्यवहार) का त्वरित परीक्षा सार: (1) 73वाँ संशोधन (1992): त्रि-स्तरीय पंचायती राज (ग्राम, ब्लॉक, जिला) को संवैधानिक दर्जा (2) 74वाँ संशोधन (1992): शहरी निकायों (नगर पंचायत, पालिका, निगम) को संवैधानिक दर्जा (3) ग्राम सभा: पंचायत क्षेत्र के सभी पंजीकृत मतदाताओं की प्रत्यक्ष लोकतांत्रिक सभा (4) महिला आरक्षण: स्थानीय निकायों में महिलाओं के लिए न्यूनतम 33% सीटें आरक्षित (5) 11वीं अनुसूची: पंचायतों के अधीन 29 विकास व कल्याण विषय (6) राज्य चुनाव आयोग: स्वतंत्र रूप से स्थानीय निकाय चुनाव कराने वाली संस्था। मुख्य तुलनात्मक बिंदु: 73वाँ संशोधन (1992) — त्रि-स्तरीय पंचायती राज (ग्राम, ब्लॉक, जिला) को संवैधानिक दर्जा; 74वाँ संशोधन (1992) — शहरी निकायों (नगर पंचायत, पालिका, निगम) को संवैधानिक दर्जा; ग्राम सभा — पंचायत क्षेत्र के सभी पंजीकृत मतदाताओं की प्रत्यक्ष लोकतांत्रिक सभा; महिला आरक्षण — स्थानीय निकायों में महिलाओं के लिए न्यूनतम 33% सीटें आरक्षित।",
+      "answerEn": "Exam revision summary for 'Local Governments' (Indian Constitution at Work): (1) 73rd Amendment: Constitutional status to three-tier Panchayati Raj (2) 74th Amendment: Constitutional framework for urban local bodies (3) Gram Sabha: Assembly of all adult voters in a village panchayat (4) Women's Reservation: Minimum one-third seats reserved for women leaders (5) 11th Schedule: 29 rural development subjects entrusted to Panchayats (6) State Election Comm.: Body conducting regular local body polls. Key comparative table highlights: 73rd Amendment — Constitutional status to three-tier Panchayati Raj; 74th Amendment — Constitutional framework for urban local bodies; Gram Sabha — Assembly of all adult voters in a village panchayat; Women's Reservation — Minimum one-third seats reserved for women leaders."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'स्थानीय शासन' के संदर्भ में निम्न में से किसका अर्थ \"त्रि-स्तरीय पंचायती राज (ग्राम, ब्लॉक, जिला) को संवैधानिक दर्जा\" है?",
+      "questionEn": "In the context of 'Local Governments', which of the following matches \"Constitutional status to three-tier Panchayati Raj\"?",
+      "optionsHi": [
+        "74वाँ संशोधन (1992)",
+        "73वाँ संशोधन (1992)",
+        "ग्राम सभा",
+        "महिला आरक्षण"
+      ],
+      "optionsEn": [
+        "74th Amendment",
+        "73rd Amendment",
+        "Gram Sabha",
+        "Women's Reservation"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "73वाँ संशोधन (1992): त्रि-स्तरीय पंचायती राज (ग्राम, ब्लॉक, जिला) को संवैधानिक दर्जा।",
+      "explanationEn": "73rd Amendment: Constitutional status to three-tier Panchayati Raj."
+    },
+    {
+      "id": 2,
+      "questionHi": "'स्थानीय शासन' के संदर्भ में निम्न में से किसका अर्थ \"शहरी निकायों (नगर पंचायत, पालिका, निगम) को संवैधानिक दर्जा\" है?",
+      "questionEn": "In the context of 'Local Governments', which of the following matches \"Constitutional framework for urban local bodies\"?",
+      "optionsHi": [
+        "ग्राम सभा",
+        "महिला आरक्षण",
+        "74वाँ संशोधन (1992)",
+        "11वीं अनुसूची"
+      ],
+      "optionsEn": [
+        "Gram Sabha",
+        "Women's Reservation",
+        "74th Amendment",
+        "11th Schedule"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "74वाँ संशोधन (1992): शहरी निकायों (नगर पंचायत, पालिका, निगम) को संवैधानिक दर्जा।",
+      "explanationEn": "74th Amendment: Constitutional framework for urban local bodies."
+    },
+    {
+      "id": 3,
+      "questionHi": "'स्थानीय शासन' के संदर्भ में निम्न में से किसका अर्थ \"पंचायत क्षेत्र के सभी पंजीकृत मतदाताओं की प्रत्यक्ष लोकतांत्रिक सभा\" है?",
+      "questionEn": "In the context of 'Local Governments', which of the following matches \"Assembly of all adult voters in a village panchayat\"?",
+      "optionsHi": [
+        "महिला आरक्षण",
+        "11वीं अनुसूची",
+        "राज्य चुनाव आयोग",
+        "ग्राम सभा"
+      ],
+      "optionsEn": [
+        "Women's Reservation",
+        "11th Schedule",
+        "State Election Comm.",
+        "Gram Sabha"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "ग्राम सभा: पंचायत क्षेत्र के सभी पंजीकृत मतदाताओं की प्रत्यक्ष लोकतांत्रिक सभा।",
+      "explanationEn": "Gram Sabha: Assembly of all adult voters in a village panchayat."
+    },
+    {
+      "id": 4,
+      "questionHi": "'स्थानीय शासन' के संदर्भ में निम्न में से किसका अर्थ \"स्थानीय निकायों में महिलाओं के लिए न्यूनतम 33% सीटें आरक्षित\" है?",
+      "questionEn": "In the context of 'Local Governments', which of the following matches \"Minimum one-third seats reserved for women leaders\"?",
+      "optionsHi": [
+        "महिला आरक्षण",
+        "11वीं अनुसूची",
+        "राज्य चुनाव आयोग",
+        "73वाँ संशोधन (1992)"
+      ],
+      "optionsEn": [
+        "Women's Reservation",
+        "11th Schedule",
+        "State Election Comm.",
+        "73rd Amendment"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "महिला आरक्षण: स्थानीय निकायों में महिलाओं के लिए न्यूनतम 33% सीटें आरक्षित।",
+      "explanationEn": "Women's Reservation: Minimum one-third seats reserved for women leaders."
+    },
+    {
+      "id": 5,
+      "questionHi": "'स्थानीय शासन' के संदर्भ में निम्न में से किसका अर्थ \"पंचायतों के अधीन 29 विकास व कल्याण विषय\" है?",
+      "questionEn": "In the context of 'Local Governments', which of the following matches \"29 rural development subjects entrusted to Panchayats\"?",
+      "optionsHi": [
+        "राज्य चुनाव आयोग",
+        "11वीं अनुसूची",
+        "73वाँ संशोधन (1992)",
+        "74वाँ संशोधन (1992)"
+      ],
+      "optionsEn": [
+        "State Election Comm.",
+        "11th Schedule",
+        "73rd Amendment",
+        "74th Amendment"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "11वीं अनुसूची: पंचायतों के अधीन 29 विकास व कल्याण विषय।",
+      "explanationEn": "11th Schedule: 29 rural development subjects entrusted to Panchayats."
+    },
+    {
+      "id": 6,
+      "questionHi": "'स्थानीय शासन' के संदर्भ में निम्न में से किसका अर्थ \"स्वतंत्र रूप से स्थानीय निकाय चुनाव कराने वाली संस्था\" है?",
+      "questionEn": "In the context of 'Local Governments', which of the following matches \"Body conducting regular local body polls\"?",
+      "optionsHi": [
+        "73वाँ संशोधन (1992)",
+        "74वाँ संशोधन (1992)",
+        "राज्य चुनाव आयोग",
+        "ग्राम सभा"
+      ],
+      "optionsEn": [
+        "73rd Amendment",
+        "74th Amendment",
+        "State Election Comm.",
+        "Gram Sabha"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "राज्य चुनाव आयोग: स्वतंत्र रूप से स्थानीय निकाय चुनाव कराने वाली संस्था।",
+      "explanationEn": "State Election Comm.: Body conducting regular local body polls."
+    },
+    {
+      "id": 7,
+      "questionHi": "'73वाँ संशोधन (1992)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding '73rd Amendment'?",
+      "optionsHi": [
+        "शहरी निकायों (नगर पंचायत, पालिका, निगम) को संवैधानिक दर्जा",
+        "पंचायत क्षेत्र के सभी पंजीकृत मतदाताओं की प्रत्यक्ष लोकतांत्रिक सभा",
+        "स्थानीय निकायों में महिलाओं के लिए न्यूनतम 33% सीटें आरक्षित",
+        "त्रि-स्तरीय पंचायती राज (ग्राम, ब्लॉक, जिला) को संवैधानिक दर्जा"
+      ],
+      "optionsEn": [
+        "Constitutional framework for urban local bodies",
+        "Assembly of all adult voters in a village panchayat",
+        "Minimum one-third seats reserved for women leaders",
+        "Constitutional status to three-tier Panchayati Raj"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: त्रि-स्तरीय पंचायती राज (ग्राम, ब्लॉक, जिला) को संवैधानिक दर्जा।",
+      "explanationEn": "Correct answer: Constitutional status to three-tier Panchayati Raj."
+    },
+    {
+      "id": 8,
+      "questionHi": "'74वाँ संशोधन (1992)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding '74th Amendment'?",
+      "optionsHi": [
+        "शहरी निकायों (नगर पंचायत, पालिका, निगम) को संवैधानिक दर्जा",
+        "पंचायत क्षेत्र के सभी पंजीकृत मतदाताओं की प्रत्यक्ष लोकतांत्रिक सभा",
+        "स्थानीय निकायों में महिलाओं के लिए न्यूनतम 33% सीटें आरक्षित",
+        "पंचायतों के अधीन 29 विकास व कल्याण विषय"
+      ],
+      "optionsEn": [
+        "Constitutional framework for urban local bodies",
+        "Assembly of all adult voters in a village panchayat",
+        "Minimum one-third seats reserved for women leaders",
+        "29 rural development subjects entrusted to Panchayats"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: शहरी निकायों (नगर पंचायत, पालिका, निगम) को संवैधानिक दर्जा।",
+      "explanationEn": "Correct answer: Constitutional framework for urban local bodies."
+    },
+    {
+      "id": 9,
+      "questionHi": "'ग्राम सभा' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Gram Sabha'?",
+      "optionsHi": [
+        "स्थानीय निकायों में महिलाओं के लिए न्यूनतम 33% सीटें आरक्षित",
+        "पंचायत क्षेत्र के सभी पंजीकृत मतदाताओं की प्रत्यक्ष लोकतांत्रिक सभा",
+        "पंचायतों के अधीन 29 विकास व कल्याण विषय",
+        "स्वतंत्र रूप से स्थानीय निकाय चुनाव कराने वाली संस्था"
+      ],
+      "optionsEn": [
+        "Minimum one-third seats reserved for women leaders",
+        "Assembly of all adult voters in a village panchayat",
+        "29 rural development subjects entrusted to Panchayats",
+        "Body conducting regular local body polls"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर है: पंचायत क्षेत्र के सभी पंजीकृत मतदाताओं की प्रत्यक्ष लोकतांत्रिक सभा।",
+      "explanationEn": "Correct answer: Assembly of all adult voters in a village panchayat."
+    },
+    {
+      "id": 10,
+      "questionHi": "'महिला आरक्षण' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Women's Reservation'?",
+      "optionsHi": [
+        "पंचायतों के अधीन 29 विकास व कल्याण विषय",
+        "स्वतंत्र रूप से स्थानीय निकाय चुनाव कराने वाली संस्था",
+        "स्थानीय निकायों में महिलाओं के लिए न्यूनतम 33% सीटें आरक्षित",
+        "त्रि-स्तरीय पंचायती राज (ग्राम, ब्लॉक, जिला) को संवैधानिक दर्जा"
+      ],
+      "optionsEn": [
+        "29 rural development subjects entrusted to Panchayats",
+        "Body conducting regular local body polls",
+        "Minimum one-third seats reserved for women leaders",
+        "Constitutional status to three-tier Panchayati Raj"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर है: स्थानीय निकायों में महिलाओं के लिए न्यूनतम 33% सीटें आरक्षित।",
+      "explanationEn": "Correct answer: Minimum one-third seats reserved for women leaders."
+    },
+    {
+      "id": 11,
+      "questionHi": "'11वीं अनुसूची' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding '11th Schedule'?",
+      "optionsHi": [
+        "स्वतंत्र रूप से स्थानीय निकाय चुनाव कराने वाली संस्था",
+        "त्रि-स्तरीय पंचायती राज (ग्राम, ब्लॉक, जिला) को संवैधानिक दर्जा",
+        "शहरी निकायों (नगर पंचायत, पालिका, निगम) को संवैधानिक दर्जा",
+        "पंचायतों के अधीन 29 विकास व कल्याण विषय"
+      ],
+      "optionsEn": [
+        "Body conducting regular local body polls",
+        "Constitutional status to three-tier Panchayati Raj",
+        "Constitutional framework for urban local bodies",
+        "29 rural development subjects entrusted to Panchayats"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: पंचायतों के अधीन 29 विकास व कल्याण विषय।",
+      "explanationEn": "Correct answer: 29 rural development subjects entrusted to Panchayats."
+    },
+    {
+      "id": 12,
+      "questionHi": "'राज्य चुनाव आयोग' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'State Election Comm.'?",
+      "optionsHi": [
+        "स्वतंत्र रूप से स्थानीय निकाय चुनाव कराने वाली संस्था",
+        "त्रि-स्तरीय पंचायती राज (ग्राम, ब्लॉक, जिला) को संवैधानिक दर्जा",
+        "शहरी निकायों (नगर पंचायत, पालिका, निगम) को संवैधानिक दर्जा",
+        "पंचायत क्षेत्र के सभी पंजीकृत मतदाताओं की प्रत्यक्ष लोकतांत्रिक सभा"
+      ],
+      "optionsEn": [
+        "Body conducting regular local body polls",
+        "Constitutional status to three-tier Panchayati Raj",
+        "Constitutional framework for urban local bodies",
+        "Assembly of all adult voters in a village panchayat"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: स्वतंत्र रूप से स्थानीय निकाय चुनाव कराने वाली संस्था।",
+      "explanationEn": "Correct answer: Body conducting regular local body polls."
+    },
+    {
+      "id": 13,
+      "questionHi": "परीक्षा में \"Constitutional status to three-tier Panchayati Raj\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Local Governments' relates most closely to: Constitutional status to three-tier Panchayati Raj?",
+      "optionsHi": [
+        "74वाँ संशोधन (1992)",
+        "73वाँ संशोधन (1992)",
+        "ग्राम सभा",
+        "महिला आरक्षण"
+      ],
+      "optionsEn": [
+        "74th Amendment",
+        "73rd Amendment",
+        "Gram Sabha",
+        "Women's Reservation"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "यह अवधारणा '73वाँ संशोधन (1992)' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to '73rd Amendment'."
+    },
+    {
+      "id": 14,
+      "questionHi": "परीक्षा में \"Constitutional framework for urban local bodies\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Local Governments' relates most closely to: Constitutional framework for urban local bodies?",
+      "optionsHi": [
+        "ग्राम सभा",
+        "महिला आरक्षण",
+        "74वाँ संशोधन (1992)",
+        "11वीं अनुसूची"
+      ],
+      "optionsEn": [
+        "Gram Sabha",
+        "Women's Reservation",
+        "74th Amendment",
+        "11th Schedule"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "यह अवधारणा '74वाँ संशोधन (1992)' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to '74th Amendment'."
+    },
+    {
+      "id": 15,
+      "questionHi": "परीक्षा में \"Assembly of all adult voters in a village panchayat\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Local Governments' relates most closely to: Assembly of all adult voters in a village panchayat?",
+      "optionsHi": [
+        "महिला आरक्षण",
+        "11वीं अनुसूची",
+        "राज्य चुनाव आयोग",
+        "ग्राम सभा"
+      ],
+      "optionsEn": [
+        "Women's Reservation",
+        "11th Schedule",
+        "State Election Comm.",
+        "Gram Sabha"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "यह अवधारणा 'ग्राम सभा' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Gram Sabha'."
+    }
+  ]
+}

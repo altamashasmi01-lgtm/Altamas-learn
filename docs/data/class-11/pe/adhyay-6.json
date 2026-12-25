@@ -1,0 +1,594 @@
+{
+  "classNumber": 11,
+  "subjectKey": "pe",
+  "adhyayNumber": 6,
+  "labelHi": "अध्याय 6",
+  "labelEn": "Chapter 6",
+  "bookHi": "शारीरिक शिक्षा (कोड 048)",
+  "bookEn": "Physical Education (Code 048)",
+  "sectionHi": "शारीरिक शिक्षा पाठ्यक्रम",
+  "sectionEn": "Physical Education Syllabus",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "परीक्षण, मापन और मूल्यांकन",
+  "titleEn": "Test, Measurement & Evaluation",
+  "subtitleHi": "BMI, WHR, सोमैटोटाइप और खेल मूल्यांकन के प्रमुख उपकरण",
+  "subtitleEn": "BMI, WHR, somatotypes and sports assessment tools",
+  "summaryHi": "परीक्षण (डेटा संग्रह साधन), मापन (संख्यात्मक परिणाम) और मूल्यांकन (निर्णय व सुधार प्रक्रिया) खेल प्रशिक्षण में खिलाड़ी की प्रगति जाँचने की आधारशिला हैं। सीबीएसई शारीरिक शिक्षा (कोड 048) के अंतर्गत 'परीक्षण, मापन और मूल्यांकन' अध्याय खिलाड़ी के वैज्ञानिक प्रशिक्षण, स्वास्थ्य सुरक्षा और श्रेष्ठ प्रदर्शन से जुड़ा है। इसमें परीक्षण (Test), मापन (Measurement), मूल्यांकन (Evaluation) तथा BMI (बॉडी मास इंडेक्स) की विस्तृत व्याख्या की गई है।",
+  "summaryEn": "Tests gather data, measurements quantify scores, and evaluation interprets performance to guide safer and smarter athletic training. Under CBSE Physical Education (Code 048), 'Test, Measurement & Evaluation' connects scientific training, injury prevention, and peak athletic performance through Test, Measurement, Evaluation, and BMI.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "परीक्षण (Test)",
+      "termEn": "Test",
+      "meaningHi": "योग्यता या कौशल मापने का विशिष्ट उपकरण या अभ्यास",
+      "meaningEn": "Specific tool or procedure used to assess ability"
+    },
+    {
+      "termHi": "मापन (Measurement)",
+      "termEn": "Measurement",
+      "meaningHi": "परीक्षण से प्राप्त मात्रात्मक/संख्यात्मक आँकड़े",
+      "meaningEn": "Numerical value or score recorded from a test"
+    },
+    {
+      "termHi": "मूल्यांकन (Evaluation)",
+      "termEn": "Evaluation",
+      "meaningHi": "मापन के आधार पर खिलाड़ी के प्रदर्शन की गुणवत्ता का निर्णय",
+      "meaningEn": "Judgement of quality and progress using measured data"
+    },
+    {
+      "termHi": "BMI (बॉडी मास इंडेक्स)",
+      "termEn": "BMI",
+      "meaningHi": "शरीर भार (किग्रा) ÷ [ऊँचाई (मीटर)]²",
+      "meaningEn": "Weight (kg) divided by height in metres squared"
+    },
+    {
+      "termHi": "एंडोमॉर्फ",
+      "termEn": "Endomorph",
+      "meaningHi": "गोल-मटोल, अधिक वसा संचय और चौड़े शरीर वाला प्रकार",
+      "meaningEn": "Rounded physique prone to higher fat storage"
+    },
+    {
+      "termHi": "मेसोमॉर्फ व एक्टोमॉर्फ",
+      "termEn": "Mesomorph & Ectomorph",
+      "meaningHi": "मेसोमॉर्फ: गठीला-मांसल; एक्टोमॉर्फ: दुबला-पतला व लंबा शरीर",
+      "meaningEn": "Mesomorph: muscular/athletic; Ectomorph: lean/linear build"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अवधारणा, अर्थ एवं शारीरिक शिक्षा में महत्व",
+      "headingEn": "1. Concept, Meaning & Role in Physical Education",
+      "pointsHi": [
+        "परीक्षण (डेटा संग्रह साधन), मापन (संख्यात्मक परिणाम) और मूल्यांकन (निर्णय व सुधार प्रक्रिया) खेल प्रशिक्षण में खिलाड़ी की प्रगति जाँचने की आधारशिला हैं। सीबीएसई शारीरिक शिक्षा (कोड 048) के अंतर्गत 'परीक्षण, मापन और मूल्यांकन' अध्याय खिलाड़ी के वैज्ञानिक प्रशिक्षण, स्वास्थ्य सुरक्षा और श्रेष्ठ प्रदर्शन से जुड़ा है। इसमें परीक्षण (Test), मापन (Measurement), मूल्यांकन (Evaluation) तथा BMI (बॉडी मास इंडेक्स) की विस्तृत व्याख्या की गई है।",
+        "मूल सिद्धांत: परीक्षण (Test) — योग्यता या कौशल मापने का विशिष्ट उपकरण या अभ्यास।",
+        "व्यावहारिक उद्देश्य: खिलाड़ी की शारीरिक क्षमता, सहनशक्ति, लचीलापन और मानसिक एकाग्रता का वैज्ञानिक विकास करना।",
+        "पूरक अवधारणा: मापन (Measurement) — परीक्षण से प्राप्त मात्रात्मक/संख्यात्मक आँकड़े।"
+      ],
+      "pointsEn": [
+        "Tests gather data, measurements quantify scores, and evaluation interprets performance to guide safer and smarter athletic training. Under CBSE Physical Education (Code 048), 'Test, Measurement & Evaluation' connects scientific training, injury prevention, and peak athletic performance through Test, Measurement, Evaluation, and BMI.",
+        "Core principle: Test — Specific tool or procedure used to assess ability.",
+        "Practical goal: Scientifically build strength, endurance, flexibility, and mental focus while preventing injury.",
+        "Complementary element: Measurement — Numerical value or score recorded from a test."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख विधियाँ, नियम, परीक्षण एवं तकनीकी घटक",
+      "headingEn": "2. Key Methods, Rules, Tests & Technical Components",
+      "pointsHi": [
+        "मूल्यांकन (Evaluation): मापन के आधार पर खिलाड़ी के प्रदर्शन की गुणवत्ता का निर्णय — अभ्यास या आयोजन के दौरान इसका पालन अनिवार्य है।",
+        "BMI (बॉडी मास इंडेक्स): शरीर भार (किग्रा) ÷ [ऊँचाई (मीटर)]² — प्रदर्शन मूल्यांकन व सुधार में उपयोगी।",
+        "एंडोमॉर्फ: गोल-मटोल, अधिक वसा संचय और चौड़े शरीर वाला प्रकार — खेल विज्ञान में इसका विशेष स्थान है।",
+        "तालिका सारांश व सूत्र: BMI < 18.5 — अल्पभार — पोषण सुधार आवश्यक; BMI 18.5–24.9 — सामान्य भार — आदर्श स्वस्थ सीमा; BMI 25–29.9 — अधिक भार — नियमित व्यायाम जरूरी; BMI ≥ 30 — मोटापा — चिकित्सीय व आहार नियंत्रण"
+      ],
+      "pointsEn": [
+        "Evaluation: Judgement of quality and progress using measured data — essential during structured practice or competition.",
+        "BMI: Weight (kg) divided by height in metres squared — helps measure and refine performance.",
+        "Endomorph: Rounded physique prone to higher fat storage — plays a key role in modern sports science.",
+        "Formula & table quick-check: BMI < 18.5 — Underweight — Improve nutrition; BMI 18.5–24.9 — Normal — Healthy target range; BMI 25–29.9 — Overweight — Increase daily activity; BMI ≥ 30 — Obese — Structured lifestyle plan"
+      ]
+    },
+    {
+      "headingHi": "3. शरीर-क्रियात्मक प्रभाव, लाभ एवं सावधानियाँ",
+      "headingEn": "3. Physiological Benefits, Effects & Precautions",
+      "pointsHi": [
+        "हृदय-श्वसन (Cardio-respiratory) प्रभाव: नियमित व सही तकनीक से VO2 max, हृदय पंप क्षमता और रिकवरी गति में सुधार होता है।",
+        "मांसपेशीय एवं अस्थि लाभ: जोड़ों की स्थिरता बढ़ती है, मांसपेशियों में समन्वय बेहतर होता है तथा थकान देर से आती है।",
+        "मानसिक लाभ: तनाव प्रबंधन, आत्मविश्वास, टीम-भावना और दबाव में सही निर्णय लेने की क्षमता विकसित होती है।",
+        "सावधानियाँ: वार्म-अप, उपयुक्त खेल उपकरण, पर्याप्त जल-पोषण और कूलिंग डाउन की अनदेखी कभी न करें।"
+      ],
+      "pointsEn": [
+        "Cardio-respiratory gains: Proper technique boosts VO2 max, stroke volume, and post-exercise recovery.",
+        "Musculoskeletal health: Strengthens joint stability, neuromuscular coordination, and fatigue resistance.",
+        "Psychological edge: Sharpens focus, confidence, teamwork, and composure under competitive pressure.",
+        "Safety rules: Never skip proper warm-up, protective gear, hydration, or cool-down."
+      ]
+    },
+    {
+      "headingHi": "4. प्रमुख पारिभाषिक शब्द एवं अवधारणाएँ",
+      "headingEn": "4. Essential Terminology & Definitions",
+      "pointsHi": [
+        "परीक्षण (Test) — योग्यता या कौशल मापने का विशिष्ट उपकरण या अभ्यास।",
+        "मापन (Measurement) — परीक्षण से प्राप्त मात्रात्मक/संख्यात्मक आँकड़े।",
+        "मूल्यांकन (Evaluation) — मापन के आधार पर खिलाड़ी के प्रदर्शन की गुणवत्ता का निर्णय।",
+        "BMI (बॉडी मास इंडेक्स) — शरीर भार (किग्रा) ÷ [ऊँचाई (मीटर)]²।",
+        "एंडोमॉर्फ — गोल-मटोल, अधिक वसा संचय और चौड़े शरीर वाला प्रकार।",
+        "मेसोमॉर्फ व एक्टोमॉर्फ — मेसोमॉर्फ: गठीला-मांसल; एक्टोमॉर्फ: दुबला-पतला व लंबा शरीर।"
+      ],
+      "pointsEn": [
+        "Test — Specific tool or procedure used to assess ability.",
+        "Measurement — Numerical value or score recorded from a test.",
+        "Evaluation — Judgement of quality and progress using measured data.",
+        "BMI — Weight (kg) divided by height in metres squared.",
+        "Endomorph — Rounded physique prone to higher fat storage.",
+        "Mesomorph & Ectomorph — Mesomorph: muscular/athletic; Ectomorph: lean/linear build."
+      ]
+    },
+    {
+      "headingHi": "5. बोर्ड परीक्षा (Code 048) विशेष तैयारी बिंदु",
+      "headingEn": "5. CBSE Board Exam (Code 048) Scoring Tips",
+      "pointsHi": [
+        "फिक्स्चर, टेस्ट या योग आसन वाले प्रश्नों में क्रमबद्ध चरण, सूत्र और लाभ व निषेध (Contraindications) स्पष्ट लिखें।",
+        "अध्याय 'परीक्षण, मापन और मूल्यांकन' के मुख्य मानकों, माप पद्धतियों अथवा गणना सूत्रों को बॉक्स में रेखांकित करने से अच्छे अंक मिलते हैं।",
+        "केस-स्टडी (Case Study) प्रश्नों में व्यावहारिक खेल परिस्थिति से जोड़कर सटीक समाधान लिखें।",
+        "सभी मुख्य पदों के अंग्रेज़ी व हिंदी दोनों नाम ध्यान में रखें ताकि MCQ विकल्प पहचानने में कोई भ्रम न हो।"
+      ],
+      "pointsEn": [
+        "For fixtures, fitness tests, or yoga asanas, write step-by-step procedures, formulas, benefits, and contraindications clearly.",
+        "Highlight numerical norms, scoring scales, or calculation steps linked to 'Test, Measurement & Evaluation'.",
+        "In case-study questions, apply theory directly to the athlete's or school's scenario.",
+        "Remember both English and Hindi terms for effortless accuracy in MCQ questions."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "अध्याय 6: त्वरित पुनरावृत्ति तालिका",
+      "titleEn": "Chapter 6: Quick Revision Table",
+      "headersHi": [
+        "घटक/श्रेणी",
+        "पहचान/उदाहरण",
+        "प्रभाव/महत्व"
+      ],
+      "headersEn": [
+        "Component",
+        "Example/Range",
+        "Significance"
+      ],
+      "rowsHi": [
+        [
+          "BMI < 18.5",
+          "अल्पभार",
+          "पोषण सुधार आवश्यक"
+        ],
+        [
+          "BMI 18.5–24.9",
+          "सामान्य भार",
+          "आदर्श स्वस्थ सीमा"
+        ],
+        [
+          "BMI 25–29.9",
+          "अधिक भार",
+          "नियमित व्यायाम जरूरी"
+        ],
+        [
+          "BMI ≥ 30",
+          "मोटापा",
+          "चिकित्सीय व आहार नियंत्रण"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "BMI < 18.5",
+          "Underweight",
+          "Improve nutrition"
+        ],
+        [
+          "BMI 18.5–24.9",
+          "Normal",
+          "Healthy target range"
+        ],
+        [
+          "BMI 25–29.9",
+          "Overweight",
+          "Increase daily activity"
+        ],
+        [
+          "BMI ≥ 30",
+          "Obese",
+          "Structured lifestyle plan"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'परीक्षण (Test)' का क्या अर्थ या ऐतिहासिक/विषयगत महत्व है?",
+      "questionEn": "Define 'Test' in the context of 'Test, Measurement & Evaluation'.",
+      "answerHi": "परीक्षण (Test): योग्यता या कौशल मापने का विशिष्ट उपकरण या अभ्यास।",
+      "answerEn": "Test: Specific tool or procedure used to assess ability."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'परीक्षण, मापन और मूल्यांकन' अध्याय में 'मापन (Measurement)' से क्या तात्पर्य है?",
+      "questionEn": "What does 'Measurement' refer to in 'Test, Measurement & Evaluation'?",
+      "answerHi": "परीक्षण से प्राप्त मात्रात्मक/संख्यात्मक आँकड़े।",
+      "answerEn": "Numerical value or score recorded from a test."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'मूल्यांकन (Evaluation)' की मुख्य विशेषता एक वाक्य में लिखिए।",
+      "questionEn": "State the key point about 'Evaluation' in one sentence.",
+      "answerHi": "मापन के आधार पर खिलाड़ी के प्रदर्शन की गुणवत्ता का निर्णय।",
+      "answerEn": "Judgement of quality and progress using measured data."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'परीक्षण, मापन और मूल्यांकन' में 'BMI (बॉडी मास इंडेक्स)' किससे संबंधित है?",
+      "questionEn": "What is 'BMI' associated with in 'Test, Measurement & Evaluation'?",
+      "answerHi": "BMI (बॉडी मास इंडेक्स): शरीर भार (किग्रा) ÷ [ऊँचाई (मीटर)]²।",
+      "answerEn": "BMI: Weight (kg) divided by height in metres squared."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'परीक्षण, मापन और मूल्यांकन' में 'परीक्षण (Test)' और 'मापन (Measurement)' के अंतर्संबंध की व्याख्या कीजिए।",
+      "questionEn": "Explain the relationship between 'Test' and 'Measurement' in 'Test, Measurement & Evaluation'.",
+      "answerHi": "(1) परीक्षण (Test): योग्यता या कौशल मापने का विशिष्ट उपकरण या अभ्यास। (2) मापन (Measurement): परीक्षण से प्राप्त मात्रात्मक/संख्यात्मक आँकड़े। (3) ये दोनों मिलकर 'परीक्षण, मापन और मूल्यांकन' की मूल विषय-वस्तु और व्यावहारिक महत्व को स्पष्ट करते हैं।",
+      "answerEn": "(1) Test: Specific tool or procedure used to assess ability. (2) Measurement: Numerical value or score recorded from a test. (3) Together they establish the core framework and practical insight of 'Test, Measurement & Evaluation'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'मूल्यांकन (Evaluation)' तथा 'BMI (बॉडी मास इंडेक्स)' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Evaluation' and 'BMI'.",
+      "answerHi": "(1) मूल्यांकन (Evaluation) के अंतर्गत मापन के आधार पर खिलाड़ी के प्रदर्शन की गुणवत्ता का निर्णय। (2) BMI (बॉडी मास इंडेक्स) से स्पष्ट होता है कि शरीर भार (किग्रा) ÷ [ऊँचाई (मीटर)]²। (3) 'परीक्षण, मापन और मूल्यांकन' में यह दोनों तत्व प्रणाली/भाव को सुदृढ़ आधार प्रदान करते हैं।",
+      "answerEn": "(1) Evaluation highlights that Judgement of quality and progress using measured data. (2) BMI demonstrates Weight (kg) divided by height in metres squared. (3) Both factors shape the central structure of 'Test, Measurement & Evaluation'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'परीक्षण, मापन और मूल्यांकन' के अध्ययन में 'एंडोमॉर्फ' और 'मेसोमॉर्फ व एक्टोमॉर्फ' की भूमिका स्पष्ट कीजिए।",
+      "questionEn": "Clarify the role of 'Endomorph' and 'Mesomorph & Ectomorph' in 'Test, Measurement & Evaluation'.",
+      "answerHi": "(1) एंडोमॉर्फ: गोल-मटोल, अधिक वसा संचय और चौड़े शरीर वाला प्रकार। (2) मेसोमॉर्फ व एक्टोमॉर्फ: मेसोमॉर्फ: गठीला-मांसल; एक्टोमॉर्फ: दुबला-पतला व लंबा शरीर। (3) इन दोनों तत्वों का अध्ययन 'परीक्षण, मापन और मूल्यांकन' के समग्र विश्लेषण के लिए अनिवार्य है।",
+      "answerEn": "(1) Endomorph: Rounded physique prone to higher fat storage. (2) Mesomorph & Ectomorph: Mesomorph: muscular/athletic; Ectomorph: lean/linear build. (3) Understanding both is crucial for evaluating 'Test, Measurement & Evaluation' completely."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'परीक्षण, मापन और मूल्यांकन' में वर्णित तुलनात्मक तथ्यों/सारणी से तीन प्रमुख निष्कर्ष निकालिए।",
+      "questionEn": "Draw three key conclusions from the comparative facts in 'Test, Measurement & Evaluation'.",
+      "answerHi": "प्रमुख तथ्य: BMI < 18.5 — अल्पभार — पोषण सुधार आवश्यक; BMI 18.5–24.9 — सामान्य भार — आदर्श स्वस्थ सीमा; BMI 25–29.9 — अधिक भार — नियमित व्यायाम जरूरी; BMI ≥ 30 — मोटापा — चिकित्सीय व आहार नियंत्रण। इससे स्पष्ट होता है कि 'परीक्षण (Test)' से लेकर 'मेसोमॉर्फ व एक्टोमॉर्फ' तक प्रत्येक चरण का अपना विशिष्ट योगदान व महत्व रहा है।",
+      "answerEn": "Key facts: BMI < 18.5 — Underweight — Improve nutrition; BMI 18.5–24.9 — Normal — Healthy target range; BMI 25–29.9 — Overweight — Increase daily activity; BMI ≥ 30 — Obese — Structured lifestyle plan. These clearly show how developments from Test to Mesomorph & Ectomorph contributed distinctly to the topic."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'परीक्षण, मापन और मूल्यांकन' अध्याय के मूल सिद्धांत, प्रमुख घटनाओं/तथ्यों और केंद्रीय निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive account of the core themes, milestones, and conclusions of 'Test, Measurement & Evaluation'.",
+      "answerHi": "परीक्षण (डेटा संग्रह साधन), मापन (संख्यात्मक परिणाम) और मूल्यांकन (निर्णय व सुधार प्रक्रिया) खेल प्रशिक्षण में खिलाड़ी की प्रगति जाँचने की आधारशिला हैं। सीबीएसई शारीरिक शिक्षा (कोड 048) के अंतर्गत 'परीक्षण, मापन और मूल्यांकन' अध्याय खिलाड़ी के वैज्ञानिक प्रशिक्षण, स्वास्थ्य सुरक्षा और श्रेष्ठ प्रदर्शन से जुड़ा है। इसमें परीक्षण (Test), मापन (Measurement), मूल्यांकन (Evaluation) तथा BMI (बॉडी मास इंडेक्स) की विस्तृत व्याख्या की गई है। मुख्य बिंदु: (1) परीक्षण (Test): योग्यता या कौशल मापने का विशिष्ट उपकरण या अभ्यास (2) मापन (Measurement): परीक्षण से प्राप्त मात्रात्मक/संख्यात्मक आँकड़े (3) मूल्यांकन (Evaluation): मापन के आधार पर खिलाड़ी के प्रदर्शन की गुणवत्ता का निर्णय (4) BMI (बॉडी मास इंडेक्स): शरीर भार (किग्रा) ÷ [ऊँचाई (मीटर)]² (5) एंडोमॉर्फ: गोल-मटोल, अधिक वसा संचय और चौड़े शरीर वाला प्रकार। निष्कर्षतः 'परीक्षण, मापन और मूल्यांकन' परीक्षा तथा व्यावहारिक समझ दोनों दृष्टियों से अत्यंत महत्वपूर्ण अध्याय है।",
+      "answerEn": "Tests gather data, measurements quantify scores, and evaluation interprets performance to guide safer and smarter athletic training. Under CBSE Physical Education (Code 048), 'Test, Measurement & Evaluation' connects scientific training, injury prevention, and peak athletic performance through Test, Measurement, Evaluation, and BMI. Core pillars: (1) Test: Specific tool or procedure used to assess ability (2) Measurement: Numerical value or score recorded from a test (3) Evaluation: Judgement of quality and progress using measured data (4) BMI: Weight (kg) divided by height in metres squared (5) Endomorph: Rounded physique prone to higher fat storage. Overall, 'Test, Measurement & Evaluation' provides essential conceptual mastery for both board exams and real-world understanding."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'परीक्षण, मापन और मूल्यांकन' में 'परीक्षण (Test)', 'मूल्यांकन (Evaluation)' और 'एंडोमॉर्फ' की भूमिका का समालोचनात्मक मूल्यांकन कीजिए।",
+      "questionEn": "Critically evaluate the roles of 'Test', 'Evaluation', and 'Endomorph' in 'Test, Measurement & Evaluation'.",
+      "answerHi": "प्रतिपाद्य: परीक्षण (डेटा संग्रह साधन), मापन (संख्यात्मक परिणाम) और मूल्यांकन (निर्णय व सुधार प्रक्रिया) खेल प्रशिक्षण में खिलाड़ी की प्रगति जाँचने की आधारशिला हैं। सीबीएसई शारीरिक शिक्षा (कोड 048) के अंतर्गत 'परीक्षण, मापन और मूल्यांकन' अध्याय खिलाड़ी के वैज्ञानिक प्रशिक्षण, स्वास्थ्य सुरक्षा और श्रेष्ठ प्रदर्शन से जुड़ा है। इसमें परीक्षण (Test), मापन (Measurement), मूल्यांकन (Evaluation) तथा BMI (बॉडी मास इंडेक्स) की विस्तृत व्याख्या की गई है। प्रमुख पक्ष: (1) परीक्षण (Test) — योग्यता या कौशल मापने का विशिष्ट उपकरण या अभ्यास। (2) मापन (Measurement) — परीक्षण से प्राप्त मात्रात्मक/संख्यात्मक आँकड़े। (3) BMI (बॉडी मास इंडेक्स) — शरीर भार (किग्रा) ÷ [ऊँचाई (मीटर)]²। (4) मेसोमॉर्फ व एक्टोमॉर्फ — मेसोमॉर्फ: गठीला-मांसल; एक्टोमॉर्फ: दुबला-पतला व लंबा शरीर।",
+      "answerEn": "Core analysis: Tests gather data, measurements quantify scores, and evaluation interprets performance to guide safer and smarter athletic training. Under CBSE Physical Education (Code 048), 'Test, Measurement & Evaluation' connects scientific training, injury prevention, and peak athletic performance through Test, Measurement, Evaluation, and BMI. Key aspects: (1) Test — Specific tool or procedure used to assess ability. (2) Measurement — Numerical value or score recorded from a test. (3) BMI — Weight (kg) divided by height in metres squared. (4) Mesomorph & Ectomorph — Mesomorph: muscular/athletic; Ectomorph: lean/linear build."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'परीक्षण, मापन और मूल्यांकन' की प्रमुख विधियों, शारीरिक लाभों और सावधानियों का विस्तार से वर्णन कीजिए।",
+      "questionEn": "Explain in detail the methods, physiological benefits, and safety precautions in 'Test, Measurement & Evaluation'.",
+      "answerHi": "(1) आधारभूत अवधारणा: परीक्षण (Test) (योग्यता या कौशल मापने का विशिष्ट उपकरण या अभ्यास) तथा मापन (Measurement) (परीक्षण से प्राप्त मात्रात्मक/संख्यात्मक आँकड़े)। (2) कार्यप्रणाली व विस्तार: मूल्यांकन (Evaluation) (मापन के आधार पर खिलाड़ी के प्रदर्शन की गुणवत्ता का निर्णय) एवं BMI (बॉडी मास इंडेक्स) (शरीर भार (किग्रा) ÷ [ऊँचाई (मीटर)]²)। (3) विशिष्ट तथ्य: BMI < 18.5 — अल्पभार — पोषण सुधार आवश्यक; BMI 18.5–24.9 — सामान्य भार — आदर्श स्वस्थ सीमा; BMI 25–29.9 — अधिक भार — नियमित व्यायाम जरूरी; BMI ≥ 30 — मोटापा — चिकित्सीय व आहार नियंत्रण। (4) निष्कर्ष व प्रासंगिकता: मेसोमॉर्फ व एक्टोमॉर्फ — मेसोमॉर्फ: गठीला-मांसल; एक्टोमॉर्फ: दुबला-पतला व लंबा शरीर आज भी विद्यार्थियों और समाज के लिए मार्गदर्शक है।",
+      "answerEn": "(1) Core foundation: Test (Specific tool or procedure used to assess ability) and Measurement (Numerical value or score recorded from a test). (2) Process and impact: Evaluation (Judgement of quality and progress using measured data) along with BMI (Weight (kg) divided by height in metres squared). (3) Supporting evidence: BMI < 18.5 — Underweight — Improve nutrition; BMI 18.5–24.9 — Normal — Healthy target range; BMI 25–29.9 — Overweight — Increase daily activity; BMI ≥ 30 — Obese — Structured lifestyle plan. (4) Conclusion & relevance: Mesomorph & Ectomorph (Mesomorph: muscular/athletic; Ectomorph: lean/linear build) remains vital in modern study and practice."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'परीक्षण, मापन और मूल्यांकन' अध्याय के सभी प्रमुख बिंदुओं को परीक्षा-उपयोगी सारांश के रूप में व्यवस्थित कीजिए।",
+      "questionEn": "Organise all key concepts of 'Test, Measurement & Evaluation' into a structured board-exam summary.",
+      "answerHi": "अध्याय 'परीक्षण, मापन और मूल्यांकन' (शारीरिक शिक्षा (कोड 048)) का त्वरित परीक्षा सार: (1) परीक्षण (Test): योग्यता या कौशल मापने का विशिष्ट उपकरण या अभ्यास (2) मापन (Measurement): परीक्षण से प्राप्त मात्रात्मक/संख्यात्मक आँकड़े (3) मूल्यांकन (Evaluation): मापन के आधार पर खिलाड़ी के प्रदर्शन की गुणवत्ता का निर्णय (4) BMI (बॉडी मास इंडेक्स): शरीर भार (किग्रा) ÷ [ऊँचाई (मीटर)]² (5) एंडोमॉर्फ: गोल-मटोल, अधिक वसा संचय और चौड़े शरीर वाला प्रकार (6) मेसोमॉर्फ व एक्टोमॉर्फ: मेसोमॉर्फ: गठीला-मांसल; एक्टोमॉर्फ: दुबला-पतला व लंबा शरीर। मुख्य तुलनात्मक बिंदु: BMI < 18.5 — अल्पभार — पोषण सुधार आवश्यक; BMI 18.5–24.9 — सामान्य भार — आदर्श स्वस्थ सीमा; BMI 25–29.9 — अधिक भार — नियमित व्यायाम जरूरी; BMI ≥ 30 — मोटापा — चिकित्सीय व आहार नियंत्रण।",
+      "answerEn": "Exam revision summary for 'Test, Measurement & Evaluation' (Physical Education (Code 048)): (1) Test: Specific tool or procedure used to assess ability (2) Measurement: Numerical value or score recorded from a test (3) Evaluation: Judgement of quality and progress using measured data (4) BMI: Weight (kg) divided by height in metres squared (5) Endomorph: Rounded physique prone to higher fat storage (6) Mesomorph & Ectomorph: Mesomorph: muscular/athletic; Ectomorph: lean/linear build. Key comparative table highlights: BMI < 18.5 — Underweight — Improve nutrition; BMI 18.5–24.9 — Normal — Healthy target range; BMI 25–29.9 — Overweight — Increase daily activity; BMI ≥ 30 — Obese — Structured lifestyle plan."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'परीक्षण, मापन और मूल्यांकन' के संदर्भ में निम्न में से किसका अर्थ \"योग्यता या कौशल मापने का विशिष्ट उपकरण या अभ्यास\" है?",
+      "questionEn": "In the context of 'Test, Measurement & Evaluation', which of the following matches \"Specific tool or procedure used to assess ability\"?",
+      "optionsHi": [
+        "मापन (Measurement)",
+        "परीक्षण (Test)",
+        "मूल्यांकन (Evaluation)",
+        "BMI (बॉडी मास इंडेक्स)"
+      ],
+      "optionsEn": [
+        "Measurement",
+        "Test",
+        "Evaluation",
+        "BMI"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "परीक्षण (Test): योग्यता या कौशल मापने का विशिष्ट उपकरण या अभ्यास।",
+      "explanationEn": "Test: Specific tool or procedure used to assess ability."
+    },
+    {
+      "id": 2,
+      "questionHi": "'परीक्षण, मापन और मूल्यांकन' के संदर्भ में निम्न में से किसका अर्थ \"परीक्षण से प्राप्त मात्रात्मक/संख्यात्मक आँकड़े\" है?",
+      "questionEn": "In the context of 'Test, Measurement & Evaluation', which of the following matches \"Numerical value or score recorded from a test\"?",
+      "optionsHi": [
+        "मूल्यांकन (Evaluation)",
+        "BMI (बॉडी मास इंडेक्स)",
+        "मापन (Measurement)",
+        "एंडोमॉर्फ"
+      ],
+      "optionsEn": [
+        "Evaluation",
+        "BMI",
+        "Measurement",
+        "Endomorph"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "मापन (Measurement): परीक्षण से प्राप्त मात्रात्मक/संख्यात्मक आँकड़े।",
+      "explanationEn": "Measurement: Numerical value or score recorded from a test."
+    },
+    {
+      "id": 3,
+      "questionHi": "'परीक्षण, मापन और मूल्यांकन' के संदर्भ में निम्न में से किसका अर्थ \"मापन के आधार पर खिलाड़ी के प्रदर्शन की गुणवत्ता का निर्णय\" है?",
+      "questionEn": "In the context of 'Test, Measurement & Evaluation', which of the following matches \"Judgement of quality and progress using measured data\"?",
+      "optionsHi": [
+        "BMI (बॉडी मास इंडेक्स)",
+        "एंडोमॉर्फ",
+        "मेसोमॉर्फ व एक्टोमॉर्फ",
+        "मूल्यांकन (Evaluation)"
+      ],
+      "optionsEn": [
+        "BMI",
+        "Endomorph",
+        "Mesomorph & Ectomorph",
+        "Evaluation"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "मूल्यांकन (Evaluation): मापन के आधार पर खिलाड़ी के प्रदर्शन की गुणवत्ता का निर्णय।",
+      "explanationEn": "Evaluation: Judgement of quality and progress using measured data."
+    },
+    {
+      "id": 4,
+      "questionHi": "'परीक्षण, मापन और मूल्यांकन' के संदर्भ में निम्न में से किसका अर्थ \"शरीर भार (किग्रा) ÷ [ऊँचाई (मीटर)]²\" है?",
+      "questionEn": "In the context of 'Test, Measurement & Evaluation', which of the following matches \"Weight (kg) divided by height in metres squared\"?",
+      "optionsHi": [
+        "BMI (बॉडी मास इंडेक्स)",
+        "एंडोमॉर्फ",
+        "मेसोमॉर्फ व एक्टोमॉर्फ",
+        "परीक्षण (Test)"
+      ],
+      "optionsEn": [
+        "BMI",
+        "Endomorph",
+        "Mesomorph & Ectomorph",
+        "Test"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "BMI (बॉडी मास इंडेक्स): शरीर भार (किग्रा) ÷ [ऊँचाई (मीटर)]²।",
+      "explanationEn": "BMI: Weight (kg) divided by height in metres squared."
+    },
+    {
+      "id": 5,
+      "questionHi": "'परीक्षण, मापन और मूल्यांकन' के संदर्भ में निम्न में से किसका अर्थ \"गोल-मटोल, अधिक वसा संचय और चौड़े शरीर वाला प्रकार\" है?",
+      "questionEn": "In the context of 'Test, Measurement & Evaluation', which of the following matches \"Rounded physique prone to higher fat storage\"?",
+      "optionsHi": [
+        "मेसोमॉर्फ व एक्टोमॉर्फ",
+        "एंडोमॉर्फ",
+        "परीक्षण (Test)",
+        "मापन (Measurement)"
+      ],
+      "optionsEn": [
+        "Mesomorph & Ectomorph",
+        "Endomorph",
+        "Test",
+        "Measurement"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "एंडोमॉर्फ: गोल-मटोल, अधिक वसा संचय और चौड़े शरीर वाला प्रकार।",
+      "explanationEn": "Endomorph: Rounded physique prone to higher fat storage."
+    },
+    {
+      "id": 6,
+      "questionHi": "'परीक्षण, मापन और मूल्यांकन' के संदर्भ में निम्न में से किसका अर्थ \"मेसोमॉर्फ: गठीला-मांसल; एक्टोमॉर्फ: दुबला-पतला व लंबा शरीर\" है?",
+      "questionEn": "In the context of 'Test, Measurement & Evaluation', which of the following matches \"Mesomorph: muscular/athletic; Ectomorph: lean/linear build\"?",
+      "optionsHi": [
+        "परीक्षण (Test)",
+        "मापन (Measurement)",
+        "मेसोमॉर्फ व एक्टोमॉर्फ",
+        "मूल्यांकन (Evaluation)"
+      ],
+      "optionsEn": [
+        "Test",
+        "Measurement",
+        "Mesomorph & Ectomorph",
+        "Evaluation"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "मेसोमॉर्फ व एक्टोमॉर्फ: मेसोमॉर्फ: गठीला-मांसल; एक्टोमॉर्फ: दुबला-पतला व लंबा शरीर।",
+      "explanationEn": "Mesomorph & Ectomorph: Mesomorph: muscular/athletic; Ectomorph: lean/linear build."
+    },
+    {
+      "id": 7,
+      "questionHi": "'परीक्षण (Test)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Test'?",
+      "optionsHi": [
+        "परीक्षण से प्राप्त मात्रात्मक/संख्यात्मक आँकड़े",
+        "मापन के आधार पर खिलाड़ी के प्रदर्शन की गुणवत्ता का निर्णय",
+        "शरीर भार (किग्रा) ÷ [ऊँचाई (मीटर)]²",
+        "योग्यता या कौशल मापने का विशिष्ट उपकरण या अभ्यास"
+      ],
+      "optionsEn": [
+        "Numerical value or score recorded from a test",
+        "Judgement of quality and progress using measured data",
+        "Weight (kg) divided by height in metres squared",
+        "Specific tool or procedure used to assess ability"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: योग्यता या कौशल मापने का विशिष्ट उपकरण या अभ्यास।",
+      "explanationEn": "Correct answer: Specific tool or procedure used to assess ability."
+    },
+    {
+      "id": 8,
+      "questionHi": "'मापन (Measurement)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Measurement'?",
+      "optionsHi": [
+        "परीक्षण से प्राप्त मात्रात्मक/संख्यात्मक आँकड़े",
+        "मापन के आधार पर खिलाड़ी के प्रदर्शन की गुणवत्ता का निर्णय",
+        "शरीर भार (किग्रा) ÷ [ऊँचाई (मीटर)]²",
+        "गोल-मटोल, अधिक वसा संचय और चौड़े शरीर वाला प्रकार"
+      ],
+      "optionsEn": [
+        "Numerical value or score recorded from a test",
+        "Judgement of quality and progress using measured data",
+        "Weight (kg) divided by height in metres squared",
+        "Rounded physique prone to higher fat storage"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: परीक्षण से प्राप्त मात्रात्मक/संख्यात्मक आँकड़े।",
+      "explanationEn": "Correct answer: Numerical value or score recorded from a test."
+    },
+    {
+      "id": 9,
+      "questionHi": "'मूल्यांकन (Evaluation)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Evaluation'?",
+      "optionsHi": [
+        "शरीर भार (किग्रा) ÷ [ऊँचाई (मीटर)]²",
+        "मापन के आधार पर खिलाड़ी के प्रदर्शन की गुणवत्ता का निर्णय",
+        "गोल-मटोल, अधिक वसा संचय और चौड़े शरीर वाला प्रकार",
+        "मेसोमॉर्फ: गठीला-मांसल; एक्टोमॉर्फ: दुबला-पतला व लंबा शरीर"
+      ],
+      "optionsEn": [
+        "Weight (kg) divided by height in metres squared",
+        "Judgement of quality and progress using measured data",
+        "Rounded physique prone to higher fat storage",
+        "Mesomorph: muscular/athletic; Ectomorph: lean/linear build"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर है: मापन के आधार पर खिलाड़ी के प्रदर्शन की गुणवत्ता का निर्णय।",
+      "explanationEn": "Correct answer: Judgement of quality and progress using measured data."
+    },
+    {
+      "id": 10,
+      "questionHi": "'BMI (बॉडी मास इंडेक्स)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'BMI'?",
+      "optionsHi": [
+        "गोल-मटोल, अधिक वसा संचय और चौड़े शरीर वाला प्रकार",
+        "मेसोमॉर्फ: गठीला-मांसल; एक्टोमॉर्फ: दुबला-पतला व लंबा शरीर",
+        "शरीर भार (किग्रा) ÷ [ऊँचाई (मीटर)]²",
+        "योग्यता या कौशल मापने का विशिष्ट उपकरण या अभ्यास"
+      ],
+      "optionsEn": [
+        "Rounded physique prone to higher fat storage",
+        "Mesomorph: muscular/athletic; Ectomorph: lean/linear build",
+        "Weight (kg) divided by height in metres squared",
+        "Specific tool or procedure used to assess ability"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर है: शरीर भार (किग्रा) ÷ [ऊँचाई (मीटर)]²।",
+      "explanationEn": "Correct answer: Weight (kg) divided by height in metres squared."
+    },
+    {
+      "id": 11,
+      "questionHi": "'एंडोमॉर्फ' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Endomorph'?",
+      "optionsHi": [
+        "मेसोमॉर्फ: गठीला-मांसल; एक्टोमॉर्फ: दुबला-पतला व लंबा शरीर",
+        "योग्यता या कौशल मापने का विशिष्ट उपकरण या अभ्यास",
+        "परीक्षण से प्राप्त मात्रात्मक/संख्यात्मक आँकड़े",
+        "गोल-मटोल, अधिक वसा संचय और चौड़े शरीर वाला प्रकार"
+      ],
+      "optionsEn": [
+        "Mesomorph: muscular/athletic; Ectomorph: lean/linear build",
+        "Specific tool or procedure used to assess ability",
+        "Numerical value or score recorded from a test",
+        "Rounded physique prone to higher fat storage"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: गोल-मटोल, अधिक वसा संचय और चौड़े शरीर वाला प्रकार।",
+      "explanationEn": "Correct answer: Rounded physique prone to higher fat storage."
+    },
+    {
+      "id": 12,
+      "questionHi": "'मेसोमॉर्फ व एक्टोमॉर्फ' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Mesomorph & Ectomorph'?",
+      "optionsHi": [
+        "मेसोमॉर्फ: गठीला-मांसल; एक्टोमॉर्फ: दुबला-पतला व लंबा शरीर",
+        "योग्यता या कौशल मापने का विशिष्ट उपकरण या अभ्यास",
+        "परीक्षण से प्राप्त मात्रात्मक/संख्यात्मक आँकड़े",
+        "मापन के आधार पर खिलाड़ी के प्रदर्शन की गुणवत्ता का निर्णय"
+      ],
+      "optionsEn": [
+        "Mesomorph: muscular/athletic; Ectomorph: lean/linear build",
+        "Specific tool or procedure used to assess ability",
+        "Numerical value or score recorded from a test",
+        "Judgement of quality and progress using measured data"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: मेसोमॉर्फ: गठीला-मांसल; एक्टोमॉर्फ: दुबला-पतला व लंबा शरीर।",
+      "explanationEn": "Correct answer: Mesomorph: muscular/athletic; Ectomorph: lean/linear build."
+    },
+    {
+      "id": 13,
+      "questionHi": "परीक्षा में \"Specific tool or procedure used to assess ability\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Test, Measurement & Evaluation' relates most closely to: Specific tool or procedure used to assess ability?",
+      "optionsHi": [
+        "मापन (Measurement)",
+        "परीक्षण (Test)",
+        "मूल्यांकन (Evaluation)",
+        "BMI (बॉडी मास इंडेक्स)"
+      ],
+      "optionsEn": [
+        "Measurement",
+        "Test",
+        "Evaluation",
+        "BMI"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "यह अवधारणा 'परीक्षण (Test)' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Test'."
+    },
+    {
+      "id": 14,
+      "questionHi": "परीक्षा में \"Numerical value or score recorded from a test\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Test, Measurement & Evaluation' relates most closely to: Numerical value or score recorded from a test?",
+      "optionsHi": [
+        "मूल्यांकन (Evaluation)",
+        "BMI (बॉडी मास इंडेक्स)",
+        "मापन (Measurement)",
+        "एंडोमॉर्फ"
+      ],
+      "optionsEn": [
+        "Evaluation",
+        "BMI",
+        "Measurement",
+        "Endomorph"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "यह अवधारणा 'मापन (Measurement)' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Measurement'."
+    },
+    {
+      "id": 15,
+      "questionHi": "परीक्षा में \"Judgement of quality and progress using measured data\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Test, Measurement & Evaluation' relates most closely to: Judgement of quality and progress using measured data?",
+      "optionsHi": [
+        "BMI (बॉडी मास इंडेक्स)",
+        "एंडोमॉर्फ",
+        "मेसोमॉर्फ व एक्टोमॉर्फ",
+        "मूल्यांकन (Evaluation)"
+      ],
+      "optionsEn": [
+        "BMI",
+        "Endomorph",
+        "Mesomorph & Ectomorph",
+        "Evaluation"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "यह अवधारणा 'मूल्यांकन (Evaluation)' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Evaluation'."
+    }
+  ]
+}

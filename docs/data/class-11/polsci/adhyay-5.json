@@ -1,0 +1,592 @@
+{
+  "classNumber": 11,
+  "subjectKey": "polsci",
+  "adhyayNumber": 5,
+  "labelHi": "अध्याय 5",
+  "labelEn": "Chapter 5",
+  "bookHi": "भारत का संविधान: सिद्धांत और व्यवहार",
+  "bookEn": "Indian Constitution at Work",
+  "sectionHi": "संविधान खंड",
+  "sectionEn": "Constitution Book",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "विधायिका",
+  "titleEn": "Legislature",
+  "subtitleHi": "संसद के दो सदन (लोकसभा और राज्यसभा) और कानून निर्माण प्रक्रिया",
+  "subtitleEn": "Bicameral Parliament: Lok Sabha, Rajya Sabha and lawmaking",
+  "summaryHi": "भारतीय संसद राष्ट्रपति, लोकसभा (निम्न सदन) और राज्यसभा (उच्च सदन) से मिलकर बनी है। धन विधेयक केवल लोकसभा में प्रस्तुत किया जा सकता है। 'भारत का संविधान: सिद्धांत और व्यवहार' पुस्तक के अंतर्गत 'विधायिका' अध्याय संवैधानिक मूल्यों, संस्थागत संतुलन और लोकतांत्रिक व्यवहार की गहन समझ देता है। इसमें लोकसभा, राज्यसभा, धन विधेयक व प्रश्नकाल जैसे महत्वपूर्ण सिद्धांत शामिल हैं।",
+  "summaryEn": "India's Parliament comprises the President, Lok Sabha (lower house), and Rajya Sabha (upper house). Money Bills originate exclusively in the Lok Sabha. In 'Indian Constitution at Work', 'Legislature' builds deep conceptual clarity on constitutional values, institutional balance, and democratic practice across Lok Sabha, Rajya Sabha, Money Bill, and Question Hour.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "लोकसभा",
+      "termEn": "Lok Sabha",
+      "meaningHi": "जनता द्वारा प्रत्यक्ष निर्वाचित सदन (अधिकतम 550 निर्वाचित सदस्य सीमा)",
+      "meaningEn": "Directly elected house holding decisive power on finance"
+    },
+    {
+      "termHi": "राज्यसभा",
+      "termEn": "Rajya Sabha",
+      "meaningHi": "राज्यों का प्रतिनिधित्व करने वाला स्थायी सदन (1/3 सदस्य हर 2 वर्ष में सेवानिवृत्त)",
+      "meaningEn": "Permanent council representing states with staggered terms"
+    },
+    {
+      "termHi": "धन विधेयक",
+      "termEn": "Money Bill",
+      "meaningHi": "कर व व्यय संबंधी विधेयक जो केवल लोकसभा में पेश हो सकता है",
+      "meaningEn": "Bill on taxes/spending introduced only in Lok Sabha"
+    },
+    {
+      "termHi": "प्रश्नकाल",
+      "termEn": "Question Hour",
+      "meaningHi": "मंत्रियों से जवाबदेही तय करने हेतु संसद का पहला घंटा",
+      "meaningEn": "Daily opening hour holding ministers publicly accountable"
+    },
+    {
+      "termHi": "संसदीय समितियाँ",
+      "termEn": "Committees",
+      "meaningHi": "विधेयकों व बजट की गहन जाँच करने वाले विशेषज्ञ पैनल",
+      "meaningEn": "Mini-legislatures scrutinising bills and public spending"
+    },
+    {
+      "termHi": "दल-बदल विरोधी कानून",
+      "termEn": "Anti-Defection Law",
+      "meaningHi": "52वें संशोधन (1985) द्वारा राजनीतिक अस्थिरता रोकने का प्रावधान",
+      "meaningEn": "52nd Amendment (1985) curbing partisan floor-crossing"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. सैद्धांतिक आधार एवं संवैधानिक संदर्भ",
+      "headingEn": "1. Theoretical Foundation & Constitutional Context",
+      "pointsHi": [
+        "भारतीय संसद राष्ट्रपति, लोकसभा (निम्न सदन) और राज्यसभा (उच्च सदन) से मिलकर बनी है। धन विधेयक केवल लोकसभा में प्रस्तुत किया जा सकता है। 'भारत का संविधान: सिद्धांत और व्यवहार' पुस्तक के अंतर्गत 'विधायिका' अध्याय संवैधानिक मूल्यों, संस्थागत संतुलन और लोकतांत्रिक व्यवहार की गहन समझ देता है। इसमें लोकसभा, राज्यसभा, धन विधेयक व प्रश्नकाल जैसे महत्वपूर्ण सिद्धांत शामिल हैं।",
+        "यह अध्याय 'भारत का संविधान: सिद्धांत और व्यवहार' के अंतर्गत नागरिक अधिकारों, शासन प्रणाली और राजनीतिक प्रक्रियाओं को स्पष्ट करता है।",
+        "मूल संकल्पना: लोकसभा — जनता द्वारा प्रत्यक्ष निर्वाचित सदन (अधिकतम 550 निर्वाचित सदस्य सीमा)।",
+        "सहयोगी सिद्धांत: राज्यसभा — राज्यों का प्रतिनिधित्व करने वाला स्थायी सदन (1/3 सदस्य हर 2 वर्ष में सेवानिवृत्त)।"
+      ],
+      "pointsEn": [
+        "India's Parliament comprises the President, Lok Sabha (lower house), and Rajya Sabha (upper house). Money Bills originate exclusively in the Lok Sabha. In 'Indian Constitution at Work', 'Legislature' builds deep conceptual clarity on constitutional values, institutional balance, and democratic practice across Lok Sabha, Rajya Sabha, Money Bill, and Question Hour.",
+        "Within 'Indian Constitution at Work', this chapter examines how institutions, citizen rights, and political principles operate in practice.",
+        "Core pillar: Lok Sabha — Directly elected house holding decisive power on finance.",
+        "Supporting concept: Rajya Sabha — Permanent council representing states with staggered terms."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख प्रावधान, प्रक्रियाएँ एवं संस्थागत भूमिका",
+      "headingEn": "2. Key Provisions, Mechanisms & Institutional Roles",
+      "pointsHi": [
+        "धन विधेयक: कर व व्यय संबंधी विधेयक जो केवल लोकसभा में पेश हो सकता है — यह व्यवस्था के संतुलन को बनाए रखता है।",
+        "प्रश्नकाल: मंत्रियों से जवाबदेही तय करने हेतु संसद का पहला घंटा — इसके द्वारा नीति-निर्माण और जनहित को दिशा मिलती है।",
+        "संसदीय समितियाँ: विधेयकों व बजट की गहन जाँच करने वाले विशेषज्ञ पैनल — व्यावहारिक राजनीति में इसकी निर्णायक भूमिका रही है।",
+        "दल-बदल विरोधी कानून: 52वें संशोधन (1985) द्वारा राजनीतिक अस्थिरता रोकने का प्रावधान — आधुनिक लोकतंत्र में इसका महत्व निरंतर बढ़ा है।"
+      ],
+      "pointsEn": [
+        "Money Bill: Bill on taxes/spending introduced only in Lok Sabha — preserves balance and accountability.",
+        "Question Hour: Daily opening hour holding ministers publicly accountable — guides policy outcomes and public welfare.",
+        "Committees: Mini-legislatures scrutinising bills and public spending — plays a decisive role in real-world politics.",
+        "Anti-Defection Law: 52nd Amendment (1985) curbing partisan floor-crossing — holds growing significance in contemporary democracy."
+      ]
+    },
+    {
+      "headingHi": "3. समकालीन चुनौतियाँ, वाद-विवाद एवं लोकतांत्रिक प्रभाव",
+      "headingEn": "3. Challenges, Debates & Democratic Significance",
+      "pointsHi": [
+        "सत्ता और उत्तरदायित्व के बीच संतुलन: 'विधायिका' यह दर्शाता है कि संस्थाओं की स्वतंत्रता के साथ जन-जवाबदेही आवश्यक है।",
+        "असमानता एवं समावेशन: हाशिये के वर्गों को समान अवसर, प्रतिनिधित्व और न्याय सुनिश्चित करना प्रमुख संवैधानिक लक्ष्य है।",
+        "वैश्विक/राष्ट्रीय संदर्भ: लोकसभा — जनता द्वारा प्रत्यक्ष निर्वाचित सदन (अधिकतम 550 निर्वाचित सदस्य सीमा); राज्यसभा — राज्यों का प्रतिनिधित्व करने वाला स्थायी सदन (1/3 सदस्य हर 2 वर्ष में सेवानिवृत्त); धन विधेयक — कर व व्यय संबंधी विधेयक जो केवल लोकसभा में पेश हो सकता है; प्रश्नकाल — मंत्रियों से जवाबदेही तय करने हेतु संसद का पहला घंटा",
+        "नागरिक भागीदारी: जागरूक मतदाता, स्वतंत्र मीडिया और न्यायपालिका लोकतांत्रिक व्यवस्था को सशक्त बनाते हैं।"
+      ],
+      "pointsEn": [
+        "Balancing authority and accountability: 'Legislature' highlights why independent institutions must remain answerable to citizens.",
+        "Inclusion and equity: Ensuring fair representation, rights, and opportunity for marginalised groups remains vital.",
+        "Key data highlights: Lok Sabha — Directly elected house holding decisive power on finance; Rajya Sabha — Permanent council representing states with staggered terms; Money Bill — Bill on taxes/spending introduced only in Lok Sabha; Question Hour — Daily opening hour holding ministers publicly accountable",
+        "Civic engagement: Informed citizens, free press, and an impartial judiciary keep democracy vibrant."
+      ]
+    },
+    {
+      "headingHi": "4. प्रमुख अवधारणाएँ एवं शब्दावली सार",
+      "headingEn": "4. Core Concepts & Terminology Digest",
+      "pointsHi": [
+        "लोकसभा — जनता द्वारा प्रत्यक्ष निर्वाचित सदन (अधिकतम 550 निर्वाचित सदस्य सीमा)।",
+        "राज्यसभा — राज्यों का प्रतिनिधित्व करने वाला स्थायी सदन (1/3 सदस्य हर 2 वर्ष में सेवानिवृत्त)।",
+        "धन विधेयक — कर व व्यय संबंधी विधेयक जो केवल लोकसभा में पेश हो सकता है।",
+        "प्रश्नकाल — मंत्रियों से जवाबदेही तय करने हेतु संसद का पहला घंटा।",
+        "संसदीय समितियाँ — विधेयकों व बजट की गहन जाँच करने वाले विशेषज्ञ पैनल।",
+        "दल-बदल विरोधी कानून — 52वें संशोधन (1985) द्वारा राजनीतिक अस्थिरता रोकने का प्रावधान।"
+      ],
+      "pointsEn": [
+        "Lok Sabha — Directly elected house holding decisive power on finance.",
+        "Rajya Sabha — Permanent council representing states with staggered terms.",
+        "Money Bill — Bill on taxes/spending introduced only in Lok Sabha.",
+        "Question Hour — Daily opening hour holding ministers publicly accountable.",
+        "Committees — Mini-legislatures scrutinising bills and public spending.",
+        "Anti-Defection Law — 52nd Amendment (1985) curbing partisan floor-crossing."
+      ]
+    },
+    {
+      "headingHi": "5. बोर्ड परीक्षा विशेष बिंदु एवं उत्तर-लेखन युक्तियाँ",
+      "headingEn": "5. Board Exam High-Yield Takeaways & Strategy",
+      "pointsHi": [
+        "उत्तर में संबंधित संवैधानिक अनुच्छेद, संशोधन वर्ष, संधि अथवा राजनीतिक विचारक का नाम अवश्य लिखें।",
+        "तुलनात्मक प्रश्नों (जैसे दो मॉडलों या व्यवस्थाओं के अंतर) को दो स्तंभों या स्पष्ट बिंदुओं में प्रस्तुत करें।",
+        "कार्टून एवं गद्यांश आधारित प्रश्नों में 'लोकसभा' और 'धन विधेयक' के मूल तर्क पर ध्यान दें।",
+        "निष्कर्ष में हमेशा संवैधानिक मूल्यों—स्वतंत्रता, समानता, न्याय व बंधुत्व—से संतुलित समापन करें।"
+      ],
+      "pointsEn": [
+        "Quote exact constitutional articles, amendment years, treaties, or theorists wherever relevant.",
+        "Present comparative questions clearly using parallel points or structured contrasts.",
+        "For cartoon/passage questions, focus on the core logic of Lok Sabha and Money Bill.",
+        "Conclude 5-mark answers by tying back to liberty, equality, justice, and democratic accountability."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "अध्याय 5: संक्षिप्त अवधारणा सारणी",
+      "titleEn": "Chapter 5: Concept Matrix",
+      "headersHi": [
+        "अवधारणा",
+        "व्याख्या"
+      ],
+      "headersEn": [
+        "Concept",
+        "Explanation"
+      ],
+      "rowsHi": [
+        [
+          "लोकसभा",
+          "जनता द्वारा प्रत्यक्ष निर्वाचित सदन (अधिकतम 550 निर्वाचित सदस्य सीमा)"
+        ],
+        [
+          "राज्यसभा",
+          "राज्यों का प्रतिनिधित्व करने वाला स्थायी सदन (1/3 सदस्य हर 2 वर्ष में सेवानिवृत्त)"
+        ],
+        [
+          "धन विधेयक",
+          "कर व व्यय संबंधी विधेयक जो केवल लोकसभा में पेश हो सकता है"
+        ],
+        [
+          "प्रश्नकाल",
+          "मंत्रियों से जवाबदेही तय करने हेतु संसद का पहला घंटा"
+        ],
+        [
+          "संसदीय समितियाँ",
+          "विधेयकों व बजट की गहन जाँच करने वाले विशेषज्ञ पैनल"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Lok Sabha",
+          "Directly elected house holding decisive power on finance"
+        ],
+        [
+          "Rajya Sabha",
+          "Permanent council representing states with staggered terms"
+        ],
+        [
+          "Money Bill",
+          "Bill on taxes/spending introduced only in Lok Sabha"
+        ],
+        [
+          "Question Hour",
+          "Daily opening hour holding ministers publicly accountable"
+        ],
+        [
+          "Committees",
+          "Mini-legislatures scrutinising bills and public spending"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'लोकसभा' का क्या अर्थ या ऐतिहासिक/विषयगत महत्व है?",
+      "questionEn": "Define 'Lok Sabha' in the context of 'Legislature'.",
+      "answerHi": "लोकसभा: जनता द्वारा प्रत्यक्ष निर्वाचित सदन (अधिकतम 550 निर्वाचित सदस्य सीमा)।",
+      "answerEn": "Lok Sabha: Directly elected house holding decisive power on finance."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'विधायिका' अध्याय में 'राज्यसभा' से क्या तात्पर्य है?",
+      "questionEn": "What does 'Rajya Sabha' refer to in 'Legislature'?",
+      "answerHi": "राज्यों का प्रतिनिधित्व करने वाला स्थायी सदन (1/3 सदस्य हर 2 वर्ष में सेवानिवृत्त)।",
+      "answerEn": "Permanent council representing states with staggered terms."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'धन विधेयक' की मुख्य विशेषता एक वाक्य में लिखिए।",
+      "questionEn": "State the key point about 'Money Bill' in one sentence.",
+      "answerHi": "कर व व्यय संबंधी विधेयक जो केवल लोकसभा में पेश हो सकता है।",
+      "answerEn": "Bill on taxes/spending introduced only in Lok Sabha."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'विधायिका' में 'प्रश्नकाल' किससे संबंधित है?",
+      "questionEn": "What is 'Question Hour' associated with in 'Legislature'?",
+      "answerHi": "प्रश्नकाल: मंत्रियों से जवाबदेही तय करने हेतु संसद का पहला घंटा।",
+      "answerEn": "Question Hour: Daily opening hour holding ministers publicly accountable."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'विधायिका' में 'लोकसभा' और 'राज्यसभा' के अंतर्संबंध की व्याख्या कीजिए।",
+      "questionEn": "Explain the relationship between 'Lok Sabha' and 'Rajya Sabha' in 'Legislature'.",
+      "answerHi": "(1) लोकसभा: जनता द्वारा प्रत्यक्ष निर्वाचित सदन (अधिकतम 550 निर्वाचित सदस्य सीमा)। (2) राज्यसभा: राज्यों का प्रतिनिधित्व करने वाला स्थायी सदन (1/3 सदस्य हर 2 वर्ष में सेवानिवृत्त)। (3) ये दोनों मिलकर 'विधायिका' की मूल विषय-वस्तु और व्यावहारिक महत्व को स्पष्ट करते हैं।",
+      "answerEn": "(1) Lok Sabha: Directly elected house holding decisive power on finance. (2) Rajya Sabha: Permanent council representing states with staggered terms. (3) Together they establish the core framework and practical insight of 'Legislature'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'धन विधेयक' तथा 'प्रश्नकाल' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Money Bill' and 'Question Hour'.",
+      "answerHi": "(1) धन विधेयक के अंतर्गत कर व व्यय संबंधी विधेयक जो केवल लोकसभा में पेश हो सकता है। (2) प्रश्नकाल से स्पष्ट होता है कि मंत्रियों से जवाबदेही तय करने हेतु संसद का पहला घंटा। (3) 'विधायिका' में यह दोनों तत्व प्रणाली/भाव को सुदृढ़ आधार प्रदान करते हैं।",
+      "answerEn": "(1) Money Bill highlights that Bill on taxes/spending introduced only in Lok Sabha. (2) Question Hour demonstrates Daily opening hour holding ministers publicly accountable. (3) Both factors shape the central structure of 'Legislature'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'विधायिका' के अध्ययन में 'संसदीय समितियाँ' और 'दल-बदल विरोधी कानून' की भूमिका स्पष्ट कीजिए।",
+      "questionEn": "Clarify the role of 'Committees' and 'Anti-Defection Law' in 'Legislature'.",
+      "answerHi": "(1) संसदीय समितियाँ: विधेयकों व बजट की गहन जाँच करने वाले विशेषज्ञ पैनल। (2) दल-बदल विरोधी कानून: 52वें संशोधन (1985) द्वारा राजनीतिक अस्थिरता रोकने का प्रावधान। (3) इन दोनों तत्वों का अध्ययन 'विधायिका' के समग्र विश्लेषण के लिए अनिवार्य है।",
+      "answerEn": "(1) Committees: Mini-legislatures scrutinising bills and public spending. (2) Anti-Defection Law: 52nd Amendment (1985) curbing partisan floor-crossing. (3) Understanding both is crucial for evaluating 'Legislature' completely."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'विधायिका' में वर्णित तुलनात्मक तथ्यों/सारणी से तीन प्रमुख निष्कर्ष निकालिए।",
+      "questionEn": "Draw three key conclusions from the comparative facts in 'Legislature'.",
+      "answerHi": "प्रमुख तथ्य: लोकसभा — जनता द्वारा प्रत्यक्ष निर्वाचित सदन (अधिकतम 550 निर्वाचित सदस्य सीमा); राज्यसभा — राज्यों का प्रतिनिधित्व करने वाला स्थायी सदन (1/3 सदस्य हर 2 वर्ष में सेवानिवृत्त); धन विधेयक — कर व व्यय संबंधी विधेयक जो केवल लोकसभा में पेश हो सकता है; प्रश्नकाल — मंत्रियों से जवाबदेही तय करने हेतु संसद का पहला घंटा। इससे स्पष्ट होता है कि 'लोकसभा' से लेकर 'दल-बदल विरोधी कानून' तक प्रत्येक चरण का अपना विशिष्ट योगदान व महत्व रहा है।",
+      "answerEn": "Key facts: Lok Sabha — Directly elected house holding decisive power on finance; Rajya Sabha — Permanent council representing states with staggered terms; Money Bill — Bill on taxes/spending introduced only in Lok Sabha; Question Hour — Daily opening hour holding ministers publicly accountable. These clearly show how developments from Lok Sabha to Anti-Defection Law contributed distinctly to the topic."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'विधायिका' अध्याय के मूल सिद्धांत, प्रमुख घटनाओं/तथ्यों और केंद्रीय निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive account of the core themes, milestones, and conclusions of 'Legislature'.",
+      "answerHi": "भारतीय संसद राष्ट्रपति, लोकसभा (निम्न सदन) और राज्यसभा (उच्च सदन) से मिलकर बनी है। धन विधेयक केवल लोकसभा में प्रस्तुत किया जा सकता है। 'भारत का संविधान: सिद्धांत और व्यवहार' पुस्तक के अंतर्गत 'विधायिका' अध्याय संवैधानिक मूल्यों, संस्थागत संतुलन और लोकतांत्रिक व्यवहार की गहन समझ देता है। इसमें लोकसभा, राज्यसभा, धन विधेयक व प्रश्नकाल जैसे महत्वपूर्ण सिद्धांत शामिल हैं। मुख्य बिंदु: (1) लोकसभा: जनता द्वारा प्रत्यक्ष निर्वाचित सदन (अधिकतम 550 निर्वाचित सदस्य सीमा) (2) राज्यसभा: राज्यों का प्रतिनिधित्व करने वाला स्थायी सदन (1/3 सदस्य हर 2 वर्ष में सेवानिवृत्त) (3) धन विधेयक: कर व व्यय संबंधी विधेयक जो केवल लोकसभा में पेश हो सकता है (4) प्रश्नकाल: मंत्रियों से जवाबदेही तय करने हेतु संसद का पहला घंटा (5) संसदीय समितियाँ: विधेयकों व बजट की गहन जाँच करने वाले विशेषज्ञ पैनल। निष्कर्षतः 'विधायिका' परीक्षा तथा व्यावहारिक समझ दोनों दृष्टियों से अत्यंत महत्वपूर्ण अध्याय है।",
+      "answerEn": "India's Parliament comprises the President, Lok Sabha (lower house), and Rajya Sabha (upper house). Money Bills originate exclusively in the Lok Sabha. In 'Indian Constitution at Work', 'Legislature' builds deep conceptual clarity on constitutional values, institutional balance, and democratic practice across Lok Sabha, Rajya Sabha, Money Bill, and Question Hour. Core pillars: (1) Lok Sabha: Directly elected house holding decisive power on finance (2) Rajya Sabha: Permanent council representing states with staggered terms (3) Money Bill: Bill on taxes/spending introduced only in Lok Sabha (4) Question Hour: Daily opening hour holding ministers publicly accountable (5) Committees: Mini-legislatures scrutinising bills and public spending. Overall, 'Legislature' provides essential conceptual mastery for both board exams and real-world understanding."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'विधायिका' में 'लोकसभा', 'धन विधेयक' और 'संसदीय समितियाँ' की भूमिका का समालोचनात्मक मूल्यांकन कीजिए।",
+      "questionEn": "Critically evaluate the roles of 'Lok Sabha', 'Money Bill', and 'Committees' in 'Legislature'.",
+      "answerHi": "प्रतिपाद्य: भारतीय संसद राष्ट्रपति, लोकसभा (निम्न सदन) और राज्यसभा (उच्च सदन) से मिलकर बनी है। धन विधेयक केवल लोकसभा में प्रस्तुत किया जा सकता है। 'भारत का संविधान: सिद्धांत और व्यवहार' पुस्तक के अंतर्गत 'विधायिका' अध्याय संवैधानिक मूल्यों, संस्थागत संतुलन और लोकतांत्रिक व्यवहार की गहन समझ देता है। इसमें लोकसभा, राज्यसभा, धन विधेयक व प्रश्नकाल जैसे महत्वपूर्ण सिद्धांत शामिल हैं। प्रमुख पक्ष: (1) लोकसभा — जनता द्वारा प्रत्यक्ष निर्वाचित सदन (अधिकतम 550 निर्वाचित सदस्य सीमा)। (2) राज्यसभा — राज्यों का प्रतिनिधित्व करने वाला स्थायी सदन (1/3 सदस्य हर 2 वर्ष में सेवानिवृत्त)। (3) प्रश्नकाल — मंत्रियों से जवाबदेही तय करने हेतु संसद का पहला घंटा। (4) दल-बदल विरोधी कानून — 52वें संशोधन (1985) द्वारा राजनीतिक अस्थिरता रोकने का प्रावधान।",
+      "answerEn": "Core analysis: India's Parliament comprises the President, Lok Sabha (lower house), and Rajya Sabha (upper house). Money Bills originate exclusively in the Lok Sabha. In 'Indian Constitution at Work', 'Legislature' builds deep conceptual clarity on constitutional values, institutional balance, and democratic practice across Lok Sabha, Rajya Sabha, Money Bill, and Question Hour. Key aspects: (1) Lok Sabha — Directly elected house holding decisive power on finance. (2) Rajya Sabha — Permanent council representing states with staggered terms. (3) Question Hour — Daily opening hour holding ministers publicly accountable. (4) Anti-Defection Law — 52nd Amendment (1985) curbing partisan floor-crossing."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'विधायिका' के अंतर्गत आने वाली चुनौतियों, संस्थागत संतुलन और लोकतांत्रिक प्रासंगिकता पर चर्चा कीजिए।",
+      "questionEn": "Examine the key challenges, institutional balance, and democratic relevance of 'Legislature'.",
+      "answerHi": "(1) आधारभूत अवधारणा: लोकसभा (जनता द्वारा प्रत्यक्ष निर्वाचित सदन (अधिकतम 550 निर्वाचित सदस्य सीमा)) तथा राज्यसभा (राज्यों का प्रतिनिधित्व करने वाला स्थायी सदन (1/3 सदस्य हर 2 वर्ष में सेवानिवृत्त))। (2) कार्यप्रणाली व विस्तार: धन विधेयक (कर व व्यय संबंधी विधेयक जो केवल लोकसभा में पेश हो सकता है) एवं प्रश्नकाल (मंत्रियों से जवाबदेही तय करने हेतु संसद का पहला घंटा)। (3) विशिष्ट तथ्य: लोकसभा — जनता द्वारा प्रत्यक्ष निर्वाचित सदन (अधिकतम 550 निर्वाचित सदस्य सीमा); राज्यसभा — राज्यों का प्रतिनिधित्व करने वाला स्थायी सदन (1/3 सदस्य हर 2 वर्ष में सेवानिवृत्त); धन विधेयक — कर व व्यय संबंधी विधेयक जो केवल लोकसभा में पेश हो सकता है; प्रश्नकाल — मंत्रियों से जवाबदेही तय करने हेतु संसद का पहला घंटा। (4) निष्कर्ष व प्रासंगिकता: दल-बदल विरोधी कानून — 52वें संशोधन (1985) द्वारा राजनीतिक अस्थिरता रोकने का प्रावधान आज भी विद्यार्थियों और समाज के लिए मार्गदर्शक है।",
+      "answerEn": "(1) Core foundation: Lok Sabha (Directly elected house holding decisive power on finance) and Rajya Sabha (Permanent council representing states with staggered terms). (2) Process and impact: Money Bill (Bill on taxes/spending introduced only in Lok Sabha) along with Question Hour (Daily opening hour holding ministers publicly accountable). (3) Supporting evidence: Lok Sabha — Directly elected house holding decisive power on finance; Rajya Sabha — Permanent council representing states with staggered terms; Money Bill — Bill on taxes/spending introduced only in Lok Sabha; Question Hour — Daily opening hour holding ministers publicly accountable. (4) Conclusion & relevance: Anti-Defection Law (52nd Amendment (1985) curbing partisan floor-crossing) remains vital in modern study and practice."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'विधायिका' अध्याय के सभी प्रमुख बिंदुओं को परीक्षा-उपयोगी सारांश के रूप में व्यवस्थित कीजिए।",
+      "questionEn": "Organise all key concepts of 'Legislature' into a structured board-exam summary.",
+      "answerHi": "अध्याय 'विधायिका' (भारत का संविधान: सिद्धांत और व्यवहार) का त्वरित परीक्षा सार: (1) लोकसभा: जनता द्वारा प्रत्यक्ष निर्वाचित सदन (अधिकतम 550 निर्वाचित सदस्य सीमा) (2) राज्यसभा: राज्यों का प्रतिनिधित्व करने वाला स्थायी सदन (1/3 सदस्य हर 2 वर्ष में सेवानिवृत्त) (3) धन विधेयक: कर व व्यय संबंधी विधेयक जो केवल लोकसभा में पेश हो सकता है (4) प्रश्नकाल: मंत्रियों से जवाबदेही तय करने हेतु संसद का पहला घंटा (5) संसदीय समितियाँ: विधेयकों व बजट की गहन जाँच करने वाले विशेषज्ञ पैनल (6) दल-बदल विरोधी कानून: 52वें संशोधन (1985) द्वारा राजनीतिक अस्थिरता रोकने का प्रावधान। मुख्य तुलनात्मक बिंदु: लोकसभा — जनता द्वारा प्रत्यक्ष निर्वाचित सदन (अधिकतम 550 निर्वाचित सदस्य सीमा); राज्यसभा — राज्यों का प्रतिनिधित्व करने वाला स्थायी सदन (1/3 सदस्य हर 2 वर्ष में सेवानिवृत्त); धन विधेयक — कर व व्यय संबंधी विधेयक जो केवल लोकसभा में पेश हो सकता है; प्रश्नकाल — मंत्रियों से जवाबदेही तय करने हेतु संसद का पहला घंटा।",
+      "answerEn": "Exam revision summary for 'Legislature' (Indian Constitution at Work): (1) Lok Sabha: Directly elected house holding decisive power on finance (2) Rajya Sabha: Permanent council representing states with staggered terms (3) Money Bill: Bill on taxes/spending introduced only in Lok Sabha (4) Question Hour: Daily opening hour holding ministers publicly accountable (5) Committees: Mini-legislatures scrutinising bills and public spending (6) Anti-Defection Law: 52nd Amendment (1985) curbing partisan floor-crossing. Key comparative table highlights: Lok Sabha — Directly elected house holding decisive power on finance; Rajya Sabha — Permanent council representing states with staggered terms; Money Bill — Bill on taxes/spending introduced only in Lok Sabha; Question Hour — Daily opening hour holding ministers publicly accountable."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'विधायिका' के संदर्भ में निम्न में से किसका अर्थ \"जनता द्वारा प्रत्यक्ष निर्वाचित सदन (अधिकतम 550 निर्वाचित सदस्य सीमा)\" है?",
+      "questionEn": "In the context of 'Legislature', which of the following matches \"Directly elected house holding decisive power on finance\"?",
+      "optionsHi": [
+        "राज्यसभा",
+        "लोकसभा",
+        "धन विधेयक",
+        "प्रश्नकाल"
+      ],
+      "optionsEn": [
+        "Rajya Sabha",
+        "Lok Sabha",
+        "Money Bill",
+        "Question Hour"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "लोकसभा: जनता द्वारा प्रत्यक्ष निर्वाचित सदन (अधिकतम 550 निर्वाचित सदस्य सीमा)।",
+      "explanationEn": "Lok Sabha: Directly elected house holding decisive power on finance."
+    },
+    {
+      "id": 2,
+      "questionHi": "'विधायिका' के संदर्भ में निम्न में से किसका अर्थ \"राज्यों का प्रतिनिधित्व करने वाला स्थायी सदन (1/3 सदस्य हर 2 वर्ष में सेवानिवृत्त)\" है?",
+      "questionEn": "In the context of 'Legislature', which of the following matches \"Permanent council representing states with staggered terms\"?",
+      "optionsHi": [
+        "धन विधेयक",
+        "प्रश्नकाल",
+        "राज्यसभा",
+        "संसदीय समितियाँ"
+      ],
+      "optionsEn": [
+        "Money Bill",
+        "Question Hour",
+        "Rajya Sabha",
+        "Committees"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "राज्यसभा: राज्यों का प्रतिनिधित्व करने वाला स्थायी सदन (1/3 सदस्य हर 2 वर्ष में सेवानिवृत्त)।",
+      "explanationEn": "Rajya Sabha: Permanent council representing states with staggered terms."
+    },
+    {
+      "id": 3,
+      "questionHi": "'विधायिका' के संदर्भ में निम्न में से किसका अर्थ \"कर व व्यय संबंधी विधेयक जो केवल लोकसभा में पेश हो सकता है\" है?",
+      "questionEn": "In the context of 'Legislature', which of the following matches \"Bill on taxes/spending introduced only in Lok Sabha\"?",
+      "optionsHi": [
+        "प्रश्नकाल",
+        "संसदीय समितियाँ",
+        "दल-बदल विरोधी कानून",
+        "धन विधेयक"
+      ],
+      "optionsEn": [
+        "Question Hour",
+        "Committees",
+        "Anti-Defection Law",
+        "Money Bill"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "धन विधेयक: कर व व्यय संबंधी विधेयक जो केवल लोकसभा में पेश हो सकता है।",
+      "explanationEn": "Money Bill: Bill on taxes/spending introduced only in Lok Sabha."
+    },
+    {
+      "id": 4,
+      "questionHi": "'विधायिका' के संदर्भ में निम्न में से किसका अर्थ \"मंत्रियों से जवाबदेही तय करने हेतु संसद का पहला घंटा\" है?",
+      "questionEn": "In the context of 'Legislature', which of the following matches \"Daily opening hour holding ministers publicly accountable\"?",
+      "optionsHi": [
+        "प्रश्नकाल",
+        "संसदीय समितियाँ",
+        "दल-बदल विरोधी कानून",
+        "लोकसभा"
+      ],
+      "optionsEn": [
+        "Question Hour",
+        "Committees",
+        "Anti-Defection Law",
+        "Lok Sabha"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "प्रश्नकाल: मंत्रियों से जवाबदेही तय करने हेतु संसद का पहला घंटा।",
+      "explanationEn": "Question Hour: Daily opening hour holding ministers publicly accountable."
+    },
+    {
+      "id": 5,
+      "questionHi": "'विधायिका' के संदर्भ में निम्न में से किसका अर्थ \"विधेयकों व बजट की गहन जाँच करने वाले विशेषज्ञ पैनल\" है?",
+      "questionEn": "In the context of 'Legislature', which of the following matches \"Mini-legislatures scrutinising bills and public spending\"?",
+      "optionsHi": [
+        "दल-बदल विरोधी कानून",
+        "संसदीय समितियाँ",
+        "लोकसभा",
+        "राज्यसभा"
+      ],
+      "optionsEn": [
+        "Anti-Defection Law",
+        "Committees",
+        "Lok Sabha",
+        "Rajya Sabha"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "संसदीय समितियाँ: विधेयकों व बजट की गहन जाँच करने वाले विशेषज्ञ पैनल।",
+      "explanationEn": "Committees: Mini-legislatures scrutinising bills and public spending."
+    },
+    {
+      "id": 6,
+      "questionHi": "'विधायिका' के संदर्भ में निम्न में से किसका अर्थ \"52वें संशोधन (1985) द्वारा राजनीतिक अस्थिरता रोकने का प्रावधान\" है?",
+      "questionEn": "In the context of 'Legislature', which of the following matches \"52nd Amendment (1985) curbing partisan floor-crossing\"?",
+      "optionsHi": [
+        "लोकसभा",
+        "राज्यसभा",
+        "दल-बदल विरोधी कानून",
+        "धन विधेयक"
+      ],
+      "optionsEn": [
+        "Lok Sabha",
+        "Rajya Sabha",
+        "Anti-Defection Law",
+        "Money Bill"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "दल-बदल विरोधी कानून: 52वें संशोधन (1985) द्वारा राजनीतिक अस्थिरता रोकने का प्रावधान।",
+      "explanationEn": "Anti-Defection Law: 52nd Amendment (1985) curbing partisan floor-crossing."
+    },
+    {
+      "id": 7,
+      "questionHi": "'लोकसभा' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Lok Sabha'?",
+      "optionsHi": [
+        "राज्यों का प्रतिनिधित्व करने वाला स्थायी सदन (1/3 सदस्य हर 2 वर्ष में सेवानिवृत्त)",
+        "कर व व्यय संबंधी विधेयक जो केवल लोकसभा में पेश हो सकता है",
+        "मंत्रियों से जवाबदेही तय करने हेतु संसद का पहला घंटा",
+        "जनता द्वारा प्रत्यक्ष निर्वाचित सदन (अधिकतम 550 निर्वाचित सदस्य सीमा)"
+      ],
+      "optionsEn": [
+        "Permanent council representing states with staggered terms",
+        "Bill on taxes/spending introduced only in Lok Sabha",
+        "Daily opening hour holding ministers publicly accountable",
+        "Directly elected house holding decisive power on finance"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: जनता द्वारा प्रत्यक्ष निर्वाचित सदन (अधिकतम 550 निर्वाचित सदस्य सीमा)।",
+      "explanationEn": "Correct answer: Directly elected house holding decisive power on finance."
+    },
+    {
+      "id": 8,
+      "questionHi": "'राज्यसभा' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Rajya Sabha'?",
+      "optionsHi": [
+        "राज्यों का प्रतिनिधित्व करने वाला स्थायी सदन (1/3 सदस्य हर 2 वर्ष में सेवानिवृत्त)",
+        "कर व व्यय संबंधी विधेयक जो केवल लोकसभा में पेश हो सकता है",
+        "मंत्रियों से जवाबदेही तय करने हेतु संसद का पहला घंटा",
+        "विधेयकों व बजट की गहन जाँच करने वाले विशेषज्ञ पैनल"
+      ],
+      "optionsEn": [
+        "Permanent council representing states with staggered terms",
+        "Bill on taxes/spending introduced only in Lok Sabha",
+        "Daily opening hour holding ministers publicly accountable",
+        "Mini-legislatures scrutinising bills and public spending"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: राज्यों का प्रतिनिधित्व करने वाला स्थायी सदन (1/3 सदस्य हर 2 वर्ष में सेवानिवृत्त)।",
+      "explanationEn": "Correct answer: Permanent council representing states with staggered terms."
+    },
+    {
+      "id": 9,
+      "questionHi": "'धन विधेयक' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Money Bill'?",
+      "optionsHi": [
+        "मंत्रियों से जवाबदेही तय करने हेतु संसद का पहला घंटा",
+        "कर व व्यय संबंधी विधेयक जो केवल लोकसभा में पेश हो सकता है",
+        "विधेयकों व बजट की गहन जाँच करने वाले विशेषज्ञ पैनल",
+        "52वें संशोधन (1985) द्वारा राजनीतिक अस्थिरता रोकने का प्रावधान"
+      ],
+      "optionsEn": [
+        "Daily opening hour holding ministers publicly accountable",
+        "Bill on taxes/spending introduced only in Lok Sabha",
+        "Mini-legislatures scrutinising bills and public spending",
+        "52nd Amendment (1985) curbing partisan floor-crossing"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर है: कर व व्यय संबंधी विधेयक जो केवल लोकसभा में पेश हो सकता है।",
+      "explanationEn": "Correct answer: Bill on taxes/spending introduced only in Lok Sabha."
+    },
+    {
+      "id": 10,
+      "questionHi": "'प्रश्नकाल' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Question Hour'?",
+      "optionsHi": [
+        "विधेयकों व बजट की गहन जाँच करने वाले विशेषज्ञ पैनल",
+        "52वें संशोधन (1985) द्वारा राजनीतिक अस्थिरता रोकने का प्रावधान",
+        "मंत्रियों से जवाबदेही तय करने हेतु संसद का पहला घंटा",
+        "जनता द्वारा प्रत्यक्ष निर्वाचित सदन (अधिकतम 550 निर्वाचित सदस्य सीमा)"
+      ],
+      "optionsEn": [
+        "Mini-legislatures scrutinising bills and public spending",
+        "52nd Amendment (1985) curbing partisan floor-crossing",
+        "Daily opening hour holding ministers publicly accountable",
+        "Directly elected house holding decisive power on finance"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर है: मंत्रियों से जवाबदेही तय करने हेतु संसद का पहला घंटा।",
+      "explanationEn": "Correct answer: Daily opening hour holding ministers publicly accountable."
+    },
+    {
+      "id": 11,
+      "questionHi": "'संसदीय समितियाँ' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Committees'?",
+      "optionsHi": [
+        "52वें संशोधन (1985) द्वारा राजनीतिक अस्थिरता रोकने का प्रावधान",
+        "जनता द्वारा प्रत्यक्ष निर्वाचित सदन (अधिकतम 550 निर्वाचित सदस्य सीमा)",
+        "राज्यों का प्रतिनिधित्व करने वाला स्थायी सदन (1/3 सदस्य हर 2 वर्ष में सेवानिवृत्त)",
+        "विधेयकों व बजट की गहन जाँच करने वाले विशेषज्ञ पैनल"
+      ],
+      "optionsEn": [
+        "52nd Amendment (1985) curbing partisan floor-crossing",
+        "Directly elected house holding decisive power on finance",
+        "Permanent council representing states with staggered terms",
+        "Mini-legislatures scrutinising bills and public spending"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: विधेयकों व बजट की गहन जाँच करने वाले विशेषज्ञ पैनल।",
+      "explanationEn": "Correct answer: Mini-legislatures scrutinising bills and public spending."
+    },
+    {
+      "id": 12,
+      "questionHi": "'दल-बदल विरोधी कानून' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Anti-Defection Law'?",
+      "optionsHi": [
+        "52वें संशोधन (1985) द्वारा राजनीतिक अस्थिरता रोकने का प्रावधान",
+        "जनता द्वारा प्रत्यक्ष निर्वाचित सदन (अधिकतम 550 निर्वाचित सदस्य सीमा)",
+        "राज्यों का प्रतिनिधित्व करने वाला स्थायी सदन (1/3 सदस्य हर 2 वर्ष में सेवानिवृत्त)",
+        "कर व व्यय संबंधी विधेयक जो केवल लोकसभा में पेश हो सकता है"
+      ],
+      "optionsEn": [
+        "52nd Amendment (1985) curbing partisan floor-crossing",
+        "Directly elected house holding decisive power on finance",
+        "Permanent council representing states with staggered terms",
+        "Bill on taxes/spending introduced only in Lok Sabha"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: 52वें संशोधन (1985) द्वारा राजनीतिक अस्थिरता रोकने का प्रावधान।",
+      "explanationEn": "Correct answer: 52nd Amendment (1985) curbing partisan floor-crossing."
+    },
+    {
+      "id": 13,
+      "questionHi": "परीक्षा में \"Directly elected house holding decisive power on finance\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Legislature' relates most closely to: Directly elected house holding decisive power on finance?",
+      "optionsHi": [
+        "राज्यसभा",
+        "लोकसभा",
+        "धन विधेयक",
+        "प्रश्नकाल"
+      ],
+      "optionsEn": [
+        "Rajya Sabha",
+        "Lok Sabha",
+        "Money Bill",
+        "Question Hour"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "यह अवधारणा 'लोकसभा' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Lok Sabha'."
+    },
+    {
+      "id": 14,
+      "questionHi": "परीक्षा में \"Permanent council representing states with staggered terms\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Legislature' relates most closely to: Permanent council representing states with staggered terms?",
+      "optionsHi": [
+        "धन विधेयक",
+        "प्रश्नकाल",
+        "राज्यसभा",
+        "संसदीय समितियाँ"
+      ],
+      "optionsEn": [
+        "Money Bill",
+        "Question Hour",
+        "Rajya Sabha",
+        "Committees"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "यह अवधारणा 'राज्यसभा' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Rajya Sabha'."
+    },
+    {
+      "id": 15,
+      "questionHi": "परीक्षा में \"Bill on taxes/spending introduced only in Lok Sabha\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Legislature' relates most closely to: Bill on taxes/spending introduced only in Lok Sabha?",
+      "optionsHi": [
+        "प्रश्नकाल",
+        "संसदीय समितियाँ",
+        "दल-बदल विरोधी कानून",
+        "धन विधेयक"
+      ],
+      "optionsEn": [
+        "Question Hour",
+        "Committees",
+        "Anti-Defection Law",
+        "Money Bill"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "यह अवधारणा 'धन विधेयक' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Money Bill'."
+    }
+  ]
+}

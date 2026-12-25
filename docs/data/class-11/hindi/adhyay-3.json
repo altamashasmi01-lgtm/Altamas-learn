@@ -1,0 +1,629 @@
+{
+  "classNumber": 11,
+  "subjectKey": "hindi",
+  "adhyayNumber": 3,
+  "labelHi": "अध्याय 3",
+  "labelEn": "Chapter 3",
+  "bookHi": "अंतरा भाग 1",
+  "bookEn": "Antra Part 1",
+  "sectionHi": "गद्य खंड",
+  "sectionEn": "Prose Section",
+  "authorHi": "हरिशंकर परसाई",
+  "authorEn": "Harishankar Parsai",
+  "titleHi": "टॉर्च बेचनेवाले",
+  "titleEn": "Torch Bechnewale",
+  "subtitleHi": "अंधविश्वास, भय और धार्मिक पाखंड के बाज़ार पर तीखा सामाजिक व्यंग्य",
+  "subtitleEn": "Sharp satire exposing superstition and the commercialisation of fake spirituality",
+  "summaryHi": "हिंदी के श्रेष्ठ व्यंग्यकार हरिशंकर परसाई की रचना 'टॉर्च बेचनेवाले' दो मित्रों की कहानी के माध्यम से दिखाती है कि आधुनिक समाज में आस्था, भय और अंधकार का व्यापार कितना लाभकारी उद्योग बन चुका है। एक मित्र वास्तविक 'सूरज छाप' टॉर्च बेचता है, जबकि दूसरा साधु का भेष धरकर लोगों के भीतर के अज्ञान को दूर करने के नाम पर 'दिव्य ज्योति' बेचकर अपार धन कमाता है।",
+  "summaryEn": "Harishankar Parsai's incisive satire 'Torch Bechnewale' follows two friends who pledge to earn wealth. One sells physical 'Suraj Brand' torches, while the other disguises himself as a spiritual guru trading fake 'inner illumination'—exposing how blind faith and fear sustain lucrative hypocrisy.",
+  "bhavarthHi": "परसाई जी स्पष्ट करते हैं कि बाहरी अंधकार से लड़ना आसान है, परंतु मनुष्य के भीतर बैठा निराशा, डर और अंधविश्वास का अंधकार उसे तर्कहीन बना देता है। जब लोग समस्या से जूझने और वैज्ञानिक सोच अपनाने के बजाय चमत्कारिक समाधान खोजने लगते हैं, तब पाखंडी गुरु उसी कमज़ोरी को भुनाकर भव्य आश्रम और अथाह संपत्ति खड़ी कर लेते हैं। अंत में पहले मित्र का अपनी टॉर्चें नदी में फेंककर दूसरे मित्र के आश्रम में शामिल होना व्यवस्था पर गहरी व चुभती हुई चोट है।",
+  "bhavarthEn": "Parsai highlights that external darkness is easy to defeat with a simple flashlight, whereas inner fear and insecurity cripple reason. When citizens chase instant miracles instead of thinking critically, sham gurus monetise that weakness into opulent empires. The torch-seller tossing his stock into the river to join his guru-friend's business delivers a biting warning about modern gullibility.",
+  "shabdarth": [
+    {
+      "word": "व्यंग्य",
+      "meaningHi": "हास्य के माध्यम से समाज की बुराई पर तीखी चोट",
+      "meaningEn": "Sharp social satire disguised as wit"
+    },
+    {
+      "word": "प्रवचन",
+      "meaningHi": "धार्मिक या नैतिक उपदेश सभा",
+      "meaningEn": "Spiritual sermon / discourse"
+    },
+    {
+      "word": "भव्य",
+      "meaningHi": "विशाल, शानदार और आकर्षक",
+      "meaningEn": "Grand / magnificent"
+    },
+    {
+      "word": "शाश्वत",
+      "meaningHi": "सदा बना रहने वाला / सनातन",
+      "meaningEn": "Eternal / timeless"
+    },
+    {
+      "word": "अंधकार",
+      "meaningHi": "अँधेरा; प्रतीक रूप में अज्ञान व भय",
+      "meaningEn": "Darkness; symbol of ignorance"
+    },
+    {
+      "word": "भ्रामक",
+      "meaningHi": "भ्रम और संदेह में डालने वाला",
+      "meaningEn": "Misleading / deceptive"
+    },
+    {
+      "word": "सद्गुरु",
+      "meaningHi": "सच्चा मार्गदर्शक (यहाँ व्यंग्य में प्रयुक्त)",
+      "meaningEn": "True guru (used ironically here)"
+    },
+    {
+      "word": "चौराहा",
+      "meaningHi": "जहाँ चार रास्ते मिलते हों",
+      "meaningEn": "Crossroads"
+    },
+    {
+      "word": "आडंबर",
+      "meaningHi": "झूठा दिखावा और पाखंड",
+      "meaningEn": "Ostentatious hypocrisy"
+    },
+    {
+      "word": "मुक्ति",
+      "meaningHi": "कष्ट या बंधन से छुटकारा",
+      "meaningEn": "Liberation / escape"
+    }
+  ],
+  "keyDefinitions": [
+    {
+      "termHi": "सूरज छाप टॉर्च",
+      "termEn": "Suraj Brand Torch",
+      "meaningHi": "बाहरी अंधकार दूर करने वाली साधारण, पारदर्शी और ईमानदार व्यवसाय की वस्तु",
+      "meaningEn": "Simple physical torch representing honest, modest livelihood"
+    },
+    {
+      "termHi": "भीतर का अंधेरा",
+      "termEn": "Inner Darkness",
+      "meaningHi": "लोगों की निराशा, भय और असुरक्षा, जिसका फायदा पाखंडी उठाते हैं",
+      "meaningEn": "Anxiety and blind faith exploited by commercialised gurus"
+    },
+    {
+      "termHi": "आस्था का व्यवसायीकरण",
+      "termEn": "Business of Faith",
+      "meaningHi": "धर्म और आध्यात्मिक उपदेशों को लाभ कमाने के उद्योग में बदल देना",
+      "meaningEn": "Turning sacred trust and sermons into a profitable market"
+    },
+    {
+      "termHi": "दोनों मित्रों का वादा",
+      "termEn": "The Friends' Pact",
+      "meaningHi": "पाँच साल बाद चौराहे पर मिलकर अपनी कमाई व अनुभव बताने का संकल्प",
+      "meaningEn": "Agreement to reunite after five years to compare fortunes"
+    },
+    {
+      "termHi": "तर्कशीलता की आवश्यकता",
+      "termEn": "Need for Reason",
+      "meaningHi": "अंधविश्वास के बाज़ार से बचने के लिए प्रश्न पूछने और विवेक रखने की शक्ति",
+      "meaningEn": "Critical questioning as the shield against fraud"
+    },
+    {
+      "termHi": "पाखंड की शैली",
+      "termEn": "Stagecraft of Deceit",
+      "meaningHi": "रेशमी वस्त्र, दाढ़ी, गंभीर आवाज़ और भव्य मंच द्वारा भीड़ को भ्रमित करना",
+      "meaningEn": "Theatrical props and rhetoric designed to awe crowds"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. दोनों मित्रों की अलग राहें",
+      "headingEn": "1. Two Friends, Two Paths",
+      "pointsHi": [
+        "पाँच वर्ष बाद ठीक उसी चौराहे पर मिलने का वादा करके दोनों मित्र पैसा कमाने निकलते हैं।",
+        "पहला मित्र चौराहों पर भीड़ जमा कर 'सूरज छाप' टॉर्च बेचता है और सामान्य गुज़ारा करता है।",
+        "दूसरा मित्र भारी दाढ़ी, रेशमी कुर्ता और भव्य आश्रम के साथ 'आत्मा की ज्योति' का प्रचार कर अमीर बन जाता है।"
+      ],
+      "pointsEn": [
+        "Pledging to reunite at the same crossroads in five years, both friends pursue different ventures.",
+        "The narrator sells 'Suraj Brand' torches honestly in town squares for modest earnings.",
+        "His friend adopts guru attire and sells 'spiritual light', accumulating lavish wealth."
+      ]
+    },
+    {
+      "headingHi": "2. प्रवचन की आड़ में मनोवैज्ञानिक चाल",
+      "headingEn": "2. Psychological Tricks Behind Sermons",
+      "pointsHi": [
+        "साधु बना मित्र लोगों से सीधे पैसे नहीं माँगता, बल्कि पहले उन्हें 'भीतर के अंधकार' से डराता है।",
+        "वह स्वयं भी 'सूरज छाप' टॉर्च के रूपक की तरह 'अंतरात्मा की टॉर्च' देने का नाटक करता है।",
+        "भक्तगण बिना तर्क किए धन, गहने और दान उसकी कंपनी (आश्रम) के नाम अर्पित कर देते हैं।"
+      ],
+      "pointsEn": [
+        "Instead of pitching a price directly, the guru first convinces listeners they are trapped in inner darkness.",
+        "He mirrors the narrator's exact sales pitch, only substituting mystical slogans.",
+        "Eager followers willingly donate money chasing effortless spiritual security."
+      ]
+    },
+    {
+      "headingHi": "3. कहानी का व्यंग्यात्मक अंत",
+      "headingEn": "3. Sharp Satirical Climax",
+      "pointsHi": [
+        "जब दोनों मित्र अकेले में मिलते हैं तो दूसरा मित्र हँसकर स्वीकारता है कि असल में वह भी वही 'टॉर्च' बेच रहा है — बस उसकी कंपनी का नाम 'आत्मा की ज्योति' है।",
+        "पहले मित्र का अपनी टॉर्चें नदी में फेंककर उसी कंपनी में नौकरी के लिए तैयार होना यह बताता है कि जब पाखंड अधिक मुनाफा दे तो ईमानदारी पर संकट आ जाता है।"
+      ],
+      "pointsEn": [
+        "In private, the guru cheerfully admits he sells the exact same 'product'—only branded spiritually.",
+        "The narrator tossing his torches into the river highlights how profitable fraud can tempt honest trades."
+      ]
+    },
+    {
+      "headingHi": "4. परसाई की व्यंग्य-शैली",
+      "headingEn": "4. Parsai's Satirical Craft",
+      "pointsHi": [
+        "सीधी-सपाट किंतु चुटीली भाषा, बोलचाल के मुहावरे और नाटकीय संवाद पाठक को हँसाते हुए सोचने पर मजबूर करते हैं।",
+        "लेखक किसी विशेष धर्म का नहीं बल्कि हर प्रकार के धार्मिक व सामाजिक पाखंड का विरोध करते हैं।"
+      ],
+      "pointsEn": [
+        "Crisp everyday prose and dramatic dialogue make readers laugh while exposing harsh truths.",
+        "Parsai critiques hypocrisy and exploitation, never authentic inner faith."
+      ]
+    },
+    {
+      "headingHi": "4. बोर्ड परीक्षा व्याख्या एवं उत्तर-लेखन रणनीति",
+      "headingEn": "4. Board Exam Explanation & Answer Writing Tips",
+      "pointsHi": [
+        "सप्रसंग व्याख्या में हमेशा पाठ का नाम ('टॉर्च बेचनेवाले'), पुस्तक (अंतरा भाग 1) और रचनाकार (हरिशंकर परसाई) का स्पष्ट उल्लेख करें।",
+        "साहित्यिक विशेषताओं के अंतर्गत तर्कशीलता की आवश्यकता और पाखंड की शैली को बिंदुवार लिखने से पूरे अंक मिलते हैं।",
+        "मूल्यपरक (5 अंक) प्रश्नों में पाठ की घटनाओं को वर्तमान सामाजिक संदर्भ से जोड़कर निष्कर्ष लिखें।",
+        "कठिन शब्दों (शब्दार्थ) तथा प्रमुख पात्रों/प्रतीकों की भूमिका को दोहराना MCQ व 1-अंक प्रश्नों में अत्यंत उपयोगी है।"
+      ],
+      "pointsEn": [
+        "In reference-to-context answers, always state the chapter title ('Torch Bechnewale'), book (Antra Part 1), and author (Harishankar Parsai).",
+        "Highlight literary features like Need for Reason and Stagecraft of Deceit in bullet points for full marks.",
+        "For 5-mark evaluative questions, connect the lesson's moral insights to contemporary society.",
+        "Revise glossary meanings and symbolic roles thoroughly to score 100% in MCQs and 1-mark questions."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "दोनों मित्रों के व्यवसाय की तुलना",
+      "titleEn": "Comparison of Both Friends' Businesses",
+      "headersHi": [
+        "बिंदु",
+        "पहला मित्र (टॉर्च विक्रेता)",
+        "दूसरा मित्र (साधु / गुरु)"
+      ],
+      "headersEn": [
+        "Aspect",
+        "First Friend (Torch Seller)",
+        "Second Friend (Fake Guru)"
+      ],
+      "rowsHi": [
+        [
+          "बेची जाने वाली चीज़",
+          "सूरज छाप भौतिक टॉर्च",
+          "'आत्मा की दिव्य ज्योति' (छलावा)"
+        ],
+        [
+          "लक्षित अंधकार",
+          "सड़क और रात का बाहरी अँधेरा",
+          "मन का डर, निराशा और अज्ञान"
+        ],
+        [
+          "वेशभूषा व शैली",
+          "साधारण विक्रेता, सीधा संवाद",
+          "रेशमी वस्त्र, दाढ़ी, रहस्यमय प्रवचन"
+        ],
+        [
+          "परिणाम",
+          "साधारण जीविका और मेहनत",
+          "भव्य आश्रम, शोहरत व भारी मुनाफ़ा"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Product sold",
+          "Suraj Brand physical torch",
+          "Imaginary 'inner illumination'"
+        ],
+        [
+          "Darkness targeted",
+          "Real nighttime streets",
+          "Psychological fear & anxiety"
+        ],
+        [
+          "Appearance",
+          "Plain vendor, clear talk",
+          "Silk robes, beard, mystic pitch"
+        ],
+        [
+          "Outcome",
+          "Modest honest earnings",
+          "Grand ashram & immense profit"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "पहला मित्र किस छाप की टॉर्च बेचता था?",
+      "questionEn": "Which brand of torch did the first friend sell?",
+      "answerHi": "वह 'सूरज छाप' टॉर्च बेचता था।",
+      "answerEn": "He sold 'Suraj Brand' torches."
+    },
+    {
+      "marks": 1,
+      "questionHi": "दोनों मित्र कितने वर्षों बाद चौराहे पर मिलने का वादा करते हैं?",
+      "questionEn": "After how many years did the two friends vow to reunite?",
+      "answerHi": "ठीक पाँच साल बाद।",
+      "answerEn": "Exactly five years later."
+    },
+    {
+      "marks": 1,
+      "questionHi": "दूसरे मित्र ने अंत में किस चीज़ का व्यापार शुरू किया?",
+      "questionEn": "What lucrative venture did the second friend build?",
+      "answerHi": "वह साधु बनकर 'भीतरी अंधकार' मिटाने वाली आध्यात्मिक ज्योति बेचने लगा।",
+      "answerEn": "He disguised himself as a guru selling fake spiritual 'inner light'."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'टॉर्च बेचनेवाले' पाठ की विधा क्या है?",
+      "questionEn": "What literary genre does 'Torch Bechnewale' belong to?",
+      "answerHi": "व्यंग्य कथा।",
+      "answerEn": "Satirical short story (vyangya)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "लेखक के अनुसार 'बाहरी अंधकार' और 'भीतरी अंधकार' में क्या अंतर है?",
+      "questionEn": "How does the story contrast 'outer darkness' with 'inner darkness'?",
+      "answerHi": "बाहरी अंधकार रात या रास्ते का अँधेरा है जिसे एक साधारण टॉर्च से दूर किया जा सकता है। भीतरी अंधकार डर, असुरक्षा और अज्ञान का होता है, जिसे पाखंडी साधु बढ़ा-चढ़ाकर पेश करके लोगों को ठगते हैं।",
+      "answerEn": "Outer darkness is physical night easily solved by a torch. Inner darkness is anxiety and gullibility, which fake gurus deliberately amplify to profit from followers."
+    },
+    {
+      "marks": 3,
+      "questionHi": "पाखंडी गुरु अपनी सभा में लोगों को कैसे प्रभावित करता था?",
+      "questionEn": "How did the disguised guru manipulate crowds at his sermons?",
+      "answerHi": "वह आकर्षक वेशभूषा, शांत मुस्कान, गंभीर स्वर और रहस्यमयी बातों से लोगों को यकीन दिलाता था कि उनकी सभी समस्याओं का हल उसकी 'अंतरात्मा की ज्योति' में है, जिससे वे बिना सोचे दान देते थे।",
+      "answerEn": "Using silk attire, serene gestures, dramatic pauses, and lofty slogans, he persuaded people that only his 'inner flame' could cure their anxieties."
+    },
+    {
+      "marks": 3,
+      "questionHi": "पहले मित्र ने अपनी सभी टॉर्चें नदी में क्यों फेंक दीं?",
+      "questionEn": "Why did the narrator toss his box of torches into the river?",
+      "answerHi": "उसने देखा कि ईमानदारी से असली टॉर्च बेचने से कहीं ज़्यादा कमाई और सम्मान 'आध्यात्मिक टॉर्च' बेचने में है। परसाई जी इस दृश्य से दिखाते हैं कि पाखंड का बाजार ईमानदार श्रम को भी कैसे ललचा देता है।",
+      "answerEn": "Seeing fake spiritual sales yield far more wealth and prestige than honest labour, he threw away his stock—a biting symbol of how lucrative fraud tempts society."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'टॉर्च बेचनेवाले' में 'सूरज छाप टॉर्च' और 'भीतर का अंधेरा' के अंतर्संबंध की व्याख्या कीजिए।",
+      "questionEn": "Explain the relationship between 'Suraj Brand Torch' and 'Inner Darkness' in 'Torch Bechnewale'.",
+      "answerHi": "(1) सूरज छाप टॉर्च: बाहरी अंधकार दूर करने वाली साधारण, पारदर्शी और ईमानदार व्यवसाय की वस्तु। (2) भीतर का अंधेरा: लोगों की निराशा, भय और असुरक्षा, जिसका फायदा पाखंडी उठाते हैं। (3) ये दोनों मिलकर 'टॉर्च बेचनेवाले' की मूल विषय-वस्तु और व्यावहारिक महत्व को स्पष्ट करते हैं।",
+      "answerEn": "(1) Suraj Brand Torch: Simple physical torch representing honest, modest livelihood. (2) Inner Darkness: Anxiety and blind faith exploited by commercialised gurus. (3) Together they establish the core framework and practical insight of 'Torch Bechnewale'."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'टॉर्च बेचनेवाले' पाठ के माध्यम से हरिशंकर परसाई ने वर्तमान समाज की किन कमजोरियों पर प्रहार किया है?",
+      "questionEn": "Which weaknesses of modern society does Harishankar Parsai critique in 'Torch Bechnewale'?",
+      "answerHi": "परसाई जी ने अंधविश्वास, तर्कहीनता, चमत्कार की लालसा और धर्म के बाज़ारीकरण पर गहरा प्रहार किया है। जब आम लोग जीवन की परेशानियों से डरकर मेहनत व विज्ञान के बजाय शॉर्टकट और बाबाओं का सहारा खोजते हैं, तो आस्था एक व्यापार बन जाती है। यह कहानी नागरिकों से सचेत, वैज्ञानिक और विवेकशील बनने का आह्वान करती है।",
+      "answerEn": "Parsai exposes blind superstition, abandonment of reason, craving for instant miracles, and the business of spirituality. Whenever citizens trade rational effort for easy promises, exploitation flourishes. The satire urges readers to stay questioning, grounded, and alert."
+    },
+    {
+      "marks": 5,
+      "questionHi": "साधु मित्र का यह कहना कि 'मैं भी वही टॉर्च बेच रहा हूँ' — इस कथन का गूढ़ व्यंग्य स्पष्ट कीजिए।",
+      "questionEn": "Unpack the irony behind the guru friend's confession: 'I am selling the exact same torch.'",
+      "answerHi": "यह कथन पूरी कहानी की आत्मा है। दोनों मित्र एक ही बिक्री तकनीक (पहले डर दिखाना, फिर समाधान बेचना) अपना रहे हैं। अंतर केवल इतना है कि एक वास्तविक वस्तु बेच रहा है और दूसरा अदृश्य भ्रम। परसाई जी बताते हैं कि बड़े पैमाने का पाखंड अक्सर सामान्य ठगी से ज़्यादा सुरक्षित और पूजनीय मान लिया जाता है।",
+      "answerEn": "This punchline reveals that both men run the exact same sales formula—create fear, then sell the cure. One trades an honest gadget while the other markets an invisible illusion. Parsai underscores the bitter irony that grand hypocrisy often wins greater wealth and respect than modest work."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'टॉर्च बेचनेवाले' अध्याय के मूल सिद्धांत, प्रमुख घटनाओं/तथ्यों और केंद्रीय निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive account of the core themes, milestones, and conclusions of 'Torch Bechnewale'.",
+      "answerHi": "हिंदी के श्रेष्ठ व्यंग्यकार हरिशंकर परसाई की रचना 'टॉर्च बेचनेवाले' दो मित्रों की कहानी के माध्यम से दिखाती है कि आधुनिक समाज में आस्था, भय और अंधकार का व्यापार कितना लाभकारी उद्योग बन चुका है। एक मित्र वास्तविक 'सूरज छाप' टॉर्च बेचता है, जबकि दूसरा साधु का भेष धरकर लोगों के भीतर के अज्ञान को दूर करने के नाम पर 'दिव्य ज्योति' बेचकर अपार धन कमाता है। मुख्य बिंदु: (1) सूरज छाप टॉर्च: बाहरी अंधकार दूर करने वाली साधारण, पारदर्शी और ईमानदार व्यवसाय की वस्तु (2) भीतर का अंधेरा: लोगों की निराशा, भय और असुरक्षा, जिसका फायदा पाखंडी उठाते हैं (3) आस्था का व्यवसायीकरण: धर्म और आध्यात्मिक उपदेशों को लाभ कमाने के उद्योग में बदल देना (4) दोनों मित्रों का वादा: पाँच साल बाद चौराहे पर मिलकर अपनी कमाई व अनुभव बताने का संकल्प (5) तर्कशीलता की आवश्यकता: अंधविश्वास के बाज़ार से बचने के लिए प्रश्न पूछने और विवेक रखने की शक्ति। निष्कर्षतः 'टॉर्च बेचनेवाले' परीक्षा तथा व्यावहारिक समझ दोनों दृष्टियों से अत्यंत महत्वपूर्ण अध्याय है।",
+      "answerEn": "Harishankar Parsai's incisive satire 'Torch Bechnewale' follows two friends who pledge to earn wealth. One sells physical 'Suraj Brand' torches, while the other disguises himself as a spiritual guru trading fake 'inner illumination'—exposing how blind faith and fear sustain lucrative hypocrisy. Core pillars: (1) Suraj Brand Torch: Simple physical torch representing honest, modest livelihood (2) Inner Darkness: Anxiety and blind faith exploited by commercialised gurus (3) Business of Faith: Turning sacred trust and sermons into a profitable market (4) The Friends' Pact: Agreement to reunite after five years to compare fortunes (5) Need for Reason: Critical questioning as the shield against fraud. Overall, 'Torch Bechnewale' provides essential conceptual mastery for both board exams and real-world understanding."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'टॉर्च बेचनेवाले' पाठ का प्रतिपाद्य (मूल संदेश) और प्रमुख पात्रों/भावों का विश्लेषण कीजिए।",
+      "questionEn": "Analyse the central theme, characters/emotions, and message of 'Torch Bechnewale'.",
+      "answerHi": "प्रतिपाद्य: परसाई जी स्पष्ट करते हैं कि बाहरी अंधकार से लड़ना आसान है, परंतु मनुष्य के भीतर बैठा निराशा, डर और अंधविश्वास का अंधकार उसे तर्कहीन बना देता है। जब लोग समस्या से जूझने और वैज्ञानिक सोच अपनाने के बजाय चमत्कारिक समाधान खोजने लगते हैं, तब पाखंडी गुरु उसी कमज़ोरी को भुनाकर भव्य आश्रम और अथाह संपत्ति खड़ी कर लेते हैं। अंत में पहले मित्र का अपनी टॉर्चें नदी में फेंककर दूसरे मित्र के आश्रम में शामिल होना व्यवस्था पर गहरी व चुभती हुई चोट है। प्रमुख पक्ष: (1) सूरज छाप टॉर्च — बाहरी अंधकार दूर करने वाली साधारण, पारदर्शी और ईमानदार व्यवसाय की वस्तु। (2) भीतर का अंधेरा — लोगों की निराशा, भय और असुरक्षा, जिसका फायदा पाखंडी उठाते हैं। (3) दोनों मित्रों का वादा — पाँच साल बाद चौराहे पर मिलकर अपनी कमाई व अनुभव बताने का संकल्प। (4) पाखंड की शैली — रेशमी वस्त्र, दाढ़ी, गंभीर आवाज़ और भव्य मंच द्वारा भीड़ को भ्रमित करना।",
+      "answerEn": "Core analysis: Parsai highlights that external darkness is easy to defeat with a simple flashlight, whereas inner fear and insecurity cripple reason. When citizens chase instant miracles instead of thinking critically, sham gurus monetise that weakness into opulent empires. The torch-seller tossing his stock into the river to join his guru-friend's business delivers a biting warning about modern gullibility. Key aspects: (1) Suraj Brand Torch — Simple physical torch representing honest, modest livelihood. (2) Inner Darkness — Anxiety and blind faith exploited by commercialised gurus. (3) The Friends' Pact — Agreement to reunite after five years to compare fortunes. (4) Stagecraft of Deceit — Theatrical props and rhetoric designed to awe crowds."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'टॉर्च बेचनेवाले' व्यंग्य कथा के लेखक कौन हैं?",
+      "questionEn": "Who wrote the satire 'Torch Bechnewale'?",
+      "optionsHi": [
+        "सुधा अरोड़ा",
+        "हरिशंकर परसाई",
+        "रांगेय राघव",
+        "विष्णु प्रभाकर"
+      ],
+      "optionsEn": [
+        "Sudha Arora",
+        "Harishankar Parsai",
+        "Rangeya Raghav",
+        "Vishnu Prabhakar"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "हरिशंकर परसाई हिंदी साहित्य के सर्वश्रेष्ठ व्यंग्य लेखकों में गिने जाते हैं।",
+      "explanationEn": "Harishankar Parsai is hailed as one of Hindi literature's finest satirists."
+    },
+    {
+      "id": 2,
+      "questionHi": "लेखक द्वारा बेची जाने वाली टॉर्च का नाम क्या था?",
+      "questionEn": "What was the brand name of the torch sold by the narrator?",
+      "optionsHi": [
+        "चाँद छाप",
+        "तारा छाप",
+        "सूरज छाप",
+        "ज्योति छाप"
+      ],
+      "optionsEn": [
+        "Chand Brand",
+        "Tara Brand",
+        "Suraj Brand",
+        "Jyoti Brand"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "वह भीड़ जुटाकर 'सूरज छाप' टॉर्च की रोशनी का प्रदर्शन कर उसे बेचता था।",
+      "explanationEn": "He demonstrated and sold 'Suraj Brand' torches in town squares."
+    },
+    {
+      "id": 3,
+      "questionHi": "दोनों मित्रों ने दोबारा मिलने का स्थान क्या तय किया था?",
+      "questionEn": "Where did the two friends agree to meet again?",
+      "optionsHi": [
+        "रेलवे स्टेशन",
+        "उसी चौराहे पर",
+        "नदी किनारे",
+        "मेले के मैदान में"
+      ],
+      "optionsEn": [
+        "Railway station",
+        "The same crossroads",
+        "Riverbank",
+        "Fairground"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "उन्होंने तय किया था कि ठीक पाँच वर्ष बाद उसी चौराहे पर मिलेंगे।",
+      "explanationEn": "They pledged to reunite at the very same crossroads after five years."
+    },
+    {
+      "id": 4,
+      "questionHi": "पाँच साल बाद दूसरा मित्र किस रूप में दिखाई दिया?",
+      "questionEn": "In what guise did the narrator find his friend five years later?",
+      "optionsHi": [
+        "पुलिस अधिकारी",
+        "भव्य साधु / गुरु",
+        "फ़िल्म निर्देशक",
+        "डाकपाल"
+      ],
+      "optionsEn": [
+        "Police officer",
+        "Grand guru / sadhu",
+        "Film director",
+        "Postmaster"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "उसने लंबी दाढ़ी, रेशमी कुर्ते और विशाल पंडाल वाला गुरु का रूप धारण कर लिया था।",
+      "explanationEn": "He appeared as a serene guru wearing silk robes with a large following."
+    },
+    {
+      "id": 5,
+      "questionHi": "पाखंडी गुरु लोगों को किस अंधकार से डराता था?",
+      "questionEn": "Which kind of darkness did the guru use to frighten listeners?",
+      "optionsHi": [
+        "बिजली कटने का",
+        "भीतर के अज्ञान और भय का",
+        "बादलों का",
+        "सड़क दुर्घटना का"
+      ],
+      "optionsEn": [
+        "Power cuts",
+        "Inner fear and darkness",
+        "Storm clouds",
+        "Traffic"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "वह बाहरी रात की बजाय 'अंतरात्मा के अंधकार' का डर दिखाकर धन कमाता था।",
+      "explanationEn": "He magnified inner insecurity rather than physical night."
+    },
+    {
+      "id": 6,
+      "questionHi": "इस व्यंग्य में 'आत्मा की ज्योति' किस बात का प्रतीक है?",
+      "questionEn": "What does 'spiritual inner light' ironically represent in this story?",
+      "optionsHi": [
+        "वैज्ञानिक खोज",
+        "आस्था के नाम पर बेचा जाने वाला भ्रम",
+        "मुफ़्त शिक्षा",
+        "सच्ची दोस्ती"
+      ],
+      "optionsEn": [
+        "Scientific discovery",
+        "An illusion marketed in faith's name",
+        "Free schooling",
+        "True friendship"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "व्यंग्य में वह कोई वास्तविक साधना नहीं, बल्कि मुनाफ़े का नया ब्रांड दिखाया गया है।",
+      "explanationEn": "In the satire, it functions purely as a profitable brand of illusion."
+    },
+    {
+      "id": 7,
+      "questionHi": "टॉर्च विक्रेता की बिक्री का पहला कदम क्या होता था?",
+      "questionEn": "What was the torch seller's opening sales tactic?",
+      "optionsHi": [
+        "मुफ़्त मिठाई बाँटना",
+        "भीड़ को अंधकार के खतरों का भय दिखाना",
+        "गाना गाना",
+        "अखबार पढ़ना"
+      ],
+      "optionsEn": [
+        "Giving free sweets",
+        "Warning crowds about dangers of darkness",
+        "Singing songs",
+        "Reading news"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "दोनों ही मित्र पहले डर पैदा करते हैं और फिर अपने 'प्रकाश' को उपाय बताते हैं।",
+      "explanationEn": "Both men begin by evoking fear before pitching their 'light' as the cure."
+    },
+    {
+      "id": 8,
+      "questionHi": "लेखक के अनुसार लोग किस स्थिति में पाखंडियों के आसान शिकार बनते हैं?",
+      "questionEn": "When do people become easy prey for fake gurus?",
+      "optionsHi": [
+        "जब वे बहुत खुश हों",
+        "जब वे तर्क छोड़कर डर व अंधविश्वास अपनाएँ",
+        "जब वे विज्ञान पढ़ें",
+        "जब वे यात्रा करें"
+      ],
+      "optionsEn": [
+        "When celebrating",
+        "When abandoning reason for fear and blind faith",
+        "When studying science",
+        "When travelling"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "विवेक और तर्कशीलता खोने पर लोग चमत्कारों की ओर झुक जाते हैं।",
+      "explanationEn": "Dropping critical thought invites easy exploitation."
+    },
+    {
+      "id": 9,
+      "questionHi": "दूसरे मित्र के आश्रम में भीड़ का क्या स्वरूप था?",
+      "questionEn": "What was the crowd like at the guru friend's discourse?",
+      "optionsHi": [
+        "केवल चार लोग",
+        "पूरी तरह खाली",
+        "अत्यधिक श्रद्धालु व धन-संपन्न भक्तों की भीड़",
+        "सिर्फ बच्चे"
+      ],
+      "optionsEn": [
+        "Just four people",
+        "Completely empty",
+        "Huge crowds of eager devotees",
+        "Only schoolchildren"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "भव्य मंच पर हज़ारों लोग उसके प्रवचन सुनने व दान देने आते थे।",
+      "explanationEn": "Vast crowds gathered under a grand canopy to hear him."
+    },
+    {
+      "id": 10,
+      "questionHi": "अंत में पहला मित्र अपनी बची हुई टॉर्चों का क्या करता है?",
+      "questionEn": "What does the narrator do with his remaining torches at the end?",
+      "optionsHi": [
+        "स्कूल में बाँट देता है",
+        "नदी में फेंक देता है",
+        "घर में रख लेता है",
+        "दोस्त को बेच देता है"
+      ],
+      "optionsEn": [
+        "Donates them to a school",
+        "Throws them into the river",
+        "Keeps them home",
+        "Sells them to his friend"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "उसने देखा कि 'आध्यात्मिक टॉर्च' में अधिक कमाई है, इसलिए उसने पुरानी पेटी नदी में फेंक दी।",
+      "explanationEn": "He tosses the box into the river, tempted by the guru's far bigger earnings."
+    },
+    {
+      "id": 11,
+      "questionHi": "क्या परसाई जी इस पाठ में सच्ची आध्यात्मिकता का विरोध करते हैं?",
+      "questionEn": "Does Parsai oppose genuine spirituality in this satire?",
+      "optionsHi": [
+        "हाँ, वे सभी धर्मों को नकारते हैं",
+        "नहीं, वे आस्था के नाम पर होने वाले पाखंड व व्यापार पर प्रहार करते हैं",
+        "वे सिर्फ व्यापारियों को दोष देते हैं",
+        "वे केवल राजनीति पर लिखते हैं"
+      ],
+      "optionsEn": [
+        "Yes, he rejects all faith",
+        "No, he targets hypocrisy and exploitation disguised as faith",
+        "He blames only shopkeepers",
+        "He writes only on politics"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "पाठ का निशाना अंधविश्वास और धर्म का बाज़ारीकरण है, सच्ची मानवता या नैतिकता नहीं।",
+      "explanationEn": "His target is deceitful commercialisation, not honest human values."
+    },
+    {
+      "id": 12,
+      "questionHi": "इस कहानी में 'कंपनी' शब्द का व्यंग्यात्मक प्रयोग किसके लिए हुआ है?",
+      "questionEn": "What does the ironical term 'company' refer to near the end?",
+      "optionsHi": [
+        "लोहे के कारखाने के लिए",
+        "गुरु द्वारा चलाए जा रहे आस्था के व्यवसाय के लिए",
+        "बैंक के लिए",
+        "स्कूल के लिए"
+      ],
+      "optionsEn": [
+        "An iron factory",
+        "The guru's profitable spiritual business",
+        "A bank",
+        "A school"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "गुरु मित्र हँसकर कहता है कि वह भी टॉर्च ही बेचता है, बस उसका आश्रम बड़ी कंपनी बन गया है।",
+      "explanationEn": "The guru jokes that his ashram is simply a bigger torch-selling brand."
+    },
+    {
+      "id": 13,
+      "questionHi": "दोनों मित्रों के पुनः मिलने पर उनके बीच कैसा व्यवहार रहा?",
+      "questionEn": "How did the two friends behave upon recognising each other privately?",
+      "optionsHi": [
+        "लड़ पड़े",
+        "पहचानने से इनकार कर दिया",
+        "खुलकर हँसे और सच्चाई साझा की",
+        "चुपचाप भाग गए"
+      ],
+      "optionsEn": [
+        "Fought angrily",
+        "Refused to recognise each other",
+        "Laughed openly and admitted the truth",
+        "Fled silently"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "एकांत में गुरु मित्र ने बिना शर्म के अपनी पूरी व्यापारिक चाल स्वीकार की।",
+      "explanationEn": "Away from followers, the guru chuckled and openly confessed his tactic."
+    },
+    {
+      "id": 14,
+      "questionHi": "'टॉर्च बेचनेवाले' पाठ विद्यार्थियों को कौन-सा मुख्य जीवन-कौशल सिखाता है?",
+      "questionEn": "Which vital life skill does 'Torch Bechnewale' encourage in students?",
+      "optionsHi": [
+        "जल्दी अमीर बनना",
+        "तर्कशील व वैज्ञानिक दृष्टिकोण अपनाना",
+        "किसी से बात न करना",
+        "हर बात पर आँख मूँदकर भरोसा करना"
+      ],
+      "optionsEn": [
+        "Get-rich-quick tricks",
+        "Critical thinking and scientific temper",
+        "Avoiding people",
+        "Blind obedience"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सजग और प्रश्नशील दिमाग ही अंधविश्वास व ठगी से हमारी रक्षा करता है।",
+      "explanationEn": "Questioning minds safeguard citizens from deception and blind faith."
+    },
+    {
+      "id": 15,
+      "questionHi": "हरिशंकर परसाई की व्यंग्य-शैली की प्रमुख पहचान क्या है?",
+      "questionEn": "What is the hallmark of Harishankar Parsai's writing style?",
+      "optionsHi": [
+        "कठिन ऐतिहासिक ग्रंथ",
+        "चुटकुले और गहरी सामाजिक चोट का मेल",
+        "प्रकृति के कोमल गीत",
+        "सिर्फ जादुई कहानियाँ"
+      ],
+      "optionsEn": [
+        "Dense archival prose",
+        "Crisp wit delivering sharp social insight",
+        "Soft pastoral lyrics",
+        "Fantasy tales"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "परसाई जी सहज हास्य में समाज की कड़वी सच्चाइयाँ अत्यंत प्रभावशाली ढंग से कहते हैं।",
+      "explanationEn": "Parsai blends crisp humour with unflinching social critique."
+    }
+  ]
+}

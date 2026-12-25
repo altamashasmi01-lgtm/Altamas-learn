@@ -1,0 +1,594 @@
+{
+  "classNumber": 11,
+  "subjectKey": "pe",
+  "adhyayNumber": 10,
+  "labelHi": "अध्याय 10",
+  "labelEn": "Chapter 10",
+  "bookHi": "शारीरिक शिक्षा (कोड 048)",
+  "bookEn": "Physical Education (Code 048)",
+  "sectionHi": "शारीरिक शिक्षा पाठ्यक्रम",
+  "sectionEn": "Physical Education Syllabus",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "खेलों में प्रशिक्षण और डोपिंग",
+  "titleEn": "Training & Doping in Sports",
+  "subtitleHi": "खेल प्रशिक्षण के सिद्धांत, वार्म-अप, कूलिंग डाउन और डोपिंग के खतरे",
+  "subtitleEn": "Training principles, warm-up, cool-down and dangers of doping",
+  "summaryHi": "वैज्ञानिक प्रशिक्षण धीरे-धीरे भार बढ़ाकर प्रदर्शन सुधारता है। इसके विपरीत डोपिंग (प्रतिबंधित दवाएँ) खिलाड़ी के स्वास्थ्य, नैतिकता और करियर को गंभीर क्षति पहुँचाती है। सीबीएसई शारीरिक शिक्षा (कोड 048) के अंतर्गत 'खेलों में प्रशिक्षण और डोपिंग' अध्याय खिलाड़ी के वैज्ञानिक प्रशिक्षण, स्वास्थ्य सुरक्षा और श्रेष्ठ प्रदर्शन से जुड़ा है। इसमें वार्म-अप (Warm-up), कूलिंग डाउन, भार की निरंतरता तथा डोपिंग (Doping) की विस्तृत व्याख्या की गई है।",
+  "summaryEn": "Sound sports training uses progressive load, warm-up, and recovery to peak safely, whereas doping harms athlete health, fairness, and career integrity. Under CBSE Physical Education (Code 048), 'Training & Doping in Sports' connects scientific training, injury prevention, and peak athletic performance through Warm-up, Cooling Down, Principle of Continuity, and Doping.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "वार्म-अप (Warm-up)",
+      "termEn": "Warm-up",
+      "meaningHi": "मुख्य अभ्यास से पहले शरीर का तापमान व रक्त प्रवाह बढ़ाने की क्रिया",
+      "meaningEn": "Preparatory exercise raising muscle temperature and readiness"
+    },
+    {
+      "termHi": "कूलिंग डाउन",
+      "termEn": "Cooling Down",
+      "meaningHi": "अभ्यास के बाद हृदय गति को धीरे-धीरे सामान्य लाने की प्रक्रिया",
+      "meaningEn": "Gentle post-workout activity aiding recovery and lactic removal"
+    },
+    {
+      "termHi": "भार की निरंतरता",
+      "termEn": "Principle of Continuity",
+      "meaningHi": "प्रशिक्षण में नियमितता बनाए रखना ताकि प्रदर्शन न घटे",
+      "meaningEn": "Consistent regular sessions to retain fitness gains"
+    },
+    {
+      "termHi": "डोपिंग (Doping)",
+      "termEn": "Doping",
+      "meaningHi": "प्रदर्शन बढ़ाने हेतु प्रतिबंधित औषधियों या विधियों का अवैध उपयोग",
+      "meaningEn": "Banned use of drugs or methods to artificially boost performance"
+    },
+    {
+      "termHi": "वाडा (WADA)",
+      "termEn": "WADA",
+      "meaningHi": "1999 में स्थापित विश्व डोपिंग रोधी एजेंसी",
+      "meaningEn": "World Anti-Doping Agency enforcing clean sport globally"
+    },
+    {
+      "termHi": "नाडा (NADA)",
+      "termEn": "NADA",
+      "meaningHi": "भारत में खेलों को डोपिंग मुक्त रखने वाली राष्ट्रीय संस्था (2005)",
+      "meaningEn": "National Anti-Doping Agency safeguarding clean sport in India"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अवधारणा, अर्थ एवं शारीरिक शिक्षा में महत्व",
+      "headingEn": "1. Concept, Meaning & Role in Physical Education",
+      "pointsHi": [
+        "वैज्ञानिक प्रशिक्षण धीरे-धीरे भार बढ़ाकर प्रदर्शन सुधारता है। इसके विपरीत डोपिंग (प्रतिबंधित दवाएँ) खिलाड़ी के स्वास्थ्य, नैतिकता और करियर को गंभीर क्षति पहुँचाती है। सीबीएसई शारीरिक शिक्षा (कोड 048) के अंतर्गत 'खेलों में प्रशिक्षण और डोपिंग' अध्याय खिलाड़ी के वैज्ञानिक प्रशिक्षण, स्वास्थ्य सुरक्षा और श्रेष्ठ प्रदर्शन से जुड़ा है। इसमें वार्म-अप (Warm-up), कूलिंग डाउन, भार की निरंतरता तथा डोपिंग (Doping) की विस्तृत व्याख्या की गई है।",
+        "मूल सिद्धांत: वार्म-अप (Warm-up) — मुख्य अभ्यास से पहले शरीर का तापमान व रक्त प्रवाह बढ़ाने की क्रिया।",
+        "व्यावहारिक उद्देश्य: खिलाड़ी की शारीरिक क्षमता, सहनशक्ति, लचीलापन और मानसिक एकाग्रता का वैज्ञानिक विकास करना।",
+        "पूरक अवधारणा: कूलिंग डाउन — अभ्यास के बाद हृदय गति को धीरे-धीरे सामान्य लाने की प्रक्रिया।"
+      ],
+      "pointsEn": [
+        "Sound sports training uses progressive load, warm-up, and recovery to peak safely, whereas doping harms athlete health, fairness, and career integrity. Under CBSE Physical Education (Code 048), 'Training & Doping in Sports' connects scientific training, injury prevention, and peak athletic performance through Warm-up, Cooling Down, Principle of Continuity, and Doping.",
+        "Core principle: Warm-up — Preparatory exercise raising muscle temperature and readiness.",
+        "Practical goal: Scientifically build strength, endurance, flexibility, and mental focus while preventing injury.",
+        "Complementary element: Cooling Down — Gentle post-workout activity aiding recovery and lactic removal."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख विधियाँ, नियम, परीक्षण एवं तकनीकी घटक",
+      "headingEn": "2. Key Methods, Rules, Tests & Technical Components",
+      "pointsHi": [
+        "भार की निरंतरता: प्रशिक्षण में नियमितता बनाए रखना ताकि प्रदर्शन न घटे — अभ्यास या आयोजन के दौरान इसका पालन अनिवार्य है।",
+        "डोपिंग (Doping): प्रदर्शन बढ़ाने हेतु प्रतिबंधित औषधियों या विधियों का अवैध उपयोग — प्रदर्शन मूल्यांकन व सुधार में उपयोगी।",
+        "वाडा (WADA): 1999 में स्थापित विश्व डोपिंग रोधी एजेंसी — खेल विज्ञान में इसका विशेष स्थान है।",
+        "तालिका सारांश व सूत्र: स्टीमुलेंट्स — उत्तेजक पदार्थ — थकान छिपाना, हृदय जोखिम; एनाबोलिक स्टेरॉयड — मांसपेशी निर्माण — यकृत व हार्मोन क्षति; डाययूरेटिक्स — भार घटाने हेतु — निर्जलीकरण व किडनी क्षति; ब्लड डोपिंग — अतिरिक्त RBC — रक्त का थक्का व स्ट्रोक"
+      ],
+      "pointsEn": [
+        "Principle of Continuity: Consistent regular sessions to retain fitness gains — essential during structured practice or competition.",
+        "Doping: Banned use of drugs or methods to artificially boost performance — helps measure and refine performance.",
+        "WADA: World Anti-Doping Agency enforcing clean sport globally — plays a key role in modern sports science.",
+        "Formula & table quick-check: Stimulants — Central nervous boost — Heart strain, arrhythmia; Anabolic Steroids — Muscle bulk — Liver & hormone damage; Diuretics — Rapid weight loss — Dehydration & kidney risk; Blood Doping — Extra RBCs — Clotting & stroke danger"
+      ]
+    },
+    {
+      "headingHi": "3. शरीर-क्रियात्मक प्रभाव, लाभ एवं सावधानियाँ",
+      "headingEn": "3. Physiological Benefits, Effects & Precautions",
+      "pointsHi": [
+        "हृदय-श्वसन (Cardio-respiratory) प्रभाव: नियमित व सही तकनीक से VO2 max, हृदय पंप क्षमता और रिकवरी गति में सुधार होता है।",
+        "मांसपेशीय एवं अस्थि लाभ: जोड़ों की स्थिरता बढ़ती है, मांसपेशियों में समन्वय बेहतर होता है तथा थकान देर से आती है।",
+        "मानसिक लाभ: तनाव प्रबंधन, आत्मविश्वास, टीम-भावना और दबाव में सही निर्णय लेने की क्षमता विकसित होती है।",
+        "सावधानियाँ: वार्म-अप, उपयुक्त खेल उपकरण, पर्याप्त जल-पोषण और कूलिंग डाउन की अनदेखी कभी न करें।"
+      ],
+      "pointsEn": [
+        "Cardio-respiratory gains: Proper technique boosts VO2 max, stroke volume, and post-exercise recovery.",
+        "Musculoskeletal health: Strengthens joint stability, neuromuscular coordination, and fatigue resistance.",
+        "Psychological edge: Sharpens focus, confidence, teamwork, and composure under competitive pressure.",
+        "Safety rules: Never skip proper warm-up, protective gear, hydration, or cool-down."
+      ]
+    },
+    {
+      "headingHi": "4. प्रमुख पारिभाषिक शब्द एवं अवधारणाएँ",
+      "headingEn": "4. Essential Terminology & Definitions",
+      "pointsHi": [
+        "वार्म-अप (Warm-up) — मुख्य अभ्यास से पहले शरीर का तापमान व रक्त प्रवाह बढ़ाने की क्रिया।",
+        "कूलिंग डाउन — अभ्यास के बाद हृदय गति को धीरे-धीरे सामान्य लाने की प्रक्रिया।",
+        "भार की निरंतरता — प्रशिक्षण में नियमितता बनाए रखना ताकि प्रदर्शन न घटे।",
+        "डोपिंग (Doping) — प्रदर्शन बढ़ाने हेतु प्रतिबंधित औषधियों या विधियों का अवैध उपयोग।",
+        "वाडा (WADA) — 1999 में स्थापित विश्व डोपिंग रोधी एजेंसी।",
+        "नाडा (NADA) — भारत में खेलों को डोपिंग मुक्त रखने वाली राष्ट्रीय संस्था (2005)।"
+      ],
+      "pointsEn": [
+        "Warm-up — Preparatory exercise raising muscle temperature and readiness.",
+        "Cooling Down — Gentle post-workout activity aiding recovery and lactic removal.",
+        "Principle of Continuity — Consistent regular sessions to retain fitness gains.",
+        "Doping — Banned use of drugs or methods to artificially boost performance.",
+        "WADA — World Anti-Doping Agency enforcing clean sport globally.",
+        "NADA — National Anti-Doping Agency safeguarding clean sport in India."
+      ]
+    },
+    {
+      "headingHi": "5. बोर्ड परीक्षा (Code 048) विशेष तैयारी बिंदु",
+      "headingEn": "5. CBSE Board Exam (Code 048) Scoring Tips",
+      "pointsHi": [
+        "फिक्स्चर, टेस्ट या योग आसन वाले प्रश्नों में क्रमबद्ध चरण, सूत्र और लाभ व निषेध (Contraindications) स्पष्ट लिखें।",
+        "अध्याय 'खेलों में प्रशिक्षण और डोपिंग' के मुख्य मानकों, माप पद्धतियों अथवा गणना सूत्रों को बॉक्स में रेखांकित करने से अच्छे अंक मिलते हैं।",
+        "केस-स्टडी (Case Study) प्रश्नों में व्यावहारिक खेल परिस्थिति से जोड़कर सटीक समाधान लिखें।",
+        "सभी मुख्य पदों के अंग्रेज़ी व हिंदी दोनों नाम ध्यान में रखें ताकि MCQ विकल्प पहचानने में कोई भ्रम न हो।"
+      ],
+      "pointsEn": [
+        "For fixtures, fitness tests, or yoga asanas, write step-by-step procedures, formulas, benefits, and contraindications clearly.",
+        "Highlight numerical norms, scoring scales, or calculation steps linked to 'Training & Doping in Sports'.",
+        "In case-study questions, apply theory directly to the athlete's or school's scenario.",
+        "Remember both English and Hindi terms for effortless accuracy in MCQ questions."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "अध्याय 10: त्वरित पुनरावृत्ति तालिका",
+      "titleEn": "Chapter 10: Quick Revision Table",
+      "headersHi": [
+        "घटक/श्रेणी",
+        "पहचान/उदाहरण",
+        "प्रभाव/महत्व"
+      ],
+      "headersEn": [
+        "Component",
+        "Example/Range",
+        "Significance"
+      ],
+      "rowsHi": [
+        [
+          "स्टीमुलेंट्स",
+          "उत्तेजक पदार्थ",
+          "थकान छिपाना, हृदय जोखिम"
+        ],
+        [
+          "एनाबोलिक स्टेरॉयड",
+          "मांसपेशी निर्माण",
+          "यकृत व हार्मोन क्षति"
+        ],
+        [
+          "डाययूरेटिक्स",
+          "भार घटाने हेतु",
+          "निर्जलीकरण व किडनी क्षति"
+        ],
+        [
+          "ब्लड डोपिंग",
+          "अतिरिक्त RBC",
+          "रक्त का थक्का व स्ट्रोक"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Stimulants",
+          "Central nervous boost",
+          "Heart strain, arrhythmia"
+        ],
+        [
+          "Anabolic Steroids",
+          "Muscle bulk",
+          "Liver & hormone damage"
+        ],
+        [
+          "Diuretics",
+          "Rapid weight loss",
+          "Dehydration & kidney risk"
+        ],
+        [
+          "Blood Doping",
+          "Extra RBCs",
+          "Clotting & stroke danger"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'वार्म-अप (Warm-up)' का क्या अर्थ या ऐतिहासिक/विषयगत महत्व है?",
+      "questionEn": "Define 'Warm-up' in the context of 'Training & Doping in Sports'.",
+      "answerHi": "वार्म-अप (Warm-up): मुख्य अभ्यास से पहले शरीर का तापमान व रक्त प्रवाह बढ़ाने की क्रिया।",
+      "answerEn": "Warm-up: Preparatory exercise raising muscle temperature and readiness."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'खेलों में प्रशिक्षण और डोपिंग' अध्याय में 'कूलिंग डाउन' से क्या तात्पर्य है?",
+      "questionEn": "What does 'Cooling Down' refer to in 'Training & Doping in Sports'?",
+      "answerHi": "अभ्यास के बाद हृदय गति को धीरे-धीरे सामान्य लाने की प्रक्रिया।",
+      "answerEn": "Gentle post-workout activity aiding recovery and lactic removal."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'भार की निरंतरता' की मुख्य विशेषता एक वाक्य में लिखिए।",
+      "questionEn": "State the key point about 'Principle of Continuity' in one sentence.",
+      "answerHi": "प्रशिक्षण में नियमितता बनाए रखना ताकि प्रदर्शन न घटे।",
+      "answerEn": "Consistent regular sessions to retain fitness gains."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'खेलों में प्रशिक्षण और डोपिंग' में 'डोपिंग (Doping)' किससे संबंधित है?",
+      "questionEn": "What is 'Doping' associated with in 'Training & Doping in Sports'?",
+      "answerHi": "डोपिंग (Doping): प्रदर्शन बढ़ाने हेतु प्रतिबंधित औषधियों या विधियों का अवैध उपयोग।",
+      "answerEn": "Doping: Banned use of drugs or methods to artificially boost performance."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'खेलों में प्रशिक्षण और डोपिंग' में 'वार्म-अप (Warm-up)' और 'कूलिंग डाउन' के अंतर्संबंध की व्याख्या कीजिए।",
+      "questionEn": "Explain the relationship between 'Warm-up' and 'Cooling Down' in 'Training & Doping in Sports'.",
+      "answerHi": "(1) वार्म-अप (Warm-up): मुख्य अभ्यास से पहले शरीर का तापमान व रक्त प्रवाह बढ़ाने की क्रिया। (2) कूलिंग डाउन: अभ्यास के बाद हृदय गति को धीरे-धीरे सामान्य लाने की प्रक्रिया। (3) ये दोनों मिलकर 'खेलों में प्रशिक्षण और डोपिंग' की मूल विषय-वस्तु और व्यावहारिक महत्व को स्पष्ट करते हैं।",
+      "answerEn": "(1) Warm-up: Preparatory exercise raising muscle temperature and readiness. (2) Cooling Down: Gentle post-workout activity aiding recovery and lactic removal. (3) Together they establish the core framework and practical insight of 'Training & Doping in Sports'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'भार की निरंतरता' तथा 'डोपिंग (Doping)' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Principle of Continuity' and 'Doping'.",
+      "answerHi": "(1) भार की निरंतरता के अंतर्गत प्रशिक्षण में नियमितता बनाए रखना ताकि प्रदर्शन न घटे। (2) डोपिंग (Doping) से स्पष्ट होता है कि प्रदर्शन बढ़ाने हेतु प्रतिबंधित औषधियों या विधियों का अवैध उपयोग। (3) 'खेलों में प्रशिक्षण और डोपिंग' में यह दोनों तत्व प्रणाली/भाव को सुदृढ़ आधार प्रदान करते हैं।",
+      "answerEn": "(1) Principle of Continuity highlights that Consistent regular sessions to retain fitness gains. (2) Doping demonstrates Banned use of drugs or methods to artificially boost performance. (3) Both factors shape the central structure of 'Training & Doping in Sports'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'खेलों में प्रशिक्षण और डोपिंग' के अध्ययन में 'वाडा (WADA)' और 'नाडा (NADA)' की भूमिका स्पष्ट कीजिए।",
+      "questionEn": "Clarify the role of 'WADA' and 'NADA' in 'Training & Doping in Sports'.",
+      "answerHi": "(1) वाडा (WADA): 1999 में स्थापित विश्व डोपिंग रोधी एजेंसी। (2) नाडा (NADA): भारत में खेलों को डोपिंग मुक्त रखने वाली राष्ट्रीय संस्था (2005)। (3) इन दोनों तत्वों का अध्ययन 'खेलों में प्रशिक्षण और डोपिंग' के समग्र विश्लेषण के लिए अनिवार्य है।",
+      "answerEn": "(1) WADA: World Anti-Doping Agency enforcing clean sport globally. (2) NADA: National Anti-Doping Agency safeguarding clean sport in India. (3) Understanding both is crucial for evaluating 'Training & Doping in Sports' completely."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'खेलों में प्रशिक्षण और डोपिंग' में वर्णित तुलनात्मक तथ्यों/सारणी से तीन प्रमुख निष्कर्ष निकालिए।",
+      "questionEn": "Draw three key conclusions from the comparative facts in 'Training & Doping in Sports'.",
+      "answerHi": "प्रमुख तथ्य: स्टीमुलेंट्स — उत्तेजक पदार्थ — थकान छिपाना, हृदय जोखिम; एनाबोलिक स्टेरॉयड — मांसपेशी निर्माण — यकृत व हार्मोन क्षति; डाययूरेटिक्स — भार घटाने हेतु — निर्जलीकरण व किडनी क्षति; ब्लड डोपिंग — अतिरिक्त RBC — रक्त का थक्का व स्ट्रोक। इससे स्पष्ट होता है कि 'वार्म-अप (Warm-up)' से लेकर 'नाडा (NADA)' तक प्रत्येक चरण का अपना विशिष्ट योगदान व महत्व रहा है।",
+      "answerEn": "Key facts: Stimulants — Central nervous boost — Heart strain, arrhythmia; Anabolic Steroids — Muscle bulk — Liver & hormone damage; Diuretics — Rapid weight loss — Dehydration & kidney risk; Blood Doping — Extra RBCs — Clotting & stroke danger. These clearly show how developments from Warm-up to NADA contributed distinctly to the topic."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'खेलों में प्रशिक्षण और डोपिंग' अध्याय के मूल सिद्धांत, प्रमुख घटनाओं/तथ्यों और केंद्रीय निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive account of the core themes, milestones, and conclusions of 'Training & Doping in Sports'.",
+      "answerHi": "वैज्ञानिक प्रशिक्षण धीरे-धीरे भार बढ़ाकर प्रदर्शन सुधारता है। इसके विपरीत डोपिंग (प्रतिबंधित दवाएँ) खिलाड़ी के स्वास्थ्य, नैतिकता और करियर को गंभीर क्षति पहुँचाती है। सीबीएसई शारीरिक शिक्षा (कोड 048) के अंतर्गत 'खेलों में प्रशिक्षण और डोपिंग' अध्याय खिलाड़ी के वैज्ञानिक प्रशिक्षण, स्वास्थ्य सुरक्षा और श्रेष्ठ प्रदर्शन से जुड़ा है। इसमें वार्म-अप (Warm-up), कूलिंग डाउन, भार की निरंतरता तथा डोपिंग (Doping) की विस्तृत व्याख्या की गई है। मुख्य बिंदु: (1) वार्म-अप (Warm-up): मुख्य अभ्यास से पहले शरीर का तापमान व रक्त प्रवाह बढ़ाने की क्रिया (2) कूलिंग डाउन: अभ्यास के बाद हृदय गति को धीरे-धीरे सामान्य लाने की प्रक्रिया (3) भार की निरंतरता: प्रशिक्षण में नियमितता बनाए रखना ताकि प्रदर्शन न घटे (4) डोपिंग (Doping): प्रदर्शन बढ़ाने हेतु प्रतिबंधित औषधियों या विधियों का अवैध उपयोग (5) वाडा (WADA): 1999 में स्थापित विश्व डोपिंग रोधी एजेंसी। निष्कर्षतः 'खेलों में प्रशिक्षण और डोपिंग' परीक्षा तथा व्यावहारिक समझ दोनों दृष्टियों से अत्यंत महत्वपूर्ण अध्याय है।",
+      "answerEn": "Sound sports training uses progressive load, warm-up, and recovery to peak safely, whereas doping harms athlete health, fairness, and career integrity. Under CBSE Physical Education (Code 048), 'Training & Doping in Sports' connects scientific training, injury prevention, and peak athletic performance through Warm-up, Cooling Down, Principle of Continuity, and Doping. Core pillars: (1) Warm-up: Preparatory exercise raising muscle temperature and readiness (2) Cooling Down: Gentle post-workout activity aiding recovery and lactic removal (3) Principle of Continuity: Consistent regular sessions to retain fitness gains (4) Doping: Banned use of drugs or methods to artificially boost performance (5) WADA: World Anti-Doping Agency enforcing clean sport globally. Overall, 'Training & Doping in Sports' provides essential conceptual mastery for both board exams and real-world understanding."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'खेलों में प्रशिक्षण और डोपिंग' में 'वार्म-अप (Warm-up)', 'भार की निरंतरता' और 'वाडा (WADA)' की भूमिका का समालोचनात्मक मूल्यांकन कीजिए।",
+      "questionEn": "Critically evaluate the roles of 'Warm-up', 'Principle of Continuity', and 'WADA' in 'Training & Doping in Sports'.",
+      "answerHi": "प्रतिपाद्य: वैज्ञानिक प्रशिक्षण धीरे-धीरे भार बढ़ाकर प्रदर्शन सुधारता है। इसके विपरीत डोपिंग (प्रतिबंधित दवाएँ) खिलाड़ी के स्वास्थ्य, नैतिकता और करियर को गंभीर क्षति पहुँचाती है। सीबीएसई शारीरिक शिक्षा (कोड 048) के अंतर्गत 'खेलों में प्रशिक्षण और डोपिंग' अध्याय खिलाड़ी के वैज्ञानिक प्रशिक्षण, स्वास्थ्य सुरक्षा और श्रेष्ठ प्रदर्शन से जुड़ा है। इसमें वार्म-अप (Warm-up), कूलिंग डाउन, भार की निरंतरता तथा डोपिंग (Doping) की विस्तृत व्याख्या की गई है। प्रमुख पक्ष: (1) वार्म-अप (Warm-up) — मुख्य अभ्यास से पहले शरीर का तापमान व रक्त प्रवाह बढ़ाने की क्रिया। (2) कूलिंग डाउन — अभ्यास के बाद हृदय गति को धीरे-धीरे सामान्य लाने की प्रक्रिया। (3) डोपिंग (Doping) — प्रदर्शन बढ़ाने हेतु प्रतिबंधित औषधियों या विधियों का अवैध उपयोग। (4) नाडा (NADA) — भारत में खेलों को डोपिंग मुक्त रखने वाली राष्ट्रीय संस्था (2005)।",
+      "answerEn": "Core analysis: Sound sports training uses progressive load, warm-up, and recovery to peak safely, whereas doping harms athlete health, fairness, and career integrity. Under CBSE Physical Education (Code 048), 'Training & Doping in Sports' connects scientific training, injury prevention, and peak athletic performance through Warm-up, Cooling Down, Principle of Continuity, and Doping. Key aspects: (1) Warm-up — Preparatory exercise raising muscle temperature and readiness. (2) Cooling Down — Gentle post-workout activity aiding recovery and lactic removal. (3) Doping — Banned use of drugs or methods to artificially boost performance. (4) NADA — National Anti-Doping Agency safeguarding clean sport in India."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'खेलों में प्रशिक्षण और डोपिंग' की प्रमुख विधियों, शारीरिक लाभों और सावधानियों का विस्तार से वर्णन कीजिए।",
+      "questionEn": "Explain in detail the methods, physiological benefits, and safety precautions in 'Training & Doping in Sports'.",
+      "answerHi": "(1) आधारभूत अवधारणा: वार्म-अप (Warm-up) (मुख्य अभ्यास से पहले शरीर का तापमान व रक्त प्रवाह बढ़ाने की क्रिया) तथा कूलिंग डाउन (अभ्यास के बाद हृदय गति को धीरे-धीरे सामान्य लाने की प्रक्रिया)। (2) कार्यप्रणाली व विस्तार: भार की निरंतरता (प्रशिक्षण में नियमितता बनाए रखना ताकि प्रदर्शन न घटे) एवं डोपिंग (Doping) (प्रदर्शन बढ़ाने हेतु प्रतिबंधित औषधियों या विधियों का अवैध उपयोग)। (3) विशिष्ट तथ्य: स्टीमुलेंट्स — उत्तेजक पदार्थ — थकान छिपाना, हृदय जोखिम; एनाबोलिक स्टेरॉयड — मांसपेशी निर्माण — यकृत व हार्मोन क्षति; डाययूरेटिक्स — भार घटाने हेतु — निर्जलीकरण व किडनी क्षति; ब्लड डोपिंग — अतिरिक्त RBC — रक्त का थक्का व स्ट्रोक। (4) निष्कर्ष व प्रासंगिकता: नाडा (NADA) — भारत में खेलों को डोपिंग मुक्त रखने वाली राष्ट्रीय संस्था (2005) आज भी विद्यार्थियों और समाज के लिए मार्गदर्शक है।",
+      "answerEn": "(1) Core foundation: Warm-up (Preparatory exercise raising muscle temperature and readiness) and Cooling Down (Gentle post-workout activity aiding recovery and lactic removal). (2) Process and impact: Principle of Continuity (Consistent regular sessions to retain fitness gains) along with Doping (Banned use of drugs or methods to artificially boost performance). (3) Supporting evidence: Stimulants — Central nervous boost — Heart strain, arrhythmia; Anabolic Steroids — Muscle bulk — Liver & hormone damage; Diuretics — Rapid weight loss — Dehydration & kidney risk; Blood Doping — Extra RBCs — Clotting & stroke danger. (4) Conclusion & relevance: NADA (National Anti-Doping Agency safeguarding clean sport in India) remains vital in modern study and practice."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'खेलों में प्रशिक्षण और डोपिंग' अध्याय के सभी प्रमुख बिंदुओं को परीक्षा-उपयोगी सारांश के रूप में व्यवस्थित कीजिए।",
+      "questionEn": "Organise all key concepts of 'Training & Doping in Sports' into a structured board-exam summary.",
+      "answerHi": "अध्याय 'खेलों में प्रशिक्षण और डोपिंग' (शारीरिक शिक्षा (कोड 048)) का त्वरित परीक्षा सार: (1) वार्म-अप (Warm-up): मुख्य अभ्यास से पहले शरीर का तापमान व रक्त प्रवाह बढ़ाने की क्रिया (2) कूलिंग डाउन: अभ्यास के बाद हृदय गति को धीरे-धीरे सामान्य लाने की प्रक्रिया (3) भार की निरंतरता: प्रशिक्षण में नियमितता बनाए रखना ताकि प्रदर्शन न घटे (4) डोपिंग (Doping): प्रदर्शन बढ़ाने हेतु प्रतिबंधित औषधियों या विधियों का अवैध उपयोग (5) वाडा (WADA): 1999 में स्थापित विश्व डोपिंग रोधी एजेंसी (6) नाडा (NADA): भारत में खेलों को डोपिंग मुक्त रखने वाली राष्ट्रीय संस्था (2005)। मुख्य तुलनात्मक बिंदु: स्टीमुलेंट्स — उत्तेजक पदार्थ — थकान छिपाना, हृदय जोखिम; एनाबोलिक स्टेरॉयड — मांसपेशी निर्माण — यकृत व हार्मोन क्षति; डाययूरेटिक्स — भार घटाने हेतु — निर्जलीकरण व किडनी क्षति; ब्लड डोपिंग — अतिरिक्त RBC — रक्त का थक्का व स्ट्रोक।",
+      "answerEn": "Exam revision summary for 'Training & Doping in Sports' (Physical Education (Code 048)): (1) Warm-up: Preparatory exercise raising muscle temperature and readiness (2) Cooling Down: Gentle post-workout activity aiding recovery and lactic removal (3) Principle of Continuity: Consistent regular sessions to retain fitness gains (4) Doping: Banned use of drugs or methods to artificially boost performance (5) WADA: World Anti-Doping Agency enforcing clean sport globally (6) NADA: National Anti-Doping Agency safeguarding clean sport in India. Key comparative table highlights: Stimulants — Central nervous boost — Heart strain, arrhythmia; Anabolic Steroids — Muscle bulk — Liver & hormone damage; Diuretics — Rapid weight loss — Dehydration & kidney risk; Blood Doping — Extra RBCs — Clotting & stroke danger."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'खेलों में प्रशिक्षण और डोपिंग' के संदर्भ में निम्न में से किसका अर्थ \"मुख्य अभ्यास से पहले शरीर का तापमान व रक्त प्रवाह बढ़ाने की क्रिया\" है?",
+      "questionEn": "In the context of 'Training & Doping in Sports', which of the following matches \"Preparatory exercise raising muscle temperature and readiness\"?",
+      "optionsHi": [
+        "कूलिंग डाउन",
+        "वार्म-अप (Warm-up)",
+        "भार की निरंतरता",
+        "डोपिंग (Doping)"
+      ],
+      "optionsEn": [
+        "Cooling Down",
+        "Warm-up",
+        "Principle of Continuity",
+        "Doping"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "वार्म-अप (Warm-up): मुख्य अभ्यास से पहले शरीर का तापमान व रक्त प्रवाह बढ़ाने की क्रिया।",
+      "explanationEn": "Warm-up: Preparatory exercise raising muscle temperature and readiness."
+    },
+    {
+      "id": 2,
+      "questionHi": "'खेलों में प्रशिक्षण और डोपिंग' के संदर्भ में निम्न में से किसका अर्थ \"अभ्यास के बाद हृदय गति को धीरे-धीरे सामान्य लाने की प्रक्रिया\" है?",
+      "questionEn": "In the context of 'Training & Doping in Sports', which of the following matches \"Gentle post-workout activity aiding recovery and lactic removal\"?",
+      "optionsHi": [
+        "भार की निरंतरता",
+        "डोपिंग (Doping)",
+        "कूलिंग डाउन",
+        "वाडा (WADA)"
+      ],
+      "optionsEn": [
+        "Principle of Continuity",
+        "Doping",
+        "Cooling Down",
+        "WADA"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "कूलिंग डाउन: अभ्यास के बाद हृदय गति को धीरे-धीरे सामान्य लाने की प्रक्रिया।",
+      "explanationEn": "Cooling Down: Gentle post-workout activity aiding recovery and lactic removal."
+    },
+    {
+      "id": 3,
+      "questionHi": "'खेलों में प्रशिक्षण और डोपिंग' के संदर्भ में निम्न में से किसका अर्थ \"प्रशिक्षण में नियमितता बनाए रखना ताकि प्रदर्शन न घटे\" है?",
+      "questionEn": "In the context of 'Training & Doping in Sports', which of the following matches \"Consistent regular sessions to retain fitness gains\"?",
+      "optionsHi": [
+        "डोपिंग (Doping)",
+        "वाडा (WADA)",
+        "नाडा (NADA)",
+        "भार की निरंतरता"
+      ],
+      "optionsEn": [
+        "Doping",
+        "WADA",
+        "NADA",
+        "Principle of Continuity"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "भार की निरंतरता: प्रशिक्षण में नियमितता बनाए रखना ताकि प्रदर्शन न घटे।",
+      "explanationEn": "Principle of Continuity: Consistent regular sessions to retain fitness gains."
+    },
+    {
+      "id": 4,
+      "questionHi": "'खेलों में प्रशिक्षण और डोपिंग' के संदर्भ में निम्न में से किसका अर्थ \"प्रदर्शन बढ़ाने हेतु प्रतिबंधित औषधियों या विधियों का अवैध उपयोग\" है?",
+      "questionEn": "In the context of 'Training & Doping in Sports', which of the following matches \"Banned use of drugs or methods to artificially boost performance\"?",
+      "optionsHi": [
+        "डोपिंग (Doping)",
+        "वाडा (WADA)",
+        "नाडा (NADA)",
+        "वार्म-अप (Warm-up)"
+      ],
+      "optionsEn": [
+        "Doping",
+        "WADA",
+        "NADA",
+        "Warm-up"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "डोपिंग (Doping): प्रदर्शन बढ़ाने हेतु प्रतिबंधित औषधियों या विधियों का अवैध उपयोग।",
+      "explanationEn": "Doping: Banned use of drugs or methods to artificially boost performance."
+    },
+    {
+      "id": 5,
+      "questionHi": "'खेलों में प्रशिक्षण और डोपिंग' के संदर्भ में निम्न में से किसका अर्थ \"1999 में स्थापित विश्व डोपिंग रोधी एजेंसी\" है?",
+      "questionEn": "In the context of 'Training & Doping in Sports', which of the following matches \"World Anti-Doping Agency enforcing clean sport globally\"?",
+      "optionsHi": [
+        "नाडा (NADA)",
+        "वाडा (WADA)",
+        "वार्म-अप (Warm-up)",
+        "कूलिंग डाउन"
+      ],
+      "optionsEn": [
+        "NADA",
+        "WADA",
+        "Warm-up",
+        "Cooling Down"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "वाडा (WADA): 1999 में स्थापित विश्व डोपिंग रोधी एजेंसी।",
+      "explanationEn": "WADA: World Anti-Doping Agency enforcing clean sport globally."
+    },
+    {
+      "id": 6,
+      "questionHi": "'खेलों में प्रशिक्षण और डोपिंग' के संदर्भ में निम्न में से किसका अर्थ \"भारत में खेलों को डोपिंग मुक्त रखने वाली राष्ट्रीय संस्था (2005)\" है?",
+      "questionEn": "In the context of 'Training & Doping in Sports', which of the following matches \"National Anti-Doping Agency safeguarding clean sport in India\"?",
+      "optionsHi": [
+        "वार्म-अप (Warm-up)",
+        "कूलिंग डाउन",
+        "नाडा (NADA)",
+        "भार की निरंतरता"
+      ],
+      "optionsEn": [
+        "Warm-up",
+        "Cooling Down",
+        "NADA",
+        "Principle of Continuity"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "नाडा (NADA): भारत में खेलों को डोपिंग मुक्त रखने वाली राष्ट्रीय संस्था (2005)।",
+      "explanationEn": "NADA: National Anti-Doping Agency safeguarding clean sport in India."
+    },
+    {
+      "id": 7,
+      "questionHi": "'वार्म-अप (Warm-up)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Warm-up'?",
+      "optionsHi": [
+        "अभ्यास के बाद हृदय गति को धीरे-धीरे सामान्य लाने की प्रक्रिया",
+        "प्रशिक्षण में नियमितता बनाए रखना ताकि प्रदर्शन न घटे",
+        "प्रदर्शन बढ़ाने हेतु प्रतिबंधित औषधियों या विधियों का अवैध उपयोग",
+        "मुख्य अभ्यास से पहले शरीर का तापमान व रक्त प्रवाह बढ़ाने की क्रिया"
+      ],
+      "optionsEn": [
+        "Gentle post-workout activity aiding recovery and lactic removal",
+        "Consistent regular sessions to retain fitness gains",
+        "Banned use of drugs or methods to artificially boost performance",
+        "Preparatory exercise raising muscle temperature and readiness"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: मुख्य अभ्यास से पहले शरीर का तापमान व रक्त प्रवाह बढ़ाने की क्रिया।",
+      "explanationEn": "Correct answer: Preparatory exercise raising muscle temperature and readiness."
+    },
+    {
+      "id": 8,
+      "questionHi": "'कूलिंग डाउन' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Cooling Down'?",
+      "optionsHi": [
+        "अभ्यास के बाद हृदय गति को धीरे-धीरे सामान्य लाने की प्रक्रिया",
+        "प्रशिक्षण में नियमितता बनाए रखना ताकि प्रदर्शन न घटे",
+        "प्रदर्शन बढ़ाने हेतु प्रतिबंधित औषधियों या विधियों का अवैध उपयोग",
+        "1999 में स्थापित विश्व डोपिंग रोधी एजेंसी"
+      ],
+      "optionsEn": [
+        "Gentle post-workout activity aiding recovery and lactic removal",
+        "Consistent regular sessions to retain fitness gains",
+        "Banned use of drugs or methods to artificially boost performance",
+        "World Anti-Doping Agency enforcing clean sport globally"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: अभ्यास के बाद हृदय गति को धीरे-धीरे सामान्य लाने की प्रक्रिया।",
+      "explanationEn": "Correct answer: Gentle post-workout activity aiding recovery and lactic removal."
+    },
+    {
+      "id": 9,
+      "questionHi": "'भार की निरंतरता' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Principle of Continuity'?",
+      "optionsHi": [
+        "प्रदर्शन बढ़ाने हेतु प्रतिबंधित औषधियों या विधियों का अवैध उपयोग",
+        "प्रशिक्षण में नियमितता बनाए रखना ताकि प्रदर्शन न घटे",
+        "1999 में स्थापित विश्व डोपिंग रोधी एजेंसी",
+        "भारत में खेलों को डोपिंग मुक्त रखने वाली राष्ट्रीय संस्था (2005)"
+      ],
+      "optionsEn": [
+        "Banned use of drugs or methods to artificially boost performance",
+        "Consistent regular sessions to retain fitness gains",
+        "World Anti-Doping Agency enforcing clean sport globally",
+        "National Anti-Doping Agency safeguarding clean sport in India"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर है: प्रशिक्षण में नियमितता बनाए रखना ताकि प्रदर्शन न घटे।",
+      "explanationEn": "Correct answer: Consistent regular sessions to retain fitness gains."
+    },
+    {
+      "id": 10,
+      "questionHi": "'डोपिंग (Doping)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Doping'?",
+      "optionsHi": [
+        "1999 में स्थापित विश्व डोपिंग रोधी एजेंसी",
+        "भारत में खेलों को डोपिंग मुक्त रखने वाली राष्ट्रीय संस्था (2005)",
+        "प्रदर्शन बढ़ाने हेतु प्रतिबंधित औषधियों या विधियों का अवैध उपयोग",
+        "मुख्य अभ्यास से पहले शरीर का तापमान व रक्त प्रवाह बढ़ाने की क्रिया"
+      ],
+      "optionsEn": [
+        "World Anti-Doping Agency enforcing clean sport globally",
+        "National Anti-Doping Agency safeguarding clean sport in India",
+        "Banned use of drugs or methods to artificially boost performance",
+        "Preparatory exercise raising muscle temperature and readiness"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर है: प्रदर्शन बढ़ाने हेतु प्रतिबंधित औषधियों या विधियों का अवैध उपयोग।",
+      "explanationEn": "Correct answer: Banned use of drugs or methods to artificially boost performance."
+    },
+    {
+      "id": 11,
+      "questionHi": "'वाडा (WADA)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'WADA'?",
+      "optionsHi": [
+        "भारत में खेलों को डोपिंग मुक्त रखने वाली राष्ट्रीय संस्था (2005)",
+        "मुख्य अभ्यास से पहले शरीर का तापमान व रक्त प्रवाह बढ़ाने की क्रिया",
+        "अभ्यास के बाद हृदय गति को धीरे-धीरे सामान्य लाने की प्रक्रिया",
+        "1999 में स्थापित विश्व डोपिंग रोधी एजेंसी"
+      ],
+      "optionsEn": [
+        "National Anti-Doping Agency safeguarding clean sport in India",
+        "Preparatory exercise raising muscle temperature and readiness",
+        "Gentle post-workout activity aiding recovery and lactic removal",
+        "World Anti-Doping Agency enforcing clean sport globally"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: 1999 में स्थापित विश्व डोपिंग रोधी एजेंसी।",
+      "explanationEn": "Correct answer: World Anti-Doping Agency enforcing clean sport globally."
+    },
+    {
+      "id": 12,
+      "questionHi": "'नाडा (NADA)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'NADA'?",
+      "optionsHi": [
+        "भारत में खेलों को डोपिंग मुक्त रखने वाली राष्ट्रीय संस्था (2005)",
+        "मुख्य अभ्यास से पहले शरीर का तापमान व रक्त प्रवाह बढ़ाने की क्रिया",
+        "अभ्यास के बाद हृदय गति को धीरे-धीरे सामान्य लाने की प्रक्रिया",
+        "प्रशिक्षण में नियमितता बनाए रखना ताकि प्रदर्शन न घटे"
+      ],
+      "optionsEn": [
+        "National Anti-Doping Agency safeguarding clean sport in India",
+        "Preparatory exercise raising muscle temperature and readiness",
+        "Gentle post-workout activity aiding recovery and lactic removal",
+        "Consistent regular sessions to retain fitness gains"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: भारत में खेलों को डोपिंग मुक्त रखने वाली राष्ट्रीय संस्था (2005)।",
+      "explanationEn": "Correct answer: National Anti-Doping Agency safeguarding clean sport in India."
+    },
+    {
+      "id": 13,
+      "questionHi": "परीक्षा में \"Preparatory exercise raising muscle temperature and readiness\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Training & Doping in Sports' relates most closely to: Preparatory exercise raising muscle temperature and readiness?",
+      "optionsHi": [
+        "कूलिंग डाउन",
+        "वार्म-अप (Warm-up)",
+        "भार की निरंतरता",
+        "डोपिंग (Doping)"
+      ],
+      "optionsEn": [
+        "Cooling Down",
+        "Warm-up",
+        "Principle of Continuity",
+        "Doping"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "यह अवधारणा 'वार्म-अप (Warm-up)' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Warm-up'."
+    },
+    {
+      "id": 14,
+      "questionHi": "परीक्षा में \"Gentle post-workout activity aiding recovery and lactic removal\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Training & Doping in Sports' relates most closely to: Gentle post-workout activity aiding recovery and lactic removal?",
+      "optionsHi": [
+        "भार की निरंतरता",
+        "डोपिंग (Doping)",
+        "कूलिंग डाउन",
+        "वाडा (WADA)"
+      ],
+      "optionsEn": [
+        "Principle of Continuity",
+        "Doping",
+        "Cooling Down",
+        "WADA"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "यह अवधारणा 'कूलिंग डाउन' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Cooling Down'."
+    },
+    {
+      "id": 15,
+      "questionHi": "परीक्षा में \"Consistent regular sessions to retain fitness gains\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Training & Doping in Sports' relates most closely to: Consistent regular sessions to retain fitness gains?",
+      "optionsHi": [
+        "डोपिंग (Doping)",
+        "वाडा (WADA)",
+        "नाडा (NADA)",
+        "भार की निरंतरता"
+      ],
+      "optionsEn": [
+        "Doping",
+        "WADA",
+        "NADA",
+        "Principle of Continuity"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "यह अवधारणा 'भार की निरंतरता' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Principle of Continuity'."
+    }
+  ]
+}

@@ -1,0 +1,623 @@
+{
+  "classNumber": 11,
+  "subjectKey": "hindi",
+  "adhyayNumber": 9,
+  "labelHi": "अध्याय 9",
+  "labelEn": "Chapter 9",
+  "bookHi": "अंतरा भाग 1",
+  "bookEn": "Antra Part 1",
+  "sectionHi": "काव्य खंड",
+  "sectionEn": "Poetry Section",
+  "authorHi": "कबीर",
+  "authorEn": "Kabir",
+  "titleHi": "अरे इन दोहुन राह न पाई / बालम आओ हमारे गेह रे",
+  "titleEn": "Kabir ke Pad",
+  "subtitleHi": "निर्गुण भक्ति, धार्मिक पाखंड विरोध और आत्मा-परमात्मा का मिलन",
+  "subtitleEn": "Nirguna bhakti, critique of ritualism and divine longing",
+  "summaryHi": "भक्तिकाल के क्रांतिकारी कवि कबीर ने अपने पदों में बाहरी आडंबरों पर करारा प्रहार किया है और सच्चे प्रेम व आंतरिक भक्ति को सर्वोच्च बताया है। अंतरा भाग 1 (काव्य खंड) के अंतर्गत कबीर की यह रचना 'अरे इन दोहुन राह न पाई / बालम आओ हमारे गेह रे' मानवीय संवेदना, सामाजिक यथार्थ और भाषा-शैली की उत्कृष्ट मिसाल है। इस पाठ में निर्गुण भक्ति, बाह्याडंबर विरोध तथा आत्मा-परमात्मा मिलन जैसे तत्व केंद्रीय भूमिका निभाते हैं।",
+  "summaryEn": "Saint-poet Kabir boldly rejects external religious hypocrisy and expresses intense spiritual longing for union with the Divine. Included in Antra Part 1 (Poetry Section), 'Kabir ke Pad' by Kabir blends deep human sensitivity, social insight, and expressive craft around key ideas such as Nirguna Bhakti, Critique of Rituals, and Soul-Divine Union.",
+  "bhavarthHi": "पहले पद में कबीर कहते हैं कि हिंदू और मुसलमान दोनों ने धार्मिक कट्टरता व बाहरी कर्मकांड के कारण सच्ची राह नहीं पाई। दूसरे पद में वे स्वयं को विरहिणी स्त्री मानकर प्रियतम (ईश्वर) को अपने हृदय रूपी घर में आने का भावपूर्ण निमंत्रण देते हैं।",
+  "bhavarthEn": "In the first verse Kabir critiques empty rituals among both communities. In the second, speaking as a longing bride, the soul beckons the Beloved (God) to return home to the heart.",
+  "shabdarth": [
+    {
+      "word": "दोहुन",
+      "meaningHi": "दोनों",
+      "meaningEn": "Both"
+    },
+    {
+      "word": "पाखंड",
+      "meaningHi": "झूठा दिखावा",
+      "meaningEn": "Hypocrisy"
+    },
+    {
+      "word": "गेह",
+      "meaningHi": "घर",
+      "meaningEn": "Home"
+    },
+    {
+      "word": "विरहिनि",
+      "meaningHi": "वियोग में व्याकुल स्त्री",
+      "meaningEn": "Longing separated soul"
+    },
+    {
+      "word": "सधुक्कड़ी",
+      "meaningHi": "मिली-जुली लोकभाषा",
+      "meaningEn": "Blended colloquial dialect"
+    },
+    {
+      "word": "पिय",
+      "meaningHi": "प्रियतम / ईश्वर",
+      "meaningEn": "Beloved / God"
+    }
+  ],
+  "keyDefinitions": [
+    {
+      "termHi": "निर्गुण भक्ति",
+      "termEn": "Nirguna Bhakti",
+      "meaningHi": "आकाररहित ईश्वर की आंतरिक उपासना",
+      "meaningEn": "Devotion to the formless Divine"
+    },
+    {
+      "termHi": "बाह्याडंबर विरोध",
+      "termEn": "Critique of Rituals",
+      "meaningHi": "छुआछूत, दिखावा और कट्टरता का खंडन",
+      "meaningEn": "Rejection of empty rites and pride"
+    },
+    {
+      "termHi": "आत्मा-परमात्मा मिलन",
+      "termEn": "Soul-Divine Union",
+      "meaningHi": "प्रियतम और विरहिणी के रूपक से ईश्वरीय प्रेम",
+      "meaningEn": "Metaphor of bride longing for the Beloved"
+    },
+    {
+      "termHi": "सधुक्कड़ी भाषा",
+      "termEn": "Sadhukkadi Language",
+      "meaningHi": "अवधी, ब्रज, भोजपुरी व पंजाबी का जीवंत मेल",
+      "meaningEn": "Lively blend of folk dialects"
+    },
+    {
+      "termHi": "सत्संग व प्रेम",
+      "termEn": "Truth & Love",
+      "meaningHi": "सच्ची भक्ति का एकमात्र मार्ग",
+      "meaningEn": "Authentic devotion grounded in love"
+    },
+    {
+      "termHi": "गुरु की महिमा",
+      "termEn": "Grace of Guru",
+      "meaningHi": "अज्ञान मिटाकर सच्ची राह दिखाने वाला",
+      "meaningEn": "Inner guide illuminating truth"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. रचनाकार परिचय, विधा एवं मूल संवेदना",
+      "headingEn": "1. Author Context, Genre & Central Theme",
+      "pointsHi": [
+        "रचना 'अरे इन दोहुन राह न पाई / बालम आओ हमारे गेह रे' (अंतरा भाग 1 — काव्य खंड) के रचनाकार कबीर हैं, जिनकी लेखनी में यथार्थ और संवेदना का गहरा संगम मिलता है।",
+        "केंद्रीय विषय: भक्तिकाल के क्रांतिकारी कवि कबीर ने अपने पदों में बाहरी आडंबरों पर करारा प्रहार किया है और सच्चे प्रेम व आंतरिक भक्ति को सर्वोच्च बताया है। अंतरा भाग 1 (काव्य खंड) के अंतर्गत कबीर की यह रचना 'अरे इन दोहुन राह न पाई / बालम आओ हमारे गेह रे' मानवीय संवेदना, सामाजिक यथार्थ और भाषा-शैली की उत्कृष्ट मिसाल है। इस पाठ में निर्गुण भक्ति, बाह्याडंबर विरोध तथा आत्मा-परमात्मा मिलन जैसे तत्व केंद्रीय भूमिका निभाते हैं।",
+        "पाठ का प्रारंभ निर्गुण भक्ति की स्थिति से होता है, जो आगे चलकर बाह्याडंबर विरोध से जुड़ती है।",
+        "प्रमुख संदेश: सामाजिक रूढ़ियों व स्वार्थ से ऊपर उठकर गुरु की महिमा को अपनाना ही इस पाठ का मूल उद्देश्य है।"
+      ],
+      "pointsEn": [
+        "Written by Kabir, 'Kabir ke Pad' belongs to Antra Part 1 (Poetry Section) and reflects keen social and psychological insight.",
+        "Core theme: Saint-poet Kabir boldly rejects external religious hypocrisy and expresses intense spiritual longing for union with the Divine. Included in Antra Part 1 (Poetry Section), 'Kabir ke Pad' by Kabir blends deep human sensitivity, social insight, and expressive craft around key ideas such as Nirguna Bhakti, Critique of Rituals, and Soul-Divine Union.",
+        "The narrative/poem opens with Nirguna Bhakti, gradually deepening through Critique of Rituals.",
+        "Central takeaway: Upholding Grace of Guru over narrow self-interest forms the moral backbone of the work."
+      ]
+    },
+    {
+      "headingHi": "2. विषय-वस्तु एवं प्रमुख प्रसंगों का विस्तृत विश्लेषण",
+      "headingEn": "2. Detailed Breakdown of Core Episodes & Ideas",
+      "pointsHi": [
+        "निर्गुण भक्ति: आकाररहित ईश्वर की आंतरिक उपासना — यह प्रसंग रचना की दिशा तय करता है।",
+        "बाह्याडंबर विरोध: छुआछूत, दिखावा और कट्टरता का खंडन — इसके द्वारा लेखक ने पात्रों/भावों की गहराई को उभारा है।",
+        "आत्मा-परमात्मा मिलन: प्रियतम और विरहिणी के रूपक से ईश्वरीय प्रेम — यह भाग मुख्य द्वंद्व और विचार को स्पष्ट करता है।",
+        "सधुक्कड़ी भाषा: अवधी, ब्रज, भोजपुरी व पंजाबी का जीवंत मेल — पाठ के मध्य में यह तथ्य कथानक/भाव को गति प्रदान करता है।"
+      ],
+      "pointsEn": [
+        "Nirguna Bhakti: Devotion to the formless Divine — sets the foundational tone of the lesson.",
+        "Critique of Rituals: Rejection of empty rites and pride — deepens emotional and thematic resonance.",
+        "Soul-Divine Union: Metaphor of bride longing for the Beloved — illuminates the central conflict and perspective.",
+        "Sadhukkadi Language: Lively blend of folk dialects — propels the turning point in meaning."
+      ]
+    },
+    {
+      "headingHi": "3. भाषा-शैली, काव्य-सौंदर्य एवं शिल्प वैशिष्ट्य",
+      "headingEn": "3. Language, Literary Style & Narrative Craft",
+      "pointsHi": [
+        "सत्संग व प्रेम: सच्ची भक्ति का एकमात्र मार्ग — यह रचना के कलात्मक पक्ष को विशेष आकर्षण देता है।",
+        "भाषा-प्रयोग: कबीर ने प्रसंगानुकूल तत्सम, तद्भव एवं सजीव बोलचाल की शब्दावली का सहज प्रयोग किया है।",
+        "प्रभावोत्पादकता: संवादों, बिंबों और प्रतीकों के कारण पाठ अत्यंत पठनीय और हृदयस्पर्शी बन पड़ा है।",
+        "संक्षिप्त सारणी बिंदु: निर्गुण भक्ति — आकाररहित ईश्वर की आंतरिक उपासना; बाह्याडंबर विरोध — छुआछूत, दिखावा और कट्टरता का खंडन; आत्मा-परमात्मा मिलन — प्रियतम और विरहिणी के रूपक से ईश्वरीय प्रेम; सधुक्कड़ी भाषा — अवधी, ब्रज, भोजपुरी व पंजाबी का जीवंत मेल"
+      ],
+      "pointsEn": [
+        "Truth & Love: Authentic devotion grounded in love — shapes the artistic distinction of the piece.",
+        "Diction: Kabir selects natural idioms, vivid imagery, and culturally rooted phrasing suited to the theme.",
+        "Impact: Expressive dialogue and symbolic layering make the lesson engaging and memorable.",
+        "Quick table summary: Nirguna Bhakti — Devotion to the formless Divine; Critique of Rituals — Rejection of empty rites and pride; Soul-Divine Union — Metaphor of bride longing for the Beloved; Sadhukkadi Language — Lively blend of folk dialects"
+      ]
+    },
+    {
+      "headingHi": "4. प्रमुख तत्व, पात्र व प्रतीकों का तुलनात्मक अध्ययन",
+      "headingEn": "4. Comparative Notes on Key Terms & Symbols",
+      "pointsHi": [
+        "निर्गुण भक्ति — आकाररहित ईश्वर की आंतरिक उपासना।",
+        "बाह्याडंबर विरोध — छुआछूत, दिखावा और कट्टरता का खंडन।",
+        "आत्मा-परमात्मा मिलन — प्रियतम और विरहिणी के रूपक से ईश्वरीय प्रेम।",
+        "सधुक्कड़ी भाषा — अवधी, ब्रज, भोजपुरी व पंजाबी का जीवंत मेल।",
+        "सत्संग व प्रेम — सच्ची भक्ति का एकमात्र मार्ग।",
+        "गुरु की महिमा — अज्ञान मिटाकर सच्ची राह दिखाने वाला।"
+      ],
+      "pointsEn": [
+        "Nirguna Bhakti — Devotion to the formless Divine.",
+        "Critique of Rituals — Rejection of empty rites and pride.",
+        "Soul-Divine Union — Metaphor of bride longing for the Beloved.",
+        "Sadhukkadi Language — Lively blend of folk dialects.",
+        "Truth & Love — Authentic devotion grounded in love.",
+        "Grace of Guru — Inner guide illuminating truth."
+      ]
+    },
+    {
+      "headingHi": "4. बोर्ड परीक्षा व्याख्या एवं उत्तर-लेखन रणनीति",
+      "headingEn": "4. Board Exam Explanation & Answer Writing Tips",
+      "pointsHi": [
+        "सप्रसंग व्याख्या में हमेशा पाठ का नाम ('अरे इन दोहुन राह न पाई / बालम आओ हमारे गेह रे'), पुस्तक (अंतरा भाग 1) और रचनाकार (कबीर) का स्पष्ट उल्लेख करें।",
+        "साहित्यिक विशेषताओं के अंतर्गत सत्संग व प्रेम और गुरु की महिमा को बिंदुवार लिखने से पूरे अंक मिलते हैं।",
+        "मूल्यपरक (5 अंक) प्रश्नों में पाठ की घटनाओं को वर्तमान सामाजिक संदर्भ से जोड़कर निष्कर्ष लिखें।",
+        "कठिन शब्दों (शब्दार्थ) तथा प्रमुख पात्रों/प्रतीकों की भूमिका को दोहराना MCQ व 1-अंक प्रश्नों में अत्यंत उपयोगी है।"
+      ],
+      "pointsEn": [
+        "In reference-to-context answers, always state the chapter title ('Kabir ke Pad'), book (Antra Part 1), and author (Kabir).",
+        "Highlight literary features like Truth & Love and Grace of Guru in bullet points for full marks.",
+        "For 5-mark evaluative questions, connect the lesson's moral insights to contemporary society.",
+        "Revise glossary meanings and symbolic roles thoroughly to score 100% in MCQs and 1-mark questions."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "'अरे इन दोहुन राह न पाई / बालम आओ हमारे गेह रे' — मुख्य पात्र/तत्व सारणी",
+      "titleEn": "'Kabir ke Pad' — Key Elements Table",
+      "headersHi": [
+        "तत्व/पात्र",
+        "महत्वपूर्ण पहचान"
+      ],
+      "headersEn": [
+        "Element/Character",
+        "Key Significance"
+      ],
+      "rowsHi": [
+        [
+          "निर्गुण भक्ति",
+          "आकाररहित ईश्वर की आंतरिक उपासना"
+        ],
+        [
+          "बाह्याडंबर विरोध",
+          "छुआछूत, दिखावा और कट्टरता का खंडन"
+        ],
+        [
+          "आत्मा-परमात्मा मिलन",
+          "प्रियतम और विरहिणी के रूपक से ईश्वरीय प्रेम"
+        ],
+        [
+          "सधुक्कड़ी भाषा",
+          "अवधी, ब्रज, भोजपुरी व पंजाबी का जीवंत मेल"
+        ],
+        [
+          "सत्संग व प्रेम",
+          "सच्ची भक्ति का एकमात्र मार्ग"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Nirguna Bhakti",
+          "Devotion to the formless Divine"
+        ],
+        [
+          "Critique of Rituals",
+          "Rejection of empty rites and pride"
+        ],
+        [
+          "Soul-Divine Union",
+          "Metaphor of bride longing for the Beloved"
+        ],
+        [
+          "Sadhukkadi Language",
+          "Lively blend of folk dialects"
+        ],
+        [
+          "Truth & Love",
+          "Authentic devotion grounded in love"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'निर्गुण भक्ति' का क्या अर्थ या ऐतिहासिक/विषयगत महत्व है?",
+      "questionEn": "Define 'Nirguna Bhakti' in the context of 'Kabir ke Pad'.",
+      "answerHi": "निर्गुण भक्ति: आकाररहित ईश्वर की आंतरिक उपासना।",
+      "answerEn": "Nirguna Bhakti: Devotion to the formless Divine."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'अरे इन दोहुन राह न पाई / बालम आओ हमारे गेह रे' अध्याय में 'बाह्याडंबर विरोध' से क्या तात्पर्य है?",
+      "questionEn": "What does 'Critique of Rituals' refer to in 'Kabir ke Pad'?",
+      "answerHi": "छुआछूत, दिखावा और कट्टरता का खंडन।",
+      "answerEn": "Rejection of empty rites and pride."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'आत्मा-परमात्मा मिलन' की मुख्य विशेषता एक वाक्य में लिखिए।",
+      "questionEn": "State the key point about 'Soul-Divine Union' in one sentence.",
+      "answerHi": "प्रियतम और विरहिणी के रूपक से ईश्वरीय प्रेम।",
+      "answerEn": "Metaphor of bride longing for the Beloved."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'अरे इन दोहुन राह न पाई / बालम आओ हमारे गेह रे' पाठ किस पुस्तक से संकलित है और इसके रचनाकार कौन हैं?",
+      "questionEn": "Which book contains 'Kabir ke Pad' and who is its author/poet?",
+      "answerHi": "यह पाठ 'अंतरा भाग 1' में संकलित है तथा इसके रचनाकार कबीर हैं।",
+      "answerEn": "It is included in 'Antra Part 1' and authored by Kabir."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'अरे इन दोहुन राह न पाई / बालम आओ हमारे गेह रे' में 'निर्गुण भक्ति' और 'बाह्याडंबर विरोध' के अंतर्संबंध की व्याख्या कीजिए।",
+      "questionEn": "Explain the relationship between 'Nirguna Bhakti' and 'Critique of Rituals' in 'Kabir ke Pad'.",
+      "answerHi": "(1) निर्गुण भक्ति: आकाररहित ईश्वर की आंतरिक उपासना। (2) बाह्याडंबर विरोध: छुआछूत, दिखावा और कट्टरता का खंडन। (3) ये दोनों मिलकर 'अरे इन दोहुन राह न पाई / बालम आओ हमारे गेह रे' की मूल विषय-वस्तु और व्यावहारिक महत्व को स्पष्ट करते हैं।",
+      "answerEn": "(1) Nirguna Bhakti: Devotion to the formless Divine. (2) Critique of Rituals: Rejection of empty rites and pride. (3) Together they establish the core framework and practical insight of 'Kabir ke Pad'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'आत्मा-परमात्मा मिलन' तथा 'सधुक्कड़ी भाषा' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Soul-Divine Union' and 'Sadhukkadi Language'.",
+      "answerHi": "(1) आत्मा-परमात्मा मिलन के अंतर्गत प्रियतम और विरहिणी के रूपक से ईश्वरीय प्रेम। (2) सधुक्कड़ी भाषा से स्पष्ट होता है कि अवधी, ब्रज, भोजपुरी व पंजाबी का जीवंत मेल। (3) 'अरे इन दोहुन राह न पाई / बालम आओ हमारे गेह रे' में यह दोनों तत्व प्रणाली/भाव को सुदृढ़ आधार प्रदान करते हैं।",
+      "answerEn": "(1) Soul-Divine Union highlights that Metaphor of bride longing for the Beloved. (2) Sadhukkadi Language demonstrates Lively blend of folk dialects. (3) Both factors shape the central structure of 'Kabir ke Pad'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'अरे इन दोहुन राह न पाई / बालम आओ हमारे गेह रे' पाठ की भाषा-शैली एवं साहित्यिक विशेषताओं पर तीन बिंदु लिखिए।",
+      "questionEn": "State three literary and stylistic features of 'Kabir ke Pad'.",
+      "answerHi": "(1) प्रसंग के अनुरूप सजीव, प्रवाहमयी एवं भावपूर्ण भाषा का प्रयोग हुआ है। (2) सत्संग व प्रेम (सच्ची भक्ति का एकमात्र मार्ग) रचना को कलात्मक गहराई देता है। (3) गुरु की महिमा (अज्ञान मिटाकर सच्ची राह दिखाने वाला) द्वारा पाठ का उद्देश्य प्रभावी ढंग से सामने आता है।",
+      "answerEn": "(1) The language is vivid, expressive, and suited to the emotional tone. (2) Truth & Love (Authentic devotion grounded in love) deepens its artistic appeal. (3) Grace of Guru (Inner guide illuminating truth) sharpens the central message."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'अरे इन दोहुन राह न पाई / बालम आओ हमारे गेह रे' में वर्णित तुलनात्मक तथ्यों/सारणी से तीन प्रमुख निष्कर्ष निकालिए।",
+      "questionEn": "Draw three key conclusions from the comparative facts in 'Kabir ke Pad'.",
+      "answerHi": "प्रमुख तथ्य: निर्गुण भक्ति — आकाररहित ईश्वर की आंतरिक उपासना; बाह्याडंबर विरोध — छुआछूत, दिखावा और कट्टरता का खंडन; आत्मा-परमात्मा मिलन — प्रियतम और विरहिणी के रूपक से ईश्वरीय प्रेम; सधुक्कड़ी भाषा — अवधी, ब्रज, भोजपुरी व पंजाबी का जीवंत मेल। इससे स्पष्ट होता है कि 'निर्गुण भक्ति' से लेकर 'गुरु की महिमा' तक प्रत्येक चरण का अपना विशिष्ट योगदान व महत्व रहा है।",
+      "answerEn": "Key facts: Nirguna Bhakti — Devotion to the formless Divine; Critique of Rituals — Rejection of empty rites and pride; Soul-Divine Union — Metaphor of bride longing for the Beloved; Sadhukkadi Language — Lively blend of folk dialects. These clearly show how developments from Nirguna Bhakti to Grace of Guru contributed distinctly to the topic."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'अरे इन दोहुन राह न पाई / बालम आओ हमारे गेह रे' अध्याय के मूल सिद्धांत, प्रमुख घटनाओं/तथ्यों और केंद्रीय निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive account of the core themes, milestones, and conclusions of 'Kabir ke Pad'.",
+      "answerHi": "भक्तिकाल के क्रांतिकारी कवि कबीर ने अपने पदों में बाहरी आडंबरों पर करारा प्रहार किया है और सच्चे प्रेम व आंतरिक भक्ति को सर्वोच्च बताया है। अंतरा भाग 1 (काव्य खंड) के अंतर्गत कबीर की यह रचना 'अरे इन दोहुन राह न पाई / बालम आओ हमारे गेह रे' मानवीय संवेदना, सामाजिक यथार्थ और भाषा-शैली की उत्कृष्ट मिसाल है। इस पाठ में निर्गुण भक्ति, बाह्याडंबर विरोध तथा आत्मा-परमात्मा मिलन जैसे तत्व केंद्रीय भूमिका निभाते हैं। मुख्य बिंदु: (1) निर्गुण भक्ति: आकाररहित ईश्वर की आंतरिक उपासना (2) बाह्याडंबर विरोध: छुआछूत, दिखावा और कट्टरता का खंडन (3) आत्मा-परमात्मा मिलन: प्रियतम और विरहिणी के रूपक से ईश्वरीय प्रेम (4) सधुक्कड़ी भाषा: अवधी, ब्रज, भोजपुरी व पंजाबी का जीवंत मेल (5) सत्संग व प्रेम: सच्ची भक्ति का एकमात्र मार्ग। निष्कर्षतः 'अरे इन दोहुन राह न पाई / बालम आओ हमारे गेह रे' परीक्षा तथा व्यावहारिक समझ दोनों दृष्टियों से अत्यंत महत्वपूर्ण अध्याय है।",
+      "answerEn": "Saint-poet Kabir boldly rejects external religious hypocrisy and expresses intense spiritual longing for union with the Divine. Included in Antra Part 1 (Poetry Section), 'Kabir ke Pad' by Kabir blends deep human sensitivity, social insight, and expressive craft around key ideas such as Nirguna Bhakti, Critique of Rituals, and Soul-Divine Union. Core pillars: (1) Nirguna Bhakti: Devotion to the formless Divine (2) Critique of Rituals: Rejection of empty rites and pride (3) Soul-Divine Union: Metaphor of bride longing for the Beloved (4) Sadhukkadi Language: Lively blend of folk dialects (5) Truth & Love: Authentic devotion grounded in love. Overall, 'Kabir ke Pad' provides essential conceptual mastery for both board exams and real-world understanding."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'अरे इन दोहुन राह न पाई / बालम आओ हमारे गेह रे' पाठ का प्रतिपाद्य (मूल संदेश) और प्रमुख पात्रों/भावों का विश्लेषण कीजिए।",
+      "questionEn": "Analyse the central theme, characters/emotions, and message of 'Kabir ke Pad'.",
+      "answerHi": "प्रतिपाद्य: पहले पद में कबीर कहते हैं कि हिंदू और मुसलमान दोनों ने धार्मिक कट्टरता व बाहरी कर्मकांड के कारण सच्ची राह नहीं पाई। दूसरे पद में वे स्वयं को विरहिणी स्त्री मानकर प्रियतम (ईश्वर) को अपने हृदय रूपी घर में आने का भावपूर्ण निमंत्रण देते हैं। प्रमुख पक्ष: (1) निर्गुण भक्ति — आकाररहित ईश्वर की आंतरिक उपासना। (2) बाह्याडंबर विरोध — छुआछूत, दिखावा और कट्टरता का खंडन। (3) सधुक्कड़ी भाषा — अवधी, ब्रज, भोजपुरी व पंजाबी का जीवंत मेल। (4) गुरु की महिमा — अज्ञान मिटाकर सच्ची राह दिखाने वाला।",
+      "answerEn": "Core analysis: In the first verse Kabir critiques empty rituals among both communities. In the second, speaking as a longing bride, the soul beckons the Beloved (God) to return home to the heart. Key aspects: (1) Nirguna Bhakti — Devotion to the formless Divine. (2) Critique of Rituals — Rejection of empty rites and pride. (3) Sadhukkadi Language — Lively blend of folk dialects. (4) Grace of Guru — Inner guide illuminating truth."
+    },
+    {
+      "marks": 5,
+      "questionHi": "कबीर द्वारा रचित 'अरे इन दोहुन राह न पाई / बालम आओ हमारे गेह रे' के कला-पक्ष एवं समकालीन प्रासंगिकता की विवेचना कीजिए।",
+      "questionEn": "Evaluate the literary craft and contemporary relevance of 'Kabir ke Pad' by Kabir.",
+      "answerHi": "(1) आधारभूत अवधारणा: निर्गुण भक्ति (आकाररहित ईश्वर की आंतरिक उपासना) तथा बाह्याडंबर विरोध (छुआछूत, दिखावा और कट्टरता का खंडन)। (2) कार्यप्रणाली व विस्तार: आत्मा-परमात्मा मिलन (प्रियतम और विरहिणी के रूपक से ईश्वरीय प्रेम) एवं सधुक्कड़ी भाषा (अवधी, ब्रज, भोजपुरी व पंजाबी का जीवंत मेल)। (3) विशिष्ट तथ्य: निर्गुण भक्ति — आकाररहित ईश्वर की आंतरिक उपासना; बाह्याडंबर विरोध — छुआछूत, दिखावा और कट्टरता का खंडन; आत्मा-परमात्मा मिलन — प्रियतम और विरहिणी के रूपक से ईश्वरीय प्रेम; सधुक्कड़ी भाषा — अवधी, ब्रज, भोजपुरी व पंजाबी का जीवंत मेल। (4) निष्कर्ष व प्रासंगिकता: गुरु की महिमा — अज्ञान मिटाकर सच्ची राह दिखाने वाला आज भी विद्यार्थियों और समाज के लिए मार्गदर्शक है।",
+      "answerEn": "(1) Core foundation: Nirguna Bhakti (Devotion to the formless Divine) and Critique of Rituals (Rejection of empty rites and pride). (2) Process and impact: Soul-Divine Union (Metaphor of bride longing for the Beloved) along with Sadhukkadi Language (Lively blend of folk dialects). (3) Supporting evidence: Nirguna Bhakti — Devotion to the formless Divine; Critique of Rituals — Rejection of empty rites and pride; Soul-Divine Union — Metaphor of bride longing for the Beloved; Sadhukkadi Language — Lively blend of folk dialects. (4) Conclusion & relevance: Grace of Guru (Inner guide illuminating truth) remains vital in modern study and practice."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'अरे इन दोहुन राह न पाई / बालम आओ हमारे गेह रे' अध्याय के सभी प्रमुख बिंदुओं को परीक्षा-उपयोगी सारांश के रूप में व्यवस्थित कीजिए।",
+      "questionEn": "Organise all key concepts of 'Kabir ke Pad' into a structured board-exam summary.",
+      "answerHi": "अध्याय 'अरे इन दोहुन राह न पाई / बालम आओ हमारे गेह रे' (अंतरा भाग 1) का त्वरित परीक्षा सार: (1) निर्गुण भक्ति: आकाररहित ईश्वर की आंतरिक उपासना (2) बाह्याडंबर विरोध: छुआछूत, दिखावा और कट्टरता का खंडन (3) आत्मा-परमात्मा मिलन: प्रियतम और विरहिणी के रूपक से ईश्वरीय प्रेम (4) सधुक्कड़ी भाषा: अवधी, ब्रज, भोजपुरी व पंजाबी का जीवंत मेल (5) सत्संग व प्रेम: सच्ची भक्ति का एकमात्र मार्ग (6) गुरु की महिमा: अज्ञान मिटाकर सच्ची राह दिखाने वाला। मुख्य तुलनात्मक बिंदु: निर्गुण भक्ति — आकाररहित ईश्वर की आंतरिक उपासना; बाह्याडंबर विरोध — छुआछूत, दिखावा और कट्टरता का खंडन; आत्मा-परमात्मा मिलन — प्रियतम और विरहिणी के रूपक से ईश्वरीय प्रेम; सधुक्कड़ी भाषा — अवधी, ब्रज, भोजपुरी व पंजाबी का जीवंत मेल।",
+      "answerEn": "Exam revision summary for 'Kabir ke Pad' (Antra Part 1): (1) Nirguna Bhakti: Devotion to the formless Divine (2) Critique of Rituals: Rejection of empty rites and pride (3) Soul-Divine Union: Metaphor of bride longing for the Beloved (4) Sadhukkadi Language: Lively blend of folk dialects (5) Truth & Love: Authentic devotion grounded in love (6) Grace of Guru: Inner guide illuminating truth. Key comparative table highlights: Nirguna Bhakti — Devotion to the formless Divine; Critique of Rituals — Rejection of empty rites and pride; Soul-Divine Union — Metaphor of bride longing for the Beloved; Sadhukkadi Language — Lively blend of folk dialects."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'अरे इन दोहुन राह न पाई / बालम आओ हमारे गेह रे' के संदर्भ में निम्न में से किसका अर्थ \"आकाररहित ईश्वर की आंतरिक उपासना\" है?",
+      "questionEn": "In the context of 'Kabir ke Pad', which of the following matches \"Devotion to the formless Divine\"?",
+      "optionsHi": [
+        "बाह्याडंबर विरोध",
+        "निर्गुण भक्ति",
+        "आत्मा-परमात्मा मिलन",
+        "सधुक्कड़ी भाषा"
+      ],
+      "optionsEn": [
+        "Critique of Rituals",
+        "Nirguna Bhakti",
+        "Soul-Divine Union",
+        "Sadhukkadi Language"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "निर्गुण भक्ति: आकाररहित ईश्वर की आंतरिक उपासना।",
+      "explanationEn": "Nirguna Bhakti: Devotion to the formless Divine."
+    },
+    {
+      "id": 2,
+      "questionHi": "'अरे इन दोहुन राह न पाई / बालम आओ हमारे गेह रे' के संदर्भ में निम्न में से किसका अर्थ \"छुआछूत, दिखावा और कट्टरता का खंडन\" है?",
+      "questionEn": "In the context of 'Kabir ke Pad', which of the following matches \"Rejection of empty rites and pride\"?",
+      "optionsHi": [
+        "आत्मा-परमात्मा मिलन",
+        "सधुक्कड़ी भाषा",
+        "बाह्याडंबर विरोध",
+        "सत्संग व प्रेम"
+      ],
+      "optionsEn": [
+        "Soul-Divine Union",
+        "Sadhukkadi Language",
+        "Critique of Rituals",
+        "Truth & Love"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "बाह्याडंबर विरोध: छुआछूत, दिखावा और कट्टरता का खंडन।",
+      "explanationEn": "Critique of Rituals: Rejection of empty rites and pride."
+    },
+    {
+      "id": 3,
+      "questionHi": "'अरे इन दोहुन राह न पाई / बालम आओ हमारे गेह रे' के संदर्भ में निम्न में से किसका अर्थ \"प्रियतम और विरहिणी के रूपक से ईश्वरीय प्रेम\" है?",
+      "questionEn": "In the context of 'Kabir ke Pad', which of the following matches \"Metaphor of bride longing for the Beloved\"?",
+      "optionsHi": [
+        "सधुक्कड़ी भाषा",
+        "सत्संग व प्रेम",
+        "गुरु की महिमा",
+        "आत्मा-परमात्मा मिलन"
+      ],
+      "optionsEn": [
+        "Sadhukkadi Language",
+        "Truth & Love",
+        "Grace of Guru",
+        "Soul-Divine Union"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "आत्मा-परमात्मा मिलन: प्रियतम और विरहिणी के रूपक से ईश्वरीय प्रेम।",
+      "explanationEn": "Soul-Divine Union: Metaphor of bride longing for the Beloved."
+    },
+    {
+      "id": 4,
+      "questionHi": "'अरे इन दोहुन राह न पाई / बालम आओ हमारे गेह रे' के संदर्भ में निम्न में से किसका अर्थ \"अवधी, ब्रज, भोजपुरी व पंजाबी का जीवंत मेल\" है?",
+      "questionEn": "In the context of 'Kabir ke Pad', which of the following matches \"Lively blend of folk dialects\"?",
+      "optionsHi": [
+        "सधुक्कड़ी भाषा",
+        "सत्संग व प्रेम",
+        "गुरु की महिमा",
+        "निर्गुण भक्ति"
+      ],
+      "optionsEn": [
+        "Sadhukkadi Language",
+        "Truth & Love",
+        "Grace of Guru",
+        "Nirguna Bhakti"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सधुक्कड़ी भाषा: अवधी, ब्रज, भोजपुरी व पंजाबी का जीवंत मेल।",
+      "explanationEn": "Sadhukkadi Language: Lively blend of folk dialects."
+    },
+    {
+      "id": 5,
+      "questionHi": "'अरे इन दोहुन राह न पाई / बालम आओ हमारे गेह रे' के संदर्भ में निम्न में से किसका अर्थ \"सच्ची भक्ति का एकमात्र मार्ग\" है?",
+      "questionEn": "In the context of 'Kabir ke Pad', which of the following matches \"Authentic devotion grounded in love\"?",
+      "optionsHi": [
+        "गुरु की महिमा",
+        "सत्संग व प्रेम",
+        "निर्गुण भक्ति",
+        "बाह्याडंबर विरोध"
+      ],
+      "optionsEn": [
+        "Grace of Guru",
+        "Truth & Love",
+        "Nirguna Bhakti",
+        "Critique of Rituals"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सत्संग व प्रेम: सच्ची भक्ति का एकमात्र मार्ग।",
+      "explanationEn": "Truth & Love: Authentic devotion grounded in love."
+    },
+    {
+      "id": 6,
+      "questionHi": "'अरे इन दोहुन राह न पाई / बालम आओ हमारे गेह रे' के संदर्भ में निम्न में से किसका अर्थ \"अज्ञान मिटाकर सच्ची राह दिखाने वाला\" है?",
+      "questionEn": "In the context of 'Kabir ke Pad', which of the following matches \"Inner guide illuminating truth\"?",
+      "optionsHi": [
+        "निर्गुण भक्ति",
+        "बाह्याडंबर विरोध",
+        "गुरु की महिमा",
+        "आत्मा-परमात्मा मिलन"
+      ],
+      "optionsEn": [
+        "Nirguna Bhakti",
+        "Critique of Rituals",
+        "Grace of Guru",
+        "Soul-Divine Union"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "गुरु की महिमा: अज्ञान मिटाकर सच्ची राह दिखाने वाला।",
+      "explanationEn": "Grace of Guru: Inner guide illuminating truth."
+    },
+    {
+      "id": 7,
+      "questionHi": "'निर्गुण भक्ति' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Nirguna Bhakti'?",
+      "optionsHi": [
+        "छुआछूत, दिखावा और कट्टरता का खंडन",
+        "प्रियतम और विरहिणी के रूपक से ईश्वरीय प्रेम",
+        "अवधी, ब्रज, भोजपुरी व पंजाबी का जीवंत मेल",
+        "आकाररहित ईश्वर की आंतरिक उपासना"
+      ],
+      "optionsEn": [
+        "Rejection of empty rites and pride",
+        "Metaphor of bride longing for the Beloved",
+        "Lively blend of folk dialects",
+        "Devotion to the formless Divine"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: आकाररहित ईश्वर की आंतरिक उपासना।",
+      "explanationEn": "Correct answer: Devotion to the formless Divine."
+    },
+    {
+      "id": 8,
+      "questionHi": "'बाह्याडंबर विरोध' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Critique of Rituals'?",
+      "optionsHi": [
+        "छुआछूत, दिखावा और कट्टरता का खंडन",
+        "प्रियतम और विरहिणी के रूपक से ईश्वरीय प्रेम",
+        "अवधी, ब्रज, भोजपुरी व पंजाबी का जीवंत मेल",
+        "सच्ची भक्ति का एकमात्र मार्ग"
+      ],
+      "optionsEn": [
+        "Rejection of empty rites and pride",
+        "Metaphor of bride longing for the Beloved",
+        "Lively blend of folk dialects",
+        "Authentic devotion grounded in love"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: छुआछूत, दिखावा और कट्टरता का खंडन।",
+      "explanationEn": "Correct answer: Rejection of empty rites and pride."
+    },
+    {
+      "id": 9,
+      "questionHi": "'आत्मा-परमात्मा मिलन' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Soul-Divine Union'?",
+      "optionsHi": [
+        "अवधी, ब्रज, भोजपुरी व पंजाबी का जीवंत मेल",
+        "प्रियतम और विरहिणी के रूपक से ईश्वरीय प्रेम",
+        "सच्ची भक्ति का एकमात्र मार्ग",
+        "अज्ञान मिटाकर सच्ची राह दिखाने वाला"
+      ],
+      "optionsEn": [
+        "Lively blend of folk dialects",
+        "Metaphor of bride longing for the Beloved",
+        "Authentic devotion grounded in love",
+        "Inner guide illuminating truth"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर है: प्रियतम और विरहिणी के रूपक से ईश्वरीय प्रेम।",
+      "explanationEn": "Correct answer: Metaphor of bride longing for the Beloved."
+    },
+    {
+      "id": 10,
+      "questionHi": "'सधुक्कड़ी भाषा' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Sadhukkadi Language'?",
+      "optionsHi": [
+        "सच्ची भक्ति का एकमात्र मार्ग",
+        "अज्ञान मिटाकर सच्ची राह दिखाने वाला",
+        "अवधी, ब्रज, भोजपुरी व पंजाबी का जीवंत मेल",
+        "आकाररहित ईश्वर की आंतरिक उपासना"
+      ],
+      "optionsEn": [
+        "Authentic devotion grounded in love",
+        "Inner guide illuminating truth",
+        "Lively blend of folk dialects",
+        "Devotion to the formless Divine"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर है: अवधी, ब्रज, भोजपुरी व पंजाबी का जीवंत मेल।",
+      "explanationEn": "Correct answer: Lively blend of folk dialects."
+    },
+    {
+      "id": 11,
+      "questionHi": "'सत्संग व प्रेम' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Truth & Love'?",
+      "optionsHi": [
+        "अज्ञान मिटाकर सच्ची राह दिखाने वाला",
+        "आकाररहित ईश्वर की आंतरिक उपासना",
+        "छुआछूत, दिखावा और कट्टरता का खंडन",
+        "सच्ची भक्ति का एकमात्र मार्ग"
+      ],
+      "optionsEn": [
+        "Inner guide illuminating truth",
+        "Devotion to the formless Divine",
+        "Rejection of empty rites and pride",
+        "Authentic devotion grounded in love"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: सच्ची भक्ति का एकमात्र मार्ग।",
+      "explanationEn": "Correct answer: Authentic devotion grounded in love."
+    },
+    {
+      "id": 12,
+      "questionHi": "'गुरु की महिमा' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Grace of Guru'?",
+      "optionsHi": [
+        "अज्ञान मिटाकर सच्ची राह दिखाने वाला",
+        "आकाररहित ईश्वर की आंतरिक उपासना",
+        "छुआछूत, दिखावा और कट्टरता का खंडन",
+        "प्रियतम और विरहिणी के रूपक से ईश्वरीय प्रेम"
+      ],
+      "optionsEn": [
+        "Inner guide illuminating truth",
+        "Devotion to the formless Divine",
+        "Rejection of empty rites and pride",
+        "Metaphor of bride longing for the Beloved"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: अज्ञान मिटाकर सच्ची राह दिखाने वाला।",
+      "explanationEn": "Correct answer: Inner guide illuminating truth."
+    },
+    {
+      "id": 13,
+      "questionHi": "परीक्षा में \"Devotion to the formless Divine\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Kabir ke Pad' relates most closely to: Devotion to the formless Divine?",
+      "optionsHi": [
+        "बाह्याडंबर विरोध",
+        "निर्गुण भक्ति",
+        "आत्मा-परमात्मा मिलन",
+        "सधुक्कड़ी भाषा"
+      ],
+      "optionsEn": [
+        "Critique of Rituals",
+        "Nirguna Bhakti",
+        "Soul-Divine Union",
+        "Sadhukkadi Language"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "यह अवधारणा 'निर्गुण भक्ति' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Nirguna Bhakti'."
+    },
+    {
+      "id": 14,
+      "questionHi": "परीक्षा में \"Rejection of empty rites and pride\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Kabir ke Pad' relates most closely to: Rejection of empty rites and pride?",
+      "optionsHi": [
+        "आत्मा-परमात्मा मिलन",
+        "सधुक्कड़ी भाषा",
+        "बाह्याडंबर विरोध",
+        "सत्संग व प्रेम"
+      ],
+      "optionsEn": [
+        "Soul-Divine Union",
+        "Sadhukkadi Language",
+        "Critique of Rituals",
+        "Truth & Love"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "यह अवधारणा 'बाह्याडंबर विरोध' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Critique of Rituals'."
+    },
+    {
+      "id": 15,
+      "questionHi": "परीक्षा में \"Metaphor of bride longing for the Beloved\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Kabir ke Pad' relates most closely to: Metaphor of bride longing for the Beloved?",
+      "optionsHi": [
+        "सधुक्कड़ी भाषा",
+        "सत्संग व प्रेम",
+        "गुरु की महिमा",
+        "आत्मा-परमात्मा मिलन"
+      ],
+      "optionsEn": [
+        "Sadhukkadi Language",
+        "Truth & Love",
+        "Grace of Guru",
+        "Soul-Divine Union"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "यह अवधारणा 'आत्मा-परमात्मा मिलन' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Soul-Divine Union'."
+    }
+  ]
+}

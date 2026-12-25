@@ -1,0 +1,623 @@
+{
+  "classNumber": 11,
+  "subjectKey": "hindi",
+  "adhyayNumber": 5,
+  "labelHi": "अध्याय 5",
+  "labelEn": "Chapter 5",
+  "bookHi": "अंतरा भाग 1",
+  "bookEn": "Antra Part 1",
+  "sectionHi": "गद्य खंड",
+  "sectionEn": "Prose Section",
+  "authorHi": "सुधा अरोड़ा",
+  "authorEn": "Sudha Arora",
+  "titleHi": "ज्योतिबा फुले",
+  "titleEn": "Jyotiba Phule",
+  "subtitleHi": "शिक्षा, सामाजिक समानता और स्त्री-उद्धार के अग्रदूत महात्मा फुले",
+  "subtitleEn": "Life and revolutionary reforms of Mahatma Jyotiba Phule",
+  "summaryHi": "सुधा अरोड़ा ने इस जीवनीपरक पाठ में महात्मा ज्योतिबा फुले और सावित्रीबाई फुले के ऐतिहासिक सामाजिक संघर्ष को अत्यंत प्रभावशाली ढंग से प्रस्तुत किया है। अंतरा भाग 1 (गद्य खंड) के अंतर्गत सुधा अरोड़ा की यह रचना 'ज्योतिबा फुले' मानवीय संवेदना, सामाजिक यथार्थ और भाषा-शैली की उत्कृष्ट मिसाल है। इस पाठ में ज्योतिबा फुले, सावित्रीबाई फुले तथा 1848 कन्या विद्यालय जैसे तत्व केंद्रीय भूमिका निभाते हैं।",
+  "summaryEn": "Sudha Arora highlights the pioneering anti-caste and women's education crusade led by Jyotiba and Savitribai Phule. Included in Antra Part 1 (Prose Section), 'Jyotiba Phule' by Sudha Arora blends deep human sensitivity, social insight, and expressive craft around key ideas such as Jyotiba Phule, Savitribai Phule, and 1848 Girls' School.",
+  "bhavarthHi": "1848 ई. में पुणे में भारत का पहला कन्या विद्यालय खोलकर फुले दंपती ने स्त्री शिक्षा की क्रांति आरंभ की। उन्होंने सत्यशोधक समाज की स्थापना कर जातिगत भेदभाव, अंधविश्वास और सामाजिक अन्याय का पुरज़ोर विरोध किया तथा विधवाओं व अनाथों के लिए आश्रय खोले।",
+  "bhavarthEn": "Opening India's first girls' school in Pune in 1848, the Phules sparked a social revolution. Through the Satyashodhak Samaj, they fought caste oppression, championed women's dignity, and sheltered widows and orphans.",
+  "shabdarth": [
+    {
+      "word": "सत्यशोधक",
+      "meaningHi": "सत्य की खोज करने वाला",
+      "meaningEn": "Seeker of truth"
+    },
+    {
+      "word": "उद्धार",
+      "meaningHi": "कल्याण / मुक्ति",
+      "meaningEn": "Upliftment"
+    },
+    {
+      "word": "रूढ़ि",
+      "meaningHi": "पुरानी गलत परंपरा",
+      "meaningEn": "Outdated dogma"
+    },
+    {
+      "word": "प्रताड़ना",
+      "meaningHi": "कठोर अपमान व पीड़ा",
+      "meaningEn": "Persecution"
+    },
+    {
+      "word": "समता",
+      "meaningHi": "बराबरी",
+      "meaningEn": "Equality"
+    },
+    {
+      "word": "संवेदनशील",
+      "meaningHi": "भावुक व जागरूक",
+      "meaningEn": "Sensitive / aware"
+    }
+  ],
+  "keyDefinitions": [
+    {
+      "termHi": "ज्योतिबा फुले",
+      "termEn": "Jyotiba Phule",
+      "meaningHi": "महान समाज सुधारक व सत्यशोधक समाज (1873) के संस्थापक",
+      "meaningEn": "Social reformer who founded Satyashodhak Samaj (1873)"
+    },
+    {
+      "termHi": "सावित्रीबाई फुले",
+      "termEn": "Savitribai Phule",
+      "meaningHi": "भारत की प्रथम शिक्षिका जिन्होंने बालिका विद्यालय चलाया",
+      "meaningEn": "India's first female teacher who ran the girls' school"
+    },
+    {
+      "termHi": "1848 कन्या विद्यालय",
+      "termEn": "1848 Girls' School",
+      "meaningHi": "पुणे में स्थापित पहला बालिका विद्यालय",
+      "meaningEn": "Historic first school for girls in Pune"
+    },
+    {
+      "termHi": "सत्यशोधक समाज",
+      "termEn": "Satyashodhak Samaj",
+      "meaningHi": "जातिगत भेदभाव और पाखंड के विरुद्ध सामाजिक संगठन",
+      "meaningEn": "Organisation advocating equality and truth"
+    },
+    {
+      "termHi": "गुलामगिरी",
+      "termEn": "Gulamgiri",
+      "meaningHi": "ज्योतिबा फुले की प्रसिद्ध क्रांतिकारी कृति",
+      "meaningEn": "Jyotiba Phule's famous anti-caste book"
+    },
+    {
+      "termHi": "पुरोहितशाही विरोध",
+      "termEn": "Anti-Orthodoxy",
+      "meaningHi": "धार्मिक शोषण की जगह तर्क और मानवता पर बल",
+      "meaningEn": "Replacing dogma with reason and equality"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. रचनाकार परिचय, विधा एवं मूल संवेदना",
+      "headingEn": "1. Author Context, Genre & Central Theme",
+      "pointsHi": [
+        "रचना 'ज्योतिबा फुले' (अंतरा भाग 1 — गद्य खंड) के रचनाकार सुधा अरोड़ा हैं, जिनकी लेखनी में यथार्थ और संवेदना का गहरा संगम मिलता है।",
+        "केंद्रीय विषय: सुधा अरोड़ा ने इस जीवनीपरक पाठ में महात्मा ज्योतिबा फुले और सावित्रीबाई फुले के ऐतिहासिक सामाजिक संघर्ष को अत्यंत प्रभावशाली ढंग से प्रस्तुत किया है। अंतरा भाग 1 (गद्य खंड) के अंतर्गत सुधा अरोड़ा की यह रचना 'ज्योतिबा फुले' मानवीय संवेदना, सामाजिक यथार्थ और भाषा-शैली की उत्कृष्ट मिसाल है। इस पाठ में ज्योतिबा फुले, सावित्रीबाई फुले तथा 1848 कन्या विद्यालय जैसे तत्व केंद्रीय भूमिका निभाते हैं।",
+        "पाठ का प्रारंभ ज्योतिबा फुले की स्थिति से होता है, जो आगे चलकर सावित्रीबाई फुले से जुड़ती है।",
+        "प्रमुख संदेश: सामाजिक रूढ़ियों व स्वार्थ से ऊपर उठकर पुरोहितशाही विरोध को अपनाना ही इस पाठ का मूल उद्देश्य है।"
+      ],
+      "pointsEn": [
+        "Written by Sudha Arora, 'Jyotiba Phule' belongs to Antra Part 1 (Prose Section) and reflects keen social and psychological insight.",
+        "Core theme: Sudha Arora highlights the pioneering anti-caste and women's education crusade led by Jyotiba and Savitribai Phule. Included in Antra Part 1 (Prose Section), 'Jyotiba Phule' by Sudha Arora blends deep human sensitivity, social insight, and expressive craft around key ideas such as Jyotiba Phule, Savitribai Phule, and 1848 Girls' School.",
+        "The narrative/poem opens with Jyotiba Phule, gradually deepening through Savitribai Phule.",
+        "Central takeaway: Upholding Anti-Orthodoxy over narrow self-interest forms the moral backbone of the work."
+      ]
+    },
+    {
+      "headingHi": "2. विषय-वस्तु एवं प्रमुख प्रसंगों का विस्तृत विश्लेषण",
+      "headingEn": "2. Detailed Breakdown of Core Episodes & Ideas",
+      "pointsHi": [
+        "ज्योतिबा फुले: महान समाज सुधारक व सत्यशोधक समाज (1873) के संस्थापक — यह प्रसंग रचना की दिशा तय करता है।",
+        "सावित्रीबाई फुले: भारत की प्रथम शिक्षिका जिन्होंने बालिका विद्यालय चलाया — इसके द्वारा लेखक ने पात्रों/भावों की गहराई को उभारा है।",
+        "1848 कन्या विद्यालय: पुणे में स्थापित पहला बालिका विद्यालय — यह भाग मुख्य द्वंद्व और विचार को स्पष्ट करता है।",
+        "सत्यशोधक समाज: जातिगत भेदभाव और पाखंड के विरुद्ध सामाजिक संगठन — पाठ के मध्य में यह तथ्य कथानक/भाव को गति प्रदान करता है।"
+      ],
+      "pointsEn": [
+        "Jyotiba Phule: Social reformer who founded Satyashodhak Samaj (1873) — sets the foundational tone of the lesson.",
+        "Savitribai Phule: India's first female teacher who ran the girls' school — deepens emotional and thematic resonance.",
+        "1848 Girls' School: Historic first school for girls in Pune — illuminates the central conflict and perspective.",
+        "Satyashodhak Samaj: Organisation advocating equality and truth — propels the turning point in meaning."
+      ]
+    },
+    {
+      "headingHi": "3. भाषा-शैली, काव्य-सौंदर्य एवं शिल्प वैशिष्ट्य",
+      "headingEn": "3. Language, Literary Style & Narrative Craft",
+      "pointsHi": [
+        "गुलामगिरी: ज्योतिबा फुले की प्रसिद्ध क्रांतिकारी कृति — यह रचना के कलात्मक पक्ष को विशेष आकर्षण देता है।",
+        "भाषा-प्रयोग: सुधा अरोड़ा ने प्रसंगानुकूल तत्सम, तद्भव एवं सजीव बोलचाल की शब्दावली का सहज प्रयोग किया है।",
+        "प्रभावोत्पादकता: संवादों, बिंबों और प्रतीकों के कारण पाठ अत्यंत पठनीय और हृदयस्पर्शी बन पड़ा है।",
+        "संक्षिप्त सारणी बिंदु: ज्योतिबा फुले — महान समाज सुधारक व सत्यशोधक समाज (1873) के संस्थापक; सावित्रीबाई फुले — भारत की प्रथम शिक्षिका जिन्होंने बालिका विद्यालय चलाया; 1848 कन्या विद्यालय — पुणे में स्थापित पहला बालिका विद्यालय; सत्यशोधक समाज — जातिगत भेदभाव और पाखंड के विरुद्ध सामाजिक संगठन"
+      ],
+      "pointsEn": [
+        "Gulamgiri: Jyotiba Phule's famous anti-caste book — shapes the artistic distinction of the piece.",
+        "Diction: Sudha Arora selects natural idioms, vivid imagery, and culturally rooted phrasing suited to the theme.",
+        "Impact: Expressive dialogue and symbolic layering make the lesson engaging and memorable.",
+        "Quick table summary: Jyotiba Phule — Social reformer who founded Satyashodhak Samaj (1873); Savitribai Phule — India's first female teacher who ran the girls' school; 1848 Girls' School — Historic first school for girls in Pune; Satyashodhak Samaj — Organisation advocating equality and truth"
+      ]
+    },
+    {
+      "headingHi": "4. प्रमुख तत्व, पात्र व प्रतीकों का तुलनात्मक अध्ययन",
+      "headingEn": "4. Comparative Notes on Key Terms & Symbols",
+      "pointsHi": [
+        "ज्योतिबा फुले — महान समाज सुधारक व सत्यशोधक समाज (1873) के संस्थापक।",
+        "सावित्रीबाई फुले — भारत की प्रथम शिक्षिका जिन्होंने बालिका विद्यालय चलाया।",
+        "1848 कन्या विद्यालय — पुणे में स्थापित पहला बालिका विद्यालय।",
+        "सत्यशोधक समाज — जातिगत भेदभाव और पाखंड के विरुद्ध सामाजिक संगठन।",
+        "गुलामगिरी — ज्योतिबा फुले की प्रसिद्ध क्रांतिकारी कृति।",
+        "पुरोहितशाही विरोध — धार्मिक शोषण की जगह तर्क और मानवता पर बल।"
+      ],
+      "pointsEn": [
+        "Jyotiba Phule — Social reformer who founded Satyashodhak Samaj (1873).",
+        "Savitribai Phule — India's first female teacher who ran the girls' school.",
+        "1848 Girls' School — Historic first school for girls in Pune.",
+        "Satyashodhak Samaj — Organisation advocating equality and truth.",
+        "Gulamgiri — Jyotiba Phule's famous anti-caste book.",
+        "Anti-Orthodoxy — Replacing dogma with reason and equality."
+      ]
+    },
+    {
+      "headingHi": "4. बोर्ड परीक्षा व्याख्या एवं उत्तर-लेखन रणनीति",
+      "headingEn": "4. Board Exam Explanation & Answer Writing Tips",
+      "pointsHi": [
+        "सप्रसंग व्याख्या में हमेशा पाठ का नाम ('ज्योतिबा फुले'), पुस्तक (अंतरा भाग 1) और रचनाकार (सुधा अरोड़ा) का स्पष्ट उल्लेख करें।",
+        "साहित्यिक विशेषताओं के अंतर्गत गुलामगिरी और पुरोहितशाही विरोध को बिंदुवार लिखने से पूरे अंक मिलते हैं।",
+        "मूल्यपरक (5 अंक) प्रश्नों में पाठ की घटनाओं को वर्तमान सामाजिक संदर्भ से जोड़कर निष्कर्ष लिखें।",
+        "कठिन शब्दों (शब्दार्थ) तथा प्रमुख पात्रों/प्रतीकों की भूमिका को दोहराना MCQ व 1-अंक प्रश्नों में अत्यंत उपयोगी है।"
+      ],
+      "pointsEn": [
+        "In reference-to-context answers, always state the chapter title ('Jyotiba Phule'), book (Antra Part 1), and author (Sudha Arora).",
+        "Highlight literary features like Gulamgiri and Anti-Orthodoxy in bullet points for full marks.",
+        "For 5-mark evaluative questions, connect the lesson's moral insights to contemporary society.",
+        "Revise glossary meanings and symbolic roles thoroughly to score 100% in MCQs and 1-mark questions."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "'ज्योतिबा फुले' — मुख्य पात्र/तत्व सारणी",
+      "titleEn": "'Jyotiba Phule' — Key Elements Table",
+      "headersHi": [
+        "तत्व/पात्र",
+        "महत्वपूर्ण पहचान"
+      ],
+      "headersEn": [
+        "Element/Character",
+        "Key Significance"
+      ],
+      "rowsHi": [
+        [
+          "ज्योतिबा फुले",
+          "महान समाज सुधारक व सत्यशोधक समाज (1873) के संस्थापक"
+        ],
+        [
+          "सावित्रीबाई फुले",
+          "भारत की प्रथम शिक्षिका जिन्होंने बालिका विद्यालय चलाया"
+        ],
+        [
+          "1848 कन्या विद्यालय",
+          "पुणे में स्थापित पहला बालिका विद्यालय"
+        ],
+        [
+          "सत्यशोधक समाज",
+          "जातिगत भेदभाव और पाखंड के विरुद्ध सामाजिक संगठन"
+        ],
+        [
+          "गुलामगिरी",
+          "ज्योतिबा फुले की प्रसिद्ध क्रांतिकारी कृति"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Jyotiba Phule",
+          "Social reformer who founded Satyashodhak Samaj (1873)"
+        ],
+        [
+          "Savitribai Phule",
+          "India's first female teacher who ran the girls' school"
+        ],
+        [
+          "1848 Girls' School",
+          "Historic first school for girls in Pune"
+        ],
+        [
+          "Satyashodhak Samaj",
+          "Organisation advocating equality and truth"
+        ],
+        [
+          "Gulamgiri",
+          "Jyotiba Phule's famous anti-caste book"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'ज्योतिबा फुले' का क्या अर्थ या ऐतिहासिक/विषयगत महत्व है?",
+      "questionEn": "Define 'Jyotiba Phule' in the context of 'Jyotiba Phule'.",
+      "answerHi": "ज्योतिबा फुले: महान समाज सुधारक व सत्यशोधक समाज (1873) के संस्थापक।",
+      "answerEn": "Jyotiba Phule: Social reformer who founded Satyashodhak Samaj (1873)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'ज्योतिबा फुले' अध्याय में 'सावित्रीबाई फुले' से क्या तात्पर्य है?",
+      "questionEn": "What does 'Savitribai Phule' refer to in 'Jyotiba Phule'?",
+      "answerHi": "भारत की प्रथम शिक्षिका जिन्होंने बालिका विद्यालय चलाया।",
+      "answerEn": "India's first female teacher who ran the girls' school."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'1848 कन्या विद्यालय' की मुख्य विशेषता एक वाक्य में लिखिए।",
+      "questionEn": "State the key point about '1848 Girls' School' in one sentence.",
+      "answerHi": "पुणे में स्थापित पहला बालिका विद्यालय।",
+      "answerEn": "Historic first school for girls in Pune."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'ज्योतिबा फुले' पाठ किस पुस्तक से संकलित है और इसके रचनाकार कौन हैं?",
+      "questionEn": "Which book contains 'Jyotiba Phule' and who is its author/poet?",
+      "answerHi": "यह पाठ 'अंतरा भाग 1' में संकलित है तथा इसके रचनाकार सुधा अरोड़ा हैं।",
+      "answerEn": "It is included in 'Antra Part 1' and authored by Sudha Arora."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'ज्योतिबा फुले' में 'ज्योतिबा फुले' और 'सावित्रीबाई फुले' के अंतर्संबंध की व्याख्या कीजिए।",
+      "questionEn": "Explain the relationship between 'Jyotiba Phule' and 'Savitribai Phule' in 'Jyotiba Phule'.",
+      "answerHi": "(1) ज्योतिबा फुले: महान समाज सुधारक व सत्यशोधक समाज (1873) के संस्थापक। (2) सावित्रीबाई फुले: भारत की प्रथम शिक्षिका जिन्होंने बालिका विद्यालय चलाया। (3) ये दोनों मिलकर 'ज्योतिबा फुले' की मूल विषय-वस्तु और व्यावहारिक महत्व को स्पष्ट करते हैं।",
+      "answerEn": "(1) Jyotiba Phule: Social reformer who founded Satyashodhak Samaj (1873). (2) Savitribai Phule: India's first female teacher who ran the girls' school. (3) Together they establish the core framework and practical insight of 'Jyotiba Phule'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'1848 कन्या विद्यालय' तथा 'सत्यशोधक समाज' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of '1848 Girls' School' and 'Satyashodhak Samaj'.",
+      "answerHi": "(1) 1848 कन्या विद्यालय के अंतर्गत पुणे में स्थापित पहला बालिका विद्यालय। (2) सत्यशोधक समाज से स्पष्ट होता है कि जातिगत भेदभाव और पाखंड के विरुद्ध सामाजिक संगठन। (3) 'ज्योतिबा फुले' में यह दोनों तत्व प्रणाली/भाव को सुदृढ़ आधार प्रदान करते हैं।",
+      "answerEn": "(1) 1848 Girls' School highlights that Historic first school for girls in Pune. (2) Satyashodhak Samaj demonstrates Organisation advocating equality and truth. (3) Both factors shape the central structure of 'Jyotiba Phule'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'ज्योतिबा फुले' पाठ की भाषा-शैली एवं साहित्यिक विशेषताओं पर तीन बिंदु लिखिए।",
+      "questionEn": "State three literary and stylistic features of 'Jyotiba Phule'.",
+      "answerHi": "(1) प्रसंग के अनुरूप सजीव, प्रवाहमयी एवं भावपूर्ण भाषा का प्रयोग हुआ है। (2) गुलामगिरी (ज्योतिबा फुले की प्रसिद्ध क्रांतिकारी कृति) रचना को कलात्मक गहराई देता है। (3) पुरोहितशाही विरोध (धार्मिक शोषण की जगह तर्क और मानवता पर बल) द्वारा पाठ का उद्देश्य प्रभावी ढंग से सामने आता है।",
+      "answerEn": "(1) The language is vivid, expressive, and suited to the emotional tone. (2) Gulamgiri (Jyotiba Phule's famous anti-caste book) deepens its artistic appeal. (3) Anti-Orthodoxy (Replacing dogma with reason and equality) sharpens the central message."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'ज्योतिबा फुले' में वर्णित तुलनात्मक तथ्यों/सारणी से तीन प्रमुख निष्कर्ष निकालिए।",
+      "questionEn": "Draw three key conclusions from the comparative facts in 'Jyotiba Phule'.",
+      "answerHi": "प्रमुख तथ्य: ज्योतिबा फुले — महान समाज सुधारक व सत्यशोधक समाज (1873) के संस्थापक; सावित्रीबाई फुले — भारत की प्रथम शिक्षिका जिन्होंने बालिका विद्यालय चलाया; 1848 कन्या विद्यालय — पुणे में स्थापित पहला बालिका विद्यालय; सत्यशोधक समाज — जातिगत भेदभाव और पाखंड के विरुद्ध सामाजिक संगठन। इससे स्पष्ट होता है कि 'ज्योतिबा फुले' से लेकर 'पुरोहितशाही विरोध' तक प्रत्येक चरण का अपना विशिष्ट योगदान व महत्व रहा है।",
+      "answerEn": "Key facts: Jyotiba Phule — Social reformer who founded Satyashodhak Samaj (1873); Savitribai Phule — India's first female teacher who ran the girls' school; 1848 Girls' School — Historic first school for girls in Pune; Satyashodhak Samaj — Organisation advocating equality and truth. These clearly show how developments from Jyotiba Phule to Anti-Orthodoxy contributed distinctly to the topic."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'ज्योतिबा फुले' अध्याय के मूल सिद्धांत, प्रमुख घटनाओं/तथ्यों और केंद्रीय निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive account of the core themes, milestones, and conclusions of 'Jyotiba Phule'.",
+      "answerHi": "सुधा अरोड़ा ने इस जीवनीपरक पाठ में महात्मा ज्योतिबा फुले और सावित्रीबाई फुले के ऐतिहासिक सामाजिक संघर्ष को अत्यंत प्रभावशाली ढंग से प्रस्तुत किया है। अंतरा भाग 1 (गद्य खंड) के अंतर्गत सुधा अरोड़ा की यह रचना 'ज्योतिबा फुले' मानवीय संवेदना, सामाजिक यथार्थ और भाषा-शैली की उत्कृष्ट मिसाल है। इस पाठ में ज्योतिबा फुले, सावित्रीबाई फुले तथा 1848 कन्या विद्यालय जैसे तत्व केंद्रीय भूमिका निभाते हैं। मुख्य बिंदु: (1) ज्योतिबा फुले: महान समाज सुधारक व सत्यशोधक समाज (1873) के संस्थापक (2) सावित्रीबाई फुले: भारत की प्रथम शिक्षिका जिन्होंने बालिका विद्यालय चलाया (3) 1848 कन्या विद्यालय: पुणे में स्थापित पहला बालिका विद्यालय (4) सत्यशोधक समाज: जातिगत भेदभाव और पाखंड के विरुद्ध सामाजिक संगठन (5) गुलामगिरी: ज्योतिबा फुले की प्रसिद्ध क्रांतिकारी कृति। निष्कर्षतः 'ज्योतिबा फुले' परीक्षा तथा व्यावहारिक समझ दोनों दृष्टियों से अत्यंत महत्वपूर्ण अध्याय है।",
+      "answerEn": "Sudha Arora highlights the pioneering anti-caste and women's education crusade led by Jyotiba and Savitribai Phule. Included in Antra Part 1 (Prose Section), 'Jyotiba Phule' by Sudha Arora blends deep human sensitivity, social insight, and expressive craft around key ideas such as Jyotiba Phule, Savitribai Phule, and 1848 Girls' School. Core pillars: (1) Jyotiba Phule: Social reformer who founded Satyashodhak Samaj (1873) (2) Savitribai Phule: India's first female teacher who ran the girls' school (3) 1848 Girls' School: Historic first school for girls in Pune (4) Satyashodhak Samaj: Organisation advocating equality and truth (5) Gulamgiri: Jyotiba Phule's famous anti-caste book. Overall, 'Jyotiba Phule' provides essential conceptual mastery for both board exams and real-world understanding."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'ज्योतिबा फुले' पाठ का प्रतिपाद्य (मूल संदेश) और प्रमुख पात्रों/भावों का विश्लेषण कीजिए।",
+      "questionEn": "Analyse the central theme, characters/emotions, and message of 'Jyotiba Phule'.",
+      "answerHi": "प्रतिपाद्य: 1848 ई. में पुणे में भारत का पहला कन्या विद्यालय खोलकर फुले दंपती ने स्त्री शिक्षा की क्रांति आरंभ की। उन्होंने सत्यशोधक समाज की स्थापना कर जातिगत भेदभाव, अंधविश्वास और सामाजिक अन्याय का पुरज़ोर विरोध किया तथा विधवाओं व अनाथों के लिए आश्रय खोले। प्रमुख पक्ष: (1) ज्योतिबा फुले — महान समाज सुधारक व सत्यशोधक समाज (1873) के संस्थापक। (2) सावित्रीबाई फुले — भारत की प्रथम शिक्षिका जिन्होंने बालिका विद्यालय चलाया। (3) सत्यशोधक समाज — जातिगत भेदभाव और पाखंड के विरुद्ध सामाजिक संगठन। (4) पुरोहितशाही विरोध — धार्मिक शोषण की जगह तर्क और मानवता पर बल।",
+      "answerEn": "Core analysis: Opening India's first girls' school in Pune in 1848, the Phules sparked a social revolution. Through the Satyashodhak Samaj, they fought caste oppression, championed women's dignity, and sheltered widows and orphans. Key aspects: (1) Jyotiba Phule — Social reformer who founded Satyashodhak Samaj (1873). (2) Savitribai Phule — India's first female teacher who ran the girls' school. (3) Satyashodhak Samaj — Organisation advocating equality and truth. (4) Anti-Orthodoxy — Replacing dogma with reason and equality."
+    },
+    {
+      "marks": 5,
+      "questionHi": "सुधा अरोड़ा द्वारा रचित 'ज्योतिबा फुले' के कला-पक्ष एवं समकालीन प्रासंगिकता की विवेचना कीजिए।",
+      "questionEn": "Evaluate the literary craft and contemporary relevance of 'Jyotiba Phule' by Sudha Arora.",
+      "answerHi": "(1) आधारभूत अवधारणा: ज्योतिबा फुले (महान समाज सुधारक व सत्यशोधक समाज (1873) के संस्थापक) तथा सावित्रीबाई फुले (भारत की प्रथम शिक्षिका जिन्होंने बालिका विद्यालय चलाया)। (2) कार्यप्रणाली व विस्तार: 1848 कन्या विद्यालय (पुणे में स्थापित पहला बालिका विद्यालय) एवं सत्यशोधक समाज (जातिगत भेदभाव और पाखंड के विरुद्ध सामाजिक संगठन)। (3) विशिष्ट तथ्य: ज्योतिबा फुले — महान समाज सुधारक व सत्यशोधक समाज (1873) के संस्थापक; सावित्रीबाई फुले — भारत की प्रथम शिक्षिका जिन्होंने बालिका विद्यालय चलाया; 1848 कन्या विद्यालय — पुणे में स्थापित पहला बालिका विद्यालय; सत्यशोधक समाज — जातिगत भेदभाव और पाखंड के विरुद्ध सामाजिक संगठन। (4) निष्कर्ष व प्रासंगिकता: पुरोहितशाही विरोध — धार्मिक शोषण की जगह तर्क और मानवता पर बल आज भी विद्यार्थियों और समाज के लिए मार्गदर्शक है।",
+      "answerEn": "(1) Core foundation: Jyotiba Phule (Social reformer who founded Satyashodhak Samaj (1873)) and Savitribai Phule (India's first female teacher who ran the girls' school). (2) Process and impact: 1848 Girls' School (Historic first school for girls in Pune) along with Satyashodhak Samaj (Organisation advocating equality and truth). (3) Supporting evidence: Jyotiba Phule — Social reformer who founded Satyashodhak Samaj (1873); Savitribai Phule — India's first female teacher who ran the girls' school; 1848 Girls' School — Historic first school for girls in Pune; Satyashodhak Samaj — Organisation advocating equality and truth. (4) Conclusion & relevance: Anti-Orthodoxy (Replacing dogma with reason and equality) remains vital in modern study and practice."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'ज्योतिबा फुले' अध्याय के सभी प्रमुख बिंदुओं को परीक्षा-उपयोगी सारांश के रूप में व्यवस्थित कीजिए।",
+      "questionEn": "Organise all key concepts of 'Jyotiba Phule' into a structured board-exam summary.",
+      "answerHi": "अध्याय 'ज्योतिबा फुले' (अंतरा भाग 1) का त्वरित परीक्षा सार: (1) ज्योतिबा फुले: महान समाज सुधारक व सत्यशोधक समाज (1873) के संस्थापक (2) सावित्रीबाई फुले: भारत की प्रथम शिक्षिका जिन्होंने बालिका विद्यालय चलाया (3) 1848 कन्या विद्यालय: पुणे में स्थापित पहला बालिका विद्यालय (4) सत्यशोधक समाज: जातिगत भेदभाव और पाखंड के विरुद्ध सामाजिक संगठन (5) गुलामगिरी: ज्योतिबा फुले की प्रसिद्ध क्रांतिकारी कृति (6) पुरोहितशाही विरोध: धार्मिक शोषण की जगह तर्क और मानवता पर बल। मुख्य तुलनात्मक बिंदु: ज्योतिबा फुले — महान समाज सुधारक व सत्यशोधक समाज (1873) के संस्थापक; सावित्रीबाई फुले — भारत की प्रथम शिक्षिका जिन्होंने बालिका विद्यालय चलाया; 1848 कन्या विद्यालय — पुणे में स्थापित पहला बालिका विद्यालय; सत्यशोधक समाज — जातिगत भेदभाव और पाखंड के विरुद्ध सामाजिक संगठन।",
+      "answerEn": "Exam revision summary for 'Jyotiba Phule' (Antra Part 1): (1) Jyotiba Phule: Social reformer who founded Satyashodhak Samaj (1873) (2) Savitribai Phule: India's first female teacher who ran the girls' school (3) 1848 Girls' School: Historic first school for girls in Pune (4) Satyashodhak Samaj: Organisation advocating equality and truth (5) Gulamgiri: Jyotiba Phule's famous anti-caste book (6) Anti-Orthodoxy: Replacing dogma with reason and equality. Key comparative table highlights: Jyotiba Phule — Social reformer who founded Satyashodhak Samaj (1873); Savitribai Phule — India's first female teacher who ran the girls' school; 1848 Girls' School — Historic first school for girls in Pune; Satyashodhak Samaj — Organisation advocating equality and truth."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'ज्योतिबा फुले' के संदर्भ में निम्न में से किसका अर्थ \"महान समाज सुधारक व सत्यशोधक समाज (1873) के संस्थापक\" है?",
+      "questionEn": "In the context of 'Jyotiba Phule', which of the following matches \"Social reformer who founded Satyashodhak Samaj (1873)\"?",
+      "optionsHi": [
+        "सावित्रीबाई फुले",
+        "ज्योतिबा फुले",
+        "1848 कन्या विद्यालय",
+        "सत्यशोधक समाज"
+      ],
+      "optionsEn": [
+        "Savitribai Phule",
+        "Jyotiba Phule",
+        "1848 Girls' School",
+        "Satyashodhak Samaj"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "ज्योतिबा फुले: महान समाज सुधारक व सत्यशोधक समाज (1873) के संस्थापक।",
+      "explanationEn": "Jyotiba Phule: Social reformer who founded Satyashodhak Samaj (1873)."
+    },
+    {
+      "id": 2,
+      "questionHi": "'ज्योतिबा फुले' के संदर्भ में निम्न में से किसका अर्थ \"भारत की प्रथम शिक्षिका जिन्होंने बालिका विद्यालय चलाया\" है?",
+      "questionEn": "In the context of 'Jyotiba Phule', which of the following matches \"India's first female teacher who ran the girls' school\"?",
+      "optionsHi": [
+        "1848 कन्या विद्यालय",
+        "सत्यशोधक समाज",
+        "सावित्रीबाई फुले",
+        "गुलामगिरी"
+      ],
+      "optionsEn": [
+        "1848 Girls' School",
+        "Satyashodhak Samaj",
+        "Savitribai Phule",
+        "Gulamgiri"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सावित्रीबाई फुले: भारत की प्रथम शिक्षिका जिन्होंने बालिका विद्यालय चलाया।",
+      "explanationEn": "Savitribai Phule: India's first female teacher who ran the girls' school."
+    },
+    {
+      "id": 3,
+      "questionHi": "'ज्योतिबा फुले' के संदर्भ में निम्न में से किसका अर्थ \"पुणे में स्थापित पहला बालिका विद्यालय\" है?",
+      "questionEn": "In the context of 'Jyotiba Phule', which of the following matches \"Historic first school for girls in Pune\"?",
+      "optionsHi": [
+        "सत्यशोधक समाज",
+        "गुलामगिरी",
+        "पुरोहितशाही विरोध",
+        "1848 कन्या विद्यालय"
+      ],
+      "optionsEn": [
+        "Satyashodhak Samaj",
+        "Gulamgiri",
+        "Anti-Orthodoxy",
+        "1848 Girls' School"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "1848 कन्या विद्यालय: पुणे में स्थापित पहला बालिका विद्यालय।",
+      "explanationEn": "1848 Girls' School: Historic first school for girls in Pune."
+    },
+    {
+      "id": 4,
+      "questionHi": "'ज्योतिबा फुले' के संदर्भ में निम्न में से किसका अर्थ \"जातिगत भेदभाव और पाखंड के विरुद्ध सामाजिक संगठन\" है?",
+      "questionEn": "In the context of 'Jyotiba Phule', which of the following matches \"Organisation advocating equality and truth\"?",
+      "optionsHi": [
+        "सत्यशोधक समाज",
+        "गुलामगिरी",
+        "पुरोहितशाही विरोध",
+        "ज्योतिबा फुले"
+      ],
+      "optionsEn": [
+        "Satyashodhak Samaj",
+        "Gulamgiri",
+        "Anti-Orthodoxy",
+        "Jyotiba Phule"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सत्यशोधक समाज: जातिगत भेदभाव और पाखंड के विरुद्ध सामाजिक संगठन।",
+      "explanationEn": "Satyashodhak Samaj: Organisation advocating equality and truth."
+    },
+    {
+      "id": 5,
+      "questionHi": "'ज्योतिबा फुले' के संदर्भ में निम्न में से किसका अर्थ \"ज्योतिबा फुले की प्रसिद्ध क्रांतिकारी कृति\" है?",
+      "questionEn": "In the context of 'Jyotiba Phule', which of the following matches \"Jyotiba Phule's famous anti-caste book\"?",
+      "optionsHi": [
+        "पुरोहितशाही विरोध",
+        "गुलामगिरी",
+        "ज्योतिबा फुले",
+        "सावित्रीबाई फुले"
+      ],
+      "optionsEn": [
+        "Anti-Orthodoxy",
+        "Gulamgiri",
+        "Jyotiba Phule",
+        "Savitribai Phule"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "गुलामगिरी: ज्योतिबा फुले की प्रसिद्ध क्रांतिकारी कृति।",
+      "explanationEn": "Gulamgiri: Jyotiba Phule's famous anti-caste book."
+    },
+    {
+      "id": 6,
+      "questionHi": "'ज्योतिबा फुले' के संदर्भ में निम्न में से किसका अर्थ \"धार्मिक शोषण की जगह तर्क और मानवता पर बल\" है?",
+      "questionEn": "In the context of 'Jyotiba Phule', which of the following matches \"Replacing dogma with reason and equality\"?",
+      "optionsHi": [
+        "ज्योतिबा फुले",
+        "सावित्रीबाई फुले",
+        "पुरोहितशाही विरोध",
+        "1848 कन्या विद्यालय"
+      ],
+      "optionsEn": [
+        "Jyotiba Phule",
+        "Savitribai Phule",
+        "Anti-Orthodoxy",
+        "1848 Girls' School"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "पुरोहितशाही विरोध: धार्मिक शोषण की जगह तर्क और मानवता पर बल।",
+      "explanationEn": "Anti-Orthodoxy: Replacing dogma with reason and equality."
+    },
+    {
+      "id": 7,
+      "questionHi": "'ज्योतिबा फुले' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Jyotiba Phule'?",
+      "optionsHi": [
+        "भारत की प्रथम शिक्षिका जिन्होंने बालिका विद्यालय चलाया",
+        "पुणे में स्थापित पहला बालिका विद्यालय",
+        "जातिगत भेदभाव और पाखंड के विरुद्ध सामाजिक संगठन",
+        "महान समाज सुधारक व सत्यशोधक समाज (1873) के संस्थापक"
+      ],
+      "optionsEn": [
+        "India's first female teacher who ran the girls' school",
+        "Historic first school for girls in Pune",
+        "Organisation advocating equality and truth",
+        "Social reformer who founded Satyashodhak Samaj (1873)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: महान समाज सुधारक व सत्यशोधक समाज (1873) के संस्थापक।",
+      "explanationEn": "Correct answer: Social reformer who founded Satyashodhak Samaj (1873)."
+    },
+    {
+      "id": 8,
+      "questionHi": "'सावित्रीबाई फुले' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Savitribai Phule'?",
+      "optionsHi": [
+        "भारत की प्रथम शिक्षिका जिन्होंने बालिका विद्यालय चलाया",
+        "पुणे में स्थापित पहला बालिका विद्यालय",
+        "जातिगत भेदभाव और पाखंड के विरुद्ध सामाजिक संगठन",
+        "ज्योतिबा फुले की प्रसिद्ध क्रांतिकारी कृति"
+      ],
+      "optionsEn": [
+        "India's first female teacher who ran the girls' school",
+        "Historic first school for girls in Pune",
+        "Organisation advocating equality and truth",
+        "Jyotiba Phule's famous anti-caste book"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: भारत की प्रथम शिक्षिका जिन्होंने बालिका विद्यालय चलाया।",
+      "explanationEn": "Correct answer: India's first female teacher who ran the girls' school."
+    },
+    {
+      "id": 9,
+      "questionHi": "'1848 कन्या विद्यालय' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding '1848 Girls' School'?",
+      "optionsHi": [
+        "जातिगत भेदभाव और पाखंड के विरुद्ध सामाजिक संगठन",
+        "पुणे में स्थापित पहला बालिका विद्यालय",
+        "ज्योतिबा फुले की प्रसिद्ध क्रांतिकारी कृति",
+        "धार्मिक शोषण की जगह तर्क और मानवता पर बल"
+      ],
+      "optionsEn": [
+        "Organisation advocating equality and truth",
+        "Historic first school for girls in Pune",
+        "Jyotiba Phule's famous anti-caste book",
+        "Replacing dogma with reason and equality"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर है: पुणे में स्थापित पहला बालिका विद्यालय।",
+      "explanationEn": "Correct answer: Historic first school for girls in Pune."
+    },
+    {
+      "id": 10,
+      "questionHi": "'सत्यशोधक समाज' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Satyashodhak Samaj'?",
+      "optionsHi": [
+        "ज्योतिबा फुले की प्रसिद्ध क्रांतिकारी कृति",
+        "धार्मिक शोषण की जगह तर्क और मानवता पर बल",
+        "जातिगत भेदभाव और पाखंड के विरुद्ध सामाजिक संगठन",
+        "महान समाज सुधारक व सत्यशोधक समाज (1873) के संस्थापक"
+      ],
+      "optionsEn": [
+        "Jyotiba Phule's famous anti-caste book",
+        "Replacing dogma with reason and equality",
+        "Organisation advocating equality and truth",
+        "Social reformer who founded Satyashodhak Samaj (1873)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर है: जातिगत भेदभाव और पाखंड के विरुद्ध सामाजिक संगठन।",
+      "explanationEn": "Correct answer: Organisation advocating equality and truth."
+    },
+    {
+      "id": 11,
+      "questionHi": "'गुलामगिरी' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Gulamgiri'?",
+      "optionsHi": [
+        "धार्मिक शोषण की जगह तर्क और मानवता पर बल",
+        "महान समाज सुधारक व सत्यशोधक समाज (1873) के संस्थापक",
+        "भारत की प्रथम शिक्षिका जिन्होंने बालिका विद्यालय चलाया",
+        "ज्योतिबा फुले की प्रसिद्ध क्रांतिकारी कृति"
+      ],
+      "optionsEn": [
+        "Replacing dogma with reason and equality",
+        "Social reformer who founded Satyashodhak Samaj (1873)",
+        "India's first female teacher who ran the girls' school",
+        "Jyotiba Phule's famous anti-caste book"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: ज्योतिबा फुले की प्रसिद्ध क्रांतिकारी कृति।",
+      "explanationEn": "Correct answer: Jyotiba Phule's famous anti-caste book."
+    },
+    {
+      "id": 12,
+      "questionHi": "'पुरोहितशाही विरोध' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Anti-Orthodoxy'?",
+      "optionsHi": [
+        "धार्मिक शोषण की जगह तर्क और मानवता पर बल",
+        "महान समाज सुधारक व सत्यशोधक समाज (1873) के संस्थापक",
+        "भारत की प्रथम शिक्षिका जिन्होंने बालिका विद्यालय चलाया",
+        "पुणे में स्थापित पहला बालिका विद्यालय"
+      ],
+      "optionsEn": [
+        "Replacing dogma with reason and equality",
+        "Social reformer who founded Satyashodhak Samaj (1873)",
+        "India's first female teacher who ran the girls' school",
+        "Historic first school for girls in Pune"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: धार्मिक शोषण की जगह तर्क और मानवता पर बल।",
+      "explanationEn": "Correct answer: Replacing dogma with reason and equality."
+    },
+    {
+      "id": 13,
+      "questionHi": "परीक्षा में \"Social reformer who founded Satyashodhak Samaj (1873)\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Jyotiba Phule' relates most closely to: Social reformer who founded Satyashodhak Samaj (1873)?",
+      "optionsHi": [
+        "सावित्रीबाई फुले",
+        "ज्योतिबा फुले",
+        "1848 कन्या विद्यालय",
+        "सत्यशोधक समाज"
+      ],
+      "optionsEn": [
+        "Savitribai Phule",
+        "Jyotiba Phule",
+        "1848 Girls' School",
+        "Satyashodhak Samaj"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "यह अवधारणा 'ज्योतिबा फुले' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Jyotiba Phule'."
+    },
+    {
+      "id": 14,
+      "questionHi": "परीक्षा में \"India's first female teacher who ran the girls' school\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Jyotiba Phule' relates most closely to: India's first female teacher who ran the girls' school?",
+      "optionsHi": [
+        "1848 कन्या विद्यालय",
+        "सत्यशोधक समाज",
+        "सावित्रीबाई फुले",
+        "गुलामगिरी"
+      ],
+      "optionsEn": [
+        "1848 Girls' School",
+        "Satyashodhak Samaj",
+        "Savitribai Phule",
+        "Gulamgiri"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "यह अवधारणा 'सावित्रीबाई फुले' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Savitribai Phule'."
+    },
+    {
+      "id": 15,
+      "questionHi": "परीक्षा में \"Historic first school for girls in Pune\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Jyotiba Phule' relates most closely to: Historic first school for girls in Pune?",
+      "optionsHi": [
+        "सत्यशोधक समाज",
+        "गुलामगिरी",
+        "पुरोहितशाही विरोध",
+        "1848 कन्या विद्यालय"
+      ],
+      "optionsEn": [
+        "Satyashodhak Samaj",
+        "Gulamgiri",
+        "Anti-Orthodoxy",
+        "1848 Girls' School"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "यह अवधारणा '1848 कन्या विद्यालय' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to '1848 Girls' School'."
+    }
+  ]
+}

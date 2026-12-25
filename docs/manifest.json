@@ -1,0 +1,16 @@
+{
+  "name": "Altamash Learn - NCERT Class 11 & 12",
+  "short_name": "Altamash Learn",
+  "description": "Bilingual NCERT Class 11 & 12 Study App (History, Hindi Elective Antra & Antral, Physical Education, Political Science)",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#070b1a",
+  "theme_color": "#070b1a",
+  "icons": [
+    {
+      "src": "assets/icon.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}

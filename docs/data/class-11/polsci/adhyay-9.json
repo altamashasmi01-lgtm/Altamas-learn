@@ -1,0 +1,592 @@
+{
+  "classNumber": 11,
+  "subjectKey": "polsci",
+  "adhyayNumber": 9,
+  "labelHi": "अध्याय 9",
+  "labelEn": "Chapter 9",
+  "bookHi": "भारत का संविधान: सिद्धांत और व्यवहार",
+  "bookEn": "Indian Constitution at Work",
+  "sectionHi": "संविधान खंड",
+  "sectionEn": "Constitution Book",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "संविधान: एक जीवंत दस्तावेज़",
+  "titleEn": "Constitution as a Living Document",
+  "subtitleHi": "संशोधन प्रक्रिया (अनुच्छेद 368) और मूल संरचना का सिद्धांत",
+  "subtitleEn": "Amendment procedure and Basic Structure doctrine",
+  "summaryHi": "भारतीय संविधान कठोर और लचीलेपन का संतुलित संगम है। केशवानंद भारती मामले (1973) में सर्वोच्च न्यायालय ने 'मूल संरचना' सिद्धांत देकर संविधान की आत्मा को अक्षुण्ण रखा। 'भारत का संविधान: सिद्धांत और व्यवहार' पुस्तक के अंतर्गत 'संविधान: एक जीवंत दस्तावेज़' अध्याय संवैधानिक मूल्यों, संस्थागत संतुलन और लोकतांत्रिक व्यवहार की गहन समझ देता है। इसमें अनुच्छेद 368, साधारण बहुमत, विशेष बहुमत व केशवानंद भारती (1973) जैसे महत्वपूर्ण सिद्धांत शामिल हैं।",
+  "summaryEn": "Blending flexibility and rigidity under Article 368, the Constitution evolves over time while the 1973 Kesavananda Bharati ruling protects its Basic Structure. In 'Indian Constitution at Work', 'Constitution as a Living Document' builds deep conceptual clarity on constitutional values, institutional balance, and democratic practice across Article 368, Simple Majority, Special Majority, and Kesavananda Bharati.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "अनुच्छेद 368",
+      "termEn": "Article 368",
+      "meaningHi": "संविधान संशोधन की औपचारिक प्रक्रिया से संबंधित अनुच्छेद",
+      "meaningEn": "Constitutional article governing formal amendments"
+    },
+    {
+      "termHi": "साधारण बहुमत",
+      "termEn": "Simple Majority",
+      "meaningHi": "नए राज्यों के गठन व सीमा बदलाव जैसे सरल संशोधन",
+      "meaningEn": "Basic majority rule for certain structural adjustments"
+    },
+    {
+      "termHi": "विशेष बहुमत",
+      "termEn": "Special Majority",
+      "meaningHi": "संसद के दोनों सदनों में उपस्थित का 2/3 व कुल का बहुमत",
+      "meaningEn": "Two-thirds present & voting plus absolute majority"
+    },
+    {
+      "termHi": "केशवानंद भारती (1973)",
+      "termEn": "Kesavananda Bharati",
+      "meaningHi": "ऐतिहासिक निर्णय जिसने 'मूल संरचना' (Basic Structure) सिद्धांत दिया",
+      "meaningEn": "Landmark 1973 ruling establishing Basic Structure doctrine"
+    },
+    {
+      "termHi": "जीवंत दस्तावेज़",
+      "termEn": "Living Document",
+      "meaningHi": "बदलती परिस्थितियों के अनुसार व्याख्या और संशोधन से प्रासंगिक",
+      "meaningEn": "Evolves through amendments and judicial interpretation"
+    },
+    {
+      "termHi": "42वाँ संशोधन (1976)",
+      "termEn": "42nd Amendment",
+      "meaningHi": "आपातकाल में पारित व्यापक परिवर्तन ('लघु संविधान')",
+      "meaningEn": "Wide-ranging 1976 amendment often termed 'mini-constitution'"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. सैद्धांतिक आधार एवं संवैधानिक संदर्भ",
+      "headingEn": "1. Theoretical Foundation & Constitutional Context",
+      "pointsHi": [
+        "भारतीय संविधान कठोर और लचीलेपन का संतुलित संगम है। केशवानंद भारती मामले (1973) में सर्वोच्च न्यायालय ने 'मूल संरचना' सिद्धांत देकर संविधान की आत्मा को अक्षुण्ण रखा। 'भारत का संविधान: सिद्धांत और व्यवहार' पुस्तक के अंतर्गत 'संविधान: एक जीवंत दस्तावेज़' अध्याय संवैधानिक मूल्यों, संस्थागत संतुलन और लोकतांत्रिक व्यवहार की गहन समझ देता है। इसमें अनुच्छेद 368, साधारण बहुमत, विशेष बहुमत व केशवानंद भारती (1973) जैसे महत्वपूर्ण सिद्धांत शामिल हैं।",
+        "यह अध्याय 'भारत का संविधान: सिद्धांत और व्यवहार' के अंतर्गत नागरिक अधिकारों, शासन प्रणाली और राजनीतिक प्रक्रियाओं को स्पष्ट करता है।",
+        "मूल संकल्पना: अनुच्छेद 368 — संविधान संशोधन की औपचारिक प्रक्रिया से संबंधित अनुच्छेद।",
+        "सहयोगी सिद्धांत: साधारण बहुमत — नए राज्यों के गठन व सीमा बदलाव जैसे सरल संशोधन।"
+      ],
+      "pointsEn": [
+        "Blending flexibility and rigidity under Article 368, the Constitution evolves over time while the 1973 Kesavananda Bharati ruling protects its Basic Structure. In 'Indian Constitution at Work', 'Constitution as a Living Document' builds deep conceptual clarity on constitutional values, institutional balance, and democratic practice across Article 368, Simple Majority, Special Majority, and Kesavananda Bharati.",
+        "Within 'Indian Constitution at Work', this chapter examines how institutions, citizen rights, and political principles operate in practice.",
+        "Core pillar: Article 368 — Constitutional article governing formal amendments.",
+        "Supporting concept: Simple Majority — Basic majority rule for certain structural adjustments."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख प्रावधान, प्रक्रियाएँ एवं संस्थागत भूमिका",
+      "headingEn": "2. Key Provisions, Mechanisms & Institutional Roles",
+      "pointsHi": [
+        "विशेष बहुमत: संसद के दोनों सदनों में उपस्थित का 2/3 व कुल का बहुमत — यह व्यवस्था के संतुलन को बनाए रखता है।",
+        "केशवानंद भारती (1973): ऐतिहासिक निर्णय जिसने 'मूल संरचना' (Basic Structure) सिद्धांत दिया — इसके द्वारा नीति-निर्माण और जनहित को दिशा मिलती है।",
+        "जीवंत दस्तावेज़: बदलती परिस्थितियों के अनुसार व्याख्या और संशोधन से प्रासंगिक — व्यावहारिक राजनीति में इसकी निर्णायक भूमिका रही है।",
+        "42वाँ संशोधन (1976): आपातकाल में पारित व्यापक परिवर्तन ('लघु संविधान') — आधुनिक लोकतंत्र में इसका महत्व निरंतर बढ़ा है।"
+      ],
+      "pointsEn": [
+        "Special Majority: Two-thirds present & voting plus absolute majority — preserves balance and accountability.",
+        "Kesavananda Bharati: Landmark 1973 ruling establishing Basic Structure doctrine — guides policy outcomes and public welfare.",
+        "Living Document: Evolves through amendments and judicial interpretation — plays a decisive role in real-world politics.",
+        "42nd Amendment: Wide-ranging 1976 amendment often termed 'mini-constitution' — holds growing significance in contemporary democracy."
+      ]
+    },
+    {
+      "headingHi": "3. समकालीन चुनौतियाँ, वाद-विवाद एवं लोकतांत्रिक प्रभाव",
+      "headingEn": "3. Challenges, Debates & Democratic Significance",
+      "pointsHi": [
+        "सत्ता और उत्तरदायित्व के बीच संतुलन: 'संविधान: एक जीवंत दस्तावेज़' यह दर्शाता है कि संस्थाओं की स्वतंत्रता के साथ जन-जवाबदेही आवश्यक है।",
+        "असमानता एवं समावेशन: हाशिये के वर्गों को समान अवसर, प्रतिनिधित्व और न्याय सुनिश्चित करना प्रमुख संवैधानिक लक्ष्य है।",
+        "वैश्विक/राष्ट्रीय संदर्भ: अनुच्छेद 368 — संविधान संशोधन की औपचारिक प्रक्रिया से संबंधित अनुच्छेद; साधारण बहुमत — नए राज्यों के गठन व सीमा बदलाव जैसे सरल संशोधन; विशेष बहुमत — संसद के दोनों सदनों में उपस्थित का 2/3 व कुल का बहुमत; केशवानंद भारती (1973) — ऐतिहासिक निर्णय जिसने 'मूल संरचना' (Basic Structure) सिद्धांत दिया",
+        "नागरिक भागीदारी: जागरूक मतदाता, स्वतंत्र मीडिया और न्यायपालिका लोकतांत्रिक व्यवस्था को सशक्त बनाते हैं।"
+      ],
+      "pointsEn": [
+        "Balancing authority and accountability: 'Constitution as a Living Document' highlights why independent institutions must remain answerable to citizens.",
+        "Inclusion and equity: Ensuring fair representation, rights, and opportunity for marginalised groups remains vital.",
+        "Key data highlights: Article 368 — Constitutional article governing formal amendments; Simple Majority — Basic majority rule for certain structural adjustments; Special Majority — Two-thirds present & voting plus absolute majority; Kesavananda Bharati — Landmark 1973 ruling establishing Basic Structure doctrine",
+        "Civic engagement: Informed citizens, free press, and an impartial judiciary keep democracy vibrant."
+      ]
+    },
+    {
+      "headingHi": "4. प्रमुख अवधारणाएँ एवं शब्दावली सार",
+      "headingEn": "4. Core Concepts & Terminology Digest",
+      "pointsHi": [
+        "अनुच्छेद 368 — संविधान संशोधन की औपचारिक प्रक्रिया से संबंधित अनुच्छेद।",
+        "साधारण बहुमत — नए राज्यों के गठन व सीमा बदलाव जैसे सरल संशोधन।",
+        "विशेष बहुमत — संसद के दोनों सदनों में उपस्थित का 2/3 व कुल का बहुमत।",
+        "केशवानंद भारती (1973) — ऐतिहासिक निर्णय जिसने 'मूल संरचना' (Basic Structure) सिद्धांत दिया।",
+        "जीवंत दस्तावेज़ — बदलती परिस्थितियों के अनुसार व्याख्या और संशोधन से प्रासंगिक।",
+        "42वाँ संशोधन (1976) — आपातकाल में पारित व्यापक परिवर्तन ('लघु संविधान')।"
+      ],
+      "pointsEn": [
+        "Article 368 — Constitutional article governing formal amendments.",
+        "Simple Majority — Basic majority rule for certain structural adjustments.",
+        "Special Majority — Two-thirds present & voting plus absolute majority.",
+        "Kesavananda Bharati — Landmark 1973 ruling establishing Basic Structure doctrine.",
+        "Living Document — Evolves through amendments and judicial interpretation.",
+        "42nd Amendment — Wide-ranging 1976 amendment often termed 'mini-constitution'."
+      ]
+    },
+    {
+      "headingHi": "5. बोर्ड परीक्षा विशेष बिंदु एवं उत्तर-लेखन युक्तियाँ",
+      "headingEn": "5. Board Exam High-Yield Takeaways & Strategy",
+      "pointsHi": [
+        "उत्तर में संबंधित संवैधानिक अनुच्छेद, संशोधन वर्ष, संधि अथवा राजनीतिक विचारक का नाम अवश्य लिखें।",
+        "तुलनात्मक प्रश्नों (जैसे दो मॉडलों या व्यवस्थाओं के अंतर) को दो स्तंभों या स्पष्ट बिंदुओं में प्रस्तुत करें।",
+        "कार्टून एवं गद्यांश आधारित प्रश्नों में 'अनुच्छेद 368' और 'विशेष बहुमत' के मूल तर्क पर ध्यान दें।",
+        "निष्कर्ष में हमेशा संवैधानिक मूल्यों—स्वतंत्रता, समानता, न्याय व बंधुत्व—से संतुलित समापन करें।"
+      ],
+      "pointsEn": [
+        "Quote exact constitutional articles, amendment years, treaties, or theorists wherever relevant.",
+        "Present comparative questions clearly using parallel points or structured contrasts.",
+        "For cartoon/passage questions, focus on the core logic of Article 368 and Special Majority.",
+        "Conclude 5-mark answers by tying back to liberty, equality, justice, and democratic accountability."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "अध्याय 9: संक्षिप्त अवधारणा सारणी",
+      "titleEn": "Chapter 9: Concept Matrix",
+      "headersHi": [
+        "अवधारणा",
+        "व्याख्या"
+      ],
+      "headersEn": [
+        "Concept",
+        "Explanation"
+      ],
+      "rowsHi": [
+        [
+          "अनुच्छेद 368",
+          "संविधान संशोधन की औपचारिक प्रक्रिया से संबंधित अनुच्छेद"
+        ],
+        [
+          "साधारण बहुमत",
+          "नए राज्यों के गठन व सीमा बदलाव जैसे सरल संशोधन"
+        ],
+        [
+          "विशेष बहुमत",
+          "संसद के दोनों सदनों में उपस्थित का 2/3 व कुल का बहुमत"
+        ],
+        [
+          "केशवानंद भारती (1973)",
+          "ऐतिहासिक निर्णय जिसने 'मूल संरचना' (Basic Structure) सिद्धांत दिया"
+        ],
+        [
+          "जीवंत दस्तावेज़",
+          "बदलती परिस्थितियों के अनुसार व्याख्या और संशोधन से प्रासंगिक"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Article 368",
+          "Constitutional article governing formal amendments"
+        ],
+        [
+          "Simple Majority",
+          "Basic majority rule for certain structural adjustments"
+        ],
+        [
+          "Special Majority",
+          "Two-thirds present & voting plus absolute majority"
+        ],
+        [
+          "Kesavananda Bharati",
+          "Landmark 1973 ruling establishing Basic Structure doctrine"
+        ],
+        [
+          "Living Document",
+          "Evolves through amendments and judicial interpretation"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'अनुच्छेद 368' का क्या अर्थ या ऐतिहासिक/विषयगत महत्व है?",
+      "questionEn": "Define 'Article 368' in the context of 'Constitution as a Living Document'.",
+      "answerHi": "अनुच्छेद 368: संविधान संशोधन की औपचारिक प्रक्रिया से संबंधित अनुच्छेद।",
+      "answerEn": "Article 368: Constitutional article governing formal amendments."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'संविधान: एक जीवंत दस्तावेज़' अध्याय में 'साधारण बहुमत' से क्या तात्पर्य है?",
+      "questionEn": "What does 'Simple Majority' refer to in 'Constitution as a Living Document'?",
+      "answerHi": "नए राज्यों के गठन व सीमा बदलाव जैसे सरल संशोधन।",
+      "answerEn": "Basic majority rule for certain structural adjustments."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'विशेष बहुमत' की मुख्य विशेषता एक वाक्य में लिखिए।",
+      "questionEn": "State the key point about 'Special Majority' in one sentence.",
+      "answerHi": "संसद के दोनों सदनों में उपस्थित का 2/3 व कुल का बहुमत।",
+      "answerEn": "Two-thirds present & voting plus absolute majority."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'संविधान: एक जीवंत दस्तावेज़' में 'केशवानंद भारती (1973)' किससे संबंधित है?",
+      "questionEn": "What is 'Kesavananda Bharati' associated with in 'Constitution as a Living Document'?",
+      "answerHi": "केशवानंद भारती (1973): ऐतिहासिक निर्णय जिसने 'मूल संरचना' (Basic Structure) सिद्धांत दिया।",
+      "answerEn": "Kesavananda Bharati: Landmark 1973 ruling establishing Basic Structure doctrine."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'संविधान: एक जीवंत दस्तावेज़' में 'अनुच्छेद 368' और 'साधारण बहुमत' के अंतर्संबंध की व्याख्या कीजिए।",
+      "questionEn": "Explain the relationship between 'Article 368' and 'Simple Majority' in 'Constitution as a Living Document'.",
+      "answerHi": "(1) अनुच्छेद 368: संविधान संशोधन की औपचारिक प्रक्रिया से संबंधित अनुच्छेद। (2) साधारण बहुमत: नए राज्यों के गठन व सीमा बदलाव जैसे सरल संशोधन। (3) ये दोनों मिलकर 'संविधान: एक जीवंत दस्तावेज़' की मूल विषय-वस्तु और व्यावहारिक महत्व को स्पष्ट करते हैं।",
+      "answerEn": "(1) Article 368: Constitutional article governing formal amendments. (2) Simple Majority: Basic majority rule for certain structural adjustments. (3) Together they establish the core framework and practical insight of 'Constitution as a Living Document'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'विशेष बहुमत' तथा 'केशवानंद भारती (1973)' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Special Majority' and 'Kesavananda Bharati'.",
+      "answerHi": "(1) विशेष बहुमत के अंतर्गत संसद के दोनों सदनों में उपस्थित का 2/3 व कुल का बहुमत। (2) केशवानंद भारती (1973) से स्पष्ट होता है कि ऐतिहासिक निर्णय जिसने 'मूल संरचना' (Basic Structure) सिद्धांत दिया। (3) 'संविधान: एक जीवंत दस्तावेज़' में यह दोनों तत्व प्रणाली/भाव को सुदृढ़ आधार प्रदान करते हैं।",
+      "answerEn": "(1) Special Majority highlights that Two-thirds present & voting plus absolute majority. (2) Kesavananda Bharati demonstrates Landmark 1973 ruling establishing Basic Structure doctrine. (3) Both factors shape the central structure of 'Constitution as a Living Document'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'संविधान: एक जीवंत दस्तावेज़' के अध्ययन में 'जीवंत दस्तावेज़' और '42वाँ संशोधन (1976)' की भूमिका स्पष्ट कीजिए।",
+      "questionEn": "Clarify the role of 'Living Document' and '42nd Amendment' in 'Constitution as a Living Document'.",
+      "answerHi": "(1) जीवंत दस्तावेज़: बदलती परिस्थितियों के अनुसार व्याख्या और संशोधन से प्रासंगिक। (2) 42वाँ संशोधन (1976): आपातकाल में पारित व्यापक परिवर्तन ('लघु संविधान')। (3) इन दोनों तत्वों का अध्ययन 'संविधान: एक जीवंत दस्तावेज़' के समग्र विश्लेषण के लिए अनिवार्य है।",
+      "answerEn": "(1) Living Document: Evolves through amendments and judicial interpretation. (2) 42nd Amendment: Wide-ranging 1976 amendment often termed 'mini-constitution'. (3) Understanding both is crucial for evaluating 'Constitution as a Living Document' completely."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'संविधान: एक जीवंत दस्तावेज़' में वर्णित तुलनात्मक तथ्यों/सारणी से तीन प्रमुख निष्कर्ष निकालिए।",
+      "questionEn": "Draw three key conclusions from the comparative facts in 'Constitution as a Living Document'.",
+      "answerHi": "प्रमुख तथ्य: अनुच्छेद 368 — संविधान संशोधन की औपचारिक प्रक्रिया से संबंधित अनुच्छेद; साधारण बहुमत — नए राज्यों के गठन व सीमा बदलाव जैसे सरल संशोधन; विशेष बहुमत — संसद के दोनों सदनों में उपस्थित का 2/3 व कुल का बहुमत; केशवानंद भारती (1973) — ऐतिहासिक निर्णय जिसने 'मूल संरचना' (Basic Structure) सिद्धांत दिया। इससे स्पष्ट होता है कि 'अनुच्छेद 368' से लेकर '42वाँ संशोधन (1976)' तक प्रत्येक चरण का अपना विशिष्ट योगदान व महत्व रहा है।",
+      "answerEn": "Key facts: Article 368 — Constitutional article governing formal amendments; Simple Majority — Basic majority rule for certain structural adjustments; Special Majority — Two-thirds present & voting plus absolute majority; Kesavananda Bharati — Landmark 1973 ruling establishing Basic Structure doctrine. These clearly show how developments from Article 368 to 42nd Amendment contributed distinctly to the topic."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'संविधान: एक जीवंत दस्तावेज़' अध्याय के मूल सिद्धांत, प्रमुख घटनाओं/तथ्यों और केंद्रीय निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive account of the core themes, milestones, and conclusions of 'Constitution as a Living Document'.",
+      "answerHi": "भारतीय संविधान कठोर और लचीलेपन का संतुलित संगम है। केशवानंद भारती मामले (1973) में सर्वोच्च न्यायालय ने 'मूल संरचना' सिद्धांत देकर संविधान की आत्मा को अक्षुण्ण रखा। 'भारत का संविधान: सिद्धांत और व्यवहार' पुस्तक के अंतर्गत 'संविधान: एक जीवंत दस्तावेज़' अध्याय संवैधानिक मूल्यों, संस्थागत संतुलन और लोकतांत्रिक व्यवहार की गहन समझ देता है। इसमें अनुच्छेद 368, साधारण बहुमत, विशेष बहुमत व केशवानंद भारती (1973) जैसे महत्वपूर्ण सिद्धांत शामिल हैं। मुख्य बिंदु: (1) अनुच्छेद 368: संविधान संशोधन की औपचारिक प्रक्रिया से संबंधित अनुच्छेद (2) साधारण बहुमत: नए राज्यों के गठन व सीमा बदलाव जैसे सरल संशोधन (3) विशेष बहुमत: संसद के दोनों सदनों में उपस्थित का 2/3 व कुल का बहुमत (4) केशवानंद भारती (1973): ऐतिहासिक निर्णय जिसने 'मूल संरचना' (Basic Structure) सिद्धांत दिया (5) जीवंत दस्तावेज़: बदलती परिस्थितियों के अनुसार व्याख्या और संशोधन से प्रासंगिक। निष्कर्षतः 'संविधान: एक जीवंत दस्तावेज़' परीक्षा तथा व्यावहारिक समझ दोनों दृष्टियों से अत्यंत महत्वपूर्ण अध्याय है।",
+      "answerEn": "Blending flexibility and rigidity under Article 368, the Constitution evolves over time while the 1973 Kesavananda Bharati ruling protects its Basic Structure. In 'Indian Constitution at Work', 'Constitution as a Living Document' builds deep conceptual clarity on constitutional values, institutional balance, and democratic practice across Article 368, Simple Majority, Special Majority, and Kesavananda Bharati. Core pillars: (1) Article 368: Constitutional article governing formal amendments (2) Simple Majority: Basic majority rule for certain structural adjustments (3) Special Majority: Two-thirds present & voting plus absolute majority (4) Kesavananda Bharati: Landmark 1973 ruling establishing Basic Structure doctrine (5) Living Document: Evolves through amendments and judicial interpretation. Overall, 'Constitution as a Living Document' provides essential conceptual mastery for both board exams and real-world understanding."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'संविधान: एक जीवंत दस्तावेज़' में 'अनुच्छेद 368', 'विशेष बहुमत' और 'जीवंत दस्तावेज़' की भूमिका का समालोचनात्मक मूल्यांकन कीजिए।",
+      "questionEn": "Critically evaluate the roles of 'Article 368', 'Special Majority', and 'Living Document' in 'Constitution as a Living Document'.",
+      "answerHi": "प्रतिपाद्य: भारतीय संविधान कठोर और लचीलेपन का संतुलित संगम है। केशवानंद भारती मामले (1973) में सर्वोच्च न्यायालय ने 'मूल संरचना' सिद्धांत देकर संविधान की आत्मा को अक्षुण्ण रखा। 'भारत का संविधान: सिद्धांत और व्यवहार' पुस्तक के अंतर्गत 'संविधान: एक जीवंत दस्तावेज़' अध्याय संवैधानिक मूल्यों, संस्थागत संतुलन और लोकतांत्रिक व्यवहार की गहन समझ देता है। इसमें अनुच्छेद 368, साधारण बहुमत, विशेष बहुमत व केशवानंद भारती (1973) जैसे महत्वपूर्ण सिद्धांत शामिल हैं। प्रमुख पक्ष: (1) अनुच्छेद 368 — संविधान संशोधन की औपचारिक प्रक्रिया से संबंधित अनुच्छेद। (2) साधारण बहुमत — नए राज्यों के गठन व सीमा बदलाव जैसे सरल संशोधन। (3) केशवानंद भारती (1973) — ऐतिहासिक निर्णय जिसने 'मूल संरचना' (Basic Structure) सिद्धांत दिया। (4) 42वाँ संशोधन (1976) — आपातकाल में पारित व्यापक परिवर्तन ('लघु संविधान')।",
+      "answerEn": "Core analysis: Blending flexibility and rigidity under Article 368, the Constitution evolves over time while the 1973 Kesavananda Bharati ruling protects its Basic Structure. In 'Indian Constitution at Work', 'Constitution as a Living Document' builds deep conceptual clarity on constitutional values, institutional balance, and democratic practice across Article 368, Simple Majority, Special Majority, and Kesavananda Bharati. Key aspects: (1) Article 368 — Constitutional article governing formal amendments. (2) Simple Majority — Basic majority rule for certain structural adjustments. (3) Kesavananda Bharati — Landmark 1973 ruling establishing Basic Structure doctrine. (4) 42nd Amendment — Wide-ranging 1976 amendment often termed 'mini-constitution'."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'संविधान: एक जीवंत दस्तावेज़' के अंतर्गत आने वाली चुनौतियों, संस्थागत संतुलन और लोकतांत्रिक प्रासंगिकता पर चर्चा कीजिए।",
+      "questionEn": "Examine the key challenges, institutional balance, and democratic relevance of 'Constitution as a Living Document'.",
+      "answerHi": "(1) आधारभूत अवधारणा: अनुच्छेद 368 (संविधान संशोधन की औपचारिक प्रक्रिया से संबंधित अनुच्छेद) तथा साधारण बहुमत (नए राज्यों के गठन व सीमा बदलाव जैसे सरल संशोधन)। (2) कार्यप्रणाली व विस्तार: विशेष बहुमत (संसद के दोनों सदनों में उपस्थित का 2/3 व कुल का बहुमत) एवं केशवानंद भारती (1973) (ऐतिहासिक निर्णय जिसने 'मूल संरचना' (Basic Structure) सिद्धांत दिया)। (3) विशिष्ट तथ्य: अनुच्छेद 368 — संविधान संशोधन की औपचारिक प्रक्रिया से संबंधित अनुच्छेद; साधारण बहुमत — नए राज्यों के गठन व सीमा बदलाव जैसे सरल संशोधन; विशेष बहुमत — संसद के दोनों सदनों में उपस्थित का 2/3 व कुल का बहुमत; केशवानंद भारती (1973) — ऐतिहासिक निर्णय जिसने 'मूल संरचना' (Basic Structure) सिद्धांत दिया। (4) निष्कर्ष व प्रासंगिकता: 42वाँ संशोधन (1976) — आपातकाल में पारित व्यापक परिवर्तन ('लघु संविधान') आज भी विद्यार्थियों और समाज के लिए मार्गदर्शक है।",
+      "answerEn": "(1) Core foundation: Article 368 (Constitutional article governing formal amendments) and Simple Majority (Basic majority rule for certain structural adjustments). (2) Process and impact: Special Majority (Two-thirds present & voting plus absolute majority) along with Kesavananda Bharati (Landmark 1973 ruling establishing Basic Structure doctrine). (3) Supporting evidence: Article 368 — Constitutional article governing formal amendments; Simple Majority — Basic majority rule for certain structural adjustments; Special Majority — Two-thirds present & voting plus absolute majority; Kesavananda Bharati — Landmark 1973 ruling establishing Basic Structure doctrine. (4) Conclusion & relevance: 42nd Amendment (Wide-ranging 1976 amendment often termed 'mini-constitution') remains vital in modern study and practice."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'संविधान: एक जीवंत दस्तावेज़' अध्याय के सभी प्रमुख बिंदुओं को परीक्षा-उपयोगी सारांश के रूप में व्यवस्थित कीजिए।",
+      "questionEn": "Organise all key concepts of 'Constitution as a Living Document' into a structured board-exam summary.",
+      "answerHi": "अध्याय 'संविधान: एक जीवंत दस्तावेज़' (भारत का संविधान: सिद्धांत और व्यवहार) का त्वरित परीक्षा सार: (1) अनुच्छेद 368: संविधान संशोधन की औपचारिक प्रक्रिया से संबंधित अनुच्छेद (2) साधारण बहुमत: नए राज्यों के गठन व सीमा बदलाव जैसे सरल संशोधन (3) विशेष बहुमत: संसद के दोनों सदनों में उपस्थित का 2/3 व कुल का बहुमत (4) केशवानंद भारती (1973): ऐतिहासिक निर्णय जिसने 'मूल संरचना' (Basic Structure) सिद्धांत दिया (5) जीवंत दस्तावेज़: बदलती परिस्थितियों के अनुसार व्याख्या और संशोधन से प्रासंगिक (6) 42वाँ संशोधन (1976): आपातकाल में पारित व्यापक परिवर्तन ('लघु संविधान')। मुख्य तुलनात्मक बिंदु: अनुच्छेद 368 — संविधान संशोधन की औपचारिक प्रक्रिया से संबंधित अनुच्छेद; साधारण बहुमत — नए राज्यों के गठन व सीमा बदलाव जैसे सरल संशोधन; विशेष बहुमत — संसद के दोनों सदनों में उपस्थित का 2/3 व कुल का बहुमत; केशवानंद भारती (1973) — ऐतिहासिक निर्णय जिसने 'मूल संरचना' (Basic Structure) सिद्धांत दिया।",
+      "answerEn": "Exam revision summary for 'Constitution as a Living Document' (Indian Constitution at Work): (1) Article 368: Constitutional article governing formal amendments (2) Simple Majority: Basic majority rule for certain structural adjustments (3) Special Majority: Two-thirds present & voting plus absolute majority (4) Kesavananda Bharati: Landmark 1973 ruling establishing Basic Structure doctrine (5) Living Document: Evolves through amendments and judicial interpretation (6) 42nd Amendment: Wide-ranging 1976 amendment often termed 'mini-constitution'. Key comparative table highlights: Article 368 — Constitutional article governing formal amendments; Simple Majority — Basic majority rule for certain structural adjustments; Special Majority — Two-thirds present & voting plus absolute majority; Kesavananda Bharati — Landmark 1973 ruling establishing Basic Structure doctrine."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'संविधान: एक जीवंत दस्तावेज़' के संदर्भ में निम्न में से किसका अर्थ \"संविधान संशोधन की औपचारिक प्रक्रिया से संबंधित अनुच्छेद\" है?",
+      "questionEn": "In the context of 'Constitution as a Living Document', which of the following matches \"Constitutional article governing formal amendments\"?",
+      "optionsHi": [
+        "साधारण बहुमत",
+        "अनुच्छेद 368",
+        "विशेष बहुमत",
+        "केशवानंद भारती (1973)"
+      ],
+      "optionsEn": [
+        "Simple Majority",
+        "Article 368",
+        "Special Majority",
+        "Kesavananda Bharati"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "अनुच्छेद 368: संविधान संशोधन की औपचारिक प्रक्रिया से संबंधित अनुच्छेद।",
+      "explanationEn": "Article 368: Constitutional article governing formal amendments."
+    },
+    {
+      "id": 2,
+      "questionHi": "'संविधान: एक जीवंत दस्तावेज़' के संदर्भ में निम्न में से किसका अर्थ \"नए राज्यों के गठन व सीमा बदलाव जैसे सरल संशोधन\" है?",
+      "questionEn": "In the context of 'Constitution as a Living Document', which of the following matches \"Basic majority rule for certain structural adjustments\"?",
+      "optionsHi": [
+        "विशेष बहुमत",
+        "केशवानंद भारती (1973)",
+        "साधारण बहुमत",
+        "जीवंत दस्तावेज़"
+      ],
+      "optionsEn": [
+        "Special Majority",
+        "Kesavananda Bharati",
+        "Simple Majority",
+        "Living Document"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "साधारण बहुमत: नए राज्यों के गठन व सीमा बदलाव जैसे सरल संशोधन।",
+      "explanationEn": "Simple Majority: Basic majority rule for certain structural adjustments."
+    },
+    {
+      "id": 3,
+      "questionHi": "'संविधान: एक जीवंत दस्तावेज़' के संदर्भ में निम्न में से किसका अर्थ \"संसद के दोनों सदनों में उपस्थित का 2/3 व कुल का बहुमत\" है?",
+      "questionEn": "In the context of 'Constitution as a Living Document', which of the following matches \"Two-thirds present & voting plus absolute majority\"?",
+      "optionsHi": [
+        "केशवानंद भारती (1973)",
+        "जीवंत दस्तावेज़",
+        "42वाँ संशोधन (1976)",
+        "विशेष बहुमत"
+      ],
+      "optionsEn": [
+        "Kesavananda Bharati",
+        "Living Document",
+        "42nd Amendment",
+        "Special Majority"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "विशेष बहुमत: संसद के दोनों सदनों में उपस्थित का 2/3 व कुल का बहुमत।",
+      "explanationEn": "Special Majority: Two-thirds present & voting plus absolute majority."
+    },
+    {
+      "id": 4,
+      "questionHi": "'संविधान: एक जीवंत दस्तावेज़' के संदर्भ में निम्न में से किसका अर्थ \"ऐतिहासिक निर्णय जिसने 'मूल संरचना' (Basic Structure) सिद्धांत दिया\" है?",
+      "questionEn": "In the context of 'Constitution as a Living Document', which of the following matches \"Landmark 1973 ruling establishing Basic Structure doctrine\"?",
+      "optionsHi": [
+        "केशवानंद भारती (1973)",
+        "जीवंत दस्तावेज़",
+        "42वाँ संशोधन (1976)",
+        "अनुच्छेद 368"
+      ],
+      "optionsEn": [
+        "Kesavananda Bharati",
+        "Living Document",
+        "42nd Amendment",
+        "Article 368"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "केशवानंद भारती (1973): ऐतिहासिक निर्णय जिसने 'मूल संरचना' (Basic Structure) सिद्धांत दिया।",
+      "explanationEn": "Kesavananda Bharati: Landmark 1973 ruling establishing Basic Structure doctrine."
+    },
+    {
+      "id": 5,
+      "questionHi": "'संविधान: एक जीवंत दस्तावेज़' के संदर्भ में निम्न में से किसका अर्थ \"बदलती परिस्थितियों के अनुसार व्याख्या और संशोधन से प्रासंगिक\" है?",
+      "questionEn": "In the context of 'Constitution as a Living Document', which of the following matches \"Evolves through amendments and judicial interpretation\"?",
+      "optionsHi": [
+        "42वाँ संशोधन (1976)",
+        "जीवंत दस्तावेज़",
+        "अनुच्छेद 368",
+        "साधारण बहुमत"
+      ],
+      "optionsEn": [
+        "42nd Amendment",
+        "Living Document",
+        "Article 368",
+        "Simple Majority"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "जीवंत दस्तावेज़: बदलती परिस्थितियों के अनुसार व्याख्या और संशोधन से प्रासंगिक।",
+      "explanationEn": "Living Document: Evolves through amendments and judicial interpretation."
+    },
+    {
+      "id": 6,
+      "questionHi": "'संविधान: एक जीवंत दस्तावेज़' के संदर्भ में निम्न में से किसका अर्थ \"आपातकाल में पारित व्यापक परिवर्तन ('लघु संविधान')\" है?",
+      "questionEn": "In the context of 'Constitution as a Living Document', which of the following matches \"Wide-ranging 1976 amendment often termed 'mini-constitution'\"?",
+      "optionsHi": [
+        "अनुच्छेद 368",
+        "साधारण बहुमत",
+        "42वाँ संशोधन (1976)",
+        "विशेष बहुमत"
+      ],
+      "optionsEn": [
+        "Article 368",
+        "Simple Majority",
+        "42nd Amendment",
+        "Special Majority"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "42वाँ संशोधन (1976): आपातकाल में पारित व्यापक परिवर्तन ('लघु संविधान')।",
+      "explanationEn": "42nd Amendment: Wide-ranging 1976 amendment often termed 'mini-constitution'."
+    },
+    {
+      "id": 7,
+      "questionHi": "'अनुच्छेद 368' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Article 368'?",
+      "optionsHi": [
+        "नए राज्यों के गठन व सीमा बदलाव जैसे सरल संशोधन",
+        "संसद के दोनों सदनों में उपस्थित का 2/3 व कुल का बहुमत",
+        "ऐतिहासिक निर्णय जिसने 'मूल संरचना' (Basic Structure) सिद्धांत दिया",
+        "संविधान संशोधन की औपचारिक प्रक्रिया से संबंधित अनुच्छेद"
+      ],
+      "optionsEn": [
+        "Basic majority rule for certain structural adjustments",
+        "Two-thirds present & voting plus absolute majority",
+        "Landmark 1973 ruling establishing Basic Structure doctrine",
+        "Constitutional article governing formal amendments"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: संविधान संशोधन की औपचारिक प्रक्रिया से संबंधित अनुच्छेद।",
+      "explanationEn": "Correct answer: Constitutional article governing formal amendments."
+    },
+    {
+      "id": 8,
+      "questionHi": "'साधारण बहुमत' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Simple Majority'?",
+      "optionsHi": [
+        "नए राज्यों के गठन व सीमा बदलाव जैसे सरल संशोधन",
+        "संसद के दोनों सदनों में उपस्थित का 2/3 व कुल का बहुमत",
+        "ऐतिहासिक निर्णय जिसने 'मूल संरचना' (Basic Structure) सिद्धांत दिया",
+        "बदलती परिस्थितियों के अनुसार व्याख्या और संशोधन से प्रासंगिक"
+      ],
+      "optionsEn": [
+        "Basic majority rule for certain structural adjustments",
+        "Two-thirds present & voting plus absolute majority",
+        "Landmark 1973 ruling establishing Basic Structure doctrine",
+        "Evolves through amendments and judicial interpretation"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: नए राज्यों के गठन व सीमा बदलाव जैसे सरल संशोधन।",
+      "explanationEn": "Correct answer: Basic majority rule for certain structural adjustments."
+    },
+    {
+      "id": 9,
+      "questionHi": "'विशेष बहुमत' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Special Majority'?",
+      "optionsHi": [
+        "ऐतिहासिक निर्णय जिसने 'मूल संरचना' (Basic Structure) सिद्धांत दिया",
+        "संसद के दोनों सदनों में उपस्थित का 2/3 व कुल का बहुमत",
+        "बदलती परिस्थितियों के अनुसार व्याख्या और संशोधन से प्रासंगिक",
+        "आपातकाल में पारित व्यापक परिवर्तन ('लघु संविधान')"
+      ],
+      "optionsEn": [
+        "Landmark 1973 ruling establishing Basic Structure doctrine",
+        "Two-thirds present & voting plus absolute majority",
+        "Evolves through amendments and judicial interpretation",
+        "Wide-ranging 1976 amendment often termed 'mini-constitution'"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर है: संसद के दोनों सदनों में उपस्थित का 2/3 व कुल का बहुमत।",
+      "explanationEn": "Correct answer: Two-thirds present & voting plus absolute majority."
+    },
+    {
+      "id": 10,
+      "questionHi": "'केशवानंद भारती (1973)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Kesavananda Bharati'?",
+      "optionsHi": [
+        "बदलती परिस्थितियों के अनुसार व्याख्या और संशोधन से प्रासंगिक",
+        "आपातकाल में पारित व्यापक परिवर्तन ('लघु संविधान')",
+        "ऐतिहासिक निर्णय जिसने 'मूल संरचना' (Basic Structure) सिद्धांत दिया",
+        "संविधान संशोधन की औपचारिक प्रक्रिया से संबंधित अनुच्छेद"
+      ],
+      "optionsEn": [
+        "Evolves through amendments and judicial interpretation",
+        "Wide-ranging 1976 amendment often termed 'mini-constitution'",
+        "Landmark 1973 ruling establishing Basic Structure doctrine",
+        "Constitutional article governing formal amendments"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर है: ऐतिहासिक निर्णय जिसने 'मूल संरचना' (Basic Structure) सिद्धांत दिया।",
+      "explanationEn": "Correct answer: Landmark 1973 ruling establishing Basic Structure doctrine."
+    },
+    {
+      "id": 11,
+      "questionHi": "'जीवंत दस्तावेज़' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Living Document'?",
+      "optionsHi": [
+        "आपातकाल में पारित व्यापक परिवर्तन ('लघु संविधान')",
+        "संविधान संशोधन की औपचारिक प्रक्रिया से संबंधित अनुच्छेद",
+        "नए राज्यों के गठन व सीमा बदलाव जैसे सरल संशोधन",
+        "बदलती परिस्थितियों के अनुसार व्याख्या और संशोधन से प्रासंगिक"
+      ],
+      "optionsEn": [
+        "Wide-ranging 1976 amendment often termed 'mini-constitution'",
+        "Constitutional article governing formal amendments",
+        "Basic majority rule for certain structural adjustments",
+        "Evolves through amendments and judicial interpretation"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: बदलती परिस्थितियों के अनुसार व्याख्या और संशोधन से प्रासंगिक।",
+      "explanationEn": "Correct answer: Evolves through amendments and judicial interpretation."
+    },
+    {
+      "id": 12,
+      "questionHi": "'42वाँ संशोधन (1976)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding '42nd Amendment'?",
+      "optionsHi": [
+        "आपातकाल में पारित व्यापक परिवर्तन ('लघु संविधान')",
+        "संविधान संशोधन की औपचारिक प्रक्रिया से संबंधित अनुच्छेद",
+        "नए राज्यों के गठन व सीमा बदलाव जैसे सरल संशोधन",
+        "संसद के दोनों सदनों में उपस्थित का 2/3 व कुल का बहुमत"
+      ],
+      "optionsEn": [
+        "Wide-ranging 1976 amendment often termed 'mini-constitution'",
+        "Constitutional article governing formal amendments",
+        "Basic majority rule for certain structural adjustments",
+        "Two-thirds present & voting plus absolute majority"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: आपातकाल में पारित व्यापक परिवर्तन ('लघु संविधान')।",
+      "explanationEn": "Correct answer: Wide-ranging 1976 amendment often termed 'mini-constitution'."
+    },
+    {
+      "id": 13,
+      "questionHi": "परीक्षा में \"Constitutional article governing formal amendments\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Constitution as a Living Document' relates most closely to: Constitutional article governing formal amendments?",
+      "optionsHi": [
+        "साधारण बहुमत",
+        "अनुच्छेद 368",
+        "विशेष बहुमत",
+        "केशवानंद भारती (1973)"
+      ],
+      "optionsEn": [
+        "Simple Majority",
+        "Article 368",
+        "Special Majority",
+        "Kesavananda Bharati"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "यह अवधारणा 'अनुच्छेद 368' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Article 368'."
+    },
+    {
+      "id": 14,
+      "questionHi": "परीक्षा में \"Basic majority rule for certain structural adjustments\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Constitution as a Living Document' relates most closely to: Basic majority rule for certain structural adjustments?",
+      "optionsHi": [
+        "विशेष बहुमत",
+        "केशवानंद भारती (1973)",
+        "साधारण बहुमत",
+        "जीवंत दस्तावेज़"
+      ],
+      "optionsEn": [
+        "Special Majority",
+        "Kesavananda Bharati",
+        "Simple Majority",
+        "Living Document"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "यह अवधारणा 'साधारण बहुमत' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Simple Majority'."
+    },
+    {
+      "id": 15,
+      "questionHi": "परीक्षा में \"Two-thirds present & voting plus absolute majority\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Constitution as a Living Document' relates most closely to: Two-thirds present & voting plus absolute majority?",
+      "optionsHi": [
+        "केशवानंद भारती (1973)",
+        "जीवंत दस्तावेज़",
+        "42वाँ संशोधन (1976)",
+        "विशेष बहुमत"
+      ],
+      "optionsEn": [
+        "Kesavananda Bharati",
+        "Living Document",
+        "42nd Amendment",
+        "Special Majority"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "यह अवधारणा 'विशेष बहुमत' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Special Majority'."
+    }
+  ]
+}

@@ -1,0 +1,623 @@
+{
+  "classNumber": 11,
+  "subjectKey": "hindi",
+  "adhyayNumber": 10,
+  "labelHi": "अध्याय 10",
+  "labelEn": "Chapter 10",
+  "bookHi": "अंतरा भाग 1",
+  "bookEn": "Antra Part 1",
+  "sectionHi": "काव्य खंड",
+  "sectionEn": "Poetry Section",
+  "authorHi": "सूरदास",
+  "authorEn": "Surdas",
+  "titleHi": "खेलन में को काको गुसैयाँ / मुरली तऊ गोपालहिं भावति",
+  "titleEn": "Surdas ke Pad",
+  "subtitleHi": "वात्सल्य, बाल-सुलभ हठ और गोपियों की मुरली के प्रति ईर्ष्या",
+  "subtitleEn": "Childhood playfulness of Krishna and gopis' tender complaint about the flute",
+  "summaryHi": "सूरदास ब्रजभाषा के अद्वितीय सगुण कृष्ण-भक्त कवि हैं। इन पदों में कृष्ण के बाल-खेल और गोपियों के मधुर प्रेम का मनोरम चित्रण है। अंतरा भाग 1 (काव्य खंड) के अंतर्गत सूरदास की यह रचना 'खेलन में को काको गुसैयाँ / मुरली तऊ गोपालहिं भावति' मानवीय संवेदना, सामाजिक यथार्थ और भाषा-शैली की उत्कृष्ट मिसाल है। इस पाठ में सगुण कृष्ण भक्ति, श्रीदामा तथा खेल में समानता जैसे तत्व केंद्रीय भूमिका निभाते हैं।",
+  "summaryEn": "Surdas masterfully evokes Krishna's innocent childhood pride at play and the gopis' playful jealousy toward Krishna's beloved flute. Included in Antra Part 1 (Poetry Section), 'Surdas ke Pad' by Surdas blends deep human sensitivity, social insight, and expressive craft around key ideas such as Saguna Bhakti, Shridama, and Equality in Play.",
+  "bhavarthHi": "पहले पद में खेल में हार जाने पर भी कृष्ण रूठकर बैठ जाते हैं; श्रीदामा उन्हें समझाते हैं कि खेल में कोई बड़ा या छोटा नहीं होता। दूसरे पद में गोपियाँ कहती हैं कि मुरली कृष्ण को तरह-तरह के नखरे करवाती है, फिर भी वह कृष्ण को अत्यंत प्रिय है।",
+  "bhavarthEn": "When Krishna loses a game, his friend Shridama reminds him no one is superior in play. In the second verse, the gopis affectionately complain that the flute dominates Krishna's attention.",
+  "shabdarth": [
+    {
+      "word": "गुसैयाँ",
+      "meaningHi": "स्वामी / बड़ा",
+      "meaningEn": "Master / superior"
+    },
+    {
+      "word": "दाव",
+      "meaningHi": "खेल की बारी",
+      "meaningEn": "Turn in a game"
+    },
+    {
+      "word": "मुरली",
+      "meaningHi": "बाँसुरी",
+      "meaningEn": "Flute"
+    },
+    {
+      "word": "अधरन",
+      "meaningHi": "होठों पर",
+      "meaningEn": "On the lips"
+    },
+    {
+      "word": "रीस",
+      "meaningHi": "नाराज़गी / क्रोध",
+      "meaningEn": "Sulking / anger"
+    },
+    {
+      "word": "तनक",
+      "meaningHi": "थोड़ा",
+      "meaningEn": "A little"
+    }
+  ],
+  "keyDefinitions": [
+    {
+      "termHi": "सगुण कृष्ण भक्ति",
+      "termEn": "Saguna Bhakti",
+      "meaningHi": "साकार रूप में श्रीकृष्ण के बाल व सखा भाव की भक्ति",
+      "meaningEn": "Devotion to personal form of Krishna"
+    },
+    {
+      "termHi": "श्रीदामा",
+      "termEn": "Shridama",
+      "meaningHi": "कृष्ण के बाल-सखा जो खेल में बराबरी का तर्क देते हैं",
+      "meaningEn": "Krishna's friend championing fair play"
+    },
+    {
+      "termHi": "खेल में समानता",
+      "termEn": "Equality in Play",
+      "meaningHi": "बाल-क्रीड़ा में ऊँच-नीच या अधिकार का कोई स्थान नहीं",
+      "meaningEn": "Friendship rises above status"
+    },
+    {
+      "termHi": "मुरली प्रसंग",
+      "termEn": "Flute Episode",
+      "meaningHi": "गोपियों की मधुर ईर्ष्या और कृष्ण के प्रति अनन्य प्रेम",
+      "meaningEn": "Playful jealousy reflecting deep devotion"
+    },
+    {
+      "termHi": "ब्रजभाषा",
+      "termEn": "Braj Bhasha",
+      "meaningHi": "मधुर, संगीतमय और कोमल काव्य भाषा",
+      "meaningEn": "Musical classical Hindi dialect"
+    },
+    {
+      "termHi": "वात्सल्य व शृंगार",
+      "termEn": "Vatsalya & Shringara",
+      "meaningHi": "सूरदास के काव्य के दो प्रमुख रस",
+      "meaningEn": "Dominant moods of tender love and play"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. रचनाकार परिचय, विधा एवं मूल संवेदना",
+      "headingEn": "1. Author Context, Genre & Central Theme",
+      "pointsHi": [
+        "रचना 'खेलन में को काको गुसैयाँ / मुरली तऊ गोपालहिं भावति' (अंतरा भाग 1 — काव्य खंड) के रचनाकार सूरदास हैं, जिनकी लेखनी में यथार्थ और संवेदना का गहरा संगम मिलता है।",
+        "केंद्रीय विषय: सूरदास ब्रजभाषा के अद्वितीय सगुण कृष्ण-भक्त कवि हैं। इन पदों में कृष्ण के बाल-खेल और गोपियों के मधुर प्रेम का मनोरम चित्रण है। अंतरा भाग 1 (काव्य खंड) के अंतर्गत सूरदास की यह रचना 'खेलन में को काको गुसैयाँ / मुरली तऊ गोपालहिं भावति' मानवीय संवेदना, सामाजिक यथार्थ और भाषा-शैली की उत्कृष्ट मिसाल है। इस पाठ में सगुण कृष्ण भक्ति, श्रीदामा तथा खेल में समानता जैसे तत्व केंद्रीय भूमिका निभाते हैं।",
+        "पाठ का प्रारंभ सगुण कृष्ण भक्ति की स्थिति से होता है, जो आगे चलकर श्रीदामा से जुड़ती है।",
+        "प्रमुख संदेश: सामाजिक रूढ़ियों व स्वार्थ से ऊपर उठकर वात्सल्य व शृंगार को अपनाना ही इस पाठ का मूल उद्देश्य है।"
+      ],
+      "pointsEn": [
+        "Written by Surdas, 'Surdas ke Pad' belongs to Antra Part 1 (Poetry Section) and reflects keen social and psychological insight.",
+        "Core theme: Surdas masterfully evokes Krishna's innocent childhood pride at play and the gopis' playful jealousy toward Krishna's beloved flute. Included in Antra Part 1 (Poetry Section), 'Surdas ke Pad' by Surdas blends deep human sensitivity, social insight, and expressive craft around key ideas such as Saguna Bhakti, Shridama, and Equality in Play.",
+        "The narrative/poem opens with Saguna Bhakti, gradually deepening through Shridama.",
+        "Central takeaway: Upholding Vatsalya & Shringara over narrow self-interest forms the moral backbone of the work."
+      ]
+    },
+    {
+      "headingHi": "2. विषय-वस्तु एवं प्रमुख प्रसंगों का विस्तृत विश्लेषण",
+      "headingEn": "2. Detailed Breakdown of Core Episodes & Ideas",
+      "pointsHi": [
+        "सगुण कृष्ण भक्ति: साकार रूप में श्रीकृष्ण के बाल व सखा भाव की भक्ति — यह प्रसंग रचना की दिशा तय करता है।",
+        "श्रीदामा: कृष्ण के बाल-सखा जो खेल में बराबरी का तर्क देते हैं — इसके द्वारा लेखक ने पात्रों/भावों की गहराई को उभारा है।",
+        "खेल में समानता: बाल-क्रीड़ा में ऊँच-नीच या अधिकार का कोई स्थान नहीं — यह भाग मुख्य द्वंद्व और विचार को स्पष्ट करता है।",
+        "मुरली प्रसंग: गोपियों की मधुर ईर्ष्या और कृष्ण के प्रति अनन्य प्रेम — पाठ के मध्य में यह तथ्य कथानक/भाव को गति प्रदान करता है।"
+      ],
+      "pointsEn": [
+        "Saguna Bhakti: Devotion to personal form of Krishna — sets the foundational tone of the lesson.",
+        "Shridama: Krishna's friend championing fair play — deepens emotional and thematic resonance.",
+        "Equality in Play: Friendship rises above status — illuminates the central conflict and perspective.",
+        "Flute Episode: Playful jealousy reflecting deep devotion — propels the turning point in meaning."
+      ]
+    },
+    {
+      "headingHi": "3. भाषा-शैली, काव्य-सौंदर्य एवं शिल्प वैशिष्ट्य",
+      "headingEn": "3. Language, Literary Style & Narrative Craft",
+      "pointsHi": [
+        "ब्रजभाषा: मधुर, संगीतमय और कोमल काव्य भाषा — यह रचना के कलात्मक पक्ष को विशेष आकर्षण देता है।",
+        "भाषा-प्रयोग: सूरदास ने प्रसंगानुकूल तत्सम, तद्भव एवं सजीव बोलचाल की शब्दावली का सहज प्रयोग किया है।",
+        "प्रभावोत्पादकता: संवादों, बिंबों और प्रतीकों के कारण पाठ अत्यंत पठनीय और हृदयस्पर्शी बन पड़ा है।",
+        "संक्षिप्त सारणी बिंदु: सगुण कृष्ण भक्ति — साकार रूप में श्रीकृष्ण के बाल व सखा भाव की भक्ति; श्रीदामा — कृष्ण के बाल-सखा जो खेल में बराबरी का तर्क देते हैं; खेल में समानता — बाल-क्रीड़ा में ऊँच-नीच या अधिकार का कोई स्थान नहीं; मुरली प्रसंग — गोपियों की मधुर ईर्ष्या और कृष्ण के प्रति अनन्य प्रेम"
+      ],
+      "pointsEn": [
+        "Braj Bhasha: Musical classical Hindi dialect — shapes the artistic distinction of the piece.",
+        "Diction: Surdas selects natural idioms, vivid imagery, and culturally rooted phrasing suited to the theme.",
+        "Impact: Expressive dialogue and symbolic layering make the lesson engaging and memorable.",
+        "Quick table summary: Saguna Bhakti — Devotion to personal form of Krishna; Shridama — Krishna's friend championing fair play; Equality in Play — Friendship rises above status; Flute Episode — Playful jealousy reflecting deep devotion"
+      ]
+    },
+    {
+      "headingHi": "4. प्रमुख तत्व, पात्र व प्रतीकों का तुलनात्मक अध्ययन",
+      "headingEn": "4. Comparative Notes on Key Terms & Symbols",
+      "pointsHi": [
+        "सगुण कृष्ण भक्ति — साकार रूप में श्रीकृष्ण के बाल व सखा भाव की भक्ति।",
+        "श्रीदामा — कृष्ण के बाल-सखा जो खेल में बराबरी का तर्क देते हैं।",
+        "खेल में समानता — बाल-क्रीड़ा में ऊँच-नीच या अधिकार का कोई स्थान नहीं।",
+        "मुरली प्रसंग — गोपियों की मधुर ईर्ष्या और कृष्ण के प्रति अनन्य प्रेम।",
+        "ब्रजभाषा — मधुर, संगीतमय और कोमल काव्य भाषा।",
+        "वात्सल्य व शृंगार — सूरदास के काव्य के दो प्रमुख रस।"
+      ],
+      "pointsEn": [
+        "Saguna Bhakti — Devotion to personal form of Krishna.",
+        "Shridama — Krishna's friend championing fair play.",
+        "Equality in Play — Friendship rises above status.",
+        "Flute Episode — Playful jealousy reflecting deep devotion.",
+        "Braj Bhasha — Musical classical Hindi dialect.",
+        "Vatsalya & Shringara — Dominant moods of tender love and play."
+      ]
+    },
+    {
+      "headingHi": "4. बोर्ड परीक्षा व्याख्या एवं उत्तर-लेखन रणनीति",
+      "headingEn": "4. Board Exam Explanation & Answer Writing Tips",
+      "pointsHi": [
+        "सप्रसंग व्याख्या में हमेशा पाठ का नाम ('खेलन में को काको गुसैयाँ / मुरली तऊ गोपालहिं भावति'), पुस्तक (अंतरा भाग 1) और रचनाकार (सूरदास) का स्पष्ट उल्लेख करें।",
+        "साहित्यिक विशेषताओं के अंतर्गत ब्रजभाषा और वात्सल्य व शृंगार को बिंदुवार लिखने से पूरे अंक मिलते हैं।",
+        "मूल्यपरक (5 अंक) प्रश्नों में पाठ की घटनाओं को वर्तमान सामाजिक संदर्भ से जोड़कर निष्कर्ष लिखें।",
+        "कठिन शब्दों (शब्दार्थ) तथा प्रमुख पात्रों/प्रतीकों की भूमिका को दोहराना MCQ व 1-अंक प्रश्नों में अत्यंत उपयोगी है।"
+      ],
+      "pointsEn": [
+        "In reference-to-context answers, always state the chapter title ('Surdas ke Pad'), book (Antra Part 1), and author (Surdas).",
+        "Highlight literary features like Braj Bhasha and Vatsalya & Shringara in bullet points for full marks.",
+        "For 5-mark evaluative questions, connect the lesson's moral insights to contemporary society.",
+        "Revise glossary meanings and symbolic roles thoroughly to score 100% in MCQs and 1-mark questions."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "'खेलन में को काको गुसैयाँ / मुरली तऊ गोपालहिं भावति' — मुख्य पात्र/तत्व सारणी",
+      "titleEn": "'Surdas ke Pad' — Key Elements Table",
+      "headersHi": [
+        "तत्व/पात्र",
+        "महत्वपूर्ण पहचान"
+      ],
+      "headersEn": [
+        "Element/Character",
+        "Key Significance"
+      ],
+      "rowsHi": [
+        [
+          "सगुण कृष्ण भक्ति",
+          "साकार रूप में श्रीकृष्ण के बाल व सखा भाव की भक्ति"
+        ],
+        [
+          "श्रीदामा",
+          "कृष्ण के बाल-सखा जो खेल में बराबरी का तर्क देते हैं"
+        ],
+        [
+          "खेल में समानता",
+          "बाल-क्रीड़ा में ऊँच-नीच या अधिकार का कोई स्थान नहीं"
+        ],
+        [
+          "मुरली प्रसंग",
+          "गोपियों की मधुर ईर्ष्या और कृष्ण के प्रति अनन्य प्रेम"
+        ],
+        [
+          "ब्रजभाषा",
+          "मधुर, संगीतमय और कोमल काव्य भाषा"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Saguna Bhakti",
+          "Devotion to personal form of Krishna"
+        ],
+        [
+          "Shridama",
+          "Krishna's friend championing fair play"
+        ],
+        [
+          "Equality in Play",
+          "Friendship rises above status"
+        ],
+        [
+          "Flute Episode",
+          "Playful jealousy reflecting deep devotion"
+        ],
+        [
+          "Braj Bhasha",
+          "Musical classical Hindi dialect"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'सगुण कृष्ण भक्ति' का क्या अर्थ या ऐतिहासिक/विषयगत महत्व है?",
+      "questionEn": "Define 'Saguna Bhakti' in the context of 'Surdas ke Pad'.",
+      "answerHi": "सगुण कृष्ण भक्ति: साकार रूप में श्रीकृष्ण के बाल व सखा भाव की भक्ति।",
+      "answerEn": "Saguna Bhakti: Devotion to personal form of Krishna."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'खेलन में को काको गुसैयाँ / मुरली तऊ गोपालहिं भावति' अध्याय में 'श्रीदामा' से क्या तात्पर्य है?",
+      "questionEn": "What does 'Shridama' refer to in 'Surdas ke Pad'?",
+      "answerHi": "कृष्ण के बाल-सखा जो खेल में बराबरी का तर्क देते हैं।",
+      "answerEn": "Krishna's friend championing fair play."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'खेल में समानता' की मुख्य विशेषता एक वाक्य में लिखिए।",
+      "questionEn": "State the key point about 'Equality in Play' in one sentence.",
+      "answerHi": "बाल-क्रीड़ा में ऊँच-नीच या अधिकार का कोई स्थान नहीं।",
+      "answerEn": "Friendship rises above status."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'खेलन में को काको गुसैयाँ / मुरली तऊ गोपालहिं भावति' पाठ किस पुस्तक से संकलित है और इसके रचनाकार कौन हैं?",
+      "questionEn": "Which book contains 'Surdas ke Pad' and who is its author/poet?",
+      "answerHi": "यह पाठ 'अंतरा भाग 1' में संकलित है तथा इसके रचनाकार सूरदास हैं।",
+      "answerEn": "It is included in 'Antra Part 1' and authored by Surdas."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'खेलन में को काको गुसैयाँ / मुरली तऊ गोपालहिं भावति' में 'सगुण कृष्ण भक्ति' और 'श्रीदामा' के अंतर्संबंध की व्याख्या कीजिए।",
+      "questionEn": "Explain the relationship between 'Saguna Bhakti' and 'Shridama' in 'Surdas ke Pad'.",
+      "answerHi": "(1) सगुण कृष्ण भक्ति: साकार रूप में श्रीकृष्ण के बाल व सखा भाव की भक्ति। (2) श्रीदामा: कृष्ण के बाल-सखा जो खेल में बराबरी का तर्क देते हैं। (3) ये दोनों मिलकर 'खेलन में को काको गुसैयाँ / मुरली तऊ गोपालहिं भावति' की मूल विषय-वस्तु और व्यावहारिक महत्व को स्पष्ट करते हैं।",
+      "answerEn": "(1) Saguna Bhakti: Devotion to personal form of Krishna. (2) Shridama: Krishna's friend championing fair play. (3) Together they establish the core framework and practical insight of 'Surdas ke Pad'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'खेल में समानता' तथा 'मुरली प्रसंग' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Equality in Play' and 'Flute Episode'.",
+      "answerHi": "(1) खेल में समानता के अंतर्गत बाल-क्रीड़ा में ऊँच-नीच या अधिकार का कोई स्थान नहीं। (2) मुरली प्रसंग से स्पष्ट होता है कि गोपियों की मधुर ईर्ष्या और कृष्ण के प्रति अनन्य प्रेम। (3) 'खेलन में को काको गुसैयाँ / मुरली तऊ गोपालहिं भावति' में यह दोनों तत्व प्रणाली/भाव को सुदृढ़ आधार प्रदान करते हैं।",
+      "answerEn": "(1) Equality in Play highlights that Friendship rises above status. (2) Flute Episode demonstrates Playful jealousy reflecting deep devotion. (3) Both factors shape the central structure of 'Surdas ke Pad'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'खेलन में को काको गुसैयाँ / मुरली तऊ गोपालहिं भावति' पाठ की भाषा-शैली एवं साहित्यिक विशेषताओं पर तीन बिंदु लिखिए।",
+      "questionEn": "State three literary and stylistic features of 'Surdas ke Pad'.",
+      "answerHi": "(1) प्रसंग के अनुरूप सजीव, प्रवाहमयी एवं भावपूर्ण भाषा का प्रयोग हुआ है। (2) ब्रजभाषा (मधुर, संगीतमय और कोमल काव्य भाषा) रचना को कलात्मक गहराई देता है। (3) वात्सल्य व शृंगार (सूरदास के काव्य के दो प्रमुख रस) द्वारा पाठ का उद्देश्य प्रभावी ढंग से सामने आता है।",
+      "answerEn": "(1) The language is vivid, expressive, and suited to the emotional tone. (2) Braj Bhasha (Musical classical Hindi dialect) deepens its artistic appeal. (3) Vatsalya & Shringara (Dominant moods of tender love and play) sharpens the central message."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'खेलन में को काको गुसैयाँ / मुरली तऊ गोपालहिं भावति' में वर्णित तुलनात्मक तथ्यों/सारणी से तीन प्रमुख निष्कर्ष निकालिए।",
+      "questionEn": "Draw three key conclusions from the comparative facts in 'Surdas ke Pad'.",
+      "answerHi": "प्रमुख तथ्य: सगुण कृष्ण भक्ति — साकार रूप में श्रीकृष्ण के बाल व सखा भाव की भक्ति; श्रीदामा — कृष्ण के बाल-सखा जो खेल में बराबरी का तर्क देते हैं; खेल में समानता — बाल-क्रीड़ा में ऊँच-नीच या अधिकार का कोई स्थान नहीं; मुरली प्रसंग — गोपियों की मधुर ईर्ष्या और कृष्ण के प्रति अनन्य प्रेम। इससे स्पष्ट होता है कि 'सगुण कृष्ण भक्ति' से लेकर 'वात्सल्य व शृंगार' तक प्रत्येक चरण का अपना विशिष्ट योगदान व महत्व रहा है।",
+      "answerEn": "Key facts: Saguna Bhakti — Devotion to personal form of Krishna; Shridama — Krishna's friend championing fair play; Equality in Play — Friendship rises above status; Flute Episode — Playful jealousy reflecting deep devotion. These clearly show how developments from Saguna Bhakti to Vatsalya & Shringara contributed distinctly to the topic."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'खेलन में को काको गुसैयाँ / मुरली तऊ गोपालहिं भावति' अध्याय के मूल सिद्धांत, प्रमुख घटनाओं/तथ्यों और केंद्रीय निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive account of the core themes, milestones, and conclusions of 'Surdas ke Pad'.",
+      "answerHi": "सूरदास ब्रजभाषा के अद्वितीय सगुण कृष्ण-भक्त कवि हैं। इन पदों में कृष्ण के बाल-खेल और गोपियों के मधुर प्रेम का मनोरम चित्रण है। अंतरा भाग 1 (काव्य खंड) के अंतर्गत सूरदास की यह रचना 'खेलन में को काको गुसैयाँ / मुरली तऊ गोपालहिं भावति' मानवीय संवेदना, सामाजिक यथार्थ और भाषा-शैली की उत्कृष्ट मिसाल है। इस पाठ में सगुण कृष्ण भक्ति, श्रीदामा तथा खेल में समानता जैसे तत्व केंद्रीय भूमिका निभाते हैं। मुख्य बिंदु: (1) सगुण कृष्ण भक्ति: साकार रूप में श्रीकृष्ण के बाल व सखा भाव की भक्ति (2) श्रीदामा: कृष्ण के बाल-सखा जो खेल में बराबरी का तर्क देते हैं (3) खेल में समानता: बाल-क्रीड़ा में ऊँच-नीच या अधिकार का कोई स्थान नहीं (4) मुरली प्रसंग: गोपियों की मधुर ईर्ष्या और कृष्ण के प्रति अनन्य प्रेम (5) ब्रजभाषा: मधुर, संगीतमय और कोमल काव्य भाषा। निष्कर्षतः 'खेलन में को काको गुसैयाँ / मुरली तऊ गोपालहिं भावति' परीक्षा तथा व्यावहारिक समझ दोनों दृष्टियों से अत्यंत महत्वपूर्ण अध्याय है।",
+      "answerEn": "Surdas masterfully evokes Krishna's innocent childhood pride at play and the gopis' playful jealousy toward Krishna's beloved flute. Included in Antra Part 1 (Poetry Section), 'Surdas ke Pad' by Surdas blends deep human sensitivity, social insight, and expressive craft around key ideas such as Saguna Bhakti, Shridama, and Equality in Play. Core pillars: (1) Saguna Bhakti: Devotion to personal form of Krishna (2) Shridama: Krishna's friend championing fair play (3) Equality in Play: Friendship rises above status (4) Flute Episode: Playful jealousy reflecting deep devotion (5) Braj Bhasha: Musical classical Hindi dialect. Overall, 'Surdas ke Pad' provides essential conceptual mastery for both board exams and real-world understanding."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'खेलन में को काको गुसैयाँ / मुरली तऊ गोपालहिं भावति' पाठ का प्रतिपाद्य (मूल संदेश) और प्रमुख पात्रों/भावों का विश्लेषण कीजिए।",
+      "questionEn": "Analyse the central theme, characters/emotions, and message of 'Surdas ke Pad'.",
+      "answerHi": "प्रतिपाद्य: पहले पद में खेल में हार जाने पर भी कृष्ण रूठकर बैठ जाते हैं; श्रीदामा उन्हें समझाते हैं कि खेल में कोई बड़ा या छोटा नहीं होता। दूसरे पद में गोपियाँ कहती हैं कि मुरली कृष्ण को तरह-तरह के नखरे करवाती है, फिर भी वह कृष्ण को अत्यंत प्रिय है। प्रमुख पक्ष: (1) सगुण कृष्ण भक्ति — साकार रूप में श्रीकृष्ण के बाल व सखा भाव की भक्ति। (2) श्रीदामा — कृष्ण के बाल-सखा जो खेल में बराबरी का तर्क देते हैं। (3) मुरली प्रसंग — गोपियों की मधुर ईर्ष्या और कृष्ण के प्रति अनन्य प्रेम। (4) वात्सल्य व शृंगार — सूरदास के काव्य के दो प्रमुख रस।",
+      "answerEn": "Core analysis: When Krishna loses a game, his friend Shridama reminds him no one is superior in play. In the second verse, the gopis affectionately complain that the flute dominates Krishna's attention. Key aspects: (1) Saguna Bhakti — Devotion to personal form of Krishna. (2) Shridama — Krishna's friend championing fair play. (3) Flute Episode — Playful jealousy reflecting deep devotion. (4) Vatsalya & Shringara — Dominant moods of tender love and play."
+    },
+    {
+      "marks": 5,
+      "questionHi": "सूरदास द्वारा रचित 'खेलन में को काको गुसैयाँ / मुरली तऊ गोपालहिं भावति' के कला-पक्ष एवं समकालीन प्रासंगिकता की विवेचना कीजिए।",
+      "questionEn": "Evaluate the literary craft and contemporary relevance of 'Surdas ke Pad' by Surdas.",
+      "answerHi": "(1) आधारभूत अवधारणा: सगुण कृष्ण भक्ति (साकार रूप में श्रीकृष्ण के बाल व सखा भाव की भक्ति) तथा श्रीदामा (कृष्ण के बाल-सखा जो खेल में बराबरी का तर्क देते हैं)। (2) कार्यप्रणाली व विस्तार: खेल में समानता (बाल-क्रीड़ा में ऊँच-नीच या अधिकार का कोई स्थान नहीं) एवं मुरली प्रसंग (गोपियों की मधुर ईर्ष्या और कृष्ण के प्रति अनन्य प्रेम)। (3) विशिष्ट तथ्य: सगुण कृष्ण भक्ति — साकार रूप में श्रीकृष्ण के बाल व सखा भाव की भक्ति; श्रीदामा — कृष्ण के बाल-सखा जो खेल में बराबरी का तर्क देते हैं; खेल में समानता — बाल-क्रीड़ा में ऊँच-नीच या अधिकार का कोई स्थान नहीं; मुरली प्रसंग — गोपियों की मधुर ईर्ष्या और कृष्ण के प्रति अनन्य प्रेम। (4) निष्कर्ष व प्रासंगिकता: वात्सल्य व शृंगार — सूरदास के काव्य के दो प्रमुख रस आज भी विद्यार्थियों और समाज के लिए मार्गदर्शक है।",
+      "answerEn": "(1) Core foundation: Saguna Bhakti (Devotion to personal form of Krishna) and Shridama (Krishna's friend championing fair play). (2) Process and impact: Equality in Play (Friendship rises above status) along with Flute Episode (Playful jealousy reflecting deep devotion). (3) Supporting evidence: Saguna Bhakti — Devotion to personal form of Krishna; Shridama — Krishna's friend championing fair play; Equality in Play — Friendship rises above status; Flute Episode — Playful jealousy reflecting deep devotion. (4) Conclusion & relevance: Vatsalya & Shringara (Dominant moods of tender love and play) remains vital in modern study and practice."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'खेलन में को काको गुसैयाँ / मुरली तऊ गोपालहिं भावति' अध्याय के सभी प्रमुख बिंदुओं को परीक्षा-उपयोगी सारांश के रूप में व्यवस्थित कीजिए।",
+      "questionEn": "Organise all key concepts of 'Surdas ke Pad' into a structured board-exam summary.",
+      "answerHi": "अध्याय 'खेलन में को काको गुसैयाँ / मुरली तऊ गोपालहिं भावति' (अंतरा भाग 1) का त्वरित परीक्षा सार: (1) सगुण कृष्ण भक्ति: साकार रूप में श्रीकृष्ण के बाल व सखा भाव की भक्ति (2) श्रीदामा: कृष्ण के बाल-सखा जो खेल में बराबरी का तर्क देते हैं (3) खेल में समानता: बाल-क्रीड़ा में ऊँच-नीच या अधिकार का कोई स्थान नहीं (4) मुरली प्रसंग: गोपियों की मधुर ईर्ष्या और कृष्ण के प्रति अनन्य प्रेम (5) ब्रजभाषा: मधुर, संगीतमय और कोमल काव्य भाषा (6) वात्सल्य व शृंगार: सूरदास के काव्य के दो प्रमुख रस। मुख्य तुलनात्मक बिंदु: सगुण कृष्ण भक्ति — साकार रूप में श्रीकृष्ण के बाल व सखा भाव की भक्ति; श्रीदामा — कृष्ण के बाल-सखा जो खेल में बराबरी का तर्क देते हैं; खेल में समानता — बाल-क्रीड़ा में ऊँच-नीच या अधिकार का कोई स्थान नहीं; मुरली प्रसंग — गोपियों की मधुर ईर्ष्या और कृष्ण के प्रति अनन्य प्रेम।",
+      "answerEn": "Exam revision summary for 'Surdas ke Pad' (Antra Part 1): (1) Saguna Bhakti: Devotion to personal form of Krishna (2) Shridama: Krishna's friend championing fair play (3) Equality in Play: Friendship rises above status (4) Flute Episode: Playful jealousy reflecting deep devotion (5) Braj Bhasha: Musical classical Hindi dialect (6) Vatsalya & Shringara: Dominant moods of tender love and play. Key comparative table highlights: Saguna Bhakti — Devotion to personal form of Krishna; Shridama — Krishna's friend championing fair play; Equality in Play — Friendship rises above status; Flute Episode — Playful jealousy reflecting deep devotion."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'खेलन में को काको गुसैयाँ / मुरली तऊ गोपालहिं भावति' के संदर्भ में निम्न में से किसका अर्थ \"साकार रूप में श्रीकृष्ण के बाल व सखा भाव की भक्ति\" है?",
+      "questionEn": "In the context of 'Surdas ke Pad', which of the following matches \"Devotion to personal form of Krishna\"?",
+      "optionsHi": [
+        "श्रीदामा",
+        "सगुण कृष्ण भक्ति",
+        "खेल में समानता",
+        "मुरली प्रसंग"
+      ],
+      "optionsEn": [
+        "Shridama",
+        "Saguna Bhakti",
+        "Equality in Play",
+        "Flute Episode"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सगुण कृष्ण भक्ति: साकार रूप में श्रीकृष्ण के बाल व सखा भाव की भक्ति।",
+      "explanationEn": "Saguna Bhakti: Devotion to personal form of Krishna."
+    },
+    {
+      "id": 2,
+      "questionHi": "'खेलन में को काको गुसैयाँ / मुरली तऊ गोपालहिं भावति' के संदर्भ में निम्न में से किसका अर्थ \"कृष्ण के बाल-सखा जो खेल में बराबरी का तर्क देते हैं\" है?",
+      "questionEn": "In the context of 'Surdas ke Pad', which of the following matches \"Krishna's friend championing fair play\"?",
+      "optionsHi": [
+        "खेल में समानता",
+        "मुरली प्रसंग",
+        "श्रीदामा",
+        "ब्रजभाषा"
+      ],
+      "optionsEn": [
+        "Equality in Play",
+        "Flute Episode",
+        "Shridama",
+        "Braj Bhasha"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "श्रीदामा: कृष्ण के बाल-सखा जो खेल में बराबरी का तर्क देते हैं।",
+      "explanationEn": "Shridama: Krishna's friend championing fair play."
+    },
+    {
+      "id": 3,
+      "questionHi": "'खेलन में को काको गुसैयाँ / मुरली तऊ गोपालहिं भावति' के संदर्भ में निम्न में से किसका अर्थ \"बाल-क्रीड़ा में ऊँच-नीच या अधिकार का कोई स्थान नहीं\" है?",
+      "questionEn": "In the context of 'Surdas ke Pad', which of the following matches \"Friendship rises above status\"?",
+      "optionsHi": [
+        "मुरली प्रसंग",
+        "ब्रजभाषा",
+        "वात्सल्य व शृंगार",
+        "खेल में समानता"
+      ],
+      "optionsEn": [
+        "Flute Episode",
+        "Braj Bhasha",
+        "Vatsalya & Shringara",
+        "Equality in Play"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "खेल में समानता: बाल-क्रीड़ा में ऊँच-नीच या अधिकार का कोई स्थान नहीं।",
+      "explanationEn": "Equality in Play: Friendship rises above status."
+    },
+    {
+      "id": 4,
+      "questionHi": "'खेलन में को काको गुसैयाँ / मुरली तऊ गोपालहिं भावति' के संदर्भ में निम्न में से किसका अर्थ \"गोपियों की मधुर ईर्ष्या और कृष्ण के प्रति अनन्य प्रेम\" है?",
+      "questionEn": "In the context of 'Surdas ke Pad', which of the following matches \"Playful jealousy reflecting deep devotion\"?",
+      "optionsHi": [
+        "मुरली प्रसंग",
+        "ब्रजभाषा",
+        "वात्सल्य व शृंगार",
+        "सगुण कृष्ण भक्ति"
+      ],
+      "optionsEn": [
+        "Flute Episode",
+        "Braj Bhasha",
+        "Vatsalya & Shringara",
+        "Saguna Bhakti"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "मुरली प्रसंग: गोपियों की मधुर ईर्ष्या और कृष्ण के प्रति अनन्य प्रेम।",
+      "explanationEn": "Flute Episode: Playful jealousy reflecting deep devotion."
+    },
+    {
+      "id": 5,
+      "questionHi": "'खेलन में को काको गुसैयाँ / मुरली तऊ गोपालहिं भावति' के संदर्भ में निम्न में से किसका अर्थ \"मधुर, संगीतमय और कोमल काव्य भाषा\" है?",
+      "questionEn": "In the context of 'Surdas ke Pad', which of the following matches \"Musical classical Hindi dialect\"?",
+      "optionsHi": [
+        "वात्सल्य व शृंगार",
+        "ब्रजभाषा",
+        "सगुण कृष्ण भक्ति",
+        "श्रीदामा"
+      ],
+      "optionsEn": [
+        "Vatsalya & Shringara",
+        "Braj Bhasha",
+        "Saguna Bhakti",
+        "Shridama"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "ब्रजभाषा: मधुर, संगीतमय और कोमल काव्य भाषा।",
+      "explanationEn": "Braj Bhasha: Musical classical Hindi dialect."
+    },
+    {
+      "id": 6,
+      "questionHi": "'खेलन में को काको गुसैयाँ / मुरली तऊ गोपालहिं भावति' के संदर्भ में निम्न में से किसका अर्थ \"सूरदास के काव्य के दो प्रमुख रस\" है?",
+      "questionEn": "In the context of 'Surdas ke Pad', which of the following matches \"Dominant moods of tender love and play\"?",
+      "optionsHi": [
+        "सगुण कृष्ण भक्ति",
+        "श्रीदामा",
+        "वात्सल्य व शृंगार",
+        "खेल में समानता"
+      ],
+      "optionsEn": [
+        "Saguna Bhakti",
+        "Shridama",
+        "Vatsalya & Shringara",
+        "Equality in Play"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "वात्सल्य व शृंगार: सूरदास के काव्य के दो प्रमुख रस।",
+      "explanationEn": "Vatsalya & Shringara: Dominant moods of tender love and play."
+    },
+    {
+      "id": 7,
+      "questionHi": "'सगुण कृष्ण भक्ति' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Saguna Bhakti'?",
+      "optionsHi": [
+        "कृष्ण के बाल-सखा जो खेल में बराबरी का तर्क देते हैं",
+        "बाल-क्रीड़ा में ऊँच-नीच या अधिकार का कोई स्थान नहीं",
+        "गोपियों की मधुर ईर्ष्या और कृष्ण के प्रति अनन्य प्रेम",
+        "साकार रूप में श्रीकृष्ण के बाल व सखा भाव की भक्ति"
+      ],
+      "optionsEn": [
+        "Krishna's friend championing fair play",
+        "Friendship rises above status",
+        "Playful jealousy reflecting deep devotion",
+        "Devotion to personal form of Krishna"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: साकार रूप में श्रीकृष्ण के बाल व सखा भाव की भक्ति।",
+      "explanationEn": "Correct answer: Devotion to personal form of Krishna."
+    },
+    {
+      "id": 8,
+      "questionHi": "'श्रीदामा' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Shridama'?",
+      "optionsHi": [
+        "कृष्ण के बाल-सखा जो खेल में बराबरी का तर्क देते हैं",
+        "बाल-क्रीड़ा में ऊँच-नीच या अधिकार का कोई स्थान नहीं",
+        "गोपियों की मधुर ईर्ष्या और कृष्ण के प्रति अनन्य प्रेम",
+        "मधुर, संगीतमय और कोमल काव्य भाषा"
+      ],
+      "optionsEn": [
+        "Krishna's friend championing fair play",
+        "Friendship rises above status",
+        "Playful jealousy reflecting deep devotion",
+        "Musical classical Hindi dialect"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: कृष्ण के बाल-सखा जो खेल में बराबरी का तर्क देते हैं।",
+      "explanationEn": "Correct answer: Krishna's friend championing fair play."
+    },
+    {
+      "id": 9,
+      "questionHi": "'खेल में समानता' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Equality in Play'?",
+      "optionsHi": [
+        "गोपियों की मधुर ईर्ष्या और कृष्ण के प्रति अनन्य प्रेम",
+        "बाल-क्रीड़ा में ऊँच-नीच या अधिकार का कोई स्थान नहीं",
+        "मधुर, संगीतमय और कोमल काव्य भाषा",
+        "सूरदास के काव्य के दो प्रमुख रस"
+      ],
+      "optionsEn": [
+        "Playful jealousy reflecting deep devotion",
+        "Friendship rises above status",
+        "Musical classical Hindi dialect",
+        "Dominant moods of tender love and play"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर है: बाल-क्रीड़ा में ऊँच-नीच या अधिकार का कोई स्थान नहीं।",
+      "explanationEn": "Correct answer: Friendship rises above status."
+    },
+    {
+      "id": 10,
+      "questionHi": "'मुरली प्रसंग' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Flute Episode'?",
+      "optionsHi": [
+        "मधुर, संगीतमय और कोमल काव्य भाषा",
+        "सूरदास के काव्य के दो प्रमुख रस",
+        "गोपियों की मधुर ईर्ष्या और कृष्ण के प्रति अनन्य प्रेम",
+        "साकार रूप में श्रीकृष्ण के बाल व सखा भाव की भक्ति"
+      ],
+      "optionsEn": [
+        "Musical classical Hindi dialect",
+        "Dominant moods of tender love and play",
+        "Playful jealousy reflecting deep devotion",
+        "Devotion to personal form of Krishna"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर है: गोपियों की मधुर ईर्ष्या और कृष्ण के प्रति अनन्य प्रेम।",
+      "explanationEn": "Correct answer: Playful jealousy reflecting deep devotion."
+    },
+    {
+      "id": 11,
+      "questionHi": "'ब्रजभाषा' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Braj Bhasha'?",
+      "optionsHi": [
+        "सूरदास के काव्य के दो प्रमुख रस",
+        "साकार रूप में श्रीकृष्ण के बाल व सखा भाव की भक्ति",
+        "कृष्ण के बाल-सखा जो खेल में बराबरी का तर्क देते हैं",
+        "मधुर, संगीतमय और कोमल काव्य भाषा"
+      ],
+      "optionsEn": [
+        "Dominant moods of tender love and play",
+        "Devotion to personal form of Krishna",
+        "Krishna's friend championing fair play",
+        "Musical classical Hindi dialect"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: मधुर, संगीतमय और कोमल काव्य भाषा।",
+      "explanationEn": "Correct answer: Musical classical Hindi dialect."
+    },
+    {
+      "id": 12,
+      "questionHi": "'वात्सल्य व शृंगार' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Vatsalya & Shringara'?",
+      "optionsHi": [
+        "सूरदास के काव्य के दो प्रमुख रस",
+        "साकार रूप में श्रीकृष्ण के बाल व सखा भाव की भक्ति",
+        "कृष्ण के बाल-सखा जो खेल में बराबरी का तर्क देते हैं",
+        "बाल-क्रीड़ा में ऊँच-नीच या अधिकार का कोई स्थान नहीं"
+      ],
+      "optionsEn": [
+        "Dominant moods of tender love and play",
+        "Devotion to personal form of Krishna",
+        "Krishna's friend championing fair play",
+        "Friendship rises above status"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: सूरदास के काव्य के दो प्रमुख रस।",
+      "explanationEn": "Correct answer: Dominant moods of tender love and play."
+    },
+    {
+      "id": 13,
+      "questionHi": "परीक्षा में \"Devotion to personal form of Krishna\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Surdas ke Pad' relates most closely to: Devotion to personal form of Krishna?",
+      "optionsHi": [
+        "श्रीदामा",
+        "सगुण कृष्ण भक्ति",
+        "खेल में समानता",
+        "मुरली प्रसंग"
+      ],
+      "optionsEn": [
+        "Shridama",
+        "Saguna Bhakti",
+        "Equality in Play",
+        "Flute Episode"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "यह अवधारणा 'सगुण कृष्ण भक्ति' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Saguna Bhakti'."
+    },
+    {
+      "id": 14,
+      "questionHi": "परीक्षा में \"Krishna's friend championing fair play\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Surdas ke Pad' relates most closely to: Krishna's friend championing fair play?",
+      "optionsHi": [
+        "खेल में समानता",
+        "मुरली प्रसंग",
+        "श्रीदामा",
+        "ब्रजभाषा"
+      ],
+      "optionsEn": [
+        "Equality in Play",
+        "Flute Episode",
+        "Shridama",
+        "Braj Bhasha"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "यह अवधारणा 'श्रीदामा' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Shridama'."
+    },
+    {
+      "id": 15,
+      "questionHi": "परीक्षा में \"Friendship rises above status\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Surdas ke Pad' relates most closely to: Friendship rises above status?",
+      "optionsHi": [
+        "मुरली प्रसंग",
+        "ब्रजभाषा",
+        "वात्सल्य व शृंगार",
+        "खेल में समानता"
+      ],
+      "optionsEn": [
+        "Flute Episode",
+        "Braj Bhasha",
+        "Vatsalya & Shringara",
+        "Equality in Play"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "यह अवधारणा 'खेल में समानता' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Equality in Play'."
+    }
+  ]
+}

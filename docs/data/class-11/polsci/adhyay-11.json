@@ -1,0 +1,592 @@
+{
+  "classNumber": 11,
+  "subjectKey": "polsci",
+  "adhyayNumber": 11,
+  "labelHi": "अध्याय 11",
+  "labelEn": "Chapter 11",
+  "bookHi": "राजनीतिक सिद्धांत",
+  "bookEn": "Political Theory",
+  "sectionHi": "सिद्धांत खंड",
+  "sectionEn": "Theory Book",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "राजनीतिक सिद्धांत: एक परिचय",
+  "titleEn": "Political Theory: An Introduction",
+  "subtitleHi": "राजनीति का अर्थ, राजनीतिक सिद्धांत की प्रासंगिकता और मूल अवधारणाएँ",
+  "subtitleEn": "Meaning and relevance of politics and political theory",
+  "summaryHi": "राजनीतिक सिद्धांत हमें स्वतंत्रता, समानता, न्याय और लोकतंत्र जैसी अवधारणाओं को तर्कपूर्ण ढंग से समझने और अच्छे नागरिक बनने की दृष्टि देता है। 'राजनीतिक सिद्धांत' पुस्तक के अंतर्गत 'राजनीतिक सिद्धांत: एक परिचय' अध्याय संवैधानिक मूल्यों, संस्थागत संतुलन और लोकतांत्रिक व्यवहार की गहन समझ देता है। इसमें राजनीति, राजनीतिक सिद्धांत, सुकरात व प्लेटो व कौटिल्य जैसे महत्वपूर्ण सिद्धांत शामिल हैं।",
+  "summaryEn": "Political theory clarifies foundational ideas like freedom, equality, justice, and democracy, equipping citizens for thoughtful civic participation. In 'Political Theory', 'Political Theory: An Introduction' builds deep conceptual clarity on constitutional values, institutional balance, and democratic practice across Politics, Political Theory, Socrates & Plato, and Kautilya.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "राजनीति",
+      "termEn": "Politics",
+      "meaningHi": "साझा निर्णय लेने, नीति निर्धारण और विवाद सुलझाने की लोकतांत्रिक प्रक्रिया",
+      "meaningEn": "Process of collective decision-making and resolving conflict"
+    },
+    {
+      "termHi": "राजनीतिक सिद्धांत",
+      "termEn": "Political Theory",
+      "meaningHi": "न्याय, स्वतंत्रता, अधिकार व राज्य के उद्देश्यों का व्यवस्थित चिंतन",
+      "meaningEn": "Systematic reflection on state, justice, freedom and rights"
+    },
+    {
+      "termHi": "सुकरात व प्लेटो",
+      "termEn": "Socrates & Plato",
+      "meaningHi": "न्याय और आदर्श समाज पर प्रश्न उठाने वाले प्राचीन दार्शनिक",
+      "meaningEn": "Classical thinkers probing justice and the good society"
+    },
+    {
+      "termHi": "कौटिल्य",
+      "termEn": "Kautilya",
+      "meaningHi": "'अर्थशास्त्र' के रचयिता प्राचीन भारतीय राजनीतिज्ञ व चिंतक",
+      "meaningEn": "Author of Arthashastra on statecraft and governance"
+    },
+    {
+      "termHi": "तर्कपूर्ण संवाद",
+      "termEn": "Reasoned Debate",
+      "meaningHi": "लोकतंत्र में अंधविश्वास की जगह विचार-विमर्श से सहमति बनाना",
+      "meaningEn": "Resolving civic issues through rational discourse"
+    },
+    {
+      "termHi": "सक्रिय नागरिकता",
+      "termEn": "Active Citizenship",
+      "meaningHi": "अपने अधिकारों के प्रति सजग और कर्तव्यों के प्रति उत्तरदायी होना",
+      "meaningEn": "Informed, responsible participation in public life"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. सैद्धांतिक आधार एवं संवैधानिक संदर्भ",
+      "headingEn": "1. Theoretical Foundation & Constitutional Context",
+      "pointsHi": [
+        "राजनीतिक सिद्धांत हमें स्वतंत्रता, समानता, न्याय और लोकतंत्र जैसी अवधारणाओं को तर्कपूर्ण ढंग से समझने और अच्छे नागरिक बनने की दृष्टि देता है। 'राजनीतिक सिद्धांत' पुस्तक के अंतर्गत 'राजनीतिक सिद्धांत: एक परिचय' अध्याय संवैधानिक मूल्यों, संस्थागत संतुलन और लोकतांत्रिक व्यवहार की गहन समझ देता है। इसमें राजनीति, राजनीतिक सिद्धांत, सुकरात व प्लेटो व कौटिल्य जैसे महत्वपूर्ण सिद्धांत शामिल हैं।",
+        "यह अध्याय 'राजनीतिक सिद्धांत' के अंतर्गत नागरिक अधिकारों, शासन प्रणाली और राजनीतिक प्रक्रियाओं को स्पष्ट करता है।",
+        "मूल संकल्पना: राजनीति — साझा निर्णय लेने, नीति निर्धारण और विवाद सुलझाने की लोकतांत्रिक प्रक्रिया।",
+        "सहयोगी सिद्धांत: राजनीतिक सिद्धांत — न्याय, स्वतंत्रता, अधिकार व राज्य के उद्देश्यों का व्यवस्थित चिंतन।"
+      ],
+      "pointsEn": [
+        "Political theory clarifies foundational ideas like freedom, equality, justice, and democracy, equipping citizens for thoughtful civic participation. In 'Political Theory', 'Political Theory: An Introduction' builds deep conceptual clarity on constitutional values, institutional balance, and democratic practice across Politics, Political Theory, Socrates & Plato, and Kautilya.",
+        "Within 'Political Theory', this chapter examines how institutions, citizen rights, and political principles operate in practice.",
+        "Core pillar: Politics — Process of collective decision-making and resolving conflict.",
+        "Supporting concept: Political Theory — Systematic reflection on state, justice, freedom and rights."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख प्रावधान, प्रक्रियाएँ एवं संस्थागत भूमिका",
+      "headingEn": "2. Key Provisions, Mechanisms & Institutional Roles",
+      "pointsHi": [
+        "सुकरात व प्लेटो: न्याय और आदर्श समाज पर प्रश्न उठाने वाले प्राचीन दार्शनिक — यह व्यवस्था के संतुलन को बनाए रखता है।",
+        "कौटिल्य: 'अर्थशास्त्र' के रचयिता प्राचीन भारतीय राजनीतिज्ञ व चिंतक — इसके द्वारा नीति-निर्माण और जनहित को दिशा मिलती है।",
+        "तर्कपूर्ण संवाद: लोकतंत्र में अंधविश्वास की जगह विचार-विमर्श से सहमति बनाना — व्यावहारिक राजनीति में इसकी निर्णायक भूमिका रही है।",
+        "सक्रिय नागरिकता: अपने अधिकारों के प्रति सजग और कर्तव्यों के प्रति उत्तरदायी होना — आधुनिक लोकतंत्र में इसका महत्व निरंतर बढ़ा है।"
+      ],
+      "pointsEn": [
+        "Socrates & Plato: Classical thinkers probing justice and the good society — preserves balance and accountability.",
+        "Kautilya: Author of Arthashastra on statecraft and governance — guides policy outcomes and public welfare.",
+        "Reasoned Debate: Resolving civic issues through rational discourse — plays a decisive role in real-world politics.",
+        "Active Citizenship: Informed, responsible participation in public life — holds growing significance in contemporary democracy."
+      ]
+    },
+    {
+      "headingHi": "3. समकालीन चुनौतियाँ, वाद-विवाद एवं लोकतांत्रिक प्रभाव",
+      "headingEn": "3. Challenges, Debates & Democratic Significance",
+      "pointsHi": [
+        "सत्ता और उत्तरदायित्व के बीच संतुलन: 'राजनीतिक सिद्धांत: एक परिचय' यह दर्शाता है कि संस्थाओं की स्वतंत्रता के साथ जन-जवाबदेही आवश्यक है।",
+        "असमानता एवं समावेशन: हाशिये के वर्गों को समान अवसर, प्रतिनिधित्व और न्याय सुनिश्चित करना प्रमुख संवैधानिक लक्ष्य है।",
+        "वैश्विक/राष्ट्रीय संदर्भ: राजनीति — साझा निर्णय लेने, नीति निर्धारण और विवाद सुलझाने की लोकतांत्रिक प्रक्रिया; राजनीतिक सिद्धांत — न्याय, स्वतंत्रता, अधिकार व राज्य के उद्देश्यों का व्यवस्थित चिंतन; सुकरात व प्लेटो — न्याय और आदर्श समाज पर प्रश्न उठाने वाले प्राचीन दार्शनिक; कौटिल्य — 'अर्थशास्त्र' के रचयिता प्राचीन भारतीय राजनीतिज्ञ व चिंतक",
+        "नागरिक भागीदारी: जागरूक मतदाता, स्वतंत्र मीडिया और न्यायपालिका लोकतांत्रिक व्यवस्था को सशक्त बनाते हैं।"
+      ],
+      "pointsEn": [
+        "Balancing authority and accountability: 'Political Theory: An Introduction' highlights why independent institutions must remain answerable to citizens.",
+        "Inclusion and equity: Ensuring fair representation, rights, and opportunity for marginalised groups remains vital.",
+        "Key data highlights: Politics — Process of collective decision-making and resolving conflict; Political Theory — Systematic reflection on state, justice, freedom and rights; Socrates & Plato — Classical thinkers probing justice and the good society; Kautilya — Author of Arthashastra on statecraft and governance",
+        "Civic engagement: Informed citizens, free press, and an impartial judiciary keep democracy vibrant."
+      ]
+    },
+    {
+      "headingHi": "4. प्रमुख अवधारणाएँ एवं शब्दावली सार",
+      "headingEn": "4. Core Concepts & Terminology Digest",
+      "pointsHi": [
+        "राजनीति — साझा निर्णय लेने, नीति निर्धारण और विवाद सुलझाने की लोकतांत्रिक प्रक्रिया।",
+        "राजनीतिक सिद्धांत — न्याय, स्वतंत्रता, अधिकार व राज्य के उद्देश्यों का व्यवस्थित चिंतन।",
+        "सुकरात व प्लेटो — न्याय और आदर्श समाज पर प्रश्न उठाने वाले प्राचीन दार्शनिक।",
+        "कौटिल्य — 'अर्थशास्त्र' के रचयिता प्राचीन भारतीय राजनीतिज्ञ व चिंतक।",
+        "तर्कपूर्ण संवाद — लोकतंत्र में अंधविश्वास की जगह विचार-विमर्श से सहमति बनाना।",
+        "सक्रिय नागरिकता — अपने अधिकारों के प्रति सजग और कर्तव्यों के प्रति उत्तरदायी होना।"
+      ],
+      "pointsEn": [
+        "Politics — Process of collective decision-making and resolving conflict.",
+        "Political Theory — Systematic reflection on state, justice, freedom and rights.",
+        "Socrates & Plato — Classical thinkers probing justice and the good society.",
+        "Kautilya — Author of Arthashastra on statecraft and governance.",
+        "Reasoned Debate — Resolving civic issues through rational discourse.",
+        "Active Citizenship — Informed, responsible participation in public life."
+      ]
+    },
+    {
+      "headingHi": "5. बोर्ड परीक्षा विशेष बिंदु एवं उत्तर-लेखन युक्तियाँ",
+      "headingEn": "5. Board Exam High-Yield Takeaways & Strategy",
+      "pointsHi": [
+        "उत्तर में संबंधित संवैधानिक अनुच्छेद, संशोधन वर्ष, संधि अथवा राजनीतिक विचारक का नाम अवश्य लिखें।",
+        "तुलनात्मक प्रश्नों (जैसे दो मॉडलों या व्यवस्थाओं के अंतर) को दो स्तंभों या स्पष्ट बिंदुओं में प्रस्तुत करें।",
+        "कार्टून एवं गद्यांश आधारित प्रश्नों में 'राजनीति' और 'सुकरात व प्लेटो' के मूल तर्क पर ध्यान दें।",
+        "निष्कर्ष में हमेशा संवैधानिक मूल्यों—स्वतंत्रता, समानता, न्याय व बंधुत्व—से संतुलित समापन करें।"
+      ],
+      "pointsEn": [
+        "Quote exact constitutional articles, amendment years, treaties, or theorists wherever relevant.",
+        "Present comparative questions clearly using parallel points or structured contrasts.",
+        "For cartoon/passage questions, focus on the core logic of Politics and Socrates & Plato.",
+        "Conclude 5-mark answers by tying back to liberty, equality, justice, and democratic accountability."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "अध्याय 11: संक्षिप्त अवधारणा सारणी",
+      "titleEn": "Chapter 11: Concept Matrix",
+      "headersHi": [
+        "अवधारणा",
+        "व्याख्या"
+      ],
+      "headersEn": [
+        "Concept",
+        "Explanation"
+      ],
+      "rowsHi": [
+        [
+          "राजनीति",
+          "साझा निर्णय लेने, नीति निर्धारण और विवाद सुलझाने की लोकतांत्रिक प्रक्रिया"
+        ],
+        [
+          "राजनीतिक सिद्धांत",
+          "न्याय, स्वतंत्रता, अधिकार व राज्य के उद्देश्यों का व्यवस्थित चिंतन"
+        ],
+        [
+          "सुकरात व प्लेटो",
+          "न्याय और आदर्श समाज पर प्रश्न उठाने वाले प्राचीन दार्शनिक"
+        ],
+        [
+          "कौटिल्य",
+          "'अर्थशास्त्र' के रचयिता प्राचीन भारतीय राजनीतिज्ञ व चिंतक"
+        ],
+        [
+          "तर्कपूर्ण संवाद",
+          "लोकतंत्र में अंधविश्वास की जगह विचार-विमर्श से सहमति बनाना"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Politics",
+          "Process of collective decision-making and resolving conflict"
+        ],
+        [
+          "Political Theory",
+          "Systematic reflection on state, justice, freedom and rights"
+        ],
+        [
+          "Socrates & Plato",
+          "Classical thinkers probing justice and the good society"
+        ],
+        [
+          "Kautilya",
+          "Author of Arthashastra on statecraft and governance"
+        ],
+        [
+          "Reasoned Debate",
+          "Resolving civic issues through rational discourse"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'राजनीति' का क्या अर्थ या ऐतिहासिक/विषयगत महत्व है?",
+      "questionEn": "Define 'Politics' in the context of 'Political Theory: An Introduction'.",
+      "answerHi": "राजनीति: साझा निर्णय लेने, नीति निर्धारण और विवाद सुलझाने की लोकतांत्रिक प्रक्रिया।",
+      "answerEn": "Politics: Process of collective decision-making and resolving conflict."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'राजनीतिक सिद्धांत: एक परिचय' अध्याय में 'राजनीतिक सिद्धांत' से क्या तात्पर्य है?",
+      "questionEn": "What does 'Political Theory' refer to in 'Political Theory: An Introduction'?",
+      "answerHi": "न्याय, स्वतंत्रता, अधिकार व राज्य के उद्देश्यों का व्यवस्थित चिंतन।",
+      "answerEn": "Systematic reflection on state, justice, freedom and rights."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'सुकरात व प्लेटो' की मुख्य विशेषता एक वाक्य में लिखिए।",
+      "questionEn": "State the key point about 'Socrates & Plato' in one sentence.",
+      "answerHi": "न्याय और आदर्श समाज पर प्रश्न उठाने वाले प्राचीन दार्शनिक।",
+      "answerEn": "Classical thinkers probing justice and the good society."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'राजनीतिक सिद्धांत: एक परिचय' में 'कौटिल्य' किससे संबंधित है?",
+      "questionEn": "What is 'Kautilya' associated with in 'Political Theory: An Introduction'?",
+      "answerHi": "कौटिल्य: 'अर्थशास्त्र' के रचयिता प्राचीन भारतीय राजनीतिज्ञ व चिंतक।",
+      "answerEn": "Kautilya: Author of Arthashastra on statecraft and governance."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'राजनीतिक सिद्धांत: एक परिचय' में 'राजनीति' और 'राजनीतिक सिद्धांत' के अंतर्संबंध की व्याख्या कीजिए।",
+      "questionEn": "Explain the relationship between 'Politics' and 'Political Theory' in 'Political Theory: An Introduction'.",
+      "answerHi": "(1) राजनीति: साझा निर्णय लेने, नीति निर्धारण और विवाद सुलझाने की लोकतांत्रिक प्रक्रिया। (2) राजनीतिक सिद्धांत: न्याय, स्वतंत्रता, अधिकार व राज्य के उद्देश्यों का व्यवस्थित चिंतन। (3) ये दोनों मिलकर 'राजनीतिक सिद्धांत: एक परिचय' की मूल विषय-वस्तु और व्यावहारिक महत्व को स्पष्ट करते हैं।",
+      "answerEn": "(1) Politics: Process of collective decision-making and resolving conflict. (2) Political Theory: Systematic reflection on state, justice, freedom and rights. (3) Together they establish the core framework and practical insight of 'Political Theory: An Introduction'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'सुकरात व प्लेटो' तथा 'कौटिल्य' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Socrates & Plato' and 'Kautilya'.",
+      "answerHi": "(1) सुकरात व प्लेटो के अंतर्गत न्याय और आदर्श समाज पर प्रश्न उठाने वाले प्राचीन दार्शनिक। (2) कौटिल्य से स्पष्ट होता है कि 'अर्थशास्त्र' के रचयिता प्राचीन भारतीय राजनीतिज्ञ व चिंतक। (3) 'राजनीतिक सिद्धांत: एक परिचय' में यह दोनों तत्व प्रणाली/भाव को सुदृढ़ आधार प्रदान करते हैं।",
+      "answerEn": "(1) Socrates & Plato highlights that Classical thinkers probing justice and the good society. (2) Kautilya demonstrates Author of Arthashastra on statecraft and governance. (3) Both factors shape the central structure of 'Political Theory: An Introduction'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'राजनीतिक सिद्धांत: एक परिचय' के अध्ययन में 'तर्कपूर्ण संवाद' और 'सक्रिय नागरिकता' की भूमिका स्पष्ट कीजिए।",
+      "questionEn": "Clarify the role of 'Reasoned Debate' and 'Active Citizenship' in 'Political Theory: An Introduction'.",
+      "answerHi": "(1) तर्कपूर्ण संवाद: लोकतंत्र में अंधविश्वास की जगह विचार-विमर्श से सहमति बनाना। (2) सक्रिय नागरिकता: अपने अधिकारों के प्रति सजग और कर्तव्यों के प्रति उत्तरदायी होना। (3) इन दोनों तत्वों का अध्ययन 'राजनीतिक सिद्धांत: एक परिचय' के समग्र विश्लेषण के लिए अनिवार्य है।",
+      "answerEn": "(1) Reasoned Debate: Resolving civic issues through rational discourse. (2) Active Citizenship: Informed, responsible participation in public life. (3) Understanding both is crucial for evaluating 'Political Theory: An Introduction' completely."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'राजनीतिक सिद्धांत: एक परिचय' में वर्णित तुलनात्मक तथ्यों/सारणी से तीन प्रमुख निष्कर्ष निकालिए।",
+      "questionEn": "Draw three key conclusions from the comparative facts in 'Political Theory: An Introduction'.",
+      "answerHi": "प्रमुख तथ्य: राजनीति — साझा निर्णय लेने, नीति निर्धारण और विवाद सुलझाने की लोकतांत्रिक प्रक्रिया; राजनीतिक सिद्धांत — न्याय, स्वतंत्रता, अधिकार व राज्य के उद्देश्यों का व्यवस्थित चिंतन; सुकरात व प्लेटो — न्याय और आदर्श समाज पर प्रश्न उठाने वाले प्राचीन दार्शनिक; कौटिल्य — 'अर्थशास्त्र' के रचयिता प्राचीन भारतीय राजनीतिज्ञ व चिंतक। इससे स्पष्ट होता है कि 'राजनीति' से लेकर 'सक्रिय नागरिकता' तक प्रत्येक चरण का अपना विशिष्ट योगदान व महत्व रहा है।",
+      "answerEn": "Key facts: Politics — Process of collective decision-making and resolving conflict; Political Theory — Systematic reflection on state, justice, freedom and rights; Socrates & Plato — Classical thinkers probing justice and the good society; Kautilya — Author of Arthashastra on statecraft and governance. These clearly show how developments from Politics to Active Citizenship contributed distinctly to the topic."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'राजनीतिक सिद्धांत: एक परिचय' अध्याय के मूल सिद्धांत, प्रमुख घटनाओं/तथ्यों और केंद्रीय निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive account of the core themes, milestones, and conclusions of 'Political Theory: An Introduction'.",
+      "answerHi": "राजनीतिक सिद्धांत हमें स्वतंत्रता, समानता, न्याय और लोकतंत्र जैसी अवधारणाओं को तर्कपूर्ण ढंग से समझने और अच्छे नागरिक बनने की दृष्टि देता है। 'राजनीतिक सिद्धांत' पुस्तक के अंतर्गत 'राजनीतिक सिद्धांत: एक परिचय' अध्याय संवैधानिक मूल्यों, संस्थागत संतुलन और लोकतांत्रिक व्यवहार की गहन समझ देता है। इसमें राजनीति, राजनीतिक सिद्धांत, सुकरात व प्लेटो व कौटिल्य जैसे महत्वपूर्ण सिद्धांत शामिल हैं। मुख्य बिंदु: (1) राजनीति: साझा निर्णय लेने, नीति निर्धारण और विवाद सुलझाने की लोकतांत्रिक प्रक्रिया (2) राजनीतिक सिद्धांत: न्याय, स्वतंत्रता, अधिकार व राज्य के उद्देश्यों का व्यवस्थित चिंतन (3) सुकरात व प्लेटो: न्याय और आदर्श समाज पर प्रश्न उठाने वाले प्राचीन दार्शनिक (4) कौटिल्य: 'अर्थशास्त्र' के रचयिता प्राचीन भारतीय राजनीतिज्ञ व चिंतक (5) तर्कपूर्ण संवाद: लोकतंत्र में अंधविश्वास की जगह विचार-विमर्श से सहमति बनाना। निष्कर्षतः 'राजनीतिक सिद्धांत: एक परिचय' परीक्षा तथा व्यावहारिक समझ दोनों दृष्टियों से अत्यंत महत्वपूर्ण अध्याय है।",
+      "answerEn": "Political theory clarifies foundational ideas like freedom, equality, justice, and democracy, equipping citizens for thoughtful civic participation. In 'Political Theory', 'Political Theory: An Introduction' builds deep conceptual clarity on constitutional values, institutional balance, and democratic practice across Politics, Political Theory, Socrates & Plato, and Kautilya. Core pillars: (1) Politics: Process of collective decision-making and resolving conflict (2) Political Theory: Systematic reflection on state, justice, freedom and rights (3) Socrates & Plato: Classical thinkers probing justice and the good society (4) Kautilya: Author of Arthashastra on statecraft and governance (5) Reasoned Debate: Resolving civic issues through rational discourse. Overall, 'Political Theory: An Introduction' provides essential conceptual mastery for both board exams and real-world understanding."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'राजनीतिक सिद्धांत: एक परिचय' में 'राजनीति', 'सुकरात व प्लेटो' और 'तर्कपूर्ण संवाद' की भूमिका का समालोचनात्मक मूल्यांकन कीजिए।",
+      "questionEn": "Critically evaluate the roles of 'Politics', 'Socrates & Plato', and 'Reasoned Debate' in 'Political Theory: An Introduction'.",
+      "answerHi": "प्रतिपाद्य: राजनीतिक सिद्धांत हमें स्वतंत्रता, समानता, न्याय और लोकतंत्र जैसी अवधारणाओं को तर्कपूर्ण ढंग से समझने और अच्छे नागरिक बनने की दृष्टि देता है। 'राजनीतिक सिद्धांत' पुस्तक के अंतर्गत 'राजनीतिक सिद्धांत: एक परिचय' अध्याय संवैधानिक मूल्यों, संस्थागत संतुलन और लोकतांत्रिक व्यवहार की गहन समझ देता है। इसमें राजनीति, राजनीतिक सिद्धांत, सुकरात व प्लेटो व कौटिल्य जैसे महत्वपूर्ण सिद्धांत शामिल हैं। प्रमुख पक्ष: (1) राजनीति — साझा निर्णय लेने, नीति निर्धारण और विवाद सुलझाने की लोकतांत्रिक प्रक्रिया। (2) राजनीतिक सिद्धांत — न्याय, स्वतंत्रता, अधिकार व राज्य के उद्देश्यों का व्यवस्थित चिंतन। (3) कौटिल्य — 'अर्थशास्त्र' के रचयिता प्राचीन भारतीय राजनीतिज्ञ व चिंतक। (4) सक्रिय नागरिकता — अपने अधिकारों के प्रति सजग और कर्तव्यों के प्रति उत्तरदायी होना।",
+      "answerEn": "Core analysis: Political theory clarifies foundational ideas like freedom, equality, justice, and democracy, equipping citizens for thoughtful civic participation. In 'Political Theory', 'Political Theory: An Introduction' builds deep conceptual clarity on constitutional values, institutional balance, and democratic practice across Politics, Political Theory, Socrates & Plato, and Kautilya. Key aspects: (1) Politics — Process of collective decision-making and resolving conflict. (2) Political Theory — Systematic reflection on state, justice, freedom and rights. (3) Kautilya — Author of Arthashastra on statecraft and governance. (4) Active Citizenship — Informed, responsible participation in public life."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'राजनीतिक सिद्धांत: एक परिचय' के अंतर्गत आने वाली चुनौतियों, संस्थागत संतुलन और लोकतांत्रिक प्रासंगिकता पर चर्चा कीजिए।",
+      "questionEn": "Examine the key challenges, institutional balance, and democratic relevance of 'Political Theory: An Introduction'.",
+      "answerHi": "(1) आधारभूत अवधारणा: राजनीति (साझा निर्णय लेने, नीति निर्धारण और विवाद सुलझाने की लोकतांत्रिक प्रक्रिया) तथा राजनीतिक सिद्धांत (न्याय, स्वतंत्रता, अधिकार व राज्य के उद्देश्यों का व्यवस्थित चिंतन)। (2) कार्यप्रणाली व विस्तार: सुकरात व प्लेटो (न्याय और आदर्श समाज पर प्रश्न उठाने वाले प्राचीन दार्शनिक) एवं कौटिल्य ('अर्थशास्त्र' के रचयिता प्राचीन भारतीय राजनीतिज्ञ व चिंतक)। (3) विशिष्ट तथ्य: राजनीति — साझा निर्णय लेने, नीति निर्धारण और विवाद सुलझाने की लोकतांत्रिक प्रक्रिया; राजनीतिक सिद्धांत — न्याय, स्वतंत्रता, अधिकार व राज्य के उद्देश्यों का व्यवस्थित चिंतन; सुकरात व प्लेटो — न्याय और आदर्श समाज पर प्रश्न उठाने वाले प्राचीन दार्शनिक; कौटिल्य — 'अर्थशास्त्र' के रचयिता प्राचीन भारतीय राजनीतिज्ञ व चिंतक। (4) निष्कर्ष व प्रासंगिकता: सक्रिय नागरिकता — अपने अधिकारों के प्रति सजग और कर्तव्यों के प्रति उत्तरदायी होना आज भी विद्यार्थियों और समाज के लिए मार्गदर्शक है।",
+      "answerEn": "(1) Core foundation: Politics (Process of collective decision-making and resolving conflict) and Political Theory (Systematic reflection on state, justice, freedom and rights). (2) Process and impact: Socrates & Plato (Classical thinkers probing justice and the good society) along with Kautilya (Author of Arthashastra on statecraft and governance). (3) Supporting evidence: Politics — Process of collective decision-making and resolving conflict; Political Theory — Systematic reflection on state, justice, freedom and rights; Socrates & Plato — Classical thinkers probing justice and the good society; Kautilya — Author of Arthashastra on statecraft and governance. (4) Conclusion & relevance: Active Citizenship (Informed, responsible participation in public life) remains vital in modern study and practice."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'राजनीतिक सिद्धांत: एक परिचय' अध्याय के सभी प्रमुख बिंदुओं को परीक्षा-उपयोगी सारांश के रूप में व्यवस्थित कीजिए।",
+      "questionEn": "Organise all key concepts of 'Political Theory: An Introduction' into a structured board-exam summary.",
+      "answerHi": "अध्याय 'राजनीतिक सिद्धांत: एक परिचय' (राजनीतिक सिद्धांत) का त्वरित परीक्षा सार: (1) राजनीति: साझा निर्णय लेने, नीति निर्धारण और विवाद सुलझाने की लोकतांत्रिक प्रक्रिया (2) राजनीतिक सिद्धांत: न्याय, स्वतंत्रता, अधिकार व राज्य के उद्देश्यों का व्यवस्थित चिंतन (3) सुकरात व प्लेटो: न्याय और आदर्श समाज पर प्रश्न उठाने वाले प्राचीन दार्शनिक (4) कौटिल्य: 'अर्थशास्त्र' के रचयिता प्राचीन भारतीय राजनीतिज्ञ व चिंतक (5) तर्कपूर्ण संवाद: लोकतंत्र में अंधविश्वास की जगह विचार-विमर्श से सहमति बनाना (6) सक्रिय नागरिकता: अपने अधिकारों के प्रति सजग और कर्तव्यों के प्रति उत्तरदायी होना। मुख्य तुलनात्मक बिंदु: राजनीति — साझा निर्णय लेने, नीति निर्धारण और विवाद सुलझाने की लोकतांत्रिक प्रक्रिया; राजनीतिक सिद्धांत — न्याय, स्वतंत्रता, अधिकार व राज्य के उद्देश्यों का व्यवस्थित चिंतन; सुकरात व प्लेटो — न्याय और आदर्श समाज पर प्रश्न उठाने वाले प्राचीन दार्शनिक; कौटिल्य — 'अर्थशास्त्र' के रचयिता प्राचीन भारतीय राजनीतिज्ञ व चिंतक।",
+      "answerEn": "Exam revision summary for 'Political Theory: An Introduction' (Political Theory): (1) Politics: Process of collective decision-making and resolving conflict (2) Political Theory: Systematic reflection on state, justice, freedom and rights (3) Socrates & Plato: Classical thinkers probing justice and the good society (4) Kautilya: Author of Arthashastra on statecraft and governance (5) Reasoned Debate: Resolving civic issues through rational discourse (6) Active Citizenship: Informed, responsible participation in public life. Key comparative table highlights: Politics — Process of collective decision-making and resolving conflict; Political Theory — Systematic reflection on state, justice, freedom and rights; Socrates & Plato — Classical thinkers probing justice and the good society; Kautilya — Author of Arthashastra on statecraft and governance."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'राजनीतिक सिद्धांत: एक परिचय' के संदर्भ में निम्न में से किसका अर्थ \"साझा निर्णय लेने, नीति निर्धारण और विवाद सुलझाने की लोकतांत्रिक प्रक्रिया\" है?",
+      "questionEn": "In the context of 'Political Theory: An Introduction', which of the following matches \"Process of collective decision-making and resolving conflict\"?",
+      "optionsHi": [
+        "राजनीतिक सिद्धांत",
+        "राजनीति",
+        "सुकरात व प्लेटो",
+        "कौटिल्य"
+      ],
+      "optionsEn": [
+        "Political Theory",
+        "Politics",
+        "Socrates & Plato",
+        "Kautilya"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "राजनीति: साझा निर्णय लेने, नीति निर्धारण और विवाद सुलझाने की लोकतांत्रिक प्रक्रिया।",
+      "explanationEn": "Politics: Process of collective decision-making and resolving conflict."
+    },
+    {
+      "id": 2,
+      "questionHi": "'राजनीतिक सिद्धांत: एक परिचय' के संदर्भ में निम्न में से किसका अर्थ \"न्याय, स्वतंत्रता, अधिकार व राज्य के उद्देश्यों का व्यवस्थित चिंतन\" है?",
+      "questionEn": "In the context of 'Political Theory: An Introduction', which of the following matches \"Systematic reflection on state, justice, freedom and rights\"?",
+      "optionsHi": [
+        "सुकरात व प्लेटो",
+        "कौटिल्य",
+        "राजनीतिक सिद्धांत",
+        "तर्कपूर्ण संवाद"
+      ],
+      "optionsEn": [
+        "Socrates & Plato",
+        "Kautilya",
+        "Political Theory",
+        "Reasoned Debate"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "राजनीतिक सिद्धांत: न्याय, स्वतंत्रता, अधिकार व राज्य के उद्देश्यों का व्यवस्थित चिंतन।",
+      "explanationEn": "Political Theory: Systematic reflection on state, justice, freedom and rights."
+    },
+    {
+      "id": 3,
+      "questionHi": "'राजनीतिक सिद्धांत: एक परिचय' के संदर्भ में निम्न में से किसका अर्थ \"न्याय और आदर्श समाज पर प्रश्न उठाने वाले प्राचीन दार्शनिक\" है?",
+      "questionEn": "In the context of 'Political Theory: An Introduction', which of the following matches \"Classical thinkers probing justice and the good society\"?",
+      "optionsHi": [
+        "कौटिल्य",
+        "तर्कपूर्ण संवाद",
+        "सक्रिय नागरिकता",
+        "सुकरात व प्लेटो"
+      ],
+      "optionsEn": [
+        "Kautilya",
+        "Reasoned Debate",
+        "Active Citizenship",
+        "Socrates & Plato"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सुकरात व प्लेटो: न्याय और आदर्श समाज पर प्रश्न उठाने वाले प्राचीन दार्शनिक।",
+      "explanationEn": "Socrates & Plato: Classical thinkers probing justice and the good society."
+    },
+    {
+      "id": 4,
+      "questionHi": "'राजनीतिक सिद्धांत: एक परिचय' के संदर्भ में निम्न में से किसका अर्थ \"'अर्थशास्त्र' के रचयिता प्राचीन भारतीय राजनीतिज्ञ व चिंतक\" है?",
+      "questionEn": "In the context of 'Political Theory: An Introduction', which of the following matches \"Author of Arthashastra on statecraft and governance\"?",
+      "optionsHi": [
+        "कौटिल्य",
+        "तर्कपूर्ण संवाद",
+        "सक्रिय नागरिकता",
+        "राजनीति"
+      ],
+      "optionsEn": [
+        "Kautilya",
+        "Reasoned Debate",
+        "Active Citizenship",
+        "Politics"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "कौटिल्य: 'अर्थशास्त्र' के रचयिता प्राचीन भारतीय राजनीतिज्ञ व चिंतक।",
+      "explanationEn": "Kautilya: Author of Arthashastra on statecraft and governance."
+    },
+    {
+      "id": 5,
+      "questionHi": "'राजनीतिक सिद्धांत: एक परिचय' के संदर्भ में निम्न में से किसका अर्थ \"लोकतंत्र में अंधविश्वास की जगह विचार-विमर्श से सहमति बनाना\" है?",
+      "questionEn": "In the context of 'Political Theory: An Introduction', which of the following matches \"Resolving civic issues through rational discourse\"?",
+      "optionsHi": [
+        "सक्रिय नागरिकता",
+        "तर्कपूर्ण संवाद",
+        "राजनीति",
+        "राजनीतिक सिद्धांत"
+      ],
+      "optionsEn": [
+        "Active Citizenship",
+        "Reasoned Debate",
+        "Politics",
+        "Political Theory"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "तर्कपूर्ण संवाद: लोकतंत्र में अंधविश्वास की जगह विचार-विमर्श से सहमति बनाना।",
+      "explanationEn": "Reasoned Debate: Resolving civic issues through rational discourse."
+    },
+    {
+      "id": 6,
+      "questionHi": "'राजनीतिक सिद्धांत: एक परिचय' के संदर्भ में निम्न में से किसका अर्थ \"अपने अधिकारों के प्रति सजग और कर्तव्यों के प्रति उत्तरदायी होना\" है?",
+      "questionEn": "In the context of 'Political Theory: An Introduction', which of the following matches \"Informed, responsible participation in public life\"?",
+      "optionsHi": [
+        "राजनीति",
+        "राजनीतिक सिद्धांत",
+        "सक्रिय नागरिकता",
+        "सुकरात व प्लेटो"
+      ],
+      "optionsEn": [
+        "Politics",
+        "Political Theory",
+        "Active Citizenship",
+        "Socrates & Plato"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सक्रिय नागरिकता: अपने अधिकारों के प्रति सजग और कर्तव्यों के प्रति उत्तरदायी होना।",
+      "explanationEn": "Active Citizenship: Informed, responsible participation in public life."
+    },
+    {
+      "id": 7,
+      "questionHi": "'राजनीति' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Politics'?",
+      "optionsHi": [
+        "न्याय, स्वतंत्रता, अधिकार व राज्य के उद्देश्यों का व्यवस्थित चिंतन",
+        "न्याय और आदर्श समाज पर प्रश्न उठाने वाले प्राचीन दार्शनिक",
+        "'अर्थशास्त्र' के रचयिता प्राचीन भारतीय राजनीतिज्ञ व चिंतक",
+        "साझा निर्णय लेने, नीति निर्धारण और विवाद सुलझाने की लोकतांत्रिक प्रक्रिया"
+      ],
+      "optionsEn": [
+        "Systematic reflection on state, justice, freedom and rights",
+        "Classical thinkers probing justice and the good society",
+        "Author of Arthashastra on statecraft and governance",
+        "Process of collective decision-making and resolving conflict"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: साझा निर्णय लेने, नीति निर्धारण और विवाद सुलझाने की लोकतांत्रिक प्रक्रिया।",
+      "explanationEn": "Correct answer: Process of collective decision-making and resolving conflict."
+    },
+    {
+      "id": 8,
+      "questionHi": "'राजनीतिक सिद्धांत' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Political Theory'?",
+      "optionsHi": [
+        "न्याय, स्वतंत्रता, अधिकार व राज्य के उद्देश्यों का व्यवस्थित चिंतन",
+        "न्याय और आदर्श समाज पर प्रश्न उठाने वाले प्राचीन दार्शनिक",
+        "'अर्थशास्त्र' के रचयिता प्राचीन भारतीय राजनीतिज्ञ व चिंतक",
+        "लोकतंत्र में अंधविश्वास की जगह विचार-विमर्श से सहमति बनाना"
+      ],
+      "optionsEn": [
+        "Systematic reflection on state, justice, freedom and rights",
+        "Classical thinkers probing justice and the good society",
+        "Author of Arthashastra on statecraft and governance",
+        "Resolving civic issues through rational discourse"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: न्याय, स्वतंत्रता, अधिकार व राज्य के उद्देश्यों का व्यवस्थित चिंतन।",
+      "explanationEn": "Correct answer: Systematic reflection on state, justice, freedom and rights."
+    },
+    {
+      "id": 9,
+      "questionHi": "'सुकरात व प्लेटो' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Socrates & Plato'?",
+      "optionsHi": [
+        "'अर्थशास्त्र' के रचयिता प्राचीन भारतीय राजनीतिज्ञ व चिंतक",
+        "न्याय और आदर्श समाज पर प्रश्न उठाने वाले प्राचीन दार्शनिक",
+        "लोकतंत्र में अंधविश्वास की जगह विचार-विमर्श से सहमति बनाना",
+        "अपने अधिकारों के प्रति सजग और कर्तव्यों के प्रति उत्तरदायी होना"
+      ],
+      "optionsEn": [
+        "Author of Arthashastra on statecraft and governance",
+        "Classical thinkers probing justice and the good society",
+        "Resolving civic issues through rational discourse",
+        "Informed, responsible participation in public life"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर है: न्याय और आदर्श समाज पर प्रश्न उठाने वाले प्राचीन दार्शनिक।",
+      "explanationEn": "Correct answer: Classical thinkers probing justice and the good society."
+    },
+    {
+      "id": 10,
+      "questionHi": "'कौटिल्य' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Kautilya'?",
+      "optionsHi": [
+        "लोकतंत्र में अंधविश्वास की जगह विचार-विमर्श से सहमति बनाना",
+        "अपने अधिकारों के प्रति सजग और कर्तव्यों के प्रति उत्तरदायी होना",
+        "'अर्थशास्त्र' के रचयिता प्राचीन भारतीय राजनीतिज्ञ व चिंतक",
+        "साझा निर्णय लेने, नीति निर्धारण और विवाद सुलझाने की लोकतांत्रिक प्रक्रिया"
+      ],
+      "optionsEn": [
+        "Resolving civic issues through rational discourse",
+        "Informed, responsible participation in public life",
+        "Author of Arthashastra on statecraft and governance",
+        "Process of collective decision-making and resolving conflict"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर है: 'अर्थशास्त्र' के रचयिता प्राचीन भारतीय राजनीतिज्ञ व चिंतक।",
+      "explanationEn": "Correct answer: Author of Arthashastra on statecraft and governance."
+    },
+    {
+      "id": 11,
+      "questionHi": "'तर्कपूर्ण संवाद' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Reasoned Debate'?",
+      "optionsHi": [
+        "अपने अधिकारों के प्रति सजग और कर्तव्यों के प्रति उत्तरदायी होना",
+        "साझा निर्णय लेने, नीति निर्धारण और विवाद सुलझाने की लोकतांत्रिक प्रक्रिया",
+        "न्याय, स्वतंत्रता, अधिकार व राज्य के उद्देश्यों का व्यवस्थित चिंतन",
+        "लोकतंत्र में अंधविश्वास की जगह विचार-विमर्श से सहमति बनाना"
+      ],
+      "optionsEn": [
+        "Informed, responsible participation in public life",
+        "Process of collective decision-making and resolving conflict",
+        "Systematic reflection on state, justice, freedom and rights",
+        "Resolving civic issues through rational discourse"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: लोकतंत्र में अंधविश्वास की जगह विचार-विमर्श से सहमति बनाना।",
+      "explanationEn": "Correct answer: Resolving civic issues through rational discourse."
+    },
+    {
+      "id": 12,
+      "questionHi": "'सक्रिय नागरिकता' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Active Citizenship'?",
+      "optionsHi": [
+        "अपने अधिकारों के प्रति सजग और कर्तव्यों के प्रति उत्तरदायी होना",
+        "साझा निर्णय लेने, नीति निर्धारण और विवाद सुलझाने की लोकतांत्रिक प्रक्रिया",
+        "न्याय, स्वतंत्रता, अधिकार व राज्य के उद्देश्यों का व्यवस्थित चिंतन",
+        "न्याय और आदर्श समाज पर प्रश्न उठाने वाले प्राचीन दार्शनिक"
+      ],
+      "optionsEn": [
+        "Informed, responsible participation in public life",
+        "Process of collective decision-making and resolving conflict",
+        "Systematic reflection on state, justice, freedom and rights",
+        "Classical thinkers probing justice and the good society"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: अपने अधिकारों के प्रति सजग और कर्तव्यों के प्रति उत्तरदायी होना।",
+      "explanationEn": "Correct answer: Informed, responsible participation in public life."
+    },
+    {
+      "id": 13,
+      "questionHi": "परीक्षा में \"Process of collective decision-making and resolving conflict\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Political Theory: An Introduction' relates most closely to: Process of collective decision-making and resolving conflict?",
+      "optionsHi": [
+        "राजनीतिक सिद्धांत",
+        "राजनीति",
+        "सुकरात व प्लेटो",
+        "कौटिल्य"
+      ],
+      "optionsEn": [
+        "Political Theory",
+        "Politics",
+        "Socrates & Plato",
+        "Kautilya"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "यह अवधारणा 'राजनीति' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Politics'."
+    },
+    {
+      "id": 14,
+      "questionHi": "परीक्षा में \"Systematic reflection on state, justice, freedom and rights\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Political Theory: An Introduction' relates most closely to: Systematic reflection on state, justice, freedom and rights?",
+      "optionsHi": [
+        "सुकरात व प्लेटो",
+        "कौटिल्य",
+        "राजनीतिक सिद्धांत",
+        "तर्कपूर्ण संवाद"
+      ],
+      "optionsEn": [
+        "Socrates & Plato",
+        "Kautilya",
+        "Political Theory",
+        "Reasoned Debate"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "यह अवधारणा 'राजनीतिक सिद्धांत' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Political Theory'."
+    },
+    {
+      "id": 15,
+      "questionHi": "परीक्षा में \"Classical thinkers probing justice and the good society\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Political Theory: An Introduction' relates most closely to: Classical thinkers probing justice and the good society?",
+      "optionsHi": [
+        "कौटिल्य",
+        "तर्कपूर्ण संवाद",
+        "सक्रिय नागरिकता",
+        "सुकरात व प्लेटो"
+      ],
+      "optionsEn": [
+        "Kautilya",
+        "Reasoned Debate",
+        "Active Citizenship",
+        "Socrates & Plato"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "यह अवधारणा 'सुकरात व प्लेटो' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Socrates & Plato'."
+    }
+  ]
+}

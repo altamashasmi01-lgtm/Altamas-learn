@@ -1,0 +1,623 @@
+{
+  "classNumber": 11,
+  "subjectKey": "hindi",
+  "adhyayNumber": 17,
+  "labelHi": "अध्याय 17",
+  "labelEn": "Chapter 17",
+  "bookHi": "अंतराल भाग 1",
+  "bookEn": "Antral Part 1",
+  "sectionHi": "आत्मकथात्मक अंश",
+  "sectionEn": "Autobiographical Extract",
+  "authorHi": "मकबूल फ़िदा हुसैन",
+  "authorEn": "M. F. Husain",
+  "titleHi": "हुसैन की कहानी अपनी ज़बानी",
+  "titleEn": "Husain ki Kahani Apni Zabani",
+  "subtitleHi": "महान चित्रकार एम. एफ. हुसैन के बचपन, संघर्ष और कला-प्रेम की जीवंत कहानी",
+  "subtitleEn": "Artist M. F. Husain's childhood, struggles and lifelong devotion to art",
+  "summaryHi": "यह आत्मकथात्मक अंश विश्वप्रसिद्ध चित्रकार मकबूल फ़िदा हुसैन के इंदौर, बड़ौदा और मुंबई में बीते संघर्षमय दिनों और कला के प्रति उनके अटूट जुनून को दर्शाता है। अंतराल भाग 1 (आत्मकथात्मक अंश) के अंतर्गत मकबूल फ़िदा हुसैन की यह रचना 'हुसैन की कहानी अपनी ज़बानी' मानवीय संवेदना, सामाजिक यथार्थ और भाषा-शैली की उत्कृष्ट मिसाल है। इस पाठ में इंदौर और बड़ौदा, दादाजी का स्नेह तथा सिनेमा पोस्टर पेंटिंग जैसे तत्व केंद्रीय भूमिका निभाते हैं।",
+  "summaryEn": "This autobiographical narrative traces M. F. Husain's early years in Indore, Baroda, and Mumbai and his unstoppable passion for painting. Included in Antral Part 1 (Autobiographical Extract), 'Husain ki Kahani Apni Zabani' by M. F. Husain blends deep human sensitivity, social insight, and expressive craft around key ideas such as Indore & Baroda, Grandfather's Care, and Cinema Hoardings.",
+  "bhavarthHi": "माँ के बचपन में देहांत के बाद दादाजी के सान्निध्य में बड़े हुए हुसैन ने सिनेमा के पोस्टर पेंट करते-करते रंगों और रेखाओं से गहरा नाता जोड़ा। बड़ौदा बोर्डिंग स्कूल की यादें और संसाधनों की कमी भी उनकी रचनात्मक उड़ान को नहीं रोक सकी।",
+  "bhavarthEn": "Raised by his grandfather after losing his mother early, Husain discovered his calling painting giant film hoardings and drawing life around him despite modest means.",
+  "shabdarth": [
+    {
+      "word": "ज़ाबानी",
+      "meaningHi": "स्वयं के मुख से",
+      "meaningEn": "In one's own words"
+    },
+    {
+      "word": "ज़िन्दगी",
+      "meaningHi": "जीवन",
+      "meaningEn": "Life"
+    },
+    {
+      "word": "फ़िल्म पोस्टर",
+      "meaningHi": "सिनेमा के विज्ञापन चित्र",
+      "meaningEn": "Painted movie hoardings"
+    },
+    {
+      "word": "रंगमंच",
+      "meaningHi": "कला का मंच",
+      "meaningEn": "Artistic stage"
+    },
+    {
+      "word": "मज़मून",
+      "meaningHi": "विषय / लेख",
+      "meaningEn": "Topic / essay"
+    },
+    {
+      "word": "उत्साह",
+      "meaningHi": "जोश व उमंग",
+      "meaningEn": "Enthusiasm"
+    }
+  ],
+  "keyDefinitions": [
+    {
+      "termHi": "इंदौर और बड़ौदा",
+      "termEn": "Indore & Baroda",
+      "meaningHi": "हुसैन के बचपन और प्रारंभिक शिक्षा के प्रमुख शहर",
+      "meaningEn": "Formative cities of Husain's youth"
+    },
+    {
+      "termHi": "दादाजी का स्नेह",
+      "termEn": "Grandfather's Care",
+      "meaningHi": "माँ की मृत्यु के बाद जीवन को सहारा देने वाला आधार",
+      "meaningEn": "Emotional anchor after early loss"
+    },
+    {
+      "termHi": "सिनेमा पोस्टर पेंटिंग",
+      "termEn": "Cinema Hoardings",
+      "meaningHi": "विशाल कैनवास पर हाथ साधने और रोज़गार की पाठशाला",
+      "meaningEn": "Early training in bold scale and colour"
+    },
+    {
+      "termHi": "बड़ौदा बोर्डिंग स्कूल",
+      "termEn": "Baroda Boarding School",
+      "meaningHi": "अनुशासन और मित्रता के जीवंत अनुभव",
+      "meaningEn": "School days shaping curiosity"
+    },
+    {
+      "termHi": "ऑयल पेंट व ब्रश",
+      "termEn": "Oil Paints & Brush",
+      "meaningHi": "कला-साधना के लिए पहला औपचारिक समर्पण",
+      "meaningEn": "Tools of lifelong artistic expression"
+    },
+    {
+      "termHi": "रचनात्मक जुनून",
+      "termEn": "Creative Passion",
+      "meaningHi": "संघर्षों के बीच कला से कभी समझौता न करना",
+      "meaningEn": "Resilience through art"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. रचनाकार परिचय, विधा एवं मूल संवेदना",
+      "headingEn": "1. Author Context, Genre & Central Theme",
+      "pointsHi": [
+        "रचना 'हुसैन की कहानी अपनी ज़बानी' (अंतराल भाग 1 — आत्मकथात्मक अंश) के रचनाकार मकबूल फ़िदा हुसैन हैं, जिनकी लेखनी में यथार्थ और संवेदना का गहरा संगम मिलता है।",
+        "केंद्रीय विषय: यह आत्मकथात्मक अंश विश्वप्रसिद्ध चित्रकार मकबूल फ़िदा हुसैन के इंदौर, बड़ौदा और मुंबई में बीते संघर्षमय दिनों और कला के प्रति उनके अटूट जुनून को दर्शाता है। अंतराल भाग 1 (आत्मकथात्मक अंश) के अंतर्गत मकबूल फ़िदा हुसैन की यह रचना 'हुसैन की कहानी अपनी ज़बानी' मानवीय संवेदना, सामाजिक यथार्थ और भाषा-शैली की उत्कृष्ट मिसाल है। इस पाठ में इंदौर और बड़ौदा, दादाजी का स्नेह तथा सिनेमा पोस्टर पेंटिंग जैसे तत्व केंद्रीय भूमिका निभाते हैं।",
+        "पाठ का प्रारंभ इंदौर और बड़ौदा की स्थिति से होता है, जो आगे चलकर दादाजी का स्नेह से जुड़ती है।",
+        "प्रमुख संदेश: सामाजिक रूढ़ियों व स्वार्थ से ऊपर उठकर रचनात्मक जुनून को अपनाना ही इस पाठ का मूल उद्देश्य है।"
+      ],
+      "pointsEn": [
+        "Written by M. F. Husain, 'Husain ki Kahani Apni Zabani' belongs to Antral Part 1 (Autobiographical Extract) and reflects keen social and psychological insight.",
+        "Core theme: This autobiographical narrative traces M. F. Husain's early years in Indore, Baroda, and Mumbai and his unstoppable passion for painting. Included in Antral Part 1 (Autobiographical Extract), 'Husain ki Kahani Apni Zabani' by M. F. Husain blends deep human sensitivity, social insight, and expressive craft around key ideas such as Indore & Baroda, Grandfather's Care, and Cinema Hoardings.",
+        "The narrative/poem opens with Indore & Baroda, gradually deepening through Grandfather's Care.",
+        "Central takeaway: Upholding Creative Passion over narrow self-interest forms the moral backbone of the work."
+      ]
+    },
+    {
+      "headingHi": "2. विषय-वस्तु एवं प्रमुख प्रसंगों का विस्तृत विश्लेषण",
+      "headingEn": "2. Detailed Breakdown of Core Episodes & Ideas",
+      "pointsHi": [
+        "इंदौर और बड़ौदा: हुसैन के बचपन और प्रारंभिक शिक्षा के प्रमुख शहर — यह प्रसंग रचना की दिशा तय करता है।",
+        "दादाजी का स्नेह: माँ की मृत्यु के बाद जीवन को सहारा देने वाला आधार — इसके द्वारा लेखक ने पात्रों/भावों की गहराई को उभारा है।",
+        "सिनेमा पोस्टर पेंटिंग: विशाल कैनवास पर हाथ साधने और रोज़गार की पाठशाला — यह भाग मुख्य द्वंद्व और विचार को स्पष्ट करता है।",
+        "बड़ौदा बोर्डिंग स्कूल: अनुशासन और मित्रता के जीवंत अनुभव — पाठ के मध्य में यह तथ्य कथानक/भाव को गति प्रदान करता है।"
+      ],
+      "pointsEn": [
+        "Indore & Baroda: Formative cities of Husain's youth — sets the foundational tone of the lesson.",
+        "Grandfather's Care: Emotional anchor after early loss — deepens emotional and thematic resonance.",
+        "Cinema Hoardings: Early training in bold scale and colour — illuminates the central conflict and perspective.",
+        "Baroda Boarding School: School days shaping curiosity — propels the turning point in meaning."
+      ]
+    },
+    {
+      "headingHi": "3. भाषा-शैली, काव्य-सौंदर्य एवं शिल्प वैशिष्ट्य",
+      "headingEn": "3. Language, Literary Style & Narrative Craft",
+      "pointsHi": [
+        "ऑयल पेंट व ब्रश: कला-साधना के लिए पहला औपचारिक समर्पण — यह रचना के कलात्मक पक्ष को विशेष आकर्षण देता है।",
+        "भाषा-प्रयोग: मकबूल फ़िदा हुसैन ने प्रसंगानुकूल तत्सम, तद्भव एवं सजीव बोलचाल की शब्दावली का सहज प्रयोग किया है।",
+        "प्रभावोत्पादकता: संवादों, बिंबों और प्रतीकों के कारण पाठ अत्यंत पठनीय और हृदयस्पर्शी बन पड़ा है।",
+        "संक्षिप्त सारणी बिंदु: इंदौर और बड़ौदा — हुसैन के बचपन और प्रारंभिक शिक्षा के प्रमुख शहर; दादाजी का स्नेह — माँ की मृत्यु के बाद जीवन को सहारा देने वाला आधार; सिनेमा पोस्टर पेंटिंग — विशाल कैनवास पर हाथ साधने और रोज़गार की पाठशाला; बड़ौदा बोर्डिंग स्कूल — अनुशासन और मित्रता के जीवंत अनुभव"
+      ],
+      "pointsEn": [
+        "Oil Paints & Brush: Tools of lifelong artistic expression — shapes the artistic distinction of the piece.",
+        "Diction: M. F. Husain selects natural idioms, vivid imagery, and culturally rooted phrasing suited to the theme.",
+        "Impact: Expressive dialogue and symbolic layering make the lesson engaging and memorable.",
+        "Quick table summary: Indore & Baroda — Formative cities of Husain's youth; Grandfather's Care — Emotional anchor after early loss; Cinema Hoardings — Early training in bold scale and colour; Baroda Boarding School — School days shaping curiosity"
+      ]
+    },
+    {
+      "headingHi": "4. प्रमुख तत्व, पात्र व प्रतीकों का तुलनात्मक अध्ययन",
+      "headingEn": "4. Comparative Notes on Key Terms & Symbols",
+      "pointsHi": [
+        "इंदौर और बड़ौदा — हुसैन के बचपन और प्रारंभिक शिक्षा के प्रमुख शहर।",
+        "दादाजी का स्नेह — माँ की मृत्यु के बाद जीवन को सहारा देने वाला आधार।",
+        "सिनेमा पोस्टर पेंटिंग — विशाल कैनवास पर हाथ साधने और रोज़गार की पाठशाला।",
+        "बड़ौदा बोर्डिंग स्कूल — अनुशासन और मित्रता के जीवंत अनुभव।",
+        "ऑयल पेंट व ब्रश — कला-साधना के लिए पहला औपचारिक समर्पण।",
+        "रचनात्मक जुनून — संघर्षों के बीच कला से कभी समझौता न करना।"
+      ],
+      "pointsEn": [
+        "Indore & Baroda — Formative cities of Husain's youth.",
+        "Grandfather's Care — Emotional anchor after early loss.",
+        "Cinema Hoardings — Early training in bold scale and colour.",
+        "Baroda Boarding School — School days shaping curiosity.",
+        "Oil Paints & Brush — Tools of lifelong artistic expression.",
+        "Creative Passion — Resilience through art."
+      ]
+    },
+    {
+      "headingHi": "4. बोर्ड परीक्षा व्याख्या एवं उत्तर-लेखन रणनीति",
+      "headingEn": "4. Board Exam Explanation & Answer Writing Tips",
+      "pointsHi": [
+        "सप्रसंग व्याख्या में हमेशा पाठ का नाम ('हुसैन की कहानी अपनी ज़बानी'), पुस्तक (अंतराल भाग 1) और रचनाकार (मकबूल फ़िदा हुसैन) का स्पष्ट उल्लेख करें।",
+        "साहित्यिक विशेषताओं के अंतर्गत ऑयल पेंट व ब्रश और रचनात्मक जुनून को बिंदुवार लिखने से पूरे अंक मिलते हैं।",
+        "मूल्यपरक (5 अंक) प्रश्नों में पाठ की घटनाओं को वर्तमान सामाजिक संदर्भ से जोड़कर निष्कर्ष लिखें।",
+        "कठिन शब्दों (शब्दार्थ) तथा प्रमुख पात्रों/प्रतीकों की भूमिका को दोहराना MCQ व 1-अंक प्रश्नों में अत्यंत उपयोगी है।"
+      ],
+      "pointsEn": [
+        "In reference-to-context answers, always state the chapter title ('Husain ki Kahani Apni Zabani'), book (Antral Part 1), and author (M. F. Husain).",
+        "Highlight literary features like Oil Paints & Brush and Creative Passion in bullet points for full marks.",
+        "For 5-mark evaluative questions, connect the lesson's moral insights to contemporary society.",
+        "Revise glossary meanings and symbolic roles thoroughly to score 100% in MCQs and 1-mark questions."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "'हुसैन की कहानी अपनी ज़बानी' — मुख्य पात्र/तत्व सारणी",
+      "titleEn": "'Husain ki Kahani Apni Zabani' — Key Elements Table",
+      "headersHi": [
+        "तत्व/पात्र",
+        "महत्वपूर्ण पहचान"
+      ],
+      "headersEn": [
+        "Element/Character",
+        "Key Significance"
+      ],
+      "rowsHi": [
+        [
+          "इंदौर और बड़ौदा",
+          "हुसैन के बचपन और प्रारंभिक शिक्षा के प्रमुख शहर"
+        ],
+        [
+          "दादाजी का स्नेह",
+          "माँ की मृत्यु के बाद जीवन को सहारा देने वाला आधार"
+        ],
+        [
+          "सिनेमा पोस्टर पेंटिंग",
+          "विशाल कैनवास पर हाथ साधने और रोज़गार की पाठशाला"
+        ],
+        [
+          "बड़ौदा बोर्डिंग स्कूल",
+          "अनुशासन और मित्रता के जीवंत अनुभव"
+        ],
+        [
+          "ऑयल पेंट व ब्रश",
+          "कला-साधना के लिए पहला औपचारिक समर्पण"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Indore & Baroda",
+          "Formative cities of Husain's youth"
+        ],
+        [
+          "Grandfather's Care",
+          "Emotional anchor after early loss"
+        ],
+        [
+          "Cinema Hoardings",
+          "Early training in bold scale and colour"
+        ],
+        [
+          "Baroda Boarding School",
+          "School days shaping curiosity"
+        ],
+        [
+          "Oil Paints & Brush",
+          "Tools of lifelong artistic expression"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'इंदौर और बड़ौदा' का क्या अर्थ या ऐतिहासिक/विषयगत महत्व है?",
+      "questionEn": "Define 'Indore & Baroda' in the context of 'Husain ki Kahani Apni Zabani'.",
+      "answerHi": "इंदौर और बड़ौदा: हुसैन के बचपन और प्रारंभिक शिक्षा के प्रमुख शहर।",
+      "answerEn": "Indore & Baroda: Formative cities of Husain's youth."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'हुसैन की कहानी अपनी ज़बानी' अध्याय में 'दादाजी का स्नेह' से क्या तात्पर्य है?",
+      "questionEn": "What does 'Grandfather's Care' refer to in 'Husain ki Kahani Apni Zabani'?",
+      "answerHi": "माँ की मृत्यु के बाद जीवन को सहारा देने वाला आधार।",
+      "answerEn": "Emotional anchor after early loss."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'सिनेमा पोस्टर पेंटिंग' की मुख्य विशेषता एक वाक्य में लिखिए।",
+      "questionEn": "State the key point about 'Cinema Hoardings' in one sentence.",
+      "answerHi": "विशाल कैनवास पर हाथ साधने और रोज़गार की पाठशाला।",
+      "answerEn": "Early training in bold scale and colour."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'हुसैन की कहानी अपनी ज़बानी' पाठ किस पुस्तक से संकलित है और इसके रचनाकार कौन हैं?",
+      "questionEn": "Which book contains 'Husain ki Kahani Apni Zabani' and who is its author/poet?",
+      "answerHi": "यह पाठ 'अंतराल भाग 1' में संकलित है तथा इसके रचनाकार मकबूल फ़िदा हुसैन हैं।",
+      "answerEn": "It is included in 'Antral Part 1' and authored by M. F. Husain."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'हुसैन की कहानी अपनी ज़बानी' में 'इंदौर और बड़ौदा' और 'दादाजी का स्नेह' के अंतर्संबंध की व्याख्या कीजिए।",
+      "questionEn": "Explain the relationship between 'Indore & Baroda' and 'Grandfather's Care' in 'Husain ki Kahani Apni Zabani'.",
+      "answerHi": "(1) इंदौर और बड़ौदा: हुसैन के बचपन और प्रारंभिक शिक्षा के प्रमुख शहर। (2) दादाजी का स्नेह: माँ की मृत्यु के बाद जीवन को सहारा देने वाला आधार। (3) ये दोनों मिलकर 'हुसैन की कहानी अपनी ज़बानी' की मूल विषय-वस्तु और व्यावहारिक महत्व को स्पष्ट करते हैं।",
+      "answerEn": "(1) Indore & Baroda: Formative cities of Husain's youth. (2) Grandfather's Care: Emotional anchor after early loss. (3) Together they establish the core framework and practical insight of 'Husain ki Kahani Apni Zabani'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'सिनेमा पोस्टर पेंटिंग' तथा 'बड़ौदा बोर्डिंग स्कूल' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Cinema Hoardings' and 'Baroda Boarding School'.",
+      "answerHi": "(1) सिनेमा पोस्टर पेंटिंग के अंतर्गत विशाल कैनवास पर हाथ साधने और रोज़गार की पाठशाला। (2) बड़ौदा बोर्डिंग स्कूल से स्पष्ट होता है कि अनुशासन और मित्रता के जीवंत अनुभव। (3) 'हुसैन की कहानी अपनी ज़बानी' में यह दोनों तत्व प्रणाली/भाव को सुदृढ़ आधार प्रदान करते हैं।",
+      "answerEn": "(1) Cinema Hoardings highlights that Early training in bold scale and colour. (2) Baroda Boarding School demonstrates School days shaping curiosity. (3) Both factors shape the central structure of 'Husain ki Kahani Apni Zabani'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'हुसैन की कहानी अपनी ज़बानी' पाठ की भाषा-शैली एवं साहित्यिक विशेषताओं पर तीन बिंदु लिखिए।",
+      "questionEn": "State three literary and stylistic features of 'Husain ki Kahani Apni Zabani'.",
+      "answerHi": "(1) प्रसंग के अनुरूप सजीव, प्रवाहमयी एवं भावपूर्ण भाषा का प्रयोग हुआ है। (2) ऑयल पेंट व ब्रश (कला-साधना के लिए पहला औपचारिक समर्पण) रचना को कलात्मक गहराई देता है। (3) रचनात्मक जुनून (संघर्षों के बीच कला से कभी समझौता न करना) द्वारा पाठ का उद्देश्य प्रभावी ढंग से सामने आता है।",
+      "answerEn": "(1) The language is vivid, expressive, and suited to the emotional tone. (2) Oil Paints & Brush (Tools of lifelong artistic expression) deepens its artistic appeal. (3) Creative Passion (Resilience through art) sharpens the central message."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'हुसैन की कहानी अपनी ज़बानी' में वर्णित तुलनात्मक तथ्यों/सारणी से तीन प्रमुख निष्कर्ष निकालिए।",
+      "questionEn": "Draw three key conclusions from the comparative facts in 'Husain ki Kahani Apni Zabani'.",
+      "answerHi": "प्रमुख तथ्य: इंदौर और बड़ौदा — हुसैन के बचपन और प्रारंभिक शिक्षा के प्रमुख शहर; दादाजी का स्नेह — माँ की मृत्यु के बाद जीवन को सहारा देने वाला आधार; सिनेमा पोस्टर पेंटिंग — विशाल कैनवास पर हाथ साधने और रोज़गार की पाठशाला; बड़ौदा बोर्डिंग स्कूल — अनुशासन और मित्रता के जीवंत अनुभव। इससे स्पष्ट होता है कि 'इंदौर और बड़ौदा' से लेकर 'रचनात्मक जुनून' तक प्रत्येक चरण का अपना विशिष्ट योगदान व महत्व रहा है।",
+      "answerEn": "Key facts: Indore & Baroda — Formative cities of Husain's youth; Grandfather's Care — Emotional anchor after early loss; Cinema Hoardings — Early training in bold scale and colour; Baroda Boarding School — School days shaping curiosity. These clearly show how developments from Indore & Baroda to Creative Passion contributed distinctly to the topic."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'हुसैन की कहानी अपनी ज़बानी' अध्याय के मूल सिद्धांत, प्रमुख घटनाओं/तथ्यों और केंद्रीय निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive account of the core themes, milestones, and conclusions of 'Husain ki Kahani Apni Zabani'.",
+      "answerHi": "यह आत्मकथात्मक अंश विश्वप्रसिद्ध चित्रकार मकबूल फ़िदा हुसैन के इंदौर, बड़ौदा और मुंबई में बीते संघर्षमय दिनों और कला के प्रति उनके अटूट जुनून को दर्शाता है। अंतराल भाग 1 (आत्मकथात्मक अंश) के अंतर्गत मकबूल फ़िदा हुसैन की यह रचना 'हुसैन की कहानी अपनी ज़बानी' मानवीय संवेदना, सामाजिक यथार्थ और भाषा-शैली की उत्कृष्ट मिसाल है। इस पाठ में इंदौर और बड़ौदा, दादाजी का स्नेह तथा सिनेमा पोस्टर पेंटिंग जैसे तत्व केंद्रीय भूमिका निभाते हैं। मुख्य बिंदु: (1) इंदौर और बड़ौदा: हुसैन के बचपन और प्रारंभिक शिक्षा के प्रमुख शहर (2) दादाजी का स्नेह: माँ की मृत्यु के बाद जीवन को सहारा देने वाला आधार (3) सिनेमा पोस्टर पेंटिंग: विशाल कैनवास पर हाथ साधने और रोज़गार की पाठशाला (4) बड़ौदा बोर्डिंग स्कूल: अनुशासन और मित्रता के जीवंत अनुभव (5) ऑयल पेंट व ब्रश: कला-साधना के लिए पहला औपचारिक समर्पण। निष्कर्षतः 'हुसैन की कहानी अपनी ज़बानी' परीक्षा तथा व्यावहारिक समझ दोनों दृष्टियों से अत्यंत महत्वपूर्ण अध्याय है।",
+      "answerEn": "This autobiographical narrative traces M. F. Husain's early years in Indore, Baroda, and Mumbai and his unstoppable passion for painting. Included in Antral Part 1 (Autobiographical Extract), 'Husain ki Kahani Apni Zabani' by M. F. Husain blends deep human sensitivity, social insight, and expressive craft around key ideas such as Indore & Baroda, Grandfather's Care, and Cinema Hoardings. Core pillars: (1) Indore & Baroda: Formative cities of Husain's youth (2) Grandfather's Care: Emotional anchor after early loss (3) Cinema Hoardings: Early training in bold scale and colour (4) Baroda Boarding School: School days shaping curiosity (5) Oil Paints & Brush: Tools of lifelong artistic expression. Overall, 'Husain ki Kahani Apni Zabani' provides essential conceptual mastery for both board exams and real-world understanding."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'हुसैन की कहानी अपनी ज़बानी' पाठ का प्रतिपाद्य (मूल संदेश) और प्रमुख पात्रों/भावों का विश्लेषण कीजिए।",
+      "questionEn": "Analyse the central theme, characters/emotions, and message of 'Husain ki Kahani Apni Zabani'.",
+      "answerHi": "प्रतिपाद्य: माँ के बचपन में देहांत के बाद दादाजी के सान्निध्य में बड़े हुए हुसैन ने सिनेमा के पोस्टर पेंट करते-करते रंगों और रेखाओं से गहरा नाता जोड़ा। बड़ौदा बोर्डिंग स्कूल की यादें और संसाधनों की कमी भी उनकी रचनात्मक उड़ान को नहीं रोक सकी। प्रमुख पक्ष: (1) इंदौर और बड़ौदा — हुसैन के बचपन और प्रारंभिक शिक्षा के प्रमुख शहर। (2) दादाजी का स्नेह — माँ की मृत्यु के बाद जीवन को सहारा देने वाला आधार। (3) बड़ौदा बोर्डिंग स्कूल — अनुशासन और मित्रता के जीवंत अनुभव। (4) रचनात्मक जुनून — संघर्षों के बीच कला से कभी समझौता न करना।",
+      "answerEn": "Core analysis: Raised by his grandfather after losing his mother early, Husain discovered his calling painting giant film hoardings and drawing life around him despite modest means. Key aspects: (1) Indore & Baroda — Formative cities of Husain's youth. (2) Grandfather's Care — Emotional anchor after early loss. (3) Baroda Boarding School — School days shaping curiosity. (4) Creative Passion — Resilience through art."
+    },
+    {
+      "marks": 5,
+      "questionHi": "मकबूल फ़िदा हुसैन द्वारा रचित 'हुसैन की कहानी अपनी ज़बानी' के कला-पक्ष एवं समकालीन प्रासंगिकता की विवेचना कीजिए।",
+      "questionEn": "Evaluate the literary craft and contemporary relevance of 'Husain ki Kahani Apni Zabani' by M. F. Husain.",
+      "answerHi": "(1) आधारभूत अवधारणा: इंदौर और बड़ौदा (हुसैन के बचपन और प्रारंभिक शिक्षा के प्रमुख शहर) तथा दादाजी का स्नेह (माँ की मृत्यु के बाद जीवन को सहारा देने वाला आधार)। (2) कार्यप्रणाली व विस्तार: सिनेमा पोस्टर पेंटिंग (विशाल कैनवास पर हाथ साधने और रोज़गार की पाठशाला) एवं बड़ौदा बोर्डिंग स्कूल (अनुशासन और मित्रता के जीवंत अनुभव)। (3) विशिष्ट तथ्य: इंदौर और बड़ौदा — हुसैन के बचपन और प्रारंभिक शिक्षा के प्रमुख शहर; दादाजी का स्नेह — माँ की मृत्यु के बाद जीवन को सहारा देने वाला आधार; सिनेमा पोस्टर पेंटिंग — विशाल कैनवास पर हाथ साधने और रोज़गार की पाठशाला; बड़ौदा बोर्डिंग स्कूल — अनुशासन और मित्रता के जीवंत अनुभव। (4) निष्कर्ष व प्रासंगिकता: रचनात्मक जुनून — संघर्षों के बीच कला से कभी समझौता न करना आज भी विद्यार्थियों और समाज के लिए मार्गदर्शक है।",
+      "answerEn": "(1) Core foundation: Indore & Baroda (Formative cities of Husain's youth) and Grandfather's Care (Emotional anchor after early loss). (2) Process and impact: Cinema Hoardings (Early training in bold scale and colour) along with Baroda Boarding School (School days shaping curiosity). (3) Supporting evidence: Indore & Baroda — Formative cities of Husain's youth; Grandfather's Care — Emotional anchor after early loss; Cinema Hoardings — Early training in bold scale and colour; Baroda Boarding School — School days shaping curiosity. (4) Conclusion & relevance: Creative Passion (Resilience through art) remains vital in modern study and practice."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'हुसैन की कहानी अपनी ज़बानी' अध्याय के सभी प्रमुख बिंदुओं को परीक्षा-उपयोगी सारांश के रूप में व्यवस्थित कीजिए।",
+      "questionEn": "Organise all key concepts of 'Husain ki Kahani Apni Zabani' into a structured board-exam summary.",
+      "answerHi": "अध्याय 'हुसैन की कहानी अपनी ज़बानी' (अंतराल भाग 1) का त्वरित परीक्षा सार: (1) इंदौर और बड़ौदा: हुसैन के बचपन और प्रारंभिक शिक्षा के प्रमुख शहर (2) दादाजी का स्नेह: माँ की मृत्यु के बाद जीवन को सहारा देने वाला आधार (3) सिनेमा पोस्टर पेंटिंग: विशाल कैनवास पर हाथ साधने और रोज़गार की पाठशाला (4) बड़ौदा बोर्डिंग स्कूल: अनुशासन और मित्रता के जीवंत अनुभव (5) ऑयल पेंट व ब्रश: कला-साधना के लिए पहला औपचारिक समर्पण (6) रचनात्मक जुनून: संघर्षों के बीच कला से कभी समझौता न करना। मुख्य तुलनात्मक बिंदु: इंदौर और बड़ौदा — हुसैन के बचपन और प्रारंभिक शिक्षा के प्रमुख शहर; दादाजी का स्नेह — माँ की मृत्यु के बाद जीवन को सहारा देने वाला आधार; सिनेमा पोस्टर पेंटिंग — विशाल कैनवास पर हाथ साधने और रोज़गार की पाठशाला; बड़ौदा बोर्डिंग स्कूल — अनुशासन और मित्रता के जीवंत अनुभव।",
+      "answerEn": "Exam revision summary for 'Husain ki Kahani Apni Zabani' (Antral Part 1): (1) Indore & Baroda: Formative cities of Husain's youth (2) Grandfather's Care: Emotional anchor after early loss (3) Cinema Hoardings: Early training in bold scale and colour (4) Baroda Boarding School: School days shaping curiosity (5) Oil Paints & Brush: Tools of lifelong artistic expression (6) Creative Passion: Resilience through art. Key comparative table highlights: Indore & Baroda — Formative cities of Husain's youth; Grandfather's Care — Emotional anchor after early loss; Cinema Hoardings — Early training in bold scale and colour; Baroda Boarding School — School days shaping curiosity."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'हुसैन की कहानी अपनी ज़बानी' के संदर्भ में निम्न में से किसका अर्थ \"हुसैन के बचपन और प्रारंभिक शिक्षा के प्रमुख शहर\" है?",
+      "questionEn": "In the context of 'Husain ki Kahani Apni Zabani', which of the following matches \"Formative cities of Husain's youth\"?",
+      "optionsHi": [
+        "दादाजी का स्नेह",
+        "इंदौर और बड़ौदा",
+        "सिनेमा पोस्टर पेंटिंग",
+        "बड़ौदा बोर्डिंग स्कूल"
+      ],
+      "optionsEn": [
+        "Grandfather's Care",
+        "Indore & Baroda",
+        "Cinema Hoardings",
+        "Baroda Boarding School"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "इंदौर और बड़ौदा: हुसैन के बचपन और प्रारंभिक शिक्षा के प्रमुख शहर।",
+      "explanationEn": "Indore & Baroda: Formative cities of Husain's youth."
+    },
+    {
+      "id": 2,
+      "questionHi": "'हुसैन की कहानी अपनी ज़बानी' के संदर्भ में निम्न में से किसका अर्थ \"माँ की मृत्यु के बाद जीवन को सहारा देने वाला आधार\" है?",
+      "questionEn": "In the context of 'Husain ki Kahani Apni Zabani', which of the following matches \"Emotional anchor after early loss\"?",
+      "optionsHi": [
+        "सिनेमा पोस्टर पेंटिंग",
+        "बड़ौदा बोर्डिंग स्कूल",
+        "दादाजी का स्नेह",
+        "ऑयल पेंट व ब्रश"
+      ],
+      "optionsEn": [
+        "Cinema Hoardings",
+        "Baroda Boarding School",
+        "Grandfather's Care",
+        "Oil Paints & Brush"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "दादाजी का स्नेह: माँ की मृत्यु के बाद जीवन को सहारा देने वाला आधार।",
+      "explanationEn": "Grandfather's Care: Emotional anchor after early loss."
+    },
+    {
+      "id": 3,
+      "questionHi": "'हुसैन की कहानी अपनी ज़बानी' के संदर्भ में निम्न में से किसका अर्थ \"विशाल कैनवास पर हाथ साधने और रोज़गार की पाठशाला\" है?",
+      "questionEn": "In the context of 'Husain ki Kahani Apni Zabani', which of the following matches \"Early training in bold scale and colour\"?",
+      "optionsHi": [
+        "बड़ौदा बोर्डिंग स्कूल",
+        "ऑयल पेंट व ब्रश",
+        "रचनात्मक जुनून",
+        "सिनेमा पोस्टर पेंटिंग"
+      ],
+      "optionsEn": [
+        "Baroda Boarding School",
+        "Oil Paints & Brush",
+        "Creative Passion",
+        "Cinema Hoardings"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सिनेमा पोस्टर पेंटिंग: विशाल कैनवास पर हाथ साधने और रोज़गार की पाठशाला।",
+      "explanationEn": "Cinema Hoardings: Early training in bold scale and colour."
+    },
+    {
+      "id": 4,
+      "questionHi": "'हुसैन की कहानी अपनी ज़बानी' के संदर्भ में निम्न में से किसका अर्थ \"अनुशासन और मित्रता के जीवंत अनुभव\" है?",
+      "questionEn": "In the context of 'Husain ki Kahani Apni Zabani', which of the following matches \"School days shaping curiosity\"?",
+      "optionsHi": [
+        "बड़ौदा बोर्डिंग स्कूल",
+        "ऑयल पेंट व ब्रश",
+        "रचनात्मक जुनून",
+        "इंदौर और बड़ौदा"
+      ],
+      "optionsEn": [
+        "Baroda Boarding School",
+        "Oil Paints & Brush",
+        "Creative Passion",
+        "Indore & Baroda"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "बड़ौदा बोर्डिंग स्कूल: अनुशासन और मित्रता के जीवंत अनुभव।",
+      "explanationEn": "Baroda Boarding School: School days shaping curiosity."
+    },
+    {
+      "id": 5,
+      "questionHi": "'हुसैन की कहानी अपनी ज़बानी' के संदर्भ में निम्न में से किसका अर्थ \"कला-साधना के लिए पहला औपचारिक समर्पण\" है?",
+      "questionEn": "In the context of 'Husain ki Kahani Apni Zabani', which of the following matches \"Tools of lifelong artistic expression\"?",
+      "optionsHi": [
+        "रचनात्मक जुनून",
+        "ऑयल पेंट व ब्रश",
+        "इंदौर और बड़ौदा",
+        "दादाजी का स्नेह"
+      ],
+      "optionsEn": [
+        "Creative Passion",
+        "Oil Paints & Brush",
+        "Indore & Baroda",
+        "Grandfather's Care"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "ऑयल पेंट व ब्रश: कला-साधना के लिए पहला औपचारिक समर्पण।",
+      "explanationEn": "Oil Paints & Brush: Tools of lifelong artistic expression."
+    },
+    {
+      "id": 6,
+      "questionHi": "'हुसैन की कहानी अपनी ज़बानी' के संदर्भ में निम्न में से किसका अर्थ \"संघर्षों के बीच कला से कभी समझौता न करना\" है?",
+      "questionEn": "In the context of 'Husain ki Kahani Apni Zabani', which of the following matches \"Resilience through art\"?",
+      "optionsHi": [
+        "इंदौर और बड़ौदा",
+        "दादाजी का स्नेह",
+        "रचनात्मक जुनून",
+        "सिनेमा पोस्टर पेंटिंग"
+      ],
+      "optionsEn": [
+        "Indore & Baroda",
+        "Grandfather's Care",
+        "Creative Passion",
+        "Cinema Hoardings"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "रचनात्मक जुनून: संघर्षों के बीच कला से कभी समझौता न करना।",
+      "explanationEn": "Creative Passion: Resilience through art."
+    },
+    {
+      "id": 7,
+      "questionHi": "'इंदौर और बड़ौदा' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Indore & Baroda'?",
+      "optionsHi": [
+        "माँ की मृत्यु के बाद जीवन को सहारा देने वाला आधार",
+        "विशाल कैनवास पर हाथ साधने और रोज़गार की पाठशाला",
+        "अनुशासन और मित्रता के जीवंत अनुभव",
+        "हुसैन के बचपन और प्रारंभिक शिक्षा के प्रमुख शहर"
+      ],
+      "optionsEn": [
+        "Emotional anchor after early loss",
+        "Early training in bold scale and colour",
+        "School days shaping curiosity",
+        "Formative cities of Husain's youth"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: हुसैन के बचपन और प्रारंभिक शिक्षा के प्रमुख शहर।",
+      "explanationEn": "Correct answer: Formative cities of Husain's youth."
+    },
+    {
+      "id": 8,
+      "questionHi": "'दादाजी का स्नेह' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Grandfather's Care'?",
+      "optionsHi": [
+        "माँ की मृत्यु के बाद जीवन को सहारा देने वाला आधार",
+        "विशाल कैनवास पर हाथ साधने और रोज़गार की पाठशाला",
+        "अनुशासन और मित्रता के जीवंत अनुभव",
+        "कला-साधना के लिए पहला औपचारिक समर्पण"
+      ],
+      "optionsEn": [
+        "Emotional anchor after early loss",
+        "Early training in bold scale and colour",
+        "School days shaping curiosity",
+        "Tools of lifelong artistic expression"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: माँ की मृत्यु के बाद जीवन को सहारा देने वाला आधार।",
+      "explanationEn": "Correct answer: Emotional anchor after early loss."
+    },
+    {
+      "id": 9,
+      "questionHi": "'सिनेमा पोस्टर पेंटिंग' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Cinema Hoardings'?",
+      "optionsHi": [
+        "अनुशासन और मित्रता के जीवंत अनुभव",
+        "विशाल कैनवास पर हाथ साधने और रोज़गार की पाठशाला",
+        "कला-साधना के लिए पहला औपचारिक समर्पण",
+        "संघर्षों के बीच कला से कभी समझौता न करना"
+      ],
+      "optionsEn": [
+        "School days shaping curiosity",
+        "Early training in bold scale and colour",
+        "Tools of lifelong artistic expression",
+        "Resilience through art"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर है: विशाल कैनवास पर हाथ साधने और रोज़गार की पाठशाला।",
+      "explanationEn": "Correct answer: Early training in bold scale and colour."
+    },
+    {
+      "id": 10,
+      "questionHi": "'बड़ौदा बोर्डिंग स्कूल' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Baroda Boarding School'?",
+      "optionsHi": [
+        "कला-साधना के लिए पहला औपचारिक समर्पण",
+        "संघर्षों के बीच कला से कभी समझौता न करना",
+        "अनुशासन और मित्रता के जीवंत अनुभव",
+        "हुसैन के बचपन और प्रारंभिक शिक्षा के प्रमुख शहर"
+      ],
+      "optionsEn": [
+        "Tools of lifelong artistic expression",
+        "Resilience through art",
+        "School days shaping curiosity",
+        "Formative cities of Husain's youth"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर है: अनुशासन और मित्रता के जीवंत अनुभव।",
+      "explanationEn": "Correct answer: School days shaping curiosity."
+    },
+    {
+      "id": 11,
+      "questionHi": "'ऑयल पेंट व ब्रश' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Oil Paints & Brush'?",
+      "optionsHi": [
+        "संघर्षों के बीच कला से कभी समझौता न करना",
+        "हुसैन के बचपन और प्रारंभिक शिक्षा के प्रमुख शहर",
+        "माँ की मृत्यु के बाद जीवन को सहारा देने वाला आधार",
+        "कला-साधना के लिए पहला औपचारिक समर्पण"
+      ],
+      "optionsEn": [
+        "Resilience through art",
+        "Formative cities of Husain's youth",
+        "Emotional anchor after early loss",
+        "Tools of lifelong artistic expression"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: कला-साधना के लिए पहला औपचारिक समर्पण।",
+      "explanationEn": "Correct answer: Tools of lifelong artistic expression."
+    },
+    {
+      "id": 12,
+      "questionHi": "'रचनात्मक जुनून' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Creative Passion'?",
+      "optionsHi": [
+        "संघर्षों के बीच कला से कभी समझौता न करना",
+        "हुसैन के बचपन और प्रारंभिक शिक्षा के प्रमुख शहर",
+        "माँ की मृत्यु के बाद जीवन को सहारा देने वाला आधार",
+        "विशाल कैनवास पर हाथ साधने और रोज़गार की पाठशाला"
+      ],
+      "optionsEn": [
+        "Resilience through art",
+        "Formative cities of Husain's youth",
+        "Emotional anchor after early loss",
+        "Early training in bold scale and colour"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: संघर्षों के बीच कला से कभी समझौता न करना।",
+      "explanationEn": "Correct answer: Resilience through art."
+    },
+    {
+      "id": 13,
+      "questionHi": "परीक्षा में \"Formative cities of Husain's youth\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Husain ki Kahani Apni Zabani' relates most closely to: Formative cities of Husain's youth?",
+      "optionsHi": [
+        "दादाजी का स्नेह",
+        "इंदौर और बड़ौदा",
+        "सिनेमा पोस्टर पेंटिंग",
+        "बड़ौदा बोर्डिंग स्कूल"
+      ],
+      "optionsEn": [
+        "Grandfather's Care",
+        "Indore & Baroda",
+        "Cinema Hoardings",
+        "Baroda Boarding School"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "यह अवधारणा 'इंदौर और बड़ौदा' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Indore & Baroda'."
+    },
+    {
+      "id": 14,
+      "questionHi": "परीक्षा में \"Emotional anchor after early loss\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Husain ki Kahani Apni Zabani' relates most closely to: Emotional anchor after early loss?",
+      "optionsHi": [
+        "सिनेमा पोस्टर पेंटिंग",
+        "बड़ौदा बोर्डिंग स्कूल",
+        "दादाजी का स्नेह",
+        "ऑयल पेंट व ब्रश"
+      ],
+      "optionsEn": [
+        "Cinema Hoardings",
+        "Baroda Boarding School",
+        "Grandfather's Care",
+        "Oil Paints & Brush"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "यह अवधारणा 'दादाजी का स्नेह' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Grandfather's Care'."
+    },
+    {
+      "id": 15,
+      "questionHi": "परीक्षा में \"Early training in bold scale and colour\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Husain ki Kahani Apni Zabani' relates most closely to: Early training in bold scale and colour?",
+      "optionsHi": [
+        "बड़ौदा बोर्डिंग स्कूल",
+        "ऑयल पेंट व ब्रश",
+        "रचनात्मक जुनून",
+        "सिनेमा पोस्टर पेंटिंग"
+      ],
+      "optionsEn": [
+        "Baroda Boarding School",
+        "Oil Paints & Brush",
+        "Creative Passion",
+        "Cinema Hoardings"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "यह अवधारणा 'सिनेमा पोस्टर पेंटिंग' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Cinema Hoardings'."
+    }
+  ]
+}

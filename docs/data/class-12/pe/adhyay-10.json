@@ -1,0 +1,594 @@
+{
+  "classNumber": 12,
+  "subjectKey": "pe",
+  "adhyayNumber": 10,
+  "labelHi": "अध्याय 10",
+  "labelEn": "Chapter 10",
+  "bookHi": "शारीरिक शिक्षा (कोड 048)",
+  "bookEn": "Physical Education (Code 048)",
+  "sectionHi": "शारीरिक शिक्षा पाठ्यक्रम",
+  "sectionEn": "Physical Education Syllabus",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "खेलों में प्रशिक्षण",
+  "titleEn": "Training in Sports",
+  "subtitleHi": "शक्ति, सहनशक्ति, गति, लचीलापन और समन्वय विकसित करने की विधियाँ",
+  "subtitleEn": "Methods to develop strength, endurance, speed, flexibility and coordination",
+  "summaryHi": "वैज्ञानिक खेल प्रशिक्षण में आइसोमेट्रिक, आइसोटोनिक व आइसोकाइनेटिक व्यायाम, फार्टलेक व अंतराल प्रशिक्षण, सर्किट ट्रेनिंग और पेस रन द्वारा शीर्ष प्रदर्शन तैयार होता है। सीबीएसई शारीरिक शिक्षा (कोड 048) के अंतर्गत 'खेलों में प्रशिक्षण' अध्याय खिलाड़ी के वैज्ञानिक प्रशिक्षण, स्वास्थ्य सुरक्षा और श्रेष्ठ प्रदर्शन से जुड़ा है। इसमें आइसोमेट्रिक व्यायाम, आइसोटोनिक व्यायाम, फार्टलेक प्रशिक्षण तथा अंतराल प्रशिक्षण की विस्तृत व्याख्या की गई है।",
+  "summaryEn": "Scientific training applies isometric/isotonic strength drills, Fartlek & interval endurance methods, acceleration sprints, and PNF flexibility. Under CBSE Physical Education (Code 048), 'Training in Sports' connects scientific training, injury prevention, and peak athletic performance through Isometric, Isotonic, Fartlek Training, and Interval Training.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "आइसोमेट्रिक व्यायाम",
+      "termEn": "Isometric",
+      "meaningHi": "जिसमें मांसपेशी की लंबाई व जोड़ की स्थिति नहीं बदलती (जैसे प्लैंक)",
+      "meaningEn": "Static contraction with no visible joint movement"
+    },
+    {
+      "termHi": "आइसोटोनिक व्यायाम",
+      "termEn": "Isotonic",
+      "meaningHi": "जिसमें मांसपेशी सिकुड़ती-फैलती है और गति स्पष्ट दिखती है (पुश-अप)",
+      "meaningEn": "Dynamic contraction with full joint motion"
+    },
+    {
+      "termHi": "फार्टलेक प्रशिक्षण",
+      "termEn": "Fartlek Training",
+      "meaningHi": "स्वीडिश शब्द 'स्पीड प्ले' — प्राकृतिक भूभाग पर बदलती गति से दौड़ना",
+      "meaningEn": "Swedish 'speed play' blending fast and slow running"
+    },
+    {
+      "termHi": "अंतराल प्रशिक्षण",
+      "termEn": "Interval Training",
+      "meaningHi": "उच्च तीव्रता कार्य और अधूरी रिकवरी के बारी-बारी चक्र",
+      "meaningEn": "Alternating intense bursts with brief recovery"
+    },
+    {
+      "termHi": "PNF स्ट्रेचिंग",
+      "termEn": "PNF Stretching",
+      "meaningHi": "संकुचन और शिथिलीकरण द्वारा उन्नत लचीलापन बढ़ाने की तकनीक",
+      "meaningEn": "Advanced partner-assisted contract-relax flexibility method"
+    },
+    {
+      "termHi": "परिधीय (सर्किट) ट्रेनिंग",
+      "termEn": "Circuit Training",
+      "meaningHi": "अलग-अलग मांसपेशियों हेतु 6–10 व्यायाम स्टेशनों का क्रमिक चक्र",
+      "meaningEn": "Rotating series of 6–10 varied conditioning stations"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अवधारणा, अर्थ एवं शारीरिक शिक्षा में महत्व",
+      "headingEn": "1. Concept, Meaning & Role in Physical Education",
+      "pointsHi": [
+        "वैज्ञानिक खेल प्रशिक्षण में आइसोमेट्रिक, आइसोटोनिक व आइसोकाइनेटिक व्यायाम, फार्टलेक व अंतराल प्रशिक्षण, सर्किट ट्रेनिंग और पेस रन द्वारा शीर्ष प्रदर्शन तैयार होता है। सीबीएसई शारीरिक शिक्षा (कोड 048) के अंतर्गत 'खेलों में प्रशिक्षण' अध्याय खिलाड़ी के वैज्ञानिक प्रशिक्षण, स्वास्थ्य सुरक्षा और श्रेष्ठ प्रदर्शन से जुड़ा है। इसमें आइसोमेट्रिक व्यायाम, आइसोटोनिक व्यायाम, फार्टलेक प्रशिक्षण तथा अंतराल प्रशिक्षण की विस्तृत व्याख्या की गई है।",
+        "मूल सिद्धांत: आइसोमेट्रिक व्यायाम — जिसमें मांसपेशी की लंबाई व जोड़ की स्थिति नहीं बदलती (जैसे प्लैंक)।",
+        "व्यावहारिक उद्देश्य: खिलाड़ी की शारीरिक क्षमता, सहनशक्ति, लचीलापन और मानसिक एकाग्रता का वैज्ञानिक विकास करना।",
+        "पूरक अवधारणा: आइसोटोनिक व्यायाम — जिसमें मांसपेशी सिकुड़ती-फैलती है और गति स्पष्ट दिखती है (पुश-अप)।"
+      ],
+      "pointsEn": [
+        "Scientific training applies isometric/isotonic strength drills, Fartlek & interval endurance methods, acceleration sprints, and PNF flexibility. Under CBSE Physical Education (Code 048), 'Training in Sports' connects scientific training, injury prevention, and peak athletic performance through Isometric, Isotonic, Fartlek Training, and Interval Training.",
+        "Core principle: Isometric — Static contraction with no visible joint movement.",
+        "Practical goal: Scientifically build strength, endurance, flexibility, and mental focus while preventing injury.",
+        "Complementary element: Isotonic — Dynamic contraction with full joint motion."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख विधियाँ, नियम, परीक्षण एवं तकनीकी घटक",
+      "headingEn": "2. Key Methods, Rules, Tests & Technical Components",
+      "pointsHi": [
+        "फार्टलेक प्रशिक्षण: स्वीडिश शब्द 'स्पीड प्ले' — प्राकृतिक भूभाग पर बदलती गति से दौड़ना — अभ्यास या आयोजन के दौरान इसका पालन अनिवार्य है।",
+        "अंतराल प्रशिक्षण: उच्च तीव्रता कार्य और अधूरी रिकवरी के बारी-बारी चक्र — प्रदर्शन मूल्यांकन व सुधार में उपयोगी।",
+        "PNF स्ट्रेचिंग: संकुचन और शिथिलीकरण द्वारा उन्नत लचीलापन बढ़ाने की तकनीक — खेल विज्ञान में इसका विशेष स्थान है।",
+        "तालिका सारांश व सूत्र: शक्ति विकास — आइसोमेट्रिक/टोनिक/काइनेटिक — मांसपेशीय बल; सहनशक्ति — निरंतर, अंतराल, फार्टलेक — थकान प्रतिरोध; गति विकास — एक्सेलरेशन व पेस रन — विस्फोटक शुरुआत; लचीलापन — बैलिस्टिक, स्थिर, PNF — अधिकतम गति सीमा"
+      ],
+      "pointsEn": [
+        "Fartlek Training: Swedish 'speed play' blending fast and slow running — essential during structured practice or competition.",
+        "Interval Training: Alternating intense bursts with brief recovery — helps measure and refine performance.",
+        "PNF Stretching: Advanced partner-assisted contract-relax flexibility method — plays a key role in modern sports science.",
+        "Formula & table quick-check: Strength — Isometric / tonic / kinetic — Force output; Endurance — Continuous, Interval, Fartlek — Fatigue resistance; Speed — Acceleration & pace runs — Explosive start; Flexibility — Static, Dynamic, PNF — Optimal joint range"
+      ]
+    },
+    {
+      "headingHi": "3. शरीर-क्रियात्मक प्रभाव, लाभ एवं सावधानियाँ",
+      "headingEn": "3. Physiological Benefits, Effects & Precautions",
+      "pointsHi": [
+        "हृदय-श्वसन (Cardio-respiratory) प्रभाव: नियमित व सही तकनीक से VO2 max, हृदय पंप क्षमता और रिकवरी गति में सुधार होता है।",
+        "मांसपेशीय एवं अस्थि लाभ: जोड़ों की स्थिरता बढ़ती है, मांसपेशियों में समन्वय बेहतर होता है तथा थकान देर से आती है।",
+        "मानसिक लाभ: तनाव प्रबंधन, आत्मविश्वास, टीम-भावना और दबाव में सही निर्णय लेने की क्षमता विकसित होती है।",
+        "सावधानियाँ: वार्म-अप, उपयुक्त खेल उपकरण, पर्याप्त जल-पोषण और कूलिंग डाउन की अनदेखी कभी न करें।"
+      ],
+      "pointsEn": [
+        "Cardio-respiratory gains: Proper technique boosts VO2 max, stroke volume, and post-exercise recovery.",
+        "Musculoskeletal health: Strengthens joint stability, neuromuscular coordination, and fatigue resistance.",
+        "Psychological edge: Sharpens focus, confidence, teamwork, and composure under competitive pressure.",
+        "Safety rules: Never skip proper warm-up, protective gear, hydration, or cool-down."
+      ]
+    },
+    {
+      "headingHi": "4. प्रमुख पारिभाषिक शब्द एवं अवधारणाएँ",
+      "headingEn": "4. Essential Terminology & Definitions",
+      "pointsHi": [
+        "आइसोमेट्रिक व्यायाम — जिसमें मांसपेशी की लंबाई व जोड़ की स्थिति नहीं बदलती (जैसे प्लैंक)।",
+        "आइसोटोनिक व्यायाम — जिसमें मांसपेशी सिकुड़ती-फैलती है और गति स्पष्ट दिखती है (पुश-अप)।",
+        "फार्टलेक प्रशिक्षण — स्वीडिश शब्द 'स्पीड प्ले' — प्राकृतिक भूभाग पर बदलती गति से दौड़ना।",
+        "अंतराल प्रशिक्षण — उच्च तीव्रता कार्य और अधूरी रिकवरी के बारी-बारी चक्र।",
+        "PNF स्ट्रेचिंग — संकुचन और शिथिलीकरण द्वारा उन्नत लचीलापन बढ़ाने की तकनीक।",
+        "परिधीय (सर्किट) ट्रेनिंग — अलग-अलग मांसपेशियों हेतु 6–10 व्यायाम स्टेशनों का क्रमिक चक्र।"
+      ],
+      "pointsEn": [
+        "Isometric — Static contraction with no visible joint movement.",
+        "Isotonic — Dynamic contraction with full joint motion.",
+        "Fartlek Training — Swedish 'speed play' blending fast and slow running.",
+        "Interval Training — Alternating intense bursts with brief recovery.",
+        "PNF Stretching — Advanced partner-assisted contract-relax flexibility method.",
+        "Circuit Training — Rotating series of 6–10 varied conditioning stations."
+      ]
+    },
+    {
+      "headingHi": "5. बोर्ड परीक्षा (Code 048) विशेष तैयारी बिंदु",
+      "headingEn": "5. CBSE Board Exam (Code 048) Scoring Tips",
+      "pointsHi": [
+        "फिक्स्चर, टेस्ट या योग आसन वाले प्रश्नों में क्रमबद्ध चरण, सूत्र और लाभ व निषेध (Contraindications) स्पष्ट लिखें।",
+        "अध्याय 'खेलों में प्रशिक्षण' के मुख्य मानकों, माप पद्धतियों अथवा गणना सूत्रों को बॉक्स में रेखांकित करने से अच्छे अंक मिलते हैं।",
+        "केस-स्टडी (Case Study) प्रश्नों में व्यावहारिक खेल परिस्थिति से जोड़कर सटीक समाधान लिखें।",
+        "सभी मुख्य पदों के अंग्रेज़ी व हिंदी दोनों नाम ध्यान में रखें ताकि MCQ विकल्प पहचानने में कोई भ्रम न हो।"
+      ],
+      "pointsEn": [
+        "For fixtures, fitness tests, or yoga asanas, write step-by-step procedures, formulas, benefits, and contraindications clearly.",
+        "Highlight numerical norms, scoring scales, or calculation steps linked to 'Training in Sports'.",
+        "In case-study questions, apply theory directly to the athlete's or school's scenario.",
+        "Remember both English and Hindi terms for effortless accuracy in MCQ questions."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "अध्याय 10: बोर्ड परीक्षा त्वरित सारणी",
+      "titleEn": "Chapter 10: Quick Revision Table",
+      "headersHi": [
+        "तत्व / विधि",
+        "मुख्य विशेषता",
+        "उपयोग / लाभ"
+      ],
+      "headersEn": [
+        "Method / Concept",
+        "Feature",
+        "Benefit / Formula"
+      ],
+      "rowsHi": [
+        [
+          "शक्ति विकास",
+          "आइसोमेट्रिक/टोनिक/काइनेटिक",
+          "मांसपेशीय बल"
+        ],
+        [
+          "सहनशक्ति",
+          "निरंतर, अंतराल, फार्टलेक",
+          "थकान प्रतिरोध"
+        ],
+        [
+          "गति विकास",
+          "एक्सेलरेशन व पेस रन",
+          "विस्फोटक शुरुआत"
+        ],
+        [
+          "लचीलापन",
+          "बैलिस्टिक, स्थिर, PNF",
+          "अधिकतम गति सीमा"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Strength",
+          "Isometric / tonic / kinetic",
+          "Force output"
+        ],
+        [
+          "Endurance",
+          "Continuous, Interval, Fartlek",
+          "Fatigue resistance"
+        ],
+        [
+          "Speed",
+          "Acceleration & pace runs",
+          "Explosive start"
+        ],
+        [
+          "Flexibility",
+          "Static, Dynamic, PNF",
+          "Optimal joint range"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'आइसोमेट्रिक व्यायाम' का क्या अर्थ या ऐतिहासिक/विषयगत महत्व है?",
+      "questionEn": "Define 'Isometric' in the context of 'Training in Sports'.",
+      "answerHi": "आइसोमेट्रिक व्यायाम: जिसमें मांसपेशी की लंबाई व जोड़ की स्थिति नहीं बदलती (जैसे प्लैंक)।",
+      "answerEn": "Isometric: Static contraction with no visible joint movement."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'खेलों में प्रशिक्षण' अध्याय में 'आइसोटोनिक व्यायाम' से क्या तात्पर्य है?",
+      "questionEn": "What does 'Isotonic' refer to in 'Training in Sports'?",
+      "answerHi": "जिसमें मांसपेशी सिकुड़ती-फैलती है और गति स्पष्ट दिखती है (पुश-अप)।",
+      "answerEn": "Dynamic contraction with full joint motion."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'फार्टलेक प्रशिक्षण' की मुख्य विशेषता एक वाक्य में लिखिए।",
+      "questionEn": "State the key point about 'Fartlek Training' in one sentence.",
+      "answerHi": "स्वीडिश शब्द 'स्पीड प्ले' — प्राकृतिक भूभाग पर बदलती गति से दौड़ना।",
+      "answerEn": "Swedish 'speed play' blending fast and slow running."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'खेलों में प्रशिक्षण' में 'अंतराल प्रशिक्षण' किससे संबंधित है?",
+      "questionEn": "What is 'Interval Training' associated with in 'Training in Sports'?",
+      "answerHi": "अंतराल प्रशिक्षण: उच्च तीव्रता कार्य और अधूरी रिकवरी के बारी-बारी चक्र।",
+      "answerEn": "Interval Training: Alternating intense bursts with brief recovery."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'खेलों में प्रशिक्षण' में 'आइसोमेट्रिक व्यायाम' और 'आइसोटोनिक व्यायाम' के अंतर्संबंध की व्याख्या कीजिए।",
+      "questionEn": "Explain the relationship between 'Isometric' and 'Isotonic' in 'Training in Sports'.",
+      "answerHi": "(1) आइसोमेट्रिक व्यायाम: जिसमें मांसपेशी की लंबाई व जोड़ की स्थिति नहीं बदलती (जैसे प्लैंक)। (2) आइसोटोनिक व्यायाम: जिसमें मांसपेशी सिकुड़ती-फैलती है और गति स्पष्ट दिखती है (पुश-अप)। (3) ये दोनों मिलकर 'खेलों में प्रशिक्षण' की मूल विषय-वस्तु और व्यावहारिक महत्व को स्पष्ट करते हैं।",
+      "answerEn": "(1) Isometric: Static contraction with no visible joint movement. (2) Isotonic: Dynamic contraction with full joint motion. (3) Together they establish the core framework and practical insight of 'Training in Sports'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'फार्टलेक प्रशिक्षण' तथा 'अंतराल प्रशिक्षण' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Fartlek Training' and 'Interval Training'.",
+      "answerHi": "(1) फार्टलेक प्रशिक्षण के अंतर्गत स्वीडिश शब्द 'स्पीड प्ले' — प्राकृतिक भूभाग पर बदलती गति से दौड़ना। (2) अंतराल प्रशिक्षण से स्पष्ट होता है कि उच्च तीव्रता कार्य और अधूरी रिकवरी के बारी-बारी चक्र। (3) 'खेलों में प्रशिक्षण' में यह दोनों तत्व प्रणाली/भाव को सुदृढ़ आधार प्रदान करते हैं।",
+      "answerEn": "(1) Fartlek Training highlights that Swedish 'speed play' blending fast and slow running. (2) Interval Training demonstrates Alternating intense bursts with brief recovery. (3) Both factors shape the central structure of 'Training in Sports'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'खेलों में प्रशिक्षण' के अध्ययन में 'PNF स्ट्रेचिंग' और 'परिधीय (सर्किट) ट्रेनिंग' की भूमिका स्पष्ट कीजिए।",
+      "questionEn": "Clarify the role of 'PNF Stretching' and 'Circuit Training' in 'Training in Sports'.",
+      "answerHi": "(1) PNF स्ट्रेचिंग: संकुचन और शिथिलीकरण द्वारा उन्नत लचीलापन बढ़ाने की तकनीक। (2) परिधीय (सर्किट) ट्रेनिंग: अलग-अलग मांसपेशियों हेतु 6–10 व्यायाम स्टेशनों का क्रमिक चक्र। (3) इन दोनों तत्वों का अध्ययन 'खेलों में प्रशिक्षण' के समग्र विश्लेषण के लिए अनिवार्य है।",
+      "answerEn": "(1) PNF Stretching: Advanced partner-assisted contract-relax flexibility method. (2) Circuit Training: Rotating series of 6–10 varied conditioning stations. (3) Understanding both is crucial for evaluating 'Training in Sports' completely."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'खेलों में प्रशिक्षण' में वर्णित तुलनात्मक तथ्यों/सारणी से तीन प्रमुख निष्कर्ष निकालिए।",
+      "questionEn": "Draw three key conclusions from the comparative facts in 'Training in Sports'.",
+      "answerHi": "प्रमुख तथ्य: शक्ति विकास — आइसोमेट्रिक/टोनिक/काइनेटिक — मांसपेशीय बल; सहनशक्ति — निरंतर, अंतराल, फार्टलेक — थकान प्रतिरोध; गति विकास — एक्सेलरेशन व पेस रन — विस्फोटक शुरुआत; लचीलापन — बैलिस्टिक, स्थिर, PNF — अधिकतम गति सीमा। इससे स्पष्ट होता है कि 'आइसोमेट्रिक व्यायाम' से लेकर 'परिधीय (सर्किट) ट्रेनिंग' तक प्रत्येक चरण का अपना विशिष्ट योगदान व महत्व रहा है।",
+      "answerEn": "Key facts: Strength — Isometric / tonic / kinetic — Force output; Endurance — Continuous, Interval, Fartlek — Fatigue resistance; Speed — Acceleration & pace runs — Explosive start; Flexibility — Static, Dynamic, PNF — Optimal joint range. These clearly show how developments from Isometric to Circuit Training contributed distinctly to the topic."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'खेलों में प्रशिक्षण' अध्याय के मूल सिद्धांत, प्रमुख घटनाओं/तथ्यों और केंद्रीय निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive account of the core themes, milestones, and conclusions of 'Training in Sports'.",
+      "answerHi": "वैज्ञानिक खेल प्रशिक्षण में आइसोमेट्रिक, आइसोटोनिक व आइसोकाइनेटिक व्यायाम, फार्टलेक व अंतराल प्रशिक्षण, सर्किट ट्रेनिंग और पेस रन द्वारा शीर्ष प्रदर्शन तैयार होता है। सीबीएसई शारीरिक शिक्षा (कोड 048) के अंतर्गत 'खेलों में प्रशिक्षण' अध्याय खिलाड़ी के वैज्ञानिक प्रशिक्षण, स्वास्थ्य सुरक्षा और श्रेष्ठ प्रदर्शन से जुड़ा है। इसमें आइसोमेट्रिक व्यायाम, आइसोटोनिक व्यायाम, फार्टलेक प्रशिक्षण तथा अंतराल प्रशिक्षण की विस्तृत व्याख्या की गई है। मुख्य बिंदु: (1) आइसोमेट्रिक व्यायाम: जिसमें मांसपेशी की लंबाई व जोड़ की स्थिति नहीं बदलती (जैसे प्लैंक) (2) आइसोटोनिक व्यायाम: जिसमें मांसपेशी सिकुड़ती-फैलती है और गति स्पष्ट दिखती है (पुश-अप) (3) फार्टलेक प्रशिक्षण: स्वीडिश शब्द 'स्पीड प्ले' — प्राकृतिक भूभाग पर बदलती गति से दौड़ना (4) अंतराल प्रशिक्षण: उच्च तीव्रता कार्य और अधूरी रिकवरी के बारी-बारी चक्र (5) PNF स्ट्रेचिंग: संकुचन और शिथिलीकरण द्वारा उन्नत लचीलापन बढ़ाने की तकनीक। निष्कर्षतः 'खेलों में प्रशिक्षण' परीक्षा तथा व्यावहारिक समझ दोनों दृष्टियों से अत्यंत महत्वपूर्ण अध्याय है।",
+      "answerEn": "Scientific training applies isometric/isotonic strength drills, Fartlek & interval endurance methods, acceleration sprints, and PNF flexibility. Under CBSE Physical Education (Code 048), 'Training in Sports' connects scientific training, injury prevention, and peak athletic performance through Isometric, Isotonic, Fartlek Training, and Interval Training. Core pillars: (1) Isometric: Static contraction with no visible joint movement (2) Isotonic: Dynamic contraction with full joint motion (3) Fartlek Training: Swedish 'speed play' blending fast and slow running (4) Interval Training: Alternating intense bursts with brief recovery (5) PNF Stretching: Advanced partner-assisted contract-relax flexibility method. Overall, 'Training in Sports' provides essential conceptual mastery for both board exams and real-world understanding."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'खेलों में प्रशिक्षण' में 'आइसोमेट्रिक व्यायाम', 'फार्टलेक प्रशिक्षण' और 'PNF स्ट्रेचिंग' की भूमिका का समालोचनात्मक मूल्यांकन कीजिए।",
+      "questionEn": "Critically evaluate the roles of 'Isometric', 'Fartlek Training', and 'PNF Stretching' in 'Training in Sports'.",
+      "answerHi": "प्रतिपाद्य: वैज्ञानिक खेल प्रशिक्षण में आइसोमेट्रिक, आइसोटोनिक व आइसोकाइनेटिक व्यायाम, फार्टलेक व अंतराल प्रशिक्षण, सर्किट ट्रेनिंग और पेस रन द्वारा शीर्ष प्रदर्शन तैयार होता है। सीबीएसई शारीरिक शिक्षा (कोड 048) के अंतर्गत 'खेलों में प्रशिक्षण' अध्याय खिलाड़ी के वैज्ञानिक प्रशिक्षण, स्वास्थ्य सुरक्षा और श्रेष्ठ प्रदर्शन से जुड़ा है। इसमें आइसोमेट्रिक व्यायाम, आइसोटोनिक व्यायाम, फार्टलेक प्रशिक्षण तथा अंतराल प्रशिक्षण की विस्तृत व्याख्या की गई है। प्रमुख पक्ष: (1) आइसोमेट्रिक व्यायाम — जिसमें मांसपेशी की लंबाई व जोड़ की स्थिति नहीं बदलती (जैसे प्लैंक)। (2) आइसोटोनिक व्यायाम — जिसमें मांसपेशी सिकुड़ती-फैलती है और गति स्पष्ट दिखती है (पुश-अप)। (3) अंतराल प्रशिक्षण — उच्च तीव्रता कार्य और अधूरी रिकवरी के बारी-बारी चक्र। (4) परिधीय (सर्किट) ट्रेनिंग — अलग-अलग मांसपेशियों हेतु 6–10 व्यायाम स्टेशनों का क्रमिक चक्र।",
+      "answerEn": "Core analysis: Scientific training applies isometric/isotonic strength drills, Fartlek & interval endurance methods, acceleration sprints, and PNF flexibility. Under CBSE Physical Education (Code 048), 'Training in Sports' connects scientific training, injury prevention, and peak athletic performance through Isometric, Isotonic, Fartlek Training, and Interval Training. Key aspects: (1) Isometric — Static contraction with no visible joint movement. (2) Isotonic — Dynamic contraction with full joint motion. (3) Interval Training — Alternating intense bursts with brief recovery. (4) Circuit Training — Rotating series of 6–10 varied conditioning stations."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'खेलों में प्रशिक्षण' की प्रमुख विधियों, शारीरिक लाभों और सावधानियों का विस्तार से वर्णन कीजिए।",
+      "questionEn": "Explain in detail the methods, physiological benefits, and safety precautions in 'Training in Sports'.",
+      "answerHi": "(1) आधारभूत अवधारणा: आइसोमेट्रिक व्यायाम (जिसमें मांसपेशी की लंबाई व जोड़ की स्थिति नहीं बदलती (जैसे प्लैंक)) तथा आइसोटोनिक व्यायाम (जिसमें मांसपेशी सिकुड़ती-फैलती है और गति स्पष्ट दिखती है (पुश-अप))। (2) कार्यप्रणाली व विस्तार: फार्टलेक प्रशिक्षण (स्वीडिश शब्द 'स्पीड प्ले' — प्राकृतिक भूभाग पर बदलती गति से दौड़ना) एवं अंतराल प्रशिक्षण (उच्च तीव्रता कार्य और अधूरी रिकवरी के बारी-बारी चक्र)। (3) विशिष्ट तथ्य: शक्ति विकास — आइसोमेट्रिक/टोनिक/काइनेटिक — मांसपेशीय बल; सहनशक्ति — निरंतर, अंतराल, फार्टलेक — थकान प्रतिरोध; गति विकास — एक्सेलरेशन व पेस रन — विस्फोटक शुरुआत; लचीलापन — बैलिस्टिक, स्थिर, PNF — अधिकतम गति सीमा। (4) निष्कर्ष व प्रासंगिकता: परिधीय (सर्किट) ट्रेनिंग — अलग-अलग मांसपेशियों हेतु 6–10 व्यायाम स्टेशनों का क्रमिक चक्र आज भी विद्यार्थियों और समाज के लिए मार्गदर्शक है।",
+      "answerEn": "(1) Core foundation: Isometric (Static contraction with no visible joint movement) and Isotonic (Dynamic contraction with full joint motion). (2) Process and impact: Fartlek Training (Swedish 'speed play' blending fast and slow running) along with Interval Training (Alternating intense bursts with brief recovery). (3) Supporting evidence: Strength — Isometric / tonic / kinetic — Force output; Endurance — Continuous, Interval, Fartlek — Fatigue resistance; Speed — Acceleration & pace runs — Explosive start; Flexibility — Static, Dynamic, PNF — Optimal joint range. (4) Conclusion & relevance: Circuit Training (Rotating series of 6–10 varied conditioning stations) remains vital in modern study and practice."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'खेलों में प्रशिक्षण' अध्याय के सभी प्रमुख बिंदुओं को परीक्षा-उपयोगी सारांश के रूप में व्यवस्थित कीजिए।",
+      "questionEn": "Organise all key concepts of 'Training in Sports' into a structured board-exam summary.",
+      "answerHi": "अध्याय 'खेलों में प्रशिक्षण' (शारीरिक शिक्षा (कोड 048)) का त्वरित परीक्षा सार: (1) आइसोमेट्रिक व्यायाम: जिसमें मांसपेशी की लंबाई व जोड़ की स्थिति नहीं बदलती (जैसे प्लैंक) (2) आइसोटोनिक व्यायाम: जिसमें मांसपेशी सिकुड़ती-फैलती है और गति स्पष्ट दिखती है (पुश-अप) (3) फार्टलेक प्रशिक्षण: स्वीडिश शब्द 'स्पीड प्ले' — प्राकृतिक भूभाग पर बदलती गति से दौड़ना (4) अंतराल प्रशिक्षण: उच्च तीव्रता कार्य और अधूरी रिकवरी के बारी-बारी चक्र (5) PNF स्ट्रेचिंग: संकुचन और शिथिलीकरण द्वारा उन्नत लचीलापन बढ़ाने की तकनीक (6) परिधीय (सर्किट) ट्रेनिंग: अलग-अलग मांसपेशियों हेतु 6–10 व्यायाम स्टेशनों का क्रमिक चक्र। मुख्य तुलनात्मक बिंदु: शक्ति विकास — आइसोमेट्रिक/टोनिक/काइनेटिक — मांसपेशीय बल; सहनशक्ति — निरंतर, अंतराल, फार्टलेक — थकान प्रतिरोध; गति विकास — एक्सेलरेशन व पेस रन — विस्फोटक शुरुआत; लचीलापन — बैलिस्टिक, स्थिर, PNF — अधिकतम गति सीमा।",
+      "answerEn": "Exam revision summary for 'Training in Sports' (Physical Education (Code 048)): (1) Isometric: Static contraction with no visible joint movement (2) Isotonic: Dynamic contraction with full joint motion (3) Fartlek Training: Swedish 'speed play' blending fast and slow running (4) Interval Training: Alternating intense bursts with brief recovery (5) PNF Stretching: Advanced partner-assisted contract-relax flexibility method (6) Circuit Training: Rotating series of 6–10 varied conditioning stations. Key comparative table highlights: Strength — Isometric / tonic / kinetic — Force output; Endurance — Continuous, Interval, Fartlek — Fatigue resistance; Speed — Acceleration & pace runs — Explosive start; Flexibility — Static, Dynamic, PNF — Optimal joint range."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'खेलों में प्रशिक्षण' के संदर्भ में निम्न में से किसका अर्थ \"जिसमें मांसपेशी की लंबाई व जोड़ की स्थिति नहीं बदलती (जैसे प्लैंक)\" है?",
+      "questionEn": "In the context of 'Training in Sports', which of the following matches \"Static contraction with no visible joint movement\"?",
+      "optionsHi": [
+        "आइसोटोनिक व्यायाम",
+        "आइसोमेट्रिक व्यायाम",
+        "फार्टलेक प्रशिक्षण",
+        "अंतराल प्रशिक्षण"
+      ],
+      "optionsEn": [
+        "Isotonic",
+        "Isometric",
+        "Fartlek Training",
+        "Interval Training"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "आइसोमेट्रिक व्यायाम: जिसमें मांसपेशी की लंबाई व जोड़ की स्थिति नहीं बदलती (जैसे प्लैंक)।",
+      "explanationEn": "Isometric: Static contraction with no visible joint movement."
+    },
+    {
+      "id": 2,
+      "questionHi": "'खेलों में प्रशिक्षण' के संदर्भ में निम्न में से किसका अर्थ \"जिसमें मांसपेशी सिकुड़ती-फैलती है और गति स्पष्ट दिखती है (पुश-अप)\" है?",
+      "questionEn": "In the context of 'Training in Sports', which of the following matches \"Dynamic contraction with full joint motion\"?",
+      "optionsHi": [
+        "फार्टलेक प्रशिक्षण",
+        "अंतराल प्रशिक्षण",
+        "आइसोटोनिक व्यायाम",
+        "PNF स्ट्रेचिंग"
+      ],
+      "optionsEn": [
+        "Fartlek Training",
+        "Interval Training",
+        "Isotonic",
+        "PNF Stretching"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "आइसोटोनिक व्यायाम: जिसमें मांसपेशी सिकुड़ती-फैलती है और गति स्पष्ट दिखती है (पुश-अप)।",
+      "explanationEn": "Isotonic: Dynamic contraction with full joint motion."
+    },
+    {
+      "id": 3,
+      "questionHi": "'खेलों में प्रशिक्षण' के संदर्भ में निम्न में से किसका अर्थ \"स्वीडिश शब्द 'स्पीड प्ले' — प्राकृतिक भूभाग पर बदलती गति से दौड़ना\" है?",
+      "questionEn": "In the context of 'Training in Sports', which of the following matches \"Swedish 'speed play' blending fast and slow running\"?",
+      "optionsHi": [
+        "अंतराल प्रशिक्षण",
+        "PNF स्ट्रेचिंग",
+        "परिधीय (सर्किट) ट्रेनिंग",
+        "फार्टलेक प्रशिक्षण"
+      ],
+      "optionsEn": [
+        "Interval Training",
+        "PNF Stretching",
+        "Circuit Training",
+        "Fartlek Training"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "फार्टलेक प्रशिक्षण: स्वीडिश शब्द 'स्पीड प्ले' — प्राकृतिक भूभाग पर बदलती गति से दौड़ना।",
+      "explanationEn": "Fartlek Training: Swedish 'speed play' blending fast and slow running."
+    },
+    {
+      "id": 4,
+      "questionHi": "'खेलों में प्रशिक्षण' के संदर्भ में निम्न में से किसका अर्थ \"उच्च तीव्रता कार्य और अधूरी रिकवरी के बारी-बारी चक्र\" है?",
+      "questionEn": "In the context of 'Training in Sports', which of the following matches \"Alternating intense bursts with brief recovery\"?",
+      "optionsHi": [
+        "अंतराल प्रशिक्षण",
+        "PNF स्ट्रेचिंग",
+        "परिधीय (सर्किट) ट्रेनिंग",
+        "आइसोमेट्रिक व्यायाम"
+      ],
+      "optionsEn": [
+        "Interval Training",
+        "PNF Stretching",
+        "Circuit Training",
+        "Isometric"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "अंतराल प्रशिक्षण: उच्च तीव्रता कार्य और अधूरी रिकवरी के बारी-बारी चक्र।",
+      "explanationEn": "Interval Training: Alternating intense bursts with brief recovery."
+    },
+    {
+      "id": 5,
+      "questionHi": "'खेलों में प्रशिक्षण' के संदर्भ में निम्न में से किसका अर्थ \"संकुचन और शिथिलीकरण द्वारा उन्नत लचीलापन बढ़ाने की तकनीक\" है?",
+      "questionEn": "In the context of 'Training in Sports', which of the following matches \"Advanced partner-assisted contract-relax flexibility method\"?",
+      "optionsHi": [
+        "परिधीय (सर्किट) ट्रेनिंग",
+        "PNF स्ट्रेचिंग",
+        "आइसोमेट्रिक व्यायाम",
+        "आइसोटोनिक व्यायाम"
+      ],
+      "optionsEn": [
+        "Circuit Training",
+        "PNF Stretching",
+        "Isometric",
+        "Isotonic"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "PNF स्ट्रेचिंग: संकुचन और शिथिलीकरण द्वारा उन्नत लचीलापन बढ़ाने की तकनीक।",
+      "explanationEn": "PNF Stretching: Advanced partner-assisted contract-relax flexibility method."
+    },
+    {
+      "id": 6,
+      "questionHi": "'खेलों में प्रशिक्षण' के संदर्भ में निम्न में से किसका अर्थ \"अलग-अलग मांसपेशियों हेतु 6–10 व्यायाम स्टेशनों का क्रमिक चक्र\" है?",
+      "questionEn": "In the context of 'Training in Sports', which of the following matches \"Rotating series of 6–10 varied conditioning stations\"?",
+      "optionsHi": [
+        "आइसोमेट्रिक व्यायाम",
+        "आइसोटोनिक व्यायाम",
+        "परिधीय (सर्किट) ट्रेनिंग",
+        "फार्टलेक प्रशिक्षण"
+      ],
+      "optionsEn": [
+        "Isometric",
+        "Isotonic",
+        "Circuit Training",
+        "Fartlek Training"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "परिधीय (सर्किट) ट्रेनिंग: अलग-अलग मांसपेशियों हेतु 6–10 व्यायाम स्टेशनों का क्रमिक चक्र।",
+      "explanationEn": "Circuit Training: Rotating series of 6–10 varied conditioning stations."
+    },
+    {
+      "id": 7,
+      "questionHi": "'आइसोमेट्रिक व्यायाम' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Isometric'?",
+      "optionsHi": [
+        "जिसमें मांसपेशी सिकुड़ती-फैलती है और गति स्पष्ट दिखती है (पुश-अप)",
+        "स्वीडिश शब्द 'स्पीड प्ले' — प्राकृतिक भूभाग पर बदलती गति से दौड़ना",
+        "उच्च तीव्रता कार्य और अधूरी रिकवरी के बारी-बारी चक्र",
+        "जिसमें मांसपेशी की लंबाई व जोड़ की स्थिति नहीं बदलती (जैसे प्लैंक)"
+      ],
+      "optionsEn": [
+        "Dynamic contraction with full joint motion",
+        "Swedish 'speed play' blending fast and slow running",
+        "Alternating intense bursts with brief recovery",
+        "Static contraction with no visible joint movement"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: जिसमें मांसपेशी की लंबाई व जोड़ की स्थिति नहीं बदलती (जैसे प्लैंक)।",
+      "explanationEn": "Correct answer: Static contraction with no visible joint movement."
+    },
+    {
+      "id": 8,
+      "questionHi": "'आइसोटोनिक व्यायाम' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Isotonic'?",
+      "optionsHi": [
+        "जिसमें मांसपेशी सिकुड़ती-फैलती है और गति स्पष्ट दिखती है (पुश-अप)",
+        "स्वीडिश शब्द 'स्पीड प्ले' — प्राकृतिक भूभाग पर बदलती गति से दौड़ना",
+        "उच्च तीव्रता कार्य और अधूरी रिकवरी के बारी-बारी चक्र",
+        "संकुचन और शिथिलीकरण द्वारा उन्नत लचीलापन बढ़ाने की तकनीक"
+      ],
+      "optionsEn": [
+        "Dynamic contraction with full joint motion",
+        "Swedish 'speed play' blending fast and slow running",
+        "Alternating intense bursts with brief recovery",
+        "Advanced partner-assisted contract-relax flexibility method"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: जिसमें मांसपेशी सिकुड़ती-फैलती है और गति स्पष्ट दिखती है (पुश-अप)।",
+      "explanationEn": "Correct answer: Dynamic contraction with full joint motion."
+    },
+    {
+      "id": 9,
+      "questionHi": "'फार्टलेक प्रशिक्षण' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Fartlek Training'?",
+      "optionsHi": [
+        "उच्च तीव्रता कार्य और अधूरी रिकवरी के बारी-बारी चक्र",
+        "स्वीडिश शब्द 'स्पीड प्ले' — प्राकृतिक भूभाग पर बदलती गति से दौड़ना",
+        "संकुचन और शिथिलीकरण द्वारा उन्नत लचीलापन बढ़ाने की तकनीक",
+        "अलग-अलग मांसपेशियों हेतु 6–10 व्यायाम स्टेशनों का क्रमिक चक्र"
+      ],
+      "optionsEn": [
+        "Alternating intense bursts with brief recovery",
+        "Swedish 'speed play' blending fast and slow running",
+        "Advanced partner-assisted contract-relax flexibility method",
+        "Rotating series of 6–10 varied conditioning stations"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर है: स्वीडिश शब्द 'स्पीड प्ले' — प्राकृतिक भूभाग पर बदलती गति से दौड़ना।",
+      "explanationEn": "Correct answer: Swedish 'speed play' blending fast and slow running."
+    },
+    {
+      "id": 10,
+      "questionHi": "'अंतराल प्रशिक्षण' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Interval Training'?",
+      "optionsHi": [
+        "संकुचन और शिथिलीकरण द्वारा उन्नत लचीलापन बढ़ाने की तकनीक",
+        "अलग-अलग मांसपेशियों हेतु 6–10 व्यायाम स्टेशनों का क्रमिक चक्र",
+        "उच्च तीव्रता कार्य और अधूरी रिकवरी के बारी-बारी चक्र",
+        "जिसमें मांसपेशी की लंबाई व जोड़ की स्थिति नहीं बदलती (जैसे प्लैंक)"
+      ],
+      "optionsEn": [
+        "Advanced partner-assisted contract-relax flexibility method",
+        "Rotating series of 6–10 varied conditioning stations",
+        "Alternating intense bursts with brief recovery",
+        "Static contraction with no visible joint movement"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर है: उच्च तीव्रता कार्य और अधूरी रिकवरी के बारी-बारी चक्र।",
+      "explanationEn": "Correct answer: Alternating intense bursts with brief recovery."
+    },
+    {
+      "id": 11,
+      "questionHi": "'PNF स्ट्रेचिंग' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'PNF Stretching'?",
+      "optionsHi": [
+        "अलग-अलग मांसपेशियों हेतु 6–10 व्यायाम स्टेशनों का क्रमिक चक्र",
+        "जिसमें मांसपेशी की लंबाई व जोड़ की स्थिति नहीं बदलती (जैसे प्लैंक)",
+        "जिसमें मांसपेशी सिकुड़ती-फैलती है और गति स्पष्ट दिखती है (पुश-अप)",
+        "संकुचन और शिथिलीकरण द्वारा उन्नत लचीलापन बढ़ाने की तकनीक"
+      ],
+      "optionsEn": [
+        "Rotating series of 6–10 varied conditioning stations",
+        "Static contraction with no visible joint movement",
+        "Dynamic contraction with full joint motion",
+        "Advanced partner-assisted contract-relax flexibility method"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: संकुचन और शिथिलीकरण द्वारा उन्नत लचीलापन बढ़ाने की तकनीक।",
+      "explanationEn": "Correct answer: Advanced partner-assisted contract-relax flexibility method."
+    },
+    {
+      "id": 12,
+      "questionHi": "'परिधीय (सर्किट) ट्रेनिंग' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Circuit Training'?",
+      "optionsHi": [
+        "अलग-अलग मांसपेशियों हेतु 6–10 व्यायाम स्टेशनों का क्रमिक चक्र",
+        "जिसमें मांसपेशी की लंबाई व जोड़ की स्थिति नहीं बदलती (जैसे प्लैंक)",
+        "जिसमें मांसपेशी सिकुड़ती-फैलती है और गति स्पष्ट दिखती है (पुश-अप)",
+        "स्वीडिश शब्द 'स्पीड प्ले' — प्राकृतिक भूभाग पर बदलती गति से दौड़ना"
+      ],
+      "optionsEn": [
+        "Rotating series of 6–10 varied conditioning stations",
+        "Static contraction with no visible joint movement",
+        "Dynamic contraction with full joint motion",
+        "Swedish 'speed play' blending fast and slow running"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: अलग-अलग मांसपेशियों हेतु 6–10 व्यायाम स्टेशनों का क्रमिक चक्र।",
+      "explanationEn": "Correct answer: Rotating series of 6–10 varied conditioning stations."
+    },
+    {
+      "id": 13,
+      "questionHi": "परीक्षा में \"Static contraction with no visible joint movement\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Training in Sports' relates most closely to: Static contraction with no visible joint movement?",
+      "optionsHi": [
+        "आइसोटोनिक व्यायाम",
+        "आइसोमेट्रिक व्यायाम",
+        "फार्टलेक प्रशिक्षण",
+        "अंतराल प्रशिक्षण"
+      ],
+      "optionsEn": [
+        "Isotonic",
+        "Isometric",
+        "Fartlek Training",
+        "Interval Training"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "यह अवधारणा 'आइसोमेट्रिक व्यायाम' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Isometric'."
+    },
+    {
+      "id": 14,
+      "questionHi": "परीक्षा में \"Dynamic contraction with full joint motion\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Training in Sports' relates most closely to: Dynamic contraction with full joint motion?",
+      "optionsHi": [
+        "फार्टलेक प्रशिक्षण",
+        "अंतराल प्रशिक्षण",
+        "आइसोटोनिक व्यायाम",
+        "PNF स्ट्रेचिंग"
+      ],
+      "optionsEn": [
+        "Fartlek Training",
+        "Interval Training",
+        "Isotonic",
+        "PNF Stretching"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "यह अवधारणा 'आइसोटोनिक व्यायाम' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Isotonic'."
+    },
+    {
+      "id": 15,
+      "questionHi": "परीक्षा में \"Swedish 'speed play' blending fast and slow running\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Training in Sports' relates most closely to: Swedish 'speed play' blending fast and slow running?",
+      "optionsHi": [
+        "अंतराल प्रशिक्षण",
+        "PNF स्ट्रेचिंग",
+        "परिधीय (सर्किट) ट्रेनिंग",
+        "फार्टलेक प्रशिक्षण"
+      ],
+      "optionsEn": [
+        "Interval Training",
+        "PNF Stretching",
+        "Circuit Training",
+        "Fartlek Training"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "यह अवधारणा 'फार्टलेक प्रशिक्षण' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Fartlek Training'."
+    }
+  ]
+}

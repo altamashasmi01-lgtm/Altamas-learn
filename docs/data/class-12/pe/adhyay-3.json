@@ -1,0 +1,594 @@
+{
+  "classNumber": 12,
+  "subjectKey": "pe",
+  "adhyayNumber": 3,
+  "labelHi": "अध्याय 3",
+  "labelEn": "Chapter 3",
+  "bookHi": "शारीरिक शिक्षा (कोड 048)",
+  "bookEn": "Physical Education (Code 048)",
+  "sectionHi": "शारीरिक शिक्षा पाठ्यक्रम",
+  "sectionEn": "Physical Education Syllabus",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "जीवनशैली रोगों के निवारण हेतु योग",
+  "titleEn": "Yoga as Preventive Measure for Lifestyle Disease",
+  "subtitleHi": "मोटापा, मधुमेह, अस्थमा, उच्च रक्तचाप और पीठ दर्द के लिए लाभकारी आसन",
+  "subtitleEn": "Asanas preventing obesity, diabetes, asthma, hypertension and back pain",
+  "summaryHi": "आधुनिक गतिहीन जीवनशैली से उत्पन्न मोटापा, मधुमेह, अस्थमा और उच्च रक्तचाप की रोकथाम में ताड़ासन, भुजंगासन, वज्रासन, गोमुखासन व अनुलोम-विलोम अत्यंत प्रभावी हैं। सीबीएसई शारीरिक शिक्षा (कोड 048) के अंतर्गत 'जीवनशैली रोगों के निवारण हेतु योग' अध्याय खिलाड़ी के वैज्ञानिक प्रशिक्षण, स्वास्थ्य सुरक्षा और श्रेष्ठ प्रदर्शन से जुड़ा है। इसमें मोटापा (Obesity), मधुमेह (Diabetes), अस्थमा (Asthma) तथा उच्च रक्तचाप की विस्तृत व्याख्या की गई है।",
+  "summaryEn": "Daily yogic postures and breathwork naturally prevent and manage lifestyle conditions like obesity, diabetes, asthma, hypertension, and chronic back pain. Under CBSE Physical Education (Code 048), 'Yoga as Preventive Measure for Lifestyle Disease' connects scientific training, injury prevention, and peak athletic performance through Obesity, Diabetes, Asthma, and Hypertension.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "मोटापा (Obesity)",
+      "termEn": "Obesity",
+      "meaningHi": "शरीर में अतिरिक्त वसा संचय (BMI ≥ 30) — लाभकारी: ताड़ासन, पवनमुक्तासन",
+      "meaningEn": "Excess body fat; managed via Tadasana, Vajrasana, Surya Namaskar"
+    },
+    {
+      "termHi": "मधुमेह (Diabetes)",
+      "termEn": "Diabetes",
+      "meaningHi": "रक्त शर्करा स्तर का बढ़ना — लाभकारी: मंडूकासन, अर्धमत्स्येंद्रासन",
+      "meaningEn": "High blood glucose; aided by Bhujangasana & Ardha Matsyendrasana"
+    },
+    {
+      "termHi": "अस्थमा (Asthma)",
+      "termEn": "Asthma",
+      "meaningHi": "श्वसन नलिकाओं की सूजन — लाभकारी: गोमुखासन, भुजंगासन, अनुलोम-विलोम",
+      "meaningEn": "Airway inflammation; eased by Gomukhasana & breathing drills"
+    },
+    {
+      "termHi": "उच्च रक्तचाप",
+      "termEn": "Hypertension",
+      "meaningHi": "धमनियों पर अत्यधिक दबाव — लाभकारी: शवासन, ताड़ासन, भ्रामरी",
+      "meaningEn": "Elevated blood pressure; calmed by Shavasana & Bhramari"
+    },
+    {
+      "termHi": "कमर दर्द",
+      "termEn": "Back Pain",
+      "meaningHi": "गलत बैठने व कमजोरी से दर्द — लाभकारी: भुजंगासन, शलभासन, मकरासन",
+      "meaningEn": "Lumbar strain relieved by Bhujangasana & Makarasana"
+    },
+    {
+      "termHi": "सूर्य नमस्कार",
+      "termEn": "Surya Namaskar",
+      "meaningHi": "12 चरणों वाला पूर्ण शारीरिक लचीलापन व ऊर्जा देने वाला योग अभ्यास",
+      "meaningEn": "12-step dynamic sequence warming joints and mind"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अवधारणा, अर्थ एवं शारीरिक शिक्षा में महत्व",
+      "headingEn": "1. Concept, Meaning & Role in Physical Education",
+      "pointsHi": [
+        "आधुनिक गतिहीन जीवनशैली से उत्पन्न मोटापा, मधुमेह, अस्थमा और उच्च रक्तचाप की रोकथाम में ताड़ासन, भुजंगासन, वज्रासन, गोमुखासन व अनुलोम-विलोम अत्यंत प्रभावी हैं। सीबीएसई शारीरिक शिक्षा (कोड 048) के अंतर्गत 'जीवनशैली रोगों के निवारण हेतु योग' अध्याय खिलाड़ी के वैज्ञानिक प्रशिक्षण, स्वास्थ्य सुरक्षा और श्रेष्ठ प्रदर्शन से जुड़ा है। इसमें मोटापा (Obesity), मधुमेह (Diabetes), अस्थमा (Asthma) तथा उच्च रक्तचाप की विस्तृत व्याख्या की गई है।",
+        "मूल सिद्धांत: मोटापा (Obesity) — शरीर में अतिरिक्त वसा संचय (BMI ≥ 30) — लाभकारी: ताड़ासन, पवनमुक्तासन।",
+        "व्यावहारिक उद्देश्य: खिलाड़ी की शारीरिक क्षमता, सहनशक्ति, लचीलापन और मानसिक एकाग्रता का वैज्ञानिक विकास करना।",
+        "पूरक अवधारणा: मधुमेह (Diabetes) — रक्त शर्करा स्तर का बढ़ना — लाभकारी: मंडूकासन, अर्धमत्स्येंद्रासन।"
+      ],
+      "pointsEn": [
+        "Daily yogic postures and breathwork naturally prevent and manage lifestyle conditions like obesity, diabetes, asthma, hypertension, and chronic back pain. Under CBSE Physical Education (Code 048), 'Yoga as Preventive Measure for Lifestyle Disease' connects scientific training, injury prevention, and peak athletic performance through Obesity, Diabetes, Asthma, and Hypertension.",
+        "Core principle: Obesity — Excess body fat; managed via Tadasana, Vajrasana, Surya Namaskar.",
+        "Practical goal: Scientifically build strength, endurance, flexibility, and mental focus while preventing injury.",
+        "Complementary element: Diabetes — High blood glucose; aided by Bhujangasana & Ardha Matsyendrasana."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख विधियाँ, नियम, परीक्षण एवं तकनीकी घटक",
+      "headingEn": "2. Key Methods, Rules, Tests & Technical Components",
+      "pointsHi": [
+        "अस्थमा (Asthma): श्वसन नलिकाओं की सूजन — लाभकारी: गोमुखासन, भुजंगासन, अनुलोम-विलोम — अभ्यास या आयोजन के दौरान इसका पालन अनिवार्य है।",
+        "उच्च रक्तचाप: धमनियों पर अत्यधिक दबाव — लाभकारी: शवासन, ताड़ासन, भ्रामरी — प्रदर्शन मूल्यांकन व सुधार में उपयोगी।",
+        "कमर दर्द: गलत बैठने व कमजोरी से दर्द — लाभकारी: भुजंगासन, शलभासन, मकरासन — खेल विज्ञान में इसका विशेष स्थान है।",
+        "तालिका सारांश व सूत्र: मोटापा — वज्रासन, त्रिकोणासन — चयापचय में सुधार; मधुमेह — भुजंगासन, मंडूकासन — इंसुलिन सक्रियता; अस्थमा — सुखासन, गोमुखासन — फेफड़ों की क्षमता; उच्च रक्तचाप — शवासन, अर्ध चक्रासन — तनाव में कमी"
+      ],
+      "pointsEn": [
+        "Asthma: Airway inflammation; eased by Gomukhasana & breathing drills — essential during structured practice or competition.",
+        "Hypertension: Elevated blood pressure; calmed by Shavasana & Bhramari — helps measure and refine performance.",
+        "Back Pain: Lumbar strain relieved by Bhujangasana & Makarasana — plays a key role in modern sports science.",
+        "Formula & table quick-check: Obesity — Vajrasana, Trikonasana — Metabolic boost; Diabetes — Bhujangasana, Mandukasana — Insulin regulation; Asthma — Gomukhasana, Sukhasana — Lung expansion; Hypertension — Shavasana, Bhramari — Stress reduction"
+      ]
+    },
+    {
+      "headingHi": "3. शरीर-क्रियात्मक प्रभाव, लाभ एवं सावधानियाँ",
+      "headingEn": "3. Physiological Benefits, Effects & Precautions",
+      "pointsHi": [
+        "हृदय-श्वसन (Cardio-respiratory) प्रभाव: नियमित व सही तकनीक से VO2 max, हृदय पंप क्षमता और रिकवरी गति में सुधार होता है।",
+        "मांसपेशीय एवं अस्थि लाभ: जोड़ों की स्थिरता बढ़ती है, मांसपेशियों में समन्वय बेहतर होता है तथा थकान देर से आती है।",
+        "मानसिक लाभ: तनाव प्रबंधन, आत्मविश्वास, टीम-भावना और दबाव में सही निर्णय लेने की क्षमता विकसित होती है।",
+        "सावधानियाँ: वार्म-अप, उपयुक्त खेल उपकरण, पर्याप्त जल-पोषण और कूलिंग डाउन की अनदेखी कभी न करें।"
+      ],
+      "pointsEn": [
+        "Cardio-respiratory gains: Proper technique boosts VO2 max, stroke volume, and post-exercise recovery.",
+        "Musculoskeletal health: Strengthens joint stability, neuromuscular coordination, and fatigue resistance.",
+        "Psychological edge: Sharpens focus, confidence, teamwork, and composure under competitive pressure.",
+        "Safety rules: Never skip proper warm-up, protective gear, hydration, or cool-down."
+      ]
+    },
+    {
+      "headingHi": "4. प्रमुख पारिभाषिक शब्द एवं अवधारणाएँ",
+      "headingEn": "4. Essential Terminology & Definitions",
+      "pointsHi": [
+        "मोटापा (Obesity) — शरीर में अतिरिक्त वसा संचय (BMI ≥ 30) — लाभकारी: ताड़ासन, पवनमुक्तासन।",
+        "मधुमेह (Diabetes) — रक्त शर्करा स्तर का बढ़ना — लाभकारी: मंडूकासन, अर्धमत्स्येंद्रासन।",
+        "अस्थमा (Asthma) — श्वसन नलिकाओं की सूजन — लाभकारी: गोमुखासन, भुजंगासन, अनुलोम-विलोम।",
+        "उच्च रक्तचाप — धमनियों पर अत्यधिक दबाव — लाभकारी: शवासन, ताड़ासन, भ्रामरी।",
+        "कमर दर्द — गलत बैठने व कमजोरी से दर्द — लाभकारी: भुजंगासन, शलभासन, मकरासन।",
+        "सूर्य नमस्कार — 12 चरणों वाला पूर्ण शारीरिक लचीलापन व ऊर्जा देने वाला योग अभ्यास।"
+      ],
+      "pointsEn": [
+        "Obesity — Excess body fat; managed via Tadasana, Vajrasana, Surya Namaskar.",
+        "Diabetes — High blood glucose; aided by Bhujangasana & Ardha Matsyendrasana.",
+        "Asthma — Airway inflammation; eased by Gomukhasana & breathing drills.",
+        "Hypertension — Elevated blood pressure; calmed by Shavasana & Bhramari.",
+        "Back Pain — Lumbar strain relieved by Bhujangasana & Makarasana.",
+        "Surya Namaskar — 12-step dynamic sequence warming joints and mind."
+      ]
+    },
+    {
+      "headingHi": "5. बोर्ड परीक्षा (Code 048) विशेष तैयारी बिंदु",
+      "headingEn": "5. CBSE Board Exam (Code 048) Scoring Tips",
+      "pointsHi": [
+        "फिक्स्चर, टेस्ट या योग आसन वाले प्रश्नों में क्रमबद्ध चरण, सूत्र और लाभ व निषेध (Contraindications) स्पष्ट लिखें।",
+        "अध्याय 'जीवनशैली रोगों के निवारण हेतु योग' के मुख्य मानकों, माप पद्धतियों अथवा गणना सूत्रों को बॉक्स में रेखांकित करने से अच्छे अंक मिलते हैं।",
+        "केस-स्टडी (Case Study) प्रश्नों में व्यावहारिक खेल परिस्थिति से जोड़कर सटीक समाधान लिखें।",
+        "सभी मुख्य पदों के अंग्रेज़ी व हिंदी दोनों नाम ध्यान में रखें ताकि MCQ विकल्प पहचानने में कोई भ्रम न हो।"
+      ],
+      "pointsEn": [
+        "For fixtures, fitness tests, or yoga asanas, write step-by-step procedures, formulas, benefits, and contraindications clearly.",
+        "Highlight numerical norms, scoring scales, or calculation steps linked to 'Yoga as Preventive Measure for Lifestyle Disease'.",
+        "In case-study questions, apply theory directly to the athlete's or school's scenario.",
+        "Remember both English and Hindi terms for effortless accuracy in MCQ questions."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "अध्याय 3: बोर्ड परीक्षा त्वरित सारणी",
+      "titleEn": "Chapter 3: Quick Revision Table",
+      "headersHi": [
+        "तत्व / विधि",
+        "मुख्य विशेषता",
+        "उपयोग / लाभ"
+      ],
+      "headersEn": [
+        "Method / Concept",
+        "Feature",
+        "Benefit / Formula"
+      ],
+      "rowsHi": [
+        [
+          "मोटापा",
+          "वज्रासन, त्रिकोणासन",
+          "चयापचय में सुधार"
+        ],
+        [
+          "मधुमेह",
+          "भुजंगासन, मंडूकासन",
+          "इंसुलिन सक्रियता"
+        ],
+        [
+          "अस्थमा",
+          "सुखासन, गोमुखासन",
+          "फेफड़ों की क्षमता"
+        ],
+        [
+          "उच्च रक्तचाप",
+          "शवासन, अर्ध चक्रासन",
+          "तनाव में कमी"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Obesity",
+          "Vajrasana, Trikonasana",
+          "Metabolic boost"
+        ],
+        [
+          "Diabetes",
+          "Bhujangasana, Mandukasana",
+          "Insulin regulation"
+        ],
+        [
+          "Asthma",
+          "Gomukhasana, Sukhasana",
+          "Lung expansion"
+        ],
+        [
+          "Hypertension",
+          "Shavasana, Bhramari",
+          "Stress reduction"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'मोटापा (Obesity)' का क्या अर्थ या ऐतिहासिक/विषयगत महत्व है?",
+      "questionEn": "Define 'Obesity' in the context of 'Yoga as Preventive Measure for Lifestyle Disease'.",
+      "answerHi": "मोटापा (Obesity): शरीर में अतिरिक्त वसा संचय (BMI ≥ 30) — लाभकारी: ताड़ासन, पवनमुक्तासन।",
+      "answerEn": "Obesity: Excess body fat; managed via Tadasana, Vajrasana, Surya Namaskar."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'जीवनशैली रोगों के निवारण हेतु योग' अध्याय में 'मधुमेह (Diabetes)' से क्या तात्पर्य है?",
+      "questionEn": "What does 'Diabetes' refer to in 'Yoga as Preventive Measure for Lifestyle Disease'?",
+      "answerHi": "रक्त शर्करा स्तर का बढ़ना — लाभकारी: मंडूकासन, अर्धमत्स्येंद्रासन।",
+      "answerEn": "High blood glucose; aided by Bhujangasana & Ardha Matsyendrasana."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'अस्थमा (Asthma)' की मुख्य विशेषता एक वाक्य में लिखिए।",
+      "questionEn": "State the key point about 'Asthma' in one sentence.",
+      "answerHi": "श्वसन नलिकाओं की सूजन — लाभकारी: गोमुखासन, भुजंगासन, अनुलोम-विलोम।",
+      "answerEn": "Airway inflammation; eased by Gomukhasana & breathing drills."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'जीवनशैली रोगों के निवारण हेतु योग' में 'उच्च रक्तचाप' किससे संबंधित है?",
+      "questionEn": "What is 'Hypertension' associated with in 'Yoga as Preventive Measure for Lifestyle Disease'?",
+      "answerHi": "उच्च रक्तचाप: धमनियों पर अत्यधिक दबाव — लाभकारी: शवासन, ताड़ासन, भ्रामरी।",
+      "answerEn": "Hypertension: Elevated blood pressure; calmed by Shavasana & Bhramari."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'जीवनशैली रोगों के निवारण हेतु योग' में 'मोटापा (Obesity)' और 'मधुमेह (Diabetes)' के अंतर्संबंध की व्याख्या कीजिए।",
+      "questionEn": "Explain the relationship between 'Obesity' and 'Diabetes' in 'Yoga as Preventive Measure for Lifestyle Disease'.",
+      "answerHi": "(1) मोटापा (Obesity): शरीर में अतिरिक्त वसा संचय (BMI ≥ 30) — लाभकारी: ताड़ासन, पवनमुक्तासन। (2) मधुमेह (Diabetes): रक्त शर्करा स्तर का बढ़ना — लाभकारी: मंडूकासन, अर्धमत्स्येंद्रासन। (3) ये दोनों मिलकर 'जीवनशैली रोगों के निवारण हेतु योग' की मूल विषय-वस्तु और व्यावहारिक महत्व को स्पष्ट करते हैं।",
+      "answerEn": "(1) Obesity: Excess body fat; managed via Tadasana, Vajrasana, Surya Namaskar. (2) Diabetes: High blood glucose; aided by Bhujangasana & Ardha Matsyendrasana. (3) Together they establish the core framework and practical insight of 'Yoga as Preventive Measure for Lifestyle Disease'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'अस्थमा (Asthma)' तथा 'उच्च रक्तचाप' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Asthma' and 'Hypertension'.",
+      "answerHi": "(1) अस्थमा (Asthma) के अंतर्गत श्वसन नलिकाओं की सूजन — लाभकारी: गोमुखासन, भुजंगासन, अनुलोम-विलोम। (2) उच्च रक्तचाप से स्पष्ट होता है कि धमनियों पर अत्यधिक दबाव — लाभकारी: शवासन, ताड़ासन, भ्रामरी। (3) 'जीवनशैली रोगों के निवारण हेतु योग' में यह दोनों तत्व प्रणाली/भाव को सुदृढ़ आधार प्रदान करते हैं।",
+      "answerEn": "(1) Asthma highlights that Airway inflammation; eased by Gomukhasana & breathing drills. (2) Hypertension demonstrates Elevated blood pressure; calmed by Shavasana & Bhramari. (3) Both factors shape the central structure of 'Yoga as Preventive Measure for Lifestyle Disease'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'जीवनशैली रोगों के निवारण हेतु योग' के अध्ययन में 'कमर दर्द' और 'सूर्य नमस्कार' की भूमिका स्पष्ट कीजिए।",
+      "questionEn": "Clarify the role of 'Back Pain' and 'Surya Namaskar' in 'Yoga as Preventive Measure for Lifestyle Disease'.",
+      "answerHi": "(1) कमर दर्द: गलत बैठने व कमजोरी से दर्द — लाभकारी: भुजंगासन, शलभासन, मकरासन। (2) सूर्य नमस्कार: 12 चरणों वाला पूर्ण शारीरिक लचीलापन व ऊर्जा देने वाला योग अभ्यास। (3) इन दोनों तत्वों का अध्ययन 'जीवनशैली रोगों के निवारण हेतु योग' के समग्र विश्लेषण के लिए अनिवार्य है।",
+      "answerEn": "(1) Back Pain: Lumbar strain relieved by Bhujangasana & Makarasana. (2) Surya Namaskar: 12-step dynamic sequence warming joints and mind. (3) Understanding both is crucial for evaluating 'Yoga as Preventive Measure for Lifestyle Disease' completely."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'जीवनशैली रोगों के निवारण हेतु योग' में वर्णित तुलनात्मक तथ्यों/सारणी से तीन प्रमुख निष्कर्ष निकालिए।",
+      "questionEn": "Draw three key conclusions from the comparative facts in 'Yoga as Preventive Measure for Lifestyle Disease'.",
+      "answerHi": "प्रमुख तथ्य: मोटापा — वज्रासन, त्रिकोणासन — चयापचय में सुधार; मधुमेह — भुजंगासन, मंडूकासन — इंसुलिन सक्रियता; अस्थमा — सुखासन, गोमुखासन — फेफड़ों की क्षमता; उच्च रक्तचाप — शवासन, अर्ध चक्रासन — तनाव में कमी। इससे स्पष्ट होता है कि 'मोटापा (Obesity)' से लेकर 'सूर्य नमस्कार' तक प्रत्येक चरण का अपना विशिष्ट योगदान व महत्व रहा है।",
+      "answerEn": "Key facts: Obesity — Vajrasana, Trikonasana — Metabolic boost; Diabetes — Bhujangasana, Mandukasana — Insulin regulation; Asthma — Gomukhasana, Sukhasana — Lung expansion; Hypertension — Shavasana, Bhramari — Stress reduction. These clearly show how developments from Obesity to Surya Namaskar contributed distinctly to the topic."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'जीवनशैली रोगों के निवारण हेतु योग' अध्याय के मूल सिद्धांत, प्रमुख घटनाओं/तथ्यों और केंद्रीय निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive account of the core themes, milestones, and conclusions of 'Yoga as Preventive Measure for Lifestyle Disease'.",
+      "answerHi": "आधुनिक गतिहीन जीवनशैली से उत्पन्न मोटापा, मधुमेह, अस्थमा और उच्च रक्तचाप की रोकथाम में ताड़ासन, भुजंगासन, वज्रासन, गोमुखासन व अनुलोम-विलोम अत्यंत प्रभावी हैं। सीबीएसई शारीरिक शिक्षा (कोड 048) के अंतर्गत 'जीवनशैली रोगों के निवारण हेतु योग' अध्याय खिलाड़ी के वैज्ञानिक प्रशिक्षण, स्वास्थ्य सुरक्षा और श्रेष्ठ प्रदर्शन से जुड़ा है। इसमें मोटापा (Obesity), मधुमेह (Diabetes), अस्थमा (Asthma) तथा उच्च रक्तचाप की विस्तृत व्याख्या की गई है। मुख्य बिंदु: (1) मोटापा (Obesity): शरीर में अतिरिक्त वसा संचय (BMI ≥ 30) — लाभकारी: ताड़ासन, पवनमुक्तासन (2) मधुमेह (Diabetes): रक्त शर्करा स्तर का बढ़ना — लाभकारी: मंडूकासन, अर्धमत्स्येंद्रासन (3) अस्थमा (Asthma): श्वसन नलिकाओं की सूजन — लाभकारी: गोमुखासन, भुजंगासन, अनुलोम-विलोम (4) उच्च रक्तचाप: धमनियों पर अत्यधिक दबाव — लाभकारी: शवासन, ताड़ासन, भ्रामरी (5) कमर दर्द: गलत बैठने व कमजोरी से दर्द — लाभकारी: भुजंगासन, शलभासन, मकरासन। निष्कर्षतः 'जीवनशैली रोगों के निवारण हेतु योग' परीक्षा तथा व्यावहारिक समझ दोनों दृष्टियों से अत्यंत महत्वपूर्ण अध्याय है।",
+      "answerEn": "Daily yogic postures and breathwork naturally prevent and manage lifestyle conditions like obesity, diabetes, asthma, hypertension, and chronic back pain. Under CBSE Physical Education (Code 048), 'Yoga as Preventive Measure for Lifestyle Disease' connects scientific training, injury prevention, and peak athletic performance through Obesity, Diabetes, Asthma, and Hypertension. Core pillars: (1) Obesity: Excess body fat; managed via Tadasana, Vajrasana, Surya Namaskar (2) Diabetes: High blood glucose; aided by Bhujangasana & Ardha Matsyendrasana (3) Asthma: Airway inflammation; eased by Gomukhasana & breathing drills (4) Hypertension: Elevated blood pressure; calmed by Shavasana & Bhramari (5) Back Pain: Lumbar strain relieved by Bhujangasana & Makarasana. Overall, 'Yoga as Preventive Measure for Lifestyle Disease' provides essential conceptual mastery for both board exams and real-world understanding."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'जीवनशैली रोगों के निवारण हेतु योग' में 'मोटापा (Obesity)', 'अस्थमा (Asthma)' और 'कमर दर्द' की भूमिका का समालोचनात्मक मूल्यांकन कीजिए।",
+      "questionEn": "Critically evaluate the roles of 'Obesity', 'Asthma', and 'Back Pain' in 'Yoga as Preventive Measure for Lifestyle Disease'.",
+      "answerHi": "प्रतिपाद्य: आधुनिक गतिहीन जीवनशैली से उत्पन्न मोटापा, मधुमेह, अस्थमा और उच्च रक्तचाप की रोकथाम में ताड़ासन, भुजंगासन, वज्रासन, गोमुखासन व अनुलोम-विलोम अत्यंत प्रभावी हैं। सीबीएसई शारीरिक शिक्षा (कोड 048) के अंतर्गत 'जीवनशैली रोगों के निवारण हेतु योग' अध्याय खिलाड़ी के वैज्ञानिक प्रशिक्षण, स्वास्थ्य सुरक्षा और श्रेष्ठ प्रदर्शन से जुड़ा है। इसमें मोटापा (Obesity), मधुमेह (Diabetes), अस्थमा (Asthma) तथा उच्च रक्तचाप की विस्तृत व्याख्या की गई है। प्रमुख पक्ष: (1) मोटापा (Obesity) — शरीर में अतिरिक्त वसा संचय (BMI ≥ 30) — लाभकारी: ताड़ासन, पवनमुक्तासन। (2) मधुमेह (Diabetes) — रक्त शर्करा स्तर का बढ़ना — लाभकारी: मंडूकासन, अर्धमत्स्येंद्रासन। (3) उच्च रक्तचाप — धमनियों पर अत्यधिक दबाव — लाभकारी: शवासन, ताड़ासन, भ्रामरी। (4) सूर्य नमस्कार — 12 चरणों वाला पूर्ण शारीरिक लचीलापन व ऊर्जा देने वाला योग अभ्यास।",
+      "answerEn": "Core analysis: Daily yogic postures and breathwork naturally prevent and manage lifestyle conditions like obesity, diabetes, asthma, hypertension, and chronic back pain. Under CBSE Physical Education (Code 048), 'Yoga as Preventive Measure for Lifestyle Disease' connects scientific training, injury prevention, and peak athletic performance through Obesity, Diabetes, Asthma, and Hypertension. Key aspects: (1) Obesity — Excess body fat; managed via Tadasana, Vajrasana, Surya Namaskar. (2) Diabetes — High blood glucose; aided by Bhujangasana & Ardha Matsyendrasana. (3) Hypertension — Elevated blood pressure; calmed by Shavasana & Bhramari. (4) Surya Namaskar — 12-step dynamic sequence warming joints and mind."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'जीवनशैली रोगों के निवारण हेतु योग' की प्रमुख विधियों, शारीरिक लाभों और सावधानियों का विस्तार से वर्णन कीजिए।",
+      "questionEn": "Explain in detail the methods, physiological benefits, and safety precautions in 'Yoga as Preventive Measure for Lifestyle Disease'.",
+      "answerHi": "(1) आधारभूत अवधारणा: मोटापा (Obesity) (शरीर में अतिरिक्त वसा संचय (BMI ≥ 30) — लाभकारी: ताड़ासन, पवनमुक्तासन) तथा मधुमेह (Diabetes) (रक्त शर्करा स्तर का बढ़ना — लाभकारी: मंडूकासन, अर्धमत्स्येंद्रासन)। (2) कार्यप्रणाली व विस्तार: अस्थमा (Asthma) (श्वसन नलिकाओं की सूजन — लाभकारी: गोमुखासन, भुजंगासन, अनुलोम-विलोम) एवं उच्च रक्तचाप (धमनियों पर अत्यधिक दबाव — लाभकारी: शवासन, ताड़ासन, भ्रामरी)। (3) विशिष्ट तथ्य: मोटापा — वज्रासन, त्रिकोणासन — चयापचय में सुधार; मधुमेह — भुजंगासन, मंडूकासन — इंसुलिन सक्रियता; अस्थमा — सुखासन, गोमुखासन — फेफड़ों की क्षमता; उच्च रक्तचाप — शवासन, अर्ध चक्रासन — तनाव में कमी। (4) निष्कर्ष व प्रासंगिकता: सूर्य नमस्कार — 12 चरणों वाला पूर्ण शारीरिक लचीलापन व ऊर्जा देने वाला योग अभ्यास आज भी विद्यार्थियों और समाज के लिए मार्गदर्शक है।",
+      "answerEn": "(1) Core foundation: Obesity (Excess body fat; managed via Tadasana, Vajrasana, Surya Namaskar) and Diabetes (High blood glucose; aided by Bhujangasana & Ardha Matsyendrasana). (2) Process and impact: Asthma (Airway inflammation; eased by Gomukhasana & breathing drills) along with Hypertension (Elevated blood pressure; calmed by Shavasana & Bhramari). (3) Supporting evidence: Obesity — Vajrasana, Trikonasana — Metabolic boost; Diabetes — Bhujangasana, Mandukasana — Insulin regulation; Asthma — Gomukhasana, Sukhasana — Lung expansion; Hypertension — Shavasana, Bhramari — Stress reduction. (4) Conclusion & relevance: Surya Namaskar (12-step dynamic sequence warming joints and mind) remains vital in modern study and practice."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'जीवनशैली रोगों के निवारण हेतु योग' अध्याय के सभी प्रमुख बिंदुओं को परीक्षा-उपयोगी सारांश के रूप में व्यवस्थित कीजिए।",
+      "questionEn": "Organise all key concepts of 'Yoga as Preventive Measure for Lifestyle Disease' into a structured board-exam summary.",
+      "answerHi": "अध्याय 'जीवनशैली रोगों के निवारण हेतु योग' (शारीरिक शिक्षा (कोड 048)) का त्वरित परीक्षा सार: (1) मोटापा (Obesity): शरीर में अतिरिक्त वसा संचय (BMI ≥ 30) — लाभकारी: ताड़ासन, पवनमुक्तासन (2) मधुमेह (Diabetes): रक्त शर्करा स्तर का बढ़ना — लाभकारी: मंडूकासन, अर्धमत्स्येंद्रासन (3) अस्थमा (Asthma): श्वसन नलिकाओं की सूजन — लाभकारी: गोमुखासन, भुजंगासन, अनुलोम-विलोम (4) उच्च रक्तचाप: धमनियों पर अत्यधिक दबाव — लाभकारी: शवासन, ताड़ासन, भ्रामरी (5) कमर दर्द: गलत बैठने व कमजोरी से दर्द — लाभकारी: भुजंगासन, शलभासन, मकरासन (6) सूर्य नमस्कार: 12 चरणों वाला पूर्ण शारीरिक लचीलापन व ऊर्जा देने वाला योग अभ्यास। मुख्य तुलनात्मक बिंदु: मोटापा — वज्रासन, त्रिकोणासन — चयापचय में सुधार; मधुमेह — भुजंगासन, मंडूकासन — इंसुलिन सक्रियता; अस्थमा — सुखासन, गोमुखासन — फेफड़ों की क्षमता; उच्च रक्तचाप — शवासन, अर्ध चक्रासन — तनाव में कमी।",
+      "answerEn": "Exam revision summary for 'Yoga as Preventive Measure for Lifestyle Disease' (Physical Education (Code 048)): (1) Obesity: Excess body fat; managed via Tadasana, Vajrasana, Surya Namaskar (2) Diabetes: High blood glucose; aided by Bhujangasana & Ardha Matsyendrasana (3) Asthma: Airway inflammation; eased by Gomukhasana & breathing drills (4) Hypertension: Elevated blood pressure; calmed by Shavasana & Bhramari (5) Back Pain: Lumbar strain relieved by Bhujangasana & Makarasana (6) Surya Namaskar: 12-step dynamic sequence warming joints and mind. Key comparative table highlights: Obesity — Vajrasana, Trikonasana — Metabolic boost; Diabetes — Bhujangasana, Mandukasana — Insulin regulation; Asthma — Gomukhasana, Sukhasana — Lung expansion; Hypertension — Shavasana, Bhramari — Stress reduction."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'जीवनशैली रोगों के निवारण हेतु योग' के संदर्भ में निम्न में से किसका अर्थ \"शरीर में अतिरिक्त वसा संचय (BMI ≥ 30) — लाभकारी: ताड़ासन, पवनमुक्तासन\" है?",
+      "questionEn": "In the context of 'Yoga as Preventive Measure for Lifestyle Disease', which of the following matches \"Excess body fat; managed via Tadasana, Vajrasana, Surya Namaskar\"?",
+      "optionsHi": [
+        "मधुमेह (Diabetes)",
+        "मोटापा (Obesity)",
+        "अस्थमा (Asthma)",
+        "उच्च रक्तचाप"
+      ],
+      "optionsEn": [
+        "Diabetes",
+        "Obesity",
+        "Asthma",
+        "Hypertension"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "मोटापा (Obesity): शरीर में अतिरिक्त वसा संचय (BMI ≥ 30) — लाभकारी: ताड़ासन, पवनमुक्तासन।",
+      "explanationEn": "Obesity: Excess body fat; managed via Tadasana, Vajrasana, Surya Namaskar."
+    },
+    {
+      "id": 2,
+      "questionHi": "'जीवनशैली रोगों के निवारण हेतु योग' के संदर्भ में निम्न में से किसका अर्थ \"रक्त शर्करा स्तर का बढ़ना — लाभकारी: मंडूकासन, अर्धमत्स्येंद्रासन\" है?",
+      "questionEn": "In the context of 'Yoga as Preventive Measure for Lifestyle Disease', which of the following matches \"High blood glucose; aided by Bhujangasana & Ardha Matsyendrasana\"?",
+      "optionsHi": [
+        "अस्थमा (Asthma)",
+        "उच्च रक्तचाप",
+        "मधुमेह (Diabetes)",
+        "कमर दर्द"
+      ],
+      "optionsEn": [
+        "Asthma",
+        "Hypertension",
+        "Diabetes",
+        "Back Pain"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "मधुमेह (Diabetes): रक्त शर्करा स्तर का बढ़ना — लाभकारी: मंडूकासन, अर्धमत्स्येंद्रासन।",
+      "explanationEn": "Diabetes: High blood glucose; aided by Bhujangasana & Ardha Matsyendrasana."
+    },
+    {
+      "id": 3,
+      "questionHi": "'जीवनशैली रोगों के निवारण हेतु योग' के संदर्भ में निम्न में से किसका अर्थ \"श्वसन नलिकाओं की सूजन — लाभकारी: गोमुखासन, भुजंगासन, अनुलोम-विलोम\" है?",
+      "questionEn": "In the context of 'Yoga as Preventive Measure for Lifestyle Disease', which of the following matches \"Airway inflammation; eased by Gomukhasana & breathing drills\"?",
+      "optionsHi": [
+        "उच्च रक्तचाप",
+        "कमर दर्द",
+        "सूर्य नमस्कार",
+        "अस्थमा (Asthma)"
+      ],
+      "optionsEn": [
+        "Hypertension",
+        "Back Pain",
+        "Surya Namaskar",
+        "Asthma"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "अस्थमा (Asthma): श्वसन नलिकाओं की सूजन — लाभकारी: गोमुखासन, भुजंगासन, अनुलोम-विलोम।",
+      "explanationEn": "Asthma: Airway inflammation; eased by Gomukhasana & breathing drills."
+    },
+    {
+      "id": 4,
+      "questionHi": "'जीवनशैली रोगों के निवारण हेतु योग' के संदर्भ में निम्न में से किसका अर्थ \"धमनियों पर अत्यधिक दबाव — लाभकारी: शवासन, ताड़ासन, भ्रामरी\" है?",
+      "questionEn": "In the context of 'Yoga as Preventive Measure for Lifestyle Disease', which of the following matches \"Elevated blood pressure; calmed by Shavasana & Bhramari\"?",
+      "optionsHi": [
+        "उच्च रक्तचाप",
+        "कमर दर्द",
+        "सूर्य नमस्कार",
+        "मोटापा (Obesity)"
+      ],
+      "optionsEn": [
+        "Hypertension",
+        "Back Pain",
+        "Surya Namaskar",
+        "Obesity"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "उच्च रक्तचाप: धमनियों पर अत्यधिक दबाव — लाभकारी: शवासन, ताड़ासन, भ्रामरी।",
+      "explanationEn": "Hypertension: Elevated blood pressure; calmed by Shavasana & Bhramari."
+    },
+    {
+      "id": 5,
+      "questionHi": "'जीवनशैली रोगों के निवारण हेतु योग' के संदर्भ में निम्न में से किसका अर्थ \"गलत बैठने व कमजोरी से दर्द — लाभकारी: भुजंगासन, शलभासन, मकरासन\" है?",
+      "questionEn": "In the context of 'Yoga as Preventive Measure for Lifestyle Disease', which of the following matches \"Lumbar strain relieved by Bhujangasana & Makarasana\"?",
+      "optionsHi": [
+        "सूर्य नमस्कार",
+        "कमर दर्द",
+        "मोटापा (Obesity)",
+        "मधुमेह (Diabetes)"
+      ],
+      "optionsEn": [
+        "Surya Namaskar",
+        "Back Pain",
+        "Obesity",
+        "Diabetes"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "कमर दर्द: गलत बैठने व कमजोरी से दर्द — लाभकारी: भुजंगासन, शलभासन, मकरासन।",
+      "explanationEn": "Back Pain: Lumbar strain relieved by Bhujangasana & Makarasana."
+    },
+    {
+      "id": 6,
+      "questionHi": "'जीवनशैली रोगों के निवारण हेतु योग' के संदर्भ में निम्न में से किसका अर्थ \"12 चरणों वाला पूर्ण शारीरिक लचीलापन व ऊर्जा देने वाला योग अभ्यास\" है?",
+      "questionEn": "In the context of 'Yoga as Preventive Measure for Lifestyle Disease', which of the following matches \"12-step dynamic sequence warming joints and mind\"?",
+      "optionsHi": [
+        "मोटापा (Obesity)",
+        "मधुमेह (Diabetes)",
+        "सूर्य नमस्कार",
+        "अस्थमा (Asthma)"
+      ],
+      "optionsEn": [
+        "Obesity",
+        "Diabetes",
+        "Surya Namaskar",
+        "Asthma"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सूर्य नमस्कार: 12 चरणों वाला पूर्ण शारीरिक लचीलापन व ऊर्जा देने वाला योग अभ्यास।",
+      "explanationEn": "Surya Namaskar: 12-step dynamic sequence warming joints and mind."
+    },
+    {
+      "id": 7,
+      "questionHi": "'मोटापा (Obesity)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Obesity'?",
+      "optionsHi": [
+        "रक्त शर्करा स्तर का बढ़ना — लाभकारी: मंडूकासन, अर्धमत्स्येंद्रासन",
+        "श्वसन नलिकाओं की सूजन — लाभकारी: गोमुखासन, भुजंगासन, अनुलोम-विलोम",
+        "धमनियों पर अत्यधिक दबाव — लाभकारी: शवासन, ताड़ासन, भ्रामरी",
+        "शरीर में अतिरिक्त वसा संचय (BMI ≥ 30) — लाभकारी: ताड़ासन, पवनमुक्तासन"
+      ],
+      "optionsEn": [
+        "High blood glucose; aided by Bhujangasana & Ardha Matsyendrasana",
+        "Airway inflammation; eased by Gomukhasana & breathing drills",
+        "Elevated blood pressure; calmed by Shavasana & Bhramari",
+        "Excess body fat; managed via Tadasana, Vajrasana, Surya Namaskar"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: शरीर में अतिरिक्त वसा संचय (BMI ≥ 30) — लाभकारी: ताड़ासन, पवनमुक्तासन।",
+      "explanationEn": "Correct answer: Excess body fat; managed via Tadasana, Vajrasana, Surya Namaskar."
+    },
+    {
+      "id": 8,
+      "questionHi": "'मधुमेह (Diabetes)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Diabetes'?",
+      "optionsHi": [
+        "रक्त शर्करा स्तर का बढ़ना — लाभकारी: मंडूकासन, अर्धमत्स्येंद्रासन",
+        "श्वसन नलिकाओं की सूजन — लाभकारी: गोमुखासन, भुजंगासन, अनुलोम-विलोम",
+        "धमनियों पर अत्यधिक दबाव — लाभकारी: शवासन, ताड़ासन, भ्रामरी",
+        "गलत बैठने व कमजोरी से दर्द — लाभकारी: भुजंगासन, शलभासन, मकरासन"
+      ],
+      "optionsEn": [
+        "High blood glucose; aided by Bhujangasana & Ardha Matsyendrasana",
+        "Airway inflammation; eased by Gomukhasana & breathing drills",
+        "Elevated blood pressure; calmed by Shavasana & Bhramari",
+        "Lumbar strain relieved by Bhujangasana & Makarasana"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: रक्त शर्करा स्तर का बढ़ना — लाभकारी: मंडूकासन, अर्धमत्स्येंद्रासन।",
+      "explanationEn": "Correct answer: High blood glucose; aided by Bhujangasana & Ardha Matsyendrasana."
+    },
+    {
+      "id": 9,
+      "questionHi": "'अस्थमा (Asthma)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Asthma'?",
+      "optionsHi": [
+        "धमनियों पर अत्यधिक दबाव — लाभकारी: शवासन, ताड़ासन, भ्रामरी",
+        "श्वसन नलिकाओं की सूजन — लाभकारी: गोमुखासन, भुजंगासन, अनुलोम-विलोम",
+        "गलत बैठने व कमजोरी से दर्द — लाभकारी: भुजंगासन, शलभासन, मकरासन",
+        "12 चरणों वाला पूर्ण शारीरिक लचीलापन व ऊर्जा देने वाला योग अभ्यास"
+      ],
+      "optionsEn": [
+        "Elevated blood pressure; calmed by Shavasana & Bhramari",
+        "Airway inflammation; eased by Gomukhasana & breathing drills",
+        "Lumbar strain relieved by Bhujangasana & Makarasana",
+        "12-step dynamic sequence warming joints and mind"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर है: श्वसन नलिकाओं की सूजन — लाभकारी: गोमुखासन, भुजंगासन, अनुलोम-विलोम।",
+      "explanationEn": "Correct answer: Airway inflammation; eased by Gomukhasana & breathing drills."
+    },
+    {
+      "id": 10,
+      "questionHi": "'उच्च रक्तचाप' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Hypertension'?",
+      "optionsHi": [
+        "गलत बैठने व कमजोरी से दर्द — लाभकारी: भुजंगासन, शलभासन, मकरासन",
+        "12 चरणों वाला पूर्ण शारीरिक लचीलापन व ऊर्जा देने वाला योग अभ्यास",
+        "धमनियों पर अत्यधिक दबाव — लाभकारी: शवासन, ताड़ासन, भ्रामरी",
+        "शरीर में अतिरिक्त वसा संचय (BMI ≥ 30) — लाभकारी: ताड़ासन, पवनमुक्तासन"
+      ],
+      "optionsEn": [
+        "Lumbar strain relieved by Bhujangasana & Makarasana",
+        "12-step dynamic sequence warming joints and mind",
+        "Elevated blood pressure; calmed by Shavasana & Bhramari",
+        "Excess body fat; managed via Tadasana, Vajrasana, Surya Namaskar"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर है: धमनियों पर अत्यधिक दबाव — लाभकारी: शवासन, ताड़ासन, भ्रामरी।",
+      "explanationEn": "Correct answer: Elevated blood pressure; calmed by Shavasana & Bhramari."
+    },
+    {
+      "id": 11,
+      "questionHi": "'कमर दर्द' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Back Pain'?",
+      "optionsHi": [
+        "12 चरणों वाला पूर्ण शारीरिक लचीलापन व ऊर्जा देने वाला योग अभ्यास",
+        "शरीर में अतिरिक्त वसा संचय (BMI ≥ 30) — लाभकारी: ताड़ासन, पवनमुक्तासन",
+        "रक्त शर्करा स्तर का बढ़ना — लाभकारी: मंडूकासन, अर्धमत्स्येंद्रासन",
+        "गलत बैठने व कमजोरी से दर्द — लाभकारी: भुजंगासन, शलभासन, मकरासन"
+      ],
+      "optionsEn": [
+        "12-step dynamic sequence warming joints and mind",
+        "Excess body fat; managed via Tadasana, Vajrasana, Surya Namaskar",
+        "High blood glucose; aided by Bhujangasana & Ardha Matsyendrasana",
+        "Lumbar strain relieved by Bhujangasana & Makarasana"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: गलत बैठने व कमजोरी से दर्द — लाभकारी: भुजंगासन, शलभासन, मकरासन।",
+      "explanationEn": "Correct answer: Lumbar strain relieved by Bhujangasana & Makarasana."
+    },
+    {
+      "id": 12,
+      "questionHi": "'सूर्य नमस्कार' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Surya Namaskar'?",
+      "optionsHi": [
+        "12 चरणों वाला पूर्ण शारीरिक लचीलापन व ऊर्जा देने वाला योग अभ्यास",
+        "शरीर में अतिरिक्त वसा संचय (BMI ≥ 30) — लाभकारी: ताड़ासन, पवनमुक्तासन",
+        "रक्त शर्करा स्तर का बढ़ना — लाभकारी: मंडूकासन, अर्धमत्स्येंद्रासन",
+        "श्वसन नलिकाओं की सूजन — लाभकारी: गोमुखासन, भुजंगासन, अनुलोम-विलोम"
+      ],
+      "optionsEn": [
+        "12-step dynamic sequence warming joints and mind",
+        "Excess body fat; managed via Tadasana, Vajrasana, Surya Namaskar",
+        "High blood glucose; aided by Bhujangasana & Ardha Matsyendrasana",
+        "Airway inflammation; eased by Gomukhasana & breathing drills"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: 12 चरणों वाला पूर्ण शारीरिक लचीलापन व ऊर्जा देने वाला योग अभ्यास।",
+      "explanationEn": "Correct answer: 12-step dynamic sequence warming joints and mind."
+    },
+    {
+      "id": 13,
+      "questionHi": "परीक्षा में \"Excess body fat; managed via Tadasana, Vajrasana, Surya Namaskar\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Yoga as Preventive Measure for Lifestyle Disease' relates most closely to: Excess body fat; managed via Tadasana, Vajrasana, Surya Namaskar?",
+      "optionsHi": [
+        "मधुमेह (Diabetes)",
+        "मोटापा (Obesity)",
+        "अस्थमा (Asthma)",
+        "उच्च रक्तचाप"
+      ],
+      "optionsEn": [
+        "Diabetes",
+        "Obesity",
+        "Asthma",
+        "Hypertension"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "यह अवधारणा 'मोटापा (Obesity)' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Obesity'."
+    },
+    {
+      "id": 14,
+      "questionHi": "परीक्षा में \"High blood glucose; aided by Bhujangasana & Ardha Matsyendrasana\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Yoga as Preventive Measure for Lifestyle Disease' relates most closely to: High blood glucose; aided by Bhujangasana & Ardha Matsyendrasana?",
+      "optionsHi": [
+        "अस्थमा (Asthma)",
+        "उच्च रक्तचाप",
+        "मधुमेह (Diabetes)",
+        "कमर दर्द"
+      ],
+      "optionsEn": [
+        "Asthma",
+        "Hypertension",
+        "Diabetes",
+        "Back Pain"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "यह अवधारणा 'मधुमेह (Diabetes)' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Diabetes'."
+    },
+    {
+      "id": 15,
+      "questionHi": "परीक्षा में \"Airway inflammation; eased by Gomukhasana & breathing drills\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Yoga as Preventive Measure for Lifestyle Disease' relates most closely to: Airway inflammation; eased by Gomukhasana & breathing drills?",
+      "optionsHi": [
+        "उच्च रक्तचाप",
+        "कमर दर्द",
+        "सूर्य नमस्कार",
+        "अस्थमा (Asthma)"
+      ],
+      "optionsEn": [
+        "Hypertension",
+        "Back Pain",
+        "Surya Namaskar",
+        "Asthma"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "यह अवधारणा 'अस्थमा (Asthma)' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Asthma'."
+    }
+  ]
+}

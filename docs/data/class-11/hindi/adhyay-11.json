@@ -1,0 +1,623 @@
+{
+  "classNumber": 11,
+  "subjectKey": "hindi",
+  "adhyayNumber": 11,
+  "labelHi": "अध्याय 11",
+  "labelEn": "Chapter 11",
+  "bookHi": "अंतरा भाग 1",
+  "bookEn": "Antra Part 1",
+  "sectionHi": "काव्य खंड",
+  "sectionEn": "Poetry Section",
+  "authorHi": "देव",
+  "authorEn": "Dev",
+  "titleHi": "हँसि की चोट / सपना / दरबार",
+  "titleEn": "Dev ke Kavitt-Savaiya",
+  "subtitleHi": "रीतिकालीन काव्य-सौंदर्य, विरह-वेदना और दरबारी चाटुकारिता पर कटाक्ष",
+  "subtitleEn": "Ritikala aesthetics, longing, dream imagery and courtly satire",
+  "summaryHi": "रीतिकाल के श्रेष्ठ कवि देव ने कवित्त और सवैया छंदों में प्रकृति, प्रेम की सूक्ष्म अनुभूति और दरबारी पतन का प्रभावशाली चित्रण किया है। अंतरा भाग 1 (काव्य खंड) के अंतर्गत देव की यह रचना 'हँसि की चोट / सपना / दरबार' मानवीय संवेदना, सामाजिक यथार्थ और भाषा-शैली की उत्कृष्ट मिसाल है। इस पाठ में रीतिकाल, पंचतत्व विरह तथा कवित्त व सवैया जैसे तत्व केंद्रीय भूमिका निभाते हैं।",
+  "summaryEn": "Ritikala poet Dev combines delicate imagery of longing and dreams with biting satire against hollow royal courts. Included in Antra Part 1 (Poetry Section), 'Dev ke Kavitt-Savaiya' by Dev blends deep human sensitivity, social insight, and expressive craft around key ideas such as Ritikala, Five Elements Motif, and Kavitt & Savaiya.",
+  "bhavarthHi": "पहले सवैये में कृष्ण के मुख फेर लेने से नायिका के पाँचों तत्व जैसे हँसी के साथ उड़ जाते हैं। दूसरे कवित्त में वर्षा-कालीन सपने की अस्थायी खुशी का चित्र है। तीसरे में दरबार को अंधा और बहरा बताकर कवि कला के पतन पर व्यंग्य करते हैं।",
+  "bhavarthEn": "Dev portrays the sudden pang of separation, the fleeting joy of a monsoon dream, and finally critiques decadent royal courts blind to true art.",
+  "shabdarth": [
+    {
+      "word": "पवन",
+      "meaningHi": "वायु तत्व",
+      "meaningEn": "Air element"
+    },
+    {
+      "word": "मकरंद",
+      "meaningHi": "फूलों का रस",
+      "meaningEn": "Nectar"
+    },
+    {
+      "word": "आकाश",
+      "meaningHi": "गगन / शून्य",
+      "meaningEn": "Sky"
+    },
+    {
+      "word": "सपना",
+      "meaningHi": "स्वप्न",
+      "meaningEn": "Dream"
+    },
+    {
+      "word": "साँवरो",
+      "meaningHi": "श्रीकृष्ण",
+      "meaningEn": "Krishna"
+    },
+    {
+      "word": "दरबार",
+      "meaningHi": "राजसभा",
+      "meaningEn": "Royal court"
+    }
+  ],
+  "keyDefinitions": [
+    {
+      "termHi": "रीतिकाल",
+      "termEn": "Ritikala",
+      "meaningHi": "सौंदर्य, अलंकार और शृंगार प्रधान हिंदी काव्य काल",
+      "meaningEn": "Classical period rich in ornament and emotion"
+    },
+    {
+      "termHi": "पंचतत्व विरह",
+      "termEn": "Five Elements Motif",
+      "meaningHi": "नायिका के तन से वायु, जल, तेज आदि का वियोग में क्षय",
+      "meaningEn": "Poetic exaggeration of heartbreak"
+    },
+    {
+      "termHi": "कवित्त व सवैया",
+      "termEn": "Kavitt & Savaiya",
+      "meaningHi": "संगीत व लय से पूर्ण पारंपरिक छंद",
+      "meaningEn": "Musical traditional poetic metres"
+    },
+    {
+      "termHi": "वर्षा स्वप्न",
+      "termEn": "Monsoon Dream",
+      "meaningHi": "क्षणभंगुर सुख और जागने पर विरह की वापसी",
+      "meaningEn": "Fleeting joy vanishing upon waking"
+    },
+    {
+      "termHi": "दरबारी व्यंग्य",
+      "termEn": "Court Satire",
+      "meaningHi": "गुण-रहित, लोभी और अंधी राजसभा की आलोचना",
+      "meaningEn": "Critique of sycophantic royal patronage"
+    },
+    {
+      "termHi": "अलंकार योजना",
+      "termEn": "Poetic Figures",
+      "meaningHi": "अनुप्रास, रूपक और अतिशयोक्ति का कलात्मक प्रयोग",
+      "meaningEn": "Rich use of alliteration and metaphor"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. रचनाकार परिचय, विधा एवं मूल संवेदना",
+      "headingEn": "1. Author Context, Genre & Central Theme",
+      "pointsHi": [
+        "रचना 'हँसि की चोट / सपना / दरबार' (अंतरा भाग 1 — काव्य खंड) के रचनाकार देव हैं, जिनकी लेखनी में यथार्थ और संवेदना का गहरा संगम मिलता है।",
+        "केंद्रीय विषय: रीतिकाल के श्रेष्ठ कवि देव ने कवित्त और सवैया छंदों में प्रकृति, प्रेम की सूक्ष्म अनुभूति और दरबारी पतन का प्रभावशाली चित्रण किया है। अंतरा भाग 1 (काव्य खंड) के अंतर्गत देव की यह रचना 'हँसि की चोट / सपना / दरबार' मानवीय संवेदना, सामाजिक यथार्थ और भाषा-शैली की उत्कृष्ट मिसाल है। इस पाठ में रीतिकाल, पंचतत्व विरह तथा कवित्त व सवैया जैसे तत्व केंद्रीय भूमिका निभाते हैं।",
+        "पाठ का प्रारंभ रीतिकाल की स्थिति से होता है, जो आगे चलकर पंचतत्व विरह से जुड़ती है।",
+        "प्रमुख संदेश: सामाजिक रूढ़ियों व स्वार्थ से ऊपर उठकर अलंकार योजना को अपनाना ही इस पाठ का मूल उद्देश्य है।"
+      ],
+      "pointsEn": [
+        "Written by Dev, 'Dev ke Kavitt-Savaiya' belongs to Antra Part 1 (Poetry Section) and reflects keen social and psychological insight.",
+        "Core theme: Ritikala poet Dev combines delicate imagery of longing and dreams with biting satire against hollow royal courts. Included in Antra Part 1 (Poetry Section), 'Dev ke Kavitt-Savaiya' by Dev blends deep human sensitivity, social insight, and expressive craft around key ideas such as Ritikala, Five Elements Motif, and Kavitt & Savaiya.",
+        "The narrative/poem opens with Ritikala, gradually deepening through Five Elements Motif.",
+        "Central takeaway: Upholding Poetic Figures over narrow self-interest forms the moral backbone of the work."
+      ]
+    },
+    {
+      "headingHi": "2. विषय-वस्तु एवं प्रमुख प्रसंगों का विस्तृत विश्लेषण",
+      "headingEn": "2. Detailed Breakdown of Core Episodes & Ideas",
+      "pointsHi": [
+        "रीतिकाल: सौंदर्य, अलंकार और शृंगार प्रधान हिंदी काव्य काल — यह प्रसंग रचना की दिशा तय करता है।",
+        "पंचतत्व विरह: नायिका के तन से वायु, जल, तेज आदि का वियोग में क्षय — इसके द्वारा लेखक ने पात्रों/भावों की गहराई को उभारा है।",
+        "कवित्त व सवैया: संगीत व लय से पूर्ण पारंपरिक छंद — यह भाग मुख्य द्वंद्व और विचार को स्पष्ट करता है।",
+        "वर्षा स्वप्न: क्षणभंगुर सुख और जागने पर विरह की वापसी — पाठ के मध्य में यह तथ्य कथानक/भाव को गति प्रदान करता है।"
+      ],
+      "pointsEn": [
+        "Ritikala: Classical period rich in ornament and emotion — sets the foundational tone of the lesson.",
+        "Five Elements Motif: Poetic exaggeration of heartbreak — deepens emotional and thematic resonance.",
+        "Kavitt & Savaiya: Musical traditional poetic metres — illuminates the central conflict and perspective.",
+        "Monsoon Dream: Fleeting joy vanishing upon waking — propels the turning point in meaning."
+      ]
+    },
+    {
+      "headingHi": "3. भाषा-शैली, काव्य-सौंदर्य एवं शिल्प वैशिष्ट्य",
+      "headingEn": "3. Language, Literary Style & Narrative Craft",
+      "pointsHi": [
+        "दरबारी व्यंग्य: गुण-रहित, लोभी और अंधी राजसभा की आलोचना — यह रचना के कलात्मक पक्ष को विशेष आकर्षण देता है।",
+        "भाषा-प्रयोग: देव ने प्रसंगानुकूल तत्सम, तद्भव एवं सजीव बोलचाल की शब्दावली का सहज प्रयोग किया है।",
+        "प्रभावोत्पादकता: संवादों, बिंबों और प्रतीकों के कारण पाठ अत्यंत पठनीय और हृदयस्पर्शी बन पड़ा है।",
+        "संक्षिप्त सारणी बिंदु: रीतिकाल — सौंदर्य, अलंकार और शृंगार प्रधान हिंदी काव्य काल; पंचतत्व विरह — नायिका के तन से वायु, जल, तेज आदि का वियोग में क्षय; कवित्त व सवैया — संगीत व लय से पूर्ण पारंपरिक छंद; वर्षा स्वप्न — क्षणभंगुर सुख और जागने पर विरह की वापसी"
+      ],
+      "pointsEn": [
+        "Court Satire: Critique of sycophantic royal patronage — shapes the artistic distinction of the piece.",
+        "Diction: Dev selects natural idioms, vivid imagery, and culturally rooted phrasing suited to the theme.",
+        "Impact: Expressive dialogue and symbolic layering make the lesson engaging and memorable.",
+        "Quick table summary: Ritikala — Classical period rich in ornament and emotion; Five Elements Motif — Poetic exaggeration of heartbreak; Kavitt & Savaiya — Musical traditional poetic metres; Monsoon Dream — Fleeting joy vanishing upon waking"
+      ]
+    },
+    {
+      "headingHi": "4. प्रमुख तत्व, पात्र व प्रतीकों का तुलनात्मक अध्ययन",
+      "headingEn": "4. Comparative Notes on Key Terms & Symbols",
+      "pointsHi": [
+        "रीतिकाल — सौंदर्य, अलंकार और शृंगार प्रधान हिंदी काव्य काल।",
+        "पंचतत्व विरह — नायिका के तन से वायु, जल, तेज आदि का वियोग में क्षय।",
+        "कवित्त व सवैया — संगीत व लय से पूर्ण पारंपरिक छंद।",
+        "वर्षा स्वप्न — क्षणभंगुर सुख और जागने पर विरह की वापसी।",
+        "दरबारी व्यंग्य — गुण-रहित, लोभी और अंधी राजसभा की आलोचना।",
+        "अलंकार योजना — अनुप्रास, रूपक और अतिशयोक्ति का कलात्मक प्रयोग।"
+      ],
+      "pointsEn": [
+        "Ritikala — Classical period rich in ornament and emotion.",
+        "Five Elements Motif — Poetic exaggeration of heartbreak.",
+        "Kavitt & Savaiya — Musical traditional poetic metres.",
+        "Monsoon Dream — Fleeting joy vanishing upon waking.",
+        "Court Satire — Critique of sycophantic royal patronage.",
+        "Poetic Figures — Rich use of alliteration and metaphor."
+      ]
+    },
+    {
+      "headingHi": "4. बोर्ड परीक्षा व्याख्या एवं उत्तर-लेखन रणनीति",
+      "headingEn": "4. Board Exam Explanation & Answer Writing Tips",
+      "pointsHi": [
+        "सप्रसंग व्याख्या में हमेशा पाठ का नाम ('हँसि की चोट / सपना / दरबार'), पुस्तक (अंतरा भाग 1) और रचनाकार (देव) का स्पष्ट उल्लेख करें।",
+        "साहित्यिक विशेषताओं के अंतर्गत दरबारी व्यंग्य और अलंकार योजना को बिंदुवार लिखने से पूरे अंक मिलते हैं।",
+        "मूल्यपरक (5 अंक) प्रश्नों में पाठ की घटनाओं को वर्तमान सामाजिक संदर्भ से जोड़कर निष्कर्ष लिखें।",
+        "कठिन शब्दों (शब्दार्थ) तथा प्रमुख पात्रों/प्रतीकों की भूमिका को दोहराना MCQ व 1-अंक प्रश्नों में अत्यंत उपयोगी है।"
+      ],
+      "pointsEn": [
+        "In reference-to-context answers, always state the chapter title ('Dev ke Kavitt-Savaiya'), book (Antra Part 1), and author (Dev).",
+        "Highlight literary features like Court Satire and Poetic Figures in bullet points for full marks.",
+        "For 5-mark evaluative questions, connect the lesson's moral insights to contemporary society.",
+        "Revise glossary meanings and symbolic roles thoroughly to score 100% in MCQs and 1-mark questions."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "'हँसि की चोट / सपना / दरबार' — मुख्य पात्र/तत्व सारणी",
+      "titleEn": "'Dev ke Kavitt-Savaiya' — Key Elements Table",
+      "headersHi": [
+        "तत्व/पात्र",
+        "महत्वपूर्ण पहचान"
+      ],
+      "headersEn": [
+        "Element/Character",
+        "Key Significance"
+      ],
+      "rowsHi": [
+        [
+          "रीतिकाल",
+          "सौंदर्य, अलंकार और शृंगार प्रधान हिंदी काव्य काल"
+        ],
+        [
+          "पंचतत्व विरह",
+          "नायिका के तन से वायु, जल, तेज आदि का वियोग में क्षय"
+        ],
+        [
+          "कवित्त व सवैया",
+          "संगीत व लय से पूर्ण पारंपरिक छंद"
+        ],
+        [
+          "वर्षा स्वप्न",
+          "क्षणभंगुर सुख और जागने पर विरह की वापसी"
+        ],
+        [
+          "दरबारी व्यंग्य",
+          "गुण-रहित, लोभी और अंधी राजसभा की आलोचना"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Ritikala",
+          "Classical period rich in ornament and emotion"
+        ],
+        [
+          "Five Elements Motif",
+          "Poetic exaggeration of heartbreak"
+        ],
+        [
+          "Kavitt & Savaiya",
+          "Musical traditional poetic metres"
+        ],
+        [
+          "Monsoon Dream",
+          "Fleeting joy vanishing upon waking"
+        ],
+        [
+          "Court Satire",
+          "Critique of sycophantic royal patronage"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'रीतिकाल' का क्या अर्थ या ऐतिहासिक/विषयगत महत्व है?",
+      "questionEn": "Define 'Ritikala' in the context of 'Dev ke Kavitt-Savaiya'.",
+      "answerHi": "रीतिकाल: सौंदर्य, अलंकार और शृंगार प्रधान हिंदी काव्य काल।",
+      "answerEn": "Ritikala: Classical period rich in ornament and emotion."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'हँसि की चोट / सपना / दरबार' अध्याय में 'पंचतत्व विरह' से क्या तात्पर्य है?",
+      "questionEn": "What does 'Five Elements Motif' refer to in 'Dev ke Kavitt-Savaiya'?",
+      "answerHi": "नायिका के तन से वायु, जल, तेज आदि का वियोग में क्षय।",
+      "answerEn": "Poetic exaggeration of heartbreak."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'कवित्त व सवैया' की मुख्य विशेषता एक वाक्य में लिखिए।",
+      "questionEn": "State the key point about 'Kavitt & Savaiya' in one sentence.",
+      "answerHi": "संगीत व लय से पूर्ण पारंपरिक छंद।",
+      "answerEn": "Musical traditional poetic metres."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'हँसि की चोट / सपना / दरबार' पाठ किस पुस्तक से संकलित है और इसके रचनाकार कौन हैं?",
+      "questionEn": "Which book contains 'Dev ke Kavitt-Savaiya' and who is its author/poet?",
+      "answerHi": "यह पाठ 'अंतरा भाग 1' में संकलित है तथा इसके रचनाकार देव हैं।",
+      "answerEn": "It is included in 'Antra Part 1' and authored by Dev."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'हँसि की चोट / सपना / दरबार' में 'रीतिकाल' और 'पंचतत्व विरह' के अंतर्संबंध की व्याख्या कीजिए।",
+      "questionEn": "Explain the relationship between 'Ritikala' and 'Five Elements Motif' in 'Dev ke Kavitt-Savaiya'.",
+      "answerHi": "(1) रीतिकाल: सौंदर्य, अलंकार और शृंगार प्रधान हिंदी काव्य काल। (2) पंचतत्व विरह: नायिका के तन से वायु, जल, तेज आदि का वियोग में क्षय। (3) ये दोनों मिलकर 'हँसि की चोट / सपना / दरबार' की मूल विषय-वस्तु और व्यावहारिक महत्व को स्पष्ट करते हैं।",
+      "answerEn": "(1) Ritikala: Classical period rich in ornament and emotion. (2) Five Elements Motif: Poetic exaggeration of heartbreak. (3) Together they establish the core framework and practical insight of 'Dev ke Kavitt-Savaiya'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'कवित्त व सवैया' तथा 'वर्षा स्वप्न' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Kavitt & Savaiya' and 'Monsoon Dream'.",
+      "answerHi": "(1) कवित्त व सवैया के अंतर्गत संगीत व लय से पूर्ण पारंपरिक छंद। (2) वर्षा स्वप्न से स्पष्ट होता है कि क्षणभंगुर सुख और जागने पर विरह की वापसी। (3) 'हँसि की चोट / सपना / दरबार' में यह दोनों तत्व प्रणाली/भाव को सुदृढ़ आधार प्रदान करते हैं।",
+      "answerEn": "(1) Kavitt & Savaiya highlights that Musical traditional poetic metres. (2) Monsoon Dream demonstrates Fleeting joy vanishing upon waking. (3) Both factors shape the central structure of 'Dev ke Kavitt-Savaiya'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'हँसि की चोट / सपना / दरबार' पाठ की भाषा-शैली एवं साहित्यिक विशेषताओं पर तीन बिंदु लिखिए।",
+      "questionEn": "State three literary and stylistic features of 'Dev ke Kavitt-Savaiya'.",
+      "answerHi": "(1) प्रसंग के अनुरूप सजीव, प्रवाहमयी एवं भावपूर्ण भाषा का प्रयोग हुआ है। (2) दरबारी व्यंग्य (गुण-रहित, लोभी और अंधी राजसभा की आलोचना) रचना को कलात्मक गहराई देता है। (3) अलंकार योजना (अनुप्रास, रूपक और अतिशयोक्ति का कलात्मक प्रयोग) द्वारा पाठ का उद्देश्य प्रभावी ढंग से सामने आता है।",
+      "answerEn": "(1) The language is vivid, expressive, and suited to the emotional tone. (2) Court Satire (Critique of sycophantic royal patronage) deepens its artistic appeal. (3) Poetic Figures (Rich use of alliteration and metaphor) sharpens the central message."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'हँसि की चोट / सपना / दरबार' में वर्णित तुलनात्मक तथ्यों/सारणी से तीन प्रमुख निष्कर्ष निकालिए।",
+      "questionEn": "Draw three key conclusions from the comparative facts in 'Dev ke Kavitt-Savaiya'.",
+      "answerHi": "प्रमुख तथ्य: रीतिकाल — सौंदर्य, अलंकार और शृंगार प्रधान हिंदी काव्य काल; पंचतत्व विरह — नायिका के तन से वायु, जल, तेज आदि का वियोग में क्षय; कवित्त व सवैया — संगीत व लय से पूर्ण पारंपरिक छंद; वर्षा स्वप्न — क्षणभंगुर सुख और जागने पर विरह की वापसी। इससे स्पष्ट होता है कि 'रीतिकाल' से लेकर 'अलंकार योजना' तक प्रत्येक चरण का अपना विशिष्ट योगदान व महत्व रहा है।",
+      "answerEn": "Key facts: Ritikala — Classical period rich in ornament and emotion; Five Elements Motif — Poetic exaggeration of heartbreak; Kavitt & Savaiya — Musical traditional poetic metres; Monsoon Dream — Fleeting joy vanishing upon waking. These clearly show how developments from Ritikala to Poetic Figures contributed distinctly to the topic."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'हँसि की चोट / सपना / दरबार' अध्याय के मूल सिद्धांत, प्रमुख घटनाओं/तथ्यों और केंद्रीय निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive account of the core themes, milestones, and conclusions of 'Dev ke Kavitt-Savaiya'.",
+      "answerHi": "रीतिकाल के श्रेष्ठ कवि देव ने कवित्त और सवैया छंदों में प्रकृति, प्रेम की सूक्ष्म अनुभूति और दरबारी पतन का प्रभावशाली चित्रण किया है। अंतरा भाग 1 (काव्य खंड) के अंतर्गत देव की यह रचना 'हँसि की चोट / सपना / दरबार' मानवीय संवेदना, सामाजिक यथार्थ और भाषा-शैली की उत्कृष्ट मिसाल है। इस पाठ में रीतिकाल, पंचतत्व विरह तथा कवित्त व सवैया जैसे तत्व केंद्रीय भूमिका निभाते हैं। मुख्य बिंदु: (1) रीतिकाल: सौंदर्य, अलंकार और शृंगार प्रधान हिंदी काव्य काल (2) पंचतत्व विरह: नायिका के तन से वायु, जल, तेज आदि का वियोग में क्षय (3) कवित्त व सवैया: संगीत व लय से पूर्ण पारंपरिक छंद (4) वर्षा स्वप्न: क्षणभंगुर सुख और जागने पर विरह की वापसी (5) दरबारी व्यंग्य: गुण-रहित, लोभी और अंधी राजसभा की आलोचना। निष्कर्षतः 'हँसि की चोट / सपना / दरबार' परीक्षा तथा व्यावहारिक समझ दोनों दृष्टियों से अत्यंत महत्वपूर्ण अध्याय है।",
+      "answerEn": "Ritikala poet Dev combines delicate imagery of longing and dreams with biting satire against hollow royal courts. Included in Antra Part 1 (Poetry Section), 'Dev ke Kavitt-Savaiya' by Dev blends deep human sensitivity, social insight, and expressive craft around key ideas such as Ritikala, Five Elements Motif, and Kavitt & Savaiya. Core pillars: (1) Ritikala: Classical period rich in ornament and emotion (2) Five Elements Motif: Poetic exaggeration of heartbreak (3) Kavitt & Savaiya: Musical traditional poetic metres (4) Monsoon Dream: Fleeting joy vanishing upon waking (5) Court Satire: Critique of sycophantic royal patronage. Overall, 'Dev ke Kavitt-Savaiya' provides essential conceptual mastery for both board exams and real-world understanding."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'हँसि की चोट / सपना / दरबार' पाठ का प्रतिपाद्य (मूल संदेश) और प्रमुख पात्रों/भावों का विश्लेषण कीजिए।",
+      "questionEn": "Analyse the central theme, characters/emotions, and message of 'Dev ke Kavitt-Savaiya'.",
+      "answerHi": "प्रतिपाद्य: पहले सवैये में कृष्ण के मुख फेर लेने से नायिका के पाँचों तत्व जैसे हँसी के साथ उड़ जाते हैं। दूसरे कवित्त में वर्षा-कालीन सपने की अस्थायी खुशी का चित्र है। तीसरे में दरबार को अंधा और बहरा बताकर कवि कला के पतन पर व्यंग्य करते हैं। प्रमुख पक्ष: (1) रीतिकाल — सौंदर्य, अलंकार और शृंगार प्रधान हिंदी काव्य काल। (2) पंचतत्व विरह — नायिका के तन से वायु, जल, तेज आदि का वियोग में क्षय। (3) वर्षा स्वप्न — क्षणभंगुर सुख और जागने पर विरह की वापसी। (4) अलंकार योजना — अनुप्रास, रूपक और अतिशयोक्ति का कलात्मक प्रयोग।",
+      "answerEn": "Core analysis: Dev portrays the sudden pang of separation, the fleeting joy of a monsoon dream, and finally critiques decadent royal courts blind to true art. Key aspects: (1) Ritikala — Classical period rich in ornament and emotion. (2) Five Elements Motif — Poetic exaggeration of heartbreak. (3) Monsoon Dream — Fleeting joy vanishing upon waking. (4) Poetic Figures — Rich use of alliteration and metaphor."
+    },
+    {
+      "marks": 5,
+      "questionHi": "देव द्वारा रचित 'हँसि की चोट / सपना / दरबार' के कला-पक्ष एवं समकालीन प्रासंगिकता की विवेचना कीजिए।",
+      "questionEn": "Evaluate the literary craft and contemporary relevance of 'Dev ke Kavitt-Savaiya' by Dev.",
+      "answerHi": "(1) आधारभूत अवधारणा: रीतिकाल (सौंदर्य, अलंकार और शृंगार प्रधान हिंदी काव्य काल) तथा पंचतत्व विरह (नायिका के तन से वायु, जल, तेज आदि का वियोग में क्षय)। (2) कार्यप्रणाली व विस्तार: कवित्त व सवैया (संगीत व लय से पूर्ण पारंपरिक छंद) एवं वर्षा स्वप्न (क्षणभंगुर सुख और जागने पर विरह की वापसी)। (3) विशिष्ट तथ्य: रीतिकाल — सौंदर्य, अलंकार और शृंगार प्रधान हिंदी काव्य काल; पंचतत्व विरह — नायिका के तन से वायु, जल, तेज आदि का वियोग में क्षय; कवित्त व सवैया — संगीत व लय से पूर्ण पारंपरिक छंद; वर्षा स्वप्न — क्षणभंगुर सुख और जागने पर विरह की वापसी। (4) निष्कर्ष व प्रासंगिकता: अलंकार योजना — अनुप्रास, रूपक और अतिशयोक्ति का कलात्मक प्रयोग आज भी विद्यार्थियों और समाज के लिए मार्गदर्शक है।",
+      "answerEn": "(1) Core foundation: Ritikala (Classical period rich in ornament and emotion) and Five Elements Motif (Poetic exaggeration of heartbreak). (2) Process and impact: Kavitt & Savaiya (Musical traditional poetic metres) along with Monsoon Dream (Fleeting joy vanishing upon waking). (3) Supporting evidence: Ritikala — Classical period rich in ornament and emotion; Five Elements Motif — Poetic exaggeration of heartbreak; Kavitt & Savaiya — Musical traditional poetic metres; Monsoon Dream — Fleeting joy vanishing upon waking. (4) Conclusion & relevance: Poetic Figures (Rich use of alliteration and metaphor) remains vital in modern study and practice."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'हँसि की चोट / सपना / दरबार' अध्याय के सभी प्रमुख बिंदुओं को परीक्षा-उपयोगी सारांश के रूप में व्यवस्थित कीजिए।",
+      "questionEn": "Organise all key concepts of 'Dev ke Kavitt-Savaiya' into a structured board-exam summary.",
+      "answerHi": "अध्याय 'हँसि की चोट / सपना / दरबार' (अंतरा भाग 1) का त्वरित परीक्षा सार: (1) रीतिकाल: सौंदर्य, अलंकार और शृंगार प्रधान हिंदी काव्य काल (2) पंचतत्व विरह: नायिका के तन से वायु, जल, तेज आदि का वियोग में क्षय (3) कवित्त व सवैया: संगीत व लय से पूर्ण पारंपरिक छंद (4) वर्षा स्वप्न: क्षणभंगुर सुख और जागने पर विरह की वापसी (5) दरबारी व्यंग्य: गुण-रहित, लोभी और अंधी राजसभा की आलोचना (6) अलंकार योजना: अनुप्रास, रूपक और अतिशयोक्ति का कलात्मक प्रयोग। मुख्य तुलनात्मक बिंदु: रीतिकाल — सौंदर्य, अलंकार और शृंगार प्रधान हिंदी काव्य काल; पंचतत्व विरह — नायिका के तन से वायु, जल, तेज आदि का वियोग में क्षय; कवित्त व सवैया — संगीत व लय से पूर्ण पारंपरिक छंद; वर्षा स्वप्न — क्षणभंगुर सुख और जागने पर विरह की वापसी।",
+      "answerEn": "Exam revision summary for 'Dev ke Kavitt-Savaiya' (Antra Part 1): (1) Ritikala: Classical period rich in ornament and emotion (2) Five Elements Motif: Poetic exaggeration of heartbreak (3) Kavitt & Savaiya: Musical traditional poetic metres (4) Monsoon Dream: Fleeting joy vanishing upon waking (5) Court Satire: Critique of sycophantic royal patronage (6) Poetic Figures: Rich use of alliteration and metaphor. Key comparative table highlights: Ritikala — Classical period rich in ornament and emotion; Five Elements Motif — Poetic exaggeration of heartbreak; Kavitt & Savaiya — Musical traditional poetic metres; Monsoon Dream — Fleeting joy vanishing upon waking."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'हँसि की चोट / सपना / दरबार' के संदर्भ में निम्न में से किसका अर्थ \"सौंदर्य, अलंकार और शृंगार प्रधान हिंदी काव्य काल\" है?",
+      "questionEn": "In the context of 'Dev ke Kavitt-Savaiya', which of the following matches \"Classical period rich in ornament and emotion\"?",
+      "optionsHi": [
+        "पंचतत्व विरह",
+        "रीतिकाल",
+        "कवित्त व सवैया",
+        "वर्षा स्वप्न"
+      ],
+      "optionsEn": [
+        "Five Elements Motif",
+        "Ritikala",
+        "Kavitt & Savaiya",
+        "Monsoon Dream"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "रीतिकाल: सौंदर्य, अलंकार और शृंगार प्रधान हिंदी काव्य काल।",
+      "explanationEn": "Ritikala: Classical period rich in ornament and emotion."
+    },
+    {
+      "id": 2,
+      "questionHi": "'हँसि की चोट / सपना / दरबार' के संदर्भ में निम्न में से किसका अर्थ \"नायिका के तन से वायु, जल, तेज आदि का वियोग में क्षय\" है?",
+      "questionEn": "In the context of 'Dev ke Kavitt-Savaiya', which of the following matches \"Poetic exaggeration of heartbreak\"?",
+      "optionsHi": [
+        "कवित्त व सवैया",
+        "वर्षा स्वप्न",
+        "पंचतत्व विरह",
+        "दरबारी व्यंग्य"
+      ],
+      "optionsEn": [
+        "Kavitt & Savaiya",
+        "Monsoon Dream",
+        "Five Elements Motif",
+        "Court Satire"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "पंचतत्व विरह: नायिका के तन से वायु, जल, तेज आदि का वियोग में क्षय।",
+      "explanationEn": "Five Elements Motif: Poetic exaggeration of heartbreak."
+    },
+    {
+      "id": 3,
+      "questionHi": "'हँसि की चोट / सपना / दरबार' के संदर्भ में निम्न में से किसका अर्थ \"संगीत व लय से पूर्ण पारंपरिक छंद\" है?",
+      "questionEn": "In the context of 'Dev ke Kavitt-Savaiya', which of the following matches \"Musical traditional poetic metres\"?",
+      "optionsHi": [
+        "वर्षा स्वप्न",
+        "दरबारी व्यंग्य",
+        "अलंकार योजना",
+        "कवित्त व सवैया"
+      ],
+      "optionsEn": [
+        "Monsoon Dream",
+        "Court Satire",
+        "Poetic Figures",
+        "Kavitt & Savaiya"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "कवित्त व सवैया: संगीत व लय से पूर्ण पारंपरिक छंद।",
+      "explanationEn": "Kavitt & Savaiya: Musical traditional poetic metres."
+    },
+    {
+      "id": 4,
+      "questionHi": "'हँसि की चोट / सपना / दरबार' के संदर्भ में निम्न में से किसका अर्थ \"क्षणभंगुर सुख और जागने पर विरह की वापसी\" है?",
+      "questionEn": "In the context of 'Dev ke Kavitt-Savaiya', which of the following matches \"Fleeting joy vanishing upon waking\"?",
+      "optionsHi": [
+        "वर्षा स्वप्न",
+        "दरबारी व्यंग्य",
+        "अलंकार योजना",
+        "रीतिकाल"
+      ],
+      "optionsEn": [
+        "Monsoon Dream",
+        "Court Satire",
+        "Poetic Figures",
+        "Ritikala"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "वर्षा स्वप्न: क्षणभंगुर सुख और जागने पर विरह की वापसी।",
+      "explanationEn": "Monsoon Dream: Fleeting joy vanishing upon waking."
+    },
+    {
+      "id": 5,
+      "questionHi": "'हँसि की चोट / सपना / दरबार' के संदर्भ में निम्न में से किसका अर्थ \"गुण-रहित, लोभी और अंधी राजसभा की आलोचना\" है?",
+      "questionEn": "In the context of 'Dev ke Kavitt-Savaiya', which of the following matches \"Critique of sycophantic royal patronage\"?",
+      "optionsHi": [
+        "अलंकार योजना",
+        "दरबारी व्यंग्य",
+        "रीतिकाल",
+        "पंचतत्व विरह"
+      ],
+      "optionsEn": [
+        "Poetic Figures",
+        "Court Satire",
+        "Ritikala",
+        "Five Elements Motif"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "दरबारी व्यंग्य: गुण-रहित, लोभी और अंधी राजसभा की आलोचना।",
+      "explanationEn": "Court Satire: Critique of sycophantic royal patronage."
+    },
+    {
+      "id": 6,
+      "questionHi": "'हँसि की चोट / सपना / दरबार' के संदर्भ में निम्न में से किसका अर्थ \"अनुप्रास, रूपक और अतिशयोक्ति का कलात्मक प्रयोग\" है?",
+      "questionEn": "In the context of 'Dev ke Kavitt-Savaiya', which of the following matches \"Rich use of alliteration and metaphor\"?",
+      "optionsHi": [
+        "रीतिकाल",
+        "पंचतत्व विरह",
+        "अलंकार योजना",
+        "कवित्त व सवैया"
+      ],
+      "optionsEn": [
+        "Ritikala",
+        "Five Elements Motif",
+        "Poetic Figures",
+        "Kavitt & Savaiya"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "अलंकार योजना: अनुप्रास, रूपक और अतिशयोक्ति का कलात्मक प्रयोग।",
+      "explanationEn": "Poetic Figures: Rich use of alliteration and metaphor."
+    },
+    {
+      "id": 7,
+      "questionHi": "'रीतिकाल' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Ritikala'?",
+      "optionsHi": [
+        "नायिका के तन से वायु, जल, तेज आदि का वियोग में क्षय",
+        "संगीत व लय से पूर्ण पारंपरिक छंद",
+        "क्षणभंगुर सुख और जागने पर विरह की वापसी",
+        "सौंदर्य, अलंकार और शृंगार प्रधान हिंदी काव्य काल"
+      ],
+      "optionsEn": [
+        "Poetic exaggeration of heartbreak",
+        "Musical traditional poetic metres",
+        "Fleeting joy vanishing upon waking",
+        "Classical period rich in ornament and emotion"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: सौंदर्य, अलंकार और शृंगार प्रधान हिंदी काव्य काल।",
+      "explanationEn": "Correct answer: Classical period rich in ornament and emotion."
+    },
+    {
+      "id": 8,
+      "questionHi": "'पंचतत्व विरह' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Five Elements Motif'?",
+      "optionsHi": [
+        "नायिका के तन से वायु, जल, तेज आदि का वियोग में क्षय",
+        "संगीत व लय से पूर्ण पारंपरिक छंद",
+        "क्षणभंगुर सुख और जागने पर विरह की वापसी",
+        "गुण-रहित, लोभी और अंधी राजसभा की आलोचना"
+      ],
+      "optionsEn": [
+        "Poetic exaggeration of heartbreak",
+        "Musical traditional poetic metres",
+        "Fleeting joy vanishing upon waking",
+        "Critique of sycophantic royal patronage"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: नायिका के तन से वायु, जल, तेज आदि का वियोग में क्षय।",
+      "explanationEn": "Correct answer: Poetic exaggeration of heartbreak."
+    },
+    {
+      "id": 9,
+      "questionHi": "'कवित्त व सवैया' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Kavitt & Savaiya'?",
+      "optionsHi": [
+        "क्षणभंगुर सुख और जागने पर विरह की वापसी",
+        "संगीत व लय से पूर्ण पारंपरिक छंद",
+        "गुण-रहित, लोभी और अंधी राजसभा की आलोचना",
+        "अनुप्रास, रूपक और अतिशयोक्ति का कलात्मक प्रयोग"
+      ],
+      "optionsEn": [
+        "Fleeting joy vanishing upon waking",
+        "Musical traditional poetic metres",
+        "Critique of sycophantic royal patronage",
+        "Rich use of alliteration and metaphor"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर है: संगीत व लय से पूर्ण पारंपरिक छंद।",
+      "explanationEn": "Correct answer: Musical traditional poetic metres."
+    },
+    {
+      "id": 10,
+      "questionHi": "'वर्षा स्वप्न' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Monsoon Dream'?",
+      "optionsHi": [
+        "गुण-रहित, लोभी और अंधी राजसभा की आलोचना",
+        "अनुप्रास, रूपक और अतिशयोक्ति का कलात्मक प्रयोग",
+        "क्षणभंगुर सुख और जागने पर विरह की वापसी",
+        "सौंदर्य, अलंकार और शृंगार प्रधान हिंदी काव्य काल"
+      ],
+      "optionsEn": [
+        "Critique of sycophantic royal patronage",
+        "Rich use of alliteration and metaphor",
+        "Fleeting joy vanishing upon waking",
+        "Classical period rich in ornament and emotion"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर है: क्षणभंगुर सुख और जागने पर विरह की वापसी।",
+      "explanationEn": "Correct answer: Fleeting joy vanishing upon waking."
+    },
+    {
+      "id": 11,
+      "questionHi": "'दरबारी व्यंग्य' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Court Satire'?",
+      "optionsHi": [
+        "अनुप्रास, रूपक और अतिशयोक्ति का कलात्मक प्रयोग",
+        "सौंदर्य, अलंकार और शृंगार प्रधान हिंदी काव्य काल",
+        "नायिका के तन से वायु, जल, तेज आदि का वियोग में क्षय",
+        "गुण-रहित, लोभी और अंधी राजसभा की आलोचना"
+      ],
+      "optionsEn": [
+        "Rich use of alliteration and metaphor",
+        "Classical period rich in ornament and emotion",
+        "Poetic exaggeration of heartbreak",
+        "Critique of sycophantic royal patronage"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: गुण-रहित, लोभी और अंधी राजसभा की आलोचना।",
+      "explanationEn": "Correct answer: Critique of sycophantic royal patronage."
+    },
+    {
+      "id": 12,
+      "questionHi": "'अलंकार योजना' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Poetic Figures'?",
+      "optionsHi": [
+        "अनुप्रास, रूपक और अतिशयोक्ति का कलात्मक प्रयोग",
+        "सौंदर्य, अलंकार और शृंगार प्रधान हिंदी काव्य काल",
+        "नायिका के तन से वायु, जल, तेज आदि का वियोग में क्षय",
+        "संगीत व लय से पूर्ण पारंपरिक छंद"
+      ],
+      "optionsEn": [
+        "Rich use of alliteration and metaphor",
+        "Classical period rich in ornament and emotion",
+        "Poetic exaggeration of heartbreak",
+        "Musical traditional poetic metres"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: अनुप्रास, रूपक और अतिशयोक्ति का कलात्मक प्रयोग।",
+      "explanationEn": "Correct answer: Rich use of alliteration and metaphor."
+    },
+    {
+      "id": 13,
+      "questionHi": "परीक्षा में \"Classical period rich in ornament and emotion\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Dev ke Kavitt-Savaiya' relates most closely to: Classical period rich in ornament and emotion?",
+      "optionsHi": [
+        "पंचतत्व विरह",
+        "रीतिकाल",
+        "कवित्त व सवैया",
+        "वर्षा स्वप्न"
+      ],
+      "optionsEn": [
+        "Five Elements Motif",
+        "Ritikala",
+        "Kavitt & Savaiya",
+        "Monsoon Dream"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "यह अवधारणा 'रीतिकाल' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Ritikala'."
+    },
+    {
+      "id": 14,
+      "questionHi": "परीक्षा में \"Poetic exaggeration of heartbreak\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Dev ke Kavitt-Savaiya' relates most closely to: Poetic exaggeration of heartbreak?",
+      "optionsHi": [
+        "कवित्त व सवैया",
+        "वर्षा स्वप्न",
+        "पंचतत्व विरह",
+        "दरबारी व्यंग्य"
+      ],
+      "optionsEn": [
+        "Kavitt & Savaiya",
+        "Monsoon Dream",
+        "Five Elements Motif",
+        "Court Satire"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "यह अवधारणा 'पंचतत्व विरह' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Five Elements Motif'."
+    },
+    {
+      "id": 15,
+      "questionHi": "परीक्षा में \"Musical traditional poetic metres\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Dev ke Kavitt-Savaiya' relates most closely to: Musical traditional poetic metres?",
+      "optionsHi": [
+        "वर्षा स्वप्न",
+        "दरबारी व्यंग्य",
+        "अलंकार योजना",
+        "कवित्त व सवैया"
+      ],
+      "optionsEn": [
+        "Monsoon Dream",
+        "Court Satire",
+        "Poetic Figures",
+        "Kavitt & Savaiya"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "यह अवधारणा 'कवित्त व सवैया' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Kavitt & Savaiya'."
+    }
+  ]
+}

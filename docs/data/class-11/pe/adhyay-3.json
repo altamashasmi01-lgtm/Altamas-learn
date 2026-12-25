@@ -1,0 +1,594 @@
+{
+  "classNumber": 11,
+  "subjectKey": "pe",
+  "adhyayNumber": 3,
+  "labelHi": "अध्याय 3",
+  "labelEn": "Chapter 3",
+  "bookHi": "शारीरिक शिक्षा (कोड 048)",
+  "bookEn": "Physical Education (Code 048)",
+  "sectionHi": "शारीरिक शिक्षा पाठ्यक्रम",
+  "sectionEn": "Physical Education Syllabus",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "योग",
+  "titleEn": "Yoga",
+  "subtitleHi": "योग का अर्थ, अष्टांग योग के आठ अंग और प्राणायाम की भूमिका",
+  "subtitleEn": "Meaning of yoga, eight limbs of Ashtanga Yoga and pranayama",
+  "summaryHi": "महर्षि पतंजलि द्वारा प्रतिपादित योग शरीर, मन और आत्मा में संतुलन स्थापित करता है। अष्टांग योग के आठ अंग—यम, नियम, आसन, प्राणायाम, प्रत्याहार, धारणा, ध्यान और समाधि—संपूर्ण जीवन दर्शन हैं। सीबीएसई शारीरिक शिक्षा (कोड 048) के अंतर्गत 'योग' अध्याय खिलाड़ी के वैज्ञानिक प्रशिक्षण, स्वास्थ्य सुरक्षा और श्रेष्ठ प्रदर्शन से जुड़ा है। इसमें अष्टांग योग, यम, नियम तथा आसन की विस्तृत व्याख्या की गई है।",
+  "summaryEn": "Systematised by Maharshi Patanjali, yoga unites body, mind, and spirit through the eight limbs of Ashtanga Yoga: Yama, Niyama, Asana, Pranayama, Pratyahara, Dharana, Dhyana, and Samadhi. Under CBSE Physical Education (Code 048), 'Yoga' connects scientific training, injury prevention, and peak athletic performance through Ashtanga Yoga, Yama, Niyama, and Asana.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "अष्टांग योग",
+      "termEn": "Ashtanga Yoga",
+      "meaningHi": "पतंजलि के आठ योग अंग: यम से समाधि तक क्रमिक साधना",
+      "meaningEn": "Eight-limbed yogic path formulated by Patanjali"
+    },
+    {
+      "termHi": "यम",
+      "termEn": "Yama",
+      "meaningHi": "सामाजिक नैतिक अनुशासन: अहिंसा, सत्य, अस्तेय, ब्रह्मचर्य, अपरिग्रह",
+      "meaningEn": "Social ethics: non-violence, truth, non-stealing, restraint, non-hoarding"
+    },
+    {
+      "termHi": "नियम",
+      "termEn": "Niyama",
+      "meaningHi": "व्यक्तिगत अनुशासन: शौच, संतोष, तप, स्वाध्याय, ईश्वर प्रणिधान",
+      "meaningEn": "Personal observances: purity, contentment, discipline, study, surrender"
+    },
+    {
+      "termHi": "आसन",
+      "termEn": "Asana",
+      "meaningHi": "स्थिर और सुखदायक शारीरिक मुद्रा ('स्थिरसुखमासनम्')",
+      "meaningEn": "Steady and comfortable bodily posture promoting health"
+    },
+    {
+      "termHi": "प्राणायाम",
+      "termEn": "Pranayama",
+      "meaningHi": "श्वसन (प्राण) नियंत्रण की कला जैसे अनुलोम-विलोम व भ्रामरी",
+      "meaningEn": "Conscious regulation of breath enhancing vitality and calm"
+    },
+    {
+      "termHi": "षट्कर्म",
+      "termEn": "Shatkarma",
+      "meaningHi": "शरीर शुद्धि की छह यौगिक क्रियाएँ: नेति, धौति, नौलि, बस्ति, कपालभाति, त्राटक",
+      "meaningEn": "Six yogic cleansing techniques purifying internal organs"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अवधारणा, अर्थ एवं शारीरिक शिक्षा में महत्व",
+      "headingEn": "1. Concept, Meaning & Role in Physical Education",
+      "pointsHi": [
+        "महर्षि पतंजलि द्वारा प्रतिपादित योग शरीर, मन और आत्मा में संतुलन स्थापित करता है। अष्टांग योग के आठ अंग—यम, नियम, आसन, प्राणायाम, प्रत्याहार, धारणा, ध्यान और समाधि—संपूर्ण जीवन दर्शन हैं। सीबीएसई शारीरिक शिक्षा (कोड 048) के अंतर्गत 'योग' अध्याय खिलाड़ी के वैज्ञानिक प्रशिक्षण, स्वास्थ्य सुरक्षा और श्रेष्ठ प्रदर्शन से जुड़ा है। इसमें अष्टांग योग, यम, नियम तथा आसन की विस्तृत व्याख्या की गई है।",
+        "मूल सिद्धांत: अष्टांग योग — पतंजलि के आठ योग अंग: यम से समाधि तक क्रमिक साधना।",
+        "व्यावहारिक उद्देश्य: खिलाड़ी की शारीरिक क्षमता, सहनशक्ति, लचीलापन और मानसिक एकाग्रता का वैज्ञानिक विकास करना।",
+        "पूरक अवधारणा: यम — सामाजिक नैतिक अनुशासन: अहिंसा, सत्य, अस्तेय, ब्रह्मचर्य, अपरिग्रह।"
+      ],
+      "pointsEn": [
+        "Systematised by Maharshi Patanjali, yoga unites body, mind, and spirit through the eight limbs of Ashtanga Yoga: Yama, Niyama, Asana, Pranayama, Pratyahara, Dharana, Dhyana, and Samadhi. Under CBSE Physical Education (Code 048), 'Yoga' connects scientific training, injury prevention, and peak athletic performance through Ashtanga Yoga, Yama, Niyama, and Asana.",
+        "Core principle: Ashtanga Yoga — Eight-limbed yogic path formulated by Patanjali.",
+        "Practical goal: Scientifically build strength, endurance, flexibility, and mental focus while preventing injury.",
+        "Complementary element: Yama — Social ethics: non-violence, truth, non-stealing, restraint, non-hoarding."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख विधियाँ, नियम, परीक्षण एवं तकनीकी घटक",
+      "headingEn": "2. Key Methods, Rules, Tests & Technical Components",
+      "pointsHi": [
+        "नियम: व्यक्तिगत अनुशासन: शौच, संतोष, तप, स्वाध्याय, ईश्वर प्रणिधान — अभ्यास या आयोजन के दौरान इसका पालन अनिवार्य है।",
+        "आसन: स्थिर और सुखदायक शारीरिक मुद्रा ('स्थिरसुखमासनम्') — प्रदर्शन मूल्यांकन व सुधार में उपयोगी।",
+        "प्राणायाम: श्वसन (प्राण) नियंत्रण की कला जैसे अनुलोम-विलोम व भ्रामरी — खेल विज्ञान में इसका विशेष स्थान है।",
+        "तालिका सारांश व सूत्र: यम-नियम — आधारभूत नैतिकता — सामाजिक व व्यक्तिगत शुद्धि; आसन — शारीरिक अभ्यास — लचीलापन व संतुलन; प्राणायाम — श्वास नियंत्रण — मानसिक शांति व फेफड़ों की क्षमता; ध्यान-समाधि — आंतरिक एकाग्रता — उच्चतम आत्मबोध"
+      ],
+      "pointsEn": [
+        "Niyama: Personal observances: purity, contentment, discipline, study, surrender — essential during structured practice or competition.",
+        "Asana: Steady and comfortable bodily posture promoting health — helps measure and refine performance.",
+        "Pranayama: Conscious regulation of breath enhancing vitality and calm — plays a key role in modern sports science.",
+        "Formula & table quick-check: Yama-Niyama — Ethical foundation — Personal & social harmony; Asana — Physical postures — Strength & flexibility; Pranayama — Breath control — Lung capacity & calm; Dhyana-Samadhi — Deep focus — Inner stillness & clarity"
+      ]
+    },
+    {
+      "headingHi": "3. शरीर-क्रियात्मक प्रभाव, लाभ एवं सावधानियाँ",
+      "headingEn": "3. Physiological Benefits, Effects & Precautions",
+      "pointsHi": [
+        "हृदय-श्वसन (Cardio-respiratory) प्रभाव: नियमित व सही तकनीक से VO2 max, हृदय पंप क्षमता और रिकवरी गति में सुधार होता है।",
+        "मांसपेशीय एवं अस्थि लाभ: जोड़ों की स्थिरता बढ़ती है, मांसपेशियों में समन्वय बेहतर होता है तथा थकान देर से आती है।",
+        "मानसिक लाभ: तनाव प्रबंधन, आत्मविश्वास, टीम-भावना और दबाव में सही निर्णय लेने की क्षमता विकसित होती है।",
+        "सावधानियाँ: वार्म-अप, उपयुक्त खेल उपकरण, पर्याप्त जल-पोषण और कूलिंग डाउन की अनदेखी कभी न करें।"
+      ],
+      "pointsEn": [
+        "Cardio-respiratory gains: Proper technique boosts VO2 max, stroke volume, and post-exercise recovery.",
+        "Musculoskeletal health: Strengthens joint stability, neuromuscular coordination, and fatigue resistance.",
+        "Psychological edge: Sharpens focus, confidence, teamwork, and composure under competitive pressure.",
+        "Safety rules: Never skip proper warm-up, protective gear, hydration, or cool-down."
+      ]
+    },
+    {
+      "headingHi": "4. प्रमुख पारिभाषिक शब्द एवं अवधारणाएँ",
+      "headingEn": "4. Essential Terminology & Definitions",
+      "pointsHi": [
+        "अष्टांग योग — पतंजलि के आठ योग अंग: यम से समाधि तक क्रमिक साधना।",
+        "यम — सामाजिक नैतिक अनुशासन: अहिंसा, सत्य, अस्तेय, ब्रह्मचर्य, अपरिग्रह।",
+        "नियम — व्यक्तिगत अनुशासन: शौच, संतोष, तप, स्वाध्याय, ईश्वर प्रणिधान।",
+        "आसन — स्थिर और सुखदायक शारीरिक मुद्रा ('स्थिरसुखमासनम्')।",
+        "प्राणायाम — श्वसन (प्राण) नियंत्रण की कला जैसे अनुलोम-विलोम व भ्रामरी।",
+        "षट्कर्म — शरीर शुद्धि की छह यौगिक क्रियाएँ: नेति, धौति, नौलि, बस्ति, कपालभाति, त्राटक।"
+      ],
+      "pointsEn": [
+        "Ashtanga Yoga — Eight-limbed yogic path formulated by Patanjali.",
+        "Yama — Social ethics: non-violence, truth, non-stealing, restraint, non-hoarding.",
+        "Niyama — Personal observances: purity, contentment, discipline, study, surrender.",
+        "Asana — Steady and comfortable bodily posture promoting health.",
+        "Pranayama — Conscious regulation of breath enhancing vitality and calm.",
+        "Shatkarma — Six yogic cleansing techniques purifying internal organs."
+      ]
+    },
+    {
+      "headingHi": "5. बोर्ड परीक्षा (Code 048) विशेष तैयारी बिंदु",
+      "headingEn": "5. CBSE Board Exam (Code 048) Scoring Tips",
+      "pointsHi": [
+        "फिक्स्चर, टेस्ट या योग आसन वाले प्रश्नों में क्रमबद्ध चरण, सूत्र और लाभ व निषेध (Contraindications) स्पष्ट लिखें।",
+        "अध्याय 'योग' के मुख्य मानकों, माप पद्धतियों अथवा गणना सूत्रों को बॉक्स में रेखांकित करने से अच्छे अंक मिलते हैं।",
+        "केस-स्टडी (Case Study) प्रश्नों में व्यावहारिक खेल परिस्थिति से जोड़कर सटीक समाधान लिखें।",
+        "सभी मुख्य पदों के अंग्रेज़ी व हिंदी दोनों नाम ध्यान में रखें ताकि MCQ विकल्प पहचानने में कोई भ्रम न हो।"
+      ],
+      "pointsEn": [
+        "For fixtures, fitness tests, or yoga asanas, write step-by-step procedures, formulas, benefits, and contraindications clearly.",
+        "Highlight numerical norms, scoring scales, or calculation steps linked to 'Yoga'.",
+        "In case-study questions, apply theory directly to the athlete's or school's scenario.",
+        "Remember both English and Hindi terms for effortless accuracy in MCQ questions."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "अध्याय 3: त्वरित पुनरावृत्ति तालिका",
+      "titleEn": "Chapter 3: Quick Revision Table",
+      "headersHi": [
+        "घटक/श्रेणी",
+        "पहचान/उदाहरण",
+        "प्रभाव/महत्व"
+      ],
+      "headersEn": [
+        "Component",
+        "Example/Range",
+        "Significance"
+      ],
+      "rowsHi": [
+        [
+          "यम-नियम",
+          "आधारभूत नैतिकता",
+          "सामाजिक व व्यक्तिगत शुद्धि"
+        ],
+        [
+          "आसन",
+          "शारीरिक अभ्यास",
+          "लचीलापन व संतुलन"
+        ],
+        [
+          "प्राणायाम",
+          "श्वास नियंत्रण",
+          "मानसिक शांति व फेफड़ों की क्षमता"
+        ],
+        [
+          "ध्यान-समाधि",
+          "आंतरिक एकाग्रता",
+          "उच्चतम आत्मबोध"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Yama-Niyama",
+          "Ethical foundation",
+          "Personal & social harmony"
+        ],
+        [
+          "Asana",
+          "Physical postures",
+          "Strength & flexibility"
+        ],
+        [
+          "Pranayama",
+          "Breath control",
+          "Lung capacity & calm"
+        ],
+        [
+          "Dhyana-Samadhi",
+          "Deep focus",
+          "Inner stillness & clarity"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'अष्टांग योग' का क्या अर्थ या ऐतिहासिक/विषयगत महत्व है?",
+      "questionEn": "Define 'Ashtanga Yoga' in the context of 'Yoga'.",
+      "answerHi": "अष्टांग योग: पतंजलि के आठ योग अंग: यम से समाधि तक क्रमिक साधना।",
+      "answerEn": "Ashtanga Yoga: Eight-limbed yogic path formulated by Patanjali."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'योग' अध्याय में 'यम' से क्या तात्पर्य है?",
+      "questionEn": "What does 'Yama' refer to in 'Yoga'?",
+      "answerHi": "सामाजिक नैतिक अनुशासन: अहिंसा, सत्य, अस्तेय, ब्रह्मचर्य, अपरिग्रह।",
+      "answerEn": "Social ethics: non-violence, truth, non-stealing, restraint, non-hoarding."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'नियम' की मुख्य विशेषता एक वाक्य में लिखिए।",
+      "questionEn": "State the key point about 'Niyama' in one sentence.",
+      "answerHi": "व्यक्तिगत अनुशासन: शौच, संतोष, तप, स्वाध्याय, ईश्वर प्रणिधान।",
+      "answerEn": "Personal observances: purity, contentment, discipline, study, surrender."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'योग' में 'आसन' किससे संबंधित है?",
+      "questionEn": "What is 'Asana' associated with in 'Yoga'?",
+      "answerHi": "आसन: स्थिर और सुखदायक शारीरिक मुद्रा ('स्थिरसुखमासनम्')।",
+      "answerEn": "Asana: Steady and comfortable bodily posture promoting health."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'योग' में 'अष्टांग योग' और 'यम' के अंतर्संबंध की व्याख्या कीजिए।",
+      "questionEn": "Explain the relationship between 'Ashtanga Yoga' and 'Yama' in 'Yoga'.",
+      "answerHi": "(1) अष्टांग योग: पतंजलि के आठ योग अंग: यम से समाधि तक क्रमिक साधना। (2) यम: सामाजिक नैतिक अनुशासन: अहिंसा, सत्य, अस्तेय, ब्रह्मचर्य, अपरिग्रह। (3) ये दोनों मिलकर 'योग' की मूल विषय-वस्तु और व्यावहारिक महत्व को स्पष्ट करते हैं।",
+      "answerEn": "(1) Ashtanga Yoga: Eight-limbed yogic path formulated by Patanjali. (2) Yama: Social ethics: non-violence, truth, non-stealing, restraint, non-hoarding. (3) Together they establish the core framework and practical insight of 'Yoga'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'नियम' तथा 'आसन' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Niyama' and 'Asana'.",
+      "answerHi": "(1) नियम के अंतर्गत व्यक्तिगत अनुशासन: शौच, संतोष, तप, स्वाध्याय, ईश्वर प्रणिधान। (2) आसन से स्पष्ट होता है कि स्थिर और सुखदायक शारीरिक मुद्रा ('स्थिरसुखमासनम्')। (3) 'योग' में यह दोनों तत्व प्रणाली/भाव को सुदृढ़ आधार प्रदान करते हैं।",
+      "answerEn": "(1) Niyama highlights that Personal observances: purity, contentment, discipline, study, surrender. (2) Asana demonstrates Steady and comfortable bodily posture promoting health. (3) Both factors shape the central structure of 'Yoga'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'योग' के अध्ययन में 'प्राणायाम' और 'षट्कर्म' की भूमिका स्पष्ट कीजिए।",
+      "questionEn": "Clarify the role of 'Pranayama' and 'Shatkarma' in 'Yoga'.",
+      "answerHi": "(1) प्राणायाम: श्वसन (प्राण) नियंत्रण की कला जैसे अनुलोम-विलोम व भ्रामरी। (2) षट्कर्म: शरीर शुद्धि की छह यौगिक क्रियाएँ: नेति, धौति, नौलि, बस्ति, कपालभाति, त्राटक। (3) इन दोनों तत्वों का अध्ययन 'योग' के समग्र विश्लेषण के लिए अनिवार्य है।",
+      "answerEn": "(1) Pranayama: Conscious regulation of breath enhancing vitality and calm. (2) Shatkarma: Six yogic cleansing techniques purifying internal organs. (3) Understanding both is crucial for evaluating 'Yoga' completely."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'योग' में वर्णित तुलनात्मक तथ्यों/सारणी से तीन प्रमुख निष्कर्ष निकालिए।",
+      "questionEn": "Draw three key conclusions from the comparative facts in 'Yoga'.",
+      "answerHi": "प्रमुख तथ्य: यम-नियम — आधारभूत नैतिकता — सामाजिक व व्यक्तिगत शुद्धि; आसन — शारीरिक अभ्यास — लचीलापन व संतुलन; प्राणायाम — श्वास नियंत्रण — मानसिक शांति व फेफड़ों की क्षमता; ध्यान-समाधि — आंतरिक एकाग्रता — उच्चतम आत्मबोध। इससे स्पष्ट होता है कि 'अष्टांग योग' से लेकर 'षट्कर्म' तक प्रत्येक चरण का अपना विशिष्ट योगदान व महत्व रहा है।",
+      "answerEn": "Key facts: Yama-Niyama — Ethical foundation — Personal & social harmony; Asana — Physical postures — Strength & flexibility; Pranayama — Breath control — Lung capacity & calm; Dhyana-Samadhi — Deep focus — Inner stillness & clarity. These clearly show how developments from Ashtanga Yoga to Shatkarma contributed distinctly to the topic."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'योग' अध्याय के मूल सिद्धांत, प्रमुख घटनाओं/तथ्यों और केंद्रीय निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive account of the core themes, milestones, and conclusions of 'Yoga'.",
+      "answerHi": "महर्षि पतंजलि द्वारा प्रतिपादित योग शरीर, मन और आत्मा में संतुलन स्थापित करता है। अष्टांग योग के आठ अंग—यम, नियम, आसन, प्राणायाम, प्रत्याहार, धारणा, ध्यान और समाधि—संपूर्ण जीवन दर्शन हैं। सीबीएसई शारीरिक शिक्षा (कोड 048) के अंतर्गत 'योग' अध्याय खिलाड़ी के वैज्ञानिक प्रशिक्षण, स्वास्थ्य सुरक्षा और श्रेष्ठ प्रदर्शन से जुड़ा है। इसमें अष्टांग योग, यम, नियम तथा आसन की विस्तृत व्याख्या की गई है। मुख्य बिंदु: (1) अष्टांग योग: पतंजलि के आठ योग अंग: यम से समाधि तक क्रमिक साधना (2) यम: सामाजिक नैतिक अनुशासन: अहिंसा, सत्य, अस्तेय, ब्रह्मचर्य, अपरिग्रह (3) नियम: व्यक्तिगत अनुशासन: शौच, संतोष, तप, स्वाध्याय, ईश्वर प्रणिधान (4) आसन: स्थिर और सुखदायक शारीरिक मुद्रा ('स्थिरसुखमासनम्') (5) प्राणायाम: श्वसन (प्राण) नियंत्रण की कला जैसे अनुलोम-विलोम व भ्रामरी। निष्कर्षतः 'योग' परीक्षा तथा व्यावहारिक समझ दोनों दृष्टियों से अत्यंत महत्वपूर्ण अध्याय है।",
+      "answerEn": "Systematised by Maharshi Patanjali, yoga unites body, mind, and spirit through the eight limbs of Ashtanga Yoga: Yama, Niyama, Asana, Pranayama, Pratyahara, Dharana, Dhyana, and Samadhi. Under CBSE Physical Education (Code 048), 'Yoga' connects scientific training, injury prevention, and peak athletic performance through Ashtanga Yoga, Yama, Niyama, and Asana. Core pillars: (1) Ashtanga Yoga: Eight-limbed yogic path formulated by Patanjali (2) Yama: Social ethics: non-violence, truth, non-stealing, restraint, non-hoarding (3) Niyama: Personal observances: purity, contentment, discipline, study, surrender (4) Asana: Steady and comfortable bodily posture promoting health (5) Pranayama: Conscious regulation of breath enhancing vitality and calm. Overall, 'Yoga' provides essential conceptual mastery for both board exams and real-world understanding."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'योग' में 'अष्टांग योग', 'नियम' और 'प्राणायाम' की भूमिका का समालोचनात्मक मूल्यांकन कीजिए।",
+      "questionEn": "Critically evaluate the roles of 'Ashtanga Yoga', 'Niyama', and 'Pranayama' in 'Yoga'.",
+      "answerHi": "प्रतिपाद्य: महर्षि पतंजलि द्वारा प्रतिपादित योग शरीर, मन और आत्मा में संतुलन स्थापित करता है। अष्टांग योग के आठ अंग—यम, नियम, आसन, प्राणायाम, प्रत्याहार, धारणा, ध्यान और समाधि—संपूर्ण जीवन दर्शन हैं। सीबीएसई शारीरिक शिक्षा (कोड 048) के अंतर्गत 'योग' अध्याय खिलाड़ी के वैज्ञानिक प्रशिक्षण, स्वास्थ्य सुरक्षा और श्रेष्ठ प्रदर्शन से जुड़ा है। इसमें अष्टांग योग, यम, नियम तथा आसन की विस्तृत व्याख्या की गई है। प्रमुख पक्ष: (1) अष्टांग योग — पतंजलि के आठ योग अंग: यम से समाधि तक क्रमिक साधना। (2) यम — सामाजिक नैतिक अनुशासन: अहिंसा, सत्य, अस्तेय, ब्रह्मचर्य, अपरिग्रह। (3) आसन — स्थिर और सुखदायक शारीरिक मुद्रा ('स्थिरसुखमासनम्')। (4) षट्कर्म — शरीर शुद्धि की छह यौगिक क्रियाएँ: नेति, धौति, नौलि, बस्ति, कपालभाति, त्राटक।",
+      "answerEn": "Core analysis: Systematised by Maharshi Patanjali, yoga unites body, mind, and spirit through the eight limbs of Ashtanga Yoga: Yama, Niyama, Asana, Pranayama, Pratyahara, Dharana, Dhyana, and Samadhi. Under CBSE Physical Education (Code 048), 'Yoga' connects scientific training, injury prevention, and peak athletic performance through Ashtanga Yoga, Yama, Niyama, and Asana. Key aspects: (1) Ashtanga Yoga — Eight-limbed yogic path formulated by Patanjali. (2) Yama — Social ethics: non-violence, truth, non-stealing, restraint, non-hoarding. (3) Asana — Steady and comfortable bodily posture promoting health. (4) Shatkarma — Six yogic cleansing techniques purifying internal organs."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'योग' की प्रमुख विधियों, शारीरिक लाभों और सावधानियों का विस्तार से वर्णन कीजिए।",
+      "questionEn": "Explain in detail the methods, physiological benefits, and safety precautions in 'Yoga'.",
+      "answerHi": "(1) आधारभूत अवधारणा: अष्टांग योग (पतंजलि के आठ योग अंग: यम से समाधि तक क्रमिक साधना) तथा यम (सामाजिक नैतिक अनुशासन: अहिंसा, सत्य, अस्तेय, ब्रह्मचर्य, अपरिग्रह)। (2) कार्यप्रणाली व विस्तार: नियम (व्यक्तिगत अनुशासन: शौच, संतोष, तप, स्वाध्याय, ईश्वर प्रणिधान) एवं आसन (स्थिर और सुखदायक शारीरिक मुद्रा ('स्थिरसुखमासनम्'))। (3) विशिष्ट तथ्य: यम-नियम — आधारभूत नैतिकता — सामाजिक व व्यक्तिगत शुद्धि; आसन — शारीरिक अभ्यास — लचीलापन व संतुलन; प्राणायाम — श्वास नियंत्रण — मानसिक शांति व फेफड़ों की क्षमता; ध्यान-समाधि — आंतरिक एकाग्रता — उच्चतम आत्मबोध। (4) निष्कर्ष व प्रासंगिकता: षट्कर्म — शरीर शुद्धि की छह यौगिक क्रियाएँ: नेति, धौति, नौलि, बस्ति, कपालभाति, त्राटक आज भी विद्यार्थियों और समाज के लिए मार्गदर्शक है।",
+      "answerEn": "(1) Core foundation: Ashtanga Yoga (Eight-limbed yogic path formulated by Patanjali) and Yama (Social ethics: non-violence, truth, non-stealing, restraint, non-hoarding). (2) Process and impact: Niyama (Personal observances: purity, contentment, discipline, study, surrender) along with Asana (Steady and comfortable bodily posture promoting health). (3) Supporting evidence: Yama-Niyama — Ethical foundation — Personal & social harmony; Asana — Physical postures — Strength & flexibility; Pranayama — Breath control — Lung capacity & calm; Dhyana-Samadhi — Deep focus — Inner stillness & clarity. (4) Conclusion & relevance: Shatkarma (Six yogic cleansing techniques purifying internal organs) remains vital in modern study and practice."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'योग' अध्याय के सभी प्रमुख बिंदुओं को परीक्षा-उपयोगी सारांश के रूप में व्यवस्थित कीजिए।",
+      "questionEn": "Organise all key concepts of 'Yoga' into a structured board-exam summary.",
+      "answerHi": "अध्याय 'योग' (शारीरिक शिक्षा (कोड 048)) का त्वरित परीक्षा सार: (1) अष्टांग योग: पतंजलि के आठ योग अंग: यम से समाधि तक क्रमिक साधना (2) यम: सामाजिक नैतिक अनुशासन: अहिंसा, सत्य, अस्तेय, ब्रह्मचर्य, अपरिग्रह (3) नियम: व्यक्तिगत अनुशासन: शौच, संतोष, तप, स्वाध्याय, ईश्वर प्रणिधान (4) आसन: स्थिर और सुखदायक शारीरिक मुद्रा ('स्थिरसुखमासनम्') (5) प्राणायाम: श्वसन (प्राण) नियंत्रण की कला जैसे अनुलोम-विलोम व भ्रामरी (6) षट्कर्म: शरीर शुद्धि की छह यौगिक क्रियाएँ: नेति, धौति, नौलि, बस्ति, कपालभाति, त्राटक। मुख्य तुलनात्मक बिंदु: यम-नियम — आधारभूत नैतिकता — सामाजिक व व्यक्तिगत शुद्धि; आसन — शारीरिक अभ्यास — लचीलापन व संतुलन; प्राणायाम — श्वास नियंत्रण — मानसिक शांति व फेफड़ों की क्षमता; ध्यान-समाधि — आंतरिक एकाग्रता — उच्चतम आत्मबोध।",
+      "answerEn": "Exam revision summary for 'Yoga' (Physical Education (Code 048)): (1) Ashtanga Yoga: Eight-limbed yogic path formulated by Patanjali (2) Yama: Social ethics: non-violence, truth, non-stealing, restraint, non-hoarding (3) Niyama: Personal observances: purity, contentment, discipline, study, surrender (4) Asana: Steady and comfortable bodily posture promoting health (5) Pranayama: Conscious regulation of breath enhancing vitality and calm (6) Shatkarma: Six yogic cleansing techniques purifying internal organs. Key comparative table highlights: Yama-Niyama — Ethical foundation — Personal & social harmony; Asana — Physical postures — Strength & flexibility; Pranayama — Breath control — Lung capacity & calm; Dhyana-Samadhi — Deep focus — Inner stillness & clarity."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'योग' के संदर्भ में निम्न में से किसका अर्थ \"पतंजलि के आठ योग अंग: यम से समाधि तक क्रमिक साधना\" है?",
+      "questionEn": "In the context of 'Yoga', which of the following matches \"Eight-limbed yogic path formulated by Patanjali\"?",
+      "optionsHi": [
+        "यम",
+        "अष्टांग योग",
+        "नियम",
+        "आसन"
+      ],
+      "optionsEn": [
+        "Yama",
+        "Ashtanga Yoga",
+        "Niyama",
+        "Asana"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "अष्टांग योग: पतंजलि के आठ योग अंग: यम से समाधि तक क्रमिक साधना।",
+      "explanationEn": "Ashtanga Yoga: Eight-limbed yogic path formulated by Patanjali."
+    },
+    {
+      "id": 2,
+      "questionHi": "'योग' के संदर्भ में निम्न में से किसका अर्थ \"सामाजिक नैतिक अनुशासन: अहिंसा, सत्य, अस्तेय, ब्रह्मचर्य, अपरिग्रह\" है?",
+      "questionEn": "In the context of 'Yoga', which of the following matches \"Social ethics: non-violence, truth, non-stealing, restraint, non-hoarding\"?",
+      "optionsHi": [
+        "नियम",
+        "आसन",
+        "यम",
+        "प्राणायाम"
+      ],
+      "optionsEn": [
+        "Niyama",
+        "Asana",
+        "Yama",
+        "Pranayama"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "यम: सामाजिक नैतिक अनुशासन: अहिंसा, सत्य, अस्तेय, ब्रह्मचर्य, अपरिग्रह।",
+      "explanationEn": "Yama: Social ethics: non-violence, truth, non-stealing, restraint, non-hoarding."
+    },
+    {
+      "id": 3,
+      "questionHi": "'योग' के संदर्भ में निम्न में से किसका अर्थ \"व्यक्तिगत अनुशासन: शौच, संतोष, तप, स्वाध्याय, ईश्वर प्रणिधान\" है?",
+      "questionEn": "In the context of 'Yoga', which of the following matches \"Personal observances: purity, contentment, discipline, study, surrender\"?",
+      "optionsHi": [
+        "आसन",
+        "प्राणायाम",
+        "षट्कर्म",
+        "नियम"
+      ],
+      "optionsEn": [
+        "Asana",
+        "Pranayama",
+        "Shatkarma",
+        "Niyama"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "नियम: व्यक्तिगत अनुशासन: शौच, संतोष, तप, स्वाध्याय, ईश्वर प्रणिधान।",
+      "explanationEn": "Niyama: Personal observances: purity, contentment, discipline, study, surrender."
+    },
+    {
+      "id": 4,
+      "questionHi": "'योग' के संदर्भ में निम्न में से किसका अर्थ \"स्थिर और सुखदायक शारीरिक मुद्रा ('स्थिरसुखमासनम्')\" है?",
+      "questionEn": "In the context of 'Yoga', which of the following matches \"Steady and comfortable bodily posture promoting health\"?",
+      "optionsHi": [
+        "आसन",
+        "प्राणायाम",
+        "षट्कर्म",
+        "अष्टांग योग"
+      ],
+      "optionsEn": [
+        "Asana",
+        "Pranayama",
+        "Shatkarma",
+        "Ashtanga Yoga"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "आसन: स्थिर और सुखदायक शारीरिक मुद्रा ('स्थिरसुखमासनम्')।",
+      "explanationEn": "Asana: Steady and comfortable bodily posture promoting health."
+    },
+    {
+      "id": 5,
+      "questionHi": "'योग' के संदर्भ में निम्न में से किसका अर्थ \"श्वसन (प्राण) नियंत्रण की कला जैसे अनुलोम-विलोम व भ्रामरी\" है?",
+      "questionEn": "In the context of 'Yoga', which of the following matches \"Conscious regulation of breath enhancing vitality and calm\"?",
+      "optionsHi": [
+        "षट्कर्म",
+        "प्राणायाम",
+        "अष्टांग योग",
+        "यम"
+      ],
+      "optionsEn": [
+        "Shatkarma",
+        "Pranayama",
+        "Ashtanga Yoga",
+        "Yama"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "प्राणायाम: श्वसन (प्राण) नियंत्रण की कला जैसे अनुलोम-विलोम व भ्रामरी।",
+      "explanationEn": "Pranayama: Conscious regulation of breath enhancing vitality and calm."
+    },
+    {
+      "id": 6,
+      "questionHi": "'योग' के संदर्भ में निम्न में से किसका अर्थ \"शरीर शुद्धि की छह यौगिक क्रियाएँ: नेति, धौति, नौलि, बस्ति, कपालभाति, त्राटक\" है?",
+      "questionEn": "In the context of 'Yoga', which of the following matches \"Six yogic cleansing techniques purifying internal organs\"?",
+      "optionsHi": [
+        "अष्टांग योग",
+        "यम",
+        "षट्कर्म",
+        "नियम"
+      ],
+      "optionsEn": [
+        "Ashtanga Yoga",
+        "Yama",
+        "Shatkarma",
+        "Niyama"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "षट्कर्म: शरीर शुद्धि की छह यौगिक क्रियाएँ: नेति, धौति, नौलि, बस्ति, कपालभाति, त्राटक।",
+      "explanationEn": "Shatkarma: Six yogic cleansing techniques purifying internal organs."
+    },
+    {
+      "id": 7,
+      "questionHi": "'अष्टांग योग' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Ashtanga Yoga'?",
+      "optionsHi": [
+        "सामाजिक नैतिक अनुशासन: अहिंसा, सत्य, अस्तेय, ब्रह्मचर्य, अपरिग्रह",
+        "व्यक्तिगत अनुशासन: शौच, संतोष, तप, स्वाध्याय, ईश्वर प्रणिधान",
+        "स्थिर और सुखदायक शारीरिक मुद्रा ('स्थिरसुखमासनम्')",
+        "पतंजलि के आठ योग अंग: यम से समाधि तक क्रमिक साधना"
+      ],
+      "optionsEn": [
+        "Social ethics: non-violence, truth, non-stealing, restraint, non-hoarding",
+        "Personal observances: purity, contentment, discipline, study, surrender",
+        "Steady and comfortable bodily posture promoting health",
+        "Eight-limbed yogic path formulated by Patanjali"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: पतंजलि के आठ योग अंग: यम से समाधि तक क्रमिक साधना।",
+      "explanationEn": "Correct answer: Eight-limbed yogic path formulated by Patanjali."
+    },
+    {
+      "id": 8,
+      "questionHi": "'यम' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Yama'?",
+      "optionsHi": [
+        "सामाजिक नैतिक अनुशासन: अहिंसा, सत्य, अस्तेय, ब्रह्मचर्य, अपरिग्रह",
+        "व्यक्तिगत अनुशासन: शौच, संतोष, तप, स्वाध्याय, ईश्वर प्रणिधान",
+        "स्थिर और सुखदायक शारीरिक मुद्रा ('स्थिरसुखमासनम्')",
+        "श्वसन (प्राण) नियंत्रण की कला जैसे अनुलोम-विलोम व भ्रामरी"
+      ],
+      "optionsEn": [
+        "Social ethics: non-violence, truth, non-stealing, restraint, non-hoarding",
+        "Personal observances: purity, contentment, discipline, study, surrender",
+        "Steady and comfortable bodily posture promoting health",
+        "Conscious regulation of breath enhancing vitality and calm"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: सामाजिक नैतिक अनुशासन: अहिंसा, सत्य, अस्तेय, ब्रह्मचर्य, अपरिग्रह।",
+      "explanationEn": "Correct answer: Social ethics: non-violence, truth, non-stealing, restraint, non-hoarding."
+    },
+    {
+      "id": 9,
+      "questionHi": "'नियम' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Niyama'?",
+      "optionsHi": [
+        "स्थिर और सुखदायक शारीरिक मुद्रा ('स्थिरसुखमासनम्')",
+        "व्यक्तिगत अनुशासन: शौच, संतोष, तप, स्वाध्याय, ईश्वर प्रणिधान",
+        "श्वसन (प्राण) नियंत्रण की कला जैसे अनुलोम-विलोम व भ्रामरी",
+        "शरीर शुद्धि की छह यौगिक क्रियाएँ: नेति, धौति, नौलि, बस्ति, कपालभाति, त्राटक"
+      ],
+      "optionsEn": [
+        "Steady and comfortable bodily posture promoting health",
+        "Personal observances: purity, contentment, discipline, study, surrender",
+        "Conscious regulation of breath enhancing vitality and calm",
+        "Six yogic cleansing techniques purifying internal organs"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर है: व्यक्तिगत अनुशासन: शौच, संतोष, तप, स्वाध्याय, ईश्वर प्रणिधान।",
+      "explanationEn": "Correct answer: Personal observances: purity, contentment, discipline, study, surrender."
+    },
+    {
+      "id": 10,
+      "questionHi": "'आसन' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Asana'?",
+      "optionsHi": [
+        "श्वसन (प्राण) नियंत्रण की कला जैसे अनुलोम-विलोम व भ्रामरी",
+        "शरीर शुद्धि की छह यौगिक क्रियाएँ: नेति, धौति, नौलि, बस्ति, कपालभाति, त्राटक",
+        "स्थिर और सुखदायक शारीरिक मुद्रा ('स्थिरसुखमासनम्')",
+        "पतंजलि के आठ योग अंग: यम से समाधि तक क्रमिक साधना"
+      ],
+      "optionsEn": [
+        "Conscious regulation of breath enhancing vitality and calm",
+        "Six yogic cleansing techniques purifying internal organs",
+        "Steady and comfortable bodily posture promoting health",
+        "Eight-limbed yogic path formulated by Patanjali"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर है: स्थिर और सुखदायक शारीरिक मुद्रा ('स्थिरसुखमासनम्')।",
+      "explanationEn": "Correct answer: Steady and comfortable bodily posture promoting health."
+    },
+    {
+      "id": 11,
+      "questionHi": "'प्राणायाम' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Pranayama'?",
+      "optionsHi": [
+        "शरीर शुद्धि की छह यौगिक क्रियाएँ: नेति, धौति, नौलि, बस्ति, कपालभाति, त्राटक",
+        "पतंजलि के आठ योग अंग: यम से समाधि तक क्रमिक साधना",
+        "सामाजिक नैतिक अनुशासन: अहिंसा, सत्य, अस्तेय, ब्रह्मचर्य, अपरिग्रह",
+        "श्वसन (प्राण) नियंत्रण की कला जैसे अनुलोम-विलोम व भ्रामरी"
+      ],
+      "optionsEn": [
+        "Six yogic cleansing techniques purifying internal organs",
+        "Eight-limbed yogic path formulated by Patanjali",
+        "Social ethics: non-violence, truth, non-stealing, restraint, non-hoarding",
+        "Conscious regulation of breath enhancing vitality and calm"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: श्वसन (प्राण) नियंत्रण की कला जैसे अनुलोम-विलोम व भ्रामरी।",
+      "explanationEn": "Correct answer: Conscious regulation of breath enhancing vitality and calm."
+    },
+    {
+      "id": 12,
+      "questionHi": "'षट्कर्म' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Shatkarma'?",
+      "optionsHi": [
+        "शरीर शुद्धि की छह यौगिक क्रियाएँ: नेति, धौति, नौलि, बस्ति, कपालभाति, त्राटक",
+        "पतंजलि के आठ योग अंग: यम से समाधि तक क्रमिक साधना",
+        "सामाजिक नैतिक अनुशासन: अहिंसा, सत्य, अस्तेय, ब्रह्मचर्य, अपरिग्रह",
+        "व्यक्तिगत अनुशासन: शौच, संतोष, तप, स्वाध्याय, ईश्वर प्रणिधान"
+      ],
+      "optionsEn": [
+        "Six yogic cleansing techniques purifying internal organs",
+        "Eight-limbed yogic path formulated by Patanjali",
+        "Social ethics: non-violence, truth, non-stealing, restraint, non-hoarding",
+        "Personal observances: purity, contentment, discipline, study, surrender"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: शरीर शुद्धि की छह यौगिक क्रियाएँ: नेति, धौति, नौलि, बस्ति, कपालभाति, त्राटक।",
+      "explanationEn": "Correct answer: Six yogic cleansing techniques purifying internal organs."
+    },
+    {
+      "id": 13,
+      "questionHi": "परीक्षा में \"Eight-limbed yogic path formulated by Patanjali\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Yoga' relates most closely to: Eight-limbed yogic path formulated by Patanjali?",
+      "optionsHi": [
+        "यम",
+        "अष्टांग योग",
+        "नियम",
+        "आसन"
+      ],
+      "optionsEn": [
+        "Yama",
+        "Ashtanga Yoga",
+        "Niyama",
+        "Asana"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "यह अवधारणा 'अष्टांग योग' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Ashtanga Yoga'."
+    },
+    {
+      "id": 14,
+      "questionHi": "परीक्षा में \"Social ethics: non-violence, truth, non-stealing, restraint, non-hoarding\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Yoga' relates most closely to: Social ethics: non-violence, truth, non-stealing, restraint, non-hoarding?",
+      "optionsHi": [
+        "नियम",
+        "आसन",
+        "यम",
+        "प्राणायाम"
+      ],
+      "optionsEn": [
+        "Niyama",
+        "Asana",
+        "Yama",
+        "Pranayama"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "यह अवधारणा 'यम' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Yama'."
+    },
+    {
+      "id": 15,
+      "questionHi": "परीक्षा में \"Personal observances: purity, contentment, discipline, study, surrender\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Yoga' relates most closely to: Personal observances: purity, contentment, discipline, study, surrender?",
+      "optionsHi": [
+        "आसन",
+        "प्राणायाम",
+        "षट्कर्म",
+        "नियम"
+      ],
+      "optionsEn": [
+        "Asana",
+        "Pranayama",
+        "Shatkarma",
+        "Niyama"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "यह अवधारणा 'नियम' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Niyama'."
+    }
+  ]
+}
