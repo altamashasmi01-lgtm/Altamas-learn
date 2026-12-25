@@ -21,12 +21,6 @@ jobs:
           distribution: temurin
           java-version: '21'
 
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
-
-      - name: Accept Android SDK licenses
-        run: yes | sdkmanager --licenses > /dev/null || true
-
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
 
@@ -35,7 +29,6 @@ jobs:
           if [ ! -f debug.keystore ]; then
             if [ -f debug.keystore.base64 ]; then
               base64 -d debug.keystore.base64 > debug.keystore
-              echo "Decoded debug.keystore from debug.keystore.base64"
             else
               keytool -genkeypair -v \
                 -keystore debug.keystore \
@@ -46,7 +39,6 @@ jobs:
                 -keysize 2048 \
                 -validity 10000 \
                 -dname "CN=Android Debug,O=Android,C=US"
-              echo "Generated new debug.keystore"
             fi
           fi
           if [ ! -f .env ] && [ -f .env.example ]; then
