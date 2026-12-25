@@ -1,0 +1,516 @@
+{
+  "classNumber": 11,
+  "subjectKey": "history",
+  "adhyayNumber": 5,
+  "labelHi": "अध्याय 5",
+  "labelEn": "Chapter 5",
+  "bookHi": "विश्व इतिहास के कुछ विषय",
+  "bookEn": "Themes in World History",
+  "sectionHi": "बदलती परंपराएँ",
+  "sectionEn": "Changing Traditions",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "बदलती हुई सांस्कृतिक परंपराएँ",
+  "titleEn": "Changing Cultural Traditions",
+  "subtitleHi": "यूरोप में पुनर्जागरण, मानवतावाद, कला, विज्ञान और धर्म सुधार",
+  "subtitleEn": "European Renaissance, humanism, art, science and Reformation",
+  "summaryHi": "चौदहवीं से सत्रहवीं शताब्दी के दौरान इटली के नगर-राज्यों से शुरू हुए पुनर्जागरण ने मानवतावाद, यथार्थवादी कला, मुद्रण क्रांति, आधुनिक विज्ञान और धर्म सुधार आंदोलन को जन्म दिया।",
+  "summaryEn": "From the 14th to 17th centuries, the Renaissance beginning in Italian city-states sparked humanism, realistic art, the print revolution, modern science, and the Protestant Reformation.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "पुनर्जागरण",
+      "termEn": "Renaissance",
+      "meaningHi": "जिसका अर्थ 'पुनर्जन्म' है; यूरोप में कला, साहित्य व चिंतन का नवजागरण काल",
+      "meaningEn": "Meaning 'rebirth', the revival of classical learning, art, and inquiry in Europe"
+    },
+    {
+      "termHi": "मानवतावाद",
+      "termEn": "Humanism",
+      "meaningHi": "ऐसा दृष्टिकोण जो धार्मिक कट्टरता की जगह मानव जीवन, तर्क व व्यक्ति की क्षमता को केंद्र में रखता है",
+      "meaningEn": "Intellectual movement placing human reason, dignity, and classical studies at the centre"
+    },
+    {
+      "termHi": "गुटेनबर्ग",
+      "termEn": "Johannes Gutenberg",
+      "meaningHi": "जर्मन आविष्कारक जिन्होंने 1455 ई. में चल-प्रिंटिंग प्रेस से पहली बाइबिल छापी",
+      "meaningEn": "German inventor of the movable-type printing press who printed the Bible in 1455"
+    },
+    {
+      "termHi": "लियोनार्दो दा विंची",
+      "termEn": "Leonardo da Vinci",
+      "meaningHi": "महान चित्रकार और वैज्ञानिक जिन्होंने मोना लिसा व द लास्ट सपर बनाई",
+      "meaningEn": "Polymath artist and thinker famous for Mona Lisa and The Last Supper"
+    },
+    {
+      "termHi": "मार्टिन लूथर",
+      "termEn": "Martin Luther",
+      "meaningHi": "जर्मन धर्मशास्त्री जिन्होंने कैथोलिक चर्च के पापमोचन पत्रों के विरुद्ध धर्म सुधार आंदोलन चलाया",
+      "meaningEn": "German reformer who launched the Protestant Reformation against indulgences"
+    },
+    {
+      "termHi": "निकोलस कोपरनिकस",
+      "termEn": "Nicolaus Copernicus",
+      "meaningHi": "खगोलशास्त्री जिन्होंने सूर्य-केंद्रित सौरमंडल का सिद्धांत प्रतिपादित किया",
+      "meaningEn": "Astronomer who proposed the heliocentric (Sun-centred) model of the solar system"
+    },
+    {
+      "termHi": "एंड्रियास वेसेलियस",
+      "termEn": "Andreas Vesalius",
+      "meaningHi": "चिकित्सक जिन्होंने मानव शरीर की चीर-फाड़ कर शरीर-रचना विज्ञान की नींव रखी",
+      "meaningEn": "Pioneer anatomist who dissected human bodies to map accurate anatomy"
+    },
+    {
+      "termHi": "माइकल एंजेलो",
+      "termEn": "Michelangelo",
+      "meaningHi": "महान शिल्पी व चित्रकार जिन्होंने सिस्टीन चैपल की छत और पीएता मूर्ति बनाई",
+      "meaningEn": "Master sculptor and painter of the Pietà and the Sistine Chapel ceiling"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "इटली के नगर-राज्य और मानवतावाद",
+      "headingEn": "Italian City-States & Humanism",
+      "pointsHi": [
+        "फ्लोरेंस, वेनिस और जिनेवा व्यापार के समृद्ध केंद्र थे जहाँ कला व शिक्षा को संरक्षण मिला।",
+        "पेत्रार्क को मानवतावाद का जनक माना जाता है; यूनानी व लैटिन ग्रंथों का पुनः अध्ययन हुआ।"
+      ],
+      "pointsEn": [
+        "Commercial hubs like Florence, Venice, and Genoa funded artists and scholars.",
+        "Petrarch championed humanism and the revival of Greek and Roman literature."
+      ]
+    },
+    {
+      "headingHi": "मुद्रण क्रांति और कला का यथार्थवाद",
+      "headingEn": "Print Revolution & Realistic Art",
+      "pointsHi": [
+        "1455 ई. में गुटेनबर्ग की छपाई तकनीक से ज्ञान केवल मठों तक सीमित न रहकर आम लोगों तक पहुँचा।",
+        "कलाकारों ने परिप्रेक्ष्य (Perspective), प्रकाश और शरीर-रचना के अध्ययन से चित्रों को जीवंत बनाया।"
+      ],
+      "pointsEn": [
+        "Gutenberg's 1455 press spread books rapidly, fueling debate and literacy.",
+        "Renaissance painters mastered geometry, light, perspective, and anatomy."
+      ]
+    },
+    {
+      "headingHi": "धर्म सुधार और वैज्ञानिक क्रांति",
+      "headingEn": "Reformation & Scientific Revolution",
+      "pointsHi": [
+        "1517 ई. में मार्टिन लूथर ने 95 थीसिस लिखकर प्रोटेस्टेंट सुधार आंदोलन आरंभ किया।",
+        "कोपरनिकस, केपलर, गैलीलियो और न्यूटन ने प्रयोग व निरीक्षण आधारित आधुनिक विज्ञान स्थापित किया।"
+      ],
+      "pointsEn": [
+        "Martin Luther's 1517 challenge broke the monopoly of the Catholic Church.",
+        "Copernicus, Kepler, Galileo, and Newton replaced dogma with empirical astronomy and physics."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "पुनर्जागरण के प्रमुख व्यक्तित्व एवं योगदान",
+      "titleEn": "Key Figures of the Renaissance",
+      "headersHi": [
+        "नाम",
+        "क्षेत्र",
+        "प्रसिद्ध कार्य"
+      ],
+      "headersEn": [
+        "Figure",
+        "Field",
+        "Famous Work"
+      ],
+      "rowsHi": [
+        [
+          "पेत्रार्क",
+          "मानवतावादी साहित्य",
+          "लैटिन व इतालवी क्लासिक पुनर्जीवन"
+        ],
+        [
+          "माइकल एंजेलो",
+          "कला व मूर्तिकला",
+          "सिस्टीन चैपल व पीएता"
+        ],
+        [
+          "मैक्यावेली",
+          "राजनीति विज्ञान",
+          "द प्रिंस (The Prince)"
+        ],
+        [
+          "गैलीलियो गैलीली",
+          "खगोल विज्ञान",
+          "दूरबीन से सूर्य-केंद्रित पुष्टि"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Petrarch",
+          "Humanism",
+          "Revival of classical texts"
+        ],
+        [
+          "Michelangelo",
+          "Art & Sculpture",
+          "Sistine Chapel & Pietà"
+        ],
+        [
+          "Machiavelli",
+          "Political Theory",
+          "The Prince"
+        ],
+        [
+          "Galileo Galilei",
+          "Astronomy",
+          "Telescopic proof of heliocentrism"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "मुद्रण यंत्र (प्रिंटिंग प्रेस) का आविष्कार किसने किया?",
+      "questionEn": "Who invented the movable-type printing press?",
+      "answerHi": "योहानेस गुटेनबर्ग ने।",
+      "answerEn": "Johannes Gutenberg."
+    },
+    {
+      "marks": 1,
+      "questionHi": "सूर्य-केंद्रित सिद्धांत किसने दिया?",
+      "questionEn": "Who proposed the heliocentric model?",
+      "answerHi": "निकोलस कोपरनिकस ने।",
+      "answerEn": "Nicolaus Copernicus."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'द लास्ट सपर' चित्र किसका है?",
+      "questionEn": "Who painted The Last Supper?",
+      "answerHi": "लियोनार्दो दा विंची।",
+      "answerEn": "Leonardo da Vinci."
+    },
+    {
+      "marks": 3,
+      "questionHi": "इटली के नगर-राज्यों में पुनर्जागरण सबसे पहले क्यों आरंभ हुआ?",
+      "questionEn": "Why did the Renaissance begin in Italian cities?",
+      "answerHi": "इटली में रोमन साम्राज्य की विरासत थी, सामंती दबाव कम था, और पूर्वी व्यापार से फ्लोरेंस व वेनिस के व्यापारी अत्यंत धनी हो चुके थे जो कलाकारों को संरक्षण देते थे।",
+      "answerEn": "Italy had classical Roman heritage, weaker feudal control, and wealthy merchant bankers in Florence and Venice eager to patronise art and scholarship."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रोटेस्टेंट धर्म सुधार आंदोलन का मुख्य कारण क्या था?",
+      "questionEn": "What sparked the Protestant Reformation?",
+      "answerHi": "कैथोलिक चर्च में व्याप्त भ्रष्टाचार और पापमोचन पत्रों (Indulgences) की बिक्री के विरुद्ध मार्टिन लूथर ने आवाज़ उठाई और बाइबिल को स्थानीय भाषाओं में अनूदित किया।",
+      "answerEn": "Opposition to clerical corruption and sale of indulgences led Martin Luther to assert faith alone and translate the Bible into vernacular languages."
+    },
+    {
+      "marks": 5,
+      "questionHi": "क्या चौदहवीं से सत्रहवीं सदी में यूरोपीय महिलाओं की स्थिति में पुनर्जागरण से कोई बड़ा बदलाव आया?",
+      "questionEn": "Evaluate the impact of the Renaissance on European women.",
+      "answerHi": "उच्च वर्ग की कुछ महिलाओं जैसे कैसैंड्रा फेडले और इसाबेला डि'एस्टे को साहित्य और शासन में ख्याति मिली। फिर भी सार्वजनिक जीवन, विश्वविद्यालयी शिक्षा और राजनीतिक शक्ति मुख्यतः पुरुषों के हाथों में ही रही। व्यापारिक परिवारों की महिलाओं ने पति की अनुपस्थिति में व्यवसाय सँभाला।",
+      "answerEn": "Learned women like Cassandra Fedele and Isabella d'Este gained recognition in literature and diplomacy. However, public offices and universities remained largely male-dominated, though merchant-class wives actively managed family businesses and workshops."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'बदलती हुई सांस्कृतिक परंपराएँ' के संदर्भ में निम्न में से किसका अर्थ \"जिसका अर्थ 'पुनर्जन्म' है; यूरोप में कला, साहित्य व चिंतन का नवजागरण काल\" है?",
+      "questionEn": "In the context of 'Changing Cultural Traditions', which of the following matches \"Meaning 'rebirth', the revival of classical learning, art, and inquiry in Europe\"?",
+      "optionsHi": [
+        "मानवतावाद",
+        "पुनर्जागरण",
+        "गुटेनबर्ग",
+        "लियोनार्दो दा विंची"
+      ],
+      "optionsEn": [
+        "Humanism",
+        "Renaissance",
+        "Johannes Gutenberg",
+        "Leonardo da Vinci"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "पुनर्जागरण: जिसका अर्थ 'पुनर्जन्म' है; यूरोप में कला, साहित्य व चिंतन का नवजागरण काल।",
+      "explanationEn": "Renaissance: Meaning 'rebirth', the revival of classical learning, art, and inquiry in Europe."
+    },
+    {
+      "id": 2,
+      "questionHi": "'बदलती हुई सांस्कृतिक परंपराएँ' के संदर्भ में निम्न में से किसका अर्थ \"ऐसा दृष्टिकोण जो धार्मिक कट्टरता की जगह मानव जीवन, तर्क व व्यक्ति की क्षमता को केंद्र में रखता है\" है?",
+      "questionEn": "In the context of 'Changing Cultural Traditions', which of the following matches \"Intellectual movement placing human reason, dignity, and classical studies at the centre\"?",
+      "optionsHi": [
+        "गुटेनबर्ग",
+        "लियोनार्दो दा विंची",
+        "मानवतावाद",
+        "मार्टिन लूथर"
+      ],
+      "optionsEn": [
+        "Johannes Gutenberg",
+        "Leonardo da Vinci",
+        "Humanism",
+        "Martin Luther"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "मानवतावाद: ऐसा दृष्टिकोण जो धार्मिक कट्टरता की जगह मानव जीवन, तर्क व व्यक्ति की क्षमता को केंद्र में रखता है।",
+      "explanationEn": "Humanism: Intellectual movement placing human reason, dignity, and classical studies at the centre."
+    },
+    {
+      "id": 3,
+      "questionHi": "'बदलती हुई सांस्कृतिक परंपराएँ' के संदर्भ में निम्न में से किसका अर्थ \"जर्मन आविष्कारक जिन्होंने 1455 ई. में चल-प्रिंटिंग प्रेस से पहली बाइबिल छापी\" है?",
+      "questionEn": "In the context of 'Changing Cultural Traditions', which of the following matches \"German inventor of the movable-type printing press who printed the Bible in 1455\"?",
+      "optionsHi": [
+        "लियोनार्दो दा विंची",
+        "मार्टिन लूथर",
+        "निकोलस कोपरनिकस",
+        "गुटेनबर्ग"
+      ],
+      "optionsEn": [
+        "Leonardo da Vinci",
+        "Martin Luther",
+        "Nicolaus Copernicus",
+        "Johannes Gutenberg"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "गुटेनबर्ग: जर्मन आविष्कारक जिन्होंने 1455 ई. में चल-प्रिंटिंग प्रेस से पहली बाइबिल छापी।",
+      "explanationEn": "Johannes Gutenberg: German inventor of the movable-type printing press who printed the Bible in 1455."
+    },
+    {
+      "id": 4,
+      "questionHi": "'बदलती हुई सांस्कृतिक परंपराएँ' के संदर्भ में निम्न में से किसका अर्थ \"महान चित्रकार और वैज्ञानिक जिन्होंने मोना लिसा व द लास्ट सपर बनाई\" है?",
+      "questionEn": "In the context of 'Changing Cultural Traditions', which of the following matches \"Polymath artist and thinker famous for Mona Lisa and The Last Supper\"?",
+      "optionsHi": [
+        "लियोनार्दो दा विंची",
+        "मार्टिन लूथर",
+        "निकोलस कोपरनिकस",
+        "एंड्रियास वेसेलियस"
+      ],
+      "optionsEn": [
+        "Leonardo da Vinci",
+        "Martin Luther",
+        "Nicolaus Copernicus",
+        "Andreas Vesalius"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "लियोनार्दो दा विंची: महान चित्रकार और वैज्ञानिक जिन्होंने मोना लिसा व द लास्ट सपर बनाई।",
+      "explanationEn": "Leonardo da Vinci: Polymath artist and thinker famous for Mona Lisa and The Last Supper."
+    },
+    {
+      "id": 5,
+      "questionHi": "'बदलती हुई सांस्कृतिक परंपराएँ' के संदर्भ में निम्न में से किसका अर्थ \"जर्मन धर्मशास्त्री जिन्होंने कैथोलिक चर्च के पापमोचन पत्रों के विरुद्ध धर्म सुधार आंदोलन चलाया\" है?",
+      "questionEn": "In the context of 'Changing Cultural Traditions', which of the following matches \"German reformer who launched the Protestant Reformation against indulgences\"?",
+      "optionsHi": [
+        "निकोलस कोपरनिकस",
+        "मार्टिन लूथर",
+        "एंड्रियास वेसेलियस",
+        "माइकल एंजेलो"
+      ],
+      "optionsEn": [
+        "Nicolaus Copernicus",
+        "Martin Luther",
+        "Andreas Vesalius",
+        "Michelangelo"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "मार्टिन लूथर: जर्मन धर्मशास्त्री जिन्होंने कैथोलिक चर्च के पापमोचन पत्रों के विरुद्ध धर्म सुधार आंदोलन चलाया।",
+      "explanationEn": "Martin Luther: German reformer who launched the Protestant Reformation against indulgences."
+    },
+    {
+      "id": 6,
+      "questionHi": "'बदलती हुई सांस्कृतिक परंपराएँ' के संदर्भ में निम्न में से किसका अर्थ \"खगोलशास्त्री जिन्होंने सूर्य-केंद्रित सौरमंडल का सिद्धांत प्रतिपादित किया\" है?",
+      "questionEn": "In the context of 'Changing Cultural Traditions', which of the following matches \"Astronomer who proposed the heliocentric (Sun-centred) model of the solar system\"?",
+      "optionsHi": [
+        "एंड्रियास वेसेलियस",
+        "माइकल एंजेलो",
+        "निकोलस कोपरनिकस",
+        "पुनर्जागरण"
+      ],
+      "optionsEn": [
+        "Andreas Vesalius",
+        "Michelangelo",
+        "Nicolaus Copernicus",
+        "Renaissance"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "निकोलस कोपरनिकस: खगोलशास्त्री जिन्होंने सूर्य-केंद्रित सौरमंडल का सिद्धांत प्रतिपादित किया।",
+      "explanationEn": "Nicolaus Copernicus: Astronomer who proposed the heliocentric (Sun-centred) model of the solar system."
+    },
+    {
+      "id": 7,
+      "questionHi": "'बदलती हुई सांस्कृतिक परंपराएँ' के संदर्भ में निम्न में से किसका अर्थ \"चिकित्सक जिन्होंने मानव शरीर की चीर-फाड़ कर शरीर-रचना विज्ञान की नींव रखी\" है?",
+      "questionEn": "In the context of 'Changing Cultural Traditions', which of the following matches \"Pioneer anatomist who dissected human bodies to map accurate anatomy\"?",
+      "optionsHi": [
+        "माइकल एंजेलो",
+        "पुनर्जागरण",
+        "मानवतावाद",
+        "एंड्रियास वेसेलियस"
+      ],
+      "optionsEn": [
+        "Michelangelo",
+        "Renaissance",
+        "Humanism",
+        "Andreas Vesalius"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "एंड्रियास वेसेलियस: चिकित्सक जिन्होंने मानव शरीर की चीर-फाड़ कर शरीर-रचना विज्ञान की नींव रखी।",
+      "explanationEn": "Andreas Vesalius: Pioneer anatomist who dissected human bodies to map accurate anatomy."
+    },
+    {
+      "id": 8,
+      "questionHi": "'बदलती हुई सांस्कृतिक परंपराएँ' के संदर्भ में निम्न में से किसका अर्थ \"महान शिल्पी व चित्रकार जिन्होंने सिस्टीन चैपल की छत और पीएता मूर्ति बनाई\" है?",
+      "questionEn": "In the context of 'Changing Cultural Traditions', which of the following matches \"Master sculptor and painter of the Pietà and the Sistine Chapel ceiling\"?",
+      "optionsHi": [
+        "माइकल एंजेलो",
+        "पुनर्जागरण",
+        "मानवतावाद",
+        "गुटेनबर्ग"
+      ],
+      "optionsEn": [
+        "Michelangelo",
+        "Renaissance",
+        "Humanism",
+        "Johannes Gutenberg"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "माइकल एंजेलो: महान शिल्पी व चित्रकार जिन्होंने सिस्टीन चैपल की छत और पीएता मूर्ति बनाई।",
+      "explanationEn": "Michelangelo: Master sculptor and painter of the Pietà and the Sistine Chapel ceiling."
+    },
+    {
+      "id": 9,
+      "questionHi": "'पुनर्जागरण' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Renaissance'?",
+      "optionsHi": [
+        "ऐसा दृष्टिकोण जो धार्मिक कट्टरता की जगह मानव जीवन, तर्क व व्यक्ति की क्षमता को केंद्र में रखता है",
+        "जिसका अर्थ 'पुनर्जन्म' है; यूरोप में कला, साहित्य व चिंतन का नवजागरण काल",
+        "जर्मन आविष्कारक जिन्होंने 1455 ई. में चल-प्रिंटिंग प्रेस से पहली बाइबिल छापी",
+        "महान चित्रकार और वैज्ञानिक जिन्होंने मोना लिसा व द लास्ट सपर बनाई"
+      ],
+      "optionsEn": [
+        "Intellectual movement placing human reason, dignity, and classical studies at the centre",
+        "Meaning 'rebirth', the revival of classical learning, art, and inquiry in Europe",
+        "German inventor of the movable-type printing press who printed the Bible in 1455",
+        "Polymath artist and thinker famous for Mona Lisa and The Last Supper"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर है: जिसका अर्थ 'पुनर्जन्म' है; यूरोप में कला, साहित्य व चिंतन का नवजागरण काल।",
+      "explanationEn": "Correct answer: Meaning 'rebirth', the revival of classical learning, art, and inquiry in Europe."
+    },
+    {
+      "id": 10,
+      "questionHi": "'मानवतावाद' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Humanism'?",
+      "optionsHi": [
+        "जर्मन आविष्कारक जिन्होंने 1455 ई. में चल-प्रिंटिंग प्रेस से पहली बाइबिल छापी",
+        "महान चित्रकार और वैज्ञानिक जिन्होंने मोना लिसा व द लास्ट सपर बनाई",
+        "ऐसा दृष्टिकोण जो धार्मिक कट्टरता की जगह मानव जीवन, तर्क व व्यक्ति की क्षमता को केंद्र में रखता है",
+        "जर्मन धर्मशास्त्री जिन्होंने कैथोलिक चर्च के पापमोचन पत्रों के विरुद्ध धर्म सुधार आंदोलन चलाया"
+      ],
+      "optionsEn": [
+        "German inventor of the movable-type printing press who printed the Bible in 1455",
+        "Polymath artist and thinker famous for Mona Lisa and The Last Supper",
+        "Intellectual movement placing human reason, dignity, and classical studies at the centre",
+        "German reformer who launched the Protestant Reformation against indulgences"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर है: ऐसा दृष्टिकोण जो धार्मिक कट्टरता की जगह मानव जीवन, तर्क व व्यक्ति की क्षमता को केंद्र में रखता है।",
+      "explanationEn": "Correct answer: Intellectual movement placing human reason, dignity, and classical studies at the centre."
+    },
+    {
+      "id": 11,
+      "questionHi": "'गुटेनबर्ग' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Johannes Gutenberg'?",
+      "optionsHi": [
+        "महान चित्रकार और वैज्ञानिक जिन्होंने मोना लिसा व द लास्ट सपर बनाई",
+        "जर्मन धर्मशास्त्री जिन्होंने कैथोलिक चर्च के पापमोचन पत्रों के विरुद्ध धर्म सुधार आंदोलन चलाया",
+        "खगोलशास्त्री जिन्होंने सूर्य-केंद्रित सौरमंडल का सिद्धांत प्रतिपादित किया",
+        "जर्मन आविष्कारक जिन्होंने 1455 ई. में चल-प्रिंटिंग प्रेस से पहली बाइबिल छापी"
+      ],
+      "optionsEn": [
+        "Polymath artist and thinker famous for Mona Lisa and The Last Supper",
+        "German reformer who launched the Protestant Reformation against indulgences",
+        "Astronomer who proposed the heliocentric (Sun-centred) model of the solar system",
+        "German inventor of the movable-type printing press who printed the Bible in 1455"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: जर्मन आविष्कारक जिन्होंने 1455 ई. में चल-प्रिंटिंग प्रेस से पहली बाइबिल छापी।",
+      "explanationEn": "Correct answer: German inventor of the movable-type printing press who printed the Bible in 1455."
+    },
+    {
+      "id": 12,
+      "questionHi": "'लियोनार्दो दा विंची' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Leonardo da Vinci'?",
+      "optionsHi": [
+        "महान चित्रकार और वैज्ञानिक जिन्होंने मोना लिसा व द लास्ट सपर बनाई",
+        "जर्मन धर्मशास्त्री जिन्होंने कैथोलिक चर्च के पापमोचन पत्रों के विरुद्ध धर्म सुधार आंदोलन चलाया",
+        "खगोलशास्त्री जिन्होंने सूर्य-केंद्रित सौरमंडल का सिद्धांत प्रतिपादित किया",
+        "चिकित्सक जिन्होंने मानव शरीर की चीर-फाड़ कर शरीर-रचना विज्ञान की नींव रखी"
+      ],
+      "optionsEn": [
+        "Polymath artist and thinker famous for Mona Lisa and The Last Supper",
+        "German reformer who launched the Protestant Reformation against indulgences",
+        "Astronomer who proposed the heliocentric (Sun-centred) model of the solar system",
+        "Pioneer anatomist who dissected human bodies to map accurate anatomy"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: महान चित्रकार और वैज्ञानिक जिन्होंने मोना लिसा व द लास्ट सपर बनाई।",
+      "explanationEn": "Correct answer: Polymath artist and thinker famous for Mona Lisa and The Last Supper."
+    },
+    {
+      "id": 13,
+      "questionHi": "'मार्टिन लूथर' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Martin Luther'?",
+      "optionsHi": [
+        "खगोलशास्त्री जिन्होंने सूर्य-केंद्रित सौरमंडल का सिद्धांत प्रतिपादित किया",
+        "जर्मन धर्मशास्त्री जिन्होंने कैथोलिक चर्च के पापमोचन पत्रों के विरुद्ध धर्म सुधार आंदोलन चलाया",
+        "चिकित्सक जिन्होंने मानव शरीर की चीर-फाड़ कर शरीर-रचना विज्ञान की नींव रखी",
+        "महान शिल्पी व चित्रकार जिन्होंने सिस्टीन चैपल की छत और पीएता मूर्ति बनाई"
+      ],
+      "optionsEn": [
+        "Astronomer who proposed the heliocentric (Sun-centred) model of the solar system",
+        "German reformer who launched the Protestant Reformation against indulgences",
+        "Pioneer anatomist who dissected human bodies to map accurate anatomy",
+        "Master sculptor and painter of the Pietà and the Sistine Chapel ceiling"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर है: जर्मन धर्मशास्त्री जिन्होंने कैथोलिक चर्च के पापमोचन पत्रों के विरुद्ध धर्म सुधार आंदोलन चलाया।",
+      "explanationEn": "Correct answer: German reformer who launched the Protestant Reformation against indulgences."
+    },
+    {
+      "id": 14,
+      "questionHi": "'निकोलस कोपरनिकस' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Nicolaus Copernicus'?",
+      "optionsHi": [
+        "चिकित्सक जिन्होंने मानव शरीर की चीर-फाड़ कर शरीर-रचना विज्ञान की नींव रखी",
+        "महान शिल्पी व चित्रकार जिन्होंने सिस्टीन चैपल की छत और पीएता मूर्ति बनाई",
+        "खगोलशास्त्री जिन्होंने सूर्य-केंद्रित सौरमंडल का सिद्धांत प्रतिपादित किया",
+        "जिसका अर्थ 'पुनर्जन्म' है; यूरोप में कला, साहित्य व चिंतन का नवजागरण काल"
+      ],
+      "optionsEn": [
+        "Pioneer anatomist who dissected human bodies to map accurate anatomy",
+        "Master sculptor and painter of the Pietà and the Sistine Chapel ceiling",
+        "Astronomer who proposed the heliocentric (Sun-centred) model of the solar system",
+        "Meaning 'rebirth', the revival of classical learning, art, and inquiry in Europe"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर है: खगोलशास्त्री जिन्होंने सूर्य-केंद्रित सौरमंडल का सिद्धांत प्रतिपादित किया।",
+      "explanationEn": "Correct answer: Astronomer who proposed the heliocentric (Sun-centred) model of the solar system."
+    },
+    {
+      "id": 15,
+      "questionHi": "'एंड्रियास वेसेलियस' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Andreas Vesalius'?",
+      "optionsHi": [
+        "महान शिल्पी व चित्रकार जिन्होंने सिस्टीन चैपल की छत और पीएता मूर्ति बनाई",
+        "जिसका अर्थ 'पुनर्जन्म' है; यूरोप में कला, साहित्य व चिंतन का नवजागरण काल",
+        "ऐसा दृष्टिकोण जो धार्मिक कट्टरता की जगह मानव जीवन, तर्क व व्यक्ति की क्षमता को केंद्र में रखता है",
+        "चिकित्सक जिन्होंने मानव शरीर की चीर-फाड़ कर शरीर-रचना विज्ञान की नींव रखी"
+      ],
+      "optionsEn": [
+        "Master sculptor and painter of the Pietà and the Sistine Chapel ceiling",
+        "Meaning 'rebirth', the revival of classical learning, art, and inquiry in Europe",
+        "Intellectual movement placing human reason, dignity, and classical studies at the centre",
+        "Pioneer anatomist who dissected human bodies to map accurate anatomy"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: चिकित्सक जिन्होंने मानव शरीर की चीर-फाड़ कर शरीर-रचना विज्ञान की नींव रखी।",
+      "explanationEn": "Correct answer: Pioneer anatomist who dissected human bodies to map accurate anatomy."
+    }
+  ]
+}

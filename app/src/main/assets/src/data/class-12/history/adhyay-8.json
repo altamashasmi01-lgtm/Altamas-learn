@@ -1,0 +1,500 @@
+{
+  "classNumber": 12,
+  "subjectKey": "history",
+  "adhyayNumber": 8,
+  "labelHi": "अध्याय 8",
+  "labelEn": "Chapter 8",
+  "bookHi": "भारतीय इतिहास के कुछ विषय भाग 2",
+  "bookEn": "Themes in Indian History Part II",
+  "sectionHi": "भाग 2",
+  "sectionEn": "Part II",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "किसान, ज़मींदार और राज्य",
+  "titleEn": "Peasants, Zamindars and the State",
+  "subtitleHi": "मुग़ल कृषि समाज, आइन-ए-अकबरी, खुदकाश्त-पाहीकाश्त और भू-राजस्व",
+  "subtitleEn": "Mughal agrarian society, Ain-i-Akbari and land revenue",
+  "summaryHi": "अबुल फ़ज़्ल द्वारा रचित 'आइन-ए-अकबरी' सोलहवीं-सत्रहवीं सदी के मुग़ल ग्रामीण समाज, फ़सलों (जिन्स-ए-कामिल), पंचायतों, ज़मींदारों और राजस्व तंत्र का विश्वसनीय चित्र प्रस्तुत करती है।",
+  "summaryEn": "Abul Fazl's Ain-i-Akbari documents Mughal agriculture, cash crops, village panchayats, zamindars, and the structured revenue administration.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "आइन-ए-अकबरी",
+      "termEn": "Ain-i-Akbari",
+      "meaningHi": "अकबरनामा का तीसरा भाग जिसमें मुग़ल प्रशासन व कृषि आँकड़े संकलित हैं",
+      "meaningEn": "Third volume of Akbarnama detailing Mughal administration"
+    },
+    {
+      "termHi": "खुदकाश्त व पाहीकाश्त",
+      "termEn": "Khud-kashta & Pahi-kashta",
+      "meaningHi": "स्वयं के गाँव में बसने वाले किसान बनाम दूसरे गाँव से ठेके पर खेती करने वाले",
+      "meaningEn": "Resident peasants vs migrating contractual cultivators"
+    },
+    {
+      "termHi": "जिन्स-ए-कामिल",
+      "termEn": "Jins-i-Kamil",
+      "meaningHi": "कपास और गन्ना जैसी उच्च मूल्य वाली नकदी फसलें",
+      "meaningEn": "High-value commercial cash crops like cotton and sugarcane"
+    },
+    {
+      "termHi": "अमीन व पटवारी",
+      "termEn": "Revenue Officials",
+      "meaningHi": "भूमि की पैमाइश और फसल उपज का हिसाब रखने वाले मुग़ल अधिकारी",
+      "meaningEn": "Local record-keepers tracking land plots and taxes"
+    },
+    {
+      "termHi": "मनसबदारी व्यवस्था",
+      "termEn": "Mansabdari",
+      "meaningHi": "मुग़ल साम्राज्य की सैन्य-प्रशासनिक पद व वेतन प्रणाली (जात व सवार)",
+      "meaningEn": "Imperial rank system balancing military and civil duties"
+    },
+    {
+      "termHi": "चाँदी का प्रवाह",
+      "termEn": "Silver Bullion Flow",
+      "meaningHi": "अंतर्राष्ट्रीय व्यापार से मुग़ल भारत में चाँदी के सिक्कों की स्थिरता",
+      "meaningEn": "Global silver trade strengthening the Mughal rupee economy"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "ऐतिहासिक पृष्ठभूमि व मुख्य बिंदु",
+      "headingEn": "Historical Context & Key Facts",
+      "pointsHi": [
+        "अबुल फ़ज़्ल द्वारा रचित 'आइन-ए-अकबरी' सोलहवीं-सत्रहवीं सदी के मुग़ल ग्रामीण समाज, फ़सलों (जिन्स-ए-कामिल), पंचायतों, ज़मींदारों और राजस्व तंत्र का विश्वसनीय चित्र प्रस्तुत करती है।",
+        "प्रमुख संदर्भ: आइन-ए-अकबरी, खुदकाश्त व पाहीकाश्त, जिन्स-ए-कामिल।",
+        "तिथियों, अभिलेखों और ऐतिहासिक शब्दावली को उत्तर लेखन में स्पष्ट रूप से शामिल करें।"
+      ],
+      "pointsEn": [
+        "Abul Fazl's Ain-i-Akbari documents Mughal agriculture, cash crops, village panchayats, zamindars, and the structured revenue administration.",
+        "Key milestones: Ain-i-Akbari, Khud-kashta & Pahi-kashta, Jins-i-Kamil.",
+        "Include dates, sources, and terms accurately in board exam answers."
+      ]
+    },
+    {
+      "headingHi": "महत्वपूर्ण स्रोत व शब्दावली",
+      "headingEn": "Important Sources & Terminology",
+      "pointsHi": [
+        "आइन-ए-अकबरी — अकबरनामा का तीसरा भाग जिसमें मुग़ल प्रशासन व कृषि आँकड़े संकलित हैं।",
+        "खुदकाश्त व पाहीकाश्त — स्वयं के गाँव में बसने वाले किसान बनाम दूसरे गाँव से ठेके पर खेती करने वाले।",
+        "जिन्स-ए-कामिल — कपास और गन्ना जैसी उच्च मूल्य वाली नकदी फसलें।",
+        "अमीन व पटवारी — भूमि की पैमाइश और फसल उपज का हिसाब रखने वाले मुग़ल अधिकारी।",
+        "मनसबदारी व्यवस्था — मुग़ल साम्राज्य की सैन्य-प्रशासनिक पद व वेतन प्रणाली (जात व सवार)।",
+        "चाँदी का प्रवाह — अंतर्राष्ट्रीय व्यापार से मुग़ल भारत में चाँदी के सिक्कों की स्थिरता।"
+      ],
+      "pointsEn": [
+        "Ain-i-Akbari — Third volume of Akbarnama detailing Mughal administration.",
+        "Khud-kashta & Pahi-kashta — Resident peasants vs migrating contractual cultivators.",
+        "Jins-i-Kamil — High-value commercial cash crops like cotton and sugarcane.",
+        "Revenue Officials — Local record-keepers tracking land plots and taxes.",
+        "Mansabdari — Imperial rank system balancing military and civil duties.",
+        "Silver Bullion Flow — Global silver trade strengthening the Mughal rupee economy."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "अध्याय 8: मुख्य ऐतिहासिक तथ्य सारणी",
+      "titleEn": "Chapter 8: Key Historical Table",
+      "headersHi": [
+        "तत्व / व्यक्ति",
+        "ऐतिहासिक महत्व"
+      ],
+      "headersEn": [
+        "Element / Figure",
+        "Historical Significance"
+      ],
+      "rowsHi": [
+        [
+          "आइन-ए-अकबरी",
+          "अकबरनामा का तीसरा भाग जिसमें मुग़ल प्रशासन व कृषि आँकड़े संकलित हैं"
+        ],
+        [
+          "खुदकाश्त व पाहीकाश्त",
+          "स्वयं के गाँव में बसने वाले किसान बनाम दूसरे गाँव से ठेके पर खेती करने वाले"
+        ],
+        [
+          "जिन्स-ए-कामिल",
+          "कपास और गन्ना जैसी उच्च मूल्य वाली नकदी फसलें"
+        ],
+        [
+          "अमीन व पटवारी",
+          "भूमि की पैमाइश और फसल उपज का हिसाब रखने वाले मुग़ल अधिकारी"
+        ],
+        [
+          "मनसबदारी व्यवस्था",
+          "मुग़ल साम्राज्य की सैन्य-प्रशासनिक पद व वेतन प्रणाली (जात व सवार)"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Ain-i-Akbari",
+          "Third volume of Akbarnama detailing Mughal administration"
+        ],
+        [
+          "Khud-kashta & Pahi-kashta",
+          "Resident peasants vs migrating contractual cultivators"
+        ],
+        [
+          "Jins-i-Kamil",
+          "High-value commercial cash crops like cotton and sugarcane"
+        ],
+        [
+          "Revenue Officials",
+          "Local record-keepers tracking land plots and taxes"
+        ],
+        [
+          "Mansabdari",
+          "Imperial rank system balancing military and civil duties"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'आइन-ए-अकबरी' का क्या अर्थ/महत्व था?",
+      "questionEn": "What was the significance of 'Ain-i-Akbari'?",
+      "answerHi": "अकबरनामा का तीसरा भाग जिसमें मुग़ल प्रशासन व कृषि आँकड़े संकलित हैं।",
+      "answerEn": "Third volume of Akbarnama detailing Mughal administration."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'खुदकाश्त व पाहीकाश्त' किस विषय से जुड़ा है?",
+      "questionEn": "What does 'Khud-kashta & Pahi-kashta' refer to?",
+      "answerHi": "स्वयं के गाँव में बसने वाले किसान बनाम दूसरे गाँव से ठेके पर खेती करने वाले।",
+      "answerEn": "Resident peasants vs migrating contractual cultivators."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'अमीन व पटवारी' के बारे में एक वाक्य लिखिए।",
+      "questionEn": "Write one line on 'Revenue Officials'.",
+      "answerHi": "भूमि की पैमाइश और फसल उपज का हिसाब रखने वाले मुग़ल अधिकारी।",
+      "answerEn": "Local record-keepers tracking land plots and taxes."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'किसान, ज़मींदार और राज्य' में 'आइन-ए-अकबरी' और 'जिन्स-ए-कामिल' की भूमिका स्पष्ट कीजिए।",
+      "questionEn": "Explain the role of 'Ain-i-Akbari' and 'Jins-i-Kamil' in 'Peasants, Zamindars and the State'.",
+      "answerHi": "आइन-ए-अकबरी: अकबरनामा का तीसरा भाग जिसमें मुग़ल प्रशासन व कृषि आँकड़े संकलित हैं। जिन्स-ए-कामिल: कपास और गन्ना जैसी उच्च मूल्य वाली नकदी फसलें।",
+      "answerEn": "Ain-i-Akbari: Third volume of Akbarnama detailing Mughal administration. Jins-i-Kamil: High-value commercial cash crops like cotton and sugarcane."
+    },
+    {
+      "marks": 3,
+      "questionHi": "इतिहासकार 'किसान, ज़मींदार और राज्य' को समझने के लिए किन स्रोतों का उपयोग करते हैं?",
+      "questionEn": "Which sources help historians reconstruct 'Peasants, Zamindars and the State'?",
+      "answerHi": "पुरातत्व अवशेष, अभिलेख, समकालीन ग्रंथ, यात्रा वृत्तांत और राजकीय दस्तावेज़ प्रमुख ऐतिहासिक स्रोत हैं।",
+      "answerEn": "Archaeological remains, inscriptions, contemporary chronicles, travelogues, and official records serve as vital sources."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'किसान, ज़मींदार और राज्य' अध्याय के मुख्य ऐतिहासिक परिवर्तनों और प्रभावों का विस्तारपूर्वक विश्लेषण कीजिए।",
+      "questionEn": "Analyse the major historical developments and impacts explored in 'Peasants, Zamindars and the State'.",
+      "answerHi": "अबुल फ़ज़्ल द्वारा रचित 'आइन-ए-अकबरी' सोलहवीं-सत्रहवीं सदी के मुग़ल ग्रामीण समाज, फ़सलों (जिन्स-ए-कामिल), पंचायतों, ज़मींदारों और राजस्व तंत्र का विश्वसनीय चित्र प्रस्तुत करती है। मुख्य आधार: (1) आइन-ए-अकबरी: अकबरनामा का तीसरा भाग जिसमें मुग़ल प्रशासन व कृषि आँकड़े संकलित हैं। (2) खुदकाश्त व पाहीकाश्त: स्वयं के गाँव में बसने वाले किसान बनाम दूसरे गाँव से ठेके पर खेती करने वाले। (3) जिन्स-ए-कामिल: कपास और गन्ना जैसी उच्च मूल्य वाली नकदी फसलें। (4) अमीन व पटवारी: भूमि की पैमाइश और फसल उपज का हिसाब रखने वाले मुग़ल अधिकारी।",
+      "answerEn": "Abul Fazl's Ain-i-Akbari documents Mughal agriculture, cash crops, village panchayats, zamindars, and the structured revenue administration. Core dimensions: (1) Ain-i-Akbari: Third volume of Akbarnama detailing Mughal administration. (2) Khud-kashta & Pahi-kashta: Resident peasants vs migrating contractual cultivators. (3) Jins-i-Kamil: High-value commercial cash crops like cotton and sugarcane. (4) Revenue Officials: Local record-keepers tracking land plots and taxes."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'किसान, ज़मींदार और राज्य' के संदर्भ में निम्न में से किसका अर्थ \"अकबरनामा का तीसरा भाग जिसमें मुग़ल प्रशासन व कृषि आँकड़े संकलित हैं\" है?",
+      "questionEn": "In the context of 'Peasants, Zamindars and the State', which of the following matches \"Third volume of Akbarnama detailing Mughal administration\"?",
+      "optionsHi": [
+        "खुदकाश्त व पाहीकाश्त",
+        "आइन-ए-अकबरी",
+        "जिन्स-ए-कामिल",
+        "अमीन व पटवारी"
+      ],
+      "optionsEn": [
+        "Khud-kashta & Pahi-kashta",
+        "Ain-i-Akbari",
+        "Jins-i-Kamil",
+        "Revenue Officials"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "आइन-ए-अकबरी: अकबरनामा का तीसरा भाग जिसमें मुग़ल प्रशासन व कृषि आँकड़े संकलित हैं।",
+      "explanationEn": "Ain-i-Akbari: Third volume of Akbarnama detailing Mughal administration."
+    },
+    {
+      "id": 2,
+      "questionHi": "'किसान, ज़मींदार और राज्य' के संदर्भ में निम्न में से किसका अर्थ \"स्वयं के गाँव में बसने वाले किसान बनाम दूसरे गाँव से ठेके पर खेती करने वाले\" है?",
+      "questionEn": "In the context of 'Peasants, Zamindars and the State', which of the following matches \"Resident peasants vs migrating contractual cultivators\"?",
+      "optionsHi": [
+        "जिन्स-ए-कामिल",
+        "अमीन व पटवारी",
+        "खुदकाश्त व पाहीकाश्त",
+        "मनसबदारी व्यवस्था"
+      ],
+      "optionsEn": [
+        "Jins-i-Kamil",
+        "Revenue Officials",
+        "Khud-kashta & Pahi-kashta",
+        "Mansabdari"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "खुदकाश्त व पाहीकाश्त: स्वयं के गाँव में बसने वाले किसान बनाम दूसरे गाँव से ठेके पर खेती करने वाले।",
+      "explanationEn": "Khud-kashta & Pahi-kashta: Resident peasants vs migrating contractual cultivators."
+    },
+    {
+      "id": 3,
+      "questionHi": "'किसान, ज़मींदार और राज्य' के संदर्भ में निम्न में से किसका अर्थ \"कपास और गन्ना जैसी उच्च मूल्य वाली नकदी फसलें\" है?",
+      "questionEn": "In the context of 'Peasants, Zamindars and the State', which of the following matches \"High-value commercial cash crops like cotton and sugarcane\"?",
+      "optionsHi": [
+        "अमीन व पटवारी",
+        "मनसबदारी व्यवस्था",
+        "चाँदी का प्रवाह",
+        "जिन्स-ए-कामिल"
+      ],
+      "optionsEn": [
+        "Revenue Officials",
+        "Mansabdari",
+        "Silver Bullion Flow",
+        "Jins-i-Kamil"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "जिन्स-ए-कामिल: कपास और गन्ना जैसी उच्च मूल्य वाली नकदी फसलें।",
+      "explanationEn": "Jins-i-Kamil: High-value commercial cash crops like cotton and sugarcane."
+    },
+    {
+      "id": 4,
+      "questionHi": "'किसान, ज़मींदार और राज्य' के संदर्भ में निम्न में से किसका अर्थ \"भूमि की पैमाइश और फसल उपज का हिसाब रखने वाले मुग़ल अधिकारी\" है?",
+      "questionEn": "In the context of 'Peasants, Zamindars and the State', which of the following matches \"Local record-keepers tracking land plots and taxes\"?",
+      "optionsHi": [
+        "अमीन व पटवारी",
+        "मनसबदारी व्यवस्था",
+        "चाँदी का प्रवाह",
+        "आइन-ए-अकबरी"
+      ],
+      "optionsEn": [
+        "Revenue Officials",
+        "Mansabdari",
+        "Silver Bullion Flow",
+        "Ain-i-Akbari"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "अमीन व पटवारी: भूमि की पैमाइश और फसल उपज का हिसाब रखने वाले मुग़ल अधिकारी।",
+      "explanationEn": "Revenue Officials: Local record-keepers tracking land plots and taxes."
+    },
+    {
+      "id": 5,
+      "questionHi": "'किसान, ज़मींदार और राज्य' के संदर्भ में निम्न में से किसका अर्थ \"मुग़ल साम्राज्य की सैन्य-प्रशासनिक पद व वेतन प्रणाली (जात व सवार)\" है?",
+      "questionEn": "In the context of 'Peasants, Zamindars and the State', which of the following matches \"Imperial rank system balancing military and civil duties\"?",
+      "optionsHi": [
+        "चाँदी का प्रवाह",
+        "मनसबदारी व्यवस्था",
+        "आइन-ए-अकबरी",
+        "खुदकाश्त व पाहीकाश्त"
+      ],
+      "optionsEn": [
+        "Silver Bullion Flow",
+        "Mansabdari",
+        "Ain-i-Akbari",
+        "Khud-kashta & Pahi-kashta"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "मनसबदारी व्यवस्था: मुग़ल साम्राज्य की सैन्य-प्रशासनिक पद व वेतन प्रणाली (जात व सवार)।",
+      "explanationEn": "Mansabdari: Imperial rank system balancing military and civil duties."
+    },
+    {
+      "id": 6,
+      "questionHi": "'किसान, ज़मींदार और राज्य' के संदर्भ में निम्न में से किसका अर्थ \"अंतर्राष्ट्रीय व्यापार से मुग़ल भारत में चाँदी के सिक्कों की स्थिरता\" है?",
+      "questionEn": "In the context of 'Peasants, Zamindars and the State', which of the following matches \"Global silver trade strengthening the Mughal rupee economy\"?",
+      "optionsHi": [
+        "आइन-ए-अकबरी",
+        "खुदकाश्त व पाहीकाश्त",
+        "चाँदी का प्रवाह",
+        "जिन्स-ए-कामिल"
+      ],
+      "optionsEn": [
+        "Ain-i-Akbari",
+        "Khud-kashta & Pahi-kashta",
+        "Silver Bullion Flow",
+        "Jins-i-Kamil"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "चाँदी का प्रवाह: अंतर्राष्ट्रीय व्यापार से मुग़ल भारत में चाँदी के सिक्कों की स्थिरता।",
+      "explanationEn": "Silver Bullion Flow: Global silver trade strengthening the Mughal rupee economy."
+    },
+    {
+      "id": 7,
+      "questionHi": "'आइन-ए-अकबरी' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Ain-i-Akbari'?",
+      "optionsHi": [
+        "स्वयं के गाँव में बसने वाले किसान बनाम दूसरे गाँव से ठेके पर खेती करने वाले",
+        "कपास और गन्ना जैसी उच्च मूल्य वाली नकदी फसलें",
+        "भूमि की पैमाइश और फसल उपज का हिसाब रखने वाले मुग़ल अधिकारी",
+        "अकबरनामा का तीसरा भाग जिसमें मुग़ल प्रशासन व कृषि आँकड़े संकलित हैं"
+      ],
+      "optionsEn": [
+        "Resident peasants vs migrating contractual cultivators",
+        "High-value commercial cash crops like cotton and sugarcane",
+        "Local record-keepers tracking land plots and taxes",
+        "Third volume of Akbarnama detailing Mughal administration"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: अकबरनामा का तीसरा भाग जिसमें मुग़ल प्रशासन व कृषि आँकड़े संकलित हैं।",
+      "explanationEn": "Correct answer: Third volume of Akbarnama detailing Mughal administration."
+    },
+    {
+      "id": 8,
+      "questionHi": "'खुदकाश्त व पाहीकाश्त' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Khud-kashta & Pahi-kashta'?",
+      "optionsHi": [
+        "स्वयं के गाँव में बसने वाले किसान बनाम दूसरे गाँव से ठेके पर खेती करने वाले",
+        "कपास और गन्ना जैसी उच्च मूल्य वाली नकदी फसलें",
+        "भूमि की पैमाइश और फसल उपज का हिसाब रखने वाले मुग़ल अधिकारी",
+        "मुग़ल साम्राज्य की सैन्य-प्रशासनिक पद व वेतन प्रणाली (जात व सवार)"
+      ],
+      "optionsEn": [
+        "Resident peasants vs migrating contractual cultivators",
+        "High-value commercial cash crops like cotton and sugarcane",
+        "Local record-keepers tracking land plots and taxes",
+        "Imperial rank system balancing military and civil duties"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: स्वयं के गाँव में बसने वाले किसान बनाम दूसरे गाँव से ठेके पर खेती करने वाले।",
+      "explanationEn": "Correct answer: Resident peasants vs migrating contractual cultivators."
+    },
+    {
+      "id": 9,
+      "questionHi": "'जिन्स-ए-कामिल' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Jins-i-Kamil'?",
+      "optionsHi": [
+        "भूमि की पैमाइश और फसल उपज का हिसाब रखने वाले मुग़ल अधिकारी",
+        "कपास और गन्ना जैसी उच्च मूल्य वाली नकदी फसलें",
+        "मुग़ल साम्राज्य की सैन्य-प्रशासनिक पद व वेतन प्रणाली (जात व सवार)",
+        "अंतर्राष्ट्रीय व्यापार से मुग़ल भारत में चाँदी के सिक्कों की स्थिरता"
+      ],
+      "optionsEn": [
+        "Local record-keepers tracking land plots and taxes",
+        "High-value commercial cash crops like cotton and sugarcane",
+        "Imperial rank system balancing military and civil duties",
+        "Global silver trade strengthening the Mughal rupee economy"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर है: कपास और गन्ना जैसी उच्च मूल्य वाली नकदी फसलें।",
+      "explanationEn": "Correct answer: High-value commercial cash crops like cotton and sugarcane."
+    },
+    {
+      "id": 10,
+      "questionHi": "'अमीन व पटवारी' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Revenue Officials'?",
+      "optionsHi": [
+        "मुग़ल साम्राज्य की सैन्य-प्रशासनिक पद व वेतन प्रणाली (जात व सवार)",
+        "अंतर्राष्ट्रीय व्यापार से मुग़ल भारत में चाँदी के सिक्कों की स्थिरता",
+        "भूमि की पैमाइश और फसल उपज का हिसाब रखने वाले मुग़ल अधिकारी",
+        "अकबरनामा का तीसरा भाग जिसमें मुग़ल प्रशासन व कृषि आँकड़े संकलित हैं"
+      ],
+      "optionsEn": [
+        "Imperial rank system balancing military and civil duties",
+        "Global silver trade strengthening the Mughal rupee economy",
+        "Local record-keepers tracking land plots and taxes",
+        "Third volume of Akbarnama detailing Mughal administration"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर है: भूमि की पैमाइश और फसल उपज का हिसाब रखने वाले मुग़ल अधिकारी।",
+      "explanationEn": "Correct answer: Local record-keepers tracking land plots and taxes."
+    },
+    {
+      "id": 11,
+      "questionHi": "'मनसबदारी व्यवस्था' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Mansabdari'?",
+      "optionsHi": [
+        "अंतर्राष्ट्रीय व्यापार से मुग़ल भारत में चाँदी के सिक्कों की स्थिरता",
+        "अकबरनामा का तीसरा भाग जिसमें मुग़ल प्रशासन व कृषि आँकड़े संकलित हैं",
+        "स्वयं के गाँव में बसने वाले किसान बनाम दूसरे गाँव से ठेके पर खेती करने वाले",
+        "मुग़ल साम्राज्य की सैन्य-प्रशासनिक पद व वेतन प्रणाली (जात व सवार)"
+      ],
+      "optionsEn": [
+        "Global silver trade strengthening the Mughal rupee economy",
+        "Third volume of Akbarnama detailing Mughal administration",
+        "Resident peasants vs migrating contractual cultivators",
+        "Imperial rank system balancing military and civil duties"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: मुग़ल साम्राज्य की सैन्य-प्रशासनिक पद व वेतन प्रणाली (जात व सवार)।",
+      "explanationEn": "Correct answer: Imperial rank system balancing military and civil duties."
+    },
+    {
+      "id": 12,
+      "questionHi": "'चाँदी का प्रवाह' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Silver Bullion Flow'?",
+      "optionsHi": [
+        "अंतर्राष्ट्रीय व्यापार से मुग़ल भारत में चाँदी के सिक्कों की स्थिरता",
+        "अकबरनामा का तीसरा भाग जिसमें मुग़ल प्रशासन व कृषि आँकड़े संकलित हैं",
+        "स्वयं के गाँव में बसने वाले किसान बनाम दूसरे गाँव से ठेके पर खेती करने वाले",
+        "कपास और गन्ना जैसी उच्च मूल्य वाली नकदी फसलें"
+      ],
+      "optionsEn": [
+        "Global silver trade strengthening the Mughal rupee economy",
+        "Third volume of Akbarnama detailing Mughal administration",
+        "Resident peasants vs migrating contractual cultivators",
+        "High-value commercial cash crops like cotton and sugarcane"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: अंतर्राष्ट्रीय व्यापार से मुग़ल भारत में चाँदी के सिक्कों की स्थिरता।",
+      "explanationEn": "Correct answer: Global silver trade strengthening the Mughal rupee economy."
+    },
+    {
+      "id": 13,
+      "questionHi": "परीक्षा में \"Third volume of Akbarnama detailing Mughal administration\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Peasants, Zamindars and the State' relates most closely to: Third volume of Akbarnama detailing Mughal administration?",
+      "optionsHi": [
+        "खुदकाश्त व पाहीकाश्त",
+        "आइन-ए-अकबरी",
+        "जिन्स-ए-कामिल",
+        "अमीन व पटवारी"
+      ],
+      "optionsEn": [
+        "Khud-kashta & Pahi-kashta",
+        "Ain-i-Akbari",
+        "Jins-i-Kamil",
+        "Revenue Officials"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "यह अवधारणा 'आइन-ए-अकबरी' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Ain-i-Akbari'."
+    },
+    {
+      "id": 14,
+      "questionHi": "परीक्षा में \"Resident peasants vs migrating contractual cultivators\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Peasants, Zamindars and the State' relates most closely to: Resident peasants vs migrating contractual cultivators?",
+      "optionsHi": [
+        "जिन्स-ए-कामिल",
+        "अमीन व पटवारी",
+        "खुदकाश्त व पाहीकाश्त",
+        "मनसबदारी व्यवस्था"
+      ],
+      "optionsEn": [
+        "Jins-i-Kamil",
+        "Revenue Officials",
+        "Khud-kashta & Pahi-kashta",
+        "Mansabdari"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "यह अवधारणा 'खुदकाश्त व पाहीकाश्त' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Khud-kashta & Pahi-kashta'."
+    },
+    {
+      "id": 15,
+      "questionHi": "परीक्षा में \"High-value commercial cash crops like cotton and sugarcane\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Peasants, Zamindars and the State' relates most closely to: High-value commercial cash crops like cotton and sugarcane?",
+      "optionsHi": [
+        "अमीन व पटवारी",
+        "मनसबदारी व्यवस्था",
+        "चाँदी का प्रवाह",
+        "जिन्स-ए-कामिल"
+      ],
+      "optionsEn": [
+        "Revenue Officials",
+        "Mansabdari",
+        "Silver Bullion Flow",
+        "Jins-i-Kamil"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "यह अवधारणा 'जिन्स-ए-कामिल' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Jins-i-Kamil'."
+    }
+  ]
+}

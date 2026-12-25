@@ -1,0 +1,498 @@
+{
+  "classNumber": 12,
+  "subjectKey": "pe",
+  "adhyayNumber": 2,
+  "labelHi": "अध्याय 2",
+  "labelEn": "Chapter 2",
+  "bookHi": "शारीरिक शिक्षा (कोड 048)",
+  "bookEn": "Physical Education (Code 048)",
+  "sectionHi": "शारीरिक शिक्षा पाठ्यक्रम",
+  "sectionEn": "Physical Education Syllabus",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "बच्चे और महिलाएँ खेलों में",
+  "titleEn": "Children and Women in Sports",
+  "subtitleHi": "पोश्चुरल विकृतियाँ, महिला एथलीट ट्रायड और खेल सहभागिता",
+  "subtitleEn": "Postural deformities, female athlete triad and participation",
+  "summaryHi": "सही शारीरिक आसन (Posture), नियमित व्यायाम और पोषण बच्चों व महिलाओं के स्वास्थ्य को सुदृढ़ करते हैं। महिला एथलीट ट्रायड से बचाव के लिए पर्याप्त ऊर्जा व जागरूकता आवश्यक है।",
+  "summaryEn": "Corrective exercise prevents postural deformities like kyphosis and flat foot, while balanced energy intake protects women from the Female Athlete Triad.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "काइफोसिस (Kyphosis)",
+      "termEn": "Kyphosis",
+      "meaningHi": "पीठ के ऊपरी हिस्से (कंधों) का अत्यधिक आगे झुकना (कूबड़)",
+      "meaningEn": "Excessive outward rounding of the upper back"
+    },
+    {
+      "termHi": "लॉर्डोसिस (Lordosis)",
+      "termEn": "Lordosis",
+      "meaningHi": "कमर के निचले हिस्से का अत्यधिक अंदर की ओर मुड़ना",
+      "meaningEn": "Excessive inward curvature of the lower lumbar spine"
+    },
+    {
+      "termHi": "स्कोलियोसिस",
+      "termEn": "Scoliosis",
+      "meaningHi": "रीढ़ की हड्डी का एक तरफ (S या C आकार में) टेढ़ा हो जाना",
+      "meaningEn": "Sideways lateral curvature of the spine"
+    },
+    {
+      "termHi": "फ्लैट फुट (चपटे पैर)",
+      "termEn": "Flat Foot",
+      "meaningHi": "पैर के तलवे में प्राकृतिक मेहराब (Arch) का न होना",
+      "meaningEn": "Collapse or absence of the foot's inner arch"
+    },
+    {
+      "termHi": "नॉक-नी (Knock Knees)",
+      "termEn": "Knock Knees",
+      "meaningHi": "खड़े होने पर दोनों घुटनों का आपस में टकराना",
+      "meaningEn": "Inward angling of knees touching each other"
+    },
+    {
+      "termHi": "महिला एथलीट ट्रायड",
+      "termEn": "Female Athlete Triad",
+      "meaningHi": "कम ऊर्जा/खान-पान विकार, अनियमित मासिक धर्म और ऑस्टियोपोरोसिस",
+      "meaningEn": "Cluster of low energy availability, amenorrhoea, and low bone density"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "प्रमुख सिद्धांत व परीक्षा फोकस",
+      "headingEn": "Core Theory & Board Focus",
+      "pointsHi": [
+        "सही शारीरिक आसन (Posture), नियमित व्यायाम और पोषण बच्चों व महिलाओं के स्वास्थ्य को सुदृढ़ करते हैं। महिला एथलीट ट्रायड से बचाव के लिए पर्याप्त ऊर्जा व जागरूकता आवश्यक है।",
+        "मुख्य शब्द: काइफोसिस (Kyphosis), लॉर्डोसिस (Lordosis), स्कोलियोसिस।",
+        "1, 3 व 5 अंकों के प्रश्नों में सूत्र, उदाहरण और आसनों/विधियों के नाम स्पष्ट लिखें।"
+      ],
+      "pointsEn": [
+        "Corrective exercise prevents postural deformities like kyphosis and flat foot, while balanced energy intake protects women from the Female Athlete Triad.",
+        "Core concepts: Kyphosis, Lordosis, Scoliosis.",
+        "Always write formulas, protocols, and examples clearly for full board marks."
+      ]
+    },
+    {
+      "headingHi": "प्रमुख परिभाषाएँ व तकनीकें",
+      "headingEn": "Key Definitions & Methods",
+      "pointsHi": [
+        "काइफोसिस (Kyphosis) — पीठ के ऊपरी हिस्से (कंधों) का अत्यधिक आगे झुकना (कूबड़)।",
+        "लॉर्डोसिस (Lordosis) — कमर के निचले हिस्से का अत्यधिक अंदर की ओर मुड़ना।",
+        "स्कोलियोसिस — रीढ़ की हड्डी का एक तरफ (S या C आकार में) टेढ़ा हो जाना।",
+        "फ्लैट फुट (चपटे पैर) — पैर के तलवे में प्राकृतिक मेहराब (Arch) का न होना।"
+      ],
+      "pointsEn": [
+        "Kyphosis — Excessive outward rounding of the upper back.",
+        "Lordosis — Excessive inward curvature of the lower lumbar spine.",
+        "Scoliosis — Sideways lateral curvature of the spine.",
+        "Flat Foot — Collapse or absence of the foot's inner arch."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "अध्याय 2: बोर्ड परीक्षा त्वरित सारणी",
+      "titleEn": "Chapter 2: Quick Revision Table",
+      "headersHi": [
+        "तत्व / विधि",
+        "मुख्य विशेषता",
+        "उपयोग / लाभ"
+      ],
+      "headersEn": [
+        "Method / Concept",
+        "Feature",
+        "Benefit / Formula"
+      ],
+      "rowsHi": [
+        [
+          "काइफोसिस",
+          "कंधा झुकना",
+          "धनुरासन व भुजंगासन"
+        ],
+        [
+          "लॉर्डोसिस",
+          "कमर अधिक धँसना",
+          "हलासन व पश्चिमोत्तानासन"
+        ],
+        [
+          "नॉक-नी",
+          "घुटने टकराना",
+          "पद्मासन व घुड़सवारी"
+        ],
+        [
+          "फ्लैट फुट",
+          "तलवा सपाट",
+          "पंजों पर चलना, रस्सी कूद"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Kyphosis",
+          "Rounded upper back",
+          "Dhanurasana, Bhujangasana"
+        ],
+        [
+          "Lordosis",
+          "Hollow lower back",
+          "Halasana, core planks"
+        ],
+        [
+          "Knock Knees",
+          "Touching knees",
+          "Padmasana, side steps"
+        ],
+        [
+          "Flat Foot",
+          "Low foot arch",
+          "Heel/toe walks, rope skip"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'काइफोसिस (Kyphosis)' की परिभाषा लिखिए।",
+      "questionEn": "Define 'Kyphosis'.",
+      "answerHi": "पीठ के ऊपरी हिस्से (कंधों) का अत्यधिक आगे झुकना (कूबड़)।",
+      "answerEn": "Excessive outward rounding of the upper back."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'स्कोलियोसिस' क्या होता है?",
+      "questionEn": "What is 'Scoliosis'?",
+      "answerHi": "रीढ़ की हड्डी का एक तरफ (S या C आकार में) टेढ़ा हो जाना।",
+      "answerEn": "Sideways lateral curvature of the spine."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'नॉक-नी (Knock Knees)' का महत्व बताइए।",
+      "questionEn": "State the use of 'Knock Knees'.",
+      "answerHi": "खड़े होने पर दोनों घुटनों का आपस में टकराना।",
+      "answerEn": "Inward angling of knees touching each other."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'बच्चे और महिलाएँ खेलों में' में 'काइफोसिस (Kyphosis)' और 'लॉर्डोसिस (Lordosis)' की तुलना या संबंध बताइए।",
+      "questionEn": "Compare or relate 'Kyphosis' and 'Lordosis' in 'Children and Women in Sports'.",
+      "answerHi": "काइफोसिस (Kyphosis): पीठ के ऊपरी हिस्से (कंधों) का अत्यधिक आगे झुकना (कूबड़)। जबकि लॉर्डोसिस (Lordosis): कमर के निचले हिस्से का अत्यधिक अंदर की ओर मुड़ना।",
+      "answerEn": "Kyphosis: Excessive outward rounding of the upper back. Meanwhile, Lordosis: Excessive inward curvature of the lower lumbar spine."
+    },
+    {
+      "marks": 3,
+      "questionHi": "एक खिलाड़ी के लिए 'बच्चे और महिलाएँ खेलों में' क्यों आवश्यक है?",
+      "questionEn": "Why is 'Children and Women in Sports' essential for an athlete?",
+      "answerHi": "यह चोट से सुरक्षा, सही तकनीक, ऊर्जा संतुलन और निरंतर प्रदर्शन सुधार सुनिश्चित करता है।",
+      "answerEn": "It ensures injury prevention, optimal technique, energy balance, and steady athletic progress."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'बच्चे और महिलाएँ खेलों में' विषय के सभी प्रमुख घटकों व व्यावहारिक उपयोग का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Provide a detailed explanation of 'Children and Women in Sports', covering methods and practical applications.",
+      "answerHi": "सही शारीरिक आसन (Posture), नियमित व्यायाम और पोषण बच्चों व महिलाओं के स्वास्थ्य को सुदृढ़ करते हैं। महिला एथलीट ट्रायड से बचाव के लिए पर्याप्त ऊर्जा व जागरूकता आवश्यक है। विस्तार: (1) काइफोसिस (Kyphosis): पीठ के ऊपरी हिस्से (कंधों) का अत्यधिक आगे झुकना (कूबड़)। (2) लॉर्डोसिस (Lordosis): कमर के निचले हिस्से का अत्यधिक अंदर की ओर मुड़ना। (3) स्कोलियोसिस: रीढ़ की हड्डी का एक तरफ (S या C आकार में) टेढ़ा हो जाना। (4) फ्लैट फुट (चपटे पैर): पैर के तलवे में प्राकृतिक मेहराब (Arch) का न होना। (5) नॉक-नी (Knock Knees): खड़े होने पर दोनों घुटनों का आपस में टकराना।",
+      "answerEn": "Corrective exercise prevents postural deformities like kyphosis and flat foot, while balanced energy intake protects women from the Female Athlete Triad. Details: (1) Kyphosis: Excessive outward rounding of the upper back. (2) Lordosis: Excessive inward curvature of the lower lumbar spine. (3) Scoliosis: Sideways lateral curvature of the spine. (4) Flat Foot: Collapse or absence of the foot's inner arch. (5) Knock Knees: Inward angling of knees touching each other."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'बच्चे और महिलाएँ खेलों में' के संदर्भ में निम्न में से किसका अर्थ \"पीठ के ऊपरी हिस्से (कंधों) का अत्यधिक आगे झुकना (कूबड़)\" है?",
+      "questionEn": "In the context of 'Children and Women in Sports', which of the following matches \"Excessive outward rounding of the upper back\"?",
+      "optionsHi": [
+        "लॉर्डोसिस (Lordosis)",
+        "काइफोसिस (Kyphosis)",
+        "स्कोलियोसिस",
+        "फ्लैट फुट (चपटे पैर)"
+      ],
+      "optionsEn": [
+        "Lordosis",
+        "Kyphosis",
+        "Scoliosis",
+        "Flat Foot"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "काइफोसिस (Kyphosis): पीठ के ऊपरी हिस्से (कंधों) का अत्यधिक आगे झुकना (कूबड़)।",
+      "explanationEn": "Kyphosis: Excessive outward rounding of the upper back."
+    },
+    {
+      "id": 2,
+      "questionHi": "'बच्चे और महिलाएँ खेलों में' के संदर्भ में निम्न में से किसका अर्थ \"कमर के निचले हिस्से का अत्यधिक अंदर की ओर मुड़ना\" है?",
+      "questionEn": "In the context of 'Children and Women in Sports', which of the following matches \"Excessive inward curvature of the lower lumbar spine\"?",
+      "optionsHi": [
+        "स्कोलियोसिस",
+        "फ्लैट फुट (चपटे पैर)",
+        "लॉर्डोसिस (Lordosis)",
+        "नॉक-नी (Knock Knees)"
+      ],
+      "optionsEn": [
+        "Scoliosis",
+        "Flat Foot",
+        "Lordosis",
+        "Knock Knees"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "लॉर्डोसिस (Lordosis): कमर के निचले हिस्से का अत्यधिक अंदर की ओर मुड़ना।",
+      "explanationEn": "Lordosis: Excessive inward curvature of the lower lumbar spine."
+    },
+    {
+      "id": 3,
+      "questionHi": "'बच्चे और महिलाएँ खेलों में' के संदर्भ में निम्न में से किसका अर्थ \"रीढ़ की हड्डी का एक तरफ (S या C आकार में) टेढ़ा हो जाना\" है?",
+      "questionEn": "In the context of 'Children and Women in Sports', which of the following matches \"Sideways lateral curvature of the spine\"?",
+      "optionsHi": [
+        "फ्लैट फुट (चपटे पैर)",
+        "नॉक-नी (Knock Knees)",
+        "महिला एथलीट ट्रायड",
+        "स्कोलियोसिस"
+      ],
+      "optionsEn": [
+        "Flat Foot",
+        "Knock Knees",
+        "Female Athlete Triad",
+        "Scoliosis"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "स्कोलियोसिस: रीढ़ की हड्डी का एक तरफ (S या C आकार में) टेढ़ा हो जाना।",
+      "explanationEn": "Scoliosis: Sideways lateral curvature of the spine."
+    },
+    {
+      "id": 4,
+      "questionHi": "'बच्चे और महिलाएँ खेलों में' के संदर्भ में निम्न में से किसका अर्थ \"पैर के तलवे में प्राकृतिक मेहराब (Arch) का न होना\" है?",
+      "questionEn": "In the context of 'Children and Women in Sports', which of the following matches \"Collapse or absence of the foot's inner arch\"?",
+      "optionsHi": [
+        "फ्लैट फुट (चपटे पैर)",
+        "नॉक-नी (Knock Knees)",
+        "महिला एथलीट ट्रायड",
+        "काइफोसिस (Kyphosis)"
+      ],
+      "optionsEn": [
+        "Flat Foot",
+        "Knock Knees",
+        "Female Athlete Triad",
+        "Kyphosis"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "फ्लैट फुट (चपटे पैर): पैर के तलवे में प्राकृतिक मेहराब (Arch) का न होना।",
+      "explanationEn": "Flat Foot: Collapse or absence of the foot's inner arch."
+    },
+    {
+      "id": 5,
+      "questionHi": "'बच्चे और महिलाएँ खेलों में' के संदर्भ में निम्न में से किसका अर्थ \"खड़े होने पर दोनों घुटनों का आपस में टकराना\" है?",
+      "questionEn": "In the context of 'Children and Women in Sports', which of the following matches \"Inward angling of knees touching each other\"?",
+      "optionsHi": [
+        "महिला एथलीट ट्रायड",
+        "नॉक-नी (Knock Knees)",
+        "काइफोसिस (Kyphosis)",
+        "लॉर्डोसिस (Lordosis)"
+      ],
+      "optionsEn": [
+        "Female Athlete Triad",
+        "Knock Knees",
+        "Kyphosis",
+        "Lordosis"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "नॉक-नी (Knock Knees): खड़े होने पर दोनों घुटनों का आपस में टकराना।",
+      "explanationEn": "Knock Knees: Inward angling of knees touching each other."
+    },
+    {
+      "id": 6,
+      "questionHi": "'बच्चे और महिलाएँ खेलों में' के संदर्भ में निम्न में से किसका अर्थ \"कम ऊर्जा/खान-पान विकार, अनियमित मासिक धर्म और ऑस्टियोपोरोसिस\" है?",
+      "questionEn": "In the context of 'Children and Women in Sports', which of the following matches \"Cluster of low energy availability, amenorrhoea, and low bone density\"?",
+      "optionsHi": [
+        "काइफोसिस (Kyphosis)",
+        "लॉर्डोसिस (Lordosis)",
+        "महिला एथलीट ट्रायड",
+        "स्कोलियोसिस"
+      ],
+      "optionsEn": [
+        "Kyphosis",
+        "Lordosis",
+        "Female Athlete Triad",
+        "Scoliosis"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "महिला एथलीट ट्रायड: कम ऊर्जा/खान-पान विकार, अनियमित मासिक धर्म और ऑस्टियोपोरोसिस।",
+      "explanationEn": "Female Athlete Triad: Cluster of low energy availability, amenorrhoea, and low bone density."
+    },
+    {
+      "id": 7,
+      "questionHi": "'काइफोसिस (Kyphosis)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Kyphosis'?",
+      "optionsHi": [
+        "कमर के निचले हिस्से का अत्यधिक अंदर की ओर मुड़ना",
+        "रीढ़ की हड्डी का एक तरफ (S या C आकार में) टेढ़ा हो जाना",
+        "पैर के तलवे में प्राकृतिक मेहराब (Arch) का न होना",
+        "पीठ के ऊपरी हिस्से (कंधों) का अत्यधिक आगे झुकना (कूबड़)"
+      ],
+      "optionsEn": [
+        "Excessive inward curvature of the lower lumbar spine",
+        "Sideways lateral curvature of the spine",
+        "Collapse or absence of the foot's inner arch",
+        "Excessive outward rounding of the upper back"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: पीठ के ऊपरी हिस्से (कंधों) का अत्यधिक आगे झुकना (कूबड़)।",
+      "explanationEn": "Correct answer: Excessive outward rounding of the upper back."
+    },
+    {
+      "id": 8,
+      "questionHi": "'लॉर्डोसिस (Lordosis)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Lordosis'?",
+      "optionsHi": [
+        "कमर के निचले हिस्से का अत्यधिक अंदर की ओर मुड़ना",
+        "रीढ़ की हड्डी का एक तरफ (S या C आकार में) टेढ़ा हो जाना",
+        "पैर के तलवे में प्राकृतिक मेहराब (Arch) का न होना",
+        "खड़े होने पर दोनों घुटनों का आपस में टकराना"
+      ],
+      "optionsEn": [
+        "Excessive inward curvature of the lower lumbar spine",
+        "Sideways lateral curvature of the spine",
+        "Collapse or absence of the foot's inner arch",
+        "Inward angling of knees touching each other"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: कमर के निचले हिस्से का अत्यधिक अंदर की ओर मुड़ना।",
+      "explanationEn": "Correct answer: Excessive inward curvature of the lower lumbar spine."
+    },
+    {
+      "id": 9,
+      "questionHi": "'स्कोलियोसिस' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Scoliosis'?",
+      "optionsHi": [
+        "पैर के तलवे में प्राकृतिक मेहराब (Arch) का न होना",
+        "रीढ़ की हड्डी का एक तरफ (S या C आकार में) टेढ़ा हो जाना",
+        "खड़े होने पर दोनों घुटनों का आपस में टकराना",
+        "कम ऊर्जा/खान-पान विकार, अनियमित मासिक धर्म और ऑस्टियोपोरोसिस"
+      ],
+      "optionsEn": [
+        "Collapse or absence of the foot's inner arch",
+        "Sideways lateral curvature of the spine",
+        "Inward angling of knees touching each other",
+        "Cluster of low energy availability, amenorrhoea, and low bone density"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर है: रीढ़ की हड्डी का एक तरफ (S या C आकार में) टेढ़ा हो जाना।",
+      "explanationEn": "Correct answer: Sideways lateral curvature of the spine."
+    },
+    {
+      "id": 10,
+      "questionHi": "'फ्लैट फुट (चपटे पैर)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Flat Foot'?",
+      "optionsHi": [
+        "खड़े होने पर दोनों घुटनों का आपस में टकराना",
+        "कम ऊर्जा/खान-पान विकार, अनियमित मासिक धर्म और ऑस्टियोपोरोसिस",
+        "पैर के तलवे में प्राकृतिक मेहराब (Arch) का न होना",
+        "पीठ के ऊपरी हिस्से (कंधों) का अत्यधिक आगे झुकना (कूबड़)"
+      ],
+      "optionsEn": [
+        "Inward angling of knees touching each other",
+        "Cluster of low energy availability, amenorrhoea, and low bone density",
+        "Collapse or absence of the foot's inner arch",
+        "Excessive outward rounding of the upper back"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर है: पैर के तलवे में प्राकृतिक मेहराब (Arch) का न होना।",
+      "explanationEn": "Correct answer: Collapse or absence of the foot's inner arch."
+    },
+    {
+      "id": 11,
+      "questionHi": "'नॉक-नी (Knock Knees)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Knock Knees'?",
+      "optionsHi": [
+        "कम ऊर्जा/खान-पान विकार, अनियमित मासिक धर्म और ऑस्टियोपोरोसिस",
+        "पीठ के ऊपरी हिस्से (कंधों) का अत्यधिक आगे झुकना (कूबड़)",
+        "कमर के निचले हिस्से का अत्यधिक अंदर की ओर मुड़ना",
+        "खड़े होने पर दोनों घुटनों का आपस में टकराना"
+      ],
+      "optionsEn": [
+        "Cluster of low energy availability, amenorrhoea, and low bone density",
+        "Excessive outward rounding of the upper back",
+        "Excessive inward curvature of the lower lumbar spine",
+        "Inward angling of knees touching each other"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: खड़े होने पर दोनों घुटनों का आपस में टकराना।",
+      "explanationEn": "Correct answer: Inward angling of knees touching each other."
+    },
+    {
+      "id": 12,
+      "questionHi": "'महिला एथलीट ट्रायड' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Female Athlete Triad'?",
+      "optionsHi": [
+        "कम ऊर्जा/खान-पान विकार, अनियमित मासिक धर्म और ऑस्टियोपोरोसिस",
+        "पीठ के ऊपरी हिस्से (कंधों) का अत्यधिक आगे झुकना (कूबड़)",
+        "कमर के निचले हिस्से का अत्यधिक अंदर की ओर मुड़ना",
+        "रीढ़ की हड्डी का एक तरफ (S या C आकार में) टेढ़ा हो जाना"
+      ],
+      "optionsEn": [
+        "Cluster of low energy availability, amenorrhoea, and low bone density",
+        "Excessive outward rounding of the upper back",
+        "Excessive inward curvature of the lower lumbar spine",
+        "Sideways lateral curvature of the spine"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: कम ऊर्जा/खान-पान विकार, अनियमित मासिक धर्म और ऑस्टियोपोरोसिस।",
+      "explanationEn": "Correct answer: Cluster of low energy availability, amenorrhoea, and low bone density."
+    },
+    {
+      "id": 13,
+      "questionHi": "परीक्षा में \"Excessive outward rounding of the upper back\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Children and Women in Sports' relates most closely to: Excessive outward rounding of the upper back?",
+      "optionsHi": [
+        "लॉर्डोसिस (Lordosis)",
+        "काइफोसिस (Kyphosis)",
+        "स्कोलियोसिस",
+        "फ्लैट फुट (चपटे पैर)"
+      ],
+      "optionsEn": [
+        "Lordosis",
+        "Kyphosis",
+        "Scoliosis",
+        "Flat Foot"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "यह अवधारणा 'काइफोसिस (Kyphosis)' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Kyphosis'."
+    },
+    {
+      "id": 14,
+      "questionHi": "परीक्षा में \"Excessive inward curvature of the lower lumbar spine\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Children and Women in Sports' relates most closely to: Excessive inward curvature of the lower lumbar spine?",
+      "optionsHi": [
+        "स्कोलियोसिस",
+        "फ्लैट फुट (चपटे पैर)",
+        "लॉर्डोसिस (Lordosis)",
+        "नॉक-नी (Knock Knees)"
+      ],
+      "optionsEn": [
+        "Scoliosis",
+        "Flat Foot",
+        "Lordosis",
+        "Knock Knees"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "यह अवधारणा 'लॉर्डोसिस (Lordosis)' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Lordosis'."
+    },
+    {
+      "id": 15,
+      "questionHi": "परीक्षा में \"Sideways lateral curvature of the spine\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Children and Women in Sports' relates most closely to: Sideways lateral curvature of the spine?",
+      "optionsHi": [
+        "फ्लैट फुट (चपटे पैर)",
+        "नॉक-नी (Knock Knees)",
+        "महिला एथलीट ट्रायड",
+        "स्कोलियोसिस"
+      ],
+      "optionsEn": [
+        "Flat Foot",
+        "Knock Knees",
+        "Female Athlete Triad",
+        "Scoliosis"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "यह अवधारणा 'स्कोलियोसिस' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Scoliosis'."
+    }
+  ]
+}

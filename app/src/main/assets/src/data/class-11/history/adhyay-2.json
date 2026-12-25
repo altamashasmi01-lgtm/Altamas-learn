@@ -1,0 +1,520 @@
+{
+  "classNumber": 11,
+  "subjectKey": "history",
+  "adhyayNumber": 2,
+  "labelHi": "अध्याय 2",
+  "labelEn": "Chapter 2",
+  "bookHi": "विश्व इतिहास के कुछ विषय",
+  "bookEn": "Themes in World History",
+  "sectionHi": "साम्राज्य",
+  "sectionEn": "Empires",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "तीन महाद्वीपों में फैला हुआ साम्राज्य",
+  "titleEn": "An Empire Across Three Continents",
+  "subtitleHi": "रोमन साम्राज्य: राजनीति, समाज, दासप्रथा और पैक्स रोमाना",
+  "subtitleEn": "The Roman Empire: politics, society, slavery and Pax Romana",
+  "summaryHi": "रोमन साम्राज्य यूरोप, पश्चिमी एशिया और उत्तरी अफ्रीका में फैला हुआ था। ऑगस्टस द्वारा स्थापित प्रिंसिपेट, सीनेट की भूमिका, शक्तिशाली सेना, भूमध्यसागरीय व्यापार और उत्तर-पुराकाल के परिवर्तनों ने विश्व इतिहास को गहराई से प्रभावित किया।",
+  "summaryEn": "Spanning Europe, West Asia, and North Africa, the Roman Empire thrived through the Principate founded by Augustus, the Senate, professional legions, Mediterranean trade, and Late Antiquity transformations.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "भूमध्य सागर",
+      "termEn": "Mediterranean Sea",
+      "meaningHi": "रोमन साम्राज्य का हृदय, जिसके चारों ओर साम्राज्य का विस्तार था",
+      "meaningEn": "Heart of the Roman Empire, uniting three continents by sea"
+    },
+    {
+      "termHi": "प्रिंसिपेट",
+      "termEn": "Principate",
+      "meaningHi": "ऑगस्टस द्वारा 27 ई.पू. में स्थापित शासन प्रणाली जिसमें सम्राट प्रमुख नागरिक होता था",
+      "meaningEn": "Regime established by Augustus in 27 BCE framing the emperor as 'leading citizen'"
+    },
+    {
+      "termHi": "पैक्स रोमाना",
+      "termEn": "Pax Romana",
+      "meaningHi": "ऑगस्टस के बाद लगभग दो शताब्दियों तक चला रोमन शांति और समृद्धि का दौर",
+      "meaningEn": "Era of Roman peace and commercial stability following Augustus"
+    },
+    {
+      "termHi": "डिनारियस",
+      "termEn": "Denarius",
+      "meaningHi": "रोमन चाँदी का सिक्का जिसमें लगभग साढ़े चार ग्राम शुद्ध चाँदी होती थी",
+      "meaningEn": "Roman silver coin containing about 4.5 grams of pure silver"
+    },
+    {
+      "termHi": "एम्फोरा",
+      "termEn": "Amphora",
+      "meaningHi": "शराब और जैतून के तेल के परिवहन में प्रयुक्त बड़े मिट्टी के मटके",
+      "meaningEn": "Tall terracotta containers used for shipping wine and olive oil"
+    },
+    {
+      "termHi": "ड्रेसल-20",
+      "termEn": "Dressel 20",
+      "meaningHi": "स्पेन में निर्मित जैतून के तेल के परिवहन वाले प्रसिद्ध मटकों का प्रकार",
+      "meaningEn": "Famous Spanish amphora type used for transporting olive oil across Rome"
+    },
+    {
+      "termHi": "ह्यूमिलियोर्स",
+      "termEn": "Humiliores",
+      "meaningHi": "उत्तर-पुराकाल के निम्न सामाजिक वर्ग के लोग और श्रमिक",
+      "meaningEn": "Lower social stratum in Late Antiquity with fewer legal privileges"
+    },
+    {
+      "termHi": "सॉलिडस",
+      "termEn": "Solidus",
+      "meaningHi": "सम्राट कॉन्स्टेंटाइन द्वारा चलाया गया शुद्ध सोने का सिक्का",
+      "meaningEn": "Pure gold coin introduced by Emperor Constantine"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "राजनीतिक संरचना के तीन स्तंभ",
+      "headingEn": "Three Pillars of Roman Politics",
+      "pointsHi": [
+        "सम्राट, अभिजात वर्ग (सीनेट) और पेशेवर सेना — यही तीन मुख्य राजनीतिक शक्तियाँ थीं।",
+        "रोमन सेना वेतनभोगी थी और सैनिकों को न्यूनतम 25 वर्ष की सेवा देनी पड़ती थी।",
+        "तीसरी शताब्दी का संकट (230–280 ई.) युद्धों, मुद्रास्फीति और लगातार बदलते सम्राटों के कारण आया।"
+      ],
+      "pointsEn": [
+        "The Emperor, Senate (aristocracy), and paid professional Army formed the core triad.",
+        "Roman soldiers served a minimum of 25 years and often pressured imperial succession.",
+        "The third-century crisis saw Persian invasions, Germanic raids, and rapid turnover of emperors."
+      ]
+    },
+    {
+      "headingHi": "सामाजिक पदानुक्रम और दासप्रथा",
+      "headingEn": "Social Hierarchy and Slavery",
+      "pointsHi": [
+        "ऑगस्टस के समय इटली के 75 लाख की आबादी में लगभग 30 लाख दास थे।",
+        "दास श्रम की उपलब्धता कम होने पर दासों का प्रजनन और वेतनभोगी श्रमिकों का उपयोग बढ़ा।",
+        "रोमन परिवारों में महिलाओं को संपत्ति के स्वामित्व और संचालन का कानूनी अधिकार प्राप्त था।"
+      ],
+      "pointsEn": [
+        "Under Augustus, roughly 3 million of Italy's 7.5 million people were enslaved.",
+        "When wars declined, masters turned to slave breeding and free wage labour.",
+        "Roman women enjoyed notable legal rights to own and manage family property."
+      ]
+    },
+    {
+      "headingHi": "उत्तर-पुराकाल और ईसाई धर्म",
+      "headingEn": "Late Antiquity and Christianity",
+      "pointsHi": [
+        "डायोक्लीशियन ने साम्राज्य की प्रशासनिक सीमाएँ घटाकर प्रांतों का पुनर्गठन किया।",
+        "कॉन्स्टेंटाइन ने कॉन्स्टेंटिनोपल को दूसरी राजधानी बनाया और ईसाई धर्म को राजधर्म बनाने की दिशा में कदम बढ़ाए।"
+      ],
+      "pointsEn": [
+        "Diocletian cut back overextended frontiers and reorganised provinces.",
+        "Constantine made Christianity official policy, founded Constantinople, and introduced the gold solidus."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "रोमन साम्राज्य के प्रमुख शासक व योगदान",
+      "titleEn": "Key Roman Emperors & Contributions",
+      "headersHi": [
+        "सम्राट",
+        "काल",
+        "मुख्य कार्य"
+      ],
+      "headersEn": [
+        "Emperor",
+        "Period",
+        "Key Achievement"
+      ],
+      "rowsHi": [
+        [
+          "ऑगस्टस",
+          "27 ई.पू.–14 ई.",
+          "प्रिंसिपेट की स्थापना, पैक्स रोमाना"
+        ],
+        [
+          "त्राजन",
+          "98–117 ई.",
+          "साम्राज्य का सर्वाधिक क्षेत्रीय विस्तार"
+        ],
+        [
+          "डायोक्लीशियन",
+          "284–305 ई.",
+          "सैन्य-नागरिक प्रशासन का पृथक्करण"
+        ],
+        [
+          "कॉन्स्टेंटाइन",
+          "306–337 ई.",
+          "सॉलिडस सिक्का व कॉन्स्टेंटिनोपल नगर"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Augustus",
+          "27 BCE–14 CE",
+          "Founded Principate & Pax Romana"
+        ],
+        [
+          "Trajan",
+          "98–117 CE",
+          "Maximum territorial expansion"
+        ],
+        [
+          "Diocletian",
+          "284–305 CE",
+          "Separated civil and military commands"
+        ],
+        [
+          "Constantine",
+          "306–337 CE",
+          "Gold solidus & Constantinople capital"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "रोमन साम्राज्य का हृदय किसे कहा जाता है?",
+      "questionEn": "What is called the heart of the Roman Empire?",
+      "answerHi": "भूमध्य सागर को।",
+      "answerEn": "The Mediterranean Sea."
+    },
+    {
+      "marks": 1,
+      "questionHi": "डिनारियस किस धातु का सिक्का था?",
+      "questionEn": "Which metal was the denarius coin made of?",
+      "answerHi": "चाँदी (लगभग 4.5 ग्राम)।",
+      "answerEn": "Silver (about 4.5 grams)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "कॉन्स्टेंटिनोपल की स्थापना किस सम्राट ने की?",
+      "questionEn": "Who founded Constantinople?",
+      "answerHi": "सम्राट कॉन्स्टेंटाइन ने।",
+      "answerEn": "Emperor Constantine."
+    },
+    {
+      "marks": 3,
+      "questionHi": "रोम और ईरान के साम्राज्यों में मुख्य अंतर स्पष्ट कीजिए।",
+      "questionEn": "Differentiate between the Roman and Iranian empires.",
+      "answerHi": "रोम में विभिन्न भाषाओं और संस्कृतियों वाले क्षेत्र सीधे एक प्रशासन के अधीन थे, जबकि ईरान (सासानी/पार्थियाई) मुख्यतः ईरानी भाषी था और वहाँ सेना अनिवार्य भर्ती पर आधारित थी।",
+      "answerEn": "Rome ruled diverse cultures and languages directly with a paid professional army, whereas Iran governed a largely Iranian population using conscripted forces."
+    },
+    {
+      "marks": 3,
+      "questionHi": "रोमन समाज में महिलाओं की स्थिति कैसी थी?",
+      "questionEn": "Describe the condition of women in Roman society.",
+      "answerHi": "विवाह के बाद भी महिला का अपने पिता की संपत्ति पर अधिकार बना रहता था। उन्हें तलाक लेने का सरल अधिकार था, पर कानून के अनुसार पति को पत्नी पर दबदबा रखने की छूट भी थी।",
+      "answerEn": "Roman women retained independent ownership and inheritance of natal property and could divorce easily, though husbands still exercised considerable authority."
+    },
+    {
+      "marks": 5,
+      "questionHi": "तीसरी शताब्दी के संकट के प्रमुख कारणों और परिणामों की समीक्षा कीजिए।",
+      "questionEn": "Analyse the causes and impact of the third-century crisis in Rome.",
+      "answerHi": "225 ई. में ईरान में आक्रामक सासानी वंश उभरा और उत्तरी सीमा पर अलमन्नी, फ्रैंक व गोथ जनजातियों के आक्रमण बढ़े। 47 वर्षों में 25 सम्राट बदले। इसका परिणाम आर्थिक अस्थिरता, चाँदी के सिक्कों की शुद्धता में गिरावट और अंततः डायोक्लीशियन व कॉन्स्टेंटाइन के व्यापक प्रशासनिक सुधार हुए।",
+      "answerEn": "After 225 CE, Sasanian Iran attacked eastern borders while Germanic tribes pushed across the Rhine and Danube. Twenty-five emperors rose and fell in 47 years. Silver coinage debased sharply, prompting Diocletian's and Constantine's monetary, military, and administrative restructuring."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'तीन महाद्वीपों में फैला हुआ साम्राज्य' के संदर्भ में निम्न में से किसका अर्थ \"रोमन साम्राज्य का हृदय, जिसके चारों ओर साम्राज्य का विस्तार था\" है?",
+      "questionEn": "In the context of 'An Empire Across Three Continents', which of the following matches \"Heart of the Roman Empire, uniting three continents by sea\"?",
+      "optionsHi": [
+        "प्रिंसिपेट",
+        "भूमध्य सागर",
+        "पैक्स रोमाना",
+        "डिनारियस"
+      ],
+      "optionsEn": [
+        "Principate",
+        "Mediterranean Sea",
+        "Pax Romana",
+        "Denarius"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "भूमध्य सागर: रोमन साम्राज्य का हृदय, जिसके चारों ओर साम्राज्य का विस्तार था।",
+      "explanationEn": "Mediterranean Sea: Heart of the Roman Empire, uniting three continents by sea."
+    },
+    {
+      "id": 2,
+      "questionHi": "'तीन महाद्वीपों में फैला हुआ साम्राज्य' के संदर्भ में निम्न में से किसका अर्थ \"ऑगस्टस द्वारा 27 ई.पू. में स्थापित शासन प्रणाली जिसमें सम्राट प्रमुख नागरिक होता था\" है?",
+      "questionEn": "In the context of 'An Empire Across Three Continents', which of the following matches \"Regime established by Augustus in 27 BCE framing the emperor as 'leading citizen'\"?",
+      "optionsHi": [
+        "पैक्स रोमाना",
+        "डिनारियस",
+        "प्रिंसिपेट",
+        "एम्फोरा"
+      ],
+      "optionsEn": [
+        "Pax Romana",
+        "Denarius",
+        "Principate",
+        "Amphora"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "प्रिंसिपेट: ऑगस्टस द्वारा 27 ई.पू. में स्थापित शासन प्रणाली जिसमें सम्राट प्रमुख नागरिक होता था।",
+      "explanationEn": "Principate: Regime established by Augustus in 27 BCE framing the emperor as 'leading citizen'."
+    },
+    {
+      "id": 3,
+      "questionHi": "'तीन महाद्वीपों में फैला हुआ साम्राज्य' के संदर्भ में निम्न में से किसका अर्थ \"ऑगस्टस के बाद लगभग दो शताब्दियों तक चला रोमन शांति और समृद्धि का दौर\" है?",
+      "questionEn": "In the context of 'An Empire Across Three Continents', which of the following matches \"Era of Roman peace and commercial stability following Augustus\"?",
+      "optionsHi": [
+        "डिनारियस",
+        "एम्फोरा",
+        "ड्रेसल-20",
+        "पैक्स रोमाना"
+      ],
+      "optionsEn": [
+        "Denarius",
+        "Amphora",
+        "Dressel 20",
+        "Pax Romana"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "पैक्स रोमाना: ऑगस्टस के बाद लगभग दो शताब्दियों तक चला रोमन शांति और समृद्धि का दौर।",
+      "explanationEn": "Pax Romana: Era of Roman peace and commercial stability following Augustus."
+    },
+    {
+      "id": 4,
+      "questionHi": "'तीन महाद्वीपों में फैला हुआ साम्राज्य' के संदर्भ में निम्न में से किसका अर्थ \"रोमन चाँदी का सिक्का जिसमें लगभग साढ़े चार ग्राम शुद्ध चाँदी होती थी\" है?",
+      "questionEn": "In the context of 'An Empire Across Three Continents', which of the following matches \"Roman silver coin containing about 4.5 grams of pure silver\"?",
+      "optionsHi": [
+        "डिनारियस",
+        "एम्फोरा",
+        "ड्रेसल-20",
+        "ह्यूमिलियोर्स"
+      ],
+      "optionsEn": [
+        "Denarius",
+        "Amphora",
+        "Dressel 20",
+        "Humiliores"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "डिनारियस: रोमन चाँदी का सिक्का जिसमें लगभग साढ़े चार ग्राम शुद्ध चाँदी होती थी।",
+      "explanationEn": "Denarius: Roman silver coin containing about 4.5 grams of pure silver."
+    },
+    {
+      "id": 5,
+      "questionHi": "'तीन महाद्वीपों में फैला हुआ साम्राज्य' के संदर्भ में निम्न में से किसका अर्थ \"शराब और जैतून के तेल के परिवहन में प्रयुक्त बड़े मिट्टी के मटके\" है?",
+      "questionEn": "In the context of 'An Empire Across Three Continents', which of the following matches \"Tall terracotta containers used for shipping wine and olive oil\"?",
+      "optionsHi": [
+        "ड्रेसल-20",
+        "एम्फोरा",
+        "ह्यूमिलियोर्स",
+        "सॉलिडस"
+      ],
+      "optionsEn": [
+        "Dressel 20",
+        "Amphora",
+        "Humiliores",
+        "Solidus"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "एम्फोरा: शराब और जैतून के तेल के परिवहन में प्रयुक्त बड़े मिट्टी के मटके।",
+      "explanationEn": "Amphora: Tall terracotta containers used for shipping wine and olive oil."
+    },
+    {
+      "id": 6,
+      "questionHi": "'तीन महाद्वीपों में फैला हुआ साम्राज्य' के संदर्भ में निम्न में से किसका अर्थ \"स्पेन में निर्मित जैतून के तेल के परिवहन वाले प्रसिद्ध मटकों का प्रकार\" है?",
+      "questionEn": "In the context of 'An Empire Across Three Continents', which of the following matches \"Famous Spanish amphora type used for transporting olive oil across Rome\"?",
+      "optionsHi": [
+        "ह्यूमिलियोर्स",
+        "सॉलिडस",
+        "ड्रेसल-20",
+        "भूमध्य सागर"
+      ],
+      "optionsEn": [
+        "Humiliores",
+        "Solidus",
+        "Dressel 20",
+        "Mediterranean Sea"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "ड्रेसल-20: स्पेन में निर्मित जैतून के तेल के परिवहन वाले प्रसिद्ध मटकों का प्रकार।",
+      "explanationEn": "Dressel 20: Famous Spanish amphora type used for transporting olive oil across Rome."
+    },
+    {
+      "id": 7,
+      "questionHi": "'तीन महाद्वीपों में फैला हुआ साम्राज्य' के संदर्भ में निम्न में से किसका अर्थ \"उत्तर-पुराकाल के निम्न सामाजिक वर्ग के लोग और श्रमिक\" है?",
+      "questionEn": "In the context of 'An Empire Across Three Continents', which of the following matches \"Lower social stratum in Late Antiquity with fewer legal privileges\"?",
+      "optionsHi": [
+        "सॉलिडस",
+        "भूमध्य सागर",
+        "प्रिंसिपेट",
+        "ह्यूमिलियोर्स"
+      ],
+      "optionsEn": [
+        "Solidus",
+        "Mediterranean Sea",
+        "Principate",
+        "Humiliores"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "ह्यूमिलियोर्स: उत्तर-पुराकाल के निम्न सामाजिक वर्ग के लोग और श्रमिक।",
+      "explanationEn": "Humiliores: Lower social stratum in Late Antiquity with fewer legal privileges."
+    },
+    {
+      "id": 8,
+      "questionHi": "'तीन महाद्वीपों में फैला हुआ साम्राज्य' के संदर्भ में निम्न में से किसका अर्थ \"सम्राट कॉन्स्टेंटाइन द्वारा चलाया गया शुद्ध सोने का सिक्का\" है?",
+      "questionEn": "In the context of 'An Empire Across Three Continents', which of the following matches \"Pure gold coin introduced by Emperor Constantine\"?",
+      "optionsHi": [
+        "सॉलिडस",
+        "भूमध्य सागर",
+        "प्रिंसिपेट",
+        "पैक्स रोमाना"
+      ],
+      "optionsEn": [
+        "Solidus",
+        "Mediterranean Sea",
+        "Principate",
+        "Pax Romana"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सॉलिडस: सम्राट कॉन्स्टेंटाइन द्वारा चलाया गया शुद्ध सोने का सिक्का।",
+      "explanationEn": "Solidus: Pure gold coin introduced by Emperor Constantine."
+    },
+    {
+      "id": 9,
+      "questionHi": "'भूमध्य सागर' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Mediterranean Sea'?",
+      "optionsHi": [
+        "ऑगस्टस द्वारा 27 ई.पू. में स्थापित शासन प्रणाली जिसमें सम्राट प्रमुख नागरिक होता था",
+        "रोमन साम्राज्य का हृदय, जिसके चारों ओर साम्राज्य का विस्तार था",
+        "ऑगस्टस के बाद लगभग दो शताब्दियों तक चला रोमन शांति और समृद्धि का दौर",
+        "रोमन चाँदी का सिक्का जिसमें लगभग साढ़े चार ग्राम शुद्ध चाँदी होती थी"
+      ],
+      "optionsEn": [
+        "Regime established by Augustus in 27 BCE framing the emperor as 'leading citizen'",
+        "Heart of the Roman Empire, uniting three continents by sea",
+        "Era of Roman peace and commercial stability following Augustus",
+        "Roman silver coin containing about 4.5 grams of pure silver"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर है: रोमन साम्राज्य का हृदय, जिसके चारों ओर साम्राज्य का विस्तार था।",
+      "explanationEn": "Correct answer: Heart of the Roman Empire, uniting three continents by sea."
+    },
+    {
+      "id": 10,
+      "questionHi": "'प्रिंसिपेट' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Principate'?",
+      "optionsHi": [
+        "ऑगस्टस के बाद लगभग दो शताब्दियों तक चला रोमन शांति और समृद्धि का दौर",
+        "रोमन चाँदी का सिक्का जिसमें लगभग साढ़े चार ग्राम शुद्ध चाँदी होती थी",
+        "ऑगस्टस द्वारा 27 ई.पू. में स्थापित शासन प्रणाली जिसमें सम्राट प्रमुख नागरिक होता था",
+        "शराब और जैतून के तेल के परिवहन में प्रयुक्त बड़े मिट्टी के मटके"
+      ],
+      "optionsEn": [
+        "Era of Roman peace and commercial stability following Augustus",
+        "Roman silver coin containing about 4.5 grams of pure silver",
+        "Regime established by Augustus in 27 BCE framing the emperor as 'leading citizen'",
+        "Tall terracotta containers used for shipping wine and olive oil"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर है: ऑगस्टस द्वारा 27 ई.पू. में स्थापित शासन प्रणाली जिसमें सम्राट प्रमुख नागरिक होता था।",
+      "explanationEn": "Correct answer: Regime established by Augustus in 27 BCE framing the emperor as 'leading citizen'."
+    },
+    {
+      "id": 11,
+      "questionHi": "'पैक्स रोमाना' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Pax Romana'?",
+      "optionsHi": [
+        "रोमन चाँदी का सिक्का जिसमें लगभग साढ़े चार ग्राम शुद्ध चाँदी होती थी",
+        "शराब और जैतून के तेल के परिवहन में प्रयुक्त बड़े मिट्टी के मटके",
+        "स्पेन में निर्मित जैतून के तेल के परिवहन वाले प्रसिद्ध मटकों का प्रकार",
+        "ऑगस्टस के बाद लगभग दो शताब्दियों तक चला रोमन शांति और समृद्धि का दौर"
+      ],
+      "optionsEn": [
+        "Roman silver coin containing about 4.5 grams of pure silver",
+        "Tall terracotta containers used for shipping wine and olive oil",
+        "Famous Spanish amphora type used for transporting olive oil across Rome",
+        "Era of Roman peace and commercial stability following Augustus"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: ऑगस्टस के बाद लगभग दो शताब्दियों तक चला रोमन शांति और समृद्धि का दौर।",
+      "explanationEn": "Correct answer: Era of Roman peace and commercial stability following Augustus."
+    },
+    {
+      "id": 12,
+      "questionHi": "'डिनारियस' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Denarius'?",
+      "optionsHi": [
+        "रोमन चाँदी का सिक्का जिसमें लगभग साढ़े चार ग्राम शुद्ध चाँदी होती थी",
+        "शराब और जैतून के तेल के परिवहन में प्रयुक्त बड़े मिट्टी के मटके",
+        "स्पेन में निर्मित जैतून के तेल के परिवहन वाले प्रसिद्ध मटकों का प्रकार",
+        "उत्तर-पुराकाल के निम्न सामाजिक वर्ग के लोग और श्रमिक"
+      ],
+      "optionsEn": [
+        "Roman silver coin containing about 4.5 grams of pure silver",
+        "Tall terracotta containers used for shipping wine and olive oil",
+        "Famous Spanish amphora type used for transporting olive oil across Rome",
+        "Lower social stratum in Late Antiquity with fewer legal privileges"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: रोमन चाँदी का सिक्का जिसमें लगभग साढ़े चार ग्राम शुद्ध चाँदी होती थी।",
+      "explanationEn": "Correct answer: Roman silver coin containing about 4.5 grams of pure silver."
+    },
+    {
+      "id": 13,
+      "questionHi": "'एम्फोरा' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Amphora'?",
+      "optionsHi": [
+        "स्पेन में निर्मित जैतून के तेल के परिवहन वाले प्रसिद्ध मटकों का प्रकार",
+        "शराब और जैतून के तेल के परिवहन में प्रयुक्त बड़े मिट्टी के मटके",
+        "उत्तर-पुराकाल के निम्न सामाजिक वर्ग के लोग और श्रमिक",
+        "सम्राट कॉन्स्टेंटाइन द्वारा चलाया गया शुद्ध सोने का सिक्का"
+      ],
+      "optionsEn": [
+        "Famous Spanish amphora type used for transporting olive oil across Rome",
+        "Tall terracotta containers used for shipping wine and olive oil",
+        "Lower social stratum in Late Antiquity with fewer legal privileges",
+        "Pure gold coin introduced by Emperor Constantine"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर है: शराब और जैतून के तेल के परिवहन में प्रयुक्त बड़े मिट्टी के मटके।",
+      "explanationEn": "Correct answer: Tall terracotta containers used for shipping wine and olive oil."
+    },
+    {
+      "id": 14,
+      "questionHi": "'ड्रेसल-20' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Dressel 20'?",
+      "optionsHi": [
+        "उत्तर-पुराकाल के निम्न सामाजिक वर्ग के लोग और श्रमिक",
+        "सम्राट कॉन्स्टेंटाइन द्वारा चलाया गया शुद्ध सोने का सिक्का",
+        "स्पेन में निर्मित जैतून के तेल के परिवहन वाले प्रसिद्ध मटकों का प्रकार",
+        "रोमन साम्राज्य का हृदय, जिसके चारों ओर साम्राज्य का विस्तार था"
+      ],
+      "optionsEn": [
+        "Lower social stratum in Late Antiquity with fewer legal privileges",
+        "Pure gold coin introduced by Emperor Constantine",
+        "Famous Spanish amphora type used for transporting olive oil across Rome",
+        "Heart of the Roman Empire, uniting three continents by sea"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर है: स्पेन में निर्मित जैतून के तेल के परिवहन वाले प्रसिद्ध मटकों का प्रकार।",
+      "explanationEn": "Correct answer: Famous Spanish amphora type used for transporting olive oil across Rome."
+    },
+    {
+      "id": 15,
+      "questionHi": "'ह्यूमिलियोर्स' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Humiliores'?",
+      "optionsHi": [
+        "सम्राट कॉन्स्टेंटाइन द्वारा चलाया गया शुद्ध सोने का सिक्का",
+        "रोमन साम्राज्य का हृदय, जिसके चारों ओर साम्राज्य का विस्तार था",
+        "ऑगस्टस द्वारा 27 ई.पू. में स्थापित शासन प्रणाली जिसमें सम्राट प्रमुख नागरिक होता था",
+        "उत्तर-पुराकाल के निम्न सामाजिक वर्ग के लोग और श्रमिक"
+      ],
+      "optionsEn": [
+        "Pure gold coin introduced by Emperor Constantine",
+        "Heart of the Roman Empire, uniting three continents by sea",
+        "Regime established by Augustus in 27 BCE framing the emperor as 'leading citizen'",
+        "Lower social stratum in Late Antiquity with fewer legal privileges"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: उत्तर-पुराकाल के निम्न सामाजिक वर्ग के लोग और श्रमिक।",
+      "explanationEn": "Correct answer: Lower social stratum in Late Antiquity with fewer legal privileges."
+    }
+  ]
+}

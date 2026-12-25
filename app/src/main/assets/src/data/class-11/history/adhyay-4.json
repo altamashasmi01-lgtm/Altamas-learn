@@ -1,0 +1,518 @@
+{
+  "classNumber": 11,
+  "subjectKey": "history",
+  "adhyayNumber": 4,
+  "labelHi": "अध्याय 4",
+  "labelEn": "Chapter 4",
+  "bookHi": "विश्व इतिहास के कुछ विषय",
+  "bookEn": "Themes in World History",
+  "sectionHi": "बदलती परंपराएँ",
+  "sectionEn": "Changing Traditions",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "तीन वर्ग",
+  "titleEn": "The Three Orders",
+  "subtitleHi": "मध्यकालीन यूरोप में सामंतवाद: पादरी, अभिजात और किसान",
+  "subtitleEn": "Feudalism in medieval Europe: clergy, nobility and peasants",
+  "summaryHi": "नौवीं से सोलहवीं शताब्दी तक यूरोप का समाज तीन वर्गों—पादरी, अभिजात वर्ग और कृषक वर्ग—में बँटा था। जागीर (फ़ीफ़), मैनर व्यवस्था, नाइट, कृषि प्रौद्योगिकी और चौथे वर्ग (नगरों) के उदय ने आधुनिक यूरोप की नींव रखी।",
+  "summaryEn": "From the 9th to 16th centuries, medieval Europe was structured around three orders—clergy, nobility, and peasantry. Fiefs, manors, knights, agrarian innovation, and rising towns laid the groundwork for modern Europe.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "सामंतवाद",
+      "termEn": "Feudalism",
+      "meaningHi": "भूमि के स्वामित्व और सुरक्षा-सेवा संबंधों पर आधारित मध्यकालीन यूरोपीय व्यवस्था",
+      "meaningEn": "Medieval European socio-economic system centred on land grants and mutual obligations"
+    },
+    {
+      "termHi": "फीफ़ (जागीर)",
+      "termEn": "Fief",
+      "meaningHi": "लॉर्ड द्वारा वेशल/नाइट को सैन्य सेवा के बदले दी गई भूमि",
+      "meaningEn": "Land parcel granted by a lord to a vassal or knight in return for military loyalty"
+    },
+    {
+      "termHi": "मैनर",
+      "termEn": "Manor",
+      "meaningHi": "लॉर्ड की विस्तृत जागीर जहाँ किसान रहते व खेती करते थे",
+      "meaningEn": "Self-sufficient rural estate of a lord with fields, workshops, and peasant dwellings"
+    },
+    {
+      "termHi": "सर्फ (कृषिदास)",
+      "termEn": "Serf",
+      "meaningHi": "भूमि से बँधा किसान जो लॉर्ड की अनुमति के बिना जागीर नहीं छोड़ सकता था",
+      "meaningEn": "Peasant legally tied to the lord's estate requiring permission to leave or marry"
+    },
+    {
+      "termHi": "टीथ (Tithe)",
+      "termEn": "Tithe",
+      "meaningHi": "चर्च द्वारा किसानों से उनकी उपज का लिया जाने वाला दसवाँ हिस्सा कर",
+      "meaningEn": "One-tenth agricultural tax levied by the Church on peasants"
+    },
+    {
+      "termHi": "नाइट",
+      "termEn": "Knight",
+      "meaningHi": "कुशल घुड़सवार योद्धा जिन्हें युद्ध सेवा के लिए फीफ़ प्रदान किया जाता था",
+      "meaningEn": "Professional mounted warrior rewarded with a fief for defending the lord"
+    },
+    {
+      "termHi": "गिल्ड (श्रेणी)",
+      "termEn": "Guild",
+      "meaningHi": "नगरों में कारीगरों और व्यापारियों का संगठन जो गुणवत्ता व मूल्य नियंत्रित करता था",
+      "meaningEn": "Urban craft or merchant association regulating product quality, prices, and training"
+    },
+    {
+      "termHi": "एबी / मठ",
+      "termEn": "Abbey / Monastery",
+      "meaningHi": "धार्मिक भिक्षुओं का निवास स्थान जहाँ शिक्षा, कृषि और कला का संरक्षण होता था",
+      "meaningEn": "Monastic complex where monks practised prayer, learning, farming, and manuscript copying"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "तीनों वर्गों की संरचना",
+      "headingEn": "Structure of the Three Orders",
+      "pointsHi": [
+        "प्रथम वर्ग (पादरी): प्रार्थना करते थे; चर्च को 'टीथ' कर लेने का अधिकार था और वह सबसे धनी संस्था थी।",
+        "द्वितीय वर्ग (अभिजात): भूमि के स्वामी, युद्ध लड़ने वाले और न्याय करने वाले लॉर्ड।",
+        "तृतीय वर्ग (किसान): स्वतंत्र किसान और कृषिदास (सर्फ), जो पूरे समाज का भरण-पोषण करते थे।"
+      ],
+      "pointsEn": [
+        "First Order (Clergy): prayed and collected the one-tenth tithe tax.",
+        "Second Order (Nobility): controlled land, held judicial authority, and waged warfare.",
+        "Third Order (Peasants): free peasants and serfs who farmed the estates and bore taxes."
+      ]
+    },
+    {
+      "headingHi": "ग्यारहवीं सदी के कृषि व तकनीकी परिवर्तन",
+      "headingEn": "11th-Century Agrarian Innovations",
+      "pointsHi": [
+        "दो-खेत प्रणाली से तीन-खेत प्रणाली की ओर बदलाव से उत्पादन में भारी वृद्धि हुई।",
+        "भारी लोहे के हल, घोड़े के नाल व कंधे के जुए तथा पवन-चक्की व जल-चक्की का प्रयोग बढ़ा।"
+      ],
+      "pointsEn": [
+        "Switching from two-field to three-field crop rotation boosted yields dramatically.",
+        "Heavy iron ploughs, horse harnesses, horseshoes, and water/wind mills increased productivity."
+      ]
+    },
+    {
+      "headingHi": "चौथे वर्ग (नगर) का उदय और 14वीं सदी का संकट",
+      "headingEn": "Rise of Towns & 14th-Century Crisis",
+      "pointsHi": [
+        "कृषि अधिशेष से बाज़ार और स्वतंत्र नगर पनपे ('नगर की हवा मनुष्य को स्वतंत्र बनाती है')।",
+        "1347–1350 की काली मौत (प्लेग) ने यूरोप की लगभग 20–30% आबादी समाप्त कर दी।"
+      ],
+      "pointsEn": [
+        "Agricultural surplus fostered towns and guilds ('town air makes free').",
+        "The Black Death (1347–50) killed a massive share of Europe's population and strained feudalism."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "तीन वर्गों के अधिकार व कर्तव्य",
+      "titleEn": "Rights & Duties of the Three Orders",
+      "headersHi": [
+        "वर्ग",
+        "प्रमुख भूमिका",
+        "आर्थिक आधार"
+      ],
+      "headersEn": [
+        "Order",
+        "Primary Role",
+        "Economic Base"
+      ],
+      "rowsHi": [
+        [
+          "पादरी (प्रथम)",
+          "धार्मिक अनुष्ठान व शिक्षा",
+          "चर्च भूमि व टीथ कर"
+        ],
+        [
+          "अभिजात (द्वितीय)",
+          "सुरक्षा, युद्ध व न्याय",
+          "मैनर, फीफ़ व टैल टैक्स"
+        ],
+        [
+          "किसान (तृतीय)",
+          "कृषि व उत्पादन",
+          "लॉर्ड के खेत पर श्रम (बेगार)"
+        ],
+        [
+          "नगरवासी (नया)",
+          "व्यापार व शिल्प",
+          "गिल्ड, मुद्रा अर्थव्यवस्था"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Clergy (First)",
+          "Prayer, rituals & education",
+          "Church lands & Tithe"
+        ],
+        [
+          "Nobility (Second)",
+          "Protection, war & justice",
+          "Manors, fiefs & Taille"
+        ],
+        [
+          "Peasants (Third)",
+          "Farming & production",
+          "Labour service on demesne"
+        ],
+        [
+          "Townsfolk (New)",
+          "Trade & craftwork",
+          "Guilds & money economy"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "चर्च द्वारा लिया जाने वाला कर क्या कहलाता था?",
+      "questionEn": "What was the Church tax called?",
+      "answerHi": "टीथ (उपज का 1/10 हिस्सा)।",
+      "answerEn": "Tithe (one-tenth of produce)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "किस कृषि प्रणाली से उत्पादन में वृद्धि हुई?",
+      "questionEn": "Which crop rotation raised yields?",
+      "answerHi": "तीन-खेत प्रणाली।",
+      "answerEn": "Three-field crop rotation."
+    },
+    {
+      "marks": 1,
+      "questionHi": "फ्रांस में अभिजात वर्ग से इतर लोगों पर लगा सीधा कर क्या था?",
+      "questionEn": "What direct tax did kings levy on commoners in France?",
+      "answerHi": "टैल (Taille)।",
+      "answerEn": "Taille."
+    },
+    {
+      "marks": 3,
+      "questionHi": "मैनर की प्रमुख विशेषताएँ बताइए।",
+      "questionEn": "State the key features of a feudal manor.",
+      "answerHi": "मैनर आत्मनिर्भर आर्थिक क्षेत्र था जहाँ लॉर्ड का महल, चर्च, किसानों के घर, लोहार व बढ़ई की कार्यशालाएँ और अनाज पीसने की चक्की एक ही स्थान पर स्थित होते थे।",
+      "answerEn": "A manor was largely self-sufficient, uniting the lord's castle, church, peasant cottages, mill, blacksmith, and common pastures."
+    },
+    {
+      "marks": 3,
+      "questionHi": "सामंतवाद के पतन के तीन प्रमुख कारण लिखिए।",
+      "questionEn": "List three causes for the decline of feudalism.",
+      "answerHi": "14वीं सदी में काली मौत (प्लेग) से श्रम की कमी, मुद्रा अर्थव्यवस्था व नगरों का विस्तार तथा बारूद व तोपखाने से सशक्त केंद्रीकृत राजतंत्रों का उदय।",
+      "answerEn": "Labour shortages after the Black Death, expansion of towns and money economy, and rise of centralised monarchies using standing armies and gunpowder."
+    },
+    {
+      "marks": 5,
+      "questionHi": "ग्यारहवीं शताब्दी में यूरोप की कृषि तकनीक में आए बदलावों और उनके सामाजिक प्रभाव की व्याख्या कीजिए।",
+      "questionEn": "Explain the 11th-century technological changes in European agriculture and their impact.",
+      "answerHi": "जंगलों की कटाई व जलवायु सुधार के साथ भारी लोहे के हल, कंधे के जुए और घोड़ों के नाल का प्रयोग हुआ। दो-खेत की जगह तीन-खेत प्रणाली से खाद्यान्न के साथ-साथ मटर-दाल जैसी फसलें उगाई गईं। भोजन की मात्रा बढ़ने से जनसंख्या तेजी से बढ़ी, व्यापारिक मेले लगे और नगरों के पुनर्जन्म से चौथे वर्ग का उदय हुआ।",
+      "answerEn": "Warmer climate paired with heavy iron ploughs, shoulder harnesses, horseshoes, and watermills transformed output. Three-field rotation added legumes and improved nutrition. Population surged, trade fairs thrived, and surplus grain enabled independent towns and urban guilds to flourish."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'तीन वर्ग' के संदर्भ में निम्न में से किसका अर्थ \"भूमि के स्वामित्व और सुरक्षा-सेवा संबंधों पर आधारित मध्यकालीन यूरोपीय व्यवस्था\" है?",
+      "questionEn": "In the context of 'The Three Orders', which of the following matches \"Medieval European socio-economic system centred on land grants and mutual obligations\"?",
+      "optionsHi": [
+        "फीफ़ (जागीर)",
+        "सामंतवाद",
+        "मैनर",
+        "सर्फ (कृषिदास)"
+      ],
+      "optionsEn": [
+        "Fief",
+        "Feudalism",
+        "Manor",
+        "Serf"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सामंतवाद: भूमि के स्वामित्व और सुरक्षा-सेवा संबंधों पर आधारित मध्यकालीन यूरोपीय व्यवस्था।",
+      "explanationEn": "Feudalism: Medieval European socio-economic system centred on land grants and mutual obligations."
+    },
+    {
+      "id": 2,
+      "questionHi": "'तीन वर्ग' के संदर्भ में निम्न में से किसका अर्थ \"लॉर्ड द्वारा वेशल/नाइट को सैन्य सेवा के बदले दी गई भूमि\" है?",
+      "questionEn": "In the context of 'The Three Orders', which of the following matches \"Land parcel granted by a lord to a vassal or knight in return for military loyalty\"?",
+      "optionsHi": [
+        "मैनर",
+        "सर्फ (कृषिदास)",
+        "फीफ़ (जागीर)",
+        "टीथ (Tithe)"
+      ],
+      "optionsEn": [
+        "Manor",
+        "Serf",
+        "Fief",
+        "Tithe"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "फीफ़ (जागीर): लॉर्ड द्वारा वेशल/नाइट को सैन्य सेवा के बदले दी गई भूमि।",
+      "explanationEn": "Fief: Land parcel granted by a lord to a vassal or knight in return for military loyalty."
+    },
+    {
+      "id": 3,
+      "questionHi": "'तीन वर्ग' के संदर्भ में निम्न में से किसका अर्थ \"लॉर्ड की विस्तृत जागीर जहाँ किसान रहते व खेती करते थे\" है?",
+      "questionEn": "In the context of 'The Three Orders', which of the following matches \"Self-sufficient rural estate of a lord with fields, workshops, and peasant dwellings\"?",
+      "optionsHi": [
+        "सर्फ (कृषिदास)",
+        "टीथ (Tithe)",
+        "नाइट",
+        "मैनर"
+      ],
+      "optionsEn": [
+        "Serf",
+        "Tithe",
+        "Knight",
+        "Manor"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "मैनर: लॉर्ड की विस्तृत जागीर जहाँ किसान रहते व खेती करते थे।",
+      "explanationEn": "Manor: Self-sufficient rural estate of a lord with fields, workshops, and peasant dwellings."
+    },
+    {
+      "id": 4,
+      "questionHi": "'तीन वर्ग' के संदर्भ में निम्न में से किसका अर्थ \"भूमि से बँधा किसान जो लॉर्ड की अनुमति के बिना जागीर नहीं छोड़ सकता था\" है?",
+      "questionEn": "In the context of 'The Three Orders', which of the following matches \"Peasant legally tied to the lord's estate requiring permission to leave or marry\"?",
+      "optionsHi": [
+        "सर्फ (कृषिदास)",
+        "टीथ (Tithe)",
+        "नाइट",
+        "गिल्ड (श्रेणी)"
+      ],
+      "optionsEn": [
+        "Serf",
+        "Tithe",
+        "Knight",
+        "Guild"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सर्फ (कृषिदास): भूमि से बँधा किसान जो लॉर्ड की अनुमति के बिना जागीर नहीं छोड़ सकता था।",
+      "explanationEn": "Serf: Peasant legally tied to the lord's estate requiring permission to leave or marry."
+    },
+    {
+      "id": 5,
+      "questionHi": "'तीन वर्ग' के संदर्भ में निम्न में से किसका अर्थ \"चर्च द्वारा किसानों से उनकी उपज का लिया जाने वाला दसवाँ हिस्सा कर\" है?",
+      "questionEn": "In the context of 'The Three Orders', which of the following matches \"One-tenth agricultural tax levied by the Church on peasants\"?",
+      "optionsHi": [
+        "नाइट",
+        "टीथ (Tithe)",
+        "गिल्ड (श्रेणी)",
+        "एबी / मठ"
+      ],
+      "optionsEn": [
+        "Knight",
+        "Tithe",
+        "Guild",
+        "Abbey / Monastery"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "टीथ (Tithe): चर्च द्वारा किसानों से उनकी उपज का लिया जाने वाला दसवाँ हिस्सा कर।",
+      "explanationEn": "Tithe: One-tenth agricultural tax levied by the Church on peasants."
+    },
+    {
+      "id": 6,
+      "questionHi": "'तीन वर्ग' के संदर्भ में निम्न में से किसका अर्थ \"कुशल घुड़सवार योद्धा जिन्हें युद्ध सेवा के लिए फीफ़ प्रदान किया जाता था\" है?",
+      "questionEn": "In the context of 'The Three Orders', which of the following matches \"Professional mounted warrior rewarded with a fief for defending the lord\"?",
+      "optionsHi": [
+        "गिल्ड (श्रेणी)",
+        "एबी / मठ",
+        "नाइट",
+        "सामंतवाद"
+      ],
+      "optionsEn": [
+        "Guild",
+        "Abbey / Monastery",
+        "Knight",
+        "Feudalism"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "नाइट: कुशल घुड़सवार योद्धा जिन्हें युद्ध सेवा के लिए फीफ़ प्रदान किया जाता था।",
+      "explanationEn": "Knight: Professional mounted warrior rewarded with a fief for defending the lord."
+    },
+    {
+      "id": 7,
+      "questionHi": "'तीन वर्ग' के संदर्भ में निम्न में से किसका अर्थ \"नगरों में कारीगरों और व्यापारियों का संगठन जो गुणवत्ता व मूल्य नियंत्रित करता था\" है?",
+      "questionEn": "In the context of 'The Three Orders', which of the following matches \"Urban craft or merchant association regulating product quality, prices, and training\"?",
+      "optionsHi": [
+        "एबी / मठ",
+        "सामंतवाद",
+        "फीफ़ (जागीर)",
+        "गिल्ड (श्रेणी)"
+      ],
+      "optionsEn": [
+        "Abbey / Monastery",
+        "Feudalism",
+        "Fief",
+        "Guild"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "गिल्ड (श्रेणी): नगरों में कारीगरों और व्यापारियों का संगठन जो गुणवत्ता व मूल्य नियंत्रित करता था।",
+      "explanationEn": "Guild: Urban craft or merchant association regulating product quality, prices, and training."
+    },
+    {
+      "id": 8,
+      "questionHi": "'तीन वर्ग' के संदर्भ में निम्न में से किसका अर्थ \"धार्मिक भिक्षुओं का निवास स्थान जहाँ शिक्षा, कृषि और कला का संरक्षण होता था\" है?",
+      "questionEn": "In the context of 'The Three Orders', which of the following matches \"Monastic complex where monks practised prayer, learning, farming, and manuscript copying\"?",
+      "optionsHi": [
+        "एबी / मठ",
+        "सामंतवाद",
+        "फीफ़ (जागीर)",
+        "मैनर"
+      ],
+      "optionsEn": [
+        "Abbey / Monastery",
+        "Feudalism",
+        "Fief",
+        "Manor"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "एबी / मठ: धार्मिक भिक्षुओं का निवास स्थान जहाँ शिक्षा, कृषि और कला का संरक्षण होता था।",
+      "explanationEn": "Abbey / Monastery: Monastic complex where monks practised prayer, learning, farming, and manuscript copying."
+    },
+    {
+      "id": 9,
+      "questionHi": "'सामंतवाद' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Feudalism'?",
+      "optionsHi": [
+        "लॉर्ड द्वारा वेशल/नाइट को सैन्य सेवा के बदले दी गई भूमि",
+        "भूमि के स्वामित्व और सुरक्षा-सेवा संबंधों पर आधारित मध्यकालीन यूरोपीय व्यवस्था",
+        "लॉर्ड की विस्तृत जागीर जहाँ किसान रहते व खेती करते थे",
+        "भूमि से बँधा किसान जो लॉर्ड की अनुमति के बिना जागीर नहीं छोड़ सकता था"
+      ],
+      "optionsEn": [
+        "Land parcel granted by a lord to a vassal or knight in return for military loyalty",
+        "Medieval European socio-economic system centred on land grants and mutual obligations",
+        "Self-sufficient rural estate of a lord with fields, workshops, and peasant dwellings",
+        "Peasant legally tied to the lord's estate requiring permission to leave or marry"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर है: भूमि के स्वामित्व और सुरक्षा-सेवा संबंधों पर आधारित मध्यकालीन यूरोपीय व्यवस्था।",
+      "explanationEn": "Correct answer: Medieval European socio-economic system centred on land grants and mutual obligations."
+    },
+    {
+      "id": 10,
+      "questionHi": "'फीफ़ (जागीर)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Fief'?",
+      "optionsHi": [
+        "लॉर्ड की विस्तृत जागीर जहाँ किसान रहते व खेती करते थे",
+        "भूमि से बँधा किसान जो लॉर्ड की अनुमति के बिना जागीर नहीं छोड़ सकता था",
+        "लॉर्ड द्वारा वेशल/नाइट को सैन्य सेवा के बदले दी गई भूमि",
+        "चर्च द्वारा किसानों से उनकी उपज का लिया जाने वाला दसवाँ हिस्सा कर"
+      ],
+      "optionsEn": [
+        "Self-sufficient rural estate of a lord with fields, workshops, and peasant dwellings",
+        "Peasant legally tied to the lord's estate requiring permission to leave or marry",
+        "Land parcel granted by a lord to a vassal or knight in return for military loyalty",
+        "One-tenth agricultural tax levied by the Church on peasants"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर है: लॉर्ड द्वारा वेशल/नाइट को सैन्य सेवा के बदले दी गई भूमि।",
+      "explanationEn": "Correct answer: Land parcel granted by a lord to a vassal or knight in return for military loyalty."
+    },
+    {
+      "id": 11,
+      "questionHi": "'मैनर' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Manor'?",
+      "optionsHi": [
+        "भूमि से बँधा किसान जो लॉर्ड की अनुमति के बिना जागीर नहीं छोड़ सकता था",
+        "चर्च द्वारा किसानों से उनकी उपज का लिया जाने वाला दसवाँ हिस्सा कर",
+        "कुशल घुड़सवार योद्धा जिन्हें युद्ध सेवा के लिए फीफ़ प्रदान किया जाता था",
+        "लॉर्ड की विस्तृत जागीर जहाँ किसान रहते व खेती करते थे"
+      ],
+      "optionsEn": [
+        "Peasant legally tied to the lord's estate requiring permission to leave or marry",
+        "One-tenth agricultural tax levied by the Church on peasants",
+        "Professional mounted warrior rewarded with a fief for defending the lord",
+        "Self-sufficient rural estate of a lord with fields, workshops, and peasant dwellings"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: लॉर्ड की विस्तृत जागीर जहाँ किसान रहते व खेती करते थे।",
+      "explanationEn": "Correct answer: Self-sufficient rural estate of a lord with fields, workshops, and peasant dwellings."
+    },
+    {
+      "id": 12,
+      "questionHi": "'सर्फ (कृषिदास)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Serf'?",
+      "optionsHi": [
+        "भूमि से बँधा किसान जो लॉर्ड की अनुमति के बिना जागीर नहीं छोड़ सकता था",
+        "चर्च द्वारा किसानों से उनकी उपज का लिया जाने वाला दसवाँ हिस्सा कर",
+        "कुशल घुड़सवार योद्धा जिन्हें युद्ध सेवा के लिए फीफ़ प्रदान किया जाता था",
+        "नगरों में कारीगरों और व्यापारियों का संगठन जो गुणवत्ता व मूल्य नियंत्रित करता था"
+      ],
+      "optionsEn": [
+        "Peasant legally tied to the lord's estate requiring permission to leave or marry",
+        "One-tenth agricultural tax levied by the Church on peasants",
+        "Professional mounted warrior rewarded with a fief for defending the lord",
+        "Urban craft or merchant association regulating product quality, prices, and training"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: भूमि से बँधा किसान जो लॉर्ड की अनुमति के बिना जागीर नहीं छोड़ सकता था।",
+      "explanationEn": "Correct answer: Peasant legally tied to the lord's estate requiring permission to leave or marry."
+    },
+    {
+      "id": 13,
+      "questionHi": "'टीथ (Tithe)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Tithe'?",
+      "optionsHi": [
+        "कुशल घुड़सवार योद्धा जिन्हें युद्ध सेवा के लिए फीफ़ प्रदान किया जाता था",
+        "चर्च द्वारा किसानों से उनकी उपज का लिया जाने वाला दसवाँ हिस्सा कर",
+        "नगरों में कारीगरों और व्यापारियों का संगठन जो गुणवत्ता व मूल्य नियंत्रित करता था",
+        "धार्मिक भिक्षुओं का निवास स्थान जहाँ शिक्षा, कृषि और कला का संरक्षण होता था"
+      ],
+      "optionsEn": [
+        "Professional mounted warrior rewarded with a fief for defending the lord",
+        "One-tenth agricultural tax levied by the Church on peasants",
+        "Urban craft or merchant association regulating product quality, prices, and training",
+        "Monastic complex where monks practised prayer, learning, farming, and manuscript copying"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर है: चर्च द्वारा किसानों से उनकी उपज का लिया जाने वाला दसवाँ हिस्सा कर।",
+      "explanationEn": "Correct answer: One-tenth agricultural tax levied by the Church on peasants."
+    },
+    {
+      "id": 14,
+      "questionHi": "'नाइट' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Knight'?",
+      "optionsHi": [
+        "नगरों में कारीगरों और व्यापारियों का संगठन जो गुणवत्ता व मूल्य नियंत्रित करता था",
+        "धार्मिक भिक्षुओं का निवास स्थान जहाँ शिक्षा, कृषि और कला का संरक्षण होता था",
+        "कुशल घुड़सवार योद्धा जिन्हें युद्ध सेवा के लिए फीफ़ प्रदान किया जाता था",
+        "भूमि के स्वामित्व और सुरक्षा-सेवा संबंधों पर आधारित मध्यकालीन यूरोपीय व्यवस्था"
+      ],
+      "optionsEn": [
+        "Urban craft or merchant association regulating product quality, prices, and training",
+        "Monastic complex where monks practised prayer, learning, farming, and manuscript copying",
+        "Professional mounted warrior rewarded with a fief for defending the lord",
+        "Medieval European socio-economic system centred on land grants and mutual obligations"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर है: कुशल घुड़सवार योद्धा जिन्हें युद्ध सेवा के लिए फीफ़ प्रदान किया जाता था।",
+      "explanationEn": "Correct answer: Professional mounted warrior rewarded with a fief for defending the lord."
+    },
+    {
+      "id": 15,
+      "questionHi": "'गिल्ड (श्रेणी)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Guild'?",
+      "optionsHi": [
+        "धार्मिक भिक्षुओं का निवास स्थान जहाँ शिक्षा, कृषि और कला का संरक्षण होता था",
+        "भूमि के स्वामित्व और सुरक्षा-सेवा संबंधों पर आधारित मध्यकालीन यूरोपीय व्यवस्था",
+        "लॉर्ड द्वारा वेशल/नाइट को सैन्य सेवा के बदले दी गई भूमि",
+        "नगरों में कारीगरों और व्यापारियों का संगठन जो गुणवत्ता व मूल्य नियंत्रित करता था"
+      ],
+      "optionsEn": [
+        "Monastic complex where monks practised prayer, learning, farming, and manuscript copying",
+        "Medieval European socio-economic system centred on land grants and mutual obligations",
+        "Land parcel granted by a lord to a vassal or knight in return for military loyalty",
+        "Urban craft or merchant association regulating product quality, prices, and training"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: नगरों में कारीगरों और व्यापारियों का संगठन जो गुणवत्ता व मूल्य नियंत्रित करता था।",
+      "explanationEn": "Correct answer: Urban craft or merchant association regulating product quality, prices, and training."
+    }
+  ]
+}

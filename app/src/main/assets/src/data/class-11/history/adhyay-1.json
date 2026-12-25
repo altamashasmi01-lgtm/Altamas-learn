@@ -1,0 +1,520 @@
+{
+  "classNumber": 11,
+  "subjectKey": "history",
+  "adhyayNumber": 1,
+  "labelHi": "अध्याय 1",
+  "labelEn": "Chapter 1",
+  "bookHi": "विश्व इतिहास के कुछ विषय",
+  "bookEn": "Themes in World History",
+  "sectionHi": "प्रारंभिक समाज",
+  "sectionEn": "Early Societies",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "लेखन कला और शहरी जीवन",
+  "titleEn": "Writing and City Life",
+  "subtitleHi": "मेसोपोटामिया की सभ्यता, उर, मारी और कीलाकार लिपि",
+  "subtitleEn": "Mesopotamian civilisation, Ur, Mari and cuneiform script",
+  "summaryHi": "दजला और फ़रात नदियों के बीच स्थित मेसोपोटामिया (आधुनिक इराक) में विश्व के सबसे पुराने नगरों, श्रम-विभाजन, मंदिर-अर्थव्यवस्था और कीलाकार लेखन कला का विकास हुआ।",
+  "summaryEn": "Situated between the Tigris and Euphrates rivers in modern-day Iraq, Mesopotamia saw the world's earliest cities, division of labour, temple economies, and cuneiform writing.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "मेसोपोटामिया",
+      "termEn": "Mesopotamia",
+      "meaningHi": "यूनानी भाषा में दो नदियों (दजला और फ़रात) के बीच की उपजाऊ भूमि",
+      "meaningEn": "Greek term for the fertile land between the Tigris and Euphrates rivers"
+    },
+    {
+      "termHi": "कीलाकार लिपि",
+      "termEn": "Cuneiform Script",
+      "meaningHi": "लैटिन शब्द 'क्यूनियस' (कील) और 'फॉर्मा' (आकार) से बनी मिट्टी की पट्टिकाओं पर लिखी लिपि",
+      "meaningEn": "Wedge-shaped script pressed onto wet clay tablets using a reed stylus"
+    },
+    {
+      "termHi": "ज़िग्गुरात",
+      "termEn": "Ziggurat",
+      "meaningHi": "मेसोपोटामिया के नगरों में देवताओं को समर्पित सीढ़ीदार भव्य मंदिर भवन",
+      "meaningEn": "Stepped monumental temple tower dedicated to patron deities in Mesopotamian cities"
+    },
+    {
+      "termHi": "उर नगर",
+      "termEn": "City of Ur",
+      "meaningHi": "संकरी टेढ़ी-मेढ़ी गलियों और अनियोजित आवासीय बस्तियों वाला दक्षिणी मेसोपोटामियाई नगर",
+      "meaningEn": "Southern Mesopotamian city famous for narrow winding streets and unplanned layout"
+    },
+    {
+      "termHi": "मारी नगर",
+      "termEn": "City of Mari",
+      "meaningHi": "फ़रात की ऊपरी धारा पर स्थित व्यापारिक व पशुचारक शाही राजधानी",
+      "meaningEn": "Upstream trading and pastoral royal capital on the Euphrates river"
+    },
+    {
+      "termHi": "सुमेरियन",
+      "termEn": "Sumerian",
+      "meaningHi": "मेसोपोटामिया की सबसे पुरानी ज्ञात भाषा जिसे बाद में अक्कादी भाषा ने प्रतिस्थापित किया",
+      "meaningEn": "Earliest known language of Mesopotamia, later replaced by Akkadian"
+    },
+    {
+      "termHi": "वार्का शीर्ष",
+      "termEn": "Warka Head",
+      "meaningHi": "उरुक नगर में लगभग 3000 ई.पू. में सफेद संगमरमर से तराशा गया स्त्री-सिर",
+      "meaningEn": "Famous 3000 BCE white marble sculpted female head discovered at Uruk"
+    },
+    {
+      "termHi": "गिलगमेश महाकाव्य",
+      "termEn": "Epic of Gilgamesh",
+      "meaningHi": "उरुक के शासक गिलगमेश द्वारा अमरता की खोज और नगर-निर्माण का गौरव वर्णन",
+      "meaningEn": "Epic poem celebrating Uruk king Gilgamesh's quest for immortality and pride in city walls"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "मेसोपोटामिया का भूगोल और शहरीकरण",
+      "headingEn": "Geography and Urbanisation",
+      "pointsHi": [
+        "दजला और फ़रात नदियों की उपजाऊ जलोढ़ मिट्टी ने समृद्ध कृषि को जन्म दिया।",
+        "शहरी जीवन की प्रमुख विशेषता केवल अधिक जनसंख्या नहीं, बल्कि श्रम-विभाजन (कारीगर, व्यापारी, लिपिक) है।",
+        "दक्षिणी मेसोपोटामिया में धातु और लकड़ी की कमी थी, इसलिए कपड़ा व कृषि उपज के बदले व्यापार होता था।"
+      ],
+      "pointsEn": [
+        "Alluvial plains of the Tigris and Euphrates enabled productive agriculture.",
+        "Urbanisation relied on division of labour across artisans, traders, and scribes, not just population size.",
+        "Lack of metals and timber in the south spurred long-distance trade for wool, textiles, and grain."
+      ]
+    },
+    {
+      "headingHi": "लेखन कला और समाज",
+      "headingEn": "Writing and Literacy",
+      "pointsHi": [
+        "पहली लिखित पट्टिकाएँ लगभग 3200 ई.पू. उरुक मंदिर में हिसाब-किताब के लिए मिलीं।",
+        "गीली चिकनी मिट्टी पर सरकंडे की तीखी नोक से कीलाकार चिह्न बनाए जाते थे।",
+        "अधिकांश लोग साक्षर नहीं थे क्योंकि चिह्नों की संख्या सैकड़ों में थी और उन्हें याद रखना कठिन था।"
+      ],
+      "pointsEn": [
+        "Earliest tablets (c. 3200 BCE) at Uruk recorded rations and temple transactions.",
+        "Scribes pressed wedge-shaped marks onto wet clay tablets with a cut reed.",
+        "Literacy remained limited to elites because hundreds of complex signs had to be mastered."
+      ]
+    },
+    {
+      "headingHi": "उर और मारी का तुलनात्मक स्वरूप",
+      "headingEn": "Ur vs Mari",
+      "pointsHi": [
+        "उर में आंगन वाले घर थे पर नालियों के अभाव में कूड़ा-करकट गली में फेंका जाता था।",
+        "मारी के राजा अमोरिटे समुदाय के थे और वहाँ का राजमहल भव्य था (ज़िम्रिलिम का महल)।"
+      ],
+      "pointsEn": [
+        "Ur had courtyard houses with drains emptying into clay sumps and narrow streets.",
+        "Mari, ruled by Amorite kings like Zimrilim, thrived on river trade in timber, copper, and tin."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "मेसोपोटामिया की प्रमुख संस्कृतियाँ एवं विशेषताएँ",
+      "titleEn": "Key Mesopotamian Cultures & Features",
+      "headersHi": [
+        "संस्कृति/नगर",
+        "अवधि",
+        "प्रमुख विशेषता"
+      ],
+      "headersEn": [
+        "Culture/City",
+        "Period",
+        "Key Feature"
+      ],
+      "rowsHi": [
+        [
+          "सुमेर (उरुक)",
+          "लगभग 3200 ई.पू.",
+          "कीलाकार लिपि का आरंभ व वार्का शीर्ष"
+        ],
+        [
+          "अक्काद",
+          "2400 ई.पू. से",
+          "अक्कादी भाषा का विस्तार व सारगोन शासन"
+        ],
+        [
+          "मारी",
+          "2000–1750 ई.पू.",
+          "फ़रात नदी पर व्यापार व ज़िम्रिलिम का महल"
+        ],
+        [
+          "असीरिया",
+          "1100–612 ई.पू.",
+          "अशूरबनिपाल का विशाल पुस्तकालय (निनवेह)"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Sumer (Uruk)",
+          "c. 3200 BCE",
+          "Earliest cuneiform tablets & Warka Head"
+        ],
+        [
+          "Akkad",
+          "From 2400 BCE",
+          "Spread of Akkadian language under Sargon"
+        ],
+        [
+          "Mari",
+          "2000–1750 BCE",
+          "Euphrates trade hub & Zimrilim's palace"
+        ],
+        [
+          "Assyria",
+          "1100–612 BCE",
+          "Ashurbanipal's grand library at Nineveh"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "मेसोपोटामिया की सबसे पुरानी भाषा कौन-सी थी?",
+      "questionEn": "Which was the earliest known language of Mesopotamia?",
+      "answerHi": "सुमेरियन (Sumerian)।",
+      "answerEn": "Sumerian."
+    },
+    {
+      "marks": 1,
+      "questionHi": "वार्का शीर्ष किस नगर से प्राप्त हुआ है?",
+      "questionEn": "From which city was the Warka Head found?",
+      "answerHi": "उरुक नगर से।",
+      "answerEn": "The city of Uruk."
+    },
+    {
+      "marks": 1,
+      "questionHi": "कीलाकार लिपि किस पर लिखी जाती थी?",
+      "questionEn": "On what material was cuneiform written?",
+      "answerHi": "गीली चिकनी मिट्टी की पट्टिकाओं पर।",
+      "answerEn": "On wet clay tablets."
+    },
+    {
+      "marks": 3,
+      "questionHi": "मेसोपोटामिया के शहरी जीवन में श्रम-विभाजन का क्या महत्व था?",
+      "questionEn": "Why was division of labour vital to Mesopotamian city life?",
+      "answerHi": "शहरों में कोई भी व्यक्ति आत्मनिर्भर नहीं होता; पत्थर काटने वाले, धातु कारीगर, कुम्हार, व्यापारी और लिपिक एक-दूसरे की सेवाओं पर निर्भर रहते थे, जिससे सामाजिक संगठन व नियंत्रण आवश्यक हुआ।",
+      "answerEn": "City dwellers were not self-sufficient; sculptors, smiths, potters, traders, and scribes relied on each other, requiring organised distribution and record keeping."
+    },
+    {
+      "marks": 3,
+      "questionHi": "उर नगर के आवासों से जुड़ी तीन शगुन-अवधारणाएँ बताइए।",
+      "questionEn": "State three omen beliefs connected to houses in Ur.",
+      "answerHi": "उर के निवासी मानते थे कि ऊँची देहली धन लाती है, बाहर खुलने वाला दरवाजा पत्नी के कलह का कारण बनता है और सामने खुलने वाला द्वार शुभ होता है।",
+      "answerEn": "Residents believed a raised threshold brought wealth, an outward-opening front door led to marital strife, and a door opening away from another house brought good luck."
+    },
+    {
+      "marks": 5,
+      "questionHi": "मेसोपोटामिया की सभ्यता की लेखन कला और उसके विकास का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Explain the origin, technique, and uses of writing in Mesopotamia.",
+      "answerHi": "लेखन का आरंभ मंदिरों के लेन-देन का रिकॉर्ड रखने से हुआ। लगभग 3200 ई.पू. में उरुक में 5000 से अधिक पट्टिकाएँ मिलीं। सूखने पर ये पट्टिकाएँ स्थायी हो जाती थीं। बाद में इसका प्रयोग शब्दकोश बनाने, कानून संहिताओं, भूमि हस्तांतरण और महाकाव्य (गिलगमेश) लिखने में भी किया गया। यह लिपि ध्वनि-आधारित अक्षर के रूप में विकसित हुई।",
+      "answerEn": "Writing began around 3200 BCE at Uruk to record grain, fish, and temple accounts. Scribes used a reed stylus on damp clay, which hardened when dried. Over time cuneiform expanded to dictionaries, legal decrees, royal chronicles, land deeds, and literature like the Epic of Gilgamesh."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'लेखन कला और शहरी जीवन' के संदर्भ में निम्न में से किसका अर्थ \"यूनानी भाषा में दो नदियों (दजला और फ़रात) के बीच की उपजाऊ भूमि\" है?",
+      "questionEn": "In the context of 'Writing and City Life', which of the following matches \"Greek term for the fertile land between the Tigris and Euphrates rivers\"?",
+      "optionsHi": [
+        "कीलाकार लिपि",
+        "मेसोपोटामिया",
+        "ज़िग्गुरात",
+        "उर नगर"
+      ],
+      "optionsEn": [
+        "Cuneiform Script",
+        "Mesopotamia",
+        "Ziggurat",
+        "City of Ur"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "मेसोपोटामिया: यूनानी भाषा में दो नदियों (दजला और फ़रात) के बीच की उपजाऊ भूमि।",
+      "explanationEn": "Mesopotamia: Greek term for the fertile land between the Tigris and Euphrates rivers."
+    },
+    {
+      "id": 2,
+      "questionHi": "'लेखन कला और शहरी जीवन' के संदर्भ में निम्न में से किसका अर्थ \"लैटिन शब्द 'क्यूनियस' (कील) और 'फॉर्मा' (आकार) से बनी मिट्टी की पट्टिकाओं पर लिखी लिपि\" है?",
+      "questionEn": "In the context of 'Writing and City Life', which of the following matches \"Wedge-shaped script pressed onto wet clay tablets using a reed stylus\"?",
+      "optionsHi": [
+        "ज़िग्गुरात",
+        "उर नगर",
+        "कीलाकार लिपि",
+        "मारी नगर"
+      ],
+      "optionsEn": [
+        "Ziggurat",
+        "City of Ur",
+        "Cuneiform Script",
+        "City of Mari"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "कीलाकार लिपि: लैटिन शब्द 'क्यूनियस' (कील) और 'फॉर्मा' (आकार) से बनी मिट्टी की पट्टिकाओं पर लिखी लिपि।",
+      "explanationEn": "Cuneiform Script: Wedge-shaped script pressed onto wet clay tablets using a reed stylus."
+    },
+    {
+      "id": 3,
+      "questionHi": "'लेखन कला और शहरी जीवन' के संदर्भ में निम्न में से किसका अर्थ \"मेसोपोटामिया के नगरों में देवताओं को समर्पित सीढ़ीदार भव्य मंदिर भवन\" है?",
+      "questionEn": "In the context of 'Writing and City Life', which of the following matches \"Stepped monumental temple tower dedicated to patron deities in Mesopotamian cities\"?",
+      "optionsHi": [
+        "उर नगर",
+        "मारी नगर",
+        "सुमेरियन",
+        "ज़िग्गुरात"
+      ],
+      "optionsEn": [
+        "City of Ur",
+        "City of Mari",
+        "Sumerian",
+        "Ziggurat"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "ज़िग्गुरात: मेसोपोटामिया के नगरों में देवताओं को समर्पित सीढ़ीदार भव्य मंदिर भवन।",
+      "explanationEn": "Ziggurat: Stepped monumental temple tower dedicated to patron deities in Mesopotamian cities."
+    },
+    {
+      "id": 4,
+      "questionHi": "'लेखन कला और शहरी जीवन' के संदर्भ में निम्न में से किसका अर्थ \"संकरी टेढ़ी-मेढ़ी गलियों और अनियोजित आवासीय बस्तियों वाला दक्षिणी मेसोपोटामियाई नगर\" है?",
+      "questionEn": "In the context of 'Writing and City Life', which of the following matches \"Southern Mesopotamian city famous for narrow winding streets and unplanned layout\"?",
+      "optionsHi": [
+        "उर नगर",
+        "मारी नगर",
+        "सुमेरियन",
+        "वार्का शीर्ष"
+      ],
+      "optionsEn": [
+        "City of Ur",
+        "City of Mari",
+        "Sumerian",
+        "Warka Head"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "उर नगर: संकरी टेढ़ी-मेढ़ी गलियों और अनियोजित आवासीय बस्तियों वाला दक्षिणी मेसोपोटामियाई नगर।",
+      "explanationEn": "City of Ur: Southern Mesopotamian city famous for narrow winding streets and unplanned layout."
+    },
+    {
+      "id": 5,
+      "questionHi": "'लेखन कला और शहरी जीवन' के संदर्भ में निम्न में से किसका अर्थ \"फ़रात की ऊपरी धारा पर स्थित व्यापारिक व पशुचारक शाही राजधानी\" है?",
+      "questionEn": "In the context of 'Writing and City Life', which of the following matches \"Upstream trading and pastoral royal capital on the Euphrates river\"?",
+      "optionsHi": [
+        "सुमेरियन",
+        "मारी नगर",
+        "वार्का शीर्ष",
+        "गिलगमेश महाकाव्य"
+      ],
+      "optionsEn": [
+        "Sumerian",
+        "City of Mari",
+        "Warka Head",
+        "Epic of Gilgamesh"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "मारी नगर: फ़रात की ऊपरी धारा पर स्थित व्यापारिक व पशुचारक शाही राजधानी।",
+      "explanationEn": "City of Mari: Upstream trading and pastoral royal capital on the Euphrates river."
+    },
+    {
+      "id": 6,
+      "questionHi": "'लेखन कला और शहरी जीवन' के संदर्भ में निम्न में से किसका अर्थ \"मेसोपोटामिया की सबसे पुरानी ज्ञात भाषा जिसे बाद में अक्कादी भाषा ने प्रतिस्थापित किया\" है?",
+      "questionEn": "In the context of 'Writing and City Life', which of the following matches \"Earliest known language of Mesopotamia, later replaced by Akkadian\"?",
+      "optionsHi": [
+        "वार्का शीर्ष",
+        "गिलगमेश महाकाव्य",
+        "सुमेरियन",
+        "मेसोपोटामिया"
+      ],
+      "optionsEn": [
+        "Warka Head",
+        "Epic of Gilgamesh",
+        "Sumerian",
+        "Mesopotamia"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सुमेरियन: मेसोपोटामिया की सबसे पुरानी ज्ञात भाषा जिसे बाद में अक्कादी भाषा ने प्रतिस्थापित किया।",
+      "explanationEn": "Sumerian: Earliest known language of Mesopotamia, later replaced by Akkadian."
+    },
+    {
+      "id": 7,
+      "questionHi": "'लेखन कला और शहरी जीवन' के संदर्भ में निम्न में से किसका अर्थ \"उरुक नगर में लगभग 3000 ई.पू. में सफेद संगमरमर से तराशा गया स्त्री-सिर\" है?",
+      "questionEn": "In the context of 'Writing and City Life', which of the following matches \"Famous 3000 BCE white marble sculpted female head discovered at Uruk\"?",
+      "optionsHi": [
+        "गिलगमेश महाकाव्य",
+        "मेसोपोटामिया",
+        "कीलाकार लिपि",
+        "वार्का शीर्ष"
+      ],
+      "optionsEn": [
+        "Epic of Gilgamesh",
+        "Mesopotamia",
+        "Cuneiform Script",
+        "Warka Head"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "वार्का शीर्ष: उरुक नगर में लगभग 3000 ई.पू. में सफेद संगमरमर से तराशा गया स्त्री-सिर।",
+      "explanationEn": "Warka Head: Famous 3000 BCE white marble sculpted female head discovered at Uruk."
+    },
+    {
+      "id": 8,
+      "questionHi": "'लेखन कला और शहरी जीवन' के संदर्भ में निम्न में से किसका अर्थ \"उरुक के शासक गिलगमेश द्वारा अमरता की खोज और नगर-निर्माण का गौरव वर्णन\" है?",
+      "questionEn": "In the context of 'Writing and City Life', which of the following matches \"Epic poem celebrating Uruk king Gilgamesh's quest for immortality and pride in city walls\"?",
+      "optionsHi": [
+        "गिलगमेश महाकाव्य",
+        "मेसोपोटामिया",
+        "कीलाकार लिपि",
+        "ज़िग्गुरात"
+      ],
+      "optionsEn": [
+        "Epic of Gilgamesh",
+        "Mesopotamia",
+        "Cuneiform Script",
+        "Ziggurat"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "गिलगमेश महाकाव्य: उरुक के शासक गिलगमेश द्वारा अमरता की खोज और नगर-निर्माण का गौरव वर्णन।",
+      "explanationEn": "Epic of Gilgamesh: Epic poem celebrating Uruk king Gilgamesh's quest for immortality and pride in city walls."
+    },
+    {
+      "id": 9,
+      "questionHi": "'मेसोपोटामिया' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Mesopotamia'?",
+      "optionsHi": [
+        "लैटिन शब्द 'क्यूनियस' (कील) और 'फॉर्मा' (आकार) से बनी मिट्टी की पट्टिकाओं पर लिखी लिपि",
+        "यूनानी भाषा में दो नदियों (दजला और फ़रात) के बीच की उपजाऊ भूमि",
+        "मेसोपोटामिया के नगरों में देवताओं को समर्पित सीढ़ीदार भव्य मंदिर भवन",
+        "संकरी टेढ़ी-मेढ़ी गलियों और अनियोजित आवासीय बस्तियों वाला दक्षिणी मेसोपोटामियाई नगर"
+      ],
+      "optionsEn": [
+        "Wedge-shaped script pressed onto wet clay tablets using a reed stylus",
+        "Greek term for the fertile land between the Tigris and Euphrates rivers",
+        "Stepped monumental temple tower dedicated to patron deities in Mesopotamian cities",
+        "Southern Mesopotamian city famous for narrow winding streets and unplanned layout"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर है: यूनानी भाषा में दो नदियों (दजला और फ़रात) के बीच की उपजाऊ भूमि।",
+      "explanationEn": "Correct answer: Greek term for the fertile land between the Tigris and Euphrates rivers."
+    },
+    {
+      "id": 10,
+      "questionHi": "'कीलाकार लिपि' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Cuneiform Script'?",
+      "optionsHi": [
+        "मेसोपोटामिया के नगरों में देवताओं को समर्पित सीढ़ीदार भव्य मंदिर भवन",
+        "संकरी टेढ़ी-मेढ़ी गलियों और अनियोजित आवासीय बस्तियों वाला दक्षिणी मेसोपोटामियाई नगर",
+        "लैटिन शब्द 'क्यूनियस' (कील) और 'फॉर्मा' (आकार) से बनी मिट्टी की पट्टिकाओं पर लिखी लिपि",
+        "फ़रात की ऊपरी धारा पर स्थित व्यापारिक व पशुचारक शाही राजधानी"
+      ],
+      "optionsEn": [
+        "Stepped monumental temple tower dedicated to patron deities in Mesopotamian cities",
+        "Southern Mesopotamian city famous for narrow winding streets and unplanned layout",
+        "Wedge-shaped script pressed onto wet clay tablets using a reed stylus",
+        "Upstream trading and pastoral royal capital on the Euphrates river"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर है: लैटिन शब्द 'क्यूनियस' (कील) और 'फॉर्मा' (आकार) से बनी मिट्टी की पट्टिकाओं पर लिखी लिपि।",
+      "explanationEn": "Correct answer: Wedge-shaped script pressed onto wet clay tablets using a reed stylus."
+    },
+    {
+      "id": 11,
+      "questionHi": "'ज़िग्गुरात' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Ziggurat'?",
+      "optionsHi": [
+        "संकरी टेढ़ी-मेढ़ी गलियों और अनियोजित आवासीय बस्तियों वाला दक्षिणी मेसोपोटामियाई नगर",
+        "फ़रात की ऊपरी धारा पर स्थित व्यापारिक व पशुचारक शाही राजधानी",
+        "मेसोपोटामिया की सबसे पुरानी ज्ञात भाषा जिसे बाद में अक्कादी भाषा ने प्रतिस्थापित किया",
+        "मेसोपोटामिया के नगरों में देवताओं को समर्पित सीढ़ीदार भव्य मंदिर भवन"
+      ],
+      "optionsEn": [
+        "Southern Mesopotamian city famous for narrow winding streets and unplanned layout",
+        "Upstream trading and pastoral royal capital on the Euphrates river",
+        "Earliest known language of Mesopotamia, later replaced by Akkadian",
+        "Stepped monumental temple tower dedicated to patron deities in Mesopotamian cities"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: मेसोपोटामिया के नगरों में देवताओं को समर्पित सीढ़ीदार भव्य मंदिर भवन।",
+      "explanationEn": "Correct answer: Stepped monumental temple tower dedicated to patron deities in Mesopotamian cities."
+    },
+    {
+      "id": 12,
+      "questionHi": "'उर नगर' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'City of Ur'?",
+      "optionsHi": [
+        "संकरी टेढ़ी-मेढ़ी गलियों और अनियोजित आवासीय बस्तियों वाला दक्षिणी मेसोपोटामियाई नगर",
+        "फ़रात की ऊपरी धारा पर स्थित व्यापारिक व पशुचारक शाही राजधानी",
+        "मेसोपोटामिया की सबसे पुरानी ज्ञात भाषा जिसे बाद में अक्कादी भाषा ने प्रतिस्थापित किया",
+        "उरुक नगर में लगभग 3000 ई.पू. में सफेद संगमरमर से तराशा गया स्त्री-सिर"
+      ],
+      "optionsEn": [
+        "Southern Mesopotamian city famous for narrow winding streets and unplanned layout",
+        "Upstream trading and pastoral royal capital on the Euphrates river",
+        "Earliest known language of Mesopotamia, later replaced by Akkadian",
+        "Famous 3000 BCE white marble sculpted female head discovered at Uruk"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: संकरी टेढ़ी-मेढ़ी गलियों और अनियोजित आवासीय बस्तियों वाला दक्षिणी मेसोपोटामियाई नगर।",
+      "explanationEn": "Correct answer: Southern Mesopotamian city famous for narrow winding streets and unplanned layout."
+    },
+    {
+      "id": 13,
+      "questionHi": "'मारी नगर' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'City of Mari'?",
+      "optionsHi": [
+        "मेसोपोटामिया की सबसे पुरानी ज्ञात भाषा जिसे बाद में अक्कादी भाषा ने प्रतिस्थापित किया",
+        "फ़रात की ऊपरी धारा पर स्थित व्यापारिक व पशुचारक शाही राजधानी",
+        "उरुक नगर में लगभग 3000 ई.पू. में सफेद संगमरमर से तराशा गया स्त्री-सिर",
+        "उरुक के शासक गिलगमेश द्वारा अमरता की खोज और नगर-निर्माण का गौरव वर्णन"
+      ],
+      "optionsEn": [
+        "Earliest known language of Mesopotamia, later replaced by Akkadian",
+        "Upstream trading and pastoral royal capital on the Euphrates river",
+        "Famous 3000 BCE white marble sculpted female head discovered at Uruk",
+        "Epic poem celebrating Uruk king Gilgamesh's quest for immortality and pride in city walls"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर है: फ़रात की ऊपरी धारा पर स्थित व्यापारिक व पशुचारक शाही राजधानी।",
+      "explanationEn": "Correct answer: Upstream trading and pastoral royal capital on the Euphrates river."
+    },
+    {
+      "id": 14,
+      "questionHi": "'सुमेरियन' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Sumerian'?",
+      "optionsHi": [
+        "उरुक नगर में लगभग 3000 ई.पू. में सफेद संगमरमर से तराशा गया स्त्री-सिर",
+        "उरुक के शासक गिलगमेश द्वारा अमरता की खोज और नगर-निर्माण का गौरव वर्णन",
+        "मेसोपोटामिया की सबसे पुरानी ज्ञात भाषा जिसे बाद में अक्कादी भाषा ने प्रतिस्थापित किया",
+        "यूनानी भाषा में दो नदियों (दजला और फ़रात) के बीच की उपजाऊ भूमि"
+      ],
+      "optionsEn": [
+        "Famous 3000 BCE white marble sculpted female head discovered at Uruk",
+        "Epic poem celebrating Uruk king Gilgamesh's quest for immortality and pride in city walls",
+        "Earliest known language of Mesopotamia, later replaced by Akkadian",
+        "Greek term for the fertile land between the Tigris and Euphrates rivers"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर है: मेसोपोटामिया की सबसे पुरानी ज्ञात भाषा जिसे बाद में अक्कादी भाषा ने प्रतिस्थापित किया।",
+      "explanationEn": "Correct answer: Earliest known language of Mesopotamia, later replaced by Akkadian."
+    },
+    {
+      "id": 15,
+      "questionHi": "'वार्का शीर्ष' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Warka Head'?",
+      "optionsHi": [
+        "उरुक के शासक गिलगमेश द्वारा अमरता की खोज और नगर-निर्माण का गौरव वर्णन",
+        "यूनानी भाषा में दो नदियों (दजला और फ़रात) के बीच की उपजाऊ भूमि",
+        "लैटिन शब्द 'क्यूनियस' (कील) और 'फॉर्मा' (आकार) से बनी मिट्टी की पट्टिकाओं पर लिखी लिपि",
+        "उरुक नगर में लगभग 3000 ई.पू. में सफेद संगमरमर से तराशा गया स्त्री-सिर"
+      ],
+      "optionsEn": [
+        "Epic poem celebrating Uruk king Gilgamesh's quest for immortality and pride in city walls",
+        "Greek term for the fertile land between the Tigris and Euphrates rivers",
+        "Wedge-shaped script pressed onto wet clay tablets using a reed stylus",
+        "Famous 3000 BCE white marble sculpted female head discovered at Uruk"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: उरुक नगर में लगभग 3000 ई.पू. में सफेद संगमरमर से तराशा गया स्त्री-सिर।",
+      "explanationEn": "Correct answer: Famous 3000 BCE white marble sculpted female head discovered at Uruk."
+    }
+  ]
+}

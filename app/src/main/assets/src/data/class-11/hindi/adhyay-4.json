@@ -1,0 +1,334 @@
+{
+  "classNumber": 11,
+  "subjectKey": "hindi",
+  "adhyayNumber": 4,
+  "labelHi": "अध्याय 4",
+  "labelEn": "Chapter 4",
+  "bookHi": "अंतरा भाग 1",
+  "bookEn": "Antra Part 1",
+  "sectionHi": "गद्य खंड",
+  "sectionEn": "Prose Section",
+  "authorHi": "रांगेय राघव",
+  "authorEn": "Rangeya Raghav",
+  "titleHi": "गूँगे",
+  "titleEn": "Goonge",
+  "subtitleHi": "दिव्यांग किशोर के स्वाभिमान और संवेदनहीन समाज पर गहरा मानवीय प्रश्न",
+  "subtitleEn": "A mute orphan's dignity challenging society's silent apathy",
+  "summaryHi": "रांगेय राघव की संवेदनशील कहानी 'गूँगे' एक अनाथ और मूक-बधिर किशोर की जीवन-कथा के माध्यम से समाज के दोहरे चरित्र पर करारा प्रहार करती है। चमेली करुणावश उसे घर में आश्रय तो देती है, पर परिवार के पुरुष व बच्चे उसकी श्रमशक्ति का शोषण करते हैं और उस पर हाथ उठा देते हैं। अंततः भीख और दया ठुकराकर स्वाभिमान से निकल जाता गूँगा पूरे समाज को ही 'मन का गूँगा' सिद्ध कर देता है।",
+  "summaryEn": "Rangeya Raghav's moving story 'Goonge' exposes social hypocrisy through an orphaned mute boy. Though Chameli shelters him out of sympathy, the household soon exploits his labour and beats him over a minor mistake. Refusing pity or begging, the boy walks away with self-respect intact—leaving the reader to ask who in society is truly 'mute'.",
+  "bhavarthHi": "'गूँगे' कहानी केवल शारीरिक रूप से न बोल पाने वाले एक किशोर की नहीं, बल्कि अन्याय देखकर मौन रहने वाले हर व्यक्ति की त्रासदी है। गूँगा बचपन में बुआ और फूफा के अत्याचार से भागा, हलवाई के यहाँ शोषित हुआ और चमेली के घर में भी उसे सच्चा अपनापन नहीं मिला। बावजूद इसके वह चोरी नहीं करता, भीख नहीं माँगता और केवल मेहनत की रोटी खाना चाहता है। कहानी का अंतिम निष्कर्ष अत्यंत मार्मिक है — असली गूँगे वे लोग हैं जो सुन और बोल सकते हुए भी करुणा व न्याय की भाषा भूल चुके हैं।",
+  "bhavarthEn": "The story extends beyond physical muteness to indict moral silence. Abused by his aunt and uncle, exploited at a sweet shop, and mistreated inside Chameli's home, the boy refuses theft or begging—demanding honest work for fair food. Its haunting closing line indicts all who possess voices yet stay silent in the face of cruelty.",
+  "shabdarth": [
+    { "word": "अनाथ", "meaningHi": "जिसके माता-पिता न हों", "meaningEn": "Orphan" },
+    { "word": "आश्रय", "meaningHi": "रहने का सहारा / ठिकाना", "meaningEn": "Shelter / refuge" },
+    { "word": "स्वाभिमान", "meaningHi": "अपना आत्मसम्मान", "meaningEn": "Self-respect / dignity" },
+    { "word": "करुणा", "meaningHi": "दूसरों के दुख को महसूस करने वाली दया", "meaningEn": "Deep compassion" },
+    { "word": "विवश", "meaningHi": "लाचार / मजबूर", "meaningEn": "Helpless" },
+    { "word": "आक्रोश", "meaningHi": "अन्याय के प्रति गहरा क्रोध", "meaningEn": "Righteous anger" },
+    { "word": "प्रहार", "meaningHi": "चोट या वार करना", "meaningEn": "Strike / blow" },
+    { "word": "इशारा", "meaningHi": "संकेत से बात समझाना", "meaningEn": "Gesture / sign" },
+    { "word": "निर्दयता", "meaningHi": "दया का पूर्ण अभाव / क्रूरता", "meaningEn": "Cruelty / harshness" },
+    { "word": "चंचलता", "meaningHi": "बालसुलभ नटखटपन", "meaningEn": "Playfulness" }
+  ],
+  "keyDefinitions": [
+    { "termHi": "गूँगा किशोर", "termEn": "The Mute Boy", "meaningHi": "शारीरिक रूप से मूक-बधिर किंतु अत्यंत परिश्रमी, ईमानदार और स्वाभिमानी अनाथ बालक", "meaningEn": "Orphaned youth who cannot speak yet embodies integrity and work ethic" },
+    { "termHi": "चमेली", "termEn": "Chameli", "meaningHi": "करुणाशील गृहिणी जो उसे सहारा देती है, पर परिवार के दबाव में कठोर हो जाती है", "meaningEn": "Kind-hearted homemaker caught between empathy and household anger" },
+    { "termHi": "बसंता", "termEn": "Basanta", "meaningHi": "चमेली का छोटा बेटा जो चंचलता में गूँगे को सताता है और मार खाता देख डरता है", "meaningEn": "Chameli's young son whose mischief sparks unfair blame" },
+    { "termHi": "शोषण का चक्र", "termEn": "Cycle of Exploitation", "meaningHi": "बुआ-फूफा, हलवाई और चमेली का पति — हर जगह गूँगे को बिना सम्मान केवल कामगार समझा गया", "meaningEn": "Relatives, shopkeepers, and employers alike mistreating his labour" },
+    { "termHi": "चोरी से इनकार", "termEn": "Refusal to Steal", "meaningHi": "अत्यंत गरीबी और भूख में भी मेहनत से पेट भरने की नैतिक दृढ़ता", "meaningEn": "Steadfast choice of honest labour over begging or theft" },
+    { "termHi": "मन का गूँगापन", "termEn": "Moral Muteness", "meaningHi": "समाज का वह वर्ग जो अन्याय देखकर भी चुप रहता है और संवेदना खो देता है", "meaningEn": "Able-bodied society silencing its own conscience and empathy" }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. गूँगे का अतीत और संघर्ष",
+      "headingEn": "1. The Boy's Background and Hardships",
+      "pointsHi": [
+        "माता-पिता के न रहने पर बुआ और फूफा ने उसे पाला पर उसे मारते-पीटते और दबाते थे।",
+        "पेट भरने के लिए उसने हलवाई के यहाँ कठिन श्रम किया, फिर भी उसे सम्मान व सही मज़दूरी नहीं मिली।",
+        "वह संकेतों में स्पष्ट करता है कि उसे भीख नहीं, केवल मेहनत की रोटी चाहिए।"
+      ],
+      "pointsEn": [
+        "Orphaned early, he endured cruelty from his aunt and uncle before fleeing.",
+        "He toiled at a sweet shop for scraps without fair pay or respect.",
+        "Using gestures, he insists he wants honest work for bread, never pity."
+      ]
+    },
+    {
+      "headingHi": "2. चमेली के घर में आशा और मोहभंग",
+      "headingEn": "2. Hope and Disillusionment at Chameli's Home",
+      "pointsHi": [
+        "सुशीला की सलाह पर चमेली दया दिखाकर गूँगे को नौकर रख लेती है।",
+        "वह सारा काम ईमानदारी और फुर्ती से करता है, फिर भी मालिक उसे काम करने का अधिकार नहीं बल्कि उपकार समझता है।",
+        "बसंता से झगड़े और चूक होने पर चमेली क्रोध में आकर उसे थप्पड़ मार देती है, जिससे उसका दिल टूट जाता है।"
+      ],
+      "pointsEn": [
+        "Moved by compassion, Chameli gives him domestic work.",
+        "Though diligent and loyal, he is treated as a burden rather than a dignified helper.",
+        "When Chameli slaps him during a quarrel with Basanta, his last trust shatters."
+      ]
+    },
+    {
+      "headingHi": "3. स्वाभिमान की जीत",
+      "headingEn": "3. Quiet Triumph of Self-Respect",
+      "pointsHi": [
+        "अपमानित होने पर गूँगा चुपचाप घर से बाहर निकल जाता है, पर झुकता नहीं।",
+        "बाहर आकर भी वह अपनी ईमानदारी और श्रमशीलता को ही सबसे बड़ी ताकत मानता है।",
+        "लेखक अंत में पाठक को झकझोरते हैं कि समाज के भीतर संवेदना का न होना ही सबसे बड़ा गूँगापन है।"
+      ],
+      "pointsEn": [
+        "Wounded by unfair blame, he walks out quietly rather than accept humiliation.",
+        "His dignity shines brighter than the loud voices inside the house.",
+        "Raghav confronts the reader: indifference is the gravest muteness of all."
+      ]
+    },
+    {
+      "headingHi": "4. सामाजिक संदेश और समावेशिता",
+      "headingEn": "4. Social Message and Empathy",
+      "pointsHi": [
+        "कहानी दिव्यांग व्यक्तियों के प्रति केवल दया दिखाने नहीं, बल्कि उन्हें समान अधिकार, सम्मान और सुरक्षित वातावरण देने की माँग करती है।",
+        "चमेली का आंतरिक द्वंद्व दिखाता है कि कई बार अच्छे लोग भी सामाजिक ढाँचे की संकीर्णता के कारण कठोर निर्णय ले लेते हैं।"
+      ],
+      "pointsEn": [
+        "The story calls for dignity, equality, and safe opportunity for differently-abled people—not patronising charity.",
+        "Chameli's conflict shows how even caring individuals slip into apathy under social norms."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "गूँगे के जीवन के प्रमुख पड़ाव",
+      "titleEn": "Stages in the Mute Boy's Journey",
+      "headersHi": ["स्थान / व्यक्ति", "अनुभव", "गूँगे की प्रतिक्रिया"],
+      "headersEn": ["Setting / Person", "Experience", "Boy's Response"],
+      "rowsHi": [
+        ["बुआ और फूफा", "अनाथ बालक के साथ मारपीट व अपमान", "शोषण से तंग आकर घर छोड़ दिया"],
+        ["हलवाई की दुकान", "दिनभर कठिन परिश्रम व कम भोजन", "मेहनत की पर अन्याय स्वीकार नहीं किया"],
+        ["चमेली का घर", "पहले स्नेह व आश्रय, फिर अविश्वास व थप्पड़", "स्वाभिमान से बाहर निकल गया"],
+        ["समाज की मानसिकता", "दया के नाम पर शोषण और चुप्पी", "भीख व चोरी से सदैव इनकार"]
+      ],
+      "rowsEn": [
+        ["Aunt & Uncle", "Beatings and neglect", "Left to protect himself"],
+        ["Sweet shop", "Heavy toil for meagre pay", "Worked hard, refused abuse"],
+        ["Chameli's home", "Initial care turning into a slap", "Walked out with dignity"],
+        ["Wider society", "Pity without real respect", "Rejected begging and theft"]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'गूँगे' कहानी के लेखक कौन हैं?",
+      "questionEn": "Who is the author of the story 'Goonge'?",
+      "answerHi": "रांगेय राघव।",
+      "answerEn": "Rangeya Raghav."
+    },
+    {
+      "marks": 1,
+      "questionHi": "गूँगे को चमेली के घर किसने रखवाया था?",
+      "questionEn": "Who brought the mute boy to Chameli's house?",
+      "answerHi": "चमेली की परिचित सुशीला ने दया करके उसे घर में काम पर रखवाने की सलाह दी थी।",
+      "answerEn": "Chameli's acquaintance Sushila suggested sheltering him with work."
+    },
+    {
+      "marks": 1,
+      "questionHi": "बसंता कौन था?",
+      "questionEn": "Who was Basanta in the story?",
+      "answerHi": "चमेली का छोटा बेटा, जो शैतानी में गूँगे को परेशान कर देता है।",
+      "answerEn": "Chameli's young son whose mischief sparks conflict with the boy."
+    },
+    {
+      "marks": 1,
+      "questionHi": "गूँगा अपना पेट भरने के लिए क्या करने से साफ़ इनकार करता है?",
+      "questionEn": "What two means of survival does the boy firmly refuse?",
+      "answerHi": "भीख माँगने और चोरी करने से — वह केवल मेहनत की रोटी खाना चाहता है।",
+      "answerEn": "Begging and stealing — he insists strictly on honest labour."
+    },
+    {
+      "marks": 3,
+      "questionHi": "गूँगा बोल नहीं सकता था, फिर भी वह अपनी बातें कैसे समझाता था?",
+      "questionEn": "How did the boy communicate his thoughts and dignity without speech?",
+      "answerHi": "वह चेहरे के भाव, हाथ के इशारे और अपनी मुस्कान या क्रोध की मुद्राओं से सब कुछ स्पष्ट कह देता था। उसके संकेत इतने सटीक थे कि सामने वाला तुरंत उसका स्वाभिमान और पीड़ा समझ लेता था।",
+      "answerEn": "Through vivid facial expressions, crisp hand gestures, and firm posture, he clearly expressed his history, work ethic, and hurt pride."
+    },
+    {
+      "marks": 3,
+      "questionHi": "चमेली की सहानुभूति धीरे-धीरे कठोरता में क्यों बदल गई?",
+      "questionEn": "Why did Chameli's sympathy gradually harden into harshness?",
+      "answerHi": "घर के पति और बच्चों की शिकायतों, काम की उम्मीदों और बसंता के प्रति ममता के कारण चमेली का धैर्य टूट गया। जब उसे लगा कि गूँगे ने उसके बेटे को सताया, तो वह बिना सच्चाई समझे उसे मार बैठी।",
+      "answerEn": "Household irritation and maternal bias over Basanta eroded her patience, causing her to slap the boy without checking the full truth."
+    },
+    {
+      "marks": 3,
+      "questionHi": "गूँगे की कहानी हमें दिव्यांग व्यक्तियों के प्रति कैसा दृष्टिकोण रखने को प्रेरित करती है?",
+      "questionEn": "What attitude toward differently-abled people does 'Goonge' inspire?",
+      "answerHi": "हमें दिव्यांग जनों के प्रति झूठी दया या उपकार का भाव नहीं, बल्कि समान सम्मान, अवसर, धैर्य और संवेदनशील सहयोग का दृष्टिकोण अपनाना चाहिए।",
+      "answerEn": "It calls for genuine respect, patience, equality, and fair opportunities rather than condescending pity or exploitation."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'असली गूँगा कौन है — किशोर या समाज?' पाठ के आधार पर तर्कपूर्ण उत्तर दीजिए।",
+      "questionEn": "Who is truly 'mute' in the story—the boy or society? Justify your answer.",
+      "answerHi": "शारीरिक रूप से भले ही किशोर मूक हो, पर वह अन्याय के विरुद्ध आवाज़ उठाने, ईमानदारी से काम करने और स्वाभिमान बचाने में पूरी तरह सक्षम है। इसके विपरीत, बोल सकने वाला समाज अन्याय देखकर चुप रहता है, दया के नाम पर शोषण करता है और कमजोर की पीड़ा अनसुनी कर देता है। अतः असली 'मन का गूँगा' हमारा संवेदनहीन समाज है।",
+      "answerEn": "Though physically unable to speak, the boy communicates integrity, courage, and pride loudly through actions. Meanwhile, articulate society stays morally silent before cruelty, turning charity into control. The real muteness lies inside hardened human hearts."
+    },
+    {
+      "marks": 5,
+      "questionHi": "गूँगे का चरित्र-चित्रण कीजिए। उसकी कौन-सी विशेषताएँ आपको सबसे अधिक प्रभावित करती हैं?",
+      "questionEn": "Sketch the character of the mute boy and highlight his most inspiring traits.",
+      "answerHi": "गूँगा परिश्रमी, स्वाभिमानी, संवेदनशील, ईमानदार और निडर किशोर है। अनाथ होने और बार-बार ठोकर खाने पर भी उसने चोरी या भीख का मार्ग नहीं चुना। वह प्यार और सम्मान का भूखा है, पर अपमान नहीं सहता। उसकी यही आत्मसम्मान भरी दृढ़ता पाठकों के हृदय में गहरी छाप छोड़ती है।",
+      "answerEn": "The boy is hardworking, honest, deeply sensitive, and fiercely self-respecting. Despite repeated mistreatment, he never turns to theft or begging. He longs for affection yet refuses humiliation—making his quiet dignity deeply inspiring."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'गूँगे' कहानी के रचनाकार कौन हैं?",
+      "questionEn": "Who authored the story 'Goonge'?",
+      "optionsHi": ["अमरकांत", "रांगेय राघव", "सुधा अरोड़ा", "प्रेमचंद"],
+      "optionsEn": ["Amarkant", "Rangeya Raghav", "Sudha Arora", "Premchand"],
+      "correctIndex": 1,
+      "explanationHi": "रांगेय राघव प्रगतिशील व मनोवैज्ञानिक यथार्थवादी कथाकार थे।",
+      "explanationEn": "Rangeya Raghav is renowned for poignant social and psychological realism."
+    },
+    {
+      "id": 2,
+      "questionHi": "बचपन में गूँगे को किसने पाला और अत्याचार किया?",
+      "questionEn": "Which relatives raised and mistreated the mute boy in childhood?",
+      "optionsHi": ["दादा-दादी", "बुआ और फूफा", "मामा-मामी", "पड़ोसी"],
+      "optionsEn": ["Grandparents", "Aunt and uncle (bua-phupha)", "Maternal uncle", "Neighbours"],
+      "correctIndex": 1,
+      "explanationHi": "माता-पिता के बाद बुआ-फूफा ने उसे पाला, पर उसे मारते-पीटते थे।",
+      "explanationEn": "After losing his parents, his paternal aunt and uncle abused him."
+    },
+    {
+      "id": 3,
+      "questionHi": "गूँगा पहले कहाँ काम करता था जहाँ उसे सम्मान नहीं मिला?",
+      "questionEn": "Where did the boy toil earlier without fair respect?",
+      "optionsHi": ["बैंक में", "हलवाई की दुकान पर", "रेलवे में", "स्कूल में"],
+      "optionsEn": ["At a bank", "At a sweet shop (halwai)", "At a railway office", "At a school"],
+      "correctIndex": 1,
+      "explanationHi": "वह हलवाई की दुकान पर दिनभर काम करता था, फिर भी शोषण झेलता था।",
+      "explanationEn": "He worked exhausting hours at a sweet shop for meagre treatment."
+    },
+    {
+      "id": 4,
+      "questionHi": "चमेली को गूँगे को घर में रखने की सलाह किसने दी थी?",
+      "questionEn": "Who advised Chameli to shelter the mute boy?",
+      "optionsHi": ["सुशीला ने", "पंडित जी ने", "डॉक्टर ने", "बसंता ने"],
+      "optionsEn": ["Sushila", "The priest", "A doctor", "Basanta"],
+      "correctIndex": 0,
+      "explanationHi": "सुशीला के कहने पर चमेली ने करुणावश उसे घर में आश्रय दिया।",
+      "explanationEn": "Sushila encouraged Chameli to take the boy in sympathetically."
+    },
+    {
+      "id": 5,
+      "questionHi": "चमेली के छोटे बेटे का नाम क्या था?",
+      "questionEn": "What was Chameli's young son's name?",
+      "optionsHi": ["मोहन", "बसंता", "प्रमोद", "लाल"],
+      "optionsEn": ["Mohan", "Basanta", "Pramod", "Lal"],
+      "correctIndex": 1,
+      "explanationHi": "चंचल बसंता और गूँगे के बीच हुई तकरार ने कहानी को निर्णायक मोड़ दिया।",
+      "explanationEn": "Mischievous Basanta's clash with the boy triggered the turning point."
+    },
+    {
+      "id": 6,
+      "questionHi": "गूँगा किस वस्तु को ठुकराकर श्रम का सम्मान करता है?",
+      "questionEn": "What does the boy proudly reject in favour of earning through labour?",
+      "optionsHi": ["भोजन को", "भीख और चोरी को", "नए कपड़ों को", "खिलौनों को"],
+      "optionsEn": ["Meals", "Begging and theft", "Clean clothes", "Toys"],
+      "correctIndex": 1,
+      "explanationHi": "अभाव में भी वह भीख माँगने या चोरी करने के बजाय मेहनत को चुनता है।",
+      "explanationEn": "Even when hungry, he chooses honest toil over pity or theft."
+    },
+    {
+      "id": 7,
+      "questionHi": "चमेली ने क्रोध में आकर गूँगे के साथ क्या गलत व्यवहार किया?",
+      "questionEn": "What unfair action did Chameli commit in anger?",
+      "optionsHi": ["पैसे छीन लिए", "उसे थप्पड़ मार दिया", "पुलिस बुला ली", "भोजन जला दिया"],
+      "optionsEn": ["Stole his money", "Slapped him unfairly", "Called police", "Burnt his food"],
+      "correctIndex": 1,
+      "explanationHi": "बेटे का पक्ष लेकर थप्पड़ मारने से गूँगे का विश्वास पूरी तरह टूट गया।",
+      "explanationEn": "Slapping him over Basanta's complaint shattered his trust."
+    },
+    {
+      "id": 8,
+      "questionHi": "अपनी भाषा समझाने में गूँगा किस माध्यम का उपयोग करता था?",
+      "questionEn": "How did the boy express himself throughout the story?",
+      "optionsHi": ["अंग्रेज़ी पत्रों से", "हाथ के इशारों और भाव-भंगिमाओं से", "फ़ोन द्वारा", "किताब से"],
+      "optionsEn": ["Written letters", "Hand gestures and facial expressions", "Phone calls", "Books"],
+      "correctIndex": 1,
+      "explanationHi": "उसके चेहरे के भाव और हाथ के इशारे किसी भाषण से अधिक असरदार थे।",
+      "explanationEn": "His gestures and eyes conveyed dignity unmistakably."
+    },
+    {
+      "id": 9,
+      "questionHi": "कहानी के अनुसार समाज का वास्तविक 'गूँगापन' क्या है?",
+      "questionEn": "According to the story, what represents society's true muteness?",
+      "optionsHi": ["तेज़ न बोल पाना", "अन्याय व दुख देखकर भी मौन व संवेदनहीन रहना", "धीरे पढ़ना", "कम हँसना"],
+      "optionsEn": ["Speaking softly", "Staying silent and indifferent to injustice", "Reading slowly", "Laughing less"],
+      "correctIndex": 1,
+      "explanationHi": "बोलने की शक्ति होने पर भी करुणा न दिखाना ही सबसे बड़ा मानसिक गूँगापन है।",
+      "explanationEn": "Possessing speech yet silencing conscience is the deeper muteness."
+    },
+    {
+      "id": 10,
+      "questionHi": "गूँगा चमेली के घर में कैसा काम करता था?",
+      "questionEn": "How did the boy perform his household duties?",
+      "optionsHi": ["लापरवाही से", "आलस्य से", "ईमानदारी और परिश्रम से", "चोरी-छिपे"],
+      "optionsEn": ["Carelessly", "Lazily", "Diligently and honestly", "Secretively"],
+      "correctIndex": 2,
+      "explanationHi": "वह घर का सारा काम पूरी लगन और ईमानदारी से करता था।",
+      "explanationEn": "He performed every chore faithfully and energetically."
+    },
+    {
+      "id": 11,
+      "questionHi": "चमेली के पति का व्यवहार गूँगे के प्रति कैसा था?",
+      "questionEn": "How did Chameli's husband generally treat the boy?",
+      "optionsHi": ["पुत्र जैसा स्नेही", "उदासीन व कठोर मालिक जैसा", "अत्यंत सम्मानजनक", "मित्रवत"],
+      "optionsEn": ["Like a cherished son", "Like a harsh, indifferent master", "Very respectful", "Friendly"],
+      "correctIndex": 1,
+      "explanationHi": "परिवार उसे बराबर का सदस्य न मानकर केवल काम करने वाला नौकर मानता रहा।",
+      "explanationEn": "He saw the boy merely as cheap labour rather than family."
+    },
+    {
+      "id": 12,
+      "questionHi": "अपमानित होने पर गूँगे का अंतिम निर्णय क्या था?",
+      "questionEn": "What did the boy decide after being humiliated?",
+      "optionsHi": ["हाथ जोड़कर माफ़ी माँगना", "चुपचाप स्वाभिमान के साथ घर छोड़ना", "घर में चोरी करना", "झगड़ा बढ़ाना"],
+      "optionsEn": ["Begging forgiveness", "Walking away quietly with dignity", "Stealing valuables", "Starting a brawl"],
+      "correctIndex": 1,
+      "explanationHi": "वह बिना किसी शिकायत या प्रतिशोध के आत्मसम्मान लिए बाहर निकल गया।",
+      "explanationEn": "He chose dignified departure over humiliation."
+    },
+    {
+      "id": 13,
+      "questionHi": "'गूँगे' कहानी का प्रमुख सामाजिक संदेश क्या है?",
+      "questionEn": "What is the central social message of 'Goonge'?",
+      "optionsHi": ["बच्चों को घर से निकालना", "दिव्यांगों को केवल भीख देना", "दिव्यांगों को सम्मान, अधिकार व संवेदना देना", "किसी पर विश्वास न करना"],
+      "optionsEn": ["Casting orphans out", "Offering only charity", "Treating differently-abled people with equal dignity and empathy", "Trusting nobody"],
+      "correctIndex": 2,
+      "explanationHi": "सच्ची मानवता दया के दिखावे में नहीं बल्कि समान सम्मान और न्याय में होती है।",
+      "explanationEn": "True humanity demands equal respect and justice, not pity."
+    },
+    {
+      "id": 14,
+      "questionHi": "गूँगे की आँखों में चमेली को क्या दिखाई देता था?",
+      "questionEn": "What did Chameli often glimpse in the boy's expressive eyes?",
+      "optionsHi": ["केवल लालच", "स्नेह की प्यास और स्वाभिमान", "बदले की आग", "कपट"],
+      "optionsEn": ["Only greed", "Longing for warmth alongside pride", "Vengeance", "Cunning"],
+      "correctIndex": 1,
+      "explanationHi": "वह भूख से भी अधिक अपनापन और मानवीय सम्मान चाहता था।",
+      "explanationEn": "He craved genuine affection and dignity even more than food."
+    },
+    {
+      "id": 15,
+      "questionHi": "रांगेय राघव की यह कहानी किस विधा से संबंधित है?",
+      "questionEn": "Which literary form is 'Goonge'?",
+      "optionsHi": ["यात्रा वृत्तांत", "मनोवैज्ञानिक एवं यथार्थवादी कहानी", "महाकाव्य", "जीवनी"],
+      "optionsEn": ["Travelogue", "Psychological realist short story", "Epic poem", "Biography"],
+      "correctIndex": 1,
+      "explanationHi": "यह संवेदना, यथार्थ और मनोविज्ञान से भरपूर मार्मिक कहानी है।",
+      "explanationEn": "It blends social realism with deep psychological empathy."
+    }
+  ]
+}

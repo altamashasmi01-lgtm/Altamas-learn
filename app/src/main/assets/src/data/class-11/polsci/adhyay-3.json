@@ -1,0 +1,500 @@
+{
+  "classNumber": 11,
+  "subjectKey": "polsci",
+  "adhyayNumber": 3,
+  "labelHi": "अध्याय 3",
+  "labelEn": "Chapter 3",
+  "bookHi": "भारत का संविधान: सिद्धांत और व्यवहार",
+  "bookEn": "Indian Constitution at Work",
+  "sectionHi": "संविधान खंड",
+  "sectionEn": "Constitution Book",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "चुनाव और प्रतिनिधित्व",
+  "titleEn": "Election and Representation",
+  "subtitleHi": "FPTP बनाम समानुपातिक प्रतिनिधित्व और चुनाव आयोग की स्वतंत्रता",
+  "subtitleEn": "FPTP vs PR systems and independent Election Commission",
+  "summaryHi": "भारत लोकसभा और विधानसभा चुनावों में सर्वाधिक वोट से जीत (FPTP) प्रणाली अपनाता है, जबकि राष्ट्रपति व राज्यसभा चुनाव में समानुपातिक प्रतिनिधित्व प्रयुक्त होता है। अनुच्छेद 324 चुनाव आयोग को स्वायत्तता देता है।",
+  "summaryEn": "India uses First-Past-the-Post (FPTP) for Lok Sabha/Assemblies and Proportional Representation for President/Rajya Sabha. Article 324 safeguards an independent Election Commission.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "FPTP प्रणाली",
+      "termEn": "First Past the Post",
+      "meaningHi": "सबसे अधिक वोट पाने वाला उम्मीदवार विजयी घोषित",
+      "meaningEn": "Candidate securing the highest votes wins the constituency"
+    },
+    {
+      "termHi": "समानुपातिक प्रतिनिधित्व",
+      "termEn": "Proportional Representation",
+      "meaningHi": "प्राप्त मतों के अनुपात में दलों को सीटें आवंटित",
+      "meaningEn": "Seats allotted proportionally to share of votes"
+    },
+    {
+      "termHi": "निर्वाचन आयोग",
+      "termEn": "Election Commission",
+      "meaningHi": "अनुच्छेद 324 के तहत निष्पक्ष चुनाव कराने वाला स्वायत्त निकाय",
+      "meaningEn": "Constitutional body under Art. 324 ensuring free elections"
+    },
+    {
+      "termHi": "सार्वभौमिक वयस्क मताधिकार",
+      "termEn": "Universal Adult Franchise",
+      "meaningHi": "18 वर्ष से अधिक सभी नागरिकों को बिना भेदभाव मतदान का अधिकार",
+      "meaningEn": "Voting right for every citizen aged 18+ without discrimination"
+    },
+    {
+      "termHi": "आरक्षित निर्वाचन क्षेत्र",
+      "termEn": "Reserved Constituencies",
+      "meaningHi": "अनुसूचित जाति व जनजातियों के निष्पक्ष प्रतिनिधित्व हेतु आरक्षित सीटें",
+      "meaningEn": "Seats reserved for SC/ST ensuring inclusive representation"
+    },
+    {
+      "termHi": "चुनाव सुधार",
+      "termEn": "Electoral Reforms",
+      "meaningHi": "धनबल, बाहुबल और अपराधियों पर रोक हेतु पारदर्शिता उपाय",
+      "meaningEn": "Steps curbing money power, muscle power and criminalisation"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "प्रमुख सिद्धांत एवं पृष्ठभूमि",
+      "headingEn": "Core Theory & Background",
+      "pointsHi": [
+        "भारत लोकसभा और विधानसभा चुनावों में सर्वाधिक वोट से जीत (FPTP) प्रणाली अपनाता है, जबकि राष्ट्रपति व राज्यसभा चुनाव में समानुपातिक प्रतिनिधित्व प्रयुक्त होता है। अनुच्छेद 324 चुनाव आयोग को स्वायत्तता देता है।",
+        "प्रमुख संदर्भ: FPTP प्रणाली, समानुपातिक प्रतिनिधित्व, निर्वाचन आयोग।",
+        "एनसीईआरटी परीक्षा में तुलनात्मक और विश्लेषण आधारित प्रश्नों के लिए इन बिंदुओं को अवश्य दोहराएँ।"
+      ],
+      "pointsEn": [
+        "India uses First-Past-the-Post (FPTP) for Lok Sabha/Assemblies and Proportional Representation for President/Rajya Sabha. Article 324 safeguards an independent Election Commission.",
+        "Key pillars: First Past the Post, Proportional Representation, Election Commission.",
+        "Essential for analytical and comparison-based NCERT exam answers."
+      ]
+    },
+    {
+      "headingHi": "मुख्य अवधारणाएँ",
+      "headingEn": "Key Concepts",
+      "pointsHi": [
+        "FPTP प्रणाली: सबसे अधिक वोट पाने वाला उम्मीदवार विजयी घोषित।",
+        "समानुपातिक प्रतिनिधित्व: प्राप्त मतों के अनुपात में दलों को सीटें आवंटित।",
+        "निर्वाचन आयोग: अनुच्छेद 324 के तहत निष्पक्ष चुनाव कराने वाला स्वायत्त निकाय।",
+        "सार्वभौमिक वयस्क मताधिकार: 18 वर्ष से अधिक सभी नागरिकों को बिना भेदभाव मतदान का अधिकार।",
+        "आरक्षित निर्वाचन क्षेत्र: अनुसूचित जाति व जनजातियों के निष्पक्ष प्रतिनिधित्व हेतु आरक्षित सीटें।",
+        "चुनाव सुधार: धनबल, बाहुबल और अपराधियों पर रोक हेतु पारदर्शिता उपाय।"
+      ],
+      "pointsEn": [
+        "First Past the Post: Candidate securing the highest votes wins the constituency.",
+        "Proportional Representation: Seats allotted proportionally to share of votes.",
+        "Election Commission: Constitutional body under Art. 324 ensuring free elections.",
+        "Universal Adult Franchise: Voting right for every citizen aged 18+ without discrimination.",
+        "Reserved Constituencies: Seats reserved for SC/ST ensuring inclusive representation.",
+        "Electoral Reforms: Steps curbing money power, muscle power and criminalisation."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "अध्याय 3: संक्षिप्त अवधारणा सारणी",
+      "titleEn": "Chapter 3: Concept Matrix",
+      "headersHi": [
+        "अवधारणा",
+        "व्याख्या"
+      ],
+      "headersEn": [
+        "Concept",
+        "Explanation"
+      ],
+      "rowsHi": [
+        [
+          "FPTP प्रणाली",
+          "सबसे अधिक वोट पाने वाला उम्मीदवार विजयी घोषित"
+        ],
+        [
+          "समानुपातिक प्रतिनिधित्व",
+          "प्राप्त मतों के अनुपात में दलों को सीटें आवंटित"
+        ],
+        [
+          "निर्वाचन आयोग",
+          "अनुच्छेद 324 के तहत निष्पक्ष चुनाव कराने वाला स्वायत्त निकाय"
+        ],
+        [
+          "सार्वभौमिक वयस्क मताधिकार",
+          "18 वर्ष से अधिक सभी नागरिकों को बिना भेदभाव मतदान का अधिकार"
+        ],
+        [
+          "आरक्षित निर्वाचन क्षेत्र",
+          "अनुसूचित जाति व जनजातियों के निष्पक्ष प्रतिनिधित्व हेतु आरक्षित सीटें"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "First Past the Post",
+          "Candidate securing the highest votes wins the constituency"
+        ],
+        [
+          "Proportional Representation",
+          "Seats allotted proportionally to share of votes"
+        ],
+        [
+          "Election Commission",
+          "Constitutional body under Art. 324 ensuring free elections"
+        ],
+        [
+          "Universal Adult Franchise",
+          "Voting right for every citizen aged 18+ without discrimination"
+        ],
+        [
+          "Reserved Constituencies",
+          "Seats reserved for SC/ST ensuring inclusive representation"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'FPTP प्रणाली' क्या है?",
+      "questionEn": "What is 'First Past the Post'?",
+      "answerHi": "सबसे अधिक वोट पाने वाला उम्मीदवार विजयी घोषित।",
+      "answerEn": "Candidate securing the highest votes wins the constituency."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'निर्वाचन आयोग' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Election Commission'.",
+      "answerHi": "अनुच्छेद 324 के तहत निष्पक्ष चुनाव कराने वाला स्वायत्त निकाय।",
+      "answerEn": "Constitutional body under Art. 324 ensuring free elections."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'सार्वभौमिक वयस्क मताधिकार' का महत्व बताइए।",
+      "questionEn": "State the importance of 'Universal Adult Franchise'.",
+      "answerHi": "18 वर्ष से अधिक सभी नागरिकों को बिना भेदभाव मतदान का अधिकार।",
+      "answerEn": "Voting right for every citizen aged 18+ without discrimination."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'चुनाव और प्रतिनिधित्व' में 'FPTP प्रणाली' और 'समानुपातिक प्रतिनिधित्व' का अंतर/संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'First Past the Post' and 'Proportional Representation' in 'Election and Representation'.",
+      "answerHi": "FPTP प्रणाली: सबसे अधिक वोट पाने वाला उम्मीदवार विजयी घोषित। जबकि समानुपातिक प्रतिनिधित्व: प्राप्त मतों के अनुपात में दलों को सीटें आवंटित।",
+      "answerEn": "First Past the Post: Candidate securing the highest votes wins the constituency. Meanwhile, Proportional Representation: Seats allotted proportionally to share of votes."
+    },
+    {
+      "marks": 3,
+      "questionHi": "लोकतंत्र में 'चुनाव और प्रतिनिधित्व' क्यों आवश्यक है?",
+      "questionEn": "Why is 'Election and Representation' vital for democracy?",
+      "answerHi": "यह नागरिकों की गरिमा, पारदर्शिता और न्यायसंगत व्यवस्था की रक्षा करता है।",
+      "answerEn": "It safeguards citizen dignity, institutional fairness, and democratic accountability."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'चुनाव और प्रतिनिधित्व' अध्याय के मुख्य सिद्धांतों और भारतीय लोकतंत्र में इनकी प्रासंगिकता का मूल्यांकन कीजिए।",
+      "questionEn": "Evaluate the key principles of 'Election and Representation' and their relevance in Indian democracy.",
+      "answerHi": "भारत लोकसभा और विधानसभा चुनावों में सर्वाधिक वोट से जीत (FPTP) प्रणाली अपनाता है, जबकि राष्ट्रपति व राज्यसभा चुनाव में समानुपातिक प्रतिनिधित्व प्रयुक्त होता है। अनुच्छेद 324 चुनाव आयोग को स्वायत्तता देता है। मुख्य आयाम: FPTP प्रणाली (सबसे अधिक वोट पाने वाला उम्मीदवार विजयी घोषित);  समानुपातिक प्रतिनिधित्व (प्राप्त मतों के अनुपात में दलों को सीटें आवंटित);  निर्वाचन आयोग (अनुच्छेद 324 के तहत निष्पक्ष चुनाव कराने वाला स्वायत्त निकाय);  सार्वभौमिक वयस्क मताधिकार (18 वर्ष से अधिक सभी नागरिकों को बिना भेदभाव मतदान का अधिकार); ",
+      "answerEn": "India uses First-Past-the-Post (FPTP) for Lok Sabha/Assemblies and Proportional Representation for President/Rajya Sabha. Article 324 safeguards an independent Election Commission. Key aspects: First Past the Post (Candidate securing the highest votes wins the constituency);  Proportional Representation (Seats allotted proportionally to share of votes);  Election Commission (Constitutional body under Art. 324 ensuring free elections);  Universal Adult Franchise (Voting right for every citizen aged 18+ without discrimination); "
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'चुनाव और प्रतिनिधित्व' के संदर्भ में निम्न में से किसका अर्थ \"सबसे अधिक वोट पाने वाला उम्मीदवार विजयी घोषित\" है?",
+      "questionEn": "In the context of 'Election and Representation', which of the following matches \"Candidate securing the highest votes wins the constituency\"?",
+      "optionsHi": [
+        "समानुपातिक प्रतिनिधित्व",
+        "FPTP प्रणाली",
+        "निर्वाचन आयोग",
+        "सार्वभौमिक वयस्क मताधिकार"
+      ],
+      "optionsEn": [
+        "Proportional Representation",
+        "First Past the Post",
+        "Election Commission",
+        "Universal Adult Franchise"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "FPTP प्रणाली: सबसे अधिक वोट पाने वाला उम्मीदवार विजयी घोषित।",
+      "explanationEn": "First Past the Post: Candidate securing the highest votes wins the constituency."
+    },
+    {
+      "id": 2,
+      "questionHi": "'चुनाव और प्रतिनिधित्व' के संदर्भ में निम्न में से किसका अर्थ \"प्राप्त मतों के अनुपात में दलों को सीटें आवंटित\" है?",
+      "questionEn": "In the context of 'Election and Representation', which of the following matches \"Seats allotted proportionally to share of votes\"?",
+      "optionsHi": [
+        "निर्वाचन आयोग",
+        "सार्वभौमिक वयस्क मताधिकार",
+        "समानुपातिक प्रतिनिधित्व",
+        "आरक्षित निर्वाचन क्षेत्र"
+      ],
+      "optionsEn": [
+        "Election Commission",
+        "Universal Adult Franchise",
+        "Proportional Representation",
+        "Reserved Constituencies"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "समानुपातिक प्रतिनिधित्व: प्राप्त मतों के अनुपात में दलों को सीटें आवंटित।",
+      "explanationEn": "Proportional Representation: Seats allotted proportionally to share of votes."
+    },
+    {
+      "id": 3,
+      "questionHi": "'चुनाव और प्रतिनिधित्व' के संदर्भ में निम्न में से किसका अर्थ \"अनुच्छेद 324 के तहत निष्पक्ष चुनाव कराने वाला स्वायत्त निकाय\" है?",
+      "questionEn": "In the context of 'Election and Representation', which of the following matches \"Constitutional body under Art. 324 ensuring free elections\"?",
+      "optionsHi": [
+        "सार्वभौमिक वयस्क मताधिकार",
+        "आरक्षित निर्वाचन क्षेत्र",
+        "चुनाव सुधार",
+        "निर्वाचन आयोग"
+      ],
+      "optionsEn": [
+        "Universal Adult Franchise",
+        "Reserved Constituencies",
+        "Electoral Reforms",
+        "Election Commission"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "निर्वाचन आयोग: अनुच्छेद 324 के तहत निष्पक्ष चुनाव कराने वाला स्वायत्त निकाय।",
+      "explanationEn": "Election Commission: Constitutional body under Art. 324 ensuring free elections."
+    },
+    {
+      "id": 4,
+      "questionHi": "'चुनाव और प्रतिनिधित्व' के संदर्भ में निम्न में से किसका अर्थ \"18 वर्ष से अधिक सभी नागरिकों को बिना भेदभाव मतदान का अधिकार\" है?",
+      "questionEn": "In the context of 'Election and Representation', which of the following matches \"Voting right for every citizen aged 18+ without discrimination\"?",
+      "optionsHi": [
+        "सार्वभौमिक वयस्क मताधिकार",
+        "आरक्षित निर्वाचन क्षेत्र",
+        "चुनाव सुधार",
+        "FPTP प्रणाली"
+      ],
+      "optionsEn": [
+        "Universal Adult Franchise",
+        "Reserved Constituencies",
+        "Electoral Reforms",
+        "First Past the Post"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सार्वभौमिक वयस्क मताधिकार: 18 वर्ष से अधिक सभी नागरिकों को बिना भेदभाव मतदान का अधिकार।",
+      "explanationEn": "Universal Adult Franchise: Voting right for every citizen aged 18+ without discrimination."
+    },
+    {
+      "id": 5,
+      "questionHi": "'चुनाव और प्रतिनिधित्व' के संदर्भ में निम्न में से किसका अर्थ \"अनुसूचित जाति व जनजातियों के निष्पक्ष प्रतिनिधित्व हेतु आरक्षित सीटें\" है?",
+      "questionEn": "In the context of 'Election and Representation', which of the following matches \"Seats reserved for SC/ST ensuring inclusive representation\"?",
+      "optionsHi": [
+        "चुनाव सुधार",
+        "आरक्षित निर्वाचन क्षेत्र",
+        "FPTP प्रणाली",
+        "समानुपातिक प्रतिनिधित्व"
+      ],
+      "optionsEn": [
+        "Electoral Reforms",
+        "Reserved Constituencies",
+        "First Past the Post",
+        "Proportional Representation"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "आरक्षित निर्वाचन क्षेत्र: अनुसूचित जाति व जनजातियों के निष्पक्ष प्रतिनिधित्व हेतु आरक्षित सीटें।",
+      "explanationEn": "Reserved Constituencies: Seats reserved for SC/ST ensuring inclusive representation."
+    },
+    {
+      "id": 6,
+      "questionHi": "'चुनाव और प्रतिनिधित्व' के संदर्भ में निम्न में से किसका अर्थ \"धनबल, बाहुबल और अपराधियों पर रोक हेतु पारदर्शिता उपाय\" है?",
+      "questionEn": "In the context of 'Election and Representation', which of the following matches \"Steps curbing money power, muscle power and criminalisation\"?",
+      "optionsHi": [
+        "FPTP प्रणाली",
+        "समानुपातिक प्रतिनिधित्व",
+        "चुनाव सुधार",
+        "निर्वाचन आयोग"
+      ],
+      "optionsEn": [
+        "First Past the Post",
+        "Proportional Representation",
+        "Electoral Reforms",
+        "Election Commission"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "चुनाव सुधार: धनबल, बाहुबल और अपराधियों पर रोक हेतु पारदर्शिता उपाय।",
+      "explanationEn": "Electoral Reforms: Steps curbing money power, muscle power and criminalisation."
+    },
+    {
+      "id": 7,
+      "questionHi": "'FPTP प्रणाली' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'First Past the Post'?",
+      "optionsHi": [
+        "प्राप्त मतों के अनुपात में दलों को सीटें आवंटित",
+        "अनुच्छेद 324 के तहत निष्पक्ष चुनाव कराने वाला स्वायत्त निकाय",
+        "18 वर्ष से अधिक सभी नागरिकों को बिना भेदभाव मतदान का अधिकार",
+        "सबसे अधिक वोट पाने वाला उम्मीदवार विजयी घोषित"
+      ],
+      "optionsEn": [
+        "Seats allotted proportionally to share of votes",
+        "Constitutional body under Art. 324 ensuring free elections",
+        "Voting right for every citizen aged 18+ without discrimination",
+        "Candidate securing the highest votes wins the constituency"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: सबसे अधिक वोट पाने वाला उम्मीदवार विजयी घोषित।",
+      "explanationEn": "Correct answer: Candidate securing the highest votes wins the constituency."
+    },
+    {
+      "id": 8,
+      "questionHi": "'समानुपातिक प्रतिनिधित्व' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Proportional Representation'?",
+      "optionsHi": [
+        "प्राप्त मतों के अनुपात में दलों को सीटें आवंटित",
+        "अनुच्छेद 324 के तहत निष्पक्ष चुनाव कराने वाला स्वायत्त निकाय",
+        "18 वर्ष से अधिक सभी नागरिकों को बिना भेदभाव मतदान का अधिकार",
+        "अनुसूचित जाति व जनजातियों के निष्पक्ष प्रतिनिधित्व हेतु आरक्षित सीटें"
+      ],
+      "optionsEn": [
+        "Seats allotted proportionally to share of votes",
+        "Constitutional body under Art. 324 ensuring free elections",
+        "Voting right for every citizen aged 18+ without discrimination",
+        "Seats reserved for SC/ST ensuring inclusive representation"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: प्राप्त मतों के अनुपात में दलों को सीटें आवंटित।",
+      "explanationEn": "Correct answer: Seats allotted proportionally to share of votes."
+    },
+    {
+      "id": 9,
+      "questionHi": "'निर्वाचन आयोग' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Election Commission'?",
+      "optionsHi": [
+        "18 वर्ष से अधिक सभी नागरिकों को बिना भेदभाव मतदान का अधिकार",
+        "अनुच्छेद 324 के तहत निष्पक्ष चुनाव कराने वाला स्वायत्त निकाय",
+        "अनुसूचित जाति व जनजातियों के निष्पक्ष प्रतिनिधित्व हेतु आरक्षित सीटें",
+        "धनबल, बाहुबल और अपराधियों पर रोक हेतु पारदर्शिता उपाय"
+      ],
+      "optionsEn": [
+        "Voting right for every citizen aged 18+ without discrimination",
+        "Constitutional body under Art. 324 ensuring free elections",
+        "Seats reserved for SC/ST ensuring inclusive representation",
+        "Steps curbing money power, muscle power and criminalisation"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर है: अनुच्छेद 324 के तहत निष्पक्ष चुनाव कराने वाला स्वायत्त निकाय।",
+      "explanationEn": "Correct answer: Constitutional body under Art. 324 ensuring free elections."
+    },
+    {
+      "id": 10,
+      "questionHi": "'सार्वभौमिक वयस्क मताधिकार' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Universal Adult Franchise'?",
+      "optionsHi": [
+        "अनुसूचित जाति व जनजातियों के निष्पक्ष प्रतिनिधित्व हेतु आरक्षित सीटें",
+        "धनबल, बाहुबल और अपराधियों पर रोक हेतु पारदर्शिता उपाय",
+        "18 वर्ष से अधिक सभी नागरिकों को बिना भेदभाव मतदान का अधिकार",
+        "सबसे अधिक वोट पाने वाला उम्मीदवार विजयी घोषित"
+      ],
+      "optionsEn": [
+        "Seats reserved for SC/ST ensuring inclusive representation",
+        "Steps curbing money power, muscle power and criminalisation",
+        "Voting right for every citizen aged 18+ without discrimination",
+        "Candidate securing the highest votes wins the constituency"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर है: 18 वर्ष से अधिक सभी नागरिकों को बिना भेदभाव मतदान का अधिकार।",
+      "explanationEn": "Correct answer: Voting right for every citizen aged 18+ without discrimination."
+    },
+    {
+      "id": 11,
+      "questionHi": "'आरक्षित निर्वाचन क्षेत्र' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Reserved Constituencies'?",
+      "optionsHi": [
+        "धनबल, बाहुबल और अपराधियों पर रोक हेतु पारदर्शिता उपाय",
+        "सबसे अधिक वोट पाने वाला उम्मीदवार विजयी घोषित",
+        "प्राप्त मतों के अनुपात में दलों को सीटें आवंटित",
+        "अनुसूचित जाति व जनजातियों के निष्पक्ष प्रतिनिधित्व हेतु आरक्षित सीटें"
+      ],
+      "optionsEn": [
+        "Steps curbing money power, muscle power and criminalisation",
+        "Candidate securing the highest votes wins the constituency",
+        "Seats allotted proportionally to share of votes",
+        "Seats reserved for SC/ST ensuring inclusive representation"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: अनुसूचित जाति व जनजातियों के निष्पक्ष प्रतिनिधित्व हेतु आरक्षित सीटें।",
+      "explanationEn": "Correct answer: Seats reserved for SC/ST ensuring inclusive representation."
+    },
+    {
+      "id": 12,
+      "questionHi": "'चुनाव सुधार' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Electoral Reforms'?",
+      "optionsHi": [
+        "धनबल, बाहुबल और अपराधियों पर रोक हेतु पारदर्शिता उपाय",
+        "सबसे अधिक वोट पाने वाला उम्मीदवार विजयी घोषित",
+        "प्राप्त मतों के अनुपात में दलों को सीटें आवंटित",
+        "अनुच्छेद 324 के तहत निष्पक्ष चुनाव कराने वाला स्वायत्त निकाय"
+      ],
+      "optionsEn": [
+        "Steps curbing money power, muscle power and criminalisation",
+        "Candidate securing the highest votes wins the constituency",
+        "Seats allotted proportionally to share of votes",
+        "Constitutional body under Art. 324 ensuring free elections"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: धनबल, बाहुबल और अपराधियों पर रोक हेतु पारदर्शिता उपाय।",
+      "explanationEn": "Correct answer: Steps curbing money power, muscle power and criminalisation."
+    },
+    {
+      "id": 13,
+      "questionHi": "परीक्षा में \"Candidate securing the highest votes wins the constituency\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Election and Representation' relates most closely to: Candidate securing the highest votes wins the constituency?",
+      "optionsHi": [
+        "समानुपातिक प्रतिनिधित्व",
+        "FPTP प्रणाली",
+        "निर्वाचन आयोग",
+        "सार्वभौमिक वयस्क मताधिकार"
+      ],
+      "optionsEn": [
+        "Proportional Representation",
+        "First Past the Post",
+        "Election Commission",
+        "Universal Adult Franchise"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "यह अवधारणा 'FPTP प्रणाली' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'First Past the Post'."
+    },
+    {
+      "id": 14,
+      "questionHi": "परीक्षा में \"Seats allotted proportionally to share of votes\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Election and Representation' relates most closely to: Seats allotted proportionally to share of votes?",
+      "optionsHi": [
+        "निर्वाचन आयोग",
+        "सार्वभौमिक वयस्क मताधिकार",
+        "समानुपातिक प्रतिनिधित्व",
+        "आरक्षित निर्वाचन क्षेत्र"
+      ],
+      "optionsEn": [
+        "Election Commission",
+        "Universal Adult Franchise",
+        "Proportional Representation",
+        "Reserved Constituencies"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "यह अवधारणा 'समानुपातिक प्रतिनिधित्व' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Proportional Representation'."
+    },
+    {
+      "id": 15,
+      "questionHi": "परीक्षा में \"Constitutional body under Art. 324 ensuring free elections\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Election and Representation' relates most closely to: Constitutional body under Art. 324 ensuring free elections?",
+      "optionsHi": [
+        "सार्वभौमिक वयस्क मताधिकार",
+        "आरक्षित निर्वाचन क्षेत्र",
+        "चुनाव सुधार",
+        "निर्वाचन आयोग"
+      ],
+      "optionsEn": [
+        "Universal Adult Franchise",
+        "Reserved Constituencies",
+        "Electoral Reforms",
+        "Election Commission"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "यह अवधारणा 'निर्वाचन आयोग' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Election Commission'."
+    }
+  ]
+}

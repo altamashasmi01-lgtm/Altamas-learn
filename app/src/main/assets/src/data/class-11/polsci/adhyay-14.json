@@ -1,0 +1,500 @@
+{
+  "classNumber": 11,
+  "subjectKey": "polsci",
+  "adhyayNumber": 14,
+  "labelHi": "अध्याय 14",
+  "labelEn": "Chapter 14",
+  "bookHi": "राजनीतिक सिद्धांत",
+  "bookEn": "Political Theory",
+  "sectionHi": "सिद्धांत खंड",
+  "sectionEn": "Theory Book",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "सामाजिक न्याय",
+  "titleEn": "Social Justice",
+  "subtitleHi": "जॉन रॉल्स का न्याय सिद्धांत, अज्ञानता का आवरण और मुक्त बाज़ार बनाम राज्य",
+  "subtitleEn": "John Rawls' Veil of Ignorance and distributive justice",
+  "summaryHi": "सामाजिक न्याय समान बर्ताव, आनुपातिक न्याय और विशेष आवश्यकताओं का सम्मान है। जॉन रॉल्स ने 'अज्ञानता के आवरण' द्वारा निष्पक्ष समाज की कल्पना प्रस्तुत की।",
+  "summaryEn": "Social justice balances equal treatment, proportionate reward, and support for basic needs, memorably framed by John Rawls' 'Veil of Ignorance'.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "अज्ञानता का आवरण",
+      "termEn": "Veil of Ignorance",
+      "meaningHi": "जॉन रॉल्स: अपनी स्थिति न जानते हुए निष्पक्ष सामाजिक नियम चुनना",
+      "meaningEn": "Rawls' thought experiment ensuring impartial fair rules"
+    },
+    {
+      "termHi": "आनुपातिक न्याय",
+      "termEn": "Proportionate Justice",
+      "meaningHi": "परिश्रम, कौशल और जोखिम के अनुपात में उचित प्रतिफल",
+      "meaningEn": "Reward matching effort, skill, and responsibility"
+    },
+    {
+      "termHi": "विशेष आवश्यकताओं की पूर्ति",
+      "termEn": "Special Needs",
+      "meaningHi": "दिव्यांगों, बुजुर्गों और गरीबों के लिए अतिरिक्त सहायता",
+      "meaningEn": "Extra care for vulnerable groups for true fairness"
+    },
+    {
+      "termHi": "समान लोगों से समान व्यवहार",
+      "termEn": "Equal Treatment",
+      "meaningHi": "जाति/लिंग नहीं बल्कि योग्यता व कार्य को आधार बनाना",
+      "meaningEn": "Judging equals by merit rather than background"
+    },
+    {
+      "termHi": "न्यूनतम बुनियादी जरूरतें",
+      "termEn": "Basic Needs",
+      "meaningHi": "रोटी, कपड़ा, आवास, शिक्षा व स्वास्थ्य तक सबकी पहुँच",
+      "meaningEn": "Guaranteeing food, shelter, health and schooling"
+    },
+    {
+      "termHi": "मुक्त बाज़ार बहस",
+      "termEn": "Market vs State",
+      "meaningHi": "प्रतियोगिता बनाम वंचितों के कल्याण में राज्य की भूमिका",
+      "meaningEn": "Balancing market efficiency with welfare protection"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "प्रमुख सिद्धांत एवं पृष्ठभूमि",
+      "headingEn": "Core Theory & Background",
+      "pointsHi": [
+        "सामाजिक न्याय समान बर्ताव, आनुपातिक न्याय और विशेष आवश्यकताओं का सम्मान है। जॉन रॉल्स ने 'अज्ञानता के आवरण' द्वारा निष्पक्ष समाज की कल्पना प्रस्तुत की।",
+        "प्रमुख संदर्भ: अज्ञानता का आवरण, आनुपातिक न्याय, विशेष आवश्यकताओं की पूर्ति।",
+        "एनसीईआरटी परीक्षा में तुलनात्मक और विश्लेषण आधारित प्रश्नों के लिए इन बिंदुओं को अवश्य दोहराएँ।"
+      ],
+      "pointsEn": [
+        "Social justice balances equal treatment, proportionate reward, and support for basic needs, memorably framed by John Rawls' 'Veil of Ignorance'.",
+        "Key pillars: Veil of Ignorance, Proportionate Justice, Special Needs.",
+        "Essential for analytical and comparison-based NCERT exam answers."
+      ]
+    },
+    {
+      "headingHi": "मुख्य अवधारणाएँ",
+      "headingEn": "Key Concepts",
+      "pointsHi": [
+        "अज्ञानता का आवरण: जॉन रॉल्स: अपनी स्थिति न जानते हुए निष्पक्ष सामाजिक नियम चुनना।",
+        "आनुपातिक न्याय: परिश्रम, कौशल और जोखिम के अनुपात में उचित प्रतिफल।",
+        "विशेष आवश्यकताओं की पूर्ति: दिव्यांगों, बुजुर्गों और गरीबों के लिए अतिरिक्त सहायता।",
+        "समान लोगों से समान व्यवहार: जाति/लिंग नहीं बल्कि योग्यता व कार्य को आधार बनाना।",
+        "न्यूनतम बुनियादी जरूरतें: रोटी, कपड़ा, आवास, शिक्षा व स्वास्थ्य तक सबकी पहुँच।",
+        "मुक्त बाज़ार बहस: प्रतियोगिता बनाम वंचितों के कल्याण में राज्य की भूमिका।"
+      ],
+      "pointsEn": [
+        "Veil of Ignorance: Rawls' thought experiment ensuring impartial fair rules.",
+        "Proportionate Justice: Reward matching effort, skill, and responsibility.",
+        "Special Needs: Extra care for vulnerable groups for true fairness.",
+        "Equal Treatment: Judging equals by merit rather than background.",
+        "Basic Needs: Guaranteeing food, shelter, health and schooling.",
+        "Market vs State: Balancing market efficiency with welfare protection."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "अध्याय 14: संक्षिप्त अवधारणा सारणी",
+      "titleEn": "Chapter 14: Concept Matrix",
+      "headersHi": [
+        "अवधारणा",
+        "व्याख्या"
+      ],
+      "headersEn": [
+        "Concept",
+        "Explanation"
+      ],
+      "rowsHi": [
+        [
+          "अज्ञानता का आवरण",
+          "जॉन रॉल्स: अपनी स्थिति न जानते हुए निष्पक्ष सामाजिक नियम चुनना"
+        ],
+        [
+          "आनुपातिक न्याय",
+          "परिश्रम, कौशल और जोखिम के अनुपात में उचित प्रतिफल"
+        ],
+        [
+          "विशेष आवश्यकताओं की पूर्ति",
+          "दिव्यांगों, बुजुर्गों और गरीबों के लिए अतिरिक्त सहायता"
+        ],
+        [
+          "समान लोगों से समान व्यवहार",
+          "जाति/लिंग नहीं बल्कि योग्यता व कार्य को आधार बनाना"
+        ],
+        [
+          "न्यूनतम बुनियादी जरूरतें",
+          "रोटी, कपड़ा, आवास, शिक्षा व स्वास्थ्य तक सबकी पहुँच"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Veil of Ignorance",
+          "Rawls' thought experiment ensuring impartial fair rules"
+        ],
+        [
+          "Proportionate Justice",
+          "Reward matching effort, skill, and responsibility"
+        ],
+        [
+          "Special Needs",
+          "Extra care for vulnerable groups for true fairness"
+        ],
+        [
+          "Equal Treatment",
+          "Judging equals by merit rather than background"
+        ],
+        [
+          "Basic Needs",
+          "Guaranteeing food, shelter, health and schooling"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'अज्ञानता का आवरण' क्या है?",
+      "questionEn": "What is 'Veil of Ignorance'?",
+      "answerHi": "जॉन रॉल्स: अपनी स्थिति न जानते हुए निष्पक्ष सामाजिक नियम चुनना।",
+      "answerEn": "Rawls' thought experiment ensuring impartial fair rules."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'विशेष आवश्यकताओं की पूर्ति' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Special Needs'.",
+      "answerHi": "दिव्यांगों, बुजुर्गों और गरीबों के लिए अतिरिक्त सहायता।",
+      "answerEn": "Extra care for vulnerable groups for true fairness."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'समान लोगों से समान व्यवहार' का महत्व बताइए।",
+      "questionEn": "State the importance of 'Equal Treatment'.",
+      "answerHi": "जाति/लिंग नहीं बल्कि योग्यता व कार्य को आधार बनाना।",
+      "answerEn": "Judging equals by merit rather than background."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'सामाजिक न्याय' में 'अज्ञानता का आवरण' और 'आनुपातिक न्याय' का अंतर/संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Veil of Ignorance' and 'Proportionate Justice' in 'Social Justice'.",
+      "answerHi": "अज्ञानता का आवरण: जॉन रॉल्स: अपनी स्थिति न जानते हुए निष्पक्ष सामाजिक नियम चुनना। जबकि आनुपातिक न्याय: परिश्रम, कौशल और जोखिम के अनुपात में उचित प्रतिफल।",
+      "answerEn": "Veil of Ignorance: Rawls' thought experiment ensuring impartial fair rules. Meanwhile, Proportionate Justice: Reward matching effort, skill, and responsibility."
+    },
+    {
+      "marks": 3,
+      "questionHi": "लोकतंत्र में 'सामाजिक न्याय' क्यों आवश्यक है?",
+      "questionEn": "Why is 'Social Justice' vital for democracy?",
+      "answerHi": "यह नागरिकों की गरिमा, पारदर्शिता और न्यायसंगत व्यवस्था की रक्षा करता है।",
+      "answerEn": "It safeguards citizen dignity, institutional fairness, and democratic accountability."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'सामाजिक न्याय' अध्याय के मुख्य सिद्धांतों और भारतीय लोकतंत्र में इनकी प्रासंगिकता का मूल्यांकन कीजिए।",
+      "questionEn": "Evaluate the key principles of 'Social Justice' and their relevance in Indian democracy.",
+      "answerHi": "सामाजिक न्याय समान बर्ताव, आनुपातिक न्याय और विशेष आवश्यकताओं का सम्मान है। जॉन रॉल्स ने 'अज्ञानता के आवरण' द्वारा निष्पक्ष समाज की कल्पना प्रस्तुत की। मुख्य आयाम: अज्ञानता का आवरण (जॉन रॉल्स: अपनी स्थिति न जानते हुए निष्पक्ष सामाजिक नियम चुनना);  आनुपातिक न्याय (परिश्रम, कौशल और जोखिम के अनुपात में उचित प्रतिफल);  विशेष आवश्यकताओं की पूर्ति (दिव्यांगों, बुजुर्गों और गरीबों के लिए अतिरिक्त सहायता);  समान लोगों से समान व्यवहार (जाति/लिंग नहीं बल्कि योग्यता व कार्य को आधार बनाना); ",
+      "answerEn": "Social justice balances equal treatment, proportionate reward, and support for basic needs, memorably framed by John Rawls' 'Veil of Ignorance'. Key aspects: Veil of Ignorance (Rawls' thought experiment ensuring impartial fair rules);  Proportionate Justice (Reward matching effort, skill, and responsibility);  Special Needs (Extra care for vulnerable groups for true fairness);  Equal Treatment (Judging equals by merit rather than background); "
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'सामाजिक न्याय' के संदर्भ में निम्न में से किसका अर्थ \"जॉन रॉल्स: अपनी स्थिति न जानते हुए निष्पक्ष सामाजिक नियम चुनना\" है?",
+      "questionEn": "In the context of 'Social Justice', which of the following matches \"Rawls' thought experiment ensuring impartial fair rules\"?",
+      "optionsHi": [
+        "आनुपातिक न्याय",
+        "अज्ञानता का आवरण",
+        "विशेष आवश्यकताओं की पूर्ति",
+        "समान लोगों से समान व्यवहार"
+      ],
+      "optionsEn": [
+        "Proportionate Justice",
+        "Veil of Ignorance",
+        "Special Needs",
+        "Equal Treatment"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "अज्ञानता का आवरण: जॉन रॉल्स: अपनी स्थिति न जानते हुए निष्पक्ष सामाजिक नियम चुनना।",
+      "explanationEn": "Veil of Ignorance: Rawls' thought experiment ensuring impartial fair rules."
+    },
+    {
+      "id": 2,
+      "questionHi": "'सामाजिक न्याय' के संदर्भ में निम्न में से किसका अर्थ \"परिश्रम, कौशल और जोखिम के अनुपात में उचित प्रतिफल\" है?",
+      "questionEn": "In the context of 'Social Justice', which of the following matches \"Reward matching effort, skill, and responsibility\"?",
+      "optionsHi": [
+        "विशेष आवश्यकताओं की पूर्ति",
+        "समान लोगों से समान व्यवहार",
+        "आनुपातिक न्याय",
+        "न्यूनतम बुनियादी जरूरतें"
+      ],
+      "optionsEn": [
+        "Special Needs",
+        "Equal Treatment",
+        "Proportionate Justice",
+        "Basic Needs"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "आनुपातिक न्याय: परिश्रम, कौशल और जोखिम के अनुपात में उचित प्रतिफल।",
+      "explanationEn": "Proportionate Justice: Reward matching effort, skill, and responsibility."
+    },
+    {
+      "id": 3,
+      "questionHi": "'सामाजिक न्याय' के संदर्भ में निम्न में से किसका अर्थ \"दिव्यांगों, बुजुर्गों और गरीबों के लिए अतिरिक्त सहायता\" है?",
+      "questionEn": "In the context of 'Social Justice', which of the following matches \"Extra care for vulnerable groups for true fairness\"?",
+      "optionsHi": [
+        "समान लोगों से समान व्यवहार",
+        "न्यूनतम बुनियादी जरूरतें",
+        "मुक्त बाज़ार बहस",
+        "विशेष आवश्यकताओं की पूर्ति"
+      ],
+      "optionsEn": [
+        "Equal Treatment",
+        "Basic Needs",
+        "Market vs State",
+        "Special Needs"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "विशेष आवश्यकताओं की पूर्ति: दिव्यांगों, बुजुर्गों और गरीबों के लिए अतिरिक्त सहायता।",
+      "explanationEn": "Special Needs: Extra care for vulnerable groups for true fairness."
+    },
+    {
+      "id": 4,
+      "questionHi": "'सामाजिक न्याय' के संदर्भ में निम्न में से किसका अर्थ \"जाति/लिंग नहीं बल्कि योग्यता व कार्य को आधार बनाना\" है?",
+      "questionEn": "In the context of 'Social Justice', which of the following matches \"Judging equals by merit rather than background\"?",
+      "optionsHi": [
+        "समान लोगों से समान व्यवहार",
+        "न्यूनतम बुनियादी जरूरतें",
+        "मुक्त बाज़ार बहस",
+        "अज्ञानता का आवरण"
+      ],
+      "optionsEn": [
+        "Equal Treatment",
+        "Basic Needs",
+        "Market vs State",
+        "Veil of Ignorance"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "समान लोगों से समान व्यवहार: जाति/लिंग नहीं बल्कि योग्यता व कार्य को आधार बनाना।",
+      "explanationEn": "Equal Treatment: Judging equals by merit rather than background."
+    },
+    {
+      "id": 5,
+      "questionHi": "'सामाजिक न्याय' के संदर्भ में निम्न में से किसका अर्थ \"रोटी, कपड़ा, आवास, शिक्षा व स्वास्थ्य तक सबकी पहुँच\" है?",
+      "questionEn": "In the context of 'Social Justice', which of the following matches \"Guaranteeing food, shelter, health and schooling\"?",
+      "optionsHi": [
+        "मुक्त बाज़ार बहस",
+        "न्यूनतम बुनियादी जरूरतें",
+        "अज्ञानता का आवरण",
+        "आनुपातिक न्याय"
+      ],
+      "optionsEn": [
+        "Market vs State",
+        "Basic Needs",
+        "Veil of Ignorance",
+        "Proportionate Justice"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "न्यूनतम बुनियादी जरूरतें: रोटी, कपड़ा, आवास, शिक्षा व स्वास्थ्य तक सबकी पहुँच।",
+      "explanationEn": "Basic Needs: Guaranteeing food, shelter, health and schooling."
+    },
+    {
+      "id": 6,
+      "questionHi": "'सामाजिक न्याय' के संदर्भ में निम्न में से किसका अर्थ \"प्रतियोगिता बनाम वंचितों के कल्याण में राज्य की भूमिका\" है?",
+      "questionEn": "In the context of 'Social Justice', which of the following matches \"Balancing market efficiency with welfare protection\"?",
+      "optionsHi": [
+        "अज्ञानता का आवरण",
+        "आनुपातिक न्याय",
+        "मुक्त बाज़ार बहस",
+        "विशेष आवश्यकताओं की पूर्ति"
+      ],
+      "optionsEn": [
+        "Veil of Ignorance",
+        "Proportionate Justice",
+        "Market vs State",
+        "Special Needs"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "मुक्त बाज़ार बहस: प्रतियोगिता बनाम वंचितों के कल्याण में राज्य की भूमिका।",
+      "explanationEn": "Market vs State: Balancing market efficiency with welfare protection."
+    },
+    {
+      "id": 7,
+      "questionHi": "'अज्ञानता का आवरण' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Veil of Ignorance'?",
+      "optionsHi": [
+        "परिश्रम, कौशल और जोखिम के अनुपात में उचित प्रतिफल",
+        "दिव्यांगों, बुजुर्गों और गरीबों के लिए अतिरिक्त सहायता",
+        "जाति/लिंग नहीं बल्कि योग्यता व कार्य को आधार बनाना",
+        "जॉन रॉल्स: अपनी स्थिति न जानते हुए निष्पक्ष सामाजिक नियम चुनना"
+      ],
+      "optionsEn": [
+        "Reward matching effort, skill, and responsibility",
+        "Extra care for vulnerable groups for true fairness",
+        "Judging equals by merit rather than background",
+        "Rawls' thought experiment ensuring impartial fair rules"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: जॉन रॉल्स: अपनी स्थिति न जानते हुए निष्पक्ष सामाजिक नियम चुनना।",
+      "explanationEn": "Correct answer: Rawls' thought experiment ensuring impartial fair rules."
+    },
+    {
+      "id": 8,
+      "questionHi": "'आनुपातिक न्याय' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Proportionate Justice'?",
+      "optionsHi": [
+        "परिश्रम, कौशल और जोखिम के अनुपात में उचित प्रतिफल",
+        "दिव्यांगों, बुजुर्गों और गरीबों के लिए अतिरिक्त सहायता",
+        "जाति/लिंग नहीं बल्कि योग्यता व कार्य को आधार बनाना",
+        "रोटी, कपड़ा, आवास, शिक्षा व स्वास्थ्य तक सबकी पहुँच"
+      ],
+      "optionsEn": [
+        "Reward matching effort, skill, and responsibility",
+        "Extra care for vulnerable groups for true fairness",
+        "Judging equals by merit rather than background",
+        "Guaranteeing food, shelter, health and schooling"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: परिश्रम, कौशल और जोखिम के अनुपात में उचित प्रतिफल।",
+      "explanationEn": "Correct answer: Reward matching effort, skill, and responsibility."
+    },
+    {
+      "id": 9,
+      "questionHi": "'विशेष आवश्यकताओं की पूर्ति' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Special Needs'?",
+      "optionsHi": [
+        "जाति/लिंग नहीं बल्कि योग्यता व कार्य को आधार बनाना",
+        "दिव्यांगों, बुजुर्गों और गरीबों के लिए अतिरिक्त सहायता",
+        "रोटी, कपड़ा, आवास, शिक्षा व स्वास्थ्य तक सबकी पहुँच",
+        "प्रतियोगिता बनाम वंचितों के कल्याण में राज्य की भूमिका"
+      ],
+      "optionsEn": [
+        "Judging equals by merit rather than background",
+        "Extra care for vulnerable groups for true fairness",
+        "Guaranteeing food, shelter, health and schooling",
+        "Balancing market efficiency with welfare protection"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर है: दिव्यांगों, बुजुर्गों और गरीबों के लिए अतिरिक्त सहायता।",
+      "explanationEn": "Correct answer: Extra care for vulnerable groups for true fairness."
+    },
+    {
+      "id": 10,
+      "questionHi": "'समान लोगों से समान व्यवहार' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Equal Treatment'?",
+      "optionsHi": [
+        "रोटी, कपड़ा, आवास, शिक्षा व स्वास्थ्य तक सबकी पहुँच",
+        "प्रतियोगिता बनाम वंचितों के कल्याण में राज्य की भूमिका",
+        "जाति/लिंग नहीं बल्कि योग्यता व कार्य को आधार बनाना",
+        "जॉन रॉल्स: अपनी स्थिति न जानते हुए निष्पक्ष सामाजिक नियम चुनना"
+      ],
+      "optionsEn": [
+        "Guaranteeing food, shelter, health and schooling",
+        "Balancing market efficiency with welfare protection",
+        "Judging equals by merit rather than background",
+        "Rawls' thought experiment ensuring impartial fair rules"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर है: जाति/लिंग नहीं बल्कि योग्यता व कार्य को आधार बनाना।",
+      "explanationEn": "Correct answer: Judging equals by merit rather than background."
+    },
+    {
+      "id": 11,
+      "questionHi": "'न्यूनतम बुनियादी जरूरतें' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Basic Needs'?",
+      "optionsHi": [
+        "प्रतियोगिता बनाम वंचितों के कल्याण में राज्य की भूमिका",
+        "जॉन रॉल्स: अपनी स्थिति न जानते हुए निष्पक्ष सामाजिक नियम चुनना",
+        "परिश्रम, कौशल और जोखिम के अनुपात में उचित प्रतिफल",
+        "रोटी, कपड़ा, आवास, शिक्षा व स्वास्थ्य तक सबकी पहुँच"
+      ],
+      "optionsEn": [
+        "Balancing market efficiency with welfare protection",
+        "Rawls' thought experiment ensuring impartial fair rules",
+        "Reward matching effort, skill, and responsibility",
+        "Guaranteeing food, shelter, health and schooling"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: रोटी, कपड़ा, आवास, शिक्षा व स्वास्थ्य तक सबकी पहुँच।",
+      "explanationEn": "Correct answer: Guaranteeing food, shelter, health and schooling."
+    },
+    {
+      "id": 12,
+      "questionHi": "'मुक्त बाज़ार बहस' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Market vs State'?",
+      "optionsHi": [
+        "प्रतियोगिता बनाम वंचितों के कल्याण में राज्य की भूमिका",
+        "जॉन रॉल्स: अपनी स्थिति न जानते हुए निष्पक्ष सामाजिक नियम चुनना",
+        "परिश्रम, कौशल और जोखिम के अनुपात में उचित प्रतिफल",
+        "दिव्यांगों, बुजुर्गों और गरीबों के लिए अतिरिक्त सहायता"
+      ],
+      "optionsEn": [
+        "Balancing market efficiency with welfare protection",
+        "Rawls' thought experiment ensuring impartial fair rules",
+        "Reward matching effort, skill, and responsibility",
+        "Extra care for vulnerable groups for true fairness"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: प्रतियोगिता बनाम वंचितों के कल्याण में राज्य की भूमिका।",
+      "explanationEn": "Correct answer: Balancing market efficiency with welfare protection."
+    },
+    {
+      "id": 13,
+      "questionHi": "परीक्षा में \"Rawls' thought experiment ensuring impartial fair rules\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Social Justice' relates most closely to: Rawls' thought experiment ensuring impartial fair rules?",
+      "optionsHi": [
+        "आनुपातिक न्याय",
+        "अज्ञानता का आवरण",
+        "विशेष आवश्यकताओं की पूर्ति",
+        "समान लोगों से समान व्यवहार"
+      ],
+      "optionsEn": [
+        "Proportionate Justice",
+        "Veil of Ignorance",
+        "Special Needs",
+        "Equal Treatment"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "यह अवधारणा 'अज्ञानता का आवरण' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Veil of Ignorance'."
+    },
+    {
+      "id": 14,
+      "questionHi": "परीक्षा में \"Reward matching effort, skill, and responsibility\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Social Justice' relates most closely to: Reward matching effort, skill, and responsibility?",
+      "optionsHi": [
+        "विशेष आवश्यकताओं की पूर्ति",
+        "समान लोगों से समान व्यवहार",
+        "आनुपातिक न्याय",
+        "न्यूनतम बुनियादी जरूरतें"
+      ],
+      "optionsEn": [
+        "Special Needs",
+        "Equal Treatment",
+        "Proportionate Justice",
+        "Basic Needs"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "यह अवधारणा 'आनुपातिक न्याय' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Proportionate Justice'."
+    },
+    {
+      "id": 15,
+      "questionHi": "परीक्षा में \"Extra care for vulnerable groups for true fairness\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Social Justice' relates most closely to: Extra care for vulnerable groups for true fairness?",
+      "optionsHi": [
+        "समान लोगों से समान व्यवहार",
+        "न्यूनतम बुनियादी जरूरतें",
+        "मुक्त बाज़ार बहस",
+        "विशेष आवश्यकताओं की पूर्ति"
+      ],
+      "optionsEn": [
+        "Equal Treatment",
+        "Basic Needs",
+        "Market vs State",
+        "Special Needs"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "यह अवधारणा 'विशेष आवश्यकताओं की पूर्ति' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Special Needs'."
+    }
+  ]
+}

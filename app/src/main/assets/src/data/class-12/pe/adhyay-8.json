@@ -1,0 +1,498 @@
+{
+  "classNumber": 12,
+  "subjectKey": "pe",
+  "adhyayNumber": 8,
+  "labelHi": "अध्याय 8",
+  "labelEn": "Chapter 8",
+  "bookHi": "शारीरिक शिक्षा (कोड 048)",
+  "bookEn": "Physical Education (Code 048)",
+  "sectionHi": "शारीरिक शिक्षा पाठ्यक्रम",
+  "sectionEn": "Physical Education Syllabus",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "बायोमेकेनिक्स और खेल",
+  "titleEn": "Biomechanics and Sports",
+  "subtitleHi": "न्यूटन के गति के नियम, लीवर के प्रकार, घर्षण और प्रक्षेप्य गति",
+  "subtitleEn": "Newton's laws of motion, levers, friction and projectile motion",
+  "summaryHi": "न्यूटन के जड़त्व, त्वरण और क्रिया-प्रतिक्रिया नियम, लीवर प्रणालियाँ, घर्षण और प्रक्षेप्य कोण (45° आदर्श) खेल तकनीक को वैज्ञानिक और प्रभावी बनाते हैं।",
+  "summaryEn": "Newton's three laws, levers, friction, and projectile angles (45° optimal theoretically) explain why efficient technique wins distance and speed.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "जड़त्व का नियम",
+      "termEn": "Law of Inertia",
+      "meaningHi": "न्यूटन का प्रथम नियम: वस्तु तब तक अपनी अवस्था बनाए रखती है जब तक बाह्य बल न लगे",
+      "meaningEn": "Object stays at rest or constant motion unless acted on"
+    },
+    {
+      "termHi": "त्वरण का नियम",
+      "termEn": "Law of Acceleration",
+      "meaningHi": "न्यूटन का द्वितीय नियम: F = m × a (बल, द्रव्यमान व त्वरण का संबंध)",
+      "meaningEn": "Force equals mass times acceleration (F = ma)"
+    },
+    {
+      "termHi": "क्रिया-प्रतिक्रिया नियम",
+      "termEn": "Action-Reaction",
+      "meaningHi": "न्यूटन का तृतीय नियम: प्रत्येक क्रिया की बराबर व विपरीत प्रतिक्रिया होती है",
+      "meaningEn": "Every action produces an equal, opposite reaction"
+    },
+    {
+      "termHi": "प्रक्षेप्य गति",
+      "termEn": "Projectile Motion",
+      "meaningHi": "वायु में छोड़ी गई वस्तु का परवलयाकार (Parabolic) मार्ग",
+      "meaningEn": "Curved parabolic path of a thrown object in air"
+    },
+    {
+      "termHi": "घर्षण (Friction)",
+      "termEn": "Friction",
+      "meaningHi": "दो संपर्क सतहों के बीच सापेक्ष गति का विरोध करने वाला बल",
+      "meaningEn": "Force opposing sliding between two surfaces"
+    },
+    {
+      "termHi": "लीवर (उत्तोलक)",
+      "termEn": "Lever",
+      "meaningHi": "आधार (Fulcrum), भार (Load) और बल (Effort) की यांत्रिक प्रणाली",
+      "meaningEn": "Rigid bar pivoting on a fulcrum to amplify force or speed"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "प्रमुख सिद्धांत व परीक्षा फोकस",
+      "headingEn": "Core Theory & Board Focus",
+      "pointsHi": [
+        "न्यूटन के जड़त्व, त्वरण और क्रिया-प्रतिक्रिया नियम, लीवर प्रणालियाँ, घर्षण और प्रक्षेप्य कोण (45° आदर्श) खेल तकनीक को वैज्ञानिक और प्रभावी बनाते हैं।",
+        "मुख्य शब्द: जड़त्व का नियम, त्वरण का नियम, क्रिया-प्रतिक्रिया नियम।",
+        "1, 3 व 5 अंकों के प्रश्नों में सूत्र, उदाहरण और आसनों/विधियों के नाम स्पष्ट लिखें।"
+      ],
+      "pointsEn": [
+        "Newton's three laws, levers, friction, and projectile angles (45° optimal theoretically) explain why efficient technique wins distance and speed.",
+        "Core concepts: Law of Inertia, Law of Acceleration, Action-Reaction.",
+        "Always write formulas, protocols, and examples clearly for full board marks."
+      ]
+    },
+    {
+      "headingHi": "प्रमुख परिभाषाएँ व तकनीकें",
+      "headingEn": "Key Definitions & Methods",
+      "pointsHi": [
+        "जड़त्व का नियम — न्यूटन का प्रथम नियम: वस्तु तब तक अपनी अवस्था बनाए रखती है जब तक बाह्य बल न लगे।",
+        "त्वरण का नियम — न्यूटन का द्वितीय नियम: F = m × a (बल, द्रव्यमान व त्वरण का संबंध)।",
+        "क्रिया-प्रतिक्रिया नियम — न्यूटन का तृतीय नियम: प्रत्येक क्रिया की बराबर व विपरीत प्रतिक्रिया होती है।",
+        "प्रक्षेप्य गति — वायु में छोड़ी गई वस्तु का परवलयाकार (Parabolic) मार्ग।"
+      ],
+      "pointsEn": [
+        "Law of Inertia — Object stays at rest or constant motion unless acted on.",
+        "Law of Acceleration — Force equals mass times acceleration (F = ma).",
+        "Action-Reaction — Every action produces an equal, opposite reaction.",
+        "Projectile Motion — Curved parabolic path of a thrown object in air."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "अध्याय 8: बोर्ड परीक्षा त्वरित सारणी",
+      "titleEn": "Chapter 8: Quick Revision Table",
+      "headersHi": [
+        "तत्व / विधि",
+        "मुख्य विशेषता",
+        "उपयोग / लाभ"
+      ],
+      "headersEn": [
+        "Method / Concept",
+        "Feature",
+        "Benefit / Formula"
+      ],
+      "rowsHi": [
+        [
+          "प्रथम नियम",
+          "जड़त्व",
+          "फुटबॉल किक से पहले स्थिर"
+        ],
+        [
+          "द्वितीय नियम",
+          "F = ma",
+          "शॉटपुट में अधिक बल = अधिक दूरी"
+        ],
+        [
+          "तृतीय नियम",
+          "क्रिया-प्रतिक्रिया",
+          "तैराकी व स्प्रिंट ब्लॉक स्टार्ट"
+        ],
+        [
+          "तृतीय श्रेणी लीवर",
+          "बल बीच में",
+          "बाइसेप कर्ल व बैट स्विंग"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "1st Law",
+          "Inertia",
+          "Ball rests until kicked"
+        ],
+        [
+          "2nd Law",
+          "F = ma",
+          "Greater force accelerates shot"
+        ],
+        [
+          "3rd Law",
+          "Action-Reaction",
+          "Sprint blocks & swimming"
+        ],
+        [
+          "Class 3 Lever",
+          "Effort in middle",
+          "Bicep curl, bat swing"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'जड़त्व का नियम' की परिभाषा लिखिए।",
+      "questionEn": "Define 'Law of Inertia'.",
+      "answerHi": "न्यूटन का प्रथम नियम: वस्तु तब तक अपनी अवस्था बनाए रखती है जब तक बाह्य बल न लगे।",
+      "answerEn": "Object stays at rest or constant motion unless acted on."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'क्रिया-प्रतिक्रिया नियम' क्या होता है?",
+      "questionEn": "What is 'Action-Reaction'?",
+      "answerHi": "न्यूटन का तृतीय नियम: प्रत्येक क्रिया की बराबर व विपरीत प्रतिक्रिया होती है।",
+      "answerEn": "Every action produces an equal, opposite reaction."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'घर्षण (Friction)' का महत्व बताइए।",
+      "questionEn": "State the use of 'Friction'.",
+      "answerHi": "दो संपर्क सतहों के बीच सापेक्ष गति का विरोध करने वाला बल।",
+      "answerEn": "Force opposing sliding between two surfaces."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'बायोमेकेनिक्स और खेल' में 'जड़त्व का नियम' और 'त्वरण का नियम' की तुलना या संबंध बताइए।",
+      "questionEn": "Compare or relate 'Law of Inertia' and 'Law of Acceleration' in 'Biomechanics and Sports'.",
+      "answerHi": "जड़त्व का नियम: न्यूटन का प्रथम नियम: वस्तु तब तक अपनी अवस्था बनाए रखती है जब तक बाह्य बल न लगे। जबकि त्वरण का नियम: न्यूटन का द्वितीय नियम: F = m × a (बल, द्रव्यमान व त्वरण का संबंध)।",
+      "answerEn": "Law of Inertia: Object stays at rest or constant motion unless acted on. Meanwhile, Law of Acceleration: Force equals mass times acceleration (F = ma)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "एक खिलाड़ी के लिए 'बायोमेकेनिक्स और खेल' क्यों आवश्यक है?",
+      "questionEn": "Why is 'Biomechanics and Sports' essential for an athlete?",
+      "answerHi": "यह चोट से सुरक्षा, सही तकनीक, ऊर्जा संतुलन और निरंतर प्रदर्शन सुधार सुनिश्चित करता है।",
+      "answerEn": "It ensures injury prevention, optimal technique, energy balance, and steady athletic progress."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'बायोमेकेनिक्स और खेल' विषय के सभी प्रमुख घटकों व व्यावहारिक उपयोग का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Provide a detailed explanation of 'Biomechanics and Sports', covering methods and practical applications.",
+      "answerHi": "न्यूटन के जड़त्व, त्वरण और क्रिया-प्रतिक्रिया नियम, लीवर प्रणालियाँ, घर्षण और प्रक्षेप्य कोण (45° आदर्श) खेल तकनीक को वैज्ञानिक और प्रभावी बनाते हैं। विस्तार: (1) जड़त्व का नियम: न्यूटन का प्रथम नियम: वस्तु तब तक अपनी अवस्था बनाए रखती है जब तक बाह्य बल न लगे। (2) त्वरण का नियम: न्यूटन का द्वितीय नियम: F = m × a (बल, द्रव्यमान व त्वरण का संबंध)। (3) क्रिया-प्रतिक्रिया नियम: न्यूटन का तृतीय नियम: प्रत्येक क्रिया की बराबर व विपरीत प्रतिक्रिया होती है। (4) प्रक्षेप्य गति: वायु में छोड़ी गई वस्तु का परवलयाकार (Parabolic) मार्ग। (5) घर्षण (Friction): दो संपर्क सतहों के बीच सापेक्ष गति का विरोध करने वाला बल।",
+      "answerEn": "Newton's three laws, levers, friction, and projectile angles (45° optimal theoretically) explain why efficient technique wins distance and speed. Details: (1) Law of Inertia: Object stays at rest or constant motion unless acted on. (2) Law of Acceleration: Force equals mass times acceleration (F = ma). (3) Action-Reaction: Every action produces an equal, opposite reaction. (4) Projectile Motion: Curved parabolic path of a thrown object in air. (5) Friction: Force opposing sliding between two surfaces."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'बायोमेकेनिक्स और खेल' के संदर्भ में निम्न में से किसका अर्थ \"न्यूटन का प्रथम नियम: वस्तु तब तक अपनी अवस्था बनाए रखती है जब तक बाह्य बल न लगे\" है?",
+      "questionEn": "In the context of 'Biomechanics and Sports', which of the following matches \"Object stays at rest or constant motion unless acted on\"?",
+      "optionsHi": [
+        "त्वरण का नियम",
+        "जड़त्व का नियम",
+        "क्रिया-प्रतिक्रिया नियम",
+        "प्रक्षेप्य गति"
+      ],
+      "optionsEn": [
+        "Law of Acceleration",
+        "Law of Inertia",
+        "Action-Reaction",
+        "Projectile Motion"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "जड़त्व का नियम: न्यूटन का प्रथम नियम: वस्तु तब तक अपनी अवस्था बनाए रखती है जब तक बाह्य बल न लगे।",
+      "explanationEn": "Law of Inertia: Object stays at rest or constant motion unless acted on."
+    },
+    {
+      "id": 2,
+      "questionHi": "'बायोमेकेनिक्स और खेल' के संदर्भ में निम्न में से किसका अर्थ \"न्यूटन का द्वितीय नियम: F = m × a (बल, द्रव्यमान व त्वरण का संबंध)\" है?",
+      "questionEn": "In the context of 'Biomechanics and Sports', which of the following matches \"Force equals mass times acceleration (F = ma)\"?",
+      "optionsHi": [
+        "क्रिया-प्रतिक्रिया नियम",
+        "प्रक्षेप्य गति",
+        "त्वरण का नियम",
+        "घर्षण (Friction)"
+      ],
+      "optionsEn": [
+        "Action-Reaction",
+        "Projectile Motion",
+        "Law of Acceleration",
+        "Friction"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "त्वरण का नियम: न्यूटन का द्वितीय नियम: F = m × a (बल, द्रव्यमान व त्वरण का संबंध)।",
+      "explanationEn": "Law of Acceleration: Force equals mass times acceleration (F = ma)."
+    },
+    {
+      "id": 3,
+      "questionHi": "'बायोमेकेनिक्स और खेल' के संदर्भ में निम्न में से किसका अर्थ \"न्यूटन का तृतीय नियम: प्रत्येक क्रिया की बराबर व विपरीत प्रतिक्रिया होती है\" है?",
+      "questionEn": "In the context of 'Biomechanics and Sports', which of the following matches \"Every action produces an equal, opposite reaction\"?",
+      "optionsHi": [
+        "प्रक्षेप्य गति",
+        "घर्षण (Friction)",
+        "लीवर (उत्तोलक)",
+        "क्रिया-प्रतिक्रिया नियम"
+      ],
+      "optionsEn": [
+        "Projectile Motion",
+        "Friction",
+        "Lever",
+        "Action-Reaction"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "क्रिया-प्रतिक्रिया नियम: न्यूटन का तृतीय नियम: प्रत्येक क्रिया की बराबर व विपरीत प्रतिक्रिया होती है।",
+      "explanationEn": "Action-Reaction: Every action produces an equal, opposite reaction."
+    },
+    {
+      "id": 4,
+      "questionHi": "'बायोमेकेनिक्स और खेल' के संदर्भ में निम्न में से किसका अर्थ \"वायु में छोड़ी गई वस्तु का परवलयाकार (Parabolic) मार्ग\" है?",
+      "questionEn": "In the context of 'Biomechanics and Sports', which of the following matches \"Curved parabolic path of a thrown object in air\"?",
+      "optionsHi": [
+        "प्रक्षेप्य गति",
+        "घर्षण (Friction)",
+        "लीवर (उत्तोलक)",
+        "जड़त्व का नियम"
+      ],
+      "optionsEn": [
+        "Projectile Motion",
+        "Friction",
+        "Lever",
+        "Law of Inertia"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "प्रक्षेप्य गति: वायु में छोड़ी गई वस्तु का परवलयाकार (Parabolic) मार्ग।",
+      "explanationEn": "Projectile Motion: Curved parabolic path of a thrown object in air."
+    },
+    {
+      "id": 5,
+      "questionHi": "'बायोमेकेनिक्स और खेल' के संदर्भ में निम्न में से किसका अर्थ \"दो संपर्क सतहों के बीच सापेक्ष गति का विरोध करने वाला बल\" है?",
+      "questionEn": "In the context of 'Biomechanics and Sports', which of the following matches \"Force opposing sliding between two surfaces\"?",
+      "optionsHi": [
+        "लीवर (उत्तोलक)",
+        "घर्षण (Friction)",
+        "जड़त्व का नियम",
+        "त्वरण का नियम"
+      ],
+      "optionsEn": [
+        "Lever",
+        "Friction",
+        "Law of Inertia",
+        "Law of Acceleration"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "घर्षण (Friction): दो संपर्क सतहों के बीच सापेक्ष गति का विरोध करने वाला बल।",
+      "explanationEn": "Friction: Force opposing sliding between two surfaces."
+    },
+    {
+      "id": 6,
+      "questionHi": "'बायोमेकेनिक्स और खेल' के संदर्भ में निम्न में से किसका अर्थ \"आधार (Fulcrum), भार (Load) और बल (Effort) की यांत्रिक प्रणाली\" है?",
+      "questionEn": "In the context of 'Biomechanics and Sports', which of the following matches \"Rigid bar pivoting on a fulcrum to amplify force or speed\"?",
+      "optionsHi": [
+        "जड़त्व का नियम",
+        "त्वरण का नियम",
+        "लीवर (उत्तोलक)",
+        "क्रिया-प्रतिक्रिया नियम"
+      ],
+      "optionsEn": [
+        "Law of Inertia",
+        "Law of Acceleration",
+        "Lever",
+        "Action-Reaction"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "लीवर (उत्तोलक): आधार (Fulcrum), भार (Load) और बल (Effort) की यांत्रिक प्रणाली।",
+      "explanationEn": "Lever: Rigid bar pivoting on a fulcrum to amplify force or speed."
+    },
+    {
+      "id": 7,
+      "questionHi": "'जड़त्व का नियम' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Law of Inertia'?",
+      "optionsHi": [
+        "न्यूटन का द्वितीय नियम: F = m × a (बल, द्रव्यमान व त्वरण का संबंध)",
+        "न्यूटन का तृतीय नियम: प्रत्येक क्रिया की बराबर व विपरीत प्रतिक्रिया होती है",
+        "वायु में छोड़ी गई वस्तु का परवलयाकार (Parabolic) मार्ग",
+        "न्यूटन का प्रथम नियम: वस्तु तब तक अपनी अवस्था बनाए रखती है जब तक बाह्य बल न लगे"
+      ],
+      "optionsEn": [
+        "Force equals mass times acceleration (F = ma)",
+        "Every action produces an equal, opposite reaction",
+        "Curved parabolic path of a thrown object in air",
+        "Object stays at rest or constant motion unless acted on"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: न्यूटन का प्रथम नियम: वस्तु तब तक अपनी अवस्था बनाए रखती है जब तक बाह्य बल न लगे।",
+      "explanationEn": "Correct answer: Object stays at rest or constant motion unless acted on."
+    },
+    {
+      "id": 8,
+      "questionHi": "'त्वरण का नियम' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Law of Acceleration'?",
+      "optionsHi": [
+        "न्यूटन का द्वितीय नियम: F = m × a (बल, द्रव्यमान व त्वरण का संबंध)",
+        "न्यूटन का तृतीय नियम: प्रत्येक क्रिया की बराबर व विपरीत प्रतिक्रिया होती है",
+        "वायु में छोड़ी गई वस्तु का परवलयाकार (Parabolic) मार्ग",
+        "दो संपर्क सतहों के बीच सापेक्ष गति का विरोध करने वाला बल"
+      ],
+      "optionsEn": [
+        "Force equals mass times acceleration (F = ma)",
+        "Every action produces an equal, opposite reaction",
+        "Curved parabolic path of a thrown object in air",
+        "Force opposing sliding between two surfaces"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: न्यूटन का द्वितीय नियम: F = m × a (बल, द्रव्यमान व त्वरण का संबंध)।",
+      "explanationEn": "Correct answer: Force equals mass times acceleration (F = ma)."
+    },
+    {
+      "id": 9,
+      "questionHi": "'क्रिया-प्रतिक्रिया नियम' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Action-Reaction'?",
+      "optionsHi": [
+        "वायु में छोड़ी गई वस्तु का परवलयाकार (Parabolic) मार्ग",
+        "न्यूटन का तृतीय नियम: प्रत्येक क्रिया की बराबर व विपरीत प्रतिक्रिया होती है",
+        "दो संपर्क सतहों के बीच सापेक्ष गति का विरोध करने वाला बल",
+        "आधार (Fulcrum), भार (Load) और बल (Effort) की यांत्रिक प्रणाली"
+      ],
+      "optionsEn": [
+        "Curved parabolic path of a thrown object in air",
+        "Every action produces an equal, opposite reaction",
+        "Force opposing sliding between two surfaces",
+        "Rigid bar pivoting on a fulcrum to amplify force or speed"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर है: न्यूटन का तृतीय नियम: प्रत्येक क्रिया की बराबर व विपरीत प्रतिक्रिया होती है।",
+      "explanationEn": "Correct answer: Every action produces an equal, opposite reaction."
+    },
+    {
+      "id": 10,
+      "questionHi": "'प्रक्षेप्य गति' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Projectile Motion'?",
+      "optionsHi": [
+        "दो संपर्क सतहों के बीच सापेक्ष गति का विरोध करने वाला बल",
+        "आधार (Fulcrum), भार (Load) और बल (Effort) की यांत्रिक प्रणाली",
+        "वायु में छोड़ी गई वस्तु का परवलयाकार (Parabolic) मार्ग",
+        "न्यूटन का प्रथम नियम: वस्तु तब तक अपनी अवस्था बनाए रखती है जब तक बाह्य बल न लगे"
+      ],
+      "optionsEn": [
+        "Force opposing sliding between two surfaces",
+        "Rigid bar pivoting on a fulcrum to amplify force or speed",
+        "Curved parabolic path of a thrown object in air",
+        "Object stays at rest or constant motion unless acted on"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर है: वायु में छोड़ी गई वस्तु का परवलयाकार (Parabolic) मार्ग।",
+      "explanationEn": "Correct answer: Curved parabolic path of a thrown object in air."
+    },
+    {
+      "id": 11,
+      "questionHi": "'घर्षण (Friction)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Friction'?",
+      "optionsHi": [
+        "आधार (Fulcrum), भार (Load) और बल (Effort) की यांत्रिक प्रणाली",
+        "न्यूटन का प्रथम नियम: वस्तु तब तक अपनी अवस्था बनाए रखती है जब तक बाह्य बल न लगे",
+        "न्यूटन का द्वितीय नियम: F = m × a (बल, द्रव्यमान व त्वरण का संबंध)",
+        "दो संपर्क सतहों के बीच सापेक्ष गति का विरोध करने वाला बल"
+      ],
+      "optionsEn": [
+        "Rigid bar pivoting on a fulcrum to amplify force or speed",
+        "Object stays at rest or constant motion unless acted on",
+        "Force equals mass times acceleration (F = ma)",
+        "Force opposing sliding between two surfaces"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: दो संपर्क सतहों के बीच सापेक्ष गति का विरोध करने वाला बल।",
+      "explanationEn": "Correct answer: Force opposing sliding between two surfaces."
+    },
+    {
+      "id": 12,
+      "questionHi": "'लीवर (उत्तोलक)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Lever'?",
+      "optionsHi": [
+        "आधार (Fulcrum), भार (Load) और बल (Effort) की यांत्रिक प्रणाली",
+        "न्यूटन का प्रथम नियम: वस्तु तब तक अपनी अवस्था बनाए रखती है जब तक बाह्य बल न लगे",
+        "न्यूटन का द्वितीय नियम: F = m × a (बल, द्रव्यमान व त्वरण का संबंध)",
+        "न्यूटन का तृतीय नियम: प्रत्येक क्रिया की बराबर व विपरीत प्रतिक्रिया होती है"
+      ],
+      "optionsEn": [
+        "Rigid bar pivoting on a fulcrum to amplify force or speed",
+        "Object stays at rest or constant motion unless acted on",
+        "Force equals mass times acceleration (F = ma)",
+        "Every action produces an equal, opposite reaction"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: आधार (Fulcrum), भार (Load) और बल (Effort) की यांत्रिक प्रणाली।",
+      "explanationEn": "Correct answer: Rigid bar pivoting on a fulcrum to amplify force or speed."
+    },
+    {
+      "id": 13,
+      "questionHi": "परीक्षा में \"Object stays at rest or constant motion unless acted on\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Biomechanics and Sports' relates most closely to: Object stays at rest or constant motion unless acted on?",
+      "optionsHi": [
+        "त्वरण का नियम",
+        "जड़त्व का नियम",
+        "क्रिया-प्रतिक्रिया नियम",
+        "प्रक्षेप्य गति"
+      ],
+      "optionsEn": [
+        "Law of Acceleration",
+        "Law of Inertia",
+        "Action-Reaction",
+        "Projectile Motion"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "यह अवधारणा 'जड़त्व का नियम' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Law of Inertia'."
+    },
+    {
+      "id": 14,
+      "questionHi": "परीक्षा में \"Force equals mass times acceleration (F = ma)\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Biomechanics and Sports' relates most closely to: Force equals mass times acceleration (F = ma)?",
+      "optionsHi": [
+        "क्रिया-प्रतिक्रिया नियम",
+        "प्रक्षेप्य गति",
+        "त्वरण का नियम",
+        "घर्षण (Friction)"
+      ],
+      "optionsEn": [
+        "Action-Reaction",
+        "Projectile Motion",
+        "Law of Acceleration",
+        "Friction"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "यह अवधारणा 'त्वरण का नियम' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Law of Acceleration'."
+    },
+    {
+      "id": 15,
+      "questionHi": "परीक्षा में \"Every action produces an equal, opposite reaction\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Biomechanics and Sports' relates most closely to: Every action produces an equal, opposite reaction?",
+      "optionsHi": [
+        "प्रक्षेप्य गति",
+        "घर्षण (Friction)",
+        "लीवर (उत्तोलक)",
+        "क्रिया-प्रतिक्रिया नियम"
+      ],
+      "optionsEn": [
+        "Projectile Motion",
+        "Friction",
+        "Lever",
+        "Action-Reaction"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "यह अवधारणा 'क्रिया-प्रतिक्रिया नियम' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Action-Reaction'."
+    }
+  ]
+}

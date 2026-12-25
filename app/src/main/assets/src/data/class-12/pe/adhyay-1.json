@@ -1,0 +1,498 @@
+{
+  "classNumber": 12,
+  "subjectKey": "pe",
+  "adhyayNumber": 1,
+  "labelHi": "अध्याय 1",
+  "labelEn": "Chapter 1",
+  "bookHi": "शारीरिक शिक्षा (कोड 048)",
+  "bookEn": "Physical Education (Code 048)",
+  "sectionHi": "शारीरिक शिक्षा पाठ्यक्रम",
+  "sectionEn": "Physical Education Syllabus",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "खेल आयोजनों का प्रबंधन",
+  "titleEn": "Management of Sporting Events",
+  "subtitleHi": "समितियाँ, नॉक-आउट व लीग फिक्स्चर और बाई/सीडिंग की गणना",
+  "subtitleEn": "Committees, knock-out, league fixtures, byes and seeding",
+  "summaryHi": "खेल आयोजनों की सफलता नियोजन, संगठन, समितियों के स्पष्ट कार्य-विभाजन और निष्पक्ष टूर्नामेंट फिक्स्चर (नॉक-आउट, लीग/राउंड रॉबिन) पर निर्भर करती है।",
+  "summaryEn": "Successful sporting events rely on planning, dedicated committees, and balanced knock-out or league (round-robin) tournament fixtures with fair byes and seeding.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "नॉक-आउट टूर्नामेंट",
+      "termEn": "Knock-Out Tournament",
+      "meaningHi": "जिसमें एक मैच हारते ही टीम प्रतियोगिता से बाहर हो जाती है",
+      "meaningEn": "Elimination format where one defeat removes a team"
+    },
+    {
+      "termHi": "लीग / राउंड रॉबिन",
+      "termEn": "League Tournament",
+      "meaningHi": "हर टीम अन्य सभी टीमों के साथ कम से कम एक बार खेलती है",
+      "meaningEn": "Format where every team plays all others at least once"
+    },
+    {
+      "termHi": "बाई (Bye)",
+      "termEn": "Bye",
+      "meaningHi": "सीधे दूसरे राउंड में प्रवेश का विशेषाधिकार (2 की घात बनाने हेतु)",
+      "meaningEn": "Privilege letting a team skip Round 1 to balance bracket"
+    },
+    {
+      "termHi": "सीडिंग (Seeding)",
+      "termEn": "Seeding",
+      "meaningHi": "मजबूत टीमों को प्रारंभिक राउंड में आपस में भिड़ने से रोकने की व्यवस्था",
+      "meaningEn": "Placing top teams apart so they meet in later rounds"
+    },
+    {
+      "termHi": "इंट्राम्यूरल",
+      "termEn": "Intramural",
+      "meaningHi": "संस्थान या विद्यालय की चारदीवारी के भीतर होने वाली खेल प्रतियोगिताएँ",
+      "meaningEn": "Competitions held inside one school or institution"
+    },
+    {
+      "termHi": "एक्स्ट्राम्यूरल",
+      "termEn": "Extramural",
+      "meaningHi": "दो या अधिक विद्यालयों/संस्थानों के बीच होने वाले खेल आयोजन",
+      "meaningEn": "Inter-school or inter-institutional competitions"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "प्रमुख सिद्धांत व परीक्षा फोकस",
+      "headingEn": "Core Theory & Board Focus",
+      "pointsHi": [
+        "खेल आयोजनों की सफलता नियोजन, संगठन, समितियों के स्पष्ट कार्य-विभाजन और निष्पक्ष टूर्नामेंट फिक्स्चर (नॉक-आउट, लीग/राउंड रॉबिन) पर निर्भर करती है।",
+        "मुख्य शब्द: नॉक-आउट टूर्नामेंट, लीग / राउंड रॉबिन, बाई (Bye)।",
+        "1, 3 व 5 अंकों के प्रश्नों में सूत्र, उदाहरण और आसनों/विधियों के नाम स्पष्ट लिखें।"
+      ],
+      "pointsEn": [
+        "Successful sporting events rely on planning, dedicated committees, and balanced knock-out or league (round-robin) tournament fixtures with fair byes and seeding.",
+        "Core concepts: Knock-Out Tournament, League Tournament, Bye.",
+        "Always write formulas, protocols, and examples clearly for full board marks."
+      ]
+    },
+    {
+      "headingHi": "प्रमुख परिभाषाएँ व तकनीकें",
+      "headingEn": "Key Definitions & Methods",
+      "pointsHi": [
+        "नॉक-आउट टूर्नामेंट — जिसमें एक मैच हारते ही टीम प्रतियोगिता से बाहर हो जाती है।",
+        "लीग / राउंड रॉबिन — हर टीम अन्य सभी टीमों के साथ कम से कम एक बार खेलती है।",
+        "बाई (Bye) — सीधे दूसरे राउंड में प्रवेश का विशेषाधिकार (2 की घात बनाने हेतु)।",
+        "सीडिंग (Seeding) — मजबूत टीमों को प्रारंभिक राउंड में आपस में भिड़ने से रोकने की व्यवस्था।"
+      ],
+      "pointsEn": [
+        "Knock-Out Tournament — Elimination format where one defeat removes a team.",
+        "League Tournament — Format where every team plays all others at least once.",
+        "Bye — Privilege letting a team skip Round 1 to balance bracket.",
+        "Seeding — Placing top teams apart so they meet in later rounds."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "अध्याय 1: बोर्ड परीक्षा त्वरित सारणी",
+      "titleEn": "Chapter 1: Quick Revision Table",
+      "headersHi": [
+        "तत्व / विधि",
+        "मुख्य विशेषता",
+        "उपयोग / लाभ"
+      ],
+      "headersEn": [
+        "Method / Concept",
+        "Feature",
+        "Benefit / Formula"
+      ],
+      "rowsHi": [
+        [
+          "मैच संख्या (नॉक-आउट)",
+          "N − 1",
+          "N = कुल टीमें"
+        ],
+        [
+          "बाई सूत्र",
+          "Next 2ⁿ − N",
+          "प्रथम राउंड संतुलन"
+        ],
+        [
+          "सिंगल लीग मैच",
+          "N(N − 1) / 2",
+          "प्रत्येक टीम एक बार"
+        ],
+        [
+          "डबल लीग मैच",
+          "N(N − 1)",
+          "दो बार मुकाबला"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Knock-out Matches",
+          "N − 1",
+          "N = total teams"
+        ],
+        [
+          "Total Byes",
+          "Next 2ⁿ − N",
+          "Balances Round 1"
+        ],
+        [
+          "Single League",
+          "N(N − 1) / 2",
+          "Once against each"
+        ],
+        [
+          "Double League",
+          "N(N − 1)",
+          "Home & away"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'नॉक-आउट टूर्नामेंट' की परिभाषा लिखिए।",
+      "questionEn": "Define 'Knock-Out Tournament'.",
+      "answerHi": "जिसमें एक मैच हारते ही टीम प्रतियोगिता से बाहर हो जाती है।",
+      "answerEn": "Elimination format where one defeat removes a team."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'बाई (Bye)' क्या होता है?",
+      "questionEn": "What is 'Bye'?",
+      "answerHi": "सीधे दूसरे राउंड में प्रवेश का विशेषाधिकार (2 की घात बनाने हेतु)।",
+      "answerEn": "Privilege letting a team skip Round 1 to balance bracket."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'इंट्राम्यूरल' का महत्व बताइए।",
+      "questionEn": "State the use of 'Intramural'.",
+      "answerHi": "संस्थान या विद्यालय की चारदीवारी के भीतर होने वाली खेल प्रतियोगिताएँ।",
+      "answerEn": "Competitions held inside one school or institution."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'खेल आयोजनों का प्रबंधन' में 'नॉक-आउट टूर्नामेंट' और 'लीग / राउंड रॉबिन' की तुलना या संबंध बताइए।",
+      "questionEn": "Compare or relate 'Knock-Out Tournament' and 'League Tournament' in 'Management of Sporting Events'.",
+      "answerHi": "नॉक-आउट टूर्नामेंट: जिसमें एक मैच हारते ही टीम प्रतियोगिता से बाहर हो जाती है। जबकि लीग / राउंड रॉबिन: हर टीम अन्य सभी टीमों के साथ कम से कम एक बार खेलती है।",
+      "answerEn": "Knock-Out Tournament: Elimination format where one defeat removes a team. Meanwhile, League Tournament: Format where every team plays all others at least once."
+    },
+    {
+      "marks": 3,
+      "questionHi": "एक खिलाड़ी के लिए 'खेल आयोजनों का प्रबंधन' क्यों आवश्यक है?",
+      "questionEn": "Why is 'Management of Sporting Events' essential for an athlete?",
+      "answerHi": "यह चोट से सुरक्षा, सही तकनीक, ऊर्जा संतुलन और निरंतर प्रदर्शन सुधार सुनिश्चित करता है।",
+      "answerEn": "It ensures injury prevention, optimal technique, energy balance, and steady athletic progress."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'खेल आयोजनों का प्रबंधन' विषय के सभी प्रमुख घटकों व व्यावहारिक उपयोग का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Provide a detailed explanation of 'Management of Sporting Events', covering methods and practical applications.",
+      "answerHi": "खेल आयोजनों की सफलता नियोजन, संगठन, समितियों के स्पष्ट कार्य-विभाजन और निष्पक्ष टूर्नामेंट फिक्स्चर (नॉक-आउट, लीग/राउंड रॉबिन) पर निर्भर करती है। विस्तार: (1) नॉक-आउट टूर्नामेंट: जिसमें एक मैच हारते ही टीम प्रतियोगिता से बाहर हो जाती है। (2) लीग / राउंड रॉबिन: हर टीम अन्य सभी टीमों के साथ कम से कम एक बार खेलती है। (3) बाई (Bye): सीधे दूसरे राउंड में प्रवेश का विशेषाधिकार (2 की घात बनाने हेतु)। (4) सीडिंग (Seeding): मजबूत टीमों को प्रारंभिक राउंड में आपस में भिड़ने से रोकने की व्यवस्था। (5) इंट्राम्यूरल: संस्थान या विद्यालय की चारदीवारी के भीतर होने वाली खेल प्रतियोगिताएँ।",
+      "answerEn": "Successful sporting events rely on planning, dedicated committees, and balanced knock-out or league (round-robin) tournament fixtures with fair byes and seeding. Details: (1) Knock-Out Tournament: Elimination format where one defeat removes a team. (2) League Tournament: Format where every team plays all others at least once. (3) Bye: Privilege letting a team skip Round 1 to balance bracket. (4) Seeding: Placing top teams apart so they meet in later rounds. (5) Intramural: Competitions held inside one school or institution."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'खेल आयोजनों का प्रबंधन' के संदर्भ में निम्न में से किसका अर्थ \"जिसमें एक मैच हारते ही टीम प्रतियोगिता से बाहर हो जाती है\" है?",
+      "questionEn": "In the context of 'Management of Sporting Events', which of the following matches \"Elimination format where one defeat removes a team\"?",
+      "optionsHi": [
+        "लीग / राउंड रॉबिन",
+        "नॉक-आउट टूर्नामेंट",
+        "बाई (Bye)",
+        "सीडिंग (Seeding)"
+      ],
+      "optionsEn": [
+        "League Tournament",
+        "Knock-Out Tournament",
+        "Bye",
+        "Seeding"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "नॉक-आउट टूर्नामेंट: जिसमें एक मैच हारते ही टीम प्रतियोगिता से बाहर हो जाती है।",
+      "explanationEn": "Knock-Out Tournament: Elimination format where one defeat removes a team."
+    },
+    {
+      "id": 2,
+      "questionHi": "'खेल आयोजनों का प्रबंधन' के संदर्भ में निम्न में से किसका अर्थ \"हर टीम अन्य सभी टीमों के साथ कम से कम एक बार खेलती है\" है?",
+      "questionEn": "In the context of 'Management of Sporting Events', which of the following matches \"Format where every team plays all others at least once\"?",
+      "optionsHi": [
+        "बाई (Bye)",
+        "सीडिंग (Seeding)",
+        "लीग / राउंड रॉबिन",
+        "इंट्राम्यूरल"
+      ],
+      "optionsEn": [
+        "Bye",
+        "Seeding",
+        "League Tournament",
+        "Intramural"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "लीग / राउंड रॉबिन: हर टीम अन्य सभी टीमों के साथ कम से कम एक बार खेलती है।",
+      "explanationEn": "League Tournament: Format where every team plays all others at least once."
+    },
+    {
+      "id": 3,
+      "questionHi": "'खेल आयोजनों का प्रबंधन' के संदर्भ में निम्न में से किसका अर्थ \"सीधे दूसरे राउंड में प्रवेश का विशेषाधिकार (2 की घात बनाने हेतु)\" है?",
+      "questionEn": "In the context of 'Management of Sporting Events', which of the following matches \"Privilege letting a team skip Round 1 to balance bracket\"?",
+      "optionsHi": [
+        "सीडिंग (Seeding)",
+        "इंट्राम्यूरल",
+        "एक्स्ट्राम्यूरल",
+        "बाई (Bye)"
+      ],
+      "optionsEn": [
+        "Seeding",
+        "Intramural",
+        "Extramural",
+        "Bye"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "बाई (Bye): सीधे दूसरे राउंड में प्रवेश का विशेषाधिकार (2 की घात बनाने हेतु)।",
+      "explanationEn": "Bye: Privilege letting a team skip Round 1 to balance bracket."
+    },
+    {
+      "id": 4,
+      "questionHi": "'खेल आयोजनों का प्रबंधन' के संदर्भ में निम्न में से किसका अर्थ \"मजबूत टीमों को प्रारंभिक राउंड में आपस में भिड़ने से रोकने की व्यवस्था\" है?",
+      "questionEn": "In the context of 'Management of Sporting Events', which of the following matches \"Placing top teams apart so they meet in later rounds\"?",
+      "optionsHi": [
+        "सीडिंग (Seeding)",
+        "इंट्राम्यूरल",
+        "एक्स्ट्राम्यूरल",
+        "नॉक-आउट टूर्नामेंट"
+      ],
+      "optionsEn": [
+        "Seeding",
+        "Intramural",
+        "Extramural",
+        "Knock-Out Tournament"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सीडिंग (Seeding): मजबूत टीमों को प्रारंभिक राउंड में आपस में भिड़ने से रोकने की व्यवस्था।",
+      "explanationEn": "Seeding: Placing top teams apart so they meet in later rounds."
+    },
+    {
+      "id": 5,
+      "questionHi": "'खेल आयोजनों का प्रबंधन' के संदर्भ में निम्न में से किसका अर्थ \"संस्थान या विद्यालय की चारदीवारी के भीतर होने वाली खेल प्रतियोगिताएँ\" है?",
+      "questionEn": "In the context of 'Management of Sporting Events', which of the following matches \"Competitions held inside one school or institution\"?",
+      "optionsHi": [
+        "एक्स्ट्राम्यूरल",
+        "इंट्राम्यूरल",
+        "नॉक-आउट टूर्नामेंट",
+        "लीग / राउंड रॉबिन"
+      ],
+      "optionsEn": [
+        "Extramural",
+        "Intramural",
+        "Knock-Out Tournament",
+        "League Tournament"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "इंट्राम्यूरल: संस्थान या विद्यालय की चारदीवारी के भीतर होने वाली खेल प्रतियोगिताएँ।",
+      "explanationEn": "Intramural: Competitions held inside one school or institution."
+    },
+    {
+      "id": 6,
+      "questionHi": "'खेल आयोजनों का प्रबंधन' के संदर्भ में निम्न में से किसका अर्थ \"दो या अधिक विद्यालयों/संस्थानों के बीच होने वाले खेल आयोजन\" है?",
+      "questionEn": "In the context of 'Management of Sporting Events', which of the following matches \"Inter-school or inter-institutional competitions\"?",
+      "optionsHi": [
+        "नॉक-आउट टूर्नामेंट",
+        "लीग / राउंड रॉबिन",
+        "एक्स्ट्राम्यूरल",
+        "बाई (Bye)"
+      ],
+      "optionsEn": [
+        "Knock-Out Tournament",
+        "League Tournament",
+        "Extramural",
+        "Bye"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "एक्स्ट्राम्यूरल: दो या अधिक विद्यालयों/संस्थानों के बीच होने वाले खेल आयोजन।",
+      "explanationEn": "Extramural: Inter-school or inter-institutional competitions."
+    },
+    {
+      "id": 7,
+      "questionHi": "'नॉक-आउट टूर्नामेंट' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Knock-Out Tournament'?",
+      "optionsHi": [
+        "हर टीम अन्य सभी टीमों के साथ कम से कम एक बार खेलती है",
+        "सीधे दूसरे राउंड में प्रवेश का विशेषाधिकार (2 की घात बनाने हेतु)",
+        "मजबूत टीमों को प्रारंभिक राउंड में आपस में भिड़ने से रोकने की व्यवस्था",
+        "जिसमें एक मैच हारते ही टीम प्रतियोगिता से बाहर हो जाती है"
+      ],
+      "optionsEn": [
+        "Format where every team plays all others at least once",
+        "Privilege letting a team skip Round 1 to balance bracket",
+        "Placing top teams apart so they meet in later rounds",
+        "Elimination format where one defeat removes a team"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: जिसमें एक मैच हारते ही टीम प्रतियोगिता से बाहर हो जाती है।",
+      "explanationEn": "Correct answer: Elimination format where one defeat removes a team."
+    },
+    {
+      "id": 8,
+      "questionHi": "'लीग / राउंड रॉबिन' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'League Tournament'?",
+      "optionsHi": [
+        "हर टीम अन्य सभी टीमों के साथ कम से कम एक बार खेलती है",
+        "सीधे दूसरे राउंड में प्रवेश का विशेषाधिकार (2 की घात बनाने हेतु)",
+        "मजबूत टीमों को प्रारंभिक राउंड में आपस में भिड़ने से रोकने की व्यवस्था",
+        "संस्थान या विद्यालय की चारदीवारी के भीतर होने वाली खेल प्रतियोगिताएँ"
+      ],
+      "optionsEn": [
+        "Format where every team plays all others at least once",
+        "Privilege letting a team skip Round 1 to balance bracket",
+        "Placing top teams apart so they meet in later rounds",
+        "Competitions held inside one school or institution"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: हर टीम अन्य सभी टीमों के साथ कम से कम एक बार खेलती है।",
+      "explanationEn": "Correct answer: Format where every team plays all others at least once."
+    },
+    {
+      "id": 9,
+      "questionHi": "'बाई (Bye)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Bye'?",
+      "optionsHi": [
+        "मजबूत टीमों को प्रारंभिक राउंड में आपस में भिड़ने से रोकने की व्यवस्था",
+        "सीधे दूसरे राउंड में प्रवेश का विशेषाधिकार (2 की घात बनाने हेतु)",
+        "संस्थान या विद्यालय की चारदीवारी के भीतर होने वाली खेल प्रतियोगिताएँ",
+        "दो या अधिक विद्यालयों/संस्थानों के बीच होने वाले खेल आयोजन"
+      ],
+      "optionsEn": [
+        "Placing top teams apart so they meet in later rounds",
+        "Privilege letting a team skip Round 1 to balance bracket",
+        "Competitions held inside one school or institution",
+        "Inter-school or inter-institutional competitions"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर है: सीधे दूसरे राउंड में प्रवेश का विशेषाधिकार (2 की घात बनाने हेतु)।",
+      "explanationEn": "Correct answer: Privilege letting a team skip Round 1 to balance bracket."
+    },
+    {
+      "id": 10,
+      "questionHi": "'सीडिंग (Seeding)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Seeding'?",
+      "optionsHi": [
+        "संस्थान या विद्यालय की चारदीवारी के भीतर होने वाली खेल प्रतियोगिताएँ",
+        "दो या अधिक विद्यालयों/संस्थानों के बीच होने वाले खेल आयोजन",
+        "मजबूत टीमों को प्रारंभिक राउंड में आपस में भिड़ने से रोकने की व्यवस्था",
+        "जिसमें एक मैच हारते ही टीम प्रतियोगिता से बाहर हो जाती है"
+      ],
+      "optionsEn": [
+        "Competitions held inside one school or institution",
+        "Inter-school or inter-institutional competitions",
+        "Placing top teams apart so they meet in later rounds",
+        "Elimination format where one defeat removes a team"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर है: मजबूत टीमों को प्रारंभिक राउंड में आपस में भिड़ने से रोकने की व्यवस्था।",
+      "explanationEn": "Correct answer: Placing top teams apart so they meet in later rounds."
+    },
+    {
+      "id": 11,
+      "questionHi": "'इंट्राम्यूरल' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Intramural'?",
+      "optionsHi": [
+        "दो या अधिक विद्यालयों/संस्थानों के बीच होने वाले खेल आयोजन",
+        "जिसमें एक मैच हारते ही टीम प्रतियोगिता से बाहर हो जाती है",
+        "हर टीम अन्य सभी टीमों के साथ कम से कम एक बार खेलती है",
+        "संस्थान या विद्यालय की चारदीवारी के भीतर होने वाली खेल प्रतियोगिताएँ"
+      ],
+      "optionsEn": [
+        "Inter-school or inter-institutional competitions",
+        "Elimination format where one defeat removes a team",
+        "Format where every team plays all others at least once",
+        "Competitions held inside one school or institution"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: संस्थान या विद्यालय की चारदीवारी के भीतर होने वाली खेल प्रतियोगिताएँ।",
+      "explanationEn": "Correct answer: Competitions held inside one school or institution."
+    },
+    {
+      "id": 12,
+      "questionHi": "'एक्स्ट्राम्यूरल' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Extramural'?",
+      "optionsHi": [
+        "दो या अधिक विद्यालयों/संस्थानों के बीच होने वाले खेल आयोजन",
+        "जिसमें एक मैच हारते ही टीम प्रतियोगिता से बाहर हो जाती है",
+        "हर टीम अन्य सभी टीमों के साथ कम से कम एक बार खेलती है",
+        "सीधे दूसरे राउंड में प्रवेश का विशेषाधिकार (2 की घात बनाने हेतु)"
+      ],
+      "optionsEn": [
+        "Inter-school or inter-institutional competitions",
+        "Elimination format where one defeat removes a team",
+        "Format where every team plays all others at least once",
+        "Privilege letting a team skip Round 1 to balance bracket"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: दो या अधिक विद्यालयों/संस्थानों के बीच होने वाले खेल आयोजन।",
+      "explanationEn": "Correct answer: Inter-school or inter-institutional competitions."
+    },
+    {
+      "id": 13,
+      "questionHi": "परीक्षा में \"Elimination format where one defeat removes a team\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Management of Sporting Events' relates most closely to: Elimination format where one defeat removes a team?",
+      "optionsHi": [
+        "लीग / राउंड रॉबिन",
+        "नॉक-आउट टूर्नामेंट",
+        "बाई (Bye)",
+        "सीडिंग (Seeding)"
+      ],
+      "optionsEn": [
+        "League Tournament",
+        "Knock-Out Tournament",
+        "Bye",
+        "Seeding"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "यह अवधारणा 'नॉक-आउट टूर्नामेंट' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Knock-Out Tournament'."
+    },
+    {
+      "id": 14,
+      "questionHi": "परीक्षा में \"Format where every team plays all others at least once\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Management of Sporting Events' relates most closely to: Format where every team plays all others at least once?",
+      "optionsHi": [
+        "बाई (Bye)",
+        "सीडिंग (Seeding)",
+        "लीग / राउंड रॉबिन",
+        "इंट्राम्यूरल"
+      ],
+      "optionsEn": [
+        "Bye",
+        "Seeding",
+        "League Tournament",
+        "Intramural"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "यह अवधारणा 'लीग / राउंड रॉबिन' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'League Tournament'."
+    },
+    {
+      "id": 15,
+      "questionHi": "परीक्षा में \"Privilege letting a team skip Round 1 to balance bracket\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Management of Sporting Events' relates most closely to: Privilege letting a team skip Round 1 to balance bracket?",
+      "optionsHi": [
+        "सीडिंग (Seeding)",
+        "इंट्राम्यूरल",
+        "एक्स्ट्राम्यूरल",
+        "बाई (Bye)"
+      ],
+      "optionsEn": [
+        "Seeding",
+        "Intramural",
+        "Extramural",
+        "Bye"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "यह अवधारणा 'बाई (Bye)' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Bye'."
+    }
+  ]
+}

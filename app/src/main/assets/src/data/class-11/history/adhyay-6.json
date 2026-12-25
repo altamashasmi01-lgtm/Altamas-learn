@@ -1,0 +1,498 @@
+{
+  "classNumber": 11,
+  "subjectKey": "history",
+  "adhyayNumber": 6,
+  "labelHi": "अध्याय 6",
+  "labelEn": "Chapter 6",
+  "bookHi": "विश्व इतिहास के कुछ विषय",
+  "bookEn": "Themes in World History",
+  "sectionHi": "आधुनिकीकरण की ओर",
+  "sectionEn": "Towards Modernisation",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "मूल निवासियों का विस्थापन",
+  "titleEn": "Displacing Indigenous Peoples",
+  "subtitleHi": "उत्तरी अमेरिका और ऑस्ट्रेलिया में यूरोपीय उपनिवेशवाद व संघर्ष",
+  "subtitleEn": "European settler colonialism in North America and Australia",
+  "summaryHi": "अठारहवीं और उन्नीसवीं शताब्दी में यूरोपीय प्रवासियों ने उत्तरी अमेरिका और ऑस्ट्रेलिया के मूल निवासियों को उनकी ज़मीन से बेदखल कर दिया। गोल्ड रश, रेल निर्माण, संधियाँ और बीसवीं सदी के अधिकार आंदोलनों ने इतिहास को नई दिशा दी।",
+  "summaryEn": "In the 18th and 19th centuries, European settlers displaced Indigenous peoples across North America and Australia. The Gold Rush, railways, unequal treaties, and later rights movements shaped both nations.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "बस्तियाँ (Settler)",
+      "termEn": "Settler",
+      "meaningHi": "यूरोपीय प्रवासी जो उत्तरी अमेरिका व ऑस्ट्रेलिया में स्थायी रूप से बस गए",
+      "meaningEn": "European migrants who permanently colonised North America and Australia"
+    },
+    {
+      "termHi": "नेटिव / मूल निवासी",
+      "termEn": "Indigenous People",
+      "meaningHi": "किसी क्षेत्र में बाहर से आने वालों से बहुत पहले से रह रहे मूल समुदाय",
+      "meaningEn": "Original inhabitants living in a land long before European arrival"
+    },
+    {
+      "termHi": "ट्रेल ऑफ टियर्स",
+      "termEn": "Trail of Tears",
+      "meaningHi": "1830 के दशक में चेरोकी जनजाति का जबरदस्ती विस्थापन जिसमें हजारों की मृत्यु हुई",
+      "meaningEn": "Forced march of the Cherokee nation in the 1830s causing thousands of deaths"
+    },
+    {
+      "termHi": "गोल्ड रश",
+      "termEn": "Gold Rush",
+      "meaningHi": "1840 के दशक में कैलिफ़ोर्निया में सोने की खोज के बाद यूरोपीय प्रवासियों की बाढ़",
+      "meaningEn": "Massive migration rush after gold was discovered in California in the 1840s"
+    },
+    {
+      "termHi": "टेरा नलियस",
+      "termEn": "Terra Nullius",
+      "meaningHi": "ऑस्ट्रेलिया में ब्रिटिश सिद्धांत जिसका अर्थ था 'ऐसी भूमि जो किसी की नहीं है'",
+      "meaningEn": "Colonial legal fiction in Australia claiming the land belonged to nobody"
+    },
+    {
+      "termHi": "एबोरिजिनीज़",
+      "termEn": "Aborigines",
+      "meaningHi": "ऑस्ट्रेलिया के प्राचीन मूल निवासी समुदाय",
+      "meaningEn": "Ancient Indigenous communities of Australia"
+    },
+    {
+      "termHi": "स्टोलन जेनरेशन",
+      "termEn": "Stolen Generation",
+      "meaningHi": "ऑस्ट्रेलिया में अपने परिवारों से जबरन अलग किए गए मूल निवासी बच्चे",
+      "meaningEn": "Indigenous Australian children forcibly removed from their families by state policy"
+    },
+    {
+      "termHi": "नेशनल सॉरी डे",
+      "termEn": "National Sorry Day",
+      "meaningHi": "1999 से ऑस्ट्रेलिया में मूल निवासियों से औपचारिक क्षमा व मेल-मिलाप का दिन",
+      "meaningEn": "Day observed in Australia since 1999 acknowledging past wrongs to Indigenous peoples"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "उत्तरी अमेरिका में मूल निवासी बनाम यूरोपीय",
+      "headingEn": "North America: Natives vs Settlers",
+      "pointsHi": [
+        "मूल निवासी प्रकृति को पूज्य मानते थे और भूमि की खरीद-फरोख्त में विश्वास नहीं करते थे।",
+        "यूरोपीय लोग खेती और बाज़ार के लिए वनों की कटाई और भूमि के निजी स्वामित्व पर ज़ोर देते थे।",
+        "असमान संधियों, बीमारियों और रेलमार्ग निर्माण से मूल निवासियों को छोटे 'रिज़र्वेशनों' में धकेल दिया गया।"
+      ],
+      "pointsEn": [
+        "Indigenous communities saw land as sacred and shared, not a tradable commodity.",
+        "European settlers prioritised private ownership, deforestation, and cash agriculture.",
+        "Broken treaties, imported diseases, and railways confined natives to small reservations."
+      ]
+    },
+    {
+      "headingHi": "ऑस्ट्रेलिया का औपनिवेशिक इतिहास",
+      "headingEn": "Colonial History of Australia",
+      "pointsHi": [
+        "1770 में कैप्टन कुक के पहुँचने के बाद ब्रिटेन ने ऑस्ट्रेलिया को दंड-बस्ती (कैदियों की बस्ती) बनाया।",
+        "'टेरा नलियस' के सिद्धांत के ज़रिए मूल निवासियों के अधिकार नकारे गए।",
+        "1992 के माबो मामले ने अंततः इस झूठे सिद्धांत को कानूनी रूप से खारिज कर दिया।"
+      ],
+      "pointsEn": [
+        "After Captain Cook's 1770 landing, Britain used Australia as a penal colony.",
+        "The myth of 'terra nullius' denied Aboriginal ownership for two centuries.",
+        "The 1992 Mabo judgment overturned terra nullius and recognised native land title."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "उत्तरी अमेरिका व ऑस्ट्रेलिया में विस्थापन की तुलना",
+      "titleEn": "Comparison: North America vs Australia",
+      "headersHi": [
+        "बिंदु",
+        "उत्तरी अमेरिका",
+        "ऑस्ट्रेलिया"
+      ],
+      "headersEn": [
+        "Aspect",
+        "North America",
+        "Australia"
+      ],
+      "rowsHi": [
+        [
+          "यूरोपीय आगमन",
+          "17वीं सदी (व्यापार/बस्तियाँ)",
+          "1770 (कैप्टन कुक, दंड बस्ती)"
+        ],
+        [
+          "विस्थापन आधार",
+          "असमान संधियाँ व गोल्ड रश",
+          "टेरा नलियस सिद्धांत व भेड़ पालन"
+        ],
+        [
+          "बदलाव का दौर",
+          "1934 इंडियन रिऑर्गनाइजेशन एक्ट",
+          "1992 माबो निर्णय व क्षमा दिवस"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "European Arrival",
+          "17th century (fur trade & colonies)",
+          "1770 (Captain Cook, penal colony)"
+        ],
+        [
+          "Basis of Dispossession",
+          "Broken treaties & Gold Rush",
+          "Terra nullius & sheep runs"
+        ],
+        [
+          "Turning Point",
+          "1934 Indian Reorganization Act",
+          "1992 Mabo ruling & Sorry Day"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'टेरा नलियस' का क्या अर्थ है?",
+      "questionEn": "What does 'terra nullius' mean?",
+      "answerHi": "ऐसी ज़मीन जो किसी की नहीं है।",
+      "answerEn": "Land belonging to nobody."
+    },
+    {
+      "marks": 1,
+      "questionHi": "1840 के दशक का गोल्ड रश कहाँ हुआ?",
+      "questionEn": "Where did the 1840s Gold Rush occur?",
+      "answerHi": "कैलिफ़ोर्निया (अमेरिका) में।",
+      "answerEn": "California (USA)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "माबो निर्णय कब आया?",
+      "questionEn": "When was the Mabo decision passed?",
+      "answerHi": "1992 ई. में (ऑस्ट्रेलिया)।",
+      "answerEn": "In 1992 (Australia)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "चेरोकी जनजाति के विस्थापन पर संक्षिप्त टिप्पणी लिखिए।",
+      "questionEn": "Write a short note on the Cherokee displacement.",
+      "answerHi": "चेरोकी लोग अमेरिकी कानून और भाषा सीखकर खेती भी करने लगे थे, फिर भी राष्ट्रपति एंड्र्यू जैक्सन ने जॉर्जिया से उन्हें बाहर धकेल दिया। 'ट्रेल ऑफ टियर्स' की कठिन यात्रा में हज़ारों लोग मारे गए।",
+      "answerEn": "Though the Cherokee adopted farming and written laws, President Andrew Jackson enforced their removal from Georgia. Thousands perished on the brutal Trail of Tears."
+    },
+    {
+      "marks": 3,
+      "questionHi": "ऑस्ट्रेलिया में 1968 के बाद की नीतियों में क्या बदलाव आए?",
+      "questionEn": "What changed in Australian policy after 1968?",
+      "answerHi": "मानवशास्त्री डब्ल्यू.ई.एच. स्टैनर के व्याख्यान के बाद मूल संस्कृति को सम्मान देने, भूमि अधिकार लौटाने और 'नेशनल सॉरी डे' के रूप में अतीत की गलतियों को स्वीकार करने की प्रक्रिया शुरू हुई।",
+      "answerEn": "After W.E.H. Stanner's 1968 lecture ended the 'Great Australian Silence', awareness grew, culminating in the 1992 Mabo ruling and National Sorry Day."
+    },
+    {
+      "marks": 5,
+      "questionHi": "उत्तरी अमेरिका के मूल निवासियों की जीवन-शैली और यूरोपीय दृष्टिकोण के टकराव का विश्लेषण कीजिए।",
+      "questionEn": "Analyse the clash between Indigenous worldviews and European settler attitudes in North America.",
+      "answerHi": "मूल निवासियों का जीवन सामुदायिकता, प्रकृति संरक्षण और मौखिक परंपरा पर आधारित था। उन्हें लगा कि यूरोपीय उपहारों के बदले अस्थायी उपयोग चाह रहे हैं। किंतु यूरोपीय भूमि को बाड़ से घेरकर निजी संपत्ति बनाना चाहते थे। बाइसन के अंधाधुंध शिकार, रेल विस्तार और गोल्ड रश ने उनकी पारंपरिक अर्थव्यवस्था को ध्वस्त कर दिया।",
+      "answerEn": "Indigenous life emphasised reciprocity, oral traditions, and stewardship of nature. They treated European deals as shared usage rights, whereas settlers fenced land as private commodity. Mass slaughter of bison, railway expansion, and the Gold Rush destroyed native livelihoods and pushed communities onto marginal reservations."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'मूल निवासियों का विस्थापन' के संदर्भ में निम्न में से किसका अर्थ \"यूरोपीय प्रवासी जो उत्तरी अमेरिका व ऑस्ट्रेलिया में स्थायी रूप से बस गए\" है?",
+      "questionEn": "In the context of 'Displacing Indigenous Peoples', which of the following matches \"European migrants who permanently colonised North America and Australia\"?",
+      "optionsHi": [
+        "नेटिव / मूल निवासी",
+        "बस्तियाँ (Settler)",
+        "ट्रेल ऑफ टियर्स",
+        "गोल्ड रश"
+      ],
+      "optionsEn": [
+        "Indigenous People",
+        "Settler",
+        "Trail of Tears",
+        "Gold Rush"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "बस्तियाँ (Settler): यूरोपीय प्रवासी जो उत्तरी अमेरिका व ऑस्ट्रेलिया में स्थायी रूप से बस गए।",
+      "explanationEn": "Settler: European migrants who permanently colonised North America and Australia."
+    },
+    {
+      "id": 2,
+      "questionHi": "'मूल निवासियों का विस्थापन' के संदर्भ में निम्न में से किसका अर्थ \"किसी क्षेत्र में बाहर से आने वालों से बहुत पहले से रह रहे मूल समुदाय\" है?",
+      "questionEn": "In the context of 'Displacing Indigenous Peoples', which of the following matches \"Original inhabitants living in a land long before European arrival\"?",
+      "optionsHi": [
+        "ट्रेल ऑफ टियर्स",
+        "गोल्ड रश",
+        "नेटिव / मूल निवासी",
+        "टेरा नलियस"
+      ],
+      "optionsEn": [
+        "Trail of Tears",
+        "Gold Rush",
+        "Indigenous People",
+        "Terra Nullius"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "नेटिव / मूल निवासी: किसी क्षेत्र में बाहर से आने वालों से बहुत पहले से रह रहे मूल समुदाय।",
+      "explanationEn": "Indigenous People: Original inhabitants living in a land long before European arrival."
+    },
+    {
+      "id": 3,
+      "questionHi": "'मूल निवासियों का विस्थापन' के संदर्भ में निम्न में से किसका अर्थ \"1830 के दशक में चेरोकी जनजाति का जबरदस्ती विस्थापन जिसमें हजारों की मृत्यु हुई\" है?",
+      "questionEn": "In the context of 'Displacing Indigenous Peoples', which of the following matches \"Forced march of the Cherokee nation in the 1830s causing thousands of deaths\"?",
+      "optionsHi": [
+        "गोल्ड रश",
+        "टेरा नलियस",
+        "एबोरिजिनीज़",
+        "ट्रेल ऑफ टियर्स"
+      ],
+      "optionsEn": [
+        "Gold Rush",
+        "Terra Nullius",
+        "Aborigines",
+        "Trail of Tears"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "ट्रेल ऑफ टियर्स: 1830 के दशक में चेरोकी जनजाति का जबरदस्ती विस्थापन जिसमें हजारों की मृत्यु हुई।",
+      "explanationEn": "Trail of Tears: Forced march of the Cherokee nation in the 1830s causing thousands of deaths."
+    },
+    {
+      "id": 4,
+      "questionHi": "'मूल निवासियों का विस्थापन' के संदर्भ में निम्न में से किसका अर्थ \"1840 के दशक में कैलिफ़ोर्निया में सोने की खोज के बाद यूरोपीय प्रवासियों की बाढ़\" है?",
+      "questionEn": "In the context of 'Displacing Indigenous Peoples', which of the following matches \"Massive migration rush after gold was discovered in California in the 1840s\"?",
+      "optionsHi": [
+        "गोल्ड रश",
+        "टेरा नलियस",
+        "एबोरिजिनीज़",
+        "स्टोलन जेनरेशन"
+      ],
+      "optionsEn": [
+        "Gold Rush",
+        "Terra Nullius",
+        "Aborigines",
+        "Stolen Generation"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "गोल्ड रश: 1840 के दशक में कैलिफ़ोर्निया में सोने की खोज के बाद यूरोपीय प्रवासियों की बाढ़।",
+      "explanationEn": "Gold Rush: Massive migration rush after gold was discovered in California in the 1840s."
+    },
+    {
+      "id": 5,
+      "questionHi": "'मूल निवासियों का विस्थापन' के संदर्भ में निम्न में से किसका अर्थ \"ऑस्ट्रेलिया में ब्रिटिश सिद्धांत जिसका अर्थ था 'ऐसी भूमि जो किसी की नहीं है'\" है?",
+      "questionEn": "In the context of 'Displacing Indigenous Peoples', which of the following matches \"Colonial legal fiction in Australia claiming the land belonged to nobody\"?",
+      "optionsHi": [
+        "एबोरिजिनीज़",
+        "टेरा नलियस",
+        "स्टोलन जेनरेशन",
+        "नेशनल सॉरी डे"
+      ],
+      "optionsEn": [
+        "Aborigines",
+        "Terra Nullius",
+        "Stolen Generation",
+        "National Sorry Day"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "टेरा नलियस: ऑस्ट्रेलिया में ब्रिटिश सिद्धांत जिसका अर्थ था 'ऐसी भूमि जो किसी की नहीं है'।",
+      "explanationEn": "Terra Nullius: Colonial legal fiction in Australia claiming the land belonged to nobody."
+    },
+    {
+      "id": 6,
+      "questionHi": "'मूल निवासियों का विस्थापन' के संदर्भ में निम्न में से किसका अर्थ \"ऑस्ट्रेलिया के प्राचीन मूल निवासी समुदाय\" है?",
+      "questionEn": "In the context of 'Displacing Indigenous Peoples', which of the following matches \"Ancient Indigenous communities of Australia\"?",
+      "optionsHi": [
+        "स्टोलन जेनरेशन",
+        "नेशनल सॉरी डे",
+        "एबोरिजिनीज़",
+        "बस्तियाँ (Settler)"
+      ],
+      "optionsEn": [
+        "Stolen Generation",
+        "National Sorry Day",
+        "Aborigines",
+        "Settler"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "एबोरिजिनीज़: ऑस्ट्रेलिया के प्राचीन मूल निवासी समुदाय।",
+      "explanationEn": "Aborigines: Ancient Indigenous communities of Australia."
+    },
+    {
+      "id": 7,
+      "questionHi": "'मूल निवासियों का विस्थापन' के संदर्भ में निम्न में से किसका अर्थ \"ऑस्ट्रेलिया में अपने परिवारों से जबरन अलग किए गए मूल निवासी बच्चे\" है?",
+      "questionEn": "In the context of 'Displacing Indigenous Peoples', which of the following matches \"Indigenous Australian children forcibly removed from their families by state policy\"?",
+      "optionsHi": [
+        "नेशनल सॉरी डे",
+        "बस्तियाँ (Settler)",
+        "नेटिव / मूल निवासी",
+        "स्टोलन जेनरेशन"
+      ],
+      "optionsEn": [
+        "National Sorry Day",
+        "Settler",
+        "Indigenous People",
+        "Stolen Generation"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "स्टोलन जेनरेशन: ऑस्ट्रेलिया में अपने परिवारों से जबरन अलग किए गए मूल निवासी बच्चे।",
+      "explanationEn": "Stolen Generation: Indigenous Australian children forcibly removed from their families by state policy."
+    },
+    {
+      "id": 8,
+      "questionHi": "'मूल निवासियों का विस्थापन' के संदर्भ में निम्न में से किसका अर्थ \"1999 से ऑस्ट्रेलिया में मूल निवासियों से औपचारिक क्षमा व मेल-मिलाप का दिन\" है?",
+      "questionEn": "In the context of 'Displacing Indigenous Peoples', which of the following matches \"Day observed in Australia since 1999 acknowledging past wrongs to Indigenous peoples\"?",
+      "optionsHi": [
+        "नेशनल सॉरी डे",
+        "बस्तियाँ (Settler)",
+        "नेटिव / मूल निवासी",
+        "ट्रेल ऑफ टियर्स"
+      ],
+      "optionsEn": [
+        "National Sorry Day",
+        "Settler",
+        "Indigenous People",
+        "Trail of Tears"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "नेशनल सॉरी डे: 1999 से ऑस्ट्रेलिया में मूल निवासियों से औपचारिक क्षमा व मेल-मिलाप का दिन।",
+      "explanationEn": "National Sorry Day: Day observed in Australia since 1999 acknowledging past wrongs to Indigenous peoples."
+    },
+    {
+      "id": 9,
+      "questionHi": "'बस्तियाँ (Settler)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Settler'?",
+      "optionsHi": [
+        "किसी क्षेत्र में बाहर से आने वालों से बहुत पहले से रह रहे मूल समुदाय",
+        "यूरोपीय प्रवासी जो उत्तरी अमेरिका व ऑस्ट्रेलिया में स्थायी रूप से बस गए",
+        "1830 के दशक में चेरोकी जनजाति का जबरदस्ती विस्थापन जिसमें हजारों की मृत्यु हुई",
+        "1840 के दशक में कैलिफ़ोर्निया में सोने की खोज के बाद यूरोपीय प्रवासियों की बाढ़"
+      ],
+      "optionsEn": [
+        "Original inhabitants living in a land long before European arrival",
+        "European migrants who permanently colonised North America and Australia",
+        "Forced march of the Cherokee nation in the 1830s causing thousands of deaths",
+        "Massive migration rush after gold was discovered in California in the 1840s"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर है: यूरोपीय प्रवासी जो उत्तरी अमेरिका व ऑस्ट्रेलिया में स्थायी रूप से बस गए।",
+      "explanationEn": "Correct answer: European migrants who permanently colonised North America and Australia."
+    },
+    {
+      "id": 10,
+      "questionHi": "'नेटिव / मूल निवासी' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Indigenous People'?",
+      "optionsHi": [
+        "1830 के दशक में चेरोकी जनजाति का जबरदस्ती विस्थापन जिसमें हजारों की मृत्यु हुई",
+        "1840 के दशक में कैलिफ़ोर्निया में सोने की खोज के बाद यूरोपीय प्रवासियों की बाढ़",
+        "किसी क्षेत्र में बाहर से आने वालों से बहुत पहले से रह रहे मूल समुदाय",
+        "ऑस्ट्रेलिया में ब्रिटिश सिद्धांत जिसका अर्थ था 'ऐसी भूमि जो किसी की नहीं है'"
+      ],
+      "optionsEn": [
+        "Forced march of the Cherokee nation in the 1830s causing thousands of deaths",
+        "Massive migration rush after gold was discovered in California in the 1840s",
+        "Original inhabitants living in a land long before European arrival",
+        "Colonial legal fiction in Australia claiming the land belonged to nobody"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर है: किसी क्षेत्र में बाहर से आने वालों से बहुत पहले से रह रहे मूल समुदाय।",
+      "explanationEn": "Correct answer: Original inhabitants living in a land long before European arrival."
+    },
+    {
+      "id": 11,
+      "questionHi": "'ट्रेल ऑफ टियर्स' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Trail of Tears'?",
+      "optionsHi": [
+        "1840 के दशक में कैलिफ़ोर्निया में सोने की खोज के बाद यूरोपीय प्रवासियों की बाढ़",
+        "ऑस्ट्रेलिया में ब्रिटिश सिद्धांत जिसका अर्थ था 'ऐसी भूमि जो किसी की नहीं है'",
+        "ऑस्ट्रेलिया के प्राचीन मूल निवासी समुदाय",
+        "1830 के दशक में चेरोकी जनजाति का जबरदस्ती विस्थापन जिसमें हजारों की मृत्यु हुई"
+      ],
+      "optionsEn": [
+        "Massive migration rush after gold was discovered in California in the 1840s",
+        "Colonial legal fiction in Australia claiming the land belonged to nobody",
+        "Ancient Indigenous communities of Australia",
+        "Forced march of the Cherokee nation in the 1830s causing thousands of deaths"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: 1830 के दशक में चेरोकी जनजाति का जबरदस्ती विस्थापन जिसमें हजारों की मृत्यु हुई।",
+      "explanationEn": "Correct answer: Forced march of the Cherokee nation in the 1830s causing thousands of deaths."
+    },
+    {
+      "id": 12,
+      "questionHi": "'गोल्ड रश' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Gold Rush'?",
+      "optionsHi": [
+        "1840 के दशक में कैलिफ़ोर्निया में सोने की खोज के बाद यूरोपीय प्रवासियों की बाढ़",
+        "ऑस्ट्रेलिया में ब्रिटिश सिद्धांत जिसका अर्थ था 'ऐसी भूमि जो किसी की नहीं है'",
+        "ऑस्ट्रेलिया के प्राचीन मूल निवासी समुदाय",
+        "ऑस्ट्रेलिया में अपने परिवारों से जबरन अलग किए गए मूल निवासी बच्चे"
+      ],
+      "optionsEn": [
+        "Massive migration rush after gold was discovered in California in the 1840s",
+        "Colonial legal fiction in Australia claiming the land belonged to nobody",
+        "Ancient Indigenous communities of Australia",
+        "Indigenous Australian children forcibly removed from their families by state policy"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: 1840 के दशक में कैलिफ़ोर्निया में सोने की खोज के बाद यूरोपीय प्रवासियों की बाढ़।",
+      "explanationEn": "Correct answer: Massive migration rush after gold was discovered in California in the 1840s."
+    },
+    {
+      "id": 13,
+      "questionHi": "'टेरा नलियस' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Terra Nullius'?",
+      "optionsHi": [
+        "ऑस्ट्रेलिया के प्राचीन मूल निवासी समुदाय",
+        "ऑस्ट्रेलिया में ब्रिटिश सिद्धांत जिसका अर्थ था 'ऐसी भूमि जो किसी की नहीं है'",
+        "ऑस्ट्रेलिया में अपने परिवारों से जबरन अलग किए गए मूल निवासी बच्चे",
+        "1999 से ऑस्ट्रेलिया में मूल निवासियों से औपचारिक क्षमा व मेल-मिलाप का दिन"
+      ],
+      "optionsEn": [
+        "Ancient Indigenous communities of Australia",
+        "Colonial legal fiction in Australia claiming the land belonged to nobody",
+        "Indigenous Australian children forcibly removed from their families by state policy",
+        "Day observed in Australia since 1999 acknowledging past wrongs to Indigenous peoples"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर है: ऑस्ट्रेलिया में ब्रिटिश सिद्धांत जिसका अर्थ था 'ऐसी भूमि जो किसी की नहीं है'।",
+      "explanationEn": "Correct answer: Colonial legal fiction in Australia claiming the land belonged to nobody."
+    },
+    {
+      "id": 14,
+      "questionHi": "'एबोरिजिनीज़' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Aborigines'?",
+      "optionsHi": [
+        "ऑस्ट्रेलिया में अपने परिवारों से जबरन अलग किए गए मूल निवासी बच्चे",
+        "1999 से ऑस्ट्रेलिया में मूल निवासियों से औपचारिक क्षमा व मेल-मिलाप का दिन",
+        "ऑस्ट्रेलिया के प्राचीन मूल निवासी समुदाय",
+        "यूरोपीय प्रवासी जो उत्तरी अमेरिका व ऑस्ट्रेलिया में स्थायी रूप से बस गए"
+      ],
+      "optionsEn": [
+        "Indigenous Australian children forcibly removed from their families by state policy",
+        "Day observed in Australia since 1999 acknowledging past wrongs to Indigenous peoples",
+        "Ancient Indigenous communities of Australia",
+        "European migrants who permanently colonised North America and Australia"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर है: ऑस्ट्रेलिया के प्राचीन मूल निवासी समुदाय।",
+      "explanationEn": "Correct answer: Ancient Indigenous communities of Australia."
+    },
+    {
+      "id": 15,
+      "questionHi": "'स्टोलन जेनरेशन' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Stolen Generation'?",
+      "optionsHi": [
+        "1999 से ऑस्ट्रेलिया में मूल निवासियों से औपचारिक क्षमा व मेल-मिलाप का दिन",
+        "यूरोपीय प्रवासी जो उत्तरी अमेरिका व ऑस्ट्रेलिया में स्थायी रूप से बस गए",
+        "किसी क्षेत्र में बाहर से आने वालों से बहुत पहले से रह रहे मूल समुदाय",
+        "ऑस्ट्रेलिया में अपने परिवारों से जबरन अलग किए गए मूल निवासी बच्चे"
+      ],
+      "optionsEn": [
+        "Day observed in Australia since 1999 acknowledging past wrongs to Indigenous peoples",
+        "European migrants who permanently colonised North America and Australia",
+        "Original inhabitants living in a land long before European arrival",
+        "Indigenous Australian children forcibly removed from their families by state policy"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: ऑस्ट्रेलिया में अपने परिवारों से जबरन अलग किए गए मूल निवासी बच्चे।",
+      "explanationEn": "Correct answer: Indigenous Australian children forcibly removed from their families by state policy."
+    }
+  ]
+}

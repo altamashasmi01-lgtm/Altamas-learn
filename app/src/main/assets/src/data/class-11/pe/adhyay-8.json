@@ -1,0 +1,498 @@
+{
+  "classNumber": 11,
+  "subjectKey": "pe",
+  "adhyayNumber": 8,
+  "labelHi": "अध्याय 8",
+  "labelEn": "Chapter 8",
+  "bookHi": "शारीरिक शिक्षा (कोड 048)",
+  "bookEn": "Physical Education (Code 048)",
+  "sectionHi": "शारीरिक शिक्षा पाठ्यक्रम",
+  "sectionEn": "Physical Education Syllabus",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "खेलों में काइन्सियोलॉजी और बायोमेकेनिक्स के मूल सिद्धांत",
+  "titleEn": "Fundamentals of Kinesiology and Biomechanics in Sports",
+  "subtitleHi": "मानव गति, अक्ष, तल, संतुलन और मौलिक खेल गतियाँ",
+  "subtitleEn": "Axes, planes, equilibrium and fundamental body movements",
+  "summaryHi": "काइन्सियोलॉजी मानव गति का विज्ञान है और बायोमेकेनिक्स शरीर पर लगने वाले बलों (गुरुत्वाकर्षण, घर्षण, लीवर) का विश्लेषण कर कौशल व सुरक्षा में सुधार करता है।",
+  "summaryEn": "Kinesiology explores human motion while biomechanics applies physical laws—axes, planes, and leverage—to refine technique and prevent injury.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "काइन्सियोलॉजी",
+      "termEn": "Kinesiology",
+      "meaningHi": "जीवित मानव शरीर की गति का वैज्ञानिक अध्ययन",
+      "meaningEn": "Scientific study of human body movement"
+    },
+    {
+      "termHi": "बायोमेकेनिक्स",
+      "termEn": "Biomechanics",
+      "meaningHi": "मानव गति पर आंतरिक व बाह्य यांत्रिक बलों का अध्ययन",
+      "meaningEn": "Application of mechanical laws to living movement"
+    },
+    {
+      "termHi": "फ्लेक्शन (Flexion)",
+      "termEn": "Flexion",
+      "meaningHi": "संधि के दो भागों के बीच कोण का कम होना (मोड़ना)",
+      "meaningEn": "Decreasing the angle between two body segments"
+    },
+    {
+      "termHi": "एक्सटेंशन (Extension)",
+      "termEn": "Extension",
+      "meaningHi": "संधि के बीच कोण का बढ़ना (सीधा करना)",
+      "meaningEn": "Increasing the angle between body segments"
+    },
+    {
+      "termHi": "एबडक्शन (Abduction)",
+      "termEn": "Abduction",
+      "meaningHi": "शरीर की मध्य रेखा से अंग का दूर जाना",
+      "meaningEn": "Moving a limb away from the body's midline"
+    },
+    {
+      "termHi": "एडक्शन (Adduction)",
+      "termEn": "Adduction",
+      "meaningHi": "शरीर की मध्य रेखा के पास अंग का आना",
+      "meaningEn": "Bringing a limb toward the body's midline"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "प्रमुख अवधारणा एवं उद्देश्य",
+      "headingEn": "Core Concepts & Objectives",
+      "pointsHi": [
+        "काइन्सियोलॉजी मानव गति का विज्ञान है और बायोमेकेनिक्स शरीर पर लगने वाले बलों (गुरुत्वाकर्षण, घर्षण, लीवर) का विश्लेषण कर कौशल व सुरक्षा में सुधार करता है।",
+        "प्रमुख शब्द: काइन्सियोलॉजी, बायोमेकेनिक्स, फ्लेक्शन (Flexion)।",
+        "CBSE/NCERT परीक्षा में इस अध्याय से बहुविकल्पीय एवं 3/5 अंक के व्यावहारिक प्रश्न नियमित रूप से पूछे जाते हैं।"
+      ],
+      "pointsEn": [
+        "Kinesiology explores human motion while biomechanics applies physical laws—axes, planes, and leverage—to refine technique and prevent injury.",
+        "Key terms: Kinesiology, Biomechanics, Flexion.",
+        "Frequently tested through MCQs and 3/5-mark application questions in exams."
+      ]
+    },
+    {
+      "headingHi": "महत्वपूर्ण बिंदु",
+      "headingEn": "Exam-Ready Points",
+      "pointsHi": [
+        "काइन्सियोलॉजी — जीवित मानव शरीर की गति का वैज्ञानिक अध्ययन।",
+        "बायोमेकेनिक्स — मानव गति पर आंतरिक व बाह्य यांत्रिक बलों का अध्ययन।",
+        "फ्लेक्शन (Flexion) — संधि के दो भागों के बीच कोण का कम होना (मोड़ना)।",
+        "एक्सटेंशन (Extension) — संधि के बीच कोण का बढ़ना (सीधा करना)।"
+      ],
+      "pointsEn": [
+        "Kinesiology — Scientific study of human body movement.",
+        "Biomechanics — Application of mechanical laws to living movement.",
+        "Flexion — Decreasing the angle between two body segments.",
+        "Extension — Increasing the angle between body segments."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "अध्याय 8: त्वरित पुनरावृत्ति तालिका",
+      "titleEn": "Chapter 8: Quick Revision Table",
+      "headersHi": [
+        "घटक/श्रेणी",
+        "पहचान/उदाहरण",
+        "प्रभाव/महत्व"
+      ],
+      "headersEn": [
+        "Component",
+        "Example/Range",
+        "Significance"
+      ],
+      "rowsHi": [
+        [
+          "सैजिटल तल",
+          "आगे-पीछे गति",
+          "चलना, दौड़ना, स्क्वाट"
+        ],
+        [
+          "फ्रंटल तल",
+          "दाएँ-बाएँ गति",
+          "जंपिंग जैक"
+        ],
+        [
+          "ट्रांसवर्स तल",
+          "घूर्णन गति",
+          "डिस्कस थ्रो मोड़"
+        ],
+        [
+          "गुरुत्व केंद्र",
+          "संतुलन बिंदु",
+          "निम्न होने पर स्थिरता अधिक"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Sagittal Plane",
+          "Forward-backward",
+          "Walking, running, squats"
+        ],
+        [
+          "Frontal Plane",
+          "Side-to-side",
+          "Jumping jacks"
+        ],
+        [
+          "Transverse Plane",
+          "Rotational",
+          "Discus turn"
+        ],
+        [
+          "Centre of Gravity",
+          "Balance point",
+          "Lower CG boosts stability"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'काइन्सियोलॉजी' से आप क्या समझते हैं?",
+      "questionEn": "Define 'Kinesiology'.",
+      "answerHi": "जीवित मानव शरीर की गति का वैज्ञानिक अध्ययन।",
+      "answerEn": "Scientific study of human body movement."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'फ्लेक्शन (Flexion)' का संक्षिप्त अर्थ लिखिए।",
+      "questionEn": "Briefly explain 'Flexion'.",
+      "answerHi": "संधि के दो भागों के बीच कोण का कम होना (मोड़ना)।",
+      "answerEn": "Decreasing the angle between two body segments."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'एबडक्शन (Abduction)' क्यों महत्वपूर्ण है?",
+      "questionEn": "Why is 'Abduction' important?",
+      "answerHi": "शरीर की मध्य रेखा से अंग का दूर जाना।",
+      "answerEn": "Moving a limb away from the body's midline."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'खेलों में काइन्सियोलॉजी और बायोमेकेनिक्स के मूल सिद्धांत' में बायोमेकेनिक्स और एक्सटेंशन (Extension) की भूमिका स्पष्ट कीजिए।",
+      "questionEn": "Explain the role of Biomechanics and Extension in 'Fundamentals of Kinesiology and Biomechanics in Sports'.",
+      "answerHi": "बायोमेकेनिक्स: मानव गति पर आंतरिक व बाह्य यांत्रिक बलों का अध्ययन। वहीं एक्सटेंशन (Extension): संधि के बीच कोण का बढ़ना (सीधा करना)।",
+      "answerEn": "Biomechanics: Application of mechanical laws to living movement. Meanwhile, Extension: Increasing the angle between body segments."
+    },
+    {
+      "marks": 3,
+      "questionHi": "खेल प्रदर्शन सुधारने में 'खेलों में काइन्सियोलॉजी और बायोमेकेनिक्स के मूल सिद्धांत' के तीन लाभ लिखिए।",
+      "questionEn": "List three benefits of 'Fundamentals of Kinesiology and Biomechanics in Sports' in improving athletic performance.",
+      "answerHi": "शारीरिक दक्षता व सहनशक्ति में वृद्धि, चोटों से सुरक्षा तथा बेहतर मानसिक संतुलन व अनुशासन।",
+      "answerEn": "Improves physical efficiency and endurance, lowers injury risk, and strengthens mental focus and discipline."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'खेलों में काइन्सियोलॉजी और बायोमेकेनिक्स के मूल सिद्धांत' अध्याय के प्रमुख सिद्धांतों व व्यावहारिक उपयोग का विस्तार से वर्णन कीजिए।",
+      "questionEn": "Discuss the key principles and practical applications of 'Fundamentals of Kinesiology and Biomechanics in Sports'.",
+      "answerHi": "काइन्सियोलॉजी मानव गति का विज्ञान है और बायोमेकेनिक्स शरीर पर लगने वाले बलों (गुरुत्वाकर्षण, घर्षण, लीवर) का विश्लेषण कर कौशल व सुरक्षा में सुधार करता है। मुख्य घटक: (1) काइन्सियोलॉजी: जीवित मानव शरीर की गति का वैज्ञानिक अध्ययन। (2) बायोमेकेनिक्स: मानव गति पर आंतरिक व बाह्य यांत्रिक बलों का अध्ययन। (3) फ्लेक्शन (Flexion): संधि के दो भागों के बीच कोण का कम होना (मोड़ना)। (4) एक्सटेंशन (Extension): संधि के बीच कोण का बढ़ना (सीधा करना)। (5) एबडक्शन (Abduction): शरीर की मध्य रेखा से अंग का दूर जाना।",
+      "answerEn": "Kinesiology explores human motion while biomechanics applies physical laws—axes, planes, and leverage—to refine technique and prevent injury. Core elements: (1) Kinesiology: Scientific study of human body movement. (2) Biomechanics: Application of mechanical laws to living movement. (3) Flexion: Decreasing the angle between two body segments. (4) Extension: Increasing the angle between body segments. (5) Abduction: Moving a limb away from the body's midline."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'खेलों में काइन्सियोलॉजी और बायोमेकेनिक्स के मूल सिद्धांत' के संदर्भ में निम्न में से किसका अर्थ \"जीवित मानव शरीर की गति का वैज्ञानिक अध्ययन\" है?",
+      "questionEn": "In the context of 'Fundamentals of Kinesiology and Biomechanics in Sports', which of the following matches \"Scientific study of human body movement\"?",
+      "optionsHi": [
+        "बायोमेकेनिक्स",
+        "काइन्सियोलॉजी",
+        "फ्लेक्शन (Flexion)",
+        "एक्सटेंशन (Extension)"
+      ],
+      "optionsEn": [
+        "Biomechanics",
+        "Kinesiology",
+        "Flexion",
+        "Extension"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "काइन्सियोलॉजी: जीवित मानव शरीर की गति का वैज्ञानिक अध्ययन।",
+      "explanationEn": "Kinesiology: Scientific study of human body movement."
+    },
+    {
+      "id": 2,
+      "questionHi": "'खेलों में काइन्सियोलॉजी और बायोमेकेनिक्स के मूल सिद्धांत' के संदर्भ में निम्न में से किसका अर्थ \"मानव गति पर आंतरिक व बाह्य यांत्रिक बलों का अध्ययन\" है?",
+      "questionEn": "In the context of 'Fundamentals of Kinesiology and Biomechanics in Sports', which of the following matches \"Application of mechanical laws to living movement\"?",
+      "optionsHi": [
+        "फ्लेक्शन (Flexion)",
+        "एक्सटेंशन (Extension)",
+        "बायोमेकेनिक्स",
+        "एबडक्शन (Abduction)"
+      ],
+      "optionsEn": [
+        "Flexion",
+        "Extension",
+        "Biomechanics",
+        "Abduction"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "बायोमेकेनिक्स: मानव गति पर आंतरिक व बाह्य यांत्रिक बलों का अध्ययन।",
+      "explanationEn": "Biomechanics: Application of mechanical laws to living movement."
+    },
+    {
+      "id": 3,
+      "questionHi": "'खेलों में काइन्सियोलॉजी और बायोमेकेनिक्स के मूल सिद्धांत' के संदर्भ में निम्न में से किसका अर्थ \"संधि के दो भागों के बीच कोण का कम होना (मोड़ना)\" है?",
+      "questionEn": "In the context of 'Fundamentals of Kinesiology and Biomechanics in Sports', which of the following matches \"Decreasing the angle between two body segments\"?",
+      "optionsHi": [
+        "एक्सटेंशन (Extension)",
+        "एबडक्शन (Abduction)",
+        "एडक्शन (Adduction)",
+        "फ्लेक्शन (Flexion)"
+      ],
+      "optionsEn": [
+        "Extension",
+        "Abduction",
+        "Adduction",
+        "Flexion"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "फ्लेक्शन (Flexion): संधि के दो भागों के बीच कोण का कम होना (मोड़ना)।",
+      "explanationEn": "Flexion: Decreasing the angle between two body segments."
+    },
+    {
+      "id": 4,
+      "questionHi": "'खेलों में काइन्सियोलॉजी और बायोमेकेनिक्स के मूल सिद्धांत' के संदर्भ में निम्न में से किसका अर्थ \"संधि के बीच कोण का बढ़ना (सीधा करना)\" है?",
+      "questionEn": "In the context of 'Fundamentals of Kinesiology and Biomechanics in Sports', which of the following matches \"Increasing the angle between body segments\"?",
+      "optionsHi": [
+        "एक्सटेंशन (Extension)",
+        "एबडक्शन (Abduction)",
+        "एडक्शन (Adduction)",
+        "काइन्सियोलॉजी"
+      ],
+      "optionsEn": [
+        "Extension",
+        "Abduction",
+        "Adduction",
+        "Kinesiology"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "एक्सटेंशन (Extension): संधि के बीच कोण का बढ़ना (सीधा करना)।",
+      "explanationEn": "Extension: Increasing the angle between body segments."
+    },
+    {
+      "id": 5,
+      "questionHi": "'खेलों में काइन्सियोलॉजी और बायोमेकेनिक्स के मूल सिद्धांत' के संदर्भ में निम्न में से किसका अर्थ \"शरीर की मध्य रेखा से अंग का दूर जाना\" है?",
+      "questionEn": "In the context of 'Fundamentals of Kinesiology and Biomechanics in Sports', which of the following matches \"Moving a limb away from the body's midline\"?",
+      "optionsHi": [
+        "एडक्शन (Adduction)",
+        "एबडक्शन (Abduction)",
+        "काइन्सियोलॉजी",
+        "बायोमेकेनिक्स"
+      ],
+      "optionsEn": [
+        "Adduction",
+        "Abduction",
+        "Kinesiology",
+        "Biomechanics"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "एबडक्शन (Abduction): शरीर की मध्य रेखा से अंग का दूर जाना।",
+      "explanationEn": "Abduction: Moving a limb away from the body's midline."
+    },
+    {
+      "id": 6,
+      "questionHi": "'खेलों में काइन्सियोलॉजी और बायोमेकेनिक्स के मूल सिद्धांत' के संदर्भ में निम्न में से किसका अर्थ \"शरीर की मध्य रेखा के पास अंग का आना\" है?",
+      "questionEn": "In the context of 'Fundamentals of Kinesiology and Biomechanics in Sports', which of the following matches \"Bringing a limb toward the body's midline\"?",
+      "optionsHi": [
+        "काइन्सियोलॉजी",
+        "बायोमेकेनिक्स",
+        "एडक्शन (Adduction)",
+        "फ्लेक्शन (Flexion)"
+      ],
+      "optionsEn": [
+        "Kinesiology",
+        "Biomechanics",
+        "Adduction",
+        "Flexion"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "एडक्शन (Adduction): शरीर की मध्य रेखा के पास अंग का आना।",
+      "explanationEn": "Adduction: Bringing a limb toward the body's midline."
+    },
+    {
+      "id": 7,
+      "questionHi": "'काइन्सियोलॉजी' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Kinesiology'?",
+      "optionsHi": [
+        "मानव गति पर आंतरिक व बाह्य यांत्रिक बलों का अध्ययन",
+        "संधि के दो भागों के बीच कोण का कम होना (मोड़ना)",
+        "संधि के बीच कोण का बढ़ना (सीधा करना)",
+        "जीवित मानव शरीर की गति का वैज्ञानिक अध्ययन"
+      ],
+      "optionsEn": [
+        "Application of mechanical laws to living movement",
+        "Decreasing the angle between two body segments",
+        "Increasing the angle between body segments",
+        "Scientific study of human body movement"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: जीवित मानव शरीर की गति का वैज्ञानिक अध्ययन।",
+      "explanationEn": "Correct answer: Scientific study of human body movement."
+    },
+    {
+      "id": 8,
+      "questionHi": "'बायोमेकेनिक्स' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Biomechanics'?",
+      "optionsHi": [
+        "मानव गति पर आंतरिक व बाह्य यांत्रिक बलों का अध्ययन",
+        "संधि के दो भागों के बीच कोण का कम होना (मोड़ना)",
+        "संधि के बीच कोण का बढ़ना (सीधा करना)",
+        "शरीर की मध्य रेखा से अंग का दूर जाना"
+      ],
+      "optionsEn": [
+        "Application of mechanical laws to living movement",
+        "Decreasing the angle between two body segments",
+        "Increasing the angle between body segments",
+        "Moving a limb away from the body's midline"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: मानव गति पर आंतरिक व बाह्य यांत्रिक बलों का अध्ययन।",
+      "explanationEn": "Correct answer: Application of mechanical laws to living movement."
+    },
+    {
+      "id": 9,
+      "questionHi": "'फ्लेक्शन (Flexion)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Flexion'?",
+      "optionsHi": [
+        "संधि के बीच कोण का बढ़ना (सीधा करना)",
+        "संधि के दो भागों के बीच कोण का कम होना (मोड़ना)",
+        "शरीर की मध्य रेखा से अंग का दूर जाना",
+        "शरीर की मध्य रेखा के पास अंग का आना"
+      ],
+      "optionsEn": [
+        "Increasing the angle between body segments",
+        "Decreasing the angle between two body segments",
+        "Moving a limb away from the body's midline",
+        "Bringing a limb toward the body's midline"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर है: संधि के दो भागों के बीच कोण का कम होना (मोड़ना)।",
+      "explanationEn": "Correct answer: Decreasing the angle between two body segments."
+    },
+    {
+      "id": 10,
+      "questionHi": "'एक्सटेंशन (Extension)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Extension'?",
+      "optionsHi": [
+        "शरीर की मध्य रेखा से अंग का दूर जाना",
+        "शरीर की मध्य रेखा के पास अंग का आना",
+        "संधि के बीच कोण का बढ़ना (सीधा करना)",
+        "जीवित मानव शरीर की गति का वैज्ञानिक अध्ययन"
+      ],
+      "optionsEn": [
+        "Moving a limb away from the body's midline",
+        "Bringing a limb toward the body's midline",
+        "Increasing the angle between body segments",
+        "Scientific study of human body movement"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर है: संधि के बीच कोण का बढ़ना (सीधा करना)।",
+      "explanationEn": "Correct answer: Increasing the angle between body segments."
+    },
+    {
+      "id": 11,
+      "questionHi": "'एबडक्शन (Abduction)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Abduction'?",
+      "optionsHi": [
+        "शरीर की मध्य रेखा के पास अंग का आना",
+        "जीवित मानव शरीर की गति का वैज्ञानिक अध्ययन",
+        "मानव गति पर आंतरिक व बाह्य यांत्रिक बलों का अध्ययन",
+        "शरीर की मध्य रेखा से अंग का दूर जाना"
+      ],
+      "optionsEn": [
+        "Bringing a limb toward the body's midline",
+        "Scientific study of human body movement",
+        "Application of mechanical laws to living movement",
+        "Moving a limb away from the body's midline"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: शरीर की मध्य रेखा से अंग का दूर जाना।",
+      "explanationEn": "Correct answer: Moving a limb away from the body's midline."
+    },
+    {
+      "id": 12,
+      "questionHi": "'एडक्शन (Adduction)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Adduction'?",
+      "optionsHi": [
+        "शरीर की मध्य रेखा के पास अंग का आना",
+        "जीवित मानव शरीर की गति का वैज्ञानिक अध्ययन",
+        "मानव गति पर आंतरिक व बाह्य यांत्रिक बलों का अध्ययन",
+        "संधि के दो भागों के बीच कोण का कम होना (मोड़ना)"
+      ],
+      "optionsEn": [
+        "Bringing a limb toward the body's midline",
+        "Scientific study of human body movement",
+        "Application of mechanical laws to living movement",
+        "Decreasing the angle between two body segments"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: शरीर की मध्य रेखा के पास अंग का आना।",
+      "explanationEn": "Correct answer: Bringing a limb toward the body's midline."
+    },
+    {
+      "id": 13,
+      "questionHi": "परीक्षा में \"Scientific study of human body movement\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Fundamentals of Kinesiology and Biomechanics in Sports' relates most closely to: Scientific study of human body movement?",
+      "optionsHi": [
+        "बायोमेकेनिक्स",
+        "काइन्सियोलॉजी",
+        "फ्लेक्शन (Flexion)",
+        "एक्सटेंशन (Extension)"
+      ],
+      "optionsEn": [
+        "Biomechanics",
+        "Kinesiology",
+        "Flexion",
+        "Extension"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "यह अवधारणा 'काइन्सियोलॉजी' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Kinesiology'."
+    },
+    {
+      "id": 14,
+      "questionHi": "परीक्षा में \"Application of mechanical laws to living movement\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Fundamentals of Kinesiology and Biomechanics in Sports' relates most closely to: Application of mechanical laws to living movement?",
+      "optionsHi": [
+        "फ्लेक्शन (Flexion)",
+        "एक्सटेंशन (Extension)",
+        "बायोमेकेनिक्स",
+        "एबडक्शन (Abduction)"
+      ],
+      "optionsEn": [
+        "Flexion",
+        "Extension",
+        "Biomechanics",
+        "Abduction"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "यह अवधारणा 'बायोमेकेनिक्स' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Biomechanics'."
+    },
+    {
+      "id": 15,
+      "questionHi": "परीक्षा में \"Decreasing the angle between two body segments\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Fundamentals of Kinesiology and Biomechanics in Sports' relates most closely to: Decreasing the angle between two body segments?",
+      "optionsHi": [
+        "एक्सटेंशन (Extension)",
+        "एबडक्शन (Abduction)",
+        "एडक्शन (Adduction)",
+        "फ्लेक्शन (Flexion)"
+      ],
+      "optionsEn": [
+        "Extension",
+        "Abduction",
+        "Adduction",
+        "Flexion"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "यह अवधारणा 'फ्लेक्शन (Flexion)' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Flexion'."
+    }
+  ]
+}

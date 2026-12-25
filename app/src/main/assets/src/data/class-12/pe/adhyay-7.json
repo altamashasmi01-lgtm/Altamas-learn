@@ -1,0 +1,498 @@
+{
+  "classNumber": 12,
+  "subjectKey": "pe",
+  "adhyayNumber": 7,
+  "labelHi": "अध्याय 7",
+  "labelEn": "Chapter 7",
+  "bookHi": "शारीरिक शिक्षा (कोड 048)",
+  "bookEn": "Physical Education (Code 048)",
+  "sectionHi": "शारीरिक शिक्षा पाठ्यक्रम",
+  "sectionEn": "Physical Education Syllabus",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "शरीर क्रिया विज्ञान और खेलों में चोटें",
+  "titleEn": "Physiology & Injuries in Sports",
+  "subtitleHi": "व्यायाम के प्रभाव, कोमल ऊतक/अस्थि चोटें और PRICE प्राथमिक उपचार",
+  "subtitleEn": "Exercise physiology, soft-tissue/bone injuries and PRICE protocol",
+  "summaryHi": "नियमित व्यायाम से हृदय-फेफड़ों व मांसपेशियों की क्षमता बढ़ती है। खेलों में मोच (Sprain), खिंचाव (Strain), फ्रैक्चर जैसी चोटों पर PRICE सिद्धांत से प्राथमिक उपचार किया जाता है।",
+  "summaryEn": "Training boosts cardiorespiratory capacity and muscle efficiency. Injuries like sprains, strains, and fractures are managed promptly with PRICE first aid.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "मोच (Sprain)",
+      "termEn": "Sprain",
+      "meaningHi": "जोड़ में लिगामेंट (स्नायुबंधन) का खिंचना या फटना",
+      "meaningEn": "Stretching or tearing of a joint ligament"
+    },
+    {
+      "termHi": "खिंचाव (Strain)",
+      "termEn": "Strain",
+      "meaningHi": "मांसपेशी या टेंडन (कंडरा) का ओवरस्ट्रेच या फटना",
+      "meaningEn": "Overstretching or tearing of muscle or tendon"
+    },
+    {
+      "termHi": "एब्रेशन (छिलना)",
+      "termEn": "Abrasion",
+      "meaningHi": "खुरदरी सतह से त्वचा की ऊपरी परत का रगड़कर छिलना",
+      "meaningEn": "Surface skin scrape from friction or fall"
+    },
+    {
+      "termHi": "ग्रीनस्टिक फ्रैक्चर",
+      "termEn": "Greenstick Fracture",
+      "meaningHi": "बच्चों में हड्डी का एक ओर से मुड़कर आंशिक टूटना",
+      "meaningEn": "Incomplete bending fracture common in children"
+    },
+    {
+      "termHi": "PRICE सिद्धांत",
+      "termEn": "PRICE Protocol",
+      "meaningHi": "Protection, Rest, Ice, Compression, Elevation — प्राथमिक चोट उपचार",
+      "meaningEn": "Standard first aid: Protect, Rest, Ice, Compress, Elevate"
+    },
+    {
+      "termHi": "टाइडल वॉल्यूम",
+      "termEn": "Tidal Volume",
+      "meaningHi": "सामान्य साँस में भीतर ली या बाहर छोड़ी जाने वाली वायु मात्रा",
+      "meaningEn": "Air volume inhaled/exhaled in a single normal breath"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "प्रमुख सिद्धांत व परीक्षा फोकस",
+      "headingEn": "Core Theory & Board Focus",
+      "pointsHi": [
+        "नियमित व्यायाम से हृदय-फेफड़ों व मांसपेशियों की क्षमता बढ़ती है। खेलों में मोच (Sprain), खिंचाव (Strain), फ्रैक्चर जैसी चोटों पर PRICE सिद्धांत से प्राथमिक उपचार किया जाता है।",
+        "मुख्य शब्द: मोच (Sprain), खिंचाव (Strain), एब्रेशन (छिलना)।",
+        "1, 3 व 5 अंकों के प्रश्नों में सूत्र, उदाहरण और आसनों/विधियों के नाम स्पष्ट लिखें।"
+      ],
+      "pointsEn": [
+        "Training boosts cardiorespiratory capacity and muscle efficiency. Injuries like sprains, strains, and fractures are managed promptly with PRICE first aid.",
+        "Core concepts: Sprain, Strain, Abrasion.",
+        "Always write formulas, protocols, and examples clearly for full board marks."
+      ]
+    },
+    {
+      "headingHi": "प्रमुख परिभाषाएँ व तकनीकें",
+      "headingEn": "Key Definitions & Methods",
+      "pointsHi": [
+        "मोच (Sprain) — जोड़ में लिगामेंट (स्नायुबंधन) का खिंचना या फटना।",
+        "खिंचाव (Strain) — मांसपेशी या टेंडन (कंडरा) का ओवरस्ट्रेच या फटना।",
+        "एब्रेशन (छिलना) — खुरदरी सतह से त्वचा की ऊपरी परत का रगड़कर छिलना।",
+        "ग्रीनस्टिक फ्रैक्चर — बच्चों में हड्डी का एक ओर से मुड़कर आंशिक टूटना।"
+      ],
+      "pointsEn": [
+        "Sprain — Stretching or tearing of a joint ligament.",
+        "Strain — Overstretching or tearing of muscle or tendon.",
+        "Abrasion — Surface skin scrape from friction or fall.",
+        "Greenstick Fracture — Incomplete bending fracture common in children."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "अध्याय 7: बोर्ड परीक्षा त्वरित सारणी",
+      "titleEn": "Chapter 7: Quick Revision Table",
+      "headersHi": [
+        "तत्व / विधि",
+        "मुख्य विशेषता",
+        "उपयोग / लाभ"
+      ],
+      "headersEn": [
+        "Method / Concept",
+        "Feature",
+        "Benefit / Formula"
+      ],
+      "rowsHi": [
+        [
+          "मोच",
+          "लिगामेंट चोट",
+          "PRICE व आराम"
+        ],
+        [
+          "खिंचाव",
+          "मांसपेशी/टेंडन",
+          "बर्फ व स्ट्रेच बचाव"
+        ],
+        [
+          "कंट्यूजन",
+          "नील / अंदरूनी चोट",
+          "बर्फ की सिकाई"
+        ],
+        [
+          "फ्रैक्चर",
+          "हड्डी टूटना",
+          "स्थिरीकरण व डॉक्टर"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Sprain",
+          "Ligament tear",
+          "PRICE & rest"
+        ],
+        [
+          "Strain",
+          "Muscle / tendon",
+          "Ice & gradual rehab"
+        ],
+        [
+          "Contusion",
+          "Deep bruise",
+          "Cold compress"
+        ],
+        [
+          "Fracture",
+          "Broken bone",
+          "Immobilise & hospital"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'मोच (Sprain)' की परिभाषा लिखिए।",
+      "questionEn": "Define 'Sprain'.",
+      "answerHi": "जोड़ में लिगामेंट (स्नायुबंधन) का खिंचना या फटना।",
+      "answerEn": "Stretching or tearing of a joint ligament."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'एब्रेशन (छिलना)' क्या होता है?",
+      "questionEn": "What is 'Abrasion'?",
+      "answerHi": "खुरदरी सतह से त्वचा की ऊपरी परत का रगड़कर छिलना।",
+      "answerEn": "Surface skin scrape from friction or fall."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'PRICE सिद्धांत' का महत्व बताइए।",
+      "questionEn": "State the use of 'PRICE Protocol'.",
+      "answerHi": "Protection, Rest, Ice, Compression, Elevation — प्राथमिक चोट उपचार।",
+      "answerEn": "Standard first aid: Protect, Rest, Ice, Compress, Elevate."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'शरीर क्रिया विज्ञान और खेलों में चोटें' में 'मोच (Sprain)' और 'खिंचाव (Strain)' की तुलना या संबंध बताइए।",
+      "questionEn": "Compare or relate 'Sprain' and 'Strain' in 'Physiology & Injuries in Sports'.",
+      "answerHi": "मोच (Sprain): जोड़ में लिगामेंट (स्नायुबंधन) का खिंचना या फटना। जबकि खिंचाव (Strain): मांसपेशी या टेंडन (कंडरा) का ओवरस्ट्रेच या फटना।",
+      "answerEn": "Sprain: Stretching or tearing of a joint ligament. Meanwhile, Strain: Overstretching or tearing of muscle or tendon."
+    },
+    {
+      "marks": 3,
+      "questionHi": "एक खिलाड़ी के लिए 'शरीर क्रिया विज्ञान और खेलों में चोटें' क्यों आवश्यक है?",
+      "questionEn": "Why is 'Physiology & Injuries in Sports' essential for an athlete?",
+      "answerHi": "यह चोट से सुरक्षा, सही तकनीक, ऊर्जा संतुलन और निरंतर प्रदर्शन सुधार सुनिश्चित करता है।",
+      "answerEn": "It ensures injury prevention, optimal technique, energy balance, and steady athletic progress."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'शरीर क्रिया विज्ञान और खेलों में चोटें' विषय के सभी प्रमुख घटकों व व्यावहारिक उपयोग का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Provide a detailed explanation of 'Physiology & Injuries in Sports', covering methods and practical applications.",
+      "answerHi": "नियमित व्यायाम से हृदय-फेफड़ों व मांसपेशियों की क्षमता बढ़ती है। खेलों में मोच (Sprain), खिंचाव (Strain), फ्रैक्चर जैसी चोटों पर PRICE सिद्धांत से प्राथमिक उपचार किया जाता है। विस्तार: (1) मोच (Sprain): जोड़ में लिगामेंट (स्नायुबंधन) का खिंचना या फटना। (2) खिंचाव (Strain): मांसपेशी या टेंडन (कंडरा) का ओवरस्ट्रेच या फटना। (3) एब्रेशन (छिलना): खुरदरी सतह से त्वचा की ऊपरी परत का रगड़कर छिलना। (4) ग्रीनस्टिक फ्रैक्चर: बच्चों में हड्डी का एक ओर से मुड़कर आंशिक टूटना। (5) PRICE सिद्धांत: Protection, Rest, Ice, Compression, Elevation — प्राथमिक चोट उपचार।",
+      "answerEn": "Training boosts cardiorespiratory capacity and muscle efficiency. Injuries like sprains, strains, and fractures are managed promptly with PRICE first aid. Details: (1) Sprain: Stretching or tearing of a joint ligament. (2) Strain: Overstretching or tearing of muscle or tendon. (3) Abrasion: Surface skin scrape from friction or fall. (4) Greenstick Fracture: Incomplete bending fracture common in children. (5) PRICE Protocol: Standard first aid: Protect, Rest, Ice, Compress, Elevate."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'शरीर क्रिया विज्ञान और खेलों में चोटें' के संदर्भ में निम्न में से किसका अर्थ \"जोड़ में लिगामेंट (स्नायुबंधन) का खिंचना या फटना\" है?",
+      "questionEn": "In the context of 'Physiology & Injuries in Sports', which of the following matches \"Stretching or tearing of a joint ligament\"?",
+      "optionsHi": [
+        "खिंचाव (Strain)",
+        "मोच (Sprain)",
+        "एब्रेशन (छिलना)",
+        "ग्रीनस्टिक फ्रैक्चर"
+      ],
+      "optionsEn": [
+        "Strain",
+        "Sprain",
+        "Abrasion",
+        "Greenstick Fracture"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "मोच (Sprain): जोड़ में लिगामेंट (स्नायुबंधन) का खिंचना या फटना।",
+      "explanationEn": "Sprain: Stretching or tearing of a joint ligament."
+    },
+    {
+      "id": 2,
+      "questionHi": "'शरीर क्रिया विज्ञान और खेलों में चोटें' के संदर्भ में निम्न में से किसका अर्थ \"मांसपेशी या टेंडन (कंडरा) का ओवरस्ट्रेच या फटना\" है?",
+      "questionEn": "In the context of 'Physiology & Injuries in Sports', which of the following matches \"Overstretching or tearing of muscle or tendon\"?",
+      "optionsHi": [
+        "एब्रेशन (छिलना)",
+        "ग्रीनस्टिक फ्रैक्चर",
+        "खिंचाव (Strain)",
+        "PRICE सिद्धांत"
+      ],
+      "optionsEn": [
+        "Abrasion",
+        "Greenstick Fracture",
+        "Strain",
+        "PRICE Protocol"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "खिंचाव (Strain): मांसपेशी या टेंडन (कंडरा) का ओवरस्ट्रेच या फटना।",
+      "explanationEn": "Strain: Overstretching or tearing of muscle or tendon."
+    },
+    {
+      "id": 3,
+      "questionHi": "'शरीर क्रिया विज्ञान और खेलों में चोटें' के संदर्भ में निम्न में से किसका अर्थ \"खुरदरी सतह से त्वचा की ऊपरी परत का रगड़कर छिलना\" है?",
+      "questionEn": "In the context of 'Physiology & Injuries in Sports', which of the following matches \"Surface skin scrape from friction or fall\"?",
+      "optionsHi": [
+        "ग्रीनस्टिक फ्रैक्चर",
+        "PRICE सिद्धांत",
+        "टाइडल वॉल्यूम",
+        "एब्रेशन (छिलना)"
+      ],
+      "optionsEn": [
+        "Greenstick Fracture",
+        "PRICE Protocol",
+        "Tidal Volume",
+        "Abrasion"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "एब्रेशन (छिलना): खुरदरी सतह से त्वचा की ऊपरी परत का रगड़कर छिलना।",
+      "explanationEn": "Abrasion: Surface skin scrape from friction or fall."
+    },
+    {
+      "id": 4,
+      "questionHi": "'शरीर क्रिया विज्ञान और खेलों में चोटें' के संदर्भ में निम्न में से किसका अर्थ \"बच्चों में हड्डी का एक ओर से मुड़कर आंशिक टूटना\" है?",
+      "questionEn": "In the context of 'Physiology & Injuries in Sports', which of the following matches \"Incomplete bending fracture common in children\"?",
+      "optionsHi": [
+        "ग्रीनस्टिक फ्रैक्चर",
+        "PRICE सिद्धांत",
+        "टाइडल वॉल्यूम",
+        "मोच (Sprain)"
+      ],
+      "optionsEn": [
+        "Greenstick Fracture",
+        "PRICE Protocol",
+        "Tidal Volume",
+        "Sprain"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "ग्रीनस्टिक फ्रैक्चर: बच्चों में हड्डी का एक ओर से मुड़कर आंशिक टूटना।",
+      "explanationEn": "Greenstick Fracture: Incomplete bending fracture common in children."
+    },
+    {
+      "id": 5,
+      "questionHi": "'शरीर क्रिया विज्ञान और खेलों में चोटें' के संदर्भ में निम्न में से किसका अर्थ \"Protection, Rest, Ice, Compression, Elevation — प्राथमिक चोट उपचार\" है?",
+      "questionEn": "In the context of 'Physiology & Injuries in Sports', which of the following matches \"Standard first aid: Protect, Rest, Ice, Compress, Elevate\"?",
+      "optionsHi": [
+        "टाइडल वॉल्यूम",
+        "PRICE सिद्धांत",
+        "मोच (Sprain)",
+        "खिंचाव (Strain)"
+      ],
+      "optionsEn": [
+        "Tidal Volume",
+        "PRICE Protocol",
+        "Sprain",
+        "Strain"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "PRICE सिद्धांत: Protection, Rest, Ice, Compression, Elevation — प्राथमिक चोट उपचार।",
+      "explanationEn": "PRICE Protocol: Standard first aid: Protect, Rest, Ice, Compress, Elevate."
+    },
+    {
+      "id": 6,
+      "questionHi": "'शरीर क्रिया विज्ञान और खेलों में चोटें' के संदर्भ में निम्न में से किसका अर्थ \"सामान्य साँस में भीतर ली या बाहर छोड़ी जाने वाली वायु मात्रा\" है?",
+      "questionEn": "In the context of 'Physiology & Injuries in Sports', which of the following matches \"Air volume inhaled/exhaled in a single normal breath\"?",
+      "optionsHi": [
+        "मोच (Sprain)",
+        "खिंचाव (Strain)",
+        "टाइडल वॉल्यूम",
+        "एब्रेशन (छिलना)"
+      ],
+      "optionsEn": [
+        "Sprain",
+        "Strain",
+        "Tidal Volume",
+        "Abrasion"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "टाइडल वॉल्यूम: सामान्य साँस में भीतर ली या बाहर छोड़ी जाने वाली वायु मात्रा।",
+      "explanationEn": "Tidal Volume: Air volume inhaled/exhaled in a single normal breath."
+    },
+    {
+      "id": 7,
+      "questionHi": "'मोच (Sprain)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Sprain'?",
+      "optionsHi": [
+        "मांसपेशी या टेंडन (कंडरा) का ओवरस्ट्रेच या फटना",
+        "खुरदरी सतह से त्वचा की ऊपरी परत का रगड़कर छिलना",
+        "बच्चों में हड्डी का एक ओर से मुड़कर आंशिक टूटना",
+        "जोड़ में लिगामेंट (स्नायुबंधन) का खिंचना या फटना"
+      ],
+      "optionsEn": [
+        "Overstretching or tearing of muscle or tendon",
+        "Surface skin scrape from friction or fall",
+        "Incomplete bending fracture common in children",
+        "Stretching or tearing of a joint ligament"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: जोड़ में लिगामेंट (स्नायुबंधन) का खिंचना या फटना।",
+      "explanationEn": "Correct answer: Stretching or tearing of a joint ligament."
+    },
+    {
+      "id": 8,
+      "questionHi": "'खिंचाव (Strain)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Strain'?",
+      "optionsHi": [
+        "मांसपेशी या टेंडन (कंडरा) का ओवरस्ट्रेच या फटना",
+        "खुरदरी सतह से त्वचा की ऊपरी परत का रगड़कर छिलना",
+        "बच्चों में हड्डी का एक ओर से मुड़कर आंशिक टूटना",
+        "Protection, Rest, Ice, Compression, Elevation — प्राथमिक चोट उपचार"
+      ],
+      "optionsEn": [
+        "Overstretching or tearing of muscle or tendon",
+        "Surface skin scrape from friction or fall",
+        "Incomplete bending fracture common in children",
+        "Standard first aid: Protect, Rest, Ice, Compress, Elevate"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: मांसपेशी या टेंडन (कंडरा) का ओवरस्ट्रेच या फटना।",
+      "explanationEn": "Correct answer: Overstretching or tearing of muscle or tendon."
+    },
+    {
+      "id": 9,
+      "questionHi": "'एब्रेशन (छिलना)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Abrasion'?",
+      "optionsHi": [
+        "बच्चों में हड्डी का एक ओर से मुड़कर आंशिक टूटना",
+        "खुरदरी सतह से त्वचा की ऊपरी परत का रगड़कर छिलना",
+        "Protection, Rest, Ice, Compression, Elevation — प्राथमिक चोट उपचार",
+        "सामान्य साँस में भीतर ली या बाहर छोड़ी जाने वाली वायु मात्रा"
+      ],
+      "optionsEn": [
+        "Incomplete bending fracture common in children",
+        "Surface skin scrape from friction or fall",
+        "Standard first aid: Protect, Rest, Ice, Compress, Elevate",
+        "Air volume inhaled/exhaled in a single normal breath"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर है: खुरदरी सतह से त्वचा की ऊपरी परत का रगड़कर छिलना।",
+      "explanationEn": "Correct answer: Surface skin scrape from friction or fall."
+    },
+    {
+      "id": 10,
+      "questionHi": "'ग्रीनस्टिक फ्रैक्चर' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Greenstick Fracture'?",
+      "optionsHi": [
+        "Protection, Rest, Ice, Compression, Elevation — प्राथमिक चोट उपचार",
+        "सामान्य साँस में भीतर ली या बाहर छोड़ी जाने वाली वायु मात्रा",
+        "बच्चों में हड्डी का एक ओर से मुड़कर आंशिक टूटना",
+        "जोड़ में लिगामेंट (स्नायुबंधन) का खिंचना या फटना"
+      ],
+      "optionsEn": [
+        "Standard first aid: Protect, Rest, Ice, Compress, Elevate",
+        "Air volume inhaled/exhaled in a single normal breath",
+        "Incomplete bending fracture common in children",
+        "Stretching or tearing of a joint ligament"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर है: बच्चों में हड्डी का एक ओर से मुड़कर आंशिक टूटना।",
+      "explanationEn": "Correct answer: Incomplete bending fracture common in children."
+    },
+    {
+      "id": 11,
+      "questionHi": "'PRICE सिद्धांत' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'PRICE Protocol'?",
+      "optionsHi": [
+        "सामान्य साँस में भीतर ली या बाहर छोड़ी जाने वाली वायु मात्रा",
+        "जोड़ में लिगामेंट (स्नायुबंधन) का खिंचना या फटना",
+        "मांसपेशी या टेंडन (कंडरा) का ओवरस्ट्रेच या फटना",
+        "Protection, Rest, Ice, Compression, Elevation — प्राथमिक चोट उपचार"
+      ],
+      "optionsEn": [
+        "Air volume inhaled/exhaled in a single normal breath",
+        "Stretching or tearing of a joint ligament",
+        "Overstretching or tearing of muscle or tendon",
+        "Standard first aid: Protect, Rest, Ice, Compress, Elevate"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: Protection, Rest, Ice, Compression, Elevation — प्राथमिक चोट उपचार।",
+      "explanationEn": "Correct answer: Standard first aid: Protect, Rest, Ice, Compress, Elevate."
+    },
+    {
+      "id": 12,
+      "questionHi": "'टाइडल वॉल्यूम' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Tidal Volume'?",
+      "optionsHi": [
+        "सामान्य साँस में भीतर ली या बाहर छोड़ी जाने वाली वायु मात्रा",
+        "जोड़ में लिगामेंट (स्नायुबंधन) का खिंचना या फटना",
+        "मांसपेशी या टेंडन (कंडरा) का ओवरस्ट्रेच या फटना",
+        "खुरदरी सतह से त्वचा की ऊपरी परत का रगड़कर छिलना"
+      ],
+      "optionsEn": [
+        "Air volume inhaled/exhaled in a single normal breath",
+        "Stretching or tearing of a joint ligament",
+        "Overstretching or tearing of muscle or tendon",
+        "Surface skin scrape from friction or fall"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: सामान्य साँस में भीतर ली या बाहर छोड़ी जाने वाली वायु मात्रा।",
+      "explanationEn": "Correct answer: Air volume inhaled/exhaled in a single normal breath."
+    },
+    {
+      "id": 13,
+      "questionHi": "परीक्षा में \"Stretching or tearing of a joint ligament\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Physiology & Injuries in Sports' relates most closely to: Stretching or tearing of a joint ligament?",
+      "optionsHi": [
+        "खिंचाव (Strain)",
+        "मोच (Sprain)",
+        "एब्रेशन (छिलना)",
+        "ग्रीनस्टिक फ्रैक्चर"
+      ],
+      "optionsEn": [
+        "Strain",
+        "Sprain",
+        "Abrasion",
+        "Greenstick Fracture"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "यह अवधारणा 'मोच (Sprain)' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Sprain'."
+    },
+    {
+      "id": 14,
+      "questionHi": "परीक्षा में \"Overstretching or tearing of muscle or tendon\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Physiology & Injuries in Sports' relates most closely to: Overstretching or tearing of muscle or tendon?",
+      "optionsHi": [
+        "एब्रेशन (छिलना)",
+        "ग्रीनस्टिक फ्रैक्चर",
+        "खिंचाव (Strain)",
+        "PRICE सिद्धांत"
+      ],
+      "optionsEn": [
+        "Abrasion",
+        "Greenstick Fracture",
+        "Strain",
+        "PRICE Protocol"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "यह अवधारणा 'खिंचाव (Strain)' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Strain'."
+    },
+    {
+      "id": 15,
+      "questionHi": "परीक्षा में \"Surface skin scrape from friction or fall\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Physiology & Injuries in Sports' relates most closely to: Surface skin scrape from friction or fall?",
+      "optionsHi": [
+        "ग्रीनस्टिक फ्रैक्चर",
+        "PRICE सिद्धांत",
+        "टाइडल वॉल्यूम",
+        "एब्रेशन (छिलना)"
+      ],
+      "optionsEn": [
+        "Greenstick Fracture",
+        "PRICE Protocol",
+        "Tidal Volume",
+        "Abrasion"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "यह अवधारणा 'एब्रेशन (छिलना)' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Abrasion'."
+    }
+  ]
+}

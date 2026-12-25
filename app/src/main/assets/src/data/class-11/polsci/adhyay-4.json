@@ -1,0 +1,500 @@
+{
+  "classNumber": 11,
+  "subjectKey": "polsci",
+  "adhyayNumber": 4,
+  "labelHi": "अध्याय 4",
+  "labelEn": "Chapter 4",
+  "bookHi": "भारत का संविधान: सिद्धांत और व्यवहार",
+  "bookEn": "Indian Constitution at Work",
+  "sectionHi": "संविधान खंड",
+  "sectionEn": "Constitution Book",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "कार्यपालिका",
+  "titleEn": "Executive",
+  "subtitleHi": "संसदीय कार्यपालिका: राष्ट्रपति, प्रधानमंत्री और मंत्रिपरिषद",
+  "subtitleEn": "Parliamentary executive: President, PM and civil service",
+  "summaryHi": "भारत में संसदीय कार्यपालिका है जहाँ राष्ट्रपति संवैधानिक (नाममात्र) प्रमुख होते हैं और प्रधानमंत्री व मंत्रिपरिषद वास्तविक कार्यकारी शक्तियों का प्रयोग करते हैं।",
+  "summaryEn": "In India's parliamentary system, the President serves as constitutional head while the Prime Minister and Council of Ministers exercise real executive authority.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "राष्ट्रपति",
+      "termEn": "President of India",
+      "meaningHi": "देश का प्रथम नागरिक व औपचारिक संवैधानिक प्रमुख",
+      "meaningEn": "Ceremonial head of state elected indirectly"
+    },
+    {
+      "termHi": "प्रधानमंत्री",
+      "termEn": "Prime Minister",
+      "meaningHi": "लोकसभा बहुमत दल का नेता और वास्तविक शासन प्रमुख",
+      "meaningEn": "Leader of Lok Sabha majority and real head of government"
+    },
+    {
+      "termHi": "सामूहिक उत्तरदायित्व",
+      "termEn": "Collective Responsibility",
+      "meaningHi": "पूरी मंत्रिपरिषद का लोकसभा के प्रति संयुक्त रूप से उत्तरदायी होना",
+      "meaningEn": "Entire Council of Ministers accountable together to Lok Sabha"
+    },
+    {
+      "termHi": "वीटो शक्ति",
+      "termEn": "Pocket Veto",
+      "meaningHi": "किसी विधेयक को अनिश्चित काल के लिए रोकने की राष्ट्रपति की विवेकाधिकार शक्ति",
+      "meaningEn": "Presidential discretion to withhold assent indefinitely"
+    },
+    {
+      "termHi": "स्थायी कार्यपालिका",
+      "termEn": "Permanent Executive",
+      "meaningHi": "IAS/IPS आदि प्रशिक्षित नौकरशाही जो नीतियाँ लागू करती है",
+      "meaningEn": "Merit-based civil service executing government policies"
+    },
+    {
+      "termHi": "अर्ध-अध्यक्षात्मक",
+      "termEn": "Semi-Presidential",
+      "meaningHi": "फ्रांस व श्रीलंका जैसी प्रणाली जहाँ राष्ट्रपति और पीएम दोनों सक्रिय होते हैं",
+      "meaningEn": "System sharing power between elected President and PM"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "प्रमुख सिद्धांत एवं पृष्ठभूमि",
+      "headingEn": "Core Theory & Background",
+      "pointsHi": [
+        "भारत में संसदीय कार्यपालिका है जहाँ राष्ट्रपति संवैधानिक (नाममात्र) प्रमुख होते हैं और प्रधानमंत्री व मंत्रिपरिषद वास्तविक कार्यकारी शक्तियों का प्रयोग करते हैं।",
+        "प्रमुख संदर्भ: राष्ट्रपति, प्रधानमंत्री, सामूहिक उत्तरदायित्व।",
+        "एनसीईआरटी परीक्षा में तुलनात्मक और विश्लेषण आधारित प्रश्नों के लिए इन बिंदुओं को अवश्य दोहराएँ।"
+      ],
+      "pointsEn": [
+        "In India's parliamentary system, the President serves as constitutional head while the Prime Minister and Council of Ministers exercise real executive authority.",
+        "Key pillars: President of India, Prime Minister, Collective Responsibility.",
+        "Essential for analytical and comparison-based NCERT exam answers."
+      ]
+    },
+    {
+      "headingHi": "मुख्य अवधारणाएँ",
+      "headingEn": "Key Concepts",
+      "pointsHi": [
+        "राष्ट्रपति: देश का प्रथम नागरिक व औपचारिक संवैधानिक प्रमुख।",
+        "प्रधानमंत्री: लोकसभा बहुमत दल का नेता और वास्तविक शासन प्रमुख।",
+        "सामूहिक उत्तरदायित्व: पूरी मंत्रिपरिषद का लोकसभा के प्रति संयुक्त रूप से उत्तरदायी होना।",
+        "वीटो शक्ति: किसी विधेयक को अनिश्चित काल के लिए रोकने की राष्ट्रपति की विवेकाधिकार शक्ति।",
+        "स्थायी कार्यपालिका: IAS/IPS आदि प्रशिक्षित नौकरशाही जो नीतियाँ लागू करती है।",
+        "अर्ध-अध्यक्षात्मक: फ्रांस व श्रीलंका जैसी प्रणाली जहाँ राष्ट्रपति और पीएम दोनों सक्रिय होते हैं।"
+      ],
+      "pointsEn": [
+        "President of India: Ceremonial head of state elected indirectly.",
+        "Prime Minister: Leader of Lok Sabha majority and real head of government.",
+        "Collective Responsibility: Entire Council of Ministers accountable together to Lok Sabha.",
+        "Pocket Veto: Presidential discretion to withhold assent indefinitely.",
+        "Permanent Executive: Merit-based civil service executing government policies.",
+        "Semi-Presidential: System sharing power between elected President and PM."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "अध्याय 4: संक्षिप्त अवधारणा सारणी",
+      "titleEn": "Chapter 4: Concept Matrix",
+      "headersHi": [
+        "अवधारणा",
+        "व्याख्या"
+      ],
+      "headersEn": [
+        "Concept",
+        "Explanation"
+      ],
+      "rowsHi": [
+        [
+          "राष्ट्रपति",
+          "देश का प्रथम नागरिक व औपचारिक संवैधानिक प्रमुख"
+        ],
+        [
+          "प्रधानमंत्री",
+          "लोकसभा बहुमत दल का नेता और वास्तविक शासन प्रमुख"
+        ],
+        [
+          "सामूहिक उत्तरदायित्व",
+          "पूरी मंत्रिपरिषद का लोकसभा के प्रति संयुक्त रूप से उत्तरदायी होना"
+        ],
+        [
+          "वीटो शक्ति",
+          "किसी विधेयक को अनिश्चित काल के लिए रोकने की राष्ट्रपति की विवेकाधिकार शक्ति"
+        ],
+        [
+          "स्थायी कार्यपालिका",
+          "IAS/IPS आदि प्रशिक्षित नौकरशाही जो नीतियाँ लागू करती है"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "President of India",
+          "Ceremonial head of state elected indirectly"
+        ],
+        [
+          "Prime Minister",
+          "Leader of Lok Sabha majority and real head of government"
+        ],
+        [
+          "Collective Responsibility",
+          "Entire Council of Ministers accountable together to Lok Sabha"
+        ],
+        [
+          "Pocket Veto",
+          "Presidential discretion to withhold assent indefinitely"
+        ],
+        [
+          "Permanent Executive",
+          "Merit-based civil service executing government policies"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'राष्ट्रपति' क्या है?",
+      "questionEn": "What is 'President of India'?",
+      "answerHi": "देश का प्रथम नागरिक व औपचारिक संवैधानिक प्रमुख।",
+      "answerEn": "Ceremonial head of state elected indirectly."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'सामूहिक उत्तरदायित्व' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Collective Responsibility'.",
+      "answerHi": "पूरी मंत्रिपरिषद का लोकसभा के प्रति संयुक्त रूप से उत्तरदायी होना।",
+      "answerEn": "Entire Council of Ministers accountable together to Lok Sabha."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'वीटो शक्ति' का महत्व बताइए।",
+      "questionEn": "State the importance of 'Pocket Veto'.",
+      "answerHi": "किसी विधेयक को अनिश्चित काल के लिए रोकने की राष्ट्रपति की विवेकाधिकार शक्ति।",
+      "answerEn": "Presidential discretion to withhold assent indefinitely."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'कार्यपालिका' में 'राष्ट्रपति' और 'प्रधानमंत्री' का अंतर/संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'President of India' and 'Prime Minister' in 'Executive'.",
+      "answerHi": "राष्ट्रपति: देश का प्रथम नागरिक व औपचारिक संवैधानिक प्रमुख। जबकि प्रधानमंत्री: लोकसभा बहुमत दल का नेता और वास्तविक शासन प्रमुख।",
+      "answerEn": "President of India: Ceremonial head of state elected indirectly. Meanwhile, Prime Minister: Leader of Lok Sabha majority and real head of government."
+    },
+    {
+      "marks": 3,
+      "questionHi": "लोकतंत्र में 'कार्यपालिका' क्यों आवश्यक है?",
+      "questionEn": "Why is 'Executive' vital for democracy?",
+      "answerHi": "यह नागरिकों की गरिमा, पारदर्शिता और न्यायसंगत व्यवस्था की रक्षा करता है।",
+      "answerEn": "It safeguards citizen dignity, institutional fairness, and democratic accountability."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'कार्यपालिका' अध्याय के मुख्य सिद्धांतों और भारतीय लोकतंत्र में इनकी प्रासंगिकता का मूल्यांकन कीजिए।",
+      "questionEn": "Evaluate the key principles of 'Executive' and their relevance in Indian democracy.",
+      "answerHi": "भारत में संसदीय कार्यपालिका है जहाँ राष्ट्रपति संवैधानिक (नाममात्र) प्रमुख होते हैं और प्रधानमंत्री व मंत्रिपरिषद वास्तविक कार्यकारी शक्तियों का प्रयोग करते हैं। मुख्य आयाम: राष्ट्रपति (देश का प्रथम नागरिक व औपचारिक संवैधानिक प्रमुख);  प्रधानमंत्री (लोकसभा बहुमत दल का नेता और वास्तविक शासन प्रमुख);  सामूहिक उत्तरदायित्व (पूरी मंत्रिपरिषद का लोकसभा के प्रति संयुक्त रूप से उत्तरदायी होना);  वीटो शक्ति (किसी विधेयक को अनिश्चित काल के लिए रोकने की राष्ट्रपति की विवेकाधिकार शक्ति); ",
+      "answerEn": "In India's parliamentary system, the President serves as constitutional head while the Prime Minister and Council of Ministers exercise real executive authority. Key aspects: President of India (Ceremonial head of state elected indirectly);  Prime Minister (Leader of Lok Sabha majority and real head of government);  Collective Responsibility (Entire Council of Ministers accountable together to Lok Sabha);  Pocket Veto (Presidential discretion to withhold assent indefinitely); "
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'कार्यपालिका' के संदर्भ में निम्न में से किसका अर्थ \"देश का प्रथम नागरिक व औपचारिक संवैधानिक प्रमुख\" है?",
+      "questionEn": "In the context of 'Executive', which of the following matches \"Ceremonial head of state elected indirectly\"?",
+      "optionsHi": [
+        "प्रधानमंत्री",
+        "राष्ट्रपति",
+        "सामूहिक उत्तरदायित्व",
+        "वीटो शक्ति"
+      ],
+      "optionsEn": [
+        "Prime Minister",
+        "President of India",
+        "Collective Responsibility",
+        "Pocket Veto"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "राष्ट्रपति: देश का प्रथम नागरिक व औपचारिक संवैधानिक प्रमुख।",
+      "explanationEn": "President of India: Ceremonial head of state elected indirectly."
+    },
+    {
+      "id": 2,
+      "questionHi": "'कार्यपालिका' के संदर्भ में निम्न में से किसका अर्थ \"लोकसभा बहुमत दल का नेता और वास्तविक शासन प्रमुख\" है?",
+      "questionEn": "In the context of 'Executive', which of the following matches \"Leader of Lok Sabha majority and real head of government\"?",
+      "optionsHi": [
+        "सामूहिक उत्तरदायित्व",
+        "वीटो शक्ति",
+        "प्रधानमंत्री",
+        "स्थायी कार्यपालिका"
+      ],
+      "optionsEn": [
+        "Collective Responsibility",
+        "Pocket Veto",
+        "Prime Minister",
+        "Permanent Executive"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "प्रधानमंत्री: लोकसभा बहुमत दल का नेता और वास्तविक शासन प्रमुख।",
+      "explanationEn": "Prime Minister: Leader of Lok Sabha majority and real head of government."
+    },
+    {
+      "id": 3,
+      "questionHi": "'कार्यपालिका' के संदर्भ में निम्न में से किसका अर्थ \"पूरी मंत्रिपरिषद का लोकसभा के प्रति संयुक्त रूप से उत्तरदायी होना\" है?",
+      "questionEn": "In the context of 'Executive', which of the following matches \"Entire Council of Ministers accountable together to Lok Sabha\"?",
+      "optionsHi": [
+        "वीटो शक्ति",
+        "स्थायी कार्यपालिका",
+        "अर्ध-अध्यक्षात्मक",
+        "सामूहिक उत्तरदायित्व"
+      ],
+      "optionsEn": [
+        "Pocket Veto",
+        "Permanent Executive",
+        "Semi-Presidential",
+        "Collective Responsibility"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सामूहिक उत्तरदायित्व: पूरी मंत्रिपरिषद का लोकसभा के प्रति संयुक्त रूप से उत्तरदायी होना।",
+      "explanationEn": "Collective Responsibility: Entire Council of Ministers accountable together to Lok Sabha."
+    },
+    {
+      "id": 4,
+      "questionHi": "'कार्यपालिका' के संदर्भ में निम्न में से किसका अर्थ \"किसी विधेयक को अनिश्चित काल के लिए रोकने की राष्ट्रपति की विवेकाधिकार शक्ति\" है?",
+      "questionEn": "In the context of 'Executive', which of the following matches \"Presidential discretion to withhold assent indefinitely\"?",
+      "optionsHi": [
+        "वीटो शक्ति",
+        "स्थायी कार्यपालिका",
+        "अर्ध-अध्यक्षात्मक",
+        "राष्ट्रपति"
+      ],
+      "optionsEn": [
+        "Pocket Veto",
+        "Permanent Executive",
+        "Semi-Presidential",
+        "President of India"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "वीटो शक्ति: किसी विधेयक को अनिश्चित काल के लिए रोकने की राष्ट्रपति की विवेकाधिकार शक्ति।",
+      "explanationEn": "Pocket Veto: Presidential discretion to withhold assent indefinitely."
+    },
+    {
+      "id": 5,
+      "questionHi": "'कार्यपालिका' के संदर्भ में निम्न में से किसका अर्थ \"IAS/IPS आदि प्रशिक्षित नौकरशाही जो नीतियाँ लागू करती है\" है?",
+      "questionEn": "In the context of 'Executive', which of the following matches \"Merit-based civil service executing government policies\"?",
+      "optionsHi": [
+        "अर्ध-अध्यक्षात्मक",
+        "स्थायी कार्यपालिका",
+        "राष्ट्रपति",
+        "प्रधानमंत्री"
+      ],
+      "optionsEn": [
+        "Semi-Presidential",
+        "Permanent Executive",
+        "President of India",
+        "Prime Minister"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "स्थायी कार्यपालिका: IAS/IPS आदि प्रशिक्षित नौकरशाही जो नीतियाँ लागू करती है।",
+      "explanationEn": "Permanent Executive: Merit-based civil service executing government policies."
+    },
+    {
+      "id": 6,
+      "questionHi": "'कार्यपालिका' के संदर्भ में निम्न में से किसका अर्थ \"फ्रांस व श्रीलंका जैसी प्रणाली जहाँ राष्ट्रपति और पीएम दोनों सक्रिय होते हैं\" है?",
+      "questionEn": "In the context of 'Executive', which of the following matches \"System sharing power between elected President and PM\"?",
+      "optionsHi": [
+        "राष्ट्रपति",
+        "प्रधानमंत्री",
+        "अर्ध-अध्यक्षात्मक",
+        "सामूहिक उत्तरदायित्व"
+      ],
+      "optionsEn": [
+        "President of India",
+        "Prime Minister",
+        "Semi-Presidential",
+        "Collective Responsibility"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "अर्ध-अध्यक्षात्मक: फ्रांस व श्रीलंका जैसी प्रणाली जहाँ राष्ट्रपति और पीएम दोनों सक्रिय होते हैं।",
+      "explanationEn": "Semi-Presidential: System sharing power between elected President and PM."
+    },
+    {
+      "id": 7,
+      "questionHi": "'राष्ट्रपति' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'President of India'?",
+      "optionsHi": [
+        "लोकसभा बहुमत दल का नेता और वास्तविक शासन प्रमुख",
+        "पूरी मंत्रिपरिषद का लोकसभा के प्रति संयुक्त रूप से उत्तरदायी होना",
+        "किसी विधेयक को अनिश्चित काल के लिए रोकने की राष्ट्रपति की विवेकाधिकार शक्ति",
+        "देश का प्रथम नागरिक व औपचारिक संवैधानिक प्रमुख"
+      ],
+      "optionsEn": [
+        "Leader of Lok Sabha majority and real head of government",
+        "Entire Council of Ministers accountable together to Lok Sabha",
+        "Presidential discretion to withhold assent indefinitely",
+        "Ceremonial head of state elected indirectly"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: देश का प्रथम नागरिक व औपचारिक संवैधानिक प्रमुख।",
+      "explanationEn": "Correct answer: Ceremonial head of state elected indirectly."
+    },
+    {
+      "id": 8,
+      "questionHi": "'प्रधानमंत्री' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Prime Minister'?",
+      "optionsHi": [
+        "लोकसभा बहुमत दल का नेता और वास्तविक शासन प्रमुख",
+        "पूरी मंत्रिपरिषद का लोकसभा के प्रति संयुक्त रूप से उत्तरदायी होना",
+        "किसी विधेयक को अनिश्चित काल के लिए रोकने की राष्ट्रपति की विवेकाधिकार शक्ति",
+        "IAS/IPS आदि प्रशिक्षित नौकरशाही जो नीतियाँ लागू करती है"
+      ],
+      "optionsEn": [
+        "Leader of Lok Sabha majority and real head of government",
+        "Entire Council of Ministers accountable together to Lok Sabha",
+        "Presidential discretion to withhold assent indefinitely",
+        "Merit-based civil service executing government policies"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: लोकसभा बहुमत दल का नेता और वास्तविक शासन प्रमुख।",
+      "explanationEn": "Correct answer: Leader of Lok Sabha majority and real head of government."
+    },
+    {
+      "id": 9,
+      "questionHi": "'सामूहिक उत्तरदायित्व' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Collective Responsibility'?",
+      "optionsHi": [
+        "किसी विधेयक को अनिश्चित काल के लिए रोकने की राष्ट्रपति की विवेकाधिकार शक्ति",
+        "पूरी मंत्रिपरिषद का लोकसभा के प्रति संयुक्त रूप से उत्तरदायी होना",
+        "IAS/IPS आदि प्रशिक्षित नौकरशाही जो नीतियाँ लागू करती है",
+        "फ्रांस व श्रीलंका जैसी प्रणाली जहाँ राष्ट्रपति और पीएम दोनों सक्रिय होते हैं"
+      ],
+      "optionsEn": [
+        "Presidential discretion to withhold assent indefinitely",
+        "Entire Council of Ministers accountable together to Lok Sabha",
+        "Merit-based civil service executing government policies",
+        "System sharing power between elected President and PM"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर है: पूरी मंत्रिपरिषद का लोकसभा के प्रति संयुक्त रूप से उत्तरदायी होना।",
+      "explanationEn": "Correct answer: Entire Council of Ministers accountable together to Lok Sabha."
+    },
+    {
+      "id": 10,
+      "questionHi": "'वीटो शक्ति' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Pocket Veto'?",
+      "optionsHi": [
+        "IAS/IPS आदि प्रशिक्षित नौकरशाही जो नीतियाँ लागू करती है",
+        "फ्रांस व श्रीलंका जैसी प्रणाली जहाँ राष्ट्रपति और पीएम दोनों सक्रिय होते हैं",
+        "किसी विधेयक को अनिश्चित काल के लिए रोकने की राष्ट्रपति की विवेकाधिकार शक्ति",
+        "देश का प्रथम नागरिक व औपचारिक संवैधानिक प्रमुख"
+      ],
+      "optionsEn": [
+        "Merit-based civil service executing government policies",
+        "System sharing power between elected President and PM",
+        "Presidential discretion to withhold assent indefinitely",
+        "Ceremonial head of state elected indirectly"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर है: किसी विधेयक को अनिश्चित काल के लिए रोकने की राष्ट्रपति की विवेकाधिकार शक्ति।",
+      "explanationEn": "Correct answer: Presidential discretion to withhold assent indefinitely."
+    },
+    {
+      "id": 11,
+      "questionHi": "'स्थायी कार्यपालिका' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Permanent Executive'?",
+      "optionsHi": [
+        "फ्रांस व श्रीलंका जैसी प्रणाली जहाँ राष्ट्रपति और पीएम दोनों सक्रिय होते हैं",
+        "देश का प्रथम नागरिक व औपचारिक संवैधानिक प्रमुख",
+        "लोकसभा बहुमत दल का नेता और वास्तविक शासन प्रमुख",
+        "IAS/IPS आदि प्रशिक्षित नौकरशाही जो नीतियाँ लागू करती है"
+      ],
+      "optionsEn": [
+        "System sharing power between elected President and PM",
+        "Ceremonial head of state elected indirectly",
+        "Leader of Lok Sabha majority and real head of government",
+        "Merit-based civil service executing government policies"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: IAS/IPS आदि प्रशिक्षित नौकरशाही जो नीतियाँ लागू करती है।",
+      "explanationEn": "Correct answer: Merit-based civil service executing government policies."
+    },
+    {
+      "id": 12,
+      "questionHi": "'अर्ध-अध्यक्षात्मक' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Semi-Presidential'?",
+      "optionsHi": [
+        "फ्रांस व श्रीलंका जैसी प्रणाली जहाँ राष्ट्रपति और पीएम दोनों सक्रिय होते हैं",
+        "देश का प्रथम नागरिक व औपचारिक संवैधानिक प्रमुख",
+        "लोकसभा बहुमत दल का नेता और वास्तविक शासन प्रमुख",
+        "पूरी मंत्रिपरिषद का लोकसभा के प्रति संयुक्त रूप से उत्तरदायी होना"
+      ],
+      "optionsEn": [
+        "System sharing power between elected President and PM",
+        "Ceremonial head of state elected indirectly",
+        "Leader of Lok Sabha majority and real head of government",
+        "Entire Council of Ministers accountable together to Lok Sabha"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: फ्रांस व श्रीलंका जैसी प्रणाली जहाँ राष्ट्रपति और पीएम दोनों सक्रिय होते हैं।",
+      "explanationEn": "Correct answer: System sharing power between elected President and PM."
+    },
+    {
+      "id": 13,
+      "questionHi": "परीक्षा में \"Ceremonial head of state elected indirectly\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Executive' relates most closely to: Ceremonial head of state elected indirectly?",
+      "optionsHi": [
+        "प्रधानमंत्री",
+        "राष्ट्रपति",
+        "सामूहिक उत्तरदायित्व",
+        "वीटो शक्ति"
+      ],
+      "optionsEn": [
+        "Prime Minister",
+        "President of India",
+        "Collective Responsibility",
+        "Pocket Veto"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "यह अवधारणा 'राष्ट्रपति' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'President of India'."
+    },
+    {
+      "id": 14,
+      "questionHi": "परीक्षा में \"Leader of Lok Sabha majority and real head of government\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Executive' relates most closely to: Leader of Lok Sabha majority and real head of government?",
+      "optionsHi": [
+        "सामूहिक उत्तरदायित्व",
+        "वीटो शक्ति",
+        "प्रधानमंत्री",
+        "स्थायी कार्यपालिका"
+      ],
+      "optionsEn": [
+        "Collective Responsibility",
+        "Pocket Veto",
+        "Prime Minister",
+        "Permanent Executive"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "यह अवधारणा 'प्रधानमंत्री' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Prime Minister'."
+    },
+    {
+      "id": 15,
+      "questionHi": "परीक्षा में \"Entire Council of Ministers accountable together to Lok Sabha\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Executive' relates most closely to: Entire Council of Ministers accountable together to Lok Sabha?",
+      "optionsHi": [
+        "वीटो शक्ति",
+        "स्थायी कार्यपालिका",
+        "अर्ध-अध्यक्षात्मक",
+        "सामूहिक उत्तरदायित्व"
+      ],
+      "optionsEn": [
+        "Pocket Veto",
+        "Permanent Executive",
+        "Semi-Presidential",
+        "Collective Responsibility"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "यह अवधारणा 'सामूहिक उत्तरदायित्व' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Collective Responsibility'."
+    }
+  ]
+}

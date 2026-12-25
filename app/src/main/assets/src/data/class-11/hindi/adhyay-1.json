@@ -1,0 +1,338 @@
+{
+  "classNumber": 11,
+  "subjectKey": "hindi",
+  "adhyayNumber": 1,
+  "labelHi": "अध्याय 1",
+  "labelEn": "Chapter 1",
+  "bookHi": "अंतरा भाग 1",
+  "bookEn": "Antra Part 1",
+  "sectionHi": "गद्य खंड",
+  "sectionEn": "Prose Section",
+  "authorHi": "प्रेमचंद",
+  "authorEn": "Premchand",
+  "titleHi": "ईदगाह",
+  "titleEn": "Idgah",
+  "subtitleHi": "बाल-मनोविज्ञान, अभावों की परिपक्वता और दादी-पोते के निश्छल प्रेम की कथा",
+  "subtitleEn": "Child psychology, quiet maturity amid poverty, and selfless love for a grandmother",
+  "summaryHi": "मुंशी प्रेमचंद की कालजयी कहानी 'ईदगाह' रमज़ान के पूरे तीस रोज़ों के बाद आई ईद की उल्लासमयी सुबह और पाँच वर्षीय अनाथ बालक हामिद की परिपक्व संवेदना का जीवंत चित्र प्रस्तुत करती है। जहाँ उसके साथी महमूद, मोहसिन, नूरे और सम्मी अपने पैसों से मिट्टी के खिलौने और मिठाइयाँ खरीदते हैं, वहीं हामिद मात्र तीन पैसों से अपनी बूढ़ी दादी अमीना के लिए लोहे का चिमटा खरीदता है ताकि रोटियाँ सेकते समय दादी की उँगलियाँ न जलें।",
+  "summaryEn": "Premchand's timeless story 'Idgah' unfolds on the joyous morning of Eid after thirty days of fasting. While his friends Mahmood, Mohsin, Noore, and Sammi spend their pocket money on clay toys and sweets, four-to-five-year-old orphan Hamid uses his only three paise to buy a pair of iron tongs (chimta) so his grandmother Amina won't burn her fingers making rotis.",
+  "bhavarthHi": "'ईदगाह' केवल एक त्योहार की कहानी नहीं, बल्कि अभावग्रस्त बचपन के भीतर पनपने वाले अद्भुत विवेक और त्याग की कथा है। मेले की चमक-दमक, हिंडोले, मिठाइयों और खिलौनों के प्रति स्वाभाविक बाल-आकर्षण के बावजूद हामिद के मन में दादी की तकलीफ़ सबसे ऊपर रहती है। लोहे के चिमटे को वह 'रुस्तम-ए-हिंद' की भाँति तर्क से श्रेष्ठ सिद्ध करके न केवल बच्चों के सामने अपना स्वाभिमान बचाता है, बल्कि कहानी के अंत में बूढ़ी अमीना का हृदय वात्सल्य और गौरव से भर देता है। अमीना के दामन फैलाकर दुआ देने का दृश्य यह संदेश देता है कि सच्चा प्रेम और संवेदनशीलता आयु के मोहताज नहीं होते।",
+  "bhavarthEn": "'Idgah' moves beyond festive description to celebrate how hardship cultivates empathy and wisdom far beyond a child's years. Surrounded by tempting rides, sweets, and bright toys, Hamid prioritises his grandmother's burned fingers over personal pleasure. By playfully arguing that his iron tongs are 'Rustam-e-Hind'—stronger than fragile clay toys—he preserves his dignity among friends. When Amina breaks down in grateful tears and blesses him, Premchand affirms that true devotion and foresight transcend age.",
+  "shabdarth": [
+    { "word": "अभागिन", "meaningHi": "दुर्भाग्यपूर्ण स्त्री (यहाँ अमीना के संदर्भ में)", "meaningEn": "Unfortunate woman (used for Amina)" },
+    { "word": "दामन", "meaningHi": "आँचल / कपड़े का छोर", "meaningEn": "Hem / fold of a garment" },
+    { "word": "प्रगल्भ", "meaningHi": "वाकपटु, चतुर और निडर बोलने वाला", "meaningEn": "Eloquent, confident speaker" },
+    { "word": "सदभाव", "meaningHi": "अच्छी एवं पवित्र भावना", "meaningEn": "Goodwill and warmth" },
+    { "word": "माकूल", "meaningHi": "उचित और उपयुक्त", "meaningEn": "Proper / reasonable" },
+    { "word": "विवेक", "meaningHi": "सही और गलत का निर्णय करने की समझ", "meaningEn": "Sound judgement / discernment" },
+    { "word": "काफिला", "meaningHi": "साथ चलने वाले यात्रियों का समूह", "meaningEn": "Caravan / procession" },
+    { "word": "गदगद", "meaningHi": "अत्यधिक प्रसन्न या भावुक", "meaningEn": "Overwhelmed with joy or emotion" },
+    { "word": "निश्छल", "meaningHi": "कपटरहित, एकदम पवित्र", "meaningEn": "Guileless / pure-hearted" },
+    { "word": "अनगिनत", "meaningHi": "जिन्हें गिना न जा सके", "meaningEn": "Countless / innumerable" }
+  ],
+  "keyDefinitions": [
+    { "termHi": "बाल-मनोविज्ञान", "termEn": "Child Psychology", "meaningHi": "मेले की चमक, ईद की खुशी और तर्क-वितर्क के माध्यम से बच्चों की कोमल सोच और व्यवहार का सूक्ष्म चित्रण", "meaningEn": "Subtle portrayal of children's curiosity, pride, rivalry, and tender reasoning at the fair" },
+    { "termHi": "रुस्तम-ए-हिंद", "termEn": "Rustam-e-Hind", "meaningHi": "हामिद द्वारा लोहे के चिमटे को दिया गया श्रेष्ठता का उपनाम — जो हर खिलौने से मज़बूत है", "meaningEn": "Title Hamid awards his iron tongs to prove their toughness over clay toys" },
+    { "termHi": "चिमटे का प्रतीक", "termEn": "Symbolism of Chimta", "meaningHi": "यह साधारण लोहे की वस्तु त्याग, दूरदर्शिता और परिवार के प्रति उत्तरदायित्व का सर्वोच्च प्रतीक है", "meaningEn": "Represents selfless love, practicality, and moral strength beyond material toys" },
+    { "termHi": "ईद की नमाज़ का दृश्य", "termEn": "Congregational Prayer", "meaningHi": "समानता, अनुशासन और भ्रातृभाव का विशाल उदाहरण जहाँ अमीर-गरीब एक ही पंक्ति में खड़े होते हैं", "meaningEn": "Powerful symbol of brotherhood where rich and poor bow side by side in unison" },
+    { "termHi": "अमीना का द्वंद्व", "termEn": "Amina's Dilemma", "meaningHi": "बूढ़ी दादी का क्रोध (भूख-प्यास की चिंता) जो तुरंत पश्चाताप व स्नेह में बदल जाता है", "meaningEn": "Her brief anger over Hamid's hunger melting into deep pride and tears of blessing" },
+    { "termHi": "सहिष्णुता व एकता", "termEn": "Fellowship & Harmony", "meaningHi": "मित्रों द्वारा अंत में चिमटे को सराहना और आपसी मिठाइयाँ बाँटना", "meaningEn": "Peers finally admiring the tongs and reconciling in friendship" }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. ईद की सुबह और सामाजिक समानता का वातावरण",
+      "headingEn": "1. Eid Morning and Atmosphere of Brotherhood",
+      "pointsHi": [
+        "रमज़ान के तीस रोज़ों के बाद ईद आई है; गाँव में बच्चों के मन में सबसे अधिक उत्साह है।",
+        "ईदगाह में लाखों लोग बिना धन, पद या जाति के भेदभाव के एक साथ सिजदे में झुकते हैं — प्रेमचंद इसे लोकतांत्रिक भाईचारे की मिसाल बताते हैं।",
+        "धनी परिवारों के बच्चों के पास बारह से पंद्रह पैसे हैं, जबकि अनाथ हामिद की जेब में केवल तीन पैसे हैं।"
+      ],
+      "pointsEn": [
+        "Eid arrives after thirty days of Ramadan fasting, filling village children with boundless excitement.",
+        "At the Idgah, thousands bow together in disciplined rows regardless of wealth or status, exemplifying brotherhood.",
+        "While affluent friends carry 12–15 paise, orphan Hamid starts out with just 3 paise."
+      ]
+    },
+    {
+      "headingHi": "2. हामिद का विवेक और चिमटे का चुनाव",
+      "headingEn": "2. Hamid's Discernment and Buying the Tongs",
+      "pointsHi": [
+        "हिंडोले (झूले) के लिए वह यह कहकर मना कर देता है कि जरा-सा चक्कर खाने के लिए एक पैसा क्यों खर्च करे।",
+        "मिट्टी के खिलौने गिरकर टूट जाएँगे और मिठाइयों से बस थोड़ी देर का स्वाद मिलेगा, पर लोहे का चिमटा उपयोगी, टिकाऊ और दादी की पीड़ा हरने वाला है।",
+        "दुकानदार पहले छह पैसे माँगता है, फिर हामिद के साहसी मोल-भाव से प्रभावित होकर तीन पैसों में चिमटा दे देता है।"
+      ],
+      "pointsEn": [
+        "Hamid skips the carousel ride, questioning the worth of spending a third of his money on a few dizzy turns.",
+        "He reasons that clay toys shatter and sweets vanish quickly, whereas iron tongs last and spare Amina's fingers.",
+        "Though the shopkeeper quotes six paise, Hamid confidently negotiates the price down to three paise."
+      ]
+    },
+    {
+      "headingHi": "3. मित्रों से तर्क और चिमटे की विजय",
+      "headingEn": "3. Playful Debate and Triumph of the Tongs",
+      "pointsHi": [
+        "महमूद का सिपाही, मोहसिन का भिश्ती, नूरे का वकील और सम्मी की धोबिन — सब मिट्टी के होने के कारण खतरे में हैं।",
+        "हामिद तर्क देता है कि चिमटा कंधे पर बंदूक, हाथ में फकीर का चिमटा और आग में कूदने वाला बहादुर 'रुस्तम-ए-हिंद' है।",
+        "धीरे-धीरे बाकी बच्चे भी खिलौनों से ऊबकर चिमटे की उपयोगिता मान लेते हैं और उसे बारी-बारी हाथ में लेकर देखते हैं।"
+      ],
+      "pointsEn": [
+        "Mahmood's soldier, Mohsin's water-carrier, Noore's lawyer, and Sammi's washerwoman are all fragile clay figurines.",
+        "Hamid turns his tongs into a rifle on his shoulder, a mendicant's tongs in hand, and a brave hero unharmed by fire.",
+        "Won over by his wit, his peers set aside teasing and admire the sturdy tongs."
+      ]
+    },
+    {
+      "headingHi": "4. भाषा-शैली और चरित्र-चित्रण",
+      "headingEn": "4. Narrative Style and Character Highlights",
+      "pointsHi": [
+        "उर्दू और बोलचाल की हिंदी का स्वाभाविक मेल भाषा को अत्यंत जीवंत और आत्मीय बनाता है।",
+        "कहानी का अंत मार्मिक है: बूढ़ी अमीना का क्रोध पिघलकर आँसुओं व दुआओं में बदल जाता है और हामिद 'बुढ़िया दादी' से बड़ा हो जाता है।",
+        "प्रेमचंद की कथा-शैली उपदेशात्मक नहीं, बल्कि मनोवैज्ञानिक यथार्थ से स्वतः जीवन-मूल्य सिखाती है।"
+      ],
+      "pointsEn": [
+        "Premchand weaves everyday Hindi and Urdu idioms seamlessly, giving dialogue vivid warmth and authenticity.",
+        "The ending reverses roles emotionally: the tiny boy nurtures the elder, earning Amina's tearful gratitude.",
+        "Rather than preaching, the story reveals noble ethics naturally through lived childhood choices."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "ईदगाह के प्रमुख बाल-पात्र और उनकी खरीद",
+      "titleEn": "Friends at the Fair and Their Purchases",
+      "headersHi": ["पात्र", "पैसे", "खरीदी गई वस्तु", "विशेषता / प्रतीकात्मक अर्थ"],
+      "headersEn": ["Character", "Money", "Item Bought", "Trait / Meaning"],
+      "rowsHi": [
+        ["हामिद", "3 पैसे", "लोहे का चिमटा", "त्याग, विवेक और दादी के प्रति प्रेम"],
+        ["महमूद", "12 पैसे", "खाकी वर्दी वाला सिपाही", "शौर्य व बाल-आकर्षण"],
+        ["मोहसिन", "15 पैसे", "भिश्ती (मशक वाला)", "सजावट व क्षणिक रुचि"],
+        ["नूरे", "—", "काला चोगा पहने वकील", "सामाजिक प्रतिष्ठा की नकल"],
+        ["सम्मी", "—", "धोबिन (बाद में खँजरी)", "चंचल बाल-मनोवृत्ति"]
+      ],
+      "rowsEn": [
+        ["Hamid", "3 paise", "Iron tongs (chimta)", "Sacrifice, foresight, devotion"],
+        ["Mahmood", "12 paise", "Clay soldier", "Heroic fantasy, fragility"],
+        ["Mohsin", "15 paise", "Water-carrier (bhishti)", "Fleeting delight in clay"],
+        ["Noore", "—", "Lawyer figurine", "Mimicking adult status"],
+        ["Sammi", "—", "Washerwoman / tambourine", "Restless childhood whim"]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "हामिद ने ईदगाह के मेले से कुल कितने पैसों में और क्या खरीदा?",
+      "questionEn": "What did Hamid buy at the Eid fair and for how much?",
+      "answerHi": "हामिद ने अपने मात्र तीन पैसों में अपनी दादी अमीना के लिए लोहे का चिमटा खरीदा।",
+      "answerEn": "Hamid spent his only three paise to buy a pair of iron tongs (chimta) for his grandmother Amina."
+    },
+    {
+      "marks": 1,
+      "questionHi": "अमीना का दिल क्यों कचोट रहा था?",
+      "questionEn": "Why was grandmother Amina's heart aching on Eid morning?",
+      "answerHi": "घर में अनाज का एक दाना भी नहीं था और उसके पास हामिद के साथ ईदगाह जाने या उसे ज्यादा पैसे देने के साधन नहीं थे।",
+      "answerEn": "There was no grain at home and she could neither accompany tiny Hamid nor give him more than three paise."
+    },
+    {
+      "marks": 1,
+      "questionHi": "हामिद ने अपने चिमटे को किस उपाधि से पुकारा?",
+      "questionEn": "What title did Hamid give to his iron tongs during the debate?",
+      "answerHi": "उसने चिमटे को 'रुस्तम-ए-हिंद' कहा, जो पानी, आग और तूफ़ान में भी अडिग रहता है।",
+      "answerEn": "He called his tongs 'Rustam-e-Hind', claiming it could brave water, fire, and storms alike."
+    },
+    {
+      "marks": 1,
+      "questionHi": "ईद की नमाज़ का दृश्य प्रेमचंद ने किस भावना के प्रतीक के रूप में प्रस्तुत किया है?",
+      "questionEn": "What value does the congregational Eid prayer symbolise in the story?",
+      "answerHi": "यह धार्मिक समानता, अनुशासन और विश्व-भ्रातृत्व का प्रतीक है जहाँ अमीर-गरीब सब बराबर होते हैं।",
+      "answerEn": "It symbolises equality, collective discipline, and brotherhood beyond wealth or social rank."
+    },
+    {
+      "marks": 3,
+      "questionHi": "हामिद ने खिलौने और मिठाइयाँ छोड़कर चिमटा ही क्यों चुना? तीन ठोस कारण लिखिए।",
+      "questionEn": "Give three clear reasons why Hamid chose iron tongs over toys and sweets.",
+      "answerHi": "(1) मिट्टी के खिलौने जरा-सी ठोकर से टूट जाते हैं और महँगे भी हैं। (2) मिठाइयाँ पल भर का स्वाद देकर खत्म हो जाती हैं। (3) दादी रोटियाँ सेकते समय हाथ जला लेती थीं, इसलिए लोहे का चिमटा स्थायी, उपयोगी और दादी के सुख का साधन था।",
+      "answerEn": "(1) Clay toys are fragile and expensive. (2) Sweets vanish after a brief taste. (3) Iron tongs are durable and immediately relieve Amina's daily pain of burning her fingers."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'ईदगाह' कहानी में बच्चों के आपसी तर्क-वितर्क से बाल-मनोविज्ञान कैसे उभरता है?",
+      "questionEn": "How do the children's arguments reflect authentic child psychology?",
+      "answerHi": "बच्चे अपनी-अपनी चीज़ों को सर्वश्रेष्ठ दिखाने की होड़ रखते हैं, चिढ़ाते हैं और तुरंत भाव बदल लेते हैं। पहले वे हामिद के चिमटे का मज़ाक उड़ाते हैं, पर उसकी मज़ेदार दलीलें सुनकर सब वही चिमटा छूकर देखने के लिए ललचा जाते हैं और अपने खिलौने देने को भी तैयार हो जाते हैं।",
+      "answerEn": "Children eagerly boast, tease, and shift loyalties quickly. Though they mock Hamid's plain tongs at first, his imaginative arguments win them over until they eagerly offer to swap toys just to hold it."
+    },
+    {
+      "marks": 3,
+      "questionHi": "अमीना का क्रोध तुरंत स्नेह में क्यों बदल गया?",
+      "questionEn": "Why did Amina's initial anger turn immediately into tender affection?",
+      "answerHi": "पहले उसे लगा कि नादान हामिद ने दिनभर भूखे-प्यासे रहकर बेकार लोहा खरीद लिया। परंतु जब हामिद ने बताया कि उसकी उँगलियाँ जलती थीं इसलिए वह चिमटा लाया, तो अमीना का हृदय पोते के त्याग और समझदारी से भर आया और वह रोते हुए उसे दुआएँ देने लगी।",
+      "answerEn": "At first she scolded him for staying hungry and buying plain iron. The moment Hamid explained he bought it so her fingers wouldn't burn, her anger vanished into awe, tears, and heartfelt blessings."
+    },
+    {
+      "marks": 5,
+      "questionHi": "हामिद का चरित्र-चित्रण कीजिए और बताइए कि अभाव बच्चों को समय से पहले समझदार कैसे बना देता है।",
+      "questionEn": "Sketch Hamid's character and explain how hardship fosters early maturity.",
+      "answerHi": "हामिद स्वाभिमानी, संवेदनशील, तर्कशील और अत्यंत संयमी बालक है। माता-पिता की अनुपस्थिति और दादी की गरीबी ने उसमें बचपन की चंचलता के साथ बड़ों जैसी दूरदर्शिता भर दी। उसने भूख और ललचाने वाले मेले पर नियंत्रण रखा, आत्मविश्वास से मोलभाव किया, और तर्क से अपने मित्रों का मन जीता। यही दर्शाता है कि प्रेम और अभाव व्यक्ति को समय से पहले संवेदनशील व परिपक्व बना देते हैं।",
+      "answerEn": "Hamid unites innocence with remarkable maturity, self-restraint, wit, and devotion. Growing up orphaned beside his frail grandmother taught him to observe real needs instead of chasing fleeting pleasures. He resists rides and sweets, bargains firmly with the vendor, wins over skeptical friends with charm, and embodies quiet resilience born of love and scarcity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'ईदगाह' कहानी की भाषा-शैली और आधुनिक समय में इसकी प्रासंगिकता पर प्रकाश डालिए।",
+      "questionEn": "Comment on the language, narrative craft, and contemporary relevance of 'Idgah'.",
+      "answerHi": "प्रेमचंद की भाषा सहज, चित्रमय और हिंदुस्तानी (हिंदी-उर्दू) मुहावरों से सजी है। ईदगाह के नमाज़ दृश्य, मेले के कोलाहल और घर लौटकर दादी-पोते के संवाद में गज़ब की सजीवता है। आज के उपभोक्तावादी युग में, जहाँ बच्चे खिलौनों और दिखावे की ओर भागते हैं, यह कहानी सिखाती है कि सच्चा सुख वस्तुओं के संचय में नहीं बल्कि परिवार के प्रति संवेदना, बचत और परोपकार में है।",
+      "answerEn": "Premchand blends lucid Hindi with expressive Urdu phrasing to conjure sights, sounds, and inner thoughts vividly. In today's hyper-consumerist world, 'Idgah' remains deeply relevant: it reminds families and young readers that true joy springs not from piling up gadgets or treats, but from empathy, thoughtful restraint, and caring for elders."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'ईदगाह' कहानी के लेखक कौन हैं?",
+      "questionEn": "Who is the author of the story 'Idgah'?",
+      "optionsHi": ["जयशंकर प्रसाद", "प्रेमचंद", "अमरकांत", "रांगेय राघव"],
+      "optionsEn": ["Jaishankar Prasad", "Premchand", "Amarkant", "Rangeya Raghav"],
+      "correctIndex": 1,
+      "explanationHi": "'ईदगाह' मुंशी प्रेमचंद की बाल-मनोविज्ञान पर आधारित अत्यंत प्रसिद्ध कहानी है।",
+      "explanationEn": "'Idgah' is one of Premchand's most celebrated stories on child psychology and empathy."
+    },
+    {
+      "id": 2,
+      "questionHi": "ईद का त्योहार रमज़ान के कितने रोज़ों के बाद आता है?",
+      "questionEn": "After how many days of Ramadan fasting does Eid arrive in the story?",
+      "optionsHi": ["दस", "बीस", "तीस", "चालीस"],
+      "optionsEn": ["Ten", "Twenty", "Thirty", "Forty"],
+      "correctIndex": 2,
+      "explanationHi": "कहानी की पहली ही पंक्ति बताती है कि रमज़ान के पूरे तीस रोज़ों के बाद ईद आई है।",
+      "explanationEn": "The story opens noting that Eid arrives after a full thirty days of Ramadan."
+    },
+    {
+      "id": 3,
+      "questionHi": "हामिद की दादी का नाम क्या था?",
+      "questionEn": "What was the name of Hamid's grandmother?",
+      "optionsHi": ["सकीना", "अमीना", "फ़ातिमा", "ज़रीना"],
+      "optionsEn": ["Sakina", "Amina", "Fatima", "Zarina"],
+      "correctIndex": 1,
+      "explanationHi": "अनाथ हामिद का पालन-पोषण उसकी बूढ़ी दादी अमीना करती थीं।",
+      "explanationEn": "Orphaned Hamid is lovingly raised by his elderly grandmother Amina."
+    },
+    {
+      "id": 4,
+      "questionHi": "मेले में जाने के लिए हामिद के पास कुल कितने पैसे थे?",
+      "questionEn": "How much money did Hamid have to spend at the Eid fair?",
+      "optionsHi": ["तीन पैसे", "आठ पैसे", "बारह पैसे", "पंद्रह पैसे"],
+      "optionsEn": ["Three paise", "Eight paise", "Twelve paise", "Fifteen paise"],
+      "correctIndex": 0,
+      "explanationHi": "अमीना के पास मात्र आठ पैसे थे, जिनमें से तीन पैसे उसने हामिद की जेब में रखे।",
+      "explanationEn": "Of the meagre eight paise she owned, Amina gave Hamid three paise."
+    },
+    {
+      "id": 5,
+      "questionHi": "महमूद ने मेले में कौन-सा खिलौना खरीदा?",
+      "questionEn": "Which toy did Mahmood purchase at the fair?",
+      "optionsHi": ["वकील", "भिश्ती", "खाकी वर्दी वाला सिपाही", "धोबिन"],
+      "optionsEn": ["Lawyer", "Water-carrier", "Soldier in khaki", "Washerwoman"],
+      "correctIndex": 2,
+      "explanationHi": "महमूद ने कंधे पर बंदूक लिए खाकी वर्दी वाला मिट्टी का सिपाही खरीदा।",
+      "explanationEn": "Mahmood picked a clay soldier dressed in khaki carrying a rifle."
+    },
+    {
+      "id": 6,
+      "questionHi": "मोहसिन के पास ईद के मेले के लिए कितने पैसे थे?",
+      "questionEn": "How many paise did Mohsin bring to the fair?",
+      "optionsHi": ["तीन पैसे", "दस पैसे", "बारह पैसे", "पंद्रह पैसे"],
+      "optionsEn": ["Three paise", "Ten paise", "Twelve paise", "Fifteen paise"],
+      "correctIndex": 3,
+      "explanationHi": "कहानी के अनुसार मोहसिन के पास पंद्रह पैसे थे और उसने भिश्ती खरीदा।",
+      "explanationEn": "Mohsin brought fifteen paise and bought a clay water-carrier (bhishti)."
+    },
+    {
+      "id": 7,
+      "questionHi": "नूरे को किस खिलौने से सबसे ज़्यादा लगाव था?",
+      "questionEn": "Which figurine captivated Noore at the toy shop?",
+      "optionsHi": ["वकील", "साधु", "राजा", "सिपाही"],
+      "optionsEn": ["Lawyer", "Ascetic", "King", "Soldier"],
+      "correctIndex": 0,
+      "explanationHi": "नूरे ने काला चोगा और सफ़ेद अचकन पहने हुए वकील का खिलौना खरीदा।",
+      "explanationEn": "Noore bought the lawyer wearing a black gown and white achkan."
+    },
+    {
+      "id": 8,
+      "questionHi": "दुकानदार ने चिमटे का दाम पहले कितना बताया था?",
+      "questionEn": "What price did the shopkeeper initially quote for the tongs?",
+      "optionsHi": ["दो पैसे", "तीन पैसे", "पाँच पैसे", "छह पैसे"],
+      "optionsEn": ["Two paise", "Three paise", "Five paise", "Six paise"],
+      "correctIndex": 3,
+      "explanationHi": "दुकानदार ने पहले छह पैसे माँगे, पर हामिद के निडर मोल-भाव के बाद तीन पैसों में दे दिया।",
+      "explanationEn": "He quoted six paise at first, then accepted Hamid's confident three-paise offer."
+    },
+    {
+      "id": 9,
+      "questionHi": "हामिद ने चिमटे को 'रुस्तम-ए-हिंद' क्यों कहा?",
+      "questionEn": "Why did Hamid proudly call his tongs 'Rustam-e-Hind'?",
+      "optionsHi": ["क्योंकि वह सोने का था", "क्योंकि वह सबसे सस्ता था", "क्योंकि वह आग, पानी व ठोकर सह सकता था", "क्योंकि उस पर नाम लिखा था"],
+      "optionsEn": ["Because it was gilded", "Because it cost nothing", "Because it could endure fire, water, and drops", "Because it had a royal stamp"],
+      "correctIndex": 2,
+      "explanationHi": "मिट्टी के खिलौनों के विपरीत लोहे का चिमटा टूटता नहीं और आग में भी काम आता है।",
+      "explanationEn": "Unlike fragile clay toys, iron tongs survive drops and brave cooking embers."
+    },
+    {
+      "id": 10,
+      "questionHi": "हामिद ने हिंडोले (झूले) पर चढ़ने से क्यों मना किया?",
+      "questionEn": "Why did Hamid refuse to ride the carousel (hindola)?",
+      "optionsHi": ["उसे ऊँचाई से डर था", "उसे चक्कर आते थे", "वह एक पैसा व्यर्थ नहीं करना चाहता था", "झूला बंद हो चुका था"],
+      "optionsEn": ["He feared heights", "He felt dizzy easily", "He didn't want to waste one paisa of his three", "The ride had closed"],
+      "correctIndex": 2,
+      "explanationHi": "हामिद ने कहा कि केवल ज़रा-सा घूमने के लिए अपने खज़ाने का एक-तिहाई हिस्सा नहीं दे सकता।",
+      "explanationEn": "He felt giving up a third of his savings for twenty-five quick circles was foolish."
+    },
+    {
+      "id": 11,
+      "questionHi": "रास्ते में किस मित्र ने हामिद को रेवड़ियाँ देने का झांसा देकर चिढ़ाया?",
+      "questionEn": "Which friend teased Hamid by pretending to offer a revadi sweet?",
+      "optionsHi": ["मोहसिन", "सम्मी", "नूरे", "महमूद"],
+      "optionsEn": ["Mohsin", "Sammi", "Noore", "Mahmood"],
+      "correctIndex": 0,
+      "explanationHi": "मोहसिन ने रेवड़ी दिखाकर हामिद का हाथ बढ़ते ही खुद मुँह में डाल ली थी।",
+      "explanationEn": "Mohsin playfully held out a sweet and popped it into his own mouth as Hamid reached."
+    },
+    {
+      "id": 12,
+      "questionHi": "ईदगाह की नमाज़ में प्रेमचंद ने मुख्यतः किस मूल्य को उजागर किया है?",
+      "questionEn": "Which social ideal is highlighted by the Eidgah prayer scene?",
+      "optionsHi": ["प्रतिस्पर्द्धा", "समानता और भाईचारा", "व्यक्तिवाद", "अंधविश्वास"],
+      "optionsEn": ["Competition", "Equality and brotherhood", "Individualism", "Superstition"],
+      "correctIndex": 1,
+      "explanationHi": "हज़ारों लोगों का एक साथ झुकना समाज में एकता और बराबरी का अद्भुत दृश्य बनाता है।",
+      "explanationEn": "Rows bowing in complete harmony mirror solidarity transcending wealth and status."
+    },
+    {
+      "id": 13,
+      "questionHi": "हामिद का चिमटा देखकर गाँव के लड़कों की अंतिम प्रतिक्रिया क्या हुई?",
+      "questionEn": "How did the boys finally react to Hamid's tongs?",
+      "optionsHi": ["उसे तोड़ दिया", "हामिद को छोड़ दिया", "उसे छूकर देखने को ललचाए और सराहा", "दुकानदार को लौटा दिया"],
+      "optionsEn": ["They broke it", "They ignored Hamid", "They admired it and took turns holding it", "They returned it"],
+      "correctIndex": 2,
+      "explanationHi": "हामिद की चतुराई भरे तर्कों ने सबका मन बदल दिया और वे बारी-बारी से चिमटा देखने लगे।",
+      "explanationEn": "Won over by Hamid's reasoning, the boys grew eager to hold and admire the tongs."
+    },
+    {
+      "id": 14,
+      "questionHi": "कहानी के अंत में दादी अमीना की भूमिका कैसे बदलती दिखाई देती है?",
+      "questionEn": "How does the emotional role between Amina and Hamid shift at the end?",
+      "optionsHi": ["अमीना क्रोधित रह जाती है", "बूढ़ी अमीना बच्ची सी भावुक होकर रोने लगती है और हामिद बड़ा लगता है", "हामिद घर छोड़ देता है", "दादी खिलौने माँगती है"],
+      "optionsEn": ["Amina stays angry", "Amina weeps like a grateful child while Hamid seems wise beyond years", "Hamid leaves home", "Amina asks for clay toys"],
+      "correctIndex": 1,
+      "explanationHi": "प्रेमचंद लिखते हैं कि मानो बुढ़िया अमीना बालिका अमीना बन गई और हामिद एक बुज़ुर्ग की तरह समझदार।",
+      "explanationEn": "Overcome by love, elder Amina becomes tender like a child while tiny Hamid shows elder wisdom."
+    },
+    {
+      "id": 15,
+      "questionHi": "'ईदगाह' कहानी में 'चिमटा' किस बात का सबसे गहरा प्रतीक है?",
+      "questionEn": "What does the iron chimta ultimately symbolise in 'Idgah'?",
+      "optionsHi": ["अमीरी का", "सत्ता का", "निःस्वार्थ प्रेम, विवेक और त्याग का", "डर और क्रोध का"],
+      "optionsEn": ["Wealth", "Authority", "Selfless love, prudence, and sacrifice", "Fear and anger"],
+      "correctIndex": 2,
+      "explanationHi": "चिमटा दर्शाता है कि सच्चा प्रेम अपने सुख से पहले अपनों की तकलीफ़ को देखता है।",
+      "explanationEn": "The tongs embody caring foresight that puts a loved one's comfort above personal desire."
+    }
+  ]
+}

@@ -1,0 +1,630 @@
+package com.example.ui.screens
+
+import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.navigationBarsPadding
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.widthIn
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.rounded.ArrowForward
+import androidx.compose.material.icons.automirrored.rounded.MenuBook
+import androidx.compose.material.icons.rounded.Bookmark
+import androidx.compose.material.icons.rounded.Close
+import androidx.compose.material.icons.rounded.PlayArrow
+import androidx.compose.material.icons.rounded.Quiz
+import androidx.compose.material.icons.rounded.School
+import androidx.compose.material.icons.rounded.Search
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.OutlinedTextFieldDefaults
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.platform.LocalInspectionMode
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import coil.compose.AsyncImage
+import com.example.R
+import com.example.data.ChapterMeta
+import com.example.data.SubjectType
+import com.example.ui.StudyUiState
+import com.example.ui.components.GlassCard
+import com.example.ui.components.subjectAccentColor
+import com.example.ui.theme.LocalAdhyayanTokens
+
+@Composable
+fun HomeScreen(
+    state: StudyUiState,
+    onSearchChange: (String) -> Unit,
+    onOpenClass: (Int) -> Unit,
+    onResumeChapter: () -> Unit,
+    onOpenChapter: (ChapterMeta) -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    val tokens = LocalAdhyayanTokens.current
+    val isHindi = state.isHindi
+    val query = state.searchQuery.trim()
+
+    val searchResults = remember(query, state.catalog) {
+        if (query.isEmpty()) emptyList()
+        else {
+            val q = query.lowercase()
+            state.catalog.filter {
+                it.titleHi.lowercase().contains(q) ||
+                    it.titleEn.lowercase().contains(q) ||
+                    it.subtitleHi.lowercase().contains(q) ||
+                    it.subtitleEn.lowercase().contains(q) ||
+                    it.bookHi.lowercase().contains(q) ||
+                    it.bookEn.lowercase().contains(q) ||
+                    it.authorHi.lowercase().contains(q) ||
+                    it.authorEn.lowercase().contains(q) ||
+                    it.labelHi.lowercase().contains(q) ||
+                    it.labelEn.lowercase().contains(q)
+            }.take(25)
+        }
+    }
+
+    val c11Count = remember(state.catalog) { state.catalog.count { it.classNumber == 11 } }
+    val c12Count = remember(state.catalog) { state.catalog.count { it.classNumber == 12 } }
+    val totalQuiz = remember(state.catalog) { state.catalog.sumOf { it.quizCount } }
+
+    Box(modifier = modifier.fillMaxSize(), contentAlignment = Alignment.TopCenter) {
+        LazyColumn(
+            modifier = Modifier
+                .fillMaxSize()
+                .widthIn(max = 680.dp)
+                .navigationBarsPadding(),
+            contentPadding = PaddingValues(horizontal = 16.dp, vertical = 14.dp),
+            verticalArrangement = Arrangement.spacedBy(14.dp),
+        ) {
+            // Hero Aurora Banner
+            item {
+                val previewPainter = if (LocalInspectionMode.current) {
+                    painterResource(R.drawable.img_aurora_hero_1798169448607)
+                } else null
+
+                Box(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .height(152.dp)
+                        .clip(RoundedCornerShape(24.dp))
+                        .background(tokens.surface),
+                ) {
+                    AsyncImage(
+                        model = R.drawable.img_aurora_hero_1798169448607,
+                        contentDescription = if (isHindi) "अध्ययन बैनर" else "Study banner",
+                        placeholder = previewPainter,
+                        error = previewPainter,
+                        contentScale = ContentScale.Crop,
+                        modifier = Modifier.fillMaxSize(),
+                    )
+                    Box(
+                        modifier = Modifier
+                            .fillMaxSize()
+                            .background(
+                                Brush.verticalGradient(
+                                    colors = listOf(
+                                        Color(0x66070B1A),
+                                        Color(0xCC070B1A),
+                                    )
+                                )
+                            )
+                    )
+                    Column(
+                        modifier = Modifier
+                            .fillMaxSize()
+                            .padding(18.dp),
+                        verticalArrangement = Arrangement.SpaceBetween,
+                    ) {
+                        Surface(
+                            shape = RoundedCornerShape(50),
+                            color = Color.White.copy(alpha = 0.16f),
+                            border = BorderStroke(1.dp, Color.White.copy(alpha = 0.28f)),
+                        ) {
+                            Text(
+                                text = if (isHindi) "NCERT कक्षा 11 एवं 12" else "NCERT Class 11 & 12",
+                                style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.SemiBold),
+                                color = Color.White,
+                                modifier = Modifier.padding(horizontal = 10.dp, vertical = 4.dp),
+                            )
+                        }
+                        Column {
+                            Text(
+                                text = if (isHindi) "सटीक अध्ययन, आसान पुनरावृत्ति" else "Focused Study, Effortless Revision",
+                                style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.Bold),
+                                color = Color.White,
+                                maxLines = 2,
+                            )
+                            Spacer(Modifier.height(4.dp))
+                            Text(
+                                text = if (isHindi) {
+                                    "4 विषय • ${state.catalog.size} अध्याय • $totalQuiz MCQ क्विज़"
+                                } else {
+                                    "4 Subjects • ${state.catalog.size} Chapters • $totalQuiz MCQs"
+                                },
+                                style = MaterialTheme.typography.labelMedium,
+                                color = Color(0xFFE2E8F0),
+                            )
+                        }
+                    }
+                }
+            }
+
+            // Search Bar
+            item {
+                OutlinedTextField(
+                    value = state.searchQuery,
+                    onValueChange = onSearchChange,
+                    placeholder = {
+                        Text(
+                            text = if (isHindi) "अध्याय, लेखक या विषय खोजें..." else "Search chapter, author or subject...",
+                            color = tokens.textSecondary,
+                            maxLines = 1,
+                            overflow = TextOverflow.Ellipsis,
+                        )
+                    },
+                    leadingIcon = {
+                        Icon(
+                            imageVector = Icons.Rounded.Search,
+                            contentDescription = if (isHindi) "खोजें" else "Search",
+                            tint = tokens.primaryGlow,
+                        )
+                    },
+                    trailingIcon = {
+                        if (state.searchQuery.isNotEmpty()) {
+                            IconButton(onClick = { onSearchChange("") }) {
+                                Icon(
+                                    imageVector = Icons.Rounded.Close,
+                                    contentDescription = if (isHindi) "साफ़ करें" else "Clear search",
+                                    tint = tokens.textSecondary,
+                                )
+                            }
+                        }
+                    },
+                    singleLine = true,
+                    shape = RoundedCornerShape(16.dp),
+                    colors = OutlinedTextFieldDefaults.colors(
+                        focusedBorderColor = tokens.primaryGlow,
+                        unfocusedBorderColor = tokens.glassBorder,
+                        focusedContainerColor = tokens.glassCardStrong,
+                        unfocusedContainerColor = tokens.glassCard,
+                        focusedTextColor = tokens.textPrimary,
+                        unfocusedTextColor = tokens.textPrimary,
+                    ),
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .testTag("home_search_input"),
+                )
+            }
+
+            // Search Results view
+            if (query.isNotEmpty()) {
+                item {
+                    Text(
+                        text = if (isHindi) "खोज परिणाम (${searchResults.size})" else "Search Results (${searchResults.size})",
+                        style = MaterialTheme.typography.titleSmall,
+                        color = tokens.textSecondary,
+                    )
+                }
+                if (searchResults.isEmpty()) {
+                    item {
+                        GlassCard(modifier = Modifier.fillMaxWidth()) {
+                            Column(
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .padding(24.dp),
+                                horizontalAlignment = Alignment.CenterHorizontally,
+                            ) {
+                                Icon(
+                                    imageVector = Icons.Rounded.Search,
+                                    contentDescription = null,
+                                    tint = tokens.textSecondary,
+                                    modifier = Modifier.size(32.dp),
+                                )
+                                Spacer(Modifier.height(8.dp))
+                                Text(
+                                    text = if (isHindi) "कोई अध्याय नहीं मिला" else "No matching chapter found",
+                                    style = MaterialTheme.typography.titleSmall,
+                                    color = tokens.textPrimary,
+                                )
+                            }
+                        }
+                    }
+                } else {
+                    items(searchResults, key = { it.uniqueKey() }) { meta ->
+                        SearchResultCard(
+                            meta = meta,
+                            isHindi = isHindi,
+                            onClick = { onOpenChapter(meta) },
+                        )
+                    }
+                }
+            } else {
+                // Continue Reading Card
+                val lastMeta = state.continueChapterMeta
+                if (lastMeta != null) {
+                    item {
+                        val subject = SubjectType.fromKey(lastMeta.subjectKey)
+                        val accent = subjectAccentColor(subject)
+                        val tabLabel = when (state.continueReading?.tabIndex ?: 0) {
+                            1 -> if (isHindi) "महत्वपूर्ण प्रश्न" else "Important Questions"
+                            2 -> if (isHindi) "क्विज़" else "Quiz"
+                            else -> if (isHindi) "मुख्य नोट्स" else "Notes"
+                        }
+                        GlassCard(
+                            strong = true,
+                            accentBorder = accent,
+                            onClick = onResumeChapter,
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .testTag("continue_reading_card"),
+                        ) {
+                            Row(
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .padding(16.dp),
+                                verticalAlignment = Alignment.CenterVertically,
+                            ) {
+                                Box(
+                                    modifier = Modifier
+                                        .size(48.dp)
+                                        .clip(RoundedCornerShape(14.dp))
+                                        .background(accent.copy(alpha = 0.18f)),
+                                    contentAlignment = Alignment.Center,
+                                ) {
+                                    Icon(
+                                        imageVector = Icons.Rounded.Bookmark,
+                                        contentDescription = null,
+                                        tint = accent,
+                                        modifier = Modifier.size(24.dp),
+                                    )
+                                }
+                                Spacer(Modifier.width(14.dp))
+                                Column(modifier = Modifier.weight(1f)) {
+                                    Text(
+                                        text = if (isHindi) "जारी रखें • कक्षा ${lastMeta.classNumber}" else "Continue Reading • Class ${lastMeta.classNumber}",
+                                        style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.SemiBold),
+                                        color = accent,
+                                    )
+                                    Text(
+                                        text = "${if (isHindi) lastMeta.labelHi else lastMeta.labelEn}: ${if (isHindi) lastMeta.titleHi else lastMeta.titleEn}",
+                                        style = MaterialTheme.typography.titleMedium,
+                                        color = tokens.textPrimary,
+                                        maxLines = 1,
+                                        overflow = TextOverflow.Ellipsis,
+                                    )
+                                    Text(
+                                        text = "${if (isHindi) subject.titleHi else subject.titleEn} • $tabLabel",
+                                        style = MaterialTheme.typography.bodySmall,
+                                        color = tokens.textSecondary,
+                                        maxLines = 1,
+                                    )
+                                }
+                                Surface(
+                                    shape = CircleShape,
+                                    color = accent,
+                                    modifier = Modifier.size(40.dp),
+                                ) {
+                                    Box(contentAlignment = Alignment.Center) {
+                                        Icon(
+                                            imageVector = Icons.Rounded.PlayArrow,
+                                            contentDescription = if (isHindi) "जारी रखें" else "Resume",
+                                            tint = Color.White,
+                                        )
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+
+                // Section Heading
+                item {
+                    Text(
+                        text = if (isHindi) "अपनी कक्षा चुनें" else "Choose Your Class",
+                        style = MaterialTheme.typography.titleMedium,
+                        color = tokens.textPrimary,
+                        modifier = Modifier.padding(top = 4.dp),
+                    )
+                }
+
+                // Class 11 Card
+                item {
+                    ClassHeroCard(
+                        classNumber = 11,
+                        chapterCount = c11Count,
+                        isHindi = isHindi,
+                        accent = tokens.primaryGlow,
+                        onClick = { onOpenClass(11) },
+                        testTag = "class_11_card",
+                    )
+                }
+
+                // Class 12 Card
+                item {
+                    ClassHeroCard(
+                        classNumber = 12,
+                        chapterCount = c12Count,
+                        isHindi = isHindi,
+                        accent = tokens.secondaryGlow,
+                        onClick = { onOpenClass(12) },
+                        testTag = "class_12_card",
+                    )
+                }
+
+                // Included subjects & offline note strip
+                item {
+                    GlassCard(modifier = Modifier.fillMaxWidth()) {
+                        Column(
+                            modifier = Modifier.padding(16.dp),
+                            verticalArrangement = Arrangement.spacedBy(10.dp),
+                        ) {
+                            Row(verticalAlignment = Alignment.CenterVertically) {
+                                Icon(
+                                    imageVector = Icons.AutoMirrored.Rounded.MenuBook,
+                                    contentDescription = null,
+                                    tint = tokens.warmGlow,
+                                    modifier = Modifier.size(18.dp),
+                                )
+                                Spacer(Modifier.width(8.dp))
+                                Text(
+                                    text = if (isHindi) "शामिल 4 विषय (पूर्ण ऑफ़लाइन)" else "4 Focused Subjects (100% Offline)",
+                                    style = MaterialTheme.typography.titleSmall,
+                                    color = tokens.textPrimary,
+                                )
+                            }
+                            Text(
+                                text = if (isHindi) {
+                                    "इतिहास • हिंदी ऐच्छिक (अंतरा एवं अंतराल) • शारीरिक शिक्षा (कोड 048) • राजनीति विज्ञान — हर अध्याय में मुख्य नोट्स, 1/3/5 अंक के प्रश्न और 15 MCQ क्विज़।"
+                                } else {
+                                    "History • Hindi Elective (Antra & Antral) • Physical Education (Code 048) • Political Science — each chapter packed with structured notes, 1/3/5-mark answers & 15 unique MCQs."
+                                },
+                                style = MaterialTheme.typography.bodySmall,
+                                color = tokens.textSecondary,
+                            )
+                            Row(
+                                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                                modifier = Modifier.fillMaxWidth(),
+                            ) {
+                                StatPill(
+                                    icon = Icons.Rounded.Quiz,
+                                    label = if (isHindi) "$totalQuiz MCQ" else "$totalQuiz MCQs",
+                                    accent = tokens.primaryGlow,
+                                )
+                                StatPill(
+                                    icon = Icons.AutoMirrored.Rounded.MenuBook,
+                                    label = if (isHindi) "${state.catalog.size} अध्याय" else "${state.catalog.size} Chapters",
+                                    accent = tokens.warmGlow,
+                                )
+                            }
+                        }
+                    }
+                }
+
+                item { Spacer(Modifier.height(12.dp)) }
+            }
+        }
+    }
+}
+
+@Composable
+private fun ClassHeroCard(
+    classNumber: Int,
+    chapterCount: Int,
+    isHindi: Boolean,
+    accent: Color,
+    onClick: () -> Unit,
+    testTag: String,
+) {
+    val tokens = LocalAdhyayanTokens.current
+    GlassCard(
+        strong = true,
+        accentBorder = accent,
+        onClick = onClick,
+        modifier = Modifier
+            .fillMaxWidth()
+            .testTag(testTag),
+    ) {
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(horizontal = 20.dp, vertical = 22.dp),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            Box(
+                modifier = Modifier
+                    .size(62.dp)
+                    .clip(RoundedCornerShape(18.dp))
+                    .background(
+                        Brush.linearGradient(
+                            listOf(accent.copy(alpha = 0.88f), accent.copy(alpha = 0.45f))
+                        )
+                    ),
+                contentAlignment = Alignment.Center,
+            ) {
+                Text(
+                    text = "$classNumber",
+                    style = MaterialTheme.typography.displayLarge.copy(fontWeight = FontWeight.ExtraBold),
+                    color = Color.White,
+                )
+            }
+            Spacer(Modifier.width(16.dp))
+            Column(modifier = Modifier.weight(1f)) {
+                Text(
+                    text = if (isHindi) "कक्षा $classNumber" else "Class $classNumber",
+                    style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.Bold),
+                    color = tokens.textPrimary,
+                )
+                Spacer(Modifier.height(2.dp))
+                Text(
+                    text = if (isHindi) {
+                        "इतिहास • हिंदी ऐच्छिक • शारीरिक शिक्षा • राजनीति विज्ञान"
+                    } else {
+                        "History • Hindi Elective • Physical Ed • Pol. Science"
+                    },
+                    style = MaterialTheme.typography.bodySmall,
+                    color = tokens.textSecondary,
+                    maxLines = 2,
+                )
+                Spacer(Modifier.height(8.dp))
+                Row(
+                    horizontalArrangement = Arrangement.spacedBy(8.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    Surface(
+                        shape = RoundedCornerShape(50),
+                        color = accent.copy(alpha = 0.16f),
+                    ) {
+                        Text(
+                            text = if (isHindi) "$chapterCount अध्याय" else "$chapterCount Chapters",
+                            style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.SemiBold),
+                            color = accent,
+                            modifier = Modifier.padding(horizontal = 10.dp, vertical = 4.dp),
+                        )
+                    }
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Icon(
+                            imageVector = Icons.Rounded.School,
+                            contentDescription = null,
+                            tint = tokens.textSecondary,
+                            modifier = Modifier.size(14.dp),
+                        )
+                        Spacer(Modifier.width(4.dp))
+                        Text(
+                            text = if (isHindi) "अंतरा एवं अंतराल" else "Antra & Antral",
+                            style = MaterialTheme.typography.labelSmall,
+                            color = tokens.textSecondary,
+                        )
+                    }
+                }
+            }
+            Icon(
+                imageVector = Icons.AutoMirrored.Rounded.ArrowForward,
+                contentDescription = if (isHindi) "खोलें" else "Open",
+                tint = accent,
+                modifier = Modifier.size(24.dp),
+            )
+        }
+    }
+}
+
+@Composable
+private fun SearchResultCard(
+    meta: ChapterMeta,
+    isHindi: Boolean,
+    onClick: () -> Unit,
+) {
+    val tokens = LocalAdhyayanTokens.current
+    val subject = SubjectType.fromKey(meta.subjectKey)
+    val accent = subjectAccentColor(subject)
+
+    GlassCard(
+        onClick = onClick,
+        accentBorder = accent,
+        modifier = Modifier.fillMaxWidth(),
+    ) {
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(14.dp),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            Surface(
+                shape = RoundedCornerShape(10.dp),
+                color = accent.copy(alpha = 0.18f),
+            ) {
+                Text(
+                    text = "${meta.classNumber}",
+                    style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold),
+                    color = accent,
+                    modifier = Modifier.padding(horizontal = 10.dp, vertical = 8.dp),
+                )
+            }
+            Spacer(Modifier.width(12.dp))
+            Column(modifier = Modifier.weight(1f)) {
+                Text(
+                    text = "${if (isHindi) subject.titleHi else subject.titleEn} • ${if (isHindi) meta.labelHi else meta.labelEn}",
+                    style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.SemiBold),
+                    color = accent,
+                )
+                Text(
+                    text = if (isHindi) meta.titleHi else meta.titleEn,
+                    style = MaterialTheme.typography.titleSmall,
+                    color = tokens.textPrimary,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
+                )
+                Text(
+                    text = if (isHindi) meta.bookHi else meta.bookEn,
+                    style = MaterialTheme.typography.bodySmall,
+                    color = tokens.textSecondary,
+                    maxLines = 1,
+                )
+            }
+            Icon(
+                imageVector = Icons.AutoMirrored.Rounded.ArrowForward,
+                contentDescription = null,
+                tint = tokens.textSecondary,
+                modifier = Modifier.size(18.dp),
+            )
+        }
+    }
+}
+
+@Composable
+private fun StatPill(
+    icon: androidx.compose.ui.graphics.vector.ImageVector,
+    label: String,
+    accent: Color,
+) {
+    Surface(
+        shape = RoundedCornerShape(50),
+        color = accent.copy(alpha = 0.14f),
+        border = BorderStroke(1.dp, accent.copy(alpha = 0.35f)),
+    ) {
+        Row(
+            modifier = Modifier.padding(horizontal = 10.dp, vertical = 5.dp),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(5.dp),
+        ) {
+            Icon(
+                imageVector = icon,
+                contentDescription = null,
+                tint = accent,
+                modifier = Modifier.size(14.dp),
+            )
+            Text(
+                text = label,
+                style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.SemiBold),
+                color = accent,
+            )
+        }
+    }
+}

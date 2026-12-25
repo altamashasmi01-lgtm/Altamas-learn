@@ -1,0 +1,500 @@
+{
+  "classNumber": 11,
+  "subjectKey": "polsci",
+  "adhyayNumber": 15,
+  "labelHi": "अध्याय 15",
+  "labelEn": "Chapter 15",
+  "bookHi": "राजनीतिक सिद्धांत",
+  "bookEn": "Political Theory",
+  "sectionHi": "सिद्धांत खंड",
+  "sectionEn": "Theory Book",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "अधिकार",
+  "titleEn": "Rights",
+  "subtitleHi": "प्राकृतिक, कानूनी व मानवाधिकार तथा अधिकार-कर्तव्य का संबंध",
+  "subtitleEn": "Natural, legal and human rights paired with duties",
+  "summaryHi": "अधिकार समाज द्वारा मान्य और राज्य द्वारा संरक्षित वे न्यायसंगत दावे हैं जो मनुष्य के सम्मानजनक जीवन और विकास के लिए अनिवार्य हैं। अधिकार हमेशा कर्तव्यों के साथ जुड़े होते हैं।",
+  "summaryEn": "Rights are justified claims recognised by society and protected by law for human dignity and growth. They go hand-in-hand with civic responsibilities.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "प्राकृतिक अधिकार",
+      "termEn": "Natural Rights",
+      "meaningHi": "जन्म से प्राप्त अधिकार जैसे जीवन, स्वतंत्रता और संपत्ति",
+      "meaningEn": "Inherent rights to life, liberty, and dignity"
+    },
+    {
+      "termHi": "मानवाधिकार",
+      "termEn": "Human Rights",
+      "meaningHi": "10 दिसंबर 1948 की संयुक्त राष्ट्र घोषणा से मान्य वैश्विक अधिकार",
+      "meaningEn": "Universal rights proclaimed by the UN in 1948"
+    },
+    {
+      "termHi": "कानूनी अधिकार",
+      "termEn": "Legal Rights",
+      "meaningHi": "संविधान व न्यायालय द्वारा प्रवर्तित और सुरक्षित अधिकार",
+      "meaningEn": "Claims codified and enforced by national law"
+    },
+    {
+      "termHi": "कांट का नैतिक सिद्धांत",
+      "termEn": "Kant's Dignity",
+      "meaningHi": "प्रत्येक मनुष्य को साध्य मानकर उसका स्वाभाविक सम्मान करना",
+      "meaningEn": "Treating every person as an end, never merely a means"
+    },
+    {
+      "termHi": "कर्तव्यों से संबंध",
+      "termEn": "Link with Duties",
+      "meaningHi": "दूसरों के अधिकारों का सम्मान करना प्रत्येक नागरिक का कर्तव्य",
+      "meaningEn": "Enjoying rights obliges respecting others' rights"
+    },
+    {
+      "termHi": "सांस्कृतिक अधिकार",
+      "termEn": "Cultural Rights",
+      "meaningHi": "अपनी मातृभाषा, लिपि व संस्कृति को बचाने की स्वतंत्रता",
+      "meaningEn": "Freedom to preserve language and heritage"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "प्रमुख सिद्धांत एवं पृष्ठभूमि",
+      "headingEn": "Core Theory & Background",
+      "pointsHi": [
+        "अधिकार समाज द्वारा मान्य और राज्य द्वारा संरक्षित वे न्यायसंगत दावे हैं जो मनुष्य के सम्मानजनक जीवन और विकास के लिए अनिवार्य हैं। अधिकार हमेशा कर्तव्यों के साथ जुड़े होते हैं।",
+        "प्रमुख संदर्भ: प्राकृतिक अधिकार, मानवाधिकार, कानूनी अधिकार।",
+        "एनसीईआरटी परीक्षा में तुलनात्मक और विश्लेषण आधारित प्रश्नों के लिए इन बिंदुओं को अवश्य दोहराएँ।"
+      ],
+      "pointsEn": [
+        "Rights are justified claims recognised by society and protected by law for human dignity and growth. They go hand-in-hand with civic responsibilities.",
+        "Key pillars: Natural Rights, Human Rights, Legal Rights.",
+        "Essential for analytical and comparison-based NCERT exam answers."
+      ]
+    },
+    {
+      "headingHi": "मुख्य अवधारणाएँ",
+      "headingEn": "Key Concepts",
+      "pointsHi": [
+        "प्राकृतिक अधिकार: जन्म से प्राप्त अधिकार जैसे जीवन, स्वतंत्रता और संपत्ति।",
+        "मानवाधिकार: 10 दिसंबर 1948 की संयुक्त राष्ट्र घोषणा से मान्य वैश्विक अधिकार।",
+        "कानूनी अधिकार: संविधान व न्यायालय द्वारा प्रवर्तित और सुरक्षित अधिकार।",
+        "कांट का नैतिक सिद्धांत: प्रत्येक मनुष्य को साध्य मानकर उसका स्वाभाविक सम्मान करना।",
+        "कर्तव्यों से संबंध: दूसरों के अधिकारों का सम्मान करना प्रत्येक नागरिक का कर्तव्य।",
+        "सांस्कृतिक अधिकार: अपनी मातृभाषा, लिपि व संस्कृति को बचाने की स्वतंत्रता।"
+      ],
+      "pointsEn": [
+        "Natural Rights: Inherent rights to life, liberty, and dignity.",
+        "Human Rights: Universal rights proclaimed by the UN in 1948.",
+        "Legal Rights: Claims codified and enforced by national law.",
+        "Kant's Dignity: Treating every person as an end, never merely a means.",
+        "Link with Duties: Enjoying rights obliges respecting others' rights.",
+        "Cultural Rights: Freedom to preserve language and heritage."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "अध्याय 15: संक्षिप्त अवधारणा सारणी",
+      "titleEn": "Chapter 15: Concept Matrix",
+      "headersHi": [
+        "अवधारणा",
+        "व्याख्या"
+      ],
+      "headersEn": [
+        "Concept",
+        "Explanation"
+      ],
+      "rowsHi": [
+        [
+          "प्राकृतिक अधिकार",
+          "जन्म से प्राप्त अधिकार जैसे जीवन, स्वतंत्रता और संपत्ति"
+        ],
+        [
+          "मानवाधिकार",
+          "10 दिसंबर 1948 की संयुक्त राष्ट्र घोषणा से मान्य वैश्विक अधिकार"
+        ],
+        [
+          "कानूनी अधिकार",
+          "संविधान व न्यायालय द्वारा प्रवर्तित और सुरक्षित अधिकार"
+        ],
+        [
+          "कांट का नैतिक सिद्धांत",
+          "प्रत्येक मनुष्य को साध्य मानकर उसका स्वाभाविक सम्मान करना"
+        ],
+        [
+          "कर्तव्यों से संबंध",
+          "दूसरों के अधिकारों का सम्मान करना प्रत्येक नागरिक का कर्तव्य"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Natural Rights",
+          "Inherent rights to life, liberty, and dignity"
+        ],
+        [
+          "Human Rights",
+          "Universal rights proclaimed by the UN in 1948"
+        ],
+        [
+          "Legal Rights",
+          "Claims codified and enforced by national law"
+        ],
+        [
+          "Kant's Dignity",
+          "Treating every person as an end, never merely a means"
+        ],
+        [
+          "Link with Duties",
+          "Enjoying rights obliges respecting others' rights"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'प्राकृतिक अधिकार' क्या है?",
+      "questionEn": "What is 'Natural Rights'?",
+      "answerHi": "जन्म से प्राप्त अधिकार जैसे जीवन, स्वतंत्रता और संपत्ति।",
+      "answerEn": "Inherent rights to life, liberty, and dignity."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'कानूनी अधिकार' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Legal Rights'.",
+      "answerHi": "संविधान व न्यायालय द्वारा प्रवर्तित और सुरक्षित अधिकार।",
+      "answerEn": "Claims codified and enforced by national law."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'कांट का नैतिक सिद्धांत' का महत्व बताइए।",
+      "questionEn": "State the importance of 'Kant's Dignity'.",
+      "answerHi": "प्रत्येक मनुष्य को साध्य मानकर उसका स्वाभाविक सम्मान करना।",
+      "answerEn": "Treating every person as an end, never merely a means."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'अधिकार' में 'प्राकृतिक अधिकार' और 'मानवाधिकार' का अंतर/संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Natural Rights' and 'Human Rights' in 'Rights'.",
+      "answerHi": "प्राकृतिक अधिकार: जन्म से प्राप्त अधिकार जैसे जीवन, स्वतंत्रता और संपत्ति। जबकि मानवाधिकार: 10 दिसंबर 1948 की संयुक्त राष्ट्र घोषणा से मान्य वैश्विक अधिकार।",
+      "answerEn": "Natural Rights: Inherent rights to life, liberty, and dignity. Meanwhile, Human Rights: Universal rights proclaimed by the UN in 1948."
+    },
+    {
+      "marks": 3,
+      "questionHi": "लोकतंत्र में 'अधिकार' क्यों आवश्यक है?",
+      "questionEn": "Why is 'Rights' vital for democracy?",
+      "answerHi": "यह नागरिकों की गरिमा, पारदर्शिता और न्यायसंगत व्यवस्था की रक्षा करता है।",
+      "answerEn": "It safeguards citizen dignity, institutional fairness, and democratic accountability."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'अधिकार' अध्याय के मुख्य सिद्धांतों और भारतीय लोकतंत्र में इनकी प्रासंगिकता का मूल्यांकन कीजिए।",
+      "questionEn": "Evaluate the key principles of 'Rights' and their relevance in Indian democracy.",
+      "answerHi": "अधिकार समाज द्वारा मान्य और राज्य द्वारा संरक्षित वे न्यायसंगत दावे हैं जो मनुष्य के सम्मानजनक जीवन और विकास के लिए अनिवार्य हैं। अधिकार हमेशा कर्तव्यों के साथ जुड़े होते हैं। मुख्य आयाम: प्राकृतिक अधिकार (जन्म से प्राप्त अधिकार जैसे जीवन, स्वतंत्रता और संपत्ति);  मानवाधिकार (10 दिसंबर 1948 की संयुक्त राष्ट्र घोषणा से मान्य वैश्विक अधिकार);  कानूनी अधिकार (संविधान व न्यायालय द्वारा प्रवर्तित और सुरक्षित अधिकार);  कांट का नैतिक सिद्धांत (प्रत्येक मनुष्य को साध्य मानकर उसका स्वाभाविक सम्मान करना); ",
+      "answerEn": "Rights are justified claims recognised by society and protected by law for human dignity and growth. They go hand-in-hand with civic responsibilities. Key aspects: Natural Rights (Inherent rights to life, liberty, and dignity);  Human Rights (Universal rights proclaimed by the UN in 1948);  Legal Rights (Claims codified and enforced by national law);  Kant's Dignity (Treating every person as an end, never merely a means); "
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'अधिकार' के संदर्भ में निम्न में से किसका अर्थ \"जन्म से प्राप्त अधिकार जैसे जीवन, स्वतंत्रता और संपत्ति\" है?",
+      "questionEn": "In the context of 'Rights', which of the following matches \"Inherent rights to life, liberty, and dignity\"?",
+      "optionsHi": [
+        "मानवाधिकार",
+        "प्राकृतिक अधिकार",
+        "कानूनी अधिकार",
+        "कांट का नैतिक सिद्धांत"
+      ],
+      "optionsEn": [
+        "Human Rights",
+        "Natural Rights",
+        "Legal Rights",
+        "Kant's Dignity"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "प्राकृतिक अधिकार: जन्म से प्राप्त अधिकार जैसे जीवन, स्वतंत्रता और संपत्ति।",
+      "explanationEn": "Natural Rights: Inherent rights to life, liberty, and dignity."
+    },
+    {
+      "id": 2,
+      "questionHi": "'अधिकार' के संदर्भ में निम्न में से किसका अर्थ \"10 दिसंबर 1948 की संयुक्त राष्ट्र घोषणा से मान्य वैश्विक अधिकार\" है?",
+      "questionEn": "In the context of 'Rights', which of the following matches \"Universal rights proclaimed by the UN in 1948\"?",
+      "optionsHi": [
+        "कानूनी अधिकार",
+        "कांट का नैतिक सिद्धांत",
+        "मानवाधिकार",
+        "कर्तव्यों से संबंध"
+      ],
+      "optionsEn": [
+        "Legal Rights",
+        "Kant's Dignity",
+        "Human Rights",
+        "Link with Duties"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "मानवाधिकार: 10 दिसंबर 1948 की संयुक्त राष्ट्र घोषणा से मान्य वैश्विक अधिकार।",
+      "explanationEn": "Human Rights: Universal rights proclaimed by the UN in 1948."
+    },
+    {
+      "id": 3,
+      "questionHi": "'अधिकार' के संदर्भ में निम्न में से किसका अर्थ \"संविधान व न्यायालय द्वारा प्रवर्तित और सुरक्षित अधिकार\" है?",
+      "questionEn": "In the context of 'Rights', which of the following matches \"Claims codified and enforced by national law\"?",
+      "optionsHi": [
+        "कांट का नैतिक सिद्धांत",
+        "कर्तव्यों से संबंध",
+        "सांस्कृतिक अधिकार",
+        "कानूनी अधिकार"
+      ],
+      "optionsEn": [
+        "Kant's Dignity",
+        "Link with Duties",
+        "Cultural Rights",
+        "Legal Rights"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "कानूनी अधिकार: संविधान व न्यायालय द्वारा प्रवर्तित और सुरक्षित अधिकार।",
+      "explanationEn": "Legal Rights: Claims codified and enforced by national law."
+    },
+    {
+      "id": 4,
+      "questionHi": "'अधिकार' के संदर्भ में निम्न में से किसका अर्थ \"प्रत्येक मनुष्य को साध्य मानकर उसका स्वाभाविक सम्मान करना\" है?",
+      "questionEn": "In the context of 'Rights', which of the following matches \"Treating every person as an end, never merely a means\"?",
+      "optionsHi": [
+        "कांट का नैतिक सिद्धांत",
+        "कर्तव्यों से संबंध",
+        "सांस्कृतिक अधिकार",
+        "प्राकृतिक अधिकार"
+      ],
+      "optionsEn": [
+        "Kant's Dignity",
+        "Link with Duties",
+        "Cultural Rights",
+        "Natural Rights"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "कांट का नैतिक सिद्धांत: प्रत्येक मनुष्य को साध्य मानकर उसका स्वाभाविक सम्मान करना।",
+      "explanationEn": "Kant's Dignity: Treating every person as an end, never merely a means."
+    },
+    {
+      "id": 5,
+      "questionHi": "'अधिकार' के संदर्भ में निम्न में से किसका अर्थ \"दूसरों के अधिकारों का सम्मान करना प्रत्येक नागरिक का कर्तव्य\" है?",
+      "questionEn": "In the context of 'Rights', which of the following matches \"Enjoying rights obliges respecting others' rights\"?",
+      "optionsHi": [
+        "सांस्कृतिक अधिकार",
+        "कर्तव्यों से संबंध",
+        "प्राकृतिक अधिकार",
+        "मानवाधिकार"
+      ],
+      "optionsEn": [
+        "Cultural Rights",
+        "Link with Duties",
+        "Natural Rights",
+        "Human Rights"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "कर्तव्यों से संबंध: दूसरों के अधिकारों का सम्मान करना प्रत्येक नागरिक का कर्तव्य।",
+      "explanationEn": "Link with Duties: Enjoying rights obliges respecting others' rights."
+    },
+    {
+      "id": 6,
+      "questionHi": "'अधिकार' के संदर्भ में निम्न में से किसका अर्थ \"अपनी मातृभाषा, लिपि व संस्कृति को बचाने की स्वतंत्रता\" है?",
+      "questionEn": "In the context of 'Rights', which of the following matches \"Freedom to preserve language and heritage\"?",
+      "optionsHi": [
+        "प्राकृतिक अधिकार",
+        "मानवाधिकार",
+        "सांस्कृतिक अधिकार",
+        "कानूनी अधिकार"
+      ],
+      "optionsEn": [
+        "Natural Rights",
+        "Human Rights",
+        "Cultural Rights",
+        "Legal Rights"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सांस्कृतिक अधिकार: अपनी मातृभाषा, लिपि व संस्कृति को बचाने की स्वतंत्रता।",
+      "explanationEn": "Cultural Rights: Freedom to preserve language and heritage."
+    },
+    {
+      "id": 7,
+      "questionHi": "'प्राकृतिक अधिकार' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Natural Rights'?",
+      "optionsHi": [
+        "10 दिसंबर 1948 की संयुक्त राष्ट्र घोषणा से मान्य वैश्विक अधिकार",
+        "संविधान व न्यायालय द्वारा प्रवर्तित और सुरक्षित अधिकार",
+        "प्रत्येक मनुष्य को साध्य मानकर उसका स्वाभाविक सम्मान करना",
+        "जन्म से प्राप्त अधिकार जैसे जीवन, स्वतंत्रता और संपत्ति"
+      ],
+      "optionsEn": [
+        "Universal rights proclaimed by the UN in 1948",
+        "Claims codified and enforced by national law",
+        "Treating every person as an end, never merely a means",
+        "Inherent rights to life, liberty, and dignity"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: जन्म से प्राप्त अधिकार जैसे जीवन, स्वतंत्रता और संपत्ति।",
+      "explanationEn": "Correct answer: Inherent rights to life, liberty, and dignity."
+    },
+    {
+      "id": 8,
+      "questionHi": "'मानवाधिकार' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Human Rights'?",
+      "optionsHi": [
+        "10 दिसंबर 1948 की संयुक्त राष्ट्र घोषणा से मान्य वैश्विक अधिकार",
+        "संविधान व न्यायालय द्वारा प्रवर्तित और सुरक्षित अधिकार",
+        "प्रत्येक मनुष्य को साध्य मानकर उसका स्वाभाविक सम्मान करना",
+        "दूसरों के अधिकारों का सम्मान करना प्रत्येक नागरिक का कर्तव्य"
+      ],
+      "optionsEn": [
+        "Universal rights proclaimed by the UN in 1948",
+        "Claims codified and enforced by national law",
+        "Treating every person as an end, never merely a means",
+        "Enjoying rights obliges respecting others' rights"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: 10 दिसंबर 1948 की संयुक्त राष्ट्र घोषणा से मान्य वैश्विक अधिकार।",
+      "explanationEn": "Correct answer: Universal rights proclaimed by the UN in 1948."
+    },
+    {
+      "id": 9,
+      "questionHi": "'कानूनी अधिकार' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Legal Rights'?",
+      "optionsHi": [
+        "प्रत्येक मनुष्य को साध्य मानकर उसका स्वाभाविक सम्मान करना",
+        "संविधान व न्यायालय द्वारा प्रवर्तित और सुरक्षित अधिकार",
+        "दूसरों के अधिकारों का सम्मान करना प्रत्येक नागरिक का कर्तव्य",
+        "अपनी मातृभाषा, लिपि व संस्कृति को बचाने की स्वतंत्रता"
+      ],
+      "optionsEn": [
+        "Treating every person as an end, never merely a means",
+        "Claims codified and enforced by national law",
+        "Enjoying rights obliges respecting others' rights",
+        "Freedom to preserve language and heritage"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर है: संविधान व न्यायालय द्वारा प्रवर्तित और सुरक्षित अधिकार।",
+      "explanationEn": "Correct answer: Claims codified and enforced by national law."
+    },
+    {
+      "id": 10,
+      "questionHi": "'कांट का नैतिक सिद्धांत' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Kant's Dignity'?",
+      "optionsHi": [
+        "दूसरों के अधिकारों का सम्मान करना प्रत्येक नागरिक का कर्तव्य",
+        "अपनी मातृभाषा, लिपि व संस्कृति को बचाने की स्वतंत्रता",
+        "प्रत्येक मनुष्य को साध्य मानकर उसका स्वाभाविक सम्मान करना",
+        "जन्म से प्राप्त अधिकार जैसे जीवन, स्वतंत्रता और संपत्ति"
+      ],
+      "optionsEn": [
+        "Enjoying rights obliges respecting others' rights",
+        "Freedom to preserve language and heritage",
+        "Treating every person as an end, never merely a means",
+        "Inherent rights to life, liberty, and dignity"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर है: प्रत्येक मनुष्य को साध्य मानकर उसका स्वाभाविक सम्मान करना।",
+      "explanationEn": "Correct answer: Treating every person as an end, never merely a means."
+    },
+    {
+      "id": 11,
+      "questionHi": "'कर्तव्यों से संबंध' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Link with Duties'?",
+      "optionsHi": [
+        "अपनी मातृभाषा, लिपि व संस्कृति को बचाने की स्वतंत्रता",
+        "जन्म से प्राप्त अधिकार जैसे जीवन, स्वतंत्रता और संपत्ति",
+        "10 दिसंबर 1948 की संयुक्त राष्ट्र घोषणा से मान्य वैश्विक अधिकार",
+        "दूसरों के अधिकारों का सम्मान करना प्रत्येक नागरिक का कर्तव्य"
+      ],
+      "optionsEn": [
+        "Freedom to preserve language and heritage",
+        "Inherent rights to life, liberty, and dignity",
+        "Universal rights proclaimed by the UN in 1948",
+        "Enjoying rights obliges respecting others' rights"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर है: दूसरों के अधिकारों का सम्मान करना प्रत्येक नागरिक का कर्तव्य।",
+      "explanationEn": "Correct answer: Enjoying rights obliges respecting others' rights."
+    },
+    {
+      "id": 12,
+      "questionHi": "'सांस्कृतिक अधिकार' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement is correct regarding 'Cultural Rights'?",
+      "optionsHi": [
+        "अपनी मातृभाषा, लिपि व संस्कृति को बचाने की स्वतंत्रता",
+        "जन्म से प्राप्त अधिकार जैसे जीवन, स्वतंत्रता और संपत्ति",
+        "10 दिसंबर 1948 की संयुक्त राष्ट्र घोषणा से मान्य वैश्विक अधिकार",
+        "संविधान व न्यायालय द्वारा प्रवर्तित और सुरक्षित अधिकार"
+      ],
+      "optionsEn": [
+        "Freedom to preserve language and heritage",
+        "Inherent rights to life, liberty, and dignity",
+        "Universal rights proclaimed by the UN in 1948",
+        "Claims codified and enforced by national law"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर है: अपनी मातृभाषा, लिपि व संस्कृति को बचाने की स्वतंत्रता।",
+      "explanationEn": "Correct answer: Freedom to preserve language and heritage."
+    },
+    {
+      "id": 13,
+      "questionHi": "परीक्षा में \"Inherent rights to life, liberty, and dignity\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Rights' relates most closely to: Inherent rights to life, liberty, and dignity?",
+      "optionsHi": [
+        "मानवाधिकार",
+        "प्राकृतिक अधिकार",
+        "कानूनी अधिकार",
+        "कांट का नैतिक सिद्धांत"
+      ],
+      "optionsEn": [
+        "Human Rights",
+        "Natural Rights",
+        "Legal Rights",
+        "Kant's Dignity"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "यह अवधारणा 'प्राकृतिक अधिकार' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Natural Rights'."
+    },
+    {
+      "id": 14,
+      "questionHi": "परीक्षा में \"Universal rights proclaimed by the UN in 1948\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Rights' relates most closely to: Universal rights proclaimed by the UN in 1948?",
+      "optionsHi": [
+        "कानूनी अधिकार",
+        "कांट का नैतिक सिद्धांत",
+        "मानवाधिकार",
+        "कर्तव्यों से संबंध"
+      ],
+      "optionsEn": [
+        "Legal Rights",
+        "Kant's Dignity",
+        "Human Rights",
+        "Link with Duties"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "यह अवधारणा 'मानवाधिकार' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Human Rights'."
+    },
+    {
+      "id": 15,
+      "questionHi": "परीक्षा में \"Claims codified and enforced by national law\" अवधारणा के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      "questionEn": "Which key term in 'Rights' relates most closely to: Claims codified and enforced by national law?",
+      "optionsHi": [
+        "कांट का नैतिक सिद्धांत",
+        "कर्तव्यों से संबंध",
+        "सांस्कृतिक अधिकार",
+        "कानूनी अधिकार"
+      ],
+      "optionsEn": [
+        "Kant's Dignity",
+        "Link with Duties",
+        "Cultural Rights",
+        "Legal Rights"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "यह अवधारणा 'कानूनी अधिकार' से सीधे जुड़ी है।",
+      "explanationEn": "This concept is directly linked to 'Legal Rights'."
+    }
+  ]
+}
