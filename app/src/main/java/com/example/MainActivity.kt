@@ -23,7 +23,9 @@ import com.example.ui.components.AdhyayanTopBar
 import com.example.ui.components.AuroraBackground
 import com.example.ui.screens.AdhyayDetailScreen
 import com.example.ui.screens.AdhyayListScreen
+import com.example.ui.screens.AdminPanelScreen
 import com.example.ui.screens.HomeScreen
+import com.example.ui.screens.LoginDialog
 import com.example.ui.screens.SubjectListScreen
 import com.example.ui.theme.AdhyayanTheme
 
@@ -66,6 +68,10 @@ fun AdhyayanApp(viewModel: StudyViewModel) {
             val label = if (isHindi) current.meta.labelHi else current.meta.labelEn
             label to "${if (isHindi) "कक्षा" else "Class"} ${current.meta.classNumber} • ${if (isHindi) subj.titleHi else subj.titleEn}"
         }
+        is StudyScreen.AdminPanel -> {
+            if (isHindi) "एडमिन पैनल" to "नई सामग्री जोड़ें"
+            else "Admin Panel" to "Add Study Content"
+        }
     }
 
     AdhyayanTheme(
@@ -79,10 +85,12 @@ fun AdhyayanApp(viewModel: StudyViewModel) {
                     subtitle = barSubtitle,
                     isHindi = isHindi,
                     themeMode = state.themeMode,
+                    userSession = state.userSession,
                     showBack = current !is StudyScreen.Home,
                     onBack = { viewModel.navigateBack() },
                     onToggleLanguage = { viewModel.toggleLanguage() },
                     onSelectTheme = { viewModel.setThemeMode(it) },
+                    onOpenLogin = { viewModel.openLoginDialog() },
                 )
 
                 AnimatedContent(
@@ -98,6 +106,8 @@ fun AdhyayanApp(viewModel: StudyViewModel) {
                             onOpenClass = viewModel::openClass,
                             onResumeChapter = viewModel::resumeLastChapter,
                             onOpenChapter = { viewModel.openChapter(it) },
+                            onOpenAdminPanel = viewModel::openAdminPanel,
+                            onOpenLogin = viewModel::openLoginDialog,
                         )
                         is StudyScreen.SubjectList -> SubjectListScreen(
                             classNumber = screen.classNumber,
@@ -123,8 +133,36 @@ fun AdhyayanApp(viewModel: StudyViewModel) {
                             onSelectTab = viewModel::selectTab,
                             onQuizComplete = { score -> viewModel.recordQuizScore(screen.meta, score) },
                         )
+                        is StudyScreen.AdminPanel -> AdminPanelScreen(
+                            state = state,
+                            onDismissFeedback = viewModel::clearAdminFeedback,
+                            onCreateChapter = viewModel::createCustomChapter,
+                            onAddNote = viewModel::addNoteToExistingChapter,
+                            onAddQuestion = viewModel::addQuestionToExistingChapter,
+                            onAddQuiz = viewModel::addQuizToExistingChapter,
+                            onAddNotice = viewModel::addAdminNotice,
+                            onDeleteCustomChapter = viewModel::deleteCustomChapter,
+                            onClearOverlay = viewModel::clearChapterOverlay,
+                            onDeleteNotice = viewModel::deleteNotice,
+                            onOpenChapter = { viewModel.openChapter(it) },
+                            onExportJson = { viewModel.getExportJson() },
+                        )
                     }
                 }
+            }
+
+            if (state.showLoginDialog) {
+                LoginDialog(
+                    userSession = state.userSession,
+                    isHindi = isHindi,
+                    errorMessage = state.loginError,
+                    onDismiss = viewModel::dismissLoginDialog,
+                    onClearError = viewModel::clearLoginError,
+                    onStudentLogin = viewModel::loginAsStudent,
+                    onAdminLogin = { pwd -> viewModel.loginAsAdmin(pwd, openPanelImmediately = true) },
+                    onOpenAdminPanel = viewModel::openAdminPanel,
+                    onLogout = viewModel::logout,
+                )
             }
         }
     }

@@ -339,6 +339,19 @@ fun AdhyayListScreen(
                                         style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.SemiBold),
                                         color = accent,
                                     )
+                                    if (meta.isCustom) {
+                                        Surface(
+                                            shape = RoundedCornerShape(50),
+                                            color = tokens.warmGlow.copy(alpha = 0.2f),
+                                        ) {
+                                            Text(
+                                                text = if (isHindi) "नया / एडमिन" else "Admin",
+                                                style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold),
+                                                color = tokens.warmGlow,
+                                                modifier = Modifier.padding(horizontal = 7.dp, vertical = 2.dp),
+                                            )
+                                        }
+                                    }
                                     if (meta.authorHi.isNotBlank()) {
                                         Text(
                                             text = "• ${if (isHindi) meta.authorHi else meta.authorEn}",

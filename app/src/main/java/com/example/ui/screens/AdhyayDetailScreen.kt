@@ -78,10 +78,11 @@ fun AdhyayDetailScreen(
     val subject = SubjectType.fromKey(meta.subjectKey)
     val accent = subjectAccentColor(subject)
 
+    val quizCount = content?.quiz?.size ?: meta.quizCount
     val tabs = listOf(
         Triple(Icons.AutoMirrored.Rounded.MenuBook, "मुख्य नोट्स", "Notes"),
         Triple(Icons.Rounded.HelpOutline, "प्रश्नोत्तर", "Questions"),
-        Triple(Icons.Rounded.Quiz, "क्विज़ (15)", "Quiz (15)"),
+        Triple(Icons.Rounded.Quiz, "क्विज़ ($quizCount)", "Quiz ($quizCount)"),
     )
 
     Column(
@@ -520,8 +521,8 @@ private fun QuestionsTabContent(
                 items(options) { m ->
                     val active = markFilter == m
                     val label = when {
-                        m == 0 && isHindi -> "सभी प्रश्न"
-                        m == 0 -> "All"
+                        m == 0 && isHindi -> "सभी प्रश्न (${content.importantQuestions.size})"
+                        m == 0 -> "All (${content.importantQuestions.size})"
                         isHindi -> "$m अंक"
                         else -> "$m Mark"
                     }

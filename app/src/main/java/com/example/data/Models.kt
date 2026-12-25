@@ -27,6 +27,7 @@ data class ChapterMeta(
     val assetPath: String,
     val quizCount: Int,
     val questionCount: Int,
+    val isCustom: Boolean = false,
 ) {
     fun uniqueKey(): String = "c${classNumber}_${subjectKey}_${adhyayNumber}"
 }
@@ -163,3 +164,47 @@ data class ContinueReadingRecord(
     val tabIndex: Int,
     val timestampMs: Long,
 )
+
+enum class UserRole {
+    GUEST,
+    STUDENT,
+    ADMIN;
+
+    companion object {
+        fun fromKey(key: String?): UserRole =
+            entries.firstOrNull { it.name == key } ?: GUEST
+    }
+}
+
+data class UserSession(
+    val role: UserRole = UserRole.GUEST,
+    val name: String = "",
+    val studentClass: Int = 12,
+    val studentId: String = "",
+)
+
+@JsonClass(generateAdapter = true)
+data class AdminNotice(
+    val id: String,
+    val titleHi: String,
+    val titleEn: String,
+    val messageHi: String,
+    val messageEn: String,
+    val classFilter: Int = 0, // 0 = All, 11 = Class 11, 12 = Class 12
+    val createdAtMs: Long = 0L,
+)
+
+@JsonClass(generateAdapter = true)
+data class ChapterOverlay(
+    val extraNotes: List<NoteSection> = emptyList(),
+    val extraQuestions: List<ExamQuestion> = emptyList(),
+    val extraQuiz: List<QuizQuestion> = emptyList(),
+)
+
+@JsonClass(generateAdapter = true)
+data class AdminCustomStore(
+    val customChapters: List<ChapterContent> = emptyList(),
+    val chapterOverlays: Map<String, ChapterOverlay> = emptyMap(),
+    val notices: List<AdminNotice> = emptyList(),
+)
+

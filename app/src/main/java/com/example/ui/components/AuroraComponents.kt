@@ -20,10 +20,13 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material.icons.rounded.AccountCircle
+import androidx.compose.material.icons.rounded.AdminPanelSettings
 import androidx.compose.material.icons.rounded.AutoAwesome
 import androidx.compose.material.icons.rounded.Check
 import androidx.compose.material.icons.rounded.DarkMode
 import androidx.compose.material.icons.rounded.Palette
+import androidx.compose.material.icons.rounded.PersonOutline
 import androidx.compose.material.icons.rounded.Translate
 import androidx.compose.material.icons.rounded.Water
 import androidx.compose.material.icons.rounded.WbSunny
@@ -53,6 +56,8 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.example.data.SubjectType
+import com.example.data.UserRole
+import com.example.data.UserSession
 import com.example.ui.theme.AppThemeMode
 import com.example.ui.theme.HindiAccent
 import com.example.ui.theme.HistoryAccent
@@ -155,10 +160,12 @@ fun AdhyayanTopBar(
     subtitle: String? = null,
     isHindi: Boolean,
     themeMode: AppThemeMode,
+    userSession: UserSession,
     showBack: Boolean,
     onBack: () -> Unit,
     onToggleLanguage: () -> Unit,
     onSelectTheme: (AppThemeMode) -> Unit,
+    onOpenLogin: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
     val tokens = LocalAdhyayanTokens.current
@@ -314,6 +321,63 @@ fun AdhyayanTopBar(
                                 onSelectTheme(mode)
                                 themeMenuExpanded = false
                             },
+                        )
+                    }
+                }
+            }
+
+            // Side Login / Account IconButton (48dp touch target)
+            val isAdmin = userSession.role == UserRole.ADMIN
+            val isStudent = userSession.role == UserRole.STUDENT
+            val accountIcon = when (userSession.role) {
+                UserRole.ADMIN -> Icons.Rounded.AdminPanelSettings
+                UserRole.STUDENT -> Icons.Rounded.AccountCircle
+                UserRole.GUEST -> Icons.Rounded.PersonOutline
+            }
+            val accountTint = when (userSession.role) {
+                UserRole.ADMIN -> tokens.warmGlow
+                UserRole.STUDENT -> tokens.primaryGlow
+                UserRole.GUEST -> tokens.textPrimary
+            }
+            IconButton(
+                onClick = onOpenLogin,
+                modifier = Modifier.testTag("top_bar_login_button"),
+            ) {
+                Box(contentAlignment = Alignment.Center) {
+                    Box(
+                        modifier = Modifier
+                            .size(34.dp)
+                            .clip(CircleShape)
+                            .background(
+                                when (userSession.role) {
+                                    UserRole.ADMIN -> tokens.warmGlow.copy(alpha = 0.22f)
+                                    UserRole.STUDENT -> tokens.primaryGlow.copy(alpha = 0.20f)
+                                    UserRole.GUEST -> tokens.glassBorder.copy(alpha = 0.35f)
+                                }
+                            ),
+                        contentAlignment = Alignment.Center,
+                    ) {
+                        Icon(
+                            imageVector = accountIcon,
+                            contentDescription = when {
+                                isAdmin && isHindi -> "एडमिन अकाउंट"
+                                isAdmin -> "Admin account"
+                                isStudent && isHindi -> "छात्र अकाउंट"
+                                isStudent -> "Student account"
+                                isHindi -> "लॉगिन करें"
+                                else -> "Login"
+                            },
+                            tint = accountTint,
+                            modifier = Modifier.size(20.dp),
+                        )
+                    }
+                    if (isAdmin || isStudent) {
+                        Box(
+                            modifier = Modifier
+                                .align(Alignment.TopEnd)
+                                .size(9.dp)
+                                .clip(CircleShape)
+                                .background(if (isAdmin) tokens.warmGlow else tokens.correct)
                         )
                     }
                 }

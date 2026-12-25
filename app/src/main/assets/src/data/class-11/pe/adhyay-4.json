@@ -14,8 +14,8 @@
   "titleEn": "Physical Education & Sports for CWSN",
   "subtitleHi": "दिव्यांगता के प्रकार, समावेशी शिक्षा, अनुकूलित खेल और सहयोगी पेशेवर",
   "subtitleEn": "Disability types, adaptive sports and support professionals",
-  "summaryHi": "अनुकूलित शारीरिक शिक्षा (APE) विशेष आवश्यकता वाले बच्चों (CWSN) को उनकी क्षमता के अनुसार खेलों में शामिल कर आत्मविश्वास, समन्वय और सामाजिक समावेशन प्रदान करती है।",
-  "summaryEn": "Adapted Physical Education enables Children With Special Needs (CWSN) to thrive through tailored sports, boosting confidence, motor skills, and social inclusion.",
+  "summaryHi": "अनुकूलित शारीरिक शिक्षा (APE) विशेष आवश्यकता वाले बच्चों (CWSN) को उनकी क्षमता के अनुसार खेलों में शामिल कर आत्मविश्वास, समन्वय और सामाजिक समावेशन प्रदान करती है। सीबीएसई शारीरिक शिक्षा (कोड 048) के अंतर्गत 'विशेष आवश्यकता वाले बच्चों के लिए शारीरिक शिक्षा एवं खेल' अध्याय खिलाड़ी के वैज्ञानिक प्रशिक्षण, स्वास्थ्य सुरक्षा और श्रेष्ठ प्रदर्शन से जुड़ा है। इसमें दिव्यांगता (Disability), अनुकूलित शारीरिक शिक्षा, फिजियोथेरेपिस्ट तथा ऑक्यूपेशनल थेरेपिस्ट की विस्तृत व्याख्या की गई है।",
+  "summaryEn": "Adapted Physical Education enables Children With Special Needs (CWSN) to thrive through tailored sports, boosting confidence, motor skills, and social inclusion. Under CBSE Physical Education (Code 048), 'Physical Education & Sports for CWSN' connects scientific training, injury prevention, and peak athletic performance through Disability, Adapted PE, Physiotherapist, and Occupational Therapist.",
   "bhavarthHi": "",
   "bhavarthEn": "",
   "shabdarth": [],
@@ -59,33 +59,87 @@
   ],
   "notes": [
     {
-      "headingHi": "प्रमुख अवधारणा एवं उद्देश्य",
-      "headingEn": "Core Concepts & Objectives",
+      "headingHi": "1. अवधारणा, अर्थ एवं शारीरिक शिक्षा में महत्व",
+      "headingEn": "1. Concept, Meaning & Role in Physical Education",
       "pointsHi": [
-        "अनुकूलित शारीरिक शिक्षा (APE) विशेष आवश्यकता वाले बच्चों (CWSN) को उनकी क्षमता के अनुसार खेलों में शामिल कर आत्मविश्वास, समन्वय और सामाजिक समावेशन प्रदान करती है।",
-        "प्रमुख शब्द: दिव्यांगता (Disability), अनुकूलित शारीरिक शिक्षा, फिजियोथेरेपिस्ट।",
-        "CBSE/NCERT परीक्षा में इस अध्याय से बहुविकल्पीय एवं 3/5 अंक के व्यावहारिक प्रश्न नियमित रूप से पूछे जाते हैं।"
+        "अनुकूलित शारीरिक शिक्षा (APE) विशेष आवश्यकता वाले बच्चों (CWSN) को उनकी क्षमता के अनुसार खेलों में शामिल कर आत्मविश्वास, समन्वय और सामाजिक समावेशन प्रदान करती है। सीबीएसई शारीरिक शिक्षा (कोड 048) के अंतर्गत 'विशेष आवश्यकता वाले बच्चों के लिए शारीरिक शिक्षा एवं खेल' अध्याय खिलाड़ी के वैज्ञानिक प्रशिक्षण, स्वास्थ्य सुरक्षा और श्रेष्ठ प्रदर्शन से जुड़ा है। इसमें दिव्यांगता (Disability), अनुकूलित शारीरिक शिक्षा, फिजियोथेरेपिस्ट तथा ऑक्यूपेशनल थेरेपिस्ट की विस्तृत व्याख्या की गई है।",
+        "मूल सिद्धांत: दिव्यांगता (Disability) — शारीरिक, मानसिक या संवेदी अक्षमता जिससे दैनिक कार्य सीमित हों।",
+        "व्यावहारिक उद्देश्य: खिलाड़ी की शारीरिक क्षमता, सहनशक्ति, लचीलापन और मानसिक एकाग्रता का वैज्ञानिक विकास करना।",
+        "पूरक अवधारणा: अनुकूलित शारीरिक शिक्षा — CWSN की विशिष्ट आवश्यकताओं के अनुसार रूपांतरित खेल व व्यायाम कार्यक्रम।"
       ],
       "pointsEn": [
-        "Adapted Physical Education enables Children With Special Needs (CWSN) to thrive through tailored sports, boosting confidence, motor skills, and social inclusion.",
-        "Key terms: Disability, Adapted PE, Physiotherapist.",
-        "Frequently tested through MCQs and 3/5-mark application questions in exams."
+        "Adapted Physical Education enables Children With Special Needs (CWSN) to thrive through tailored sports, boosting confidence, motor skills, and social inclusion. Under CBSE Physical Education (Code 048), 'Physical Education & Sports for CWSN' connects scientific training, injury prevention, and peak athletic performance through Disability, Adapted PE, Physiotherapist, and Occupational Therapist.",
+        "Core principle: Disability — Long-term impairment limiting everyday functional activities.",
+        "Practical goal: Scientifically build strength, endurance, flexibility, and mental focus while preventing injury.",
+        "Complementary element: Adapted PE — Sports instruction tailored to individual abilities and needs."
       ]
     },
     {
-      "headingHi": "महत्वपूर्ण बिंदु",
-      "headingEn": "Exam-Ready Points",
+      "headingHi": "2. प्रमुख विधियाँ, नियम, परीक्षण एवं तकनीकी घटक",
+      "headingEn": "2. Key Methods, Rules, Tests & Technical Components",
+      "pointsHi": [
+        "फिजियोथेरेपिस्ट: चोट व गति-सीमा सुधारकर शारीरिक संचालन बढ़ाने वाला विशेषज्ञ — अभ्यास या आयोजन के दौरान इसका पालन अनिवार्य है।",
+        "ऑक्यूपेशनल थेरेपिस्ट: दैनिक जीवन और सूक्ष्म मोटर कौशल सिखाने वाला विशेषज्ञ — प्रदर्शन मूल्यांकन व सुधार में उपयोगी।",
+        "स्पीच थेरेपिस्ट: भाषा, उच्चारण और संवाद कठिनाइयों में सहायता करने वाला विशेषज्ञ — खेल विज्ञान में इसका विशेष स्थान है।",
+        "तालिका सारांश व सूत्र: शारीरिक अक्षमता — चलने/गति संबंधी — व्हीलचेयर खेल व फिजियोथेरेपी; बौद्धिक अक्षमता — सीखने में विलंब — स्पेशल ओलंपिक्स कार्यक्रम; संवेदी अक्षमता — दृष्टि/श्रवण बाधित — ध्वनि-युक्त बॉल व संकेत भाषा; काउंसलर — भावनात्मक सहयोग — आत्मविश्वास व समायोजन"
+      ],
+      "pointsEn": [
+        "Physiotherapist: Specialist restoring movement, strength, and posture — essential during structured practice or competition.",
+        "Occupational Therapist: Professional aiding daily living skills and fine motor coordination — helps measure and refine performance.",
+        "Speech Therapist: Specialist addressing speech, language, and communication needs — plays a key role in modern sports science.",
+        "Formula & table quick-check: Physical Disability — Mobility limits — Wheelchair sports & physio; Intellectual — Learning pace — Special Olympics programs; Sensory — Vision / hearing — Audio balls & sign cues; Counsellor — Emotional support — Confidence & adjustment"
+      ]
+    },
+    {
+      "headingHi": "3. शरीर-क्रियात्मक प्रभाव, लाभ एवं सावधानियाँ",
+      "headingEn": "3. Physiological Benefits, Effects & Precautions",
+      "pointsHi": [
+        "हृदय-श्वसन (Cardio-respiratory) प्रभाव: नियमित व सही तकनीक से VO2 max, हृदय पंप क्षमता और रिकवरी गति में सुधार होता है।",
+        "मांसपेशीय एवं अस्थि लाभ: जोड़ों की स्थिरता बढ़ती है, मांसपेशियों में समन्वय बेहतर होता है तथा थकान देर से आती है।",
+        "मानसिक लाभ: तनाव प्रबंधन, आत्मविश्वास, टीम-भावना और दबाव में सही निर्णय लेने की क्षमता विकसित होती है।",
+        "सावधानियाँ: वार्म-अप, उपयुक्त खेल उपकरण, पर्याप्त जल-पोषण और कूलिंग डाउन की अनदेखी कभी न करें।"
+      ],
+      "pointsEn": [
+        "Cardio-respiratory gains: Proper technique boosts VO2 max, stroke volume, and post-exercise recovery.",
+        "Musculoskeletal health: Strengthens joint stability, neuromuscular coordination, and fatigue resistance.",
+        "Psychological edge: Sharpens focus, confidence, teamwork, and composure under competitive pressure.",
+        "Safety rules: Never skip proper warm-up, protective gear, hydration, or cool-down."
+      ]
+    },
+    {
+      "headingHi": "4. प्रमुख पारिभाषिक शब्द एवं अवधारणाएँ",
+      "headingEn": "4. Essential Terminology & Definitions",
       "pointsHi": [
         "दिव्यांगता (Disability) — शारीरिक, मानसिक या संवेदी अक्षमता जिससे दैनिक कार्य सीमित हों।",
         "अनुकूलित शारीरिक शिक्षा — CWSN की विशिष्ट आवश्यकताओं के अनुसार रूपांतरित खेल व व्यायाम कार्यक्रम।",
         "फिजियोथेरेपिस्ट — चोट व गति-सीमा सुधारकर शारीरिक संचालन बढ़ाने वाला विशेषज्ञ।",
-        "ऑक्यूपेशनल थेरेपिस्ट — दैनिक जीवन और सूक्ष्म मोटर कौशल सिखाने वाला विशेषज्ञ।"
+        "ऑक्यूपेशनल थेरेपिस्ट — दैनिक जीवन और सूक्ष्म मोटर कौशल सिखाने वाला विशेषज्ञ।",
+        "स्पीच थेरेपिस्ट — भाषा, उच्चारण और संवाद कठिनाइयों में सहायता करने वाला विशेषज्ञ।",
+        "समावेशन — सभी बच्चों को समान अवसर व सम्मान के साथ मुख्यधारा में शामिल करना।"
       ],
       "pointsEn": [
         "Disability — Long-term impairment limiting everyday functional activities.",
         "Adapted PE — Sports instruction tailored to individual abilities and needs.",
         "Physiotherapist — Specialist restoring movement, strength, and posture.",
-        "Occupational Therapist — Professional aiding daily living skills and fine motor coordination."
+        "Occupational Therapist — Professional aiding daily living skills and fine motor coordination.",
+        "Speech Therapist — Specialist addressing speech, language, and communication needs.",
+        "Inclusion — Educating and playing together with equal dignity and access."
+      ]
+    },
+    {
+      "headingHi": "5. बोर्ड परीक्षा (Code 048) विशेष तैयारी बिंदु",
+      "headingEn": "5. CBSE Board Exam (Code 048) Scoring Tips",
+      "pointsHi": [
+        "फिक्स्चर, टेस्ट या योग आसन वाले प्रश्नों में क्रमबद्ध चरण, सूत्र और लाभ व निषेध (Contraindications) स्पष्ट लिखें।",
+        "अध्याय 'विशेष आवश्यकता वाले बच्चों के लिए शारीरिक शिक्षा एवं खेल' के मुख्य मानकों, माप पद्धतियों अथवा गणना सूत्रों को बॉक्स में रेखांकित करने से अच्छे अंक मिलते हैं।",
+        "केस-स्टडी (Case Study) प्रश्नों में व्यावहारिक खेल परिस्थिति से जोड़कर सटीक समाधान लिखें।",
+        "सभी मुख्य पदों के अंग्रेज़ी व हिंदी दोनों नाम ध्यान में रखें ताकि MCQ विकल्प पहचानने में कोई भ्रम न हो।"
+      ],
+      "pointsEn": [
+        "For fixtures, fitness tests, or yoga asanas, write step-by-step procedures, formulas, benefits, and contraindications clearly.",
+        "Highlight numerical norms, scoring scales, or calculation steps linked to 'Physical Education & Sports for CWSN'.",
+        "In case-study questions, apply theory directly to the athlete's or school's scenario.",
+        "Remember both English and Hindi terms for effortless accuracy in MCQ questions."
       ]
     }
   ],
@@ -152,45 +206,87 @@
   "importantQuestions": [
     {
       "marks": 1,
-      "questionHi": "'दिव्यांगता (Disability)' से आप क्या समझते हैं?",
-      "questionEn": "Define 'Disability'.",
-      "answerHi": "शारीरिक, मानसिक या संवेदी अक्षमता जिससे दैनिक कार्य सीमित हों।",
-      "answerEn": "Long-term impairment limiting everyday functional activities."
+      "questionHi": "'दिव्यांगता (Disability)' का क्या अर्थ या ऐतिहासिक/विषयगत महत्व है?",
+      "questionEn": "Define 'Disability' in the context of 'Physical Education & Sports for CWSN'.",
+      "answerHi": "दिव्यांगता (Disability): शारीरिक, मानसिक या संवेदी अक्षमता जिससे दैनिक कार्य सीमित हों।",
+      "answerEn": "Disability: Long-term impairment limiting everyday functional activities."
     },
     {
       "marks": 1,
-      "questionHi": "'फिजियोथेरेपिस्ट' का संक्षिप्त अर्थ लिखिए।",
-      "questionEn": "Briefly explain 'Physiotherapist'.",
+      "questionHi": "'विशेष आवश्यकता वाले बच्चों के लिए शारीरिक शिक्षा एवं खेल' अध्याय में 'अनुकूलित शारीरिक शिक्षा' से क्या तात्पर्य है?",
+      "questionEn": "What does 'Adapted PE' refer to in 'Physical Education & Sports for CWSN'?",
+      "answerHi": "CWSN की विशिष्ट आवश्यकताओं के अनुसार रूपांतरित खेल व व्यायाम कार्यक्रम।",
+      "answerEn": "Sports instruction tailored to individual abilities and needs."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'फिजियोथेरेपिस्ट' की मुख्य विशेषता एक वाक्य में लिखिए।",
+      "questionEn": "State the key point about 'Physiotherapist' in one sentence.",
       "answerHi": "चोट व गति-सीमा सुधारकर शारीरिक संचालन बढ़ाने वाला विशेषज्ञ।",
       "answerEn": "Specialist restoring movement, strength, and posture."
     },
     {
       "marks": 1,
-      "questionHi": "'स्पीच थेरेपिस्ट' क्यों महत्वपूर्ण है?",
-      "questionEn": "Why is 'Speech Therapist' important?",
-      "answerHi": "भाषा, उच्चारण और संवाद कठिनाइयों में सहायता करने वाला विशेषज्ञ।",
-      "answerEn": "Specialist addressing speech, language, and communication needs."
+      "questionHi": "'विशेष आवश्यकता वाले बच्चों के लिए शारीरिक शिक्षा एवं खेल' में 'ऑक्यूपेशनल थेरेपिस्ट' किससे संबंधित है?",
+      "questionEn": "What is 'Occupational Therapist' associated with in 'Physical Education & Sports for CWSN'?",
+      "answerHi": "ऑक्यूपेशनल थेरेपिस्ट: दैनिक जीवन और सूक्ष्म मोटर कौशल सिखाने वाला विशेषज्ञ।",
+      "answerEn": "Occupational Therapist: Professional aiding daily living skills and fine motor coordination."
     },
     {
       "marks": 3,
-      "questionHi": "'विशेष आवश्यकता वाले बच्चों के लिए शारीरिक शिक्षा एवं खेल' में अनुकूलित शारीरिक शिक्षा और ऑक्यूपेशनल थेरेपिस्ट की भूमिका स्पष्ट कीजिए।",
-      "questionEn": "Explain the role of Adapted PE and Occupational Therapist in 'Physical Education & Sports for CWSN'.",
-      "answerHi": "अनुकूलित शारीरिक शिक्षा: CWSN की विशिष्ट आवश्यकताओं के अनुसार रूपांतरित खेल व व्यायाम कार्यक्रम। वहीं ऑक्यूपेशनल थेरेपिस्ट: दैनिक जीवन और सूक्ष्म मोटर कौशल सिखाने वाला विशेषज्ञ।",
-      "answerEn": "Adapted PE: Sports instruction tailored to individual abilities and needs. Meanwhile, Occupational Therapist: Professional aiding daily living skills and fine motor coordination."
+      "questionHi": "'विशेष आवश्यकता वाले बच्चों के लिए शारीरिक शिक्षा एवं खेल' में 'दिव्यांगता (Disability)' और 'अनुकूलित शारीरिक शिक्षा' के अंतर्संबंध की व्याख्या कीजिए।",
+      "questionEn": "Explain the relationship between 'Disability' and 'Adapted PE' in 'Physical Education & Sports for CWSN'.",
+      "answerHi": "(1) दिव्यांगता (Disability): शारीरिक, मानसिक या संवेदी अक्षमता जिससे दैनिक कार्य सीमित हों। (2) अनुकूलित शारीरिक शिक्षा: CWSN की विशिष्ट आवश्यकताओं के अनुसार रूपांतरित खेल व व्यायाम कार्यक्रम। (3) ये दोनों मिलकर 'विशेष आवश्यकता वाले बच्चों के लिए शारीरिक शिक्षा एवं खेल' की मूल विषय-वस्तु और व्यावहारिक महत्व को स्पष्ट करते हैं।",
+      "answerEn": "(1) Disability: Long-term impairment limiting everyday functional activities. (2) Adapted PE: Sports instruction tailored to individual abilities and needs. (3) Together they establish the core framework and practical insight of 'Physical Education & Sports for CWSN'."
     },
     {
       "marks": 3,
-      "questionHi": "खेल प्रदर्शन सुधारने में 'विशेष आवश्यकता वाले बच्चों के लिए शारीरिक शिक्षा एवं खेल' के तीन लाभ लिखिए।",
-      "questionEn": "List three benefits of 'Physical Education & Sports for CWSN' in improving athletic performance.",
-      "answerHi": "शारीरिक दक्षता व सहनशक्ति में वृद्धि, चोटों से सुरक्षा तथा बेहतर मानसिक संतुलन व अनुशासन।",
-      "answerEn": "Improves physical efficiency and endurance, lowers injury risk, and strengthens mental focus and discipline."
+      "questionHi": "'फिजियोथेरेपिस्ट' तथा 'ऑक्यूपेशनल थेरेपिस्ट' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Physiotherapist' and 'Occupational Therapist'.",
+      "answerHi": "(1) फिजियोथेरेपिस्ट के अंतर्गत चोट व गति-सीमा सुधारकर शारीरिक संचालन बढ़ाने वाला विशेषज्ञ। (2) ऑक्यूपेशनल थेरेपिस्ट से स्पष्ट होता है कि दैनिक जीवन और सूक्ष्म मोटर कौशल सिखाने वाला विशेषज्ञ। (3) 'विशेष आवश्यकता वाले बच्चों के लिए शारीरिक शिक्षा एवं खेल' में यह दोनों तत्व प्रणाली/भाव को सुदृढ़ आधार प्रदान करते हैं।",
+      "answerEn": "(1) Physiotherapist highlights that Specialist restoring movement, strength, and posture. (2) Occupational Therapist demonstrates Professional aiding daily living skills and fine motor coordination. (3) Both factors shape the central structure of 'Physical Education & Sports for CWSN'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'विशेष आवश्यकता वाले बच्चों के लिए शारीरिक शिक्षा एवं खेल' के अध्ययन में 'स्पीच थेरेपिस्ट' और 'समावेशन' की भूमिका स्पष्ट कीजिए।",
+      "questionEn": "Clarify the role of 'Speech Therapist' and 'Inclusion' in 'Physical Education & Sports for CWSN'.",
+      "answerHi": "(1) स्पीच थेरेपिस्ट: भाषा, उच्चारण और संवाद कठिनाइयों में सहायता करने वाला विशेषज्ञ। (2) समावेशन: सभी बच्चों को समान अवसर व सम्मान के साथ मुख्यधारा में शामिल करना। (3) इन दोनों तत्वों का अध्ययन 'विशेष आवश्यकता वाले बच्चों के लिए शारीरिक शिक्षा एवं खेल' के समग्र विश्लेषण के लिए अनिवार्य है।",
+      "answerEn": "(1) Speech Therapist: Specialist addressing speech, language, and communication needs. (2) Inclusion: Educating and playing together with equal dignity and access. (3) Understanding both is crucial for evaluating 'Physical Education & Sports for CWSN' completely."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'विशेष आवश्यकता वाले बच्चों के लिए शारीरिक शिक्षा एवं खेल' में वर्णित तुलनात्मक तथ्यों/सारणी से तीन प्रमुख निष्कर्ष निकालिए।",
+      "questionEn": "Draw three key conclusions from the comparative facts in 'Physical Education & Sports for CWSN'.",
+      "answerHi": "प्रमुख तथ्य: शारीरिक अक्षमता — चलने/गति संबंधी — व्हीलचेयर खेल व फिजियोथेरेपी; बौद्धिक अक्षमता — सीखने में विलंब — स्पेशल ओलंपिक्स कार्यक्रम; संवेदी अक्षमता — दृष्टि/श्रवण बाधित — ध्वनि-युक्त बॉल व संकेत भाषा; काउंसलर — भावनात्मक सहयोग — आत्मविश्वास व समायोजन। इससे स्पष्ट होता है कि 'दिव्यांगता (Disability)' से लेकर 'समावेशन' तक प्रत्येक चरण का अपना विशिष्ट योगदान व महत्व रहा है।",
+      "answerEn": "Key facts: Physical Disability — Mobility limits — Wheelchair sports & physio; Intellectual — Learning pace — Special Olympics programs; Sensory — Vision / hearing — Audio balls & sign cues; Counsellor — Emotional support — Confidence & adjustment. These clearly show how developments from Disability to Inclusion contributed distinctly to the topic."
     },
     {
       "marks": 5,
-      "questionHi": "'विशेष आवश्यकता वाले बच्चों के लिए शारीरिक शिक्षा एवं खेल' अध्याय के प्रमुख सिद्धांतों व व्यावहारिक उपयोग का विस्तार से वर्णन कीजिए।",
-      "questionEn": "Discuss the key principles and practical applications of 'Physical Education & Sports for CWSN'.",
-      "answerHi": "अनुकूलित शारीरिक शिक्षा (APE) विशेष आवश्यकता वाले बच्चों (CWSN) को उनकी क्षमता के अनुसार खेलों में शामिल कर आत्मविश्वास, समन्वय और सामाजिक समावेशन प्रदान करती है। मुख्य घटक: (1) दिव्यांगता (Disability): शारीरिक, मानसिक या संवेदी अक्षमता जिससे दैनिक कार्य सीमित हों। (2) अनुकूलित शारीरिक शिक्षा: CWSN की विशिष्ट आवश्यकताओं के अनुसार रूपांतरित खेल व व्यायाम कार्यक्रम। (3) फिजियोथेरेपिस्ट: चोट व गति-सीमा सुधारकर शारीरिक संचालन बढ़ाने वाला विशेषज्ञ। (4) ऑक्यूपेशनल थेरेपिस्ट: दैनिक जीवन और सूक्ष्म मोटर कौशल सिखाने वाला विशेषज्ञ। (5) स्पीच थेरेपिस्ट: भाषा, उच्चारण और संवाद कठिनाइयों में सहायता करने वाला विशेषज्ञ।",
-      "answerEn": "Adapted Physical Education enables Children With Special Needs (CWSN) to thrive through tailored sports, boosting confidence, motor skills, and social inclusion. Core elements: (1) Disability: Long-term impairment limiting everyday functional activities. (2) Adapted PE: Sports instruction tailored to individual abilities and needs. (3) Physiotherapist: Specialist restoring movement, strength, and posture. (4) Occupational Therapist: Professional aiding daily living skills and fine motor coordination. (5) Speech Therapist: Specialist addressing speech, language, and communication needs."
+      "questionHi": "'विशेष आवश्यकता वाले बच्चों के लिए शारीरिक शिक्षा एवं खेल' अध्याय के मूल सिद्धांत, प्रमुख घटनाओं/तथ्यों और केंद्रीय निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive account of the core themes, milestones, and conclusions of 'Physical Education & Sports for CWSN'.",
+      "answerHi": "अनुकूलित शारीरिक शिक्षा (APE) विशेष आवश्यकता वाले बच्चों (CWSN) को उनकी क्षमता के अनुसार खेलों में शामिल कर आत्मविश्वास, समन्वय और सामाजिक समावेशन प्रदान करती है। सीबीएसई शारीरिक शिक्षा (कोड 048) के अंतर्गत 'विशेष आवश्यकता वाले बच्चों के लिए शारीरिक शिक्षा एवं खेल' अध्याय खिलाड़ी के वैज्ञानिक प्रशिक्षण, स्वास्थ्य सुरक्षा और श्रेष्ठ प्रदर्शन से जुड़ा है। इसमें दिव्यांगता (Disability), अनुकूलित शारीरिक शिक्षा, फिजियोथेरेपिस्ट तथा ऑक्यूपेशनल थेरेपिस्ट की विस्तृत व्याख्या की गई है। मुख्य बिंदु: (1) दिव्यांगता (Disability): शारीरिक, मानसिक या संवेदी अक्षमता जिससे दैनिक कार्य सीमित हों (2) अनुकूलित शारीरिक शिक्षा: CWSN की विशिष्ट आवश्यकताओं के अनुसार रूपांतरित खेल व व्यायाम कार्यक्रम (3) फिजियोथेरेपिस्ट: चोट व गति-सीमा सुधारकर शारीरिक संचालन बढ़ाने वाला विशेषज्ञ (4) ऑक्यूपेशनल थेरेपिस्ट: दैनिक जीवन और सूक्ष्म मोटर कौशल सिखाने वाला विशेषज्ञ (5) स्पीच थेरेपिस्ट: भाषा, उच्चारण और संवाद कठिनाइयों में सहायता करने वाला विशेषज्ञ। निष्कर्षतः 'विशेष आवश्यकता वाले बच्चों के लिए शारीरिक शिक्षा एवं खेल' परीक्षा तथा व्यावहारिक समझ दोनों दृष्टियों से अत्यंत महत्वपूर्ण अध्याय है।",
+      "answerEn": "Adapted Physical Education enables Children With Special Needs (CWSN) to thrive through tailored sports, boosting confidence, motor skills, and social inclusion. Under CBSE Physical Education (Code 048), 'Physical Education & Sports for CWSN' connects scientific training, injury prevention, and peak athletic performance through Disability, Adapted PE, Physiotherapist, and Occupational Therapist. Core pillars: (1) Disability: Long-term impairment limiting everyday functional activities (2) Adapted PE: Sports instruction tailored to individual abilities and needs (3) Physiotherapist: Specialist restoring movement, strength, and posture (4) Occupational Therapist: Professional aiding daily living skills and fine motor coordination (5) Speech Therapist: Specialist addressing speech, language, and communication needs. Overall, 'Physical Education & Sports for CWSN' provides essential conceptual mastery for both board exams and real-world understanding."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'विशेष आवश्यकता वाले बच्चों के लिए शारीरिक शिक्षा एवं खेल' में 'दिव्यांगता (Disability)', 'फिजियोथेरेपिस्ट' और 'स्पीच थेरेपिस्ट' की भूमिका का समालोचनात्मक मूल्यांकन कीजिए।",
+      "questionEn": "Critically evaluate the roles of 'Disability', 'Physiotherapist', and 'Speech Therapist' in 'Physical Education & Sports for CWSN'.",
+      "answerHi": "प्रतिपाद्य: अनुकूलित शारीरिक शिक्षा (APE) विशेष आवश्यकता वाले बच्चों (CWSN) को उनकी क्षमता के अनुसार खेलों में शामिल कर आत्मविश्वास, समन्वय और सामाजिक समावेशन प्रदान करती है। सीबीएसई शारीरिक शिक्षा (कोड 048) के अंतर्गत 'विशेष आवश्यकता वाले बच्चों के लिए शारीरिक शिक्षा एवं खेल' अध्याय खिलाड़ी के वैज्ञानिक प्रशिक्षण, स्वास्थ्य सुरक्षा और श्रेष्ठ प्रदर्शन से जुड़ा है। इसमें दिव्यांगता (Disability), अनुकूलित शारीरिक शिक्षा, फिजियोथेरेपिस्ट तथा ऑक्यूपेशनल थेरेपिस्ट की विस्तृत व्याख्या की गई है। प्रमुख पक्ष: (1) दिव्यांगता (Disability) — शारीरिक, मानसिक या संवेदी अक्षमता जिससे दैनिक कार्य सीमित हों। (2) अनुकूलित शारीरिक शिक्षा — CWSN की विशिष्ट आवश्यकताओं के अनुसार रूपांतरित खेल व व्यायाम कार्यक्रम। (3) ऑक्यूपेशनल थेरेपिस्ट — दैनिक जीवन और सूक्ष्म मोटर कौशल सिखाने वाला विशेषज्ञ। (4) समावेशन — सभी बच्चों को समान अवसर व सम्मान के साथ मुख्यधारा में शामिल करना।",
+      "answerEn": "Core analysis: Adapted Physical Education enables Children With Special Needs (CWSN) to thrive through tailored sports, boosting confidence, motor skills, and social inclusion. Under CBSE Physical Education (Code 048), 'Physical Education & Sports for CWSN' connects scientific training, injury prevention, and peak athletic performance through Disability, Adapted PE, Physiotherapist, and Occupational Therapist. Key aspects: (1) Disability — Long-term impairment limiting everyday functional activities. (2) Adapted PE — Sports instruction tailored to individual abilities and needs. (3) Occupational Therapist — Professional aiding daily living skills and fine motor coordination. (4) Inclusion — Educating and playing together with equal dignity and access."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'विशेष आवश्यकता वाले बच्चों के लिए शारीरिक शिक्षा एवं खेल' की प्रमुख विधियों, शारीरिक लाभों और सावधानियों का विस्तार से वर्णन कीजिए।",
+      "questionEn": "Explain in detail the methods, physiological benefits, and safety precautions in 'Physical Education & Sports for CWSN'.",
+      "answerHi": "(1) आधारभूत अवधारणा: दिव्यांगता (Disability) (शारीरिक, मानसिक या संवेदी अक्षमता जिससे दैनिक कार्य सीमित हों) तथा अनुकूलित शारीरिक शिक्षा (CWSN की विशिष्ट आवश्यकताओं के अनुसार रूपांतरित खेल व व्यायाम कार्यक्रम)। (2) कार्यप्रणाली व विस्तार: फिजियोथेरेपिस्ट (चोट व गति-सीमा सुधारकर शारीरिक संचालन बढ़ाने वाला विशेषज्ञ) एवं ऑक्यूपेशनल थेरेपिस्ट (दैनिक जीवन और सूक्ष्म मोटर कौशल सिखाने वाला विशेषज्ञ)। (3) विशिष्ट तथ्य: शारीरिक अक्षमता — चलने/गति संबंधी — व्हीलचेयर खेल व फिजियोथेरेपी; बौद्धिक अक्षमता — सीखने में विलंब — स्पेशल ओलंपिक्स कार्यक्रम; संवेदी अक्षमता — दृष्टि/श्रवण बाधित — ध्वनि-युक्त बॉल व संकेत भाषा; काउंसलर — भावनात्मक सहयोग — आत्मविश्वास व समायोजन। (4) निष्कर्ष व प्रासंगिकता: समावेशन — सभी बच्चों को समान अवसर व सम्मान के साथ मुख्यधारा में शामिल करना आज भी विद्यार्थियों और समाज के लिए मार्गदर्शक है।",
+      "answerEn": "(1) Core foundation: Disability (Long-term impairment limiting everyday functional activities) and Adapted PE (Sports instruction tailored to individual abilities and needs). (2) Process and impact: Physiotherapist (Specialist restoring movement, strength, and posture) along with Occupational Therapist (Professional aiding daily living skills and fine motor coordination). (3) Supporting evidence: Physical Disability — Mobility limits — Wheelchair sports & physio; Intellectual — Learning pace — Special Olympics programs; Sensory — Vision / hearing — Audio balls & sign cues; Counsellor — Emotional support — Confidence & adjustment. (4) Conclusion & relevance: Inclusion (Educating and playing together with equal dignity and access) remains vital in modern study and practice."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'विशेष आवश्यकता वाले बच्चों के लिए शारीरिक शिक्षा एवं खेल' अध्याय के सभी प्रमुख बिंदुओं को परीक्षा-उपयोगी सारांश के रूप में व्यवस्थित कीजिए।",
+      "questionEn": "Organise all key concepts of 'Physical Education & Sports for CWSN' into a structured board-exam summary.",
+      "answerHi": "अध्याय 'विशेष आवश्यकता वाले बच्चों के लिए शारीरिक शिक्षा एवं खेल' (शारीरिक शिक्षा (कोड 048)) का त्वरित परीक्षा सार: (1) दिव्यांगता (Disability): शारीरिक, मानसिक या संवेदी अक्षमता जिससे दैनिक कार्य सीमित हों (2) अनुकूलित शारीरिक शिक्षा: CWSN की विशिष्ट आवश्यकताओं के अनुसार रूपांतरित खेल व व्यायाम कार्यक्रम (3) फिजियोथेरेपिस्ट: चोट व गति-सीमा सुधारकर शारीरिक संचालन बढ़ाने वाला विशेषज्ञ (4) ऑक्यूपेशनल थेरेपिस्ट: दैनिक जीवन और सूक्ष्म मोटर कौशल सिखाने वाला विशेषज्ञ (5) स्पीच थेरेपिस्ट: भाषा, उच्चारण और संवाद कठिनाइयों में सहायता करने वाला विशेषज्ञ (6) समावेशन: सभी बच्चों को समान अवसर व सम्मान के साथ मुख्यधारा में शामिल करना। मुख्य तुलनात्मक बिंदु: शारीरिक अक्षमता — चलने/गति संबंधी — व्हीलचेयर खेल व फिजियोथेरेपी; बौद्धिक अक्षमता — सीखने में विलंब — स्पेशल ओलंपिक्स कार्यक्रम; संवेदी अक्षमता — दृष्टि/श्रवण बाधित — ध्वनि-युक्त बॉल व संकेत भाषा; काउंसलर — भावनात्मक सहयोग — आत्मविश्वास व समायोजन।",
+      "answerEn": "Exam revision summary for 'Physical Education & Sports for CWSN' (Physical Education (Code 048)): (1) Disability: Long-term impairment limiting everyday functional activities (2) Adapted PE: Sports instruction tailored to individual abilities and needs (3) Physiotherapist: Specialist restoring movement, strength, and posture (4) Occupational Therapist: Professional aiding daily living skills and fine motor coordination (5) Speech Therapist: Specialist addressing speech, language, and communication needs (6) Inclusion: Educating and playing together with equal dignity and access. Key comparative table highlights: Physical Disability — Mobility limits — Wheelchair sports & physio; Intellectual — Learning pace — Special Olympics programs; Sensory — Vision / hearing — Audio balls & sign cues; Counsellor — Emotional support — Confidence & adjustment."
     }
   ],
   "quiz": [

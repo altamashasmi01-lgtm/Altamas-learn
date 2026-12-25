@@ -14,8 +14,8 @@
   "titleEn": "Management of Sporting Events",
   "subtitleHi": "समितियाँ, नॉक-आउट व लीग फिक्स्चर और बाई/सीडिंग की गणना",
   "subtitleEn": "Committees, knock-out, league fixtures, byes and seeding",
-  "summaryHi": "खेल आयोजनों की सफलता नियोजन, संगठन, समितियों के स्पष्ट कार्य-विभाजन और निष्पक्ष टूर्नामेंट फिक्स्चर (नॉक-आउट, लीग/राउंड रॉबिन) पर निर्भर करती है।",
-  "summaryEn": "Successful sporting events rely on planning, dedicated committees, and balanced knock-out or league (round-robin) tournament fixtures with fair byes and seeding.",
+  "summaryHi": "खेल आयोजनों की सफलता नियोजन, संगठन, समितियों के स्पष्ट कार्य-विभाजन और निष्पक्ष टूर्नामेंट फिक्स्चर (नॉक-आउट, लीग/राउंड रॉबिन) पर निर्भर करती है। सीबीएसई शारीरिक शिक्षा (कोड 048) के अंतर्गत 'खेल आयोजनों का प्रबंधन' अध्याय खिलाड़ी के वैज्ञानिक प्रशिक्षण, स्वास्थ्य सुरक्षा और श्रेष्ठ प्रदर्शन से जुड़ा है। इसमें नॉक-आउट टूर्नामेंट, लीग / राउंड रॉबिन, बाई (Bye) तथा सीडिंग (Seeding) की विस्तृत व्याख्या की गई है।",
+  "summaryEn": "Successful sporting events rely on planning, dedicated committees, and balanced knock-out or league (round-robin) tournament fixtures with fair byes and seeding. Under CBSE Physical Education (Code 048), 'Management of Sporting Events' connects scientific training, injury prevention, and peak athletic performance through Knock-Out Tournament, League Tournament, Bye, and Seeding.",
   "bhavarthHi": "",
   "bhavarthEn": "",
   "shabdarth": [],
@@ -59,33 +59,87 @@
   ],
   "notes": [
     {
-      "headingHi": "प्रमुख सिद्धांत व परीक्षा फोकस",
-      "headingEn": "Core Theory & Board Focus",
+      "headingHi": "1. अवधारणा, अर्थ एवं शारीरिक शिक्षा में महत्व",
+      "headingEn": "1. Concept, Meaning & Role in Physical Education",
       "pointsHi": [
-        "खेल आयोजनों की सफलता नियोजन, संगठन, समितियों के स्पष्ट कार्य-विभाजन और निष्पक्ष टूर्नामेंट फिक्स्चर (नॉक-आउट, लीग/राउंड रॉबिन) पर निर्भर करती है।",
-        "मुख्य शब्द: नॉक-आउट टूर्नामेंट, लीग / राउंड रॉबिन, बाई (Bye)।",
-        "1, 3 व 5 अंकों के प्रश्नों में सूत्र, उदाहरण और आसनों/विधियों के नाम स्पष्ट लिखें।"
+        "खेल आयोजनों की सफलता नियोजन, संगठन, समितियों के स्पष्ट कार्य-विभाजन और निष्पक्ष टूर्नामेंट फिक्स्चर (नॉक-आउट, लीग/राउंड रॉबिन) पर निर्भर करती है। सीबीएसई शारीरिक शिक्षा (कोड 048) के अंतर्गत 'खेल आयोजनों का प्रबंधन' अध्याय खिलाड़ी के वैज्ञानिक प्रशिक्षण, स्वास्थ्य सुरक्षा और श्रेष्ठ प्रदर्शन से जुड़ा है। इसमें नॉक-आउट टूर्नामेंट, लीग / राउंड रॉबिन, बाई (Bye) तथा सीडिंग (Seeding) की विस्तृत व्याख्या की गई है।",
+        "मूल सिद्धांत: नॉक-आउट टूर्नामेंट — जिसमें एक मैच हारते ही टीम प्रतियोगिता से बाहर हो जाती है।",
+        "व्यावहारिक उद्देश्य: खिलाड़ी की शारीरिक क्षमता, सहनशक्ति, लचीलापन और मानसिक एकाग्रता का वैज्ञानिक विकास करना।",
+        "पूरक अवधारणा: लीग / राउंड रॉबिन — हर टीम अन्य सभी टीमों के साथ कम से कम एक बार खेलती है।"
       ],
       "pointsEn": [
-        "Successful sporting events rely on planning, dedicated committees, and balanced knock-out or league (round-robin) tournament fixtures with fair byes and seeding.",
-        "Core concepts: Knock-Out Tournament, League Tournament, Bye.",
-        "Always write formulas, protocols, and examples clearly for full board marks."
+        "Successful sporting events rely on planning, dedicated committees, and balanced knock-out or league (round-robin) tournament fixtures with fair byes and seeding. Under CBSE Physical Education (Code 048), 'Management of Sporting Events' connects scientific training, injury prevention, and peak athletic performance through Knock-Out Tournament, League Tournament, Bye, and Seeding.",
+        "Core principle: Knock-Out Tournament — Elimination format where one defeat removes a team.",
+        "Practical goal: Scientifically build strength, endurance, flexibility, and mental focus while preventing injury.",
+        "Complementary element: League Tournament — Format where every team plays all others at least once."
       ]
     },
     {
-      "headingHi": "प्रमुख परिभाषाएँ व तकनीकें",
-      "headingEn": "Key Definitions & Methods",
+      "headingHi": "2. प्रमुख विधियाँ, नियम, परीक्षण एवं तकनीकी घटक",
+      "headingEn": "2. Key Methods, Rules, Tests & Technical Components",
+      "pointsHi": [
+        "बाई (Bye): सीधे दूसरे राउंड में प्रवेश का विशेषाधिकार (2 की घात बनाने हेतु) — अभ्यास या आयोजन के दौरान इसका पालन अनिवार्य है।",
+        "सीडिंग (Seeding): मजबूत टीमों को प्रारंभिक राउंड में आपस में भिड़ने से रोकने की व्यवस्था — प्रदर्शन मूल्यांकन व सुधार में उपयोगी।",
+        "इंट्राम्यूरल: संस्थान या विद्यालय की चारदीवारी के भीतर होने वाली खेल प्रतियोगिताएँ — खेल विज्ञान में इसका विशेष स्थान है।",
+        "तालिका सारांश व सूत्र: मैच संख्या (नॉक-आउट) — N − 1 — N = कुल टीमें; बाई सूत्र — Next 2ⁿ − N — प्रथम राउंड संतुलन; सिंगल लीग मैच — N(N − 1) / 2 — प्रत्येक टीम एक बार; डबल लीग मैच — N(N − 1) — दो बार मुकाबला"
+      ],
+      "pointsEn": [
+        "Bye: Privilege letting a team skip Round 1 to balance bracket — essential during structured practice or competition.",
+        "Seeding: Placing top teams apart so they meet in later rounds — helps measure and refine performance.",
+        "Intramural: Competitions held inside one school or institution — plays a key role in modern sports science.",
+        "Formula & table quick-check: Knock-out Matches — N − 1 — N = total teams; Total Byes — Next 2ⁿ − N — Balances Round 1; Single League — N(N − 1) / 2 — Once against each; Double League — N(N − 1) — Home & away"
+      ]
+    },
+    {
+      "headingHi": "3. शरीर-क्रियात्मक प्रभाव, लाभ एवं सावधानियाँ",
+      "headingEn": "3. Physiological Benefits, Effects & Precautions",
+      "pointsHi": [
+        "हृदय-श्वसन (Cardio-respiratory) प्रभाव: नियमित व सही तकनीक से VO2 max, हृदय पंप क्षमता और रिकवरी गति में सुधार होता है।",
+        "मांसपेशीय एवं अस्थि लाभ: जोड़ों की स्थिरता बढ़ती है, मांसपेशियों में समन्वय बेहतर होता है तथा थकान देर से आती है।",
+        "मानसिक लाभ: तनाव प्रबंधन, आत्मविश्वास, टीम-भावना और दबाव में सही निर्णय लेने की क्षमता विकसित होती है।",
+        "सावधानियाँ: वार्म-अप, उपयुक्त खेल उपकरण, पर्याप्त जल-पोषण और कूलिंग डाउन की अनदेखी कभी न करें।"
+      ],
+      "pointsEn": [
+        "Cardio-respiratory gains: Proper technique boosts VO2 max, stroke volume, and post-exercise recovery.",
+        "Musculoskeletal health: Strengthens joint stability, neuromuscular coordination, and fatigue resistance.",
+        "Psychological edge: Sharpens focus, confidence, teamwork, and composure under competitive pressure.",
+        "Safety rules: Never skip proper warm-up, protective gear, hydration, or cool-down."
+      ]
+    },
+    {
+      "headingHi": "4. प्रमुख पारिभाषिक शब्द एवं अवधारणाएँ",
+      "headingEn": "4. Essential Terminology & Definitions",
       "pointsHi": [
         "नॉक-आउट टूर्नामेंट — जिसमें एक मैच हारते ही टीम प्रतियोगिता से बाहर हो जाती है।",
         "लीग / राउंड रॉबिन — हर टीम अन्य सभी टीमों के साथ कम से कम एक बार खेलती है।",
         "बाई (Bye) — सीधे दूसरे राउंड में प्रवेश का विशेषाधिकार (2 की घात बनाने हेतु)।",
-        "सीडिंग (Seeding) — मजबूत टीमों को प्रारंभिक राउंड में आपस में भिड़ने से रोकने की व्यवस्था।"
+        "सीडिंग (Seeding) — मजबूत टीमों को प्रारंभिक राउंड में आपस में भिड़ने से रोकने की व्यवस्था।",
+        "इंट्राम्यूरल — संस्थान या विद्यालय की चारदीवारी के भीतर होने वाली खेल प्रतियोगिताएँ।",
+        "एक्स्ट्राम्यूरल — दो या अधिक विद्यालयों/संस्थानों के बीच होने वाले खेल आयोजन।"
       ],
       "pointsEn": [
         "Knock-Out Tournament — Elimination format where one defeat removes a team.",
         "League Tournament — Format where every team plays all others at least once.",
         "Bye — Privilege letting a team skip Round 1 to balance bracket.",
-        "Seeding — Placing top teams apart so they meet in later rounds."
+        "Seeding — Placing top teams apart so they meet in later rounds.",
+        "Intramural — Competitions held inside one school or institution.",
+        "Extramural — Inter-school or inter-institutional competitions."
+      ]
+    },
+    {
+      "headingHi": "5. बोर्ड परीक्षा (Code 048) विशेष तैयारी बिंदु",
+      "headingEn": "5. CBSE Board Exam (Code 048) Scoring Tips",
+      "pointsHi": [
+        "फिक्स्चर, टेस्ट या योग आसन वाले प्रश्नों में क्रमबद्ध चरण, सूत्र और लाभ व निषेध (Contraindications) स्पष्ट लिखें।",
+        "अध्याय 'खेल आयोजनों का प्रबंधन' के मुख्य मानकों, माप पद्धतियों अथवा गणना सूत्रों को बॉक्स में रेखांकित करने से अच्छे अंक मिलते हैं।",
+        "केस-स्टडी (Case Study) प्रश्नों में व्यावहारिक खेल परिस्थिति से जोड़कर सटीक समाधान लिखें।",
+        "सभी मुख्य पदों के अंग्रेज़ी व हिंदी दोनों नाम ध्यान में रखें ताकि MCQ विकल्प पहचानने में कोई भ्रम न हो।"
+      ],
+      "pointsEn": [
+        "For fixtures, fitness tests, or yoga asanas, write step-by-step procedures, formulas, benefits, and contraindications clearly.",
+        "Highlight numerical norms, scoring scales, or calculation steps linked to 'Management of Sporting Events'.",
+        "In case-study questions, apply theory directly to the athlete's or school's scenario.",
+        "Remember both English and Hindi terms for effortless accuracy in MCQ questions."
       ]
     }
   ],
@@ -152,45 +206,87 @@
   "importantQuestions": [
     {
       "marks": 1,
-      "questionHi": "'नॉक-आउट टूर्नामेंट' की परिभाषा लिखिए।",
-      "questionEn": "Define 'Knock-Out Tournament'.",
-      "answerHi": "जिसमें एक मैच हारते ही टीम प्रतियोगिता से बाहर हो जाती है।",
-      "answerEn": "Elimination format where one defeat removes a team."
+      "questionHi": "'नॉक-आउट टूर्नामेंट' का क्या अर्थ या ऐतिहासिक/विषयगत महत्व है?",
+      "questionEn": "Define 'Knock-Out Tournament' in the context of 'Management of Sporting Events'.",
+      "answerHi": "नॉक-आउट टूर्नामेंट: जिसमें एक मैच हारते ही टीम प्रतियोगिता से बाहर हो जाती है।",
+      "answerEn": "Knock-Out Tournament: Elimination format where one defeat removes a team."
     },
     {
       "marks": 1,
-      "questionHi": "'बाई (Bye)' क्या होता है?",
-      "questionEn": "What is 'Bye'?",
+      "questionHi": "'खेल आयोजनों का प्रबंधन' अध्याय में 'लीग / राउंड रॉबिन' से क्या तात्पर्य है?",
+      "questionEn": "What does 'League Tournament' refer to in 'Management of Sporting Events'?",
+      "answerHi": "हर टीम अन्य सभी टीमों के साथ कम से कम एक बार खेलती है।",
+      "answerEn": "Format where every team plays all others at least once."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'बाई (Bye)' की मुख्य विशेषता एक वाक्य में लिखिए।",
+      "questionEn": "State the key point about 'Bye' in one sentence.",
       "answerHi": "सीधे दूसरे राउंड में प्रवेश का विशेषाधिकार (2 की घात बनाने हेतु)।",
       "answerEn": "Privilege letting a team skip Round 1 to balance bracket."
     },
     {
       "marks": 1,
-      "questionHi": "'इंट्राम्यूरल' का महत्व बताइए।",
-      "questionEn": "State the use of 'Intramural'.",
-      "answerHi": "संस्थान या विद्यालय की चारदीवारी के भीतर होने वाली खेल प्रतियोगिताएँ।",
-      "answerEn": "Competitions held inside one school or institution."
+      "questionHi": "'खेल आयोजनों का प्रबंधन' में 'सीडिंग (Seeding)' किससे संबंधित है?",
+      "questionEn": "What is 'Seeding' associated with in 'Management of Sporting Events'?",
+      "answerHi": "सीडिंग (Seeding): मजबूत टीमों को प्रारंभिक राउंड में आपस में भिड़ने से रोकने की व्यवस्था।",
+      "answerEn": "Seeding: Placing top teams apart so they meet in later rounds."
     },
     {
       "marks": 3,
-      "questionHi": "'खेल आयोजनों का प्रबंधन' में 'नॉक-आउट टूर्नामेंट' और 'लीग / राउंड रॉबिन' की तुलना या संबंध बताइए।",
-      "questionEn": "Compare or relate 'Knock-Out Tournament' and 'League Tournament' in 'Management of Sporting Events'.",
-      "answerHi": "नॉक-आउट टूर्नामेंट: जिसमें एक मैच हारते ही टीम प्रतियोगिता से बाहर हो जाती है। जबकि लीग / राउंड रॉबिन: हर टीम अन्य सभी टीमों के साथ कम से कम एक बार खेलती है।",
-      "answerEn": "Knock-Out Tournament: Elimination format where one defeat removes a team. Meanwhile, League Tournament: Format where every team plays all others at least once."
+      "questionHi": "'खेल आयोजनों का प्रबंधन' में 'नॉक-आउट टूर्नामेंट' और 'लीग / राउंड रॉबिन' के अंतर्संबंध की व्याख्या कीजिए।",
+      "questionEn": "Explain the relationship between 'Knock-Out Tournament' and 'League Tournament' in 'Management of Sporting Events'.",
+      "answerHi": "(1) नॉक-आउट टूर्नामेंट: जिसमें एक मैच हारते ही टीम प्रतियोगिता से बाहर हो जाती है। (2) लीग / राउंड रॉबिन: हर टीम अन्य सभी टीमों के साथ कम से कम एक बार खेलती है। (3) ये दोनों मिलकर 'खेल आयोजनों का प्रबंधन' की मूल विषय-वस्तु और व्यावहारिक महत्व को स्पष्ट करते हैं।",
+      "answerEn": "(1) Knock-Out Tournament: Elimination format where one defeat removes a team. (2) League Tournament: Format where every team plays all others at least once. (3) Together they establish the core framework and practical insight of 'Management of Sporting Events'."
     },
     {
       "marks": 3,
-      "questionHi": "एक खिलाड़ी के लिए 'खेल आयोजनों का प्रबंधन' क्यों आवश्यक है?",
-      "questionEn": "Why is 'Management of Sporting Events' essential for an athlete?",
-      "answerHi": "यह चोट से सुरक्षा, सही तकनीक, ऊर्जा संतुलन और निरंतर प्रदर्शन सुधार सुनिश्चित करता है।",
-      "answerEn": "It ensures injury prevention, optimal technique, energy balance, and steady athletic progress."
+      "questionHi": "'बाई (Bye)' तथा 'सीडिंग (Seeding)' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Bye' and 'Seeding'.",
+      "answerHi": "(1) बाई (Bye) के अंतर्गत सीधे दूसरे राउंड में प्रवेश का विशेषाधिकार (2 की घात बनाने हेतु)। (2) सीडिंग (Seeding) से स्पष्ट होता है कि मजबूत टीमों को प्रारंभिक राउंड में आपस में भिड़ने से रोकने की व्यवस्था। (3) 'खेल आयोजनों का प्रबंधन' में यह दोनों तत्व प्रणाली/भाव को सुदृढ़ आधार प्रदान करते हैं।",
+      "answerEn": "(1) Bye highlights that Privilege letting a team skip Round 1 to balance bracket. (2) Seeding demonstrates Placing top teams apart so they meet in later rounds. (3) Both factors shape the central structure of 'Management of Sporting Events'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'खेल आयोजनों का प्रबंधन' के अध्ययन में 'इंट्राम्यूरल' और 'एक्स्ट्राम्यूरल' की भूमिका स्पष्ट कीजिए।",
+      "questionEn": "Clarify the role of 'Intramural' and 'Extramural' in 'Management of Sporting Events'.",
+      "answerHi": "(1) इंट्राम्यूरल: संस्थान या विद्यालय की चारदीवारी के भीतर होने वाली खेल प्रतियोगिताएँ। (2) एक्स्ट्राम्यूरल: दो या अधिक विद्यालयों/संस्थानों के बीच होने वाले खेल आयोजन। (3) इन दोनों तत्वों का अध्ययन 'खेल आयोजनों का प्रबंधन' के समग्र विश्लेषण के लिए अनिवार्य है।",
+      "answerEn": "(1) Intramural: Competitions held inside one school or institution. (2) Extramural: Inter-school or inter-institutional competitions. (3) Understanding both is crucial for evaluating 'Management of Sporting Events' completely."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'खेल आयोजनों का प्रबंधन' में वर्णित तुलनात्मक तथ्यों/सारणी से तीन प्रमुख निष्कर्ष निकालिए।",
+      "questionEn": "Draw three key conclusions from the comparative facts in 'Management of Sporting Events'.",
+      "answerHi": "प्रमुख तथ्य: मैच संख्या (नॉक-आउट) — N − 1 — N = कुल टीमें; बाई सूत्र — Next 2ⁿ − N — प्रथम राउंड संतुलन; सिंगल लीग मैच — N(N − 1) / 2 — प्रत्येक टीम एक बार; डबल लीग मैच — N(N − 1) — दो बार मुकाबला। इससे स्पष्ट होता है कि 'नॉक-आउट टूर्नामेंट' से लेकर 'एक्स्ट्राम्यूरल' तक प्रत्येक चरण का अपना विशिष्ट योगदान व महत्व रहा है।",
+      "answerEn": "Key facts: Knock-out Matches — N − 1 — N = total teams; Total Byes — Next 2ⁿ − N — Balances Round 1; Single League — N(N − 1) / 2 — Once against each; Double League — N(N − 1) — Home & away. These clearly show how developments from Knock-Out Tournament to Extramural contributed distinctly to the topic."
     },
     {
       "marks": 5,
-      "questionHi": "'खेल आयोजनों का प्रबंधन' विषय के सभी प्रमुख घटकों व व्यावहारिक उपयोग का विस्तृत वर्णन कीजिए।",
-      "questionEn": "Provide a detailed explanation of 'Management of Sporting Events', covering methods and practical applications.",
-      "answerHi": "खेल आयोजनों की सफलता नियोजन, संगठन, समितियों के स्पष्ट कार्य-विभाजन और निष्पक्ष टूर्नामेंट फिक्स्चर (नॉक-आउट, लीग/राउंड रॉबिन) पर निर्भर करती है। विस्तार: (1) नॉक-आउट टूर्नामेंट: जिसमें एक मैच हारते ही टीम प्रतियोगिता से बाहर हो जाती है। (2) लीग / राउंड रॉबिन: हर टीम अन्य सभी टीमों के साथ कम से कम एक बार खेलती है। (3) बाई (Bye): सीधे दूसरे राउंड में प्रवेश का विशेषाधिकार (2 की घात बनाने हेतु)। (4) सीडिंग (Seeding): मजबूत टीमों को प्रारंभिक राउंड में आपस में भिड़ने से रोकने की व्यवस्था। (5) इंट्राम्यूरल: संस्थान या विद्यालय की चारदीवारी के भीतर होने वाली खेल प्रतियोगिताएँ।",
-      "answerEn": "Successful sporting events rely on planning, dedicated committees, and balanced knock-out or league (round-robin) tournament fixtures with fair byes and seeding. Details: (1) Knock-Out Tournament: Elimination format where one defeat removes a team. (2) League Tournament: Format where every team plays all others at least once. (3) Bye: Privilege letting a team skip Round 1 to balance bracket. (4) Seeding: Placing top teams apart so they meet in later rounds. (5) Intramural: Competitions held inside one school or institution."
+      "questionHi": "'खेल आयोजनों का प्रबंधन' अध्याय के मूल सिद्धांत, प्रमुख घटनाओं/तथ्यों और केंद्रीय निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive account of the core themes, milestones, and conclusions of 'Management of Sporting Events'.",
+      "answerHi": "खेल आयोजनों की सफलता नियोजन, संगठन, समितियों के स्पष्ट कार्य-विभाजन और निष्पक्ष टूर्नामेंट फिक्स्चर (नॉक-आउट, लीग/राउंड रॉबिन) पर निर्भर करती है। सीबीएसई शारीरिक शिक्षा (कोड 048) के अंतर्गत 'खेल आयोजनों का प्रबंधन' अध्याय खिलाड़ी के वैज्ञानिक प्रशिक्षण, स्वास्थ्य सुरक्षा और श्रेष्ठ प्रदर्शन से जुड़ा है। इसमें नॉक-आउट टूर्नामेंट, लीग / राउंड रॉबिन, बाई (Bye) तथा सीडिंग (Seeding) की विस्तृत व्याख्या की गई है। मुख्य बिंदु: (1) नॉक-आउट टूर्नामेंट: जिसमें एक मैच हारते ही टीम प्रतियोगिता से बाहर हो जाती है (2) लीग / राउंड रॉबिन: हर टीम अन्य सभी टीमों के साथ कम से कम एक बार खेलती है (3) बाई (Bye): सीधे दूसरे राउंड में प्रवेश का विशेषाधिकार (2 की घात बनाने हेतु) (4) सीडिंग (Seeding): मजबूत टीमों को प्रारंभिक राउंड में आपस में भिड़ने से रोकने की व्यवस्था (5) इंट्राम्यूरल: संस्थान या विद्यालय की चारदीवारी के भीतर होने वाली खेल प्रतियोगिताएँ। निष्कर्षतः 'खेल आयोजनों का प्रबंधन' परीक्षा तथा व्यावहारिक समझ दोनों दृष्टियों से अत्यंत महत्वपूर्ण अध्याय है।",
+      "answerEn": "Successful sporting events rely on planning, dedicated committees, and balanced knock-out or league (round-robin) tournament fixtures with fair byes and seeding. Under CBSE Physical Education (Code 048), 'Management of Sporting Events' connects scientific training, injury prevention, and peak athletic performance through Knock-Out Tournament, League Tournament, Bye, and Seeding. Core pillars: (1) Knock-Out Tournament: Elimination format where one defeat removes a team (2) League Tournament: Format where every team plays all others at least once (3) Bye: Privilege letting a team skip Round 1 to balance bracket (4) Seeding: Placing top teams apart so they meet in later rounds (5) Intramural: Competitions held inside one school or institution. Overall, 'Management of Sporting Events' provides essential conceptual mastery for both board exams and real-world understanding."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'खेल आयोजनों का प्रबंधन' में 'नॉक-आउट टूर्नामेंट', 'बाई (Bye)' और 'इंट्राम्यूरल' की भूमिका का समालोचनात्मक मूल्यांकन कीजिए।",
+      "questionEn": "Critically evaluate the roles of 'Knock-Out Tournament', 'Bye', and 'Intramural' in 'Management of Sporting Events'.",
+      "answerHi": "प्रतिपाद्य: खेल आयोजनों की सफलता नियोजन, संगठन, समितियों के स्पष्ट कार्य-विभाजन और निष्पक्ष टूर्नामेंट फिक्स्चर (नॉक-आउट, लीग/राउंड रॉबिन) पर निर्भर करती है। सीबीएसई शारीरिक शिक्षा (कोड 048) के अंतर्गत 'खेल आयोजनों का प्रबंधन' अध्याय खिलाड़ी के वैज्ञानिक प्रशिक्षण, स्वास्थ्य सुरक्षा और श्रेष्ठ प्रदर्शन से जुड़ा है। इसमें नॉक-आउट टूर्नामेंट, लीग / राउंड रॉबिन, बाई (Bye) तथा सीडिंग (Seeding) की विस्तृत व्याख्या की गई है। प्रमुख पक्ष: (1) नॉक-आउट टूर्नामेंट — जिसमें एक मैच हारते ही टीम प्रतियोगिता से बाहर हो जाती है। (2) लीग / राउंड रॉबिन — हर टीम अन्य सभी टीमों के साथ कम से कम एक बार खेलती है। (3) सीडिंग (Seeding) — मजबूत टीमों को प्रारंभिक राउंड में आपस में भिड़ने से रोकने की व्यवस्था। (4) एक्स्ट्राम्यूरल — दो या अधिक विद्यालयों/संस्थानों के बीच होने वाले खेल आयोजन।",
+      "answerEn": "Core analysis: Successful sporting events rely on planning, dedicated committees, and balanced knock-out or league (round-robin) tournament fixtures with fair byes and seeding. Under CBSE Physical Education (Code 048), 'Management of Sporting Events' connects scientific training, injury prevention, and peak athletic performance through Knock-Out Tournament, League Tournament, Bye, and Seeding. Key aspects: (1) Knock-Out Tournament — Elimination format where one defeat removes a team. (2) League Tournament — Format where every team plays all others at least once. (3) Seeding — Placing top teams apart so they meet in later rounds. (4) Extramural — Inter-school or inter-institutional competitions."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'खेल आयोजनों का प्रबंधन' की प्रमुख विधियों, शारीरिक लाभों और सावधानियों का विस्तार से वर्णन कीजिए।",
+      "questionEn": "Explain in detail the methods, physiological benefits, and safety precautions in 'Management of Sporting Events'.",
+      "answerHi": "(1) आधारभूत अवधारणा: नॉक-आउट टूर्नामेंट (जिसमें एक मैच हारते ही टीम प्रतियोगिता से बाहर हो जाती है) तथा लीग / राउंड रॉबिन (हर टीम अन्य सभी टीमों के साथ कम से कम एक बार खेलती है)। (2) कार्यप्रणाली व विस्तार: बाई (Bye) (सीधे दूसरे राउंड में प्रवेश का विशेषाधिकार (2 की घात बनाने हेतु)) एवं सीडिंग (Seeding) (मजबूत टीमों को प्रारंभिक राउंड में आपस में भिड़ने से रोकने की व्यवस्था)। (3) विशिष्ट तथ्य: मैच संख्या (नॉक-आउट) — N − 1 — N = कुल टीमें; बाई सूत्र — Next 2ⁿ − N — प्रथम राउंड संतुलन; सिंगल लीग मैच — N(N − 1) / 2 — प्रत्येक टीम एक बार; डबल लीग मैच — N(N − 1) — दो बार मुकाबला। (4) निष्कर्ष व प्रासंगिकता: एक्स्ट्राम्यूरल — दो या अधिक विद्यालयों/संस्थानों के बीच होने वाले खेल आयोजन आज भी विद्यार्थियों और समाज के लिए मार्गदर्शक है।",
+      "answerEn": "(1) Core foundation: Knock-Out Tournament (Elimination format where one defeat removes a team) and League Tournament (Format where every team plays all others at least once). (2) Process and impact: Bye (Privilege letting a team skip Round 1 to balance bracket) along with Seeding (Placing top teams apart so they meet in later rounds). (3) Supporting evidence: Knock-out Matches — N − 1 — N = total teams; Total Byes — Next 2ⁿ − N — Balances Round 1; Single League — N(N − 1) / 2 — Once against each; Double League — N(N − 1) — Home & away. (4) Conclusion & relevance: Extramural (Inter-school or inter-institutional competitions) remains vital in modern study and practice."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'खेल आयोजनों का प्रबंधन' अध्याय के सभी प्रमुख बिंदुओं को परीक्षा-उपयोगी सारांश के रूप में व्यवस्थित कीजिए।",
+      "questionEn": "Organise all key concepts of 'Management of Sporting Events' into a structured board-exam summary.",
+      "answerHi": "अध्याय 'खेल आयोजनों का प्रबंधन' (शारीरिक शिक्षा (कोड 048)) का त्वरित परीक्षा सार: (1) नॉक-आउट टूर्नामेंट: जिसमें एक मैच हारते ही टीम प्रतियोगिता से बाहर हो जाती है (2) लीग / राउंड रॉबिन: हर टीम अन्य सभी टीमों के साथ कम से कम एक बार खेलती है (3) बाई (Bye): सीधे दूसरे राउंड में प्रवेश का विशेषाधिकार (2 की घात बनाने हेतु) (4) सीडिंग (Seeding): मजबूत टीमों को प्रारंभिक राउंड में आपस में भिड़ने से रोकने की व्यवस्था (5) इंट्राम्यूरल: संस्थान या विद्यालय की चारदीवारी के भीतर होने वाली खेल प्रतियोगिताएँ (6) एक्स्ट्राम्यूरल: दो या अधिक विद्यालयों/संस्थानों के बीच होने वाले खेल आयोजन। मुख्य तुलनात्मक बिंदु: मैच संख्या (नॉक-आउट) — N − 1 — N = कुल टीमें; बाई सूत्र — Next 2ⁿ − N — प्रथम राउंड संतुलन; सिंगल लीग मैच — N(N − 1) / 2 — प्रत्येक टीम एक बार; डबल लीग मैच — N(N − 1) — दो बार मुकाबला।",
+      "answerEn": "Exam revision summary for 'Management of Sporting Events' (Physical Education (Code 048)): (1) Knock-Out Tournament: Elimination format where one defeat removes a team (2) League Tournament: Format where every team plays all others at least once (3) Bye: Privilege letting a team skip Round 1 to balance bracket (4) Seeding: Placing top teams apart so they meet in later rounds (5) Intramural: Competitions held inside one school or institution (6) Extramural: Inter-school or inter-institutional competitions. Key comparative table highlights: Knock-out Matches — N − 1 — N = total teams; Total Byes — Next 2ⁿ − N — Balances Round 1; Single League — N(N − 1) / 2 — Once against each; Double League — N(N − 1) — Home & away."
     }
   ],
   "quiz": [

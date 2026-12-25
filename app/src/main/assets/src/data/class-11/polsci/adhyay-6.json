@@ -14,8 +14,8 @@
   "titleEn": "Judiciary",
   "subtitleHi": "स्वतंत्र एकीकृत न्यायपालिका, न्यायिक पुनरावलोकन और PIL",
   "subtitleEn": "Independent judiciary, judicial review and PIL",
-  "summaryHi": "भारत में एकीकृत और स्वतंत्र न्यायपालिका है जिसके शीर्ष पर सर्वोच्च न्यायालय स्थित है। जनहित याचिका (PIL) ने गरीब और वंचित वर्गों तक न्याय की पहुँच आसान बनाई है।",
-  "summaryEn": "India has a unified independent judiciary crowned by the Supreme Court. Judicial review protects the Constitution, while PIL expands justice to vulnerable groups.",
+  "summaryHi": "भारत में एकीकृत और स्वतंत्र न्यायपालिका है जिसके शीर्ष पर सर्वोच्च न्यायालय स्थित है। जनहित याचिका (PIL) ने गरीब और वंचित वर्गों तक न्याय की पहुँच आसान बनाई है। 'भारत का संविधान: सिद्धांत और व्यवहार' पुस्तक के अंतर्गत 'न्यायपालिका' अध्याय संवैधानिक मूल्यों, संस्थागत संतुलन और लोकतांत्रिक व्यवहार की गहन समझ देता है। इसमें एकीकृत न्यायपालिका, न्यायिक पुनरावलोकन, जनहित याचिका (PIL) व न्यायिक सक्रियता जैसे महत्वपूर्ण सिद्धांत शामिल हैं।",
+  "summaryEn": "India has a unified independent judiciary crowned by the Supreme Court. Judicial review protects the Constitution, while PIL expands justice to vulnerable groups. In 'Indian Constitution at Work', 'Judiciary' builds deep conceptual clarity on constitutional values, institutional balance, and democratic practice across Integrated Judiciary, Judicial Review, PIL, and Judicial Activism.",
   "bhavarthHi": "",
   "bhavarthEn": "",
   "shabdarth": [],
@@ -59,37 +59,87 @@
   ],
   "notes": [
     {
-      "headingHi": "प्रमुख सिद्धांत एवं पृष्ठभूमि",
-      "headingEn": "Core Theory & Background",
+      "headingHi": "1. सैद्धांतिक आधार एवं संवैधानिक संदर्भ",
+      "headingEn": "1. Theoretical Foundation & Constitutional Context",
       "pointsHi": [
-        "भारत में एकीकृत और स्वतंत्र न्यायपालिका है जिसके शीर्ष पर सर्वोच्च न्यायालय स्थित है। जनहित याचिका (PIL) ने गरीब और वंचित वर्गों तक न्याय की पहुँच आसान बनाई है।",
-        "प्रमुख संदर्भ: एकीकृत न्यायपालिका, न्यायिक पुनरावलोकन, जनहित याचिका (PIL)।",
-        "एनसीईआरटी परीक्षा में तुलनात्मक और विश्लेषण आधारित प्रश्नों के लिए इन बिंदुओं को अवश्य दोहराएँ।"
+        "भारत में एकीकृत और स्वतंत्र न्यायपालिका है जिसके शीर्ष पर सर्वोच्च न्यायालय स्थित है। जनहित याचिका (PIL) ने गरीब और वंचित वर्गों तक न्याय की पहुँच आसान बनाई है। 'भारत का संविधान: सिद्धांत और व्यवहार' पुस्तक के अंतर्गत 'न्यायपालिका' अध्याय संवैधानिक मूल्यों, संस्थागत संतुलन और लोकतांत्रिक व्यवहार की गहन समझ देता है। इसमें एकीकृत न्यायपालिका, न्यायिक पुनरावलोकन, जनहित याचिका (PIL) व न्यायिक सक्रियता जैसे महत्वपूर्ण सिद्धांत शामिल हैं।",
+        "यह अध्याय 'भारत का संविधान: सिद्धांत और व्यवहार' के अंतर्गत नागरिक अधिकारों, शासन प्रणाली और राजनीतिक प्रक्रियाओं को स्पष्ट करता है।",
+        "मूल संकल्पना: एकीकृत न्यायपालिका — सुप्रीम कोर्ट के शीर्ष पर और अधीनस्थ न्यायालयों का एकल पदानुक्रम।",
+        "सहयोगी सिद्धांत: न्यायिक पुनरावलोकन — संविधान विरुद्ध कानूनों को अमान्य घोषित करने की शक्ति।"
       ],
       "pointsEn": [
-        "India has a unified independent judiciary crowned by the Supreme Court. Judicial review protects the Constitution, while PIL expands justice to vulnerable groups.",
-        "Key pillars: Integrated Judiciary, Judicial Review, PIL.",
-        "Essential for analytical and comparison-based NCERT exam answers."
+        "India has a unified independent judiciary crowned by the Supreme Court. Judicial review protects the Constitution, while PIL expands justice to vulnerable groups. In 'Indian Constitution at Work', 'Judiciary' builds deep conceptual clarity on constitutional values, institutional balance, and democratic practice across Integrated Judiciary, Judicial Review, PIL, and Judicial Activism.",
+        "Within 'Indian Constitution at Work', this chapter examines how institutions, citizen rights, and political principles operate in practice.",
+        "Core pillar: Integrated Judiciary — Single hierarchy from district courts up to Supreme Court.",
+        "Supporting concept: Judicial Review — Power to strike down unconstitutional laws."
       ]
     },
     {
-      "headingHi": "मुख्य अवधारणाएँ",
-      "headingEn": "Key Concepts",
+      "headingHi": "2. प्रमुख प्रावधान, प्रक्रियाएँ एवं संस्थागत भूमिका",
+      "headingEn": "2. Key Provisions, Mechanisms & Institutional Roles",
       "pointsHi": [
-        "एकीकृत न्यायपालिका: सुप्रीम कोर्ट के शीर्ष पर और अधीनस्थ न्यायालयों का एकल पदानुक्रम।",
-        "न्यायिक पुनरावलोकन: संविधान विरुद्ध कानूनों को अमान्य घोषित करने की शक्ति।",
-        "जनहित याचिका (PIL): 1979 से किसी भी नागरिक द्वारा सार्वजनिक हित में दायर याचिका।",
-        "न्यायिक सक्रियता: प्रशासनिक शिथिलता पर जनकल्याण हेतु न्यायालय का हस्तक्षेप।",
-        "मौलिक क्षेत्राधिकार: केंद्र-राज्य विवादों की सीधी सुनवाई का सर्वोच्च न्यायालय का अधिकार।",
-        "न्यायाधीशों की स्वतंत्रता: कार्यकाल सुरक्षा व कठिन महाभियोग प्रक्रिया से निष्पक्षता।"
+        "जनहित याचिका (PIL): 1979 से किसी भी नागरिक द्वारा सार्वजनिक हित में दायर याचिका — यह व्यवस्था के संतुलन को बनाए रखता है।",
+        "न्यायिक सक्रियता: प्रशासनिक शिथिलता पर जनकल्याण हेतु न्यायालय का हस्तक्षेप — इसके द्वारा नीति-निर्माण और जनहित को दिशा मिलती है।",
+        "मौलिक क्षेत्राधिकार: केंद्र-राज्य विवादों की सीधी सुनवाई का सर्वोच्च न्यायालय का अधिकार — व्यावहारिक राजनीति में इसकी निर्णायक भूमिका रही है।",
+        "न्यायाधीशों की स्वतंत्रता: कार्यकाल सुरक्षा व कठिन महाभियोग प्रक्रिया से निष्पक्षता — आधुनिक लोकतंत्र में इसका महत्व निरंतर बढ़ा है।"
       ],
       "pointsEn": [
-        "Integrated Judiciary: Single hierarchy from district courts up to Supreme Court.",
-        "Judicial Review: Power to strike down unconstitutional laws.",
-        "PIL: Public Interest Litigation enabling collective access to courts.",
-        "Judicial Activism: Proactive judicial direction protecting fundamental rights.",
-        "Original Jurisdiction: Direct Supreme Court authority over federal disputes.",
-        "Judicial Independence: Protected tenure shielding judges from political pressure."
+        "PIL: Public Interest Litigation enabling collective access to courts — preserves balance and accountability.",
+        "Judicial Activism: Proactive judicial direction protecting fundamental rights — guides policy outcomes and public welfare.",
+        "Original Jurisdiction: Direct Supreme Court authority over federal disputes — plays a decisive role in real-world politics.",
+        "Judicial Independence: Protected tenure shielding judges from political pressure — holds growing significance in contemporary democracy."
+      ]
+    },
+    {
+      "headingHi": "3. समकालीन चुनौतियाँ, वाद-विवाद एवं लोकतांत्रिक प्रभाव",
+      "headingEn": "3. Challenges, Debates & Democratic Significance",
+      "pointsHi": [
+        "सत्ता और उत्तरदायित्व के बीच संतुलन: 'न्यायपालिका' यह दर्शाता है कि संस्थाओं की स्वतंत्रता के साथ जन-जवाबदेही आवश्यक है।",
+        "असमानता एवं समावेशन: हाशिये के वर्गों को समान अवसर, प्रतिनिधित्व और न्याय सुनिश्चित करना प्रमुख संवैधानिक लक्ष्य है।",
+        "वैश्विक/राष्ट्रीय संदर्भ: एकीकृत न्यायपालिका — सुप्रीम कोर्ट के शीर्ष पर और अधीनस्थ न्यायालयों का एकल पदानुक्रम; न्यायिक पुनरावलोकन — संविधान विरुद्ध कानूनों को अमान्य घोषित करने की शक्ति; जनहित याचिका (PIL) — 1979 से किसी भी नागरिक द्वारा सार्वजनिक हित में दायर याचिका; न्यायिक सक्रियता — प्रशासनिक शिथिलता पर जनकल्याण हेतु न्यायालय का हस्तक्षेप",
+        "नागरिक भागीदारी: जागरूक मतदाता, स्वतंत्र मीडिया और न्यायपालिका लोकतांत्रिक व्यवस्था को सशक्त बनाते हैं।"
+      ],
+      "pointsEn": [
+        "Balancing authority and accountability: 'Judiciary' highlights why independent institutions must remain answerable to citizens.",
+        "Inclusion and equity: Ensuring fair representation, rights, and opportunity for marginalised groups remains vital.",
+        "Key data highlights: Integrated Judiciary — Single hierarchy from district courts up to Supreme Court; Judicial Review — Power to strike down unconstitutional laws; PIL — Public Interest Litigation enabling collective access to courts; Judicial Activism — Proactive judicial direction protecting fundamental rights",
+        "Civic engagement: Informed citizens, free press, and an impartial judiciary keep democracy vibrant."
+      ]
+    },
+    {
+      "headingHi": "4. प्रमुख अवधारणाएँ एवं शब्दावली सार",
+      "headingEn": "4. Core Concepts & Terminology Digest",
+      "pointsHi": [
+        "एकीकृत न्यायपालिका — सुप्रीम कोर्ट के शीर्ष पर और अधीनस्थ न्यायालयों का एकल पदानुक्रम।",
+        "न्यायिक पुनरावलोकन — संविधान विरुद्ध कानूनों को अमान्य घोषित करने की शक्ति।",
+        "जनहित याचिका (PIL) — 1979 से किसी भी नागरिक द्वारा सार्वजनिक हित में दायर याचिका।",
+        "न्यायिक सक्रियता — प्रशासनिक शिथिलता पर जनकल्याण हेतु न्यायालय का हस्तक्षेप।",
+        "मौलिक क्षेत्राधिकार — केंद्र-राज्य विवादों की सीधी सुनवाई का सर्वोच्च न्यायालय का अधिकार।",
+        "न्यायाधीशों की स्वतंत्रता — कार्यकाल सुरक्षा व कठिन महाभियोग प्रक्रिया से निष्पक्षता।"
+      ],
+      "pointsEn": [
+        "Integrated Judiciary — Single hierarchy from district courts up to Supreme Court.",
+        "Judicial Review — Power to strike down unconstitutional laws.",
+        "PIL — Public Interest Litigation enabling collective access to courts.",
+        "Judicial Activism — Proactive judicial direction protecting fundamental rights.",
+        "Original Jurisdiction — Direct Supreme Court authority over federal disputes.",
+        "Judicial Independence — Protected tenure shielding judges from political pressure."
+      ]
+    },
+    {
+      "headingHi": "5. बोर्ड परीक्षा विशेष बिंदु एवं उत्तर-लेखन युक्तियाँ",
+      "headingEn": "5. Board Exam High-Yield Takeaways & Strategy",
+      "pointsHi": [
+        "उत्तर में संबंधित संवैधानिक अनुच्छेद, संशोधन वर्ष, संधि अथवा राजनीतिक विचारक का नाम अवश्य लिखें।",
+        "तुलनात्मक प्रश्नों (जैसे दो मॉडलों या व्यवस्थाओं के अंतर) को दो स्तंभों या स्पष्ट बिंदुओं में प्रस्तुत करें।",
+        "कार्टून एवं गद्यांश आधारित प्रश्नों में 'एकीकृत न्यायपालिका' और 'जनहित याचिका (PIL)' के मूल तर्क पर ध्यान दें।",
+        "निष्कर्ष में हमेशा संवैधानिक मूल्यों—स्वतंत्रता, समानता, न्याय व बंधुत्व—से संतुलित समापन करें।"
+      ],
+      "pointsEn": [
+        "Quote exact constitutional articles, amendment years, treaties, or theorists wherever relevant.",
+        "Present comparative questions clearly using parallel points or structured contrasts.",
+        "For cartoon/passage questions, focus on the core logic of Integrated Judiciary and PIL.",
+        "Conclude 5-mark answers by tying back to liberty, equality, justice, and democratic accountability."
       ]
     }
   ],
@@ -154,45 +204,87 @@
   "importantQuestions": [
     {
       "marks": 1,
-      "questionHi": "'एकीकृत न्यायपालिका' क्या है?",
-      "questionEn": "What is 'Integrated Judiciary'?",
-      "answerHi": "सुप्रीम कोर्ट के शीर्ष पर और अधीनस्थ न्यायालयों का एकल पदानुक्रम।",
-      "answerEn": "Single hierarchy from district courts up to Supreme Court."
+      "questionHi": "'एकीकृत न्यायपालिका' का क्या अर्थ या ऐतिहासिक/विषयगत महत्व है?",
+      "questionEn": "Define 'Integrated Judiciary' in the context of 'Judiciary'.",
+      "answerHi": "एकीकृत न्यायपालिका: सुप्रीम कोर्ट के शीर्ष पर और अधीनस्थ न्यायालयों का एकल पदानुक्रम।",
+      "answerEn": "Integrated Judiciary: Single hierarchy from district courts up to Supreme Court."
     },
     {
       "marks": 1,
-      "questionHi": "'जनहित याचिका (PIL)' को परिभाषित कीजिए।",
-      "questionEn": "Define 'PIL'.",
+      "questionHi": "'न्यायपालिका' अध्याय में 'न्यायिक पुनरावलोकन' से क्या तात्पर्य है?",
+      "questionEn": "What does 'Judicial Review' refer to in 'Judiciary'?",
+      "answerHi": "संविधान विरुद्ध कानूनों को अमान्य घोषित करने की शक्ति।",
+      "answerEn": "Power to strike down unconstitutional laws."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'जनहित याचिका (PIL)' की मुख्य विशेषता एक वाक्य में लिखिए।",
+      "questionEn": "State the key point about 'PIL' in one sentence.",
       "answerHi": "1979 से किसी भी नागरिक द्वारा सार्वजनिक हित में दायर याचिका।",
       "answerEn": "Public Interest Litigation enabling collective access to courts."
     },
     {
       "marks": 1,
-      "questionHi": "'न्यायिक सक्रियता' का महत्व बताइए।",
-      "questionEn": "State the importance of 'Judicial Activism'.",
-      "answerHi": "प्रशासनिक शिथिलता पर जनकल्याण हेतु न्यायालय का हस्तक्षेप।",
-      "answerEn": "Proactive judicial direction protecting fundamental rights."
+      "questionHi": "'न्यायपालिका' में 'न्यायिक सक्रियता' किससे संबंधित है?",
+      "questionEn": "What is 'Judicial Activism' associated with in 'Judiciary'?",
+      "answerHi": "न्यायिक सक्रियता: प्रशासनिक शिथिलता पर जनकल्याण हेतु न्यायालय का हस्तक्षेप।",
+      "answerEn": "Judicial Activism: Proactive judicial direction protecting fundamental rights."
     },
     {
       "marks": 3,
-      "questionHi": "'न्यायपालिका' में 'एकीकृत न्यायपालिका' और 'न्यायिक पुनरावलोकन' का अंतर/संबंध स्पष्ट कीजिए।",
+      "questionHi": "'न्यायपालिका' में 'एकीकृत न्यायपालिका' और 'न्यायिक पुनरावलोकन' के अंतर्संबंध की व्याख्या कीजिए।",
       "questionEn": "Explain the relationship between 'Integrated Judiciary' and 'Judicial Review' in 'Judiciary'.",
-      "answerHi": "एकीकृत न्यायपालिका: सुप्रीम कोर्ट के शीर्ष पर और अधीनस्थ न्यायालयों का एकल पदानुक्रम। जबकि न्यायिक पुनरावलोकन: संविधान विरुद्ध कानूनों को अमान्य घोषित करने की शक्ति।",
-      "answerEn": "Integrated Judiciary: Single hierarchy from district courts up to Supreme Court. Meanwhile, Judicial Review: Power to strike down unconstitutional laws."
+      "answerHi": "(1) एकीकृत न्यायपालिका: सुप्रीम कोर्ट के शीर्ष पर और अधीनस्थ न्यायालयों का एकल पदानुक्रम। (2) न्यायिक पुनरावलोकन: संविधान विरुद्ध कानूनों को अमान्य घोषित करने की शक्ति। (3) ये दोनों मिलकर 'न्यायपालिका' की मूल विषय-वस्तु और व्यावहारिक महत्व को स्पष्ट करते हैं।",
+      "answerEn": "(1) Integrated Judiciary: Single hierarchy from district courts up to Supreme Court. (2) Judicial Review: Power to strike down unconstitutional laws. (3) Together they establish the core framework and practical insight of 'Judiciary'."
     },
     {
       "marks": 3,
-      "questionHi": "लोकतंत्र में 'न्यायपालिका' क्यों आवश्यक है?",
-      "questionEn": "Why is 'Judiciary' vital for democracy?",
-      "answerHi": "यह नागरिकों की गरिमा, पारदर्शिता और न्यायसंगत व्यवस्था की रक्षा करता है।",
-      "answerEn": "It safeguards citizen dignity, institutional fairness, and democratic accountability."
+      "questionHi": "'जनहित याचिका (PIL)' तथा 'न्यायिक सक्रियता' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'PIL' and 'Judicial Activism'.",
+      "answerHi": "(1) जनहित याचिका (PIL) के अंतर्गत 1979 से किसी भी नागरिक द्वारा सार्वजनिक हित में दायर याचिका। (2) न्यायिक सक्रियता से स्पष्ट होता है कि प्रशासनिक शिथिलता पर जनकल्याण हेतु न्यायालय का हस्तक्षेप। (3) 'न्यायपालिका' में यह दोनों तत्व प्रणाली/भाव को सुदृढ़ आधार प्रदान करते हैं।",
+      "answerEn": "(1) PIL highlights that Public Interest Litigation enabling collective access to courts. (2) Judicial Activism demonstrates Proactive judicial direction protecting fundamental rights. (3) Both factors shape the central structure of 'Judiciary'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'न्यायपालिका' के अध्ययन में 'मौलिक क्षेत्राधिकार' और 'न्यायाधीशों की स्वतंत्रता' की भूमिका स्पष्ट कीजिए।",
+      "questionEn": "Clarify the role of 'Original Jurisdiction' and 'Judicial Independence' in 'Judiciary'.",
+      "answerHi": "(1) मौलिक क्षेत्राधिकार: केंद्र-राज्य विवादों की सीधी सुनवाई का सर्वोच्च न्यायालय का अधिकार। (2) न्यायाधीशों की स्वतंत्रता: कार्यकाल सुरक्षा व कठिन महाभियोग प्रक्रिया से निष्पक्षता। (3) इन दोनों तत्वों का अध्ययन 'न्यायपालिका' के समग्र विश्लेषण के लिए अनिवार्य है।",
+      "answerEn": "(1) Original Jurisdiction: Direct Supreme Court authority over federal disputes. (2) Judicial Independence: Protected tenure shielding judges from political pressure. (3) Understanding both is crucial for evaluating 'Judiciary' completely."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'न्यायपालिका' में वर्णित तुलनात्मक तथ्यों/सारणी से तीन प्रमुख निष्कर्ष निकालिए।",
+      "questionEn": "Draw three key conclusions from the comparative facts in 'Judiciary'.",
+      "answerHi": "प्रमुख तथ्य: एकीकृत न्यायपालिका — सुप्रीम कोर्ट के शीर्ष पर और अधीनस्थ न्यायालयों का एकल पदानुक्रम; न्यायिक पुनरावलोकन — संविधान विरुद्ध कानूनों को अमान्य घोषित करने की शक्ति; जनहित याचिका (PIL) — 1979 से किसी भी नागरिक द्वारा सार्वजनिक हित में दायर याचिका; न्यायिक सक्रियता — प्रशासनिक शिथिलता पर जनकल्याण हेतु न्यायालय का हस्तक्षेप। इससे स्पष्ट होता है कि 'एकीकृत न्यायपालिका' से लेकर 'न्यायाधीशों की स्वतंत्रता' तक प्रत्येक चरण का अपना विशिष्ट योगदान व महत्व रहा है।",
+      "answerEn": "Key facts: Integrated Judiciary — Single hierarchy from district courts up to Supreme Court; Judicial Review — Power to strike down unconstitutional laws; PIL — Public Interest Litigation enabling collective access to courts; Judicial Activism — Proactive judicial direction protecting fundamental rights. These clearly show how developments from Integrated Judiciary to Judicial Independence contributed distinctly to the topic."
     },
     {
       "marks": 5,
-      "questionHi": "'न्यायपालिका' अध्याय के मुख्य सिद्धांतों और भारतीय लोकतंत्र में इनकी प्रासंगिकता का मूल्यांकन कीजिए।",
-      "questionEn": "Evaluate the key principles of 'Judiciary' and their relevance in Indian democracy.",
-      "answerHi": "भारत में एकीकृत और स्वतंत्र न्यायपालिका है जिसके शीर्ष पर सर्वोच्च न्यायालय स्थित है। जनहित याचिका (PIL) ने गरीब और वंचित वर्गों तक न्याय की पहुँच आसान बनाई है। मुख्य आयाम: एकीकृत न्यायपालिका (सुप्रीम कोर्ट के शीर्ष पर और अधीनस्थ न्यायालयों का एकल पदानुक्रम);  न्यायिक पुनरावलोकन (संविधान विरुद्ध कानूनों को अमान्य घोषित करने की शक्ति);  जनहित याचिका (PIL) (1979 से किसी भी नागरिक द्वारा सार्वजनिक हित में दायर याचिका);  न्यायिक सक्रियता (प्रशासनिक शिथिलता पर जनकल्याण हेतु न्यायालय का हस्तक्षेप); ",
-      "answerEn": "India has a unified independent judiciary crowned by the Supreme Court. Judicial review protects the Constitution, while PIL expands justice to vulnerable groups. Key aspects: Integrated Judiciary (Single hierarchy from district courts up to Supreme Court);  Judicial Review (Power to strike down unconstitutional laws);  PIL (Public Interest Litigation enabling collective access to courts);  Judicial Activism (Proactive judicial direction protecting fundamental rights); "
+      "questionHi": "'न्यायपालिका' अध्याय के मूल सिद्धांत, प्रमुख घटनाओं/तथ्यों और केंद्रीय निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive account of the core themes, milestones, and conclusions of 'Judiciary'.",
+      "answerHi": "भारत में एकीकृत और स्वतंत्र न्यायपालिका है जिसके शीर्ष पर सर्वोच्च न्यायालय स्थित है। जनहित याचिका (PIL) ने गरीब और वंचित वर्गों तक न्याय की पहुँच आसान बनाई है। 'भारत का संविधान: सिद्धांत और व्यवहार' पुस्तक के अंतर्गत 'न्यायपालिका' अध्याय संवैधानिक मूल्यों, संस्थागत संतुलन और लोकतांत्रिक व्यवहार की गहन समझ देता है। इसमें एकीकृत न्यायपालिका, न्यायिक पुनरावलोकन, जनहित याचिका (PIL) व न्यायिक सक्रियता जैसे महत्वपूर्ण सिद्धांत शामिल हैं। मुख्य बिंदु: (1) एकीकृत न्यायपालिका: सुप्रीम कोर्ट के शीर्ष पर और अधीनस्थ न्यायालयों का एकल पदानुक्रम (2) न्यायिक पुनरावलोकन: संविधान विरुद्ध कानूनों को अमान्य घोषित करने की शक्ति (3) जनहित याचिका (PIL): 1979 से किसी भी नागरिक द्वारा सार्वजनिक हित में दायर याचिका (4) न्यायिक सक्रियता: प्रशासनिक शिथिलता पर जनकल्याण हेतु न्यायालय का हस्तक्षेप (5) मौलिक क्षेत्राधिकार: केंद्र-राज्य विवादों की सीधी सुनवाई का सर्वोच्च न्यायालय का अधिकार। निष्कर्षतः 'न्यायपालिका' परीक्षा तथा व्यावहारिक समझ दोनों दृष्टियों से अत्यंत महत्वपूर्ण अध्याय है।",
+      "answerEn": "India has a unified independent judiciary crowned by the Supreme Court. Judicial review protects the Constitution, while PIL expands justice to vulnerable groups. In 'Indian Constitution at Work', 'Judiciary' builds deep conceptual clarity on constitutional values, institutional balance, and democratic practice across Integrated Judiciary, Judicial Review, PIL, and Judicial Activism. Core pillars: (1) Integrated Judiciary: Single hierarchy from district courts up to Supreme Court (2) Judicial Review: Power to strike down unconstitutional laws (3) PIL: Public Interest Litigation enabling collective access to courts (4) Judicial Activism: Proactive judicial direction protecting fundamental rights (5) Original Jurisdiction: Direct Supreme Court authority over federal disputes. Overall, 'Judiciary' provides essential conceptual mastery for both board exams and real-world understanding."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'न्यायपालिका' में 'एकीकृत न्यायपालिका', 'जनहित याचिका (PIL)' और 'मौलिक क्षेत्राधिकार' की भूमिका का समालोचनात्मक मूल्यांकन कीजिए।",
+      "questionEn": "Critically evaluate the roles of 'Integrated Judiciary', 'PIL', and 'Original Jurisdiction' in 'Judiciary'.",
+      "answerHi": "प्रतिपाद्य: भारत में एकीकृत और स्वतंत्र न्यायपालिका है जिसके शीर्ष पर सर्वोच्च न्यायालय स्थित है। जनहित याचिका (PIL) ने गरीब और वंचित वर्गों तक न्याय की पहुँच आसान बनाई है। 'भारत का संविधान: सिद्धांत और व्यवहार' पुस्तक के अंतर्गत 'न्यायपालिका' अध्याय संवैधानिक मूल्यों, संस्थागत संतुलन और लोकतांत्रिक व्यवहार की गहन समझ देता है। इसमें एकीकृत न्यायपालिका, न्यायिक पुनरावलोकन, जनहित याचिका (PIL) व न्यायिक सक्रियता जैसे महत्वपूर्ण सिद्धांत शामिल हैं। प्रमुख पक्ष: (1) एकीकृत न्यायपालिका — सुप्रीम कोर्ट के शीर्ष पर और अधीनस्थ न्यायालयों का एकल पदानुक्रम। (2) न्यायिक पुनरावलोकन — संविधान विरुद्ध कानूनों को अमान्य घोषित करने की शक्ति। (3) न्यायिक सक्रियता — प्रशासनिक शिथिलता पर जनकल्याण हेतु न्यायालय का हस्तक्षेप। (4) न्यायाधीशों की स्वतंत्रता — कार्यकाल सुरक्षा व कठिन महाभियोग प्रक्रिया से निष्पक्षता।",
+      "answerEn": "Core analysis: India has a unified independent judiciary crowned by the Supreme Court. Judicial review protects the Constitution, while PIL expands justice to vulnerable groups. In 'Indian Constitution at Work', 'Judiciary' builds deep conceptual clarity on constitutional values, institutional balance, and democratic practice across Integrated Judiciary, Judicial Review, PIL, and Judicial Activism. Key aspects: (1) Integrated Judiciary — Single hierarchy from district courts up to Supreme Court. (2) Judicial Review — Power to strike down unconstitutional laws. (3) Judicial Activism — Proactive judicial direction protecting fundamental rights. (4) Judicial Independence — Protected tenure shielding judges from political pressure."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'न्यायपालिका' के अंतर्गत आने वाली चुनौतियों, संस्थागत संतुलन और लोकतांत्रिक प्रासंगिकता पर चर्चा कीजिए।",
+      "questionEn": "Examine the key challenges, institutional balance, and democratic relevance of 'Judiciary'.",
+      "answerHi": "(1) आधारभूत अवधारणा: एकीकृत न्यायपालिका (सुप्रीम कोर्ट के शीर्ष पर और अधीनस्थ न्यायालयों का एकल पदानुक्रम) तथा न्यायिक पुनरावलोकन (संविधान विरुद्ध कानूनों को अमान्य घोषित करने की शक्ति)। (2) कार्यप्रणाली व विस्तार: जनहित याचिका (PIL) (1979 से किसी भी नागरिक द्वारा सार्वजनिक हित में दायर याचिका) एवं न्यायिक सक्रियता (प्रशासनिक शिथिलता पर जनकल्याण हेतु न्यायालय का हस्तक्षेप)। (3) विशिष्ट तथ्य: एकीकृत न्यायपालिका — सुप्रीम कोर्ट के शीर्ष पर और अधीनस्थ न्यायालयों का एकल पदानुक्रम; न्यायिक पुनरावलोकन — संविधान विरुद्ध कानूनों को अमान्य घोषित करने की शक्ति; जनहित याचिका (PIL) — 1979 से किसी भी नागरिक द्वारा सार्वजनिक हित में दायर याचिका; न्यायिक सक्रियता — प्रशासनिक शिथिलता पर जनकल्याण हेतु न्यायालय का हस्तक्षेप। (4) निष्कर्ष व प्रासंगिकता: न्यायाधीशों की स्वतंत्रता — कार्यकाल सुरक्षा व कठिन महाभियोग प्रक्रिया से निष्पक्षता आज भी विद्यार्थियों और समाज के लिए मार्गदर्शक है।",
+      "answerEn": "(1) Core foundation: Integrated Judiciary (Single hierarchy from district courts up to Supreme Court) and Judicial Review (Power to strike down unconstitutional laws). (2) Process and impact: PIL (Public Interest Litigation enabling collective access to courts) along with Judicial Activism (Proactive judicial direction protecting fundamental rights). (3) Supporting evidence: Integrated Judiciary — Single hierarchy from district courts up to Supreme Court; Judicial Review — Power to strike down unconstitutional laws; PIL — Public Interest Litigation enabling collective access to courts; Judicial Activism — Proactive judicial direction protecting fundamental rights. (4) Conclusion & relevance: Judicial Independence (Protected tenure shielding judges from political pressure) remains vital in modern study and practice."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'न्यायपालिका' अध्याय के सभी प्रमुख बिंदुओं को परीक्षा-उपयोगी सारांश के रूप में व्यवस्थित कीजिए।",
+      "questionEn": "Organise all key concepts of 'Judiciary' into a structured board-exam summary.",
+      "answerHi": "अध्याय 'न्यायपालिका' (भारत का संविधान: सिद्धांत और व्यवहार) का त्वरित परीक्षा सार: (1) एकीकृत न्यायपालिका: सुप्रीम कोर्ट के शीर्ष पर और अधीनस्थ न्यायालयों का एकल पदानुक्रम (2) न्यायिक पुनरावलोकन: संविधान विरुद्ध कानूनों को अमान्य घोषित करने की शक्ति (3) जनहित याचिका (PIL): 1979 से किसी भी नागरिक द्वारा सार्वजनिक हित में दायर याचिका (4) न्यायिक सक्रियता: प्रशासनिक शिथिलता पर जनकल्याण हेतु न्यायालय का हस्तक्षेप (5) मौलिक क्षेत्राधिकार: केंद्र-राज्य विवादों की सीधी सुनवाई का सर्वोच्च न्यायालय का अधिकार (6) न्यायाधीशों की स्वतंत्रता: कार्यकाल सुरक्षा व कठिन महाभियोग प्रक्रिया से निष्पक्षता। मुख्य तुलनात्मक बिंदु: एकीकृत न्यायपालिका — सुप्रीम कोर्ट के शीर्ष पर और अधीनस्थ न्यायालयों का एकल पदानुक्रम; न्यायिक पुनरावलोकन — संविधान विरुद्ध कानूनों को अमान्य घोषित करने की शक्ति; जनहित याचिका (PIL) — 1979 से किसी भी नागरिक द्वारा सार्वजनिक हित में दायर याचिका; न्यायिक सक्रियता — प्रशासनिक शिथिलता पर जनकल्याण हेतु न्यायालय का हस्तक्षेप।",
+      "answerEn": "Exam revision summary for 'Judiciary' (Indian Constitution at Work): (1) Integrated Judiciary: Single hierarchy from district courts up to Supreme Court (2) Judicial Review: Power to strike down unconstitutional laws (3) PIL: Public Interest Litigation enabling collective access to courts (4) Judicial Activism: Proactive judicial direction protecting fundamental rights (5) Original Jurisdiction: Direct Supreme Court authority over federal disputes (6) Judicial Independence: Protected tenure shielding judges from political pressure. Key comparative table highlights: Integrated Judiciary — Single hierarchy from district courts up to Supreme Court; Judicial Review — Power to strike down unconstitutional laws; PIL — Public Interest Litigation enabling collective access to courts; Judicial Activism — Proactive judicial direction protecting fundamental rights."
     }
   ],
   "quiz": [

@@ -14,8 +14,8 @@
   "titleEn": "Physical Fitness, Wellness & Lifestyle",
   "subtitleHi": "शारीरिक पुष्टि के घटक, स्वास्थ्य-आधारित और कौशल-आधारित दक्षता",
   "subtitleEn": "Health-related and skill-related components of fitness",
-  "summaryHi": "स्वस्थ जीवनशैली, संतुलित आहार और नियमित व्यायाम से शारीरिक पुष्टि (शक्ति, सहनशक्ति, गति, लचीलापन, समन्वय) तथा मानसिक सुयोग्यता (Wellness) प्राप्त होती है।",
-  "summaryEn": "Regular exercise, balanced nutrition, and restful sleep develop strength, endurance, speed, flexibility, and overall wellness across daily life.",
+  "summaryHi": "स्वस्थ जीवनशैली, संतुलित आहार और नियमित व्यायाम से शारीरिक पुष्टि (शक्ति, सहनशक्ति, गति, लचीलापन, समन्वय) तथा मानसिक सुयोग्यता (Wellness) प्राप्त होती है। सीबीएसई शारीरिक शिक्षा (कोड 048) के अंतर्गत 'शारीरिक पुष्टि, स्वास्थ्य और सुयोग्यता' अध्याय खिलाड़ी के वैज्ञानिक प्रशिक्षण, स्वास्थ्य सुरक्षा और श्रेष्ठ प्रदर्शन से जुड़ा है। इसमें शक्ति (Strength), सहनशक्ति (Endurance), गति (Speed) तथा लचीलापन (Flexibility) की विस्तृत व्याख्या की गई है।",
+  "summaryEn": "Regular exercise, balanced nutrition, and restful sleep develop strength, endurance, speed, flexibility, and overall wellness across daily life. Under CBSE Physical Education (Code 048), 'Physical Fitness, Wellness & Lifestyle' connects scientific training, injury prevention, and peak athletic performance through Strength, Endurance, Speed, and Flexibility.",
   "bhavarthHi": "",
   "bhavarthEn": "",
   "shabdarth": [],
@@ -59,33 +59,87 @@
   ],
   "notes": [
     {
-      "headingHi": "प्रमुख अवधारणा एवं उद्देश्य",
-      "headingEn": "Core Concepts & Objectives",
+      "headingHi": "1. अवधारणा, अर्थ एवं शारीरिक शिक्षा में महत्व",
+      "headingEn": "1. Concept, Meaning & Role in Physical Education",
       "pointsHi": [
-        "स्वस्थ जीवनशैली, संतुलित आहार और नियमित व्यायाम से शारीरिक पुष्टि (शक्ति, सहनशक्ति, गति, लचीलापन, समन्वय) तथा मानसिक सुयोग्यता (Wellness) प्राप्त होती है।",
-        "प्रमुख शब्द: शक्ति (Strength), सहनशक्ति (Endurance), गति (Speed)।",
-        "CBSE/NCERT परीक्षा में इस अध्याय से बहुविकल्पीय एवं 3/5 अंक के व्यावहारिक प्रश्न नियमित रूप से पूछे जाते हैं।"
+        "स्वस्थ जीवनशैली, संतुलित आहार और नियमित व्यायाम से शारीरिक पुष्टि (शक्ति, सहनशक्ति, गति, लचीलापन, समन्वय) तथा मानसिक सुयोग्यता (Wellness) प्राप्त होती है। सीबीएसई शारीरिक शिक्षा (कोड 048) के अंतर्गत 'शारीरिक पुष्टि, स्वास्थ्य और सुयोग्यता' अध्याय खिलाड़ी के वैज्ञानिक प्रशिक्षण, स्वास्थ्य सुरक्षा और श्रेष्ठ प्रदर्शन से जुड़ा है। इसमें शक्ति (Strength), सहनशक्ति (Endurance), गति (Speed) तथा लचीलापन (Flexibility) की विस्तृत व्याख्या की गई है।",
+        "मूल सिद्धांत: शक्ति (Strength) — मांसपेशियों द्वारा प्रतिरोध के विरुद्ध बल लगाने की क्षमता।",
+        "व्यावहारिक उद्देश्य: खिलाड़ी की शारीरिक क्षमता, सहनशक्ति, लचीलापन और मानसिक एकाग्रता का वैज्ञानिक विकास करना।",
+        "पूरक अवधारणा: सहनशक्ति (Endurance) — थकान की स्थिति में भी लंबे समय तक कार्य जारी रखने की क्षमता।"
       ],
       "pointsEn": [
-        "Regular exercise, balanced nutrition, and restful sleep develop strength, endurance, speed, flexibility, and overall wellness across daily life.",
-        "Key terms: Strength, Endurance, Speed.",
-        "Frequently tested through MCQs and 3/5-mark application questions in exams."
+        "Regular exercise, balanced nutrition, and restful sleep develop strength, endurance, speed, flexibility, and overall wellness across daily life. Under CBSE Physical Education (Code 048), 'Physical Fitness, Wellness & Lifestyle' connects scientific training, injury prevention, and peak athletic performance through Strength, Endurance, Speed, and Flexibility.",
+        "Core principle: Strength — Ability of muscles to exert force against resistance.",
+        "Practical goal: Scientifically build strength, endurance, flexibility, and mental focus while preventing injury.",
+        "Complementary element: Endurance — Capacity to sustain activity despite growing fatigue."
       ]
     },
     {
-      "headingHi": "महत्वपूर्ण बिंदु",
-      "headingEn": "Exam-Ready Points",
+      "headingHi": "2. प्रमुख विधियाँ, नियम, परीक्षण एवं तकनीकी घटक",
+      "headingEn": "2. Key Methods, Rules, Tests & Technical Components",
+      "pointsHi": [
+        "गति (Speed): न्यूनतम समय में अधिकतम तेज़ी से गति करने की क्षमता — अभ्यास या आयोजन के दौरान इसका पालन अनिवार्य है।",
+        "लचीलापन (Flexibility): जोड़ों की अधिकतम गति सीमा (Range of Motion) — प्रदर्शन मूल्यांकन व सुधार में उपयोगी।",
+        "समन्वय क्षमता: मस्तिष्क और मांसपेशियों के बीच सटीक तालमेल — खेल विज्ञान में इसका विशेष स्थान है।",
+        "तालिका सारांश व सूत्र: शक्ति — पुश-अप, भार उठाना — मांसपेशीय बल; सहनशक्ति — लंबी दौड़, तैराकी — हृदय-श्वसन क्षमता; गति — 100 मी. स्प्रिंट — तीव्र प्रतिक्रिया; लचीलापन — योगासन, स्ट्रेचिंग — जोड़ों की मुक्त गति"
+      ],
+      "pointsEn": [
+        "Speed: Ability to move quickly over a given distance — essential during structured practice or competition.",
+        "Flexibility: Maximum range of motion available at a joint — helps measure and refine performance.",
+        "Coordination: Smooth, accurate control between nervous system and muscles — plays a key role in modern sports science.",
+        "Formula & table quick-check: Strength — Push-ups, weights — Muscular force; Endurance — Distance run, swim — Cardiorespiratory stamina; Speed — 100 m sprint — Rapid movement; Flexibility — Yoga, stretching — Full joint range"
+      ]
+    },
+    {
+      "headingHi": "3. शरीर-क्रियात्मक प्रभाव, लाभ एवं सावधानियाँ",
+      "headingEn": "3. Physiological Benefits, Effects & Precautions",
+      "pointsHi": [
+        "हृदय-श्वसन (Cardio-respiratory) प्रभाव: नियमित व सही तकनीक से VO2 max, हृदय पंप क्षमता और रिकवरी गति में सुधार होता है।",
+        "मांसपेशीय एवं अस्थि लाभ: जोड़ों की स्थिरता बढ़ती है, मांसपेशियों में समन्वय बेहतर होता है तथा थकान देर से आती है।",
+        "मानसिक लाभ: तनाव प्रबंधन, आत्मविश्वास, टीम-भावना और दबाव में सही निर्णय लेने की क्षमता विकसित होती है।",
+        "सावधानियाँ: वार्म-अप, उपयुक्त खेल उपकरण, पर्याप्त जल-पोषण और कूलिंग डाउन की अनदेखी कभी न करें।"
+      ],
+      "pointsEn": [
+        "Cardio-respiratory gains: Proper technique boosts VO2 max, stroke volume, and post-exercise recovery.",
+        "Musculoskeletal health: Strengthens joint stability, neuromuscular coordination, and fatigue resistance.",
+        "Psychological edge: Sharpens focus, confidence, teamwork, and composure under competitive pressure.",
+        "Safety rules: Never skip proper warm-up, protective gear, hydration, or cool-down."
+      ]
+    },
+    {
+      "headingHi": "4. प्रमुख पारिभाषिक शब्द एवं अवधारणाएँ",
+      "headingEn": "4. Essential Terminology & Definitions",
       "pointsHi": [
         "शक्ति (Strength) — मांसपेशियों द्वारा प्रतिरोध के विरुद्ध बल लगाने की क्षमता।",
         "सहनशक्ति (Endurance) — थकान की स्थिति में भी लंबे समय तक कार्य जारी रखने की क्षमता।",
         "गति (Speed) — न्यूनतम समय में अधिकतम तेज़ी से गति करने की क्षमता।",
-        "लचीलापन (Flexibility) — जोड़ों की अधिकतम गति सीमा (Range of Motion)।"
+        "लचीलापन (Flexibility) — जोड़ों की अधिकतम गति सीमा (Range of Motion)।",
+        "समन्वय क्षमता — मस्तिष्क और मांसपेशियों के बीच सटीक तालमेल।",
+        "सुयोग्यता (Wellness) — शारीरिक, मानसिक, सामाजिक और भावनात्मक संतुलित स्वास्थ्य।"
       ],
       "pointsEn": [
         "Strength — Ability of muscles to exert force against resistance.",
         "Endurance — Capacity to sustain activity despite growing fatigue.",
         "Speed — Ability to move quickly over a given distance.",
-        "Flexibility — Maximum range of motion available at a joint."
+        "Flexibility — Maximum range of motion available at a joint.",
+        "Coordination — Smooth, accurate control between nervous system and muscles.",
+        "Wellness — Balanced physical, mental, social, and emotional well-being."
+      ]
+    },
+    {
+      "headingHi": "5. बोर्ड परीक्षा (Code 048) विशेष तैयारी बिंदु",
+      "headingEn": "5. CBSE Board Exam (Code 048) Scoring Tips",
+      "pointsHi": [
+        "फिक्स्चर, टेस्ट या योग आसन वाले प्रश्नों में क्रमबद्ध चरण, सूत्र और लाभ व निषेध (Contraindications) स्पष्ट लिखें।",
+        "अध्याय 'शारीरिक पुष्टि, स्वास्थ्य और सुयोग्यता' के मुख्य मानकों, माप पद्धतियों अथवा गणना सूत्रों को बॉक्स में रेखांकित करने से अच्छे अंक मिलते हैं।",
+        "केस-स्टडी (Case Study) प्रश्नों में व्यावहारिक खेल परिस्थिति से जोड़कर सटीक समाधान लिखें।",
+        "सभी मुख्य पदों के अंग्रेज़ी व हिंदी दोनों नाम ध्यान में रखें ताकि MCQ विकल्प पहचानने में कोई भ्रम न हो।"
+      ],
+      "pointsEn": [
+        "For fixtures, fitness tests, or yoga asanas, write step-by-step procedures, formulas, benefits, and contraindications clearly.",
+        "Highlight numerical norms, scoring scales, or calculation steps linked to 'Physical Fitness, Wellness & Lifestyle'.",
+        "In case-study questions, apply theory directly to the athlete's or school's scenario.",
+        "Remember both English and Hindi terms for effortless accuracy in MCQ questions."
       ]
     }
   ],
@@ -152,45 +206,87 @@
   "importantQuestions": [
     {
       "marks": 1,
-      "questionHi": "'शक्ति (Strength)' से आप क्या समझते हैं?",
-      "questionEn": "Define 'Strength'.",
-      "answerHi": "मांसपेशियों द्वारा प्रतिरोध के विरुद्ध बल लगाने की क्षमता।",
-      "answerEn": "Ability of muscles to exert force against resistance."
+      "questionHi": "'शक्ति (Strength)' का क्या अर्थ या ऐतिहासिक/विषयगत महत्व है?",
+      "questionEn": "Define 'Strength' in the context of 'Physical Fitness, Wellness & Lifestyle'.",
+      "answerHi": "शक्ति (Strength): मांसपेशियों द्वारा प्रतिरोध के विरुद्ध बल लगाने की क्षमता।",
+      "answerEn": "Strength: Ability of muscles to exert force against resistance."
     },
     {
       "marks": 1,
-      "questionHi": "'गति (Speed)' का संक्षिप्त अर्थ लिखिए।",
-      "questionEn": "Briefly explain 'Speed'.",
+      "questionHi": "'शारीरिक पुष्टि, स्वास्थ्य और सुयोग्यता' अध्याय में 'सहनशक्ति (Endurance)' से क्या तात्पर्य है?",
+      "questionEn": "What does 'Endurance' refer to in 'Physical Fitness, Wellness & Lifestyle'?",
+      "answerHi": "थकान की स्थिति में भी लंबे समय तक कार्य जारी रखने की क्षमता।",
+      "answerEn": "Capacity to sustain activity despite growing fatigue."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'गति (Speed)' की मुख्य विशेषता एक वाक्य में लिखिए।",
+      "questionEn": "State the key point about 'Speed' in one sentence.",
       "answerHi": "न्यूनतम समय में अधिकतम तेज़ी से गति करने की क्षमता।",
       "answerEn": "Ability to move quickly over a given distance."
     },
     {
       "marks": 1,
-      "questionHi": "'समन्वय क्षमता' क्यों महत्वपूर्ण है?",
-      "questionEn": "Why is 'Coordination' important?",
-      "answerHi": "मस्तिष्क और मांसपेशियों के बीच सटीक तालमेल।",
-      "answerEn": "Smooth, accurate control between nervous system and muscles."
+      "questionHi": "'शारीरिक पुष्टि, स्वास्थ्य और सुयोग्यता' में 'लचीलापन (Flexibility)' किससे संबंधित है?",
+      "questionEn": "What is 'Flexibility' associated with in 'Physical Fitness, Wellness & Lifestyle'?",
+      "answerHi": "लचीलापन (Flexibility): जोड़ों की अधिकतम गति सीमा (Range of Motion)।",
+      "answerEn": "Flexibility: Maximum range of motion available at a joint."
     },
     {
       "marks": 3,
-      "questionHi": "'शारीरिक पुष्टि, स्वास्थ्य और सुयोग्यता' में सहनशक्ति (Endurance) और लचीलापन (Flexibility) की भूमिका स्पष्ट कीजिए।",
-      "questionEn": "Explain the role of Endurance and Flexibility in 'Physical Fitness, Wellness & Lifestyle'.",
-      "answerHi": "सहनशक्ति (Endurance): थकान की स्थिति में भी लंबे समय तक कार्य जारी रखने की क्षमता। वहीं लचीलापन (Flexibility): जोड़ों की अधिकतम गति सीमा (Range of Motion)।",
-      "answerEn": "Endurance: Capacity to sustain activity despite growing fatigue. Meanwhile, Flexibility: Maximum range of motion available at a joint."
+      "questionHi": "'शारीरिक पुष्टि, स्वास्थ्य और सुयोग्यता' में 'शक्ति (Strength)' और 'सहनशक्ति (Endurance)' के अंतर्संबंध की व्याख्या कीजिए।",
+      "questionEn": "Explain the relationship between 'Strength' and 'Endurance' in 'Physical Fitness, Wellness & Lifestyle'.",
+      "answerHi": "(1) शक्ति (Strength): मांसपेशियों द्वारा प्रतिरोध के विरुद्ध बल लगाने की क्षमता। (2) सहनशक्ति (Endurance): थकान की स्थिति में भी लंबे समय तक कार्य जारी रखने की क्षमता। (3) ये दोनों मिलकर 'शारीरिक पुष्टि, स्वास्थ्य और सुयोग्यता' की मूल विषय-वस्तु और व्यावहारिक महत्व को स्पष्ट करते हैं।",
+      "answerEn": "(1) Strength: Ability of muscles to exert force against resistance. (2) Endurance: Capacity to sustain activity despite growing fatigue. (3) Together they establish the core framework and practical insight of 'Physical Fitness, Wellness & Lifestyle'."
     },
     {
       "marks": 3,
-      "questionHi": "खेल प्रदर्शन सुधारने में 'शारीरिक पुष्टि, स्वास्थ्य और सुयोग्यता' के तीन लाभ लिखिए।",
-      "questionEn": "List three benefits of 'Physical Fitness, Wellness & Lifestyle' in improving athletic performance.",
-      "answerHi": "शारीरिक दक्षता व सहनशक्ति में वृद्धि, चोटों से सुरक्षा तथा बेहतर मानसिक संतुलन व अनुशासन।",
-      "answerEn": "Improves physical efficiency and endurance, lowers injury risk, and strengthens mental focus and discipline."
+      "questionHi": "'गति (Speed)' तथा 'लचीलापन (Flexibility)' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Speed' and 'Flexibility'.",
+      "answerHi": "(1) गति (Speed) के अंतर्गत न्यूनतम समय में अधिकतम तेज़ी से गति करने की क्षमता। (2) लचीलापन (Flexibility) से स्पष्ट होता है कि जोड़ों की अधिकतम गति सीमा (Range of Motion)। (3) 'शारीरिक पुष्टि, स्वास्थ्य और सुयोग्यता' में यह दोनों तत्व प्रणाली/भाव को सुदृढ़ आधार प्रदान करते हैं।",
+      "answerEn": "(1) Speed highlights that Ability to move quickly over a given distance. (2) Flexibility demonstrates Maximum range of motion available at a joint. (3) Both factors shape the central structure of 'Physical Fitness, Wellness & Lifestyle'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'शारीरिक पुष्टि, स्वास्थ्य और सुयोग्यता' के अध्ययन में 'समन्वय क्षमता' और 'सुयोग्यता (Wellness)' की भूमिका स्पष्ट कीजिए।",
+      "questionEn": "Clarify the role of 'Coordination' and 'Wellness' in 'Physical Fitness, Wellness & Lifestyle'.",
+      "answerHi": "(1) समन्वय क्षमता: मस्तिष्क और मांसपेशियों के बीच सटीक तालमेल। (2) सुयोग्यता (Wellness): शारीरिक, मानसिक, सामाजिक और भावनात्मक संतुलित स्वास्थ्य। (3) इन दोनों तत्वों का अध्ययन 'शारीरिक पुष्टि, स्वास्थ्य और सुयोग्यता' के समग्र विश्लेषण के लिए अनिवार्य है।",
+      "answerEn": "(1) Coordination: Smooth, accurate control between nervous system and muscles. (2) Wellness: Balanced physical, mental, social, and emotional well-being. (3) Understanding both is crucial for evaluating 'Physical Fitness, Wellness & Lifestyle' completely."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'शारीरिक पुष्टि, स्वास्थ्य और सुयोग्यता' में वर्णित तुलनात्मक तथ्यों/सारणी से तीन प्रमुख निष्कर्ष निकालिए।",
+      "questionEn": "Draw three key conclusions from the comparative facts in 'Physical Fitness, Wellness & Lifestyle'.",
+      "answerHi": "प्रमुख तथ्य: शक्ति — पुश-अप, भार उठाना — मांसपेशीय बल; सहनशक्ति — लंबी दौड़, तैराकी — हृदय-श्वसन क्षमता; गति — 100 मी. स्प्रिंट — तीव्र प्रतिक्रिया; लचीलापन — योगासन, स्ट्रेचिंग — जोड़ों की मुक्त गति। इससे स्पष्ट होता है कि 'शक्ति (Strength)' से लेकर 'सुयोग्यता (Wellness)' तक प्रत्येक चरण का अपना विशिष्ट योगदान व महत्व रहा है।",
+      "answerEn": "Key facts: Strength — Push-ups, weights — Muscular force; Endurance — Distance run, swim — Cardiorespiratory stamina; Speed — 100 m sprint — Rapid movement; Flexibility — Yoga, stretching — Full joint range. These clearly show how developments from Strength to Wellness contributed distinctly to the topic."
     },
     {
       "marks": 5,
-      "questionHi": "'शारीरिक पुष्टि, स्वास्थ्य और सुयोग्यता' अध्याय के प्रमुख सिद्धांतों व व्यावहारिक उपयोग का विस्तार से वर्णन कीजिए।",
-      "questionEn": "Discuss the key principles and practical applications of 'Physical Fitness, Wellness & Lifestyle'.",
-      "answerHi": "स्वस्थ जीवनशैली, संतुलित आहार और नियमित व्यायाम से शारीरिक पुष्टि (शक्ति, सहनशक्ति, गति, लचीलापन, समन्वय) तथा मानसिक सुयोग्यता (Wellness) प्राप्त होती है। मुख्य घटक: (1) शक्ति (Strength): मांसपेशियों द्वारा प्रतिरोध के विरुद्ध बल लगाने की क्षमता। (2) सहनशक्ति (Endurance): थकान की स्थिति में भी लंबे समय तक कार्य जारी रखने की क्षमता। (3) गति (Speed): न्यूनतम समय में अधिकतम तेज़ी से गति करने की क्षमता। (4) लचीलापन (Flexibility): जोड़ों की अधिकतम गति सीमा (Range of Motion)। (5) समन्वय क्षमता: मस्तिष्क और मांसपेशियों के बीच सटीक तालमेल।",
-      "answerEn": "Regular exercise, balanced nutrition, and restful sleep develop strength, endurance, speed, flexibility, and overall wellness across daily life. Core elements: (1) Strength: Ability of muscles to exert force against resistance. (2) Endurance: Capacity to sustain activity despite growing fatigue. (3) Speed: Ability to move quickly over a given distance. (4) Flexibility: Maximum range of motion available at a joint. (5) Coordination: Smooth, accurate control between nervous system and muscles."
+      "questionHi": "'शारीरिक पुष्टि, स्वास्थ्य और सुयोग्यता' अध्याय के मूल सिद्धांत, प्रमुख घटनाओं/तथ्यों और केंद्रीय निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive account of the core themes, milestones, and conclusions of 'Physical Fitness, Wellness & Lifestyle'.",
+      "answerHi": "स्वस्थ जीवनशैली, संतुलित आहार और नियमित व्यायाम से शारीरिक पुष्टि (शक्ति, सहनशक्ति, गति, लचीलापन, समन्वय) तथा मानसिक सुयोग्यता (Wellness) प्राप्त होती है। सीबीएसई शारीरिक शिक्षा (कोड 048) के अंतर्गत 'शारीरिक पुष्टि, स्वास्थ्य और सुयोग्यता' अध्याय खिलाड़ी के वैज्ञानिक प्रशिक्षण, स्वास्थ्य सुरक्षा और श्रेष्ठ प्रदर्शन से जुड़ा है। इसमें शक्ति (Strength), सहनशक्ति (Endurance), गति (Speed) तथा लचीलापन (Flexibility) की विस्तृत व्याख्या की गई है। मुख्य बिंदु: (1) शक्ति (Strength): मांसपेशियों द्वारा प्रतिरोध के विरुद्ध बल लगाने की क्षमता (2) सहनशक्ति (Endurance): थकान की स्थिति में भी लंबे समय तक कार्य जारी रखने की क्षमता (3) गति (Speed): न्यूनतम समय में अधिकतम तेज़ी से गति करने की क्षमता (4) लचीलापन (Flexibility): जोड़ों की अधिकतम गति सीमा (Range of Motion) (5) समन्वय क्षमता: मस्तिष्क और मांसपेशियों के बीच सटीक तालमेल। निष्कर्षतः 'शारीरिक पुष्टि, स्वास्थ्य और सुयोग्यता' परीक्षा तथा व्यावहारिक समझ दोनों दृष्टियों से अत्यंत महत्वपूर्ण अध्याय है।",
+      "answerEn": "Regular exercise, balanced nutrition, and restful sleep develop strength, endurance, speed, flexibility, and overall wellness across daily life. Under CBSE Physical Education (Code 048), 'Physical Fitness, Wellness & Lifestyle' connects scientific training, injury prevention, and peak athletic performance through Strength, Endurance, Speed, and Flexibility. Core pillars: (1) Strength: Ability of muscles to exert force against resistance (2) Endurance: Capacity to sustain activity despite growing fatigue (3) Speed: Ability to move quickly over a given distance (4) Flexibility: Maximum range of motion available at a joint (5) Coordination: Smooth, accurate control between nervous system and muscles. Overall, 'Physical Fitness, Wellness & Lifestyle' provides essential conceptual mastery for both board exams and real-world understanding."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'शारीरिक पुष्टि, स्वास्थ्य और सुयोग्यता' में 'शक्ति (Strength)', 'गति (Speed)' और 'समन्वय क्षमता' की भूमिका का समालोचनात्मक मूल्यांकन कीजिए।",
+      "questionEn": "Critically evaluate the roles of 'Strength', 'Speed', and 'Coordination' in 'Physical Fitness, Wellness & Lifestyle'.",
+      "answerHi": "प्रतिपाद्य: स्वस्थ जीवनशैली, संतुलित आहार और नियमित व्यायाम से शारीरिक पुष्टि (शक्ति, सहनशक्ति, गति, लचीलापन, समन्वय) तथा मानसिक सुयोग्यता (Wellness) प्राप्त होती है। सीबीएसई शारीरिक शिक्षा (कोड 048) के अंतर्गत 'शारीरिक पुष्टि, स्वास्थ्य और सुयोग्यता' अध्याय खिलाड़ी के वैज्ञानिक प्रशिक्षण, स्वास्थ्य सुरक्षा और श्रेष्ठ प्रदर्शन से जुड़ा है। इसमें शक्ति (Strength), सहनशक्ति (Endurance), गति (Speed) तथा लचीलापन (Flexibility) की विस्तृत व्याख्या की गई है। प्रमुख पक्ष: (1) शक्ति (Strength) — मांसपेशियों द्वारा प्रतिरोध के विरुद्ध बल लगाने की क्षमता। (2) सहनशक्ति (Endurance) — थकान की स्थिति में भी लंबे समय तक कार्य जारी रखने की क्षमता। (3) लचीलापन (Flexibility) — जोड़ों की अधिकतम गति सीमा (Range of Motion)। (4) सुयोग्यता (Wellness) — शारीरिक, मानसिक, सामाजिक और भावनात्मक संतुलित स्वास्थ्य।",
+      "answerEn": "Core analysis: Regular exercise, balanced nutrition, and restful sleep develop strength, endurance, speed, flexibility, and overall wellness across daily life. Under CBSE Physical Education (Code 048), 'Physical Fitness, Wellness & Lifestyle' connects scientific training, injury prevention, and peak athletic performance through Strength, Endurance, Speed, and Flexibility. Key aspects: (1) Strength — Ability of muscles to exert force against resistance. (2) Endurance — Capacity to sustain activity despite growing fatigue. (3) Flexibility — Maximum range of motion available at a joint. (4) Wellness — Balanced physical, mental, social, and emotional well-being."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'शारीरिक पुष्टि, स्वास्थ्य और सुयोग्यता' की प्रमुख विधियों, शारीरिक लाभों और सावधानियों का विस्तार से वर्णन कीजिए।",
+      "questionEn": "Explain in detail the methods, physiological benefits, and safety precautions in 'Physical Fitness, Wellness & Lifestyle'.",
+      "answerHi": "(1) आधारभूत अवधारणा: शक्ति (Strength) (मांसपेशियों द्वारा प्रतिरोध के विरुद्ध बल लगाने की क्षमता) तथा सहनशक्ति (Endurance) (थकान की स्थिति में भी लंबे समय तक कार्य जारी रखने की क्षमता)। (2) कार्यप्रणाली व विस्तार: गति (Speed) (न्यूनतम समय में अधिकतम तेज़ी से गति करने की क्षमता) एवं लचीलापन (Flexibility) (जोड़ों की अधिकतम गति सीमा (Range of Motion))। (3) विशिष्ट तथ्य: शक्ति — पुश-अप, भार उठाना — मांसपेशीय बल; सहनशक्ति — लंबी दौड़, तैराकी — हृदय-श्वसन क्षमता; गति — 100 मी. स्प्रिंट — तीव्र प्रतिक्रिया; लचीलापन — योगासन, स्ट्रेचिंग — जोड़ों की मुक्त गति। (4) निष्कर्ष व प्रासंगिकता: सुयोग्यता (Wellness) — शारीरिक, मानसिक, सामाजिक और भावनात्मक संतुलित स्वास्थ्य आज भी विद्यार्थियों और समाज के लिए मार्गदर्शक है।",
+      "answerEn": "(1) Core foundation: Strength (Ability of muscles to exert force against resistance) and Endurance (Capacity to sustain activity despite growing fatigue). (2) Process and impact: Speed (Ability to move quickly over a given distance) along with Flexibility (Maximum range of motion available at a joint). (3) Supporting evidence: Strength — Push-ups, weights — Muscular force; Endurance — Distance run, swim — Cardiorespiratory stamina; Speed — 100 m sprint — Rapid movement; Flexibility — Yoga, stretching — Full joint range. (4) Conclusion & relevance: Wellness (Balanced physical, mental, social, and emotional well-being) remains vital in modern study and practice."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'शारीरिक पुष्टि, स्वास्थ्य और सुयोग्यता' अध्याय के सभी प्रमुख बिंदुओं को परीक्षा-उपयोगी सारांश के रूप में व्यवस्थित कीजिए।",
+      "questionEn": "Organise all key concepts of 'Physical Fitness, Wellness & Lifestyle' into a structured board-exam summary.",
+      "answerHi": "अध्याय 'शारीरिक पुष्टि, स्वास्थ्य और सुयोग्यता' (शारीरिक शिक्षा (कोड 048)) का त्वरित परीक्षा सार: (1) शक्ति (Strength): मांसपेशियों द्वारा प्रतिरोध के विरुद्ध बल लगाने की क्षमता (2) सहनशक्ति (Endurance): थकान की स्थिति में भी लंबे समय तक कार्य जारी रखने की क्षमता (3) गति (Speed): न्यूनतम समय में अधिकतम तेज़ी से गति करने की क्षमता (4) लचीलापन (Flexibility): जोड़ों की अधिकतम गति सीमा (Range of Motion) (5) समन्वय क्षमता: मस्तिष्क और मांसपेशियों के बीच सटीक तालमेल (6) सुयोग्यता (Wellness): शारीरिक, मानसिक, सामाजिक और भावनात्मक संतुलित स्वास्थ्य। मुख्य तुलनात्मक बिंदु: शक्ति — पुश-अप, भार उठाना — मांसपेशीय बल; सहनशक्ति — लंबी दौड़, तैराकी — हृदय-श्वसन क्षमता; गति — 100 मी. स्प्रिंट — तीव्र प्रतिक्रिया; लचीलापन — योगासन, स्ट्रेचिंग — जोड़ों की मुक्त गति।",
+      "answerEn": "Exam revision summary for 'Physical Fitness, Wellness & Lifestyle' (Physical Education (Code 048)): (1) Strength: Ability of muscles to exert force against resistance (2) Endurance: Capacity to sustain activity despite growing fatigue (3) Speed: Ability to move quickly over a given distance (4) Flexibility: Maximum range of motion available at a joint (5) Coordination: Smooth, accurate control between nervous system and muscles (6) Wellness: Balanced physical, mental, social, and emotional well-being. Key comparative table highlights: Strength — Push-ups, weights — Muscular force; Endurance — Distance run, swim — Cardiorespiratory stamina; Speed — 100 m sprint — Rapid movement; Flexibility — Yoga, stretching — Full joint range."
     }
   ],
   "quiz": [

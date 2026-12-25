@@ -23,7 +23,10 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowForward
 import androidx.compose.material.icons.automirrored.rounded.MenuBook
+import androidx.compose.material.icons.rounded.AccountCircle
+import androidx.compose.material.icons.rounded.AdminPanelSettings
 import androidx.compose.material.icons.rounded.Bookmark
+import androidx.compose.material.icons.rounded.Campaign
 import androidx.compose.material.icons.rounded.Close
 import androidx.compose.material.icons.rounded.PlayArrow
 import androidx.compose.material.icons.rounded.Quiz
@@ -54,6 +57,7 @@ import coil.compose.AsyncImage
 import com.example.R
 import com.example.data.ChapterMeta
 import com.example.data.SubjectType
+import com.example.data.UserRole
 import com.example.ui.StudyUiState
 import com.example.ui.components.GlassCard
 import com.example.ui.components.subjectAccentColor
@@ -66,6 +70,8 @@ fun HomeScreen(
     onOpenClass: (Int) -> Unit,
     onResumeChapter: () -> Unit,
     onOpenChapter: (ChapterMeta) -> Unit,
+    onOpenAdminPanel: () -> Unit,
+    onOpenLogin: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
     val tokens = LocalAdhyayanTokens.current
@@ -94,6 +100,14 @@ fun HomeScreen(
     val c11Count = remember(state.catalog) { state.catalog.count { it.classNumber == 11 } }
     val c12Count = remember(state.catalog) { state.catalog.count { it.classNumber == 12 } }
     val totalQuiz = remember(state.catalog) { state.catalog.sumOf { it.quizCount } }
+    val totalQuestions = remember(state.catalog) { state.catalog.sumOf { it.questionCount } }
+    val visibleNotices = remember(state.notices, state.userSession) {
+        state.notices.filter { n ->
+            n.classFilter == 0 ||
+                state.userSession.role != UserRole.STUDENT ||
+                n.classFilter == state.userSession.studentClass
+        }.take(3)
+    }
 
     Box(modifier = modifier.fillMaxSize(), contentAlignment = Alignment.TopCenter) {
         LazyColumn(
@@ -165,9 +179,9 @@ fun HomeScreen(
                             Spacer(Modifier.height(4.dp))
                             Text(
                                 text = if (isHindi) {
-                                    "4 विषय • ${state.catalog.size} अध्याय • $totalQuiz MCQ क्विज़"
+                                    "4 विषय • ${state.catalog.size} अध्याय • $totalQuestions प्रश्न • $totalQuiz MCQ"
                                 } else {
-                                    "4 Subjects • ${state.catalog.size} Chapters • $totalQuiz MCQs"
+                                    "4 Subjects • ${state.catalog.size} Chapters • $totalQuestions Q&A • $totalQuiz MCQs"
                                 },
                                 style = MaterialTheme.typography.labelMedium,
                                 color = Color(0xFFE2E8F0),
@@ -267,6 +281,132 @@ fun HomeScreen(
                     }
                 }
             } else {
+                // Account / Admin Status Card
+                if (state.userSession.role == UserRole.ADMIN) {
+                    item {
+                        GlassCard(
+                            strong = true,
+                            accentBorder = tokens.warmGlow,
+                            onClick = onOpenAdminPanel,
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .testTag("home_admin_card"),
+                        ) {
+                            Row(
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .padding(14.dp),
+                                verticalAlignment = Alignment.CenterVertically,
+                            ) {
+                                Box(
+                                    modifier = Modifier
+                                        .size(44.dp)
+                                        .clip(RoundedCornerShape(12.dp))
+                                        .background(tokens.warmGlow.copy(alpha = 0.2f)),
+                                    contentAlignment = Alignment.Center,
+                                ) {
+                                    Icon(
+                                        imageVector = Icons.Rounded.AdminPanelSettings,
+                                        contentDescription = null,
+                                        tint = tokens.warmGlow,
+                                    )
+                                }
+                                Spacer(Modifier.width(12.dp))
+                                Column(modifier = Modifier.weight(1f)) {
+                                    Text(
+                                        text = if (isHindi) "एडमिन मोड सक्रिय" else "Admin Mode Active",
+                                        style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.Bold),
+                                        color = tokens.warmGlow,
+                                    )
+                                    Text(
+                                        text = if (isHindi) "नया अध्याय, नोट्स, प्रश्न या MCQ जोड़ने के लिए टैप करें" else "Tap to add new chapters, notes, questions or MCQs",
+                                        style = MaterialTheme.typography.bodySmall,
+                                        color = tokens.textSecondary,
+                                    )
+                                }
+                                Icon(
+                                    imageVector = Icons.AutoMirrored.Rounded.ArrowForward,
+                                    contentDescription = if (isHindi) "एडमिन पैनल" else "Admin panel",
+                                    tint = tokens.warmGlow,
+                                )
+                            }
+                        }
+                    }
+                } else if (state.userSession.role == UserRole.STUDENT) {
+                    item {
+                        GlassCard(
+                            accentBorder = tokens.primaryGlow,
+                            onClick = onOpenLogin,
+                            modifier = Modifier.fillMaxWidth(),
+                        ) {
+                            Row(
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .padding(horizontal = 14.dp, vertical = 12.dp),
+                                verticalAlignment = Alignment.CenterVertically,
+                            ) {
+                                Icon(
+                                    imageVector = Icons.Rounded.AccountCircle,
+                                    contentDescription = null,
+                                    tint = tokens.primaryGlow,
+                                    modifier = Modifier.size(28.dp),
+                                )
+                                Spacer(Modifier.width(10.dp))
+                                Column(modifier = Modifier.weight(1f)) {
+                                    Text(
+                                        text = if (isHindi) "स्वागत है, ${state.userSession.name}" else "Welcome, ${state.userSession.name}",
+                                        style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.Bold),
+                                        color = tokens.textPrimary,
+                                    )
+                                    Text(
+                                        text = if (isHindi) "कक्षा ${state.userSession.studentClass} • लॉगिन प्रोफ़ाइल" else "Class ${state.userSession.studentClass} • Student Profile",
+                                        style = MaterialTheme.typography.labelSmall,
+                                        color = tokens.primaryGlow,
+                                    )
+                                }
+                            }
+                        }
+                    }
+                }
+
+                // Admin Notices (if any)
+                if (visibleNotices.isNotEmpty()) {
+                    items(visibleNotices, key = { "notice_${it.id}" }) { notice ->
+                        GlassCard(
+                            accentBorder = tokens.secondaryGlow,
+                            modifier = Modifier.fillMaxWidth(),
+                        ) {
+                            Row(
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .padding(14.dp),
+                                verticalAlignment = Alignment.Top,
+                            ) {
+                                Icon(
+                                    imageVector = Icons.Rounded.Campaign,
+                                    contentDescription = null,
+                                    tint = tokens.secondaryGlow,
+                                    modifier = Modifier.size(20.dp),
+                                )
+                                Spacer(Modifier.width(10.dp))
+                                Column(modifier = Modifier.weight(1f)) {
+                                    Text(
+                                        text = if (isHindi) notice.titleHi else notice.titleEn,
+                                        style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.Bold),
+                                        color = tokens.textPrimary,
+                                    )
+                                    Spacer(Modifier.height(2.dp))
+                                    Text(
+                                        text = if (isHindi) notice.messageHi else notice.messageEn,
+                                        style = MaterialTheme.typography.bodySmall,
+                                        color = tokens.textSecondary,
+                                    )
+                                }
+                            }
+                        }
+                    }
+                }
+
                 // Continue Reading Card
                 val lastMeta = state.continueChapterMeta
                 if (lastMeta != null) {
