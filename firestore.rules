@@ -85,7 +85,14 @@ service cloud.firestore {
              (!('subtitleEn' in data) || (data.subtitleEn is string && data.subtitleEn.size() <= 240)) &&
              (!('summaryHi' in data) || (data.summaryHi is string && data.summaryHi.size() <= 4000)) &&
              (!('summaryEn' in data) || (data.summaryEn is string && data.summaryEn.size() <= 4000)) &&
+             (!('bhavarthHi' in data) || (data.bhavarthHi is string && data.bhavarthHi.size() <= 4000)) &&
+             (!('bhavarthEn' in data) || (data.bhavarthEn is string && data.bhavarthEn.size() <= 4000)) &&
+             (!('shabdarth' in data) || (data.shabdarth is list && data.shabdarth.size() <= 60 && (data.shabdarth.size() == 0 || data.shabdarth[0] is map))) &&
+             (!('keyDefinitions' in data) || (data.keyDefinitions is list && data.keyDefinitions.size() <= 60 && (data.keyDefinitions.size() == 0 || data.keyDefinitions[0] is map))) &&
              (!('notes' in data) || (data.notes is list && data.notes.size() <= 20 && (data.notes.size() == 0 || data.notes[0] is map))) &&
+             (!('tables' in data) || (data.tables is list && data.tables.size() <= 20 && (data.tables.size() == 0 || data.tables[0] is map))) &&
+             (!('importantQuestions' in data) || (data.importantQuestions is list && data.importantQuestions.size() <= 100 && (data.importantQuestions.size() == 0 || data.importantQuestions[0] is map))) &&
+             (!('quiz' in data) || (data.quiz is list && data.quiz.size() <= 150 && (data.quiz.size() == 0 || data.quiz[0] is map))) &&
              data.published is bool && data.published == true &&
              isValidTimestamp(data.createdAt) &&
              isValidTimestamp(data.updatedAt);
@@ -189,7 +196,9 @@ service cloud.firestore {
                          'ownerId', 'classNumber', 'subjectKey', 'adhyayNumber',
                          'labelHi', 'labelEn', 'bookHi', 'bookEn', 'sectionHi', 'sectionEn',
                          'authorHi', 'authorEn', 'titleHi', 'titleEn', 'subtitleHi', 'subtitleEn',
-                         'summaryHi', 'summaryEn', 'notes', 'published', 'createdAt', 'updatedAt'
+                         'summaryHi', 'summaryEn', 'bhavarthHi', 'bhavarthEn',
+                         'shabdarth', 'keyDefinitions', 'notes', 'tables',
+                         'importantQuestions', 'quiz', 'published', 'createdAt', 'updatedAt'
                        ]) &&
                        isValidCloudChapter(incoming()) &&
                        isAdmin();
@@ -203,7 +212,9 @@ service cloud.firestore {
                          'classNumber', 'subjectKey', 'adhyayNumber',
                          'labelHi', 'labelEn', 'bookHi', 'bookEn', 'sectionHi', 'sectionEn',
                          'authorHi', 'authorEn', 'titleHi', 'titleEn', 'subtitleHi', 'subtitleEn',
-                         'summaryHi', 'summaryEn', 'notes', 'published', 'updatedAt'
+                         'summaryHi', 'summaryEn', 'bhavarthHi', 'bhavarthEn',
+                         'shabdarth', 'keyDefinitions', 'notes', 'tables',
+                         'importantQuestions', 'quiz', 'published', 'updatedAt'
                        ]) &&
                        isAdmin();
 

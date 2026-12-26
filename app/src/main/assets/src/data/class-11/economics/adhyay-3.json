@@ -62,16 +62,12 @@
       "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
       "headingEn": "1. Chapter Overview & Core Concepts",
       "pointsHi": [
-        "कच्चे आँकड़ों को व्यवस्थित रूप से समूहों में बाँटना संगठन कहलाता है। स्थानिक, कालानुक्रमिक, गुणात्मक व मात्रात्मक वर्गीकरण तथा खंडित/सतत चर बारंबारता सरणी की नींव हैं।",
         "पुस्तक संदर्भ: 'अर्थशास्त्र में सांख्यिकी' (अध्याय 3) के अंतर्गत 'आँकड़ों का संगठन' विषय की आधारभूत समझ विकसित करता है।",
-        "मुख्य संकल्पना: वर्गीकरण के 4 आधार — कालानुक्रमिक (वर्ष/माह अनुसार), स्थानिक (राज्य/देश अनुसार), गुणात्मक (लिंग/धर्म/साक्षरता) व मात्रात्मक (आय/अंक)।",
-        "पूरक सिद्धांत: विविक्त बनाम सतत चर — विविक्त/खंडित चर (पूर्णांकों में बदलाव, जैसे बच्चों की संख्या: 1, 2, 3); सतत चर (कोई भी दशमलव मान संभव, जैसे ऊँचाई, वजन)।"
+        "प्रमुख अध्ययन बिंदु: वर्गीकरण के 4 आधार, विविक्त बनाम सतत चर — 'आँकड़ों का संगठन' में इनकी भूमिका, पृष्ठभूमि और प्रभाव का विश्लेषण किया गया है।"
       ],
       "pointsEn": [
-        "Organising raw data classifies ungrouped figures by geographic, chronological, qualitative or quantitative bases into clear arrays and frequency distributions.",
         "Textbook context: Within 'Statistics for Economics' (Chapter 3), 'Organisation of Data' builds foundational mastery.",
-        "Core concept: 4 Bases of Classification — Chronological (time), Spatial (location), Qualitative (attributes) and Quantitative (measurable values).",
-        "Supporting idea: Discrete vs Continuous Variable — Discrete jumps in whole counts (number of children); Continuous takes any value inside an interval (height, temp)."
+        "Core study focus: 4 Bases of Classification, Discrete vs Continuous Variable — examined in context of 'Organisation of Data' and its broader impact."
       ]
     },
     {
@@ -109,23 +105,19 @@
       ]
     },
     {
-      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
-      "headingEn": "4. Essential Definitions & Terminology",
+      "headingHi": "4. आर्थिक कारण-प्रभाव, नीतिगत महत्व एवं परीक्षा बिंदु",
+      "headingEn": "4. Economic Causes–Impacts, Policy Lens & Exam Focus",
       "pointsHi": [
-        "वर्गीकरण के 4 आधार — कालानुक्रमिक (वर्ष/माह अनुसार), स्थानिक (राज्य/देश अनुसार), गुणात्मक (लिंग/धर्म/साक्षरता) व मात्रात्मक (आय/अंक)।",
-        "विविक्त बनाम सतत चर — विविक्त/खंडित चर (पूर्णांकों में बदलाव, जैसे बच्चों की संख्या: 1, 2, 3); सतत चर (कोई भी दशमलव मान संभव, जैसे ऊँचाई, वजन)।",
-        "अपवर्जी व समावेशी श्रृंखला — अपवर्जी (10–20, 20–30: ऊपरी सीमा अगले वर्ग में); समावेशी (10–19, 20–29: दोनों सीमाएँ शामिल)।",
-        "मध्य मान (Mid-Point) — सूत्र: (निम्न वर्ग सीमा + उच्च वर्ग सीमा) / 2 — वर्गीकृत माध्य की गणना में प्रयुक्त।",
-        "खुले सिरे वाले वर्ग — प्रथम वर्ग की निम्न सीमा या अंतिम वर्ग की उच्च सीमा अज्ञात (जैसे '<10' या '70 से अधिक')।",
-        "द्विचर बारंबारता वितरण — एक ही समय दो चरों (जैसे परिवार की आय व मासिक व्यय) की एक साथ सारणी।"
+        "मुख्य वर्ष व आंकड़ा संदर्भ: विश्लेषण में 2015, 2024 से जुड़े प्रमुख परिवर्तनों का सही क्रम दर्शाएँ।",
+        "कारण एवं परिणाम शृंखला: वर्गीकरण के 4 आधार, विविक्त बनाम सतत चर, अपवर्जी व समावेशी श्रृंखला में परिवर्तन का उत्पादन, आय, रोज़गार अथवा कीमत स्तर पर क्या प्रभाव पड़ता है, चरणबद्ध लिखें।",
+        "नीति व मूल्यांकन: मध्य मान (Mid-Point), खुले सिरे वाले वर्ग, द्विचर बारंबारता वितरण के पक्ष और सीमाओं (सकारात्मक व नकारात्मक प्रभाव) की तुलना तालिका या बुलेट रूप में प्रस्तुत करें।",
+        "परीक्षा रणनीति: सूत्रों/शब्दों की सटीक परिभाषाएँ नीचे शब्दावली खंड से दोहराएँ और यहाँ से कारण-प्रभाव व आरेख व्याख्या की तैयारी करें।"
       ],
       "pointsEn": [
-        "4 Bases of Classification — Chronological (time), Spatial (location), Qualitative (attributes) and Quantitative (measurable values).",
-        "Discrete vs Continuous Variable — Discrete jumps in whole counts (number of children); Continuous takes any value inside an interval (height, temp).",
-        "Exclusive vs Inclusive Series — Exclusive (upper limit shifts to next class: 10–20); Inclusive (both bounds stay inside: 10–19).",
-        "Class Mid-Point — Formula: (Lower Limit + Upper Limit) ÷ 2 — represents class centre in calculations.",
-        "Open-Ended Classes — Classes lacking a lower bound at start ('Below 10') or upper bound at end ('70 & Above').",
-        "Bivariate Distribution — Simultaneous cross-classification of two variables (e.g. household income and expenditure)."
+        "Timeline & data cue: Cite reforms and shifts tied to 2015, 2024 in proper chronological order.",
+        "Cause–effect chain: Trace step-by-step how shifts in 4 Bases of Classification, Discrete vs Continuous Variable, Exclusive vs Inclusive Series influence output, income, employment, or prices.",
+        "Policy appraisal: Contrast strengths and limitations related to Class Mid-Point, Open-Ended Classes, Bivariate Distribution using crisp bullets or tables.",
+        "Exam strategy: Use the Glossary block below for exact definitions, and revise diagrams, formulas, and impacts from notes."
       ]
     },
     {

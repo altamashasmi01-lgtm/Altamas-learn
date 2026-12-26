@@ -228,6 +228,7 @@ fun AdhyayanApp(viewModel: StudyViewModel) {
                             googleAuthError = googleAuthError,
                             onGoogleSignIn = startInteractiveGoogleSignIn,
                             onPushLocalToCloud = viewModel::pushLocalChangesToCloud,
+                            onSyncCleanedChapters = viewModel::syncCleanedChaptersToCloud,
                             onRefreshCloudSync = viewModel::refreshCloudSync,
                             onDismissFeedback = viewModel::clearAdminFeedback,
                             onCreateSubject = viewModel::createCustomSubject,
@@ -241,6 +242,8 @@ fun AdhyayanApp(viewModel: StudyViewModel) {
                             onClearOverlay = viewModel::clearChapterOverlay,
                             onDeleteNotice = viewModel::deleteNotice,
                             onOpenChapter = { viewModel.openChapter(it) },
+                            onLoadEditChapter = viewModel::loadChapterForEditing,
+                            onSaveEditedChapter = viewModel::saveEditedChapter,
                             onExportJson = { viewModel.getExportJson() },
                         )
                     }

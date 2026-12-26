@@ -6,8 +6,8 @@
   "labelEn": "Chapter 13",
   "bookHi": "भारतीय अर्थव्यवस्था का विकास",
   "bookEn": "Indian Economic Development",
-  "sectionHi": "अध्याय 7 (विकास)",
-  "sectionEn": "IED Ch 7",
+  "sectionHi": "अध्याय 7 — भारतीय अर्थव्यवस्था का विकास",
+  "sectionEn": "Chapter 7 — Indian Economic Development",
   "authorHi": "",
   "authorEn": "",
   "titleHi": "पर्यावरण और धारणीय विकास",
@@ -62,16 +62,12 @@
       "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
       "headingEn": "1. Chapter Overview & Core Concepts",
       "pointsHi": [
-        "पर्यावरण संसाधन आपूर्ति, अपशिष्ट अवशोषण, जीवन संधारण व सौंदर्य सेवाएँ प्रदान करता है। जब संसाधन दोहन पुनर्जनन दर से बढ़ जाए तब संकट पैदा होता है; अतः धारणीय विकास (अक्षय ऊर्जा, LPG, जैव नियंत्रण) अनिवार्य है।",
-        "पुस्तक संदर्भ: 'भारतीय अर्थव्यवस्था का विकास' (अध्याय 7 (विकास)) के अंतर्गत 'पर्यावरण और धारणीय विकास' विषय की आधारभूत समझ विकसित करता है।",
-        "मुख्य संकल्पना: पर्यावरण के 4 कार्य — 1. संसाधन आपूर्ति (नवीकरणीय/अनवीकरणीय), 2. अपशिष्ट आत्मसात करना, 3. आनुवंशिक/जैव विविधता से जीवन संधारण, 4. सौंदर्यपरक सेवाएँ।",
-        "पूरक सिद्धांत: धारण व अवशोषण क्षमता — धारण क्षमता: निष्कर्षण <= पुनर्जनन दर; अवशोषण क्षमता: अपशिष्ट <= पर्यावरण की पचाने की शक्ति — उल्लंघन पर 'पर्यावरणीय संकट'।"
+        "पुस्तक संदर्भ: 'भारतीय अर्थव्यवस्था का विकास' (अध्याय 7) के अंतर्गत 'पर्यावरण और धारणीय विकास' विषय की आधारभूत समझ विकसित करता है।",
+        "प्रमुख अध्ययन बिंदु: पर्यावरण के 4 कार्य, धारण व अवशोषण क्षमता — 'पर्यावरण और धारणीय विकास' में इनकी भूमिका, पृष्ठभूमि और प्रभाव का विश्लेषण किया गया है।"
       ],
       "pointsEn": [
-        "The environment supplies resources, assimilates wastes, sustains life and provides aesthetic services. Exceeding carrying capacity causes ecological crises, demanding Sustainable Development strategies.",
         "Textbook context: Within 'Indian Economic Development' (IED Ch 7), 'Environment and Sustainable Development' builds foundational mastery.",
-        "Core concept: 4 Functions of Environment — 1. Supplies resources, 2. Assimilates waste, 3. Sustains life/biodiversity, 4. Offers aesthetic scenery.",
-        "Supporting idea: Carrying & Absorptive Capacity — Carrying capacity: extraction ≤ regeneration; Absorptive capacity: waste ≤ ecological assimilation."
+        "Core study focus: 4 Functions of Environment, Carrying & Absorptive Capacity — examined in context of 'Environment and Sustainable Development' and its broader impact."
       ]
     },
     {
@@ -109,23 +105,19 @@
       ]
     },
     {
-      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
-      "headingEn": "4. Essential Definitions & Terminology",
+      "headingHi": "4. आर्थिक कारण-प्रभाव, नीतिगत महत्व एवं परीक्षा बिंदु",
+      "headingEn": "4. Economic Causes–Impacts, Policy Lens & Exam Focus",
       "pointsHi": [
-        "पर्यावरण के 4 कार्य — 1. संसाधन आपूर्ति (नवीकरणीय/अनवीकरणीय), 2. अपशिष्ट आत्मसात करना, 3. आनुवंशिक/जैव विविधता से जीवन संधारण, 4. सौंदर्यपरक सेवाएँ।",
-        "धारण व अवशोषण क्षमता — धारण क्षमता: निष्कर्षण <= पुनर्जनन दर; अवशोषण क्षमता: अपशिष्ट <= पर्यावरण की पचाने की शक्ति — उल्लंघन पर 'पर्यावरणीय संकट'।",
-        "वैश्विक तापन (Global Warming) — CO2, मीथेन आदि ग्रीनहाउस गैसों (जीवाश्म ईंधन व वनोन्मूलन) से पृथ्वी का औसत तापमान बढ़ना — हिमनद पिघलाव व समुद्र स्तर वृद्धि।",
-        "ओजोन परत क्षय — क्लोरोफ्लोरोकार्बन (CFCs - एसी/फ्रिज) से समताप मंडल की ओजोन (UV रक्षक) में कमी — 1987 मॉन्ट्रियल प्रोटोकॉल से CFC पर रोक।",
-        "भारत में दोहरा पर्यावरणीय दबाव — गरीबी-जनित प्रदूषण (जलावन लकड़ी, वनों की कटाई) + समृद्धि/औद्योगीकरण-जनित प्रदूषण (वाहन, कारखाना कचरा, रसायन)।",
-        "धारणीय विकास रणनीतियाँ (7) — गैर-पारंपरिक ऊर्जा (सौर/पवन), ग्रामीण LPG/गोबर गैस, शहरों में CNG, लघु जलविद्युत, जैविक खाद, जैव-कीट नियंत्रण व पारंपरिक ज्ञान।"
+        "मुख्य वर्ष व आंकड़ा संदर्भ: विश्लेषण में 1983, 1974, 1987 से जुड़े प्रमुख परिवर्तनों का सही क्रम दर्शाएँ।",
+        "कारण एवं परिणाम शृंखला: पर्यावरण के 4 कार्य, धारण व अवशोषण क्षमता, वैश्विक तापन (Global Warming) में परिवर्तन का उत्पादन, आय, रोज़गार अथवा कीमत स्तर पर क्या प्रभाव पड़ता है, चरणबद्ध लिखें।",
+        "नीति व मूल्यांकन: ओजोन परत क्षय, भारत में दोहरा पर्यावरणीय दबाव, धारणीय विकास रणनीतियाँ (7) के पक्ष और सीमाओं (सकारात्मक व नकारात्मक प्रभाव) की तुलना तालिका या बुलेट रूप में प्रस्तुत करें।",
+        "परीक्षा रणनीति: सूत्रों/शब्दों की सटीक परिभाषाएँ नीचे शब्दावली खंड से दोहराएँ और यहाँ से कारण-प्रभाव व आरेख व्याख्या की तैयारी करें।"
       ],
       "pointsEn": [
-        "4 Functions of Environment — 1. Supplies resources, 2. Assimilates waste, 3. Sustains life/biodiversity, 4. Offers aesthetic scenery.",
-        "Carrying & Absorptive Capacity — Carrying capacity: extraction ≤ regeneration; Absorptive capacity: waste ≤ ecological assimilation.",
-        "Global Warming — Gradual Earth warming from greenhouse gases (fossil fuels, deforestation) driving glacial melt & sea-level rise.",
-        "Ozone Depletion — Stratospheric ozone thinning from CFCs risking skin cancer/cataracts; halted via 1987 Montreal Protocol.",
-        "India's Two-Fold Challenge — Poverty-induced degradation (fuelwood, overgrazing) PLUS affluence/industrial pollution (vehicles, toxic effluents).",
-        "Sustainable Development Strategies — Solar/wind power, rural LPG/gobar gas, urban CNG buses, mini-hydel, biocompost, biopest control & traditional practices."
+        "Timeline & data cue: Cite reforms and shifts tied to 1983, 1974, 1987 in proper chronological order.",
+        "Cause–effect chain: Trace step-by-step how shifts in 4 Functions of Environment, Carrying & Absorptive Capacity, Global Warming influence output, income, employment, or prices.",
+        "Policy appraisal: Contrast strengths and limitations related to Ozone Depletion, India's Two-Fold Challenge, Sustainable Development Strategies using crisp bullets or tables.",
+        "Exam strategy: Use the Glossary block below for exact definitions, and revise diagrams, formulas, and impacts from notes."
       ]
     },
     {

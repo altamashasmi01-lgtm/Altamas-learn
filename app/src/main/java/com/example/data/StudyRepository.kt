@@ -4,6 +4,8 @@ import android.content.Context
 import com.squareup.moshi.Moshi
 import com.squareup.moshi.kotlin.reflect.KotlinJsonAdapterFactory
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
 import java.io.File
 
@@ -19,6 +21,7 @@ class StudyRepository(private val context: Context) {
 
     private var cachedBundledCatalog: List<ChapterMeta>? = null
     private val chapterCache = mutableMapOf<String, ChapterContent>()
+    private val storeMutex = Mutex()
 
     private val customFile: File
         get() = File(context.filesDir, CUSTOM_STORE_FILENAME)
@@ -48,14 +51,40 @@ class StudyRepository(private val context: Context) {
 
     suspend fun loadCatalog(): List<ChapterMeta> = withContext(Dispatchers.IO) {
         val bundled = loadBundledCatalog()
-        val store = readCustomStore()
+        val store = storeMutex.withLock { readCustomStore() }
+        val cloudByKey = store.customChapters.associateBy {
+            "c${it.classNumber}_${it.subjectKey}_${it.adhyayNumber}"
+        }
 
         val updatedBundled = bundled.map { meta ->
-            val overlay = store.chapterOverlays[meta.uniqueKey()]
-            if (overlay == null) meta
-            else meta.copy(
-                quizCount = meta.quizCount + overlay.extraQuiz.size,
-                questionCount = meta.questionCount + overlay.extraQuestions.size,
+            val key = meta.uniqueKey()
+            val cloud = cloudByKey[key]
+            val overlay = store.chapterOverlays[key]
+            val withCloud = if (cloud != null) {
+                val fields = cloud.cloudFields.toSet()
+                meta.copy(
+                    labelHi = cloud.labelHi.ifBlank { meta.labelHi },
+                    labelEn = cloud.labelEn.ifBlank { meta.labelEn },
+                    bookHi = cloud.bookHi.ifBlank { meta.bookHi },
+                    bookEn = cloud.bookEn.ifBlank { meta.bookEn },
+                    sectionHi = cloud.sectionHi.ifBlank { meta.sectionHi },
+                    sectionEn = cloud.sectionEn.ifBlank { meta.sectionEn },
+                    authorHi = cloud.authorHi.ifBlank { meta.authorHi },
+                    authorEn = cloud.authorEn.ifBlank { meta.authorEn },
+                    titleHi = cloud.titleHi.ifBlank { meta.titleHi },
+                    titleEn = cloud.titleEn.ifBlank { meta.titleEn },
+                    subtitleHi = cloud.subtitleHi.ifBlank { meta.subtitleHi },
+                    subtitleEn = cloud.subtitleEn.ifBlank { meta.subtitleEn },
+                    quizCount = if ("quiz" in fields) cloud.quiz.size else meta.quizCount,
+                    questionCount = if ("importantQuestions" in fields) cloud.importantQuestions.size else meta.questionCount,
+                )
+            } else {
+                meta
+            }
+            if (overlay == null) withCloud
+            else withCloud.copy(
+                quizCount = withCloud.quizCount + overlay.extraQuiz.size,
+                questionCount = withCloud.questionCount + overlay.extraQuestions.size,
                 isCustom = true,
             )
         }
@@ -86,7 +115,7 @@ class StudyRepository(private val context: Context) {
             )
         }
 
-        // Merge: if a custom chapter shares the same uniqueKey, custom overrides or appends cleanly
+        // Merge: keep bundled assetPath/counts first (with cloud text merged above), then append truly new custom chapters
         val merged = (updatedBundled + customMetas)
             .distinctBy { it.uniqueKey() }
             .sortedWith(compareBy<ChapterMeta> { it.classNumber }.thenBy { it.subjectKey }.thenBy { it.adhyayNumber })
@@ -96,18 +125,52 @@ class StudyRepository(private val context: Context) {
 
     suspend fun loadChapter(meta: ChapterMeta): ChapterContent? = withContext(Dispatchers.IO) {
         val cacheKey = meta.uniqueKey()
-        chapterCache[cacheKey]?.let { return@withContext it }
+        val (cached, store) = storeMutex.withLock {
+            chapterCache[cacheKey] to readCustomStore()
+        }
+        cached?.let { return@withContext it }
 
-        val store = readCustomStore()
+        val cloudChapter = store.customChapters.firstOrNull {
+            "c${it.classNumber}_${it.subjectKey}_${it.adhyayNumber}" == cacheKey
+        }
         val base: ChapterContent? = if (meta.assetPath.startsWith("custom://")) {
-            store.customChapters.firstOrNull {
-                "c${it.classNumber}_${it.subjectKey}_${it.adhyayNumber}" == cacheKey
-            }
+            cloudChapter
         } else {
             val json = runCatching {
                 context.assets.open(meta.assetPath).bufferedReader().use { it.readText() }
             }.getOrNull()
-            json?.let { chapterAdapter.fromJson(it) }
+            val bundled = json?.let { chapterAdapter.fromJson(it) }
+            if (bundled != null && cloudChapter != null) {
+                val fields = cloudChapter.cloudFields.toSet()
+                val hasFullFieldTracking = fields.isNotEmpty()
+                bundled.copy(
+                    labelHi = cloudChapter.labelHi.ifBlank { bundled.labelHi },
+                    labelEn = cloudChapter.labelEn.ifBlank { bundled.labelEn },
+                    bookHi = cloudChapter.bookHi.ifBlank { bundled.bookHi },
+                    bookEn = cloudChapter.bookEn.ifBlank { bundled.bookEn },
+                    sectionHi = cloudChapter.sectionHi.ifBlank { bundled.sectionHi },
+                    sectionEn = cloudChapter.sectionEn.ifBlank { bundled.sectionEn },
+                    authorHi = cloudChapter.authorHi.ifBlank { bundled.authorHi },
+                    authorEn = cloudChapter.authorEn.ifBlank { bundled.authorEn },
+                    titleHi = cloudChapter.titleHi.ifBlank { bundled.titleHi },
+                    titleEn = cloudChapter.titleEn.ifBlank { bundled.titleEn },
+                    subtitleHi = cloudChapter.subtitleHi.ifBlank { bundled.subtitleHi },
+                    subtitleEn = cloudChapter.subtitleEn.ifBlank { bundled.subtitleEn },
+                    summaryHi = if (hasFullFieldTracking && "summaryHi" in fields) cloudChapter.summaryHi else cloudChapter.summaryHi.ifBlank { bundled.summaryHi },
+                    summaryEn = if (hasFullFieldTracking && "summaryEn" in fields) cloudChapter.summaryEn else cloudChapter.summaryEn.ifBlank { bundled.summaryEn },
+                    bhavarthHi = if (hasFullFieldTracking && "bhavarthHi" in fields) cloudChapter.bhavarthHi else cloudChapter.bhavarthHi.ifBlank { bundled.bhavarthHi },
+                    bhavarthEn = if (hasFullFieldTracking && "bhavarthEn" in fields) cloudChapter.bhavarthEn else cloudChapter.bhavarthEn.ifBlank { bundled.bhavarthEn },
+                    shabdarth = if (hasFullFieldTracking && "shabdarth" in fields) cloudChapter.shabdarth else bundled.shabdarth,
+                    keyDefinitions = if (hasFullFieldTracking && "keyDefinitions" in fields) cloudChapter.keyDefinitions else bundled.keyDefinitions,
+                    notes = if (hasFullFieldTracking && "notes" in fields) cloudChapter.notes else if (cloudChapter.notes.isNotEmpty()) cloudChapter.notes else bundled.notes,
+                    tables = if (hasFullFieldTracking && "tables" in fields) cloudChapter.tables else bundled.tables,
+                    importantQuestions = if (hasFullFieldTracking && "importantQuestions" in fields) cloudChapter.importantQuestions else bundled.importantQuestions,
+                    quiz = if (hasFullFieldTracking && "quiz" in fields) cloudChapter.quiz else bundled.quiz,
+                    cloudFields = cloudChapter.cloudFields,
+                )
+            } else {
+                bundled
+            }
         }
 
         val overlay = store.chapterOverlays[cacheKey]
@@ -122,21 +185,32 @@ class StudyRepository(private val context: Context) {
         }
 
         if (finalContent != null) {
-            chapterCache[cacheKey] = finalContent
+            storeMutex.withLock {
+                chapterCache[cacheKey] = finalContent
+            }
         }
         finalContent
     }
 
+    suspend fun loadAllBundledChapters(): List<ChapterContent> = withContext(Dispatchers.IO) {
+        loadBundledCatalog().mapNotNull { meta ->
+            val json = runCatching {
+                context.assets.open(meta.assetPath).bufferedReader().use { it.readText() }
+            }.getOrNull()
+            json?.let { runCatching { chapterAdapter.fromJson(it) }.getOrNull() }
+        }
+    }
+
     suspend fun loadNotices(): List<AdminNotice> = withContext(Dispatchers.IO) {
-        readCustomStore().notices.sortedByDescending { it.createdAtMs }
+        storeMutex.withLock { readCustomStore().notices.sortedByDescending { it.createdAtMs } }
     }
 
     suspend fun loadCustomStoreSnapshot(): AdminCustomStore = withContext(Dispatchers.IO) {
-        readCustomStore()
+        storeMutex.withLock { readCustomStore() }
     }
 
     suspend fun getChapterOverlay(uniqueKey: String): ChapterOverlay? = withContext(Dispatchers.IO) {
-        readCustomStore().chapterOverlays[uniqueKey]
+        storeMutex.withLock { readCustomStore().chapterOverlays[uniqueKey] }
     }
 
     suspend fun saveCloudCacheSnapshot(
@@ -145,103 +219,166 @@ class StudyRepository(private val context: Context) {
         overlays: Map<String, ChapterOverlay>? = null,
         notices: List<AdminNotice>? = null,
     ) = withContext(Dispatchers.IO) {
-        val current = readCustomStore()
-        val updated = current.copy(
-            customSubjects = subjects ?: current.customSubjects,
-            customChapters = chapters ?: current.customChapters,
-            chapterOverlays = overlays ?: current.chapterOverlays,
-            notices = notices ?: current.notices,
-        )
-        writeCustomStore(updated)
+        storeMutex.withLock {
+            val current = readCustomStore()
+            val updated = current.copy(
+                customSubjects = subjects ?: current.customSubjects,
+                customChapters = chapters ?: current.customChapters,
+                chapterOverlays = overlays ?: current.chapterOverlays,
+                notices = notices ?: current.notices,
+            )
+            writeCustomStore(updated)
+        }
     }
 
     suspend fun addCustomSubject(subject: CustomSubject) = withContext(Dispatchers.IO) {
-        val store = readCustomStore()
-        val filtered = store.customSubjects.filterNot { it.key == subject.key }
-        writeCustomStore(store.copy(customSubjects = filtered + subject))
+        storeMutex.withLock {
+            val store = readCustomStore()
+            val filtered = store.customSubjects.filterNot { it.key == subject.key }
+            writeCustomStore(store.copy(customSubjects = filtered + subject))
+        }
     }
 
     suspend fun deleteCustomSubject(subjectKey: String) = withContext(Dispatchers.IO) {
-        val store = readCustomStore()
-        val filteredSubjects = store.customSubjects.filterNot { it.key == subjectKey }
-        val removedChapterKeys = store.customChapters
-            .filter { it.subjectKey == subjectKey }
-            .map { "c${it.classNumber}_${it.subjectKey}_${it.adhyayNumber}" }
-            .toSet()
-        val filteredChapters = store.customChapters.filterNot { it.subjectKey == subjectKey }
-        val filteredOverlays = store.chapterOverlays.filterKeys { it !in removedChapterKeys }
-        writeCustomStore(
-            store.copy(
-                customSubjects = filteredSubjects,
-                customChapters = filteredChapters,
-                chapterOverlays = filteredOverlays,
+        storeMutex.withLock {
+            val store = readCustomStore()
+            val filteredSubjects = store.customSubjects.filterNot { it.key == subjectKey }
+            val removedChapterKeys = store.customChapters
+                .filter { it.subjectKey == subjectKey }
+                .map { "c${it.classNumber}_${it.subjectKey}_${it.adhyayNumber}" }
+                .toSet()
+            val filteredChapters = store.customChapters.filterNot { it.subjectKey == subjectKey }
+            val filteredOverlays = store.chapterOverlays.filterKeys { it !in removedChapterKeys }
+            writeCustomStore(
+                store.copy(
+                    customSubjects = filteredSubjects,
+                    customChapters = filteredChapters,
+                    chapterOverlays = filteredOverlays,
+                )
             )
-        )
+        }
     }
 
     suspend fun addCustomChapter(chapter: ChapterContent) = withContext(Dispatchers.IO) {
-        val store = readCustomStore()
-        val targetKey = "c${chapter.classNumber}_${chapter.subjectKey}_${chapter.adhyayNumber}"
-        val filtered = store.customChapters.filterNot {
-            "c${it.classNumber}_${it.subjectKey}_${it.adhyayNumber}" == targetKey
+        storeMutex.withLock {
+            val store = readCustomStore()
+            val targetKey = "c${chapter.classNumber}_${chapter.subjectKey}_${chapter.adhyayNumber}"
+            val filtered = store.customChapters.filterNot {
+                "c${it.classNumber}_${it.subjectKey}_${it.adhyayNumber}" == targetKey
+            }
+            writeCustomStore(store.copy(customChapters = filtered + chapter))
         }
-        writeCustomStore(store.copy(customChapters = filtered + chapter))
+    }
+
+    /**
+     * Saves a fully edited chapter into the local custom cache with all editable field flags set,
+     * and clears any merged overlay for that chapter so edited items are not duplicated.
+     * Returns true if an overlay existed and was folded into the saved chapter.
+     */
+    suspend fun saveEditedChapter(chapter: ChapterContent): Boolean = withContext(Dispatchers.IO) {
+        storeMutex.withLock {
+            val store = readCustomStore()
+            val targetKey = "c${chapter.classNumber}_${chapter.subjectKey}_${chapter.adhyayNumber}"
+            val tracked = chapter.copy(cloudFields = ALL_EDITABLE_CLOUD_FIELDS)
+            val filtered = store.customChapters.filterNot {
+                "c${it.classNumber}_${it.subjectKey}_${it.adhyayNumber}" == targetKey
+            }
+            val hadOverlay = store.chapterOverlays.containsKey(targetKey)
+            val updatedOverlays = if (hadOverlay) {
+                store.chapterOverlays.toMutableMap().apply { remove(targetKey) }
+            } else {
+                store.chapterOverlays
+            }
+            writeCustomStore(
+                store.copy(
+                    customChapters = filtered + tracked,
+                    chapterOverlays = updatedOverlays,
+                )
+            )
+            hadOverlay
+        }
     }
 
     suspend fun deleteCustomChapter(uniqueKey: String) = withContext(Dispatchers.IO) {
-        val store = readCustomStore()
-        val filtered = store.customChapters.filterNot {
-            "c${it.classNumber}_${it.subjectKey}_${it.adhyayNumber}" == uniqueKey
+        storeMutex.withLock {
+            val store = readCustomStore()
+            val filtered = store.customChapters.filterNot {
+                "c${it.classNumber}_${it.subjectKey}_${it.adhyayNumber}" == uniqueKey
+            }
+            val updatedOverlays = store.chapterOverlays.toMutableMap().apply { remove(uniqueKey) }
+            writeCustomStore(store.copy(customChapters = filtered, chapterOverlays = updatedOverlays))
         }
-        val updatedOverlays = store.chapterOverlays.toMutableMap().apply { remove(uniqueKey) }
-        writeCustomStore(store.copy(customChapters = filtered, chapterOverlays = updatedOverlays))
     }
 
     suspend fun addNoteToChapter(uniqueKey: String, note: NoteSection) = withContext(Dispatchers.IO) {
-        val store = readCustomStore()
-        val existing = store.chapterOverlays[uniqueKey] ?: ChapterOverlay()
-        val updated = existing.copy(extraNotes = existing.extraNotes + note)
-        val map = store.chapterOverlays.toMutableMap().apply { put(uniqueKey, updated) }
-        writeCustomStore(store.copy(chapterOverlays = map))
+        storeMutex.withLock {
+            val store = readCustomStore()
+            val existing = store.chapterOverlays[uniqueKey] ?: ChapterOverlay()
+            val updated = existing.copy(extraNotes = existing.extraNotes + note)
+            val map = store.chapterOverlays.toMutableMap().apply { put(uniqueKey, updated) }
+            writeCustomStore(store.copy(chapterOverlays = map))
+        }
     }
 
     suspend fun addQuestionToChapter(uniqueKey: String, question: ExamQuestion) = withContext(Dispatchers.IO) {
-        val store = readCustomStore()
-        val existing = store.chapterOverlays[uniqueKey] ?: ChapterOverlay()
-        val updated = existing.copy(extraQuestions = existing.extraQuestions + question)
-        val map = store.chapterOverlays.toMutableMap().apply { put(uniqueKey, updated) }
-        writeCustomStore(store.copy(chapterOverlays = map))
+        storeMutex.withLock {
+            val store = readCustomStore()
+            val existing = store.chapterOverlays[uniqueKey] ?: ChapterOverlay()
+            val updated = existing.copy(extraQuestions = existing.extraQuestions + question)
+            val map = store.chapterOverlays.toMutableMap().apply { put(uniqueKey, updated) }
+            writeCustomStore(store.copy(chapterOverlays = map))
+        }
     }
 
     suspend fun addQuizToChapter(uniqueKey: String, quiz: QuizQuestion) = withContext(Dispatchers.IO) {
-        val store = readCustomStore()
-        val existing = store.chapterOverlays[uniqueKey] ?: ChapterOverlay()
-        val updated = existing.copy(extraQuiz = existing.extraQuiz + quiz)
-        val map = store.chapterOverlays.toMutableMap().apply { put(uniqueKey, updated) }
-        writeCustomStore(store.copy(chapterOverlays = map))
+        storeMutex.withLock {
+            val store = readCustomStore()
+            val existing = store.chapterOverlays[uniqueKey] ?: ChapterOverlay()
+            val updated = existing.copy(extraQuiz = existing.extraQuiz + quiz)
+            val map = store.chapterOverlays.toMutableMap().apply { put(uniqueKey, updated) }
+            writeCustomStore(store.copy(chapterOverlays = map))
+        }
     }
 
     suspend fun clearChapterOverlay(uniqueKey: String) = withContext(Dispatchers.IO) {
-        val store = readCustomStore()
-        val map = store.chapterOverlays.toMutableMap().apply { remove(uniqueKey) }
-        writeCustomStore(store.copy(chapterOverlays = map))
+        storeMutex.withLock {
+            val store = readCustomStore()
+            val map = store.chapterOverlays.toMutableMap().apply { remove(uniqueKey) }
+            writeCustomStore(store.copy(chapterOverlays = map))
+        }
     }
 
     suspend fun addNotice(notice: AdminNotice) = withContext(Dispatchers.IO) {
-        val store = readCustomStore()
-        writeCustomStore(store.copy(notices = listOf(notice) + store.notices))
+        storeMutex.withLock {
+            val store = readCustomStore()
+            writeCustomStore(store.copy(notices = listOf(notice) + store.notices))
+        }
     }
 
     suspend fun deleteNotice(id: String) = withContext(Dispatchers.IO) {
-        val store = readCustomStore()
-        writeCustomStore(store.copy(notices = store.notices.filterNot { it.id == id }))
+        storeMutex.withLock {
+            val store = readCustomStore()
+            writeCustomStore(store.copy(notices = store.notices.filterNot { it.id == id }))
+        }
     }
 
     suspend fun exportCustomStoreJson(): String = withContext(Dispatchers.IO) {
-        adminStoreAdapter.toJson(readCustomStore())
+        storeMutex.withLock { adminStoreAdapter.toJson(readCustomStore()) }
     }
 
     companion object {
         private const val CUSTOM_STORE_FILENAME = "admin_custom_content.json"
+        val ALL_EDITABLE_CLOUD_FIELDS = listOf(
+            "summaryHi",
+            "summaryEn",
+            "bhavarthHi",
+            "bhavarthEn",
+            "shabdarth",
+            "keyDefinitions",
+            "notes",
+            "tables",
+            "importantQuestions",
+            "quiz",
+        )
     }
 }

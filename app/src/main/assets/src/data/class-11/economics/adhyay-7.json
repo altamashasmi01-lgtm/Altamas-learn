@@ -62,16 +62,12 @@
       "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
       "headingEn": "1. Chapter Overview & Core Concepts",
       "pointsHi": [
-        "सूचकांक समय या स्थान के सापेक्ष कीमत, मात्रा या मूल्य के औसत परिवर्तन को मापने वाला सांख्यिकीय यंत्र ('आर्थिक बैरोमीटर') है। CPI, WPI, IIP और सेंसेक्स भारत के प्रमुख सूचकांक हैं।",
         "पुस्तक संदर्भ: 'अर्थशास्त्र में सांख्यिकी' (अध्याय 7) के अंतर्गत 'सूचकांक' विषय की आधारभूत समझ विकसित करता है।",
-        "मुख्य संकल्पना: सूचकांक व आधार वर्ष — आधार वर्ष (Base Year = 100) ऐसा सामान्य वर्ष होता है जिसमें बाढ़/युद्ध/मंदी जैसी असामान्य घटना न हुई हो।",
-        "पूरक सिद्धांत: सरल समूही व औसत सापेक्ष — सरल समूही P₀₁ = (Σp₁ / Σp₀) × 100; सरल औसत कीमत सापेक्ष = [Σ(p₁/p₀ × 100)] / N।"
+        "प्रमुख अध्ययन बिंदु: सूचकांक व आधार वर्ष, सरल समूही व औसत सापेक्ष — 'सूचकांक' में इनकी भूमिका, पृष्ठभूमि और प्रभाव का विश्लेषण किया गया है।"
       ],
       "pointsEn": [
-        "Index numbers are 'economic barometers' measuring average percentage changes in prices, quantities or values over time. Laspeyres, Paasche, CPI, WPI, IIP and Sensex guide economic policy.",
         "Textbook context: Within 'Statistics for Economics' (Chapter 7), 'Index Numbers' builds foundational mastery.",
-        "Core concept: Index Number & Base Year — Base year (set to 100) must be a normal stable period free of wars, famines or extreme shocks.",
-        "Supporting idea: Simple Aggregative & Price Relative — Simple Aggregative P₀₁ = (Σp₁/Σp₀)×100; Simple Average of Relatives uses mean of (p₁/p₀)×100."
+        "Core study focus: Index Number & Base Year, Simple Aggregative & Price Relative — examined in context of 'Index Numbers' and its broader impact."
       ]
     },
     {
@@ -109,23 +105,19 @@
       ]
     },
     {
-      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
-      "headingEn": "4. Essential Definitions & Terminology",
+      "headingHi": "4. आर्थिक कारण-प्रभाव, नीतिगत महत्व एवं परीक्षा बिंदु",
+      "headingEn": "4. Economic Causes–Impacts, Policy Lens & Exam Focus",
       "pointsHi": [
-        "सूचकांक व आधार वर्ष — आधार वर्ष (Base Year = 100) ऐसा सामान्य वर्ष होता है जिसमें बाढ़/युद्ध/मंदी जैसी असामान्य घटना न हुई हो।",
-        "सरल समूही व औसत सापेक्ष — सरल समूही P₀₁ = (Σp₁ / Σp₀) × 100; सरल औसत कीमत सापेक्ष = [Σ(p₁/p₀ × 100)] / N।",
-        "लासपेयरे सूचकांक (Laspeyres) — आधार वर्ष की मात्रा (q₀) को भार मानता है: P₀₁ = (Σp₁q₀ / Σp₀q₀) × 100 — ऊपर की ओर झुकाव संभव।",
-        "पाशे सूचकांक (Paasche) — चालू वर्ष की मात्रा (q₁) को भार मानता है: P₀₁ = (Σp₁q₁ / Σp₀q₁) × 100 — हर वर्ष नए भार चाहिए।",
-        "उपभोक्ता मूल्य सूचकांक (CPI) — सामान्य परिवारों की खुदरा वस्तु-सेवा लागत मापता है — महंगाई भत्ता (DA) व वास्तविक मजदूरी तय करने का आधार।",
-        "WPI, IIP व सेंसेक्स — WPI (थोक मूल्य — केवल वस्तुएँ), IIP (औद्योगिक उत्पादन मात्रा), BSE Sensex (30 शीर्ष शेयरों का सूचकांक)।"
+        "व्यावहारिक संबंध: 'सूचकांक' के सिद्धांतों को वास्तविक बाज़ार, घरेलू बजट या नीतिगत उदाहरण से जोड़कर लिखें।",
+        "कारण एवं परिणाम शृंखला: सूचकांक व आधार वर्ष, सरल समूही व औसत सापेक्ष, लासपेयरे सूचकांक (Laspeyres) में परिवर्तन का उत्पादन, आय, रोज़गार अथवा कीमत स्तर पर क्या प्रभाव पड़ता है, चरणबद्ध लिखें।",
+        "नीति व मूल्यांकन: पाशे सूचकांक (Paasche), उपभोक्ता मूल्य सूचकांक (CPI), WPI, IIP व सेंसेक्स के पक्ष और सीमाओं (सकारात्मक व नकारात्मक प्रभाव) की तुलना तालिका या बुलेट रूप में प्रस्तुत करें।",
+        "परीक्षा रणनीति: सूत्रों/शब्दों की सटीक परिभाषाएँ नीचे शब्दावली खंड से दोहराएँ और यहाँ से कारण-प्रभाव व आरेख व्याख्या की तैयारी करें।"
       ],
       "pointsEn": [
-        "Index Number & Base Year — Base year (set to 100) must be a normal stable period free of wars, famines or extreme shocks.",
-        "Simple Aggregative & Price Relative — Simple Aggregative P₀₁ = (Σp₁/Σp₀)×100; Simple Average of Relatives uses mean of (p₁/p₀)×100.",
-        "Laspeyres Price Index — Uses base-year quantities (q₀) as weights: (Σp₁q₀ / Σp₀q₀)×100; tends to slightly overstate inflation.",
-        "Paasche Price Index — Uses current-year quantities (q₁) as weights: (Σp₁q₁ / Σp₀q₁)×100; captures changing baskets.",
-        "Consumer Price Index (CPI) — Measures retail living cost for households; governs Dearness Allowance (DA) and RBI inflation targeting.",
-        "WPI, IIP & Sensex — WPI tracks wholesale goods; IIP measures factory/mining/power volume; Sensex tracks 30 blue-chip stocks."
+        "Applied link: Connect concepts in 'Index Numbers' to real market behaviour, households, or policy examples.",
+        "Cause–effect chain: Trace step-by-step how shifts in Index Number & Base Year, Simple Aggregative & Price Relative, Laspeyres Price Index influence output, income, employment, or prices.",
+        "Policy appraisal: Contrast strengths and limitations related to Paasche Price Index, Consumer Price Index (CPI), WPI, IIP & Sensex using crisp bullets or tables.",
+        "Exam strategy: Use the Glossary block below for exact definitions, and revise diagrams, formulas, and impacts from notes."
       ]
     },
     {

@@ -63,9 +63,12 @@ data class StudyUiState(
     val adminFeedback: String? = null,
     val cloudAuth: CloudAuthState = CloudAuthState(),
     val isSyncingCloud: Boolean = false,
+    val cleanedSyncProgress: String? = null,
     val cloudSyncError: String? = null,
     val lastSyncedAtMs: Long = 0L,
     val authBannerDismissed: Boolean = false,
+    val selectedEditChapter: ChapterContent? = null,
+    val isLoadingEditChapter: Boolean = false,
 ) {
     val currentScreen: StudyScreen
         get() = screenStack.lastOrNull() ?: StudyScreen.Home
@@ -604,10 +607,13 @@ class StudyViewModel(application: Application) : AndroidViewModel(application) {
             refreshCatalogAndCustomData()
             val cloudMsg = if (_uiState.value.cloudAuth.isVerifiedAdmin) {
                 val overlay = repository.getChapterOverlay(key)
-                if (overlay != null && cloudRepository.upsertChapterOverlay(key, overlay).isSuccess) {
-                    if (_uiState.value.isHindi) " • क्लाउड पर प्रकाशित!" else " • Published to cloud!"
-                } else {
-                    if (_uiState.value.isHindi) " • फ़ोन में सेव, क्लाउड अपलोड विफल।" else " • Saved locally; cloud upload failed."
+                val res = overlay?.let { cloudRepository.upsertChapterOverlay(key, it) }
+                when {
+                    res?.isSuccess == true -> if (_uiState.value.isHindi) " • क्लाउड पर प्रकाशित!" else " • Published to cloud!"
+                    else -> {
+                        val err = res?.exceptionOrNull()?.message?.take(80).orEmpty()
+                        if (_uiState.value.isHindi) " • फ़ोन में सेव, क्लाउड विफल ($err)" else " • Saved locally; cloud failed ($err)"
+                    }
                 }
             } else ""
             _uiState.update {
@@ -652,10 +658,13 @@ class StudyViewModel(application: Application) : AndroidViewModel(application) {
             refreshCatalogAndCustomData()
             val cloudMsg = if (_uiState.value.cloudAuth.isVerifiedAdmin) {
                 val overlay = repository.getChapterOverlay(key)
-                if (overlay != null && cloudRepository.upsertChapterOverlay(key, overlay).isSuccess) {
-                    if (_uiState.value.isHindi) " • क्लाउड पर प्रकाशित!" else " • Published to cloud!"
-                } else {
-                    if (_uiState.value.isHindi) " • फ़ोन में सेव, क्लाउड अपलोड विफल।" else " • Saved locally; cloud upload failed."
+                val res = overlay?.let { cloudRepository.upsertChapterOverlay(key, it) }
+                when {
+                    res?.isSuccess == true -> if (_uiState.value.isHindi) " • क्लाउड पर प्रकाशित!" else " • Published to cloud!"
+                    else -> {
+                        val err = res?.exceptionOrNull()?.message?.take(80).orEmpty()
+                        if (_uiState.value.isHindi) " • फ़ोन में सेव, क्लाउड विफल ($err)" else " • Saved locally; cloud failed ($err)"
+                    }
                 }
             } else ""
             _uiState.update {
@@ -705,10 +714,13 @@ class StudyViewModel(application: Application) : AndroidViewModel(application) {
             refreshCatalogAndCustomData()
             val cloudMsg = if (_uiState.value.cloudAuth.isVerifiedAdmin) {
                 val overlay = repository.getChapterOverlay(key)
-                if (overlay != null && cloudRepository.upsertChapterOverlay(key, overlay).isSuccess) {
-                    if (_uiState.value.isHindi) " • क्लाउड पर प्रकाशित!" else " • Published to cloud!"
-                } else {
-                    if (_uiState.value.isHindi) " • फ़ोन में सेव, क्लाउड अपलोड विफल।" else " • Saved locally; cloud upload failed."
+                val res = overlay?.let { cloudRepository.upsertChapterOverlay(key, it) }
+                when {
+                    res?.isSuccess == true -> if (_uiState.value.isHindi) " • क्लाउड पर प्रकाशित!" else " • Published to cloud!"
+                    else -> {
+                        val err = res?.exceptionOrNull()?.message?.take(80).orEmpty()
+                        if (_uiState.value.isHindi) " • फ़ोन में सेव, क्लाउड विफल ($err)" else " • Saved locally; cloud failed ($err)"
+                    }
                 }
             } else ""
             _uiState.update {
@@ -752,12 +764,74 @@ class StudyViewModel(application: Application) : AndroidViewModel(application) {
                 if (res.isSuccess) {
                     if (_uiState.value.isHindi) " • क्लाउड पर प्रकाशित!" else " • Published to cloud!"
                 } else {
-                    if (_uiState.value.isHindi) " • फ़ोन में सेव, क्लाउड अपलोड विफल।" else " • Saved locally; cloud upload failed."
+                    val err = res.exceptionOrNull()?.message?.take(80).orEmpty()
+                    if (_uiState.value.isHindi) " • फ़ोन में सेव, क्लाउड विफल ($err)" else " • Saved locally; cloud failed ($err)"
                 }
             } else ""
             _uiState.update {
                 it.copy(
                     adminFeedback = (if (it.isHindi) "नई सूचना प्रकाशित हो गई!" else "Notice published!") + cloudMsg
+                )
+            }
+        }
+    }
+
+    fun loadChapterForEditing(meta: ChapterMeta) {
+        if (_uiState.value.userSession.role != UserRole.ADMIN) return
+        _uiState.update { it.copy(isLoadingEditChapter = true) }
+        viewModelScope.launch {
+            val loaded = repository.loadChapter(meta)
+            _uiState.update {
+                it.copy(
+                    selectedEditChapter = loaded,
+                    isLoadingEditChapter = false,
+                )
+            }
+        }
+    }
+
+    fun saveEditedChapter(
+        updated: ChapterContent,
+        successMsgHi: String,
+        successMsgEn: String,
+    ) {
+        if (_uiState.value.userSession.role != UserRole.ADMIN) return
+        viewModelScope.launch {
+            val key = "c${updated.classNumber}_${updated.subjectKey}_${updated.adhyayNumber}"
+            val tracked = updated.copy(cloudFields = StudyRepository.ALL_EDITABLE_CLOUD_FIELDS)
+            val hadOverlay = repository.saveEditedChapter(tracked)
+
+            _uiState.update { state ->
+                val currentActive = state.activeChapter
+                val activeMatches = currentActive != null &&
+                    currentActive.classNumber == tracked.classNumber &&
+                    currentActive.subjectKey == tracked.subjectKey &&
+                    currentActive.adhyayNumber == tracked.adhyayNumber
+                state.copy(
+                    selectedEditChapter = tracked,
+                    activeChapter = if (activeMatches) tracked else currentActive,
+                )
+            }
+            refreshCatalogAndCustomData()
+
+            val cloudMsg = if (_uiState.value.cloudAuth.isVerifiedAdmin) {
+                val res = cloudRepository.upsertCustomChapter(tracked)
+                if (hadOverlay && res.isSuccess) {
+                    cloudRepository.deleteChapterOverlay(key)
+                }
+                if (res.isSuccess) {
+                    if (_uiState.value.isHindi) " • क्लाउड पर लाइव अपडेट हो गया!" else " • Synced live to Cloud Firestore!"
+                } else {
+                    val err = res.exceptionOrNull()?.message?.take(80).orEmpty()
+                    if (_uiState.value.isHindi) " • फ़ोन में सेव, क्लाउड विफल ($err)" else " • Saved locally; cloud failed ($err)"
+                }
+            } else {
+                if (_uiState.value.isHindi) " • फ़ोन में सेव (सबको भेजने हेतु Admin Google लॉगिन करें)।" else " • Saved locally (sign in with Admin Google to sync live)."
+            }
+
+            _uiState.update {
+                it.copy(
+                    adminFeedback = (if (it.isHindi) successMsgHi else successMsgEn) + cloudMsg
                 )
             }
         }
@@ -836,6 +910,61 @@ class StudyViewModel(application: Application) : AndroidViewModel(application) {
                         onFailure = { e ->
                             if (it.isHindi) "क्लाउड अपलोड में त्रुटि: ${e.message}"
                             else "Cloud upload error: ${e.message}"
+                        }
+                    )
+                )
+            }
+        }
+    }
+
+    fun syncCleanedChaptersToCloud() {
+        if (_uiState.value.userSession.role != UserRole.ADMIN) return
+        if (!_uiState.value.cloudAuth.isVerifiedAdmin) {
+            _uiState.update {
+                it.copy(
+                    adminFeedback = if (it.isHindi) {
+                        "कृपया पहले अपने Admin Google अकाउंट से साइन-इन करें।"
+                    } else {
+                        "Please sign in with your verified Admin Google account first."
+                    }
+                )
+            }
+            return
+        }
+        viewModelScope.launch {
+            _uiState.update {
+                it.copy(
+                    isSyncingCloud = true,
+                    cloudSyncError = null,
+                    cleanedSyncProgress = if (it.isHindi) "अध्याय पढ़े जा रहे हैं..." else "Loading cleaned chapters...",
+                )
+            }
+            val chapters = repository.loadAllBundledChapters()
+            val result = cloudRepository.syncBundledChaptersToCloud(chapters) { done, total ->
+                _uiState.update {
+                    it.copy(
+                        cleanedSyncProgress = if (it.isHindi) {
+                            "सिंक जारी: $done / $total अध्याय..."
+                        } else {
+                            "Syncing: $done / $total chapters..."
+                        }
+                    )
+                }
+            }
+            _uiState.update {
+                it.copy(
+                    isSyncingCloud = false,
+                    cleanedSyncProgress = null,
+                    lastSyncedAtMs = if (result.isSuccess) System.currentTimeMillis() else it.lastSyncedAtMs,
+                    cloudSyncError = result.exceptionOrNull()?.message,
+                    adminFeedback = result.fold(
+                        onSuccess = { count ->
+                            if (it.isHindi) "सफल! सभी $count साफ़ किए गए अध्याय Firestore पर अपडेट हो गए।"
+                            else "Done! Synced all $count cleaned chapters to Firestore."
+                        },
+                        onFailure = { e ->
+                            if (it.isHindi) "क्लीन अध्याय सिंक त्रुटि: ${e.message}"
+                            else "Cleaned chapters sync error: ${e.message}"
                         }
                     )
                 )

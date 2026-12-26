@@ -118,7 +118,7 @@ jobs:
           BUILD_EXIT=${PIPESTATUS[0]}
           set -e
           if [ "$BUILD_EXIT" -ne 0 ]; then
-            ERROR_SNIPPET="$(grep -nE '^(e: |FAILURE:|> |.*Unresolved reference|.*BUILD FAILED|.*What went wrong)' /tmp/gradle-build.log | head -n 60 || true)"
+            ERROR_SNIPPET="$(grep -nE '^(e: |FAILURE:|BUILD FAILED|\* What went wrong:|  > )|Unresolved reference|Execution failed for task' /tmp/gradle-build.log | head -n 60 || true)"
             {
               echo "## ❌ Exact Gradle Build Error"
               echo '```'

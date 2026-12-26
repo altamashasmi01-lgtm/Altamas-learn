@@ -145,7 +145,7 @@ test("Verified Admin can publish subjects, chapters, overlays & notices; student
     })
   );
 
-  // Chapter
+  // Chapter with full editable payload
   await assertSucceeds(
     adminDb.collection("chapters").doc("c12_custom_urdu_1_1").set({
       ownerId: ADMIN_UID,
@@ -164,10 +164,33 @@ test("Verified Admin can publish subjects, chapters, overlays & notices; student
       subtitleEn: "Short intro",
       summaryHi: "यह सारांश है।",
       summaryEn: "This is summary.",
+      bhavarthHi: "भावार्थ",
+      bhavarthEn: "Meaning",
+      shabdarth: [{ word: "शेर", meaningHi: "दो पंक्तियाँ", meaningEn: "Couplet" }],
+      keyDefinitions: [{ termHi: "मतला", termEn: "Matla", meaningHi: "प्रथम शेर", meaningEn: "Opening couplet" }],
       notes: [{ headingHi: "मुख्य बिंदु", headingEn: "Key Points", pointsHi: ["बिंदु 1"], pointsEn: ["Point 1"] }],
+      tables: [{ titleHi: "तालिका", titleEn: "Table", headersHi: ["अ", "ब"], headersEn: ["A", "B"], rowsHi: [{ cells: ["1", "2"] }], rowsEn: [{ cells: ["1", "2"] }] }],
+      importantQuestions: [{ marks: 3, questionHi: "प्रश्न?", questionEn: "Q?", answerHi: "उत्तर", answerEn: "A" }],
+      quiz: [{ id: 1, questionHi: "MCQ?", questionEn: "MCQ?", optionsHi: ["A", "B", "C", "D"], optionsEn: ["A", "B", "C", "D"], correctIndex: 0, explanationHi: "सही", explanationEn: "Right" }],
       published: true,
       createdAt: now,
       updatedAt: now,
+    })
+  );
+
+  // Admin can update and even delete items down to empty lists
+  await assertSucceeds(
+    adminDb.collection("chapters").doc("c12_custom_urdu_1_1").update({
+      quiz: [],
+      updatedAt: new Date(Date.now() - 1000),
+    })
+  );
+
+  // Student cannot edit full chapter
+  await assertFails(
+    studentDb.collection("chapters").doc("c12_custom_urdu_1_1").update({
+      summaryHi: "Hacked",
+      updatedAt: new Date(Date.now() - 500),
     })
   );
 

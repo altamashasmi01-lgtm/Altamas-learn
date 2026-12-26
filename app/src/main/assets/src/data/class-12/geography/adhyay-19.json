@@ -62,16 +62,12 @@
       "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
       "headingEn": "1. Chapter Overview & Core Concepts",
       "pointsHi": [
-        "कच्चे आँकड़ों से सार निकालने की प्रक्रिया आँकड़ा प्रक्रमण कहलाती है। केंद्रीय प्रवृत्ति के तीन माप—समानांतर माध्य (Mean), माध्यिका (Median) और बहुलक (Mode)—तथा मानक विचलन व कोटि सहसंबंध प्रमुख सांख्यिकीय उपकरण हैं।",
         "पुस्तक संदर्भ: 'भूगोल में प्रयोगात्मक कार्य (भाग-2)' (प्रायोगिक अध्याय 2) के अंतर्गत 'आँकड़ों का प्रक्रमण' विषय की आधारभूत समझ विकसित करता है।",
-        "मुख्य संकल्पना: समानांतर माध्य (Mean) — सभी मानों का योग / मदों की संख्या (x̄ = Σx / N); वर्गीकृत आँकड़ों में Σfx / Σf।",
-        "पूरक सिद्धांत: माध्यिका (Median) — बढ़ते/घटते क्रम में व्यवस्थित आँकड़ों का बिल्कुल मध्य मान; चरम मूल्यों से अप्रभावित।"
+        "प्रमुख अध्ययन बिंदु: समानांतर माध्य (Mean), माध्यिका (Median) — 'आँकड़ों का प्रक्रमण' में इनकी भूमिका, पृष्ठभूमि और प्रभाव का विश्लेषण किया गया है।"
       ],
       "pointsEn": [
-        "Data processing summarises raw numbers into representative averages and spreads. Central tendency (Mean, Median, Mode), Standard Deviation and Spearman's Rank Correlation form core statistical tools.",
         "Textbook context: Within 'Practical Work in Geography (Part-II)' (Practical 2), 'Data Processing' builds foundational mastery.",
-        "Core concept: Arithmetic Mean (x̄) — Sum of observations divided by count (x̄ = Σx / N; grouped Σfx / Σf) — affected by extreme outliers.",
-        "Supporting idea: Median (M) — Exact middle value in sorted order; unaffected by extreme values — ideal for skewed incomes."
+        "Core study focus: Arithmetic Mean (x̄), Median (M) — examined in context of 'Data Processing' and its broader impact."
       ]
     },
     {
@@ -109,23 +105,19 @@
       ]
     },
     {
-      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
-      "headingEn": "4. Essential Definitions & Terminology",
+      "headingHi": "4. स्थानिक वितरण, कारक-प्रभाव एवं परीक्षा बिंदु",
+      "headingEn": "4. Spatial Patterns, Factors–Impacts & Exam Focus",
       "pointsHi": [
-        "समानांतर माध्य (Mean) — सभी मानों का योग / मदों की संख्या (x̄ = Σx / N); वर्गीकृत आँकड़ों में Σfx / Σf।",
-        "माध्यिका (Median) — बढ़ते/घटते क्रम में व्यवस्थित आँकड़ों का बिल्कुल मध्य मान; चरम मूल्यों से अप्रभावित।",
-        "बहुलक (Mode) — श्रेणी में सबसे अधिक बार (अधिकतम आवृत्ति) आने वाला मान; सरल त्वरित औसत।",
-        "परिसर व मानक विचलन (SD) — परिसर = अधिकतम - न्यूनतम; मानक विचलन (σ = √[Σ(x-x̄)²/N]) आँकड़ों का माध्य से औसत फैलाव मापता है।",
-        "विचरण गुणांक (CV) — सूत्र: CV = (σ / x̄) × 100 — दो भिन्न क्षेत्रों (जैसे दो शहरों की वर्षा) की अस्थिरता तुलना हेतु।",
-        "स्पीयरमैन कोटि सहसंबंध (ρ) — सूत्र: ρ = 1 - [6 Σd² / N(N² - 1)]; इसका मान -1 (पूर्ण ऋणात्मक) से +1 (पूर्ण धनात्मक) के बीच रहता है।"
+        "भौगोलिक कारक एवं प्रक्रियाएँ: 'आँकड़ों का प्रक्रमण' में समानांतर माध्य (Mean), माध्यिका (Median), बहुलक (Mode) को नियंत्रित करने वाले भौतिक और मानवीय कारकों को क्रम से लिखें।",
+        "प्रभाव एवं क्षेत्रीय भिन्नता: परिसर व मानक विचलन (SD), विचरण गुणांक (CV), स्पीयरमैन कोटि सहसंबंध (ρ) के आधार पर विभिन्न प्रदेशों में दिखने वाले अंतर, समस्याएँ व प्रबंधन उपायों का विश्लेषण करें।",
+        "प्रस्तुतीकरण युक्ति: 3 एवं 5 अंक के उत्तरों में स्वच्छ नामांकित आरेख (Diagram), फ्लो-चार्ट या भारत/विश्व मानचित्र का प्रयोग करें।",
+        "पुनरावृत्ति संकेत: पारिभाषिक शब्दों के संक्षिप्त अर्थ नीचे शब्दावली खंड में दिए गए हैं; यहाँ से प्रक्रिया, वितरण और प्रभाव पर ध्यान दें।"
       ],
       "pointsEn": [
-        "Arithmetic Mean (x̄) — Sum of observations divided by count (x̄ = Σx / N; grouped Σfx / Σf) — affected by extreme outliers.",
-        "Median (M) — Exact middle value in sorted order; unaffected by extreme values — ideal for skewed incomes.",
-        "Mode (Z) — Most frequently occurring value in a dataset; quick indicator for modal crop/size.",
-        "Range & Standard Deviation — Range = Max - Min; Standard Deviation (σ) measures root-mean-square spread around the mean.",
-        "Coefficient of Variation (CV) — Formula: CV = (σ / x̄) × 100 — compares relative variability across two datasets.",
-        "Spearman Rank Correlation (ρ) — Formula: ρ = 1 - [6 Σd² / N(N² - 1)], ranging from -1 (inverse) to +1 (perfect positive)."
+        "Controlling factors: Explain sequentially the physical and human factors governing Arithmetic Mean (x̄), Median (M), Mode (Z) in 'Data Processing'.",
+        "Regional impacts: Analyse spatial variations, challenges, and sustainable management linked to Range & Standard Deviation, Coefficient of Variation (CV), Spearman Rank Correlation (ρ).",
+        "Presentation tip: Add neat labelled diagrams, flowcharts, or relevant map references in 3- and 5-mark responses.",
+        "Revision cue: Review exact definitions in the Glossary block below, and focus here on processes, patterns, and impacts."
       ]
     },
     {

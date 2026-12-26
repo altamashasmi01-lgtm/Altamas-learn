@@ -6,8 +6,8 @@
   "labelEn": "Chapter 14",
   "bookHi": "भारत: लोग और अर्थव्यवस्था",
   "bookEn": "India: People and Economy",
-  "sectionHi": "अध्याय 6 (भारत)",
-  "sectionEn": "India Ch 6",
+  "sectionHi": "अध्याय 6 — भारत: लोग और अर्थव्यवस्था",
+  "sectionEn": "Chapter 6 — India: People and Economy",
   "authorHi": "",
   "authorEn": "",
   "titleHi": "भारत के संदर्भ में नियोजन और सतत पोषणीय विकास",
@@ -62,16 +62,12 @@
       "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
       "headingEn": "1. Chapter Overview & Core Concepts",
       "pointsHi": [
-        "नियोजन के दो उपागम—खंडीय (Sectoral) और प्रादेशिक (Regional)—हैं। क्षेत्रीय असंतुलन मिटाने हेतु पर्वतीय/सूखा क्षेत्र विकास कार्यक्रम व भरमौर जनजातीय विकास तथा इंदिरा गांधी नहर के सतत विकास उपाय मुख्य केस अध्ययन हैं।",
-        "पुस्तक संदर्भ: 'भारत: लोग और अर्थव्यवस्था' (अध्याय 6 (भारत)) के अंतर्गत 'भारत के संदर्भ में नियोजन और सतत पोषणीय विकास' विषय की आधारभूत समझ विकसित करता है।",
-        "मुख्य संकल्पना: नियोजन के 2 उपागम — खंडीय नियोजन (कृषि, सिंचाई, परिवहन जैसे क्षेत्रों पर) तथा प्रादेशिक नियोजन (पिछड़े क्षेत्रों का संतुलित विकास)।",
-        "पूरक सिद्धांत: लक्ष्य क्षेत्र कार्यक्रम — पिछड़े क्षेत्रों हेतु विशेष कार्यक्रम: सूखा संभावी क्षेत्र (DPAP), पर्वतीय क्षेत्र विकास (HADP), कमान क्षेत्र विकास (CADP)।"
+        "पुस्तक संदर्भ: 'भारत: लोग और अर्थव्यवस्था' (अध्याय 6) के अंतर्गत 'भारत के संदर्भ में नियोजन और सतत पोषणीय विकास' विषय की आधारभूत समझ विकसित करता है।",
+        "प्रमुख अध्ययन बिंदु: नियोजन के 2 उपागम, लक्ष्य क्षेत्र कार्यक्रम — 'भारत के संदर्भ में नियोजन और सतत पोषणीय विकास' में इनकी भूमिका, पृष्ठभूमि और प्रभाव का विश्लेषण किया गया है।"
       ],
       "pointsEn": [
-        "Indian planning uses Sectoral and Regional approaches. Target Area programmes (Hill/Drought Prone), the Bharmaur ITDP (Gaddi tribe) and Indira Gandhi Canal ecological sustainability form core NCERT case studies.",
         "Textbook context: Within 'India: People and Economy' (India Ch 6), 'Planning and Sustainable Development in Indian Context' builds foundational mastery.",
-        "Core concept: Two Planning Approaches — Sectoral planning (individual sectors like agriculture/power) & Regional planning (reducing spatial disparities).",
-        "Supporting idea: Target Area Programmes — Targeted schemes: Drought Prone Area (DPAP), Hill Area Development (HADP), Command Area Development."
+        "Core study focus: Two Planning Approaches, Target Area Programmes — examined in context of 'Planning and Sustainable Development in Indian Context' and its broader impact."
       ]
     },
     {
@@ -109,23 +105,19 @@
       ]
     },
     {
-      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
-      "headingEn": "4. Essential Definitions & Terminology",
+      "headingHi": "4. स्थानिक वितरण, कारक-प्रभाव एवं परीक्षा बिंदु",
+      "headingEn": "4. Spatial Patterns, Factors–Impacts & Exam Focus",
       "pointsHi": [
-        "नियोजन के 2 उपागम — खंडीय नियोजन (कृषि, सिंचाई, परिवहन जैसे क्षेत्रों पर) तथा प्रादेशिक नियोजन (पिछड़े क्षेत्रों का संतुलित विकास)।",
-        "लक्ष्य क्षेत्र कार्यक्रम — पिछड़े क्षेत्रों हेतु विशेष कार्यक्रम: सूखा संभावी क्षेत्र (DPAP), पर्वतीय क्षेत्र विकास (HADP), कमान क्षेत्र विकास (CADP)।",
-        "भरमौर ITDP केस अध्ययन — हिमाचल के चंबा जिले में गद्दी जनजाति हेतु 1974 में समन्वित जनजातीय विकास परियोजना — साक्षरता 1.8% से >65% हुई, दालें व नकदी फसलें बढ़ीं।",
-        "इंदिरा गांधी नहर कमान — हरिके बैराज (पंजाब) से थार मरुस्थल (राजस्थान) में 9,060 किमी नहर तंत्र; चरण-I (गंगानगर) व चरण-II (बीकानेर, जैसलमेर, बाड़मेर)।",
-        "नहर के सकारात्मक व नकारात्मक प्रभाव — लाभ: हरियाली, बाजरा/चना से गेहूँ-कपास-चावल क्रांति; हानि: जल-जमाव (सेम), मृदा लवणीयता व पारिस्थितिक संकट।",
-        "सतत पोषणीय विकास (WCED 1987) — ब्रंटलैंड आयोग (Our Common Future): 'भविष्य की पीढ़ियों की आवश्यकताओं से समझौता किए बिना वर्तमान की जरूरतें पूरी करना'।"
+        "भौगोलिक कारक एवं प्रक्रियाएँ: 'भारत के संदर्भ में नियोजन और सतत पोषणीय विकास' में नियोजन के 2 उपागम, लक्ष्य क्षेत्र कार्यक्रम, भरमौर ITDP केस अध्ययन को नियंत्रित करने वाले भौतिक और मानवीय कारकों को क्रम से लिखें।",
+        "प्रभाव एवं क्षेत्रीय भिन्नता: इंदिरा गांधी नहर कमान, नहर के सकारात्मक व नकारात्मक प्रभाव, सतत पोषणीय विकास (WCED 1987) के आधार पर विभिन्न प्रदेशों में दिखने वाले अंतर, समस्याएँ व प्रबंधन उपायों का विश्लेषण करें।",
+        "प्रस्तुतीकरण युक्ति: 3 एवं 5 अंक के उत्तरों में स्वच्छ नामांकित आरेख (Diagram), फ्लो-चार्ट या भारत/विश्व मानचित्र का प्रयोग करें।",
+        "पुनरावृत्ति संकेत: पारिभाषिक शब्दों के संक्षिप्त अर्थ नीचे शब्दावली खंड में दिए गए हैं; यहाँ से प्रक्रिया, वितरण और प्रभाव पर ध्यान दें।"
       ],
       "pointsEn": [
-        "Two Planning Approaches — Sectoral planning (individual sectors like agriculture/power) & Regional planning (reducing spatial disparities).",
-        "Target Area Programmes — Targeted schemes: Drought Prone Area (DPAP), Hill Area Development (HADP), Command Area Development.",
-        "Bharmaur ITDP Case Study — 1974 Integrated Tribal Development Project for Gaddis in Chamba (HP): female literacy jumped from 1.8% to >65%.",
-        "Indira Gandhi Canal Command — Canal from Harike Barrage into Thar Desert (Stage I Ganganagar, Stage II Bikaner/Jaisalmer/Barmer).",
-        "Canal Ecology Impact — Gains: desert greening & wheat/cotton boom; Losses: waterlogging (sem) and soil salinity.",
-        "Sustainable Development — Brundtland Report (1987): meeting present needs without compromising future generations' ability to meet theirs."
+        "Controlling factors: Explain sequentially the physical and human factors governing Two Planning Approaches, Target Area Programmes, Bharmaur ITDP Case Study in 'Planning and Sustainable Development in Indian Context'.",
+        "Regional impacts: Analyse spatial variations, challenges, and sustainable management linked to Indira Gandhi Canal Command, Canal Ecology Impact, Sustainable Development.",
+        "Presentation tip: Add neat labelled diagrams, flowcharts, or relevant map references in 3- and 5-mark responses.",
+        "Revision cue: Review exact definitions in the Glossary block below, and focus here on processes, patterns, and impacts."
       ]
     },
     {

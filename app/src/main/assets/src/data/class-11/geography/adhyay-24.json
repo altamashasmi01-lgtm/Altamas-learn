@@ -62,16 +62,12 @@
       "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
       "headingEn": "1. Chapter Overview & Core Concepts",
       "pointsHi": [
-        "ग्लोब की त्रि-आयामी सतह को बिना विकृति के समतल कागज पर नहीं फैलाया जा सकता; अतः अक्षांश-देशांतर जाल को समतल पर उतारने की ज्यामितीय/गणितीय विधि मानचित्र प्रक्षेप कहलाती है।",
         "पुस्तक संदर्भ: 'भूगोल में प्रयोगात्मक कार्य (भाग-1)' (प्रायोगिक अध्याय 4) के अंतर्गत 'मानचित्र प्रक्षेप' विषय की आधारभूत समझ विकसित करता है।",
-        "मुख्य संकल्पना: प्रक्षेप के 4 गुण — सही क्षेत्रफल (समक्षेत्र), सही आकृति (यथाकृतिक), सही दिशा, व सही दूरी — कोई एक प्रक्षेप सभी गुण एक साथ नहीं रख सकता।",
-        "पूरक सिद्धांत: विकासशील सतहें — बेलन (Cylinder), शंकु (Cone) तथा समतल कागज (Plane/Zenithal) जिन्हें मोड़कर व खोलकर समतल बनाया जा सकता है।"
+        "प्रमुख अध्ययन बिंदु: प्रक्षेप के 4 गुण, विकासशील सतहें — 'मानचित्र प्रक्षेप' में इनकी भूमिका, पृष्ठभूमि और प्रभाव का विश्लेषण किया गया है।"
       ],
       "pointsEn": [
-        "Earth's 3D curved surface cannot flatten without distortion; Map Projection mathematically/geometrically transfers the graticule onto a flat plane while preserving selected properties.",
         "Textbook context: Within 'Practical Work in Geography (Part-I)' (Practical 4), 'Map Projections' builds foundational mastery.",
-        "Core concept: 4 Projection Properties — Equal Area (Homolographic), True Shape (Orthomorphic), True Direction, True Distance — no single projection preserves all.",
-        "Supporting idea: Developable Surfaces — Cylinder, Cone and Flat Plane — curved geometry unrollable without tearing."
+        "Core study focus: 4 Projection Properties, Developable Surfaces — examined in context of 'Map Projections' and its broader impact."
       ]
     },
     {
@@ -109,23 +105,19 @@
       ]
     },
     {
-      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
-      "headingEn": "4. Essential Definitions & Terminology",
+      "headingHi": "4. स्थानिक वितरण, कारक-प्रभाव एवं परीक्षा बिंदु",
+      "headingEn": "4. Spatial Patterns, Factors–Impacts & Exam Focus",
       "pointsHi": [
-        "प्रक्षेप के 4 गुण — सही क्षेत्रफल (समक्षेत्र), सही आकृति (यथाकृतिक), सही दिशा, व सही दूरी — कोई एक प्रक्षेप सभी गुण एक साथ नहीं रख सकता।",
-        "विकासशील सतहें — बेलन (Cylinder), शंकु (Cone) तथा समतल कागज (Plane/Zenithal) जिन्हें मोड़कर व खोलकर समतल बनाया जा सकता है।",
-        "शंक्वाकार प्रक्षेप — शंकु मध्य अक्षांश (जैसे 45°) को स्पर्श करता है; शीतोष्ण देशों व छोटे-मध्य अक्षांशीय क्षेत्रों के लिए उत्तम।",
-        "बेलनाकार प्रक्षेप — बेलन भूमध्य रेखा को स्पर्श करता है; सभी अक्षांश-देशांतर समकोण पर सीधी रेखाएँ — मर्केटर नौसंचालन हेतु प्रसिद्ध।",
-        "खमध्य (Zenithal) प्रक्षेप — समतल सतह ध्रुवों को स्पर्श करती है; ध्रुवीय क्षेत्रों व हवाई मार्ग दिखाने हेतु सर्वोत्तम।",
-        "लघुकृत गोला (R) — सूत्र: R = पृथ्वी की वास्तविक त्रिज्या (64,00,00,000 सेमी) / R.F. का हर।"
+        "भौगोलिक कारक एवं प्रक्रियाएँ: 'मानचित्र प्रक्षेप' में प्रक्षेप के 4 गुण, विकासशील सतहें, शंक्वाकार प्रक्षेप को नियंत्रित करने वाले भौतिक और मानवीय कारकों को क्रम से लिखें।",
+        "प्रभाव एवं क्षेत्रीय भिन्नता: बेलनाकार प्रक्षेप, खमध्य (Zenithal) प्रक्षेप, लघुकृत गोला (R) के आधार पर विभिन्न प्रदेशों में दिखने वाले अंतर, समस्याएँ व प्रबंधन उपायों का विश्लेषण करें।",
+        "प्रस्तुतीकरण युक्ति: 3 एवं 5 अंक के उत्तरों में स्वच्छ नामांकित आरेख (Diagram), फ्लो-चार्ट या भारत/विश्व मानचित्र का प्रयोग करें।",
+        "पुनरावृत्ति संकेत: पारिभाषिक शब्दों के संक्षिप्त अर्थ नीचे शब्दावली खंड में दिए गए हैं; यहाँ से प्रक्रिया, वितरण और प्रभाव पर ध्यान दें।"
       ],
       "pointsEn": [
-        "4 Projection Properties — Equal Area (Homolographic), True Shape (Orthomorphic), True Direction, True Distance — no single projection preserves all.",
-        "Developable Surfaces — Cylinder, Cone and Flat Plane — curved geometry unrollable without tearing.",
-        "Conical Projection — Cone tangent along middle standard parallel; best for mid-latitude/temperate nations and railways.",
-        "Cylindrical Projection — Cylinder tangent at Equator; straight graticule intersecting at 90° — Mercator excels in navigation.",
-        "Zenithal / Azimuthal Projection — Plane tangent at Poles; ideal for polar regions and great-circle air routes.",
-        "Reduced Earth Radius (R) — Formula: R = Actual Radius of Earth (640,000,000 cm) ÷ Denominator of R.F.."
+        "Controlling factors: Explain sequentially the physical and human factors governing 4 Projection Properties, Developable Surfaces, Conical Projection in 'Map Projections'.",
+        "Regional impacts: Analyse spatial variations, challenges, and sustainable management linked to Cylindrical Projection, Zenithal / Azimuthal Projection, Reduced Earth Radius (R).",
+        "Presentation tip: Add neat labelled diagrams, flowcharts, or relevant map references in 3- and 5-mark responses.",
+        "Revision cue: Review exact definitions in the Glossary block below, and focus here on processes, patterns, and impacts."
       ]
     },
     {

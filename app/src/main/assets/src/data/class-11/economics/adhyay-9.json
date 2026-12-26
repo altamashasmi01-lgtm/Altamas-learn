@@ -6,8 +6,8 @@
   "labelEn": "Chapter 9",
   "bookHi": "व्यष्टि अर्थशास्त्र — एक परिचय",
   "bookEn": "Introductory Microeconomics",
-  "sectionHi": "अध्याय 1 (व्यष्टि)",
-  "sectionEn": "Micro Ch 1",
+  "sectionHi": "अध्याय 1 — व्यष्टि अर्थशास्त्र — एक परिचय",
+  "sectionEn": "Chapter 1 — Introductory Microeconomics",
   "authorHi": "",
   "authorEn": "",
   "titleHi": "परिचय — अर्थव्यवस्था की केंद्रीय समस्याएँ एवं PPC",
@@ -62,16 +62,12 @@
       "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
       "headingEn": "1. Chapter Overview & Core Concepts",
       "pointsHi": [
-        "दुर्लभ संसाधनों और वैकल्पिक उपयोगों के कारण प्रत्येक अर्थव्यवस्था को तीन केंद्रीय समस्याओं—क्या व कितना उत्पादन करें, कैसे उत्पादन करें, तथा किसके लिए उत्पादन करें—का सामना करना पड़ता है।",
-        "पुस्तक संदर्भ: 'व्यष्टि अर्थशास्त्र — एक परिचय' (अध्याय 1 (व्यष्टि)) के अंतर्गत 'परिचय — अर्थव्यवस्था की केंद्रीय समस्याएँ एवं PPC' विषय की आधारभूत समझ विकसित करता है।",
-        "मुख्य संकल्पना: व्यष्टि बनाम समष्टि अर्थशास्त्र — व्यष्टि (व्यक्तिगत उपभोक्ता, फर्म, एकल बाजार कीमत); समष्टि (राष्ट्रीय आय, मुद्रास्फीति, कुल रोजगार व समग्र अर्थव्यवस्था)।",
-        "पूरक सिद्धांत: तीन केंद्रीय समस्याएँ — 1. क्या उत्पादन करें (वस्तु चयन व मात्रा), 2. कैसे उत्पादन करें (श्रम-गहन या पूँजी-गहन तकनीक), 3. किसके लिए उत्पादन करें (आय वितरण)।"
+        "पुस्तक संदर्भ: 'व्यष्टि अर्थशास्त्र — एक परिचय' (अध्याय 1) के अंतर्गत 'परिचय — अर्थव्यवस्था की केंद्रीय समस्याएँ एवं PPC' विषय की आधारभूत समझ विकसित करता है।",
+        "प्रमुख अध्ययन बिंदु: व्यष्टि बनाम समष्टि अर्थशास्त्र, तीन केंद्रीय समस्याएँ — 'परिचय — अर्थव्यवस्था की केंद्रीय समस्याएँ एवं PPC' में इनकी भूमिका, पृष्ठभूमि और प्रभाव का विश्लेषण किया गया है।"
       ],
       "pointsEn": [
-        "Due to scarce resources with alternative uses, every economy faces three central problems: What to produce, How to produce, and For Whom to produce — illustrated via the Production Possibility Frontier (PPC).",
         "Textbook context: Within 'Introductory Microeconomics' (Micro Ch 1), 'Introduction — Central Problems & Production Possibility Curve' builds foundational mastery.",
-        "Core concept: Micro vs Macro Economics — Micro studies individual firms/households & single market prices; Macro studies aggregate GDP, inflation & jobs.",
-        "Supporting idea: Three Central Problems — 1. What to produce, 2. How to produce (labour vs capital-intensive tech), 3. For whom to produce (income share)."
+        "Core study focus: Micro vs Macro Economics, Three Central Problems — examined in context of 'Introduction — Central Problems & Production Possibility Curve' and its broader impact."
       ]
     },
     {
@@ -109,23 +105,19 @@
       ]
     },
     {
-      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
-      "headingEn": "4. Essential Definitions & Terminology",
+      "headingHi": "4. आर्थिक कारण-प्रभाव, नीतिगत महत्व एवं परीक्षा बिंदु",
+      "headingEn": "4. Economic Causes–Impacts, Policy Lens & Exam Focus",
       "pointsHi": [
-        "व्यष्टि बनाम समष्टि अर्थशास्त्र — व्यष्टि (व्यक्तिगत उपभोक्ता, फर्म, एकल बाजार कीमत); समष्टि (राष्ट्रीय आय, मुद्रास्फीति, कुल रोजगार व समग्र अर्थव्यवस्था)।",
-        "तीन केंद्रीय समस्याएँ — 1. क्या उत्पादन करें (वस्तु चयन व मात्रा), 2. कैसे उत्पादन करें (श्रम-गहन या पूँजी-गहन तकनीक), 3. किसके लिए उत्पादन करें (आय वितरण)।",
-        "उत्पादन संभावना वक्र (PPC/PPF) — दिए गए संसाधनों व तकनीक के पूर्ण व कुशल उपयोग से दो वस्तुओं के सभी संभावित उत्पादन संयोगों का वक्र।",
-        "अवसर लागत (Opportunity Cost) — किसी एक वस्तु की अतिरिक्त मात्रा प्राप्त करने हेतु त्यागे गए अगले सर्वोत्तम विकल्प का मूल्य।",
-        "सीमांत अवसर लागत (MOC/MRT) — एक वस्तु की अगली मात्रा बढ़ाने हेतु दूसरी वस्तु के त्याग की दर (ΔY / ΔX) — बढ़ती MOC से PPC मूल बिंदु की ओर नतोदर (Concave) होता है।",
-        "सकारात्मक बनाम आदर्शक अर्थशास्त्र — सकारात्मक ('क्या है / था' — तथ्य व सत्यापन योग्य); आदर्शक ('क्या होना चाहिए' — मूल्य निर्णय व सलाह)।"
+        "व्यावहारिक संबंध: 'परिचय — अर्थव्यवस्था की केंद्रीय समस्याएँ एवं PPC' के सिद्धांतों को वास्तविक बाज़ार, घरेलू बजट या नीतिगत उदाहरण से जोड़कर लिखें।",
+        "कारण एवं परिणाम शृंखला: व्यष्टि बनाम समष्टि अर्थशास्त्र, तीन केंद्रीय समस्याएँ, उत्पादन संभावना वक्र (PPC/PPF) में परिवर्तन का उत्पादन, आय, रोज़गार अथवा कीमत स्तर पर क्या प्रभाव पड़ता है, चरणबद्ध लिखें।",
+        "नीति व मूल्यांकन: अवसर लागत (Opportunity Cost), सीमांत अवसर लागत (MOC/MRT), सकारात्मक बनाम आदर्शक अर्थशास्त्र के पक्ष और सीमाओं (सकारात्मक व नकारात्मक प्रभाव) की तुलना तालिका या बुलेट रूप में प्रस्तुत करें।",
+        "परीक्षा रणनीति: सूत्रों/शब्दों की सटीक परिभाषाएँ नीचे शब्दावली खंड से दोहराएँ और यहाँ से कारण-प्रभाव व आरेख व्याख्या की तैयारी करें।"
       ],
       "pointsEn": [
-        "Micro vs Macro Economics — Micro studies individual firms/households & single market prices; Macro studies aggregate GDP, inflation & jobs.",
-        "Three Central Problems — 1. What to produce, 2. How to produce (labour vs capital-intensive tech), 3. For whom to produce (income share).",
-        "Production Possibility Curve — Curve showing maximum combinations of two goods producible with fixed resources and technology.",
-        "Opportunity Cost — Value of the next best alternative foregone when choosing one option over another.",
-        "Marginal Opportunity Cost — Rate of sacrificing Y to gain one more X (ΔY/ΔX); rising MOC makes PPC concave to the origin.",
-        "Positive vs Normative Economics — Positive ('what is', fact-checkable); Normative ('what ought to be', value-judgment based)."
+        "Applied link: Connect concepts in 'Introduction — Central Problems & Production Possibility Curve' to real market behaviour, households, or policy examples.",
+        "Cause–effect chain: Trace step-by-step how shifts in Micro vs Macro Economics, Three Central Problems, Production Possibility Curve influence output, income, employment, or prices.",
+        "Policy appraisal: Contrast strengths and limitations related to Opportunity Cost, Marginal Opportunity Cost, Positive vs Normative Economics using crisp bullets or tables.",
+        "Exam strategy: Use the Glossary block below for exact definitions, and revise diagrams, formulas, and impacts from notes."
       ]
     },
     {

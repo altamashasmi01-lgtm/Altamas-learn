@@ -62,16 +62,12 @@
       "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
       "headingEn": "1. Chapter Overview & Core Concepts",
       "pointsHi": [
-        "केंद्रीय प्रवृत्ति के माप (औसत) संपूर्ण श्रेणी का प्रतिनिधित्व करने वाला एकल मान देते हैं। अर्थशास्त्र में समानांतर माध्य (Mean), माध्यिका (Median), चतुर्थक और बहुलक (Mode) प्रमुख माप हैं।",
         "पुस्तक संदर्भ: 'अर्थशास्त्र में सांख्यिकी' (अध्याय 5) के अंतर्गत 'केंद्रीय प्रवृत्ति की माप' विषय की आधारभूत समझ विकसित करता है।",
-        "मुख्य संकल्पना: समानांतर माध्य (Arithmetic Mean) — प्रत्यक्ष (Σfx/N), कल्पित माध्य (A + Σfd/N) व पग-विचलन (A + [Σfd'/N] × c) विधियाँ; माध्य से विचलनों का योग शून्य होता है।",
-        "पूरक सिद्धांत: भारित माध्य (Weighted Mean) — सूत्र: Σwx / Σw — जब वस्तुओं का सापेक्ष महत्व (Weight) अलग-अलग हो (जैसे मूल्य सूचकांक व GPA)।"
+        "प्रमुख अध्ययन बिंदु: समानांतर माध्य (Arithmetic Mean), भारित माध्य (Weighted Mean) — 'केंद्रीय प्रवृत्ति की माप' में इनकी भूमिका, पृष्ठभूमि और प्रभाव का विश्लेषण किया गया है।"
       ],
       "pointsEn": [
-        "Measures of central tendency condense an entire distribution into a single representative figure: Arithmetic Mean, Weighted Mean, Median, Quartiles and Mode.",
         "Textbook context: Within 'Statistics for Economics' (Chapter 5), 'Measures of Central Tendency' builds foundational mastery.",
-        "Core concept: Arithmetic Mean — Direct (Σfx/N), Assumed Mean & Step-Deviation methods; sum of deviations from mean is always zero.",
-        "Supporting idea: Weighted Mean (x̄w) — Formula: Σwx / Σw — assigns differing importance weights (used in price indices and GPA)."
+        "Core study focus: Arithmetic Mean, Weighted Mean (x̄w) — examined in context of 'Measures of Central Tendency' and its broader impact."
       ]
     },
     {
@@ -109,23 +105,19 @@
       ]
     },
     {
-      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
-      "headingEn": "4. Essential Definitions & Terminology",
+      "headingHi": "4. आर्थिक कारण-प्रभाव, नीतिगत महत्व एवं परीक्षा बिंदु",
+      "headingEn": "4. Economic Causes–Impacts, Policy Lens & Exam Focus",
       "pointsHi": [
-        "समानांतर माध्य (Arithmetic Mean) — प्रत्यक्ष (Σfx/N), कल्पित माध्य (A + Σfd/N) व पग-विचलन (A + [Σfd'/N] × c) विधियाँ; माध्य से विचलनों का योग शून्य होता है।",
-        "भारित माध्य (Weighted Mean) — सूत्र: Σwx / Σw — जब वस्तुओं का सापेक्ष महत्व (Weight) अलग-अलग हो (जैसे मूल्य सूचकांक व GPA)।",
-        "माध्यिका (Median) — क्रमबद्ध श्रेणी का ठीक मध्य मान; व्यक्तिगत/खंडित में (N+1)/2 वाँ पद; सतत में l + [(N/2 - cf)/f] × i।",
-        "चतुर्थक (Quartiles Q1, Q3) — श्रेणी को 4 बराबर भागों में बाँटते हैं: Q₁ = (N/4) के संगत मान (25%), Q₃ = (3N/4) के संगत मान (75%)।",
-        "बहुलक (Mode) — सर्वाधिक आवृत्ति वाला मान; समूहीकरण विधि व सतत सूत्र: l + [(f₁ - f₀)/(2f₁ - f₀ - f₂)] × i।",
-        "अनुभवजन्य संबंध — मध्यम विषम वितरण में: बहुलक (Mode) = 3 माध्यिका (Median) - 2 माध्य (Mean)।"
+        "व्यावहारिक संबंध: 'केंद्रीय प्रवृत्ति की माप' के सिद्धांतों को वास्तविक बाज़ार, घरेलू बजट या नीतिगत उदाहरण से जोड़कर लिखें।",
+        "कारण एवं परिणाम शृंखला: समानांतर माध्य (Arithmetic Mean), भारित माध्य (Weighted Mean), माध्यिका (Median) में परिवर्तन का उत्पादन, आय, रोज़गार अथवा कीमत स्तर पर क्या प्रभाव पड़ता है, चरणबद्ध लिखें।",
+        "नीति व मूल्यांकन: चतुर्थक (Quartiles Q1, Q3), बहुलक (Mode), अनुभवजन्य संबंध के पक्ष और सीमाओं (सकारात्मक व नकारात्मक प्रभाव) की तुलना तालिका या बुलेट रूप में प्रस्तुत करें।",
+        "परीक्षा रणनीति: सूत्रों/शब्दों की सटीक परिभाषाएँ नीचे शब्दावली खंड से दोहराएँ और यहाँ से कारण-प्रभाव व आरेख व्याख्या की तैयारी करें।"
       ],
       "pointsEn": [
-        "Arithmetic Mean — Direct (Σfx/N), Assumed Mean & Step-Deviation methods; sum of deviations from mean is always zero.",
-        "Weighted Mean (x̄w) — Formula: Σwx / Σw — assigns differing importance weights (used in price indices and GPA).",
-        "Median (M) — Middle item of ordered data; unaffected by extreme values; divides distribution 50–50.",
-        "Quartiles (Q1 & Q3) — Divide sorted series into four quarters: Q₁ marks 25th percentile, Q₂ = Median, Q₃ marks 75th percentile.",
-        "Mode (Z) — Most frequent observation; located via inspection, grouping table or grouped formula.",
-        "Empirical Relationship — For moderately asymmetrical distributions: Mode = 3 Median - 2 Mean."
+        "Applied link: Connect concepts in 'Measures of Central Tendency' to real market behaviour, households, or policy examples.",
+        "Cause–effect chain: Trace step-by-step how shifts in Arithmetic Mean, Weighted Mean (x̄w), Median (M) influence output, income, employment, or prices.",
+        "Policy appraisal: Contrast strengths and limitations related to Quartiles (Q1 & Q3), Mode (Z), Empirical Relationship using crisp bullets or tables.",
+        "Exam strategy: Use the Glossary block below for exact definitions, and revise diagrams, formulas, and impacts from notes."
       ]
     },
     {

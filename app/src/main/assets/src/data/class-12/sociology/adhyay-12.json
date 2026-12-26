@@ -6,8 +6,8 @@
   "labelEn": "Chapter 12",
   "bookHi": "भारत में सामाजिक परिवर्तन एवं विकास",
   "bookEn": "Social Change and Development in India",
-  "sectionHi": "अध्याय 5 (परिवर्तन)",
-  "sectionEn": "Change Ch 5",
+  "sectionHi": "अध्याय 5 — भारत में सामाजिक परिवर्तन एवं विकास",
+  "sectionEn": "Chapter 5 — Social Change and Development in India",
   "authorHi": "",
   "authorEn": "",
   "titleHi": "औद्योगिक समाज में परिवर्तन और विकास",
@@ -62,16 +62,12 @@
       "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
       "headingEn": "1. Chapter Overview & Core Concepts",
       "pointsHi": [
-        "औद्योगिक समाज में काम का स्वरूप श्रम विभाजन व मशीनों से तय होता है। भारत में 90% श्रमिक असंगठित क्षेत्र (बिना सुरक्षा) में हैं; 1991 के बाद आउटसोर्सिंग व संविदा कार्य बढ़े जबकि खनन-गृह आधारित कार्य में जोखिम बने रहे।",
-        "पुस्तक संदर्भ: 'भारत में सामाजिक परिवर्तन एवं विकास' (अध्याय 5 (परिवर्तन)) के अंतर्गत 'औद्योगिक समाज में परिवर्तन और विकास' विषय की आधारभूत समझ विकसित करता है।",
-        "मुख्य संकल्पना: संगठित बनाम असंगठित उद्योग — संगठित (≥10 श्रमिक पंजीकृत, नियमित वेतन, PF, पेंशन — <10% श्रमिक); असंगठित (छोटे कारखाने, दिहाड़ी, कोई सुरक्षा नहीं — ~90%+ श्रमिक)।",
-        "पूरक सिद्धांत: टेलरवाद व वैज्ञानिक प्रबंधन — फ्रेडरिक टेलर की समय-गति (Time-Motion) प्रणाली — काम को छोटे दोहराव वाले टुकड़ों में बाँटकर श्रमिक गति को मशीन (असेंबली लाइन/फोर्डवाद) से नियंत्रित करना।"
+        "पुस्तक संदर्भ: 'भारत में सामाजिक परिवर्तन एवं विकास' (अध्याय 5) के अंतर्गत 'औद्योगिक समाज में परिवर्तन और विकास' विषय की आधारभूत समझ विकसित करता है।",
+        "प्रमुख अध्ययन बिंदु: संगठित बनाम असंगठित उद्योग, टेलरवाद व वैज्ञानिक प्रबंधन — 'औद्योगिक समाज में परिवर्तन और विकास' में इनकी भूमिका, पृष्ठभूमि और प्रभाव का विश्लेषण किया गया है।"
       ],
       "pointsEn": [
-        "Industrial work centres on mechanised division of labour. Over 90% of India's industrial workers labour in the insecure unorganised sector, facing Taylorism, outsourcing and precarious contracts (e.g. 1982 Bombay Textile Strike).",
         "Textbook context: Within 'Social Change and Development in India' (Change Ch 5), 'Change and Development in Industrial Society' builds foundational mastery.",
-        "Core concept: Organised vs Unorganised Sector — Organised (registered ≥10 workers, PF/pension — <10%); Unorganised (small workshops, zero job/social security — ~90%+).",
-        "Supporting idea: Taylorism & Scientific Management — F.W. Taylor's time-motion system breaking tasks into repetitive timed steps driven by assembly-line pace (Fordism)."
+        "Core study focus: Organised vs Unorganised Sector, Taylorism & Scientific Management — examined in context of 'Change and Development in Industrial Society' and its broader impact."
       ]
     },
     {
@@ -109,23 +105,19 @@
       ]
     },
     {
-      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
-      "headingEn": "4. Essential Definitions & Terminology",
+      "headingHi": "4. सामाजिक कारण-प्रभाव, दृष्टिकोण एवं परीक्षा बिंदु",
+      "headingEn": "4. Social Causes–Impacts, Perspectives & Exam Focus",
       "pointsHi": [
-        "संगठित बनाम असंगठित उद्योग — संगठित (≥10 श्रमिक पंजीकृत, नियमित वेतन, PF, पेंशन — <10% श्रमिक); असंगठित (छोटे कारखाने, दिहाड़ी, कोई सुरक्षा नहीं — ~90%+ श्रमिक)।",
-        "टेलरवाद व वैज्ञानिक प्रबंधन — फ्रेडरिक टेलर की समय-गति (Time-Motion) प्रणाली — काम को छोटे दोहराव वाले टुकड़ों में बाँटकर श्रमिक गति को मशीन (असेंबली लाइन/फोर्डवाद) से नियंत्रित करना।",
-        "मार्क्स का अलगाव (Alienation) — मशीनों के नियंत्रण, काम के दोहराव व उत्पाद पर स्वामित्व न होने से श्रमिक अपने काम, उत्पाद व सहकर्मियों से विमुख (Alienated) हो जाता है।",
-        "1991 व बाह्यस्रोतन (Outsourcing) — स्थायी नौकरी की जगह ठेका श्रमिक (Contract Workers); दूसरी ओर IT व BPO में नाइट शिफ्ट, 'टाइम स्लेवरी' व पेशेवर पहचान की नई कार्य संस्कृति।",
-        "गृह-आधारित उद्योग (बीड़ी/जरी) — लाखों महिलाएँ व बच्चे घर पर टुकड़ा-दर (Piece-rate) पर बीड़ी लपेटने, जरी, चूड़ी व अगरबत्ती का कार्य करते हैं — सस्ता व अदृश्य श्रम, स्वास्थ्य हानि।",
-        "1982 बॉम्बे कपड़ा मिल हड़ताल — डॉ. दत्ता सामंत के नेतृत्व में 2.5 लाख मिल मजदूरों की 2-वर्षीय ऐतिहासिक हड़ताल — बेहतर वेतन व ट्रेड यूनियन मान्यता की माँग; अंततः मिलें बंद व पावरलूम उभरे।"
+        "संरचनात्मक दृष्टिकोण: 'औद्योगिक समाज में परिवर्तन और विकास' में संगठित बनाम असंगठित उद्योग, टेलरवाद व वैज्ञानिक प्रबंधन, मार्क्स का अलगाव (Alienation) को केवल व्यक्तिगत घटना न मानकर सामाजिक संस्थाओं व संरचना से जोड़कर समझाएँ।",
+        "परिवर्तन व असमानता के आयाम: 1991 व बाह्यस्रोतन (Outsourcing), गृह-आधारित उद्योग (बीड़ी/जरी), 1982 बॉम्बे कपड़ा मिल हड़ताल के संदर्भ में वर्ग, जाति, लिंग या क्षेत्र आधारित प्रभावों का संतुलित मूल्यांकन करें।",
+        "विचारक व उदाहरण: उत्तरों में समाजशास्त्रियों के नाम, प्रमुख पुस्तकें और समकालीन भारतीय उदाहरण जोड़कर तर्क को पुख्ता बनाएँ।",
+        "पुनरावृत्ति संकेत: पारिभाषिक शब्दों की संक्षिप्त परिभाषाएँ नीचे शब्दावली खंड में उपलब्ध हैं; यहाँ से विश्लेषण और प्रभाव दोहराएँ।"
       ],
       "pointsEn": [
-        "Organised vs Unorganised Sector — Organised (registered ≥10 workers, PF/pension — <10%); Unorganised (small workshops, zero job/social security — ~90%+).",
-        "Taylorism & Scientific Management — F.W. Taylor's time-motion system breaking tasks into repetitive timed steps driven by assembly-line pace (Fordism).",
-        "Marx on Worker Alienation — Workers lose creativity and autonomy when paced by assembly lines and cut off from finished goods.",
-        "Post-1991 Outsourcing & IT — Permanent factory roles replaced by contract/outsourced labour; IT/BPO brings night shifts & 'time slavery'.",
-        "Home-Based Industry (Beedi/Zari) — Women & children paid low piece-rates at home for beedi rolling, jari & carpets via contractors.",
-        "1982 Bombay Textile Strike — Led by Dr. Datta Samant involving 250,000 workers; lasted nearly 2 years before mills shut & shifted to powerlooms."
+        "Structural lens: Connect Organised vs Unorganised Sector, Taylorism & Scientific Management, Marx on Worker Alienation in 'Change and Development in Industrial Society' to wider social institutions rather than purely individual choices.",
+        "Change & inequality: Evaluate impacts across class, caste, gender, or region in relation to Post-1991 Outsourcing & IT, Home-Based Industry (Beedi/Zari), 1982 Bombay Textile Strike.",
+        "Thinkers & evidence: Strengthen answers with sociological thinkers, landmark texts, and contemporary Indian examples.",
+        "Revision cue: Use the Glossary block below for crisp definitions; review causes, debates, and impacts here."
       ]
     },
     {

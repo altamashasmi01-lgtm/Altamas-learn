@@ -268,6 +268,93 @@ class CloudSyncRepository(context: Context) {
         }
     }
 
+    private fun chapterToFirestoreMap(chapter: ChapterContent, safeSubjectKey: String): MutableMap<String, Any> {
+        val noteMaps = chapter.notes.take(20).map { note ->
+            mapOf(
+                "headingHi" to note.headingHi.take(160),
+                "headingEn" to note.headingEn.take(160),
+                "pointsHi" to note.pointsHi.take(40).map { it.take(500) },
+                "pointsEn" to note.pointsEn.take(40).map { it.take(500) },
+            )
+        }
+        val shabdarthMaps = chapter.shabdarth.take(60).map { s ->
+            mapOf(
+                "word" to s.word.take(120),
+                "meaningHi" to s.meaningHi.take(400),
+                "meaningEn" to s.meaningEn.take(400),
+            )
+        }
+        val defMaps = chapter.keyDefinitions.take(60).map { d ->
+            mapOf(
+                "termHi" to d.termHi.take(160),
+                "termEn" to d.termEn.take(160),
+                "meaningHi" to d.meaningHi.take(800),
+                "meaningEn" to d.meaningEn.take(800),
+            )
+        }
+        val tableMaps = chapter.tables.take(20).map { t ->
+            mapOf(
+                "titleHi" to t.titleHi.take(160),
+                "titleEn" to t.titleEn.take(160),
+                "headersHi" to t.headersHi.take(10).map { it.take(120) },
+                "headersEn" to t.headersEn.take(10).map { it.take(120) },
+                // Wrap row arrays in maps because Firestore disallows nested arrays
+                "rowsHi" to t.rowsHi.take(40).map { row -> mapOf("cells" to row.take(10).map { it.take(300) }) },
+                "rowsEn" to t.rowsEn.take(40).map { row -> mapOf("cells" to row.take(10).map { it.take(300) }) },
+            )
+        }
+        val iqMaps = chapter.importantQuestions.take(100).map { q ->
+            mapOf(
+                "marks" to q.marks.coerceIn(1, 10),
+                "questionHi" to q.questionHi.take(600),
+                "questionEn" to q.questionEn.take(600),
+                "answerHi" to q.answerHi.take(2500),
+                "answerEn" to q.answerEn.take(2500),
+            )
+        }
+        val quizMaps = chapter.quiz.take(150).map { q ->
+            mapOf(
+                "id" to q.id,
+                "questionHi" to q.questionHi.take(600),
+                "questionEn" to q.questionEn.take(600),
+                "optionsHi" to q.optionsHi.take(4).map { it.take(250) },
+                "optionsEn" to q.optionsEn.take(4).map { it.take(250) },
+                "correctIndex" to q.correctIndex.coerceIn(0, 3),
+                "explanationHi" to q.explanationHi.take(600),
+                "explanationEn" to q.explanationEn.take(600),
+            )
+        }
+        return mutableMapOf(
+            "classNumber" to if (chapter.classNumber == 11) 11 else 12,
+            "subjectKey" to safeSubjectKey,
+            "adhyayNumber" to chapter.adhyayNumber.coerceIn(1, 500),
+            "labelHi" to chapter.labelHi.take(60),
+            "labelEn" to chapter.labelEn.take(60),
+            "bookHi" to chapter.bookHi.take(120),
+            "bookEn" to chapter.bookEn.take(120),
+            "sectionHi" to chapter.sectionHi.take(120),
+            "sectionEn" to chapter.sectionEn.take(120),
+            "authorHi" to chapter.authorHi.take(120),
+            "authorEn" to chapter.authorEn.take(120),
+            "titleHi" to chapter.titleHi.take(200),
+            "titleEn" to chapter.titleEn.take(200),
+            "subtitleHi" to chapter.subtitleHi.take(240),
+            "subtitleEn" to chapter.subtitleEn.take(240),
+            "summaryHi" to chapter.summaryHi.take(4000),
+            "summaryEn" to chapter.summaryEn.take(4000),
+            "bhavarthHi" to chapter.bhavarthHi.take(4000),
+            "bhavarthEn" to chapter.bhavarthEn.take(4000),
+            "shabdarth" to shabdarthMaps,
+            "keyDefinitions" to defMaps,
+            "notes" to noteMaps,
+            "tables" to tableMaps,
+            "importantQuestions" to iqMaps,
+            "quiz" to quizMaps,
+            "published" to true,
+            "updatedAt" to FieldValue.serverTimestamp(),
+        )
+    }
+
     suspend fun upsertCustomChapter(chapter: ChapterContent): Result<Unit> {
         val safeSubjectKey = sanitizeId(chapter.subjectKey).take(64)
         val docId = sanitizeId("c${chapter.classNumber}_${safeSubjectKey}_${chapter.adhyayNumber}")
@@ -276,36 +363,7 @@ class CloudSyncRepository(context: Context) {
             val uid = requireUserId()
             val docRef = requireDb().collection(COL_CHAPTERS).document(docId)
             val existing = docRef.get().await()
-            val noteMaps = chapter.notes.take(20).map { note ->
-                mapOf(
-                    "headingHi" to note.headingHi.take(160),
-                    "headingEn" to note.headingEn.take(160),
-                    "pointsHi" to note.pointsHi.take(40).map { it.take(500) },
-                    "pointsEn" to note.pointsEn.take(40).map { it.take(500) },
-                )
-            }
-            val common = mutableMapOf<String, Any>(
-                "classNumber" to if (chapter.classNumber == 11) 11 else 12,
-                "subjectKey" to safeSubjectKey,
-                "adhyayNumber" to chapter.adhyayNumber.coerceIn(1, 500),
-                "labelHi" to chapter.labelHi.take(60),
-                "labelEn" to chapter.labelEn.take(60),
-                "bookHi" to chapter.bookHi.take(120),
-                "bookEn" to chapter.bookEn.take(120),
-                "sectionHi" to chapter.sectionHi.take(120),
-                "sectionEn" to chapter.sectionEn.take(120),
-                "authorHi" to chapter.authorHi.take(120),
-                "authorEn" to chapter.authorEn.take(120),
-                "titleHi" to chapter.titleHi.take(200),
-                "titleEn" to chapter.titleEn.take(200),
-                "subtitleHi" to chapter.subtitleHi.take(240),
-                "subtitleEn" to chapter.subtitleEn.take(240),
-                "summaryHi" to chapter.summaryHi.take(4000),
-                "summaryEn" to chapter.summaryEn.take(4000),
-                "notes" to noteMaps,
-                "published" to true,
-                "updatedAt" to FieldValue.serverTimestamp(),
-            )
+            val common = chapterToFirestoreMap(chapter, safeSubjectKey)
             if (existing.exists()) {
                 docRef.update(common).await()
             } else {
@@ -463,22 +521,82 @@ class CloudSyncRepository(context: Context) {
         return try {
             requireUserId()
             var pushed = 0
+            var failed = 0
+            var firstError: Throwable? = null
+            fun record(res: Result<Unit>) {
+                if (res.isSuccess) {
+                    pushed++
+                } else {
+                    failed++
+                    if (firstError == null) firstError = res.exceptionOrNull()
+                }
+            }
             for (subj in store.customSubjects) {
-                if (upsertCustomSubject(subj).isSuccess) pushed++
+                record(upsertCustomSubject(subj))
             }
             for (chapter in store.customChapters) {
-                if (upsertCustomChapter(chapter).isSuccess) pushed++
+                record(upsertCustomChapter(chapter))
             }
             for ((key, overlay) in store.chapterOverlays) {
-                if (upsertChapterOverlay(key, overlay).isSuccess) pushed++
+                record(upsertChapterOverlay(key, overlay))
             }
             for (notice in store.notices) {
-                if (upsertNotice(notice).isSuccess) pushed++
+                record(upsertNotice(notice))
             }
-            Result.success(pushed)
+            if (failed > 0) {
+                val reason = firstError?.message ?: "Unknown upload error"
+                Result.failure(IllegalStateException("$pushed uploaded, $failed failed: $reason"))
+            } else {
+                Result.success(pushed)
+            }
         } catch (e: CancellationException) {
             throw e
         } catch (e: Exception) {
+            Result.failure(e)
+        }
+    }
+
+    suspend fun syncBundledChaptersToCloud(
+        chapters: List<ChapterContent>,
+        onProgress: (done: Int, total: Int) -> Unit = { _, _ -> },
+    ): Result<Int> {
+        return try {
+            val uid = requireUserId()
+            val firestore = requireDb()
+            val existingIds = firestore.collection(COL_CHAPTERS)
+                .whereEqualTo("published", true)
+                .get()
+                .await()
+                .documents
+                .map { it.id }
+                .toSet()
+
+            var synced = 0
+            val total = chapters.size
+            for (chunk in chapters.chunked(20)) {
+                val batch = firestore.batch()
+                for (chapter in chunk) {
+                    val safeSubjectKey = sanitizeId(chapter.subjectKey).take(64)
+                    val docId = sanitizeId("c${chapter.classNumber}_${safeSubjectKey}_${chapter.adhyayNumber}")
+                    val docRef = firestore.collection(COL_CHAPTERS).document(docId)
+                    val common = chapterToFirestoreMap(chapter, safeSubjectKey)
+                    if (docId in existingIds) {
+                        batch.update(docRef, common)
+                    } else {
+                        common["ownerId"] = uid
+                        common["createdAt"] = FieldValue.serverTimestamp()
+                        batch.set(docRef, common)
+                    }
+                }
+                batch.commit().await()
+                synced += chunk.size
+                onProgress(synced, total)
+            }
+            Result.success(synced)
+        } catch (e: CancellationException) {
+            throw e
+        } catch (e: Exception) {
+            handleFirestoreError(e, OperationType.WRITE, COL_CHAPTERS)
             Result.failure(e)
         }
     }
@@ -519,6 +637,95 @@ class CloudSyncRepository(context: Context) {
         val rawNotes = (get("notes") as? List<*>).orEmpty()
         val notes = rawNotes.mapNotNull { it.toNoteSection() }
 
+        val shabdarth = (get("shabdarth") as? List<*>).orEmpty().mapNotNull { raw ->
+            val m = raw as? Map<*, *> ?: return@mapNotNull null
+            val word = (m["word"] as? String).orEmpty()
+            if (word.isBlank()) return@mapNotNull null
+            ShabdarthItem(
+                word = word,
+                meaningHi = (m["meaningHi"] as? String).orEmpty(),
+                meaningEn = (m["meaningEn"] as? String).orEmpty(),
+            )
+        }
+
+        val keyDefs = (get("keyDefinitions") as? List<*>).orEmpty().mapNotNull { raw ->
+            val m = raw as? Map<*, *> ?: return@mapNotNull null
+            val tHi = (m["termHi"] as? String).orEmpty()
+            val tEn = (m["termEn"] as? String).orEmpty()
+            if (tHi.isBlank() && tEn.isBlank()) return@mapNotNull null
+            DefinitionItem(
+                termHi = tHi.ifBlank { tEn },
+                termEn = tEn.ifBlank { tHi },
+                meaningHi = (m["meaningHi"] as? String).orEmpty(),
+                meaningEn = (m["meaningEn"] as? String).orEmpty(),
+            )
+        }
+
+        val tables = (get("tables") as? List<*>).orEmpty().mapNotNull { raw ->
+            val m = raw as? Map<*, *> ?: return@mapNotNull null
+            val headersHi = (m["headersHi"] as? List<*>).orEmpty().mapNotNull { it as? String }
+            val headersEn = (m["headersEn"] as? List<*>).orEmpty().mapNotNull { it as? String }
+            val rowsHi = (m["rowsHi"] as? List<*>).orEmpty().mapNotNull { rowObj ->
+                val cells = (rowObj as? Map<*, *>)?.get("cells") as? List<*> ?: rowObj as? List<*>
+                cells?.map { it?.toString().orEmpty() }
+            }
+            val rowsEn = (m["rowsEn"] as? List<*>).orEmpty().mapNotNull { rowObj ->
+                val cells = (rowObj as? Map<*, *>)?.get("cells") as? List<*> ?: rowObj as? List<*>
+                cells?.map { it?.toString().orEmpty() }
+            }
+            DataTable(
+                titleHi = (m["titleHi"] as? String).orEmpty(),
+                titleEn = (m["titleEn"] as? String).orEmpty(),
+                headersHi = headersHi,
+                headersEn = if (headersEn.isNotEmpty()) headersEn else headersHi,
+                rowsHi = rowsHi,
+                rowsEn = if (rowsEn.isNotEmpty()) rowsEn else rowsHi,
+            )
+        }
+
+        val importantQuestions = (get("importantQuestions") as? List<*>).orEmpty().mapNotNull { raw ->
+            val m = raw as? Map<*, *> ?: return@mapNotNull null
+            ExamQuestion(
+                marks = (m["marks"] as? Number)?.toInt() ?: 3,
+                questionHi = (m["questionHi"] as? String).orEmpty(),
+                questionEn = (m["questionEn"] as? String).orEmpty(),
+                answerHi = (m["answerHi"] as? String).orEmpty(),
+                answerEn = (m["answerEn"] as? String).orEmpty(),
+            )
+        }
+
+        val quiz = (get("quiz") as? List<*>).orEmpty().mapNotNull { raw ->
+            val m = raw as? Map<*, *> ?: return@mapNotNull null
+            val optsHi = (m["optionsHi"] as? List<*>).orEmpty().mapNotNull { it as? String }
+            val optsEn = (m["optionsEn"] as? List<*>).orEmpty().mapNotNull { it as? String }
+            if (optsHi.size < 4 && optsEn.size < 4) return@mapNotNull null
+            val finalHi = if (optsHi.size >= 4) optsHi.take(4) else optsEn.take(4)
+            val finalEn = if (optsEn.size >= 4) optsEn.take(4) else optsHi.take(4)
+            QuizQuestion(
+                id = (m["id"] as? Number)?.toInt() ?: 0,
+                questionHi = (m["questionHi"] as? String).orEmpty(),
+                questionEn = (m["questionEn"] as? String).orEmpty(),
+                optionsHi = finalHi,
+                optionsEn = finalEn,
+                correctIndex = ((m["correctIndex"] as? Number)?.toInt() ?: 0).coerceIn(0, 3),
+                explanationHi = (m["explanationHi"] as? String).orEmpty(),
+                explanationEn = (m["explanationEn"] as? String).orEmpty(),
+            )
+        }
+
+        val presentFields = buildList {
+            if (contains("summaryHi")) add("summaryHi")
+            if (contains("summaryEn")) add("summaryEn")
+            if (contains("bhavarthHi")) add("bhavarthHi")
+            if (contains("bhavarthEn")) add("bhavarthEn")
+            if (contains("shabdarth")) add("shabdarth")
+            if (contains("keyDefinitions")) add("keyDefinitions")
+            if (contains("notes")) add("notes")
+            if (contains("tables")) add("tables")
+            if (contains("importantQuestions")) add("importantQuestions")
+            if (contains("quiz")) add("quiz")
+        }
+
         return ChapterContent(
             classNumber = classNum,
             subjectKey = subjectKey,
@@ -537,7 +744,15 @@ class CloudSyncRepository(context: Context) {
             subtitleEn = getString("subtitleEn").orEmpty(),
             summaryHi = getString("summaryHi").orEmpty(),
             summaryEn = getString("summaryEn").orEmpty(),
+            bhavarthHi = getString("bhavarthHi").orEmpty(),
+            bhavarthEn = getString("bhavarthEn").orEmpty(),
+            shabdarth = shabdarth,
+            keyDefinitions = keyDefs,
             notes = notes,
+            tables = tables,
+            importantQuestions = importantQuestions,
+            quiz = quiz,
+            cloudFields = presentFields,
         )
     }
 

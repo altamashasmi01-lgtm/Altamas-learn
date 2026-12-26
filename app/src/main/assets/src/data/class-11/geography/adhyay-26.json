@@ -62,16 +62,12 @@
       "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
       "headingEn": "1. Chapter Overview & Core Concepts",
       "pointsHi": [
-        "बिना भौतिक संपर्क के दूर से धरातल की जानकारी प्राप्त करना सुदूर संवेदन कहलाता है। साथ ही मौसम उपकरणों व IMD मौसम मानचित्रों से दाब, पवन व वर्षा का पूर्वानुमान लगाया जाता है।",
         "पुस्तक संदर्भ: 'भूगोल में प्रयोगात्मक कार्य (भाग-1)' (प्रायोगिक अध्याय 6) के अंतर्गत 'वायव फोटो, सुदूर संवेदन एवं मौसम मानचित्र' विषय की आधारभूत समझ विकसित करता है।",
-        "मुख्य संकल्पना: वायव फोटोग्राफी — हवाई जहाज से ऊर्ध्वाधर (Vertical, <3° झुकाव) या तिर्यक (Oblique) कैमरे द्वारा लिए गए धरातलीय चित्र।",
-        "पूरक सिद्धांत: सुदूर संवेदन (Remote Sensing) — विद्युत-चुंबकीय विकिरण (EMR) व उपग्रह संवेदकों (IRS, Cartosat, Landsat) द्वारा डेटा संग्रह।"
+        "प्रमुख अध्ययन बिंदु: वायव फोटोग्राफी, सुदूर संवेदन (Remote Sensing) — 'वायव फोटो, सुदूर संवेदन एवं मौसम मानचित्र' में इनकी भूमिका, पृष्ठभूमि और प्रभाव का विश्लेषण किया गया है।"
       ],
       "pointsEn": [
-        "Remote Sensing gathers Earth surface data without physical contact via aerial cameras and satellites, while IMD weather instruments and synoptic charts track pressure, winds and rainfall.",
         "Textbook context: Within 'Practical Work in Geography (Part-I)' (Practical 6), 'Aerial Photos, Remote Sensing & Weather Charts' builds foundational mastery.",
-        "Core concept: Aerial Photography — Vertical (<3° tilt) or oblique photographs captured from aircraft for mapping.",
-        "Supporting idea: Remote Sensing — Acquiring Earth observations via electromagnetic energy (EMR) sensors aboard satellites (IRS, Landsat)."
+        "Core study focus: Aerial Photography, Remote Sensing — examined in context of 'Aerial Photos, Remote Sensing & Weather Charts' and its broader impact."
       ]
     },
     {
@@ -109,23 +105,19 @@
       ]
     },
     {
-      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
-      "headingEn": "4. Essential Definitions & Terminology",
+      "headingHi": "4. स्थानिक वितरण, कारक-प्रभाव एवं परीक्षा बिंदु",
+      "headingEn": "4. Spatial Patterns, Factors–Impacts & Exam Focus",
       "pointsHi": [
-        "वायव फोटोग्राफी — हवाई जहाज से ऊर्ध्वाधर (Vertical, <3° झुकाव) या तिर्यक (Oblique) कैमरे द्वारा लिए गए धरातलीय चित्र।",
-        "सुदूर संवेदन (Remote Sensing) — विद्युत-चुंबकीय विकिरण (EMR) व उपग्रह संवेदकों (IRS, Cartosat, Landsat) द्वारा डेटा संग्रह।",
-        "विभेदन (Resolution) — स्थानिक (Pixel आकार), वर्णक्रमी (Spectral बैंड), रेडियोमीट्रिक व कालिक (Temporal पुनरावृत्ति)।",
-        "FCC (आभासी रंग संयोजन) — सुदूर संवेदन में अवरक्त (NIR) के उपयोग से स्वस्थ वनस्पति का 'चमकीला लाल' दिखना व जल का गहरा नीला/काला दिखना।",
-        "मौसम उपकरण — थर्मामीटर (तापमान), बैरोमीटर (वायुदाब), एनीमोमीटर (पवन गति), विंड वेन (दिशा), रेन गेज (वर्षा), हाइग्रोमीटर (आर्द्रता)।",
-        "समदाब रेखाएँ (Isobars) — समान वायुदाब (मिलीबार/hPa) वाले स्थानों को मिलाने वाली रेखाएँ — पास-पास समदाब रेखाएँ तेज हवा का संकेत हैं।"
+        "भौगोलिक कारक एवं प्रक्रियाएँ: 'वायव फोटो, सुदूर संवेदन एवं मौसम मानचित्र' में वायव फोटोग्राफी, सुदूर संवेदन (Remote Sensing), विभेदन (Resolution) को नियंत्रित करने वाले भौतिक और मानवीय कारकों को क्रम से लिखें।",
+        "प्रभाव एवं क्षेत्रीय भिन्नता: FCC (आभासी रंग संयोजन), मौसम उपकरण, समदाब रेखाएँ (Isobars) के आधार पर विभिन्न प्रदेशों में दिखने वाले अंतर, समस्याएँ व प्रबंधन उपायों का विश्लेषण करें।",
+        "प्रस्तुतीकरण युक्ति: 3 एवं 5 अंक के उत्तरों में स्वच्छ नामांकित आरेख (Diagram), फ्लो-चार्ट या भारत/विश्व मानचित्र का प्रयोग करें।",
+        "पुनरावृत्ति संकेत: पारिभाषिक शब्दों के संक्षिप्त अर्थ नीचे शब्दावली खंड में दिए गए हैं; यहाँ से प्रक्रिया, वितरण और प्रभाव पर ध्यान दें।"
       ],
       "pointsEn": [
-        "Aerial Photography — Vertical (<3° tilt) or oblique photographs captured from aircraft for mapping.",
-        "Remote Sensing — Acquiring Earth observations via electromagnetic energy (EMR) sensors aboard satellites (IRS, Landsat).",
-        "Resolution Types — Spatial (pixel detail), Spectral (wavelength bands), Radiometric & Temporal (revisit frequency).",
-        "False Colour Composite — NIR band rendering healthy vegetation bright red and clear water dark blue/black.",
-        "Weather Instruments — Thermometer, Barometer, Anemometer, Wind Vane, Rain Gauge & Hygrometer.",
-        "Isobars on Weather Charts — Lines joining equal atmospheric pressure (hPa/mb) — steep gradient signals strong winds."
+        "Controlling factors: Explain sequentially the physical and human factors governing Aerial Photography, Remote Sensing, Resolution Types in 'Aerial Photos, Remote Sensing & Weather Charts'.",
+        "Regional impacts: Analyse spatial variations, challenges, and sustainable management linked to False Colour Composite, Weather Instruments, Isobars on Weather Charts.",
+        "Presentation tip: Add neat labelled diagrams, flowcharts, or relevant map references in 3- and 5-mark responses.",
+        "Revision cue: Review exact definitions in the Glossary block below, and focus here on processes, patterns, and impacts."
       ]
     },
     {

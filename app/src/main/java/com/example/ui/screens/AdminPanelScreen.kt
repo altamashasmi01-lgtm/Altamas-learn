@@ -38,6 +38,7 @@ import androidx.compose.material.icons.rounded.CloudDone
 import androidx.compose.material.icons.rounded.CloudSync
 import androidx.compose.material.icons.rounded.CloudUpload
 import androidx.compose.material.icons.rounded.Delete
+import androidx.compose.material.icons.rounded.Edit
 import androidx.compose.material.icons.rounded.FolderSpecial
 import androidx.compose.material.icons.rounded.HelpOutline
 import androidx.compose.material.icons.rounded.LibraryAdd
@@ -77,6 +78,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
+import com.example.data.ChapterContent
 import com.example.data.ChapterMeta
 import com.example.data.SubjectType
 import com.example.data.SubjectUiModel
@@ -95,6 +97,7 @@ fun AdminPanelScreen(
     googleAuthError: String?,
     onGoogleSignIn: () -> Unit,
     onPushLocalToCloud: () -> Unit,
+    onSyncCleanedChapters: () -> Unit,
     onRefreshCloudSync: () -> Unit,
     onDismissFeedback: () -> Unit,
     onCreateSubject: (
@@ -130,6 +133,8 @@ fun AdminPanelScreen(
     onClearOverlay: (uniqueKey: String) -> Unit,
     onDeleteNotice: (id: String) -> Unit,
     onOpenChapter: (ChapterMeta) -> Unit,
+    onLoadEditChapter: (ChapterMeta) -> Unit,
+    onSaveEditedChapter: (ChapterContent, String, String) -> Unit,
     onExportJson: suspend () -> String,
     modifier: Modifier = Modifier,
 ) {
@@ -138,7 +143,8 @@ fun AdminPanelScreen(
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
 
-    var activeTab by remember { mutableIntStateOf(0) } // 0=New Chapter, 1=Add Content, 2=New Subject, 3=Notice, 4=Manage
+    var activeTab by remember { mutableIntStateOf(0) } // 0=New Chapter, 1=Add Content, 5=Edit Existing, 2=New Subject, 3=Notice, 4=Manage
+    var manageDeletePrompt by remember { mutableStateOf<Triple<String, String, () -> Unit>?>(null) }
 
     val fieldColors = OutlinedTextFieldDefaults.colors(
         focusedBorderColor = tokens.warmGlow,
@@ -327,6 +333,34 @@ fun AdminPanelScreen(
                                     )
                                 }
                             }
+                            Button(
+                                onClick = onSyncCleanedChapters,
+                                enabled = !state.isSyncingCloud,
+                                colors = ButtonDefaults.buttonColors(containerColor = tokens.secondaryGlow),
+                                shape = RoundedCornerShape(12.dp),
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .height(48.dp)
+                                    .testTag("admin_sync_cleaned_chapters_button"),
+                            ) {
+                                Icon(
+                                    imageVector = Icons.Rounded.CloudSync,
+                                    contentDescription = null,
+                                    tint = Color.White,
+                                    modifier = Modifier.size(18.dp),
+                                )
+                                Spacer(Modifier.width(6.dp))
+                                Text(
+                                    text = state.cleanedSyncProgress ?: if (isHindi) {
+                                        "साफ़ किए गए सभी 229 अध्याय Firestore में सिंक करें"
+                                    } else {
+                                        "Sync Cleaned Chapters to Firestore"
+                                    },
+                                    style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),
+                                    color = Color.White,
+                                    maxLines = 1,
+                                )
+                            }
                         } else {
                             Button(
                                 onClick = onGoogleSignIn,
@@ -410,6 +444,7 @@ fun AdminPanelScreen(
                 val tabList = listOf(
                     Triple(0, Icons.Rounded.LibraryAdd, if (isHindi) "नया अध्याय" else "New Chapter"),
                     Triple(1, Icons.Rounded.AddCircle, if (isHindi) "अध्याय में जोड़ें" else "Add Content"),
+                    Triple(5, Icons.Rounded.Edit, if (isHindi) "संपादित करें" else "Edit Existing"),
                     Triple(2, Icons.Rounded.Category, if (isHindi) "नया विषय" else "New Subject"),
                     Triple(3, Icons.Rounded.Campaign, if (isHindi) "सूचना" else "Notice"),
                     Triple(4, Icons.Rounded.FolderSpecial, if (isHindi) "प्रबंधन" else "Manage"),
@@ -421,6 +456,7 @@ fun AdminPanelScreen(
                             2 -> "admin_tab_subject"
                             3 -> "admin_tab_2"
                             4 -> "admin_tab_3"
+                            5 -> "admin_tab_edit_existing"
                             else -> "admin_tab_$idx"
                         }
                         Surface(
@@ -477,6 +513,19 @@ fun AdminPanelScreen(
                         onAddNote = onAddNote,
                         onAddQuestion = onAddQuestion,
                         onAddQuiz = onAddQuiz,
+                    )
+                }
+
+                5 -> item {
+                    AdminEditExistingTab(
+                        catalog = state.catalog,
+                        allSubjects = state.allSubjects,
+                        selectedChapter = state.selectedEditChapter,
+                        isLoadingChapter = state.isLoadingEditChapter,
+                        isHindi = isHindi,
+                        fieldColors = fieldColors,
+                        onLoadChapter = onLoadEditChapter,
+                        onSaveChapter = onSaveEditedChapter,
                     )
                 }
 
@@ -564,7 +613,15 @@ fun AdminPanelScreen(
                                             color = tokens.textPrimary,
                                         )
                                     }
-                                    IconButton(onClick = { onDeleteCustomSubject(customSubj.key) }) {
+                                    IconButton(
+                                        onClick = {
+                                            manageDeletePrompt = Triple(
+                                                if (isHindi) "विषय हटाएँ?" else "Delete Subject?",
+                                                if (isHindi) "'${customSubj.titleHi}' और इसके सभी अध्याय हट जाएंगे।" else "Delete '${customSubj.titleEn}' and its chapters?",
+                                                { onDeleteCustomSubject(customSubj.key) },
+                                            )
+                                        }
+                                    ) {
                                         Icon(
                                             imageVector = Icons.Rounded.Delete,
                                             contentDescription = if (isHindi) "विषय हटाएँ" else "Delete subject",
@@ -620,7 +677,15 @@ fun AdminPanelScreen(
                                             color = tokens.textPrimary,
                                         )
                                     }
-                                    IconButton(onClick = { onDeleteCustomChapter(key) }) {
+                                    IconButton(
+                                        onClick = {
+                                            manageDeletePrompt = Triple(
+                                                if (isHindi) "अध्याय हटाएँ?" else "Delete Chapter?",
+                                                if (isHindi) "'${ch.titleHi}' को हटाना चाहते हैं?" else "Delete '${ch.titleEn}'?",
+                                                { onDeleteCustomChapter(key) },
+                                            )
+                                        }
+                                    ) {
                                         Icon(
                                             imageVector = Icons.Rounded.Delete,
                                             contentDescription = if (isHindi) "अध्याय हटाएँ" else "Delete chapter",
@@ -675,7 +740,15 @@ fun AdminPanelScreen(
                                             color = tokens.textSecondary,
                                         )
                                     }
-                                    IconButton(onClick = { onClearOverlay(key) }) {
+                                    IconButton(
+                                        onClick = {
+                                            manageDeletePrompt = Triple(
+                                                if (isHindi) "अतिरिक्त सामग्री हटाएँ?" else "Clear Additions?",
+                                                if (isHindi) "इस अध्याय में जोड़े गए अतिरिक्त नोट्स, प्रश्न व MCQ हट जाएंगे।" else "Clear all extra notes, questions & MCQs for this chapter?",
+                                                { onClearOverlay(key) },
+                                            )
+                                        }
+                                    ) {
                                         Icon(
                                             imageVector = Icons.Rounded.Delete,
                                             contentDescription = if (isHindi) "हटाएँ" else "Clear additions",
@@ -715,7 +788,15 @@ fun AdminPanelScreen(
                                             color = tokens.textSecondary,
                                         )
                                     }
-                                    IconButton(onClick = { onDeleteNotice(notice.id) }) {
+                                    IconButton(
+                                        onClick = {
+                                            manageDeletePrompt = Triple(
+                                                if (isHindi) "सूचना हटाएँ?" else "Delete Notice?",
+                                                if (isHindi) "'${notice.titleHi}' सूचना हटाएँ?" else "Delete notice '${notice.titleEn}'?",
+                                                { onDeleteNotice(notice.id) },
+                                            )
+                                        }
+                                    ) {
                                         Icon(
                                             imageVector = Icons.Rounded.Delete,
                                             contentDescription = if (isHindi) "सूचना हटाएँ" else "Delete notice",
@@ -731,6 +812,19 @@ fun AdminPanelScreen(
 
             item { Spacer(Modifier.height(20.dp)) }
         }
+    }
+
+    manageDeletePrompt?.let { (title, message, onConfirm) ->
+        ConfirmDeleteDialog(
+            title = title,
+            message = message,
+            isHindi = isHindi,
+            onConfirm = {
+                manageDeletePrompt = null
+                onConfirm()
+            },
+            onDismiss = { manageDeletePrompt = null },
+        )
     }
 }
 
@@ -1724,7 +1818,7 @@ private fun ManageHeaderCard(
 }
 
 @Composable
-private fun ClassAndSubjectSelector(
+internal fun ClassAndSubjectSelector(
     classNumber: Int,
     subjects: List<SubjectUiModel>,
     selectedSubjectKey: String,

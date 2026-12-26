@@ -6,8 +6,8 @@
   "labelEn": "Chapter 17",
   "bookHi": "भारत: लोग और अर्थव्यवस्था",
   "bookEn": "India: People and Economy",
-  "sectionHi": "अध्याय 9 (भारत)",
-  "sectionEn": "India Ch 9",
+  "sectionHi": "अध्याय 9 — भारत: लोग और अर्थव्यवस्था",
+  "sectionEn": "Chapter 9 — India: People and Economy",
   "authorHi": "",
   "authorEn": "",
   "titleHi": "भौगोलिक परिप्रेक्ष्य में चयनित कुछ मुद्दे एवं समस्याएँ",
@@ -62,16 +62,12 @@
       "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
       "headingEn": "1. Chapter Overview & Core Concepts",
       "pointsHi": [
-        "यह अध्याय पर्यावरणीय प्रदूषण (जल, वायु, ध्वनि), नगरीय ठोस कचरा, ग्रामीण-नगरीय प्रवास से उत्पन्न मलिन बस्तियों तथा कृषि-औद्योगिक भू-निम्नीकरण (झाबुआ केस अध्ययन) का समाधानपरक विश्लेषण करता है।",
-        "पुस्तक संदर्भ: 'भारत: लोग और अर्थव्यवस्था' (अध्याय 9 (भारत)) के अंतर्गत 'भौगोलिक परिप्रेक्ष्य में चयनित कुछ मुद्दे एवं समस्याएँ' विषय की आधारभूत समझ विकसित करता है।",
-        "मुख्य संकल्पना: प्रदूषण के प्रमुख प्रकार — जल प्रदूषण (वाहित मल, औद्योगिक रसायन), वायु प्रदूषण (SO2, NOx, CO, धुंध/अम्ल वर्षा), ध्वनि व भू-प्रदूषण।",
-        "पूरक सिद्धांत: प्रमुख जल-जनित रोग — डायरिया, आंत्रकृमि, हैपेटाइटिस (पीलिया) व हैजा — भारत में संचारी रोगों का एक बड़ा हिस्सा प्रदूषित जल से होता है।"
+        "पुस्तक संदर्भ: 'भारत: लोग और अर्थव्यवस्था' (अध्याय 9) के अंतर्गत 'भौगोलिक परिप्रेक्ष्य में चयनित कुछ मुद्दे एवं समस्याएँ' विषय की आधारभूत समझ विकसित करता है।",
+        "प्रमुख अध्ययन बिंदु: प्रदूषण के प्रमुख प्रकार, प्रमुख जल-जनित रोग — 'भौगोलिक परिप्रेक्ष्य में चयनित कुछ मुद्दे एवं समस्याएँ' में इनकी भूमिका, पृष्ठभूमि और प्रभाव का विश्लेषण किया गया है।"
       ],
       "pointsEn": [
-        "This chapter analyses water, air and noise pollution, urban solid waste, migrant slum settlements (like Dharavi) and land degradation alongside community restoration (Jhabua watershed case).",
         "Textbook context: Within 'India: People and Economy' (India Ch 9), 'Geographical Perspective on Selected Issues and Problems' builds foundational mastery.",
-        "Core concept: Major Pollution Types — Water (sewage/industrial effluents), Air (particulates, SO2, smog, acid rain), Noise & Land pollution.",
-        "Supporting idea: Water-Borne Diseases — Diarrhoea, intestinal worms, hepatitis & cholera caused by untreated microbial water contamination."
+        "Core study focus: Major Pollution Types, Water-Borne Diseases — examined in context of 'Geographical Perspective on Selected Issues and Problems' and its broader impact."
       ]
     },
     {
@@ -109,23 +105,19 @@
       ]
     },
     {
-      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
-      "headingEn": "4. Essential Definitions & Terminology",
+      "headingHi": "4. स्थानिक वितरण, कारक-प्रभाव एवं परीक्षा बिंदु",
+      "headingEn": "4. Spatial Patterns, Factors–Impacts & Exam Focus",
       "pointsHi": [
-        "प्रदूषण के प्रमुख प्रकार — जल प्रदूषण (वाहित मल, औद्योगिक रसायन), वायु प्रदूषण (SO2, NOx, CO, धुंध/अम्ल वर्षा), ध्वनि व भू-प्रदूषण।",
-        "प्रमुख जल-जनित रोग — डायरिया, आंत्रकृमि, हैपेटाइटिस (पीलिया) व हैजा — भारत में संचारी रोगों का एक बड़ा हिस्सा प्रदूषित जल से होता है।",
-        "ठोस अपशिष्ट निपटान — घरेलू व औद्योगिक कचरा — मक्खी/चूहों से रोग, मीथेन गैस व भूजल रिसाव प्रदूषण; 3R (Reduce, Reuse, Recycle) समाधान।",
-        "नगरीय मलिन बस्तियाँ (Slums) — संकीर्ण गंदी बस्तियाँ जहाँ स्वच्छ जल, शौचालय, बिजली व खुली हवा का अभाव (एशिया की बड़ी मलिन बस्तियों में धारावी मुंबई)।",
-        "भू-निम्नीकरण के कारण — मृदा अपरदन (जल/वायु से खड्ड), अम्लीयता/लवणता (अधिक सिंचाई), खनन अपशिष्ट व वनोन्मूलन।",
-        "झाबुआ वाटरशेड केस अध्ययन — मध्य प्रदेश के झाबुआ (भील जनजाति) में ग्रामीणों ने सामुदायिक वनीकरण व मेड़बंदी से बंजर पहाड़ियों को हरित चारागाह में बदला।"
+        "भौगोलिक कारक एवं प्रक्रियाएँ: 'भौगोलिक परिप्रेक्ष्य में चयनित कुछ मुद्दे एवं समस्याएँ' में प्रदूषण के प्रमुख प्रकार, प्रमुख जल-जनित रोग, ठोस अपशिष्ट निपटान को नियंत्रित करने वाले भौतिक और मानवीय कारकों को क्रम से लिखें।",
+        "प्रभाव एवं क्षेत्रीय भिन्नता: नगरीय मलिन बस्तियाँ (Slums), भू-निम्नीकरण के कारण, झाबुआ वाटरशेड केस अध्ययन के आधार पर विभिन्न प्रदेशों में दिखने वाले अंतर, समस्याएँ व प्रबंधन उपायों का विश्लेषण करें।",
+        "प्रस्तुतीकरण युक्ति: 3 एवं 5 अंक के उत्तरों में स्वच्छ नामांकित आरेख (Diagram), फ्लो-चार्ट या भारत/विश्व मानचित्र का प्रयोग करें।",
+        "पुनरावृत्ति संकेत: पारिभाषिक शब्दों के संक्षिप्त अर्थ नीचे शब्दावली खंड में दिए गए हैं; यहाँ से प्रक्रिया, वितरण और प्रभाव पर ध्यान दें।"
       ],
       "pointsEn": [
-        "Major Pollution Types — Water (sewage/industrial effluents), Air (particulates, SO2, smog, acid rain), Noise & Land pollution.",
-        "Water-Borne Diseases — Diarrhoea, intestinal worms, hepatitis & cholera caused by untreated microbial water contamination.",
-        "Solid Waste Disposal — Municipal & industrial refuse spreading pathogens and leachate; solved by 3Rs and composting.",
-        "Urban Slums (Dharavi Case) — Congested informal settlements lacking sanitation, drainage and safe housing (e.g., Dharavi, Mumbai).",
-        "Land Degradation Causes — Water/wind erosion, waterlogging salinity, mining overburden & deforestation reducing land productivity.",
-        "Jhabua Regeneration Case — Bhil villagers in Jhabua (MP) revived barren hills via contour trenches, tree planting & community grazing rules."
+        "Controlling factors: Explain sequentially the physical and human factors governing Major Pollution Types, Water-Borne Diseases, Solid Waste Disposal in 'Geographical Perspective on Selected Issues and Problems'.",
+        "Regional impacts: Analyse spatial variations, challenges, and sustainable management linked to Urban Slums (Dharavi Case), Land Degradation Causes, Jhabua Regeneration Case.",
+        "Presentation tip: Add neat labelled diagrams, flowcharts, or relevant map references in 3- and 5-mark responses.",
+        "Revision cue: Review exact definitions in the Glossary block below, and focus here on processes, patterns, and impacts."
       ]
     },
     {

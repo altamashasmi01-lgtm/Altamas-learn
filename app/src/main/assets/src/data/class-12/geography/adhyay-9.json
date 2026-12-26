@@ -6,8 +6,8 @@
   "labelEn": "Chapter 9",
   "bookHi": "भारत: लोग और अर्थव्यवस्था",
   "bookEn": "India: People and Economy",
-  "sectionHi": "अध्याय 1 (भारत)",
-  "sectionEn": "India Ch 1",
+  "sectionHi": "अध्याय 1 — भारत: लोग और अर्थव्यवस्था",
+  "sectionEn": "Chapter 1 — India: People and Economy",
   "authorHi": "",
   "authorEn": "",
   "titleHi": "जनसंख्या — वितरण, घनत्व, वृद्धि और संघटन",
@@ -62,16 +62,12 @@
       "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
       "headingEn": "1. Chapter Overview & Core Concepts",
       "pointsHi": [
-        "2011 की जनगणना के अनुसार भारत की जनसंख्या 121 करोड़ (घनत्व 382 व्यक्ति/वर्ग किमी) थी। यह अध्याय भारत में स्थानिक वितरण, 1901–2011 की 4 वृद्धि प्रावस्थाओं व श्रमजीवी वर्ग की व्याख्या करता है।",
-        "पुस्तक संदर्भ: 'भारत: लोग और अर्थव्यवस्था' (अध्याय 1 (भारत)) के अंतर्गत 'जनसंख्या — वितरण, घनत्व, वृद्धि और संघटन' विषय की आधारभूत समझ विकसित करता है।",
-        "मुख्य संकल्पना: भारत का जनसंख्या घनत्व — 2011 के अनुसार 382 व्यक्ति/वर्ग किमी; बिहार (1,106) सर्वाधिक और अरुणाचल (17) न्यूनतम घनत्व वाला राज्य।",
-        "पूरक सिद्धांत: जनसंख्या वृद्धि की 4 प्रावस्थाएँ — 1901-21 (स्थिर/नकारात्मक 1921 'महान विभाजक'), 1921-51 (नियमित), 1951-81 (जनसंख्या विस्फोट), 1981-वर्तमान (मंदी)।"
+        "पुस्तक संदर्भ: 'भारत: लोग और अर्थव्यवस्था' (अध्याय 1) के अंतर्गत 'जनसंख्या — वितरण, घनत्व, वृद्धि और संघटन' विषय की आधारभूत समझ विकसित करता है।",
+        "प्रमुख अध्ययन बिंदु: भारत का जनसंख्या घनत्व, जनसंख्या वृद्धि की 4 प्रावस्थाएँ — 'जनसंख्या — वितरण, घनत्व, वृद्धि और संघटन' में इनकी भूमिका, पृष्ठभूमि और प्रभाव का विश्लेषण किया गया है।"
       ],
       "pointsEn": [
-        "India's 2011 Census recorded 1.21 billion people (density 382/sq km). This chapter examines spatial concentration, four growth phases (1901–2011), linguistic families and occupational structure.",
         "Textbook context: Within 'India: People and Economy' (India Ch 1), 'Population — Distribution, Density, Growth & Composition' builds foundational mastery.",
-        "Core concept: Population Density (India) — 382 persons/sq km (2011); highest state Bihar (1,106) and lowest Arunachal Pradesh (17).",
-        "Supporting idea: 4 Phases of Growth — 1901–21 (stagnant, 1921 Great Divide), 1921–51 (steady), 1951–81 (explosion), 1981+ (slowing growth)."
+        "Core study focus: Population Density (India), 4 Phases of Growth — examined in context of 'Population — Distribution, Density, Growth & Composition' and its broader impact."
       ]
     },
     {
@@ -109,23 +105,19 @@
       ]
     },
     {
-      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
-      "headingEn": "4. Essential Definitions & Terminology",
+      "headingHi": "4. स्थानिक वितरण, कारक-प्रभाव एवं परीक्षा बिंदु",
+      "headingEn": "4. Spatial Patterns, Factors–Impacts & Exam Focus",
       "pointsHi": [
-        "भारत का जनसंख्या घनत्व — 2011 के अनुसार 382 व्यक्ति/वर्ग किमी; बिहार (1,106) सर्वाधिक और अरुणाचल (17) न्यूनतम घनत्व वाला राज्य।",
-        "जनसंख्या वृद्धि की 4 प्रावस्थाएँ — 1901-21 (स्थिर/नकारात्मक 1921 'महान विभाजक'), 1921-51 (नियमित), 1951-81 (जनसंख्या विस्फोट), 1981-वर्तमान (मंदी)।",
-        "कायिक व कृषि घनत्व — कायिक घनत्व = कुल जनसंख्या / निवल बोया क्षेत्र; कृषि घनत्व = कुल कृषक जनसंख्या / निवल बोया क्षेत्र।",
-        "4 भाषाई परिवार — भारतीय-यूरोपीय/आर्य (73%), द्रविड़ (20%), ऑस्ट्रिक/निषाद (1.38%), चीनी-तिब्बती/किरात (0.85%)।",
-        "श्रमजीवी वर्गीकरण — मुख्य श्रमिक (वर्ष में ≥183 दिन कार्य), सीमांत श्रमिक (<183 दिन कार्य) व अश्रमिक (~60%)।",
-        "युवा जनसंख्या व कौशल — 15–29 वर्ष आयु वर्ग के युवाओं का सशक्तिकरण व 'बेटी बचाओ-बेटी पढ़ाओ' से लिंगानुपात सुधार।"
+        "भौगोलिक कारक एवं प्रक्रियाएँ: 'जनसंख्या — वितरण, घनत्व, वृद्धि और संघटन' में भारत का जनसंख्या घनत्व, जनसंख्या वृद्धि की 4 प्रावस्थाएँ, कायिक व कृषि घनत्व को नियंत्रित करने वाले भौतिक और मानवीय कारकों को क्रम से लिखें।",
+        "प्रभाव एवं क्षेत्रीय भिन्नता: 4 भाषाई परिवार, श्रमजीवी वर्गीकरण, युवा जनसंख्या व कौशल के आधार पर विभिन्न प्रदेशों में दिखने वाले अंतर, समस्याएँ व प्रबंधन उपायों का विश्लेषण करें।",
+        "प्रस्तुतीकरण युक्ति: 3 एवं 5 अंक के उत्तरों में स्वच्छ नामांकित आरेख (Diagram), फ्लो-चार्ट या भारत/विश्व मानचित्र का प्रयोग करें।",
+        "पुनरावृत्ति संकेत: पारिभाषिक शब्दों के संक्षिप्त अर्थ नीचे शब्दावली खंड में दिए गए हैं; यहाँ से प्रक्रिया, वितरण और प्रभाव पर ध्यान दें।"
       ],
       "pointsEn": [
-        "Population Density (India) — 382 persons/sq km (2011); highest state Bihar (1,106) and lowest Arunachal Pradesh (17).",
-        "4 Phases of Growth — 1901–21 (stagnant, 1921 Great Divide), 1921–51 (steady), 1951–81 (explosion), 1981+ (slowing growth).",
-        "Physiological & Agricultural Density — Physiological = Total Pop / Net Sown Area; Agricultural = Agricultural Pop / Net Sown Area.",
-        "4 Linguistic Families — Indo-European/Aryan (73%), Dravidian (20%), Austric/Nishada (1.38%), Sino-Tibetan/Kirata (0.85%).",
-        "Work Participation Groups — Main workers (≥183 days/year), Marginal workers (<183 days/year) and Non-workers (~60%).",
-        "National Youth Policy (2014) — Empowering 15–29 age youth for demographic dividend; Beti Bachao Beti Padhao for sex ratio parity."
+        "Controlling factors: Explain sequentially the physical and human factors governing Population Density (India), 4 Phases of Growth, Physiological & Agricultural Density in 'Population — Distribution, Density, Growth & Composition'.",
+        "Regional impacts: Analyse spatial variations, challenges, and sustainable management linked to 4 Linguistic Families, Work Participation Groups, National Youth Policy (2014).",
+        "Presentation tip: Add neat labelled diagrams, flowcharts, or relevant map references in 3- and 5-mark responses.",
+        "Revision cue: Review exact definitions in the Glossary block below, and focus here on processes, patterns, and impacts."
       ]
     },
     {

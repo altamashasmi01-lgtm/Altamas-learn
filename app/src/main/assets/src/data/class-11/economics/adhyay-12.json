@@ -6,8 +6,8 @@
   "labelEn": "Chapter 12",
   "bookHi": "व्यष्टि अर्थशास्त्र — एक परिचय",
   "bookEn": "Introductory Microeconomics",
-  "sectionHi": "अध्याय 4 (व्यष्टि)",
-  "sectionEn": "Micro Ch 4",
+  "sectionHi": "अध्याय 4 — व्यष्टि अर्थशास्त्र — एक परिचय",
+  "sectionEn": "Chapter 4 — Introductory Microeconomics",
   "authorHi": "",
   "authorEn": "",
   "titleHi": "पूर्ण प्रतिस्पर्धा की स्थिति में फर्म का सिद्धांत",
@@ -62,16 +62,12 @@
       "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
       "headingEn": "1. Chapter Overview & Core Concepts",
       "pointsHi": [
-        "पूर्ण प्रतिस्पर्धा में असंख्य क्रेता-विक्रेता व समरूप वस्तु के कारण फर्म 'कीमत स्वीकारक' (Price Taker) होती है। लाभ अधिकतमीकरण हेतु MR = MC तथा बढ़ता हुआ MC आवश्यक शर्तें हैं।",
-        "पुस्तक संदर्भ: 'व्यष्टि अर्थशास्त्र — एक परिचय' (अध्याय 4 (व्यष्टि)) के अंतर्गत 'पूर्ण प्रतिस्पर्धा की स्थिति में फर्म का सिद्धांत' विषय की आधारभूत समझ विकसित करता है।",
-        "मुख्य संकल्पना: पूर्ण प्रतिस्पर्धा की विशेषताएँ — असंख्य क्रेता-विक्रेता, समरूप (Homogeneous) वस्तु, स्वतंत्र प्रवेश-बहिर्गमन, पूर्ण बाजार ज्ञान, परिवहन लागत अनुपस्थित।",
-        "पूरक सिद्धांत: कीमत स्वीकारक व आगम — कीमत स्थिर होने से AR = MR = P (X-अक्ष के समानांतर क्षैतिज रेखा) तथा TR मूल बिंदु से ऊपर जाती सीधी रेखा।"
+        "पुस्तक संदर्भ: 'व्यष्टि अर्थशास्त्र — एक परिचय' (अध्याय 4) के अंतर्गत 'पूर्ण प्रतिस्पर्धा की स्थिति में फर्म का सिद्धांत' विषय की आधारभूत समझ विकसित करता है।",
+        "प्रमुख अध्ययन बिंदु: पूर्ण प्रतिस्पर्धा की विशेषताएँ, कीमत स्वीकारक व आगम — 'पूर्ण प्रतिस्पर्धा की स्थिति में फर्म का सिद्धांत' में इनकी भूमिका, पृष्ठभूमि और प्रभाव का विश्लेषण किया गया है।"
       ],
       "pointsEn": [
-        "Under Perfect Competition, numerous firms sell identical products as Price Takers (P = AR = MR). Profit maximisation requires P = MC along rising MC above the shut-down AVC minimum.",
         "Textbook context: Within 'Introductory Microeconomics' (Micro Ch 4), 'The Theory of the Firm under Perfect Competition' builds foundational mastery.",
-        "Core concept: Features of Perfect Competition — Infinite buyers/sellers, homogeneous product, free entry/exit, perfect knowledge, zero transport cost.",
-        "Supporting idea: Price Taker & Revenues — Constant price makes AR = MR = P (horizontal line) and TR a straight upward ray from origin."
+        "Core study focus: Features of Perfect Competition, Price Taker & Revenues — examined in context of 'The Theory of the Firm under Perfect Competition' and its broader impact."
       ]
     },
     {
@@ -109,23 +105,19 @@
       ]
     },
     {
-      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
-      "headingEn": "4. Essential Definitions & Terminology",
+      "headingHi": "4. आर्थिक कारण-प्रभाव, नीतिगत महत्व एवं परीक्षा बिंदु",
+      "headingEn": "4. Economic Causes–Impacts, Policy Lens & Exam Focus",
       "pointsHi": [
-        "पूर्ण प्रतिस्पर्धा की विशेषताएँ — असंख्य क्रेता-विक्रेता, समरूप (Homogeneous) वस्तु, स्वतंत्र प्रवेश-बहिर्गमन, पूर्ण बाजार ज्ञान, परिवहन लागत अनुपस्थित।",
-        "कीमत स्वीकारक व आगम — कीमत स्थिर होने से AR = MR = P (X-अक्ष के समानांतर क्षैतिज रेखा) तथा TR मूल बिंदु से ऊपर जाती सीधी रेखा।",
-        "लाभ अधिकतमीकरण शर्तें — 1. P = MC (अर्थात् MR = MC), 2. संतुलन बिंदु पर MC वक्र बढ़ता हुआ हो, 3. अल्पकाल में P ≥ AVC (दीर्घकाल में P ≥ AC)।",
-        "बंद बिंदु (Shut-Down Point) — अल्पकाल में जहाँ कीमत न्यूनतम औसत परिवर्ती लागत (P = min AVC) के बराबर हो — इससे नीचे कीमत जाने पर फर्म उत्पादन बंद कर देगी।",
-        "ब्रेक-ईवन बिंदु — जहाँ कुल आगम = कुल लागत (TR = TC) या P = न्यूनतम AC — फर्म केवल सामान्य लाभ अर्जित करती है।",
-        "पूर्ति वक्र व पूर्ति लोच — अल्पकाल में न्यूनतम AVC से ऊपर का बढ़ता MC वक्र ही फर्म का पूर्ति वक्र है; Es = (ΔQ/ΔP) × (P/Q)।"
+        "व्यावहारिक संबंध: 'पूर्ण प्रतिस्पर्धा की स्थिति में फर्म का सिद्धांत' के सिद्धांतों को वास्तविक बाज़ार, घरेलू बजट या नीतिगत उदाहरण से जोड़कर लिखें।",
+        "कारण एवं परिणाम शृंखला: पूर्ण प्रतिस्पर्धा की विशेषताएँ, कीमत स्वीकारक व आगम, लाभ अधिकतमीकरण शर्तें में परिवर्तन का उत्पादन, आय, रोज़गार अथवा कीमत स्तर पर क्या प्रभाव पड़ता है, चरणबद्ध लिखें।",
+        "नीति व मूल्यांकन: बंद बिंदु (Shut-Down Point), ब्रेक-ईवन बिंदु, पूर्ति वक्र व पूर्ति लोच के पक्ष और सीमाओं (सकारात्मक व नकारात्मक प्रभाव) की तुलना तालिका या बुलेट रूप में प्रस्तुत करें।",
+        "परीक्षा रणनीति: सूत्रों/शब्दों की सटीक परिभाषाएँ नीचे शब्दावली खंड से दोहराएँ और यहाँ से कारण-प्रभाव व आरेख व्याख्या की तैयारी करें।"
       ],
       "pointsEn": [
-        "Features of Perfect Competition — Infinite buyers/sellers, homogeneous product, free entry/exit, perfect knowledge, zero transport cost.",
-        "Price Taker & Revenues — Constant price makes AR = MR = P (horizontal line) and TR a straight upward ray from origin.",
-        "Profit Maximisation (MR=MC) — 1. P = MC, 2. MC must be non-decreasing/rising at equilibrium, 3. Short run P ≥ min AVC (Long run P ≥ min AC).",
-        "Shut-Down Point — Price at minimum AVC (P = min AVC); below this, revenue fails to cover variable costs so firm halts output.",
-        "Break-Even Point — Where AR = min AC (TR = TC), yielding zero abnormal / normal profit only.",
-        "Supply Curve & Elasticity (Es) — Rising segment of SMC above minimum AVC IS the firm's supply curve; Es = (ΔQ/ΔP)×(P/Q)."
+        "Applied link: Connect concepts in 'The Theory of the Firm under Perfect Competition' to real market behaviour, households, or policy examples.",
+        "Cause–effect chain: Trace step-by-step how shifts in Features of Perfect Competition, Price Taker & Revenues, Profit Maximisation (MR=MC) influence output, income, employment, or prices.",
+        "Policy appraisal: Contrast strengths and limitations related to Shut-Down Point, Break-Even Point, Supply Curve & Elasticity (Es) using crisp bullets or tables.",
+        "Exam strategy: Use the Glossary block below for exact definitions, and revise diagrams, formulas, and impacts from notes."
       ]
     },
     {

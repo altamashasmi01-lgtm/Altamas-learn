@@ -62,16 +62,12 @@
       "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
       "headingEn": "1. Chapter Overview & Core Concepts",
       "pointsHi": [
-        "भौगोलिक सूचना तंत्र (GIS) स्थानिक (स्थान आधारित) व गुण (Attribute) आँकड़ों को कंप्यूटर पर संग्रहित, विश्लेषित व प्रदर्शित करने की प्रणाली है। इसमें रास्टर व वेक्टर डेटा, GPS व क्षेत्रीय प्रोजेक्ट रिपोर्ट शामिल हैं।",
         "पुस्तक संदर्भ: 'भूगोल में प्रयोगात्मक कार्य (भाग-2)' (प्रायोगिक अध्याय 4) के अंतर्गत 'स्थानिक सूचना प्रौद्योगिकी (GIS) एवं क्षेत्रीय सर्वेक्षण' विषय की आधारभूत समझ विकसित करता है।",
-        "मुख्य संकल्पना: GIS के 5 घटक — हार्डवेयर (PC/स्कैनर), सॉफ्टवेयर (QGIS/ArcGIS), आँकड़े (स्थानिक + गुण), मानव संसाधन (विशेषज्ञ) व कार्यविधियाँ।",
-        "पूरक सिद्धांत: स्थानिक बनाम गुण डेटा — स्थानिक डेटा (कहाँ है — बिंदु, रेखा, बहुभुज निर्देशांक); गुण डेटा (क्या है — नाम, जनसंख्या, वर्षा सारणी)।"
+        "प्रमुख अध्ययन बिंदु: GIS के 5 घटक, स्थानिक बनाम गुण डेटा — 'स्थानिक सूचना प्रौद्योगिकी (GIS) एवं क्षेत्रीय सर्वेक्षण' में इनकी भूमिका, पृष्ठभूमि और प्रभाव का विश्लेषण किया गया है।"
       ],
       "pointsEn": [
-        "Geographic Information System (GIS) captures, stores, analyses and displays spatial and attribute data on computers. Alongside Raster/Vector formats, GPS and spatial overlays, Class 12 concludes with an independent Field Survey project.",
         "Textbook context: Within 'Practical Work in Geography (Part-II)' (Practical 4), 'Spatial Information Technology (GIS) & Field Survey' builds foundational mastery.",
-        "Core concept: 5 Components of GIS — Hardware, Software (QGIS/ArcGIS), Data (Spatial + Attribute), People (trained analysts) & Procedures.",
-        "Supporting idea: Spatial vs Attribute Data — Spatial ('where' — point, line, polygon geometry); Attribute ('what' — tabular properties like pop/soil)."
+        "Core study focus: 5 Components of GIS, Spatial vs Attribute Data — examined in context of 'Spatial Information Technology (GIS) & Field Survey' and its broader impact."
       ]
     },
     {
@@ -109,23 +105,19 @@
       ]
     },
     {
-      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
-      "headingEn": "4. Essential Definitions & Terminology",
+      "headingHi": "4. स्थानिक वितरण, कारक-प्रभाव एवं परीक्षा बिंदु",
+      "headingEn": "4. Spatial Patterns, Factors–Impacts & Exam Focus",
       "pointsHi": [
-        "GIS के 5 घटक — हार्डवेयर (PC/स्कैनर), सॉफ्टवेयर (QGIS/ArcGIS), आँकड़े (स्थानिक + गुण), मानव संसाधन (विशेषज्ञ) व कार्यविधियाँ।",
-        "स्थानिक बनाम गुण डेटा — स्थानिक डेटा (कहाँ है — बिंदु, रेखा, बहुभुज निर्देशांक); गुण डेटा (क्या है — नाम, जनसंख्या, वर्षा सारणी)।",
-        "रास्टर बनाम वेक्टर मॉडल — रास्टर (ग्रिड पिक्सेल कोशिकाएँ — उपग्रह चित्र, ऊँचाई, ढाल हेतु उत्तम); वेक्टर (X,Y बिंदु, रेखा, बहुभुज — सड़क, सीमा, पार्सल हेतु सटीक)।",
-        "बफर व ओवरले विश्लेषण — बफर (नदी/सड़क/फैक्ट्री से निश्चित दूरी जोन बनाना); ओवरले (मिट्टी + ढाल + वर्षा परतों को जोड़कर उपयुक्त भूमि खोजना)।",
-        "GPS / NavIC प्रणाली — उपग्रहों से वास्तविक समय अक्षांश-देशांतर-ऊँचाई ज्ञात करना; भारत का क्षेत्रीय नेविगेशन उपग्रह तंत्र NavIC (IRNSS)।",
-        "क्षेत्रीय सर्वेक्षण प्रोजेक्ट — समस्या चयन -> परिकल्पना/प्रश्नावली निर्माण -> क्षेत्र सर्वेक्षण/साक्षात्कार -> सारणी-मानचित्र/ग्राफ -> निष्कर्ष व सुझाव।"
+        "भौगोलिक कारक एवं प्रक्रियाएँ: 'स्थानिक सूचना प्रौद्योगिकी (GIS) एवं क्षेत्रीय सर्वेक्षण' में GIS के 5 घटक, स्थानिक बनाम गुण डेटा, रास्टर बनाम वेक्टर मॉडल को नियंत्रित करने वाले भौतिक और मानवीय कारकों को क्रम से लिखें।",
+        "प्रभाव एवं क्षेत्रीय भिन्नता: बफर व ओवरले विश्लेषण, GPS / NavIC प्रणाली, क्षेत्रीय सर्वेक्षण प्रोजेक्ट के आधार पर विभिन्न प्रदेशों में दिखने वाले अंतर, समस्याएँ व प्रबंधन उपायों का विश्लेषण करें।",
+        "प्रस्तुतीकरण युक्ति: 3 एवं 5 अंक के उत्तरों में स्वच्छ नामांकित आरेख (Diagram), फ्लो-चार्ट या भारत/विश्व मानचित्र का प्रयोग करें।",
+        "पुनरावृत्ति संकेत: पारिभाषिक शब्दों के संक्षिप्त अर्थ नीचे शब्दावली खंड में दिए गए हैं; यहाँ से प्रक्रिया, वितरण और प्रभाव पर ध्यान दें।"
       ],
       "pointsEn": [
-        "5 Components of GIS — Hardware, Software (QGIS/ArcGIS), Data (Spatial + Attribute), People (trained analysts) & Procedures.",
-        "Spatial vs Attribute Data — Spatial ('where' — point, line, polygon geometry); Attribute ('what' — tabular properties like pop/soil).",
-        "Raster vs Vector Models — Raster (pixel cells — continuous terrain/satellite imagery); Vector (points/lines/polygons — crisp roads, plots).",
-        "Buffer & Overlay Analysis — Buffer creates distance corridors (e.g. 500 m around highway); Overlay stacks multiple thematic layers.",
-        "GPS & India's NavIC — Satellite positioning determining real-time lat-long-altitude; India operates indigenous NavIC.",
-        "Field Survey Project Steps — Topic selection -> Questionnaire design -> Field collection -> Tabulation/Maps/Charts -> Findings & Report."
+        "Controlling factors: Explain sequentially the physical and human factors governing 5 Components of GIS, Spatial vs Attribute Data, Raster vs Vector Models in 'Spatial Information Technology (GIS) & Field Survey'.",
+        "Regional impacts: Analyse spatial variations, challenges, and sustainable management linked to Buffer & Overlay Analysis, GPS & India's NavIC, Field Survey Project Steps.",
+        "Presentation tip: Add neat labelled diagrams, flowcharts, or relevant map references in 3- and 5-mark responses.",
+        "Revision cue: Review exact definitions in the Glossary block below, and focus here on processes, patterns, and impacts."
       ]
     },
     {

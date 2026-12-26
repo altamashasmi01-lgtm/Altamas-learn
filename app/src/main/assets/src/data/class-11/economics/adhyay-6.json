@@ -62,16 +62,12 @@
       "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
       "headingEn": "1. Chapter Overview & Core Concepts",
       "pointsHi": [
-        "दो चरों (जैसे आय व व्यय, या मूल्य व पूर्ति) के बीच संबंध की दिशा और तीव्रता को सहसंबंध कहते हैं। इसे प्रकीर्ण आरेख, कार्ल पियर्सन (r) और स्पीयरमैन कोटि सहसंबंध (r_k) से मापा जाता है।",
         "पुस्तक संदर्भ: 'अर्थशास्त्र में सांख्यिकी' (अध्याय 6) के अंतर्गत 'सहसंबंध' विषय की आधारभूत समझ विकसित करता है।",
-        "मुख्य संकल्पना: धनात्मक व ऋणात्मक सहसंबंध — धनात्मक (दोनों चर एक ही दिशा में — आय व बचत); ऋणात्मक (विपरीत दिशा में — कीमत व माँग)।",
-        "पूरक सिद्धांत: प्रकीर्ण आरेख (Scatter Diagram) — ग्राफ पर (X, Y) बिंदु अंकित कर संबंध का दृश्य अनुमान — सीधी रेखा की ओर ऊपर = +1, नीचे = -1, बिखरे = 0।"
+        "प्रमुख अध्ययन बिंदु: धनात्मक व ऋणात्मक सहसंबंध, प्रकीर्ण आरेख (Scatter Diagram) — 'सहसंबंध' में इनकी भूमिका, पृष्ठभूमि और प्रभाव का विश्लेषण किया गया है।"
       ],
       "pointsEn": [
-        "Correlation measures direction and strength of association between two variables (e.g. price and supply). Key tools are Scatter Diagrams, Karl Pearson's r and Spearman's Rank Correlation.",
         "Textbook context: Within 'Statistics for Economics' (Chapter 6), 'Correlation' builds foundational mastery.",
-        "Core concept: Positive vs Negative Correlation — Positive (both move together: income & spending); Negative (inverse movement: price & quantity demanded).",
-        "Supporting idea: Scatter Diagram — Plots (X, Y) dots to inspect trend visually: tight upward line (+1), downward (-1), random cloud (0)."
+        "Core study focus: Positive vs Negative Correlation, Scatter Diagram — examined in context of 'Correlation' and its broader impact."
       ]
     },
     {
@@ -109,23 +105,19 @@
       ]
     },
     {
-      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
-      "headingEn": "4. Essential Definitions & Terminology",
+      "headingHi": "4. आर्थिक कारण-प्रभाव, नीतिगत महत्व एवं परीक्षा बिंदु",
+      "headingEn": "4. Economic Causes–Impacts, Policy Lens & Exam Focus",
       "pointsHi": [
-        "धनात्मक व ऋणात्मक सहसंबंध — धनात्मक (दोनों चर एक ही दिशा में — आय व बचत); ऋणात्मक (विपरीत दिशा में — कीमत व माँग)।",
-        "प्रकीर्ण आरेख (Scatter Diagram) — ग्राफ पर (X, Y) बिंदु अंकित कर संबंध का दृश्य अनुमान — सीधी रेखा की ओर ऊपर = +1, नीचे = -1, बिखरे = 0।",
-        "कार्ल पियर्सन गुणांक (r) — रेखीय सहसंबंध माप: r = Σxy / √(Σx² · Σy²); सदैव -1 <= r <= +1; मूल बिंदु व पैमाने से स्वतंत्र।",
-        "स्पीयरमैन कोटि सहसंबंध — गुणात्मक गुणों (सौंदर्य, बुद्धिमत्ता, रैंक) हेतु: r_k = 1 - [6 ΣD² / N(N² - 1)]।",
-        "सहसंबंध बनाम कारण-प्रभाव — उच्च सहसंबंध का अर्थ सदैव 'कारण-परिणाम' नहीं होता (जैसे जूते का आकार व गणित अंक — संयोगी या तीसरे कारक से)।",
-        "सहसंबंध की डिग्री — ±1 पूर्ण; ±0.75 से ±0.99 उच्च; ±0.25 से ±0.75 मध्यम; 0 के निकट निम्न/शून्य सहसंबंध।"
+        "व्यावहारिक संबंध: 'सहसंबंध' के सिद्धांतों को वास्तविक बाज़ार, घरेलू बजट या नीतिगत उदाहरण से जोड़कर लिखें।",
+        "कारण एवं परिणाम शृंखला: धनात्मक व ऋणात्मक सहसंबंध, प्रकीर्ण आरेख (Scatter Diagram), कार्ल पियर्सन गुणांक (r) में परिवर्तन का उत्पादन, आय, रोज़गार अथवा कीमत स्तर पर क्या प्रभाव पड़ता है, चरणबद्ध लिखें।",
+        "नीति व मूल्यांकन: स्पीयरमैन कोटि सहसंबंध, सहसंबंध बनाम कारण-प्रभाव, सहसंबंध की डिग्री के पक्ष और सीमाओं (सकारात्मक व नकारात्मक प्रभाव) की तुलना तालिका या बुलेट रूप में प्रस्तुत करें।",
+        "परीक्षा रणनीति: सूत्रों/शब्दों की सटीक परिभाषाएँ नीचे शब्दावली खंड से दोहराएँ और यहाँ से कारण-प्रभाव व आरेख व्याख्या की तैयारी करें।"
       ],
       "pointsEn": [
-        "Positive vs Negative Correlation — Positive (both move together: income & spending); Negative (inverse movement: price & quantity demanded).",
-        "Scatter Diagram — Plots (X, Y) dots to inspect trend visually: tight upward line (+1), downward (-1), random cloud (0).",
-        "Karl Pearson's Coefficient (r) — Measures linear correlation r = Σxy / √(Σx² · Σy²); strictly between -1 and +1; invariant to origin & scale.",
-        "Spearman Rank Correlation — Ranks qualitative traits or scores: r_k = 1 - [6 ΣD² / N(N² - 1)].",
-        "Correlation vs Causation — High correlation does NOT prove causation; third lurking variables or coincidence may drive both.",
-        "Degrees of Correlation — ±1 Perfect; 0.75–0.99 High; 0.25–0.75 Moderate; near 0 Low / Uncorrelated."
+        "Applied link: Connect concepts in 'Correlation' to real market behaviour, households, or policy examples.",
+        "Cause–effect chain: Trace step-by-step how shifts in Positive vs Negative Correlation, Scatter Diagram, Karl Pearson's Coefficient (r) influence output, income, employment, or prices.",
+        "Policy appraisal: Contrast strengths and limitations related to Spearman Rank Correlation, Correlation vs Causation, Degrees of Correlation using crisp bullets or tables.",
+        "Exam strategy: Use the Glossary block below for exact definitions, and revise diagrams, formulas, and impacts from notes."
       ]
     },
     {

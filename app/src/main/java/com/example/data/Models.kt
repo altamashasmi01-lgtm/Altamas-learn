@@ -59,6 +59,7 @@ data class ChapterContent(
     val tables: List<DataTable> = emptyList(),
     val importantQuestions: List<ExamQuestion> = emptyList(),
     val quiz: List<QuizQuestion> = emptyList(),
+    val cloudFields: List<String> = emptyList(),
 )
 
 @JsonClass(generateAdapter = true)
