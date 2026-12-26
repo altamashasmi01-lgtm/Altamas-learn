@@ -31,16 +31,22 @@ import androidx.compose.material.icons.rounded.AddCircle
 import androidx.compose.material.icons.rounded.AdminPanelSettings
 import androidx.compose.material.icons.rounded.ArrowDropDown
 import androidx.compose.material.icons.rounded.Campaign
+import androidx.compose.material.icons.rounded.Category
 import androidx.compose.material.icons.rounded.CheckCircle
 import androidx.compose.material.icons.rounded.Close
+import androidx.compose.material.icons.rounded.CloudDone
+import androidx.compose.material.icons.rounded.CloudSync
+import androidx.compose.material.icons.rounded.CloudUpload
 import androidx.compose.material.icons.rounded.Delete
 import androidx.compose.material.icons.rounded.FolderSpecial
 import androidx.compose.material.icons.rounded.HelpOutline
 import androidx.compose.material.icons.rounded.LibraryAdd
 import androidx.compose.material.icons.rounded.Quiz
+import androidx.compose.material.icons.rounded.Refresh
 import androidx.compose.material.icons.rounded.Share
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.DropdownMenu
 import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.HorizontalDivider
@@ -73,19 +79,36 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.example.data.ChapterMeta
 import com.example.data.SubjectType
+import com.example.data.SubjectUiModel
+import com.example.data.toUiModel
 import com.example.ui.StudyUiState
 import com.example.ui.components.GlassCard
 import com.example.ui.components.subjectAccentColor
+import com.example.ui.components.subjectAccentSwatches
 import com.example.ui.theme.LocalAdhyayanTokens
 import kotlinx.coroutines.launch
 
 @Composable
 fun AdminPanelScreen(
     state: StudyUiState,
+    isGoogleSigningIn: Boolean,
+    googleAuthError: String?,
+    onGoogleSignIn: () -> Unit,
+    onPushLocalToCloud: () -> Unit,
+    onRefreshCloudSync: () -> Unit,
     onDismissFeedback: () -> Unit,
+    onCreateSubject: (
+        titleHi: String,
+        titleEn: String,
+        subtitleHi: String,
+        subtitleEn: String,
+        classFilter: Int,
+        accentKey: String,
+    ) -> Unit,
+    onDeleteCustomSubject: (subjectKey: String) -> Unit,
     onCreateChapter: (
         classNumber: Int,
-        subject: SubjectType,
+        subjectKey: String,
         adhyayNumber: Int,
         bookHi: String,
         bookEn: String,
@@ -115,7 +138,7 @@ fun AdminPanelScreen(
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
 
-    var activeTab by remember { mutableIntStateOf(0) } // 0=New Chapter, 1=Add to Chapter, 2=Notice, 3=Manage
+    var activeTab by remember { mutableIntStateOf(0) } // 0=New Chapter, 1=Add Content, 2=New Subject, 3=Notice, 4=Manage
 
     val fieldColors = OutlinedTextFieldDefaults.colors(
         focusedBorderColor = tokens.warmGlow,
@@ -184,6 +207,163 @@ fun AdminPanelScreen(
                 }
             }
 
+            // Cloud Sync Status & Admin Publish Controls
+            item {
+                val isAdminCloudReady = state.cloudAuth.isVerifiedAdmin
+                val statusColor = if (isAdminCloudReady) tokens.correct else tokens.warmGlow
+                GlassCard(
+                    accentBorder = statusColor,
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .testTag("admin_cloud_sync_card"),
+                ) {
+                    Column(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(14.dp),
+                        verticalArrangement = Arrangement.spacedBy(10.dp),
+                    ) {
+                        Row(
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(10.dp),
+                        ) {
+                            Icon(
+                                imageVector = if (isAdminCloudReady) Icons.Rounded.CloudDone else Icons.Rounded.CloudSync,
+                                contentDescription = null,
+                                tint = statusColor,
+                                modifier = Modifier.size(22.dp),
+                            )
+                            Column(modifier = Modifier.weight(1f)) {
+                                Text(
+                                    text = when {
+                                        isAdminCloudReady && isHindi -> "लाइव क्लाउड सिंक सक्रिय"
+                                        isAdminCloudReady -> "Live Cloud Publishing Active"
+                                        isHindi -> "सभी छात्रों तक पहुँचाने के लिए साइन-इन करें"
+                                        else -> "Sign in as Admin to Publish Globally"
+                                    },
+                                    style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.Bold),
+                                    color = statusColor,
+                                )
+                                Text(
+                                    text = when {
+                                        isAdminCloudReady && isHindi -> "${state.cloudAuth.email} • अब जो कुछ भी जोड़ेंगे, वह सबके फ़ोन में अपने-आप जाएगा।"
+                                        isAdminCloudReady -> "${state.cloudAuth.email} • Changes sync automatically to every student."
+                                        isHindi -> "अपना वेरिफाइड Admin Google अकाउंट जोड़ें, ताकि नए नोट्स बिना ऐप अपडेट किए सबको मिलें।"
+                                        else -> "Sign in with your verified Admin Google account so new content reaches every student live."
+                                    },
+                                    style = MaterialTheme.typography.bodySmall,
+                                    color = tokens.textSecondary,
+                                )
+                            }
+                        }
+
+                        if (!googleAuthError.isNullOrBlank()) {
+                            Text(
+                                text = googleAuthError,
+                                style = MaterialTheme.typography.labelSmall,
+                                color = tokens.wrong,
+                            )
+                        }
+
+                        if (!state.cloudSyncError.isNullOrBlank()) {
+                            Text(
+                                text = state.cloudSyncError,
+                                style = MaterialTheme.typography.labelSmall,
+                                color = tokens.wrong,
+                            )
+                        }
+
+                        if (isAdminCloudReady) {
+                            Row(
+                                modifier = Modifier.fillMaxWidth(),
+                                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                            ) {
+                                Button(
+                                    onClick = onPushLocalToCloud,
+                                    enabled = !state.isSyncingCloud,
+                                    colors = ButtonDefaults.buttonColors(containerColor = tokens.correct),
+                                    shape = RoundedCornerShape(12.dp),
+                                    modifier = Modifier
+                                        .weight(1f)
+                                        .height(48.dp)
+                                        .testTag("admin_push_cloud_button"),
+                                ) {
+                                    if (state.isSyncingCloud) {
+                                        CircularProgressIndicator(
+                                            modifier = Modifier.size(18.dp),
+                                            color = Color.Black,
+                                            strokeWidth = 2.dp,
+                                        )
+                                    } else {
+                                        Icon(
+                                            imageVector = Icons.Rounded.CloudUpload,
+                                            contentDescription = null,
+                                            tint = Color.Black,
+                                            modifier = Modifier.size(18.dp),
+                                        )
+                                        Spacer(Modifier.width(6.dp))
+                                        Text(
+                                            text = if (isHindi) "सब क्लाउड पर भेजें" else "Push All to Cloud",
+                                            style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),
+                                            color = Color.Black,
+                                            maxLines = 1,
+                                        )
+                                    }
+                                }
+                                OutlinedButton(
+                                    onClick = onRefreshCloudSync,
+                                    enabled = !state.isSyncingCloud,
+                                    border = BorderStroke(1.dp, tokens.glassBorder),
+                                    shape = RoundedCornerShape(12.dp),
+                                    modifier = Modifier
+                                        .height(48.dp)
+                                        .testTag("admin_refresh_cloud_button"),
+                                ) {
+                                    Icon(
+                                        imageVector = Icons.Rounded.Refresh,
+                                        contentDescription = if (isHindi) "ताज़ा करें" else "Refresh",
+                                        tint = tokens.textPrimary,
+                                        modifier = Modifier.size(18.dp),
+                                    )
+                                }
+                            }
+                        } else {
+                            Button(
+                                onClick = onGoogleSignIn,
+                                enabled = !isGoogleSigningIn,
+                                colors = ButtonDefaults.buttonColors(containerColor = tokens.warmGlow),
+                                shape = RoundedCornerShape(12.dp),
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .height(48.dp)
+                                    .testTag("admin_google_sign_in_button"),
+                            ) {
+                                if (isGoogleSigningIn) {
+                                    CircularProgressIndicator(
+                                        modifier = Modifier.size(18.dp),
+                                        color = Color.Black,
+                                        strokeWidth = 2.dp,
+                                    )
+                                } else {
+                                    Icon(
+                                        imageVector = Icons.Rounded.CloudSync,
+                                        contentDescription = null,
+                                        tint = Color.Black,
+                                        modifier = Modifier.size(18.dp),
+                                    )
+                                    Spacer(Modifier.width(8.dp))
+                                    Text(
+                                        text = if (isHindi) "Google Admin साइन-इन करें" else "Sign in with Admin Google",
+                                        style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),
+                                        color = Color.Black,
+                                    )
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+
             // Feedback Confirmation Strip
             if (!state.adminFeedback.isNullOrBlank()) {
                 item {
@@ -230,12 +410,19 @@ fun AdminPanelScreen(
                 val tabList = listOf(
                     Triple(0, Icons.Rounded.LibraryAdd, if (isHindi) "नया अध्याय" else "New Chapter"),
                     Triple(1, Icons.Rounded.AddCircle, if (isHindi) "अध्याय में जोड़ें" else "Add Content"),
-                    Triple(2, Icons.Rounded.Campaign, if (isHindi) "सूचना" else "Notice"),
-                    Triple(3, Icons.Rounded.FolderSpecial, if (isHindi) "प्रबंधन" else "Manage"),
+                    Triple(2, Icons.Rounded.Category, if (isHindi) "नया विषय" else "New Subject"),
+                    Triple(3, Icons.Rounded.Campaign, if (isHindi) "सूचना" else "Notice"),
+                    Triple(4, Icons.Rounded.FolderSpecial, if (isHindi) "प्रबंधन" else "Manage"),
                 )
                 LazyRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     items(tabList) { (idx, icon, label) ->
                         val active = activeTab == idx
+                        val tag = when (idx) {
+                            2 -> "admin_tab_subject"
+                            3 -> "admin_tab_2"
+                            4 -> "admin_tab_3"
+                            else -> "admin_tab_$idx"
+                        }
                         Surface(
                             shape = RoundedCornerShape(50),
                             color = if (active) tokens.warmGlow else tokens.glassCard,
@@ -244,7 +431,7 @@ fun AdminPanelScreen(
                                 .minimumInteractiveComponentSize()
                                 .clip(RoundedCornerShape(50))
                                 .clickable { activeTab = idx }
-                                .testTag("admin_tab_$idx"),
+                                .testTag(tag),
                         ) {
                             Row(
                                 modifier = Modifier.padding(horizontal = 14.dp, vertical = 10.dp),
@@ -274,6 +461,7 @@ fun AdminPanelScreen(
                 0 -> item {
                     NewChapterForm(
                         catalog = state.catalog,
+                        allSubjects = state.allSubjects,
                         isHindi = isHindi,
                         fieldColors = fieldColors,
                         onCreateChapter = onCreateChapter,
@@ -283,6 +471,7 @@ fun AdminPanelScreen(
                 1 -> item {
                     AddToExistingChapterForm(
                         catalog = state.catalog,
+                        allSubjects = state.allSubjects,
                         isHindi = isHindi,
                         fieldColors = fieldColors,
                         onAddNote = onAddNote,
@@ -292,6 +481,14 @@ fun AdminPanelScreen(
                 }
 
                 2 -> item {
+                    NewSubjectForm(
+                        isHindi = isHindi,
+                        fieldColors = fieldColors,
+                        onCreateSubject = onCreateSubject,
+                    )
+                }
+
+                3 -> item {
                     AddNoticeForm(
                         isHindi = isHindi,
                         fieldColors = fieldColors,
@@ -302,6 +499,7 @@ fun AdminPanelScreen(
                 else -> {
                     item {
                         ManageHeaderCard(
+                            customSubjectCount = state.customStore.customSubjects.size,
                             customChapterCount = state.customStore.customChapters.size,
                             overlayCount = state.customStore.chapterOverlays.size,
                             noticeCount = state.notices.size,
@@ -325,6 +523,59 @@ fun AdminPanelScreen(
                         )
                     }
 
+                    if (state.customStore.customSubjects.isNotEmpty()) {
+                        item {
+                            Text(
+                                text = if (isHindi) "आपके द्वारा जोड़े गए विषय" else "Admin Added Subjects",
+                                style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.Bold),
+                                color = tokens.secondaryGlow,
+                            )
+                        }
+                        items(
+                            state.customStore.customSubjects,
+                            key = { "subj_${it.key}" }
+                        ) { customSubj ->
+                            val accent = subjectAccentColor(customSubj.accentKey)
+                            val chCount = state.catalog.count { it.subjectKey == customSubj.key }
+                            val clsLabel = when (customSubj.classFilter) {
+                                11 -> if (isHindi) "कक्षा 11" else "Class 11"
+                                12 -> if (isHindi) "कक्षा 12" else "Class 12"
+                                else -> if (isHindi) "कक्षा 11 व 12" else "Class 11 & 12"
+                            }
+                            GlassCard(
+                                accentBorder = accent,
+                                modifier = Modifier.fillMaxWidth(),
+                            ) {
+                                Row(
+                                    modifier = Modifier
+                                        .fillMaxWidth()
+                                        .padding(14.dp),
+                                    verticalAlignment = Alignment.CenterVertically,
+                                ) {
+                                    Column(modifier = Modifier.weight(1f)) {
+                                        Text(
+                                            text = "$clsLabel • ${if (isHindi) "$chCount अध्याय" else "$chCount Chapters"}",
+                                            style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold),
+                                            color = accent,
+                                        )
+                                        Text(
+                                            text = if (isHindi) customSubj.titleHi else customSubj.titleEn,
+                                            style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.SemiBold),
+                                            color = tokens.textPrimary,
+                                        )
+                                    }
+                                    IconButton(onClick = { onDeleteCustomSubject(customSubj.key) }) {
+                                        Icon(
+                                            imageVector = Icons.Rounded.Delete,
+                                            contentDescription = if (isHindi) "विषय हटाएँ" else "Delete subject",
+                                            tint = tokens.wrong,
+                                        )
+                                    }
+                                }
+                            }
+                        }
+                    }
+
                     if (state.customStore.customChapters.isNotEmpty()) {
                         item {
                             Text(
@@ -339,9 +590,10 @@ fun AdminPanelScreen(
                         ) { ch ->
                             val key = "c${ch.classNumber}_${ch.subjectKey}_${ch.adhyayNumber}"
                             val meta = state.catalog.firstOrNull { it.uniqueKey() == key }
-                            val subj = SubjectType.fromKey(ch.subjectKey)
+                            val subj = state.subjectFor(ch.subjectKey)
+                            val accent = subjectAccentColor(subj)
                             GlassCard(
-                                accentBorder = subjectAccentColor(subj),
+                                accentBorder = accent,
                                 modifier = Modifier.fillMaxWidth(),
                             ) {
                                 Row(
@@ -360,7 +612,7 @@ fun AdminPanelScreen(
                                         Text(
                                             text = "${if (isHindi) "कक्षा" else "Class"} ${ch.classNumber} • ${if (isHindi) subj.titleHi else subj.titleEn} • ${if (isHindi) ch.labelHi else ch.labelEn}",
                                             style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold),
-                                            color = subjectAccentColor(subj),
+                                            color = accent,
                                         )
                                         Text(
                                             text = if (isHindi) ch.titleHi else ch.titleEn,
@@ -485,11 +737,12 @@ fun AdminPanelScreen(
 @Composable
 private fun NewChapterForm(
     catalog: List<ChapterMeta>,
+    allSubjects: List<SubjectUiModel>,
     isHindi: Boolean,
     fieldColors: androidx.compose.material3.TextFieldColors,
     onCreateChapter: (
         classNumber: Int,
-        subject: SubjectType,
+        subjectKey: String,
         adhyayNumber: Int,
         bookHi: String,
         bookEn: String,
@@ -506,16 +759,27 @@ private fun NewChapterForm(
 ) {
     val tokens = LocalAdhyayanTokens.current
     var classNumber by remember { mutableIntStateOf(12) }
-    var subject by remember { mutableStateOf(SubjectType.HINDI) }
+    val availableSubjects = remember(allSubjects, classNumber) {
+        allSubjects.filter { it.supportsClass(classNumber) }
+    }
+    var subjectKey by remember { mutableStateOf(SubjectType.GEOGRAPHY.key) }
+    LaunchedEffect(availableSubjects) {
+        if (availableSubjects.none { it.key == subjectKey }) {
+            subjectKey = availableSubjects.firstOrNull()?.key ?: SubjectType.HISTORY.key
+        }
+    }
+    val selectedSubject = availableSubjects.firstOrNull { it.key == subjectKey }
+        ?: SubjectType.HISTORY.toUiModel()
     var hindiBookIndex by remember { mutableIntStateOf(0) } // 0 = अंतरा, 1 = अंतराल
 
-    val suggestedNumber = remember(catalog, classNumber, subject) {
+    val suggestedNumber = remember(catalog, classNumber, subjectKey) {
         val maxNum = catalog
-            .filter { it.classNumber == classNumber && it.subjectKey == subject.key }
+            .filter { it.classNumber == classNumber && it.subjectKey == subjectKey }
             .maxOfOrNull { it.adhyayNumber } ?: 0
         maxNum + 1
     }
     var adhyayNumText by remember(suggestedNumber) { mutableStateOf(suggestedNumber.toString()) }
+    var customBookText by remember { mutableStateOf("") }
     var authorText by remember { mutableStateOf("") }
     var titleHi by remember { mutableStateOf("") }
     var titleEn by remember { mutableStateOf("") }
@@ -536,14 +800,15 @@ private fun NewChapterForm(
 
             ClassAndSubjectSelector(
                 classNumber = classNumber,
-                subject = subject,
+                subjects = availableSubjects,
+                selectedSubjectKey = subjectKey,
                 isHindi = isHindi,
                 onClassChange = { classNumber = it },
-                onSubjectChange = { subject = it },
+                onSubjectChange = { subjectKey = it },
             )
 
             // For Hindi Elective, strictly allow Antra or Antral only
-            if (subject == SubjectType.HINDI) {
+            if (subjectKey == SubjectType.HINDI.key) {
                 Text(
                     text = if (isHindi) "पुस्तक चुनें (अंतरा / अंतराल):" else "Book (Antra / Antral):",
                     style = MaterialTheme.typography.labelMedium,
@@ -582,6 +847,17 @@ private fun NewChapterForm(
                         }
                     }
                 }
+            } else {
+                OutlinedTextField(
+                    value = customBookText,
+                    onValueChange = { customBookText = it },
+                    label = { Text(if (isHindi) "पुस्तक का नाम (वैकल्पिक)" else "Book / Section Name (Optional)") },
+                    placeholder = { Text(if (isHindi) selectedSubject.titleHi else selectedSubject.titleEn) },
+                    singleLine = true,
+                    colors = fieldColors,
+                    shape = RoundedCornerShape(12.dp),
+                    modifier = Modifier.fillMaxWidth(),
+                )
             }
 
             Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
@@ -664,16 +940,17 @@ private fun NewChapterForm(
                 onClick = {
                     val num = adhyayNumText.toIntOrNull()?.coerceAtLeast(1) ?: suggestedNumber
                     val partNum = if (classNumber == 11) 1 else 2
-                    val (bookHi, bookEn) = when (subject) {
-                        SubjectType.HINDI -> {
+                    val (bookHi, bookEn) = when {
+                        subjectKey == SubjectType.HINDI.key -> {
                             if (hindiBookIndex == 0) "अंतरा भाग-$partNum" to "Antra Part-$partNum"
                             else "अंतराल भाग-$partNum" to "Antral Part-$partNum"
                         }
-                        else -> subject.titleHi to subject.titleEn
+                        customBookText.isNotBlank() -> customBookText.trim() to customBookText.trim()
+                        else -> selectedSubject.titleHi to selectedSubject.titleEn
                     }
                     onCreateChapter(
                         classNumber,
-                        subject,
+                        subjectKey,
                         num,
                         bookHi,
                         bookEn,
@@ -687,12 +964,15 @@ private fun NewChapterForm(
                         noteHeading,
                         notePoints,
                     )
-                    titleHi = ""
-                    titleEn = ""
-                    authorText = ""
-                    summaryText = ""
-                    noteHeading = ""
-                    notePoints = ""
+                    if (titleHi.isNotBlank() || titleEn.isNotBlank()) {
+                        titleHi = ""
+                        titleEn = ""
+                        customBookText = ""
+                        authorText = ""
+                        summaryText = ""
+                        noteHeading = ""
+                        notePoints = ""
+                    }
                 },
                 colors = ButtonDefaults.buttonColors(containerColor = tokens.warmGlow),
                 shape = RoundedCornerShape(14.dp),
@@ -716,6 +996,7 @@ private fun NewChapterForm(
 @Composable
 private fun AddToExistingChapterForm(
     catalog: List<ChapterMeta>,
+    allSubjects: List<SubjectUiModel>,
     isHindi: Boolean,
     fieldColors: androidx.compose.material3.TextFieldColors,
     onAddNote: (meta: ChapterMeta, headingHi: String, headingEn: String, pointsText: String) -> Unit,
@@ -724,13 +1005,21 @@ private fun AddToExistingChapterForm(
 ) {
     val tokens = LocalAdhyayanTokens.current
     var classNumber by remember { mutableIntStateOf(12) }
-    var subject by remember { mutableStateOf(SubjectType.HINDI) }
+    val availableSubjects = remember(allSubjects, classNumber) {
+        allSubjects.filter { it.supportsClass(classNumber) }
+    }
+    var subjectKey by remember { mutableStateOf(SubjectType.GEOGRAPHY.key) }
+    LaunchedEffect(availableSubjects) {
+        if (availableSubjects.none { it.key == subjectKey }) {
+            subjectKey = availableSubjects.firstOrNull()?.key ?: SubjectType.HISTORY.key
+        }
+    }
     var itemType by remember { mutableIntStateOf(0) } // 0=Note, 1=Question, 2=Quiz
     var chapterMenuExpanded by remember { mutableStateOf(false) }
 
-    val matchingChapters = remember(catalog, classNumber, subject) {
+    val matchingChapters = remember(catalog, classNumber, subjectKey) {
         catalog
-            .filter { it.classNumber == classNumber && it.subjectKey == subject.key }
+            .filter { it.classNumber == classNumber && it.subjectKey == subjectKey }
             .sortedBy { it.adhyayNumber }
     }
     var selectedChapterKey by remember { mutableStateOf("") }
@@ -770,10 +1059,11 @@ private fun AddToExistingChapterForm(
 
             ClassAndSubjectSelector(
                 classNumber = classNumber,
-                subject = subject,
+                subjects = availableSubjects,
+                selectedSubjectKey = subjectKey,
                 isHindi = isHindi,
                 onClassChange = { classNumber = it },
-                onSubjectChange = { subject = it },
+                onSubjectChange = { subjectKey = it },
             )
 
             // Chapter Picker Dropdown
@@ -914,8 +1204,10 @@ private fun AddToExistingChapterForm(
                         Button(
                             onClick = {
                                 onAddNote(selectedMeta, noteHeading, noteHeading, notePoints)
-                                noteHeading = ""
-                                notePoints = ""
+                                if (notePoints.lines().any { it.trim().removePrefix("•").removePrefix("-").trim().isNotEmpty() }) {
+                                    noteHeading = ""
+                                    notePoints = ""
+                                }
                             },
                             colors = ButtonDefaults.buttonColors(containerColor = tokens.primaryGlow),
                             shape = RoundedCornerShape(14.dp),
@@ -979,8 +1271,10 @@ private fun AddToExistingChapterForm(
                         Button(
                             onClick = {
                                 onAddQuestion(selectedMeta, questionMarks, examQuestionText, examAnswerText)
-                                examQuestionText = ""
-                                examAnswerText = ""
+                                if (examQuestionText.isNotBlank() && examAnswerText.isNotBlank()) {
+                                    examQuestionText = ""
+                                    examAnswerText = ""
+                                }
                             },
                             colors = ButtonDefaults.buttonColors(containerColor = tokens.primaryGlow),
                             shape = RoundedCornerShape(14.dp),
@@ -1081,19 +1375,22 @@ private fun AddToExistingChapterForm(
                         )
                         Button(
                             onClick = {
+                                val opts = listOf(optA, optB, optC, optD)
                                 onAddQuiz(
                                     selectedMeta,
                                     quizQuestion,
-                                    listOf(optA, optB, optC, optD),
+                                    opts,
                                     correctIdx,
                                     quizExplanation,
                                 )
-                                quizQuestion = ""
-                                optA = ""
-                                optB = ""
-                                optC = ""
-                                optD = ""
-                                quizExplanation = ""
+                                if (quizQuestion.isNotBlank() && opts.all { it.isNotBlank() }) {
+                                    quizQuestion = ""
+                                    optA = ""
+                                    optB = ""
+                                    optC = ""
+                                    optD = ""
+                                    quizExplanation = ""
+                                }
                             },
                             colors = ButtonDefaults.buttonColors(containerColor = tokens.primaryGlow),
                             shape = RoundedCornerShape(14.dp),
@@ -1184,8 +1481,10 @@ private fun AddNoticeForm(
             Button(
                 onClick = {
                     onAddNotice(title, message, classFilter)
-                    title = ""
-                    message = ""
+                    if (title.isNotBlank() && message.isNotBlank()) {
+                        title = ""
+                        message = ""
+                    }
                 },
                 colors = ButtonDefaults.buttonColors(containerColor = tokens.secondaryGlow),
                 shape = RoundedCornerShape(14.dp),
@@ -1206,7 +1505,178 @@ private fun AddNoticeForm(
 }
 
 @Composable
+private fun NewSubjectForm(
+    isHindi: Boolean,
+    fieldColors: androidx.compose.material3.TextFieldColors,
+    onCreateSubject: (
+        titleHi: String,
+        titleEn: String,
+        subtitleHi: String,
+        subtitleEn: String,
+        classFilter: Int,
+        accentKey: String,
+    ) -> Unit,
+) {
+    val tokens = LocalAdhyayanTokens.current
+    var classFilter by remember { mutableIntStateOf(0) } // 0=Both, 11, 12
+    var titleHi by remember { mutableStateOf("") }
+    var titleEn by remember { mutableStateOf("") }
+    var subtitleHi by remember { mutableStateOf("") }
+    var accentKey by remember { mutableStateOf("emerald") }
+
+    GlassCard(strong = true, modifier = Modifier.fillMaxWidth()) {
+        Column(
+            modifier = Modifier.padding(16.dp),
+            verticalArrangement = Arrangement.spacedBy(12.dp),
+        ) {
+            Text(
+                text = if (isHindi) "नया विषय जोड़ें" else "Add New Subject",
+                style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold),
+                color = tokens.textPrimary,
+            )
+            Text(
+                text = if (isHindi) {
+                    "यहाँ नया विषय बनाने के बाद आप 'नया अध्याय' टैब से उसमें अध्याय, नोट्स, प्रश्न और क्विज़ जोड़ सकते हैं।"
+                } else {
+                    "After adding a subject here, switch to 'New Chapter' to add chapters, notes, Q&A and MCQs to it."
+                },
+                style = MaterialTheme.typography.bodySmall,
+                color = tokens.textSecondary,
+            )
+            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                val targets = listOf(
+                    0 to (if (isHindi) "कक्षा 11 व 12" else "Class 11 & 12"),
+                    11 to (if (isHindi) "कक्षा 11" else "Class 11"),
+                    12 to (if (isHindi) "कक्षा 12" else "Class 12"),
+                )
+                targets.forEach { (cls, label) ->
+                    val active = classFilter == cls
+                    Surface(
+                        shape = RoundedCornerShape(50),
+                        color = if (active) tokens.primaryGlow else tokens.glassCard,
+                        border = BorderStroke(1.dp, if (active) tokens.primaryGlow else tokens.glassBorder),
+                        modifier = Modifier
+                            .minimumInteractiveComponentSize()
+                            .clip(RoundedCornerShape(50))
+                            .clickable { classFilter = cls },
+                    ) {
+                        Text(
+                            text = label,
+                            style = MaterialTheme.typography.labelLarge.copy(
+                                fontWeight = if (active) FontWeight.Bold else FontWeight.Medium
+                            ),
+                            color = if (active) Color.White else tokens.textPrimary,
+                            modifier = Modifier.padding(horizontal = 12.dp, vertical = 9.dp),
+                        )
+                    }
+                }
+            }
+
+            OutlinedTextField(
+                value = titleHi,
+                onValueChange = { titleHi = it },
+                label = { Text(if (isHindi) "विषय का नाम (हिंदी) *" else "Subject Name (Hindi) *") },
+                placeholder = { Text(if (isHindi) "जैसे: गृह विज्ञान / चित्रकला" else "e.g. Home Science / Fine Arts") },
+                singleLine = true,
+                colors = fieldColors,
+                shape = RoundedCornerShape(12.dp),
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .testTag("admin_new_subject_title_hi"),
+            )
+
+            OutlinedTextField(
+                value = titleEn,
+                onValueChange = { titleEn = it },
+                label = { Text(if (isHindi) "विषय का नाम (English - वैकल्पिक)" else "Subject Name (English - Optional)") },
+                placeholder = { Text("e.g. Home Science") },
+                singleLine = true,
+                colors = fieldColors,
+                shape = RoundedCornerShape(12.dp),
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .testTag("admin_new_subject_title_en"),
+            )
+
+            OutlinedTextField(
+                value = subtitleHi,
+                onValueChange = { subtitleHi = it },
+                label = { Text(if (isHindi) "संक्षिप्त विवरण / उप-शीर्षक (वैकल्पिक)" else "Short Subtitle (Optional)") },
+                placeholder = { Text(if (isHindi) "जैसे: पोषण, परिवार एवं संसाधन प्रबंधन" else "e.g. Nutrition & Resource Management") },
+                singleLine = true,
+                colors = fieldColors,
+                shape = RoundedCornerShape(12.dp),
+                modifier = Modifier.fillMaxWidth(),
+            )
+
+            Text(
+                text = if (isHindi) "विषय का रंग चुनें:" else "Choose Subject Color:",
+                style = MaterialTheme.typography.labelMedium,
+                color = tokens.textSecondary,
+            )
+            LazyRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                items(subjectAccentSwatches) { (key, labelHi, labelEn) ->
+                    val active = accentKey == key
+                    val swatch = subjectAccentColor(key)
+                    Surface(
+                        shape = RoundedCornerShape(50),
+                        color = if (active) swatch else tokens.glassCard,
+                        border = BorderStroke(1.5.dp, swatch),
+                        modifier = Modifier
+                            .minimumInteractiveComponentSize()
+                            .clip(RoundedCornerShape(50))
+                            .clickable { accentKey = key },
+                    ) {
+                        Text(
+                            text = if (isHindi) labelHi else labelEn,
+                            style = MaterialTheme.typography.labelMedium.copy(
+                                fontWeight = if (active) FontWeight.Bold else FontWeight.Medium
+                            ),
+                            color = if (active) Color.White else swatch,
+                            modifier = Modifier.padding(horizontal = 12.dp, vertical = 9.dp),
+                        )
+                    }
+                }
+            }
+
+            Button(
+                onClick = {
+                    onCreateSubject(
+                        titleHi,
+                        titleEn,
+                        subtitleHi,
+                        subtitleHi,
+                        classFilter,
+                        accentKey,
+                    )
+                    if (titleHi.isNotBlank() || titleEn.isNotBlank()) {
+                        titleHi = ""
+                        titleEn = ""
+                        subtitleHi = ""
+                    }
+                },
+                colors = ButtonDefaults.buttonColors(containerColor = tokens.warmGlow),
+                shape = RoundedCornerShape(14.dp),
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(50.dp)
+                    .testTag("admin_save_subject_button"),
+            ) {
+                Icon(Icons.Rounded.Category, contentDescription = null, tint = Color.Black)
+                Spacer(Modifier.width(8.dp))
+                Text(
+                    text = if (isHindi) "नया विषय सेव करें" else "Save New Subject",
+                    style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.Bold),
+                    color = Color.Black,
+                )
+            }
+        }
+    }
+}
+
+@Composable
 private fun ManageHeaderCard(
+    customSubjectCount: Int,
     customChapterCount: Int,
     overlayCount: Int,
     noticeCount: Int,
@@ -1226,9 +1696,9 @@ private fun ManageHeaderCard(
             )
             Text(
                 text = if (isHindi) {
-                    "नए अध्याय: $customChapterCount • अपडेटेड अध्याय: $overlayCount • सूचनाएँ: $noticeCount"
+                    "नए विषय: $customSubjectCount • नए अध्याय: $customChapterCount • अपडेटेड अध्याय: $overlayCount • सूचनाएँ: $noticeCount"
                 } else {
-                    "New Chapters: $customChapterCount • Updated Chapters: $overlayCount • Notices: $noticeCount"
+                    "New Subjects: $customSubjectCount • New Chapters: $customChapterCount • Updated: $overlayCount • Notices: $noticeCount"
                 },
                 style = MaterialTheme.typography.bodySmall,
                 color = tokens.textSecondary,
@@ -1256,10 +1726,11 @@ private fun ManageHeaderCard(
 @Composable
 private fun ClassAndSubjectSelector(
     classNumber: Int,
-    subject: SubjectType,
+    subjects: List<SubjectUiModel>,
+    selectedSubjectKey: String,
     isHindi: Boolean,
     onClassChange: (Int) -> Unit,
-    onSubjectChange: (SubjectType) -> Unit,
+    onSubjectChange: (String) -> Unit,
 ) {
     val tokens = LocalAdhyayanTokens.current
     Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -1292,8 +1763,8 @@ private fun ClassAndSubjectSelector(
             }
         }
         LazyRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            items(SubjectType.entries) { subj ->
-                val active = subject == subj
+            items(subjects, key = { it.key }) { subj ->
+                val active = selectedSubjectKey == subj.key
                 val accent = subjectAccentColor(subj)
                 Surface(
                     shape = RoundedCornerShape(50),
@@ -1302,7 +1773,7 @@ private fun ClassAndSubjectSelector(
                     modifier = Modifier
                         .minimumInteractiveComponentSize()
                         .clip(RoundedCornerShape(50))
-                        .clickable { onSubjectChange(subj) },
+                        .clickable { onSubjectChange(subj.key) },
                 ) {
                     Text(
                         text = if (isHindi) subj.titleHi else subj.titleEn,

@@ -1,0 +1,596 @@
+{
+  "classNumber": 12,
+  "subjectKey": "geography",
+  "adhyayNumber": 10,
+  "labelHi": "अध्याय 10",
+  "labelEn": "Chapter 10",
+  "bookHi": "भारत: लोग और अर्थव्यवस्था",
+  "bookEn": "India: People and Economy",
+  "sectionHi": "अध्याय 2 (भारत)",
+  "sectionEn": "India Ch 2",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "मानव बस्तियाँ",
+  "titleEn": "Human Settlements",
+  "subtitleHi": "ग्रामीण बस्तियों के 4 प्रकार, भारत में नगरीकरण व नगरों का कार्यात्मक वर्गीकरण",
+  "subtitleEn": "4 rural settlement types, urbanisation phases & functional towns of India",
+  "summaryHi": "मानव बस्ती का अर्थ किसी भी प्रकार व आकार के घरों का संकुल है जहाँ मनुष्य रहते हैं। भारत में ग्रामीण बस्तियाँ चार प्रकारों में तथा नगरीय बस्तियाँ ऐतिहासिक व कार्यात्मक वर्गों में विभाजित हैं।",
+  "summaryEn": "A human settlement is any cluster of dwellings. Rural settlements in India take four morphological forms, while urban towns are grouped by historical origin, Census size tiers and economic function.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "ग्रामीण बस्तियों के 4 प्रकार",
+      "termEn": "4 Rural Settlement Types",
+      "meaningHi": "1. गुच्छित (संयुक्त/आकेंद्री), 2. अर्ध-गुच्छित (विखंडित), 3. पल्लीकृत (पाना/पाड़ा/ढाणी), 4. परिक्षिप्त (एकाकी)",
+      "meaningEn": "1. Clustered (nucleated), 2. Semi-clustered, 3. Hamleted (Panna, Para, Dhani), 4. Dispersed (isolated)"
+    },
+    {
+      "termHi": "गुच्छित बस्तियाँ",
+      "termEn": "Clustered Settlements",
+      "meaningHi": "उपजाऊ जलोढ़ मैदानों (गंगा-यमुना) व सुरक्षा कारणों (बुंदेलखंड, नागालैंड) से घरों का घना सटा हुआ समूह",
+      "meaningEn": "Tightly packed houses in fertile plains or defensive hill zones (Bundelkhand, Nagaland)"
+    },
+    {
+      "termHi": "पल्लीकृत बस्तियाँ",
+      "termEn": "Hamleted Settlements",
+      "meaningHi": "सामाजिक व जातीय कारकों से गाँव कई छोटे खंडों (पाड़ा, पल्ली, नगला, ढाणी) में बँटा होना — मध्य व निचली गंगा घाटी",
+      "meaningEn": "Physically separated village segments sharing one name (Panna, Para, Nagla, Dhani)"
+    },
+    {
+      "termHi": "नगर जनगणना मानक (2011)",
+      "termEn": "Census Urban Criteria",
+      "meaningHi": "नगरपालिका/निगम या तीन शर्तें: >=5,000 आबादी, >=75% पुरुष गैर-कृषि कार्य में, व >=400 व्यक्ति/वर्ग किमी घनत्व",
+      "meaningEn": "Statutory municipality OR Census town with ≥5,000 pop, ≥75% non-farm male workers & ≥400/sq km density"
+    },
+    {
+      "termHi": "ऐतिहासिक नगर वर्गीकरण",
+      "termEn": "Historical Towns of India",
+      "meaningHi": "प्राचीन (वाराणसी, प्रयाग, मदुरै), मध्यकालीन (दिल्ली, जयपुर, हैदराबाद) व आधुनिक (मुंबई, चंडीगढ़, जमशेदपुर)",
+      "meaningEn": "Ancient (Varanasi, Madurai), Medieval (Delhi, Jaipur, Hyderabad) & Modern (Mumbai, Chandigarh, Jamshedpur)"
+    },
+    {
+      "termHi": "स्मार्ट सिटी मिशन",
+      "termEn": "Smart Cities Mission",
+      "meaningHi": "टिकाऊ, स्वच्छ पर्यावरण, कुशल परिवहन, ई-गवर्नेंस व सुरक्षित शहरी जीवन बुनियादी ढाँचा विकसित करना",
+      "meaningEn": "Developing sustainable, tech-enabled urban infrastructure, clean environment and core quality services"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "मानव बस्ती का अर्थ किसी भी प्रकार व आकार के घरों का संकुल है जहाँ मनुष्य रहते हैं। भारत में ग्रामीण बस्तियाँ चार प्रकारों में तथा नगरीय बस्तियाँ ऐतिहासिक व कार्यात्मक वर्गों में विभाजित हैं।",
+        "पुस्तक संदर्भ: 'भारत: लोग और अर्थव्यवस्था' (अध्याय 2 (भारत)) के अंतर्गत 'मानव बस्तियाँ' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: ग्रामीण बस्तियों के 4 प्रकार — 1. गुच्छित (संयुक्त/आकेंद्री), 2. अर्ध-गुच्छित (विखंडित), 3. पल्लीकृत (पाना/पाड़ा/ढाणी), 4. परिक्षिप्त (एकाकी)।",
+        "पूरक सिद्धांत: गुच्छित बस्तियाँ — उपजाऊ जलोढ़ मैदानों (गंगा-यमुना) व सुरक्षा कारणों (बुंदेलखंड, नागालैंड) से घरों का घना सटा हुआ समूह।"
+      ],
+      "pointsEn": [
+        "A human settlement is any cluster of dwellings. Rural settlements in India take four morphological forms, while urban towns are grouped by historical origin, Census size tiers and economic function.",
+        "Textbook context: Within 'India: People and Economy' (India Ch 2), 'Human Settlements' builds foundational mastery.",
+        "Core concept: 4 Rural Settlement Types — 1. Clustered (nucleated), 2. Semi-clustered, 3. Hamleted (Panna, Para, Dhani), 4. Dispersed (isolated).",
+        "Supporting idea: Clustered Settlements — Tightly packed houses in fertile plains or defensive hill zones (Bundelkhand, Nagaland)."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "अर्ध-गुच्छित बस्तियाँ (गुजरात व राजस्थान में) तब बनती हैं जब मुख्य गाँव का एक वर्ग स्वेच्छा या सामाजिक दबाव से परिधि पर बस जाए।",
+        "परिक्षिप्त (एकाकी) बस्तियाँ मेघालय, उत्तराखंड, हिमाचल व केरल के पहाड़ी-वन क्षेत्रों में पाई जाती हैं।",
+        "भारत की जनगणना नगरों को जनसंख्या आकार के आधार पर 6 वर्गों (प्रथम वर्ग >1 लाख से छठा वर्ग <5,000) में बाँटती है; >10 लाख वाले 'मेगा/महानगर' हैं।",
+        "मेगा सिटी (>50 लाख आबादी) में ग्रेटर मुंबई, दिल्ली, कोलकाता, चेन्नई, बेंगलुरु व हैदराबाद शामिल हैं।"
+      ],
+      "pointsEn": [
+        "Semi-clustered patterns (Gujarat, Rajasthan) form when sections separate onto village outskirts.",
+        "Dispersed/isolated hamlets dot rugged forests and hills of Meghalaya, Uttarakhand, HP and Kerala.",
+        "Census divides towns into 6 size classes (Class I >100K; Million-plus cities; Mega cities >5 million).",
+        "Greater Mumbai, Delhi, Kolkata, Chennai, Bengaluru & Hyderabad are leading Indian Mega Cities."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "कार्यात्मक नगर: प्रशासनिक (चंडीगढ़, भोपाल), औद्योगिक (भिलाई, कोयंबटूर), परिवहन (कांडला, मुगलसराय), खनन (रानीगंज, अंकलेश्वर), शैक्षिक (रूड़की, वाराणसी), पर्यटन (नैनीताल, शिमला)।",
+        "2011 में भारत की लगभग 31.16% जनसंख्या नगरीय थी (जबकि 1901 में मात्र 10.8% थी)।",
+        "गैरीसन (छावनी) नगर अंबाला, जालंधर, महू और उधमपुर हैं।",
+        "तीव्र नगरीकरण से मलिन बस्तियाँ (Slums), जल संकट और यातायात जाम की समस्याएँ उभरी हैं।",
+        "सारणी त्वरित बिंदु: प्रशासनिक नगर — राजधानी व शासन केंद्र (नई दिल्ली, चंडीगढ़, जयपुर, शिलांग); औद्योगिक नगर — विनिर्माण व कारखाने (जमशेदपुर, भिलाई, कोयंबटूर, सलेम); खनन नगर — खनिज व कोयला-तेल खनन (रानीगंज, झरिया, डिगबोई, सिंगरौली); शैक्षिक व धार्मिक — विश्वविद्यालय व तीर्थस्थल (रूड़की, अलीगढ़, वाराणसी, अमृतसर)।"
+      ],
+      "pointsEn": [
+        "Functional towns: Administrative (Chandigarh), Industrial (Bhilai), Transport (Kandla), Mining (Raniganj), Educational (Roorkee), Tourist (Shimla).",
+        "India's urban population share rose from 10.8% (1901) to 31.16% in 2011.",
+        "Garrison/Cantonment towns include Ambala, Jalandhar, Mhow and Udhampur.",
+        "Rapid urban influx creates housing shortages, slums and infrastructure pressure.",
+        "Quick table highlight: Administrative — State/national governance (New Delhi, Chandigarh, Jaipur, Bhopal); Industrial — Large manufacturing clusters (Jamshedpur, Bhilai, Coimbatore, Modinagar); Mining Towns — Coal, ore & oil extraction (Raniganj, Jharia, Digboi, Ankleshwar); Educational & Cultural — Universities & heritage sites (Roorkee, Pilani, Varanasi, Madurai)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "ग्रामीण बस्तियों के 4 प्रकार — 1. गुच्छित (संयुक्त/आकेंद्री), 2. अर्ध-गुच्छित (विखंडित), 3. पल्लीकृत (पाना/पाड़ा/ढाणी), 4. परिक्षिप्त (एकाकी)।",
+        "गुच्छित बस्तियाँ — उपजाऊ जलोढ़ मैदानों (गंगा-यमुना) व सुरक्षा कारणों (बुंदेलखंड, नागालैंड) से घरों का घना सटा हुआ समूह।",
+        "पल्लीकृत बस्तियाँ — सामाजिक व जातीय कारकों से गाँव कई छोटे खंडों (पाड़ा, पल्ली, नगला, ढाणी) में बँटा होना — मध्य व निचली गंगा घाटी।",
+        "नगर जनगणना मानक (2011) — नगरपालिका/निगम या तीन शर्तें: >=5,000 आबादी, >=75% पुरुष गैर-कृषि कार्य में, व >=400 व्यक्ति/वर्ग किमी घनत्व।",
+        "ऐतिहासिक नगर वर्गीकरण — प्राचीन (वाराणसी, प्रयाग, मदुरै), मध्यकालीन (दिल्ली, जयपुर, हैदराबाद) व आधुनिक (मुंबई, चंडीगढ़, जमशेदपुर)।",
+        "स्मार्ट सिटी मिशन — टिकाऊ, स्वच्छ पर्यावरण, कुशल परिवहन, ई-गवर्नेंस व सुरक्षित शहरी जीवन बुनियादी ढाँचा विकसित करना।"
+      ],
+      "pointsEn": [
+        "4 Rural Settlement Types — 1. Clustered (nucleated), 2. Semi-clustered, 3. Hamleted (Panna, Para, Dhani), 4. Dispersed (isolated).",
+        "Clustered Settlements — Tightly packed houses in fertile plains or defensive hill zones (Bundelkhand, Nagaland).",
+        "Hamleted Settlements — Physically separated village segments sharing one name (Panna, Para, Nagla, Dhani).",
+        "Census Urban Criteria — Statutory municipality OR Census town with ≥5,000 pop, ≥75% non-farm male workers & ≥400/sq km density.",
+        "Historical Towns of India — Ancient (Varanasi, Madurai), Medieval (Delhi, Jaipur, Hyderabad) & Modern (Mumbai, Chandigarh, Jamshedpur).",
+        "Smart Cities Mission — Developing sustainable, tech-enabled urban infrastructure, clean environment and core quality services."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "मानचित्र: प्रत्येक कार्यात्मक वर्ग का 1-1 शहर (चंडीगढ़, जमशेदपुर, वाराणसी, कोच्चि, डिगबोई, शिमला) भरें।",
+        "अंतर लिखें: गुच्छित बनाम परिक्षिप्त ग्रामीण बस्तियाँ तथा प्राचीन बनाम आधुनिक नगर।",
+        "प्रोजेक्ट: अपने निकटतम नगर के कार्यात्मक विकास व स्मार्ट सुविधा आवश्यकताओं पर टिप्पणी लिखें।",
+        "परीक्षा टिप: जनगणना नगर की तीनों संख्यात्मक शर्तें (5000, 75%, 400/वर्ग किमी) हूबहू लिखें।"
+      ],
+      "pointsEn": [
+        "Map work: Plot one Indian town per functional category (Chandigarh, Bhilai, Varanasi, Digboi, Shimla).",
+        "Contrast: Clustered vs Dispersed rural patterns; Ancient vs Modern towns.",
+        "Project: Profile your nearest town's dominant functions and civic challenges.",
+        "Exam tip: Quote exact Census urban thresholds (5,000 pop; 75% non-agricultural male workers; 400/sq km)."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "भारतीय नगरों का कार्यात्मक वर्गीकरण",
+      "titleEn": "Functional Classification of Indian Towns",
+      "headersHi": [
+        "कार्यात्मक वर्ग",
+        "प्रमुख कार्य",
+        "प्रमुख उदाहरण"
+      ],
+      "headersEn": [
+        "Functional Type",
+        "Primary Activity",
+        "Indian Examples"
+      ],
+      "rowsHi": [
+        [
+          "प्रशासनिक नगर",
+          "राजधानी व शासन केंद्र",
+          "नई दिल्ली, चंडीगढ़, जयपुर, शिलांग"
+        ],
+        [
+          "औद्योगिक नगर",
+          "विनिर्माण व कारखाने",
+          "जमशेदपुर, भिलाई, कोयंबटूर, सलेम"
+        ],
+        [
+          "खनन नगर",
+          "खनिज व कोयला-तेल खनन",
+          "रानीगंज, झरिया, डिगबोई, सिंगरौली"
+        ],
+        [
+          "शैक्षिक व धार्मिक",
+          "विश्वविद्यालय व तीर्थस्थल",
+          "रूड़की, अलीगढ़, वाराणसी, अमृतसर"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Administrative",
+          "State/national governance",
+          "New Delhi, Chandigarh, Jaipur, Bhopal"
+        ],
+        [
+          "Industrial",
+          "Large manufacturing clusters",
+          "Jamshedpur, Bhilai, Coimbatore, Modinagar"
+        ],
+        [
+          "Mining Towns",
+          "Coal, ore & oil extraction",
+          "Raniganj, Jharia, Digboi, Ankleshwar"
+        ],
+        [
+          "Educational & Cultural",
+          "Universities & heritage sites",
+          "Roorkee, Pilani, Varanasi, Madurai"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'मानव बस्तियाँ' अध्याय के संदर्भ में 'ग्रामीण बस्तियों के 4 प्रकार' को परिभाषित कीजिए।",
+      "questionEn": "Define '4 Rural Settlement Types' in the context of 'Human Settlements'.",
+      "answerHi": "ग्रामीण बस्तियों के 4 प्रकार: 1. गुच्छित (संयुक्त/आकेंद्री), 2. अर्ध-गुच्छित (विखंडित), 3. पल्लीकृत (पाना/पाड़ा/ढाणी), 4. परिक्षिप्त (एकाकी)।",
+      "answerEn": "4 Rural Settlement Types: 1. Clustered (nucleated), 2. Semi-clustered, 3. Hamleted (Panna, Para, Dhani), 4. Dispersed (isolated)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'गुच्छित बस्तियाँ' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Clustered Settlements'?",
+      "answerHi": "गुच्छित बस्तियाँ: उपजाऊ जलोढ़ मैदानों (गंगा-यमुना) व सुरक्षा कारणों (बुंदेलखंड, नागालैंड) से घरों का घना सटा हुआ समूह।",
+      "answerEn": "Clustered Settlements: Tightly packed houses in fertile plains or defensive hill zones (Bundelkhand, Nagaland)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'मानव बस्तियाँ' में 'पल्लीकृत बस्तियाँ' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Hamleted Settlements' in 'Human Settlements' in one sentence.",
+      "answerHi": "पल्लीकृत बस्तियाँ का अर्थ सामाजिक व जातीय कारकों से गाँव कई छोटे खंडों (पाड़ा, पल्ली, नगला, ढाणी) में बँटा होना — मध्य व निचली गंगा घाटी है।",
+      "answerEn": "Hamleted Settlements refers to Physically separated village segments sharing one name (Panna, Para, Nagla, Dhani)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'नगर जनगणना मानक (2011)' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Census Urban Criteria' used?",
+      "answerHi": "नगर जनगणना मानक (2011): नगरपालिका/निगम या तीन शर्तें: >=5,000 आबादी, >=75% पुरुष गैर-कृषि कार्य में, व >=400 व्यक्ति/वर्ग किमी घनत्व।",
+      "answerEn": "Census Urban Criteria: Statutory municipality OR Census town with ≥5,000 pop, ≥75% non-farm male workers & ≥400/sq km density."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'मानव बस्तियाँ' में 'ग्रामीण बस्तियों के 4 प्रकार' और 'गुच्छित बस्तियाँ' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between '4 Rural Settlement Types' and 'Clustered Settlements' in 'Human Settlements'.",
+      "answerHi": "(1) ग्रामीण बस्तियों के 4 प्रकार: 1. गुच्छित (संयुक्त/आकेंद्री), 2. अर्ध-गुच्छित (विखंडित), 3. पल्लीकृत (पाना/पाड़ा/ढाणी), 4. परिक्षिप्त (एकाकी)। (2) गुच्छित बस्तियाँ: उपजाऊ जलोढ़ मैदानों (गंगा-यमुना) व सुरक्षा कारणों (बुंदेलखंड, नागालैंड) से घरों का घना सटा हुआ समूह। (3) अर्ध-गुच्छित बस्तियाँ (गुजरात व राजस्थान में) तब बनती हैं जब मुख्य गाँव का एक वर्ग स्वेच्छा या सामाजिक दबाव से परिधि पर बस जाए।",
+      "answerEn": "(1) 4 Rural Settlement Types: 1. Clustered (nucleated), 2. Semi-clustered, 3. Hamleted (Panna, Para, Dhani), 4. Dispersed (isolated). (2) Clustered Settlements: Tightly packed houses in fertile plains or defensive hill zones (Bundelkhand, Nagaland). (3) Semi-clustered patterns (Gujarat, Rajasthan) form when sections separate onto village outskirts."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'पल्लीकृत बस्तियाँ' तथा 'ऐतिहासिक नगर वर्गीकरण' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Hamleted Settlements' and 'Historical Towns of India'.",
+      "answerHi": "(1) पल्लीकृत बस्तियाँ: सामाजिक व जातीय कारकों से गाँव कई छोटे खंडों (पाड़ा, पल्ली, नगला, ढाणी) में बँटा होना — मध्य व निचली गंगा घाटी। (2) ऐतिहासिक नगर वर्गीकरण: प्राचीन (वाराणसी, प्रयाग, मदुरै), मध्यकालीन (दिल्ली, जयपुर, हैदराबाद) व आधुनिक (मुंबई, चंडीगढ़, जमशेदपुर)। (3) व्यावहारिक पक्ष: कार्यात्मक नगर: प्रशासनिक (चंडीगढ़, भोपाल), औद्योगिक (भिलाई, कोयंबटूर), परिवहन (कांडला, मुगलसराय), खनन (रानीगंज, अंकलेश्वर), शैक्षिक (रूड़की, वाराणसी), पर्यटन (नैनीताल, शिमला)।",
+      "answerEn": "(1) Hamleted Settlements: Physically separated village segments sharing one name (Panna, Para, Nagla, Dhani). (2) Historical Towns of India: Ancient (Varanasi, Madurai), Medieval (Delhi, Jaipur, Hyderabad) & Modern (Mumbai, Chandigarh, Jamshedpur). (3) Practical relevance: Functional towns: Administrative (Chandigarh), Industrial (Bhilai), Transport (Kandla), Mining (Raniganj), Educational (Roorkee), Tourist (Shimla)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'मानव बस्तियाँ' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Human Settlements' in three points.",
+      "answerHi": "(1) कार्यात्मक नगर: प्रशासनिक (चंडीगढ़, भोपाल), औद्योगिक (भिलाई, कोयंबटूर), परिवहन (कांडला, मुगलसराय), खनन (रानीगंज, अंकलेश्वर), शैक्षिक (रूड़की, वाराणसी), पर्यटन (नैनीताल, शिमला)। (2) 2011 में भारत की लगभग 31.16% जनसंख्या नगरीय थी (जबकि 1901 में मात्र 10.8% थी)। (3) गैरीसन (छावनी) नगर अंबाला, जालंधर, महू और उधमपुर हैं।",
+      "answerEn": "(1) Functional towns: Administrative (Chandigarh), Industrial (Bhilai), Transport (Kandla), Mining (Raniganj), Educational (Roorkee), Tourist (Shimla). (2) India's urban population share rose from 10.8% (1901) to 31.16% in 2011. (3) Garrison/Cantonment towns include Ambala, Jalandhar, Mhow and Udhampur."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'मानव बस्तियाँ' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Human Settlements'.",
+      "answerHi": "(1) मानचित्र: प्रत्येक कार्यात्मक वर्ग का 1-1 शहर (चंडीगढ़, जमशेदपुर, वाराणसी, कोच्चि, डिगबोई, शिमला) भरें। (2) अंतर लिखें: गुच्छित बनाम परिक्षिप्त ग्रामीण बस्तियाँ तथा प्राचीन बनाम आधुनिक नगर। (3) प्रोजेक्ट: अपने निकटतम नगर के कार्यात्मक विकास व स्मार्ट सुविधा आवश्यकताओं पर टिप्पणी लिखें।",
+      "answerEn": "(1) Map work: Plot one Indian town per functional category (Chandigarh, Bhilai, Varanasi, Digboi, Shimla). (2) Contrast: Clustered vs Dispersed rural patterns; Ancient vs Modern towns. (3) Project: Profile your nearest town's dominant functions and civic challenges."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'मानव बस्तियाँ' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Human Settlements'.",
+      "answerHi": "मानव बस्ती का अर्थ किसी भी प्रकार व आकार के घरों का संकुल है जहाँ मनुष्य रहते हैं। भारत में ग्रामीण बस्तियाँ चार प्रकारों में तथा नगरीय बस्तियाँ ऐतिहासिक व कार्यात्मक वर्गों में विभाजित हैं। मुख्य घटक: (1) अर्ध-गुच्छित बस्तियाँ (गुजरात व राजस्थान में) तब बनती हैं जब मुख्य गाँव का एक वर्ग स्वेच्छा या सामाजिक दबाव से परिधि पर बस जाए। (2) परिक्षिप्त (एकाकी) बस्तियाँ मेघालय, उत्तराखंड, हिमाचल व केरल के पहाड़ी-वन क्षेत्रों में पाई जाती हैं। (3) भारत की जनगणना नगरों को जनसंख्या आकार के आधार पर 6 वर्गों (प्रथम वर्ग >1 लाख से छठा वर्ग <5,000) में बाँटती है; >10 लाख वाले 'मेगा/महानगर' हैं। (4) मेगा सिटी (>50 लाख आबादी) में ग्रेटर मुंबई, दिल्ली, कोलकाता, चेन्नई, बेंगलुरु व हैदराबाद शामिल हैं। तुलनात्मक सारणी के अनुसार: प्रशासनिक नगर — राजधानी व शासन केंद्र (नई दिल्ली, चंडीगढ़, जयपुर, शिलांग); औद्योगिक नगर — विनिर्माण व कारखाने (जमशेदपुर, भिलाई, कोयंबटूर, सलेम); खनन नगर — खनिज व कोयला-तेल खनन (रानीगंज, झरिया, डिगबोई, सिंगरौली); शैक्षिक व धार्मिक — विश्वविद्यालय व तीर्थस्थल (रूड़की, अलीगढ़, वाराणसी, अमृतसर)।",
+      "answerEn": "A human settlement is any cluster of dwellings. Rural settlements in India take four morphological forms, while urban towns are grouped by historical origin, Census size tiers and economic function. Core components: (1) Semi-clustered patterns (Gujarat, Rajasthan) form when sections separate onto village outskirts. (2) Dispersed/isolated hamlets dot rugged forests and hills of Meghalaya, Uttarakhand, HP and Kerala. (3) Census divides towns into 6 size classes (Class I >100K; Million-plus cities; Mega cities >5 million). (4) Greater Mumbai, Delhi, Kolkata, Chennai, Bengaluru & Hyderabad are leading Indian Mega Cities. Key comparison: Administrative — State/national governance (New Delhi, Chandigarh, Jaipur, Bhopal); Industrial — Large manufacturing clusters (Jamshedpur, Bhilai, Coimbatore, Modinagar); Mining Towns — Coal, ore & oil extraction (Raniganj, Jharia, Digboi, Ankleshwar); Educational & Cultural — Universities & heritage sites (Roorkee, Pilani, Varanasi, Madurai)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'मानव बस्तियाँ' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Human Settlements' with examples.",
+      "answerHi": "तुलनात्मक विवरण (भारतीय नगरों का कार्यात्मक वर्गीकरण): प्रशासनिक नगर — राजधानी व शासन केंद्र (नई दिल्ली, चंडीगढ़, जयपुर, शिलांग); औद्योगिक नगर — विनिर्माण व कारखाने (जमशेदपुर, भिलाई, कोयंबटूर, सलेम); खनन नगर — खनिज व कोयला-तेल खनन (रानीगंज, झरिया, डिगबोई, सिंगरौली); शैक्षिक व धार्मिक — विश्वविद्यालय व तीर्थस्थल (रूड़की, अलीगढ़, वाराणसी, अमृतसर)। इसके अतिरिक्त नगर जनगणना मानक (2011) (नगरपालिका/निगम या तीन शर्तें: >=5,000 आबादी, >=75% पुरुष गैर-कृषि कार्य में, व >=400 व्यक्ति/वर्ग किमी घनत्व) तथा स्मार्ट सिटी मिशन (टिकाऊ, स्वच्छ पर्यावरण, कुशल परिवहन, ई-गवर्नेंस व सुरक्षित शहरी जीवन बुनियादी ढाँचा विकसित करना) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Functional Classification of Indian Towns): Administrative — State/national governance (New Delhi, Chandigarh, Jaipur, Bhopal); Industrial — Large manufacturing clusters (Jamshedpur, Bhilai, Coimbatore, Modinagar); Mining Towns — Coal, ore & oil extraction (Raniganj, Jharia, Digboi, Ankleshwar); Educational & Cultural — Universities & heritage sites (Roorkee, Pilani, Varanasi, Madurai). Furthermore, Census Urban Criteria (Statutory municipality OR Census town with ≥5,000 pop, ≥75% non-farm male workers & ≥400/sq km density) and Smart Cities Mission (Developing sustainable, tech-enabled urban infrastructure, clean environment and core quality services) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'मानव बस्तियाँ' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Human Settlements' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) कार्यात्मक नगर: प्रशासनिक (चंडीगढ़, भोपाल), औद्योगिक (भिलाई, कोयंबटूर), परिवहन (कांडला, मुगलसराय), खनन (रानीगंज, अंकलेश्वर), शैक्षिक (रूड़की, वाराणसी), पर्यटन (नैनीताल, शिमला)। (2) 2011 में भारत की लगभग 31.16% जनसंख्या नगरीय थी (जबकि 1901 में मात्र 10.8% थी)। (3) गैरीसन (छावनी) नगर अंबाला, जालंधर, महू और उधमपुर हैं। (4) ऐतिहासिक नगर वर्गीकरण: प्राचीन (वाराणसी, प्रयाग, मदुरै), मध्यकालीन (दिल्ली, जयपुर, हैदराबाद) व आधुनिक (मुंबई, चंडीगढ़, जमशेदपुर)। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Functional towns: Administrative (Chandigarh), Industrial (Bhilai), Transport (Kandla), Mining (Raniganj), Educational (Roorkee), Tourist (Shimla). (2) India's urban population share rose from 10.8% (1901) to 31.16% in 2011. (3) Garrison/Cantonment towns include Ambala, Jalandhar, Mhow and Udhampur. (4) Historical Towns of India: Ancient (Varanasi, Madurai), Medieval (Delhi, Jaipur, Hyderabad) & Modern (Mumbai, Chandigarh, Jamshedpur). Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'मानव बस्तियाँ' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Human Settlements'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) मानचित्र: प्रत्येक कार्यात्मक वर्ग का 1-1 शहर (चंडीगढ़, जमशेदपुर, वाराणसी, कोच्चि, डिगबोई, शिमला) भरें। (2) अंतर लिखें: गुच्छित बनाम परिक्षिप्त ग्रामीण बस्तियाँ तथा प्राचीन बनाम आधुनिक नगर। (3) प्रोजेक्ट: अपने निकटतम नगर के कार्यात्मक विकास व स्मार्ट सुविधा आवश्यकताओं पर टिप्पणी लिखें। (4) परीक्षा टिप: जनगणना नगर की तीनों संख्यात्मक शर्तें (5000, 75%, 400/वर्ग किमी) हूबहू लिखें। मौखिकी हेतु सभी मुख्य शब्द (ग्रामीण बस्तियों के 4 प्रकार, गुच्छित बस्तियाँ, पल्लीकृत बस्तियाँ) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Map work: Plot one Indian town per functional category (Chandigarh, Bhilai, Varanasi, Digboi, Shimla). (2) Contrast: Clustered vs Dispersed rural patterns; Ancient vs Modern towns. (3) Project: Profile your nearest town's dominant functions and civic challenges. (4) Exam tip: Quote exact Census urban thresholds (5,000 pop; 75% non-agricultural male workers; 400/sq km). Keep core terms (4 Rural Settlement Types, Clustered Settlements, Hamleted Settlements) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'मानव बस्तियाँ' के अंतर्गत किसका अर्थ \"1. गुच्छित (संयुक्त/आकेंद्री), 2. अर्ध-गुच्छित (विखंडित), 3. पल्लीकृत (पाना/पाड़ा/ढाणी), 4. परिक्षिप्त (एकाकी)\" है?",
+      "questionEn": "Under 'Human Settlements', which concept means \"1. Clustered (nucleated), 2. Semi-clustered, 3. Hamleted (Panna, Para, Dhani), 4. Dispersed (isolated)\"?",
+      "optionsHi": [
+        "गुच्छित बस्तियाँ",
+        "पल्लीकृत बस्तियाँ",
+        "ग्रामीण बस्तियों के 4 प्रकार",
+        "नगर जनगणना मानक (2011)"
+      ],
+      "optionsEn": [
+        "Clustered Settlements",
+        "Hamleted Settlements",
+        "4 Rural Settlement Types",
+        "Census Urban Criteria"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "ग्रामीण बस्तियों के 4 प्रकार: 1. गुच्छित (संयुक्त/आकेंद्री), 2. अर्ध-गुच्छित (विखंडित), 3. पल्लीकृत (पाना/पाड़ा/ढाणी), 4. परिक्षिप्त (एकाकी)।",
+      "explanationEn": "4 Rural Settlement Types: 1. Clustered (nucleated), 2. Semi-clustered, 3. Hamleted (Panna, Para, Dhani), 4. Dispersed (isolated)."
+    },
+    {
+      "id": 2,
+      "questionHi": "'मानव बस्तियाँ' के अंतर्गत किसका अर्थ \"उपजाऊ जलोढ़ मैदानों (गंगा-यमुना) व सुरक्षा कारणों (बुंदेलखंड, नागालैंड) से घरों का घना सटा हुआ समूह\" है?",
+      "questionEn": "Under 'Human Settlements', which concept means \"Tightly packed houses in fertile plains or defensive hill zones (Bundelkhand, Nagaland)\"?",
+      "optionsHi": [
+        "पल्लीकृत बस्तियाँ",
+        "नगर जनगणना मानक (2011)",
+        "ऐतिहासिक नगर वर्गीकरण",
+        "गुच्छित बस्तियाँ"
+      ],
+      "optionsEn": [
+        "Hamleted Settlements",
+        "Census Urban Criteria",
+        "Historical Towns of India",
+        "Clustered Settlements"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "गुच्छित बस्तियाँ: उपजाऊ जलोढ़ मैदानों (गंगा-यमुना) व सुरक्षा कारणों (बुंदेलखंड, नागालैंड) से घरों का घना सटा हुआ समूह।",
+      "explanationEn": "Clustered Settlements: Tightly packed houses in fertile plains or defensive hill zones (Bundelkhand, Nagaland)."
+    },
+    {
+      "id": 3,
+      "questionHi": "'मानव बस्तियाँ' के अंतर्गत किसका अर्थ \"सामाजिक व जातीय कारकों से गाँव कई छोटे खंडों (पाड़ा, पल्ली, नगला, ढाणी) में बँटा होना — मध्य व निचली गंगा घाटी\" है?",
+      "questionEn": "Under 'Human Settlements', which concept means \"Physically separated village segments sharing one name (Panna, Para, Nagla, Dhani)\"?",
+      "optionsHi": [
+        "पल्लीकृत बस्तियाँ",
+        "नगर जनगणना मानक (2011)",
+        "ऐतिहासिक नगर वर्गीकरण",
+        "स्मार्ट सिटी मिशन"
+      ],
+      "optionsEn": [
+        "Hamleted Settlements",
+        "Census Urban Criteria",
+        "Historical Towns of India",
+        "Smart Cities Mission"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "पल्लीकृत बस्तियाँ: सामाजिक व जातीय कारकों से गाँव कई छोटे खंडों (पाड़ा, पल्ली, नगला, ढाणी) में बँटा होना — मध्य व निचली गंगा घाटी।",
+      "explanationEn": "Hamleted Settlements: Physically separated village segments sharing one name (Panna, Para, Nagla, Dhani)."
+    },
+    {
+      "id": 4,
+      "questionHi": "'मानव बस्तियाँ' के अंतर्गत किसका अर्थ \"नगरपालिका/निगम या तीन शर्तें: >=5,000 आबादी, >=75% पुरुष गैर-कृषि कार्य में, व >=400 व्यक्ति/वर्ग किमी घनत्व\" है?",
+      "questionEn": "Under 'Human Settlements', which concept means \"Statutory municipality OR Census town with ≥5,000 pop, ≥75% non-farm male workers & ≥400/sq km density\"?",
+      "optionsHi": [
+        "ऐतिहासिक नगर वर्गीकरण",
+        "नगर जनगणना मानक (2011)",
+        "स्मार्ट सिटी मिशन",
+        "ग्रामीण बस्तियों के 4 प्रकार"
+      ],
+      "optionsEn": [
+        "Historical Towns of India",
+        "Census Urban Criteria",
+        "Smart Cities Mission",
+        "4 Rural Settlement Types"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "नगर जनगणना मानक (2011): नगरपालिका/निगम या तीन शर्तें: >=5,000 आबादी, >=75% पुरुष गैर-कृषि कार्य में, व >=400 व्यक्ति/वर्ग किमी घनत्व।",
+      "explanationEn": "Census Urban Criteria: Statutory municipality OR Census town with ≥5,000 pop, ≥75% non-farm male workers & ≥400/sq km density."
+    },
+    {
+      "id": 5,
+      "questionHi": "'मानव बस्तियाँ' के अंतर्गत किसका अर्थ \"प्राचीन (वाराणसी, प्रयाग, मदुरै), मध्यकालीन (दिल्ली, जयपुर, हैदराबाद) व आधुनिक (मुंबई, चंडीगढ़, जमशेदपुर)\" है?",
+      "questionEn": "Under 'Human Settlements', which concept means \"Ancient (Varanasi, Madurai), Medieval (Delhi, Jaipur, Hyderabad) & Modern (Mumbai, Chandigarh, Jamshedpur)\"?",
+      "optionsHi": [
+        "स्मार्ट सिटी मिशन",
+        "ग्रामीण बस्तियों के 4 प्रकार",
+        "ऐतिहासिक नगर वर्गीकरण",
+        "गुच्छित बस्तियाँ"
+      ],
+      "optionsEn": [
+        "Smart Cities Mission",
+        "4 Rural Settlement Types",
+        "Historical Towns of India",
+        "Clustered Settlements"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "ऐतिहासिक नगर वर्गीकरण: प्राचीन (वाराणसी, प्रयाग, मदुरै), मध्यकालीन (दिल्ली, जयपुर, हैदराबाद) व आधुनिक (मुंबई, चंडीगढ़, जमशेदपुर)।",
+      "explanationEn": "Historical Towns of India: Ancient (Varanasi, Madurai), Medieval (Delhi, Jaipur, Hyderabad) & Modern (Mumbai, Chandigarh, Jamshedpur)."
+    },
+    {
+      "id": 6,
+      "questionHi": "'मानव बस्तियाँ' के अंतर्गत किसका अर्थ \"टिकाऊ, स्वच्छ पर्यावरण, कुशल परिवहन, ई-गवर्नेंस व सुरक्षित शहरी जीवन बुनियादी ढाँचा विकसित करना\" है?",
+      "questionEn": "Under 'Human Settlements', which concept means \"Developing sustainable, tech-enabled urban infrastructure, clean environment and core quality services\"?",
+      "optionsHi": [
+        "ग्रामीण बस्तियों के 4 प्रकार",
+        "गुच्छित बस्तियाँ",
+        "पल्लीकृत बस्तियाँ",
+        "स्मार्ट सिटी मिशन"
+      ],
+      "optionsEn": [
+        "4 Rural Settlement Types",
+        "Clustered Settlements",
+        "Hamleted Settlements",
+        "Smart Cities Mission"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "स्मार्ट सिटी मिशन: टिकाऊ, स्वच्छ पर्यावरण, कुशल परिवहन, ई-गवर्नेंस व सुरक्षित शहरी जीवन बुनियादी ढाँचा विकसित करना।",
+      "explanationEn": "Smart Cities Mission: Developing sustainable, tech-enabled urban infrastructure, clean environment and core quality services."
+    },
+    {
+      "id": 7,
+      "questionHi": "'ग्रामीण बस्तियों के 4 प्रकार' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes '4 Rural Settlement Types'?",
+      "optionsHi": [
+        "1. गुच्छित (संयुक्त/आकेंद्री), 2. अर्ध-गुच्छित (विखंडित), 3. पल्लीकृत (पाना/पाड़ा/ढाणी), 4. परिक्षिप्त (एकाकी)",
+        "उपजाऊ जलोढ़ मैदानों (गंगा-यमुना) व सुरक्षा कारणों (बुंदेलखंड, नागालैंड) से घरों का घना सटा हुआ समूह",
+        "सामाजिक व जातीय कारकों से गाँव कई छोटे खंडों (पाड़ा, पल्ली, नगला, ढाणी) में बँटा होना — मध्य व निचली गंगा घाटी",
+        "नगरपालिका/निगम या तीन शर्तें: >=5,000 आबादी, >=75% पुरुष गैर-कृषि कार्य में, व >=400 व्यक्ति/वर्ग किमी घनत्व"
+      ],
+      "optionsEn": [
+        "1. Clustered (nucleated), 2. Semi-clustered, 3. Hamleted (Panna, Para, Dhani), 4. Dispersed (isolated)",
+        "Tightly packed houses in fertile plains or defensive hill zones (Bundelkhand, Nagaland)",
+        "Physically separated village segments sharing one name (Panna, Para, Nagla, Dhani)",
+        "Statutory municipality OR Census town with ≥5,000 pop, ≥75% non-farm male workers & ≥400/sq km density"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: ग्रामीण बस्तियों के 4 प्रकार का तात्पर्य 1. गुच्छित (संयुक्त/आकेंद्री), 2. अर्ध-गुच्छित (विखंडित), 3. पल्लीकृत (पाना/पाड़ा/ढाणी), 4. परिक्षिप्त (एकाकी) है।",
+      "explanationEn": "Correct: 4 Rural Settlement Types means 1. Clustered (nucleated), 2. Semi-clustered, 3. Hamleted (Panna, Para, Dhani), 4. Dispersed (isolated)."
+    },
+    {
+      "id": 8,
+      "questionHi": "'गुच्छित बस्तियाँ' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Clustered Settlements'?",
+      "optionsHi": [
+        "सामाजिक व जातीय कारकों से गाँव कई छोटे खंडों (पाड़ा, पल्ली, नगला, ढाणी) में बँटा होना — मध्य व निचली गंगा घाटी",
+        "उपजाऊ जलोढ़ मैदानों (गंगा-यमुना) व सुरक्षा कारणों (बुंदेलखंड, नागालैंड) से घरों का घना सटा हुआ समूह",
+        "नगरपालिका/निगम या तीन शर्तें: >=5,000 आबादी, >=75% पुरुष गैर-कृषि कार्य में, व >=400 व्यक्ति/वर्ग किमी घनत्व",
+        "प्राचीन (वाराणसी, प्रयाग, मदुरै), मध्यकालीन (दिल्ली, जयपुर, हैदराबाद) व आधुनिक (मुंबई, चंडीगढ़, जमशेदपुर)"
+      ],
+      "optionsEn": [
+        "Physically separated village segments sharing one name (Panna, Para, Nagla, Dhani)",
+        "Tightly packed houses in fertile plains or defensive hill zones (Bundelkhand, Nagaland)",
+        "Statutory municipality OR Census town with ≥5,000 pop, ≥75% non-farm male workers & ≥400/sq km density",
+        "Ancient (Varanasi, Madurai), Medieval (Delhi, Jaipur, Hyderabad) & Modern (Mumbai, Chandigarh, Jamshedpur)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: गुच्छित बस्तियाँ का तात्पर्य उपजाऊ जलोढ़ मैदानों (गंगा-यमुना) व सुरक्षा कारणों (बुंदेलखंड, नागालैंड) से घरों का घना सटा हुआ समूह है।",
+      "explanationEn": "Correct: Clustered Settlements means Tightly packed houses in fertile plains or defensive hill zones (Bundelkhand, Nagaland)."
+    },
+    {
+      "id": 9,
+      "questionHi": "'पल्लीकृत बस्तियाँ' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Hamleted Settlements'?",
+      "optionsHi": [
+        "नगरपालिका/निगम या तीन शर्तें: >=5,000 आबादी, >=75% पुरुष गैर-कृषि कार्य में, व >=400 व्यक्ति/वर्ग किमी घनत्व",
+        "प्राचीन (वाराणसी, प्रयाग, मदुरै), मध्यकालीन (दिल्ली, जयपुर, हैदराबाद) व आधुनिक (मुंबई, चंडीगढ़, जमशेदपुर)",
+        "सामाजिक व जातीय कारकों से गाँव कई छोटे खंडों (पाड़ा, पल्ली, नगला, ढाणी) में बँटा होना — मध्य व निचली गंगा घाटी",
+        "टिकाऊ, स्वच्छ पर्यावरण, कुशल परिवहन, ई-गवर्नेंस व सुरक्षित शहरी जीवन बुनियादी ढाँचा विकसित करना"
+      ],
+      "optionsEn": [
+        "Statutory municipality OR Census town with ≥5,000 pop, ≥75% non-farm male workers & ≥400/sq km density",
+        "Ancient (Varanasi, Madurai), Medieval (Delhi, Jaipur, Hyderabad) & Modern (Mumbai, Chandigarh, Jamshedpur)",
+        "Physically separated village segments sharing one name (Panna, Para, Nagla, Dhani)",
+        "Developing sustainable, tech-enabled urban infrastructure, clean environment and core quality services"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: पल्लीकृत बस्तियाँ का तात्पर्य सामाजिक व जातीय कारकों से गाँव कई छोटे खंडों (पाड़ा, पल्ली, नगला, ढाणी) में बँटा होना — मध्य व निचली गंगा घाटी है।",
+      "explanationEn": "Correct: Hamleted Settlements means Physically separated village segments sharing one name (Panna, Para, Nagla, Dhani)."
+    },
+    {
+      "id": 10,
+      "questionHi": "'नगर जनगणना मानक (2011)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Census Urban Criteria'?",
+      "optionsHi": [
+        "प्राचीन (वाराणसी, प्रयाग, मदुरै), मध्यकालीन (दिल्ली, जयपुर, हैदराबाद) व आधुनिक (मुंबई, चंडीगढ़, जमशेदपुर)",
+        "टिकाऊ, स्वच्छ पर्यावरण, कुशल परिवहन, ई-गवर्नेंस व सुरक्षित शहरी जीवन बुनियादी ढाँचा विकसित करना",
+        "1. गुच्छित (संयुक्त/आकेंद्री), 2. अर्ध-गुच्छित (विखंडित), 3. पल्लीकृत (पाना/पाड़ा/ढाणी), 4. परिक्षिप्त (एकाकी)",
+        "नगरपालिका/निगम या तीन शर्तें: >=5,000 आबादी, >=75% पुरुष गैर-कृषि कार्य में, व >=400 व्यक्ति/वर्ग किमी घनत्व"
+      ],
+      "optionsEn": [
+        "Ancient (Varanasi, Madurai), Medieval (Delhi, Jaipur, Hyderabad) & Modern (Mumbai, Chandigarh, Jamshedpur)",
+        "Developing sustainable, tech-enabled urban infrastructure, clean environment and core quality services",
+        "1. Clustered (nucleated), 2. Semi-clustered, 3. Hamleted (Panna, Para, Dhani), 4. Dispersed (isolated)",
+        "Statutory municipality OR Census town with ≥5,000 pop, ≥75% non-farm male workers & ≥400/sq km density"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: नगर जनगणना मानक (2011) का तात्पर्य नगरपालिका/निगम या तीन शर्तें: >=5,000 आबादी, >=75% पुरुष गैर-कृषि कार्य में, व >=400 व्यक्ति/वर्ग किमी घनत्व है।",
+      "explanationEn": "Correct: Census Urban Criteria means Statutory municipality OR Census town with ≥5,000 pop, ≥75% non-farm male workers & ≥400/sq km density."
+    },
+    {
+      "id": 11,
+      "questionHi": "'ऐतिहासिक नगर वर्गीकरण' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Historical Towns of India'?",
+      "optionsHi": [
+        "प्राचीन (वाराणसी, प्रयाग, मदुरै), मध्यकालीन (दिल्ली, जयपुर, हैदराबाद) व आधुनिक (मुंबई, चंडीगढ़, जमशेदपुर)",
+        "टिकाऊ, स्वच्छ पर्यावरण, कुशल परिवहन, ई-गवर्नेंस व सुरक्षित शहरी जीवन बुनियादी ढाँचा विकसित करना",
+        "1. गुच्छित (संयुक्त/आकेंद्री), 2. अर्ध-गुच्छित (विखंडित), 3. पल्लीकृत (पाना/पाड़ा/ढाणी), 4. परिक्षिप्त (एकाकी)",
+        "उपजाऊ जलोढ़ मैदानों (गंगा-यमुना) व सुरक्षा कारणों (बुंदेलखंड, नागालैंड) से घरों का घना सटा हुआ समूह"
+      ],
+      "optionsEn": [
+        "Ancient (Varanasi, Madurai), Medieval (Delhi, Jaipur, Hyderabad) & Modern (Mumbai, Chandigarh, Jamshedpur)",
+        "Developing sustainable, tech-enabled urban infrastructure, clean environment and core quality services",
+        "1. Clustered (nucleated), 2. Semi-clustered, 3. Hamleted (Panna, Para, Dhani), 4. Dispersed (isolated)",
+        "Tightly packed houses in fertile plains or defensive hill zones (Bundelkhand, Nagaland)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: ऐतिहासिक नगर वर्गीकरण का तात्पर्य प्राचीन (वाराणसी, प्रयाग, मदुरै), मध्यकालीन (दिल्ली, जयपुर, हैदराबाद) व आधुनिक (मुंबई, चंडीगढ़, जमशेदपुर) है।",
+      "explanationEn": "Correct: Historical Towns of India means Ancient (Varanasi, Madurai), Medieval (Delhi, Jaipur, Hyderabad) & Modern (Mumbai, Chandigarh, Jamshedpur)."
+    },
+    {
+      "id": 12,
+      "questionHi": "'मानव बस्तियाँ' की मुख्य सारणी के अनुसार \"राजधानी व शासन केंद्र — नई दिल्ली, चंडीगढ़, जयपुर, शिलांग\" किससे जुड़ा है?",
+      "questionEn": "According to 'Human Settlements' summary, which matches \"State/national governance — New Delhi, Chandigarh, Jaipur, Bhopal\"?",
+      "optionsHi": [
+        "औद्योगिक नगर",
+        "खनन नगर",
+        "प्रशासनिक नगर",
+        "शैक्षिक व धार्मिक"
+      ],
+      "optionsEn": [
+        "Industrial",
+        "Mining Towns",
+        "Administrative",
+        "Educational & Cultural"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार प्रशासनिक नगर की विशेषता 'राजधानी व शासन केंद्र' (नई दिल्ली, चंडीगढ़, जयपुर, शिलांग) है।",
+      "explanationEn": "From the table, Administrative corresponds to 'State/national governance' (New Delhi, Chandigarh, Jaipur, Bhopal)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'मानव बस्तियाँ' की मुख्य सारणी के अनुसार \"विनिर्माण व कारखाने — जमशेदपुर, भिलाई, कोयंबटूर, सलेम\" किससे जुड़ा है?",
+      "questionEn": "According to 'Human Settlements' summary, which matches \"Large manufacturing clusters — Jamshedpur, Bhilai, Coimbatore, Modinagar\"?",
+      "optionsHi": [
+        "खनन नगर",
+        "शैक्षिक व धार्मिक",
+        "प्रशासनिक नगर",
+        "औद्योगिक नगर"
+      ],
+      "optionsEn": [
+        "Mining Towns",
+        "Educational & Cultural",
+        "Administrative",
+        "Industrial"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार औद्योगिक नगर की विशेषता 'विनिर्माण व कारखाने' (जमशेदपुर, भिलाई, कोयंबटूर, सलेम) है।",
+      "explanationEn": "From the table, Industrial corresponds to 'Large manufacturing clusters' (Jamshedpur, Bhilai, Coimbatore, Modinagar)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'मानव बस्तियाँ' की मुख्य सारणी के अनुसार \"खनिज व कोयला-तेल खनन — रानीगंज, झरिया, डिगबोई, सिंगरौली\" किससे जुड़ा है?",
+      "questionEn": "According to 'Human Settlements' summary, which matches \"Coal, ore & oil extraction — Raniganj, Jharia, Digboi, Ankleshwar\"?",
+      "optionsHi": [
+        "खनन नगर",
+        "शैक्षिक व धार्मिक",
+        "प्रशासनिक नगर",
+        "औद्योगिक नगर"
+      ],
+      "optionsEn": [
+        "Mining Towns",
+        "Educational & Cultural",
+        "Administrative",
+        "Industrial"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार खनन नगर की विशेषता 'खनिज व कोयला-तेल खनन' (रानीगंज, झरिया, डिगबोई, सिंगरौली) है।",
+      "explanationEn": "From the table, Mining Towns corresponds to 'Coal, ore & oil extraction' (Raniganj, Jharia, Digboi, Ankleshwar)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'मानव बस्तियाँ' की मुख्य सारणी के अनुसार \"विश्वविद्यालय व तीर्थस्थल — रूड़की, अलीगढ़, वाराणसी, अमृतसर\" किससे जुड़ा है?",
+      "questionEn": "According to 'Human Settlements' summary, which matches \"Universities & heritage sites — Roorkee, Pilani, Varanasi, Madurai\"?",
+      "optionsHi": [
+        "प्रशासनिक नगर",
+        "शैक्षिक व धार्मिक",
+        "औद्योगिक नगर",
+        "खनन नगर"
+      ],
+      "optionsEn": [
+        "Administrative",
+        "Educational & Cultural",
+        "Industrial",
+        "Mining Towns"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार शैक्षिक व धार्मिक की विशेषता 'विश्वविद्यालय व तीर्थस्थल' (रूड़की, अलीगढ़, वाराणसी, अमृतसर) है।",
+      "explanationEn": "From the table, Educational & Cultural corresponds to 'Universities & heritage sites' (Roorkee, Pilani, Varanasi, Madurai)."
+    }
+  ]
+}

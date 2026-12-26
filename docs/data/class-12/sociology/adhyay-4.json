@@ -1,0 +1,596 @@
+{
+  "classNumber": 12,
+  "subjectKey": "sociology",
+  "adhyayNumber": 4,
+  "labelHi": "अध्याय 4",
+  "labelEn": "Chapter 4",
+  "bookHi": "भारतीय समाज",
+  "bookEn": "Indian Society",
+  "sectionHi": "अध्याय 4",
+  "sectionEn": "Chapter 4",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "बाज़ार एक सामाजिक संस्था के रूप में",
+  "titleEn": "The Market as a Social Institution",
+  "subtitleHi": "एडम स्मिथ का अदृश्य हाथ, धोराई साप्ताहिक हाट, नाट्टुकोट्टई चेट्टियार, पूँजीवाद व वस्तुकरण",
+  "subtitleEn": "Adam Smith's invisible hand, Dhorai weekly market, Nattukottai Chettiars, capitalism & commoditisation",
+  "summaryHi": "अर्थशास्त्र बाज़ार को केवल माँग-पूर्ति तंत्र मानता है, पर समाजशास्त्र दिखाता है कि बाज़ार सामाजिक-सांस्कृतिक संस्थाओं (जाति, नातेदारी, विश्वास व सत्ता) से गहराई से जुड़ा है। धोरई हाट व चेट्टियार बैंकर इसके भारतीय उदाहरण हैं।",
+  "summaryEn": "While Economics treats markets as impersonal price machines, Sociology reveals markets are embedded in social norms, caste networks and power—illustrated by Bastar's Dhorai weekly market, Marwari/Chettiar trading communities and modern commodification.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "अदृश्य हाथ (Invisible Hand)",
+      "termEn": "Adam Smith's Invisible Hand",
+      "meaningHi": "1776 (द वेल्थ ऑफ नेशंस): एडम स्मिथ के अनुसार व्यक्तिगत स्वार्थ और स्वतंत्र बाजार प्रतिस्पर्धा स्वतः समाज का कल्याण करते हैं (Laissez-Faire / हस्तक्षेप-रहित राज्य)",
+      "meaningEn": "Adam Smith (1776): self-interest and free market competition coordinate supply & welfare without state meddling (Laissez-Faire)"
+    },
+    {
+      "termHi": "बाज़ार का समाजशास्त्रीय दृष्टिकोण",
+      "termEn": "Sociological View of Markets",
+      "meaningHi": "बाज़ार सांस्कृतिक प्रथाओं, विश्वास, जाति व वर्ग असमानता में गुँथे होते हैं (अल्फ्रेड गेल का बस्तर का धोराई साप्ताहिक हाट अध्ययन)",
+      "meaningEn": "Markets are socially embedded institutions shaped by caste, ritual status & kinship (Alfred Gell's Dhorai market study)"
+    },
+    {
+      "termHi": "धोराई साप्ताहिक बाजार (बस्तर)",
+      "termEn": "Dhorai Weekly Market (Bastar)",
+      "meaningHi": "आदिवासी बस्तर में साप्ताहिक हाट केवल क्रय-विक्रय नहीं, बल्कि सामाजिक मिलन व जाति-पदानुक्रम (केंद्रीय उच्च हिंदू व्यापारी बनाम बाहरी आदिवासी विक्रेता) का स्थान",
+      "meaningEn": "Tribal Chhattisgarh weekly haat serving social gossip & trade while mirroring spatial hierarchy (central caste merchants vs outer tribals)"
+    },
+    {
+      "termHi": "जाति-आधारित व्यापारिक नेटवर्क",
+      "termEn": "Caste-Based Mercantile Networks",
+      "meaningHi": "नाट्टुकोट्टई चेट्टियार (तमिलनाडु — हुंडी द्वारा दक्षिण-पूर्व एशिया बैंकिंग), मारवाड़ी व बंजारा (नमक व्यापारी) विश्वास व नातेदारी पर व्यापार चलाते थे",
+      "meaningEn": "Nattukottai Chettiars (Tamil Nadu Hundi banking across SE Asia), Marwaris & Banjaras operated via kinship trust"
+    },
+    {
+      "termHi": "उपनिवेशवाद व बाज़ार एकीकरण",
+      "termEn": "Colonialism & Monetisation",
+      "meaningHi": "अंग्रेजों ने हस्तशिल्प तोड़कर भारत को कच्चे माल (कपास, नील) का स्रोत बनाया और भारतीय व्यापारियों को अंतर्राष्ट्रीय बाजार से जोड़ा (मारवाड़ी उदय)",
+      "meaningEn": "British rule monetised villages, ruined local weavers and spurred Marwari expansion into colonial commerce"
+    },
+    {
+      "termHi": "वस्तुकरण व उपभोगवाद",
+      "termEn": "Commoditisation & Consumption",
+      "meaningHi": "पहले गैर-बाज़ार रही चीजों (पानी की बोतल, अंग, विवाह सेवाएँ, स्वास्थ्य/शिक्षा) का बिकाऊ वस्तु बनना; विज्ञापन से 'ब्रांड पहचान व हैसियत' बेचना",
+      "meaningEn": "Turning non-market goods/services (bottled water, kidneys, wellness, weddings) into priced commodities; consumption signals social status"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "अर्थशास्त्र बाज़ार को केवल माँग-पूर्ति तंत्र मानता है, पर समाजशास्त्र दिखाता है कि बाज़ार सामाजिक-सांस्कृतिक संस्थाओं (जाति, नातेदारी, विश्वास व सत्ता) से गहराई से जुड़ा है। धोरई हाट व चेट्टियार बैंकर इसके भारतीय उदाहरण हैं।",
+        "पुस्तक संदर्भ: 'भारतीय समाज' (अध्याय 4) के अंतर्गत 'बाज़ार एक सामाजिक संस्था के रूप में' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: अदृश्य हाथ (Invisible Hand) — 1776 (द वेल्थ ऑफ नेशंस): एडम स्मिथ के अनुसार व्यक्तिगत स्वार्थ और स्वतंत्र बाजार प्रतिस्पर्धा स्वतः समाज का कल्याण करते हैं (Laissez-Faire / हस्तक्षेप-रहित राज्य)।",
+        "पूरक सिद्धांत: बाज़ार का समाजशास्त्रीय दृष्टिकोण — बाज़ार सांस्कृतिक प्रथाओं, विश्वास, जाति व वर्ग असमानता में गुँथे होते हैं (अल्फ्रेड गेल का बस्तर का धोराई साप्ताहिक हाट अध्ययन)।"
+      ],
+      "pointsEn": [
+        "While Economics treats markets as impersonal price machines, Sociology reveals markets are embedded in social norms, caste networks and power—illustrated by Bastar's Dhorai weekly market, Marwari/Chettiar trading communities and modern commodification.",
+        "Textbook context: Within 'Indian Society' (Chapter 4), 'The Market as a Social Institution' builds foundational mastery.",
+        "Core concept: Adam Smith's Invisible Hand — Adam Smith (1776): self-interest and free market competition coordinate supply & welfare without state meddling (Laissez-Faire).",
+        "Supporting idea: Sociological View of Markets — Markets are socially embedded institutions shaped by caste, ritual status & kinship (Alfred Gell's Dhorai market study)."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "'हुंडी' (Hundi) पूर्व-औपनिवेशिक भारत का विनिमय-पत्र/वचन-पत्र था, जो पारंपरिक बैंकरों के आपसी जातिगत व पारिवारिक भरोसे पर चलता था।",
+        "बस्तर के धोराई बाजार में बैठने की व्यवस्था (Spatial Layout) समाज की ऊँच-नीच दर्शाती थी: बीच में कपड़ा/आभूषण के सवर्ण व्यापारी और किनारों पर कुम्हार-लौहार व आदिवासी महिलाएं।",
+        "कार्ल मार्क्स ने पूँजीवाद को शोषणकारी व्यवस्था बताया जो श्रम को भी एक बिकाऊ वस्तु (Commodity) बना देती है और समाज को पूँजीपति व श्रमिक में बाँटती है।",
+        "मैक्स वेबर के अनुसार 'उपभोग' आज वर्ग स्थिति (Status Group) दिखाने का मुख्य प्रतीक बन गया है (जैसे महंगे फोन, क्लब व कार)।"
+      ],
+      "pointsEn": [
+        "Hundi (traditional credit bill) functioned smoothly via tightly knit community trust without formal courts.",
+        "Spatial layout of Dhorai market physically mapped social rank between elite traders and tribal sellers.",
+        "Marx critiqued capitalism for commodifying human labour itself while driving endless profit extraction.",
+        "Modern advertising sells lifestyle status and identity, not merely physical utility."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "भारत में आज भी गाँवों के साप्ताहिक हाट-बाजार और बड़े त्योहार (दीपावली मेले) आर्थिक व सामाजिक मिलन के केंद्र हैं।",
+        "कोचिंग संस्थान, विवाह ब्यूरो, और पैकेज्ड मिनरल वाटर भारत में तेजी से बढ़ते 'वस्तुकरण' (Commoditisation) के उदाहरण हैं।",
+        "उदारीकरण (1991) के बाद भारत में मॉल संस्कृति व ऑनलाइन ई-कॉमर्स (वर्चुअल मार्केट) ने परंपरागत छोटे किराना व्यापारियों के समक्ष नई प्रतिस्पर्धा खड़ी की है।",
+        "सरकारी बाज़ार हस्तक्षेप (PDS राशन, MSP) तब आवश्यक होता है जब मुक्त बाज़ार गरीबों के लिए भोजन-स्वास्थ्य को अप्राप्य बना दे।",
+        "सारणी त्वरित बिंदु: मूल चालक — अव्यक्तिक कीमत व माँग-पूर्ति (सामाजिक संबंध, संस्कृति, जाति व विश्वास); प्रमुख उदाहरण — एडम स्मिथ का 'अदृश्य हाथ' (धोराई हाट व नाट्टुकोट्टई चेट्टियार नेटवर्क); उपभोग का अर्थ — उपयोगिता संतुष्टि (सामाजिक हैसियत, पहचान व वर्ग प्रदर्शन); आधुनिक प्रवृत्ति — दक्षता, वैश्वीकरण, ई-कॉमर्स (वस्तुकरण, श्रमिक अलगाव व असमान पहुँच)।"
+      ],
+      "pointsEn": [
+        "Weekly village haats remain both economic lifelines and community festivals across rural India.",
+        "Private coaching hubs, bottled water and curated destination weddings mark rapid commodification.",
+        "Post-1991 malls and e-commerce transformed retail while squeezing local kirana shops.",
+        "Online trading like Pushkar cattle fair vs Amazon illustrates India's blend of traditional and virtual markets.",
+        "Quick table highlight: Core Driver — Impersonal price & Demand-Supply (Norms, kinship, caste trust & power); Key Reference — Adam Smith's 'Invisible Hand' (Alfred Gell (Dhorai market), Chettiar Hundis); Consumption Role — Rational utility maximisation (Status signalling, branding & social identity); Modern Tension — Free-market competition & efficiency (Commodification of water, care & labour)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "अदृश्य हाथ (Invisible Hand) — 1776 (द वेल्थ ऑफ नेशंस): एडम स्मिथ के अनुसार व्यक्तिगत स्वार्थ और स्वतंत्र बाजार प्रतिस्पर्धा स्वतः समाज का कल्याण करते हैं (Laissez-Faire / हस्तक्षेप-रहित राज्य)।",
+        "बाज़ार का समाजशास्त्रीय दृष्टिकोण — बाज़ार सांस्कृतिक प्रथाओं, विश्वास, जाति व वर्ग असमानता में गुँथे होते हैं (अल्फ्रेड गेल का बस्तर का धोराई साप्ताहिक हाट अध्ययन)।",
+        "धोराई साप्ताहिक बाजार (बस्तर) — आदिवासी बस्तर में साप्ताहिक हाट केवल क्रय-विक्रय नहीं, बल्कि सामाजिक मिलन व जाति-पदानुक्रम (केंद्रीय उच्च हिंदू व्यापारी बनाम बाहरी आदिवासी विक्रेता) का स्थान।",
+        "जाति-आधारित व्यापारिक नेटवर्क — नाट्टुकोट्टई चेट्टियार (तमिलनाडु — हुंडी द्वारा दक्षिण-पूर्व एशिया बैंकिंग), मारवाड़ी व बंजारा (नमक व्यापारी) विश्वास व नातेदारी पर व्यापार चलाते थे।",
+        "उपनिवेशवाद व बाज़ार एकीकरण — अंग्रेजों ने हस्तशिल्प तोड़कर भारत को कच्चे माल (कपास, नील) का स्रोत बनाया और भारतीय व्यापारियों को अंतर्राष्ट्रीय बाजार से जोड़ा (मारवाड़ी उदय)।",
+        "वस्तुकरण व उपभोगवाद — पहले गैर-बाज़ार रही चीजों (पानी की बोतल, अंग, विवाह सेवाएँ, स्वास्थ्य/शिक्षा) का बिकाऊ वस्तु बनना; विज्ञापन से 'ब्रांड पहचान व हैसियत' बेचना।"
+      ],
+      "pointsEn": [
+        "Adam Smith's Invisible Hand — Adam Smith (1776): self-interest and free market competition coordinate supply & welfare without state meddling (Laissez-Faire).",
+        "Sociological View of Markets — Markets are socially embedded institutions shaped by caste, ritual status & kinship (Alfred Gell's Dhorai market study).",
+        "Dhorai Weekly Market (Bastar) — Tribal Chhattisgarh weekly haat serving social gossip & trade while mirroring spatial hierarchy (central caste merchants vs outer tribals).",
+        "Caste-Based Mercantile Networks — Nattukottai Chettiars (Tamil Nadu Hundi banking across SE Asia), Marwaris & Banjaras operated via kinship trust.",
+        "Colonialism & Monetisation — British rule monetised villages, ruined local weavers and spurred Marwari expansion into colonial commerce.",
+        "Commoditisation & Consumption — Turning non-market goods/services (bottled water, kidneys, wellness, weddings) into priced commodities; consumption signals social status."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "केस विश्लेषण: 'धोराई साप्ताहिक बाज़ार की स्थानिक व्यवस्था सामाजिक असमानता को कैसे दर्शाती है?' — 4 बिंदु लिखें।",
+        "विश्लेषण: नाट्टुकोट्टई चेट्टियार व हुंडी प्रणाली का वर्णन कर 'विश्वास व नातेदारी' की भूमिका समझाएँ।",
+        "प्रोजेक्ट: वस्तुकरण (Commoditisation) के 4 आधुनिक भारतीय उदाहरण लिखकर उसके सामाजिक प्रभाव पर टिप्पणी करें।",
+        "परीक्षा टिप: एडम स्मिथ (अदृश्य हाथ / Laissez-Faire) बनाम अल्फ्रेड गेल (सामाजिक अंतर्निहितता) की तुलना स्पष्ट करें।"
+      ],
+      "pointsEn": [
+        "Case drill: Explain how Dhorai market's spatial arrangement reflects caste/tribal hierarchy.",
+        "Short note: Role of kinship trust & Hundi in Nattukottai Chettiar banking.",
+        "Examples: Write 4 modern Indian examples of Commoditisation (water, education, surrogacy/care, weddings).",
+        "Exam tip: Contrast Adam Smith's Invisible Hand with Sociological Embeddedness (Alfred Gell, Karl Polanyi)."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "बाज़ार का आर्थिक बनाम समाजशास्त्रीय परिप्रेक्ष्य",
+      "titleEn": "Economic vs Sociological View of the Market",
+      "headersHi": [
+        "पहलू",
+        "अर्थशास्त्रीय दृष्टिकोण",
+        "समाजशास्त्रीय दृष्टिकोण"
+      ],
+      "headersEn": [
+        "Dimension",
+        "Economic View",
+        "Sociological View"
+      ],
+      "rowsHi": [
+        [
+          "मूल चालक",
+          "अव्यक्तिक कीमत व माँग-पूर्ति",
+          "सामाजिक संबंध, संस्कृति, जाति व विश्वास"
+        ],
+        [
+          "प्रमुख उदाहरण",
+          "एडम स्मिथ का 'अदृश्य हाथ'",
+          "धोराई हाट व नाट्टुकोट्टई चेट्टियार नेटवर्क"
+        ],
+        [
+          "उपभोग का अर्थ",
+          "उपयोगिता संतुष्टि",
+          "सामाजिक हैसियत, पहचान व वर्ग प्रदर्शन"
+        ],
+        [
+          "आधुनिक प्रवृत्ति",
+          "दक्षता, वैश्वीकरण, ई-कॉमर्स",
+          "वस्तुकरण, श्रमिक अलगाव व असमान पहुँच"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Core Driver",
+          "Impersonal price & Demand-Supply",
+          "Norms, kinship, caste trust & power"
+        ],
+        [
+          "Key Reference",
+          "Adam Smith's 'Invisible Hand'",
+          "Alfred Gell (Dhorai market), Chettiar Hundis"
+        ],
+        [
+          "Consumption Role",
+          "Rational utility maximisation",
+          "Status signalling, branding & social identity"
+        ],
+        [
+          "Modern Tension",
+          "Free-market competition & efficiency",
+          "Commodification of water, care & labour"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'बाज़ार एक सामाजिक संस्था के रूप में' अध्याय के संदर्भ में 'अदृश्य हाथ (Invisible Hand)' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Adam Smith's Invisible Hand' in the context of 'The Market as a Social Institution'.",
+      "answerHi": "अदृश्य हाथ (Invisible Hand): 1776 (द वेल्थ ऑफ नेशंस): एडम स्मिथ के अनुसार व्यक्तिगत स्वार्थ और स्वतंत्र बाजार प्रतिस्पर्धा स्वतः समाज का कल्याण करते हैं (Laissez-Faire / हस्तक्षेप-रहित राज्य)।",
+      "answerEn": "Adam Smith's Invisible Hand: Adam Smith (1776): self-interest and free market competition coordinate supply & welfare without state meddling (Laissez-Faire)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'बाज़ार का समाजशास्त्रीय दृष्टिकोण' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Sociological View of Markets'?",
+      "answerHi": "बाज़ार का समाजशास्त्रीय दृष्टिकोण: बाज़ार सांस्कृतिक प्रथाओं, विश्वास, जाति व वर्ग असमानता में गुँथे होते हैं (अल्फ्रेड गेल का बस्तर का धोराई साप्ताहिक हाट अध्ययन)।",
+      "answerEn": "Sociological View of Markets: Markets are socially embedded institutions shaped by caste, ritual status & kinship (Alfred Gell's Dhorai market study)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'बाज़ार एक सामाजिक संस्था के रूप में' में 'धोराई साप्ताहिक बाजार (बस्तर)' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Dhorai Weekly Market (Bastar)' in 'The Market as a Social Institution' in one sentence.",
+      "answerHi": "धोराई साप्ताहिक बाजार (बस्तर) का अर्थ आदिवासी बस्तर में साप्ताहिक हाट केवल क्रय-विक्रय नहीं, बल्कि सामाजिक मिलन व जाति-पदानुक्रम (केंद्रीय उच्च हिंदू व्यापारी बनाम बाहरी आदिवासी विक्रेता) का स्थान है।",
+      "answerEn": "Dhorai Weekly Market (Bastar) refers to Tribal Chhattisgarh weekly haat serving social gossip & trade while mirroring spatial hierarchy (central caste merchants vs outer tribals)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'जाति-आधारित व्यापारिक नेटवर्क' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Caste-Based Mercantile Networks' used?",
+      "answerHi": "जाति-आधारित व्यापारिक नेटवर्क: नाट्टुकोट्टई चेट्टियार (तमिलनाडु — हुंडी द्वारा दक्षिण-पूर्व एशिया बैंकिंग), मारवाड़ी व बंजारा (नमक व्यापारी) विश्वास व नातेदारी पर व्यापार चलाते थे।",
+      "answerEn": "Caste-Based Mercantile Networks: Nattukottai Chettiars (Tamil Nadu Hundi banking across SE Asia), Marwaris & Banjaras operated via kinship trust."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'बाज़ार एक सामाजिक संस्था के रूप में' में 'अदृश्य हाथ (Invisible Hand)' और 'बाज़ार का समाजशास्त्रीय दृष्टिकोण' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Adam Smith's Invisible Hand' and 'Sociological View of Markets' in 'The Market as a Social Institution'.",
+      "answerHi": "(1) अदृश्य हाथ (Invisible Hand): 1776 (द वेल्थ ऑफ नेशंस): एडम स्मिथ के अनुसार व्यक्तिगत स्वार्थ और स्वतंत्र बाजार प्रतिस्पर्धा स्वतः समाज का कल्याण करते हैं (Laissez-Faire / हस्तक्षेप-रहित राज्य)। (2) बाज़ार का समाजशास्त्रीय दृष्टिकोण: बाज़ार सांस्कृतिक प्रथाओं, विश्वास, जाति व वर्ग असमानता में गुँथे होते हैं (अल्फ्रेड गेल का बस्तर का धोराई साप्ताहिक हाट अध्ययन)। (3) 'हुंडी' (Hundi) पूर्व-औपनिवेशिक भारत का विनिमय-पत्र/वचन-पत्र था, जो पारंपरिक बैंकरों के आपसी जातिगत व पारिवारिक भरोसे पर चलता था।",
+      "answerEn": "(1) Adam Smith's Invisible Hand: Adam Smith (1776): self-interest and free market competition coordinate supply & welfare without state meddling (Laissez-Faire). (2) Sociological View of Markets: Markets are socially embedded institutions shaped by caste, ritual status & kinship (Alfred Gell's Dhorai market study). (3) Hundi (traditional credit bill) functioned smoothly via tightly knit community trust without formal courts."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'धोराई साप्ताहिक बाजार (बस्तर)' तथा 'उपनिवेशवाद व बाज़ार एकीकरण' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Dhorai Weekly Market (Bastar)' and 'Colonialism & Monetisation'.",
+      "answerHi": "(1) धोराई साप्ताहिक बाजार (बस्तर): आदिवासी बस्तर में साप्ताहिक हाट केवल क्रय-विक्रय नहीं, बल्कि सामाजिक मिलन व जाति-पदानुक्रम (केंद्रीय उच्च हिंदू व्यापारी बनाम बाहरी आदिवासी विक्रेता) का स्थान। (2) उपनिवेशवाद व बाज़ार एकीकरण: अंग्रेजों ने हस्तशिल्प तोड़कर भारत को कच्चे माल (कपास, नील) का स्रोत बनाया और भारतीय व्यापारियों को अंतर्राष्ट्रीय बाजार से जोड़ा (मारवाड़ी उदय)। (3) व्यावहारिक पक्ष: भारत में आज भी गाँवों के साप्ताहिक हाट-बाजार और बड़े त्योहार (दीपावली मेले) आर्थिक व सामाजिक मिलन के केंद्र हैं।",
+      "answerEn": "(1) Dhorai Weekly Market (Bastar): Tribal Chhattisgarh weekly haat serving social gossip & trade while mirroring spatial hierarchy (central caste merchants vs outer tribals). (2) Colonialism & Monetisation: British rule monetised villages, ruined local weavers and spurred Marwari expansion into colonial commerce. (3) Practical relevance: Weekly village haats remain both economic lifelines and community festivals across rural India."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'बाज़ार एक सामाजिक संस्था के रूप में' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'The Market as a Social Institution' in three points.",
+      "answerHi": "(1) भारत में आज भी गाँवों के साप्ताहिक हाट-बाजार और बड़े त्योहार (दीपावली मेले) आर्थिक व सामाजिक मिलन के केंद्र हैं। (2) कोचिंग संस्थान, विवाह ब्यूरो, और पैकेज्ड मिनरल वाटर भारत में तेजी से बढ़ते 'वस्तुकरण' (Commoditisation) के उदाहरण हैं। (3) उदारीकरण (1991) के बाद भारत में मॉल संस्कृति व ऑनलाइन ई-कॉमर्स (वर्चुअल मार्केट) ने परंपरागत छोटे किराना व्यापारियों के समक्ष नई प्रतिस्पर्धा खड़ी की है।",
+      "answerEn": "(1) Weekly village haats remain both economic lifelines and community festivals across rural India. (2) Private coaching hubs, bottled water and curated destination weddings mark rapid commodification. (3) Post-1991 malls and e-commerce transformed retail while squeezing local kirana shops."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'बाज़ार एक सामाजिक संस्था के रूप में' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'The Market as a Social Institution'.",
+      "answerHi": "(1) केस विश्लेषण: 'धोराई साप्ताहिक बाज़ार की स्थानिक व्यवस्था सामाजिक असमानता को कैसे दर्शाती है?' — 4 बिंदु लिखें। (2) विश्लेषण: नाट्टुकोट्टई चेट्टियार व हुंडी प्रणाली का वर्णन कर 'विश्वास व नातेदारी' की भूमिका समझाएँ। (3) प्रोजेक्ट: वस्तुकरण (Commoditisation) के 4 आधुनिक भारतीय उदाहरण लिखकर उसके सामाजिक प्रभाव पर टिप्पणी करें।",
+      "answerEn": "(1) Case drill: Explain how Dhorai market's spatial arrangement reflects caste/tribal hierarchy. (2) Short note: Role of kinship trust & Hundi in Nattukottai Chettiar banking. (3) Examples: Write 4 modern Indian examples of Commoditisation (water, education, surrogacy/care, weddings)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'बाज़ार एक सामाजिक संस्था के रूप में' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'The Market as a Social Institution'.",
+      "answerHi": "अर्थशास्त्र बाज़ार को केवल माँग-पूर्ति तंत्र मानता है, पर समाजशास्त्र दिखाता है कि बाज़ार सामाजिक-सांस्कृतिक संस्थाओं (जाति, नातेदारी, विश्वास व सत्ता) से गहराई से जुड़ा है। धोरई हाट व चेट्टियार बैंकर इसके भारतीय उदाहरण हैं। मुख्य घटक: (1) 'हुंडी' (Hundi) पूर्व-औपनिवेशिक भारत का विनिमय-पत्र/वचन-पत्र था, जो पारंपरिक बैंकरों के आपसी जातिगत व पारिवारिक भरोसे पर चलता था। (2) बस्तर के धोराई बाजार में बैठने की व्यवस्था (Spatial Layout) समाज की ऊँच-नीच दर्शाती थी: बीच में कपड़ा/आभूषण के सवर्ण व्यापारी और किनारों पर कुम्हार-लौहार व आदिवासी महिलाएं। (3) कार्ल मार्क्स ने पूँजीवाद को शोषणकारी व्यवस्था बताया जो श्रम को भी एक बिकाऊ वस्तु (Commodity) बना देती है और समाज को पूँजीपति व श्रमिक में बाँटती है। (4) मैक्स वेबर के अनुसार 'उपभोग' आज वर्ग स्थिति (Status Group) दिखाने का मुख्य प्रतीक बन गया है (जैसे महंगे फोन, क्लब व कार)। तुलनात्मक सारणी के अनुसार: मूल चालक — अव्यक्तिक कीमत व माँग-पूर्ति (सामाजिक संबंध, संस्कृति, जाति व विश्वास); प्रमुख उदाहरण — एडम स्मिथ का 'अदृश्य हाथ' (धोराई हाट व नाट्टुकोट्टई चेट्टियार नेटवर्क); उपभोग का अर्थ — उपयोगिता संतुष्टि (सामाजिक हैसियत, पहचान व वर्ग प्रदर्शन); आधुनिक प्रवृत्ति — दक्षता, वैश्वीकरण, ई-कॉमर्स (वस्तुकरण, श्रमिक अलगाव व असमान पहुँच)।",
+      "answerEn": "While Economics treats markets as impersonal price machines, Sociology reveals markets are embedded in social norms, caste networks and power—illustrated by Bastar's Dhorai weekly market, Marwari/Chettiar trading communities and modern commodification. Core components: (1) Hundi (traditional credit bill) functioned smoothly via tightly knit community trust without formal courts. (2) Spatial layout of Dhorai market physically mapped social rank between elite traders and tribal sellers. (3) Marx critiqued capitalism for commodifying human labour itself while driving endless profit extraction. (4) Modern advertising sells lifestyle status and identity, not merely physical utility. Key comparison: Core Driver — Impersonal price & Demand-Supply (Norms, kinship, caste trust & power); Key Reference — Adam Smith's 'Invisible Hand' (Alfred Gell (Dhorai market), Chettiar Hundis); Consumption Role — Rational utility maximisation (Status signalling, branding & social identity); Modern Tension — Free-market competition & efficiency (Commodification of water, care & labour)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'बाज़ार एक सामाजिक संस्था के रूप में' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'The Market as a Social Institution' with examples.",
+      "answerHi": "तुलनात्मक विवरण (बाज़ार का आर्थिक बनाम समाजशास्त्रीय परिप्रेक्ष्य): मूल चालक — अव्यक्तिक कीमत व माँग-पूर्ति (सामाजिक संबंध, संस्कृति, जाति व विश्वास); प्रमुख उदाहरण — एडम स्मिथ का 'अदृश्य हाथ' (धोराई हाट व नाट्टुकोट्टई चेट्टियार नेटवर्क); उपभोग का अर्थ — उपयोगिता संतुष्टि (सामाजिक हैसियत, पहचान व वर्ग प्रदर्शन); आधुनिक प्रवृत्ति — दक्षता, वैश्वीकरण, ई-कॉमर्स (वस्तुकरण, श्रमिक अलगाव व असमान पहुँच)। इसके अतिरिक्त जाति-आधारित व्यापारिक नेटवर्क (नाट्टुकोट्टई चेट्टियार (तमिलनाडु — हुंडी द्वारा दक्षिण-पूर्व एशिया बैंकिंग), मारवाड़ी व बंजारा (नमक व्यापारी) विश्वास व नातेदारी पर व्यापार चलाते थे) तथा वस्तुकरण व उपभोगवाद (पहले गैर-बाज़ार रही चीजों (पानी की बोतल, अंग, विवाह सेवाएँ, स्वास्थ्य/शिक्षा) का बिकाऊ वस्तु बनना; विज्ञापन से 'ब्रांड पहचान व हैसियत' बेचना) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Economic vs Sociological View of the Market): Core Driver — Impersonal price & Demand-Supply (Norms, kinship, caste trust & power); Key Reference — Adam Smith's 'Invisible Hand' (Alfred Gell (Dhorai market), Chettiar Hundis); Consumption Role — Rational utility maximisation (Status signalling, branding & social identity); Modern Tension — Free-market competition & efficiency (Commodification of water, care & labour). Furthermore, Caste-Based Mercantile Networks (Nattukottai Chettiars (Tamil Nadu Hundi banking across SE Asia), Marwaris & Banjaras operated via kinship trust) and Commoditisation & Consumption (Turning non-market goods/services (bottled water, kidneys, wellness, weddings) into priced commodities; consumption signals social status) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'बाज़ार एक सामाजिक संस्था के रूप में' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'The Market as a Social Institution' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) भारत में आज भी गाँवों के साप्ताहिक हाट-बाजार और बड़े त्योहार (दीपावली मेले) आर्थिक व सामाजिक मिलन के केंद्र हैं। (2) कोचिंग संस्थान, विवाह ब्यूरो, और पैकेज्ड मिनरल वाटर भारत में तेजी से बढ़ते 'वस्तुकरण' (Commoditisation) के उदाहरण हैं। (3) उदारीकरण (1991) के बाद भारत में मॉल संस्कृति व ऑनलाइन ई-कॉमर्स (वर्चुअल मार्केट) ने परंपरागत छोटे किराना व्यापारियों के समक्ष नई प्रतिस्पर्धा खड़ी की है। (4) उपनिवेशवाद व बाज़ार एकीकरण: अंग्रेजों ने हस्तशिल्प तोड़कर भारत को कच्चे माल (कपास, नील) का स्रोत बनाया और भारतीय व्यापारियों को अंतर्राष्ट्रीय बाजार से जोड़ा (मारवाड़ी उदय)। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Weekly village haats remain both economic lifelines and community festivals across rural India. (2) Private coaching hubs, bottled water and curated destination weddings mark rapid commodification. (3) Post-1991 malls and e-commerce transformed retail while squeezing local kirana shops. (4) Colonialism & Monetisation: British rule monetised villages, ruined local weavers and spurred Marwari expansion into colonial commerce. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'बाज़ार एक सामाजिक संस्था के रूप में' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'The Market as a Social Institution'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) केस विश्लेषण: 'धोराई साप्ताहिक बाज़ार की स्थानिक व्यवस्था सामाजिक असमानता को कैसे दर्शाती है?' — 4 बिंदु लिखें। (2) विश्लेषण: नाट्टुकोट्टई चेट्टियार व हुंडी प्रणाली का वर्णन कर 'विश्वास व नातेदारी' की भूमिका समझाएँ। (3) प्रोजेक्ट: वस्तुकरण (Commoditisation) के 4 आधुनिक भारतीय उदाहरण लिखकर उसके सामाजिक प्रभाव पर टिप्पणी करें। (4) परीक्षा टिप: एडम स्मिथ (अदृश्य हाथ / Laissez-Faire) बनाम अल्फ्रेड गेल (सामाजिक अंतर्निहितता) की तुलना स्पष्ट करें। मौखिकी हेतु सभी मुख्य शब्द (अदृश्य हाथ (Invisible Hand), बाज़ार का समाजशास्त्रीय दृष्टिकोण, धोराई साप्ताहिक बाजार (बस्तर)) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Case drill: Explain how Dhorai market's spatial arrangement reflects caste/tribal hierarchy. (2) Short note: Role of kinship trust & Hundi in Nattukottai Chettiar banking. (3) Examples: Write 4 modern Indian examples of Commoditisation (water, education, surrogacy/care, weddings). (4) Exam tip: Contrast Adam Smith's Invisible Hand with Sociological Embeddedness (Alfred Gell, Karl Polanyi). Keep core terms (Adam Smith's Invisible Hand, Sociological View of Markets, Dhorai Weekly Market (Bastar)) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'बाज़ार एक सामाजिक संस्था के रूप में' के अंतर्गत किसका अर्थ \"1776 (द वेल्थ ऑफ नेशंस): एडम स्मिथ के अनुसार व्यक्तिगत स्वार्थ और स्वतंत्र बाजार प्रतिस्पर्धा स्वतः समाज का कल्याण करते हैं (Laissez-Faire / हस्तक्षेप-रहित राज्य)\" है?",
+      "questionEn": "Under 'The Market as a Social Institution', which concept means \"Adam Smith (1776): self-interest and free market competition coordinate supply & welfare without state meddling (Laissez-Faire)\"?",
+      "optionsHi": [
+        "अदृश्य हाथ (Invisible Hand)",
+        "बाज़ार का समाजशास्त्रीय दृष्टिकोण",
+        "धोराई साप्ताहिक बाजार (बस्तर)",
+        "जाति-आधारित व्यापारिक नेटवर्क"
+      ],
+      "optionsEn": [
+        "Adam Smith's Invisible Hand",
+        "Sociological View of Markets",
+        "Dhorai Weekly Market (Bastar)",
+        "Caste-Based Mercantile Networks"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "अदृश्य हाथ (Invisible Hand): 1776 (द वेल्थ ऑफ नेशंस): एडम स्मिथ के अनुसार व्यक्तिगत स्वार्थ और स्वतंत्र बाजार प्रतिस्पर्धा स्वतः समाज का कल्याण करते हैं (Laissez-Faire / हस्तक्षेप-रहित राज्य)।",
+      "explanationEn": "Adam Smith's Invisible Hand: Adam Smith (1776): self-interest and free market competition coordinate supply & welfare without state meddling (Laissez-Faire)."
+    },
+    {
+      "id": 2,
+      "questionHi": "'बाज़ार एक सामाजिक संस्था के रूप में' के अंतर्गत किसका अर्थ \"बाज़ार सांस्कृतिक प्रथाओं, विश्वास, जाति व वर्ग असमानता में गुँथे होते हैं (अल्फ्रेड गेल का बस्तर का धोराई साप्ताहिक हाट अध्ययन)\" है?",
+      "questionEn": "Under 'The Market as a Social Institution', which concept means \"Markets are socially embedded institutions shaped by caste, ritual status & kinship (Alfred Gell's Dhorai market study)\"?",
+      "optionsHi": [
+        "धोराई साप्ताहिक बाजार (बस्तर)",
+        "बाज़ार का समाजशास्त्रीय दृष्टिकोण",
+        "जाति-आधारित व्यापारिक नेटवर्क",
+        "उपनिवेशवाद व बाज़ार एकीकरण"
+      ],
+      "optionsEn": [
+        "Dhorai Weekly Market (Bastar)",
+        "Sociological View of Markets",
+        "Caste-Based Mercantile Networks",
+        "Colonialism & Monetisation"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "बाज़ार का समाजशास्त्रीय दृष्टिकोण: बाज़ार सांस्कृतिक प्रथाओं, विश्वास, जाति व वर्ग असमानता में गुँथे होते हैं (अल्फ्रेड गेल का बस्तर का धोराई साप्ताहिक हाट अध्ययन)।",
+      "explanationEn": "Sociological View of Markets: Markets are socially embedded institutions shaped by caste, ritual status & kinship (Alfred Gell's Dhorai market study)."
+    },
+    {
+      "id": 3,
+      "questionHi": "'बाज़ार एक सामाजिक संस्था के रूप में' के अंतर्गत किसका अर्थ \"आदिवासी बस्तर में साप्ताहिक हाट केवल क्रय-विक्रय नहीं, बल्कि सामाजिक मिलन व जाति-पदानुक्रम (केंद्रीय उच्च हिंदू व्यापारी बनाम बाहरी आदिवासी विक्रेता) का स्थान\" है?",
+      "questionEn": "Under 'The Market as a Social Institution', which concept means \"Tribal Chhattisgarh weekly haat serving social gossip & trade while mirroring spatial hierarchy (central caste merchants vs outer tribals)\"?",
+      "optionsHi": [
+        "जाति-आधारित व्यापारिक नेटवर्क",
+        "उपनिवेशवाद व बाज़ार एकीकरण",
+        "धोराई साप्ताहिक बाजार (बस्तर)",
+        "वस्तुकरण व उपभोगवाद"
+      ],
+      "optionsEn": [
+        "Caste-Based Mercantile Networks",
+        "Colonialism & Monetisation",
+        "Dhorai Weekly Market (Bastar)",
+        "Commoditisation & Consumption"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "धोराई साप्ताहिक बाजार (बस्तर): आदिवासी बस्तर में साप्ताहिक हाट केवल क्रय-विक्रय नहीं, बल्कि सामाजिक मिलन व जाति-पदानुक्रम (केंद्रीय उच्च हिंदू व्यापारी बनाम बाहरी आदिवासी विक्रेता) का स्थान।",
+      "explanationEn": "Dhorai Weekly Market (Bastar): Tribal Chhattisgarh weekly haat serving social gossip & trade while mirroring spatial hierarchy (central caste merchants vs outer tribals)."
+    },
+    {
+      "id": 4,
+      "questionHi": "'बाज़ार एक सामाजिक संस्था के रूप में' के अंतर्गत किसका अर्थ \"नाट्टुकोट्टई चेट्टियार (तमिलनाडु — हुंडी द्वारा दक्षिण-पूर्व एशिया बैंकिंग), मारवाड़ी व बंजारा (नमक व्यापारी) विश्वास व नातेदारी पर व्यापार चलाते थे\" है?",
+      "questionEn": "Under 'The Market as a Social Institution', which concept means \"Nattukottai Chettiars (Tamil Nadu Hundi banking across SE Asia), Marwaris & Banjaras operated via kinship trust\"?",
+      "optionsHi": [
+        "उपनिवेशवाद व बाज़ार एकीकरण",
+        "वस्तुकरण व उपभोगवाद",
+        "अदृश्य हाथ (Invisible Hand)",
+        "जाति-आधारित व्यापारिक नेटवर्क"
+      ],
+      "optionsEn": [
+        "Colonialism & Monetisation",
+        "Commoditisation & Consumption",
+        "Adam Smith's Invisible Hand",
+        "Caste-Based Mercantile Networks"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "जाति-आधारित व्यापारिक नेटवर्क: नाट्टुकोट्टई चेट्टियार (तमिलनाडु — हुंडी द्वारा दक्षिण-पूर्व एशिया बैंकिंग), मारवाड़ी व बंजारा (नमक व्यापारी) विश्वास व नातेदारी पर व्यापार चलाते थे।",
+      "explanationEn": "Caste-Based Mercantile Networks: Nattukottai Chettiars (Tamil Nadu Hundi banking across SE Asia), Marwaris & Banjaras operated via kinship trust."
+    },
+    {
+      "id": 5,
+      "questionHi": "'बाज़ार एक सामाजिक संस्था के रूप में' के अंतर्गत किसका अर्थ \"अंग्रेजों ने हस्तशिल्प तोड़कर भारत को कच्चे माल (कपास, नील) का स्रोत बनाया और भारतीय व्यापारियों को अंतर्राष्ट्रीय बाजार से जोड़ा (मारवाड़ी उदय)\" है?",
+      "questionEn": "Under 'The Market as a Social Institution', which concept means \"British rule monetised villages, ruined local weavers and spurred Marwari expansion into colonial commerce\"?",
+      "optionsHi": [
+        "उपनिवेशवाद व बाज़ार एकीकरण",
+        "वस्तुकरण व उपभोगवाद",
+        "अदृश्य हाथ (Invisible Hand)",
+        "बाज़ार का समाजशास्त्रीय दृष्टिकोण"
+      ],
+      "optionsEn": [
+        "Colonialism & Monetisation",
+        "Commoditisation & Consumption",
+        "Adam Smith's Invisible Hand",
+        "Sociological View of Markets"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "उपनिवेशवाद व बाज़ार एकीकरण: अंग्रेजों ने हस्तशिल्प तोड़कर भारत को कच्चे माल (कपास, नील) का स्रोत बनाया और भारतीय व्यापारियों को अंतर्राष्ट्रीय बाजार से जोड़ा (मारवाड़ी उदय)।",
+      "explanationEn": "Colonialism & Monetisation: British rule monetised villages, ruined local weavers and spurred Marwari expansion into colonial commerce."
+    },
+    {
+      "id": 6,
+      "questionHi": "'बाज़ार एक सामाजिक संस्था के रूप में' के अंतर्गत किसका अर्थ \"पहले गैर-बाज़ार रही चीजों (पानी की बोतल, अंग, विवाह सेवाएँ, स्वास्थ्य/शिक्षा) का बिकाऊ वस्तु बनना; विज्ञापन से 'ब्रांड पहचान व हैसियत' बेचना\" है?",
+      "questionEn": "Under 'The Market as a Social Institution', which concept means \"Turning non-market goods/services (bottled water, kidneys, wellness, weddings) into priced commodities; consumption signals social status\"?",
+      "optionsHi": [
+        "अदृश्य हाथ (Invisible Hand)",
+        "वस्तुकरण व उपभोगवाद",
+        "बाज़ार का समाजशास्त्रीय दृष्टिकोण",
+        "धोराई साप्ताहिक बाजार (बस्तर)"
+      ],
+      "optionsEn": [
+        "Adam Smith's Invisible Hand",
+        "Commoditisation & Consumption",
+        "Sociological View of Markets",
+        "Dhorai Weekly Market (Bastar)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "वस्तुकरण व उपभोगवाद: पहले गैर-बाज़ार रही चीजों (पानी की बोतल, अंग, विवाह सेवाएँ, स्वास्थ्य/शिक्षा) का बिकाऊ वस्तु बनना; विज्ञापन से 'ब्रांड पहचान व हैसियत' बेचना।",
+      "explanationEn": "Commoditisation & Consumption: Turning non-market goods/services (bottled water, kidneys, wellness, weddings) into priced commodities; consumption signals social status."
+    },
+    {
+      "id": 7,
+      "questionHi": "'अदृश्य हाथ (Invisible Hand)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Adam Smith's Invisible Hand'?",
+      "optionsHi": [
+        "बाज़ार सांस्कृतिक प्रथाओं, विश्वास, जाति व वर्ग असमानता में गुँथे होते हैं (अल्फ्रेड गेल का बस्तर का धोराई साप्ताहिक हाट अध्ययन)",
+        "आदिवासी बस्तर में साप्ताहिक हाट केवल क्रय-विक्रय नहीं, बल्कि सामाजिक मिलन व जाति-पदानुक्रम (केंद्रीय उच्च हिंदू व्यापारी बनाम बाहरी आदिवासी विक्रेता) का स्थान",
+        "1776 (द वेल्थ ऑफ नेशंस): एडम स्मिथ के अनुसार व्यक्तिगत स्वार्थ और स्वतंत्र बाजार प्रतिस्पर्धा स्वतः समाज का कल्याण करते हैं (Laissez-Faire / हस्तक्षेप-रहित राज्य)",
+        "नाट्टुकोट्टई चेट्टियार (तमिलनाडु — हुंडी द्वारा दक्षिण-पूर्व एशिया बैंकिंग), मारवाड़ी व बंजारा (नमक व्यापारी) विश्वास व नातेदारी पर व्यापार चलाते थे"
+      ],
+      "optionsEn": [
+        "Markets are socially embedded institutions shaped by caste, ritual status & kinship (Alfred Gell's Dhorai market study)",
+        "Tribal Chhattisgarh weekly haat serving social gossip & trade while mirroring spatial hierarchy (central caste merchants vs outer tribals)",
+        "Adam Smith (1776): self-interest and free market competition coordinate supply & welfare without state meddling (Laissez-Faire)",
+        "Nattukottai Chettiars (Tamil Nadu Hundi banking across SE Asia), Marwaris & Banjaras operated via kinship trust"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: अदृश्य हाथ (Invisible Hand) का तात्पर्य 1776 (द वेल्थ ऑफ नेशंस): एडम स्मिथ के अनुसार व्यक्तिगत स्वार्थ और स्वतंत्र बाजार प्रतिस्पर्धा स्वतः समाज का कल्याण करते हैं (Laissez-Faire / हस्तक्षेप-रहित राज्य) है।",
+      "explanationEn": "Correct: Adam Smith's Invisible Hand means Adam Smith (1776): self-interest and free market competition coordinate supply & welfare without state meddling (Laissez-Faire)."
+    },
+    {
+      "id": 8,
+      "questionHi": "'बाज़ार का समाजशास्त्रीय दृष्टिकोण' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Sociological View of Markets'?",
+      "optionsHi": [
+        "आदिवासी बस्तर में साप्ताहिक हाट केवल क्रय-विक्रय नहीं, बल्कि सामाजिक मिलन व जाति-पदानुक्रम (केंद्रीय उच्च हिंदू व्यापारी बनाम बाहरी आदिवासी विक्रेता) का स्थान",
+        "नाट्टुकोट्टई चेट्टियार (तमिलनाडु — हुंडी द्वारा दक्षिण-पूर्व एशिया बैंकिंग), मारवाड़ी व बंजारा (नमक व्यापारी) विश्वास व नातेदारी पर व्यापार चलाते थे",
+        "अंग्रेजों ने हस्तशिल्प तोड़कर भारत को कच्चे माल (कपास, नील) का स्रोत बनाया और भारतीय व्यापारियों को अंतर्राष्ट्रीय बाजार से जोड़ा (मारवाड़ी उदय)",
+        "बाज़ार सांस्कृतिक प्रथाओं, विश्वास, जाति व वर्ग असमानता में गुँथे होते हैं (अल्फ्रेड गेल का बस्तर का धोराई साप्ताहिक हाट अध्ययन)"
+      ],
+      "optionsEn": [
+        "Tribal Chhattisgarh weekly haat serving social gossip & trade while mirroring spatial hierarchy (central caste merchants vs outer tribals)",
+        "Nattukottai Chettiars (Tamil Nadu Hundi banking across SE Asia), Marwaris & Banjaras operated via kinship trust",
+        "British rule monetised villages, ruined local weavers and spurred Marwari expansion into colonial commerce",
+        "Markets are socially embedded institutions shaped by caste, ritual status & kinship (Alfred Gell's Dhorai market study)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: बाज़ार का समाजशास्त्रीय दृष्टिकोण का तात्पर्य बाज़ार सांस्कृतिक प्रथाओं, विश्वास, जाति व वर्ग असमानता में गुँथे होते हैं (अल्फ्रेड गेल का बस्तर का धोराई साप्ताहिक हाट अध्ययन) है।",
+      "explanationEn": "Correct: Sociological View of Markets means Markets are socially embedded institutions shaped by caste, ritual status & kinship (Alfred Gell's Dhorai market study)."
+    },
+    {
+      "id": 9,
+      "questionHi": "'धोराई साप्ताहिक बाजार (बस्तर)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Dhorai Weekly Market (Bastar)'?",
+      "optionsHi": [
+        "आदिवासी बस्तर में साप्ताहिक हाट केवल क्रय-विक्रय नहीं, बल्कि सामाजिक मिलन व जाति-पदानुक्रम (केंद्रीय उच्च हिंदू व्यापारी बनाम बाहरी आदिवासी विक्रेता) का स्थान",
+        "नाट्टुकोट्टई चेट्टियार (तमिलनाडु — हुंडी द्वारा दक्षिण-पूर्व एशिया बैंकिंग), मारवाड़ी व बंजारा (नमक व्यापारी) विश्वास व नातेदारी पर व्यापार चलाते थे",
+        "अंग्रेजों ने हस्तशिल्प तोड़कर भारत को कच्चे माल (कपास, नील) का स्रोत बनाया और भारतीय व्यापारियों को अंतर्राष्ट्रीय बाजार से जोड़ा (मारवाड़ी उदय)",
+        "पहले गैर-बाज़ार रही चीजों (पानी की बोतल, अंग, विवाह सेवाएँ, स्वास्थ्य/शिक्षा) का बिकाऊ वस्तु बनना; विज्ञापन से 'ब्रांड पहचान व हैसियत' बेचना"
+      ],
+      "optionsEn": [
+        "Tribal Chhattisgarh weekly haat serving social gossip & trade while mirroring spatial hierarchy (central caste merchants vs outer tribals)",
+        "Nattukottai Chettiars (Tamil Nadu Hundi banking across SE Asia), Marwaris & Banjaras operated via kinship trust",
+        "British rule monetised villages, ruined local weavers and spurred Marwari expansion into colonial commerce",
+        "Turning non-market goods/services (bottled water, kidneys, wellness, weddings) into priced commodities; consumption signals social status"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: धोराई साप्ताहिक बाजार (बस्तर) का तात्पर्य आदिवासी बस्तर में साप्ताहिक हाट केवल क्रय-विक्रय नहीं, बल्कि सामाजिक मिलन व जाति-पदानुक्रम (केंद्रीय उच्च हिंदू व्यापारी बनाम बाहरी आदिवासी विक्रेता) का स्थान है।",
+      "explanationEn": "Correct: Dhorai Weekly Market (Bastar) means Tribal Chhattisgarh weekly haat serving social gossip & trade while mirroring spatial hierarchy (central caste merchants vs outer tribals)."
+    },
+    {
+      "id": 10,
+      "questionHi": "'जाति-आधारित व्यापारिक नेटवर्क' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Caste-Based Mercantile Networks'?",
+      "optionsHi": [
+        "अंग्रेजों ने हस्तशिल्प तोड़कर भारत को कच्चे माल (कपास, नील) का स्रोत बनाया और भारतीय व्यापारियों को अंतर्राष्ट्रीय बाजार से जोड़ा (मारवाड़ी उदय)",
+        "नाट्टुकोट्टई चेट्टियार (तमिलनाडु — हुंडी द्वारा दक्षिण-पूर्व एशिया बैंकिंग), मारवाड़ी व बंजारा (नमक व्यापारी) विश्वास व नातेदारी पर व्यापार चलाते थे",
+        "पहले गैर-बाज़ार रही चीजों (पानी की बोतल, अंग, विवाह सेवाएँ, स्वास्थ्य/शिक्षा) का बिकाऊ वस्तु बनना; विज्ञापन से 'ब्रांड पहचान व हैसियत' बेचना",
+        "1776 (द वेल्थ ऑफ नेशंस): एडम स्मिथ के अनुसार व्यक्तिगत स्वार्थ और स्वतंत्र बाजार प्रतिस्पर्धा स्वतः समाज का कल्याण करते हैं (Laissez-Faire / हस्तक्षेप-रहित राज्य)"
+      ],
+      "optionsEn": [
+        "British rule monetised villages, ruined local weavers and spurred Marwari expansion into colonial commerce",
+        "Nattukottai Chettiars (Tamil Nadu Hundi banking across SE Asia), Marwaris & Banjaras operated via kinship trust",
+        "Turning non-market goods/services (bottled water, kidneys, wellness, weddings) into priced commodities; consumption signals social status",
+        "Adam Smith (1776): self-interest and free market competition coordinate supply & welfare without state meddling (Laissez-Faire)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: जाति-आधारित व्यापारिक नेटवर्क का तात्पर्य नाट्टुकोट्टई चेट्टियार (तमिलनाडु — हुंडी द्वारा दक्षिण-पूर्व एशिया बैंकिंग), मारवाड़ी व बंजारा (नमक व्यापारी) विश्वास व नातेदारी पर व्यापार चलाते थे है।",
+      "explanationEn": "Correct: Caste-Based Mercantile Networks means Nattukottai Chettiars (Tamil Nadu Hundi banking across SE Asia), Marwaris & Banjaras operated via kinship trust."
+    },
+    {
+      "id": 11,
+      "questionHi": "'उपनिवेशवाद व बाज़ार एकीकरण' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Colonialism & Monetisation'?",
+      "optionsHi": [
+        "पहले गैर-बाज़ार रही चीजों (पानी की बोतल, अंग, विवाह सेवाएँ, स्वास्थ्य/शिक्षा) का बिकाऊ वस्तु बनना; विज्ञापन से 'ब्रांड पहचान व हैसियत' बेचना",
+        "1776 (द वेल्थ ऑफ नेशंस): एडम स्मिथ के अनुसार व्यक्तिगत स्वार्थ और स्वतंत्र बाजार प्रतिस्पर्धा स्वतः समाज का कल्याण करते हैं (Laissez-Faire / हस्तक्षेप-रहित राज्य)",
+        "अंग्रेजों ने हस्तशिल्प तोड़कर भारत को कच्चे माल (कपास, नील) का स्रोत बनाया और भारतीय व्यापारियों को अंतर्राष्ट्रीय बाजार से जोड़ा (मारवाड़ी उदय)",
+        "बाज़ार सांस्कृतिक प्रथाओं, विश्वास, जाति व वर्ग असमानता में गुँथे होते हैं (अल्फ्रेड गेल का बस्तर का धोराई साप्ताहिक हाट अध्ययन)"
+      ],
+      "optionsEn": [
+        "Turning non-market goods/services (bottled water, kidneys, wellness, weddings) into priced commodities; consumption signals social status",
+        "Adam Smith (1776): self-interest and free market competition coordinate supply & welfare without state meddling (Laissez-Faire)",
+        "British rule monetised villages, ruined local weavers and spurred Marwari expansion into colonial commerce",
+        "Markets are socially embedded institutions shaped by caste, ritual status & kinship (Alfred Gell's Dhorai market study)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: उपनिवेशवाद व बाज़ार एकीकरण का तात्पर्य अंग्रेजों ने हस्तशिल्प तोड़कर भारत को कच्चे माल (कपास, नील) का स्रोत बनाया और भारतीय व्यापारियों को अंतर्राष्ट्रीय बाजार से जोड़ा (मारवाड़ी उदय) है।",
+      "explanationEn": "Correct: Colonialism & Monetisation means British rule monetised villages, ruined local weavers and spurred Marwari expansion into colonial commerce."
+    },
+    {
+      "id": 12,
+      "questionHi": "'बाज़ार एक सामाजिक संस्था के रूप में' की मुख्य सारणी के अनुसार \"अव्यक्तिक कीमत व माँग-पूर्ति — सामाजिक संबंध, संस्कृति, जाति व विश्वास\" किससे जुड़ा है?",
+      "questionEn": "According to 'The Market as a Social Institution' summary, which matches \"Impersonal price & Demand-Supply — Norms, kinship, caste trust & power\"?",
+      "optionsHi": [
+        "मूल चालक",
+        "प्रमुख उदाहरण",
+        "उपभोग का अर्थ",
+        "आधुनिक प्रवृत्ति"
+      ],
+      "optionsEn": [
+        "Core Driver",
+        "Key Reference",
+        "Consumption Role",
+        "Modern Tension"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार मूल चालक की विशेषता 'अव्यक्तिक कीमत व माँग-पूर्ति' (सामाजिक संबंध, संस्कृति, जाति व विश्वास) है।",
+      "explanationEn": "From the table, Core Driver corresponds to 'Impersonal price & Demand-Supply' (Norms, kinship, caste trust & power)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'बाज़ार एक सामाजिक संस्था के रूप में' की मुख्य सारणी के अनुसार \"एडम स्मिथ का 'अदृश्य हाथ' — धोराई हाट व नाट्टुकोट्टई चेट्टियार नेटवर्क\" किससे जुड़ा है?",
+      "questionEn": "According to 'The Market as a Social Institution' summary, which matches \"Adam Smith's 'Invisible Hand' — Alfred Gell (Dhorai market), Chettiar Hundis\"?",
+      "optionsHi": [
+        "उपभोग का अर्थ",
+        "प्रमुख उदाहरण",
+        "आधुनिक प्रवृत्ति",
+        "मूल चालक"
+      ],
+      "optionsEn": [
+        "Consumption Role",
+        "Key Reference",
+        "Modern Tension",
+        "Core Driver"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार प्रमुख उदाहरण की विशेषता 'एडम स्मिथ का 'अदृश्य हाथ'' (धोराई हाट व नाट्टुकोट्टई चेट्टियार नेटवर्क) है।",
+      "explanationEn": "From the table, Key Reference corresponds to 'Adam Smith's 'Invisible Hand'' (Alfred Gell (Dhorai market), Chettiar Hundis)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'बाज़ार एक सामाजिक संस्था के रूप में' की मुख्य सारणी के अनुसार \"उपयोगिता संतुष्टि — सामाजिक हैसियत, पहचान व वर्ग प्रदर्शन\" किससे जुड़ा है?",
+      "questionEn": "According to 'The Market as a Social Institution' summary, which matches \"Rational utility maximisation — Status signalling, branding & social identity\"?",
+      "optionsHi": [
+        "आधुनिक प्रवृत्ति",
+        "मूल चालक",
+        "उपभोग का अर्थ",
+        "प्रमुख उदाहरण"
+      ],
+      "optionsEn": [
+        "Modern Tension",
+        "Core Driver",
+        "Consumption Role",
+        "Key Reference"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार उपभोग का अर्थ की विशेषता 'उपयोगिता संतुष्टि' (सामाजिक हैसियत, पहचान व वर्ग प्रदर्शन) है।",
+      "explanationEn": "From the table, Consumption Role corresponds to 'Rational utility maximisation' (Status signalling, branding & social identity)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'बाज़ार एक सामाजिक संस्था के रूप में' की मुख्य सारणी के अनुसार \"दक्षता, वैश्वीकरण, ई-कॉमर्स — वस्तुकरण, श्रमिक अलगाव व असमान पहुँच\" किससे जुड़ा है?",
+      "questionEn": "According to 'The Market as a Social Institution' summary, which matches \"Free-market competition & efficiency — Commodification of water, care & labour\"?",
+      "optionsHi": [
+        "मूल चालक",
+        "प्रमुख उदाहरण",
+        "उपभोग का अर्थ",
+        "आधुनिक प्रवृत्ति"
+      ],
+      "optionsEn": [
+        "Core Driver",
+        "Key Reference",
+        "Consumption Role",
+        "Modern Tension"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार आधुनिक प्रवृत्ति की विशेषता 'दक्षता, वैश्वीकरण, ई-कॉमर्स' (वस्तुकरण, श्रमिक अलगाव व असमान पहुँच) है।",
+      "explanationEn": "From the table, Modern Tension corresponds to 'Free-market competition & efficiency' (Commodification of water, care & labour)."
+    }
+  ]
+}

@@ -1,0 +1,596 @@
+{
+  "classNumber": 12,
+  "subjectKey": "geography",
+  "adhyayNumber": 18,
+  "labelHi": "अध्याय 18",
+  "labelEn": "Chapter 18",
+  "bookHi": "भूगोल में प्रयोगात्मक कार्य (भाग-2)",
+  "bookEn": "Practical Work in Geography (Part-II)",
+  "sectionHi": "प्रायोगिक अध्याय 1",
+  "sectionEn": "Practical 1",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "आँकड़े — स्रोत और संकलन",
+  "titleEn": "Data — Its Source and Compilation",
+  "subtitleHi": "प्राथमिक व द्वितीयक आँकड़े, सारणीयन, आवृत्ति वितरण व संचयी बारंबारता",
+  "subtitleEn": "Primary & secondary data sources, tabulation, frequency distribution & ogive",
+  "summaryHi": "भौगोलिक विश्लेषण हेतु संख्यात्मक तथ्यों को आँकड़े (Data) कहते हैं। आँकड़ों के दो स्रोत हैं—प्राथमिक (क्षेत्र सर्वेक्षण/साक्षात्कार) व द्वितीयक (जनगणना, NSSO, सरकारी रिपोर्ट)—जिन्हें सारणी व आवृत्ति वितरण से व्यवस्थित किया जाता है।",
+  "summaryEn": "Quantitative geographic facts are Data, collected from Primary sources (field surveys, questionnaires, observation) or Secondary sources (Census, NSSO, IMD, government bulletins) and organised into frequency tables.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "प्राथमिक आँकड़े (Primary)",
+      "termEn": "Primary Data",
+      "meaningHi": "शोधकर्ता द्वारा पहली बार प्रत्यक्ष क्षेत्र में जाकर एकत्र किए गए मौलिक आँकड़े (प्रश्नावली, साक्षात्कार, व्यक्तिगत प्रेक्षण)",
+      "meaningEn": "Original data collected firsthand by the investigator via observation, interviews or questionnaires"
+    },
+    {
+      "termHi": "द्वितीयक आँकड़े (Secondary)",
+      "termEn": "Secondary Data",
+      "meaningHi": "पूर्व प्रकाशित/अप्रकाशित स्रोतों से प्राप्त आँकड़े (जनगणना रिपोर्ट, आर्थिक सर्वेक्षण, NSSO, IMD व अंतर्राष्ट्रीय UN रिपोर्ट)",
+      "meaningEn": "Pre-collected published/unpublished records (Census of India, Economic Survey, NSSO, WHO/UN data)"
+    },
+    {
+      "termHi": "सारणीयन (Tabulation)",
+      "termEn": "Data Tabulation",
+      "meaningHi": "बिखरे आँकड़ों को पंक्तियों और स्तंभों में व्यवस्थित कर अर्थपूर्ण व तुलना योग्य बनाना",
+      "meaningEn": "Arranging raw data cleanly into rows and columns for clarity and comparison"
+    },
+    {
+      "termHi": "आवृत्ति वितरण (Frequency)",
+      "termEn": "Frequency Distribution",
+      "meaningHi": "वर्ग अंतरालों (जैसे 0–10, 10–20) के भीतर आने वाले मदों की गिनती (मिलान चिह्न / Tally Marks द्वारा)",
+      "meaningEn": "Grouping scores into class intervals (0–10, 10–20) using tally marks to show counts"
+    },
+    {
+      "termHi": "अपवर्जी व समावेशी वर्ग",
+      "termEn": "Exclusive vs Inclusive Classes",
+      "meaningHi": "अपवर्जी (0–10, 10–20: ऊपरी सीमा अगले वर्ग में शामिल); समावेशी (0–9, 10–19: दोनों सीमाएँ उसी वर्ग में शामिल)",
+      "meaningEn": "Exclusive (upper limit shifts to next class: 0–10, 10–20); Inclusive (both bounds stay inside: 0–9, 10–19)"
+    },
+    {
+      "termHi": "संचयी आवृत्ति (Ogive)",
+      "termEn": "Cumulative Frequency",
+      "meaningHi": "प्रत्येक वर्ग की आवृत्ति को क्रमशः जोड़ते जाने पर प्राप्त संचयी योग (से-कम व से-अधिक तोरण वक्र हेतु)",
+      "meaningEn": "Running total of class frequencies producing 'less-than' and 'more-than' ogive curves"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "भौगोलिक विश्लेषण हेतु संख्यात्मक तथ्यों को आँकड़े (Data) कहते हैं। आँकड़ों के दो स्रोत हैं—प्राथमिक (क्षेत्र सर्वेक्षण/साक्षात्कार) व द्वितीयक (जनगणना, NSSO, सरकारी रिपोर्ट)—जिन्हें सारणी व आवृत्ति वितरण से व्यवस्थित किया जाता है।",
+        "पुस्तक संदर्भ: 'भूगोल में प्रयोगात्मक कार्य (भाग-2)' (प्रायोगिक अध्याय 1) के अंतर्गत 'आँकड़े — स्रोत और संकलन' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: प्राथमिक आँकड़े (Primary) — शोधकर्ता द्वारा पहली बार प्रत्यक्ष क्षेत्र में जाकर एकत्र किए गए मौलिक आँकड़े (प्रश्नावली, साक्षात्कार, व्यक्तिगत प्रेक्षण)।",
+        "पूरक सिद्धांत: द्वितीयक आँकड़े (Secondary) — पूर्व प्रकाशित/अप्रकाशित स्रोतों से प्राप्त आँकड़े (जनगणना रिपोर्ट, आर्थिक सर्वेक्षण, NSSO, IMD व अंतर्राष्ट्रीय UN रिपोर्ट)।"
+      ],
+      "pointsEn": [
+        "Quantitative geographic facts are Data, collected from Primary sources (field surveys, questionnaires, observation) or Secondary sources (Census, NSSO, IMD, government bulletins) and organised into frequency tables.",
+        "Textbook context: Within 'Practical Work in Geography (Part-II)' (Practical 1), 'Data — Its Source and Compilation' builds foundational mastery.",
+        "Core concept: Primary Data — Original data collected firsthand by the investigator via observation, interviews or questionnaires.",
+        "Supporting idea: Secondary Data — Pre-collected published/unpublished records (Census of India, Economic Survey, NSSO, WHO/UN data)."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "प्रतिशत सूत्र: (भाग का मान / कुल मान) × 100 तथा अनुपात सूत्र: (मान A / मान B)।",
+        "मिलान चिह्न (Tally Marks) चार सीधी खड़ी रेखाओं को पाँचवीं तिरछी रेखा से काटकर (||||/ = 5) गिने जाते हैं।",
+        "द्वितीयक आँकड़ों के प्रयोग से समय व धन की बचत होती है, परंतु उनकी विश्वसनीयता व प्रकाशन वर्ष की जाँच जरूरी है।",
+        "वर्ग-अंतराल सूत्र (लगभग वर्ग संख्या तय करना): परिसर (अधिकतम - न्यूनतम मान) को वर्ग चौड़ाई से विभाजित करें।"
+      ],
+      "pointsEn": [
+        "Percentage = (Part ÷ Total) × 100; Ratio compares one value directly against another.",
+        "Tally marks bundle items in groups of five (four vertical strokes crossed by a fifth diagonal).",
+        "Secondary data save cost and time, though researchers must verify source reliability and reference year.",
+        "Class interval width = Range (Max - Min) ÷ Desired number of classes."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "भारत में दशकीय जनगणना (Registrar General of India) और राष्ट्रीय सांख्यिकी कार्यालय (NSO) सबसे बड़े द्वितीयक स्रोत हैं।",
+        "प्रश्नावली बनाते समय प्रश्न सरल, छोटे, गैर-व्यक्तिगत और क्रमबद्ध होने चाहिए।",
+        "सूचकांक (Index Number) किसी आधार वर्ष (= 100) के सापेक्ष मूल्य या उत्पादन परिवर्तन मापता है: (वर्तमान / आधार) × 100।",
+        "समान वर्ग-अंतराल रखना सांख्यिकीय गणना को त्रुटिहीन बनाता है।",
+        "सारणी त्वरित बिंदु: संग्रह स्रोत — प्रत्यक्ष क्षेत्र सर्वेक्षण / प्रश्नावली (जनगणना, NSO, सरकारी व UN रिपोर्ट); लागत व समय — अधिक समय, श्रम व व्यय (कम लागत व त्वरित उपलब्धता); मौलिकता — सीधे शोध उद्देश्य के अनुरूप मौलिक (किसी अन्य उद्देश्य हेतु पूर्व संकलित); सावधानी — निष्पक्ष नमूना व स्पष्ट प्रश्न (स्रोत विश्वसनीयता व तिथि जाँच आवश्यक)।"
+      ],
+      "pointsEn": [
+        "Census of India and NSO surveys provide India's foundational secondary databases.",
+        "Good field questionnaires avoid ambiguous or leading questions.",
+        "Index numbers track change relative to a base year (set to 100): (Current ÷ Base) × 100.",
+        "Maintaining uniform class widths ensures clean histograms and central tendency estimates.",
+        "Quick table highlight: Collection — Direct field survey / interview (Census, NSO, govt & UN publications); Cost & Time — Higher time, effort & budget (Low cost and fast access); Originality — Tailored fresh to current study (Previously compiled for general use); Precaution — Unbiased sampling & clear items (Verify agency authenticity & year)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "प्राथमिक आँकड़े (Primary) — शोधकर्ता द्वारा पहली बार प्रत्यक्ष क्षेत्र में जाकर एकत्र किए गए मौलिक आँकड़े (प्रश्नावली, साक्षात्कार, व्यक्तिगत प्रेक्षण)।",
+        "द्वितीयक आँकड़े (Secondary) — पूर्व प्रकाशित/अप्रकाशित स्रोतों से प्राप्त आँकड़े (जनगणना रिपोर्ट, आर्थिक सर्वेक्षण, NSSO, IMD व अंतर्राष्ट्रीय UN रिपोर्ट)।",
+        "सारणीयन (Tabulation) — बिखरे आँकड़ों को पंक्तियों और स्तंभों में व्यवस्थित कर अर्थपूर्ण व तुलना योग्य बनाना।",
+        "आवृत्ति वितरण (Frequency) — वर्ग अंतरालों (जैसे 0–10, 10–20) के भीतर आने वाले मदों की गिनती (मिलान चिह्न / Tally Marks द्वारा)।",
+        "अपवर्जी व समावेशी वर्ग — अपवर्जी (0–10, 10–20: ऊपरी सीमा अगले वर्ग में शामिल); समावेशी (0–9, 10–19: दोनों सीमाएँ उसी वर्ग में शामिल)।",
+        "संचयी आवृत्ति (Ogive) — प्रत्येक वर्ग की आवृत्ति को क्रमशः जोड़ते जाने पर प्राप्त संचयी योग (से-कम व से-अधिक तोरण वक्र हेतु)।"
+      ],
+      "pointsEn": [
+        "Primary Data — Original data collected firsthand by the investigator via observation, interviews or questionnaires.",
+        "Secondary Data — Pre-collected published/unpublished records (Census of India, Economic Survey, NSSO, WHO/UN data).",
+        "Data Tabulation — Arranging raw data cleanly into rows and columns for clarity and comparison.",
+        "Frequency Distribution — Grouping scores into class intervals (0–10, 10–20) using tally marks to show counts.",
+        "Exclusive vs Inclusive Classes — Exclusive (upper limit shifts to next class: 0–10, 10–20); Inclusive (both bounds stay inside: 0–9, 10–19).",
+        "Cumulative Frequency — Running total of class frequencies producing 'less-than' and 'more-than' ogive curves."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "प्रायोगिक अभ्यास: अपनी कक्षा के 40 विद्यार्थियों के भूगोल प्राप्तांकों से 10-10 के अपवर्जी वर्ग में आवृत्ति व संचयी आवृत्ति सारणी बनाएँ।",
+        "प्रोजेक्ट: प्राथमिक बनाम द्वितीयक आँकड़ों के 4 गुण-दोष लिखें।",
+        "अभ्यास: 'समावेशी से अपवर्जी वर्ग' रूपांतरण (निम्न सीमा से 0.5 घटाएँ, ऊपरी सीमा में 0.5 जोड़ें) सीखें।",
+        "वाइवा टिप: 'अपवर्जी वर्ग (0-10, 10-20) में 10 किस वर्ग में गिना जाएगा?' — उत्तर: 10-20 वर्ग में।"
+      ],
+      "pointsEn": [
+        "Lab exercise: Group 40 student marks into 10-point exclusive classes with tallies and cumulative frequency.",
+        "Project: Contrast merits and limitations of Primary vs Secondary data.",
+        "Skill check: Convert inclusive (0–9, 10–19) to exclusive (-0.5–9.5, 9.5–19.5) classes.",
+        "Viva tip: Upper class limit belongs to the NEXT class in exclusive intervals."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "प्राथमिक एवं द्वितीयक आँकड़ों की तुलना",
+      "titleEn": "Primary vs Secondary Data Comparison",
+      "headersHi": [
+        "आधार",
+        "प्राथमिक आँकड़े",
+        "द्वितीयक आँकड़े"
+      ],
+      "headersEn": [
+        "Basis",
+        "Primary Data",
+        "Secondary Data"
+      ],
+      "rowsHi": [
+        [
+          "संग्रह स्रोत",
+          "प्रत्यक्ष क्षेत्र सर्वेक्षण / प्रश्नावली",
+          "जनगणना, NSO, सरकारी व UN रिपोर्ट"
+        ],
+        [
+          "लागत व समय",
+          "अधिक समय, श्रम व व्यय",
+          "कम लागत व त्वरित उपलब्धता"
+        ],
+        [
+          "मौलिकता",
+          "सीधे शोध उद्देश्य के अनुरूप मौलिक",
+          "किसी अन्य उद्देश्य हेतु पूर्व संकलित"
+        ],
+        [
+          "सावधानी",
+          "निष्पक्ष नमूना व स्पष्ट प्रश्न",
+          "स्रोत विश्वसनीयता व तिथि जाँच आवश्यक"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Collection",
+          "Direct field survey / interview",
+          "Census, NSO, govt & UN publications"
+        ],
+        [
+          "Cost & Time",
+          "Higher time, effort & budget",
+          "Low cost and fast access"
+        ],
+        [
+          "Originality",
+          "Tailored fresh to current study",
+          "Previously compiled for general use"
+        ],
+        [
+          "Precaution",
+          "Unbiased sampling & clear items",
+          "Verify agency authenticity & year"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'आँकड़े — स्रोत और संकलन' अध्याय के संदर्भ में 'प्राथमिक आँकड़े (Primary)' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Primary Data' in the context of 'Data — Its Source and Compilation'.",
+      "answerHi": "प्राथमिक आँकड़े (Primary): शोधकर्ता द्वारा पहली बार प्रत्यक्ष क्षेत्र में जाकर एकत्र किए गए मौलिक आँकड़े (प्रश्नावली, साक्षात्कार, व्यक्तिगत प्रेक्षण)।",
+      "answerEn": "Primary Data: Original data collected firsthand by the investigator via observation, interviews or questionnaires."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'द्वितीयक आँकड़े (Secondary)' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Secondary Data'?",
+      "answerHi": "द्वितीयक आँकड़े (Secondary): पूर्व प्रकाशित/अप्रकाशित स्रोतों से प्राप्त आँकड़े (जनगणना रिपोर्ट, आर्थिक सर्वेक्षण, NSSO, IMD व अंतर्राष्ट्रीय UN रिपोर्ट)।",
+      "answerEn": "Secondary Data: Pre-collected published/unpublished records (Census of India, Economic Survey, NSSO, WHO/UN data)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'आँकड़े — स्रोत और संकलन' में 'सारणीयन (Tabulation)' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Data Tabulation' in 'Data — Its Source and Compilation' in one sentence.",
+      "answerHi": "सारणीयन (Tabulation) का अर्थ बिखरे आँकड़ों को पंक्तियों और स्तंभों में व्यवस्थित कर अर्थपूर्ण व तुलना योग्य बनाना है।",
+      "answerEn": "Data Tabulation refers to Arranging raw data cleanly into rows and columns for clarity and comparison."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'आवृत्ति वितरण (Frequency)' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Frequency Distribution' used?",
+      "answerHi": "आवृत्ति वितरण (Frequency): वर्ग अंतरालों (जैसे 0–10, 10–20) के भीतर आने वाले मदों की गिनती (मिलान चिह्न / Tally Marks द्वारा)।",
+      "answerEn": "Frequency Distribution: Grouping scores into class intervals (0–10, 10–20) using tally marks to show counts."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'आँकड़े — स्रोत और संकलन' में 'प्राथमिक आँकड़े (Primary)' और 'द्वितीयक आँकड़े (Secondary)' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Primary Data' and 'Secondary Data' in 'Data — Its Source and Compilation'.",
+      "answerHi": "(1) प्राथमिक आँकड़े (Primary): शोधकर्ता द्वारा पहली बार प्रत्यक्ष क्षेत्र में जाकर एकत्र किए गए मौलिक आँकड़े (प्रश्नावली, साक्षात्कार, व्यक्तिगत प्रेक्षण)। (2) द्वितीयक आँकड़े (Secondary): पूर्व प्रकाशित/अप्रकाशित स्रोतों से प्राप्त आँकड़े (जनगणना रिपोर्ट, आर्थिक सर्वेक्षण, NSSO, IMD व अंतर्राष्ट्रीय UN रिपोर्ट)। (3) प्रतिशत सूत्र: (भाग का मान / कुल मान) × 100 तथा अनुपात सूत्र: (मान A / मान B)।",
+      "answerEn": "(1) Primary Data: Original data collected firsthand by the investigator via observation, interviews or questionnaires. (2) Secondary Data: Pre-collected published/unpublished records (Census of India, Economic Survey, NSSO, WHO/UN data). (3) Percentage = (Part ÷ Total) × 100; Ratio compares one value directly against another."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'सारणीयन (Tabulation)' तथा 'अपवर्जी व समावेशी वर्ग' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Data Tabulation' and 'Exclusive vs Inclusive Classes'.",
+      "answerHi": "(1) सारणीयन (Tabulation): बिखरे आँकड़ों को पंक्तियों और स्तंभों में व्यवस्थित कर अर्थपूर्ण व तुलना योग्य बनाना। (2) अपवर्जी व समावेशी वर्ग: अपवर्जी (0–10, 10–20: ऊपरी सीमा अगले वर्ग में शामिल); समावेशी (0–9, 10–19: दोनों सीमाएँ उसी वर्ग में शामिल)। (3) व्यावहारिक पक्ष: भारत में दशकीय जनगणना (Registrar General of India) और राष्ट्रीय सांख्यिकी कार्यालय (NSO) सबसे बड़े द्वितीयक स्रोत हैं।",
+      "answerEn": "(1) Data Tabulation: Arranging raw data cleanly into rows and columns for clarity and comparison. (2) Exclusive vs Inclusive Classes: Exclusive (upper limit shifts to next class: 0–10, 10–20); Inclusive (both bounds stay inside: 0–9, 10–19). (3) Practical relevance: Census of India and NSO surveys provide India's foundational secondary databases."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'आँकड़े — स्रोत और संकलन' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Data — Its Source and Compilation' in three points.",
+      "answerHi": "(1) भारत में दशकीय जनगणना (Registrar General of India) और राष्ट्रीय सांख्यिकी कार्यालय (NSO) सबसे बड़े द्वितीयक स्रोत हैं। (2) प्रश्नावली बनाते समय प्रश्न सरल, छोटे, गैर-व्यक्तिगत और क्रमबद्ध होने चाहिए। (3) सूचकांक (Index Number) किसी आधार वर्ष (= 100) के सापेक्ष मूल्य या उत्पादन परिवर्तन मापता है: (वर्तमान / आधार) × 100।",
+      "answerEn": "(1) Census of India and NSO surveys provide India's foundational secondary databases. (2) Good field questionnaires avoid ambiguous or leading questions. (3) Index numbers track change relative to a base year (set to 100): (Current ÷ Base) × 100."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'आँकड़े — स्रोत और संकलन' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Data — Its Source and Compilation'.",
+      "answerHi": "(1) प्रायोगिक अभ्यास: अपनी कक्षा के 40 विद्यार्थियों के भूगोल प्राप्तांकों से 10-10 के अपवर्जी वर्ग में आवृत्ति व संचयी आवृत्ति सारणी बनाएँ। (2) प्रोजेक्ट: प्राथमिक बनाम द्वितीयक आँकड़ों के 4 गुण-दोष लिखें। (3) अभ्यास: 'समावेशी से अपवर्जी वर्ग' रूपांतरण (निम्न सीमा से 0.5 घटाएँ, ऊपरी सीमा में 0.5 जोड़ें) सीखें।",
+      "answerEn": "(1) Lab exercise: Group 40 student marks into 10-point exclusive classes with tallies and cumulative frequency. (2) Project: Contrast merits and limitations of Primary vs Secondary data. (3) Skill check: Convert inclusive (0–9, 10–19) to exclusive (-0.5–9.5, 9.5–19.5) classes."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'आँकड़े — स्रोत और संकलन' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Data — Its Source and Compilation'.",
+      "answerHi": "भौगोलिक विश्लेषण हेतु संख्यात्मक तथ्यों को आँकड़े (Data) कहते हैं। आँकड़ों के दो स्रोत हैं—प्राथमिक (क्षेत्र सर्वेक्षण/साक्षात्कार) व द्वितीयक (जनगणना, NSSO, सरकारी रिपोर्ट)—जिन्हें सारणी व आवृत्ति वितरण से व्यवस्थित किया जाता है। मुख्य घटक: (1) प्रतिशत सूत्र: (भाग का मान / कुल मान) × 100 तथा अनुपात सूत्र: (मान A / मान B)। (2) मिलान चिह्न (Tally Marks) चार सीधी खड़ी रेखाओं को पाँचवीं तिरछी रेखा से काटकर (||||/ = 5) गिने जाते हैं। (3) द्वितीयक आँकड़ों के प्रयोग से समय व धन की बचत होती है, परंतु उनकी विश्वसनीयता व प्रकाशन वर्ष की जाँच जरूरी है। (4) वर्ग-अंतराल सूत्र (लगभग वर्ग संख्या तय करना): परिसर (अधिकतम - न्यूनतम मान) को वर्ग चौड़ाई से विभाजित करें। तुलनात्मक सारणी के अनुसार: संग्रह स्रोत — प्रत्यक्ष क्षेत्र सर्वेक्षण / प्रश्नावली (जनगणना, NSO, सरकारी व UN रिपोर्ट); लागत व समय — अधिक समय, श्रम व व्यय (कम लागत व त्वरित उपलब्धता); मौलिकता — सीधे शोध उद्देश्य के अनुरूप मौलिक (किसी अन्य उद्देश्य हेतु पूर्व संकलित); सावधानी — निष्पक्ष नमूना व स्पष्ट प्रश्न (स्रोत विश्वसनीयता व तिथि जाँच आवश्यक)।",
+      "answerEn": "Quantitative geographic facts are Data, collected from Primary sources (field surveys, questionnaires, observation) or Secondary sources (Census, NSSO, IMD, government bulletins) and organised into frequency tables. Core components: (1) Percentage = (Part ÷ Total) × 100; Ratio compares one value directly against another. (2) Tally marks bundle items in groups of five (four vertical strokes crossed by a fifth diagonal). (3) Secondary data save cost and time, though researchers must verify source reliability and reference year. (4) Class interval width = Range (Max - Min) ÷ Desired number of classes. Key comparison: Collection — Direct field survey / interview (Census, NSO, govt & UN publications); Cost & Time — Higher time, effort & budget (Low cost and fast access); Originality — Tailored fresh to current study (Previously compiled for general use); Precaution — Unbiased sampling & clear items (Verify agency authenticity & year)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'आँकड़े — स्रोत और संकलन' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Data — Its Source and Compilation' with examples.",
+      "answerHi": "तुलनात्मक विवरण (प्राथमिक एवं द्वितीयक आँकड़ों की तुलना): संग्रह स्रोत — प्रत्यक्ष क्षेत्र सर्वेक्षण / प्रश्नावली (जनगणना, NSO, सरकारी व UN रिपोर्ट); लागत व समय — अधिक समय, श्रम व व्यय (कम लागत व त्वरित उपलब्धता); मौलिकता — सीधे शोध उद्देश्य के अनुरूप मौलिक (किसी अन्य उद्देश्य हेतु पूर्व संकलित); सावधानी — निष्पक्ष नमूना व स्पष्ट प्रश्न (स्रोत विश्वसनीयता व तिथि जाँच आवश्यक)। इसके अतिरिक्त आवृत्ति वितरण (Frequency) (वर्ग अंतरालों (जैसे 0–10, 10–20) के भीतर आने वाले मदों की गिनती (मिलान चिह्न / Tally Marks द्वारा)) तथा संचयी आवृत्ति (Ogive) (प्रत्येक वर्ग की आवृत्ति को क्रमशः जोड़ते जाने पर प्राप्त संचयी योग (से-कम व से-अधिक तोरण वक्र हेतु)) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Primary vs Secondary Data Comparison): Collection — Direct field survey / interview (Census, NSO, govt & UN publications); Cost & Time — Higher time, effort & budget (Low cost and fast access); Originality — Tailored fresh to current study (Previously compiled for general use); Precaution — Unbiased sampling & clear items (Verify agency authenticity & year). Furthermore, Frequency Distribution (Grouping scores into class intervals (0–10, 10–20) using tally marks to show counts) and Cumulative Frequency (Running total of class frequencies producing 'less-than' and 'more-than' ogive curves) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'आँकड़े — स्रोत और संकलन' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Data — Its Source and Compilation' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) भारत में दशकीय जनगणना (Registrar General of India) और राष्ट्रीय सांख्यिकी कार्यालय (NSO) सबसे बड़े द्वितीयक स्रोत हैं। (2) प्रश्नावली बनाते समय प्रश्न सरल, छोटे, गैर-व्यक्तिगत और क्रमबद्ध होने चाहिए। (3) सूचकांक (Index Number) किसी आधार वर्ष (= 100) के सापेक्ष मूल्य या उत्पादन परिवर्तन मापता है: (वर्तमान / आधार) × 100। (4) अपवर्जी व समावेशी वर्ग: अपवर्जी (0–10, 10–20: ऊपरी सीमा अगले वर्ग में शामिल); समावेशी (0–9, 10–19: दोनों सीमाएँ उसी वर्ग में शामिल)। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Census of India and NSO surveys provide India's foundational secondary databases. (2) Good field questionnaires avoid ambiguous or leading questions. (3) Index numbers track change relative to a base year (set to 100): (Current ÷ Base) × 100. (4) Exclusive vs Inclusive Classes: Exclusive (upper limit shifts to next class: 0–10, 10–20); Inclusive (both bounds stay inside: 0–9, 10–19). Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'आँकड़े — स्रोत और संकलन' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Data — Its Source and Compilation'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) प्रायोगिक अभ्यास: अपनी कक्षा के 40 विद्यार्थियों के भूगोल प्राप्तांकों से 10-10 के अपवर्जी वर्ग में आवृत्ति व संचयी आवृत्ति सारणी बनाएँ। (2) प्रोजेक्ट: प्राथमिक बनाम द्वितीयक आँकड़ों के 4 गुण-दोष लिखें। (3) अभ्यास: 'समावेशी से अपवर्जी वर्ग' रूपांतरण (निम्न सीमा से 0.5 घटाएँ, ऊपरी सीमा में 0.5 जोड़ें) सीखें। (4) वाइवा टिप: 'अपवर्जी वर्ग (0-10, 10-20) में 10 किस वर्ग में गिना जाएगा?' — उत्तर: 10-20 वर्ग में। मौखिकी हेतु सभी मुख्य शब्द (प्राथमिक आँकड़े (Primary), द्वितीयक आँकड़े (Secondary), सारणीयन (Tabulation)) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Lab exercise: Group 40 student marks into 10-point exclusive classes with tallies and cumulative frequency. (2) Project: Contrast merits and limitations of Primary vs Secondary data. (3) Skill check: Convert inclusive (0–9, 10–19) to exclusive (-0.5–9.5, 9.5–19.5) classes. (4) Viva tip: Upper class limit belongs to the NEXT class in exclusive intervals. Keep core terms (Primary Data, Secondary Data, Data Tabulation) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'आँकड़े — स्रोत और संकलन' के अंतर्गत किसका अर्थ \"शोधकर्ता द्वारा पहली बार प्रत्यक्ष क्षेत्र में जाकर एकत्र किए गए मौलिक आँकड़े (प्रश्नावली, साक्षात्कार, व्यक्तिगत प्रेक्षण)\" है?",
+      "questionEn": "Under 'Data — Its Source and Compilation', which concept means \"Original data collected firsthand by the investigator via observation, interviews or questionnaires\"?",
+      "optionsHi": [
+        "द्वितीयक आँकड़े (Secondary)",
+        "सारणीयन (Tabulation)",
+        "प्राथमिक आँकड़े (Primary)",
+        "आवृत्ति वितरण (Frequency)"
+      ],
+      "optionsEn": [
+        "Secondary Data",
+        "Data Tabulation",
+        "Primary Data",
+        "Frequency Distribution"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "प्राथमिक आँकड़े (Primary): शोधकर्ता द्वारा पहली बार प्रत्यक्ष क्षेत्र में जाकर एकत्र किए गए मौलिक आँकड़े (प्रश्नावली, साक्षात्कार, व्यक्तिगत प्रेक्षण)।",
+      "explanationEn": "Primary Data: Original data collected firsthand by the investigator via observation, interviews or questionnaires."
+    },
+    {
+      "id": 2,
+      "questionHi": "'आँकड़े — स्रोत और संकलन' के अंतर्गत किसका अर्थ \"पूर्व प्रकाशित/अप्रकाशित स्रोतों से प्राप्त आँकड़े (जनगणना रिपोर्ट, आर्थिक सर्वेक्षण, NSSO, IMD व अंतर्राष्ट्रीय UN रिपोर्ट)\" है?",
+      "questionEn": "Under 'Data — Its Source and Compilation', which concept means \"Pre-collected published/unpublished records (Census of India, Economic Survey, NSSO, WHO/UN data)\"?",
+      "optionsHi": [
+        "सारणीयन (Tabulation)",
+        "आवृत्ति वितरण (Frequency)",
+        "अपवर्जी व समावेशी वर्ग",
+        "द्वितीयक आँकड़े (Secondary)"
+      ],
+      "optionsEn": [
+        "Data Tabulation",
+        "Frequency Distribution",
+        "Exclusive vs Inclusive Classes",
+        "Secondary Data"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "द्वितीयक आँकड़े (Secondary): पूर्व प्रकाशित/अप्रकाशित स्रोतों से प्राप्त आँकड़े (जनगणना रिपोर्ट, आर्थिक सर्वेक्षण, NSSO, IMD व अंतर्राष्ट्रीय UN रिपोर्ट)।",
+      "explanationEn": "Secondary Data: Pre-collected published/unpublished records (Census of India, Economic Survey, NSSO, WHO/UN data)."
+    },
+    {
+      "id": 3,
+      "questionHi": "'आँकड़े — स्रोत और संकलन' के अंतर्गत किसका अर्थ \"बिखरे आँकड़ों को पंक्तियों और स्तंभों में व्यवस्थित कर अर्थपूर्ण व तुलना योग्य बनाना\" है?",
+      "questionEn": "Under 'Data — Its Source and Compilation', which concept means \"Arranging raw data cleanly into rows and columns for clarity and comparison\"?",
+      "optionsHi": [
+        "सारणीयन (Tabulation)",
+        "आवृत्ति वितरण (Frequency)",
+        "अपवर्जी व समावेशी वर्ग",
+        "संचयी आवृत्ति (Ogive)"
+      ],
+      "optionsEn": [
+        "Data Tabulation",
+        "Frequency Distribution",
+        "Exclusive vs Inclusive Classes",
+        "Cumulative Frequency"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणीयन (Tabulation): बिखरे आँकड़ों को पंक्तियों और स्तंभों में व्यवस्थित कर अर्थपूर्ण व तुलना योग्य बनाना।",
+      "explanationEn": "Data Tabulation: Arranging raw data cleanly into rows and columns for clarity and comparison."
+    },
+    {
+      "id": 4,
+      "questionHi": "'आँकड़े — स्रोत और संकलन' के अंतर्गत किसका अर्थ \"वर्ग अंतरालों (जैसे 0–10, 10–20) के भीतर आने वाले मदों की गिनती (मिलान चिह्न / Tally Marks द्वारा)\" है?",
+      "questionEn": "Under 'Data — Its Source and Compilation', which concept means \"Grouping scores into class intervals (0–10, 10–20) using tally marks to show counts\"?",
+      "optionsHi": [
+        "अपवर्जी व समावेशी वर्ग",
+        "आवृत्ति वितरण (Frequency)",
+        "संचयी आवृत्ति (Ogive)",
+        "प्राथमिक आँकड़े (Primary)"
+      ],
+      "optionsEn": [
+        "Exclusive vs Inclusive Classes",
+        "Frequency Distribution",
+        "Cumulative Frequency",
+        "Primary Data"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "आवृत्ति वितरण (Frequency): वर्ग अंतरालों (जैसे 0–10, 10–20) के भीतर आने वाले मदों की गिनती (मिलान चिह्न / Tally Marks द्वारा)।",
+      "explanationEn": "Frequency Distribution: Grouping scores into class intervals (0–10, 10–20) using tally marks to show counts."
+    },
+    {
+      "id": 5,
+      "questionHi": "'आँकड़े — स्रोत और संकलन' के अंतर्गत किसका अर्थ \"अपवर्जी (0–10, 10–20: ऊपरी सीमा अगले वर्ग में शामिल); समावेशी (0–9, 10–19: दोनों सीमाएँ उसी वर्ग में शामिल)\" है?",
+      "questionEn": "Under 'Data — Its Source and Compilation', which concept means \"Exclusive (upper limit shifts to next class: 0–10, 10–20); Inclusive (both bounds stay inside: 0–9, 10–19)\"?",
+      "optionsHi": [
+        "संचयी आवृत्ति (Ogive)",
+        "प्राथमिक आँकड़े (Primary)",
+        "अपवर्जी व समावेशी वर्ग",
+        "द्वितीयक आँकड़े (Secondary)"
+      ],
+      "optionsEn": [
+        "Cumulative Frequency",
+        "Primary Data",
+        "Exclusive vs Inclusive Classes",
+        "Secondary Data"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "अपवर्जी व समावेशी वर्ग: अपवर्जी (0–10, 10–20: ऊपरी सीमा अगले वर्ग में शामिल); समावेशी (0–9, 10–19: दोनों सीमाएँ उसी वर्ग में शामिल)।",
+      "explanationEn": "Exclusive vs Inclusive Classes: Exclusive (upper limit shifts to next class: 0–10, 10–20); Inclusive (both bounds stay inside: 0–9, 10–19)."
+    },
+    {
+      "id": 6,
+      "questionHi": "'आँकड़े — स्रोत और संकलन' के अंतर्गत किसका अर्थ \"प्रत्येक वर्ग की आवृत्ति को क्रमशः जोड़ते जाने पर प्राप्त संचयी योग (से-कम व से-अधिक तोरण वक्र हेतु)\" है?",
+      "questionEn": "Under 'Data — Its Source and Compilation', which concept means \"Running total of class frequencies producing 'less-than' and 'more-than' ogive curves\"?",
+      "optionsHi": [
+        "प्राथमिक आँकड़े (Primary)",
+        "द्वितीयक आँकड़े (Secondary)",
+        "सारणीयन (Tabulation)",
+        "संचयी आवृत्ति (Ogive)"
+      ],
+      "optionsEn": [
+        "Primary Data",
+        "Secondary Data",
+        "Data Tabulation",
+        "Cumulative Frequency"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "संचयी आवृत्ति (Ogive): प्रत्येक वर्ग की आवृत्ति को क्रमशः जोड़ते जाने पर प्राप्त संचयी योग (से-कम व से-अधिक तोरण वक्र हेतु)।",
+      "explanationEn": "Cumulative Frequency: Running total of class frequencies producing 'less-than' and 'more-than' ogive curves."
+    },
+    {
+      "id": 7,
+      "questionHi": "'प्राथमिक आँकड़े (Primary)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Primary Data'?",
+      "optionsHi": [
+        "शोधकर्ता द्वारा पहली बार प्रत्यक्ष क्षेत्र में जाकर एकत्र किए गए मौलिक आँकड़े (प्रश्नावली, साक्षात्कार, व्यक्तिगत प्रेक्षण)",
+        "पूर्व प्रकाशित/अप्रकाशित स्रोतों से प्राप्त आँकड़े (जनगणना रिपोर्ट, आर्थिक सर्वेक्षण, NSSO, IMD व अंतर्राष्ट्रीय UN रिपोर्ट)",
+        "बिखरे आँकड़ों को पंक्तियों और स्तंभों में व्यवस्थित कर अर्थपूर्ण व तुलना योग्य बनाना",
+        "वर्ग अंतरालों (जैसे 0–10, 10–20) के भीतर आने वाले मदों की गिनती (मिलान चिह्न / Tally Marks द्वारा)"
+      ],
+      "optionsEn": [
+        "Original data collected firsthand by the investigator via observation, interviews or questionnaires",
+        "Pre-collected published/unpublished records (Census of India, Economic Survey, NSSO, WHO/UN data)",
+        "Arranging raw data cleanly into rows and columns for clarity and comparison",
+        "Grouping scores into class intervals (0–10, 10–20) using tally marks to show counts"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: प्राथमिक आँकड़े (Primary) का तात्पर्य शोधकर्ता द्वारा पहली बार प्रत्यक्ष क्षेत्र में जाकर एकत्र किए गए मौलिक आँकड़े (प्रश्नावली, साक्षात्कार, व्यक्तिगत प्रेक्षण) है।",
+      "explanationEn": "Correct: Primary Data means Original data collected firsthand by the investigator via observation, interviews or questionnaires."
+    },
+    {
+      "id": 8,
+      "questionHi": "'द्वितीयक आँकड़े (Secondary)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Secondary Data'?",
+      "optionsHi": [
+        "बिखरे आँकड़ों को पंक्तियों और स्तंभों में व्यवस्थित कर अर्थपूर्ण व तुलना योग्य बनाना",
+        "पूर्व प्रकाशित/अप्रकाशित स्रोतों से प्राप्त आँकड़े (जनगणना रिपोर्ट, आर्थिक सर्वेक्षण, NSSO, IMD व अंतर्राष्ट्रीय UN रिपोर्ट)",
+        "वर्ग अंतरालों (जैसे 0–10, 10–20) के भीतर आने वाले मदों की गिनती (मिलान चिह्न / Tally Marks द्वारा)",
+        "अपवर्जी (0–10, 10–20: ऊपरी सीमा अगले वर्ग में शामिल); समावेशी (0–9, 10–19: दोनों सीमाएँ उसी वर्ग में शामिल)"
+      ],
+      "optionsEn": [
+        "Arranging raw data cleanly into rows and columns for clarity and comparison",
+        "Pre-collected published/unpublished records (Census of India, Economic Survey, NSSO, WHO/UN data)",
+        "Grouping scores into class intervals (0–10, 10–20) using tally marks to show counts",
+        "Exclusive (upper limit shifts to next class: 0–10, 10–20); Inclusive (both bounds stay inside: 0–9, 10–19)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: द्वितीयक आँकड़े (Secondary) का तात्पर्य पूर्व प्रकाशित/अप्रकाशित स्रोतों से प्राप्त आँकड़े (जनगणना रिपोर्ट, आर्थिक सर्वेक्षण, NSSO, IMD व अंतर्राष्ट्रीय UN रिपोर्ट) है।",
+      "explanationEn": "Correct: Secondary Data means Pre-collected published/unpublished records (Census of India, Economic Survey, NSSO, WHO/UN data)."
+    },
+    {
+      "id": 9,
+      "questionHi": "'सारणीयन (Tabulation)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Data Tabulation'?",
+      "optionsHi": [
+        "वर्ग अंतरालों (जैसे 0–10, 10–20) के भीतर आने वाले मदों की गिनती (मिलान चिह्न / Tally Marks द्वारा)",
+        "अपवर्जी (0–10, 10–20: ऊपरी सीमा अगले वर्ग में शामिल); समावेशी (0–9, 10–19: दोनों सीमाएँ उसी वर्ग में शामिल)",
+        "बिखरे आँकड़ों को पंक्तियों और स्तंभों में व्यवस्थित कर अर्थपूर्ण व तुलना योग्य बनाना",
+        "प्रत्येक वर्ग की आवृत्ति को क्रमशः जोड़ते जाने पर प्राप्त संचयी योग (से-कम व से-अधिक तोरण वक्र हेतु)"
+      ],
+      "optionsEn": [
+        "Grouping scores into class intervals (0–10, 10–20) using tally marks to show counts",
+        "Exclusive (upper limit shifts to next class: 0–10, 10–20); Inclusive (both bounds stay inside: 0–9, 10–19)",
+        "Arranging raw data cleanly into rows and columns for clarity and comparison",
+        "Running total of class frequencies producing 'less-than' and 'more-than' ogive curves"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: सारणीयन (Tabulation) का तात्पर्य बिखरे आँकड़ों को पंक्तियों और स्तंभों में व्यवस्थित कर अर्थपूर्ण व तुलना योग्य बनाना है।",
+      "explanationEn": "Correct: Data Tabulation means Arranging raw data cleanly into rows and columns for clarity and comparison."
+    },
+    {
+      "id": 10,
+      "questionHi": "'आवृत्ति वितरण (Frequency)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Frequency Distribution'?",
+      "optionsHi": [
+        "अपवर्जी (0–10, 10–20: ऊपरी सीमा अगले वर्ग में शामिल); समावेशी (0–9, 10–19: दोनों सीमाएँ उसी वर्ग में शामिल)",
+        "प्रत्येक वर्ग की आवृत्ति को क्रमशः जोड़ते जाने पर प्राप्त संचयी योग (से-कम व से-अधिक तोरण वक्र हेतु)",
+        "शोधकर्ता द्वारा पहली बार प्रत्यक्ष क्षेत्र में जाकर एकत्र किए गए मौलिक आँकड़े (प्रश्नावली, साक्षात्कार, व्यक्तिगत प्रेक्षण)",
+        "वर्ग अंतरालों (जैसे 0–10, 10–20) के भीतर आने वाले मदों की गिनती (मिलान चिह्न / Tally Marks द्वारा)"
+      ],
+      "optionsEn": [
+        "Exclusive (upper limit shifts to next class: 0–10, 10–20); Inclusive (both bounds stay inside: 0–9, 10–19)",
+        "Running total of class frequencies producing 'less-than' and 'more-than' ogive curves",
+        "Original data collected firsthand by the investigator via observation, interviews or questionnaires",
+        "Grouping scores into class intervals (0–10, 10–20) using tally marks to show counts"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: आवृत्ति वितरण (Frequency) का तात्पर्य वर्ग अंतरालों (जैसे 0–10, 10–20) के भीतर आने वाले मदों की गिनती (मिलान चिह्न / Tally Marks द्वारा) है।",
+      "explanationEn": "Correct: Frequency Distribution means Grouping scores into class intervals (0–10, 10–20) using tally marks to show counts."
+    },
+    {
+      "id": 11,
+      "questionHi": "'अपवर्जी व समावेशी वर्ग' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Exclusive vs Inclusive Classes'?",
+      "optionsHi": [
+        "अपवर्जी (0–10, 10–20: ऊपरी सीमा अगले वर्ग में शामिल); समावेशी (0–9, 10–19: दोनों सीमाएँ उसी वर्ग में शामिल)",
+        "प्रत्येक वर्ग की आवृत्ति को क्रमशः जोड़ते जाने पर प्राप्त संचयी योग (से-कम व से-अधिक तोरण वक्र हेतु)",
+        "शोधकर्ता द्वारा पहली बार प्रत्यक्ष क्षेत्र में जाकर एकत्र किए गए मौलिक आँकड़े (प्रश्नावली, साक्षात्कार, व्यक्तिगत प्रेक्षण)",
+        "पूर्व प्रकाशित/अप्रकाशित स्रोतों से प्राप्त आँकड़े (जनगणना रिपोर्ट, आर्थिक सर्वेक्षण, NSSO, IMD व अंतर्राष्ट्रीय UN रिपोर्ट)"
+      ],
+      "optionsEn": [
+        "Exclusive (upper limit shifts to next class: 0–10, 10–20); Inclusive (both bounds stay inside: 0–9, 10–19)",
+        "Running total of class frequencies producing 'less-than' and 'more-than' ogive curves",
+        "Original data collected firsthand by the investigator via observation, interviews or questionnaires",
+        "Pre-collected published/unpublished records (Census of India, Economic Survey, NSSO, WHO/UN data)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: अपवर्जी व समावेशी वर्ग का तात्पर्य अपवर्जी (0–10, 10–20: ऊपरी सीमा अगले वर्ग में शामिल); समावेशी (0–9, 10–19: दोनों सीमाएँ उसी वर्ग में शामिल) है।",
+      "explanationEn": "Correct: Exclusive vs Inclusive Classes means Exclusive (upper limit shifts to next class: 0–10, 10–20); Inclusive (both bounds stay inside: 0–9, 10–19)."
+    },
+    {
+      "id": 12,
+      "questionHi": "'आँकड़े — स्रोत और संकलन' की मुख्य सारणी के अनुसार \"प्रत्यक्ष क्षेत्र सर्वेक्षण / प्रश्नावली — जनगणना, NSO, सरकारी व UN रिपोर्ट\" किससे जुड़ा है?",
+      "questionEn": "According to 'Data — Its Source and Compilation' summary, which matches \"Direct field survey / interview — Census, NSO, govt & UN publications\"?",
+      "optionsHi": [
+        "लागत व समय",
+        "मौलिकता",
+        "संग्रह स्रोत",
+        "सावधानी"
+      ],
+      "optionsEn": [
+        "Cost & Time",
+        "Originality",
+        "Collection",
+        "Precaution"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार संग्रह स्रोत की विशेषता 'प्रत्यक्ष क्षेत्र सर्वेक्षण / प्रश्नावली' (जनगणना, NSO, सरकारी व UN रिपोर्ट) है।",
+      "explanationEn": "From the table, Collection corresponds to 'Direct field survey / interview' (Census, NSO, govt & UN publications)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'आँकड़े — स्रोत और संकलन' की मुख्य सारणी के अनुसार \"अधिक समय, श्रम व व्यय — कम लागत व त्वरित उपलब्धता\" किससे जुड़ा है?",
+      "questionEn": "According to 'Data — Its Source and Compilation' summary, which matches \"Higher time, effort & budget — Low cost and fast access\"?",
+      "optionsHi": [
+        "मौलिकता",
+        "सावधानी",
+        "संग्रह स्रोत",
+        "लागत व समय"
+      ],
+      "optionsEn": [
+        "Originality",
+        "Precaution",
+        "Collection",
+        "Cost & Time"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार लागत व समय की विशेषता 'अधिक समय, श्रम व व्यय' (कम लागत व त्वरित उपलब्धता) है।",
+      "explanationEn": "From the table, Cost & Time corresponds to 'Higher time, effort & budget' (Low cost and fast access)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'आँकड़े — स्रोत और संकलन' की मुख्य सारणी के अनुसार \"सीधे शोध उद्देश्य के अनुरूप मौलिक — किसी अन्य उद्देश्य हेतु पूर्व संकलित\" किससे जुड़ा है?",
+      "questionEn": "According to 'Data — Its Source and Compilation' summary, which matches \"Tailored fresh to current study — Previously compiled for general use\"?",
+      "optionsHi": [
+        "मौलिकता",
+        "सावधानी",
+        "संग्रह स्रोत",
+        "लागत व समय"
+      ],
+      "optionsEn": [
+        "Originality",
+        "Precaution",
+        "Collection",
+        "Cost & Time"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार मौलिकता की विशेषता 'सीधे शोध उद्देश्य के अनुरूप मौलिक' (किसी अन्य उद्देश्य हेतु पूर्व संकलित) है।",
+      "explanationEn": "From the table, Originality corresponds to 'Tailored fresh to current study' (Previously compiled for general use)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'आँकड़े — स्रोत और संकलन' की मुख्य सारणी के अनुसार \"निष्पक्ष नमूना व स्पष्ट प्रश्न — स्रोत विश्वसनीयता व तिथि जाँच आवश्यक\" किससे जुड़ा है?",
+      "questionEn": "According to 'Data — Its Source and Compilation' summary, which matches \"Unbiased sampling & clear items — Verify agency authenticity & year\"?",
+      "optionsHi": [
+        "संग्रह स्रोत",
+        "सावधानी",
+        "लागत व समय",
+        "मौलिकता"
+      ],
+      "optionsEn": [
+        "Collection",
+        "Precaution",
+        "Cost & Time",
+        "Originality"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार सावधानी की विशेषता 'निष्पक्ष नमूना व स्पष्ट प्रश्न' (स्रोत विश्वसनीयता व तिथि जाँच आवश्यक) है।",
+      "explanationEn": "From the table, Precaution corresponds to 'Unbiased sampling & clear items' (Verify agency authenticity & year)."
+    }
+  ]
+}

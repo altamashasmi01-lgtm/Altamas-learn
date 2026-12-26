@@ -1,0 +1,596 @@
+{
+  "classNumber": 11,
+  "subjectKey": "geography",
+  "adhyayNumber": 17,
+  "labelHi": "अध्याय 17",
+  "labelEn": "Chapter 17",
+  "bookHi": "भारत: भौतिक पर्यावरण",
+  "bookEn": "India: Physical Environment",
+  "sectionHi": "अध्याय 3",
+  "sectionEn": "Chapter 3",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "अपवाह तंत्र",
+  "titleEn": "Drainage System",
+  "subtitleHi": "हिमालयी व प्रायद्वीपीय नदियाँ, अपवाह प्रतिरूप एवं नदी संरक्षण",
+  "subtitleEn": "Himalayan vs Peninsular rivers, drainage patterns and river conservation",
+  "summaryHi": "नदी व सहायक नदियों के प्रवाह जाल को अपवाह तंत्र कहते हैं। भारत की नदियाँ मुख्यतः हिमालयी (बारहमासी, विसर्पी) और प्रायद्वीपीय (मौसमी, सीधी घाटियाँ) में विभाजित हैं।",
+  "summaryEn": "A river and its tributaries form a drainage system. Indian rivers divide into Himalayan (perennial, meandering, youthful) and Peninsular (seasonal, fixed courses, mature) systems.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "जल संभर व द्रोणी",
+      "termEn": "Watershed & Basin",
+      "meaningHi": "बड़ी नदी का जलग्रहण क्षेत्र 'नदी द्रोणी' व छोटी सरिता का 'जल संभर' कहलाता है",
+      "meaningEn": "Catchment of large river is a river basin; small rivulet catchment is a watershed"
+    },
+    {
+      "termHi": "अपवाह प्रतिरूप",
+      "termEn": "Drainage Patterns",
+      "meaningHi": "वृक्षाकार (गंगा), अरीय (अमरकंटक), जालीनुमा व अभिकेंद्री प्रतिरूप",
+      "meaningEn": "Dendritic (Ganga), Radial (Amarkantak), Trellis and Centripetal patterns"
+    },
+    {
+      "termHi": "सिंधु नदी तंत्र",
+      "termEn": "Indus System",
+      "meaningHi": "बोखर चू ग्लेशियर से उद्गम; झेलम, चिनाब, रावी, व्यास, सतलुज (पंचनद) मुख्य सहायक",
+      "meaningEn": "Originates near Bokhar Chu; Panchnad tributaries: Jhelum, Chenab, Ravi, Beas, Satluj"
+    },
+    {
+      "termHi": "गंगा नदी तंत्र",
+      "termEn": "Ganga System",
+      "meaningHi": "भागीरथी (गंगोत्री) + अलकनंदा (देवप्रयाग में संगम); यमुना, सोन, घाघरा, गंडक, कोसी सहायक",
+      "meaningEn": "Bhagirathi + Alaknanda meet at Devprayag; tributaries include Yamuna, Son, Ghaghra, Gandak, Kosi"
+    },
+    {
+      "termHi": "ब्रह्मपुत्र तंत्र",
+      "termEn": "Brahmaputra System",
+      "meaningHi": "तिब्बत में सांगपो, अरुणाचल में दिहांग, असम में ब्रह्मपुत्र व बांग्लादेश में जमुना",
+      "meaningEn": "Tsangpo in Tibet, Dihang in Arunachal, Brahmaputra in Assam, Jamuna in Bangladesh"
+    },
+    {
+      "termHi": "प्रायद्वीपीय नदियाँ",
+      "termEn": "Peninsular Rivers",
+      "meaningHi": "पूर्ववाहिनी डेल्टा नदियाँ (महानदी, गोदावरी, कृष्णा, कावेरी) व पश्चिमवाहिनी ज्वारनदमुखी (नर्मदा, तापी)",
+      "meaningEn": "East-flowing delta rivers (Mahanadi, Godavari, Krishna, Kaveri) & west-flowing estuary rivers (Narmada, Tapi)"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "नदी व सहायक नदियों के प्रवाह जाल को अपवाह तंत्र कहते हैं। भारत की नदियाँ मुख्यतः हिमालयी (बारहमासी, विसर्पी) और प्रायद्वीपीय (मौसमी, सीधी घाटियाँ) में विभाजित हैं।",
+        "पुस्तक संदर्भ: 'भारत: भौतिक पर्यावरण' (अध्याय 3) के अंतर्गत 'अपवाह तंत्र' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: जल संभर व द्रोणी — बड़ी नदी का जलग्रहण क्षेत्र 'नदी द्रोणी' व छोटी सरिता का 'जल संभर' कहलाता है।",
+        "पूरक सिद्धांत: अपवाह प्रतिरूप — वृक्षाकार (गंगा), अरीय (अमरकंटक), जालीनुमा व अभिकेंद्री प्रतिरूप।"
+      ],
+      "pointsEn": [
+        "A river and its tributaries form a drainage system. Indian rivers divide into Himalayan (perennial, meandering, youthful) and Peninsular (seasonal, fixed courses, mature) systems.",
+        "Textbook context: Within 'India: Physical Environment' (Chapter 3), 'Drainage System' builds foundational mastery.",
+        "Core concept: Watershed & Basin — Catchment of large river is a river basin; small rivulet catchment is a watershed.",
+        "Supporting idea: Drainage Patterns — Dendritic (Ganga), Radial (Amarkantak), Trellis and Centripetal patterns."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "हिमालयी नदियाँ पूर्ववर्ती (Antecedent) हैं जो गहरे महाखड्ड (गॉर्ज) बनाती हैं व बारहमासी हैं।",
+        "गोदावरी को सबसे बड़ी प्रायद्वीपीय नदी होने के कारण 'दक्षिण गंगा' कहा जाता है।",
+        "नर्मदा (अमरकंटक) और तापी (सतपुड़ा) भ्रंश घाटी (Rift Valley) से बहती हैं और डेल्टा के बजाय ज्वारनदमुख (Estuary) बनाती हैं।",
+        "नमामि गंगे कार्यक्रम तथा नदी जोड़ो परियोजना जल संरक्षण व बाढ़-सूखा प्रबंधन के प्रमुख प्रयास हैं।"
+      ],
+      "pointsEn": [
+        "Himalayan rivers are antecedent, carving deep gorges, fed by both snowmelt and monsoon rain.",
+        "Godavari is called 'Dakshin Ganga' as the largest Peninsular river basin.",
+        "Narmada and Tapi flow through rift valleys into Arabian Sea forming estuaries instead of deltas.",
+        "Namami Gange and river-interlinking aim at pollution abatement and balanced water management."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "देवप्रयाग (भागीरथी+अलकनंदा), रुद्रप्रयाग (मंदाकिनी+अलकनंदा), कर्णप्रयाग (पिंडर+अलकनंदा) मुख्य पंचप्रयाग हैं।",
+        "सिंधु जल संधि (1960) के तहत भारत को रावी, व्यास, सतलुज पर पूर्ण और सिंधु-झेलम-चिनाब का 20% जल मिलता है।",
+        "कोसी नदी को मार्ग परिवर्तन और भीषण बाढ़ के कारण 'बिहार का शोक' कहा जाता है।",
+        "लूनी राजस्थान की सबसे बड़ी अंतःप्रवाही मरुस्थलीय नदी है।",
+        "सारणी त्वरित बिंदु: गंगा — गंगोत्री (गोमुख) (भारत की सबसे लंबी (2,525 किमी) नदी); ब्रह्मपुत्र — चेमायुंगडुंग हिमनद (माजुली सबसे बड़ा नदी द्वीप); गोदावरी — त्र्यंबकेश्वर (नासिक) ('दक्षिण गंगा', प्रायद्वीप की सबसे लंबी); नर्मदा — अमरकंटक पठार (भ्रंश घाटी, धुआँधार जलप्रपात)।"
+      ],
+      "pointsEn": [
+        "Devprayag (Bhagirathi+Alaknanda), Rudraprayag (Mandakini+Alaknanda) are key Panch Prayags.",
+        "Under Indus Waters Treaty (1960), India uses full Ravi-Beas-Satluj and 20% Indus-Jhelum-Chenab waters.",
+        "Kosi is called 'Sorrow of Bihar' due to frequent course shifting and floods.",
+        "Luni is the largest inland-draining ephemeral river system in Rajasthan.",
+        "Quick table highlight: Ganga — Gangotri (Gaumukh) (Longest river in India (2,525 km)); Brahmaputra — Chemayungdung Glacier (Majuli world's largest river island); Godavari — Trimbakeshwar (Nashik) ('Dakshin Ganga', longest Peninsular river); Narmada — Amarkantak Plateau (Rift valley flow, Dhuandhar Falls)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "जल संभर व द्रोणी — बड़ी नदी का जलग्रहण क्षेत्र 'नदी द्रोणी' व छोटी सरिता का 'जल संभर' कहलाता है।",
+        "अपवाह प्रतिरूप — वृक्षाकार (गंगा), अरीय (अमरकंटक), जालीनुमा व अभिकेंद्री प्रतिरूप।",
+        "सिंधु नदी तंत्र — बोखर चू ग्लेशियर से उद्गम; झेलम, चिनाब, रावी, व्यास, सतलुज (पंचनद) मुख्य सहायक।",
+        "गंगा नदी तंत्र — भागीरथी (गंगोत्री) + अलकनंदा (देवप्रयाग में संगम); यमुना, सोन, घाघरा, गंडक, कोसी सहायक।",
+        "ब्रह्मपुत्र तंत्र — तिब्बत में सांगपो, अरुणाचल में दिहांग, असम में ब्रह्मपुत्र व बांग्लादेश में जमुना।",
+        "प्रायद्वीपीय नदियाँ — पूर्ववाहिनी डेल्टा नदियाँ (महानदी, गोदावरी, कृष्णा, कावेरी) व पश्चिमवाहिनी ज्वारनदमुखी (नर्मदा, तापी)।"
+      ],
+      "pointsEn": [
+        "Watershed & Basin — Catchment of large river is a river basin; small rivulet catchment is a watershed.",
+        "Drainage Patterns — Dendritic (Ganga), Radial (Amarkantak), Trellis and Centripetal patterns.",
+        "Indus System — Originates near Bokhar Chu; Panchnad tributaries: Jhelum, Chenab, Ravi, Beas, Satluj.",
+        "Ganga System — Bhagirathi + Alaknanda meet at Devprayag; tributaries include Yamuna, Son, Ghaghra, Gandak, Kosi.",
+        "Brahmaputra System — Tsangpo in Tibet, Dihang in Arunachal, Brahmaputra in Assam, Jamuna in Bangladesh.",
+        "Peninsular Rivers — East-flowing delta rivers (Mahanadi, Godavari, Krishna, Kaveri) & west-flowing estuary rivers (Narmada, Tapi)."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "मानचित्र: सिंधु, गंगा, ब्रह्मपुत्र, नर्मदा, तापी, गोदावरी, कृष्णा, कावेरी नदी मार्ग चिह्नित करें।",
+        "तुलना तालिका: हिमालयी बनाम प्रायद्वीपीय नदियों के 5 अंतर लिखें।",
+        "प्रोजेक्ट: अपने क्षेत्र की किसी नदी के प्रदूषण कारण और 'नमामि गंगे' जैसे समाधान पर रिपोर्ट बनाएँ।",
+        "परीक्षा टिप: बंगाल की खाड़ी में 77% और अरब सागर में 23% अपवाह जाता है (दिल्ली कटक जल विभाजक)।"
+      ],
+      "pointsEn": [
+        "Map work: Trace Indus, Ganga, Brahmaputra, Narmada, Tapi, Godavari, Krishna and Kaveri.",
+        "Comparison table: List 5 differences between Himalayan and Peninsular rivers.",
+        "Project: Report on local river pollution causes and Namami Gange-style restoration measures.",
+        "Exam tip: 77% drainage flows to Bay of Bengal and 23% to Arabian Sea across the Delhi Ridge water divide."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "प्रमुख भारतीय नदियाँ एवं उद्गम",
+      "titleEn": "Major Indian Rivers & Origins",
+      "headersHi": [
+        "नदी",
+        "उद्गम स्थान",
+        "विशेषता"
+      ],
+      "headersEn": [
+        "River",
+        "Origin",
+        "Distinctive Feature"
+      ],
+      "rowsHi": [
+        [
+          "गंगा",
+          "गंगोत्री (गोमुख)",
+          "भारत की सबसे लंबी (2,525 किमी) नदी"
+        ],
+        [
+          "ब्रह्मपुत्र",
+          "चेमायुंगडुंग हिमनद",
+          "माजुली सबसे बड़ा नदी द्वीप"
+        ],
+        [
+          "गोदावरी",
+          "त्र्यंबकेश्वर (नासिक)",
+          "'दक्षिण गंगा', प्रायद्वीप की सबसे लंबी"
+        ],
+        [
+          "नर्मदा",
+          "अमरकंटक पठार",
+          "भ्रंश घाटी, धुआँधार जलप्रपात"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Ganga",
+          "Gangotri (Gaumukh)",
+          "Longest river in India (2,525 km)"
+        ],
+        [
+          "Brahmaputra",
+          "Chemayungdung Glacier",
+          "Majuli world's largest river island"
+        ],
+        [
+          "Godavari",
+          "Trimbakeshwar (Nashik)",
+          "'Dakshin Ganga', longest Peninsular river"
+        ],
+        [
+          "Narmada",
+          "Amarkantak Plateau",
+          "Rift valley flow, Dhuandhar Falls"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'अपवाह तंत्र' अध्याय के संदर्भ में 'जल संभर व द्रोणी' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Watershed & Basin' in the context of 'Drainage System'.",
+      "answerHi": "जल संभर व द्रोणी: बड़ी नदी का जलग्रहण क्षेत्र 'नदी द्रोणी' व छोटी सरिता का 'जल संभर' कहलाता है।",
+      "answerEn": "Watershed & Basin: Catchment of large river is a river basin; small rivulet catchment is a watershed."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'अपवाह प्रतिरूप' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Drainage Patterns'?",
+      "answerHi": "अपवाह प्रतिरूप: वृक्षाकार (गंगा), अरीय (अमरकंटक), जालीनुमा व अभिकेंद्री प्रतिरूप।",
+      "answerEn": "Drainage Patterns: Dendritic (Ganga), Radial (Amarkantak), Trellis and Centripetal patterns."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'अपवाह तंत्र' में 'सिंधु नदी तंत्र' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Indus System' in 'Drainage System' in one sentence.",
+      "answerHi": "सिंधु नदी तंत्र का अर्थ बोखर चू ग्लेशियर से उद्गम; झेलम, चिनाब, रावी, व्यास, सतलुज (पंचनद) मुख्य सहायक है।",
+      "answerEn": "Indus System refers to Originates near Bokhar Chu; Panchnad tributaries: Jhelum, Chenab, Ravi, Beas, Satluj."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'गंगा नदी तंत्र' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Ganga System' used?",
+      "answerHi": "गंगा नदी तंत्र: भागीरथी (गंगोत्री) + अलकनंदा (देवप्रयाग में संगम); यमुना, सोन, घाघरा, गंडक, कोसी सहायक।",
+      "answerEn": "Ganga System: Bhagirathi + Alaknanda meet at Devprayag; tributaries include Yamuna, Son, Ghaghra, Gandak, Kosi."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'अपवाह तंत्र' में 'जल संभर व द्रोणी' और 'अपवाह प्रतिरूप' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Watershed & Basin' and 'Drainage Patterns' in 'Drainage System'.",
+      "answerHi": "(1) जल संभर व द्रोणी: बड़ी नदी का जलग्रहण क्षेत्र 'नदी द्रोणी' व छोटी सरिता का 'जल संभर' कहलाता है। (2) अपवाह प्रतिरूप: वृक्षाकार (गंगा), अरीय (अमरकंटक), जालीनुमा व अभिकेंद्री प्रतिरूप। (3) हिमालयी नदियाँ पूर्ववर्ती (Antecedent) हैं जो गहरे महाखड्ड (गॉर्ज) बनाती हैं व बारहमासी हैं।",
+      "answerEn": "(1) Watershed & Basin: Catchment of large river is a river basin; small rivulet catchment is a watershed. (2) Drainage Patterns: Dendritic (Ganga), Radial (Amarkantak), Trellis and Centripetal patterns. (3) Himalayan rivers are antecedent, carving deep gorges, fed by both snowmelt and monsoon rain."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'सिंधु नदी तंत्र' तथा 'ब्रह्मपुत्र तंत्र' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Indus System' and 'Brahmaputra System'.",
+      "answerHi": "(1) सिंधु नदी तंत्र: बोखर चू ग्लेशियर से उद्गम; झेलम, चिनाब, रावी, व्यास, सतलुज (पंचनद) मुख्य सहायक। (2) ब्रह्मपुत्र तंत्र: तिब्बत में सांगपो, अरुणाचल में दिहांग, असम में ब्रह्मपुत्र व बांग्लादेश में जमुना। (3) व्यावहारिक पक्ष: देवप्रयाग (भागीरथी+अलकनंदा), रुद्रप्रयाग (मंदाकिनी+अलकनंदा), कर्णप्रयाग (पिंडर+अलकनंदा) मुख्य पंचप्रयाग हैं।",
+      "answerEn": "(1) Indus System: Originates near Bokhar Chu; Panchnad tributaries: Jhelum, Chenab, Ravi, Beas, Satluj. (2) Brahmaputra System: Tsangpo in Tibet, Dihang in Arunachal, Brahmaputra in Assam, Jamuna in Bangladesh. (3) Practical relevance: Devprayag (Bhagirathi+Alaknanda), Rudraprayag (Mandakini+Alaknanda) are key Panch Prayags."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'अपवाह तंत्र' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Drainage System' in three points.",
+      "answerHi": "(1) देवप्रयाग (भागीरथी+अलकनंदा), रुद्रप्रयाग (मंदाकिनी+अलकनंदा), कर्णप्रयाग (पिंडर+अलकनंदा) मुख्य पंचप्रयाग हैं। (2) सिंधु जल संधि (1960) के तहत भारत को रावी, व्यास, सतलुज पर पूर्ण और सिंधु-झेलम-चिनाब का 20% जल मिलता है। (3) कोसी नदी को मार्ग परिवर्तन और भीषण बाढ़ के कारण 'बिहार का शोक' कहा जाता है।",
+      "answerEn": "(1) Devprayag (Bhagirathi+Alaknanda), Rudraprayag (Mandakini+Alaknanda) are key Panch Prayags. (2) Under Indus Waters Treaty (1960), India uses full Ravi-Beas-Satluj and 20% Indus-Jhelum-Chenab waters. (3) Kosi is called 'Sorrow of Bihar' due to frequent course shifting and floods."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'अपवाह तंत्र' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Drainage System'.",
+      "answerHi": "(1) मानचित्र: सिंधु, गंगा, ब्रह्मपुत्र, नर्मदा, तापी, गोदावरी, कृष्णा, कावेरी नदी मार्ग चिह्नित करें। (2) तुलना तालिका: हिमालयी बनाम प्रायद्वीपीय नदियों के 5 अंतर लिखें। (3) प्रोजेक्ट: अपने क्षेत्र की किसी नदी के प्रदूषण कारण और 'नमामि गंगे' जैसे समाधान पर रिपोर्ट बनाएँ।",
+      "answerEn": "(1) Map work: Trace Indus, Ganga, Brahmaputra, Narmada, Tapi, Godavari, Krishna and Kaveri. (2) Comparison table: List 5 differences between Himalayan and Peninsular rivers. (3) Project: Report on local river pollution causes and Namami Gange-style restoration measures."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'अपवाह तंत्र' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Drainage System'.",
+      "answerHi": "नदी व सहायक नदियों के प्रवाह जाल को अपवाह तंत्र कहते हैं। भारत की नदियाँ मुख्यतः हिमालयी (बारहमासी, विसर्पी) और प्रायद्वीपीय (मौसमी, सीधी घाटियाँ) में विभाजित हैं। मुख्य घटक: (1) हिमालयी नदियाँ पूर्ववर्ती (Antecedent) हैं जो गहरे महाखड्ड (गॉर्ज) बनाती हैं व बारहमासी हैं। (2) गोदावरी को सबसे बड़ी प्रायद्वीपीय नदी होने के कारण 'दक्षिण गंगा' कहा जाता है। (3) नर्मदा (अमरकंटक) और तापी (सतपुड़ा) भ्रंश घाटी (Rift Valley) से बहती हैं और डेल्टा के बजाय ज्वारनदमुख (Estuary) बनाती हैं। (4) नमामि गंगे कार्यक्रम तथा नदी जोड़ो परियोजना जल संरक्षण व बाढ़-सूखा प्रबंधन के प्रमुख प्रयास हैं। तुलनात्मक सारणी के अनुसार: गंगा — गंगोत्री (गोमुख) (भारत की सबसे लंबी (2,525 किमी) नदी); ब्रह्मपुत्र — चेमायुंगडुंग हिमनद (माजुली सबसे बड़ा नदी द्वीप); गोदावरी — त्र्यंबकेश्वर (नासिक) ('दक्षिण गंगा', प्रायद्वीप की सबसे लंबी); नर्मदा — अमरकंटक पठार (भ्रंश घाटी, धुआँधार जलप्रपात)।",
+      "answerEn": "A river and its tributaries form a drainage system. Indian rivers divide into Himalayan (perennial, meandering, youthful) and Peninsular (seasonal, fixed courses, mature) systems. Core components: (1) Himalayan rivers are antecedent, carving deep gorges, fed by both snowmelt and monsoon rain. (2) Godavari is called 'Dakshin Ganga' as the largest Peninsular river basin. (3) Narmada and Tapi flow through rift valleys into Arabian Sea forming estuaries instead of deltas. (4) Namami Gange and river-interlinking aim at pollution abatement and balanced water management. Key comparison: Ganga — Gangotri (Gaumukh) (Longest river in India (2,525 km)); Brahmaputra — Chemayungdung Glacier (Majuli world's largest river island); Godavari — Trimbakeshwar (Nashik) ('Dakshin Ganga', longest Peninsular river); Narmada — Amarkantak Plateau (Rift valley flow, Dhuandhar Falls)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'अपवाह तंत्र' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Drainage System' with examples.",
+      "answerHi": "तुलनात्मक विवरण (प्रमुख भारतीय नदियाँ एवं उद्गम): गंगा — गंगोत्री (गोमुख) (भारत की सबसे लंबी (2,525 किमी) नदी); ब्रह्मपुत्र — चेमायुंगडुंग हिमनद (माजुली सबसे बड़ा नदी द्वीप); गोदावरी — त्र्यंबकेश्वर (नासिक) ('दक्षिण गंगा', प्रायद्वीप की सबसे लंबी); नर्मदा — अमरकंटक पठार (भ्रंश घाटी, धुआँधार जलप्रपात)। इसके अतिरिक्त गंगा नदी तंत्र (भागीरथी (गंगोत्री) + अलकनंदा (देवप्रयाग में संगम); यमुना, सोन, घाघरा, गंडक, कोसी सहायक) तथा प्रायद्वीपीय नदियाँ (पूर्ववाहिनी डेल्टा नदियाँ (महानदी, गोदावरी, कृष्णा, कावेरी) व पश्चिमवाहिनी ज्वारनदमुखी (नर्मदा, तापी)) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Major Indian Rivers & Origins): Ganga — Gangotri (Gaumukh) (Longest river in India (2,525 km)); Brahmaputra — Chemayungdung Glacier (Majuli world's largest river island); Godavari — Trimbakeshwar (Nashik) ('Dakshin Ganga', longest Peninsular river); Narmada — Amarkantak Plateau (Rift valley flow, Dhuandhar Falls). Furthermore, Ganga System (Bhagirathi + Alaknanda meet at Devprayag; tributaries include Yamuna, Son, Ghaghra, Gandak, Kosi) and Peninsular Rivers (East-flowing delta rivers (Mahanadi, Godavari, Krishna, Kaveri) & west-flowing estuary rivers (Narmada, Tapi)) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'अपवाह तंत्र' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Drainage System' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) देवप्रयाग (भागीरथी+अलकनंदा), रुद्रप्रयाग (मंदाकिनी+अलकनंदा), कर्णप्रयाग (पिंडर+अलकनंदा) मुख्य पंचप्रयाग हैं। (2) सिंधु जल संधि (1960) के तहत भारत को रावी, व्यास, सतलुज पर पूर्ण और सिंधु-झेलम-चिनाब का 20% जल मिलता है। (3) कोसी नदी को मार्ग परिवर्तन और भीषण बाढ़ के कारण 'बिहार का शोक' कहा जाता है। (4) ब्रह्मपुत्र तंत्र: तिब्बत में सांगपो, अरुणाचल में दिहांग, असम में ब्रह्मपुत्र व बांग्लादेश में जमुना। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Devprayag (Bhagirathi+Alaknanda), Rudraprayag (Mandakini+Alaknanda) are key Panch Prayags. (2) Under Indus Waters Treaty (1960), India uses full Ravi-Beas-Satluj and 20% Indus-Jhelum-Chenab waters. (3) Kosi is called 'Sorrow of Bihar' due to frequent course shifting and floods. (4) Brahmaputra System: Tsangpo in Tibet, Dihang in Arunachal, Brahmaputra in Assam, Jamuna in Bangladesh. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'अपवाह तंत्र' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Drainage System'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) मानचित्र: सिंधु, गंगा, ब्रह्मपुत्र, नर्मदा, तापी, गोदावरी, कृष्णा, कावेरी नदी मार्ग चिह्नित करें। (2) तुलना तालिका: हिमालयी बनाम प्रायद्वीपीय नदियों के 5 अंतर लिखें। (3) प्रोजेक्ट: अपने क्षेत्र की किसी नदी के प्रदूषण कारण और 'नमामि गंगे' जैसे समाधान पर रिपोर्ट बनाएँ। (4) परीक्षा टिप: बंगाल की खाड़ी में 77% और अरब सागर में 23% अपवाह जाता है (दिल्ली कटक जल विभाजक)। मौखिकी हेतु सभी मुख्य शब्द (जल संभर व द्रोणी, अपवाह प्रतिरूप, सिंधु नदी तंत्र) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Map work: Trace Indus, Ganga, Brahmaputra, Narmada, Tapi, Godavari, Krishna and Kaveri. (2) Comparison table: List 5 differences between Himalayan and Peninsular rivers. (3) Project: Report on local river pollution causes and Namami Gange-style restoration measures. (4) Exam tip: 77% drainage flows to Bay of Bengal and 23% to Arabian Sea across the Delhi Ridge water divide. Keep core terms (Watershed & Basin, Drainage Patterns, Indus System) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'अपवाह तंत्र' के अंतर्गत किसका अर्थ \"बड़ी नदी का जलग्रहण क्षेत्र 'नदी द्रोणी' व छोटी सरिता का 'जल संभर' कहलाता है\" है?",
+      "questionEn": "Under 'Drainage System', which concept means \"Catchment of large river is a river basin; small rivulet catchment is a watershed\"?",
+      "optionsHi": [
+        "अपवाह प्रतिरूप",
+        "जल संभर व द्रोणी",
+        "सिंधु नदी तंत्र",
+        "गंगा नदी तंत्र"
+      ],
+      "optionsEn": [
+        "Drainage Patterns",
+        "Watershed & Basin",
+        "Indus System",
+        "Ganga System"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "जल संभर व द्रोणी: बड़ी नदी का जलग्रहण क्षेत्र 'नदी द्रोणी' व छोटी सरिता का 'जल संभर' कहलाता है।",
+      "explanationEn": "Watershed & Basin: Catchment of large river is a river basin; small rivulet catchment is a watershed."
+    },
+    {
+      "id": 2,
+      "questionHi": "'अपवाह तंत्र' के अंतर्गत किसका अर्थ \"वृक्षाकार (गंगा), अरीय (अमरकंटक), जालीनुमा व अभिकेंद्री प्रतिरूप\" है?",
+      "questionEn": "Under 'Drainage System', which concept means \"Dendritic (Ganga), Radial (Amarkantak), Trellis and Centripetal patterns\"?",
+      "optionsHi": [
+        "सिंधु नदी तंत्र",
+        "गंगा नदी तंत्र",
+        "अपवाह प्रतिरूप",
+        "ब्रह्मपुत्र तंत्र"
+      ],
+      "optionsEn": [
+        "Indus System",
+        "Ganga System",
+        "Drainage Patterns",
+        "Brahmaputra System"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "अपवाह प्रतिरूप: वृक्षाकार (गंगा), अरीय (अमरकंटक), जालीनुमा व अभिकेंद्री प्रतिरूप।",
+      "explanationEn": "Drainage Patterns: Dendritic (Ganga), Radial (Amarkantak), Trellis and Centripetal patterns."
+    },
+    {
+      "id": 3,
+      "questionHi": "'अपवाह तंत्र' के अंतर्गत किसका अर्थ \"बोखर चू ग्लेशियर से उद्गम; झेलम, चिनाब, रावी, व्यास, सतलुज (पंचनद) मुख्य सहायक\" है?",
+      "questionEn": "Under 'Drainage System', which concept means \"Originates near Bokhar Chu; Panchnad tributaries: Jhelum, Chenab, Ravi, Beas, Satluj\"?",
+      "optionsHi": [
+        "गंगा नदी तंत्र",
+        "ब्रह्मपुत्र तंत्र",
+        "प्रायद्वीपीय नदियाँ",
+        "सिंधु नदी तंत्र"
+      ],
+      "optionsEn": [
+        "Ganga System",
+        "Brahmaputra System",
+        "Peninsular Rivers",
+        "Indus System"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सिंधु नदी तंत्र: बोखर चू ग्लेशियर से उद्गम; झेलम, चिनाब, रावी, व्यास, सतलुज (पंचनद) मुख्य सहायक।",
+      "explanationEn": "Indus System: Originates near Bokhar Chu; Panchnad tributaries: Jhelum, Chenab, Ravi, Beas, Satluj."
+    },
+    {
+      "id": 4,
+      "questionHi": "'अपवाह तंत्र' के अंतर्गत किसका अर्थ \"भागीरथी (गंगोत्री) + अलकनंदा (देवप्रयाग में संगम); यमुना, सोन, घाघरा, गंडक, कोसी सहायक\" है?",
+      "questionEn": "Under 'Drainage System', which concept means \"Bhagirathi + Alaknanda meet at Devprayag; tributaries include Yamuna, Son, Ghaghra, Gandak, Kosi\"?",
+      "optionsHi": [
+        "गंगा नदी तंत्र",
+        "ब्रह्मपुत्र तंत्र",
+        "प्रायद्वीपीय नदियाँ",
+        "जल संभर व द्रोणी"
+      ],
+      "optionsEn": [
+        "Ganga System",
+        "Brahmaputra System",
+        "Peninsular Rivers",
+        "Watershed & Basin"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "गंगा नदी तंत्र: भागीरथी (गंगोत्री) + अलकनंदा (देवप्रयाग में संगम); यमुना, सोन, घाघरा, गंडक, कोसी सहायक।",
+      "explanationEn": "Ganga System: Bhagirathi + Alaknanda meet at Devprayag; tributaries include Yamuna, Son, Ghaghra, Gandak, Kosi."
+    },
+    {
+      "id": 5,
+      "questionHi": "'अपवाह तंत्र' के अंतर्गत किसका अर्थ \"तिब्बत में सांगपो, अरुणाचल में दिहांग, असम में ब्रह्मपुत्र व बांग्लादेश में जमुना\" है?",
+      "questionEn": "Under 'Drainage System', which concept means \"Tsangpo in Tibet, Dihang in Arunachal, Brahmaputra in Assam, Jamuna in Bangladesh\"?",
+      "optionsHi": [
+        "प्रायद्वीपीय नदियाँ",
+        "ब्रह्मपुत्र तंत्र",
+        "जल संभर व द्रोणी",
+        "अपवाह प्रतिरूप"
+      ],
+      "optionsEn": [
+        "Peninsular Rivers",
+        "Brahmaputra System",
+        "Watershed & Basin",
+        "Drainage Patterns"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "ब्रह्मपुत्र तंत्र: तिब्बत में सांगपो, अरुणाचल में दिहांग, असम में ब्रह्मपुत्र व बांग्लादेश में जमुना।",
+      "explanationEn": "Brahmaputra System: Tsangpo in Tibet, Dihang in Arunachal, Brahmaputra in Assam, Jamuna in Bangladesh."
+    },
+    {
+      "id": 6,
+      "questionHi": "'अपवाह तंत्र' के अंतर्गत किसका अर्थ \"पूर्ववाहिनी डेल्टा नदियाँ (महानदी, गोदावरी, कृष्णा, कावेरी) व पश्चिमवाहिनी ज्वारनदमुखी (नर्मदा, तापी)\" है?",
+      "questionEn": "Under 'Drainage System', which concept means \"East-flowing delta rivers (Mahanadi, Godavari, Krishna, Kaveri) & west-flowing estuary rivers (Narmada, Tapi)\"?",
+      "optionsHi": [
+        "जल संभर व द्रोणी",
+        "अपवाह प्रतिरूप",
+        "प्रायद्वीपीय नदियाँ",
+        "सिंधु नदी तंत्र"
+      ],
+      "optionsEn": [
+        "Watershed & Basin",
+        "Drainage Patterns",
+        "Peninsular Rivers",
+        "Indus System"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "प्रायद्वीपीय नदियाँ: पूर्ववाहिनी डेल्टा नदियाँ (महानदी, गोदावरी, कृष्णा, कावेरी) व पश्चिमवाहिनी ज्वारनदमुखी (नर्मदा, तापी)।",
+      "explanationEn": "Peninsular Rivers: East-flowing delta rivers (Mahanadi, Godavari, Krishna, Kaveri) & west-flowing estuary rivers (Narmada, Tapi)."
+    },
+    {
+      "id": 7,
+      "questionHi": "'जल संभर व द्रोणी' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Watershed & Basin'?",
+      "optionsHi": [
+        "वृक्षाकार (गंगा), अरीय (अमरकंटक), जालीनुमा व अभिकेंद्री प्रतिरूप",
+        "बोखर चू ग्लेशियर से उद्गम; झेलम, चिनाब, रावी, व्यास, सतलुज (पंचनद) मुख्य सहायक",
+        "भागीरथी (गंगोत्री) + अलकनंदा (देवप्रयाग में संगम); यमुना, सोन, घाघरा, गंडक, कोसी सहायक",
+        "बड़ी नदी का जलग्रहण क्षेत्र 'नदी द्रोणी' व छोटी सरिता का 'जल संभर' कहलाता है"
+      ],
+      "optionsEn": [
+        "Dendritic (Ganga), Radial (Amarkantak), Trellis and Centripetal patterns",
+        "Originates near Bokhar Chu; Panchnad tributaries: Jhelum, Chenab, Ravi, Beas, Satluj",
+        "Bhagirathi + Alaknanda meet at Devprayag; tributaries include Yamuna, Son, Ghaghra, Gandak, Kosi",
+        "Catchment of large river is a river basin; small rivulet catchment is a watershed"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: जल संभर व द्रोणी का तात्पर्य बड़ी नदी का जलग्रहण क्षेत्र 'नदी द्रोणी' व छोटी सरिता का 'जल संभर' कहलाता है है।",
+      "explanationEn": "Correct: Watershed & Basin means Catchment of large river is a river basin; small rivulet catchment is a watershed."
+    },
+    {
+      "id": 8,
+      "questionHi": "'अपवाह प्रतिरूप' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Drainage Patterns'?",
+      "optionsHi": [
+        "वृक्षाकार (गंगा), अरीय (अमरकंटक), जालीनुमा व अभिकेंद्री प्रतिरूप",
+        "बोखर चू ग्लेशियर से उद्गम; झेलम, चिनाब, रावी, व्यास, सतलुज (पंचनद) मुख्य सहायक",
+        "भागीरथी (गंगोत्री) + अलकनंदा (देवप्रयाग में संगम); यमुना, सोन, घाघरा, गंडक, कोसी सहायक",
+        "तिब्बत में सांगपो, अरुणाचल में दिहांग, असम में ब्रह्मपुत्र व बांग्लादेश में जमुना"
+      ],
+      "optionsEn": [
+        "Dendritic (Ganga), Radial (Amarkantak), Trellis and Centripetal patterns",
+        "Originates near Bokhar Chu; Panchnad tributaries: Jhelum, Chenab, Ravi, Beas, Satluj",
+        "Bhagirathi + Alaknanda meet at Devprayag; tributaries include Yamuna, Son, Ghaghra, Gandak, Kosi",
+        "Tsangpo in Tibet, Dihang in Arunachal, Brahmaputra in Assam, Jamuna in Bangladesh"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: अपवाह प्रतिरूप का तात्पर्य वृक्षाकार (गंगा), अरीय (अमरकंटक), जालीनुमा व अभिकेंद्री प्रतिरूप है।",
+      "explanationEn": "Correct: Drainage Patterns means Dendritic (Ganga), Radial (Amarkantak), Trellis and Centripetal patterns."
+    },
+    {
+      "id": 9,
+      "questionHi": "'सिंधु नदी तंत्र' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Indus System'?",
+      "optionsHi": [
+        "भागीरथी (गंगोत्री) + अलकनंदा (देवप्रयाग में संगम); यमुना, सोन, घाघरा, गंडक, कोसी सहायक",
+        "बोखर चू ग्लेशियर से उद्गम; झेलम, चिनाब, रावी, व्यास, सतलुज (पंचनद) मुख्य सहायक",
+        "तिब्बत में सांगपो, अरुणाचल में दिहांग, असम में ब्रह्मपुत्र व बांग्लादेश में जमुना",
+        "पूर्ववाहिनी डेल्टा नदियाँ (महानदी, गोदावरी, कृष्णा, कावेरी) व पश्चिमवाहिनी ज्वारनदमुखी (नर्मदा, तापी)"
+      ],
+      "optionsEn": [
+        "Bhagirathi + Alaknanda meet at Devprayag; tributaries include Yamuna, Son, Ghaghra, Gandak, Kosi",
+        "Originates near Bokhar Chu; Panchnad tributaries: Jhelum, Chenab, Ravi, Beas, Satluj",
+        "Tsangpo in Tibet, Dihang in Arunachal, Brahmaputra in Assam, Jamuna in Bangladesh",
+        "East-flowing delta rivers (Mahanadi, Godavari, Krishna, Kaveri) & west-flowing estuary rivers (Narmada, Tapi)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: सिंधु नदी तंत्र का तात्पर्य बोखर चू ग्लेशियर से उद्गम; झेलम, चिनाब, रावी, व्यास, सतलुज (पंचनद) मुख्य सहायक है।",
+      "explanationEn": "Correct: Indus System means Originates near Bokhar Chu; Panchnad tributaries: Jhelum, Chenab, Ravi, Beas, Satluj."
+    },
+    {
+      "id": 10,
+      "questionHi": "'गंगा नदी तंत्र' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Ganga System'?",
+      "optionsHi": [
+        "तिब्बत में सांगपो, अरुणाचल में दिहांग, असम में ब्रह्मपुत्र व बांग्लादेश में जमुना",
+        "पूर्ववाहिनी डेल्टा नदियाँ (महानदी, गोदावरी, कृष्णा, कावेरी) व पश्चिमवाहिनी ज्वारनदमुखी (नर्मदा, तापी)",
+        "भागीरथी (गंगोत्री) + अलकनंदा (देवप्रयाग में संगम); यमुना, सोन, घाघरा, गंडक, कोसी सहायक",
+        "बड़ी नदी का जलग्रहण क्षेत्र 'नदी द्रोणी' व छोटी सरिता का 'जल संभर' कहलाता है"
+      ],
+      "optionsEn": [
+        "Tsangpo in Tibet, Dihang in Arunachal, Brahmaputra in Assam, Jamuna in Bangladesh",
+        "East-flowing delta rivers (Mahanadi, Godavari, Krishna, Kaveri) & west-flowing estuary rivers (Narmada, Tapi)",
+        "Bhagirathi + Alaknanda meet at Devprayag; tributaries include Yamuna, Son, Ghaghra, Gandak, Kosi",
+        "Catchment of large river is a river basin; small rivulet catchment is a watershed"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: गंगा नदी तंत्र का तात्पर्य भागीरथी (गंगोत्री) + अलकनंदा (देवप्रयाग में संगम); यमुना, सोन, घाघरा, गंडक, कोसी सहायक है।",
+      "explanationEn": "Correct: Ganga System means Bhagirathi + Alaknanda meet at Devprayag; tributaries include Yamuna, Son, Ghaghra, Gandak, Kosi."
+    },
+    {
+      "id": 11,
+      "questionHi": "'ब्रह्मपुत्र तंत्र' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Brahmaputra System'?",
+      "optionsHi": [
+        "पूर्ववाहिनी डेल्टा नदियाँ (महानदी, गोदावरी, कृष्णा, कावेरी) व पश्चिमवाहिनी ज्वारनदमुखी (नर्मदा, तापी)",
+        "बड़ी नदी का जलग्रहण क्षेत्र 'नदी द्रोणी' व छोटी सरिता का 'जल संभर' कहलाता है",
+        "वृक्षाकार (गंगा), अरीय (अमरकंटक), जालीनुमा व अभिकेंद्री प्रतिरूप",
+        "तिब्बत में सांगपो, अरुणाचल में दिहांग, असम में ब्रह्मपुत्र व बांग्लादेश में जमुना"
+      ],
+      "optionsEn": [
+        "East-flowing delta rivers (Mahanadi, Godavari, Krishna, Kaveri) & west-flowing estuary rivers (Narmada, Tapi)",
+        "Catchment of large river is a river basin; small rivulet catchment is a watershed",
+        "Dendritic (Ganga), Radial (Amarkantak), Trellis and Centripetal patterns",
+        "Tsangpo in Tibet, Dihang in Arunachal, Brahmaputra in Assam, Jamuna in Bangladesh"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: ब्रह्मपुत्र तंत्र का तात्पर्य तिब्बत में सांगपो, अरुणाचल में दिहांग, असम में ब्रह्मपुत्र व बांग्लादेश में जमुना है।",
+      "explanationEn": "Correct: Brahmaputra System means Tsangpo in Tibet, Dihang in Arunachal, Brahmaputra in Assam, Jamuna in Bangladesh."
+    },
+    {
+      "id": 12,
+      "questionHi": "'अपवाह तंत्र' की मुख्य सारणी के अनुसार \"गंगोत्री (गोमुख) — भारत की सबसे लंबी (2,525 किमी) नदी\" किससे जुड़ा है?",
+      "questionEn": "According to 'Drainage System' summary, which matches \"Gangotri (Gaumukh) — Longest river in India (2,525 km)\"?",
+      "optionsHi": [
+        "ब्रह्मपुत्र",
+        "गंगा",
+        "गोदावरी",
+        "नर्मदा"
+      ],
+      "optionsEn": [
+        "Brahmaputra",
+        "Ganga",
+        "Godavari",
+        "Narmada"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार गंगा की विशेषता 'गंगोत्री (गोमुख)' (भारत की सबसे लंबी (2,525 किमी) नदी) है।",
+      "explanationEn": "From the table, Ganga corresponds to 'Gangotri (Gaumukh)' (Longest river in India (2,525 km))."
+    },
+    {
+      "id": 13,
+      "questionHi": "'अपवाह तंत्र' की मुख्य सारणी के अनुसार \"चेमायुंगडुंग हिमनद — माजुली सबसे बड़ा नदी द्वीप\" किससे जुड़ा है?",
+      "questionEn": "According to 'Drainage System' summary, which matches \"Chemayungdung Glacier — Majuli world's largest river island\"?",
+      "optionsHi": [
+        "गोदावरी",
+        "नर्मदा",
+        "ब्रह्मपुत्र",
+        "गंगा"
+      ],
+      "optionsEn": [
+        "Godavari",
+        "Narmada",
+        "Brahmaputra",
+        "Ganga"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार ब्रह्मपुत्र की विशेषता 'चेमायुंगडुंग हिमनद' (माजुली सबसे बड़ा नदी द्वीप) है।",
+      "explanationEn": "From the table, Brahmaputra corresponds to 'Chemayungdung Glacier' (Majuli world's largest river island)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'अपवाह तंत्र' की मुख्य सारणी के अनुसार \"त्र्यंबकेश्वर (नासिक) — 'दक्षिण गंगा', प्रायद्वीप की सबसे लंबी\" किससे जुड़ा है?",
+      "questionEn": "According to 'Drainage System' summary, which matches \"Trimbakeshwar (Nashik) — 'Dakshin Ganga', longest Peninsular river\"?",
+      "optionsHi": [
+        "नर्मदा",
+        "गंगा",
+        "ब्रह्मपुत्र",
+        "गोदावरी"
+      ],
+      "optionsEn": [
+        "Narmada",
+        "Ganga",
+        "Brahmaputra",
+        "Godavari"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार गोदावरी की विशेषता 'त्र्यंबकेश्वर (नासिक)' ('दक्षिण गंगा', प्रायद्वीप की सबसे लंबी) है।",
+      "explanationEn": "From the table, Godavari corresponds to 'Trimbakeshwar (Nashik)' ('Dakshin Ganga', longest Peninsular river)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'अपवाह तंत्र' की मुख्य सारणी के अनुसार \"अमरकंटक पठार — भ्रंश घाटी, धुआँधार जलप्रपात\" किससे जुड़ा है?",
+      "questionEn": "According to 'Drainage System' summary, which matches \"Amarkantak Plateau — Rift valley flow, Dhuandhar Falls\"?",
+      "optionsHi": [
+        "नर्मदा",
+        "गंगा",
+        "ब्रह्मपुत्र",
+        "गोदावरी"
+      ],
+      "optionsEn": [
+        "Narmada",
+        "Ganga",
+        "Brahmaputra",
+        "Godavari"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार नर्मदा की विशेषता 'अमरकंटक पठार' (भ्रंश घाटी, धुआँधार जलप्रपात) है।",
+      "explanationEn": "From the table, Narmada corresponds to 'Amarkantak Plateau' (Rift valley flow, Dhuandhar Falls)."
+    }
+  ]
+}

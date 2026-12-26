@@ -1,0 +1,596 @@
+{
+  "classNumber": 11,
+  "subjectKey": "geography",
+  "adhyayNumber": 18,
+  "labelHi": "अध्याय 18",
+  "labelEn": "Chapter 18",
+  "bookHi": "भारत: भौतिक पर्यावरण",
+  "bookEn": "India: Physical Environment",
+  "sectionHi": "अध्याय 4",
+  "sectionEn": "Chapter 4",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "जलवायु",
+  "titleEn": "Climate",
+  "subtitleHi": "भारतीय मानसून की क्रियाविधि, ऋतुएँ व जलवायु प्रदेश",
+  "subtitleEn": "Mechanism of Indian Monsoon, seasons & climatic classification",
+  "summaryHi": "भारत की जलवायु उष्णकटिबंधीय मानसूनी प्रकार की है। हिमालय ठंडी साइबेरियाई हवाओं को रोकता है तथा दक्षिण-पश्चिम मानसून (जून-सितंबर) वार्षिक वर्षा का ~75% भाग लाता है।",
+  "summaryEn": "India experiences tropical monsoon climate. The Himalayas block cold Central Asian winds, while Southwest Monsoon (June–September) delivers ~75% of annual rainfall.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "अंतःउष्णकटिबंधीय अभिसरण (ITCZ)",
+      "termEn": "ITCZ",
+      "meaningHi": "भूमध्यरेखा के पास निम्न दाब पेटी जो गर्मियों में 20°–25° उ. (गंगा मैदान) की ओर खिसकती है",
+      "meaningEn": "Low-pressure convergence belt shifting north to 20°–25° N over Ganga plains in summer"
+    },
+    {
+      "termHi": "मानसून का फटना",
+      "termEn": "Burst of Monsoon",
+      "meaningHi": "जून के पहले सप्ताह में केरल तट पर अचानक तेज गरज-चमक के साथ भारी वर्षा शुरू होना",
+      "meaningEn": "Sudden onset of heavy rain with thunder over Kerala coast in early June"
+    },
+    {
+      "termHi": "अल-नीनो (El-Nino)",
+      "termEn": "El-Nino Effect",
+      "meaningHi": "पेरू तट पर गर्म जलधारा का प्रकट होना जिससे भारतीय मानसून कमजोर व सूखा संभावित होता है",
+      "meaningEn": "Warm Peruvian current weakening trade winds and often causing deficit Indian monsoon"
+    },
+    {
+      "termHi": "पश्चिमी विक्षोभ",
+      "termEn": "Western Disturbances",
+      "meaningHi": "भूमध्यसागर से आने वाले शीतोष्ण चक्रवात जो उत्तर भारत में शीतकालीन वर्षा (मावट) व हिमपात लाते हैं",
+      "meaningEn": "Mediterranean temperate cyclones bringing winter rain (Mahawat) vital for Rabi wheat"
+    },
+    {
+      "termHi": "मानसून विराम",
+      "termEn": "Break in Monsoon",
+      "meaningHi": "जुलाई-अगस्त में कुछ दिनों से सप्ताहों तक वर्षा का रुक जाना (मानसून गर्त के खिसकने से)",
+      "meaningEn": "Dry spells lasting days/weeks during monsoon when trough shifts toward foothills"
+    },
+    {
+      "termHi": "तमिलनाडु शीत वर्षा",
+      "termEn": "Winter Rain in Tamil Nadu",
+      "meaningHi": "अक्टूबर-दिसंबर में लौटते हुए उत्तर-पूर्वी मानसून द्वारा कोरोमंडल तट पर भारी वर्षा",
+      "meaningEn": "Oct–Dec heavy rain over Coromandel coast from retreating Northeast Monsoon"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "भारत की जलवायु उष्णकटिबंधीय मानसूनी प्रकार की है। हिमालय ठंडी साइबेरियाई हवाओं को रोकता है तथा दक्षिण-पश्चिम मानसून (जून-सितंबर) वार्षिक वर्षा का ~75% भाग लाता है।",
+        "पुस्तक संदर्भ: 'भारत: भौतिक पर्यावरण' (अध्याय 4) के अंतर्गत 'जलवायु' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: अंतःउष्णकटिबंधीय अभिसरण (ITCZ) — भूमध्यरेखा के पास निम्न दाब पेटी जो गर्मियों में 20°–25° उ. (गंगा मैदान) की ओर खिसकती है।",
+        "पूरक सिद्धांत: मानसून का फटना — जून के पहले सप्ताह में केरल तट पर अचानक तेज गरज-चमक के साथ भारी वर्षा शुरू होना।"
+      ],
+      "pointsEn": [
+        "India experiences tropical monsoon climate. The Himalayas block cold Central Asian winds, while Southwest Monsoon (June–September) delivers ~75% of annual rainfall.",
+        "Textbook context: Within 'India: Physical Environment' (Chapter 4), 'Climate' builds foundational mastery.",
+        "Core concept: ITCZ — Low-pressure convergence belt shifting north to 20°–25° N over Ganga plains in summer.",
+        "Supporting idea: Burst of Monsoon — Sudden onset of heavy rain with thunder over Kerala coast in early June."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "मानसून की दो शाखाएँ: अरब सागर शाखा (पश्चिमी घाट पर भारी वर्षा) और बंगाल की खाड़ी शाखा (मासिनराम सर्वाधिक वर्षा)।",
+        "मार्च-मई में स्थानीय प्रचंड पवनें: 'लू' (उत्तर भारत गर्म हवा), 'कालबैसाखी' (बंगाल), 'आम्र वर्षा' (केरल-कर्नाटक), 'फूलों वाली बौछार'।",
+        "कोपेन (Köppen) के अनुसार भारत को प्रमुख जलवायु प्रदेशों (Aw, Amw, As, BShw, BWhw, Cwg, Dfc, E) में बाँटा गया है।",
+        "हिमालय की स्थिति, अक्षांश, समुद्र से दूरी और उच्चावच भारत की जलवायु के मुख्य नियंत्रक कारक हैं।"
+      ],
+      "pointsEn": [
+        "Southwest Monsoon splits into Arabian Sea branch (heavy rain on Western Ghats) and Bay of Bengal branch (Mawsynram highest rain).",
+        "Pre-monsoon local storms: Loo (hot north plains wind), Nor'westers/Kalbaisakhi (Bengal), Mango Showers (Kerala), Blossom Showers (coffee).",
+        "Köppen classifies India into Amw, As, Aw, BShw, BWhw, Cwg, Dfc and E climatic types.",
+        "Himalayas, latitude, distance from sea, altitude and relief strongly control India's climate."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "16 अक्टूबर के बाद उत्तर भारत से मानसून तेजी से लौटने लगता है; स्वच्छ आकाश व उच्च आर्द्रता से 'क्वार की उमस' (October Heat) होती है।",
+        "भारत में औसत वार्षिक वर्षा ~125 सेमी है, पर जैसलमेर (<10 सेमी) से मासिनराम (>1,000 सेमी) तक भारी विषमता है।",
+        "पूर्वी जेट स्ट्रीम (14° उ.) मानसून के तीव्र आगमन से जुड़ी है।",
+        "तमिलनाडु को कोपेन ने 'As' (शुष्क ग्रीष्म वाला मानसून) वर्ग में रखा है।",
+        "सारणी त्वरित बिंदु: शीत ऋतु — दिसंबर–फरवरी (पश्चिमी विक्षोभ से उत्तर में वर्षा, तमिलनाडु तटीय वर्षा); ग्रीष्म ऋतु — मार्च–मई (लू, कालबैसाखी, आम्र वर्षा, उच्च तापमान); वर्षा ऋतु — जून–सितंबर (दक्षिण-पश्चिम मानसून से ~75% वर्षा); शरद / निवर्तन ऋतु — अक्टूबर–नवंबर (मानसून वापसी, क्वार की उमस, बंगाल खाड़ी चक्रवात)।"
+      ],
+      "pointsEn": [
+        "Retreat begins swiftly in Oct causing 'October Heat' due to clear skies and lingering soil moisture.",
+        "Annual rainfall averages ~125 cm, varying from <10 cm in Jaisalmer to >1,000 cm in Mawsynram.",
+        "Tropical Easterly Jet Stream near 14° N accelerates monsoon arrival over the peninsula.",
+        "Coromandel Coast fits Köppen's 'As' type (monsoon with dry summer).",
+        "Quick table highlight: Cold Weather — Dec–Feb (Western Disturbances in north, NE trade winds); Hot Weather — Mar–May (Loo, Kalbaisakhi, Mango Showers, ITCZ shift); SW Monsoon — Jun–Sep (Advances from Kerala; yields ~75% annual rain); Retreating Monsoon — Oct–Nov (October Heat, Bay of Bengal tropical cyclones)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "अंतःउष्णकटिबंधीय अभिसरण (ITCZ) — भूमध्यरेखा के पास निम्न दाब पेटी जो गर्मियों में 20°–25° उ. (गंगा मैदान) की ओर खिसकती है।",
+        "मानसून का फटना — जून के पहले सप्ताह में केरल तट पर अचानक तेज गरज-चमक के साथ भारी वर्षा शुरू होना।",
+        "अल-नीनो (El-Nino) — पेरू तट पर गर्म जलधारा का प्रकट होना जिससे भारतीय मानसून कमजोर व सूखा संभावित होता है।",
+        "पश्चिमी विक्षोभ — भूमध्यसागर से आने वाले शीतोष्ण चक्रवात जो उत्तर भारत में शीतकालीन वर्षा (मावट) व हिमपात लाते हैं।",
+        "मानसून विराम — जुलाई-अगस्त में कुछ दिनों से सप्ताहों तक वर्षा का रुक जाना (मानसून गर्त के खिसकने से)।",
+        "तमिलनाडु शीत वर्षा — अक्टूबर-दिसंबर में लौटते हुए उत्तर-पूर्वी मानसून द्वारा कोरोमंडल तट पर भारी वर्षा।"
+      ],
+      "pointsEn": [
+        "ITCZ — Low-pressure convergence belt shifting north to 20°–25° N over Ganga plains in summer.",
+        "Burst of Monsoon — Sudden onset of heavy rain with thunder over Kerala coast in early June.",
+        "El-Nino Effect — Warm Peruvian current weakening trade winds and often causing deficit Indian monsoon.",
+        "Western Disturbances — Mediterranean temperate cyclones bringing winter rain (Mahawat) vital for Rabi wheat.",
+        "Break in Monsoon — Dry spells lasting days/weeks during monsoon when trough shifts toward foothills.",
+        "Winter Rain in Tamil Nadu — Oct–Dec heavy rain over Coromandel coast from retreating Northeast Monsoon."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "मानचित्र: भारत में वर्षा वितरण (>200 सेमी, 100-200 सेमी, <50 सेमी) एवं मानसून आगमन तिथियाँ दर्शाएँ।",
+        "प्रोजेक्ट: अपने शहर के 12 महीनों के तापमान व वर्षा आँकड़ों का जलवायु आरेख (Climograph) बनाएँ।",
+        "अंतर लिखें: दक्षिण-पश्चिम मानसून बनाम लौटता मानसून तथा मौसम बनाम जलवायु।",
+        "परीक्षा टिप: कोपेन के Cwg (शुष्क शीत मानसून-गंगा मैदान) व BWhw (थार) कोड अवश्य याद रखें।"
+      ],
+      "pointsEn": [
+        "Map work: Shade Indian rainfall zones (>200 cm, 100–200 cm, <50 cm) and monsoon onset dates.",
+        "Project: Plot a 12-month climograph (temperature + rainfall) for your city.",
+        "Differentiate: Advancing SW Monsoon vs Retreating NE Monsoon; Weather vs Climate.",
+        "Exam tip: Remember Köppen codes Cwg (Ganga Plains) and BWhw (Thar Desert)."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "भारत की चार प्रमुख ऋतुएँ एवं मानसूनी पवनें",
+      "titleEn": "Four Indian Seasons & Monsoon Winds",
+      "headersHi": [
+        "ऋतु",
+        "अवधि",
+        "मुख्य घटना"
+      ],
+      "headersEn": [
+        "Season",
+        "Duration",
+        "Key Phenomenon"
+      ],
+      "rowsHi": [
+        [
+          "शीत ऋतु",
+          "दिसंबर–फरवरी",
+          "पश्चिमी विक्षोभ से उत्तर में वर्षा, तमिलनाडु तटीय वर्षा"
+        ],
+        [
+          "ग्रीष्म ऋतु",
+          "मार्च–मई",
+          "लू, कालबैसाखी, आम्र वर्षा, उच्च तापमान"
+        ],
+        [
+          "वर्षा ऋतु",
+          "जून–सितंबर",
+          "दक्षिण-पश्चिम मानसून से ~75% वर्षा"
+        ],
+        [
+          "शरद / निवर्तन ऋतु",
+          "अक्टूबर–नवंबर",
+          "मानसून वापसी, क्वार की उमस, बंगाल खाड़ी चक्रवात"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Cold Weather",
+          "Dec–Feb",
+          "Western Disturbances in north, NE trade winds"
+        ],
+        [
+          "Hot Weather",
+          "Mar–May",
+          "Loo, Kalbaisakhi, Mango Showers, ITCZ shift"
+        ],
+        [
+          "SW Monsoon",
+          "Jun–Sep",
+          "Advances from Kerala; yields ~75% annual rain"
+        ],
+        [
+          "Retreating Monsoon",
+          "Oct–Nov",
+          "October Heat, Bay of Bengal tropical cyclones"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'जलवायु' अध्याय के संदर्भ में 'अंतःउष्णकटिबंधीय अभिसरण (ITCZ)' को परिभाषित कीजिए।",
+      "questionEn": "Define 'ITCZ' in the context of 'Climate'.",
+      "answerHi": "अंतःउष्णकटिबंधीय अभिसरण (ITCZ): भूमध्यरेखा के पास निम्न दाब पेटी जो गर्मियों में 20°–25° उ. (गंगा मैदान) की ओर खिसकती है।",
+      "answerEn": "ITCZ: Low-pressure convergence belt shifting north to 20°–25° N over Ganga plains in summer."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'मानसून का फटना' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Burst of Monsoon'?",
+      "answerHi": "मानसून का फटना: जून के पहले सप्ताह में केरल तट पर अचानक तेज गरज-चमक के साथ भारी वर्षा शुरू होना।",
+      "answerEn": "Burst of Monsoon: Sudden onset of heavy rain with thunder over Kerala coast in early June."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'जलवायु' में 'अल-नीनो (El-Nino)' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'El-Nino Effect' in 'Climate' in one sentence.",
+      "answerHi": "अल-नीनो (El-Nino) का अर्थ पेरू तट पर गर्म जलधारा का प्रकट होना जिससे भारतीय मानसून कमजोर व सूखा संभावित होता है है।",
+      "answerEn": "El-Nino Effect refers to Warm Peruvian current weakening trade winds and often causing deficit Indian monsoon."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'पश्चिमी विक्षोभ' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Western Disturbances' used?",
+      "answerHi": "पश्चिमी विक्षोभ: भूमध्यसागर से आने वाले शीतोष्ण चक्रवात जो उत्तर भारत में शीतकालीन वर्षा (मावट) व हिमपात लाते हैं।",
+      "answerEn": "Western Disturbances: Mediterranean temperate cyclones bringing winter rain (Mahawat) vital for Rabi wheat."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'जलवायु' में 'अंतःउष्णकटिबंधीय अभिसरण (ITCZ)' और 'मानसून का फटना' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'ITCZ' and 'Burst of Monsoon' in 'Climate'.",
+      "answerHi": "(1) अंतःउष्णकटिबंधीय अभिसरण (ITCZ): भूमध्यरेखा के पास निम्न दाब पेटी जो गर्मियों में 20°–25° उ. (गंगा मैदान) की ओर खिसकती है। (2) मानसून का फटना: जून के पहले सप्ताह में केरल तट पर अचानक तेज गरज-चमक के साथ भारी वर्षा शुरू होना। (3) मानसून की दो शाखाएँ: अरब सागर शाखा (पश्चिमी घाट पर भारी वर्षा) और बंगाल की खाड़ी शाखा (मासिनराम सर्वाधिक वर्षा)।",
+      "answerEn": "(1) ITCZ: Low-pressure convergence belt shifting north to 20°–25° N over Ganga plains in summer. (2) Burst of Monsoon: Sudden onset of heavy rain with thunder over Kerala coast in early June. (3) Southwest Monsoon splits into Arabian Sea branch (heavy rain on Western Ghats) and Bay of Bengal branch (Mawsynram highest rain)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'अल-नीनो (El-Nino)' तथा 'मानसून विराम' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'El-Nino Effect' and 'Break in Monsoon'.",
+      "answerHi": "(1) अल-नीनो (El-Nino): पेरू तट पर गर्म जलधारा का प्रकट होना जिससे भारतीय मानसून कमजोर व सूखा संभावित होता है। (2) मानसून विराम: जुलाई-अगस्त में कुछ दिनों से सप्ताहों तक वर्षा का रुक जाना (मानसून गर्त के खिसकने से)। (3) व्यावहारिक पक्ष: 16 अक्टूबर के बाद उत्तर भारत से मानसून तेजी से लौटने लगता है; स्वच्छ आकाश व उच्च आर्द्रता से 'क्वार की उमस' (October Heat) होती है।",
+      "answerEn": "(1) El-Nino Effect: Warm Peruvian current weakening trade winds and often causing deficit Indian monsoon. (2) Break in Monsoon: Dry spells lasting days/weeks during monsoon when trough shifts toward foothills. (3) Practical relevance: Retreat begins swiftly in Oct causing 'October Heat' due to clear skies and lingering soil moisture."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'जलवायु' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Climate' in three points.",
+      "answerHi": "(1) 16 अक्टूबर के बाद उत्तर भारत से मानसून तेजी से लौटने लगता है; स्वच्छ आकाश व उच्च आर्द्रता से 'क्वार की उमस' (October Heat) होती है। (2) भारत में औसत वार्षिक वर्षा ~125 सेमी है, पर जैसलमेर (<10 सेमी) से मासिनराम (>1,000 सेमी) तक भारी विषमता है। (3) पूर्वी जेट स्ट्रीम (14° उ.) मानसून के तीव्र आगमन से जुड़ी है।",
+      "answerEn": "(1) Retreat begins swiftly in Oct causing 'October Heat' due to clear skies and lingering soil moisture. (2) Annual rainfall averages ~125 cm, varying from <10 cm in Jaisalmer to >1,000 cm in Mawsynram. (3) Tropical Easterly Jet Stream near 14° N accelerates monsoon arrival over the peninsula."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'जलवायु' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Climate'.",
+      "answerHi": "(1) मानचित्र: भारत में वर्षा वितरण (>200 सेमी, 100-200 सेमी, <50 सेमी) एवं मानसून आगमन तिथियाँ दर्शाएँ। (2) प्रोजेक्ट: अपने शहर के 12 महीनों के तापमान व वर्षा आँकड़ों का जलवायु आरेख (Climograph) बनाएँ। (3) अंतर लिखें: दक्षिण-पश्चिम मानसून बनाम लौटता मानसून तथा मौसम बनाम जलवायु।",
+      "answerEn": "(1) Map work: Shade Indian rainfall zones (>200 cm, 100–200 cm, <50 cm) and monsoon onset dates. (2) Project: Plot a 12-month climograph (temperature + rainfall) for your city. (3) Differentiate: Advancing SW Monsoon vs Retreating NE Monsoon; Weather vs Climate."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'जलवायु' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Climate'.",
+      "answerHi": "भारत की जलवायु उष्णकटिबंधीय मानसूनी प्रकार की है। हिमालय ठंडी साइबेरियाई हवाओं को रोकता है तथा दक्षिण-पश्चिम मानसून (जून-सितंबर) वार्षिक वर्षा का ~75% भाग लाता है। मुख्य घटक: (1) मानसून की दो शाखाएँ: अरब सागर शाखा (पश्चिमी घाट पर भारी वर्षा) और बंगाल की खाड़ी शाखा (मासिनराम सर्वाधिक वर्षा)। (2) मार्च-मई में स्थानीय प्रचंड पवनें: 'लू' (उत्तर भारत गर्म हवा), 'कालबैसाखी' (बंगाल), 'आम्र वर्षा' (केरल-कर्नाटक), 'फूलों वाली बौछार'। (3) कोपेन (Köppen) के अनुसार भारत को प्रमुख जलवायु प्रदेशों (Aw, Amw, As, BShw, BWhw, Cwg, Dfc, E) में बाँटा गया है। (4) हिमालय की स्थिति, अक्षांश, समुद्र से दूरी और उच्चावच भारत की जलवायु के मुख्य नियंत्रक कारक हैं। तुलनात्मक सारणी के अनुसार: शीत ऋतु — दिसंबर–फरवरी (पश्चिमी विक्षोभ से उत्तर में वर्षा, तमिलनाडु तटीय वर्षा); ग्रीष्म ऋतु — मार्च–मई (लू, कालबैसाखी, आम्र वर्षा, उच्च तापमान); वर्षा ऋतु — जून–सितंबर (दक्षिण-पश्चिम मानसून से ~75% वर्षा); शरद / निवर्तन ऋतु — अक्टूबर–नवंबर (मानसून वापसी, क्वार की उमस, बंगाल खाड़ी चक्रवात)।",
+      "answerEn": "India experiences tropical monsoon climate. The Himalayas block cold Central Asian winds, while Southwest Monsoon (June–September) delivers ~75% of annual rainfall. Core components: (1) Southwest Monsoon splits into Arabian Sea branch (heavy rain on Western Ghats) and Bay of Bengal branch (Mawsynram highest rain). (2) Pre-monsoon local storms: Loo (hot north plains wind), Nor'westers/Kalbaisakhi (Bengal), Mango Showers (Kerala), Blossom Showers (coffee). (3) Köppen classifies India into Amw, As, Aw, BShw, BWhw, Cwg, Dfc and E climatic types. (4) Himalayas, latitude, distance from sea, altitude and relief strongly control India's climate. Key comparison: Cold Weather — Dec–Feb (Western Disturbances in north, NE trade winds); Hot Weather — Mar–May (Loo, Kalbaisakhi, Mango Showers, ITCZ shift); SW Monsoon — Jun–Sep (Advances from Kerala; yields ~75% annual rain); Retreating Monsoon — Oct–Nov (October Heat, Bay of Bengal tropical cyclones)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'जलवायु' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Climate' with examples.",
+      "answerHi": "तुलनात्मक विवरण (भारत की चार प्रमुख ऋतुएँ एवं मानसूनी पवनें): शीत ऋतु — दिसंबर–फरवरी (पश्चिमी विक्षोभ से उत्तर में वर्षा, तमिलनाडु तटीय वर्षा); ग्रीष्म ऋतु — मार्च–मई (लू, कालबैसाखी, आम्र वर्षा, उच्च तापमान); वर्षा ऋतु — जून–सितंबर (दक्षिण-पश्चिम मानसून से ~75% वर्षा); शरद / निवर्तन ऋतु — अक्टूबर–नवंबर (मानसून वापसी, क्वार की उमस, बंगाल खाड़ी चक्रवात)। इसके अतिरिक्त पश्चिमी विक्षोभ (भूमध्यसागर से आने वाले शीतोष्ण चक्रवात जो उत्तर भारत में शीतकालीन वर्षा (मावट) व हिमपात लाते हैं) तथा तमिलनाडु शीत वर्षा (अक्टूबर-दिसंबर में लौटते हुए उत्तर-पूर्वी मानसून द्वारा कोरोमंडल तट पर भारी वर्षा) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Four Indian Seasons & Monsoon Winds): Cold Weather — Dec–Feb (Western Disturbances in north, NE trade winds); Hot Weather — Mar–May (Loo, Kalbaisakhi, Mango Showers, ITCZ shift); SW Monsoon — Jun–Sep (Advances from Kerala; yields ~75% annual rain); Retreating Monsoon — Oct–Nov (October Heat, Bay of Bengal tropical cyclones). Furthermore, Western Disturbances (Mediterranean temperate cyclones bringing winter rain (Mahawat) vital for Rabi wheat) and Winter Rain in Tamil Nadu (Oct–Dec heavy rain over Coromandel coast from retreating Northeast Monsoon) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'जलवायु' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Climate' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) 16 अक्टूबर के बाद उत्तर भारत से मानसून तेजी से लौटने लगता है; स्वच्छ आकाश व उच्च आर्द्रता से 'क्वार की उमस' (October Heat) होती है। (2) भारत में औसत वार्षिक वर्षा ~125 सेमी है, पर जैसलमेर (<10 सेमी) से मासिनराम (>1,000 सेमी) तक भारी विषमता है। (3) पूर्वी जेट स्ट्रीम (14° उ.) मानसून के तीव्र आगमन से जुड़ी है। (4) मानसून विराम: जुलाई-अगस्त में कुछ दिनों से सप्ताहों तक वर्षा का रुक जाना (मानसून गर्त के खिसकने से)। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Retreat begins swiftly in Oct causing 'October Heat' due to clear skies and lingering soil moisture. (2) Annual rainfall averages ~125 cm, varying from <10 cm in Jaisalmer to >1,000 cm in Mawsynram. (3) Tropical Easterly Jet Stream near 14° N accelerates monsoon arrival over the peninsula. (4) Break in Monsoon: Dry spells lasting days/weeks during monsoon when trough shifts toward foothills. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'जलवायु' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Climate'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) मानचित्र: भारत में वर्षा वितरण (>200 सेमी, 100-200 सेमी, <50 सेमी) एवं मानसून आगमन तिथियाँ दर्शाएँ। (2) प्रोजेक्ट: अपने शहर के 12 महीनों के तापमान व वर्षा आँकड़ों का जलवायु आरेख (Climograph) बनाएँ। (3) अंतर लिखें: दक्षिण-पश्चिम मानसून बनाम लौटता मानसून तथा मौसम बनाम जलवायु। (4) परीक्षा टिप: कोपेन के Cwg (शुष्क शीत मानसून-गंगा मैदान) व BWhw (थार) कोड अवश्य याद रखें। मौखिकी हेतु सभी मुख्य शब्द (अंतःउष्णकटिबंधीय अभिसरण (ITCZ), मानसून का फटना, अल-नीनो (El-Nino)) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Map work: Shade Indian rainfall zones (>200 cm, 100–200 cm, <50 cm) and monsoon onset dates. (2) Project: Plot a 12-month climograph (temperature + rainfall) for your city. (3) Differentiate: Advancing SW Monsoon vs Retreating NE Monsoon; Weather vs Climate. (4) Exam tip: Remember Köppen codes Cwg (Ganga Plains) and BWhw (Thar Desert). Keep core terms (ITCZ, Burst of Monsoon, El-Nino Effect) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'जलवायु' के अंतर्गत किसका अर्थ \"भूमध्यरेखा के पास निम्न दाब पेटी जो गर्मियों में 20°–25° उ. (गंगा मैदान) की ओर खिसकती है\" है?",
+      "questionEn": "Under 'Climate', which concept means \"Low-pressure convergence belt shifting north to 20°–25° N over Ganga plains in summer\"?",
+      "optionsHi": [
+        "मानसून का फटना",
+        "अल-नीनो (El-Nino)",
+        "अंतःउष्णकटिबंधीय अभिसरण (ITCZ)",
+        "पश्चिमी विक्षोभ"
+      ],
+      "optionsEn": [
+        "Burst of Monsoon",
+        "El-Nino Effect",
+        "ITCZ",
+        "Western Disturbances"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "अंतःउष्णकटिबंधीय अभिसरण (ITCZ): भूमध्यरेखा के पास निम्न दाब पेटी जो गर्मियों में 20°–25° उ. (गंगा मैदान) की ओर खिसकती है।",
+      "explanationEn": "ITCZ: Low-pressure convergence belt shifting north to 20°–25° N over Ganga plains in summer."
+    },
+    {
+      "id": 2,
+      "questionHi": "'जलवायु' के अंतर्गत किसका अर्थ \"जून के पहले सप्ताह में केरल तट पर अचानक तेज गरज-चमक के साथ भारी वर्षा शुरू होना\" है?",
+      "questionEn": "Under 'Climate', which concept means \"Sudden onset of heavy rain with thunder over Kerala coast in early June\"?",
+      "optionsHi": [
+        "अल-नीनो (El-Nino)",
+        "पश्चिमी विक्षोभ",
+        "मानसून विराम",
+        "मानसून का फटना"
+      ],
+      "optionsEn": [
+        "El-Nino Effect",
+        "Western Disturbances",
+        "Break in Monsoon",
+        "Burst of Monsoon"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "मानसून का फटना: जून के पहले सप्ताह में केरल तट पर अचानक तेज गरज-चमक के साथ भारी वर्षा शुरू होना।",
+      "explanationEn": "Burst of Monsoon: Sudden onset of heavy rain with thunder over Kerala coast in early June."
+    },
+    {
+      "id": 3,
+      "questionHi": "'जलवायु' के अंतर्गत किसका अर्थ \"पेरू तट पर गर्म जलधारा का प्रकट होना जिससे भारतीय मानसून कमजोर व सूखा संभावित होता है\" है?",
+      "questionEn": "Under 'Climate', which concept means \"Warm Peruvian current weakening trade winds and often causing deficit Indian monsoon\"?",
+      "optionsHi": [
+        "अल-नीनो (El-Nino)",
+        "पश्चिमी विक्षोभ",
+        "मानसून विराम",
+        "तमिलनाडु शीत वर्षा"
+      ],
+      "optionsEn": [
+        "El-Nino Effect",
+        "Western Disturbances",
+        "Break in Monsoon",
+        "Winter Rain in Tamil Nadu"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "अल-नीनो (El-Nino): पेरू तट पर गर्म जलधारा का प्रकट होना जिससे भारतीय मानसून कमजोर व सूखा संभावित होता है।",
+      "explanationEn": "El-Nino Effect: Warm Peruvian current weakening trade winds and often causing deficit Indian monsoon."
+    },
+    {
+      "id": 4,
+      "questionHi": "'जलवायु' के अंतर्गत किसका अर्थ \"भूमध्यसागर से आने वाले शीतोष्ण चक्रवात जो उत्तर भारत में शीतकालीन वर्षा (मावट) व हिमपात लाते हैं\" है?",
+      "questionEn": "Under 'Climate', which concept means \"Mediterranean temperate cyclones bringing winter rain (Mahawat) vital for Rabi wheat\"?",
+      "optionsHi": [
+        "मानसून विराम",
+        "पश्चिमी विक्षोभ",
+        "तमिलनाडु शीत वर्षा",
+        "अंतःउष्णकटिबंधीय अभिसरण (ITCZ)"
+      ],
+      "optionsEn": [
+        "Break in Monsoon",
+        "Western Disturbances",
+        "Winter Rain in Tamil Nadu",
+        "ITCZ"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "पश्चिमी विक्षोभ: भूमध्यसागर से आने वाले शीतोष्ण चक्रवात जो उत्तर भारत में शीतकालीन वर्षा (मावट) व हिमपात लाते हैं।",
+      "explanationEn": "Western Disturbances: Mediterranean temperate cyclones bringing winter rain (Mahawat) vital for Rabi wheat."
+    },
+    {
+      "id": 5,
+      "questionHi": "'जलवायु' के अंतर्गत किसका अर्थ \"जुलाई-अगस्त में कुछ दिनों से सप्ताहों तक वर्षा का रुक जाना (मानसून गर्त के खिसकने से)\" है?",
+      "questionEn": "Under 'Climate', which concept means \"Dry spells lasting days/weeks during monsoon when trough shifts toward foothills\"?",
+      "optionsHi": [
+        "तमिलनाडु शीत वर्षा",
+        "अंतःउष्णकटिबंधीय अभिसरण (ITCZ)",
+        "मानसून विराम",
+        "मानसून का फटना"
+      ],
+      "optionsEn": [
+        "Winter Rain in Tamil Nadu",
+        "ITCZ",
+        "Break in Monsoon",
+        "Burst of Monsoon"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "मानसून विराम: जुलाई-अगस्त में कुछ दिनों से सप्ताहों तक वर्षा का रुक जाना (मानसून गर्त के खिसकने से)।",
+      "explanationEn": "Break in Monsoon: Dry spells lasting days/weeks during monsoon when trough shifts toward foothills."
+    },
+    {
+      "id": 6,
+      "questionHi": "'जलवायु' के अंतर्गत किसका अर्थ \"अक्टूबर-दिसंबर में लौटते हुए उत्तर-पूर्वी मानसून द्वारा कोरोमंडल तट पर भारी वर्षा\" है?",
+      "questionEn": "Under 'Climate', which concept means \"Oct–Dec heavy rain over Coromandel coast from retreating Northeast Monsoon\"?",
+      "optionsHi": [
+        "अंतःउष्णकटिबंधीय अभिसरण (ITCZ)",
+        "मानसून का फटना",
+        "अल-नीनो (El-Nino)",
+        "तमिलनाडु शीत वर्षा"
+      ],
+      "optionsEn": [
+        "ITCZ",
+        "Burst of Monsoon",
+        "El-Nino Effect",
+        "Winter Rain in Tamil Nadu"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "तमिलनाडु शीत वर्षा: अक्टूबर-दिसंबर में लौटते हुए उत्तर-पूर्वी मानसून द्वारा कोरोमंडल तट पर भारी वर्षा।",
+      "explanationEn": "Winter Rain in Tamil Nadu: Oct–Dec heavy rain over Coromandel coast from retreating Northeast Monsoon."
+    },
+    {
+      "id": 7,
+      "questionHi": "'अंतःउष्णकटिबंधीय अभिसरण (ITCZ)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'ITCZ'?",
+      "optionsHi": [
+        "भूमध्यरेखा के पास निम्न दाब पेटी जो गर्मियों में 20°–25° उ. (गंगा मैदान) की ओर खिसकती है",
+        "जून के पहले सप्ताह में केरल तट पर अचानक तेज गरज-चमक के साथ भारी वर्षा शुरू होना",
+        "पेरू तट पर गर्म जलधारा का प्रकट होना जिससे भारतीय मानसून कमजोर व सूखा संभावित होता है",
+        "भूमध्यसागर से आने वाले शीतोष्ण चक्रवात जो उत्तर भारत में शीतकालीन वर्षा (मावट) व हिमपात लाते हैं"
+      ],
+      "optionsEn": [
+        "Low-pressure convergence belt shifting north to 20°–25° N over Ganga plains in summer",
+        "Sudden onset of heavy rain with thunder over Kerala coast in early June",
+        "Warm Peruvian current weakening trade winds and often causing deficit Indian monsoon",
+        "Mediterranean temperate cyclones bringing winter rain (Mahawat) vital for Rabi wheat"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: अंतःउष्णकटिबंधीय अभिसरण (ITCZ) का तात्पर्य भूमध्यरेखा के पास निम्न दाब पेटी जो गर्मियों में 20°–25° उ. (गंगा मैदान) की ओर खिसकती है है।",
+      "explanationEn": "Correct: ITCZ means Low-pressure convergence belt shifting north to 20°–25° N over Ganga plains in summer."
+    },
+    {
+      "id": 8,
+      "questionHi": "'मानसून का फटना' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Burst of Monsoon'?",
+      "optionsHi": [
+        "पेरू तट पर गर्म जलधारा का प्रकट होना जिससे भारतीय मानसून कमजोर व सूखा संभावित होता है",
+        "जून के पहले सप्ताह में केरल तट पर अचानक तेज गरज-चमक के साथ भारी वर्षा शुरू होना",
+        "भूमध्यसागर से आने वाले शीतोष्ण चक्रवात जो उत्तर भारत में शीतकालीन वर्षा (मावट) व हिमपात लाते हैं",
+        "जुलाई-अगस्त में कुछ दिनों से सप्ताहों तक वर्षा का रुक जाना (मानसून गर्त के खिसकने से)"
+      ],
+      "optionsEn": [
+        "Warm Peruvian current weakening trade winds and often causing deficit Indian monsoon",
+        "Sudden onset of heavy rain with thunder over Kerala coast in early June",
+        "Mediterranean temperate cyclones bringing winter rain (Mahawat) vital for Rabi wheat",
+        "Dry spells lasting days/weeks during monsoon when trough shifts toward foothills"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: मानसून का फटना का तात्पर्य जून के पहले सप्ताह में केरल तट पर अचानक तेज गरज-चमक के साथ भारी वर्षा शुरू होना है।",
+      "explanationEn": "Correct: Burst of Monsoon means Sudden onset of heavy rain with thunder over Kerala coast in early June."
+    },
+    {
+      "id": 9,
+      "questionHi": "'अल-नीनो (El-Nino)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'El-Nino Effect'?",
+      "optionsHi": [
+        "भूमध्यसागर से आने वाले शीतोष्ण चक्रवात जो उत्तर भारत में शीतकालीन वर्षा (मावट) व हिमपात लाते हैं",
+        "जुलाई-अगस्त में कुछ दिनों से सप्ताहों तक वर्षा का रुक जाना (मानसून गर्त के खिसकने से)",
+        "पेरू तट पर गर्म जलधारा का प्रकट होना जिससे भारतीय मानसून कमजोर व सूखा संभावित होता है",
+        "अक्टूबर-दिसंबर में लौटते हुए उत्तर-पूर्वी मानसून द्वारा कोरोमंडल तट पर भारी वर्षा"
+      ],
+      "optionsEn": [
+        "Mediterranean temperate cyclones bringing winter rain (Mahawat) vital for Rabi wheat",
+        "Dry spells lasting days/weeks during monsoon when trough shifts toward foothills",
+        "Warm Peruvian current weakening trade winds and often causing deficit Indian monsoon",
+        "Oct–Dec heavy rain over Coromandel coast from retreating Northeast Monsoon"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: अल-नीनो (El-Nino) का तात्पर्य पेरू तट पर गर्म जलधारा का प्रकट होना जिससे भारतीय मानसून कमजोर व सूखा संभावित होता है है।",
+      "explanationEn": "Correct: El-Nino Effect means Warm Peruvian current weakening trade winds and often causing deficit Indian monsoon."
+    },
+    {
+      "id": 10,
+      "questionHi": "'पश्चिमी विक्षोभ' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Western Disturbances'?",
+      "optionsHi": [
+        "जुलाई-अगस्त में कुछ दिनों से सप्ताहों तक वर्षा का रुक जाना (मानसून गर्त के खिसकने से)",
+        "अक्टूबर-दिसंबर में लौटते हुए उत्तर-पूर्वी मानसून द्वारा कोरोमंडल तट पर भारी वर्षा",
+        "भूमध्यरेखा के पास निम्न दाब पेटी जो गर्मियों में 20°–25° उ. (गंगा मैदान) की ओर खिसकती है",
+        "भूमध्यसागर से आने वाले शीतोष्ण चक्रवात जो उत्तर भारत में शीतकालीन वर्षा (मावट) व हिमपात लाते हैं"
+      ],
+      "optionsEn": [
+        "Dry spells lasting days/weeks during monsoon when trough shifts toward foothills",
+        "Oct–Dec heavy rain over Coromandel coast from retreating Northeast Monsoon",
+        "Low-pressure convergence belt shifting north to 20°–25° N over Ganga plains in summer",
+        "Mediterranean temperate cyclones bringing winter rain (Mahawat) vital for Rabi wheat"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: पश्चिमी विक्षोभ का तात्पर्य भूमध्यसागर से आने वाले शीतोष्ण चक्रवात जो उत्तर भारत में शीतकालीन वर्षा (मावट) व हिमपात लाते हैं है।",
+      "explanationEn": "Correct: Western Disturbances means Mediterranean temperate cyclones bringing winter rain (Mahawat) vital for Rabi wheat."
+    },
+    {
+      "id": 11,
+      "questionHi": "'मानसून विराम' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Break in Monsoon'?",
+      "optionsHi": [
+        "जुलाई-अगस्त में कुछ दिनों से सप्ताहों तक वर्षा का रुक जाना (मानसून गर्त के खिसकने से)",
+        "अक्टूबर-दिसंबर में लौटते हुए उत्तर-पूर्वी मानसून द्वारा कोरोमंडल तट पर भारी वर्षा",
+        "भूमध्यरेखा के पास निम्न दाब पेटी जो गर्मियों में 20°–25° उ. (गंगा मैदान) की ओर खिसकती है",
+        "जून के पहले सप्ताह में केरल तट पर अचानक तेज गरज-चमक के साथ भारी वर्षा शुरू होना"
+      ],
+      "optionsEn": [
+        "Dry spells lasting days/weeks during monsoon when trough shifts toward foothills",
+        "Oct–Dec heavy rain over Coromandel coast from retreating Northeast Monsoon",
+        "Low-pressure convergence belt shifting north to 20°–25° N over Ganga plains in summer",
+        "Sudden onset of heavy rain with thunder over Kerala coast in early June"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: मानसून विराम का तात्पर्य जुलाई-अगस्त में कुछ दिनों से सप्ताहों तक वर्षा का रुक जाना (मानसून गर्त के खिसकने से) है।",
+      "explanationEn": "Correct: Break in Monsoon means Dry spells lasting days/weeks during monsoon when trough shifts toward foothills."
+    },
+    {
+      "id": 12,
+      "questionHi": "'जलवायु' की मुख्य सारणी के अनुसार \"दिसंबर–फरवरी — पश्चिमी विक्षोभ से उत्तर में वर्षा, तमिलनाडु तटीय वर्षा\" किससे जुड़ा है?",
+      "questionEn": "According to 'Climate' summary, which matches \"Dec–Feb — Western Disturbances in north, NE trade winds\"?",
+      "optionsHi": [
+        "ग्रीष्म ऋतु",
+        "वर्षा ऋतु",
+        "शीत ऋतु",
+        "शरद / निवर्तन ऋतु"
+      ],
+      "optionsEn": [
+        "Hot Weather",
+        "SW Monsoon",
+        "Cold Weather",
+        "Retreating Monsoon"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार शीत ऋतु की विशेषता 'दिसंबर–फरवरी' (पश्चिमी विक्षोभ से उत्तर में वर्षा, तमिलनाडु तटीय वर्षा) है।",
+      "explanationEn": "From the table, Cold Weather corresponds to 'Dec–Feb' (Western Disturbances in north, NE trade winds)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'जलवायु' की मुख्य सारणी के अनुसार \"मार्च–मई — लू, कालबैसाखी, आम्र वर्षा, उच्च तापमान\" किससे जुड़ा है?",
+      "questionEn": "According to 'Climate' summary, which matches \"Mar–May — Loo, Kalbaisakhi, Mango Showers, ITCZ shift\"?",
+      "optionsHi": [
+        "वर्षा ऋतु",
+        "शरद / निवर्तन ऋतु",
+        "शीत ऋतु",
+        "ग्रीष्म ऋतु"
+      ],
+      "optionsEn": [
+        "SW Monsoon",
+        "Retreating Monsoon",
+        "Cold Weather",
+        "Hot Weather"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार ग्रीष्म ऋतु की विशेषता 'मार्च–मई' (लू, कालबैसाखी, आम्र वर्षा, उच्च तापमान) है।",
+      "explanationEn": "From the table, Hot Weather corresponds to 'Mar–May' (Loo, Kalbaisakhi, Mango Showers, ITCZ shift)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'जलवायु' की मुख्य सारणी के अनुसार \"जून–सितंबर — दक्षिण-पश्चिम मानसून से ~75% वर्षा\" किससे जुड़ा है?",
+      "questionEn": "According to 'Climate' summary, which matches \"Jun–Sep — Advances from Kerala; yields ~75% annual rain\"?",
+      "optionsHi": [
+        "वर्षा ऋतु",
+        "शरद / निवर्तन ऋतु",
+        "शीत ऋतु",
+        "ग्रीष्म ऋतु"
+      ],
+      "optionsEn": [
+        "SW Monsoon",
+        "Retreating Monsoon",
+        "Cold Weather",
+        "Hot Weather"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार वर्षा ऋतु की विशेषता 'जून–सितंबर' (दक्षिण-पश्चिम मानसून से ~75% वर्षा) है।",
+      "explanationEn": "From the table, SW Monsoon corresponds to 'Jun–Sep' (Advances from Kerala; yields ~75% annual rain)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'जलवायु' की मुख्य सारणी के अनुसार \"अक्टूबर–नवंबर — मानसून वापसी, क्वार की उमस, बंगाल खाड़ी चक्रवात\" किससे जुड़ा है?",
+      "questionEn": "According to 'Climate' summary, which matches \"Oct–Nov — October Heat, Bay of Bengal tropical cyclones\"?",
+      "optionsHi": [
+        "शीत ऋतु",
+        "शरद / निवर्तन ऋतु",
+        "ग्रीष्म ऋतु",
+        "वर्षा ऋतु"
+      ],
+      "optionsEn": [
+        "Cold Weather",
+        "Retreating Monsoon",
+        "Hot Weather",
+        "SW Monsoon"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार शरद / निवर्तन ऋतु की विशेषता 'अक्टूबर–नवंबर' (मानसून वापसी, क्वार की उमस, बंगाल खाड़ी चक्रवात) है।",
+      "explanationEn": "From the table, Retreating Monsoon corresponds to 'Oct–Nov' (October Heat, Bay of Bengal tropical cyclones)."
+    }
+  ]
+}

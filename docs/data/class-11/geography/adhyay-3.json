@@ -1,0 +1,594 @@
+{
+  "classNumber": 11,
+  "subjectKey": "geography",
+  "adhyayNumber": 3,
+  "labelHi": "अध्याय 3",
+  "labelEn": "Chapter 3",
+  "bookHi": "भौतिक भूगोल के मूल सिद्धांत",
+  "bookEn": "Fundamentals of Physical Geography",
+  "sectionHi": "पृथ्वी की संरचना",
+  "sectionEn": "Earth's Interior",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "पृथ्वी की आंतरिक संरचना",
+  "titleEn": "Interior of the Earth",
+  "subtitleHi": "भूकंपीय तरंगें, भूकंप और भूपर्पटी-मेंटल-क्रोड की परतें",
+  "subtitleEn": "Seismic waves, earthquakes and crust-mantle-core layers",
+  "summaryHi": "पृथ्वी की त्रिज्या लगभग 6,370 किमी है। प्रत्यक्ष (खनन, ज्वालामुखी) तथा अप्रत्यक्ष स्रोतों—विशेषकर भूकंपीय P व S तरंगों—से भूपर्पटी, मेंटल और क्रोड की तीन परतों का ज्ञान प्राप्त होता है।",
+  "summaryEn": "Earth's radius is ~6,370 km. Direct sources (mining, volcanoes) and indirect seismic P and S wave evidence reveal three concentric layers: Crust, Mantle, and Core.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "भूकंप अधिकेंद्र (Epicentre)",
+      "termEn": "Epicentre",
+      "meaningHi": "भूकंप उद्गम केंद्र (Focus) के ठीक ऊपर धरातल का पहला बिंदु",
+      "meaningEn": "Point on Earth's surface vertically above the earthquake focus"
+    },
+    {
+      "termHi": "P-तरंगें (प्राथमिक)",
+      "termEn": "P-Waves (Primary)",
+      "meaningHi": "ध्वनि तरंगों जैसी अनुदैर्ध्य तरंगें जो ठोस, द्रव व गैस तीनों में चलती हैं",
+      "meaningEn": "Longitudinal compressional waves travelling through solids, liquids, and gases"
+    },
+    {
+      "termHi": "S-तरंगें (द्वितीयक)",
+      "termEn": "S-Waves (Secondary)",
+      "meaningHi": "केवल ठोस पदार्थों में गमन करने वाली अनुप्रस्थ तरंगें (बाह्य क्रोड की द्रव अवस्था सिद्ध)",
+      "meaningEn": "Transverse waves travelling only through solids, proving liquid outer core"
+    },
+    {
+      "termHi": "छाया क्षेत्र (Shadow Zone)",
+      "termEn": "Shadow Zone",
+      "meaningHi": "105° से 145° के बीच का क्षेत्र जहाँ कोई भूकंपीय तरंग दर्ज नहीं होती",
+      "meaningEn": "Zone between 105° and 145° where seismic stations record no direct waves"
+    },
+    {
+      "termHi": "दुर्बलतामंडल (Asthenosphere)",
+      "termEn": "Asthenosphere",
+      "meaningHi": "मेंटल का ऊपरी प्लास्टिक भाग (~400 किमी तक) जो मैग्मा का मुख्य स्रोत है",
+      "meaningEn": "Upper ductile part of mantle (~400 km) acting as main magma source"
+    },
+    {
+      "termHi": "असंबद्धता (Discontinuity)",
+      "termEn": "Discontinuity",
+      "meaningHi": "मोहो (भूपर्पटी-मेंटल) व गुटेनबर्ग (मेंटल-क्रोड) जैसी सीमांत परतें",
+      "meaningEn": "Transition boundaries like Moho (crust-mantle) and Gutenberg (mantle-core)"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "पृथ्वी की त्रिज्या लगभग 6,370 किमी है। प्रत्यक्ष (खनन, ज्वालामुखी) तथा अप्रत्यक्ष स्रोतों—विशेषकर भूकंपीय P व S तरंगों—से भूपर्पटी, मेंटल और क्रोड की तीन परतों का ज्ञान प्राप्त होता है।",
+        "पुस्तक संदर्भ: 'भौतिक भूगोल के मूल सिद्धांत' (पृथ्वी की संरचना) के अंतर्गत 'पृथ्वी की आंतरिक संरचना' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: भूकंप अधिकेंद्र (Epicentre) — भूकंप उद्गम केंद्र (Focus) के ठीक ऊपर धरातल का पहला बिंदु।",
+        "पूरक सिद्धांत: P-तरंगें (प्राथमिक) — ध्वनि तरंगों जैसी अनुदैर्ध्य तरंगें जो ठोस, द्रव व गैस तीनों में चलती हैं।"
+      ],
+      "pointsEn": [
+        "Earth's radius is ~6,370 km. Direct sources (mining, volcanoes) and indirect seismic P and S wave evidence reveal three concentric layers: Crust, Mantle, and Core.",
+        "Textbook context: Within 'Fundamentals of Physical Geography' (Earth's Interior), 'Interior of the Earth' builds foundational mastery.",
+        "Core concept: Epicentre — Point on Earth's surface vertically above the earthquake focus.",
+        "Supporting idea: P-Waves (Primary) — Longitudinal compressional waves travelling through solids, liquids, and gases."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "भूपर्पटी: महाद्वीपीय (~30–70 किमी, ग्रेनाइट/सियाल) तथा महासागरीय (~5 किमी, बेसाल्ट/सीमा)।",
+        "मेंटल: मोहो से 2,900 किमी तक; ऊपरी मेंटल और भूपर्पटी मिलकर स्थलमंडल (Lithosphere, 10–200 किमी) बनाते हैं।",
+        "क्रोड: 2,900–6,370 किमी तक निकेल व लोहे (NiFe) से निर्मित; बाह्य क्रोड तरल तथा आंतरिक क्रोड ठोस है।",
+        "ज्वालामुखी स्थलाकृतियाँ: बैथोलिथ, लैकोलिथ, लैपोलिथ, फैकोलिथ, सिल तथा डाइक (अंतर्वेधी आकृतियाँ)।"
+      ],
+      "pointsEn": [
+        "Crust: Continental (~30–70 km, granitic) and oceanic (~5 km, basaltic).",
+        "Mantle: Moho to 2,900 km; upper mantle + crust form the rigid Lithosphere (10–200 km).",
+        "Core: 2,900–6,370 km composed of Nickel-Iron (NiFe); liquid outer core and solid inner core.",
+        "Intrusive volcanic landforms: Batholiths, Laccoliths, Lopoliths, Phacoliths, Sills, and Dykes."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "भारत का हिमालयी क्षेत्र (भूकंप क्षेत्र IV व V) भारतीय और यूरेशियाई प्लेट की टक्कर से अति संवेदनशील है।",
+        "दक्कन ट्रैप (महाराष्ट्र) बेसाल्टी लावा प्रवाह से निर्मित विशाल ज्वालामुखी पठार है।",
+        "भूकंप की तीव्रता मरकेली स्केल (1–12) से तथा परिमाण रिक्टर स्केल (0–10) से मापा जाता है।",
+        "सारणी त्वरित बिंदु: भूपर्पटी (Crust) — 0 – 30/70 किमी (सिलिका + एल्युमिनियम/मैग्नीशियम (ठोस)); मेंटल (Mantle) — मोहो – 2,900 किमी (सिलिकेट खनिज व दुर्बलतामंडल); बाह्य क्रोड — 2,900 – 5,100 किमी (निकेल-लोहा (तरल अवस्था)); आंतरिक क्रोड — 5,100 – 6,370 किमी (अत्यधिक दाब के कारण ठोस NiFe)।"
+      ],
+      "pointsEn": [
+        "India's Himalayan belt lies in Seismic Zones IV & V due to Indo-Eurasian plate collision.",
+        "The Deccan Traps in Maharashtra represent massive flood basalt lava plateaus.",
+        "Earthquake magnitude is measured on the Richter scale (0–10) and intensity on Mercalli scale (1–12).",
+        "Quick table highlight: Crust — 0 – 30/70 km (Granitic/Basaltic solid outer shell); Mantle — Moho – 2,900 km (Dense silicates; Asthenosphere at top); Outer Core — 2,900 – 5,100 km (Liquid Nickel-Iron (NiFe)); Inner Core — 5,100 – 6,370 km (Solid NiFe under extreme pressure)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "भूकंप अधिकेंद्र (Epicentre) — भूकंप उद्गम केंद्र (Focus) के ठीक ऊपर धरातल का पहला बिंदु।",
+        "P-तरंगें (प्राथमिक) — ध्वनि तरंगों जैसी अनुदैर्ध्य तरंगें जो ठोस, द्रव व गैस तीनों में चलती हैं।",
+        "S-तरंगें (द्वितीयक) — केवल ठोस पदार्थों में गमन करने वाली अनुप्रस्थ तरंगें (बाह्य क्रोड की द्रव अवस्था सिद्ध)।",
+        "छाया क्षेत्र (Shadow Zone) — 105° से 145° के बीच का क्षेत्र जहाँ कोई भूकंपीय तरंग दर्ज नहीं होती।",
+        "दुर्बलतामंडल (Asthenosphere) — मेंटल का ऊपरी प्लास्टिक भाग (~400 किमी तक) जो मैग्मा का मुख्य स्रोत है।",
+        "असंबद्धता (Discontinuity) — मोहो (भूपर्पटी-मेंटल) व गुटेनबर्ग (मेंटल-क्रोड) जैसी सीमांत परतें।"
+      ],
+      "pointsEn": [
+        "Epicentre — Point on Earth's surface vertically above the earthquake focus.",
+        "P-Waves (Primary) — Longitudinal compressional waves travelling through solids, liquids, and gases.",
+        "S-Waves (Secondary) — Transverse waves travelling only through solids, proving liquid outer core.",
+        "Shadow Zone — Zone between 105° and 145° where seismic stations record no direct waves.",
+        "Asthenosphere — Upper ductile part of mantle (~400 km) acting as main magma source.",
+        "Discontinuity — Transition boundaries like Moho (crust-mantle) and Gutenberg (mantle-core)."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "प्रायोगिक कार्य: पृथ्वी की आंतरिक परतों (भूपर्पटी, दुर्बलतामंडल, मेंटल, क्रोड) का नामांकित अनुप्रस्थ काट चित्र बनाएँ।",
+        "प्रोजेक्ट कार्य: 105°–145° P-तरंग व S-तरंग छाया क्षेत्र (Shadow Zone) का आरेख तैयार करें।",
+        "परीक्षा टिप: रिक्टर बनाम मरकेली पैमाना तथा डाइक बनाम सिल का अंतर अवश्य स्पष्ट करें।",
+        "मौखिकी बिंदु: S-तरंगें बाह्य क्रोड से क्यों नहीं गुजरतीं? (क्योंकि वह तरल अवस्था में है)।"
+      ],
+      "pointsEn": [
+        "Practical activity: Draw a labelled cross-section of Earth's Crust, Asthenosphere, Mantle, and Core.",
+        "Project work: Sketch and compare the P-wave and S-wave shadow zones (105°–145°).",
+        "Exam tip: Distinguish Richter vs Mercalli scales and Sill (horizontal) vs Dyke (vertical) clearly.",
+        "Viva point: Explain why S-waves cannot pass through the outer core (liquid state)."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "पृथ्वी की आंतरिक परतें",
+      "titleEn": "Layers of Earth's Interior",
+      "headersHi": [
+        "परत",
+        "गहराई (किमी)",
+        "प्रमुख घटक व अवस्था"
+      ],
+      "headersEn": [
+        "Layer",
+        "Depth (km)",
+        "Composition & State"
+      ],
+      "rowsHi": [
+        [
+          "भूपर्पटी (Crust)",
+          "0 – 30/70 किमी",
+          "सिलिका + एल्युमिनियम/मैग्नीशियम (ठोस)"
+        ],
+        [
+          "मेंटल (Mantle)",
+          "मोहो – 2,900 किमी",
+          "सिलिकेट खनिज व दुर्बलतामंडल"
+        ],
+        [
+          "बाह्य क्रोड",
+          "2,900 – 5,100 किमी",
+          "निकेल-लोहा (तरल अवस्था)"
+        ],
+        [
+          "आंतरिक क्रोड",
+          "5,100 – 6,370 किमी",
+          "अत्यधिक दाब के कारण ठोस NiFe"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Crust",
+          "0 – 30/70 km",
+          "Granitic/Basaltic solid outer shell"
+        ],
+        [
+          "Mantle",
+          "Moho – 2,900 km",
+          "Dense silicates; Asthenosphere at top"
+        ],
+        [
+          "Outer Core",
+          "2,900 – 5,100 km",
+          "Liquid Nickel-Iron (NiFe)"
+        ],
+        [
+          "Inner Core",
+          "5,100 – 6,370 km",
+          "Solid NiFe under extreme pressure"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'पृथ्वी की आंतरिक संरचना' अध्याय के संदर्भ में 'भूकंप अधिकेंद्र (Epicentre)' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Epicentre' in the context of 'Interior of the Earth'.",
+      "answerHi": "भूकंप अधिकेंद्र (Epicentre): भूकंप उद्गम केंद्र (Focus) के ठीक ऊपर धरातल का पहला बिंदु।",
+      "answerEn": "Epicentre: Point on Earth's surface vertically above the earthquake focus."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'P-तरंगें (प्राथमिक)' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'P-Waves (Primary)'?",
+      "answerHi": "P-तरंगें (प्राथमिक): ध्वनि तरंगों जैसी अनुदैर्ध्य तरंगें जो ठोस, द्रव व गैस तीनों में चलती हैं।",
+      "answerEn": "P-Waves (Primary): Longitudinal compressional waves travelling through solids, liquids, and gases."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'पृथ्वी की आंतरिक संरचना' में 'S-तरंगें (द्वितीयक)' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'S-Waves (Secondary)' in 'Interior of the Earth' in one sentence.",
+      "answerHi": "S-तरंगें (द्वितीयक) का अर्थ केवल ठोस पदार्थों में गमन करने वाली अनुप्रस्थ तरंगें (बाह्य क्रोड की द्रव अवस्था सिद्ध) है।",
+      "answerEn": "S-Waves (Secondary) refers to Transverse waves travelling only through solids, proving liquid outer core."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'छाया क्षेत्र (Shadow Zone)' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Shadow Zone' used?",
+      "answerHi": "छाया क्षेत्र (Shadow Zone): 105° से 145° के बीच का क्षेत्र जहाँ कोई भूकंपीय तरंग दर्ज नहीं होती।",
+      "answerEn": "Shadow Zone: Zone between 105° and 145° where seismic stations record no direct waves."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'पृथ्वी की आंतरिक संरचना' में 'भूकंप अधिकेंद्र (Epicentre)' और 'P-तरंगें (प्राथमिक)' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Epicentre' and 'P-Waves (Primary)' in 'Interior of the Earth'.",
+      "answerHi": "(1) भूकंप अधिकेंद्र (Epicentre): भूकंप उद्गम केंद्र (Focus) के ठीक ऊपर धरातल का पहला बिंदु। (2) P-तरंगें (प्राथमिक): ध्वनि तरंगों जैसी अनुदैर्ध्य तरंगें जो ठोस, द्रव व गैस तीनों में चलती हैं। (3) भूपर्पटी: महाद्वीपीय (~30–70 किमी, ग्रेनाइट/सियाल) तथा महासागरीय (~5 किमी, बेसाल्ट/सीमा)।",
+      "answerEn": "(1) Epicentre: Point on Earth's surface vertically above the earthquake focus. (2) P-Waves (Primary): Longitudinal compressional waves travelling through solids, liquids, and gases. (3) Crust: Continental (~30–70 km, granitic) and oceanic (~5 km, basaltic)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'S-तरंगें (द्वितीयक)' तथा 'दुर्बलतामंडल (Asthenosphere)' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'S-Waves (Secondary)' and 'Asthenosphere'.",
+      "answerHi": "(1) S-तरंगें (द्वितीयक): केवल ठोस पदार्थों में गमन करने वाली अनुप्रस्थ तरंगें (बाह्य क्रोड की द्रव अवस्था सिद्ध)। (2) दुर्बलतामंडल (Asthenosphere): मेंटल का ऊपरी प्लास्टिक भाग (~400 किमी तक) जो मैग्मा का मुख्य स्रोत है। (3) व्यावहारिक पक्ष: भारत का हिमालयी क्षेत्र (भूकंप क्षेत्र IV व V) भारतीय और यूरेशियाई प्लेट की टक्कर से अति संवेदनशील है।",
+      "answerEn": "(1) S-Waves (Secondary): Transverse waves travelling only through solids, proving liquid outer core. (2) Asthenosphere: Upper ductile part of mantle (~400 km) acting as main magma source. (3) Practical relevance: India's Himalayan belt lies in Seismic Zones IV & V due to Indo-Eurasian plate collision."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'पृथ्वी की आंतरिक संरचना' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Interior of the Earth' in three points.",
+      "answerHi": "(1) भारत का हिमालयी क्षेत्र (भूकंप क्षेत्र IV व V) भारतीय और यूरेशियाई प्लेट की टक्कर से अति संवेदनशील है। (2) दक्कन ट्रैप (महाराष्ट्र) बेसाल्टी लावा प्रवाह से निर्मित विशाल ज्वालामुखी पठार है। (3) भूकंप की तीव्रता मरकेली स्केल (1–12) से तथा परिमाण रिक्टर स्केल (0–10) से मापा जाता है।",
+      "answerEn": "(1) India's Himalayan belt lies in Seismic Zones IV & V due to Indo-Eurasian plate collision. (2) The Deccan Traps in Maharashtra represent massive flood basalt lava plateaus. (3) Earthquake magnitude is measured on the Richter scale (0–10) and intensity on Mercalli scale (1–12)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'पृथ्वी की आंतरिक संरचना' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Interior of the Earth'.",
+      "answerHi": "(1) प्रायोगिक कार्य: पृथ्वी की आंतरिक परतों (भूपर्पटी, दुर्बलतामंडल, मेंटल, क्रोड) का नामांकित अनुप्रस्थ काट चित्र बनाएँ। (2) प्रोजेक्ट कार्य: 105°–145° P-तरंग व S-तरंग छाया क्षेत्र (Shadow Zone) का आरेख तैयार करें। (3) परीक्षा टिप: रिक्टर बनाम मरकेली पैमाना तथा डाइक बनाम सिल का अंतर अवश्य स्पष्ट करें।",
+      "answerEn": "(1) Practical activity: Draw a labelled cross-section of Earth's Crust, Asthenosphere, Mantle, and Core. (2) Project work: Sketch and compare the P-wave and S-wave shadow zones (105°–145°). (3) Exam tip: Distinguish Richter vs Mercalli scales and Sill (horizontal) vs Dyke (vertical) clearly."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'पृथ्वी की आंतरिक संरचना' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Interior of the Earth'.",
+      "answerHi": "पृथ्वी की त्रिज्या लगभग 6,370 किमी है। प्रत्यक्ष (खनन, ज्वालामुखी) तथा अप्रत्यक्ष स्रोतों—विशेषकर भूकंपीय P व S तरंगों—से भूपर्पटी, मेंटल और क्रोड की तीन परतों का ज्ञान प्राप्त होता है। मुख्य घटक: (1) भूपर्पटी: महाद्वीपीय (~30–70 किमी, ग्रेनाइट/सियाल) तथा महासागरीय (~5 किमी, बेसाल्ट/सीमा)। (2) मेंटल: मोहो से 2,900 किमी तक; ऊपरी मेंटल और भूपर्पटी मिलकर स्थलमंडल (Lithosphere, 10–200 किमी) बनाते हैं। (3) क्रोड: 2,900–6,370 किमी तक निकेल व लोहे (NiFe) से निर्मित; बाह्य क्रोड तरल तथा आंतरिक क्रोड ठोस है। (4) ज्वालामुखी स्थलाकृतियाँ: बैथोलिथ, लैकोलिथ, लैपोलिथ, फैकोलिथ, सिल तथा डाइक (अंतर्वेधी आकृतियाँ)। तुलनात्मक सारणी के अनुसार: भूपर्पटी (Crust) — 0 – 30/70 किमी (सिलिका + एल्युमिनियम/मैग्नीशियम (ठोस)); मेंटल (Mantle) — मोहो – 2,900 किमी (सिलिकेट खनिज व दुर्बलतामंडल); बाह्य क्रोड — 2,900 – 5,100 किमी (निकेल-लोहा (तरल अवस्था)); आंतरिक क्रोड — 5,100 – 6,370 किमी (अत्यधिक दाब के कारण ठोस NiFe)।",
+      "answerEn": "Earth's radius is ~6,370 km. Direct sources (mining, volcanoes) and indirect seismic P and S wave evidence reveal three concentric layers: Crust, Mantle, and Core. Core components: (1) Crust: Continental (~30–70 km, granitic) and oceanic (~5 km, basaltic). (2) Mantle: Moho to 2,900 km; upper mantle + crust form the rigid Lithosphere (10–200 km). (3) Core: 2,900–6,370 km composed of Nickel-Iron (NiFe); liquid outer core and solid inner core. (4) Intrusive volcanic landforms: Batholiths, Laccoliths, Lopoliths, Phacoliths, Sills, and Dykes. Key comparison: Crust — 0 – 30/70 km (Granitic/Basaltic solid outer shell); Mantle — Moho – 2,900 km (Dense silicates; Asthenosphere at top); Outer Core — 2,900 – 5,100 km (Liquid Nickel-Iron (NiFe)); Inner Core — 5,100 – 6,370 km (Solid NiFe under extreme pressure)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'पृथ्वी की आंतरिक संरचना' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Interior of the Earth' with examples.",
+      "answerHi": "तुलनात्मक विवरण (पृथ्वी की आंतरिक परतें): भूपर्पटी (Crust) — 0 – 30/70 किमी (सिलिका + एल्युमिनियम/मैग्नीशियम (ठोस)); मेंटल (Mantle) — मोहो – 2,900 किमी (सिलिकेट खनिज व दुर्बलतामंडल); बाह्य क्रोड — 2,900 – 5,100 किमी (निकेल-लोहा (तरल अवस्था)); आंतरिक क्रोड — 5,100 – 6,370 किमी (अत्यधिक दाब के कारण ठोस NiFe)। इसके अतिरिक्त छाया क्षेत्र (Shadow Zone) (105° से 145° के बीच का क्षेत्र जहाँ कोई भूकंपीय तरंग दर्ज नहीं होती) तथा असंबद्धता (Discontinuity) (मोहो (भूपर्पटी-मेंटल) व गुटेनबर्ग (मेंटल-क्रोड) जैसी सीमांत परतें) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Layers of Earth's Interior): Crust — 0 – 30/70 km (Granitic/Basaltic solid outer shell); Mantle — Moho – 2,900 km (Dense silicates; Asthenosphere at top); Outer Core — 2,900 – 5,100 km (Liquid Nickel-Iron (NiFe)); Inner Core — 5,100 – 6,370 km (Solid NiFe under extreme pressure). Furthermore, Shadow Zone (Zone between 105° and 145° where seismic stations record no direct waves) and Discontinuity (Transition boundaries like Moho (crust-mantle) and Gutenberg (mantle-core)) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'पृथ्वी की आंतरिक संरचना' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Interior of the Earth' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) भारत का हिमालयी क्षेत्र (भूकंप क्षेत्र IV व V) भारतीय और यूरेशियाई प्लेट की टक्कर से अति संवेदनशील है। (2) दक्कन ट्रैप (महाराष्ट्र) बेसाल्टी लावा प्रवाह से निर्मित विशाल ज्वालामुखी पठार है। (3) भूकंप की तीव्रता मरकेली स्केल (1–12) से तथा परिमाण रिक्टर स्केल (0–10) से मापा जाता है। (4) दुर्बलतामंडल (Asthenosphere): मेंटल का ऊपरी प्लास्टिक भाग (~400 किमी तक) जो मैग्मा का मुख्य स्रोत है। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) India's Himalayan belt lies in Seismic Zones IV & V due to Indo-Eurasian plate collision. (2) The Deccan Traps in Maharashtra represent massive flood basalt lava plateaus. (3) Earthquake magnitude is measured on the Richter scale (0–10) and intensity on Mercalli scale (1–12). (4) Asthenosphere: Upper ductile part of mantle (~400 km) acting as main magma source. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'पृथ्वी की आंतरिक संरचना' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Interior of the Earth'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) प्रायोगिक कार्य: पृथ्वी की आंतरिक परतों (भूपर्पटी, दुर्बलतामंडल, मेंटल, क्रोड) का नामांकित अनुप्रस्थ काट चित्र बनाएँ। (2) प्रोजेक्ट कार्य: 105°–145° P-तरंग व S-तरंग छाया क्षेत्र (Shadow Zone) का आरेख तैयार करें। (3) परीक्षा टिप: रिक्टर बनाम मरकेली पैमाना तथा डाइक बनाम सिल का अंतर अवश्य स्पष्ट करें। (4) मौखिकी बिंदु: S-तरंगें बाह्य क्रोड से क्यों नहीं गुजरतीं? (क्योंकि वह तरल अवस्था में है)। मौखिकी हेतु सभी मुख्य शब्द (भूकंप अधिकेंद्र (Epicentre), P-तरंगें (प्राथमिक), S-तरंगें (द्वितीयक)) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Practical activity: Draw a labelled cross-section of Earth's Crust, Asthenosphere, Mantle, and Core. (2) Project work: Sketch and compare the P-wave and S-wave shadow zones (105°–145°). (3) Exam tip: Distinguish Richter vs Mercalli scales and Sill (horizontal) vs Dyke (vertical) clearly. (4) Viva point: Explain why S-waves cannot pass through the outer core (liquid state). Keep core terms (Epicentre, P-Waves (Primary), S-Waves (Secondary)) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'पृथ्वी की आंतरिक संरचना' के अंतर्गत किसका अर्थ \"भूकंप उद्गम केंद्र (Focus) के ठीक ऊपर धरातल का पहला बिंदु\" है?",
+      "questionEn": "Under 'Interior of the Earth', which concept means \"Point on Earth's surface vertically above the earthquake focus\"?",
+      "optionsHi": [
+        "P-तरंगें (प्राथमिक)",
+        "S-तरंगें (द्वितीयक)",
+        "छाया क्षेत्र (Shadow Zone)",
+        "भूकंप अधिकेंद्र (Epicentre)"
+      ],
+      "optionsEn": [
+        "P-Waves (Primary)",
+        "S-Waves (Secondary)",
+        "Shadow Zone",
+        "Epicentre"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "भूकंप अधिकेंद्र (Epicentre): भूकंप उद्गम केंद्र (Focus) के ठीक ऊपर धरातल का पहला बिंदु।",
+      "explanationEn": "Epicentre: Point on Earth's surface vertically above the earthquake focus."
+    },
+    {
+      "id": 2,
+      "questionHi": "'पृथ्वी की आंतरिक संरचना' के अंतर्गत किसका अर्थ \"ध्वनि तरंगों जैसी अनुदैर्ध्य तरंगें जो ठोस, द्रव व गैस तीनों में चलती हैं\" है?",
+      "questionEn": "Under 'Interior of the Earth', which concept means \"Longitudinal compressional waves travelling through solids, liquids, and gases\"?",
+      "optionsHi": [
+        "P-तरंगें (प्राथमिक)",
+        "S-तरंगें (द्वितीयक)",
+        "छाया क्षेत्र (Shadow Zone)",
+        "दुर्बलतामंडल (Asthenosphere)"
+      ],
+      "optionsEn": [
+        "P-Waves (Primary)",
+        "S-Waves (Secondary)",
+        "Shadow Zone",
+        "Asthenosphere"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "P-तरंगें (प्राथमिक): ध्वनि तरंगों जैसी अनुदैर्ध्य तरंगें जो ठोस, द्रव व गैस तीनों में चलती हैं।",
+      "explanationEn": "P-Waves (Primary): Longitudinal compressional waves travelling through solids, liquids, and gases."
+    },
+    {
+      "id": 3,
+      "questionHi": "'पृथ्वी की आंतरिक संरचना' के अंतर्गत किसका अर्थ \"केवल ठोस पदार्थों में गमन करने वाली अनुप्रस्थ तरंगें (बाह्य क्रोड की द्रव अवस्था सिद्ध)\" है?",
+      "questionEn": "Under 'Interior of the Earth', which concept means \"Transverse waves travelling only through solids, proving liquid outer core\"?",
+      "optionsHi": [
+        "छाया क्षेत्र (Shadow Zone)",
+        "S-तरंगें (द्वितीयक)",
+        "दुर्बलतामंडल (Asthenosphere)",
+        "असंबद्धता (Discontinuity)"
+      ],
+      "optionsEn": [
+        "Shadow Zone",
+        "S-Waves (Secondary)",
+        "Asthenosphere",
+        "Discontinuity"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "S-तरंगें (द्वितीयक): केवल ठोस पदार्थों में गमन करने वाली अनुप्रस्थ तरंगें (बाह्य क्रोड की द्रव अवस्था सिद्ध)।",
+      "explanationEn": "S-Waves (Secondary): Transverse waves travelling only through solids, proving liquid outer core."
+    },
+    {
+      "id": 4,
+      "questionHi": "'पृथ्वी की आंतरिक संरचना' के अंतर्गत किसका अर्थ \"105° से 145° के बीच का क्षेत्र जहाँ कोई भूकंपीय तरंग दर्ज नहीं होती\" है?",
+      "questionEn": "Under 'Interior of the Earth', which concept means \"Zone between 105° and 145° where seismic stations record no direct waves\"?",
+      "optionsHi": [
+        "दुर्बलतामंडल (Asthenosphere)",
+        "असंबद्धता (Discontinuity)",
+        "छाया क्षेत्र (Shadow Zone)",
+        "भूकंप अधिकेंद्र (Epicentre)"
+      ],
+      "optionsEn": [
+        "Asthenosphere",
+        "Discontinuity",
+        "Shadow Zone",
+        "Epicentre"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "छाया क्षेत्र (Shadow Zone): 105° से 145° के बीच का क्षेत्र जहाँ कोई भूकंपीय तरंग दर्ज नहीं होती।",
+      "explanationEn": "Shadow Zone: Zone between 105° and 145° where seismic stations record no direct waves."
+    },
+    {
+      "id": 5,
+      "questionHi": "'पृथ्वी की आंतरिक संरचना' के अंतर्गत किसका अर्थ \"मेंटल का ऊपरी प्लास्टिक भाग (~400 किमी तक) जो मैग्मा का मुख्य स्रोत है\" है?",
+      "questionEn": "Under 'Interior of the Earth', which concept means \"Upper ductile part of mantle (~400 km) acting as main magma source\"?",
+      "optionsHi": [
+        "असंबद्धता (Discontinuity)",
+        "भूकंप अधिकेंद्र (Epicentre)",
+        "P-तरंगें (प्राथमिक)",
+        "दुर्बलतामंडल (Asthenosphere)"
+      ],
+      "optionsEn": [
+        "Discontinuity",
+        "Epicentre",
+        "P-Waves (Primary)",
+        "Asthenosphere"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "दुर्बलतामंडल (Asthenosphere): मेंटल का ऊपरी प्लास्टिक भाग (~400 किमी तक) जो मैग्मा का मुख्य स्रोत है।",
+      "explanationEn": "Asthenosphere: Upper ductile part of mantle (~400 km) acting as main magma source."
+    },
+    {
+      "id": 6,
+      "questionHi": "'पृथ्वी की आंतरिक संरचना' के अंतर्गत किसका अर्थ \"मोहो (भूपर्पटी-मेंटल) व गुटेनबर्ग (मेंटल-क्रोड) जैसी सीमांत परतें\" है?",
+      "questionEn": "Under 'Interior of the Earth', which concept means \"Transition boundaries like Moho (crust-mantle) and Gutenberg (mantle-core)\"?",
+      "optionsHi": [
+        "असंबद्धता (Discontinuity)",
+        "भूकंप अधिकेंद्र (Epicentre)",
+        "P-तरंगें (प्राथमिक)",
+        "S-तरंगें (द्वितीयक)"
+      ],
+      "optionsEn": [
+        "Discontinuity",
+        "Epicentre",
+        "P-Waves (Primary)",
+        "S-Waves (Secondary)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "असंबद्धता (Discontinuity): मोहो (भूपर्पटी-मेंटल) व गुटेनबर्ग (मेंटल-क्रोड) जैसी सीमांत परतें।",
+      "explanationEn": "Discontinuity: Transition boundaries like Moho (crust-mantle) and Gutenberg (mantle-core)."
+    },
+    {
+      "id": 7,
+      "questionHi": "'भूकंप अधिकेंद्र (Epicentre)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Epicentre'?",
+      "optionsHi": [
+        "ध्वनि तरंगों जैसी अनुदैर्ध्य तरंगें जो ठोस, द्रव व गैस तीनों में चलती हैं",
+        "भूकंप उद्गम केंद्र (Focus) के ठीक ऊपर धरातल का पहला बिंदु",
+        "केवल ठोस पदार्थों में गमन करने वाली अनुप्रस्थ तरंगें (बाह्य क्रोड की द्रव अवस्था सिद्ध)",
+        "105° से 145° के बीच का क्षेत्र जहाँ कोई भूकंपीय तरंग दर्ज नहीं होती"
+      ],
+      "optionsEn": [
+        "Longitudinal compressional waves travelling through solids, liquids, and gases",
+        "Point on Earth's surface vertically above the earthquake focus",
+        "Transverse waves travelling only through solids, proving liquid outer core",
+        "Zone between 105° and 145° where seismic stations record no direct waves"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: भूकंप अधिकेंद्र (Epicentre) का तात्पर्य भूकंप उद्गम केंद्र (Focus) के ठीक ऊपर धरातल का पहला बिंदु है।",
+      "explanationEn": "Correct: Epicentre means Point on Earth's surface vertically above the earthquake focus."
+    },
+    {
+      "id": 8,
+      "questionHi": "'P-तरंगें (प्राथमिक)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'P-Waves (Primary)'?",
+      "optionsHi": [
+        "केवल ठोस पदार्थों में गमन करने वाली अनुप्रस्थ तरंगें (बाह्य क्रोड की द्रव अवस्था सिद्ध)",
+        "105° से 145° के बीच का क्षेत्र जहाँ कोई भूकंपीय तरंग दर्ज नहीं होती",
+        "ध्वनि तरंगों जैसी अनुदैर्ध्य तरंगें जो ठोस, द्रव व गैस तीनों में चलती हैं",
+        "मेंटल का ऊपरी प्लास्टिक भाग (~400 किमी तक) जो मैग्मा का मुख्य स्रोत है"
+      ],
+      "optionsEn": [
+        "Transverse waves travelling only through solids, proving liquid outer core",
+        "Zone between 105° and 145° where seismic stations record no direct waves",
+        "Longitudinal compressional waves travelling through solids, liquids, and gases",
+        "Upper ductile part of mantle (~400 km) acting as main magma source"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: P-तरंगें (प्राथमिक) का तात्पर्य ध्वनि तरंगों जैसी अनुदैर्ध्य तरंगें जो ठोस, द्रव व गैस तीनों में चलती हैं है।",
+      "explanationEn": "Correct: P-Waves (Primary) means Longitudinal compressional waves travelling through solids, liquids, and gases."
+    },
+    {
+      "id": 9,
+      "questionHi": "'S-तरंगें (द्वितीयक)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'S-Waves (Secondary)'?",
+      "optionsHi": [
+        "105° से 145° के बीच का क्षेत्र जहाँ कोई भूकंपीय तरंग दर्ज नहीं होती",
+        "मेंटल का ऊपरी प्लास्टिक भाग (~400 किमी तक) जो मैग्मा का मुख्य स्रोत है",
+        "मोहो (भूपर्पटी-मेंटल) व गुटेनबर्ग (मेंटल-क्रोड) जैसी सीमांत परतें",
+        "केवल ठोस पदार्थों में गमन करने वाली अनुप्रस्थ तरंगें (बाह्य क्रोड की द्रव अवस्था सिद्ध)"
+      ],
+      "optionsEn": [
+        "Zone between 105° and 145° where seismic stations record no direct waves",
+        "Upper ductile part of mantle (~400 km) acting as main magma source",
+        "Transition boundaries like Moho (crust-mantle) and Gutenberg (mantle-core)",
+        "Transverse waves travelling only through solids, proving liquid outer core"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: S-तरंगें (द्वितीयक) का तात्पर्य केवल ठोस पदार्थों में गमन करने वाली अनुप्रस्थ तरंगें (बाह्य क्रोड की द्रव अवस्था सिद्ध) है।",
+      "explanationEn": "Correct: S-Waves (Secondary) means Transverse waves travelling only through solids, proving liquid outer core."
+    },
+    {
+      "id": 10,
+      "questionHi": "'छाया क्षेत्र (Shadow Zone)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Shadow Zone'?",
+      "optionsHi": [
+        "105° से 145° के बीच का क्षेत्र जहाँ कोई भूकंपीय तरंग दर्ज नहीं होती",
+        "मेंटल का ऊपरी प्लास्टिक भाग (~400 किमी तक) जो मैग्मा का मुख्य स्रोत है",
+        "मोहो (भूपर्पटी-मेंटल) व गुटेनबर्ग (मेंटल-क्रोड) जैसी सीमांत परतें",
+        "भूकंप उद्गम केंद्र (Focus) के ठीक ऊपर धरातल का पहला बिंदु"
+      ],
+      "optionsEn": [
+        "Zone between 105° and 145° where seismic stations record no direct waves",
+        "Upper ductile part of mantle (~400 km) acting as main magma source",
+        "Transition boundaries like Moho (crust-mantle) and Gutenberg (mantle-core)",
+        "Point on Earth's surface vertically above the earthquake focus"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: छाया क्षेत्र (Shadow Zone) का तात्पर्य 105° से 145° के बीच का क्षेत्र जहाँ कोई भूकंपीय तरंग दर्ज नहीं होती है।",
+      "explanationEn": "Correct: Shadow Zone means Zone between 105° and 145° where seismic stations record no direct waves."
+    },
+    {
+      "id": 11,
+      "questionHi": "'दुर्बलतामंडल (Asthenosphere)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Asthenosphere'?",
+      "optionsHi": [
+        "मोहो (भूपर्पटी-मेंटल) व गुटेनबर्ग (मेंटल-क्रोड) जैसी सीमांत परतें",
+        "मेंटल का ऊपरी प्लास्टिक भाग (~400 किमी तक) जो मैग्मा का मुख्य स्रोत है",
+        "भूकंप उद्गम केंद्र (Focus) के ठीक ऊपर धरातल का पहला बिंदु",
+        "ध्वनि तरंगों जैसी अनुदैर्ध्य तरंगें जो ठोस, द्रव व गैस तीनों में चलती हैं"
+      ],
+      "optionsEn": [
+        "Transition boundaries like Moho (crust-mantle) and Gutenberg (mantle-core)",
+        "Upper ductile part of mantle (~400 km) acting as main magma source",
+        "Point on Earth's surface vertically above the earthquake focus",
+        "Longitudinal compressional waves travelling through solids, liquids, and gases"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: दुर्बलतामंडल (Asthenosphere) का तात्पर्य मेंटल का ऊपरी प्लास्टिक भाग (~400 किमी तक) जो मैग्मा का मुख्य स्रोत है है।",
+      "explanationEn": "Correct: Asthenosphere means Upper ductile part of mantle (~400 km) acting as main magma source."
+    },
+    {
+      "id": 12,
+      "questionHi": "'पृथ्वी की आंतरिक संरचना' की मुख्य सारणी के अनुसार \"0 – 30/70 किमी — सिलिका + एल्युमिनियम/मैग्नीशियम (ठोस)\" किससे जुड़ा है?",
+      "questionEn": "According to 'Interior of the Earth' summary, which matches \"0 – 30/70 km — Granitic/Basaltic solid outer shell\"?",
+      "optionsHi": [
+        "मेंटल (Mantle)",
+        "बाह्य क्रोड",
+        "आंतरिक क्रोड",
+        "भूपर्पटी (Crust)"
+      ],
+      "optionsEn": [
+        "Mantle",
+        "Outer Core",
+        "Inner Core",
+        "Crust"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार भूपर्पटी (Crust) की विशेषता '0 – 30/70 किमी' (सिलिका + एल्युमिनियम/मैग्नीशियम (ठोस)) है।",
+      "explanationEn": "From the table, Crust corresponds to '0 – 30/70 km' (Granitic/Basaltic solid outer shell)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'पृथ्वी की आंतरिक संरचना' की मुख्य सारणी के अनुसार \"मोहो – 2,900 किमी — सिलिकेट खनिज व दुर्बलतामंडल\" किससे जुड़ा है?",
+      "questionEn": "According to 'Interior of the Earth' summary, which matches \"Moho – 2,900 km — Dense silicates; Asthenosphere at top\"?",
+      "optionsHi": [
+        "मेंटल (Mantle)",
+        "बाह्य क्रोड",
+        "आंतरिक क्रोड",
+        "भूपर्पटी (Crust)"
+      ],
+      "optionsEn": [
+        "Mantle",
+        "Outer Core",
+        "Inner Core",
+        "Crust"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार मेंटल (Mantle) की विशेषता 'मोहो – 2,900 किमी' (सिलिकेट खनिज व दुर्बलतामंडल) है।",
+      "explanationEn": "From the table, Mantle corresponds to 'Moho – 2,900 km' (Dense silicates; Asthenosphere at top)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'पृथ्वी की आंतरिक संरचना' की मुख्य सारणी के अनुसार \"2,900 – 5,100 किमी — निकेल-लोहा (तरल अवस्था)\" किससे जुड़ा है?",
+      "questionEn": "According to 'Interior of the Earth' summary, which matches \"2,900 – 5,100 km — Liquid Nickel-Iron (NiFe)\"?",
+      "optionsHi": [
+        "आंतरिक क्रोड",
+        "बाह्य क्रोड",
+        "भूपर्पटी (Crust)",
+        "मेंटल (Mantle)"
+      ],
+      "optionsEn": [
+        "Inner Core",
+        "Outer Core",
+        "Crust",
+        "Mantle"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार बाह्य क्रोड की विशेषता '2,900 – 5,100 किमी' (निकेल-लोहा (तरल अवस्था)) है।",
+      "explanationEn": "From the table, Outer Core corresponds to '2,900 – 5,100 km' (Liquid Nickel-Iron (NiFe))."
+    },
+    {
+      "id": 15,
+      "questionHi": "'पृथ्वी की आंतरिक संरचना' की मुख्य सारणी के अनुसार \"5,100 – 6,370 किमी — अत्यधिक दाब के कारण ठोस NiFe\" किससे जुड़ा है?",
+      "questionEn": "According to 'Interior of the Earth' summary, which matches \"5,100 – 6,370 km — Solid NiFe under extreme pressure\"?",
+      "optionsHi": [
+        "भूपर्पटी (Crust)",
+        "मेंटल (Mantle)",
+        "आंतरिक क्रोड",
+        "बाह्य क्रोड"
+      ],
+      "optionsEn": [
+        "Crust",
+        "Mantle",
+        "Inner Core",
+        "Outer Core"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार आंतरिक क्रोड की विशेषता '5,100 – 6,370 किमी' (अत्यधिक दाब के कारण ठोस NiFe) है।",
+      "explanationEn": "From the table, Inner Core corresponds to '5,100 – 6,370 km' (Solid NiFe under extreme pressure)."
+    }
+  ]
+}

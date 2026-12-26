@@ -7,26 +7,35 @@ import com.example.data.AdminCustomStore
 import com.example.data.AdminNotice
 import com.example.data.ChapterContent
 import com.example.data.ChapterMeta
+import com.example.data.CloudAuthState
+import com.example.data.CloudSyncRepository
 import com.example.data.ContinueReadingRecord
+import com.example.data.CustomSubject
 import com.example.data.ExamQuestion
 import com.example.data.NoteSection
 import com.example.data.PreferencesStore
 import com.example.data.QuizQuestion
 import com.example.data.StudyRepository
 import com.example.data.SubjectType
+import com.example.data.SubjectUiModel
 import com.example.data.UserRole
 import com.example.data.UserSession
+import com.example.data.toUiModel
 import com.example.ui.theme.AppThemeMode
+import com.google.firebase.firestore.FirebaseFirestoreException
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.Job
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.catch
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 
 sealed interface StudyScreen {
     data object Home : StudyScreen
     data class SubjectList(val classNumber: Int) : StudyScreen
-    data class AdhyayList(val classNumber: Int, val subject: SubjectType) : StudyScreen
+    data class AdhyayList(val classNumber: Int, val subjectKey: String) : StudyScreen
     data class AdhyayDetail(
         val meta: ChapterMeta,
         val initialTab: Int = 0,
@@ -52,9 +61,24 @@ data class StudyUiState(
     val showLoginDialog: Boolean = false,
     val loginError: String? = null,
     val adminFeedback: String? = null,
+    val cloudAuth: CloudAuthState = CloudAuthState(),
+    val isSyncingCloud: Boolean = false,
+    val cloudSyncError: String? = null,
+    val lastSyncedAtMs: Long = 0L,
+    val authBannerDismissed: Boolean = false,
 ) {
     val currentScreen: StudyScreen
         get() = screenStack.lastOrNull() ?: StudyScreen.Home
+
+    val allSubjects: List<SubjectUiModel>
+        get() = SubjectType.entries.map { it.toUiModel() } +
+            customStore.customSubjects.map { it.toUiModel() }
+
+    fun subjectsForClass(classNumber: Int): List<SubjectUiModel> =
+        allSubjects.filter { it.supportsClass(classNumber) }
+
+    fun subjectFor(key: String): SubjectUiModel =
+        allSubjects.firstOrNull { it.key == key } ?: SubjectType.HISTORY.toUiModel()
 
     val continueChapterMeta: ChapterMeta?
         get() {
@@ -69,7 +93,10 @@ data class StudyUiState(
 
 class StudyViewModel(application: Application) : AndroidViewModel(application) {
     private val repository = StudyRepository(application)
+    private val cloudRepository = CloudSyncRepository(application)
     private val store = PreferencesStore(application)
+    private val syncJobs = mutableListOf<Job>()
+    private var activeCloudUid: String = ""
 
     private val _uiState = MutableStateFlow(
         StudyUiState(
@@ -85,6 +112,116 @@ class StudyViewModel(application: Application) : AndroidViewModel(application) {
         refreshCatalogAndCustomData()
     }
 
+    fun onCloudAuthChanged(authState: CloudAuthState) {
+        val prevUid = activeCloudUid
+        _uiState.update { it.copy(cloudAuth = authState, cloudSyncError = null) }
+
+        if (!authState.isSignedIn) {
+            cancelCloudListeners()
+            activeCloudUid = ""
+            _uiState.update { it.copy(isSyncingCloud = false) }
+            return
+        }
+
+        if (prevUid != authState.uid) {
+            activeCloudUid = authState.uid
+            startCloudSyncListeners(authState.uid)
+        }
+    }
+
+    fun cancelCloudListeners() {
+        syncJobs.forEach { it.cancel() }
+        syncJobs.clear()
+        activeCloudUid = ""
+    }
+
+    fun dismissAuthBanner() {
+        _uiState.update { it.copy(authBannerDismissed = true) }
+    }
+
+    fun clearCloudSyncError() {
+        _uiState.update { it.copy(cloudSyncError = null) }
+    }
+
+    fun refreshCloudSync() {
+        val auth = _uiState.value.cloudAuth
+        if (!auth.isSignedIn) return
+        activeCloudUid = auth.uid
+        startCloudSyncListeners(auth.uid)
+    }
+
+    private fun startCloudSyncListeners(uid: String) {
+        syncJobs.forEach { it.cancel() }
+        syncJobs.clear()
+        if (uid.isBlank()) return
+
+        _uiState.update { it.copy(isSyncingCloud = true, cloudSyncError = null) }
+
+        fun handleStreamError(error: Throwable, isHindi: Boolean): Boolean {
+            val fsError = generateSequence(error) { it.cause }
+                .filterIsInstance<FirebaseFirestoreException>()
+                .firstOrNull()
+            if (fsError == null && error is CancellationException) return true
+            val msg = fsError?.message ?: error.message ?: if (isHindi) "क्लाउड सिंक विफल हुआ।" else "Cloud sync failed."
+            _uiState.update { it.copy(isSyncingCloud = false, cloudSyncError = msg) }
+            return false
+        }
+
+        syncJobs += viewModelScope.launch {
+            cloudRepository.observeSubjects()
+                .catch { e ->
+                    if (handleStreamError(e, _uiState.value.isHindi)) throw e
+                }
+                .collect { subjects ->
+                    // Save synced Admin subjects locally so they stay readable offline
+                    repository.saveCloudCacheSnapshot(subjects = subjects)
+                    refreshCatalogAndCustomData()
+                    _uiState.update { it.copy(isSyncingCloud = false, lastSyncedAtMs = System.currentTimeMillis()) }
+                }
+        }
+
+        syncJobs += viewModelScope.launch {
+            cloudRepository.observeChapters()
+                .catch { e ->
+                    if (handleStreamError(e, _uiState.value.isHindi)) throw e
+                }
+                .collect { chapters ->
+                    repository.saveCloudCacheSnapshot(chapters = chapters)
+                    refreshCatalogAndCustomData()
+                    _uiState.update { it.copy(isSyncingCloud = false, lastSyncedAtMs = System.currentTimeMillis()) }
+                }
+        }
+
+        syncJobs += viewModelScope.launch {
+            cloudRepository.observeOverlays()
+                .catch { e ->
+                    if (handleStreamError(e, _uiState.value.isHindi)) throw e
+                }
+                .collect { overlays ->
+                    repository.saveCloudCacheSnapshot(overlays = overlays)
+                    refreshCatalogAndCustomData()
+                    _uiState.update { it.copy(isSyncingCloud = false, lastSyncedAtMs = System.currentTimeMillis()) }
+                }
+        }
+
+        syncJobs += viewModelScope.launch {
+            cloudRepository.observeNotices()
+                .catch { e ->
+                    if (handleStreamError(e, _uiState.value.isHindi)) throw e
+                }
+                .collect { notices ->
+                    repository.saveCloudCacheSnapshot(notices = notices)
+                    refreshCatalogAndCustomData()
+                    _uiState.update { it.copy(isSyncingCloud = false, lastSyncedAtMs = System.currentTimeMillis()) }
+                }
+        }
+    }
+
+    override fun onCleared() {
+        cancelCloudListeners()
+        super.onCleared()
+    }
+
     private fun refreshCatalogAndCustomData() {
         viewModelScope.launch {
             val items = repository.loadCatalog()
@@ -96,6 +233,11 @@ class StudyViewModel(application: Application) : AndroidViewModel(application) {
                     if (s >= 0) put(item.uniqueKey(), s)
                 }
             }
+            val openDetailMeta = _uiState.value.screenStack
+                .filterIsInstance<StudyScreen.AdhyayDetail>()
+                .lastOrNull()
+                ?.meta
+            val refreshedActive = openDetailMeta?.let { repository.loadChapter(it) }
             _uiState.update {
                 it.copy(
                     isLoadingCatalog = false,
@@ -103,6 +245,7 @@ class StudyViewModel(application: Application) : AndroidViewModel(application) {
                     notices = notices,
                     customStore = snapshot,
                     quizScores = scores,
+                    activeChapter = refreshedActive ?: it.activeChapter,
                 )
             }
         }
@@ -156,12 +299,27 @@ class StudyViewModel(application: Application) : AndroidViewModel(application) {
             return
         }
         store.saveStudentSession(cleanName, studentClass, studentId)
+        val updatedSession = store.getUserSession()
         _uiState.update {
             it.copy(
-                userSession = store.getUserSession(),
+                userSession = updatedSession,
                 showLoginDialog = false,
                 loginError = null,
             )
+        }
+        if (_uiState.value.cloudAuth.isSignedIn) {
+            val rec = store.getContinueReading()
+            viewModelScope.launch {
+                cloudRepository.upsertUserProfile(
+                    displayName = updatedSession.name,
+                    studentClass = updatedSession.studentClass,
+                    studentRoll = updatedSession.studentId,
+                    lastClass = rec?.classNumber ?: 0,
+                    lastSubjectKey = rec?.subjectKey.orEmpty(),
+                    lastAdhyayNumber = rec?.adhyayNumber ?: 0,
+                    lastTabIndex = rec?.tabIndex ?: 0,
+                )
+            }
         }
     }
 
@@ -231,9 +389,93 @@ class StudyViewModel(application: Application) : AndroidViewModel(application) {
         _uiState.update { it.copy(adminFeedback = null) }
     }
 
+    fun createCustomSubject(
+        titleHi: String,
+        titleEn: String,
+        subtitleHi: String,
+        subtitleEn: String,
+        classFilter: Int,
+        accentKey: String,
+    ) {
+        if (_uiState.value.userSession.role != UserRole.ADMIN) return
+        val cleanHi = titleHi.trim().ifEmpty { titleEn.trim() }
+        val cleanEn = titleEn.trim().ifEmpty { titleHi.trim() }
+        if (cleanHi.isEmpty()) {
+            _uiState.update {
+                it.copy(
+                    adminFeedback = if (it.isHindi) "कृपया विषय का नाम लिखें।" else "Please enter a subject name."
+                )
+            }
+            return
+        }
+        val slugBase = cleanEn.lowercase()
+            .replace(Regex("[^a-z0-9]+"), "_")
+            .trim('_')
+            .take(20)
+            .ifEmpty { "subj" }
+        val key = "custom_${slugBase}_${System.currentTimeMillis() % 100000}"
+        val customSubject = CustomSubject(
+            key = key,
+            titleHi = cleanHi,
+            titleEn = cleanEn,
+            subtitleHi = subtitleHi.trim(),
+            subtitleEn = subtitleEn.trim().ifEmpty { subtitleHi.trim() },
+            classFilter = classFilter,
+            accentKey = accentKey,
+            createdAtMs = System.currentTimeMillis(),
+        )
+        viewModelScope.launch {
+            repository.addCustomSubject(customSubject)
+            refreshCatalogAndCustomData()
+            val cloudMsg = if (_uiState.value.cloudAuth.isVerifiedAdmin) {
+                val res = cloudRepository.upsertCustomSubject(customSubject)
+                if (res.isSuccess) {
+                    if (_uiState.value.isHindi) " • क्लाउड पर प्रकाशित (सबको दिखेगा)!" else " • Published to cloud for all students!"
+                } else {
+                    if (_uiState.value.isHindi) " • फ़ोन में सेव, क्लाउड अपलोड विफल।" else " • Saved locally; cloud upload failed."
+                }
+            } else {
+                if (_uiState.value.isHindi) " • फ़ोन में सेव (सबको भेजने हेतु Google Admin साइन-इन करें)।" else " • Saved locally (sign in with Admin Google account to publish)."
+            }
+            _uiState.update {
+                it.copy(
+                    adminFeedback = (if (it.isHindi) {
+                        "नया विषय '${customSubject.titleHi}' जोड़ा गया"
+                    } else {
+                        "Subject '${customSubject.titleEn}' added"
+                    }) + cloudMsg
+                )
+            }
+        }
+    }
+
+    fun deleteCustomSubject(subjectKey: String) {
+        if (_uiState.value.userSession.role != UserRole.ADMIN) return
+        viewModelScope.launch {
+            val snapshot = repository.loadCustomStoreSnapshot()
+            val chapterKeysToRemove = snapshot.customChapters
+                .filter { it.subjectKey == subjectKey }
+                .map { "c${it.classNumber}_${it.subjectKey}_${it.adhyayNumber}" }
+            repository.deleteCustomSubject(subjectKey)
+            if (_uiState.value.cloudAuth.isVerifiedAdmin) {
+                cloudRepository.deleteCustomSubject(subjectKey)
+                chapterKeysToRemove.forEach { key ->
+                    cloudRepository.deleteCustomChapter(key)
+                    cloudRepository.deleteChapterOverlay(key)
+                }
+            }
+            refreshCatalogAndCustomData()
+            _uiState.update {
+                it.copy(
+                    adminFeedback = if (it.isHindi) "कस्टम विषय हटाया गया।" else "Custom subject deleted."
+                )
+            }
+        }
+    }
+
     fun createCustomChapter(
         classNumber: Int,
-        subject: SubjectType,
+        subjectKey: String,
         adhyayNumber: Int,
         bookHi: String,
         bookEn: String,
@@ -260,6 +502,7 @@ class StudyViewModel(application: Application) : AndroidViewModel(application) {
         }
         val cleanSummaryHi = summaryHi.trim().ifEmpty { summaryEn.trim() }.ifEmpty { cleanTitleHi }
         val cleanSummaryEn = summaryEn.trim().ifEmpty { summaryHi.trim() }.ifEmpty { cleanTitleEn }
+        val subjModel = _uiState.value.subjectFor(subjectKey)
 
         val points = notePointsText
             .lines()
@@ -284,12 +527,12 @@ class StudyViewModel(application: Application) : AndroidViewModel(application) {
 
         val chapter = ChapterContent(
             classNumber = classNumber,
-            subjectKey = subject.key,
+            subjectKey = subjectKey,
             adhyayNumber = adhyayNumber,
             labelHi = "अध्याय $adhyayNumber",
             labelEn = "Chapter $adhyayNumber",
-            bookHi = bookHi.ifBlank { subject.titleHi },
-            bookEn = bookEn.ifBlank { subject.titleEn },
+            bookHi = bookHi.ifBlank { subjModel.titleHi },
+            bookEn = bookEn.ifBlank { subjModel.titleEn },
             sectionHi = "एडमिन सामग्री",
             sectionEn = "Admin Addition",
             authorHi = authorHi.trim(),
@@ -306,13 +549,23 @@ class StudyViewModel(application: Application) : AndroidViewModel(application) {
         viewModelScope.launch {
             repository.addCustomChapter(chapter)
             refreshCatalogAndCustomData()
+            val cloudMsg = if (_uiState.value.cloudAuth.isVerifiedAdmin) {
+                val res = cloudRepository.upsertCustomChapter(chapter)
+                if (res.isSuccess) {
+                    if (_uiState.value.isHindi) " • क्लाउड पर प्रकाशित!" else " • Published to cloud!"
+                } else {
+                    if (_uiState.value.isHindi) " • फ़ोन में सेव, क्लाउड अपलोड विफल।" else " • Saved locally; cloud upload failed."
+                }
+            } else {
+                if (_uiState.value.isHindi) " • फ़ोन में सेव (क्लाउड हेतु Admin Google लॉगिन करें)।" else " • Saved locally (sign in as Admin Google to publish)."
+            }
             _uiState.update {
                 it.copy(
-                    adminFeedback = if (it.isHindi) {
-                        "नया अध्याय '${chapter.labelHi}: ${chapter.titleHi}' सफलतापूर्वक जोड़ दिया गया!"
+                    adminFeedback = (if (it.isHindi) {
+                        "नया अध्याय '${chapter.labelHi}: ${chapter.titleHi}' जोड़ा गया"
                     } else {
-                        "Added '${chapter.labelEn}: ${chapter.titleEn}' successfully!"
-                    }
+                        "Added '${chapter.labelEn}: ${chapter.titleEn}'"
+                    }) + cloudMsg
                 )
             }
         }
@@ -346,15 +599,24 @@ class StudyViewModel(application: Application) : AndroidViewModel(application) {
             pointsEn = points,
         )
         viewModelScope.launch {
-            repository.addNoteToChapter(meta.uniqueKey(), note)
+            val key = meta.uniqueKey()
+            repository.addNoteToChapter(key, note)
             refreshCatalogAndCustomData()
+            val cloudMsg = if (_uiState.value.cloudAuth.isVerifiedAdmin) {
+                val overlay = repository.getChapterOverlay(key)
+                if (overlay != null && cloudRepository.upsertChapterOverlay(key, overlay).isSuccess) {
+                    if (_uiState.value.isHindi) " • क्लाउड पर प्रकाशित!" else " • Published to cloud!"
+                } else {
+                    if (_uiState.value.isHindi) " • फ़ोन में सेव, क्लाउड अपलोड विफल।" else " • Saved locally; cloud upload failed."
+                }
+            } else ""
             _uiState.update {
                 it.copy(
-                    adminFeedback = if (it.isHindi) {
+                    adminFeedback = (if (it.isHindi) {
                         "${meta.labelHi} में नए नोट्स जोड़ दिए गए!"
                     } else {
                         "Added new notes to ${meta.labelEn}!"
-                    }
+                    }) + cloudMsg
                 )
             }
         }
@@ -385,15 +647,24 @@ class StudyViewModel(application: Application) : AndroidViewModel(application) {
             answerEn = a,
         )
         viewModelScope.launch {
-            repository.addQuestionToChapter(meta.uniqueKey(), examQ)
+            val key = meta.uniqueKey()
+            repository.addQuestionToChapter(key, examQ)
             refreshCatalogAndCustomData()
+            val cloudMsg = if (_uiState.value.cloudAuth.isVerifiedAdmin) {
+                val overlay = repository.getChapterOverlay(key)
+                if (overlay != null && cloudRepository.upsertChapterOverlay(key, overlay).isSuccess) {
+                    if (_uiState.value.isHindi) " • क्लाउड पर प्रकाशित!" else " • Published to cloud!"
+                } else {
+                    if (_uiState.value.isHindi) " • फ़ोन में सेव, क्लाउड अपलोड विफल।" else " • Saved locally; cloud upload failed."
+                }
+            } else ""
             _uiState.update {
                 it.copy(
-                    adminFeedback = if (it.isHindi) {
+                    adminFeedback = (if (it.isHindi) {
                         "${meta.labelHi} में $marks अंक का प्रश्न जोड़ दिया गया!"
                     } else {
                         "Added $marks-mark question to ${meta.labelEn}!"
-                    }
+                    }) + cloudMsg
                 )
             }
         }
@@ -429,15 +700,24 @@ class StudyViewModel(application: Application) : AndroidViewModel(application) {
             explanationEn = exp,
         )
         viewModelScope.launch {
-            repository.addQuizToChapter(meta.uniqueKey(), quizQ)
+            val key = meta.uniqueKey()
+            repository.addQuizToChapter(key, quizQ)
             refreshCatalogAndCustomData()
+            val cloudMsg = if (_uiState.value.cloudAuth.isVerifiedAdmin) {
+                val overlay = repository.getChapterOverlay(key)
+                if (overlay != null && cloudRepository.upsertChapterOverlay(key, overlay).isSuccess) {
+                    if (_uiState.value.isHindi) " • क्लाउड पर प्रकाशित!" else " • Published to cloud!"
+                } else {
+                    if (_uiState.value.isHindi) " • फ़ोन में सेव, क्लाउड अपलोड विफल।" else " • Saved locally; cloud upload failed."
+                }
+            } else ""
             _uiState.update {
                 it.copy(
-                    adminFeedback = if (it.isHindi) {
+                    adminFeedback = (if (it.isHindi) {
                         "${meta.labelHi} में नया MCQ जोड़ दिया गया!"
                     } else {
                         "Added new MCQ to ${meta.labelEn}!"
-                    }
+                    }) + cloudMsg
                 )
             }
         }
@@ -467,9 +747,17 @@ class StudyViewModel(application: Application) : AndroidViewModel(application) {
         viewModelScope.launch {
             repository.addNotice(notice)
             refreshCatalogAndCustomData()
+            val cloudMsg = if (_uiState.value.cloudAuth.isVerifiedAdmin) {
+                val res = cloudRepository.upsertNotice(notice)
+                if (res.isSuccess) {
+                    if (_uiState.value.isHindi) " • क्लाउड पर प्रकाशित!" else " • Published to cloud!"
+                } else {
+                    if (_uiState.value.isHindi) " • फ़ोन में सेव, क्लाउड अपलोड विफल।" else " • Saved locally; cloud upload failed."
+                }
+            } else ""
             _uiState.update {
                 it.copy(
-                    adminFeedback = if (it.isHindi) "नई सूचना प्रकाशित हो गई!" else "Notice published!"
+                    adminFeedback = (if (it.isHindi) "नई सूचना प्रकाशित हो गई!" else "Notice published!") + cloudMsg
                 )
             }
         }
@@ -479,6 +767,10 @@ class StudyViewModel(application: Application) : AndroidViewModel(application) {
         if (_uiState.value.userSession.role != UserRole.ADMIN) return
         viewModelScope.launch {
             repository.deleteCustomChapter(uniqueKey)
+            if (_uiState.value.cloudAuth.isVerifiedAdmin) {
+                cloudRepository.deleteCustomChapter(uniqueKey)
+                cloudRepository.deleteChapterOverlay(uniqueKey)
+            }
             refreshCatalogAndCustomData()
             _uiState.update {
                 it.copy(adminFeedback = if (it.isHindi) "अध्याय हटाया गया।" else "Custom chapter deleted.")
@@ -490,6 +782,9 @@ class StudyViewModel(application: Application) : AndroidViewModel(application) {
         if (_uiState.value.userSession.role != UserRole.ADMIN) return
         viewModelScope.launch {
             repository.clearChapterOverlay(uniqueKey)
+            if (_uiState.value.cloudAuth.isVerifiedAdmin) {
+                cloudRepository.deleteChapterOverlay(uniqueKey)
+            }
             refreshCatalogAndCustomData()
             _uiState.update {
                 it.copy(adminFeedback = if (it.isHindi) "अतिरिक्त सामग्री हटाई गई।" else "Custom additions cleared.")
@@ -501,9 +796,49 @@ class StudyViewModel(application: Application) : AndroidViewModel(application) {
         if (_uiState.value.userSession.role != UserRole.ADMIN) return
         viewModelScope.launch {
             repository.deleteNotice(id)
+            if (_uiState.value.cloudAuth.isVerifiedAdmin) {
+                cloudRepository.deleteNotice(id)
+            }
             refreshCatalogAndCustomData()
             _uiState.update {
                 it.copy(adminFeedback = if (it.isHindi) "सूचना हटाई गई।" else "Notice deleted.")
+            }
+        }
+    }
+
+    fun pushLocalChangesToCloud() {
+        if (_uiState.value.userSession.role != UserRole.ADMIN) return
+        if (!_uiState.value.cloudAuth.isVerifiedAdmin) {
+            _uiState.update {
+                it.copy(
+                    adminFeedback = if (it.isHindi) {
+                        "कृपया पहले अपने Admin Google अकाउंट से साइन-इन करें।"
+                    } else {
+                        "Please sign in with your verified Admin Google account first."
+                    }
+                )
+            }
+            return
+        }
+        viewModelScope.launch {
+            _uiState.update { it.copy(isSyncingCloud = true) }
+            val snapshot = repository.loadCustomStoreSnapshot()
+            val result = cloudRepository.pushLocalStoreToCloud(snapshot)
+            _uiState.update {
+                it.copy(
+                    isSyncingCloud = false,
+                    lastSyncedAtMs = if (result.isSuccess) System.currentTimeMillis() else it.lastSyncedAtMs,
+                    adminFeedback = result.fold(
+                        onSuccess = { count ->
+                            if (it.isHindi) "सफल! $count आइटम क्लाउड पर प्रकाशित हुए—अब सभी छात्रों को मिलेंगे।"
+                            else "Done! Published $count items to cloud for all students."
+                        },
+                        onFailure = { e ->
+                            if (it.isHindi) "क्लाउड अपलोड में त्रुटि: ${e.message}"
+                            else "Cloud upload error: ${e.message}"
+                        }
+                    )
+                )
             }
         }
     }
@@ -514,8 +849,8 @@ class StudyViewModel(application: Application) : AndroidViewModel(application) {
         pushScreen(StudyScreen.SubjectList(classNumber))
     }
 
-    fun openSubject(classNumber: Int, subject: SubjectType) {
-        pushScreen(StudyScreen.AdhyayList(classNumber, subject))
+    fun openSubject(classNumber: Int, subjectKey: String) {
+        pushScreen(StudyScreen.AdhyayList(classNumber, subjectKey))
     }
 
     fun openChapter(meta: ChapterMeta, initialTab: Int = 0) {

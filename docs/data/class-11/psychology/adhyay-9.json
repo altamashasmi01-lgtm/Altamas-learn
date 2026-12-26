@@ -1,0 +1,596 @@
+{
+  "classNumber": 11,
+  "subjectKey": "psychology",
+  "adhyayNumber": 9,
+  "labelHi": "अध्याय 9",
+  "labelEn": "Chapter 9",
+  "bookHi": "मनोविज्ञान — कक्षा 11",
+  "bookEn": "Psychology — Class XI",
+  "sectionHi": "अध्याय 9",
+  "sectionEn": "Chapter 9",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "अभिप्रेरण एवं संवेग",
+  "titleEn": "Motivation and Emotion",
+  "subtitleHi": "अभिप्रेरण चक्र, जैविक-मनोसामाजिक प्रेरक, मैस्लो आवश्यकता सोपान, संवेग सिद्धांत व क्रोध प्रबंधन",
+  "subtitleEn": "Motivation cycle, biological/social motives, Maslow's hierarchy, emotion theories & anger management",
+  "summaryHi": "अभिप्रेरण व्यवहार को प्रारंभ करने, दिशा देने और बनाए रखने की आंतरिक शक्ति है (आवश्यकता -> अंतर्नोद -> उत्तेजना -> लक्ष्य निर्देशित व्यवहार -> उपलब्धि -> उत्तेजना कमी)। संवेग व्यक्तिपरक भाव, शारीरिक उत्तेजना व अभिव्यक्ति का संगम है।",
+  "summaryEn": "Motivation energises and directs goal-oriented behaviour via the Motivation Cycle, classified into biological and psychosocial motives alongside Maslow's Hierarchy. Emotions blend physiological arousal, cognitive appraisal and expressive reactions.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "अभिप्रेरण चक्र (Cycle)",
+      "termEn": "Motivational Cycle",
+      "meaningHi": "आवश्यकता (कमी) -> अंतर्नोद (Drive तनाव) -> उत्तेजना (Arousal) -> लक्ष्य-निर्देशित व्यवहार -> उपलब्धि -> उत्तेजना में कमी",
+      "meaningEn": "Need (deficit) -> Drive (tension) -> Arousal -> Goal-Directed Behaviour -> Achievement -> Reduction of Arousal"
+    },
+    {
+      "termHi": "जैविक बनाम मनोसामाजिक प्रेरक",
+      "termEn": "Biological vs Psychosocial Motives",
+      "meaningHi": "जैविक (भूख, प्यास, काम — हाइपोथैलेमस); मनोसामाजिक (संबंध, शक्ति-मैकलेलैंड, उपलब्धि की आवश्यकता-nAch, जिज्ञासा)",
+      "meaningEn": "Biological (hunger, thirst — hypothalamus/hormones); Psychosocial (affiliation, power, need for Achievement nAch, curiosity)"
+    },
+    {
+      "termHi": "मैस्लो आवश्यकता पदानुक्रम",
+      "termEn": "Maslow's Hierarchy (1968/70)",
+      "meaningHi": "पिरामिड के 5 स्तर (निम्न से उच्च): 1. शारीरिक, 2. सुरक्षा, 3. स्नेह-संबंध, 4. आत्म-सम्मान, 5. आत्म-सिद्धि (Self-Actualisation)",
+      "meaningEn": "5-tier pyramid: Physiological -> Safety -> Love/Belongingness -> Esteem -> Self-Actualisation"
+    },
+    {
+      "termHi": "संवेग के प्रमुख सिद्धांत",
+      "termEn": "Theories of Emotion",
+      "meaningHi": "जेम्स-लांजे (शारीरिक परिवर्तन पहले, संवेग बाद में); कैनन-बार्ड (थैलेमस एक साथ शारीरिक उत्तेजना व संवेग देता है); संज्ञानात्मक मूल्यांकन (लैजारस व शेक्टर-सिंगर)",
+      "meaningEn": "James-Lange (arousal -> emotion), Cannon-Bard (simultaneous thalamus trigger), Schachter-Singer (arousal + cognitive label)"
+    },
+    {
+      "termHi": "संवेग की अभिव्यक्ति व संस्कृति",
+      "termEn": "Expression & Culture",
+      "meaningHi": "पॉल एकमैन के 6 सार्वभौमिक चेहरे के भाव (खुशी, दुख, भय, क्रोध, आश्चर्य, घृणा) पर 'प्रदर्शन नियम' (Display Rules) संस्कृति तय करती है",
+      "meaningEn": "Ekman's 6 universal facial expressions vs culturally learned Display Rules governing when/how feelings show"
+    },
+    {
+      "termHi": "परीक्षा चिंता व क्रोध प्रबंधन",
+      "termEn": "Managing Exam Anxiety & Anger",
+      "meaningHi": "उल्टा-U नियम (यर्कस-डॉडसन: मध्यम उत्तेजना सर्वोत्तम प्रदर्शन); क्रोध व नकारात्मक संवेग प्रबंधन: संज्ञानात्मक पुनर्मूल्यांकन, गहरी सांस, सहानुभूति व समय-प्रबंधन",
+      "meaningEn": "Yerkes-Dodson optimal arousal; Anger/Exam Anxiety managed via deep breathing, realistic self-talk & cognitive reappraisal"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "अभिप्रेरण व्यवहार को प्रारंभ करने, दिशा देने और बनाए रखने की आंतरिक शक्ति है (आवश्यकता -> अंतर्नोद -> उत्तेजना -> लक्ष्य निर्देशित व्यवहार -> उपलब्धि -> उत्तेजना कमी)। संवेग व्यक्तिपरक भाव, शारीरिक उत्तेजना व अभिव्यक्ति का संगम है।",
+        "पुस्तक संदर्भ: 'मनोविज्ञान — कक्षा 11' (अध्याय 9) के अंतर्गत 'अभिप्रेरण एवं संवेग' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: अभिप्रेरण चक्र (Cycle) — आवश्यकता (कमी) -> अंतर्नोद (Drive तनाव) -> उत्तेजना (Arousal) -> लक्ष्य-निर्देशित व्यवहार -> उपलब्धि -> उत्तेजना में कमी।",
+        "पूरक सिद्धांत: जैविक बनाम मनोसामाजिक प्रेरक — जैविक (भूख, प्यास, काम — हाइपोथैलेमस); मनोसामाजिक (संबंध, शक्ति-मैकलेलैंड, उपलब्धि की आवश्यकता-nAch, जिज्ञासा)।"
+      ],
+      "pointsEn": [
+        "Motivation energises and directs goal-oriented behaviour via the Motivation Cycle, classified into biological and psychosocial motives alongside Maslow's Hierarchy. Emotions blend physiological arousal, cognitive appraisal and expressive reactions.",
+        "Textbook context: Within 'Psychology — Class XI' (Chapter 9), 'Motivation and Emotion' builds foundational mastery.",
+        "Core concept: Motivational Cycle — Need (deficit) -> Drive (tension) -> Arousal -> Goal-Directed Behaviour -> Achievement -> Reduction of Arousal.",
+        "Supporting idea: Biological vs Psychosocial Motives — Biological (hunger, thirst — hypothalamus/hormones); Psychosocial (affiliation, power, need for Achievement nAch, curiosity)."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "मैस्लो के अनुसार जब तक निचले स्तर (भोजन, छत, सुरक्षा) काफी हद तक पूरे न हों, व्यक्ति उच्च स्तर (आत्म-सम्मान, रचनात्मकता) की ओर कम प्रवृत्त होता है; पर कई कलाकार/संत इसके अपवाद भी रहे हैं।",
+        "आंतरिक अभिप्रेरण (Intrinsic — सीखने के आनंद हेतु पढ़ना) बाहरी अभिप्रेरण (Extrinsic — केवल ट्रॉफी/अंक हेतु) से अधिक स्थायी व रचनात्मक होता है।",
+        "उच्च उपलब्धि अभिप्रेरण (n-Ach, डेविड मैकलेलैंड) वाले विद्यार्थी मध्यम चुनौती वाले कार्य चुनते हैं, तुरंत फीडबैक चाहते हैं व जिम्मेदारी लेते हैं।",
+        "मस्तिष्क का दायाँ गोलार्ध संवेगात्मक चेहरे पहचानने और संवेग अभिव्यक्ति में अधिक सक्रिय रहता है।"
+      ],
+      "pointsEn": [
+        "Higher growth motives (Self-Actualisation) typically emerge once basic survival and safety needs settle.",
+        "Intrinsic motivation (curiosity/mastery) fosters deeper learning than purely Extrinsic rewards.",
+        "McClelland's High n-Ach individuals set realistic stretch goals and welcome feedback.",
+        "Yerkes-Dodson Inverted-U shows moderate stress sharpens focus, whereas panic impairs exam recall."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "परीक्षा के दौरान थोड़ी घबराहट ध्यान केंद्रित करती है, पर अत्यधिक चिंता (High Arousal) पढ़ा हुआ भुला सकती है — अतः गहरी साँस व नियमित पुनरावृत्ति आवश्यक है।",
+        "भारतीय संस्कृति में बड़ों के सामने क्रोध या अति-प्रदर्शन दबाने का 'प्रदर्शन नियम' (Display Rule) बचपन से सिखाया जाता है।",
+        "सोशल मीडिया की लाइक-संख्या 'बाहरी अभिप्रेरण' व सामाजिक स्वीकृति की आवश्यकता से जुड़ी है।",
+        "झूठ पकड़ने वाला पॉलीग्राफ (Polygraph) रक्तचाप, पसीना व श्वास में सहानुभूति तंत्रिका उत्तेजना मापता है (पर पूर्णतः अचूक नहीं है)।",
+        "सारणी त्वरित बिंदु: आवश्यकता पदानुक्रम — अब्राहम मैस्लो (शारीरिक -> सुरक्षा -> संबंध -> सम्मान -> आत्म-सिद्धि); उपलब्धि अभिप्रेरण (nAch) — डेविड मैकलेलैंड (चुनौतीपूर्ण लक्ष्य, परिश्रम व फीडबैक की चाह); जेम्स-लांजे सिद्धांत — विलियम जेम्स व कार्ल लांजे (उद्दीपक -> शारीरिक उत्तेजना -> संवेग अनुभव); कैनन-बार्ड सिद्धांत — वाल्टर कैनन व फिलिप बार्ड (थैलेमस से उत्तेजना व संवेग एक साथ उत्पन्न)।"
+      ],
+      "pointsEn": [
+        "Moderate exam alertness boosts memory recall; extreme panic collapses working memory.",
+        "Cultural Display Rules explain why emotional restraint before elders varies across societies.",
+        "Polygraphs measure autonomic arousal (heart rate, GSR) rather than detecting lies directly.",
+        "Cognitive reframing helps students turn anger into assertive problem-solving.",
+        "Quick table highlight: Hierarchy of Needs — Abraham Maslow (Physiological -> Safety -> Love -> Esteem -> Self-Actualisation); Need for Achievement — David McClelland (Moderate risk, persistence & feedback seeking); James-Lange Theory — James & Lange (Arousal precedes emotion ('afraid because we tremble')); Cannon-Bard Theory — Cannon & Bard (Thalamus triggers arousal and feeling simultaneously)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "अभिप्रेरण चक्र (Cycle) — आवश्यकता (कमी) -> अंतर्नोद (Drive तनाव) -> उत्तेजना (Arousal) -> लक्ष्य-निर्देशित व्यवहार -> उपलब्धि -> उत्तेजना में कमी।",
+        "जैविक बनाम मनोसामाजिक प्रेरक — जैविक (भूख, प्यास, काम — हाइपोथैलेमस); मनोसामाजिक (संबंध, शक्ति-मैकलेलैंड, उपलब्धि की आवश्यकता-nAch, जिज्ञासा)।",
+        "मैस्लो आवश्यकता पदानुक्रम — पिरामिड के 5 स्तर (निम्न से उच्च): 1. शारीरिक, 2. सुरक्षा, 3. स्नेह-संबंध, 4. आत्म-सम्मान, 5. आत्म-सिद्धि (Self-Actualisation)।",
+        "संवेग के प्रमुख सिद्धांत — जेम्स-लांजे (शारीरिक परिवर्तन पहले, संवेग बाद में); कैनन-बार्ड (थैलेमस एक साथ शारीरिक उत्तेजना व संवेग देता है); संज्ञानात्मक मूल्यांकन (लैजारस व शेक्टर-सिंगर)।",
+        "संवेग की अभिव्यक्ति व संस्कृति — पॉल एकमैन के 6 सार्वभौमिक चेहरे के भाव (खुशी, दुख, भय, क्रोध, आश्चर्य, घृणा) पर 'प्रदर्शन नियम' (Display Rules) संस्कृति तय करती है।",
+        "परीक्षा चिंता व क्रोध प्रबंधन — उल्टा-U नियम (यर्कस-डॉडसन: मध्यम उत्तेजना सर्वोत्तम प्रदर्शन); क्रोध व नकारात्मक संवेग प्रबंधन: संज्ञानात्मक पुनर्मूल्यांकन, गहरी सांस, सहानुभूति व समय-प्रबंधन।"
+      ],
+      "pointsEn": [
+        "Motivational Cycle — Need (deficit) -> Drive (tension) -> Arousal -> Goal-Directed Behaviour -> Achievement -> Reduction of Arousal.",
+        "Biological vs Psychosocial Motives — Biological (hunger, thirst — hypothalamus/hormones); Psychosocial (affiliation, power, need for Achievement nAch, curiosity).",
+        "Maslow's Hierarchy (1968/70) — 5-tier pyramid: Physiological -> Safety -> Love/Belongingness -> Esteem -> Self-Actualisation.",
+        "Theories of Emotion — James-Lange (arousal -> emotion), Cannon-Bard (simultaneous thalamus trigger), Schachter-Singer (arousal + cognitive label).",
+        "Expression & Culture — Ekman's 6 universal facial expressions vs culturally learned Display Rules governing when/how feelings show.",
+        "Managing Exam Anxiety & Anger — Yerkes-Dodson optimal arousal; Anger/Exam Anxiety managed via deep breathing, realistic self-talk & cognitive reappraisal."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "आरेख अभ्यास: (1) अभिप्रेरण चक्र व (2) मैस्लो के 5-स्तरीय आवश्यकता पिरामिड का स्वच्छ चित्र बनाएँ।",
+        "तुलना तालिका: जेम्स-लांजे बनाम कैनन-बार्ड बनाम शेक्टर-सिंगर संवेग सिद्धांत उदाहरण सहित याद करें।",
+        "स्व-प्रबंधन अभ्यास: परीक्षा चिंता व क्रोध को नियंत्रित करने के 5 वैज्ञानिक मनोवैज्ञानिक उपाय लिखें।",
+        "परीक्षा टिप: 'निश्चेष्ट भूख बनाम संतृप्ति केंद्र' (लेटरल बनाम वेंट्रोमीडियल हाइपोथैलेमस) 1-अंक MCQ हेतु याद रखें।"
+      ],
+      "pointsEn": [
+        "Diagrams: Draw the 6-step Motivation Cycle and Maslow's 5-tier Pyramid cleanly.",
+        "Theories contrast: James-Lange vs Cannon-Bard vs Schachter-Singer Two-Factor theory.",
+        "Practical skill: List 5 evidence-based tools to calm exam anxiety and manage anger.",
+        "Exam tip: Distinguish Lateral Hypothalamus (hunger 'on' switch) vs Ventromedial Hypothalamus ('stop' switch)."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "अभिप्रेरण, मैस्लो पिरामिड एवं संवेग सिद्धांत",
+      "titleEn": "Motivation Hierarchy & Emotion Theories",
+      "headersHi": [
+        "सिद्धांत / मॉडल",
+        "प्रवर्तक",
+        "मुख्य क्रम / संदेश"
+      ],
+      "headersEn": [
+        "Theory / Model",
+        "Theorist",
+        "Core Sequence / Insight"
+      ],
+      "rowsHi": [
+        [
+          "आवश्यकता पदानुक्रम",
+          "अब्राहम मैस्लो",
+          "शारीरिक -> सुरक्षा -> संबंध -> सम्मान -> आत्म-सिद्धि"
+        ],
+        [
+          "उपलब्धि अभिप्रेरण (nAch)",
+          "डेविड मैकलेलैंड",
+          "चुनौतीपूर्ण लक्ष्य, परिश्रम व फीडबैक की चाह"
+        ],
+        [
+          "जेम्स-लांजे सिद्धांत",
+          "विलियम जेम्स व कार्ल लांजे",
+          "उद्दीपक -> शारीरिक उत्तेजना -> संवेग अनुभव"
+        ],
+        [
+          "कैनन-बार्ड सिद्धांत",
+          "वाल्टर कैनन व फिलिप बार्ड",
+          "थैलेमस से उत्तेजना व संवेग एक साथ उत्पन्न"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Hierarchy of Needs",
+          "Abraham Maslow",
+          "Physiological -> Safety -> Love -> Esteem -> Self-Actualisation"
+        ],
+        [
+          "Need for Achievement",
+          "David McClelland",
+          "Moderate risk, persistence & feedback seeking"
+        ],
+        [
+          "James-Lange Theory",
+          "James & Lange",
+          "Arousal precedes emotion ('afraid because we tremble')"
+        ],
+        [
+          "Cannon-Bard Theory",
+          "Cannon & Bard",
+          "Thalamus triggers arousal and feeling simultaneously"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'अभिप्रेरण एवं संवेग' अध्याय के संदर्भ में 'अभिप्रेरण चक्र (Cycle)' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Motivational Cycle' in the context of 'Motivation and Emotion'.",
+      "answerHi": "अभिप्रेरण चक्र (Cycle): आवश्यकता (कमी) -> अंतर्नोद (Drive तनाव) -> उत्तेजना (Arousal) -> लक्ष्य-निर्देशित व्यवहार -> उपलब्धि -> उत्तेजना में कमी।",
+      "answerEn": "Motivational Cycle: Need (deficit) -> Drive (tension) -> Arousal -> Goal-Directed Behaviour -> Achievement -> Reduction of Arousal."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'जैविक बनाम मनोसामाजिक प्रेरक' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Biological vs Psychosocial Motives'?",
+      "answerHi": "जैविक बनाम मनोसामाजिक प्रेरक: जैविक (भूख, प्यास, काम — हाइपोथैलेमस); मनोसामाजिक (संबंध, शक्ति-मैकलेलैंड, उपलब्धि की आवश्यकता-nAch, जिज्ञासा)।",
+      "answerEn": "Biological vs Psychosocial Motives: Biological (hunger, thirst — hypothalamus/hormones); Psychosocial (affiliation, power, need for Achievement nAch, curiosity)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'अभिप्रेरण एवं संवेग' में 'मैस्लो आवश्यकता पदानुक्रम' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Maslow's Hierarchy (1968/70)' in 'Motivation and Emotion' in one sentence.",
+      "answerHi": "मैस्लो आवश्यकता पदानुक्रम का अर्थ पिरामिड के 5 स्तर (निम्न से उच्च): 1. शारीरिक, 2. सुरक्षा, 3. स्नेह-संबंध, 4. आत्म-सम्मान, 5. आत्म-सिद्धि (Self-Actualisation) है।",
+      "answerEn": "Maslow's Hierarchy (1968/70) refers to 5-tier pyramid: Physiological -> Safety -> Love/Belongingness -> Esteem -> Self-Actualisation."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'संवेग के प्रमुख सिद्धांत' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Theories of Emotion' used?",
+      "answerHi": "संवेग के प्रमुख सिद्धांत: जेम्स-लांजे (शारीरिक परिवर्तन पहले, संवेग बाद में); कैनन-बार्ड (थैलेमस एक साथ शारीरिक उत्तेजना व संवेग देता है); संज्ञानात्मक मूल्यांकन (लैजारस व शेक्टर-सिंगर)।",
+      "answerEn": "Theories of Emotion: James-Lange (arousal -> emotion), Cannon-Bard (simultaneous thalamus trigger), Schachter-Singer (arousal + cognitive label)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'अभिप्रेरण एवं संवेग' में 'अभिप्रेरण चक्र (Cycle)' और 'जैविक बनाम मनोसामाजिक प्रेरक' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Motivational Cycle' and 'Biological vs Psychosocial Motives' in 'Motivation and Emotion'.",
+      "answerHi": "(1) अभिप्रेरण चक्र (Cycle): आवश्यकता (कमी) -> अंतर्नोद (Drive तनाव) -> उत्तेजना (Arousal) -> लक्ष्य-निर्देशित व्यवहार -> उपलब्धि -> उत्तेजना में कमी। (2) जैविक बनाम मनोसामाजिक प्रेरक: जैविक (भूख, प्यास, काम — हाइपोथैलेमस); मनोसामाजिक (संबंध, शक्ति-मैकलेलैंड, उपलब्धि की आवश्यकता-nAch, जिज्ञासा)। (3) मैस्लो के अनुसार जब तक निचले स्तर (भोजन, छत, सुरक्षा) काफी हद तक पूरे न हों, व्यक्ति उच्च स्तर (आत्म-सम्मान, रचनात्मकता) की ओर कम प्रवृत्त होता है; पर कई कलाकार/संत इसके अपवाद भी रहे हैं।",
+      "answerEn": "(1) Motivational Cycle: Need (deficit) -> Drive (tension) -> Arousal -> Goal-Directed Behaviour -> Achievement -> Reduction of Arousal. (2) Biological vs Psychosocial Motives: Biological (hunger, thirst — hypothalamus/hormones); Psychosocial (affiliation, power, need for Achievement nAch, curiosity). (3) Higher growth motives (Self-Actualisation) typically emerge once basic survival and safety needs settle."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'मैस्लो आवश्यकता पदानुक्रम' तथा 'संवेग की अभिव्यक्ति व संस्कृति' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Maslow's Hierarchy (1968/70)' and 'Expression & Culture'.",
+      "answerHi": "(1) मैस्लो आवश्यकता पदानुक्रम: पिरामिड के 5 स्तर (निम्न से उच्च): 1. शारीरिक, 2. सुरक्षा, 3. स्नेह-संबंध, 4. आत्म-सम्मान, 5. आत्म-सिद्धि (Self-Actualisation)। (2) संवेग की अभिव्यक्ति व संस्कृति: पॉल एकमैन के 6 सार्वभौमिक चेहरे के भाव (खुशी, दुख, भय, क्रोध, आश्चर्य, घृणा) पर 'प्रदर्शन नियम' (Display Rules) संस्कृति तय करती है। (3) व्यावहारिक पक्ष: परीक्षा के दौरान थोड़ी घबराहट ध्यान केंद्रित करती है, पर अत्यधिक चिंता (High Arousal) पढ़ा हुआ भुला सकती है — अतः गहरी साँस व नियमित पुनरावृत्ति आवश्यक है।",
+      "answerEn": "(1) Maslow's Hierarchy (1968/70): 5-tier pyramid: Physiological -> Safety -> Love/Belongingness -> Esteem -> Self-Actualisation. (2) Expression & Culture: Ekman's 6 universal facial expressions vs culturally learned Display Rules governing when/how feelings show. (3) Practical relevance: Moderate exam alertness boosts memory recall; extreme panic collapses working memory."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'अभिप्रेरण एवं संवेग' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Motivation and Emotion' in three points.",
+      "answerHi": "(1) परीक्षा के दौरान थोड़ी घबराहट ध्यान केंद्रित करती है, पर अत्यधिक चिंता (High Arousal) पढ़ा हुआ भुला सकती है — अतः गहरी साँस व नियमित पुनरावृत्ति आवश्यक है। (2) भारतीय संस्कृति में बड़ों के सामने क्रोध या अति-प्रदर्शन दबाने का 'प्रदर्शन नियम' (Display Rule) बचपन से सिखाया जाता है। (3) सोशल मीडिया की लाइक-संख्या 'बाहरी अभिप्रेरण' व सामाजिक स्वीकृति की आवश्यकता से जुड़ी है।",
+      "answerEn": "(1) Moderate exam alertness boosts memory recall; extreme panic collapses working memory. (2) Cultural Display Rules explain why emotional restraint before elders varies across societies. (3) Polygraphs measure autonomic arousal (heart rate, GSR) rather than detecting lies directly."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'अभिप्रेरण एवं संवेग' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Motivation and Emotion'.",
+      "answerHi": "(1) आरेख अभ्यास: (1) अभिप्रेरण चक्र व (2) मैस्लो के 5-स्तरीय आवश्यकता पिरामिड का स्वच्छ चित्र बनाएँ। (2) तुलना तालिका: जेम्स-लांजे बनाम कैनन-बार्ड बनाम शेक्टर-सिंगर संवेग सिद्धांत उदाहरण सहित याद करें। (3) स्व-प्रबंधन अभ्यास: परीक्षा चिंता व क्रोध को नियंत्रित करने के 5 वैज्ञानिक मनोवैज्ञानिक उपाय लिखें।",
+      "answerEn": "(1) Diagrams: Draw the 6-step Motivation Cycle and Maslow's 5-tier Pyramid cleanly. (2) Theories contrast: James-Lange vs Cannon-Bard vs Schachter-Singer Two-Factor theory. (3) Practical skill: List 5 evidence-based tools to calm exam anxiety and manage anger."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'अभिप्रेरण एवं संवेग' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Motivation and Emotion'.",
+      "answerHi": "अभिप्रेरण व्यवहार को प्रारंभ करने, दिशा देने और बनाए रखने की आंतरिक शक्ति है (आवश्यकता -> अंतर्नोद -> उत्तेजना -> लक्ष्य निर्देशित व्यवहार -> उपलब्धि -> उत्तेजना कमी)। संवेग व्यक्तिपरक भाव, शारीरिक उत्तेजना व अभिव्यक्ति का संगम है। मुख्य घटक: (1) मैस्लो के अनुसार जब तक निचले स्तर (भोजन, छत, सुरक्षा) काफी हद तक पूरे न हों, व्यक्ति उच्च स्तर (आत्म-सम्मान, रचनात्मकता) की ओर कम प्रवृत्त होता है; पर कई कलाकार/संत इसके अपवाद भी रहे हैं। (2) आंतरिक अभिप्रेरण (Intrinsic — सीखने के आनंद हेतु पढ़ना) बाहरी अभिप्रेरण (Extrinsic — केवल ट्रॉफी/अंक हेतु) से अधिक स्थायी व रचनात्मक होता है। (3) उच्च उपलब्धि अभिप्रेरण (n-Ach, डेविड मैकलेलैंड) वाले विद्यार्थी मध्यम चुनौती वाले कार्य चुनते हैं, तुरंत फीडबैक चाहते हैं व जिम्मेदारी लेते हैं। (4) मस्तिष्क का दायाँ गोलार्ध संवेगात्मक चेहरे पहचानने और संवेग अभिव्यक्ति में अधिक सक्रिय रहता है। तुलनात्मक सारणी के अनुसार: आवश्यकता पदानुक्रम — अब्राहम मैस्लो (शारीरिक -> सुरक्षा -> संबंध -> सम्मान -> आत्म-सिद्धि); उपलब्धि अभिप्रेरण (nAch) — डेविड मैकलेलैंड (चुनौतीपूर्ण लक्ष्य, परिश्रम व फीडबैक की चाह); जेम्स-लांजे सिद्धांत — विलियम जेम्स व कार्ल लांजे (उद्दीपक -> शारीरिक उत्तेजना -> संवेग अनुभव); कैनन-बार्ड सिद्धांत — वाल्टर कैनन व फिलिप बार्ड (थैलेमस से उत्तेजना व संवेग एक साथ उत्पन्न)।",
+      "answerEn": "Motivation energises and directs goal-oriented behaviour via the Motivation Cycle, classified into biological and psychosocial motives alongside Maslow's Hierarchy. Emotions blend physiological arousal, cognitive appraisal and expressive reactions. Core components: (1) Higher growth motives (Self-Actualisation) typically emerge once basic survival and safety needs settle. (2) Intrinsic motivation (curiosity/mastery) fosters deeper learning than purely Extrinsic rewards. (3) McClelland's High n-Ach individuals set realistic stretch goals and welcome feedback. (4) Yerkes-Dodson Inverted-U shows moderate stress sharpens focus, whereas panic impairs exam recall. Key comparison: Hierarchy of Needs — Abraham Maslow (Physiological -> Safety -> Love -> Esteem -> Self-Actualisation); Need for Achievement — David McClelland (Moderate risk, persistence & feedback seeking); James-Lange Theory — James & Lange (Arousal precedes emotion ('afraid because we tremble')); Cannon-Bard Theory — Cannon & Bard (Thalamus triggers arousal and feeling simultaneously)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'अभिप्रेरण एवं संवेग' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Motivation and Emotion' with examples.",
+      "answerHi": "तुलनात्मक विवरण (अभिप्रेरण, मैस्लो पिरामिड एवं संवेग सिद्धांत): आवश्यकता पदानुक्रम — अब्राहम मैस्लो (शारीरिक -> सुरक्षा -> संबंध -> सम्मान -> आत्म-सिद्धि); उपलब्धि अभिप्रेरण (nAch) — डेविड मैकलेलैंड (चुनौतीपूर्ण लक्ष्य, परिश्रम व फीडबैक की चाह); जेम्स-लांजे सिद्धांत — विलियम जेम्स व कार्ल लांजे (उद्दीपक -> शारीरिक उत्तेजना -> संवेग अनुभव); कैनन-बार्ड सिद्धांत — वाल्टर कैनन व फिलिप बार्ड (थैलेमस से उत्तेजना व संवेग एक साथ उत्पन्न)। इसके अतिरिक्त संवेग के प्रमुख सिद्धांत (जेम्स-लांजे (शारीरिक परिवर्तन पहले, संवेग बाद में); कैनन-बार्ड (थैलेमस एक साथ शारीरिक उत्तेजना व संवेग देता है); संज्ञानात्मक मूल्यांकन (लैजारस व शेक्टर-सिंगर)) तथा परीक्षा चिंता व क्रोध प्रबंधन (उल्टा-U नियम (यर्कस-डॉडसन: मध्यम उत्तेजना सर्वोत्तम प्रदर्शन); क्रोध व नकारात्मक संवेग प्रबंधन: संज्ञानात्मक पुनर्मूल्यांकन, गहरी सांस, सहानुभूति व समय-प्रबंधन) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Motivation Hierarchy & Emotion Theories): Hierarchy of Needs — Abraham Maslow (Physiological -> Safety -> Love -> Esteem -> Self-Actualisation); Need for Achievement — David McClelland (Moderate risk, persistence & feedback seeking); James-Lange Theory — James & Lange (Arousal precedes emotion ('afraid because we tremble')); Cannon-Bard Theory — Cannon & Bard (Thalamus triggers arousal and feeling simultaneously). Furthermore, Theories of Emotion (James-Lange (arousal -> emotion), Cannon-Bard (simultaneous thalamus trigger), Schachter-Singer (arousal + cognitive label)) and Managing Exam Anxiety & Anger (Yerkes-Dodson optimal arousal; Anger/Exam Anxiety managed via deep breathing, realistic self-talk & cognitive reappraisal) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'अभिप्रेरण एवं संवेग' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Motivation and Emotion' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) परीक्षा के दौरान थोड़ी घबराहट ध्यान केंद्रित करती है, पर अत्यधिक चिंता (High Arousal) पढ़ा हुआ भुला सकती है — अतः गहरी साँस व नियमित पुनरावृत्ति आवश्यक है। (2) भारतीय संस्कृति में बड़ों के सामने क्रोध या अति-प्रदर्शन दबाने का 'प्रदर्शन नियम' (Display Rule) बचपन से सिखाया जाता है। (3) सोशल मीडिया की लाइक-संख्या 'बाहरी अभिप्रेरण' व सामाजिक स्वीकृति की आवश्यकता से जुड़ी है। (4) संवेग की अभिव्यक्ति व संस्कृति: पॉल एकमैन के 6 सार्वभौमिक चेहरे के भाव (खुशी, दुख, भय, क्रोध, आश्चर्य, घृणा) पर 'प्रदर्शन नियम' (Display Rules) संस्कृति तय करती है। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Moderate exam alertness boosts memory recall; extreme panic collapses working memory. (2) Cultural Display Rules explain why emotional restraint before elders varies across societies. (3) Polygraphs measure autonomic arousal (heart rate, GSR) rather than detecting lies directly. (4) Expression & Culture: Ekman's 6 universal facial expressions vs culturally learned Display Rules governing when/how feelings show. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'अभिप्रेरण एवं संवेग' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Motivation and Emotion'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) आरेख अभ्यास: (1) अभिप्रेरण चक्र व (2) मैस्लो के 5-स्तरीय आवश्यकता पिरामिड का स्वच्छ चित्र बनाएँ। (2) तुलना तालिका: जेम्स-लांजे बनाम कैनन-बार्ड बनाम शेक्टर-सिंगर संवेग सिद्धांत उदाहरण सहित याद करें। (3) स्व-प्रबंधन अभ्यास: परीक्षा चिंता व क्रोध को नियंत्रित करने के 5 वैज्ञानिक मनोवैज्ञानिक उपाय लिखें। (4) परीक्षा टिप: 'निश्चेष्ट भूख बनाम संतृप्ति केंद्र' (लेटरल बनाम वेंट्रोमीडियल हाइपोथैलेमस) 1-अंक MCQ हेतु याद रखें। मौखिकी हेतु सभी मुख्य शब्द (अभिप्रेरण चक्र (Cycle), जैविक बनाम मनोसामाजिक प्रेरक, मैस्लो आवश्यकता पदानुक्रम) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Diagrams: Draw the 6-step Motivation Cycle and Maslow's 5-tier Pyramid cleanly. (2) Theories contrast: James-Lange vs Cannon-Bard vs Schachter-Singer Two-Factor theory. (3) Practical skill: List 5 evidence-based tools to calm exam anxiety and manage anger. (4) Exam tip: Distinguish Lateral Hypothalamus (hunger 'on' switch) vs Ventromedial Hypothalamus ('stop' switch). Keep core terms (Motivational Cycle, Biological vs Psychosocial Motives, Maslow's Hierarchy (1968/70)) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'अभिप्रेरण एवं संवेग' के अंतर्गत किसका अर्थ \"आवश्यकता (कमी) -> अंतर्नोद (Drive तनाव) -> उत्तेजना (Arousal) -> लक्ष्य-निर्देशित व्यवहार -> उपलब्धि -> उत्तेजना में कमी\" है?",
+      "questionEn": "Under 'Motivation and Emotion', which concept means \"Need (deficit) -> Drive (tension) -> Arousal -> Goal-Directed Behaviour -> Achievement -> Reduction of Arousal\"?",
+      "optionsHi": [
+        "जैविक बनाम मनोसामाजिक प्रेरक",
+        "अभिप्रेरण चक्र (Cycle)",
+        "मैस्लो आवश्यकता पदानुक्रम",
+        "संवेग के प्रमुख सिद्धांत"
+      ],
+      "optionsEn": [
+        "Biological vs Psychosocial Motives",
+        "Motivational Cycle",
+        "Maslow's Hierarchy (1968/70)",
+        "Theories of Emotion"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "अभिप्रेरण चक्र (Cycle): आवश्यकता (कमी) -> अंतर्नोद (Drive तनाव) -> उत्तेजना (Arousal) -> लक्ष्य-निर्देशित व्यवहार -> उपलब्धि -> उत्तेजना में कमी।",
+      "explanationEn": "Motivational Cycle: Need (deficit) -> Drive (tension) -> Arousal -> Goal-Directed Behaviour -> Achievement -> Reduction of Arousal."
+    },
+    {
+      "id": 2,
+      "questionHi": "'अभिप्रेरण एवं संवेग' के अंतर्गत किसका अर्थ \"जैविक (भूख, प्यास, काम — हाइपोथैलेमस); मनोसामाजिक (संबंध, शक्ति-मैकलेलैंड, उपलब्धि की आवश्यकता-nAch, जिज्ञासा)\" है?",
+      "questionEn": "Under 'Motivation and Emotion', which concept means \"Biological (hunger, thirst — hypothalamus/hormones); Psychosocial (affiliation, power, need for Achievement nAch, curiosity)\"?",
+      "optionsHi": [
+        "मैस्लो आवश्यकता पदानुक्रम",
+        "संवेग के प्रमुख सिद्धांत",
+        "जैविक बनाम मनोसामाजिक प्रेरक",
+        "संवेग की अभिव्यक्ति व संस्कृति"
+      ],
+      "optionsEn": [
+        "Maslow's Hierarchy (1968/70)",
+        "Theories of Emotion",
+        "Biological vs Psychosocial Motives",
+        "Expression & Culture"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "जैविक बनाम मनोसामाजिक प्रेरक: जैविक (भूख, प्यास, काम — हाइपोथैलेमस); मनोसामाजिक (संबंध, शक्ति-मैकलेलैंड, उपलब्धि की आवश्यकता-nAch, जिज्ञासा)।",
+      "explanationEn": "Biological vs Psychosocial Motives: Biological (hunger, thirst — hypothalamus/hormones); Psychosocial (affiliation, power, need for Achievement nAch, curiosity)."
+    },
+    {
+      "id": 3,
+      "questionHi": "'अभिप्रेरण एवं संवेग' के अंतर्गत किसका अर्थ \"पिरामिड के 5 स्तर (निम्न से उच्च): 1. शारीरिक, 2. सुरक्षा, 3. स्नेह-संबंध, 4. आत्म-सम्मान, 5. आत्म-सिद्धि (Self-Actualisation)\" है?",
+      "questionEn": "Under 'Motivation and Emotion', which concept means \"5-tier pyramid: Physiological -> Safety -> Love/Belongingness -> Esteem -> Self-Actualisation\"?",
+      "optionsHi": [
+        "संवेग के प्रमुख सिद्धांत",
+        "संवेग की अभिव्यक्ति व संस्कृति",
+        "परीक्षा चिंता व क्रोध प्रबंधन",
+        "मैस्लो आवश्यकता पदानुक्रम"
+      ],
+      "optionsEn": [
+        "Theories of Emotion",
+        "Expression & Culture",
+        "Managing Exam Anxiety & Anger",
+        "Maslow's Hierarchy (1968/70)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "मैस्लो आवश्यकता पदानुक्रम: पिरामिड के 5 स्तर (निम्न से उच्च): 1. शारीरिक, 2. सुरक्षा, 3. स्नेह-संबंध, 4. आत्म-सम्मान, 5. आत्म-सिद्धि (Self-Actualisation)।",
+      "explanationEn": "Maslow's Hierarchy (1968/70): 5-tier pyramid: Physiological -> Safety -> Love/Belongingness -> Esteem -> Self-Actualisation."
+    },
+    {
+      "id": 4,
+      "questionHi": "'अभिप्रेरण एवं संवेग' के अंतर्गत किसका अर्थ \"जेम्स-लांजे (शारीरिक परिवर्तन पहले, संवेग बाद में); कैनन-बार्ड (थैलेमस एक साथ शारीरिक उत्तेजना व संवेग देता है); संज्ञानात्मक मूल्यांकन (लैजारस व शेक्टर-सिंगर)\" है?",
+      "questionEn": "Under 'Motivation and Emotion', which concept means \"James-Lange (arousal -> emotion), Cannon-Bard (simultaneous thalamus trigger), Schachter-Singer (arousal + cognitive label)\"?",
+      "optionsHi": [
+        "संवेग के प्रमुख सिद्धांत",
+        "संवेग की अभिव्यक्ति व संस्कृति",
+        "परीक्षा चिंता व क्रोध प्रबंधन",
+        "अभिप्रेरण चक्र (Cycle)"
+      ],
+      "optionsEn": [
+        "Theories of Emotion",
+        "Expression & Culture",
+        "Managing Exam Anxiety & Anger",
+        "Motivational Cycle"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "संवेग के प्रमुख सिद्धांत: जेम्स-लांजे (शारीरिक परिवर्तन पहले, संवेग बाद में); कैनन-बार्ड (थैलेमस एक साथ शारीरिक उत्तेजना व संवेग देता है); संज्ञानात्मक मूल्यांकन (लैजारस व शेक्टर-सिंगर)।",
+      "explanationEn": "Theories of Emotion: James-Lange (arousal -> emotion), Cannon-Bard (simultaneous thalamus trigger), Schachter-Singer (arousal + cognitive label)."
+    },
+    {
+      "id": 5,
+      "questionHi": "'अभिप्रेरण एवं संवेग' के अंतर्गत किसका अर्थ \"पॉल एकमैन के 6 सार्वभौमिक चेहरे के भाव (खुशी, दुख, भय, क्रोध, आश्चर्य, घृणा) पर 'प्रदर्शन नियम' (Display Rules) संस्कृति तय करती है\" है?",
+      "questionEn": "Under 'Motivation and Emotion', which concept means \"Ekman's 6 universal facial expressions vs culturally learned Display Rules governing when/how feelings show\"?",
+      "optionsHi": [
+        "परीक्षा चिंता व क्रोध प्रबंधन",
+        "संवेग की अभिव्यक्ति व संस्कृति",
+        "अभिप्रेरण चक्र (Cycle)",
+        "जैविक बनाम मनोसामाजिक प्रेरक"
+      ],
+      "optionsEn": [
+        "Managing Exam Anxiety & Anger",
+        "Expression & Culture",
+        "Motivational Cycle",
+        "Biological vs Psychosocial Motives"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "संवेग की अभिव्यक्ति व संस्कृति: पॉल एकमैन के 6 सार्वभौमिक चेहरे के भाव (खुशी, दुख, भय, क्रोध, आश्चर्य, घृणा) पर 'प्रदर्शन नियम' (Display Rules) संस्कृति तय करती है।",
+      "explanationEn": "Expression & Culture: Ekman's 6 universal facial expressions vs culturally learned Display Rules governing when/how feelings show."
+    },
+    {
+      "id": 6,
+      "questionHi": "'अभिप्रेरण एवं संवेग' के अंतर्गत किसका अर्थ \"उल्टा-U नियम (यर्कस-डॉडसन: मध्यम उत्तेजना सर्वोत्तम प्रदर्शन); क्रोध व नकारात्मक संवेग प्रबंधन: संज्ञानात्मक पुनर्मूल्यांकन, गहरी सांस, सहानुभूति व समय-प्रबंधन\" है?",
+      "questionEn": "Under 'Motivation and Emotion', which concept means \"Yerkes-Dodson optimal arousal; Anger/Exam Anxiety managed via deep breathing, realistic self-talk & cognitive reappraisal\"?",
+      "optionsHi": [
+        "अभिप्रेरण चक्र (Cycle)",
+        "जैविक बनाम मनोसामाजिक प्रेरक",
+        "परीक्षा चिंता व क्रोध प्रबंधन",
+        "मैस्लो आवश्यकता पदानुक्रम"
+      ],
+      "optionsEn": [
+        "Motivational Cycle",
+        "Biological vs Psychosocial Motives",
+        "Managing Exam Anxiety & Anger",
+        "Maslow's Hierarchy (1968/70)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "परीक्षा चिंता व क्रोध प्रबंधन: उल्टा-U नियम (यर्कस-डॉडसन: मध्यम उत्तेजना सर्वोत्तम प्रदर्शन); क्रोध व नकारात्मक संवेग प्रबंधन: संज्ञानात्मक पुनर्मूल्यांकन, गहरी सांस, सहानुभूति व समय-प्रबंधन।",
+      "explanationEn": "Managing Exam Anxiety & Anger: Yerkes-Dodson optimal arousal; Anger/Exam Anxiety managed via deep breathing, realistic self-talk & cognitive reappraisal."
+    },
+    {
+      "id": 7,
+      "questionHi": "'अभिप्रेरण चक्र (Cycle)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Motivational Cycle'?",
+      "optionsHi": [
+        "जैविक (भूख, प्यास, काम — हाइपोथैलेमस); मनोसामाजिक (संबंध, शक्ति-मैकलेलैंड, उपलब्धि की आवश्यकता-nAch, जिज्ञासा)",
+        "पिरामिड के 5 स्तर (निम्न से उच्च): 1. शारीरिक, 2. सुरक्षा, 3. स्नेह-संबंध, 4. आत्म-सम्मान, 5. आत्म-सिद्धि (Self-Actualisation)",
+        "जेम्स-लांजे (शारीरिक परिवर्तन पहले, संवेग बाद में); कैनन-बार्ड (थैलेमस एक साथ शारीरिक उत्तेजना व संवेग देता है); संज्ञानात्मक मूल्यांकन (लैजारस व शेक्टर-सिंगर)",
+        "आवश्यकता (कमी) -> अंतर्नोद (Drive तनाव) -> उत्तेजना (Arousal) -> लक्ष्य-निर्देशित व्यवहार -> उपलब्धि -> उत्तेजना में कमी"
+      ],
+      "optionsEn": [
+        "Biological (hunger, thirst — hypothalamus/hormones); Psychosocial (affiliation, power, need for Achievement nAch, curiosity)",
+        "5-tier pyramid: Physiological -> Safety -> Love/Belongingness -> Esteem -> Self-Actualisation",
+        "James-Lange (arousal -> emotion), Cannon-Bard (simultaneous thalamus trigger), Schachter-Singer (arousal + cognitive label)",
+        "Need (deficit) -> Drive (tension) -> Arousal -> Goal-Directed Behaviour -> Achievement -> Reduction of Arousal"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: अभिप्रेरण चक्र (Cycle) का तात्पर्य आवश्यकता (कमी) -> अंतर्नोद (Drive तनाव) -> उत्तेजना (Arousal) -> लक्ष्य-निर्देशित व्यवहार -> उपलब्धि -> उत्तेजना में कमी है।",
+      "explanationEn": "Correct: Motivational Cycle means Need (deficit) -> Drive (tension) -> Arousal -> Goal-Directed Behaviour -> Achievement -> Reduction of Arousal."
+    },
+    {
+      "id": 8,
+      "questionHi": "'जैविक बनाम मनोसामाजिक प्रेरक' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Biological vs Psychosocial Motives'?",
+      "optionsHi": [
+        "जैविक (भूख, प्यास, काम — हाइपोथैलेमस); मनोसामाजिक (संबंध, शक्ति-मैकलेलैंड, उपलब्धि की आवश्यकता-nAch, जिज्ञासा)",
+        "पिरामिड के 5 स्तर (निम्न से उच्च): 1. शारीरिक, 2. सुरक्षा, 3. स्नेह-संबंध, 4. आत्म-सम्मान, 5. आत्म-सिद्धि (Self-Actualisation)",
+        "जेम्स-लांजे (शारीरिक परिवर्तन पहले, संवेग बाद में); कैनन-बार्ड (थैलेमस एक साथ शारीरिक उत्तेजना व संवेग देता है); संज्ञानात्मक मूल्यांकन (लैजारस व शेक्टर-सिंगर)",
+        "पॉल एकमैन के 6 सार्वभौमिक चेहरे के भाव (खुशी, दुख, भय, क्रोध, आश्चर्य, घृणा) पर 'प्रदर्शन नियम' (Display Rules) संस्कृति तय करती है"
+      ],
+      "optionsEn": [
+        "Biological (hunger, thirst — hypothalamus/hormones); Psychosocial (affiliation, power, need for Achievement nAch, curiosity)",
+        "5-tier pyramid: Physiological -> Safety -> Love/Belongingness -> Esteem -> Self-Actualisation",
+        "James-Lange (arousal -> emotion), Cannon-Bard (simultaneous thalamus trigger), Schachter-Singer (arousal + cognitive label)",
+        "Ekman's 6 universal facial expressions vs culturally learned Display Rules governing when/how feelings show"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: जैविक बनाम मनोसामाजिक प्रेरक का तात्पर्य जैविक (भूख, प्यास, काम — हाइपोथैलेमस); मनोसामाजिक (संबंध, शक्ति-मैकलेलैंड, उपलब्धि की आवश्यकता-nAch, जिज्ञासा) है।",
+      "explanationEn": "Correct: Biological vs Psychosocial Motives means Biological (hunger, thirst — hypothalamus/hormones); Psychosocial (affiliation, power, need for Achievement nAch, curiosity)."
+    },
+    {
+      "id": 9,
+      "questionHi": "'मैस्लो आवश्यकता पदानुक्रम' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Maslow's Hierarchy (1968/70)'?",
+      "optionsHi": [
+        "जेम्स-लांजे (शारीरिक परिवर्तन पहले, संवेग बाद में); कैनन-बार्ड (थैलेमस एक साथ शारीरिक उत्तेजना व संवेग देता है); संज्ञानात्मक मूल्यांकन (लैजारस व शेक्टर-सिंगर)",
+        "पिरामिड के 5 स्तर (निम्न से उच्च): 1. शारीरिक, 2. सुरक्षा, 3. स्नेह-संबंध, 4. आत्म-सम्मान, 5. आत्म-सिद्धि (Self-Actualisation)",
+        "पॉल एकमैन के 6 सार्वभौमिक चेहरे के भाव (खुशी, दुख, भय, क्रोध, आश्चर्य, घृणा) पर 'प्रदर्शन नियम' (Display Rules) संस्कृति तय करती है",
+        "उल्टा-U नियम (यर्कस-डॉडसन: मध्यम उत्तेजना सर्वोत्तम प्रदर्शन); क्रोध व नकारात्मक संवेग प्रबंधन: संज्ञानात्मक पुनर्मूल्यांकन, गहरी सांस, सहानुभूति व समय-प्रबंधन"
+      ],
+      "optionsEn": [
+        "James-Lange (arousal -> emotion), Cannon-Bard (simultaneous thalamus trigger), Schachter-Singer (arousal + cognitive label)",
+        "5-tier pyramid: Physiological -> Safety -> Love/Belongingness -> Esteem -> Self-Actualisation",
+        "Ekman's 6 universal facial expressions vs culturally learned Display Rules governing when/how feelings show",
+        "Yerkes-Dodson optimal arousal; Anger/Exam Anxiety managed via deep breathing, realistic self-talk & cognitive reappraisal"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: मैस्लो आवश्यकता पदानुक्रम का तात्पर्य पिरामिड के 5 स्तर (निम्न से उच्च): 1. शारीरिक, 2. सुरक्षा, 3. स्नेह-संबंध, 4. आत्म-सम्मान, 5. आत्म-सिद्धि (Self-Actualisation) है।",
+      "explanationEn": "Correct: Maslow's Hierarchy (1968/70) means 5-tier pyramid: Physiological -> Safety -> Love/Belongingness -> Esteem -> Self-Actualisation."
+    },
+    {
+      "id": 10,
+      "questionHi": "'संवेग के प्रमुख सिद्धांत' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Theories of Emotion'?",
+      "optionsHi": [
+        "पॉल एकमैन के 6 सार्वभौमिक चेहरे के भाव (खुशी, दुख, भय, क्रोध, आश्चर्य, घृणा) पर 'प्रदर्शन नियम' (Display Rules) संस्कृति तय करती है",
+        "उल्टा-U नियम (यर्कस-डॉडसन: मध्यम उत्तेजना सर्वोत्तम प्रदर्शन); क्रोध व नकारात्मक संवेग प्रबंधन: संज्ञानात्मक पुनर्मूल्यांकन, गहरी सांस, सहानुभूति व समय-प्रबंधन",
+        "जेम्स-लांजे (शारीरिक परिवर्तन पहले, संवेग बाद में); कैनन-बार्ड (थैलेमस एक साथ शारीरिक उत्तेजना व संवेग देता है); संज्ञानात्मक मूल्यांकन (लैजारस व शेक्टर-सिंगर)",
+        "आवश्यकता (कमी) -> अंतर्नोद (Drive तनाव) -> उत्तेजना (Arousal) -> लक्ष्य-निर्देशित व्यवहार -> उपलब्धि -> उत्तेजना में कमी"
+      ],
+      "optionsEn": [
+        "Ekman's 6 universal facial expressions vs culturally learned Display Rules governing when/how feelings show",
+        "Yerkes-Dodson optimal arousal; Anger/Exam Anxiety managed via deep breathing, realistic self-talk & cognitive reappraisal",
+        "James-Lange (arousal -> emotion), Cannon-Bard (simultaneous thalamus trigger), Schachter-Singer (arousal + cognitive label)",
+        "Need (deficit) -> Drive (tension) -> Arousal -> Goal-Directed Behaviour -> Achievement -> Reduction of Arousal"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: संवेग के प्रमुख सिद्धांत का तात्पर्य जेम्स-लांजे (शारीरिक परिवर्तन पहले, संवेग बाद में); कैनन-बार्ड (थैलेमस एक साथ शारीरिक उत्तेजना व संवेग देता है); संज्ञानात्मक मूल्यांकन (लैजारस व शेक्टर-सिंगर) है।",
+      "explanationEn": "Correct: Theories of Emotion means James-Lange (arousal -> emotion), Cannon-Bard (simultaneous thalamus trigger), Schachter-Singer (arousal + cognitive label)."
+    },
+    {
+      "id": 11,
+      "questionHi": "'संवेग की अभिव्यक्ति व संस्कृति' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Expression & Culture'?",
+      "optionsHi": [
+        "उल्टा-U नियम (यर्कस-डॉडसन: मध्यम उत्तेजना सर्वोत्तम प्रदर्शन); क्रोध व नकारात्मक संवेग प्रबंधन: संज्ञानात्मक पुनर्मूल्यांकन, गहरी सांस, सहानुभूति व समय-प्रबंधन",
+        "आवश्यकता (कमी) -> अंतर्नोद (Drive तनाव) -> उत्तेजना (Arousal) -> लक्ष्य-निर्देशित व्यवहार -> उपलब्धि -> उत्तेजना में कमी",
+        "जैविक (भूख, प्यास, काम — हाइपोथैलेमस); मनोसामाजिक (संबंध, शक्ति-मैकलेलैंड, उपलब्धि की आवश्यकता-nAch, जिज्ञासा)",
+        "पॉल एकमैन के 6 सार्वभौमिक चेहरे के भाव (खुशी, दुख, भय, क्रोध, आश्चर्य, घृणा) पर 'प्रदर्शन नियम' (Display Rules) संस्कृति तय करती है"
+      ],
+      "optionsEn": [
+        "Yerkes-Dodson optimal arousal; Anger/Exam Anxiety managed via deep breathing, realistic self-talk & cognitive reappraisal",
+        "Need (deficit) -> Drive (tension) -> Arousal -> Goal-Directed Behaviour -> Achievement -> Reduction of Arousal",
+        "Biological (hunger, thirst — hypothalamus/hormones); Psychosocial (affiliation, power, need for Achievement nAch, curiosity)",
+        "Ekman's 6 universal facial expressions vs culturally learned Display Rules governing when/how feelings show"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: संवेग की अभिव्यक्ति व संस्कृति का तात्पर्य पॉल एकमैन के 6 सार्वभौमिक चेहरे के भाव (खुशी, दुख, भय, क्रोध, आश्चर्य, घृणा) पर 'प्रदर्शन नियम' (Display Rules) संस्कृति तय करती है है।",
+      "explanationEn": "Correct: Expression & Culture means Ekman's 6 universal facial expressions vs culturally learned Display Rules governing when/how feelings show."
+    },
+    {
+      "id": 12,
+      "questionHi": "'अभिप्रेरण एवं संवेग' की मुख्य सारणी के अनुसार \"अब्राहम मैस्लो — शारीरिक -> सुरक्षा -> संबंध -> सम्मान -> आत्म-सिद्धि\" किससे जुड़ा है?",
+      "questionEn": "According to 'Motivation and Emotion' summary, which matches \"Abraham Maslow — Physiological -> Safety -> Love -> Esteem -> Self-Actualisation\"?",
+      "optionsHi": [
+        "उपलब्धि अभिप्रेरण (nAch)",
+        "आवश्यकता पदानुक्रम",
+        "जेम्स-लांजे सिद्धांत",
+        "कैनन-बार्ड सिद्धांत"
+      ],
+      "optionsEn": [
+        "Need for Achievement",
+        "Hierarchy of Needs",
+        "James-Lange Theory",
+        "Cannon-Bard Theory"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार आवश्यकता पदानुक्रम की विशेषता 'अब्राहम मैस्लो' (शारीरिक -> सुरक्षा -> संबंध -> सम्मान -> आत्म-सिद्धि) है।",
+      "explanationEn": "From the table, Hierarchy of Needs corresponds to 'Abraham Maslow' (Physiological -> Safety -> Love -> Esteem -> Self-Actualisation)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'अभिप्रेरण एवं संवेग' की मुख्य सारणी के अनुसार \"डेविड मैकलेलैंड — चुनौतीपूर्ण लक्ष्य, परिश्रम व फीडबैक की चाह\" किससे जुड़ा है?",
+      "questionEn": "According to 'Motivation and Emotion' summary, which matches \"David McClelland — Moderate risk, persistence & feedback seeking\"?",
+      "optionsHi": [
+        "जेम्स-लांजे सिद्धांत",
+        "कैनन-बार्ड सिद्धांत",
+        "उपलब्धि अभिप्रेरण (nAch)",
+        "आवश्यकता पदानुक्रम"
+      ],
+      "optionsEn": [
+        "James-Lange Theory",
+        "Cannon-Bard Theory",
+        "Need for Achievement",
+        "Hierarchy of Needs"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार उपलब्धि अभिप्रेरण (nAch) की विशेषता 'डेविड मैकलेलैंड' (चुनौतीपूर्ण लक्ष्य, परिश्रम व फीडबैक की चाह) है।",
+      "explanationEn": "From the table, Need for Achievement corresponds to 'David McClelland' (Moderate risk, persistence & feedback seeking)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'अभिप्रेरण एवं संवेग' की मुख्य सारणी के अनुसार \"विलियम जेम्स व कार्ल लांजे — उद्दीपक -> शारीरिक उत्तेजना -> संवेग अनुभव\" किससे जुड़ा है?",
+      "questionEn": "According to 'Motivation and Emotion' summary, which matches \"James & Lange — Arousal precedes emotion ('afraid because we tremble')\"?",
+      "optionsHi": [
+        "कैनन-बार्ड सिद्धांत",
+        "आवश्यकता पदानुक्रम",
+        "उपलब्धि अभिप्रेरण (nAch)",
+        "जेम्स-लांजे सिद्धांत"
+      ],
+      "optionsEn": [
+        "Cannon-Bard Theory",
+        "Hierarchy of Needs",
+        "Need for Achievement",
+        "James-Lange Theory"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार जेम्स-लांजे सिद्धांत की विशेषता 'विलियम जेम्स व कार्ल लांजे' (उद्दीपक -> शारीरिक उत्तेजना -> संवेग अनुभव) है।",
+      "explanationEn": "From the table, James-Lange Theory corresponds to 'James & Lange' (Arousal precedes emotion ('afraid because we tremble'))."
+    },
+    {
+      "id": 15,
+      "questionHi": "'अभिप्रेरण एवं संवेग' की मुख्य सारणी के अनुसार \"वाल्टर कैनन व फिलिप बार्ड — थैलेमस से उत्तेजना व संवेग एक साथ उत्पन्न\" किससे जुड़ा है?",
+      "questionEn": "According to 'Motivation and Emotion' summary, which matches \"Cannon & Bard — Thalamus triggers arousal and feeling simultaneously\"?",
+      "optionsHi": [
+        "कैनन-बार्ड सिद्धांत",
+        "आवश्यकता पदानुक्रम",
+        "उपलब्धि अभिप्रेरण (nAch)",
+        "जेम्स-लांजे सिद्धांत"
+      ],
+      "optionsEn": [
+        "Cannon-Bard Theory",
+        "Hierarchy of Needs",
+        "Need for Achievement",
+        "James-Lange Theory"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार कैनन-बार्ड सिद्धांत की विशेषता 'वाल्टर कैनन व फिलिप बार्ड' (थैलेमस से उत्तेजना व संवेग एक साथ उत्पन्न) है।",
+      "explanationEn": "From the table, Cannon-Bard Theory corresponds to 'Cannon & Bard' (Thalamus triggers arousal and feeling simultaneously)."
+    }
+  ]
+}

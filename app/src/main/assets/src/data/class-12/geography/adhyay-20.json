@@ -1,0 +1,596 @@
+{
+  "classNumber": 12,
+  "subjectKey": "geography",
+  "adhyayNumber": 20,
+  "labelHi": "अध्याय 20",
+  "labelEn": "Chapter 20",
+  "bookHi": "भूगोल में प्रयोगात्मक कार्य (भाग-2)",
+  "bookEn": "Practical Work in Geography (Part-II)",
+  "sectionHi": "प्रायोगिक अध्याय 3",
+  "sectionEn": "Practical 3",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "आँकड़ों का आलेखी निरूपण",
+  "titleEn": "Graphical Representation of Data",
+  "subtitleHi": "रेखा ग्राफ, दंड आरेख, वृत्त (पाई) आरेख, बिंदु, वर्णमात्री व सममान मानचित्र",
+  "subtitleEn": "Line graphs, bar diagrams, pie charts, dot, choropleth & isopleth maps",
+  "summaryHi": "सारणी की जटिल संख्याओं को दृश्य रूप में आसानी से समझाने हेतु आरेख (रेखा, दंड, वृत्त, प्रवाह आरेख) तथा विषयगत मानचित्र (बिंदु, वर्णमात्री व सममान विधि) प्रयुक्त होते हैं।",
+  "summaryEn": "Visual tools turn tables into instant insights via graphs (line, bar, polygraph, pie) and quantitative thematic maps (Dot, Choropleth and Isopleth techniques).",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "रेखा आरेख (Line Graph)",
+      "termEn": "Line Graph / Polygraph",
+      "meaningHi": "समय के साथ परिवर्तन (कालिक श्रेणी: जनसंख्या वृद्धि, वार्षिक तापमान/वर्षा) दिखाने हेतु सर्वोत्तम; बहु-रेखा ग्राफ कई चरों की तुलना करता है",
+      "meaningEn": "Best for continuous time-series trends (temperature, population growth); polygraphs compare multiple series"
+    },
+    {
+      "termHi": "दंड व बहु-दंड आरेख",
+      "termEn": "Bar & Compound Bar Diagrams",
+      "meaningHi": "विभिन्न देशों/फसलों की तुलना हेतु समान चौड़ाई व अनुपातिक ऊँचाई के स्तंभ (सरल, बहु, मिश्रित दंड)",
+      "meaningEn": "Equal-width bars proportional in height for comparing crops, exports or literacy across states"
+    },
+    {
+      "termHi": "वृत्त (पाई) आरेख",
+      "termEn": "Pie / Wheel Diagram",
+      "meaningHi": "कुल (100% = 360°) के विभिन्न भागों को त्रिज्याखंड कोण द्वारा दर्शाना: कोण° = (भाग / कुल) × 360°",
+      "meaningEn": "Represents component shares inside a 360° circle: Angle° = (Value ÷ Total) × 360°"
+    },
+    {
+      "termHi": "प्रवाह आरेख (Flow Map)",
+      "termEn": "Flow Map / Line",
+      "meaningHi": "सड़क/रेल यातायात या वस्तु/यात्री प्रवाह की दिशा व मात्रा को मार्ग की मोटाई के अनुपात में दिखाना",
+      "meaningEn": "Band width along transport routes scales directly with traffic, passenger or commodity volume"
+    },
+    {
+      "termHi": "बिंदु मानचित्र (Dot Map)",
+      "termEn": "Dot Distribution Map",
+      "meaningHi": "पूर्ण जनसंख्या या पशु संख्या जैसे निरपेक्ष वितरण को समान मूल्य वाले बिंदुओं (जैसे 1 बिंदु = 1 लाख) से दिखाना",
+      "meaningEn": "Absolute point distributions (population, livestock) using uniform dots (e.g. 1 dot = 100,000 people)"
+    },
+    {
+      "termHi": "वर्णमात्री व सममान मानचित्र",
+      "termEn": "Choropleth & Isopleth Maps",
+      "meaningHi": "वर्णमात्री (प्रशासनिक सीमाओं के भीतर घनत्व/साक्षरता छायांकन); सममान (समान मान रेखाएँ: समताप, समदाब, समवर्षा)",
+      "meaningEn": "Choropleth shades administrative regions for rates/density; Isopleth joins equal values smoothly (isotherms, isobars)"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "सारणी की जटिल संख्याओं को दृश्य रूप में आसानी से समझाने हेतु आरेख (रेखा, दंड, वृत्त, प्रवाह आरेख) तथा विषयगत मानचित्र (बिंदु, वर्णमात्री व सममान विधि) प्रयुक्त होते हैं।",
+        "पुस्तक संदर्भ: 'भूगोल में प्रयोगात्मक कार्य (भाग-2)' (प्रायोगिक अध्याय 3) के अंतर्गत 'आँकड़ों का आलेखी निरूपण' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: रेखा आरेख (Line Graph) — समय के साथ परिवर्तन (कालिक श्रेणी: जनसंख्या वृद्धि, वार्षिक तापमान/वर्षा) दिखाने हेतु सर्वोत्तम; बहु-रेखा ग्राफ कई चरों की तुलना करता है।",
+        "पूरक सिद्धांत: दंड व बहु-दंड आरेख — विभिन्न देशों/फसलों की तुलना हेतु समान चौड़ाई व अनुपातिक ऊँचाई के स्तंभ (सरल, बहु, मिश्रित दंड)।"
+      ],
+      "pointsEn": [
+        "Visual tools turn tables into instant insights via graphs (line, bar, polygraph, pie) and quantitative thematic maps (Dot, Choropleth and Isopleth techniques).",
+        "Textbook context: Within 'Practical Work in Geography (Part-II)' (Practical 3), 'Graphical Representation of Data' builds foundational mastery.",
+        "Core concept: Line Graph / Polygraph — Best for continuous time-series trends (temperature, population growth); polygraphs compare multiple series.",
+        "Supporting idea: Bar & Compound Bar Diagrams — Equal-width bars proportional in height for comparing crops, exports or literacy across states."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "वर्णमात्री मानचित्र सदैव 'प्रशासनिक सीमा के भीतर औसत दर/प्रतिशत/घनत्व' (जैसे साक्षरता %, जनसंख्या घनत्व) दिखाते हैं, निरपेक्ष कुल योग नहीं।",
+        "सममान रेखाएँ (Isopleths) प्राकृतिक निरंतर चरों (तापमान = Isotherm, दाब = Isobar, वर्षा = Isohyet, ऊँचाई = Contour) के लिए सर्वोत्तम हैं।",
+        "बिंदु मानचित्र बनाते समय नदी, पर्वत व वनों से बचाकर वास्तविक बसाव क्षेत्र में ही बिंदु लगाने चाहिए।",
+        "पाई चार्ट में सभी त्रिज्याखंड कोणों का योग ठीक 360° होना चाहिए तथा सबसे बड़े भाग को घड़ी की दिशा (12 बजे) से प्रारंभ करना अच्छा अभ्यास है।"
+      ],
+      "pointsEn": [
+        "Choropleth maps must depict derived rates/densities/percentages, NEVER raw absolute totals.",
+        "Isopleths portray smooth natural gradients (Isotherms temperature, Isobars pressure, Isohyets rainfall).",
+        "Dot placement uses relief/forest masks to avoid putting population dots in rivers or glaciers.",
+        "All sector angles in a Pie Diagram must sum strictly to 360°."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "तारक/रोज आरेख (Star/Wind Rose) पवन दिशा व आवृत्ति दर्शाने में उपयोगी है।",
+        "भारत में राज्यवार साक्षरता या शिशु लिंगानुपात तुलना के लिए वर्णमात्री मानचित्र और जनसंख्या वितरण के लिए बिंदु मानचित्र आदर्श हैं।",
+        "प्रत्येक मानचित्र व ग्राफ में शीर्षक, मापनी, सूचकांक (Legend) और उत्तर तीर अनिवार्य हैं।",
+        "अति-उच्च और अति-निम्न डेटा वर्ग बनाने हेतु 4–6 रंग-शेड (हल्के से गहरा) रखें।",
+        "सारणी त्वरित बिंदु: रेखा ग्राफ — कालिक शृंखला डेटा (दशकीय जनसंख्या वृद्धि, मासिक तापमान); पाई आरेख — 100% का आनुपातिक भाग (भूमि उपयोग, ऊर्जा स्रोत व बजट हिस्सेदारी); बिंदु मानचित्र — निरपेक्ष वितरण योग (ग्रामीण-शहरी जनसंख्या व पशु वितरण); वर्णमात्री / सममान — दर-घनत्व / निरंतर मान (साक्षरता % (वर्णमात्री), वर्षा-दाब (सममान))।"
+      ],
+      "pointsEn": [
+        "Wind Rose diagrams show directional wind frequency cleanly.",
+        "Choropleth maps suit Indian state literacy/density comparisons, while Dot maps show actual cluster distribution.",
+        "Every thematic map requires Title, Legend, Scale and North Arrow.",
+        "Limit choropleth classes to 4–6 graded tones from light (low) to dark (high).",
+        "Quick table highlight: Line Graph — Time-series values (Population curve 1901–2011, climate trends); Pie Chart — Component shares of 100% (Land-use mix, sector GDP contributions); Dot Map — Absolute counts (Population or livestock distribution); Choropleth / Isopleth — Rates per area / continuous fields (Literacy % (Choropleth); Rain/Temp (Isopleth))."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "रेखा आरेख (Line Graph) — समय के साथ परिवर्तन (कालिक श्रेणी: जनसंख्या वृद्धि, वार्षिक तापमान/वर्षा) दिखाने हेतु सर्वोत्तम; बहु-रेखा ग्राफ कई चरों की तुलना करता है।",
+        "दंड व बहु-दंड आरेख — विभिन्न देशों/फसलों की तुलना हेतु समान चौड़ाई व अनुपातिक ऊँचाई के स्तंभ (सरल, बहु, मिश्रित दंड)।",
+        "वृत्त (पाई) आरेख — कुल (100% = 360°) के विभिन्न भागों को त्रिज्याखंड कोण द्वारा दर्शाना: कोण° = (भाग / कुल) × 360°।",
+        "प्रवाह आरेख (Flow Map) — सड़क/रेल यातायात या वस्तु/यात्री प्रवाह की दिशा व मात्रा को मार्ग की मोटाई के अनुपात में दिखाना।",
+        "बिंदु मानचित्र (Dot Map) — पूर्ण जनसंख्या या पशु संख्या जैसे निरपेक्ष वितरण को समान मूल्य वाले बिंदुओं (जैसे 1 बिंदु = 1 लाख) से दिखाना।",
+        "वर्णमात्री व सममान मानचित्र — वर्णमात्री (प्रशासनिक सीमाओं के भीतर घनत्व/साक्षरता छायांकन); सममान (समान मान रेखाएँ: समताप, समदाब, समवर्षा)।"
+      ],
+      "pointsEn": [
+        "Line Graph / Polygraph — Best for continuous time-series trends (temperature, population growth); polygraphs compare multiple series.",
+        "Bar & Compound Bar Diagrams — Equal-width bars proportional in height for comparing crops, exports or literacy across states.",
+        "Pie / Wheel Diagram — Represents component shares inside a 360° circle: Angle° = (Value ÷ Total) × 360°.",
+        "Flow Map / Line — Band width along transport routes scales directly with traffic, passenger or commodity volume.",
+        "Dot Distribution Map — Absolute point distributions (population, livestock) using uniform dots (e.g. 1 dot = 100,000 people).",
+        "Choropleth & Isopleth Maps — Choropleth shades administrative regions for rates/density; Isopleth joins equal values smoothly (isotherms, isobars)."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "प्रायोगिक अभ्यास 1: भारत के भूमि उपयोग या निर्यात हिस्सेदारी से 360° का रंगीन वृत्त (पाई) आरेख बनाएँ।",
+        "प्रायोगिक अभ्यास 2: भारत या अपने राज्य का 5 रंग-शेड वाला वर्णमात्री (जनसंख्या घनत्व/साक्षरता) मानचित्र बनाएँ।",
+        "प्रायोगिक अभ्यास 3: 5 राज्यों की साक्षरता व लिंगानुपात या 3 फसलों का बहु-दंड आरेख बनाएँ।",
+        "वाइवा टिप: 'वर्णमात्री मानचित्र में कुल जनसंख्या क्यों नहीं दिखाते?' — क्योंकि बड़े क्षेत्रफल वाले राज्य भ्रामक दिखते हैं; घनत्व/प्रतिशत सही है।"
+      ],
+      "pointsEn": [
+        "Lab sheet 1: Construct a 360° Pie Chart of India's land-use shares showing exact degree calculations.",
+        "Lab sheet 2: Shade a 5-class Choropleth map of Indian state literacy or population density.",
+        "Lab sheet 3: Draw a Multiple Bar Graph comparing 5 states across two Census years.",
+        "Viva tip: Explain why Choropleths show ratios/densities rather than raw totals (area-size bias)."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "आलेख एवं विषयगत मानचित्र चयन मार्गदर्शिका",
+      "titleEn": "Choosing the Right Graph or Thematic Map",
+      "headersHi": [
+        "विधि",
+        "डेटा प्रकार",
+        "सर्वोत्तम उपयोग"
+      ],
+      "headersEn": [
+        "Method",
+        "Data Nature",
+        "Ideal Application"
+      ],
+      "rowsHi": [
+        [
+          "रेखा ग्राफ",
+          "कालिक शृंखला डेटा",
+          "दशकीय जनसंख्या वृद्धि, मासिक तापमान"
+        ],
+        [
+          "पाई आरेख",
+          "100% का आनुपातिक भाग",
+          "भूमि उपयोग, ऊर्जा स्रोत व बजट हिस्सेदारी"
+        ],
+        [
+          "बिंदु मानचित्र",
+          "निरपेक्ष वितरण योग",
+          "ग्रामीण-शहरी जनसंख्या व पशु वितरण"
+        ],
+        [
+          "वर्णमात्री / सममान",
+          "दर-घनत्व / निरंतर मान",
+          "साक्षरता % (वर्णमात्री), वर्षा-दाब (सममान)"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Line Graph",
+          "Time-series values",
+          "Population curve 1901–2011, climate trends"
+        ],
+        [
+          "Pie Chart",
+          "Component shares of 100%",
+          "Land-use mix, sector GDP contributions"
+        ],
+        [
+          "Dot Map",
+          "Absolute counts",
+          "Population or livestock distribution"
+        ],
+        [
+          "Choropleth / Isopleth",
+          "Rates per area / continuous fields",
+          "Literacy % (Choropleth); Rain/Temp (Isopleth)"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'आँकड़ों का आलेखी निरूपण' अध्याय के संदर्भ में 'रेखा आरेख (Line Graph)' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Line Graph / Polygraph' in the context of 'Graphical Representation of Data'.",
+      "answerHi": "रेखा आरेख (Line Graph): समय के साथ परिवर्तन (कालिक श्रेणी: जनसंख्या वृद्धि, वार्षिक तापमान/वर्षा) दिखाने हेतु सर्वोत्तम; बहु-रेखा ग्राफ कई चरों की तुलना करता है।",
+      "answerEn": "Line Graph / Polygraph: Best for continuous time-series trends (temperature, population growth); polygraphs compare multiple series."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'दंड व बहु-दंड आरेख' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Bar & Compound Bar Diagrams'?",
+      "answerHi": "दंड व बहु-दंड आरेख: विभिन्न देशों/फसलों की तुलना हेतु समान चौड़ाई व अनुपातिक ऊँचाई के स्तंभ (सरल, बहु, मिश्रित दंड)।",
+      "answerEn": "Bar & Compound Bar Diagrams: Equal-width bars proportional in height for comparing crops, exports or literacy across states."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'आँकड़ों का आलेखी निरूपण' में 'वृत्त (पाई) आरेख' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Pie / Wheel Diagram' in 'Graphical Representation of Data' in one sentence.",
+      "answerHi": "वृत्त (पाई) आरेख का अर्थ कुल (100% = 360°) के विभिन्न भागों को त्रिज्याखंड कोण द्वारा दर्शाना: कोण° = (भाग / कुल) × 360° है।",
+      "answerEn": "Pie / Wheel Diagram refers to Represents component shares inside a 360° circle: Angle° = (Value ÷ Total) × 360°."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'प्रवाह आरेख (Flow Map)' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Flow Map / Line' used?",
+      "answerHi": "प्रवाह आरेख (Flow Map): सड़क/रेल यातायात या वस्तु/यात्री प्रवाह की दिशा व मात्रा को मार्ग की मोटाई के अनुपात में दिखाना।",
+      "answerEn": "Flow Map / Line: Band width along transport routes scales directly with traffic, passenger or commodity volume."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'आँकड़ों का आलेखी निरूपण' में 'रेखा आरेख (Line Graph)' और 'दंड व बहु-दंड आरेख' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Line Graph / Polygraph' and 'Bar & Compound Bar Diagrams' in 'Graphical Representation of Data'.",
+      "answerHi": "(1) रेखा आरेख (Line Graph): समय के साथ परिवर्तन (कालिक श्रेणी: जनसंख्या वृद्धि, वार्षिक तापमान/वर्षा) दिखाने हेतु सर्वोत्तम; बहु-रेखा ग्राफ कई चरों की तुलना करता है। (2) दंड व बहु-दंड आरेख: विभिन्न देशों/फसलों की तुलना हेतु समान चौड़ाई व अनुपातिक ऊँचाई के स्तंभ (सरल, बहु, मिश्रित दंड)। (3) वर्णमात्री मानचित्र सदैव 'प्रशासनिक सीमा के भीतर औसत दर/प्रतिशत/घनत्व' (जैसे साक्षरता %, जनसंख्या घनत्व) दिखाते हैं, निरपेक्ष कुल योग नहीं।",
+      "answerEn": "(1) Line Graph / Polygraph: Best for continuous time-series trends (temperature, population growth); polygraphs compare multiple series. (2) Bar & Compound Bar Diagrams: Equal-width bars proportional in height for comparing crops, exports or literacy across states. (3) Choropleth maps must depict derived rates/densities/percentages, NEVER raw absolute totals."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'वृत्त (पाई) आरेख' तथा 'बिंदु मानचित्र (Dot Map)' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Pie / Wheel Diagram' and 'Dot Distribution Map'.",
+      "answerHi": "(1) वृत्त (पाई) आरेख: कुल (100% = 360°) के विभिन्न भागों को त्रिज्याखंड कोण द्वारा दर्शाना: कोण° = (भाग / कुल) × 360°। (2) बिंदु मानचित्र (Dot Map): पूर्ण जनसंख्या या पशु संख्या जैसे निरपेक्ष वितरण को समान मूल्य वाले बिंदुओं (जैसे 1 बिंदु = 1 लाख) से दिखाना। (3) व्यावहारिक पक्ष: तारक/रोज आरेख (Star/Wind Rose) पवन दिशा व आवृत्ति दर्शाने में उपयोगी है।",
+      "answerEn": "(1) Pie / Wheel Diagram: Represents component shares inside a 360° circle: Angle° = (Value ÷ Total) × 360°. (2) Dot Distribution Map: Absolute point distributions (population, livestock) using uniform dots (e.g. 1 dot = 100,000 people). (3) Practical relevance: Wind Rose diagrams show directional wind frequency cleanly."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'आँकड़ों का आलेखी निरूपण' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Graphical Representation of Data' in three points.",
+      "answerHi": "(1) तारक/रोज आरेख (Star/Wind Rose) पवन दिशा व आवृत्ति दर्शाने में उपयोगी है। (2) भारत में राज्यवार साक्षरता या शिशु लिंगानुपात तुलना के लिए वर्णमात्री मानचित्र और जनसंख्या वितरण के लिए बिंदु मानचित्र आदर्श हैं। (3) प्रत्येक मानचित्र व ग्राफ में शीर्षक, मापनी, सूचकांक (Legend) और उत्तर तीर अनिवार्य हैं।",
+      "answerEn": "(1) Wind Rose diagrams show directional wind frequency cleanly. (2) Choropleth maps suit Indian state literacy/density comparisons, while Dot maps show actual cluster distribution. (3) Every thematic map requires Title, Legend, Scale and North Arrow."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'आँकड़ों का आलेखी निरूपण' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Graphical Representation of Data'.",
+      "answerHi": "(1) प्रायोगिक अभ्यास 1: भारत के भूमि उपयोग या निर्यात हिस्सेदारी से 360° का रंगीन वृत्त (पाई) आरेख बनाएँ। (2) प्रायोगिक अभ्यास 2: भारत या अपने राज्य का 5 रंग-शेड वाला वर्णमात्री (जनसंख्या घनत्व/साक्षरता) मानचित्र बनाएँ। (3) प्रायोगिक अभ्यास 3: 5 राज्यों की साक्षरता व लिंगानुपात या 3 फसलों का बहु-दंड आरेख बनाएँ।",
+      "answerEn": "(1) Lab sheet 1: Construct a 360° Pie Chart of India's land-use shares showing exact degree calculations. (2) Lab sheet 2: Shade a 5-class Choropleth map of Indian state literacy or population density. (3) Lab sheet 3: Draw a Multiple Bar Graph comparing 5 states across two Census years."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'आँकड़ों का आलेखी निरूपण' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Graphical Representation of Data'.",
+      "answerHi": "सारणी की जटिल संख्याओं को दृश्य रूप में आसानी से समझाने हेतु आरेख (रेखा, दंड, वृत्त, प्रवाह आरेख) तथा विषयगत मानचित्र (बिंदु, वर्णमात्री व सममान विधि) प्रयुक्त होते हैं। मुख्य घटक: (1) वर्णमात्री मानचित्र सदैव 'प्रशासनिक सीमा के भीतर औसत दर/प्रतिशत/घनत्व' (जैसे साक्षरता %, जनसंख्या घनत्व) दिखाते हैं, निरपेक्ष कुल योग नहीं। (2) सममान रेखाएँ (Isopleths) प्राकृतिक निरंतर चरों (तापमान = Isotherm, दाब = Isobar, वर्षा = Isohyet, ऊँचाई = Contour) के लिए सर्वोत्तम हैं। (3) बिंदु मानचित्र बनाते समय नदी, पर्वत व वनों से बचाकर वास्तविक बसाव क्षेत्र में ही बिंदु लगाने चाहिए। (4) पाई चार्ट में सभी त्रिज्याखंड कोणों का योग ठीक 360° होना चाहिए तथा सबसे बड़े भाग को घड़ी की दिशा (12 बजे) से प्रारंभ करना अच्छा अभ्यास है। तुलनात्मक सारणी के अनुसार: रेखा ग्राफ — कालिक शृंखला डेटा (दशकीय जनसंख्या वृद्धि, मासिक तापमान); पाई आरेख — 100% का आनुपातिक भाग (भूमि उपयोग, ऊर्जा स्रोत व बजट हिस्सेदारी); बिंदु मानचित्र — निरपेक्ष वितरण योग (ग्रामीण-शहरी जनसंख्या व पशु वितरण); वर्णमात्री / सममान — दर-घनत्व / निरंतर मान (साक्षरता % (वर्णमात्री), वर्षा-दाब (सममान))।",
+      "answerEn": "Visual tools turn tables into instant insights via graphs (line, bar, polygraph, pie) and quantitative thematic maps (Dot, Choropleth and Isopleth techniques). Core components: (1) Choropleth maps must depict derived rates/densities/percentages, NEVER raw absolute totals. (2) Isopleths portray smooth natural gradients (Isotherms temperature, Isobars pressure, Isohyets rainfall). (3) Dot placement uses relief/forest masks to avoid putting population dots in rivers or glaciers. (4) All sector angles in a Pie Diagram must sum strictly to 360°. Key comparison: Line Graph — Time-series values (Population curve 1901–2011, climate trends); Pie Chart — Component shares of 100% (Land-use mix, sector GDP contributions); Dot Map — Absolute counts (Population or livestock distribution); Choropleth / Isopleth — Rates per area / continuous fields (Literacy % (Choropleth); Rain/Temp (Isopleth))."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'आँकड़ों का आलेखी निरूपण' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Graphical Representation of Data' with examples.",
+      "answerHi": "तुलनात्मक विवरण (आलेख एवं विषयगत मानचित्र चयन मार्गदर्शिका): रेखा ग्राफ — कालिक शृंखला डेटा (दशकीय जनसंख्या वृद्धि, मासिक तापमान); पाई आरेख — 100% का आनुपातिक भाग (भूमि उपयोग, ऊर्जा स्रोत व बजट हिस्सेदारी); बिंदु मानचित्र — निरपेक्ष वितरण योग (ग्रामीण-शहरी जनसंख्या व पशु वितरण); वर्णमात्री / सममान — दर-घनत्व / निरंतर मान (साक्षरता % (वर्णमात्री), वर्षा-दाब (सममान))। इसके अतिरिक्त प्रवाह आरेख (Flow Map) (सड़क/रेल यातायात या वस्तु/यात्री प्रवाह की दिशा व मात्रा को मार्ग की मोटाई के अनुपात में दिखाना) तथा वर्णमात्री व सममान मानचित्र (वर्णमात्री (प्रशासनिक सीमाओं के भीतर घनत्व/साक्षरता छायांकन); सममान (समान मान रेखाएँ: समताप, समदाब, समवर्षा)) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Choosing the Right Graph or Thematic Map): Line Graph — Time-series values (Population curve 1901–2011, climate trends); Pie Chart — Component shares of 100% (Land-use mix, sector GDP contributions); Dot Map — Absolute counts (Population or livestock distribution); Choropleth / Isopleth — Rates per area / continuous fields (Literacy % (Choropleth); Rain/Temp (Isopleth)). Furthermore, Flow Map / Line (Band width along transport routes scales directly with traffic, passenger or commodity volume) and Choropleth & Isopleth Maps (Choropleth shades administrative regions for rates/density; Isopleth joins equal values smoothly (isotherms, isobars)) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'आँकड़ों का आलेखी निरूपण' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Graphical Representation of Data' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) तारक/रोज आरेख (Star/Wind Rose) पवन दिशा व आवृत्ति दर्शाने में उपयोगी है। (2) भारत में राज्यवार साक्षरता या शिशु लिंगानुपात तुलना के लिए वर्णमात्री मानचित्र और जनसंख्या वितरण के लिए बिंदु मानचित्र आदर्श हैं। (3) प्रत्येक मानचित्र व ग्राफ में शीर्षक, मापनी, सूचकांक (Legend) और उत्तर तीर अनिवार्य हैं। (4) बिंदु मानचित्र (Dot Map): पूर्ण जनसंख्या या पशु संख्या जैसे निरपेक्ष वितरण को समान मूल्य वाले बिंदुओं (जैसे 1 बिंदु = 1 लाख) से दिखाना। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Wind Rose diagrams show directional wind frequency cleanly. (2) Choropleth maps suit Indian state literacy/density comparisons, while Dot maps show actual cluster distribution. (3) Every thematic map requires Title, Legend, Scale and North Arrow. (4) Dot Distribution Map: Absolute point distributions (population, livestock) using uniform dots (e.g. 1 dot = 100,000 people). Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'आँकड़ों का आलेखी निरूपण' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Graphical Representation of Data'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) प्रायोगिक अभ्यास 1: भारत के भूमि उपयोग या निर्यात हिस्सेदारी से 360° का रंगीन वृत्त (पाई) आरेख बनाएँ। (2) प्रायोगिक अभ्यास 2: भारत या अपने राज्य का 5 रंग-शेड वाला वर्णमात्री (जनसंख्या घनत्व/साक्षरता) मानचित्र बनाएँ। (3) प्रायोगिक अभ्यास 3: 5 राज्यों की साक्षरता व लिंगानुपात या 3 फसलों का बहु-दंड आरेख बनाएँ। (4) वाइवा टिप: 'वर्णमात्री मानचित्र में कुल जनसंख्या क्यों नहीं दिखाते?' — क्योंकि बड़े क्षेत्रफल वाले राज्य भ्रामक दिखते हैं; घनत्व/प्रतिशत सही है। मौखिकी हेतु सभी मुख्य शब्द (रेखा आरेख (Line Graph), दंड व बहु-दंड आरेख, वृत्त (पाई) आरेख) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Lab sheet 1: Construct a 360° Pie Chart of India's land-use shares showing exact degree calculations. (2) Lab sheet 2: Shade a 5-class Choropleth map of Indian state literacy or population density. (3) Lab sheet 3: Draw a Multiple Bar Graph comparing 5 states across two Census years. (4) Viva tip: Explain why Choropleths show ratios/densities rather than raw totals (area-size bias). Keep core terms (Line Graph / Polygraph, Bar & Compound Bar Diagrams, Pie / Wheel Diagram) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'आँकड़ों का आलेखी निरूपण' के अंतर्गत किसका अर्थ \"समय के साथ परिवर्तन (कालिक श्रेणी: जनसंख्या वृद्धि, वार्षिक तापमान/वर्षा) दिखाने हेतु सर्वोत्तम; बहु-रेखा ग्राफ कई चरों की तुलना करता है\" है?",
+      "questionEn": "Under 'Graphical Representation of Data', which concept means \"Best for continuous time-series trends (temperature, population growth); polygraphs compare multiple series\"?",
+      "optionsHi": [
+        "रेखा आरेख (Line Graph)",
+        "दंड व बहु-दंड आरेख",
+        "वृत्त (पाई) आरेख",
+        "प्रवाह आरेख (Flow Map)"
+      ],
+      "optionsEn": [
+        "Line Graph / Polygraph",
+        "Bar & Compound Bar Diagrams",
+        "Pie / Wheel Diagram",
+        "Flow Map / Line"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "रेखा आरेख (Line Graph): समय के साथ परिवर्तन (कालिक श्रेणी: जनसंख्या वृद्धि, वार्षिक तापमान/वर्षा) दिखाने हेतु सर्वोत्तम; बहु-रेखा ग्राफ कई चरों की तुलना करता है।",
+      "explanationEn": "Line Graph / Polygraph: Best for continuous time-series trends (temperature, population growth); polygraphs compare multiple series."
+    },
+    {
+      "id": 2,
+      "questionHi": "'आँकड़ों का आलेखी निरूपण' के अंतर्गत किसका अर्थ \"विभिन्न देशों/फसलों की तुलना हेतु समान चौड़ाई व अनुपातिक ऊँचाई के स्तंभ (सरल, बहु, मिश्रित दंड)\" है?",
+      "questionEn": "Under 'Graphical Representation of Data', which concept means \"Equal-width bars proportional in height for comparing crops, exports or literacy across states\"?",
+      "optionsHi": [
+        "वृत्त (पाई) आरेख",
+        "दंड व बहु-दंड आरेख",
+        "प्रवाह आरेख (Flow Map)",
+        "बिंदु मानचित्र (Dot Map)"
+      ],
+      "optionsEn": [
+        "Pie / Wheel Diagram",
+        "Bar & Compound Bar Diagrams",
+        "Flow Map / Line",
+        "Dot Distribution Map"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "दंड व बहु-दंड आरेख: विभिन्न देशों/फसलों की तुलना हेतु समान चौड़ाई व अनुपातिक ऊँचाई के स्तंभ (सरल, बहु, मिश्रित दंड)।",
+      "explanationEn": "Bar & Compound Bar Diagrams: Equal-width bars proportional in height for comparing crops, exports or literacy across states."
+    },
+    {
+      "id": 3,
+      "questionHi": "'आँकड़ों का आलेखी निरूपण' के अंतर्गत किसका अर्थ \"कुल (100% = 360°) के विभिन्न भागों को त्रिज्याखंड कोण द्वारा दर्शाना: कोण° = (भाग / कुल) × 360°\" है?",
+      "questionEn": "Under 'Graphical Representation of Data', which concept means \"Represents component shares inside a 360° circle: Angle° = (Value ÷ Total) × 360°\"?",
+      "optionsHi": [
+        "प्रवाह आरेख (Flow Map)",
+        "बिंदु मानचित्र (Dot Map)",
+        "वृत्त (पाई) आरेख",
+        "वर्णमात्री व सममान मानचित्र"
+      ],
+      "optionsEn": [
+        "Flow Map / Line",
+        "Dot Distribution Map",
+        "Pie / Wheel Diagram",
+        "Choropleth & Isopleth Maps"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "वृत्त (पाई) आरेख: कुल (100% = 360°) के विभिन्न भागों को त्रिज्याखंड कोण द्वारा दर्शाना: कोण° = (भाग / कुल) × 360°।",
+      "explanationEn": "Pie / Wheel Diagram: Represents component shares inside a 360° circle: Angle° = (Value ÷ Total) × 360°."
+    },
+    {
+      "id": 4,
+      "questionHi": "'आँकड़ों का आलेखी निरूपण' के अंतर्गत किसका अर्थ \"सड़क/रेल यातायात या वस्तु/यात्री प्रवाह की दिशा व मात्रा को मार्ग की मोटाई के अनुपात में दिखाना\" है?",
+      "questionEn": "Under 'Graphical Representation of Data', which concept means \"Band width along transport routes scales directly with traffic, passenger or commodity volume\"?",
+      "optionsHi": [
+        "बिंदु मानचित्र (Dot Map)",
+        "वर्णमात्री व सममान मानचित्र",
+        "रेखा आरेख (Line Graph)",
+        "प्रवाह आरेख (Flow Map)"
+      ],
+      "optionsEn": [
+        "Dot Distribution Map",
+        "Choropleth & Isopleth Maps",
+        "Line Graph / Polygraph",
+        "Flow Map / Line"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "प्रवाह आरेख (Flow Map): सड़क/रेल यातायात या वस्तु/यात्री प्रवाह की दिशा व मात्रा को मार्ग की मोटाई के अनुपात में दिखाना।",
+      "explanationEn": "Flow Map / Line: Band width along transport routes scales directly with traffic, passenger or commodity volume."
+    },
+    {
+      "id": 5,
+      "questionHi": "'आँकड़ों का आलेखी निरूपण' के अंतर्गत किसका अर्थ \"पूर्ण जनसंख्या या पशु संख्या जैसे निरपेक्ष वितरण को समान मूल्य वाले बिंदुओं (जैसे 1 बिंदु = 1 लाख) से दिखाना\" है?",
+      "questionEn": "Under 'Graphical Representation of Data', which concept means \"Absolute point distributions (population, livestock) using uniform dots (e.g. 1 dot = 100,000 people)\"?",
+      "optionsHi": [
+        "बिंदु मानचित्र (Dot Map)",
+        "वर्णमात्री व सममान मानचित्र",
+        "रेखा आरेख (Line Graph)",
+        "दंड व बहु-दंड आरेख"
+      ],
+      "optionsEn": [
+        "Dot Distribution Map",
+        "Choropleth & Isopleth Maps",
+        "Line Graph / Polygraph",
+        "Bar & Compound Bar Diagrams"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "बिंदु मानचित्र (Dot Map): पूर्ण जनसंख्या या पशु संख्या जैसे निरपेक्ष वितरण को समान मूल्य वाले बिंदुओं (जैसे 1 बिंदु = 1 लाख) से दिखाना।",
+      "explanationEn": "Dot Distribution Map: Absolute point distributions (population, livestock) using uniform dots (e.g. 1 dot = 100,000 people)."
+    },
+    {
+      "id": 6,
+      "questionHi": "'आँकड़ों का आलेखी निरूपण' के अंतर्गत किसका अर्थ \"वर्णमात्री (प्रशासनिक सीमाओं के भीतर घनत्व/साक्षरता छायांकन); सममान (समान मान रेखाएँ: समताप, समदाब, समवर्षा)\" है?",
+      "questionEn": "Under 'Graphical Representation of Data', which concept means \"Choropleth shades administrative regions for rates/density; Isopleth joins equal values smoothly (isotherms, isobars)\"?",
+      "optionsHi": [
+        "रेखा आरेख (Line Graph)",
+        "वर्णमात्री व सममान मानचित्र",
+        "दंड व बहु-दंड आरेख",
+        "वृत्त (पाई) आरेख"
+      ],
+      "optionsEn": [
+        "Line Graph / Polygraph",
+        "Choropleth & Isopleth Maps",
+        "Bar & Compound Bar Diagrams",
+        "Pie / Wheel Diagram"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "वर्णमात्री व सममान मानचित्र: वर्णमात्री (प्रशासनिक सीमाओं के भीतर घनत्व/साक्षरता छायांकन); सममान (समान मान रेखाएँ: समताप, समदाब, समवर्षा)।",
+      "explanationEn": "Choropleth & Isopleth Maps: Choropleth shades administrative regions for rates/density; Isopleth joins equal values smoothly (isotherms, isobars)."
+    },
+    {
+      "id": 7,
+      "questionHi": "'रेखा आरेख (Line Graph)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Line Graph / Polygraph'?",
+      "optionsHi": [
+        "विभिन्न देशों/फसलों की तुलना हेतु समान चौड़ाई व अनुपातिक ऊँचाई के स्तंभ (सरल, बहु, मिश्रित दंड)",
+        "कुल (100% = 360°) के विभिन्न भागों को त्रिज्याखंड कोण द्वारा दर्शाना: कोण° = (भाग / कुल) × 360°",
+        "समय के साथ परिवर्तन (कालिक श्रेणी: जनसंख्या वृद्धि, वार्षिक तापमान/वर्षा) दिखाने हेतु सर्वोत्तम; बहु-रेखा ग्राफ कई चरों की तुलना करता है",
+        "सड़क/रेल यातायात या वस्तु/यात्री प्रवाह की दिशा व मात्रा को मार्ग की मोटाई के अनुपात में दिखाना"
+      ],
+      "optionsEn": [
+        "Equal-width bars proportional in height for comparing crops, exports or literacy across states",
+        "Represents component shares inside a 360° circle: Angle° = (Value ÷ Total) × 360°",
+        "Best for continuous time-series trends (temperature, population growth); polygraphs compare multiple series",
+        "Band width along transport routes scales directly with traffic, passenger or commodity volume"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: रेखा आरेख (Line Graph) का तात्पर्य समय के साथ परिवर्तन (कालिक श्रेणी: जनसंख्या वृद्धि, वार्षिक तापमान/वर्षा) दिखाने हेतु सर्वोत्तम; बहु-रेखा ग्राफ कई चरों की तुलना करता है है।",
+      "explanationEn": "Correct: Line Graph / Polygraph means Best for continuous time-series trends (temperature, population growth); polygraphs compare multiple series."
+    },
+    {
+      "id": 8,
+      "questionHi": "'दंड व बहु-दंड आरेख' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Bar & Compound Bar Diagrams'?",
+      "optionsHi": [
+        "कुल (100% = 360°) के विभिन्न भागों को त्रिज्याखंड कोण द्वारा दर्शाना: कोण° = (भाग / कुल) × 360°",
+        "सड़क/रेल यातायात या वस्तु/यात्री प्रवाह की दिशा व मात्रा को मार्ग की मोटाई के अनुपात में दिखाना",
+        "पूर्ण जनसंख्या या पशु संख्या जैसे निरपेक्ष वितरण को समान मूल्य वाले बिंदुओं (जैसे 1 बिंदु = 1 लाख) से दिखाना",
+        "विभिन्न देशों/फसलों की तुलना हेतु समान चौड़ाई व अनुपातिक ऊँचाई के स्तंभ (सरल, बहु, मिश्रित दंड)"
+      ],
+      "optionsEn": [
+        "Represents component shares inside a 360° circle: Angle° = (Value ÷ Total) × 360°",
+        "Band width along transport routes scales directly with traffic, passenger or commodity volume",
+        "Absolute point distributions (population, livestock) using uniform dots (e.g. 1 dot = 100,000 people)",
+        "Equal-width bars proportional in height for comparing crops, exports or literacy across states"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: दंड व बहु-दंड आरेख का तात्पर्य विभिन्न देशों/फसलों की तुलना हेतु समान चौड़ाई व अनुपातिक ऊँचाई के स्तंभ (सरल, बहु, मिश्रित दंड) है।",
+      "explanationEn": "Correct: Bar & Compound Bar Diagrams means Equal-width bars proportional in height for comparing crops, exports or literacy across states."
+    },
+    {
+      "id": 9,
+      "questionHi": "'वृत्त (पाई) आरेख' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Pie / Wheel Diagram'?",
+      "optionsHi": [
+        "कुल (100% = 360°) के विभिन्न भागों को त्रिज्याखंड कोण द्वारा दर्शाना: कोण° = (भाग / कुल) × 360°",
+        "सड़क/रेल यातायात या वस्तु/यात्री प्रवाह की दिशा व मात्रा को मार्ग की मोटाई के अनुपात में दिखाना",
+        "पूर्ण जनसंख्या या पशु संख्या जैसे निरपेक्ष वितरण को समान मूल्य वाले बिंदुओं (जैसे 1 बिंदु = 1 लाख) से दिखाना",
+        "वर्णमात्री (प्रशासनिक सीमाओं के भीतर घनत्व/साक्षरता छायांकन); सममान (समान मान रेखाएँ: समताप, समदाब, समवर्षा)"
+      ],
+      "optionsEn": [
+        "Represents component shares inside a 360° circle: Angle° = (Value ÷ Total) × 360°",
+        "Band width along transport routes scales directly with traffic, passenger or commodity volume",
+        "Absolute point distributions (population, livestock) using uniform dots (e.g. 1 dot = 100,000 people)",
+        "Choropleth shades administrative regions for rates/density; Isopleth joins equal values smoothly (isotherms, isobars)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: वृत्त (पाई) आरेख का तात्पर्य कुल (100% = 360°) के विभिन्न भागों को त्रिज्याखंड कोण द्वारा दर्शाना: कोण° = (भाग / कुल) × 360° है।",
+      "explanationEn": "Correct: Pie / Wheel Diagram means Represents component shares inside a 360° circle: Angle° = (Value ÷ Total) × 360°."
+    },
+    {
+      "id": 10,
+      "questionHi": "'प्रवाह आरेख (Flow Map)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Flow Map / Line'?",
+      "optionsHi": [
+        "पूर्ण जनसंख्या या पशु संख्या जैसे निरपेक्ष वितरण को समान मूल्य वाले बिंदुओं (जैसे 1 बिंदु = 1 लाख) से दिखाना",
+        "सड़क/रेल यातायात या वस्तु/यात्री प्रवाह की दिशा व मात्रा को मार्ग की मोटाई के अनुपात में दिखाना",
+        "वर्णमात्री (प्रशासनिक सीमाओं के भीतर घनत्व/साक्षरता छायांकन); सममान (समान मान रेखाएँ: समताप, समदाब, समवर्षा)",
+        "समय के साथ परिवर्तन (कालिक श्रेणी: जनसंख्या वृद्धि, वार्षिक तापमान/वर्षा) दिखाने हेतु सर्वोत्तम; बहु-रेखा ग्राफ कई चरों की तुलना करता है"
+      ],
+      "optionsEn": [
+        "Absolute point distributions (population, livestock) using uniform dots (e.g. 1 dot = 100,000 people)",
+        "Band width along transport routes scales directly with traffic, passenger or commodity volume",
+        "Choropleth shades administrative regions for rates/density; Isopleth joins equal values smoothly (isotherms, isobars)",
+        "Best for continuous time-series trends (temperature, population growth); polygraphs compare multiple series"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: प्रवाह आरेख (Flow Map) का तात्पर्य सड़क/रेल यातायात या वस्तु/यात्री प्रवाह की दिशा व मात्रा को मार्ग की मोटाई के अनुपात में दिखाना है।",
+      "explanationEn": "Correct: Flow Map / Line means Band width along transport routes scales directly with traffic, passenger or commodity volume."
+    },
+    {
+      "id": 11,
+      "questionHi": "'बिंदु मानचित्र (Dot Map)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Dot Distribution Map'?",
+      "optionsHi": [
+        "वर्णमात्री (प्रशासनिक सीमाओं के भीतर घनत्व/साक्षरता छायांकन); सममान (समान मान रेखाएँ: समताप, समदाब, समवर्षा)",
+        "समय के साथ परिवर्तन (कालिक श्रेणी: जनसंख्या वृद्धि, वार्षिक तापमान/वर्षा) दिखाने हेतु सर्वोत्तम; बहु-रेखा ग्राफ कई चरों की तुलना करता है",
+        "पूर्ण जनसंख्या या पशु संख्या जैसे निरपेक्ष वितरण को समान मूल्य वाले बिंदुओं (जैसे 1 बिंदु = 1 लाख) से दिखाना",
+        "विभिन्न देशों/फसलों की तुलना हेतु समान चौड़ाई व अनुपातिक ऊँचाई के स्तंभ (सरल, बहु, मिश्रित दंड)"
+      ],
+      "optionsEn": [
+        "Choropleth shades administrative regions for rates/density; Isopleth joins equal values smoothly (isotherms, isobars)",
+        "Best for continuous time-series trends (temperature, population growth); polygraphs compare multiple series",
+        "Absolute point distributions (population, livestock) using uniform dots (e.g. 1 dot = 100,000 people)",
+        "Equal-width bars proportional in height for comparing crops, exports or literacy across states"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: बिंदु मानचित्र (Dot Map) का तात्पर्य पूर्ण जनसंख्या या पशु संख्या जैसे निरपेक्ष वितरण को समान मूल्य वाले बिंदुओं (जैसे 1 बिंदु = 1 लाख) से दिखाना है।",
+      "explanationEn": "Correct: Dot Distribution Map means Absolute point distributions (population, livestock) using uniform dots (e.g. 1 dot = 100,000 people)."
+    },
+    {
+      "id": 12,
+      "questionHi": "'आँकड़ों का आलेखी निरूपण' की मुख्य सारणी के अनुसार \"कालिक शृंखला डेटा — दशकीय जनसंख्या वृद्धि, मासिक तापमान\" किससे जुड़ा है?",
+      "questionEn": "According to 'Graphical Representation of Data' summary, which matches \"Time-series values — Population curve 1901–2011, climate trends\"?",
+      "optionsHi": [
+        "रेखा ग्राफ",
+        "पाई आरेख",
+        "बिंदु मानचित्र",
+        "वर्णमात्री / सममान"
+      ],
+      "optionsEn": [
+        "Line Graph",
+        "Pie Chart",
+        "Dot Map",
+        "Choropleth / Isopleth"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार रेखा ग्राफ की विशेषता 'कालिक शृंखला डेटा' (दशकीय जनसंख्या वृद्धि, मासिक तापमान) है।",
+      "explanationEn": "From the table, Line Graph corresponds to 'Time-series values' (Population curve 1901–2011, climate trends)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'आँकड़ों का आलेखी निरूपण' की मुख्य सारणी के अनुसार \"100% का आनुपातिक भाग — भूमि उपयोग, ऊर्जा स्रोत व बजट हिस्सेदारी\" किससे जुड़ा है?",
+      "questionEn": "According to 'Graphical Representation of Data' summary, which matches \"Component shares of 100% — Land-use mix, sector GDP contributions\"?",
+      "optionsHi": [
+        "बिंदु मानचित्र",
+        "पाई आरेख",
+        "वर्णमात्री / सममान",
+        "रेखा ग्राफ"
+      ],
+      "optionsEn": [
+        "Dot Map",
+        "Pie Chart",
+        "Choropleth / Isopleth",
+        "Line Graph"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार पाई आरेख की विशेषता '100% का आनुपातिक भाग' (भूमि उपयोग, ऊर्जा स्रोत व बजट हिस्सेदारी) है।",
+      "explanationEn": "From the table, Pie Chart corresponds to 'Component shares of 100%' (Land-use mix, sector GDP contributions)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'आँकड़ों का आलेखी निरूपण' की मुख्य सारणी के अनुसार \"निरपेक्ष वितरण योग — ग्रामीण-शहरी जनसंख्या व पशु वितरण\" किससे जुड़ा है?",
+      "questionEn": "According to 'Graphical Representation of Data' summary, which matches \"Absolute counts — Population or livestock distribution\"?",
+      "optionsHi": [
+        "वर्णमात्री / सममान",
+        "रेखा ग्राफ",
+        "बिंदु मानचित्र",
+        "पाई आरेख"
+      ],
+      "optionsEn": [
+        "Choropleth / Isopleth",
+        "Line Graph",
+        "Dot Map",
+        "Pie Chart"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार बिंदु मानचित्र की विशेषता 'निरपेक्ष वितरण योग' (ग्रामीण-शहरी जनसंख्या व पशु वितरण) है।",
+      "explanationEn": "From the table, Dot Map corresponds to 'Absolute counts' (Population or livestock distribution)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'आँकड़ों का आलेखी निरूपण' की मुख्य सारणी के अनुसार \"दर-घनत्व / निरंतर मान — साक्षरता % (वर्णमात्री), वर्षा-दाब (सममान)\" किससे जुड़ा है?",
+      "questionEn": "According to 'Graphical Representation of Data' summary, which matches \"Rates per area / continuous fields — Literacy % (Choropleth); Rain/Temp (Isopleth)\"?",
+      "optionsHi": [
+        "रेखा ग्राफ",
+        "पाई आरेख",
+        "बिंदु मानचित्र",
+        "वर्णमात्री / सममान"
+      ],
+      "optionsEn": [
+        "Line Graph",
+        "Pie Chart",
+        "Dot Map",
+        "Choropleth / Isopleth"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार वर्णमात्री / सममान की विशेषता 'दर-घनत्व / निरंतर मान' (साक्षरता % (वर्णमात्री), वर्षा-दाब (सममान)) है।",
+      "explanationEn": "From the table, Choropleth / Isopleth corresponds to 'Rates per area / continuous fields' (Literacy % (Choropleth); Rain/Temp (Isopleth))."
+    }
+  ]
+}

@@ -1,0 +1,596 @@
+{
+  "classNumber": 11,
+  "subjectKey": "economics",
+  "adhyayNumber": 8,
+  "labelHi": "अध्याय 8",
+  "labelEn": "Chapter 8",
+  "bookHi": "अर्थशास्त्र में सांख्यिकी",
+  "bookEn": "Statistics for Economics",
+  "sectionHi": "अध्याय 8",
+  "sectionEn": "Chapter 8",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "सांख्यिकीय विधियों के उपयोग — प्रोजेक्ट निर्माण",
+  "titleEn": "Use of Statistical Tools — Project Development",
+  "subtitleHi": "आर्थिक परियोजना (Project) निर्माण के चरण, सर्वेक्षण, विश्लेषण व निष्कर्ष",
+  "subtitleEn": "Steps of developing an economic project: sampling, graphs, averages & conclusions",
+  "summaryHi": "यह अध्याय कक्षा 11 में सीखी गई सभी सांख्यिकीय विधियों (आँकड़ा संग्रह, सारणीयन, आरेख, माध्य, सहसंबंध व सूचकांक) को एक वास्तविक उपभोक्ता/बाजार प्रोजेक्ट में लागू करना सिखाता है।",
+  "summaryEn": "This capstone Statistics chapter guides students to integrate data collection, questionnaires, tabulation, charts, averages, correlation and index numbers into a practical field project.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "परियोजना निर्माण के 8 चरण",
+      "termEn": "8 Project Steps",
+      "meaningHi": "1. समस्या/विषय चयन, 2. लक्ष्य वर्ग तय करना, 3. आँकड़ा संग्रह विधि, 4. प्रश्नावली निर्माण, 5. पायलट जाँच, 6. सारणीयन, 7. सांख्यिकीय विश्लेषण (माध्य/आरेख), 8. निष्कर्ष",
+      "meaningEn": "1. Identify problem, 2. Select target group, 3. Data mode, 4. Questionnaire, 5. Data gathering, 6. Tabulate, 7. Analyse (charts/means), 8. Interpret & report"
+    },
+    {
+      "termHi": "प्रश्नावली की संरचना",
+      "termEn": "Project Questionnaire Rules",
+      "meaningHi": "10–15 संक्षिप्त प्रश्न, तार्किक क्रम, बंद व खुले प्रश्नों का संतुलन तथा आयु/आय/पसंद के स्पष्ट विकल्प",
+      "meaningEn": "10–15 crisp items moving logically, mixing closed MCQs with 1–2 open suggestions"
+    },
+    {
+      "termHi": "तुलनात्मक उपकरण चयन",
+      "termEn": "Choosing Tools",
+      "meaningHi": "ब्रांड हिस्सेदारी हेतु पाई/दंड आरेख; आय बनाम खर्च हेतु प्रकीर्ण आरेख/सहसंबंध; मूल्य वृद्धि हेतु सूचकांक",
+      "meaningEn": "Pie/bar charts for brand shares; Scatter/Pearson r for income vs spending; Index for price change"
+    },
+    {
+      "termHi": "प्रतिदर्श आकार निर्णय",
+      "termEn": "Sample Size Planning",
+      "meaningHi": "सीमित समय व संसाधन में प्रतिनिधि निष्कर्ष हेतु कम से कम 20–30 परिवारों/उपभोक्ताओं का यादृच्छिक या स्तरित चयन",
+      "meaningEn": "20–30 diverse households or consumers via random/stratified sampling for reliable insight"
+    },
+    {
+      "termHi": "निष्कर्ष एवं सुझाव",
+      "termEn": "Findings & Policy Insights",
+      "meaningHi": "तालिका व ग्राफ केवल सजावट नहीं — उनसे प्राप्त प्रवृत्ति से ठोस व्यावसायिक या उपभोक्ता सुझाव निकालना",
+      "meaningEn": "Draw actionable marketing, pricing or household budgeting insights directly from computed averages"
+    },
+    {
+      "termHi": "ग्रंथसूची व नैतिकता",
+      "termEn": "Bibliography & Ethics",
+      "meaningHi": "आँकड़ों के साथ छेड़छाड़ न करना, उत्तरदाताओं की गोपनीयता बनाए रखना व द्वितीयक स्रोतों का स्पष्ट उल्लेख करना",
+      "meaningEn": "No data fabrication, protect respondent privacy, and cite all secondary reports honestly"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "यह अध्याय कक्षा 11 में सीखी गई सभी सांख्यिकीय विधियों (आँकड़ा संग्रह, सारणीयन, आरेख, माध्य, सहसंबंध व सूचकांक) को एक वास्तविक उपभोक्ता/बाजार प्रोजेक्ट में लागू करना सिखाता है।",
+        "पुस्तक संदर्भ: 'अर्थशास्त्र में सांख्यिकी' (अध्याय 8) के अंतर्गत 'सांख्यिकीय विधियों के उपयोग — प्रोजेक्ट निर्माण' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: परियोजना निर्माण के 8 चरण — 1. समस्या/विषय चयन, 2. लक्ष्य वर्ग तय करना, 3. आँकड़ा संग्रह विधि, 4. प्रश्नावली निर्माण, 5. पायलट जाँच, 6. सारणीयन, 7. सांख्यिकीय विश्लेषण (माध्य/आरेख), 8. निष्कर्ष।",
+        "पूरक सिद्धांत: प्रश्नावली की संरचना — 10–15 संक्षिप्त प्रश्न, तार्किक क्रम, बंद व खुले प्रश्नों का संतुलन तथा आयु/आय/पसंद के स्पष्ट विकल्प।"
+      ],
+      "pointsEn": [
+        "This capstone Statistics chapter guides students to integrate data collection, questionnaires, tabulation, charts, averages, correlation and index numbers into a practical field project.",
+        "Textbook context: Within 'Statistics for Economics' (Chapter 8), 'Use of Statistical Tools — Project Development' builds foundational mastery.",
+        "Core concept: 8 Project Steps — 1. Identify problem, 2. Select target group, 3. Data mode, 4. Questionnaire, 5. Data gathering, 6. Tabulate, 7. Analyse (charts/means), 8. Interpret & report.",
+        "Supporting idea: Project Questionnaire Rules — 10–15 crisp items moving logically, mixing closed MCQs with 1–2 open suggestions."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "टूथपेस्ट/साबुन/मोबाइल डेटा पैक उपयोग पर उपभोक्ता जागरूकता सर्वेक्षण या सब्जी मंडी मूल्य परिवर्तन प्रोजेक्ट कक्षा 11 के लोकप्रिय विषय हैं।",
+        "केवल कुल योग दिखाने के बजाय प्रतिशत व माध्य-माध्यिका से तुलना करना प्रोजेक्ट को वैज्ञानिक बनाता है।",
+        "असंतोषजनक या अप्रत्याशित परिणाम आने पर भी वास्तविक आँकड़ों को ही रिपोर्ट में लिखना ईमानदार शोध है।",
+        "प्रोजेक्ट रिपोर्ट के अंत में प्रश्नावली की खाली प्रति (Appendix) और संदर्भ सूची जोड़नी चाहिए।"
+      ],
+      "pointsEn": [
+        "Popular Class 11 topics: Household consumer awareness, Mobile data plan spending, or Local vegetable inflation index.",
+        "Percentages, weighted averages and Pie charts elevate raw tallies into clear project evidence.",
+        "Never alter honest survey responses even when results contradict your initial guess.",
+        "Attach a blank questionnaire copy and bibliography in the final appendix."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "स्थानीय बाजार में साप्ताहिक सब्जियों (आलू, प्याज, टमाटर) के मूल्य लिखकर सरल व भारित सूचकांक निकाला जा सकता है।",
+        "उपभोक्ता संरक्षण अधिनियम व FSSAI/ISI/AGMARK चिह्नों के प्रति जागरूकता सर्वेक्षण नागरिक बोध बढ़ाता है।",
+        "डिजिटल भुगतान (UPI) अपनाने पर आयु व शिक्षा के प्रभाव का सर्वेक्षण आज के भारतीय बाजार का श्रेष्ठ विषय है।",
+        "सारणी के नीचे 'स्रोत: प्राथमिक क्षेत्र सर्वेक्षण (दिनांक)' अवश्य लिखें।",
+        "सारणी त्वरित बिंदु: 1. विषय व उद्देश्य — समस्या कथन व 3 स्पष्ट उद्देश्य (पायलट अवलोकन); 2. सर्वेक्षण व आँकड़े — प्रश्नावली व 20–30 उत्तरदाता डेटा (यादृच्छिक/स्तरीय प्रतिचयन); 3. विश्लेषण व आरेख — आवृत्ति सारणी, प्रतिशत व तुलना (माध्य, बहुलक, पाई/दंड आरेख, सूचकांक); 4. निष्कर्ष व सुझाव — सीमाएँ, मुख्य खोज व व्यावहारिक सुझाव (तथ्यात्मक निर्वचन व संदर्भ सूची)।"
+      ],
+      "pointsEn": [
+        "Students can compute an actual local vegetable CPI comparing Week 1 and Week 4 market prices.",
+        "Surveying ISI/AGMARK/FSSAI label awareness links economics with consumer protection.",
+        "Studying UPI adoption across age/income groups offers a timely Indian project.",
+        "Always stamp tables with 'Source: Primary Field Survey (Month/Year)'.",
+        "Quick table highlight: 1. Title & Objectives — Problem statement & 3 clear goals (Pilot scoping); 2. Survey & Data — 10–15 item questionnaire, 20–30 responses (Random / Stratified sampling); 3. Analysis & Visuals — Tally tables, percentages & averages (Mean, Mode, Pie/Bar charts, Index); 4. Findings & Scope — Key takeaways, limits & recommendations (Evidence-based interpretation)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "परियोजना निर्माण के 8 चरण — 1. समस्या/विषय चयन, 2. लक्ष्य वर्ग तय करना, 3. आँकड़ा संग्रह विधि, 4. प्रश्नावली निर्माण, 5. पायलट जाँच, 6. सारणीयन, 7. सांख्यिकीय विश्लेषण (माध्य/आरेख), 8. निष्कर्ष।",
+        "प्रश्नावली की संरचना — 10–15 संक्षिप्त प्रश्न, तार्किक क्रम, बंद व खुले प्रश्नों का संतुलन तथा आयु/आय/पसंद के स्पष्ट विकल्प।",
+        "तुलनात्मक उपकरण चयन — ब्रांड हिस्सेदारी हेतु पाई/दंड आरेख; आय बनाम खर्च हेतु प्रकीर्ण आरेख/सहसंबंध; मूल्य वृद्धि हेतु सूचकांक।",
+        "प्रतिदर्श आकार निर्णय — सीमित समय व संसाधन में प्रतिनिधि निष्कर्ष हेतु कम से कम 20–30 परिवारों/उपभोक्ताओं का यादृच्छिक या स्तरित चयन।",
+        "निष्कर्ष एवं सुझाव — तालिका व ग्राफ केवल सजावट नहीं — उनसे प्राप्त प्रवृत्ति से ठोस व्यावसायिक या उपभोक्ता सुझाव निकालना।",
+        "ग्रंथसूची व नैतिकता — आँकड़ों के साथ छेड़छाड़ न करना, उत्तरदाताओं की गोपनीयता बनाए रखना व द्वितीयक स्रोतों का स्पष्ट उल्लेख करना।"
+      ],
+      "pointsEn": [
+        "8 Project Steps — 1. Identify problem, 2. Select target group, 3. Data mode, 4. Questionnaire, 5. Data gathering, 6. Tabulate, 7. Analyse (charts/means), 8. Interpret & report.",
+        "Project Questionnaire Rules — 10–15 crisp items moving logically, mixing closed MCQs with 1–2 open suggestions.",
+        "Choosing Tools — Pie/bar charts for brand shares; Scatter/Pearson r for income vs spending; Index for price change.",
+        "Sample Size Planning — 20–30 diverse households or consumers via random/stratified sampling for reliable insight.",
+        "Findings & Policy Insights — Draw actionable marketing, pricing or household budgeting insights directly from computed averages.",
+        "Bibliography & Ethics — No data fabrication, protect respondent privacy, and cite all secondary reports honestly."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "प्रायोगिक प्रोजेक्ट: '30 परिवारों में ऑनलाइन बनाम स्थानीय दुकान से खरीदारी व्यवहार' पर प्रश्नावली व 3 ग्राफ सहित रिपोर्ट बनाएँ।",
+        "अभ्यास: अपने प्रोजेक्ट विषय की 3 मुख्य परिकल्पनाएँ (Hypotheses) और 2 सांख्यिकीय उपकरण लिखें।",
+        "प्रस्तुति टिप: प्रोजेक्ट में परिचय, कार्यप्रणाली, सारणियाँ, आरेख (पाई/दंड) व निष्कर्ष स्पष्ट शीर्षकों में रखें।",
+        "वाइवा टिप: 'आपने यही प्रतिदर्श विधि और ग्राफ क्यों चुना?' — तार्किक कारण बताने को तैयार रहें।"
+      ],
+      "pointsEn": [
+        "Practical Project: Survey 30 households on local vs online shopping habits with tables + 3 diagrams.",
+        "Drill: State 3 research objectives and justify your choice of Mean/Median and Pie/Bar charts.",
+        "Formatting: Structure cleanly — Intro, Methodology, Tabulation, Graphs, Findings, Limitations, Appendix.",
+        "Viva tip: Explain why you picked stratified vs simple random sampling for your project."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "आर्थिक सांख्यिकी प्रोजेक्ट संरचना मार्गदर्शिका",
+      "titleEn": "Economics Statistics Project Structure Guide",
+      "headersHi": [
+        "प्रोजेक्ट भाग",
+        "अपेक्षित सामग्री",
+        "प्रयुक्त सांख्यिकीय उपकरण"
+      ],
+      "headersEn": [
+        "Project Section",
+        "Expected Content",
+        "Statistical Tools Used"
+      ],
+      "rowsHi": [
+        [
+          "1. विषय व उद्देश्य",
+          "समस्या कथन व 3 स्पष्ट उद्देश्य",
+          "पायलट अवलोकन"
+        ],
+        [
+          "2. सर्वेक्षण व आँकड़े",
+          "प्रश्नावली व 20–30 उत्तरदाता डेटा",
+          "यादृच्छिक/स्तरीय प्रतिचयन"
+        ],
+        [
+          "3. विश्लेषण व आरेख",
+          "आवृत्ति सारणी, प्रतिशत व तुलना",
+          "माध्य, बहुलक, पाई/दंड आरेख, सूचकांक"
+        ],
+        [
+          "4. निष्कर्ष व सुझाव",
+          "सीमाएँ, मुख्य खोज व व्यावहारिक सुझाव",
+          "तथ्यात्मक निर्वचन व संदर्भ सूची"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "1. Title & Objectives",
+          "Problem statement & 3 clear goals",
+          "Pilot scoping"
+        ],
+        [
+          "2. Survey & Data",
+          "10–15 item questionnaire, 20–30 responses",
+          "Random / Stratified sampling"
+        ],
+        [
+          "3. Analysis & Visuals",
+          "Tally tables, percentages & averages",
+          "Mean, Mode, Pie/Bar charts, Index"
+        ],
+        [
+          "4. Findings & Scope",
+          "Key takeaways, limits & recommendations",
+          "Evidence-based interpretation"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'सांख्यिकीय विधियों के उपयोग — प्रोजेक्ट निर्माण' अध्याय के संदर्भ में 'परियोजना निर्माण के 8 चरण' को परिभाषित कीजिए।",
+      "questionEn": "Define '8 Project Steps' in the context of 'Use of Statistical Tools — Project Development'.",
+      "answerHi": "परियोजना निर्माण के 8 चरण: 1. समस्या/विषय चयन, 2. लक्ष्य वर्ग तय करना, 3. आँकड़ा संग्रह विधि, 4. प्रश्नावली निर्माण, 5. पायलट जाँच, 6. सारणीयन, 7. सांख्यिकीय विश्लेषण (माध्य/आरेख), 8. निष्कर्ष।",
+      "answerEn": "8 Project Steps: 1. Identify problem, 2. Select target group, 3. Data mode, 4. Questionnaire, 5. Data gathering, 6. Tabulate, 7. Analyse (charts/means), 8. Interpret & report."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'प्रश्नावली की संरचना' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Project Questionnaire Rules'?",
+      "answerHi": "प्रश्नावली की संरचना: 10–15 संक्षिप्त प्रश्न, तार्किक क्रम, बंद व खुले प्रश्नों का संतुलन तथा आयु/आय/पसंद के स्पष्ट विकल्प।",
+      "answerEn": "Project Questionnaire Rules: 10–15 crisp items moving logically, mixing closed MCQs with 1–2 open suggestions."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'सांख्यिकीय विधियों के उपयोग — प्रोजेक्ट निर्माण' में 'तुलनात्मक उपकरण चयन' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Choosing Tools' in 'Use of Statistical Tools — Project Development' in one sentence.",
+      "answerHi": "तुलनात्मक उपकरण चयन का अर्थ ब्रांड हिस्सेदारी हेतु पाई/दंड आरेख; आय बनाम खर्च हेतु प्रकीर्ण आरेख/सहसंबंध; मूल्य वृद्धि हेतु सूचकांक है।",
+      "answerEn": "Choosing Tools refers to Pie/bar charts for brand shares; Scatter/Pearson r for income vs spending; Index for price change."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'प्रतिदर्श आकार निर्णय' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Sample Size Planning' used?",
+      "answerHi": "प्रतिदर्श आकार निर्णय: सीमित समय व संसाधन में प्रतिनिधि निष्कर्ष हेतु कम से कम 20–30 परिवारों/उपभोक्ताओं का यादृच्छिक या स्तरित चयन।",
+      "answerEn": "Sample Size Planning: 20–30 diverse households or consumers via random/stratified sampling for reliable insight."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'सांख्यिकीय विधियों के उपयोग — प्रोजेक्ट निर्माण' में 'परियोजना निर्माण के 8 चरण' और 'प्रश्नावली की संरचना' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between '8 Project Steps' and 'Project Questionnaire Rules' in 'Use of Statistical Tools — Project Development'.",
+      "answerHi": "(1) परियोजना निर्माण के 8 चरण: 1. समस्या/विषय चयन, 2. लक्ष्य वर्ग तय करना, 3. आँकड़ा संग्रह विधि, 4. प्रश्नावली निर्माण, 5. पायलट जाँच, 6. सारणीयन, 7. सांख्यिकीय विश्लेषण (माध्य/आरेख), 8. निष्कर्ष। (2) प्रश्नावली की संरचना: 10–15 संक्षिप्त प्रश्न, तार्किक क्रम, बंद व खुले प्रश्नों का संतुलन तथा आयु/आय/पसंद के स्पष्ट विकल्प। (3) टूथपेस्ट/साबुन/मोबाइल डेटा पैक उपयोग पर उपभोक्ता जागरूकता सर्वेक्षण या सब्जी मंडी मूल्य परिवर्तन प्रोजेक्ट कक्षा 11 के लोकप्रिय विषय हैं।",
+      "answerEn": "(1) 8 Project Steps: 1. Identify problem, 2. Select target group, 3. Data mode, 4. Questionnaire, 5. Data gathering, 6. Tabulate, 7. Analyse (charts/means), 8. Interpret & report. (2) Project Questionnaire Rules: 10–15 crisp items moving logically, mixing closed MCQs with 1–2 open suggestions. (3) Popular Class 11 topics: Household consumer awareness, Mobile data plan spending, or Local vegetable inflation index."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'तुलनात्मक उपकरण चयन' तथा 'निष्कर्ष एवं सुझाव' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Choosing Tools' and 'Findings & Policy Insights'.",
+      "answerHi": "(1) तुलनात्मक उपकरण चयन: ब्रांड हिस्सेदारी हेतु पाई/दंड आरेख; आय बनाम खर्च हेतु प्रकीर्ण आरेख/सहसंबंध; मूल्य वृद्धि हेतु सूचकांक। (2) निष्कर्ष एवं सुझाव: तालिका व ग्राफ केवल सजावट नहीं — उनसे प्राप्त प्रवृत्ति से ठोस व्यावसायिक या उपभोक्ता सुझाव निकालना। (3) व्यावहारिक पक्ष: स्थानीय बाजार में साप्ताहिक सब्जियों (आलू, प्याज, टमाटर) के मूल्य लिखकर सरल व भारित सूचकांक निकाला जा सकता है।",
+      "answerEn": "(1) Choosing Tools: Pie/bar charts for brand shares; Scatter/Pearson r for income vs spending; Index for price change. (2) Findings & Policy Insights: Draw actionable marketing, pricing or household budgeting insights directly from computed averages. (3) Practical relevance: Students can compute an actual local vegetable CPI comparing Week 1 and Week 4 market prices."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'सांख्यिकीय विधियों के उपयोग — प्रोजेक्ट निर्माण' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Use of Statistical Tools — Project Development' in three points.",
+      "answerHi": "(1) स्थानीय बाजार में साप्ताहिक सब्जियों (आलू, प्याज, टमाटर) के मूल्य लिखकर सरल व भारित सूचकांक निकाला जा सकता है। (2) उपभोक्ता संरक्षण अधिनियम व FSSAI/ISI/AGMARK चिह्नों के प्रति जागरूकता सर्वेक्षण नागरिक बोध बढ़ाता है। (3) डिजिटल भुगतान (UPI) अपनाने पर आयु व शिक्षा के प्रभाव का सर्वेक्षण आज के भारतीय बाजार का श्रेष्ठ विषय है।",
+      "answerEn": "(1) Students can compute an actual local vegetable CPI comparing Week 1 and Week 4 market prices. (2) Surveying ISI/AGMARK/FSSAI label awareness links economics with consumer protection. (3) Studying UPI adoption across age/income groups offers a timely Indian project."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'सांख्यिकीय विधियों के उपयोग — प्रोजेक्ट निर्माण' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Use of Statistical Tools — Project Development'.",
+      "answerHi": "(1) प्रायोगिक प्रोजेक्ट: '30 परिवारों में ऑनलाइन बनाम स्थानीय दुकान से खरीदारी व्यवहार' पर प्रश्नावली व 3 ग्राफ सहित रिपोर्ट बनाएँ। (2) अभ्यास: अपने प्रोजेक्ट विषय की 3 मुख्य परिकल्पनाएँ (Hypotheses) और 2 सांख्यिकीय उपकरण लिखें। (3) प्रस्तुति टिप: प्रोजेक्ट में परिचय, कार्यप्रणाली, सारणियाँ, आरेख (पाई/दंड) व निष्कर्ष स्पष्ट शीर्षकों में रखें।",
+      "answerEn": "(1) Practical Project: Survey 30 households on local vs online shopping habits with tables + 3 diagrams. (2) Drill: State 3 research objectives and justify your choice of Mean/Median and Pie/Bar charts. (3) Formatting: Structure cleanly — Intro, Methodology, Tabulation, Graphs, Findings, Limitations, Appendix."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'सांख्यिकीय विधियों के उपयोग — प्रोजेक्ट निर्माण' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Use of Statistical Tools — Project Development'.",
+      "answerHi": "यह अध्याय कक्षा 11 में सीखी गई सभी सांख्यिकीय विधियों (आँकड़ा संग्रह, सारणीयन, आरेख, माध्य, सहसंबंध व सूचकांक) को एक वास्तविक उपभोक्ता/बाजार प्रोजेक्ट में लागू करना सिखाता है। मुख्य घटक: (1) टूथपेस्ट/साबुन/मोबाइल डेटा पैक उपयोग पर उपभोक्ता जागरूकता सर्वेक्षण या सब्जी मंडी मूल्य परिवर्तन प्रोजेक्ट कक्षा 11 के लोकप्रिय विषय हैं। (2) केवल कुल योग दिखाने के बजाय प्रतिशत व माध्य-माध्यिका से तुलना करना प्रोजेक्ट को वैज्ञानिक बनाता है। (3) असंतोषजनक या अप्रत्याशित परिणाम आने पर भी वास्तविक आँकड़ों को ही रिपोर्ट में लिखना ईमानदार शोध है। (4) प्रोजेक्ट रिपोर्ट के अंत में प्रश्नावली की खाली प्रति (Appendix) और संदर्भ सूची जोड़नी चाहिए। तुलनात्मक सारणी के अनुसार: 1. विषय व उद्देश्य — समस्या कथन व 3 स्पष्ट उद्देश्य (पायलट अवलोकन); 2. सर्वेक्षण व आँकड़े — प्रश्नावली व 20–30 उत्तरदाता डेटा (यादृच्छिक/स्तरीय प्रतिचयन); 3. विश्लेषण व आरेख — आवृत्ति सारणी, प्रतिशत व तुलना (माध्य, बहुलक, पाई/दंड आरेख, सूचकांक); 4. निष्कर्ष व सुझाव — सीमाएँ, मुख्य खोज व व्यावहारिक सुझाव (तथ्यात्मक निर्वचन व संदर्भ सूची)।",
+      "answerEn": "This capstone Statistics chapter guides students to integrate data collection, questionnaires, tabulation, charts, averages, correlation and index numbers into a practical field project. Core components: (1) Popular Class 11 topics: Household consumer awareness, Mobile data plan spending, or Local vegetable inflation index. (2) Percentages, weighted averages and Pie charts elevate raw tallies into clear project evidence. (3) Never alter honest survey responses even when results contradict your initial guess. (4) Attach a blank questionnaire copy and bibliography in the final appendix. Key comparison: 1. Title & Objectives — Problem statement & 3 clear goals (Pilot scoping); 2. Survey & Data — 10–15 item questionnaire, 20–30 responses (Random / Stratified sampling); 3. Analysis & Visuals — Tally tables, percentages & averages (Mean, Mode, Pie/Bar charts, Index); 4. Findings & Scope — Key takeaways, limits & recommendations (Evidence-based interpretation)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'सांख्यिकीय विधियों के उपयोग — प्रोजेक्ट निर्माण' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Use of Statistical Tools — Project Development' with examples.",
+      "answerHi": "तुलनात्मक विवरण (आर्थिक सांख्यिकी प्रोजेक्ट संरचना मार्गदर्शिका): 1. विषय व उद्देश्य — समस्या कथन व 3 स्पष्ट उद्देश्य (पायलट अवलोकन); 2. सर्वेक्षण व आँकड़े — प्रश्नावली व 20–30 उत्तरदाता डेटा (यादृच्छिक/स्तरीय प्रतिचयन); 3. विश्लेषण व आरेख — आवृत्ति सारणी, प्रतिशत व तुलना (माध्य, बहुलक, पाई/दंड आरेख, सूचकांक); 4. निष्कर्ष व सुझाव — सीमाएँ, मुख्य खोज व व्यावहारिक सुझाव (तथ्यात्मक निर्वचन व संदर्भ सूची)। इसके अतिरिक्त प्रतिदर्श आकार निर्णय (सीमित समय व संसाधन में प्रतिनिधि निष्कर्ष हेतु कम से कम 20–30 परिवारों/उपभोक्ताओं का यादृच्छिक या स्तरित चयन) तथा ग्रंथसूची व नैतिकता (आँकड़ों के साथ छेड़छाड़ न करना, उत्तरदाताओं की गोपनीयता बनाए रखना व द्वितीयक स्रोतों का स्पष्ट उल्लेख करना) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Economics Statistics Project Structure Guide): 1. Title & Objectives — Problem statement & 3 clear goals (Pilot scoping); 2. Survey & Data — 10–15 item questionnaire, 20–30 responses (Random / Stratified sampling); 3. Analysis & Visuals — Tally tables, percentages & averages (Mean, Mode, Pie/Bar charts, Index); 4. Findings & Scope — Key takeaways, limits & recommendations (Evidence-based interpretation). Furthermore, Sample Size Planning (20–30 diverse households or consumers via random/stratified sampling for reliable insight) and Bibliography & Ethics (No data fabrication, protect respondent privacy, and cite all secondary reports honestly) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'सांख्यिकीय विधियों के उपयोग — प्रोजेक्ट निर्माण' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Use of Statistical Tools — Project Development' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) स्थानीय बाजार में साप्ताहिक सब्जियों (आलू, प्याज, टमाटर) के मूल्य लिखकर सरल व भारित सूचकांक निकाला जा सकता है। (2) उपभोक्ता संरक्षण अधिनियम व FSSAI/ISI/AGMARK चिह्नों के प्रति जागरूकता सर्वेक्षण नागरिक बोध बढ़ाता है। (3) डिजिटल भुगतान (UPI) अपनाने पर आयु व शिक्षा के प्रभाव का सर्वेक्षण आज के भारतीय बाजार का श्रेष्ठ विषय है। (4) निष्कर्ष एवं सुझाव: तालिका व ग्राफ केवल सजावट नहीं — उनसे प्राप्त प्रवृत्ति से ठोस व्यावसायिक या उपभोक्ता सुझाव निकालना। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Students can compute an actual local vegetable CPI comparing Week 1 and Week 4 market prices. (2) Surveying ISI/AGMARK/FSSAI label awareness links economics with consumer protection. (3) Studying UPI adoption across age/income groups offers a timely Indian project. (4) Findings & Policy Insights: Draw actionable marketing, pricing or household budgeting insights directly from computed averages. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'सांख्यिकीय विधियों के उपयोग — प्रोजेक्ट निर्माण' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Use of Statistical Tools — Project Development'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) प्रायोगिक प्रोजेक्ट: '30 परिवारों में ऑनलाइन बनाम स्थानीय दुकान से खरीदारी व्यवहार' पर प्रश्नावली व 3 ग्राफ सहित रिपोर्ट बनाएँ। (2) अभ्यास: अपने प्रोजेक्ट विषय की 3 मुख्य परिकल्पनाएँ (Hypotheses) और 2 सांख्यिकीय उपकरण लिखें। (3) प्रस्तुति टिप: प्रोजेक्ट में परिचय, कार्यप्रणाली, सारणियाँ, आरेख (पाई/दंड) व निष्कर्ष स्पष्ट शीर्षकों में रखें। (4) वाइवा टिप: 'आपने यही प्रतिदर्श विधि और ग्राफ क्यों चुना?' — तार्किक कारण बताने को तैयार रहें। मौखिकी हेतु सभी मुख्य शब्द (परियोजना निर्माण के 8 चरण, प्रश्नावली की संरचना, तुलनात्मक उपकरण चयन) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Practical Project: Survey 30 households on local vs online shopping habits with tables + 3 diagrams. (2) Drill: State 3 research objectives and justify your choice of Mean/Median and Pie/Bar charts. (3) Formatting: Structure cleanly — Intro, Methodology, Tabulation, Graphs, Findings, Limitations, Appendix. (4) Viva tip: Explain why you picked stratified vs simple random sampling for your project. Keep core terms (8 Project Steps, Project Questionnaire Rules, Choosing Tools) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'सांख्यिकीय विधियों के उपयोग — प्रोजेक्ट निर्माण' के अंतर्गत किसका अर्थ \"1. समस्या/विषय चयन, 2. लक्ष्य वर्ग तय करना, 3. आँकड़ा संग्रह विधि, 4. प्रश्नावली निर्माण, 5. पायलट जाँच, 6. सारणीयन, 7. सांख्यिकीय विश्लेषण (माध्य/आरेख), 8. निष्कर्ष\" है?",
+      "questionEn": "Under 'Use of Statistical Tools — Project Development', which concept means \"1. Identify problem, 2. Select target group, 3. Data mode, 4. Questionnaire, 5. Data gathering, 6. Tabulate, 7. Analyse (charts/means), 8. Interpret & report\"?",
+      "optionsHi": [
+        "परियोजना निर्माण के 8 चरण",
+        "प्रश्नावली की संरचना",
+        "तुलनात्मक उपकरण चयन",
+        "प्रतिदर्श आकार निर्णय"
+      ],
+      "optionsEn": [
+        "8 Project Steps",
+        "Project Questionnaire Rules",
+        "Choosing Tools",
+        "Sample Size Planning"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "परियोजना निर्माण के 8 चरण: 1. समस्या/विषय चयन, 2. लक्ष्य वर्ग तय करना, 3. आँकड़ा संग्रह विधि, 4. प्रश्नावली निर्माण, 5. पायलट जाँच, 6. सारणीयन, 7. सांख्यिकीय विश्लेषण (माध्य/आरेख), 8. निष्कर्ष।",
+      "explanationEn": "8 Project Steps: 1. Identify problem, 2. Select target group, 3. Data mode, 4. Questionnaire, 5. Data gathering, 6. Tabulate, 7. Analyse (charts/means), 8. Interpret & report."
+    },
+    {
+      "id": 2,
+      "questionHi": "'सांख्यिकीय विधियों के उपयोग — प्रोजेक्ट निर्माण' के अंतर्गत किसका अर्थ \"10–15 संक्षिप्त प्रश्न, तार्किक क्रम, बंद व खुले प्रश्नों का संतुलन तथा आयु/आय/पसंद के स्पष्ट विकल्प\" है?",
+      "questionEn": "Under 'Use of Statistical Tools — Project Development', which concept means \"10–15 crisp items moving logically, mixing closed MCQs with 1–2 open suggestions\"?",
+      "optionsHi": [
+        "तुलनात्मक उपकरण चयन",
+        "प्रश्नावली की संरचना",
+        "प्रतिदर्श आकार निर्णय",
+        "निष्कर्ष एवं सुझाव"
+      ],
+      "optionsEn": [
+        "Choosing Tools",
+        "Project Questionnaire Rules",
+        "Sample Size Planning",
+        "Findings & Policy Insights"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "प्रश्नावली की संरचना: 10–15 संक्षिप्त प्रश्न, तार्किक क्रम, बंद व खुले प्रश्नों का संतुलन तथा आयु/आय/पसंद के स्पष्ट विकल्प।",
+      "explanationEn": "Project Questionnaire Rules: 10–15 crisp items moving logically, mixing closed MCQs with 1–2 open suggestions."
+    },
+    {
+      "id": 3,
+      "questionHi": "'सांख्यिकीय विधियों के उपयोग — प्रोजेक्ट निर्माण' के अंतर्गत किसका अर्थ \"ब्रांड हिस्सेदारी हेतु पाई/दंड आरेख; आय बनाम खर्च हेतु प्रकीर्ण आरेख/सहसंबंध; मूल्य वृद्धि हेतु सूचकांक\" है?",
+      "questionEn": "Under 'Use of Statistical Tools — Project Development', which concept means \"Pie/bar charts for brand shares; Scatter/Pearson r for income vs spending; Index for price change\"?",
+      "optionsHi": [
+        "प्रतिदर्श आकार निर्णय",
+        "निष्कर्ष एवं सुझाव",
+        "तुलनात्मक उपकरण चयन",
+        "ग्रंथसूची व नैतिकता"
+      ],
+      "optionsEn": [
+        "Sample Size Planning",
+        "Findings & Policy Insights",
+        "Choosing Tools",
+        "Bibliography & Ethics"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "तुलनात्मक उपकरण चयन: ब्रांड हिस्सेदारी हेतु पाई/दंड आरेख; आय बनाम खर्च हेतु प्रकीर्ण आरेख/सहसंबंध; मूल्य वृद्धि हेतु सूचकांक।",
+      "explanationEn": "Choosing Tools: Pie/bar charts for brand shares; Scatter/Pearson r for income vs spending; Index for price change."
+    },
+    {
+      "id": 4,
+      "questionHi": "'सांख्यिकीय विधियों के उपयोग — प्रोजेक्ट निर्माण' के अंतर्गत किसका अर्थ \"सीमित समय व संसाधन में प्रतिनिधि निष्कर्ष हेतु कम से कम 20–30 परिवारों/उपभोक्ताओं का यादृच्छिक या स्तरित चयन\" है?",
+      "questionEn": "Under 'Use of Statistical Tools — Project Development', which concept means \"20–30 diverse households or consumers via random/stratified sampling for reliable insight\"?",
+      "optionsHi": [
+        "निष्कर्ष एवं सुझाव",
+        "ग्रंथसूची व नैतिकता",
+        "परियोजना निर्माण के 8 चरण",
+        "प्रतिदर्श आकार निर्णय"
+      ],
+      "optionsEn": [
+        "Findings & Policy Insights",
+        "Bibliography & Ethics",
+        "8 Project Steps",
+        "Sample Size Planning"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "प्रतिदर्श आकार निर्णय: सीमित समय व संसाधन में प्रतिनिधि निष्कर्ष हेतु कम से कम 20–30 परिवारों/उपभोक्ताओं का यादृच्छिक या स्तरित चयन।",
+      "explanationEn": "Sample Size Planning: 20–30 diverse households or consumers via random/stratified sampling for reliable insight."
+    },
+    {
+      "id": 5,
+      "questionHi": "'सांख्यिकीय विधियों के उपयोग — प्रोजेक्ट निर्माण' के अंतर्गत किसका अर्थ \"तालिका व ग्राफ केवल सजावट नहीं — उनसे प्राप्त प्रवृत्ति से ठोस व्यावसायिक या उपभोक्ता सुझाव निकालना\" है?",
+      "questionEn": "Under 'Use of Statistical Tools — Project Development', which concept means \"Draw actionable marketing, pricing or household budgeting insights directly from computed averages\"?",
+      "optionsHi": [
+        "निष्कर्ष एवं सुझाव",
+        "ग्रंथसूची व नैतिकता",
+        "परियोजना निर्माण के 8 चरण",
+        "प्रश्नावली की संरचना"
+      ],
+      "optionsEn": [
+        "Findings & Policy Insights",
+        "Bibliography & Ethics",
+        "8 Project Steps",
+        "Project Questionnaire Rules"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "निष्कर्ष एवं सुझाव: तालिका व ग्राफ केवल सजावट नहीं — उनसे प्राप्त प्रवृत्ति से ठोस व्यावसायिक या उपभोक्ता सुझाव निकालना।",
+      "explanationEn": "Findings & Policy Insights: Draw actionable marketing, pricing or household budgeting insights directly from computed averages."
+    },
+    {
+      "id": 6,
+      "questionHi": "'सांख्यिकीय विधियों के उपयोग — प्रोजेक्ट निर्माण' के अंतर्गत किसका अर्थ \"आँकड़ों के साथ छेड़छाड़ न करना, उत्तरदाताओं की गोपनीयता बनाए रखना व द्वितीयक स्रोतों का स्पष्ट उल्लेख करना\" है?",
+      "questionEn": "Under 'Use of Statistical Tools — Project Development', which concept means \"No data fabrication, protect respondent privacy, and cite all secondary reports honestly\"?",
+      "optionsHi": [
+        "परियोजना निर्माण के 8 चरण",
+        "ग्रंथसूची व नैतिकता",
+        "प्रश्नावली की संरचना",
+        "तुलनात्मक उपकरण चयन"
+      ],
+      "optionsEn": [
+        "8 Project Steps",
+        "Bibliography & Ethics",
+        "Project Questionnaire Rules",
+        "Choosing Tools"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "ग्रंथसूची व नैतिकता: आँकड़ों के साथ छेड़छाड़ न करना, उत्तरदाताओं की गोपनीयता बनाए रखना व द्वितीयक स्रोतों का स्पष्ट उल्लेख करना।",
+      "explanationEn": "Bibliography & Ethics: No data fabrication, protect respondent privacy, and cite all secondary reports honestly."
+    },
+    {
+      "id": 7,
+      "questionHi": "'परियोजना निर्माण के 8 चरण' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes '8 Project Steps'?",
+      "optionsHi": [
+        "10–15 संक्षिप्त प्रश्न, तार्किक क्रम, बंद व खुले प्रश्नों का संतुलन तथा आयु/आय/पसंद के स्पष्ट विकल्प",
+        "ब्रांड हिस्सेदारी हेतु पाई/दंड आरेख; आय बनाम खर्च हेतु प्रकीर्ण आरेख/सहसंबंध; मूल्य वृद्धि हेतु सूचकांक",
+        "1. समस्या/विषय चयन, 2. लक्ष्य वर्ग तय करना, 3. आँकड़ा संग्रह विधि, 4. प्रश्नावली निर्माण, 5. पायलट जाँच, 6. सारणीयन, 7. सांख्यिकीय विश्लेषण (माध्य/आरेख), 8. निष्कर्ष",
+        "सीमित समय व संसाधन में प्रतिनिधि निष्कर्ष हेतु कम से कम 20–30 परिवारों/उपभोक्ताओं का यादृच्छिक या स्तरित चयन"
+      ],
+      "optionsEn": [
+        "10–15 crisp items moving logically, mixing closed MCQs with 1–2 open suggestions",
+        "Pie/bar charts for brand shares; Scatter/Pearson r for income vs spending; Index for price change",
+        "1. Identify problem, 2. Select target group, 3. Data mode, 4. Questionnaire, 5. Data gathering, 6. Tabulate, 7. Analyse (charts/means), 8. Interpret & report",
+        "20–30 diverse households or consumers via random/stratified sampling for reliable insight"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: परियोजना निर्माण के 8 चरण का तात्पर्य 1. समस्या/विषय चयन, 2. लक्ष्य वर्ग तय करना, 3. आँकड़ा संग्रह विधि, 4. प्रश्नावली निर्माण, 5. पायलट जाँच, 6. सारणीयन, 7. सांख्यिकीय विश्लेषण (माध्य/आरेख), 8. निष्कर्ष है।",
+      "explanationEn": "Correct: 8 Project Steps means 1. Identify problem, 2. Select target group, 3. Data mode, 4. Questionnaire, 5. Data gathering, 6. Tabulate, 7. Analyse (charts/means), 8. Interpret & report."
+    },
+    {
+      "id": 8,
+      "questionHi": "'प्रश्नावली की संरचना' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Project Questionnaire Rules'?",
+      "optionsHi": [
+        "ब्रांड हिस्सेदारी हेतु पाई/दंड आरेख; आय बनाम खर्च हेतु प्रकीर्ण आरेख/सहसंबंध; मूल्य वृद्धि हेतु सूचकांक",
+        "सीमित समय व संसाधन में प्रतिनिधि निष्कर्ष हेतु कम से कम 20–30 परिवारों/उपभोक्ताओं का यादृच्छिक या स्तरित चयन",
+        "तालिका व ग्राफ केवल सजावट नहीं — उनसे प्राप्त प्रवृत्ति से ठोस व्यावसायिक या उपभोक्ता सुझाव निकालना",
+        "10–15 संक्षिप्त प्रश्न, तार्किक क्रम, बंद व खुले प्रश्नों का संतुलन तथा आयु/आय/पसंद के स्पष्ट विकल्प"
+      ],
+      "optionsEn": [
+        "Pie/bar charts for brand shares; Scatter/Pearson r for income vs spending; Index for price change",
+        "20–30 diverse households or consumers via random/stratified sampling for reliable insight",
+        "Draw actionable marketing, pricing or household budgeting insights directly from computed averages",
+        "10–15 crisp items moving logically, mixing closed MCQs with 1–2 open suggestions"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: प्रश्नावली की संरचना का तात्पर्य 10–15 संक्षिप्त प्रश्न, तार्किक क्रम, बंद व खुले प्रश्नों का संतुलन तथा आयु/आय/पसंद के स्पष्ट विकल्प है।",
+      "explanationEn": "Correct: Project Questionnaire Rules means 10–15 crisp items moving logically, mixing closed MCQs with 1–2 open suggestions."
+    },
+    {
+      "id": 9,
+      "questionHi": "'तुलनात्मक उपकरण चयन' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Choosing Tools'?",
+      "optionsHi": [
+        "ब्रांड हिस्सेदारी हेतु पाई/दंड आरेख; आय बनाम खर्च हेतु प्रकीर्ण आरेख/सहसंबंध; मूल्य वृद्धि हेतु सूचकांक",
+        "सीमित समय व संसाधन में प्रतिनिधि निष्कर्ष हेतु कम से कम 20–30 परिवारों/उपभोक्ताओं का यादृच्छिक या स्तरित चयन",
+        "तालिका व ग्राफ केवल सजावट नहीं — उनसे प्राप्त प्रवृत्ति से ठोस व्यावसायिक या उपभोक्ता सुझाव निकालना",
+        "आँकड़ों के साथ छेड़छाड़ न करना, उत्तरदाताओं की गोपनीयता बनाए रखना व द्वितीयक स्रोतों का स्पष्ट उल्लेख करना"
+      ],
+      "optionsEn": [
+        "Pie/bar charts for brand shares; Scatter/Pearson r for income vs spending; Index for price change",
+        "20–30 diverse households or consumers via random/stratified sampling for reliable insight",
+        "Draw actionable marketing, pricing or household budgeting insights directly from computed averages",
+        "No data fabrication, protect respondent privacy, and cite all secondary reports honestly"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: तुलनात्मक उपकरण चयन का तात्पर्य ब्रांड हिस्सेदारी हेतु पाई/दंड आरेख; आय बनाम खर्च हेतु प्रकीर्ण आरेख/सहसंबंध; मूल्य वृद्धि हेतु सूचकांक है।",
+      "explanationEn": "Correct: Choosing Tools means Pie/bar charts for brand shares; Scatter/Pearson r for income vs spending; Index for price change."
+    },
+    {
+      "id": 10,
+      "questionHi": "'प्रतिदर्श आकार निर्णय' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Sample Size Planning'?",
+      "optionsHi": [
+        "तालिका व ग्राफ केवल सजावट नहीं — उनसे प्राप्त प्रवृत्ति से ठोस व्यावसायिक या उपभोक्ता सुझाव निकालना",
+        "सीमित समय व संसाधन में प्रतिनिधि निष्कर्ष हेतु कम से कम 20–30 परिवारों/उपभोक्ताओं का यादृच्छिक या स्तरित चयन",
+        "आँकड़ों के साथ छेड़छाड़ न करना, उत्तरदाताओं की गोपनीयता बनाए रखना व द्वितीयक स्रोतों का स्पष्ट उल्लेख करना",
+        "1. समस्या/विषय चयन, 2. लक्ष्य वर्ग तय करना, 3. आँकड़ा संग्रह विधि, 4. प्रश्नावली निर्माण, 5. पायलट जाँच, 6. सारणीयन, 7. सांख्यिकीय विश्लेषण (माध्य/आरेख), 8. निष्कर्ष"
+      ],
+      "optionsEn": [
+        "Draw actionable marketing, pricing or household budgeting insights directly from computed averages",
+        "20–30 diverse households or consumers via random/stratified sampling for reliable insight",
+        "No data fabrication, protect respondent privacy, and cite all secondary reports honestly",
+        "1. Identify problem, 2. Select target group, 3. Data mode, 4. Questionnaire, 5. Data gathering, 6. Tabulate, 7. Analyse (charts/means), 8. Interpret & report"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: प्रतिदर्श आकार निर्णय का तात्पर्य सीमित समय व संसाधन में प्रतिनिधि निष्कर्ष हेतु कम से कम 20–30 परिवारों/उपभोक्ताओं का यादृच्छिक या स्तरित चयन है।",
+      "explanationEn": "Correct: Sample Size Planning means 20–30 diverse households or consumers via random/stratified sampling for reliable insight."
+    },
+    {
+      "id": 11,
+      "questionHi": "'निष्कर्ष एवं सुझाव' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Findings & Policy Insights'?",
+      "optionsHi": [
+        "आँकड़ों के साथ छेड़छाड़ न करना, उत्तरदाताओं की गोपनीयता बनाए रखना व द्वितीयक स्रोतों का स्पष्ट उल्लेख करना",
+        "1. समस्या/विषय चयन, 2. लक्ष्य वर्ग तय करना, 3. आँकड़ा संग्रह विधि, 4. प्रश्नावली निर्माण, 5. पायलट जाँच, 6. सारणीयन, 7. सांख्यिकीय विश्लेषण (माध्य/आरेख), 8. निष्कर्ष",
+        "तालिका व ग्राफ केवल सजावट नहीं — उनसे प्राप्त प्रवृत्ति से ठोस व्यावसायिक या उपभोक्ता सुझाव निकालना",
+        "10–15 संक्षिप्त प्रश्न, तार्किक क्रम, बंद व खुले प्रश्नों का संतुलन तथा आयु/आय/पसंद के स्पष्ट विकल्प"
+      ],
+      "optionsEn": [
+        "No data fabrication, protect respondent privacy, and cite all secondary reports honestly",
+        "1. Identify problem, 2. Select target group, 3. Data mode, 4. Questionnaire, 5. Data gathering, 6. Tabulate, 7. Analyse (charts/means), 8. Interpret & report",
+        "Draw actionable marketing, pricing or household budgeting insights directly from computed averages",
+        "10–15 crisp items moving logically, mixing closed MCQs with 1–2 open suggestions"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: निष्कर्ष एवं सुझाव का तात्पर्य तालिका व ग्राफ केवल सजावट नहीं — उनसे प्राप्त प्रवृत्ति से ठोस व्यावसायिक या उपभोक्ता सुझाव निकालना है।",
+      "explanationEn": "Correct: Findings & Policy Insights means Draw actionable marketing, pricing or household budgeting insights directly from computed averages."
+    },
+    {
+      "id": 12,
+      "questionHi": "'सांख्यिकीय विधियों के उपयोग — प्रोजेक्ट निर्माण' की मुख्य सारणी के अनुसार \"समस्या कथन व 3 स्पष्ट उद्देश्य — पायलट अवलोकन\" किससे जुड़ा है?",
+      "questionEn": "According to 'Use of Statistical Tools — Project Development' summary, which matches \"Problem statement & 3 clear goals — Pilot scoping\"?",
+      "optionsHi": [
+        "1. विषय व उद्देश्य",
+        "2. सर्वेक्षण व आँकड़े",
+        "3. विश्लेषण व आरेख",
+        "4. निष्कर्ष व सुझाव"
+      ],
+      "optionsEn": [
+        "1. Title & Objectives",
+        "2. Survey & Data",
+        "3. Analysis & Visuals",
+        "4. Findings & Scope"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार 1. विषय व उद्देश्य की विशेषता 'समस्या कथन व 3 स्पष्ट उद्देश्य' (पायलट अवलोकन) है।",
+      "explanationEn": "From the table, 1. Title & Objectives corresponds to 'Problem statement & 3 clear goals' (Pilot scoping)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'सांख्यिकीय विधियों के उपयोग — प्रोजेक्ट निर्माण' की मुख्य सारणी के अनुसार \"प्रश्नावली व 20–30 उत्तरदाता डेटा — यादृच्छिक/स्तरीय प्रतिचयन\" किससे जुड़ा है?",
+      "questionEn": "According to 'Use of Statistical Tools — Project Development' summary, which matches \"10–15 item questionnaire, 20–30 responses — Random / Stratified sampling\"?",
+      "optionsHi": [
+        "3. विश्लेषण व आरेख",
+        "2. सर्वेक्षण व आँकड़े",
+        "4. निष्कर्ष व सुझाव",
+        "1. विषय व उद्देश्य"
+      ],
+      "optionsEn": [
+        "3. Analysis & Visuals",
+        "2. Survey & Data",
+        "4. Findings & Scope",
+        "1. Title & Objectives"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार 2. सर्वेक्षण व आँकड़े की विशेषता 'प्रश्नावली व 20–30 उत्तरदाता डेटा' (यादृच्छिक/स्तरीय प्रतिचयन) है।",
+      "explanationEn": "From the table, 2. Survey & Data corresponds to '10–15 item questionnaire, 20–30 responses' (Random / Stratified sampling)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'सांख्यिकीय विधियों के उपयोग — प्रोजेक्ट निर्माण' की मुख्य सारणी के अनुसार \"आवृत्ति सारणी, प्रतिशत व तुलना — माध्य, बहुलक, पाई/दंड आरेख, सूचकांक\" किससे जुड़ा है?",
+      "questionEn": "According to 'Use of Statistical Tools — Project Development' summary, which matches \"Tally tables, percentages & averages — Mean, Mode, Pie/Bar charts, Index\"?",
+      "optionsHi": [
+        "4. निष्कर्ष व सुझाव",
+        "1. विषय व उद्देश्य",
+        "3. विश्लेषण व आरेख",
+        "2. सर्वेक्षण व आँकड़े"
+      ],
+      "optionsEn": [
+        "4. Findings & Scope",
+        "1. Title & Objectives",
+        "3. Analysis & Visuals",
+        "2. Survey & Data"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार 3. विश्लेषण व आरेख की विशेषता 'आवृत्ति सारणी, प्रतिशत व तुलना' (माध्य, बहुलक, पाई/दंड आरेख, सूचकांक) है।",
+      "explanationEn": "From the table, 3. Analysis & Visuals corresponds to 'Tally tables, percentages & averages' (Mean, Mode, Pie/Bar charts, Index)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'सांख्यिकीय विधियों के उपयोग — प्रोजेक्ट निर्माण' की मुख्य सारणी के अनुसार \"सीमाएँ, मुख्य खोज व व्यावहारिक सुझाव — तथ्यात्मक निर्वचन व संदर्भ सूची\" किससे जुड़ा है?",
+      "questionEn": "According to 'Use of Statistical Tools — Project Development' summary, which matches \"Key takeaways, limits & recommendations — Evidence-based interpretation\"?",
+      "optionsHi": [
+        "1. विषय व उद्देश्य",
+        "2. सर्वेक्षण व आँकड़े",
+        "3. विश्लेषण व आरेख",
+        "4. निष्कर्ष व सुझाव"
+      ],
+      "optionsEn": [
+        "1. Title & Objectives",
+        "2. Survey & Data",
+        "3. Analysis & Visuals",
+        "4. Findings & Scope"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार 4. निष्कर्ष व सुझाव की विशेषता 'सीमाएँ, मुख्य खोज व व्यावहारिक सुझाव' (तथ्यात्मक निर्वचन व संदर्भ सूची) है।",
+      "explanationEn": "From the table, 4. Findings & Scope corresponds to 'Key takeaways, limits & recommendations' (Evidence-based interpretation)."
+    }
+  ]
+}

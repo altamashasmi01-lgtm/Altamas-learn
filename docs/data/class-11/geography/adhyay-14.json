@@ -1,0 +1,594 @@
+{
+  "classNumber": 11,
+  "subjectKey": "geography",
+  "adhyayNumber": 14,
+  "labelHi": "अध्याय 14",
+  "labelEn": "Chapter 14",
+  "bookHi": "भौतिक भूगोल के मूल सिद्धांत",
+  "bookEn": "Fundamentals of Physical Geography",
+  "sectionHi": "जैव-विविधता",
+  "sectionEn": "Biodiversity",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "जैव-विविधता एवं संरक्षण",
+  "titleEn": "Biodiversity and Conservation",
+  "subtitleHi": "आनुवंशिक-प्रजातीय-पारिस्थितिक विविधता, IUCN श्रेणियाँ और हॉटस्पॉट",
+  "subtitleEn": "Genetic-species-ecosystem diversity, IUCN categories and hotspots",
+  "summaryHi": "पृथ्वी पर पाए जाने वाले सभी जीवों, पौधों और सूक्ष्मजीवों की समृद्धि ही जैव-विविधता है। इसे आनुवंशिक, प्रजातीय व पारिस्थितिक स्तर पर मापा जाता है और IUCN की लाल सूची संकटग्रस्त प्रजातियों का वर्गीकरण करती है।",
+  "summaryEn": "Biodiversity encompasses Earth's variety of plants, animals, and microorganisms across genetic, species, and ecosystem levels, monitored globally via IUCN Red List categories and conservation hotspots.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "आनुवंशिक विविधता",
+      "termEn": "Genetic Diversity",
+      "meaningHi": "एक ही प्रजाति के भीतर जीनों की भिन्नता (जैसे चावल या आम की हजारों किस्में)",
+      "meaningEn": "Variation of genes within a single species (e.g., thousands of rice varieties)"
+    },
+    {
+      "termHi": "प्रजातीय विविधता",
+      "termEn": "Species Diversity",
+      "meaningHi": "किसी निश्चित क्षेत्र में मौजूद विभिन्न प्रजातियों की संख्या व समृद्धि",
+      "meaningEn": "Variety and abundance of distinct species in a given area"
+    },
+    {
+      "termHi": "पारिस्थितिक विविधता",
+      "termEn": "Ecosystem Diversity",
+      "meaningHi": "पर्वत, वन, मरुस्थल, प्रवाल व आर्द्रभूमि जैसे आवासों की विविधता",
+      "meaningEn": "Variety of habitats and ecological processes across regions"
+    },
+    {
+      "termHi": "जैव-विविधता हॉटस्पॉट",
+      "termEn": "Biodiversity Hotspots",
+      "meaningHi": "उच्च स्थानिक प्रजाति समृद्धि वाले किंतु गंभीर मानवीय खतरे वाले क्षेत्र",
+      "meaningEn": "Regions rich in endemic species facing severe habitat threat"
+    },
+    {
+      "termHi": "स्थानिक प्रजातियाँ",
+      "termEn": "Endemic Species",
+      "meaningHi": "वे प्रजातियाँ जो केवल किसी एक विशेष भौगोलिक क्षेत्र में ही प्राकृतिक रूप से मिलती हैं",
+      "meaningEn": "Species native and restricted exclusively to a specific geographical region"
+    },
+    {
+      "termHi": "IUCN संकट श्रेणियाँ",
+      "termEn": "IUCN Categories",
+      "meaningHi": "संकटापन्न (Endangered), सुभेद्य (Vulnerable) तथा दुर्लभ (Rare) प्रजातियों की लाल सूची",
+      "meaningEn": "Red List classes: Endangered, Vulnerable, and Rare species"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "पृथ्वी पर पाए जाने वाले सभी जीवों, पौधों और सूक्ष्मजीवों की समृद्धि ही जैव-विविधता है। इसे आनुवंशिक, प्रजातीय व पारिस्थितिक स्तर पर मापा जाता है और IUCN की लाल सूची संकटग्रस्त प्रजातियों का वर्गीकरण करती है।",
+        "पुस्तक संदर्भ: 'भौतिक भूगोल के मूल सिद्धांत' (जैव-विविधता) के अंतर्गत 'जैव-विविधता एवं संरक्षण' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: आनुवंशिक विविधता — एक ही प्रजाति के भीतर जीनों की भिन्नता (जैसे चावल या आम की हजारों किस्में)।",
+        "पूरक सिद्धांत: प्रजातीय विविधता — किसी निश्चित क्षेत्र में मौजूद विभिन्न प्रजातियों की संख्या व समृद्धि।"
+      ],
+      "pointsEn": [
+        "Biodiversity encompasses Earth's variety of plants, animals, and microorganisms across genetic, species, and ecosystem levels, monitored globally via IUCN Red List categories and conservation hotspots.",
+        "Textbook context: Within 'Fundamentals of Physical Geography' (Biodiversity), 'Biodiversity and Conservation' builds foundational mastery.",
+        "Core concept: Genetic Diversity — Variation of genes within a single species (e.g., thousands of rice varieties).",
+        "Supporting idea: Species Diversity — Variety and abundance of distinct species in a given area."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "विषुवत से ध्रुवों की ओर जाने पर जैव-विविधता सामान्यतः घटती है; उष्णकटिबंधीय वर्षावन सर्वाधिक समृद्ध हैं।",
+        "जैव-विविधता का महत्व: पारिस्थितिक (खाद्य शृंखला, परागण), आर्थिक (भोजन, औषधि, इमारती लकड़ी) व वैज्ञानिक।",
+        "जैव-विविधता ह्रास के कारण: आवास विनाश, अत्यधिक दोहन, विदेशी आक्रामक प्रजातियाँ व जलवायु परिवर्तन।",
+        "संरक्षण के दो तरीके: स्व-स्थाने (In-situ: राष्ट्रीय उद्यान, बायोस्फीयर रिज़र्व) और बाह्य-स्थाने (Ex-situ: चिड़ियाघर, बीज बैंक)।"
+      ],
+      "pointsEn": [
+        "Biodiversity generally decreases from the equator toward the poles; tropical rainforests are richest.",
+        "Roles of biodiversity: ecological (food webs, pollination), economic (crops, drugs, timber), scientific.",
+        "Drivers of loss: habitat destruction, over-exploitation, invasive alien species, and climate change.",
+        "Conservation modes: In-situ (National Parks, Biosphere Reserves) and Ex-situ (Botanical gardens, Seed banks)."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "भारत विश्व के 17 महा-विविधता (Mega-diversity) देशों में से एक है जिसमें 4 प्रमुख हॉटस्पॉट (हिमालय, पश्चिमी घाट, इंडो-बर्मा, सुंडालैंड) हैं।",
+        "वन्यजीव संरक्षण अधिनियम 1972 तथा प्रोजेक्ट टाइगर (1973) और प्रोजेक्ट एलीफेंट (1992) भारत के प्रमुख प्रयास हैं।",
+        "नीलगिरि, नंदा देवी, सुंदरबन व मन्नार की खाड़ी भारत के प्रमुख यूनेस्को बायोस्फीयर रिज़र्व हैं।",
+        "सारणी त्वरित बिंदु: संकटापन्न (Endangered) — विलुप्त होने का उच्च खतरा (बाघ, लाल पांडा, हिम तेंदुआ); सुभेद्य (Vulnerable) — संख्या निरंतर घटने का जोखिम (गंगा डॉल्फिन, ओलिव रिडले कछुआ); स्व-स्थाने संरक्षण — प्राकृतिक आवास में रक्षा (राष्ट्रीय उद्यान, बायोस्फीयर रिज़र्व); बाह्य-स्थाने संरक्षण — आवास से बाहर सुरक्षा (बीज बैंक, वनस्पति उद्यान)।"
+      ],
+      "pointsEn": [
+        "India is one of 17 mega-diverse nations hosting 4 hotspots: Himalaya, Western Ghats, Indo-Burma, Sundaland.",
+        "Wildlife Protection Act 1972, Project Tiger (1973), and Project Elephant safeguard keystone fauna.",
+        "Nilgiri, Nanda Devi, Sundarbans, and Gulf of Mannar are UNESCO Biosphere Reserves in India.",
+        "Quick table highlight: Endangered — High risk of extinction (Bengal Tiger, Red Panda, Snow Leopard); Vulnerable — Likely to become endangered (Gangetic Dolphin, Olive Ridley); In-situ Conservation — Protected in natural habitat (National Parks, Biosphere Reserves); Ex-situ Conservation — Preserved outside habitat (Seed banks, Botanical gardens)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "आनुवंशिक विविधता — एक ही प्रजाति के भीतर जीनों की भिन्नता (जैसे चावल या आम की हजारों किस्में)।",
+        "प्रजातीय विविधता — किसी निश्चित क्षेत्र में मौजूद विभिन्न प्रजातियों की संख्या व समृद्धि।",
+        "पारिस्थितिक विविधता — पर्वत, वन, मरुस्थल, प्रवाल व आर्द्रभूमि जैसे आवासों की विविधता।",
+        "जैव-विविधता हॉटस्पॉट — उच्च स्थानिक प्रजाति समृद्धि वाले किंतु गंभीर मानवीय खतरे वाले क्षेत्र।",
+        "स्थानिक प्रजातियाँ — वे प्रजातियाँ जो केवल किसी एक विशेष भौगोलिक क्षेत्र में ही प्राकृतिक रूप से मिलती हैं।",
+        "IUCN संकट श्रेणियाँ — संकटापन्न (Endangered), सुभेद्य (Vulnerable) तथा दुर्लभ (Rare) प्रजातियों की लाल सूची।"
+      ],
+      "pointsEn": [
+        "Genetic Diversity — Variation of genes within a single species (e.g., thousands of rice varieties).",
+        "Species Diversity — Variety and abundance of distinct species in a given area.",
+        "Ecosystem Diversity — Variety of habitats and ecological processes across regions.",
+        "Biodiversity Hotspots — Regions rich in endemic species facing severe habitat threat.",
+        "Endemic Species — Species native and restricted exclusively to a specific geographical region.",
+        "IUCN Categories — Red List classes: Endangered, Vulnerable, and Rare species."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "प्रायोगिक कार्य: भारत के प्रमुख बायोस्फीयर रिज़र्व (नीलगिरि, सुंदरबन, काज़ीरंगा, गिर) मानचित्र पर अंकित करें।",
+        "प्रोजेक्ट कार्य: 5 संकटग्रस्त भारतीय प्रजातियों (बाघ, एक सींग वाला गैंडा, हिम तेंदुआ, ग्रेट इंडियन बस्टर्ड, लाल पांडा) पर सचित्र रिपोर्ट बनाएँ।",
+        "परीक्षा टिप: In-situ बनाम Ex-situ संरक्षण के उदाहरण स्पष्ट लिखें।",
+        "मौखिकी बिंदु: IUCN का पूरा नाम तथा रियो पृथ्वी शिखर सम्मेलन (1992) का जैव-विविधता सम्मेलन याद रखें।"
+      ],
+      "pointsEn": [
+        "Practical activity: Locate Nilgiri, Sundarbans, Kaziranga, and Gir reserves on an India map.",
+        "Project work: Profile 5 endangered Indian species and their conservation programmes.",
+        "Exam tip: Contrast In-situ (natural habitat) vs Ex-situ (outside habitat) conservation with examples.",
+        "Viva point: Expand IUCN and recall the 1992 Rio Earth Summit Convention on Biological Diversity."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "जैव-विविधता संरक्षण श्रेणियाँ",
+      "titleEn": "Biodiversity & Conservation",
+      "headersHi": [
+        "श्रेणी / उपाय",
+        "अर्थ",
+        "उदाहरण"
+      ],
+      "headersEn": [
+        "Category / Measure",
+        "Meaning",
+        "Examples"
+      ],
+      "rowsHi": [
+        [
+          "संकटापन्न (Endangered)",
+          "विलुप्त होने का उच्च खतरा",
+          "बाघ, लाल पांडा, हिम तेंदुआ"
+        ],
+        [
+          "सुभेद्य (Vulnerable)",
+          "संख्या निरंतर घटने का जोखिम",
+          "गंगा डॉल्फिन, ओलिव रिडले कछुआ"
+        ],
+        [
+          "स्व-स्थाने संरक्षण",
+          "प्राकृतिक आवास में रक्षा",
+          "राष्ट्रीय उद्यान, बायोस्फीयर रिज़र्व"
+        ],
+        [
+          "बाह्य-स्थाने संरक्षण",
+          "आवास से बाहर सुरक्षा",
+          "बीज बैंक, वनस्पति उद्यान"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Endangered",
+          "High risk of extinction",
+          "Bengal Tiger, Red Panda, Snow Leopard"
+        ],
+        [
+          "Vulnerable",
+          "Likely to become endangered",
+          "Gangetic Dolphin, Olive Ridley"
+        ],
+        [
+          "In-situ Conservation",
+          "Protected in natural habitat",
+          "National Parks, Biosphere Reserves"
+        ],
+        [
+          "Ex-situ Conservation",
+          "Preserved outside habitat",
+          "Seed banks, Botanical gardens"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'जैव-विविधता एवं संरक्षण' अध्याय के संदर्भ में 'आनुवंशिक विविधता' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Genetic Diversity' in the context of 'Biodiversity and Conservation'.",
+      "answerHi": "आनुवंशिक विविधता: एक ही प्रजाति के भीतर जीनों की भिन्नता (जैसे चावल या आम की हजारों किस्में)।",
+      "answerEn": "Genetic Diversity: Variation of genes within a single species (e.g., thousands of rice varieties)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'प्रजातीय विविधता' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Species Diversity'?",
+      "answerHi": "प्रजातीय विविधता: किसी निश्चित क्षेत्र में मौजूद विभिन्न प्रजातियों की संख्या व समृद्धि।",
+      "answerEn": "Species Diversity: Variety and abundance of distinct species in a given area."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'जैव-विविधता एवं संरक्षण' में 'पारिस्थितिक विविधता' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Ecosystem Diversity' in 'Biodiversity and Conservation' in one sentence.",
+      "answerHi": "पारिस्थितिक विविधता का अर्थ पर्वत, वन, मरुस्थल, प्रवाल व आर्द्रभूमि जैसे आवासों की विविधता है।",
+      "answerEn": "Ecosystem Diversity refers to Variety of habitats and ecological processes across regions."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'जैव-विविधता हॉटस्पॉट' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Biodiversity Hotspots' used?",
+      "answerHi": "जैव-विविधता हॉटस्पॉट: उच्च स्थानिक प्रजाति समृद्धि वाले किंतु गंभीर मानवीय खतरे वाले क्षेत्र।",
+      "answerEn": "Biodiversity Hotspots: Regions rich in endemic species facing severe habitat threat."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'जैव-विविधता एवं संरक्षण' में 'आनुवंशिक विविधता' और 'प्रजातीय विविधता' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Genetic Diversity' and 'Species Diversity' in 'Biodiversity and Conservation'.",
+      "answerHi": "(1) आनुवंशिक विविधता: एक ही प्रजाति के भीतर जीनों की भिन्नता (जैसे चावल या आम की हजारों किस्में)। (2) प्रजातीय विविधता: किसी निश्चित क्षेत्र में मौजूद विभिन्न प्रजातियों की संख्या व समृद्धि। (3) विषुवत से ध्रुवों की ओर जाने पर जैव-विविधता सामान्यतः घटती है; उष्णकटिबंधीय वर्षावन सर्वाधिक समृद्ध हैं।",
+      "answerEn": "(1) Genetic Diversity: Variation of genes within a single species (e.g., thousands of rice varieties). (2) Species Diversity: Variety and abundance of distinct species in a given area. (3) Biodiversity generally decreases from the equator toward the poles; tropical rainforests are richest."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'पारिस्थितिक विविधता' तथा 'स्थानिक प्रजातियाँ' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Ecosystem Diversity' and 'Endemic Species'.",
+      "answerHi": "(1) पारिस्थितिक विविधता: पर्वत, वन, मरुस्थल, प्रवाल व आर्द्रभूमि जैसे आवासों की विविधता। (2) स्थानिक प्रजातियाँ: वे प्रजातियाँ जो केवल किसी एक विशेष भौगोलिक क्षेत्र में ही प्राकृतिक रूप से मिलती हैं। (3) व्यावहारिक पक्ष: भारत विश्व के 17 महा-विविधता (Mega-diversity) देशों में से एक है जिसमें 4 प्रमुख हॉटस्पॉट (हिमालय, पश्चिमी घाट, इंडो-बर्मा, सुंडालैंड) हैं।",
+      "answerEn": "(1) Ecosystem Diversity: Variety of habitats and ecological processes across regions. (2) Endemic Species: Species native and restricted exclusively to a specific geographical region. (3) Practical relevance: India is one of 17 mega-diverse nations hosting 4 hotspots: Himalaya, Western Ghats, Indo-Burma, Sundaland."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'जैव-विविधता एवं संरक्षण' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Biodiversity and Conservation' in three points.",
+      "answerHi": "(1) भारत विश्व के 17 महा-विविधता (Mega-diversity) देशों में से एक है जिसमें 4 प्रमुख हॉटस्पॉट (हिमालय, पश्चिमी घाट, इंडो-बर्मा, सुंडालैंड) हैं। (2) वन्यजीव संरक्षण अधिनियम 1972 तथा प्रोजेक्ट टाइगर (1973) और प्रोजेक्ट एलीफेंट (1992) भारत के प्रमुख प्रयास हैं। (3) नीलगिरि, नंदा देवी, सुंदरबन व मन्नार की खाड़ी भारत के प्रमुख यूनेस्को बायोस्फीयर रिज़र्व हैं।",
+      "answerEn": "(1) India is one of 17 mega-diverse nations hosting 4 hotspots: Himalaya, Western Ghats, Indo-Burma, Sundaland. (2) Wildlife Protection Act 1972, Project Tiger (1973), and Project Elephant safeguard keystone fauna. (3) Nilgiri, Nanda Devi, Sundarbans, and Gulf of Mannar are UNESCO Biosphere Reserves in India."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'जैव-विविधता एवं संरक्षण' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Biodiversity and Conservation'.",
+      "answerHi": "(1) प्रायोगिक कार्य: भारत के प्रमुख बायोस्फीयर रिज़र्व (नीलगिरि, सुंदरबन, काज़ीरंगा, गिर) मानचित्र पर अंकित करें। (2) प्रोजेक्ट कार्य: 5 संकटग्रस्त भारतीय प्रजातियों (बाघ, एक सींग वाला गैंडा, हिम तेंदुआ, ग्रेट इंडियन बस्टर्ड, लाल पांडा) पर सचित्र रिपोर्ट बनाएँ। (3) परीक्षा टिप: In-situ बनाम Ex-situ संरक्षण के उदाहरण स्पष्ट लिखें।",
+      "answerEn": "(1) Practical activity: Locate Nilgiri, Sundarbans, Kaziranga, and Gir reserves on an India map. (2) Project work: Profile 5 endangered Indian species and their conservation programmes. (3) Exam tip: Contrast In-situ (natural habitat) vs Ex-situ (outside habitat) conservation with examples."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'जैव-विविधता एवं संरक्षण' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Biodiversity and Conservation'.",
+      "answerHi": "पृथ्वी पर पाए जाने वाले सभी जीवों, पौधों और सूक्ष्मजीवों की समृद्धि ही जैव-विविधता है। इसे आनुवंशिक, प्रजातीय व पारिस्थितिक स्तर पर मापा जाता है और IUCN की लाल सूची संकटग्रस्त प्रजातियों का वर्गीकरण करती है। मुख्य घटक: (1) विषुवत से ध्रुवों की ओर जाने पर जैव-विविधता सामान्यतः घटती है; उष्णकटिबंधीय वर्षावन सर्वाधिक समृद्ध हैं। (2) जैव-विविधता का महत्व: पारिस्थितिक (खाद्य शृंखला, परागण), आर्थिक (भोजन, औषधि, इमारती लकड़ी) व वैज्ञानिक। (3) जैव-विविधता ह्रास के कारण: आवास विनाश, अत्यधिक दोहन, विदेशी आक्रामक प्रजातियाँ व जलवायु परिवर्तन। (4) संरक्षण के दो तरीके: स्व-स्थाने (In-situ: राष्ट्रीय उद्यान, बायोस्फीयर रिज़र्व) और बाह्य-स्थाने (Ex-situ: चिड़ियाघर, बीज बैंक)। तुलनात्मक सारणी के अनुसार: संकटापन्न (Endangered) — विलुप्त होने का उच्च खतरा (बाघ, लाल पांडा, हिम तेंदुआ); सुभेद्य (Vulnerable) — संख्या निरंतर घटने का जोखिम (गंगा डॉल्फिन, ओलिव रिडले कछुआ); स्व-स्थाने संरक्षण — प्राकृतिक आवास में रक्षा (राष्ट्रीय उद्यान, बायोस्फीयर रिज़र्व); बाह्य-स्थाने संरक्षण — आवास से बाहर सुरक्षा (बीज बैंक, वनस्पति उद्यान)।",
+      "answerEn": "Biodiversity encompasses Earth's variety of plants, animals, and microorganisms across genetic, species, and ecosystem levels, monitored globally via IUCN Red List categories and conservation hotspots. Core components: (1) Biodiversity generally decreases from the equator toward the poles; tropical rainforests are richest. (2) Roles of biodiversity: ecological (food webs, pollination), economic (crops, drugs, timber), scientific. (3) Drivers of loss: habitat destruction, over-exploitation, invasive alien species, and climate change. (4) Conservation modes: In-situ (National Parks, Biosphere Reserves) and Ex-situ (Botanical gardens, Seed banks). Key comparison: Endangered — High risk of extinction (Bengal Tiger, Red Panda, Snow Leopard); Vulnerable — Likely to become endangered (Gangetic Dolphin, Olive Ridley); In-situ Conservation — Protected in natural habitat (National Parks, Biosphere Reserves); Ex-situ Conservation — Preserved outside habitat (Seed banks, Botanical gardens)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'जैव-विविधता एवं संरक्षण' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Biodiversity and Conservation' with examples.",
+      "answerHi": "तुलनात्मक विवरण (जैव-विविधता संरक्षण श्रेणियाँ): संकटापन्न (Endangered) — विलुप्त होने का उच्च खतरा (बाघ, लाल पांडा, हिम तेंदुआ); सुभेद्य (Vulnerable) — संख्या निरंतर घटने का जोखिम (गंगा डॉल्फिन, ओलिव रिडले कछुआ); स्व-स्थाने संरक्षण — प्राकृतिक आवास में रक्षा (राष्ट्रीय उद्यान, बायोस्फीयर रिज़र्व); बाह्य-स्थाने संरक्षण — आवास से बाहर सुरक्षा (बीज बैंक, वनस्पति उद्यान)। इसके अतिरिक्त जैव-विविधता हॉटस्पॉट (उच्च स्थानिक प्रजाति समृद्धि वाले किंतु गंभीर मानवीय खतरे वाले क्षेत्र) तथा IUCN संकट श्रेणियाँ (संकटापन्न (Endangered), सुभेद्य (Vulnerable) तथा दुर्लभ (Rare) प्रजातियों की लाल सूची) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Biodiversity & Conservation): Endangered — High risk of extinction (Bengal Tiger, Red Panda, Snow Leopard); Vulnerable — Likely to become endangered (Gangetic Dolphin, Olive Ridley); In-situ Conservation — Protected in natural habitat (National Parks, Biosphere Reserves); Ex-situ Conservation — Preserved outside habitat (Seed banks, Botanical gardens). Furthermore, Biodiversity Hotspots (Regions rich in endemic species facing severe habitat threat) and IUCN Categories (Red List classes: Endangered, Vulnerable, and Rare species) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'जैव-विविधता एवं संरक्षण' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Biodiversity and Conservation' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) भारत विश्व के 17 महा-विविधता (Mega-diversity) देशों में से एक है जिसमें 4 प्रमुख हॉटस्पॉट (हिमालय, पश्चिमी घाट, इंडो-बर्मा, सुंडालैंड) हैं। (2) वन्यजीव संरक्षण अधिनियम 1972 तथा प्रोजेक्ट टाइगर (1973) और प्रोजेक्ट एलीफेंट (1992) भारत के प्रमुख प्रयास हैं। (3) नीलगिरि, नंदा देवी, सुंदरबन व मन्नार की खाड़ी भारत के प्रमुख यूनेस्को बायोस्फीयर रिज़र्व हैं। (4) स्थानिक प्रजातियाँ: वे प्रजातियाँ जो केवल किसी एक विशेष भौगोलिक क्षेत्र में ही प्राकृतिक रूप से मिलती हैं। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) India is one of 17 mega-diverse nations hosting 4 hotspots: Himalaya, Western Ghats, Indo-Burma, Sundaland. (2) Wildlife Protection Act 1972, Project Tiger (1973), and Project Elephant safeguard keystone fauna. (3) Nilgiri, Nanda Devi, Sundarbans, and Gulf of Mannar are UNESCO Biosphere Reserves in India. (4) Endemic Species: Species native and restricted exclusively to a specific geographical region. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'जैव-विविधता एवं संरक्षण' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Biodiversity and Conservation'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) प्रायोगिक कार्य: भारत के प्रमुख बायोस्फीयर रिज़र्व (नीलगिरि, सुंदरबन, काज़ीरंगा, गिर) मानचित्र पर अंकित करें। (2) प्रोजेक्ट कार्य: 5 संकटग्रस्त भारतीय प्रजातियों (बाघ, एक सींग वाला गैंडा, हिम तेंदुआ, ग्रेट इंडियन बस्टर्ड, लाल पांडा) पर सचित्र रिपोर्ट बनाएँ। (3) परीक्षा टिप: In-situ बनाम Ex-situ संरक्षण के उदाहरण स्पष्ट लिखें। (4) मौखिकी बिंदु: IUCN का पूरा नाम तथा रियो पृथ्वी शिखर सम्मेलन (1992) का जैव-विविधता सम्मेलन याद रखें। मौखिकी हेतु सभी मुख्य शब्द (आनुवंशिक विविधता, प्रजातीय विविधता, पारिस्थितिक विविधता) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Practical activity: Locate Nilgiri, Sundarbans, Kaziranga, and Gir reserves on an India map. (2) Project work: Profile 5 endangered Indian species and their conservation programmes. (3) Exam tip: Contrast In-situ (natural habitat) vs Ex-situ (outside habitat) conservation with examples. (4) Viva point: Expand IUCN and recall the 1992 Rio Earth Summit Convention on Biological Diversity. Keep core terms (Genetic Diversity, Species Diversity, Ecosystem Diversity) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'जैव-विविधता एवं संरक्षण' के अंतर्गत किसका अर्थ \"एक ही प्रजाति के भीतर जीनों की भिन्नता (जैसे चावल या आम की हजारों किस्में)\" है?",
+      "questionEn": "Under 'Biodiversity and Conservation', which concept means \"Variation of genes within a single species (e.g., thousands of rice varieties)\"?",
+      "optionsHi": [
+        "प्रजातीय विविधता",
+        "पारिस्थितिक विविधता",
+        "आनुवंशिक विविधता",
+        "जैव-विविधता हॉटस्पॉट"
+      ],
+      "optionsEn": [
+        "Species Diversity",
+        "Ecosystem Diversity",
+        "Genetic Diversity",
+        "Biodiversity Hotspots"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "आनुवंशिक विविधता: एक ही प्रजाति के भीतर जीनों की भिन्नता (जैसे चावल या आम की हजारों किस्में)।",
+      "explanationEn": "Genetic Diversity: Variation of genes within a single species (e.g., thousands of rice varieties)."
+    },
+    {
+      "id": 2,
+      "questionHi": "'जैव-विविधता एवं संरक्षण' के अंतर्गत किसका अर्थ \"किसी निश्चित क्षेत्र में मौजूद विभिन्न प्रजातियों की संख्या व समृद्धि\" है?",
+      "questionEn": "Under 'Biodiversity and Conservation', which concept means \"Variety and abundance of distinct species in a given area\"?",
+      "optionsHi": [
+        "पारिस्थितिक विविधता",
+        "जैव-विविधता हॉटस्पॉट",
+        "स्थानिक प्रजातियाँ",
+        "प्रजातीय विविधता"
+      ],
+      "optionsEn": [
+        "Ecosystem Diversity",
+        "Biodiversity Hotspots",
+        "Endemic Species",
+        "Species Diversity"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "प्रजातीय विविधता: किसी निश्चित क्षेत्र में मौजूद विभिन्न प्रजातियों की संख्या व समृद्धि।",
+      "explanationEn": "Species Diversity: Variety and abundance of distinct species in a given area."
+    },
+    {
+      "id": 3,
+      "questionHi": "'जैव-विविधता एवं संरक्षण' के अंतर्गत किसका अर्थ \"पर्वत, वन, मरुस्थल, प्रवाल व आर्द्रभूमि जैसे आवासों की विविधता\" है?",
+      "questionEn": "Under 'Biodiversity and Conservation', which concept means \"Variety of habitats and ecological processes across regions\"?",
+      "optionsHi": [
+        "पारिस्थितिक विविधता",
+        "जैव-विविधता हॉटस्पॉट",
+        "स्थानिक प्रजातियाँ",
+        "IUCN संकट श्रेणियाँ"
+      ],
+      "optionsEn": [
+        "Ecosystem Diversity",
+        "Biodiversity Hotspots",
+        "Endemic Species",
+        "IUCN Categories"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "पारिस्थितिक विविधता: पर्वत, वन, मरुस्थल, प्रवाल व आर्द्रभूमि जैसे आवासों की विविधता।",
+      "explanationEn": "Ecosystem Diversity: Variety of habitats and ecological processes across regions."
+    },
+    {
+      "id": 4,
+      "questionHi": "'जैव-विविधता एवं संरक्षण' के अंतर्गत किसका अर्थ \"उच्च स्थानिक प्रजाति समृद्धि वाले किंतु गंभीर मानवीय खतरे वाले क्षेत्र\" है?",
+      "questionEn": "Under 'Biodiversity and Conservation', which concept means \"Regions rich in endemic species facing severe habitat threat\"?",
+      "optionsHi": [
+        "स्थानिक प्रजातियाँ",
+        "जैव-विविधता हॉटस्पॉट",
+        "IUCN संकट श्रेणियाँ",
+        "आनुवंशिक विविधता"
+      ],
+      "optionsEn": [
+        "Endemic Species",
+        "Biodiversity Hotspots",
+        "IUCN Categories",
+        "Genetic Diversity"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "जैव-विविधता हॉटस्पॉट: उच्च स्थानिक प्रजाति समृद्धि वाले किंतु गंभीर मानवीय खतरे वाले क्षेत्र।",
+      "explanationEn": "Biodiversity Hotspots: Regions rich in endemic species facing severe habitat threat."
+    },
+    {
+      "id": 5,
+      "questionHi": "'जैव-विविधता एवं संरक्षण' के अंतर्गत किसका अर्थ \"वे प्रजातियाँ जो केवल किसी एक विशेष भौगोलिक क्षेत्र में ही प्राकृतिक रूप से मिलती हैं\" है?",
+      "questionEn": "Under 'Biodiversity and Conservation', which concept means \"Species native and restricted exclusively to a specific geographical region\"?",
+      "optionsHi": [
+        "IUCN संकट श्रेणियाँ",
+        "आनुवंशिक विविधता",
+        "स्थानिक प्रजातियाँ",
+        "प्रजातीय विविधता"
+      ],
+      "optionsEn": [
+        "IUCN Categories",
+        "Genetic Diversity",
+        "Endemic Species",
+        "Species Diversity"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "स्थानिक प्रजातियाँ: वे प्रजातियाँ जो केवल किसी एक विशेष भौगोलिक क्षेत्र में ही प्राकृतिक रूप से मिलती हैं।",
+      "explanationEn": "Endemic Species: Species native and restricted exclusively to a specific geographical region."
+    },
+    {
+      "id": 6,
+      "questionHi": "'जैव-विविधता एवं संरक्षण' के अंतर्गत किसका अर्थ \"संकटापन्न (Endangered), सुभेद्य (Vulnerable) तथा दुर्लभ (Rare) प्रजातियों की लाल सूची\" है?",
+      "questionEn": "Under 'Biodiversity and Conservation', which concept means \"Red List classes: Endangered, Vulnerable, and Rare species\"?",
+      "optionsHi": [
+        "आनुवंशिक विविधता",
+        "प्रजातीय विविधता",
+        "पारिस्थितिक विविधता",
+        "IUCN संकट श्रेणियाँ"
+      ],
+      "optionsEn": [
+        "Genetic Diversity",
+        "Species Diversity",
+        "Ecosystem Diversity",
+        "IUCN Categories"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "IUCN संकट श्रेणियाँ: संकटापन्न (Endangered), सुभेद्य (Vulnerable) तथा दुर्लभ (Rare) प्रजातियों की लाल सूची।",
+      "explanationEn": "IUCN Categories: Red List classes: Endangered, Vulnerable, and Rare species."
+    },
+    {
+      "id": 7,
+      "questionHi": "'आनुवंशिक विविधता' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Genetic Diversity'?",
+      "optionsHi": [
+        "एक ही प्रजाति के भीतर जीनों की भिन्नता (जैसे चावल या आम की हजारों किस्में)",
+        "किसी निश्चित क्षेत्र में मौजूद विभिन्न प्रजातियों की संख्या व समृद्धि",
+        "पर्वत, वन, मरुस्थल, प्रवाल व आर्द्रभूमि जैसे आवासों की विविधता",
+        "उच्च स्थानिक प्रजाति समृद्धि वाले किंतु गंभीर मानवीय खतरे वाले क्षेत्र"
+      ],
+      "optionsEn": [
+        "Variation of genes within a single species (e.g., thousands of rice varieties)",
+        "Variety and abundance of distinct species in a given area",
+        "Variety of habitats and ecological processes across regions",
+        "Regions rich in endemic species facing severe habitat threat"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: आनुवंशिक विविधता का तात्पर्य एक ही प्रजाति के भीतर जीनों की भिन्नता (जैसे चावल या आम की हजारों किस्में) है।",
+      "explanationEn": "Correct: Genetic Diversity means Variation of genes within a single species (e.g., thousands of rice varieties)."
+    },
+    {
+      "id": 8,
+      "questionHi": "'प्रजातीय विविधता' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Species Diversity'?",
+      "optionsHi": [
+        "पर्वत, वन, मरुस्थल, प्रवाल व आर्द्रभूमि जैसे आवासों की विविधता",
+        "किसी निश्चित क्षेत्र में मौजूद विभिन्न प्रजातियों की संख्या व समृद्धि",
+        "उच्च स्थानिक प्रजाति समृद्धि वाले किंतु गंभीर मानवीय खतरे वाले क्षेत्र",
+        "वे प्रजातियाँ जो केवल किसी एक विशेष भौगोलिक क्षेत्र में ही प्राकृतिक रूप से मिलती हैं"
+      ],
+      "optionsEn": [
+        "Variety of habitats and ecological processes across regions",
+        "Variety and abundance of distinct species in a given area",
+        "Regions rich in endemic species facing severe habitat threat",
+        "Species native and restricted exclusively to a specific geographical region"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: प्रजातीय विविधता का तात्पर्य किसी निश्चित क्षेत्र में मौजूद विभिन्न प्रजातियों की संख्या व समृद्धि है।",
+      "explanationEn": "Correct: Species Diversity means Variety and abundance of distinct species in a given area."
+    },
+    {
+      "id": 9,
+      "questionHi": "'पारिस्थितिक विविधता' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Ecosystem Diversity'?",
+      "optionsHi": [
+        "उच्च स्थानिक प्रजाति समृद्धि वाले किंतु गंभीर मानवीय खतरे वाले क्षेत्र",
+        "वे प्रजातियाँ जो केवल किसी एक विशेष भौगोलिक क्षेत्र में ही प्राकृतिक रूप से मिलती हैं",
+        "पर्वत, वन, मरुस्थल, प्रवाल व आर्द्रभूमि जैसे आवासों की विविधता",
+        "संकटापन्न (Endangered), सुभेद्य (Vulnerable) तथा दुर्लभ (Rare) प्रजातियों की लाल सूची"
+      ],
+      "optionsEn": [
+        "Regions rich in endemic species facing severe habitat threat",
+        "Species native and restricted exclusively to a specific geographical region",
+        "Variety of habitats and ecological processes across regions",
+        "Red List classes: Endangered, Vulnerable, and Rare species"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: पारिस्थितिक विविधता का तात्पर्य पर्वत, वन, मरुस्थल, प्रवाल व आर्द्रभूमि जैसे आवासों की विविधता है।",
+      "explanationEn": "Correct: Ecosystem Diversity means Variety of habitats and ecological processes across regions."
+    },
+    {
+      "id": 10,
+      "questionHi": "'जैव-विविधता हॉटस्पॉट' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Biodiversity Hotspots'?",
+      "optionsHi": [
+        "वे प्रजातियाँ जो केवल किसी एक विशेष भौगोलिक क्षेत्र में ही प्राकृतिक रूप से मिलती हैं",
+        "संकटापन्न (Endangered), सुभेद्य (Vulnerable) तथा दुर्लभ (Rare) प्रजातियों की लाल सूची",
+        "एक ही प्रजाति के भीतर जीनों की भिन्नता (जैसे चावल या आम की हजारों किस्में)",
+        "उच्च स्थानिक प्रजाति समृद्धि वाले किंतु गंभीर मानवीय खतरे वाले क्षेत्र"
+      ],
+      "optionsEn": [
+        "Species native and restricted exclusively to a specific geographical region",
+        "Red List classes: Endangered, Vulnerable, and Rare species",
+        "Variation of genes within a single species (e.g., thousands of rice varieties)",
+        "Regions rich in endemic species facing severe habitat threat"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: जैव-विविधता हॉटस्पॉट का तात्पर्य उच्च स्थानिक प्रजाति समृद्धि वाले किंतु गंभीर मानवीय खतरे वाले क्षेत्र है।",
+      "explanationEn": "Correct: Biodiversity Hotspots means Regions rich in endemic species facing severe habitat threat."
+    },
+    {
+      "id": 11,
+      "questionHi": "'स्थानिक प्रजातियाँ' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Endemic Species'?",
+      "optionsHi": [
+        "वे प्रजातियाँ जो केवल किसी एक विशेष भौगोलिक क्षेत्र में ही प्राकृतिक रूप से मिलती हैं",
+        "संकटापन्न (Endangered), सुभेद्य (Vulnerable) तथा दुर्लभ (Rare) प्रजातियों की लाल सूची",
+        "एक ही प्रजाति के भीतर जीनों की भिन्नता (जैसे चावल या आम की हजारों किस्में)",
+        "किसी निश्चित क्षेत्र में मौजूद विभिन्न प्रजातियों की संख्या व समृद्धि"
+      ],
+      "optionsEn": [
+        "Species native and restricted exclusively to a specific geographical region",
+        "Red List classes: Endangered, Vulnerable, and Rare species",
+        "Variation of genes within a single species (e.g., thousands of rice varieties)",
+        "Variety and abundance of distinct species in a given area"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: स्थानिक प्रजातियाँ का तात्पर्य वे प्रजातियाँ जो केवल किसी एक विशेष भौगोलिक क्षेत्र में ही प्राकृतिक रूप से मिलती हैं है।",
+      "explanationEn": "Correct: Endemic Species means Species native and restricted exclusively to a specific geographical region."
+    },
+    {
+      "id": 12,
+      "questionHi": "'जैव-विविधता एवं संरक्षण' की मुख्य सारणी के अनुसार \"विलुप्त होने का उच्च खतरा — बाघ, लाल पांडा, हिम तेंदुआ\" किससे जुड़ा है?",
+      "questionEn": "According to 'Biodiversity and Conservation' summary, which matches \"High risk of extinction — Bengal Tiger, Red Panda, Snow Leopard\"?",
+      "optionsHi": [
+        "सुभेद्य (Vulnerable)",
+        "स्व-स्थाने संरक्षण",
+        "संकटापन्न (Endangered)",
+        "बाह्य-स्थाने संरक्षण"
+      ],
+      "optionsEn": [
+        "Vulnerable",
+        "In-situ Conservation",
+        "Endangered",
+        "Ex-situ Conservation"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार संकटापन्न (Endangered) की विशेषता 'विलुप्त होने का उच्च खतरा' (बाघ, लाल पांडा, हिम तेंदुआ) है।",
+      "explanationEn": "From the table, Endangered corresponds to 'High risk of extinction' (Bengal Tiger, Red Panda, Snow Leopard)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'जैव-विविधता एवं संरक्षण' की मुख्य सारणी के अनुसार \"संख्या निरंतर घटने का जोखिम — गंगा डॉल्फिन, ओलिव रिडले कछुआ\" किससे जुड़ा है?",
+      "questionEn": "According to 'Biodiversity and Conservation' summary, which matches \"Likely to become endangered — Gangetic Dolphin, Olive Ridley\"?",
+      "optionsHi": [
+        "स्व-स्थाने संरक्षण",
+        "बाह्य-स्थाने संरक्षण",
+        "संकटापन्न (Endangered)",
+        "सुभेद्य (Vulnerable)"
+      ],
+      "optionsEn": [
+        "In-situ Conservation",
+        "Ex-situ Conservation",
+        "Endangered",
+        "Vulnerable"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार सुभेद्य (Vulnerable) की विशेषता 'संख्या निरंतर घटने का जोखिम' (गंगा डॉल्फिन, ओलिव रिडले कछुआ) है।",
+      "explanationEn": "From the table, Vulnerable corresponds to 'Likely to become endangered' (Gangetic Dolphin, Olive Ridley)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'जैव-विविधता एवं संरक्षण' की मुख्य सारणी के अनुसार \"प्राकृतिक आवास में रक्षा — राष्ट्रीय उद्यान, बायोस्फीयर रिज़र्व\" किससे जुड़ा है?",
+      "questionEn": "According to 'Biodiversity and Conservation' summary, which matches \"Protected in natural habitat — National Parks, Biosphere Reserves\"?",
+      "optionsHi": [
+        "स्व-स्थाने संरक्षण",
+        "बाह्य-स्थाने संरक्षण",
+        "संकटापन्न (Endangered)",
+        "सुभेद्य (Vulnerable)"
+      ],
+      "optionsEn": [
+        "In-situ Conservation",
+        "Ex-situ Conservation",
+        "Endangered",
+        "Vulnerable"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार स्व-स्थाने संरक्षण की विशेषता 'प्राकृतिक आवास में रक्षा' (राष्ट्रीय उद्यान, बायोस्फीयर रिज़र्व) है।",
+      "explanationEn": "From the table, In-situ Conservation corresponds to 'Protected in natural habitat' (National Parks, Biosphere Reserves)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'जैव-विविधता एवं संरक्षण' की मुख्य सारणी के अनुसार \"आवास से बाहर सुरक्षा — बीज बैंक, वनस्पति उद्यान\" किससे जुड़ा है?",
+      "questionEn": "According to 'Biodiversity and Conservation' summary, which matches \"Preserved outside habitat — Seed banks, Botanical gardens\"?",
+      "optionsHi": [
+        "संकटापन्न (Endangered)",
+        "बाह्य-स्थाने संरक्षण",
+        "सुभेद्य (Vulnerable)",
+        "स्व-स्थाने संरक्षण"
+      ],
+      "optionsEn": [
+        "Endangered",
+        "Ex-situ Conservation",
+        "Vulnerable",
+        "In-situ Conservation"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार बाह्य-स्थाने संरक्षण की विशेषता 'आवास से बाहर सुरक्षा' (बीज बैंक, वनस्पति उद्यान) है।",
+      "explanationEn": "From the table, Ex-situ Conservation corresponds to 'Preserved outside habitat' (Seed banks, Botanical gardens)."
+    }
+  ]
+}

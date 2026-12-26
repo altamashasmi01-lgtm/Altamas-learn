@@ -1,0 +1,596 @@
+{
+  "classNumber": 11,
+  "subjectKey": "sociology",
+  "adhyayNumber": 5,
+  "labelHi": "अध्याय 5",
+  "labelEn": "Chapter 5",
+  "bookHi": "समाजशास्त्र परिचय",
+  "bookEn": "Introducing Sociology",
+  "sectionHi": "अध्याय 5",
+  "sectionEn": "Chapter 5",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "समाजशास्त्र — अनुसंधान पद्धतियाँ एवं प्रोजेक्ट",
+  "titleEn": "Doing Sociology — Research Methods & Project Work",
+  "subtitleHi": "वस्तुनिष्ठता, सहभागी अवलोकन (फील्डवर्क), सर्वेक्षण, साक्षात्कार व प्रोजेक्ट विधि",
+  "subtitleEn": "Objectivity vs subjectivity, participant observation, survey, interview & research project",
+  "summaryHi": "समाजशास्त्री समाज का अध्ययन करने हेतु सर्वेक्षण (Survey), साक्षात्कार (Interview) और सहभागी अवलोकन (Participant Observation / Fieldwork) जैसी वैज्ञानिक पद्धतियों का उपयोग करते हैं। वस्तुनिष्ठता व आत्म-चिंतनशीलता इसकी प्रमुख कसौटी हैं।",
+  "summaryEn": "Sociologists study society scientifically using Surveys, Interviews and Participant Observation (Ethnography), balancing strict Objectivity with empathetic Reflexivity and ethical field conduct.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "वस्तुनिष्ठता बनाम आत्म-चिंतनशीलता",
+      "termEn": "Objectivity & Reflexivity",
+      "meaningHi": "वस्तुनिष्ठता (पूर्वाग्रह रहित तटस्थ निरीक्षण); आत्म-चिंतनशीलता (शोधकर्ता द्वारा स्वयं अपने पूर्वाग्रहों व स्थिति की निरंतर आलोचनात्मक जाँच)",
+      "meaningEn": "Objectivity means unbiased neutrality; Reflexivity means researchers critically examine their own biases while studying people"
+    },
+    {
+      "termHi": "व्यष्टि बनाम समष्टि पद्धतियाँ",
+      "termEn": "Micro vs Macro Methods",
+      "meaningHi": "समष्टि/मात्रात्मक (बड़े नमूने, प्रश्नावली, सर्वेक्षण — सामान्य प्रवृत्तियाँ); व्यष्टि/गुणात्मक (गहन साक्षात्कार, सहभागी अवलोकन — गहरी समझ)",
+      "meaningEn": "Macro/Quantitative (surveys, large stats); Micro/Qualitative (in-depth interviews, participant observation)"
+    },
+    {
+      "termHi": "सहभागी अवलोकन (Fieldwork)",
+      "termEn": "Participant Observation",
+      "meaningHi": "ब्रोनिस्लॉ मालिनोव्स्की की नृजातिविज्ञान (Ethnography) विधि — शोधकर्ता महीनों समुदाय के बीच रहकर उनकी भाषा व जीवन को भीतर से देखता है",
+      "meaningEn": "Malinowski's ethnographic method: living within a community over months to grasp daily meanings firsthand"
+    },
+    {
+      "termHi": "सर्वेक्षण (Survey) विधि",
+      "termEn": "Survey Method",
+      "meaningHi": "बड़ी जनसंख्या के एक प्रतिनिधि नमूने (Sample) से मानकीकृत प्रश्नावली द्वारा व्यापक आंकड़े एकत्र करना (जैसे NSO या चुनाव सर्वेक्षण)",
+      "meaningEn": "Collects standardised data from a large representative sample using structured questionnaires (e.g. Census/NSO)"
+    },
+    {
+      "termHi": "साक्षात्कार (Interview)",
+      "termEn": "Structured & Unstructured Interview",
+      "meaningHi": "संरचित (पहले से तय प्रश्न — तुलना आसान) तथा असंरचित/गहन साक्षात्कार (लचीला संवाद — छिपी भावनाएँ समझने हेतु)",
+      "meaningEn": "Structured (fixed sequence for easy coding) vs Unstructured (open flexible dialogue probing deeper meanings)"
+    },
+    {
+      "termHi": "द्वैत शोध (Triangulation)",
+      "termEn": "Triangulation & Research Ethics",
+      "meaningHi": "अधिक विश्वसनीयता हेतु मात्रात्मक सर्वे व गुणात्मक अवलोकन दोनों को मिलाना; उत्तरदाताओं की सहमति व गोपनीयता अनिवार्य नैतिक नियम",
+      "meaningEn": "Combining survey numbers with qualitative observation for accuracy; informed consent & privacy are non-negotiable"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "समाजशास्त्री समाज का अध्ययन करने हेतु सर्वेक्षण (Survey), साक्षात्कार (Interview) और सहभागी अवलोकन (Participant Observation / Fieldwork) जैसी वैज्ञानिक पद्धतियों का उपयोग करते हैं। वस्तुनिष्ठता व आत्म-चिंतनशीलता इसकी प्रमुख कसौटी हैं।",
+        "पुस्तक संदर्भ: 'समाजशास्त्र परिचय' (अध्याय 5) के अंतर्गत 'समाजशास्त्र — अनुसंधान पद्धतियाँ एवं प्रोजेक्ट' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: वस्तुनिष्ठता बनाम आत्म-चिंतनशीलता — वस्तुनिष्ठता (पूर्वाग्रह रहित तटस्थ निरीक्षण); आत्म-चिंतनशीलता (शोधकर्ता द्वारा स्वयं अपने पूर्वाग्रहों व स्थिति की निरंतर आलोचनात्मक जाँच)।",
+        "पूरक सिद्धांत: व्यष्टि बनाम समष्टि पद्धतियाँ — समष्टि/मात्रात्मक (बड़े नमूने, प्रश्नावली, सर्वेक्षण — सामान्य प्रवृत्तियाँ); व्यष्टि/गुणात्मक (गहन साक्षात्कार, सहभागी अवलोकन — गहरी समझ)।"
+      ],
+      "pointsEn": [
+        "Sociologists study society scientifically using Surveys, Interviews and Participant Observation (Ethnography), balancing strict Objectivity with empathetic Reflexivity and ethical field conduct.",
+        "Textbook context: Within 'Introducing Sociology' (Chapter 5), 'Doing Sociology — Research Methods & Project Work' builds foundational mastery.",
+        "Core concept: Objectivity & Reflexivity — Objectivity means unbiased neutrality; Reflexivity means researchers critically examine their own biases while studying people.",
+        "Supporting idea: Micro vs Macro Methods — Macro/Quantitative (surveys, large stats); Micro/Qualitative (in-depth interviews, participant observation)."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "समाजशास्त्र में 'मूल्य-तटस्थता' (Value Neutrality - मैक्स वेबर) का अर्थ अपने व्यक्तिगत नैतिक निर्णय शोध निष्कर्षों पर न थोपना है।",
+        "प्रतिचयन के दो नियम: जनसंख्या का आकार चाहे जितना बड़ा हो, सटीक प्रतिचयन तकनीक (स्तरीकरण व यादृच्छिकता) बिना पक्षपात के हर वर्ग को प्रतिनिधित्व देती है।",
+        "सहभागी अवलोकन की सीमाएँ: केवल छोटे समुदाय तक सीमित, अत्यधिक समय (1–2 वर्ष) लगना, व निष्कर्षों का पूरे देश पर सामान्यीकरण न हो पाना।",
+        "भारतीय समाजशास्त्री एम.एन. श्रीनिवास (रामपुरा गाँव अध्ययन — 'The Remembered Village') सहभागी अवलोकन के अमर उदाहरण हैं।"
+      ],
+      "pointsEn": [
+        "Max Weber stressed separating personal values from objective sociological analysis during data collection.",
+        "Proper stratified random sampling lets researchers generalise reliably without interviewing millions.",
+        "Ethnography gives rich depth yet takes years, covers small groups and cannot easily generalise nationwide.",
+        "M.N. Srinivas's Rampura fieldwork ('The Remembered Village') is a classic Indian ethnographic masterpiece."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "यदि आपको 'छात्रों पर ऑनलाइन पढ़ाई का प्रभाव' जानना हो, तो सर्वेक्षण मात्रात्मक आँकड़े देगा जबकि 10 छात्रों का साक्षात्कार गहरे कारण बताएगा।",
+        "प्रश्नावली में पक्षपाती प्रश्न ('क्या आप इस खराब नियम के विरुद्ध हैं?') कभी नहीं रखने चाहिए।",
+        "भारतीय नृविज्ञानियों ने गाँवों के साथ-साथ शहरी झुग्गियों व कारखानों में भी सहभागी अवलोकन का प्रयोग किया है।",
+        "कक्षा 11 समाजशास्त्र प्रोजेक्ट में 15–20 उत्तरदाताओं का लघु सर्वे व 2–3 केस स्टडी आदर्श संयोजन हैं।",
+        "सारणी त्वरित बिंदु: सर्वेक्षण (Survey) — मात्रात्मक; प्रश्नावली व यादृच्छिक नमूना (लाभ: बड़े जनसमूह पर लागू; सीमा: सतही उत्तर व गैर-उत्तर); सहभागी अवलोकन — गुणात्मक; समुदाय के साथ लंबे समय रहना (लाभ: गहन आंतरिक समझ; सीमा: छोटा क्षेत्र, समयसाध्य); गहन साक्षात्कार — गुणात्मक; आमने-सामने लचीली बातचीत (लाभ: जटिल भावना/अनुभव स्पष्ट; सीमा: साक्षात्कारकर्ता पूर्वाग्रह); ऐतिहासिक/अभिलेखीय — द्वितीयक; जनगणना, दस्तावेज, समाचार (लाभ: दीर्घकालीन तुलना; सीमा: अतीत की अपूर्ण प्रविष्टियाँ)।"
+      ],
+      "pointsEn": [
+        "Studying online learning impact benefits from pairing an MCQ survey with 5–10 open interviews.",
+        "Avoid leading questions in questionnaires; keep wording neutral and respectful.",
+        "Indian fieldwork spans villages, tribal belts, factory floors and urban migrant neighbourhoods.",
+        "Combining brief statistics with vivid interview quotes strengthens Class 11 Sociology project reports.",
+        "Quick table highlight: Survey Method — Quantitative; questionnaire & random sample (Pro: Broad generalisation; Con: Shallow depth); Participant Observation — Qualitative; long-term ethnography (Pro: Rich insider context; Con: Small group, slow); In-depth Interview — Qualitative; semi-structured dialogue (Pro: Clarifies nuanced motives; Con: Small N, interviewer bias); Secondary / Archival — Historical records, Census & media (Pro: Tracks long-run shifts; Con: Possible archive gaps)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "वस्तुनिष्ठता बनाम आत्म-चिंतनशीलता — वस्तुनिष्ठता (पूर्वाग्रह रहित तटस्थ निरीक्षण); आत्म-चिंतनशीलता (शोधकर्ता द्वारा स्वयं अपने पूर्वाग्रहों व स्थिति की निरंतर आलोचनात्मक जाँच)।",
+        "व्यष्टि बनाम समष्टि पद्धतियाँ — समष्टि/मात्रात्मक (बड़े नमूने, प्रश्नावली, सर्वेक्षण — सामान्य प्रवृत्तियाँ); व्यष्टि/गुणात्मक (गहन साक्षात्कार, सहभागी अवलोकन — गहरी समझ)।",
+        "सहभागी अवलोकन (Fieldwork) — ब्रोनिस्लॉ मालिनोव्स्की की नृजातिविज्ञान (Ethnography) विधि — शोधकर्ता महीनों समुदाय के बीच रहकर उनकी भाषा व जीवन को भीतर से देखता है।",
+        "सर्वेक्षण (Survey) विधि — बड़ी जनसंख्या के एक प्रतिनिधि नमूने (Sample) से मानकीकृत प्रश्नावली द्वारा व्यापक आंकड़े एकत्र करना (जैसे NSO या चुनाव सर्वेक्षण)।",
+        "साक्षात्कार (Interview) — संरचित (पहले से तय प्रश्न — तुलना आसान) तथा असंरचित/गहन साक्षात्कार (लचीला संवाद — छिपी भावनाएँ समझने हेतु)।",
+        "द्वैत शोध (Triangulation) — अधिक विश्वसनीयता हेतु मात्रात्मक सर्वे व गुणात्मक अवलोकन दोनों को मिलाना; उत्तरदाताओं की सहमति व गोपनीयता अनिवार्य नैतिक नियम।"
+      ],
+      "pointsEn": [
+        "Objectivity & Reflexivity — Objectivity means unbiased neutrality; Reflexivity means researchers critically examine their own biases while studying people.",
+        "Micro vs Macro Methods — Macro/Quantitative (surveys, large stats); Micro/Qualitative (in-depth interviews, participant observation).",
+        "Participant Observation — Malinowski's ethnographic method: living within a community over months to grasp daily meanings firsthand.",
+        "Survey Method — Collects standardised data from a large representative sample using structured questionnaires (e.g. Census/NSO).",
+        "Structured & Unstructured Interview — Structured (fixed sequence for easy coding) vs Unstructured (open flexible dialogue probing deeper meanings).",
+        "Triangulation & Research Ethics — Combining survey numbers with qualitative observation for accuracy; informed consent & privacy are non-negotiable."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "तुलना तालिका: सर्वेक्षण विधि बनाम सहभागी अवलोकन (गुणात्मक बनाम मात्रात्मक, समय, सीमाएँ, नमूना) तैयार करें।",
+        "प्रोजेक्ट कार्य: 'सोशल मीडिया का किशोरों की नींद व पढ़ाई पर प्रभाव' विषय पर 10 प्रश्नों की प्रश्नावली व 20 मित्रों का सर्वे लिखें।",
+        "अभ्यास: 'समाजशास्त्र में प्राकृतिक विज्ञानों जैसी पूर्ण वस्तुनिष्ठता क्यों कठिन है?' — 3 कारण (मानव भावना, शोधकर्ता स्वयं समाज का हिस्सा) लिखें।",
+        "परीक्षा टिप: 'हॉथोर्न प्रभाव' (निरीक्षण किए जाने पर लोगों का व्यवहार बदलना) व 'आत्म-चिंतनशीलता' (Reflexivity) जरूर लिखें।"
+      ],
+      "pointsEn": [
+        "Comparison sheet: Contrast Survey vs Participant Observation across sample size, depth, cost & bias risks.",
+        "Project file: Design a 10-item questionnaire on Teen Screen Time & Sleep and tabulate 20 responses.",
+        "Question: Why is pure natural-science Objectivity challenging in Sociology? (Human researcher studies thinking humans).",
+        "Exam tip: Mention Malinowski (Trobriand Islands), M.N. Srinivas (Rampura) and Hawthorne/Observer effect."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "समाजशास्त्रीय अनुसंधान पद्धतियों की तुलना",
+      "titleEn": "Comparison of Sociological Research Methods",
+      "headersHi": [
+        "पद्धति",
+        "प्रकृति व विधि",
+        "मुख्य लाभ व सीमा"
+      ],
+      "headersEn": [
+        "Method",
+        "Approach & Tool",
+        "Strength & Limitation"
+      ],
+      "rowsHi": [
+        [
+          "सर्वेक्षण (Survey)",
+          "मात्रात्मक; प्रश्नावली व यादृच्छिक नमूना",
+          "लाभ: बड़े जनसमूह पर लागू; सीमा: सतही उत्तर व गैर-उत्तर"
+        ],
+        [
+          "सहभागी अवलोकन",
+          "गुणात्मक; समुदाय के साथ लंबे समय रहना",
+          "लाभ: गहन आंतरिक समझ; सीमा: छोटा क्षेत्र, समयसाध्य"
+        ],
+        [
+          "गहन साक्षात्कार",
+          "गुणात्मक; आमने-सामने लचीली बातचीत",
+          "लाभ: जटिल भावना/अनुभव स्पष्ट; सीमा: साक्षात्कारकर्ता पूर्वाग्रह"
+        ],
+        [
+          "ऐतिहासिक/अभिलेखीय",
+          "द्वितीयक; जनगणना, दस्तावेज, समाचार",
+          "लाभ: दीर्घकालीन तुलना; सीमा: अतीत की अपूर्ण प्रविष्टियाँ"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Survey Method",
+          "Quantitative; questionnaire & random sample",
+          "Pro: Broad generalisation; Con: Shallow depth"
+        ],
+        [
+          "Participant Observation",
+          "Qualitative; long-term ethnography",
+          "Pro: Rich insider context; Con: Small group, slow"
+        ],
+        [
+          "In-depth Interview",
+          "Qualitative; semi-structured dialogue",
+          "Pro: Clarifies nuanced motives; Con: Small N, interviewer bias"
+        ],
+        [
+          "Secondary / Archival",
+          "Historical records, Census & media",
+          "Pro: Tracks long-run shifts; Con: Possible archive gaps"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'समाजशास्त्र — अनुसंधान पद्धतियाँ एवं प्रोजेक्ट' अध्याय के संदर्भ में 'वस्तुनिष्ठता बनाम आत्म-चिंतनशीलता' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Objectivity & Reflexivity' in the context of 'Doing Sociology — Research Methods & Project Work'.",
+      "answerHi": "वस्तुनिष्ठता बनाम आत्म-चिंतनशीलता: वस्तुनिष्ठता (पूर्वाग्रह रहित तटस्थ निरीक्षण); आत्म-चिंतनशीलता (शोधकर्ता द्वारा स्वयं अपने पूर्वाग्रहों व स्थिति की निरंतर आलोचनात्मक जाँच)।",
+      "answerEn": "Objectivity & Reflexivity: Objectivity means unbiased neutrality; Reflexivity means researchers critically examine their own biases while studying people."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'व्यष्टि बनाम समष्टि पद्धतियाँ' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Micro vs Macro Methods'?",
+      "answerHi": "व्यष्टि बनाम समष्टि पद्धतियाँ: समष्टि/मात्रात्मक (बड़े नमूने, प्रश्नावली, सर्वेक्षण — सामान्य प्रवृत्तियाँ); व्यष्टि/गुणात्मक (गहन साक्षात्कार, सहभागी अवलोकन — गहरी समझ)।",
+      "answerEn": "Micro vs Macro Methods: Macro/Quantitative (surveys, large stats); Micro/Qualitative (in-depth interviews, participant observation)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'समाजशास्त्र — अनुसंधान पद्धतियाँ एवं प्रोजेक्ट' में 'सहभागी अवलोकन (Fieldwork)' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Participant Observation' in 'Doing Sociology — Research Methods & Project Work' in one sentence.",
+      "answerHi": "सहभागी अवलोकन (Fieldwork) का अर्थ ब्रोनिस्लॉ मालिनोव्स्की की नृजातिविज्ञान (Ethnography) विधि — शोधकर्ता महीनों समुदाय के बीच रहकर उनकी भाषा व जीवन को भीतर से देखता है है।",
+      "answerEn": "Participant Observation refers to Malinowski's ethnographic method: living within a community over months to grasp daily meanings firsthand."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'सर्वेक्षण (Survey) विधि' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Survey Method' used?",
+      "answerHi": "सर्वेक्षण (Survey) विधि: बड़ी जनसंख्या के एक प्रतिनिधि नमूने (Sample) से मानकीकृत प्रश्नावली द्वारा व्यापक आंकड़े एकत्र करना (जैसे NSO या चुनाव सर्वेक्षण)।",
+      "answerEn": "Survey Method: Collects standardised data from a large representative sample using structured questionnaires (e.g. Census/NSO)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'समाजशास्त्र — अनुसंधान पद्धतियाँ एवं प्रोजेक्ट' में 'वस्तुनिष्ठता बनाम आत्म-चिंतनशीलता' और 'व्यष्टि बनाम समष्टि पद्धतियाँ' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Objectivity & Reflexivity' and 'Micro vs Macro Methods' in 'Doing Sociology — Research Methods & Project Work'.",
+      "answerHi": "(1) वस्तुनिष्ठता बनाम आत्म-चिंतनशीलता: वस्तुनिष्ठता (पूर्वाग्रह रहित तटस्थ निरीक्षण); आत्म-चिंतनशीलता (शोधकर्ता द्वारा स्वयं अपने पूर्वाग्रहों व स्थिति की निरंतर आलोचनात्मक जाँच)। (2) व्यष्टि बनाम समष्टि पद्धतियाँ: समष्टि/मात्रात्मक (बड़े नमूने, प्रश्नावली, सर्वेक्षण — सामान्य प्रवृत्तियाँ); व्यष्टि/गुणात्मक (गहन साक्षात्कार, सहभागी अवलोकन — गहरी समझ)। (3) समाजशास्त्र में 'मूल्य-तटस्थता' (Value Neutrality - मैक्स वेबर) का अर्थ अपने व्यक्तिगत नैतिक निर्णय शोध निष्कर्षों पर न थोपना है।",
+      "answerEn": "(1) Objectivity & Reflexivity: Objectivity means unbiased neutrality; Reflexivity means researchers critically examine their own biases while studying people. (2) Micro vs Macro Methods: Macro/Quantitative (surveys, large stats); Micro/Qualitative (in-depth interviews, participant observation). (3) Max Weber stressed separating personal values from objective sociological analysis during data collection."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'सहभागी अवलोकन (Fieldwork)' तथा 'साक्षात्कार (Interview)' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Participant Observation' and 'Structured & Unstructured Interview'.",
+      "answerHi": "(1) सहभागी अवलोकन (Fieldwork): ब्रोनिस्लॉ मालिनोव्स्की की नृजातिविज्ञान (Ethnography) विधि — शोधकर्ता महीनों समुदाय के बीच रहकर उनकी भाषा व जीवन को भीतर से देखता है। (2) साक्षात्कार (Interview): संरचित (पहले से तय प्रश्न — तुलना आसान) तथा असंरचित/गहन साक्षात्कार (लचीला संवाद — छिपी भावनाएँ समझने हेतु)। (3) व्यावहारिक पक्ष: यदि आपको 'छात्रों पर ऑनलाइन पढ़ाई का प्रभाव' जानना हो, तो सर्वेक्षण मात्रात्मक आँकड़े देगा जबकि 10 छात्रों का साक्षात्कार गहरे कारण बताएगा।",
+      "answerEn": "(1) Participant Observation: Malinowski's ethnographic method: living within a community over months to grasp daily meanings firsthand. (2) Structured & Unstructured Interview: Structured (fixed sequence for easy coding) vs Unstructured (open flexible dialogue probing deeper meanings). (3) Practical relevance: Studying online learning impact benefits from pairing an MCQ survey with 5–10 open interviews."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'समाजशास्त्र — अनुसंधान पद्धतियाँ एवं प्रोजेक्ट' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Doing Sociology — Research Methods & Project Work' in three points.",
+      "answerHi": "(1) यदि आपको 'छात्रों पर ऑनलाइन पढ़ाई का प्रभाव' जानना हो, तो सर्वेक्षण मात्रात्मक आँकड़े देगा जबकि 10 छात्रों का साक्षात्कार गहरे कारण बताएगा। (2) प्रश्नावली में पक्षपाती प्रश्न ('क्या आप इस खराब नियम के विरुद्ध हैं?') कभी नहीं रखने चाहिए। (3) भारतीय नृविज्ञानियों ने गाँवों के साथ-साथ शहरी झुग्गियों व कारखानों में भी सहभागी अवलोकन का प्रयोग किया है।",
+      "answerEn": "(1) Studying online learning impact benefits from pairing an MCQ survey with 5–10 open interviews. (2) Avoid leading questions in questionnaires; keep wording neutral and respectful. (3) Indian fieldwork spans villages, tribal belts, factory floors and urban migrant neighbourhoods."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'समाजशास्त्र — अनुसंधान पद्धतियाँ एवं प्रोजेक्ट' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Doing Sociology — Research Methods & Project Work'.",
+      "answerHi": "(1) तुलना तालिका: सर्वेक्षण विधि बनाम सहभागी अवलोकन (गुणात्मक बनाम मात्रात्मक, समय, सीमाएँ, नमूना) तैयार करें। (2) प्रोजेक्ट कार्य: 'सोशल मीडिया का किशोरों की नींद व पढ़ाई पर प्रभाव' विषय पर 10 प्रश्नों की प्रश्नावली व 20 मित्रों का सर्वे लिखें। (3) अभ्यास: 'समाजशास्त्र में प्राकृतिक विज्ञानों जैसी पूर्ण वस्तुनिष्ठता क्यों कठिन है?' — 3 कारण (मानव भावना, शोधकर्ता स्वयं समाज का हिस्सा) लिखें।",
+      "answerEn": "(1) Comparison sheet: Contrast Survey vs Participant Observation across sample size, depth, cost & bias risks. (2) Project file: Design a 10-item questionnaire on Teen Screen Time & Sleep and tabulate 20 responses. (3) Question: Why is pure natural-science Objectivity challenging in Sociology? (Human researcher studies thinking humans)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'समाजशास्त्र — अनुसंधान पद्धतियाँ एवं प्रोजेक्ट' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Doing Sociology — Research Methods & Project Work'.",
+      "answerHi": "समाजशास्त्री समाज का अध्ययन करने हेतु सर्वेक्षण (Survey), साक्षात्कार (Interview) और सहभागी अवलोकन (Participant Observation / Fieldwork) जैसी वैज्ञानिक पद्धतियों का उपयोग करते हैं। वस्तुनिष्ठता व आत्म-चिंतनशीलता इसकी प्रमुख कसौटी हैं। मुख्य घटक: (1) समाजशास्त्र में 'मूल्य-तटस्थता' (Value Neutrality - मैक्स वेबर) का अर्थ अपने व्यक्तिगत नैतिक निर्णय शोध निष्कर्षों पर न थोपना है। (2) प्रतिचयन के दो नियम: जनसंख्या का आकार चाहे जितना बड़ा हो, सटीक प्रतिचयन तकनीक (स्तरीकरण व यादृच्छिकता) बिना पक्षपात के हर वर्ग को प्रतिनिधित्व देती है। (3) सहभागी अवलोकन की सीमाएँ: केवल छोटे समुदाय तक सीमित, अत्यधिक समय (1–2 वर्ष) लगना, व निष्कर्षों का पूरे देश पर सामान्यीकरण न हो पाना। (4) भारतीय समाजशास्त्री एम.एन. श्रीनिवास (रामपुरा गाँव अध्ययन — 'The Remembered Village') सहभागी अवलोकन के अमर उदाहरण हैं। तुलनात्मक सारणी के अनुसार: सर्वेक्षण (Survey) — मात्रात्मक; प्रश्नावली व यादृच्छिक नमूना (लाभ: बड़े जनसमूह पर लागू; सीमा: सतही उत्तर व गैर-उत्तर); सहभागी अवलोकन — गुणात्मक; समुदाय के साथ लंबे समय रहना (लाभ: गहन आंतरिक समझ; सीमा: छोटा क्षेत्र, समयसाध्य); गहन साक्षात्कार — गुणात्मक; आमने-सामने लचीली बातचीत (लाभ: जटिल भावना/अनुभव स्पष्ट; सीमा: साक्षात्कारकर्ता पूर्वाग्रह); ऐतिहासिक/अभिलेखीय — द्वितीयक; जनगणना, दस्तावेज, समाचार (लाभ: दीर्घकालीन तुलना; सीमा: अतीत की अपूर्ण प्रविष्टियाँ)।",
+      "answerEn": "Sociologists study society scientifically using Surveys, Interviews and Participant Observation (Ethnography), balancing strict Objectivity with empathetic Reflexivity and ethical field conduct. Core components: (1) Max Weber stressed separating personal values from objective sociological analysis during data collection. (2) Proper stratified random sampling lets researchers generalise reliably without interviewing millions. (3) Ethnography gives rich depth yet takes years, covers small groups and cannot easily generalise nationwide. (4) M.N. Srinivas's Rampura fieldwork ('The Remembered Village') is a classic Indian ethnographic masterpiece. Key comparison: Survey Method — Quantitative; questionnaire & random sample (Pro: Broad generalisation; Con: Shallow depth); Participant Observation — Qualitative; long-term ethnography (Pro: Rich insider context; Con: Small group, slow); In-depth Interview — Qualitative; semi-structured dialogue (Pro: Clarifies nuanced motives; Con: Small N, interviewer bias); Secondary / Archival — Historical records, Census & media (Pro: Tracks long-run shifts; Con: Possible archive gaps)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'समाजशास्त्र — अनुसंधान पद्धतियाँ एवं प्रोजेक्ट' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Doing Sociology — Research Methods & Project Work' with examples.",
+      "answerHi": "तुलनात्मक विवरण (समाजशास्त्रीय अनुसंधान पद्धतियों की तुलना): सर्वेक्षण (Survey) — मात्रात्मक; प्रश्नावली व यादृच्छिक नमूना (लाभ: बड़े जनसमूह पर लागू; सीमा: सतही उत्तर व गैर-उत्तर); सहभागी अवलोकन — गुणात्मक; समुदाय के साथ लंबे समय रहना (लाभ: गहन आंतरिक समझ; सीमा: छोटा क्षेत्र, समयसाध्य); गहन साक्षात्कार — गुणात्मक; आमने-सामने लचीली बातचीत (लाभ: जटिल भावना/अनुभव स्पष्ट; सीमा: साक्षात्कारकर्ता पूर्वाग्रह); ऐतिहासिक/अभिलेखीय — द्वितीयक; जनगणना, दस्तावेज, समाचार (लाभ: दीर्घकालीन तुलना; सीमा: अतीत की अपूर्ण प्रविष्टियाँ)। इसके अतिरिक्त सर्वेक्षण (Survey) विधि (बड़ी जनसंख्या के एक प्रतिनिधि नमूने (Sample) से मानकीकृत प्रश्नावली द्वारा व्यापक आंकड़े एकत्र करना (जैसे NSO या चुनाव सर्वेक्षण)) तथा द्वैत शोध (Triangulation) (अधिक विश्वसनीयता हेतु मात्रात्मक सर्वे व गुणात्मक अवलोकन दोनों को मिलाना; उत्तरदाताओं की सहमति व गोपनीयता अनिवार्य नैतिक नियम) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Comparison of Sociological Research Methods): Survey Method — Quantitative; questionnaire & random sample (Pro: Broad generalisation; Con: Shallow depth); Participant Observation — Qualitative; long-term ethnography (Pro: Rich insider context; Con: Small group, slow); In-depth Interview — Qualitative; semi-structured dialogue (Pro: Clarifies nuanced motives; Con: Small N, interviewer bias); Secondary / Archival — Historical records, Census & media (Pro: Tracks long-run shifts; Con: Possible archive gaps). Furthermore, Survey Method (Collects standardised data from a large representative sample using structured questionnaires (e.g. Census/NSO)) and Triangulation & Research Ethics (Combining survey numbers with qualitative observation for accuracy; informed consent & privacy are non-negotiable) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'समाजशास्त्र — अनुसंधान पद्धतियाँ एवं प्रोजेक्ट' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Doing Sociology — Research Methods & Project Work' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) यदि आपको 'छात्रों पर ऑनलाइन पढ़ाई का प्रभाव' जानना हो, तो सर्वेक्षण मात्रात्मक आँकड़े देगा जबकि 10 छात्रों का साक्षात्कार गहरे कारण बताएगा। (2) प्रश्नावली में पक्षपाती प्रश्न ('क्या आप इस खराब नियम के विरुद्ध हैं?') कभी नहीं रखने चाहिए। (3) भारतीय नृविज्ञानियों ने गाँवों के साथ-साथ शहरी झुग्गियों व कारखानों में भी सहभागी अवलोकन का प्रयोग किया है। (4) साक्षात्कार (Interview): संरचित (पहले से तय प्रश्न — तुलना आसान) तथा असंरचित/गहन साक्षात्कार (लचीला संवाद — छिपी भावनाएँ समझने हेतु)। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Studying online learning impact benefits from pairing an MCQ survey with 5–10 open interviews. (2) Avoid leading questions in questionnaires; keep wording neutral and respectful. (3) Indian fieldwork spans villages, tribal belts, factory floors and urban migrant neighbourhoods. (4) Structured & Unstructured Interview: Structured (fixed sequence for easy coding) vs Unstructured (open flexible dialogue probing deeper meanings). Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'समाजशास्त्र — अनुसंधान पद्धतियाँ एवं प्रोजेक्ट' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Doing Sociology — Research Methods & Project Work'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) तुलना तालिका: सर्वेक्षण विधि बनाम सहभागी अवलोकन (गुणात्मक बनाम मात्रात्मक, समय, सीमाएँ, नमूना) तैयार करें। (2) प्रोजेक्ट कार्य: 'सोशल मीडिया का किशोरों की नींद व पढ़ाई पर प्रभाव' विषय पर 10 प्रश्नों की प्रश्नावली व 20 मित्रों का सर्वे लिखें। (3) अभ्यास: 'समाजशास्त्र में प्राकृतिक विज्ञानों जैसी पूर्ण वस्तुनिष्ठता क्यों कठिन है?' — 3 कारण (मानव भावना, शोधकर्ता स्वयं समाज का हिस्सा) लिखें। (4) परीक्षा टिप: 'हॉथोर्न प्रभाव' (निरीक्षण किए जाने पर लोगों का व्यवहार बदलना) व 'आत्म-चिंतनशीलता' (Reflexivity) जरूर लिखें। मौखिकी हेतु सभी मुख्य शब्द (वस्तुनिष्ठता बनाम आत्म-चिंतनशीलता, व्यष्टि बनाम समष्टि पद्धतियाँ, सहभागी अवलोकन (Fieldwork)) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Comparison sheet: Contrast Survey vs Participant Observation across sample size, depth, cost & bias risks. (2) Project file: Design a 10-item questionnaire on Teen Screen Time & Sleep and tabulate 20 responses. (3) Question: Why is pure natural-science Objectivity challenging in Sociology? (Human researcher studies thinking humans). (4) Exam tip: Mention Malinowski (Trobriand Islands), M.N. Srinivas (Rampura) and Hawthorne/Observer effect. Keep core terms (Objectivity & Reflexivity, Micro vs Macro Methods, Participant Observation) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'समाजशास्त्र — अनुसंधान पद्धतियाँ एवं प्रोजेक्ट' के अंतर्गत किसका अर्थ \"वस्तुनिष्ठता (पूर्वाग्रह रहित तटस्थ निरीक्षण); आत्म-चिंतनशीलता (शोधकर्ता द्वारा स्वयं अपने पूर्वाग्रहों व स्थिति की निरंतर आलोचनात्मक जाँच)\" है?",
+      "questionEn": "Under 'Doing Sociology — Research Methods & Project Work', which concept means \"Objectivity means unbiased neutrality; Reflexivity means researchers critically examine their own biases while studying people\"?",
+      "optionsHi": [
+        "व्यष्टि बनाम समष्टि पद्धतियाँ",
+        "वस्तुनिष्ठता बनाम आत्म-चिंतनशीलता",
+        "सहभागी अवलोकन (Fieldwork)",
+        "सर्वेक्षण (Survey) विधि"
+      ],
+      "optionsEn": [
+        "Micro vs Macro Methods",
+        "Objectivity & Reflexivity",
+        "Participant Observation",
+        "Survey Method"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "वस्तुनिष्ठता बनाम आत्म-चिंतनशीलता: वस्तुनिष्ठता (पूर्वाग्रह रहित तटस्थ निरीक्षण); आत्म-चिंतनशीलता (शोधकर्ता द्वारा स्वयं अपने पूर्वाग्रहों व स्थिति की निरंतर आलोचनात्मक जाँच)।",
+      "explanationEn": "Objectivity & Reflexivity: Objectivity means unbiased neutrality; Reflexivity means researchers critically examine their own biases while studying people."
+    },
+    {
+      "id": 2,
+      "questionHi": "'समाजशास्त्र — अनुसंधान पद्धतियाँ एवं प्रोजेक्ट' के अंतर्गत किसका अर्थ \"समष्टि/मात्रात्मक (बड़े नमूने, प्रश्नावली, सर्वेक्षण — सामान्य प्रवृत्तियाँ); व्यष्टि/गुणात्मक (गहन साक्षात्कार, सहभागी अवलोकन — गहरी समझ)\" है?",
+      "questionEn": "Under 'Doing Sociology — Research Methods & Project Work', which concept means \"Macro/Quantitative (surveys, large stats); Micro/Qualitative (in-depth interviews, participant observation)\"?",
+      "optionsHi": [
+        "सहभागी अवलोकन (Fieldwork)",
+        "सर्वेक्षण (Survey) विधि",
+        "व्यष्टि बनाम समष्टि पद्धतियाँ",
+        "साक्षात्कार (Interview)"
+      ],
+      "optionsEn": [
+        "Participant Observation",
+        "Survey Method",
+        "Micro vs Macro Methods",
+        "Structured & Unstructured Interview"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "व्यष्टि बनाम समष्टि पद्धतियाँ: समष्टि/मात्रात्मक (बड़े नमूने, प्रश्नावली, सर्वेक्षण — सामान्य प्रवृत्तियाँ); व्यष्टि/गुणात्मक (गहन साक्षात्कार, सहभागी अवलोकन — गहरी समझ)।",
+      "explanationEn": "Micro vs Macro Methods: Macro/Quantitative (surveys, large stats); Micro/Qualitative (in-depth interviews, participant observation)."
+    },
+    {
+      "id": 3,
+      "questionHi": "'समाजशास्त्र — अनुसंधान पद्धतियाँ एवं प्रोजेक्ट' के अंतर्गत किसका अर्थ \"ब्रोनिस्लॉ मालिनोव्स्की की नृजातिविज्ञान (Ethnography) विधि — शोधकर्ता महीनों समुदाय के बीच रहकर उनकी भाषा व जीवन को भीतर से देखता है\" है?",
+      "questionEn": "Under 'Doing Sociology — Research Methods & Project Work', which concept means \"Malinowski's ethnographic method: living within a community over months to grasp daily meanings firsthand\"?",
+      "optionsHi": [
+        "सर्वेक्षण (Survey) विधि",
+        "साक्षात्कार (Interview)",
+        "द्वैत शोध (Triangulation)",
+        "सहभागी अवलोकन (Fieldwork)"
+      ],
+      "optionsEn": [
+        "Survey Method",
+        "Structured & Unstructured Interview",
+        "Triangulation & Research Ethics",
+        "Participant Observation"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सहभागी अवलोकन (Fieldwork): ब्रोनिस्लॉ मालिनोव्स्की की नृजातिविज्ञान (Ethnography) विधि — शोधकर्ता महीनों समुदाय के बीच रहकर उनकी भाषा व जीवन को भीतर से देखता है।",
+      "explanationEn": "Participant Observation: Malinowski's ethnographic method: living within a community over months to grasp daily meanings firsthand."
+    },
+    {
+      "id": 4,
+      "questionHi": "'समाजशास्त्र — अनुसंधान पद्धतियाँ एवं प्रोजेक्ट' के अंतर्गत किसका अर्थ \"बड़ी जनसंख्या के एक प्रतिनिधि नमूने (Sample) से मानकीकृत प्रश्नावली द्वारा व्यापक आंकड़े एकत्र करना (जैसे NSO या चुनाव सर्वेक्षण)\" है?",
+      "questionEn": "Under 'Doing Sociology — Research Methods & Project Work', which concept means \"Collects standardised data from a large representative sample using structured questionnaires (e.g. Census/NSO)\"?",
+      "optionsHi": [
+        "सर्वेक्षण (Survey) विधि",
+        "साक्षात्कार (Interview)",
+        "द्वैत शोध (Triangulation)",
+        "वस्तुनिष्ठता बनाम आत्म-चिंतनशीलता"
+      ],
+      "optionsEn": [
+        "Survey Method",
+        "Structured & Unstructured Interview",
+        "Triangulation & Research Ethics",
+        "Objectivity & Reflexivity"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सर्वेक्षण (Survey) विधि: बड़ी जनसंख्या के एक प्रतिनिधि नमूने (Sample) से मानकीकृत प्रश्नावली द्वारा व्यापक आंकड़े एकत्र करना (जैसे NSO या चुनाव सर्वेक्षण)।",
+      "explanationEn": "Survey Method: Collects standardised data from a large representative sample using structured questionnaires (e.g. Census/NSO)."
+    },
+    {
+      "id": 5,
+      "questionHi": "'समाजशास्त्र — अनुसंधान पद्धतियाँ एवं प्रोजेक्ट' के अंतर्गत किसका अर्थ \"संरचित (पहले से तय प्रश्न — तुलना आसान) तथा असंरचित/गहन साक्षात्कार (लचीला संवाद — छिपी भावनाएँ समझने हेतु)\" है?",
+      "questionEn": "Under 'Doing Sociology — Research Methods & Project Work', which concept means \"Structured (fixed sequence for easy coding) vs Unstructured (open flexible dialogue probing deeper meanings)\"?",
+      "optionsHi": [
+        "द्वैत शोध (Triangulation)",
+        "साक्षात्कार (Interview)",
+        "वस्तुनिष्ठता बनाम आत्म-चिंतनशीलता",
+        "व्यष्टि बनाम समष्टि पद्धतियाँ"
+      ],
+      "optionsEn": [
+        "Triangulation & Research Ethics",
+        "Structured & Unstructured Interview",
+        "Objectivity & Reflexivity",
+        "Micro vs Macro Methods"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "साक्षात्कार (Interview): संरचित (पहले से तय प्रश्न — तुलना आसान) तथा असंरचित/गहन साक्षात्कार (लचीला संवाद — छिपी भावनाएँ समझने हेतु)।",
+      "explanationEn": "Structured & Unstructured Interview: Structured (fixed sequence for easy coding) vs Unstructured (open flexible dialogue probing deeper meanings)."
+    },
+    {
+      "id": 6,
+      "questionHi": "'समाजशास्त्र — अनुसंधान पद्धतियाँ एवं प्रोजेक्ट' के अंतर्गत किसका अर्थ \"अधिक विश्वसनीयता हेतु मात्रात्मक सर्वे व गुणात्मक अवलोकन दोनों को मिलाना; उत्तरदाताओं की सहमति व गोपनीयता अनिवार्य नैतिक नियम\" है?",
+      "questionEn": "Under 'Doing Sociology — Research Methods & Project Work', which concept means \"Combining survey numbers with qualitative observation for accuracy; informed consent & privacy are non-negotiable\"?",
+      "optionsHi": [
+        "वस्तुनिष्ठता बनाम आत्म-चिंतनशीलता",
+        "व्यष्टि बनाम समष्टि पद्धतियाँ",
+        "द्वैत शोध (Triangulation)",
+        "सहभागी अवलोकन (Fieldwork)"
+      ],
+      "optionsEn": [
+        "Objectivity & Reflexivity",
+        "Micro vs Macro Methods",
+        "Triangulation & Research Ethics",
+        "Participant Observation"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "द्वैत शोध (Triangulation): अधिक विश्वसनीयता हेतु मात्रात्मक सर्वे व गुणात्मक अवलोकन दोनों को मिलाना; उत्तरदाताओं की सहमति व गोपनीयता अनिवार्य नैतिक नियम।",
+      "explanationEn": "Triangulation & Research Ethics: Combining survey numbers with qualitative observation for accuracy; informed consent & privacy are non-negotiable."
+    },
+    {
+      "id": 7,
+      "questionHi": "'वस्तुनिष्ठता बनाम आत्म-चिंतनशीलता' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Objectivity & Reflexivity'?",
+      "optionsHi": [
+        "समष्टि/मात्रात्मक (बड़े नमूने, प्रश्नावली, सर्वेक्षण — सामान्य प्रवृत्तियाँ); व्यष्टि/गुणात्मक (गहन साक्षात्कार, सहभागी अवलोकन — गहरी समझ)",
+        "ब्रोनिस्लॉ मालिनोव्स्की की नृजातिविज्ञान (Ethnography) विधि — शोधकर्ता महीनों समुदाय के बीच रहकर उनकी भाषा व जीवन को भीतर से देखता है",
+        "बड़ी जनसंख्या के एक प्रतिनिधि नमूने (Sample) से मानकीकृत प्रश्नावली द्वारा व्यापक आंकड़े एकत्र करना (जैसे NSO या चुनाव सर्वेक्षण)",
+        "वस्तुनिष्ठता (पूर्वाग्रह रहित तटस्थ निरीक्षण); आत्म-चिंतनशीलता (शोधकर्ता द्वारा स्वयं अपने पूर्वाग्रहों व स्थिति की निरंतर आलोचनात्मक जाँच)"
+      ],
+      "optionsEn": [
+        "Macro/Quantitative (surveys, large stats); Micro/Qualitative (in-depth interviews, participant observation)",
+        "Malinowski's ethnographic method: living within a community over months to grasp daily meanings firsthand",
+        "Collects standardised data from a large representative sample using structured questionnaires (e.g. Census/NSO)",
+        "Objectivity means unbiased neutrality; Reflexivity means researchers critically examine their own biases while studying people"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: वस्तुनिष्ठता बनाम आत्म-चिंतनशीलता का तात्पर्य वस्तुनिष्ठता (पूर्वाग्रह रहित तटस्थ निरीक्षण); आत्म-चिंतनशीलता (शोधकर्ता द्वारा स्वयं अपने पूर्वाग्रहों व स्थिति की निरंतर आलोचनात्मक जाँच) है।",
+      "explanationEn": "Correct: Objectivity & Reflexivity means Objectivity means unbiased neutrality; Reflexivity means researchers critically examine their own biases while studying people."
+    },
+    {
+      "id": 8,
+      "questionHi": "'व्यष्टि बनाम समष्टि पद्धतियाँ' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Micro vs Macro Methods'?",
+      "optionsHi": [
+        "समष्टि/मात्रात्मक (बड़े नमूने, प्रश्नावली, सर्वेक्षण — सामान्य प्रवृत्तियाँ); व्यष्टि/गुणात्मक (गहन साक्षात्कार, सहभागी अवलोकन — गहरी समझ)",
+        "ब्रोनिस्लॉ मालिनोव्स्की की नृजातिविज्ञान (Ethnography) विधि — शोधकर्ता महीनों समुदाय के बीच रहकर उनकी भाषा व जीवन को भीतर से देखता है",
+        "बड़ी जनसंख्या के एक प्रतिनिधि नमूने (Sample) से मानकीकृत प्रश्नावली द्वारा व्यापक आंकड़े एकत्र करना (जैसे NSO या चुनाव सर्वेक्षण)",
+        "संरचित (पहले से तय प्रश्न — तुलना आसान) तथा असंरचित/गहन साक्षात्कार (लचीला संवाद — छिपी भावनाएँ समझने हेतु)"
+      ],
+      "optionsEn": [
+        "Macro/Quantitative (surveys, large stats); Micro/Qualitative (in-depth interviews, participant observation)",
+        "Malinowski's ethnographic method: living within a community over months to grasp daily meanings firsthand",
+        "Collects standardised data from a large representative sample using structured questionnaires (e.g. Census/NSO)",
+        "Structured (fixed sequence for easy coding) vs Unstructured (open flexible dialogue probing deeper meanings)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: व्यष्टि बनाम समष्टि पद्धतियाँ का तात्पर्य समष्टि/मात्रात्मक (बड़े नमूने, प्रश्नावली, सर्वेक्षण — सामान्य प्रवृत्तियाँ); व्यष्टि/गुणात्मक (गहन साक्षात्कार, सहभागी अवलोकन — गहरी समझ) है।",
+      "explanationEn": "Correct: Micro vs Macro Methods means Macro/Quantitative (surveys, large stats); Micro/Qualitative (in-depth interviews, participant observation)."
+    },
+    {
+      "id": 9,
+      "questionHi": "'सहभागी अवलोकन (Fieldwork)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Participant Observation'?",
+      "optionsHi": [
+        "बड़ी जनसंख्या के एक प्रतिनिधि नमूने (Sample) से मानकीकृत प्रश्नावली द्वारा व्यापक आंकड़े एकत्र करना (जैसे NSO या चुनाव सर्वेक्षण)",
+        "ब्रोनिस्लॉ मालिनोव्स्की की नृजातिविज्ञान (Ethnography) विधि — शोधकर्ता महीनों समुदाय के बीच रहकर उनकी भाषा व जीवन को भीतर से देखता है",
+        "संरचित (पहले से तय प्रश्न — तुलना आसान) तथा असंरचित/गहन साक्षात्कार (लचीला संवाद — छिपी भावनाएँ समझने हेतु)",
+        "अधिक विश्वसनीयता हेतु मात्रात्मक सर्वे व गुणात्मक अवलोकन दोनों को मिलाना; उत्तरदाताओं की सहमति व गोपनीयता अनिवार्य नैतिक नियम"
+      ],
+      "optionsEn": [
+        "Collects standardised data from a large representative sample using structured questionnaires (e.g. Census/NSO)",
+        "Malinowski's ethnographic method: living within a community over months to grasp daily meanings firsthand",
+        "Structured (fixed sequence for easy coding) vs Unstructured (open flexible dialogue probing deeper meanings)",
+        "Combining survey numbers with qualitative observation for accuracy; informed consent & privacy are non-negotiable"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: सहभागी अवलोकन (Fieldwork) का तात्पर्य ब्रोनिस्लॉ मालिनोव्स्की की नृजातिविज्ञान (Ethnography) विधि — शोधकर्ता महीनों समुदाय के बीच रहकर उनकी भाषा व जीवन को भीतर से देखता है है।",
+      "explanationEn": "Correct: Participant Observation means Malinowski's ethnographic method: living within a community over months to grasp daily meanings firsthand."
+    },
+    {
+      "id": 10,
+      "questionHi": "'सर्वेक्षण (Survey) विधि' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Survey Method'?",
+      "optionsHi": [
+        "संरचित (पहले से तय प्रश्न — तुलना आसान) तथा असंरचित/गहन साक्षात्कार (लचीला संवाद — छिपी भावनाएँ समझने हेतु)",
+        "अधिक विश्वसनीयता हेतु मात्रात्मक सर्वे व गुणात्मक अवलोकन दोनों को मिलाना; उत्तरदाताओं की सहमति व गोपनीयता अनिवार्य नैतिक नियम",
+        "बड़ी जनसंख्या के एक प्रतिनिधि नमूने (Sample) से मानकीकृत प्रश्नावली द्वारा व्यापक आंकड़े एकत्र करना (जैसे NSO या चुनाव सर्वेक्षण)",
+        "वस्तुनिष्ठता (पूर्वाग्रह रहित तटस्थ निरीक्षण); आत्म-चिंतनशीलता (शोधकर्ता द्वारा स्वयं अपने पूर्वाग्रहों व स्थिति की निरंतर आलोचनात्मक जाँच)"
+      ],
+      "optionsEn": [
+        "Structured (fixed sequence for easy coding) vs Unstructured (open flexible dialogue probing deeper meanings)",
+        "Combining survey numbers with qualitative observation for accuracy; informed consent & privacy are non-negotiable",
+        "Collects standardised data from a large representative sample using structured questionnaires (e.g. Census/NSO)",
+        "Objectivity means unbiased neutrality; Reflexivity means researchers critically examine their own biases while studying people"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: सर्वेक्षण (Survey) विधि का तात्पर्य बड़ी जनसंख्या के एक प्रतिनिधि नमूने (Sample) से मानकीकृत प्रश्नावली द्वारा व्यापक आंकड़े एकत्र करना (जैसे NSO या चुनाव सर्वेक्षण) है।",
+      "explanationEn": "Correct: Survey Method means Collects standardised data from a large representative sample using structured questionnaires (e.g. Census/NSO)."
+    },
+    {
+      "id": 11,
+      "questionHi": "'साक्षात्कार (Interview)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Structured & Unstructured Interview'?",
+      "optionsHi": [
+        "अधिक विश्वसनीयता हेतु मात्रात्मक सर्वे व गुणात्मक अवलोकन दोनों को मिलाना; उत्तरदाताओं की सहमति व गोपनीयता अनिवार्य नैतिक नियम",
+        "वस्तुनिष्ठता (पूर्वाग्रह रहित तटस्थ निरीक्षण); आत्म-चिंतनशीलता (शोधकर्ता द्वारा स्वयं अपने पूर्वाग्रहों व स्थिति की निरंतर आलोचनात्मक जाँच)",
+        "समष्टि/मात्रात्मक (बड़े नमूने, प्रश्नावली, सर्वेक्षण — सामान्य प्रवृत्तियाँ); व्यष्टि/गुणात्मक (गहन साक्षात्कार, सहभागी अवलोकन — गहरी समझ)",
+        "संरचित (पहले से तय प्रश्न — तुलना आसान) तथा असंरचित/गहन साक्षात्कार (लचीला संवाद — छिपी भावनाएँ समझने हेतु)"
+      ],
+      "optionsEn": [
+        "Combining survey numbers with qualitative observation for accuracy; informed consent & privacy are non-negotiable",
+        "Objectivity means unbiased neutrality; Reflexivity means researchers critically examine their own biases while studying people",
+        "Macro/Quantitative (surveys, large stats); Micro/Qualitative (in-depth interviews, participant observation)",
+        "Structured (fixed sequence for easy coding) vs Unstructured (open flexible dialogue probing deeper meanings)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: साक्षात्कार (Interview) का तात्पर्य संरचित (पहले से तय प्रश्न — तुलना आसान) तथा असंरचित/गहन साक्षात्कार (लचीला संवाद — छिपी भावनाएँ समझने हेतु) है।",
+      "explanationEn": "Correct: Structured & Unstructured Interview means Structured (fixed sequence for easy coding) vs Unstructured (open flexible dialogue probing deeper meanings)."
+    },
+    {
+      "id": 12,
+      "questionHi": "'समाजशास्त्र — अनुसंधान पद्धतियाँ एवं प्रोजेक्ट' की मुख्य सारणी के अनुसार \"मात्रात्मक; प्रश्नावली व यादृच्छिक नमूना — लाभ: बड़े जनसमूह पर लागू; सीमा: सतही उत्तर व गैर-उत्तर\" किससे जुड़ा है?",
+      "questionEn": "According to 'Doing Sociology — Research Methods & Project Work' summary, which matches \"Quantitative; questionnaire & random sample — Pro: Broad generalisation; Con: Shallow depth\"?",
+      "optionsHi": [
+        "सहभागी अवलोकन",
+        "सर्वेक्षण (Survey)",
+        "गहन साक्षात्कार",
+        "ऐतिहासिक/अभिलेखीय"
+      ],
+      "optionsEn": [
+        "Participant Observation",
+        "Survey Method",
+        "In-depth Interview",
+        "Secondary / Archival"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार सर्वेक्षण (Survey) की विशेषता 'मात्रात्मक; प्रश्नावली व यादृच्छिक नमूना' (लाभ: बड़े जनसमूह पर लागू; सीमा: सतही उत्तर व गैर-उत्तर) है।",
+      "explanationEn": "From the table, Survey Method corresponds to 'Quantitative; questionnaire & random sample' (Pro: Broad generalisation; Con: Shallow depth)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'समाजशास्त्र — अनुसंधान पद्धतियाँ एवं प्रोजेक्ट' की मुख्य सारणी के अनुसार \"गुणात्मक; समुदाय के साथ लंबे समय रहना — लाभ: गहन आंतरिक समझ; सीमा: छोटा क्षेत्र, समयसाध्य\" किससे जुड़ा है?",
+      "questionEn": "According to 'Doing Sociology — Research Methods & Project Work' summary, which matches \"Qualitative; long-term ethnography — Pro: Rich insider context; Con: Small group, slow\"?",
+      "optionsHi": [
+        "गहन साक्षात्कार",
+        "ऐतिहासिक/अभिलेखीय",
+        "सहभागी अवलोकन",
+        "सर्वेक्षण (Survey)"
+      ],
+      "optionsEn": [
+        "In-depth Interview",
+        "Secondary / Archival",
+        "Participant Observation",
+        "Survey Method"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार सहभागी अवलोकन की विशेषता 'गुणात्मक; समुदाय के साथ लंबे समय रहना' (लाभ: गहन आंतरिक समझ; सीमा: छोटा क्षेत्र, समयसाध्य) है।",
+      "explanationEn": "From the table, Participant Observation corresponds to 'Qualitative; long-term ethnography' (Pro: Rich insider context; Con: Small group, slow)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'समाजशास्त्र — अनुसंधान पद्धतियाँ एवं प्रोजेक्ट' की मुख्य सारणी के अनुसार \"गुणात्मक; आमने-सामने लचीली बातचीत — लाभ: जटिल भावना/अनुभव स्पष्ट; सीमा: साक्षात्कारकर्ता पूर्वाग्रह\" किससे जुड़ा है?",
+      "questionEn": "According to 'Doing Sociology — Research Methods & Project Work' summary, which matches \"Qualitative; semi-structured dialogue — Pro: Clarifies nuanced motives; Con: Small N, interviewer bias\"?",
+      "optionsHi": [
+        "ऐतिहासिक/अभिलेखीय",
+        "सर्वेक्षण (Survey)",
+        "सहभागी अवलोकन",
+        "गहन साक्षात्कार"
+      ],
+      "optionsEn": [
+        "Secondary / Archival",
+        "Survey Method",
+        "Participant Observation",
+        "In-depth Interview"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार गहन साक्षात्कार की विशेषता 'गुणात्मक; आमने-सामने लचीली बातचीत' (लाभ: जटिल भावना/अनुभव स्पष्ट; सीमा: साक्षात्कारकर्ता पूर्वाग्रह) है।",
+      "explanationEn": "From the table, In-depth Interview corresponds to 'Qualitative; semi-structured dialogue' (Pro: Clarifies nuanced motives; Con: Small N, interviewer bias)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'समाजशास्त्र — अनुसंधान पद्धतियाँ एवं प्रोजेक्ट' की मुख्य सारणी के अनुसार \"द्वितीयक; जनगणना, दस्तावेज, समाचार — लाभ: दीर्घकालीन तुलना; सीमा: अतीत की अपूर्ण प्रविष्टियाँ\" किससे जुड़ा है?",
+      "questionEn": "According to 'Doing Sociology — Research Methods & Project Work' summary, which matches \"Historical records, Census & media — Pro: Tracks long-run shifts; Con: Possible archive gaps\"?",
+      "optionsHi": [
+        "ऐतिहासिक/अभिलेखीय",
+        "सर्वेक्षण (Survey)",
+        "सहभागी अवलोकन",
+        "गहन साक्षात्कार"
+      ],
+      "optionsEn": [
+        "Secondary / Archival",
+        "Survey Method",
+        "Participant Observation",
+        "In-depth Interview"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार ऐतिहासिक/अभिलेखीय की विशेषता 'द्वितीयक; जनगणना, दस्तावेज, समाचार' (लाभ: दीर्घकालीन तुलना; सीमा: अतीत की अपूर्ण प्रविष्टियाँ) है।",
+      "explanationEn": "From the table, Secondary / Archival corresponds to 'Historical records, Census & media' (Pro: Tracks long-run shifts; Con: Possible archive gaps)."
+    }
+  ]
+}

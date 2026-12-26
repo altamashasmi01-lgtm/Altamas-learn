@@ -1,0 +1,596 @@
+{
+  "classNumber": 11,
+  "subjectKey": "economics",
+  "adhyayNumber": 2,
+  "labelHi": "अध्याय 2",
+  "labelEn": "Chapter 2",
+  "bookHi": "अर्थशास्त्र में सांख्यिकी",
+  "bookEn": "Statistics for Economics",
+  "sectionHi": "अध्याय 2",
+  "sectionEn": "Chapter 2",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "आँकड़ों का संग्रह",
+  "titleEn": "Collection of Data",
+  "subtitleHi": "प्राथमिक-द्वितीयक स्रोत, प्रश्नावली निर्माण, प्रतिदर्श (Sampling) व NSSO",
+  "subtitleEn": "Primary/secondary sources, questionnaire design, Census vs Sampling & NSSO",
+  "summaryHi": "आँकड़ों के दो स्रोत हैं—प्राथमिक (प्रत्यक्ष सर्वेक्षण) व द्वितीयक (जनगणना, NSSO)। शोधकर्ता संपूर्ण जनसंख्या (जनगणना) या चुने हुए प्रतिदर्श (यादृच्छिक/गैर-यादृच्छिक) से आँकड़े एकत्र करते हैं।",
+  "summaryEn": "Data come from Primary (surveys, interviews) or Secondary sources (Census, NSSO). Investigators cover the entire population (Census) or a representative Sample (Random/Non-random) while minimising errors.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "प्राथमिक बनाम द्वितीयक आँकड़े",
+      "termEn": "Primary vs Secondary Data",
+      "meaningHi": "प्राथमिक (मौलिक, प्रत्यक्ष संग्रह, अधिक खर्च); द्वितीयक (पहले से संकलित रिपोर्ट, सस्ते व त्वरित)",
+      "meaningEn": "Primary (firsthand original data, higher cost/time); Secondary (pre-published records, quick & economical)"
+    },
+    {
+      "termHi": "प्रश्नावली के गुण",
+      "termEn": "Good Questionnaire Traits",
+      "meaningHi": "संक्षिप्त, सरल-स्पष्ट भाषा, क्रमबद्ध (सामान्य से विशिष्ट), दोहरे नकारात्मक या संवेदनशील प्रश्नों से बचाव",
+      "meaningEn": "Short, simple, unbiased wording moving from general to specific, avoiding leading/sensitive items"
+    },
+    {
+      "termHi": "जनगणना बनाम प्रतिदर्श",
+      "termEn": "Census vs Sample Survey",
+      "meaningHi": "जनगणना (प्रत्येक व्यक्ति का अध्ययन — 10 वर्षीय जनगणना); प्रतिदर्श (प्रतिनिधि अंश का अध्ययन — कम खर्च, तेज)",
+      "meaningEn": "Census covers every individual (complete enumeration); Sample studies a representative subset faster/cheaper"
+    },
+    {
+      "termHi": "यादृच्छिक प्रतिचयन (Random)",
+      "termEn": "Random Sampling",
+      "meaningHi": "प्रत्येक सदस्य को चुने जाने का समान अवसर (लॉटरी विधि, यादृच्छिक संख्या सारणी) — पक्षपात से मुक्त",
+      "meaningEn": "Every member has an equal chance of selection (lottery method, random tables) — eliminates bias"
+    },
+    {
+      "termHi": "प्रायोगिक / स्तरित प्रतिचयन",
+      "termEn": "Stratified & Systematic Sampling",
+      "meaningHi": "जनसंख्या को समान वर्गों (Strata) में बाँटकर प्रत्येक से यादृच्छिक चयन; पायलट सर्वेक्षण (Pre-testing) से प्रश्न जाँचना",
+      "meaningEn": "Dividing population into homogeneous strata before random draws; Pilot Survey pre-tests questionnaires"
+    },
+    {
+      "termHi": "प्रतिदर्श व गैर-प्रतिदर्श त्रुटियाँ",
+      "termEn": "Sampling vs Non-Sampling Errors",
+      "meaningHi": "प्रतिदर्श त्रुटि (नमूने व वास्तविक जनसंख्या में अंतर, आकार बढ़ाने से घटती है); गैर-प्रतिदर्श (लेखन/पक्षपात/अप्रतिक्रिया त्रुटि)",
+      "meaningEn": "Sampling error shrinks with larger sample; Non-sampling errors (recording, bias, non-response) are harder to fix"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "आँकड़ों के दो स्रोत हैं—प्राथमिक (प्रत्यक्ष सर्वेक्षण) व द्वितीयक (जनगणना, NSSO)। शोधकर्ता संपूर्ण जनसंख्या (जनगणना) या चुने हुए प्रतिदर्श (यादृच्छिक/गैर-यादृच्छिक) से आँकड़े एकत्र करते हैं।",
+        "पुस्तक संदर्भ: 'अर्थशास्त्र में सांख्यिकी' (अध्याय 2) के अंतर्गत 'आँकड़ों का संग्रह' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: प्राथमिक बनाम द्वितीयक आँकड़े — प्राथमिक (मौलिक, प्रत्यक्ष संग्रह, अधिक खर्च); द्वितीयक (पहले से संकलित रिपोर्ट, सस्ते व त्वरित)।",
+        "पूरक सिद्धांत: प्रश्नावली के गुण — संक्षिप्त, सरल-स्पष्ट भाषा, क्रमबद्ध (सामान्य से विशिष्ट), दोहरे नकारात्मक या संवेदनशील प्रश्नों से बचाव।"
+      ],
+      "pointsEn": [
+        "Data come from Primary (surveys, interviews) or Secondary sources (Census, NSSO). Investigators cover the entire population (Census) or a representative Sample (Random/Non-random) while minimising errors.",
+        "Textbook context: Within 'Statistics for Economics' (Chapter 2), 'Collection of Data' builds foundational mastery.",
+        "Core concept: Primary vs Secondary Data — Primary (firsthand original data, higher cost/time); Secondary (pre-published records, quick & economical).",
+        "Supporting idea: Good Questionnaire Traits — Short, simple, unbiased wording moving from general to specific, avoiding leading/sensitive items."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "सर्वेक्षण के 3 मुख्य तरीके: व्यक्तिगत साक्षात्कार (उच्च प्रतिक्रिया, महंगा), डाक प्रश्नावली (सस्ता, कम उत्तर) और टेलीफोन साक्षात्कार।",
+        "बंद सिरे वाले प्रश्न (हाँ/नहीं या बहुविकल्पीय) का विश्लेषण आसान होता है, जबकि खुले प्रश्न विस्तृत राय देते हैं।",
+        "भारत की जनगणना (Registrar General of India) प्रति 10 वर्ष में जनसांख्यिकीय डेटा देती है।",
+        "राष्ट्रीय प्रतिदर्श सर्वेक्षण (NSSO / अब NSO) गरीबी, रोजगार, साक्षरता और उपभोग व्यय पर नियमित सर्वेक्षण करता है।"
+      ],
+      "pointsEn": [
+        "Three collection modes: Personal Interview (high response, costly), Mailing (wide reach, low response), Telephone (fast).",
+        "Closed-ended MCQs simplify tabulation; Open-ended prompts capture nuanced opinions.",
+        "Census of India provides complete decennial population profiles.",
+        "NSSO (now under NSO) conducts authoritative nationwide sample surveys on jobs, poverty & spending."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "द्वितीयक स्रोतों में 'भारत की जनगणना' व NSO की रिपोर्ट (Sarvekshana) भारत के प्रमुख आधिकारिक स्रोत हैं।",
+        "पायलट सर्वेक्षण मुख्य सर्वेक्षण से पहले प्रश्नावली की खामियाँ व समय-लागत जाँचने हेतु छोटे समूह पर किया जाता है।",
+        "गैर-प्रतिदर्श त्रुटियाँ (जैसे उत्तरदाता द्वारा गलत आय बताना या गणक की लापरवाही) जनगणना में भी आ सकती हैं।",
+        "प्रतिचयन में स्तरीकरण तब उपयोगी है जब समाज आय, शिक्षा या क्षेत्र के आधार पर विविध हो।",
+        "सारणी त्वरित बिंदु: व्याप्ति — जनसंख्या के प्रत्येक सदस्य का अध्ययन (चुने हुए प्रतिनिधि अंश का अध्ययन); समय व लागत — अधिक धन, समय व बड़े स्टाफ की जरूरत (कम खर्च, तेज व सीमित दल से संभव); शुद्धता स्तर — प्रत्येक मद से उच्च विवरण (वैज्ञानिक चयन पर अत्यंत विश्वसनीय); त्रुटि जोखिम — केवल गैर-प्रतिदर्श त्रुटि (प्रतिदर्श + गैर-प्रतिदर्श दोनों त्रुटियाँ)।"
+      ],
+      "pointsEn": [
+        "Major Indian secondary agencies: Census of India, NSO, RBI Bulletins and Economic Survey.",
+        "Pilot surveys detect confusing questions and time bottlenecks before full rollout.",
+        "Non-sampling errors (misreporting, bias, calculation slips) affect even full Censuses.",
+        "Stratified sampling ensures minority or small regions receive fair representation.",
+        "Quick table highlight: Coverage — Every single member enumerated (Representative subset selected); Cost & Time — Very expensive, slow, huge workforce (Economical, quick, small trained team); Detail — Exhaustive item-by-item profile (Reliable estimates when unbiased); Error Risk — Only non-sampling errors (Both sampling & non-sampling errors)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "प्राथमिक बनाम द्वितीयक आँकड़े — प्राथमिक (मौलिक, प्रत्यक्ष संग्रह, अधिक खर्च); द्वितीयक (पहले से संकलित रिपोर्ट, सस्ते व त्वरित)।",
+        "प्रश्नावली के गुण — संक्षिप्त, सरल-स्पष्ट भाषा, क्रमबद्ध (सामान्य से विशिष्ट), दोहरे नकारात्मक या संवेदनशील प्रश्नों से बचाव।",
+        "जनगणना बनाम प्रतिदर्श — जनगणना (प्रत्येक व्यक्ति का अध्ययन — 10 वर्षीय जनगणना); प्रतिदर्श (प्रतिनिधि अंश का अध्ययन — कम खर्च, तेज)।",
+        "यादृच्छिक प्रतिचयन (Random) — प्रत्येक सदस्य को चुने जाने का समान अवसर (लॉटरी विधि, यादृच्छिक संख्या सारणी) — पक्षपात से मुक्त।",
+        "प्रायोगिक / स्तरित प्रतिचयन — जनसंख्या को समान वर्गों (Strata) में बाँटकर प्रत्येक से यादृच्छिक चयन; पायलट सर्वेक्षण (Pre-testing) से प्रश्न जाँचना।",
+        "प्रतिदर्श व गैर-प्रतिदर्श त्रुटियाँ — प्रतिदर्श त्रुटि (नमूने व वास्तविक जनसंख्या में अंतर, आकार बढ़ाने से घटती है); गैर-प्रतिदर्श (लेखन/पक्षपात/अप्रतिक्रिया त्रुटि)।"
+      ],
+      "pointsEn": [
+        "Primary vs Secondary Data — Primary (firsthand original data, higher cost/time); Secondary (pre-published records, quick & economical).",
+        "Good Questionnaire Traits — Short, simple, unbiased wording moving from general to specific, avoiding leading/sensitive items.",
+        "Census vs Sample Survey — Census covers every individual (complete enumeration); Sample studies a representative subset faster/cheaper.",
+        "Random Sampling — Every member has an equal chance of selection (lottery method, random tables) — eliminates bias.",
+        "Stratified & Systematic Sampling — Dividing population into homogeneous strata before random draws; Pilot Survey pre-tests questionnaires.",
+        "Sampling vs Non-Sampling Errors — Sampling error shrinks with larger sample; Non-sampling errors (recording, bias, non-response) are harder to fix."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "प्रायोगिक गतिविधि: कक्षा के 20 छात्रों के 'मोबाइल व इंटरनेट उपयोग' पर 8 प्रश्नों की एक संतुलित प्रश्नावली तैयार करें।",
+        "तुलना लिखें: जनगणना विधि बनाम प्रतिदर्श (Sample) विधि के 4 लाभ व 2 सीमाएँ।",
+        "अभ्यास: लॉटरी विधि और यादृच्छिक संख्या सारणी द्वारा 50 में से 5 छात्र चुनने की प्रक्रिया लिखें।",
+        "परीक्षा टिप: 'गैर-प्रतिदर्श त्रुटि प्रतिदर्श त्रुटि से अधिक गंभीर क्यों है?' — क्योंकि बड़े आकार से भी गैर-प्रतिदर्श त्रुटि नहीं घटती।"
+      ],
+      "pointsEn": [
+        "Lab activity: Draft an 8-item clean questionnaire on student study/screen habits.",
+        "Contrast: 4 merits and 2 limits of Sample vs Census surveys.",
+        "Exercise: Describe selecting 5 out of 50 items via Lottery Method.",
+        "Exam tip: Note why Non-Sampling errors are harder to control than Sampling errors."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "जनगणना विधि बनाम प्रतिदर्श सर्वेक्षण",
+      "titleEn": "Census vs Sample Survey Comparison",
+      "headersHi": [
+        "विशेषता",
+        "जनगणना (संगणना)",
+        "प्रतिदर्श (नमूना) विधि"
+      ],
+      "headersEn": [
+        "Feature",
+        "Census Method",
+        "Sample Survey"
+      ],
+      "rowsHi": [
+        [
+          "व्याप्ति",
+          "जनसंख्या के प्रत्येक सदस्य का अध्ययन",
+          "चुने हुए प्रतिनिधि अंश का अध्ययन"
+        ],
+        [
+          "समय व लागत",
+          "अधिक धन, समय व बड़े स्टाफ की जरूरत",
+          "कम खर्च, तेज व सीमित दल से संभव"
+        ],
+        [
+          "शुद्धता स्तर",
+          "प्रत्येक मद से उच्च विवरण",
+          "वैज्ञानिक चयन पर अत्यंत विश्वसनीय"
+        ],
+        [
+          "त्रुटि जोखिम",
+          "केवल गैर-प्रतिदर्श त्रुटि",
+          "प्रतिदर्श + गैर-प्रतिदर्श दोनों त्रुटियाँ"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Coverage",
+          "Every single member enumerated",
+          "Representative subset selected"
+        ],
+        [
+          "Cost & Time",
+          "Very expensive, slow, huge workforce",
+          "Economical, quick, small trained team"
+        ],
+        [
+          "Detail",
+          "Exhaustive item-by-item profile",
+          "Reliable estimates when unbiased"
+        ],
+        [
+          "Error Risk",
+          "Only non-sampling errors",
+          "Both sampling & non-sampling errors"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'आँकड़ों का संग्रह' अध्याय के संदर्भ में 'प्राथमिक बनाम द्वितीयक आँकड़े' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Primary vs Secondary Data' in the context of 'Collection of Data'.",
+      "answerHi": "प्राथमिक बनाम द्वितीयक आँकड़े: प्राथमिक (मौलिक, प्रत्यक्ष संग्रह, अधिक खर्च); द्वितीयक (पहले से संकलित रिपोर्ट, सस्ते व त्वरित)।",
+      "answerEn": "Primary vs Secondary Data: Primary (firsthand original data, higher cost/time); Secondary (pre-published records, quick & economical)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'प्रश्नावली के गुण' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Good Questionnaire Traits'?",
+      "answerHi": "प्रश्नावली के गुण: संक्षिप्त, सरल-स्पष्ट भाषा, क्रमबद्ध (सामान्य से विशिष्ट), दोहरे नकारात्मक या संवेदनशील प्रश्नों से बचाव।",
+      "answerEn": "Good Questionnaire Traits: Short, simple, unbiased wording moving from general to specific, avoiding leading/sensitive items."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'आँकड़ों का संग्रह' में 'जनगणना बनाम प्रतिदर्श' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Census vs Sample Survey' in 'Collection of Data' in one sentence.",
+      "answerHi": "जनगणना बनाम प्रतिदर्श का अर्थ जनगणना (प्रत्येक व्यक्ति का अध्ययन — 10 वर्षीय जनगणना); प्रतिदर्श (प्रतिनिधि अंश का अध्ययन — कम खर्च, तेज) है।",
+      "answerEn": "Census vs Sample Survey refers to Census covers every individual (complete enumeration); Sample studies a representative subset faster/cheaper."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'यादृच्छिक प्रतिचयन (Random)' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Random Sampling' used?",
+      "answerHi": "यादृच्छिक प्रतिचयन (Random): प्रत्येक सदस्य को चुने जाने का समान अवसर (लॉटरी विधि, यादृच्छिक संख्या सारणी) — पक्षपात से मुक्त।",
+      "answerEn": "Random Sampling: Every member has an equal chance of selection (lottery method, random tables) — eliminates bias."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'आँकड़ों का संग्रह' में 'प्राथमिक बनाम द्वितीयक आँकड़े' और 'प्रश्नावली के गुण' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Primary vs Secondary Data' and 'Good Questionnaire Traits' in 'Collection of Data'.",
+      "answerHi": "(1) प्राथमिक बनाम द्वितीयक आँकड़े: प्राथमिक (मौलिक, प्रत्यक्ष संग्रह, अधिक खर्च); द्वितीयक (पहले से संकलित रिपोर्ट, सस्ते व त्वरित)। (2) प्रश्नावली के गुण: संक्षिप्त, सरल-स्पष्ट भाषा, क्रमबद्ध (सामान्य से विशिष्ट), दोहरे नकारात्मक या संवेदनशील प्रश्नों से बचाव। (3) सर्वेक्षण के 3 मुख्य तरीके: व्यक्तिगत साक्षात्कार (उच्च प्रतिक्रिया, महंगा), डाक प्रश्नावली (सस्ता, कम उत्तर) और टेलीफोन साक्षात्कार।",
+      "answerEn": "(1) Primary vs Secondary Data: Primary (firsthand original data, higher cost/time); Secondary (pre-published records, quick & economical). (2) Good Questionnaire Traits: Short, simple, unbiased wording moving from general to specific, avoiding leading/sensitive items. (3) Three collection modes: Personal Interview (high response, costly), Mailing (wide reach, low response), Telephone (fast)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'जनगणना बनाम प्रतिदर्श' तथा 'प्रायोगिक / स्तरित प्रतिचयन' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Census vs Sample Survey' and 'Stratified & Systematic Sampling'.",
+      "answerHi": "(1) जनगणना बनाम प्रतिदर्श: जनगणना (प्रत्येक व्यक्ति का अध्ययन — 10 वर्षीय जनगणना); प्रतिदर्श (प्रतिनिधि अंश का अध्ययन — कम खर्च, तेज)। (2) प्रायोगिक / स्तरित प्रतिचयन: जनसंख्या को समान वर्गों (Strata) में बाँटकर प्रत्येक से यादृच्छिक चयन; पायलट सर्वेक्षण (Pre-testing) से प्रश्न जाँचना। (3) व्यावहारिक पक्ष: द्वितीयक स्रोतों में 'भारत की जनगणना' व NSO की रिपोर्ट (Sarvekshana) भारत के प्रमुख आधिकारिक स्रोत हैं।",
+      "answerEn": "(1) Census vs Sample Survey: Census covers every individual (complete enumeration); Sample studies a representative subset faster/cheaper. (2) Stratified & Systematic Sampling: Dividing population into homogeneous strata before random draws; Pilot Survey pre-tests questionnaires. (3) Practical relevance: Major Indian secondary agencies: Census of India, NSO, RBI Bulletins and Economic Survey."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'आँकड़ों का संग्रह' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Collection of Data' in three points.",
+      "answerHi": "(1) द्वितीयक स्रोतों में 'भारत की जनगणना' व NSO की रिपोर्ट (Sarvekshana) भारत के प्रमुख आधिकारिक स्रोत हैं। (2) पायलट सर्वेक्षण मुख्य सर्वेक्षण से पहले प्रश्नावली की खामियाँ व समय-लागत जाँचने हेतु छोटे समूह पर किया जाता है। (3) गैर-प्रतिदर्श त्रुटियाँ (जैसे उत्तरदाता द्वारा गलत आय बताना या गणक की लापरवाही) जनगणना में भी आ सकती हैं।",
+      "answerEn": "(1) Major Indian secondary agencies: Census of India, NSO, RBI Bulletins and Economic Survey. (2) Pilot surveys detect confusing questions and time bottlenecks before full rollout. (3) Non-sampling errors (misreporting, bias, calculation slips) affect even full Censuses."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'आँकड़ों का संग्रह' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Collection of Data'.",
+      "answerHi": "(1) प्रायोगिक गतिविधि: कक्षा के 20 छात्रों के 'मोबाइल व इंटरनेट उपयोग' पर 8 प्रश्नों की एक संतुलित प्रश्नावली तैयार करें। (2) तुलना लिखें: जनगणना विधि बनाम प्रतिदर्श (Sample) विधि के 4 लाभ व 2 सीमाएँ। (3) अभ्यास: लॉटरी विधि और यादृच्छिक संख्या सारणी द्वारा 50 में से 5 छात्र चुनने की प्रक्रिया लिखें।",
+      "answerEn": "(1) Lab activity: Draft an 8-item clean questionnaire on student study/screen habits. (2) Contrast: 4 merits and 2 limits of Sample vs Census surveys. (3) Exercise: Describe selecting 5 out of 50 items via Lottery Method."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'आँकड़ों का संग्रह' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Collection of Data'.",
+      "answerHi": "आँकड़ों के दो स्रोत हैं—प्राथमिक (प्रत्यक्ष सर्वेक्षण) व द्वितीयक (जनगणना, NSSO)। शोधकर्ता संपूर्ण जनसंख्या (जनगणना) या चुने हुए प्रतिदर्श (यादृच्छिक/गैर-यादृच्छिक) से आँकड़े एकत्र करते हैं। मुख्य घटक: (1) सर्वेक्षण के 3 मुख्य तरीके: व्यक्तिगत साक्षात्कार (उच्च प्रतिक्रिया, महंगा), डाक प्रश्नावली (सस्ता, कम उत्तर) और टेलीफोन साक्षात्कार। (2) बंद सिरे वाले प्रश्न (हाँ/नहीं या बहुविकल्पीय) का विश्लेषण आसान होता है, जबकि खुले प्रश्न विस्तृत राय देते हैं। (3) भारत की जनगणना (Registrar General of India) प्रति 10 वर्ष में जनसांख्यिकीय डेटा देती है। (4) राष्ट्रीय प्रतिदर्श सर्वेक्षण (NSSO / अब NSO) गरीबी, रोजगार, साक्षरता और उपभोग व्यय पर नियमित सर्वेक्षण करता है। तुलनात्मक सारणी के अनुसार: व्याप्ति — जनसंख्या के प्रत्येक सदस्य का अध्ययन (चुने हुए प्रतिनिधि अंश का अध्ययन); समय व लागत — अधिक धन, समय व बड़े स्टाफ की जरूरत (कम खर्च, तेज व सीमित दल से संभव); शुद्धता स्तर — प्रत्येक मद से उच्च विवरण (वैज्ञानिक चयन पर अत्यंत विश्वसनीय); त्रुटि जोखिम — केवल गैर-प्रतिदर्श त्रुटि (प्रतिदर्श + गैर-प्रतिदर्श दोनों त्रुटियाँ)।",
+      "answerEn": "Data come from Primary (surveys, interviews) or Secondary sources (Census, NSSO). Investigators cover the entire population (Census) or a representative Sample (Random/Non-random) while minimising errors. Core components: (1) Three collection modes: Personal Interview (high response, costly), Mailing (wide reach, low response), Telephone (fast). (2) Closed-ended MCQs simplify tabulation; Open-ended prompts capture nuanced opinions. (3) Census of India provides complete decennial population profiles. (4) NSSO (now under NSO) conducts authoritative nationwide sample surveys on jobs, poverty & spending. Key comparison: Coverage — Every single member enumerated (Representative subset selected); Cost & Time — Very expensive, slow, huge workforce (Economical, quick, small trained team); Detail — Exhaustive item-by-item profile (Reliable estimates when unbiased); Error Risk — Only non-sampling errors (Both sampling & non-sampling errors)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'आँकड़ों का संग्रह' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Collection of Data' with examples.",
+      "answerHi": "तुलनात्मक विवरण (जनगणना विधि बनाम प्रतिदर्श सर्वेक्षण): व्याप्ति — जनसंख्या के प्रत्येक सदस्य का अध्ययन (चुने हुए प्रतिनिधि अंश का अध्ययन); समय व लागत — अधिक धन, समय व बड़े स्टाफ की जरूरत (कम खर्च, तेज व सीमित दल से संभव); शुद्धता स्तर — प्रत्येक मद से उच्च विवरण (वैज्ञानिक चयन पर अत्यंत विश्वसनीय); त्रुटि जोखिम — केवल गैर-प्रतिदर्श त्रुटि (प्रतिदर्श + गैर-प्रतिदर्श दोनों त्रुटियाँ)। इसके अतिरिक्त यादृच्छिक प्रतिचयन (Random) (प्रत्येक सदस्य को चुने जाने का समान अवसर (लॉटरी विधि, यादृच्छिक संख्या सारणी) — पक्षपात से मुक्त) तथा प्रतिदर्श व गैर-प्रतिदर्श त्रुटियाँ (प्रतिदर्श त्रुटि (नमूने व वास्तविक जनसंख्या में अंतर, आकार बढ़ाने से घटती है); गैर-प्रतिदर्श (लेखन/पक्षपात/अप्रतिक्रिया त्रुटि)) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Census vs Sample Survey Comparison): Coverage — Every single member enumerated (Representative subset selected); Cost & Time — Very expensive, slow, huge workforce (Economical, quick, small trained team); Detail — Exhaustive item-by-item profile (Reliable estimates when unbiased); Error Risk — Only non-sampling errors (Both sampling & non-sampling errors). Furthermore, Random Sampling (Every member has an equal chance of selection (lottery method, random tables) — eliminates bias) and Sampling vs Non-Sampling Errors (Sampling error shrinks with larger sample; Non-sampling errors (recording, bias, non-response) are harder to fix) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'आँकड़ों का संग्रह' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Collection of Data' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) द्वितीयक स्रोतों में 'भारत की जनगणना' व NSO की रिपोर्ट (Sarvekshana) भारत के प्रमुख आधिकारिक स्रोत हैं। (2) पायलट सर्वेक्षण मुख्य सर्वेक्षण से पहले प्रश्नावली की खामियाँ व समय-लागत जाँचने हेतु छोटे समूह पर किया जाता है। (3) गैर-प्रतिदर्श त्रुटियाँ (जैसे उत्तरदाता द्वारा गलत आय बताना या गणक की लापरवाही) जनगणना में भी आ सकती हैं। (4) प्रायोगिक / स्तरित प्रतिचयन: जनसंख्या को समान वर्गों (Strata) में बाँटकर प्रत्येक से यादृच्छिक चयन; पायलट सर्वेक्षण (Pre-testing) से प्रश्न जाँचना। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Major Indian secondary agencies: Census of India, NSO, RBI Bulletins and Economic Survey. (2) Pilot surveys detect confusing questions and time bottlenecks before full rollout. (3) Non-sampling errors (misreporting, bias, calculation slips) affect even full Censuses. (4) Stratified & Systematic Sampling: Dividing population into homogeneous strata before random draws; Pilot Survey pre-tests questionnaires. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'आँकड़ों का संग्रह' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Collection of Data'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) प्रायोगिक गतिविधि: कक्षा के 20 छात्रों के 'मोबाइल व इंटरनेट उपयोग' पर 8 प्रश्नों की एक संतुलित प्रश्नावली तैयार करें। (2) तुलना लिखें: जनगणना विधि बनाम प्रतिदर्श (Sample) विधि के 4 लाभ व 2 सीमाएँ। (3) अभ्यास: लॉटरी विधि और यादृच्छिक संख्या सारणी द्वारा 50 में से 5 छात्र चुनने की प्रक्रिया लिखें। (4) परीक्षा टिप: 'गैर-प्रतिदर्श त्रुटि प्रतिदर्श त्रुटि से अधिक गंभीर क्यों है?' — क्योंकि बड़े आकार से भी गैर-प्रतिदर्श त्रुटि नहीं घटती। मौखिकी हेतु सभी मुख्य शब्द (प्राथमिक बनाम द्वितीयक आँकड़े, प्रश्नावली के गुण, जनगणना बनाम प्रतिदर्श) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Lab activity: Draft an 8-item clean questionnaire on student study/screen habits. (2) Contrast: 4 merits and 2 limits of Sample vs Census surveys. (3) Exercise: Describe selecting 5 out of 50 items via Lottery Method. (4) Exam tip: Note why Non-Sampling errors are harder to control than Sampling errors. Keep core terms (Primary vs Secondary Data, Good Questionnaire Traits, Census vs Sample Survey) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'आँकड़ों का संग्रह' के अंतर्गत किसका अर्थ \"प्राथमिक (मौलिक, प्रत्यक्ष संग्रह, अधिक खर्च); द्वितीयक (पहले से संकलित रिपोर्ट, सस्ते व त्वरित)\" है?",
+      "questionEn": "Under 'Collection of Data', which concept means \"Primary (firsthand original data, higher cost/time); Secondary (pre-published records, quick & economical)\"?",
+      "optionsHi": [
+        "प्रश्नावली के गुण",
+        "जनगणना बनाम प्रतिदर्श",
+        "प्राथमिक बनाम द्वितीयक आँकड़े",
+        "यादृच्छिक प्रतिचयन (Random)"
+      ],
+      "optionsEn": [
+        "Good Questionnaire Traits",
+        "Census vs Sample Survey",
+        "Primary vs Secondary Data",
+        "Random Sampling"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "प्राथमिक बनाम द्वितीयक आँकड़े: प्राथमिक (मौलिक, प्रत्यक्ष संग्रह, अधिक खर्च); द्वितीयक (पहले से संकलित रिपोर्ट, सस्ते व त्वरित)।",
+      "explanationEn": "Primary vs Secondary Data: Primary (firsthand original data, higher cost/time); Secondary (pre-published records, quick & economical)."
+    },
+    {
+      "id": 2,
+      "questionHi": "'आँकड़ों का संग्रह' के अंतर्गत किसका अर्थ \"संक्षिप्त, सरल-स्पष्ट भाषा, क्रमबद्ध (सामान्य से विशिष्ट), दोहरे नकारात्मक या संवेदनशील प्रश्नों से बचाव\" है?",
+      "questionEn": "Under 'Collection of Data', which concept means \"Short, simple, unbiased wording moving from general to specific, avoiding leading/sensitive items\"?",
+      "optionsHi": [
+        "जनगणना बनाम प्रतिदर्श",
+        "यादृच्छिक प्रतिचयन (Random)",
+        "प्रायोगिक / स्तरित प्रतिचयन",
+        "प्रश्नावली के गुण"
+      ],
+      "optionsEn": [
+        "Census vs Sample Survey",
+        "Random Sampling",
+        "Stratified & Systematic Sampling",
+        "Good Questionnaire Traits"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "प्रश्नावली के गुण: संक्षिप्त, सरल-स्पष्ट भाषा, क्रमबद्ध (सामान्य से विशिष्ट), दोहरे नकारात्मक या संवेदनशील प्रश्नों से बचाव।",
+      "explanationEn": "Good Questionnaire Traits: Short, simple, unbiased wording moving from general to specific, avoiding leading/sensitive items."
+    },
+    {
+      "id": 3,
+      "questionHi": "'आँकड़ों का संग्रह' के अंतर्गत किसका अर्थ \"जनगणना (प्रत्येक व्यक्ति का अध्ययन — 10 वर्षीय जनगणना); प्रतिदर्श (प्रतिनिधि अंश का अध्ययन — कम खर्च, तेज)\" है?",
+      "questionEn": "Under 'Collection of Data', which concept means \"Census covers every individual (complete enumeration); Sample studies a representative subset faster/cheaper\"?",
+      "optionsHi": [
+        "जनगणना बनाम प्रतिदर्श",
+        "यादृच्छिक प्रतिचयन (Random)",
+        "प्रायोगिक / स्तरित प्रतिचयन",
+        "प्रतिदर्श व गैर-प्रतिदर्श त्रुटियाँ"
+      ],
+      "optionsEn": [
+        "Census vs Sample Survey",
+        "Random Sampling",
+        "Stratified & Systematic Sampling",
+        "Sampling vs Non-Sampling Errors"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "जनगणना बनाम प्रतिदर्श: जनगणना (प्रत्येक व्यक्ति का अध्ययन — 10 वर्षीय जनगणना); प्रतिदर्श (प्रतिनिधि अंश का अध्ययन — कम खर्च, तेज)।",
+      "explanationEn": "Census vs Sample Survey: Census covers every individual (complete enumeration); Sample studies a representative subset faster/cheaper."
+    },
+    {
+      "id": 4,
+      "questionHi": "'आँकड़ों का संग्रह' के अंतर्गत किसका अर्थ \"प्रत्येक सदस्य को चुने जाने का समान अवसर (लॉटरी विधि, यादृच्छिक संख्या सारणी) — पक्षपात से मुक्त\" है?",
+      "questionEn": "Under 'Collection of Data', which concept means \"Every member has an equal chance of selection (lottery method, random tables) — eliminates bias\"?",
+      "optionsHi": [
+        "प्रायोगिक / स्तरित प्रतिचयन",
+        "यादृच्छिक प्रतिचयन (Random)",
+        "प्रतिदर्श व गैर-प्रतिदर्श त्रुटियाँ",
+        "प्राथमिक बनाम द्वितीयक आँकड़े"
+      ],
+      "optionsEn": [
+        "Stratified & Systematic Sampling",
+        "Random Sampling",
+        "Sampling vs Non-Sampling Errors",
+        "Primary vs Secondary Data"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "यादृच्छिक प्रतिचयन (Random): प्रत्येक सदस्य को चुने जाने का समान अवसर (लॉटरी विधि, यादृच्छिक संख्या सारणी) — पक्षपात से मुक्त।",
+      "explanationEn": "Random Sampling: Every member has an equal chance of selection (lottery method, random tables) — eliminates bias."
+    },
+    {
+      "id": 5,
+      "questionHi": "'आँकड़ों का संग्रह' के अंतर्गत किसका अर्थ \"जनसंख्या को समान वर्गों (Strata) में बाँटकर प्रत्येक से यादृच्छिक चयन; पायलट सर्वेक्षण (Pre-testing) से प्रश्न जाँचना\" है?",
+      "questionEn": "Under 'Collection of Data', which concept means \"Dividing population into homogeneous strata before random draws; Pilot Survey pre-tests questionnaires\"?",
+      "optionsHi": [
+        "प्रतिदर्श व गैर-प्रतिदर्श त्रुटियाँ",
+        "प्राथमिक बनाम द्वितीयक आँकड़े",
+        "प्रायोगिक / स्तरित प्रतिचयन",
+        "प्रश्नावली के गुण"
+      ],
+      "optionsEn": [
+        "Sampling vs Non-Sampling Errors",
+        "Primary vs Secondary Data",
+        "Stratified & Systematic Sampling",
+        "Good Questionnaire Traits"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "प्रायोगिक / स्तरित प्रतिचयन: जनसंख्या को समान वर्गों (Strata) में बाँटकर प्रत्येक से यादृच्छिक चयन; पायलट सर्वेक्षण (Pre-testing) से प्रश्न जाँचना।",
+      "explanationEn": "Stratified & Systematic Sampling: Dividing population into homogeneous strata before random draws; Pilot Survey pre-tests questionnaires."
+    },
+    {
+      "id": 6,
+      "questionHi": "'आँकड़ों का संग्रह' के अंतर्गत किसका अर्थ \"प्रतिदर्श त्रुटि (नमूने व वास्तविक जनसंख्या में अंतर, आकार बढ़ाने से घटती है); गैर-प्रतिदर्श (लेखन/पक्षपात/अप्रतिक्रिया त्रुटि)\" है?",
+      "questionEn": "Under 'Collection of Data', which concept means \"Sampling error shrinks with larger sample; Non-sampling errors (recording, bias, non-response) are harder to fix\"?",
+      "optionsHi": [
+        "प्राथमिक बनाम द्वितीयक आँकड़े",
+        "प्रश्नावली के गुण",
+        "जनगणना बनाम प्रतिदर्श",
+        "प्रतिदर्श व गैर-प्रतिदर्श त्रुटियाँ"
+      ],
+      "optionsEn": [
+        "Primary vs Secondary Data",
+        "Good Questionnaire Traits",
+        "Census vs Sample Survey",
+        "Sampling vs Non-Sampling Errors"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "प्रतिदर्श व गैर-प्रतिदर्श त्रुटियाँ: प्रतिदर्श त्रुटि (नमूने व वास्तविक जनसंख्या में अंतर, आकार बढ़ाने से घटती है); गैर-प्रतिदर्श (लेखन/पक्षपात/अप्रतिक्रिया त्रुटि)।",
+      "explanationEn": "Sampling vs Non-Sampling Errors: Sampling error shrinks with larger sample; Non-sampling errors (recording, bias, non-response) are harder to fix."
+    },
+    {
+      "id": 7,
+      "questionHi": "'प्राथमिक बनाम द्वितीयक आँकड़े' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Primary vs Secondary Data'?",
+      "optionsHi": [
+        "प्राथमिक (मौलिक, प्रत्यक्ष संग्रह, अधिक खर्च); द्वितीयक (पहले से संकलित रिपोर्ट, सस्ते व त्वरित)",
+        "संक्षिप्त, सरल-स्पष्ट भाषा, क्रमबद्ध (सामान्य से विशिष्ट), दोहरे नकारात्मक या संवेदनशील प्रश्नों से बचाव",
+        "जनगणना (प्रत्येक व्यक्ति का अध्ययन — 10 वर्षीय जनगणना); प्रतिदर्श (प्रतिनिधि अंश का अध्ययन — कम खर्च, तेज)",
+        "प्रत्येक सदस्य को चुने जाने का समान अवसर (लॉटरी विधि, यादृच्छिक संख्या सारणी) — पक्षपात से मुक्त"
+      ],
+      "optionsEn": [
+        "Primary (firsthand original data, higher cost/time); Secondary (pre-published records, quick & economical)",
+        "Short, simple, unbiased wording moving from general to specific, avoiding leading/sensitive items",
+        "Census covers every individual (complete enumeration); Sample studies a representative subset faster/cheaper",
+        "Every member has an equal chance of selection (lottery method, random tables) — eliminates bias"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: प्राथमिक बनाम द्वितीयक आँकड़े का तात्पर्य प्राथमिक (मौलिक, प्रत्यक्ष संग्रह, अधिक खर्च); द्वितीयक (पहले से संकलित रिपोर्ट, सस्ते व त्वरित) है।",
+      "explanationEn": "Correct: Primary vs Secondary Data means Primary (firsthand original data, higher cost/time); Secondary (pre-published records, quick & economical)."
+    },
+    {
+      "id": 8,
+      "questionHi": "'प्रश्नावली के गुण' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Good Questionnaire Traits'?",
+      "optionsHi": [
+        "जनगणना (प्रत्येक व्यक्ति का अध्ययन — 10 वर्षीय जनगणना); प्रतिदर्श (प्रतिनिधि अंश का अध्ययन — कम खर्च, तेज)",
+        "संक्षिप्त, सरल-स्पष्ट भाषा, क्रमबद्ध (सामान्य से विशिष्ट), दोहरे नकारात्मक या संवेदनशील प्रश्नों से बचाव",
+        "प्रत्येक सदस्य को चुने जाने का समान अवसर (लॉटरी विधि, यादृच्छिक संख्या सारणी) — पक्षपात से मुक्त",
+        "जनसंख्या को समान वर्गों (Strata) में बाँटकर प्रत्येक से यादृच्छिक चयन; पायलट सर्वेक्षण (Pre-testing) से प्रश्न जाँचना"
+      ],
+      "optionsEn": [
+        "Census covers every individual (complete enumeration); Sample studies a representative subset faster/cheaper",
+        "Short, simple, unbiased wording moving from general to specific, avoiding leading/sensitive items",
+        "Every member has an equal chance of selection (lottery method, random tables) — eliminates bias",
+        "Dividing population into homogeneous strata before random draws; Pilot Survey pre-tests questionnaires"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: प्रश्नावली के गुण का तात्पर्य संक्षिप्त, सरल-स्पष्ट भाषा, क्रमबद्ध (सामान्य से विशिष्ट), दोहरे नकारात्मक या संवेदनशील प्रश्नों से बचाव है।",
+      "explanationEn": "Correct: Good Questionnaire Traits means Short, simple, unbiased wording moving from general to specific, avoiding leading/sensitive items."
+    },
+    {
+      "id": 9,
+      "questionHi": "'जनगणना बनाम प्रतिदर्श' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Census vs Sample Survey'?",
+      "optionsHi": [
+        "प्रत्येक सदस्य को चुने जाने का समान अवसर (लॉटरी विधि, यादृच्छिक संख्या सारणी) — पक्षपात से मुक्त",
+        "जनसंख्या को समान वर्गों (Strata) में बाँटकर प्रत्येक से यादृच्छिक चयन; पायलट सर्वेक्षण (Pre-testing) से प्रश्न जाँचना",
+        "जनगणना (प्रत्येक व्यक्ति का अध्ययन — 10 वर्षीय जनगणना); प्रतिदर्श (प्रतिनिधि अंश का अध्ययन — कम खर्च, तेज)",
+        "प्रतिदर्श त्रुटि (नमूने व वास्तविक जनसंख्या में अंतर, आकार बढ़ाने से घटती है); गैर-प्रतिदर्श (लेखन/पक्षपात/अप्रतिक्रिया त्रुटि)"
+      ],
+      "optionsEn": [
+        "Every member has an equal chance of selection (lottery method, random tables) — eliminates bias",
+        "Dividing population into homogeneous strata before random draws; Pilot Survey pre-tests questionnaires",
+        "Census covers every individual (complete enumeration); Sample studies a representative subset faster/cheaper",
+        "Sampling error shrinks with larger sample; Non-sampling errors (recording, bias, non-response) are harder to fix"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: जनगणना बनाम प्रतिदर्श का तात्पर्य जनगणना (प्रत्येक व्यक्ति का अध्ययन — 10 वर्षीय जनगणना); प्रतिदर्श (प्रतिनिधि अंश का अध्ययन — कम खर्च, तेज) है।",
+      "explanationEn": "Correct: Census vs Sample Survey means Census covers every individual (complete enumeration); Sample studies a representative subset faster/cheaper."
+    },
+    {
+      "id": 10,
+      "questionHi": "'यादृच्छिक प्रतिचयन (Random)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Random Sampling'?",
+      "optionsHi": [
+        "जनसंख्या को समान वर्गों (Strata) में बाँटकर प्रत्येक से यादृच्छिक चयन; पायलट सर्वेक्षण (Pre-testing) से प्रश्न जाँचना",
+        "प्रतिदर्श त्रुटि (नमूने व वास्तविक जनसंख्या में अंतर, आकार बढ़ाने से घटती है); गैर-प्रतिदर्श (लेखन/पक्षपात/अप्रतिक्रिया त्रुटि)",
+        "प्राथमिक (मौलिक, प्रत्यक्ष संग्रह, अधिक खर्च); द्वितीयक (पहले से संकलित रिपोर्ट, सस्ते व त्वरित)",
+        "प्रत्येक सदस्य को चुने जाने का समान अवसर (लॉटरी विधि, यादृच्छिक संख्या सारणी) — पक्षपात से मुक्त"
+      ],
+      "optionsEn": [
+        "Dividing population into homogeneous strata before random draws; Pilot Survey pre-tests questionnaires",
+        "Sampling error shrinks with larger sample; Non-sampling errors (recording, bias, non-response) are harder to fix",
+        "Primary (firsthand original data, higher cost/time); Secondary (pre-published records, quick & economical)",
+        "Every member has an equal chance of selection (lottery method, random tables) — eliminates bias"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: यादृच्छिक प्रतिचयन (Random) का तात्पर्य प्रत्येक सदस्य को चुने जाने का समान अवसर (लॉटरी विधि, यादृच्छिक संख्या सारणी) — पक्षपात से मुक्त है।",
+      "explanationEn": "Correct: Random Sampling means Every member has an equal chance of selection (lottery method, random tables) — eliminates bias."
+    },
+    {
+      "id": 11,
+      "questionHi": "'प्रायोगिक / स्तरित प्रतिचयन' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Stratified & Systematic Sampling'?",
+      "optionsHi": [
+        "जनसंख्या को समान वर्गों (Strata) में बाँटकर प्रत्येक से यादृच्छिक चयन; पायलट सर्वेक्षण (Pre-testing) से प्रश्न जाँचना",
+        "प्रतिदर्श त्रुटि (नमूने व वास्तविक जनसंख्या में अंतर, आकार बढ़ाने से घटती है); गैर-प्रतिदर्श (लेखन/पक्षपात/अप्रतिक्रिया त्रुटि)",
+        "प्राथमिक (मौलिक, प्रत्यक्ष संग्रह, अधिक खर्च); द्वितीयक (पहले से संकलित रिपोर्ट, सस्ते व त्वरित)",
+        "संक्षिप्त, सरल-स्पष्ट भाषा, क्रमबद्ध (सामान्य से विशिष्ट), दोहरे नकारात्मक या संवेदनशील प्रश्नों से बचाव"
+      ],
+      "optionsEn": [
+        "Dividing population into homogeneous strata before random draws; Pilot Survey pre-tests questionnaires",
+        "Sampling error shrinks with larger sample; Non-sampling errors (recording, bias, non-response) are harder to fix",
+        "Primary (firsthand original data, higher cost/time); Secondary (pre-published records, quick & economical)",
+        "Short, simple, unbiased wording moving from general to specific, avoiding leading/sensitive items"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: प्रायोगिक / स्तरित प्रतिचयन का तात्पर्य जनसंख्या को समान वर्गों (Strata) में बाँटकर प्रत्येक से यादृच्छिक चयन; पायलट सर्वेक्षण (Pre-testing) से प्रश्न जाँचना है।",
+      "explanationEn": "Correct: Stratified & Systematic Sampling means Dividing population into homogeneous strata before random draws; Pilot Survey pre-tests questionnaires."
+    },
+    {
+      "id": 12,
+      "questionHi": "'आँकड़ों का संग्रह' की मुख्य सारणी के अनुसार \"जनसंख्या के प्रत्येक सदस्य का अध्ययन — चुने हुए प्रतिनिधि अंश का अध्ययन\" किससे जुड़ा है?",
+      "questionEn": "According to 'Collection of Data' summary, which matches \"Every single member enumerated — Representative subset selected\"?",
+      "optionsHi": [
+        "समय व लागत",
+        "शुद्धता स्तर",
+        "व्याप्ति",
+        "त्रुटि जोखिम"
+      ],
+      "optionsEn": [
+        "Cost & Time",
+        "Detail",
+        "Coverage",
+        "Error Risk"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार व्याप्ति की विशेषता 'जनसंख्या के प्रत्येक सदस्य का अध्ययन' (चुने हुए प्रतिनिधि अंश का अध्ययन) है।",
+      "explanationEn": "From the table, Coverage corresponds to 'Every single member enumerated' (Representative subset selected)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'आँकड़ों का संग्रह' की मुख्य सारणी के अनुसार \"अधिक धन, समय व बड़े स्टाफ की जरूरत — कम खर्च, तेज व सीमित दल से संभव\" किससे जुड़ा है?",
+      "questionEn": "According to 'Collection of Data' summary, which matches \"Very expensive, slow, huge workforce — Economical, quick, small trained team\"?",
+      "optionsHi": [
+        "शुद्धता स्तर",
+        "त्रुटि जोखिम",
+        "व्याप्ति",
+        "समय व लागत"
+      ],
+      "optionsEn": [
+        "Detail",
+        "Error Risk",
+        "Coverage",
+        "Cost & Time"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार समय व लागत की विशेषता 'अधिक धन, समय व बड़े स्टाफ की जरूरत' (कम खर्च, तेज व सीमित दल से संभव) है।",
+      "explanationEn": "From the table, Cost & Time corresponds to 'Very expensive, slow, huge workforce' (Economical, quick, small trained team)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'आँकड़ों का संग्रह' की मुख्य सारणी के अनुसार \"प्रत्येक मद से उच्च विवरण — वैज्ञानिक चयन पर अत्यंत विश्वसनीय\" किससे जुड़ा है?",
+      "questionEn": "According to 'Collection of Data' summary, which matches \"Exhaustive item-by-item profile — Reliable estimates when unbiased\"?",
+      "optionsHi": [
+        "शुद्धता स्तर",
+        "त्रुटि जोखिम",
+        "व्याप्ति",
+        "समय व लागत"
+      ],
+      "optionsEn": [
+        "Detail",
+        "Error Risk",
+        "Coverage",
+        "Cost & Time"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार शुद्धता स्तर की विशेषता 'प्रत्येक मद से उच्च विवरण' (वैज्ञानिक चयन पर अत्यंत विश्वसनीय) है।",
+      "explanationEn": "From the table, Detail corresponds to 'Exhaustive item-by-item profile' (Reliable estimates when unbiased)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'आँकड़ों का संग्रह' की मुख्य सारणी के अनुसार \"केवल गैर-प्रतिदर्श त्रुटि — प्रतिदर्श + गैर-प्रतिदर्श दोनों त्रुटियाँ\" किससे जुड़ा है?",
+      "questionEn": "According to 'Collection of Data' summary, which matches \"Only non-sampling errors — Both sampling & non-sampling errors\"?",
+      "optionsHi": [
+        "व्याप्ति",
+        "त्रुटि जोखिम",
+        "समय व लागत",
+        "शुद्धता स्तर"
+      ],
+      "optionsEn": [
+        "Coverage",
+        "Error Risk",
+        "Cost & Time",
+        "Detail"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार त्रुटि जोखिम की विशेषता 'केवल गैर-प्रतिदर्श त्रुटि' (प्रतिदर्श + गैर-प्रतिदर्श दोनों त्रुटियाँ) है।",
+      "explanationEn": "From the table, Error Risk corresponds to 'Only non-sampling errors' (Both sampling & non-sampling errors)."
+    }
+  ]
+}

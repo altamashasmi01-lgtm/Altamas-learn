@@ -1,0 +1,596 @@
+{
+  "classNumber": 12,
+  "subjectKey": "economics",
+  "adhyayNumber": 5,
+  "labelHi": "अध्याय 5",
+  "labelEn": "Chapter 5",
+  "bookHi": "समष्टि अर्थशास्त्र — एक परिचय",
+  "bookEn": "Introductory Macroeconomics",
+  "sectionHi": "अध्याय 5",
+  "sectionEn": "Chapter 5",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "सरकारी बजट एवं अर्थव्यवस्था",
+  "titleEn": "Government Budget and the Economy",
+  "subtitleHi": "बजट के उद्देश्य, राजस्व-पूँजीगत प्राप्तियाँ व व्यय तथा तीनों घाटे",
+  "subtitleEn": "Budget objectives, revenue vs capital receipts/expenditure & fiscal deficits",
+  "summaryHi": "सरकारी बजट आगामी वित्त वर्ष (1 अप्रैल–31 मार्च) के लिए अनुमानित प्राप्तियों व व्ययों का वार्षिक वित्तीय विवरण है (अनुच्छेद 112)। राजस्व घाटा, राजकोषीय घाटा और प्राथमिक घाटा इसके प्रमुख संकेतक हैं।",
+  "summaryEn": "The Government Budget is an annual financial statement of estimated receipts and expenditures for April 1–March 31. Revenue Deficit, Fiscal Deficit and Primary Deficit indicate macroeconomic health.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "बजट के 4 मुख्य उद्देश्य",
+      "termEn": "4 Budget Objectives",
+      "meaningHi": "1. संसाधनों का पुनः आवंटन (कर/सब्सिडी), 2. आय-संपत्ति असमानता घटाना, 3. आर्थिक स्थिरता (मंदी/तेजी नियंत्रण), 4. सार्वजनिक उद्यम प्रबंधन",
+      "meaningEn": "1. Reallocation of resources, 2. Income redistribution (progressive tax + welfare), 3. Economic stability, 4. Managing PSUs"
+    },
+    {
+      "termHi": "राजस्व प्राप्तियाँ",
+      "termEn": "Revenue Receipts",
+      "meaningHi": "वे प्राप्तियाँ जो न तो सरकार पर देयता (कर्ज) बढ़ाती हैं और न परिसंपत्ति घटाती हैं — कर राजस्व (प्रत्यक्ष/अप्रत्यक्ष) व गैर-कर राजस्व (शुल्क, लाभांश)",
+      "meaningEn": "Neither create liabilities nor reduce assets: Tax revenue (Income tax, GST) & Non-tax (fees, fines, PSU dividends)"
+    },
+    {
+      "termHi": "पूँजीगत प्राप्तियाँ",
+      "termEn": "Capital Receipts",
+      "meaningHi": "वे प्राप्तियाँ जो या तो देयता (ऋण लेना) बढ़ाती हैं या परिसंपत्ति (विनिवेश, ऋण वसूली) घटाती हैं",
+      "meaningEn": "Either create liabilities (market borrowings) or reduce assets (disinvestment, recovery of loans)"
+    },
+    {
+      "termHi": "राजस्व बनाम पूँजीगत व्यय",
+      "termEn": "Revenue vs Capital Expenditure",
+      "meaningHi": "राजस्व व्यय (वेतन, पेंशन, ब्याज, सब्सिडी — परिसंपत्ति नहीं बनाता); पूँजीगत व्यय (हाईवे, अस्पताल, मेट्रो — परिसंपत्ति निर्माण या कर्ज वापसी)",
+      "meaningEn": "Revenue Exp (salaries, interest, subsidies — recurring); Capital Exp (highways, schools, loan repayment — builds assets)"
+    },
+    {
+      "termHi": "प्रत्यक्ष बनाम अप्रत्यक्ष कर",
+      "termEn": "Direct vs Indirect Taxes",
+      "meaningHi": "प्रत्यक्ष (करभार टाला नहीं जा सकता: आयकर, निगम कर — प्रगतिशील); अप्रत्यक्ष (भार दूसरे पर टाला जाए: GST, सीमा शुल्क)",
+      "meaningEn": "Direct (burden cannot be shifted: Income & Corporate Tax); Indirect (shifted to consumers: GST, Customs)"
+    },
+    {
+      "termHi": "तीनों बजट घाटे",
+      "termEn": "Three Budget Deficits",
+      "meaningHi": "राजस्व घाटा = राजस्व व्यय - राजस्व प्राप्तियाँ; राजकोषीय घाटा = कुल व्यय - उधार रहित कुल प्राप्तियाँ (= कुल उधार); प्राथमिक घाटा = राजकोषीय घाटा - ब्याज भुगतान",
+      "meaningEn": "Revenue = Rev Exp - Rev Rec; Fiscal = Total Exp - Non-debt Receipts (= Net Borrowing); Primary = Fiscal - Interest"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "सरकारी बजट आगामी वित्त वर्ष (1 अप्रैल–31 मार्च) के लिए अनुमानित प्राप्तियों व व्ययों का वार्षिक वित्तीय विवरण है (अनुच्छेद 112)। राजस्व घाटा, राजकोषीय घाटा और प्राथमिक घाटा इसके प्रमुख संकेतक हैं।",
+        "पुस्तक संदर्भ: 'समष्टि अर्थशास्त्र — एक परिचय' (अध्याय 5) के अंतर्गत 'सरकारी बजट एवं अर्थव्यवस्था' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: बजट के 4 मुख्य उद्देश्य — 1. संसाधनों का पुनः आवंटन (कर/सब्सिडी), 2. आय-संपत्ति असमानता घटाना, 3. आर्थिक स्थिरता (मंदी/तेजी नियंत्रण), 4. सार्वजनिक उद्यम प्रबंधन।",
+        "पूरक सिद्धांत: राजस्व प्राप्तियाँ — वे प्राप्तियाँ जो न तो सरकार पर देयता (कर्ज) बढ़ाती हैं और न परिसंपत्ति घटाती हैं — कर राजस्व (प्रत्यक्ष/अप्रत्यक्ष) व गैर-कर राजस्व (शुल्क, लाभांश)।"
+      ],
+      "pointsEn": [
+        "The Government Budget is an annual financial statement of estimated receipts and expenditures for April 1–March 31. Revenue Deficit, Fiscal Deficit and Primary Deficit indicate macroeconomic health.",
+        "Textbook context: Within 'Introductory Macroeconomics' (Chapter 5), 'Government Budget and the Economy' builds foundational mastery.",
+        "Core concept: 4 Budget Objectives — 1. Reallocation of resources, 2. Income redistribution (progressive tax + welfare), 3. Economic stability, 4. Managing PSUs.",
+        "Supporting idea: Revenue Receipts — Neither create liabilities nor reduce assets: Tax revenue (Income tax, GST) & Non-tax (fees, fines, PSU dividends)."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "राजकोषीय घाटा सरकार की कुल उधार आवश्यकताओं को दर्शाता है; अधिक राजकोषीय घाटा ऋण जाल (Debt Trap) व मुद्रास्फीति ला सकता है।",
+        "शून्य या निम्न प्राथमिक घाटा बताता है कि सरकार वर्तमान खर्च के लिए कम और पुराने कर्जों के ब्याज चुकाने के लिए अधिक उधार ले रही है।",
+        "राजस्व घाटा बताता है कि सरकार अपनी नियमित आय से अपने दैनिक प्रशासनिक खर्च भी पूरे नहीं कर पा रही है (खतरनाक संकेत)।",
+        "भारत में जुलाई 2017 से वस्तु एवं सेवा कर (GST) लागू हुआ जिसने अनेक अप्रत्यक्ष करों को एक किया।"
+      ],
+      "pointsEn": [
+        "Fiscal Deficit equals the government's total borrowing requirement for the year.",
+        "Zero or tiny Primary Deficit shows borrowing goes purely to pay past interest rather than fresh programmes.",
+        "High Revenue Deficit means government borrows merely to fund day-to-day consumption.",
+        "GST (2017) unified multiple indirect taxes across India under 'One Nation, One Tax'."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "सड़कों, बांधों और डिजिटल बुनियादी ढाँचे पर पूँजीगत व्यय दीर्घकालिक आर्थिक वृद्धि और रोजगार गुणात्मक रूप से बढ़ाता है।",
+        "विनिवेश (PSU शेयर बेचना) परिसंपत्ति घटाता है, अतः यह पूँजीगत प्राप्ति है; जबकि PSU से मिला लाभांश राजस्व प्राप्ति है।",
+        "FRBM अधिनियम (2003) राजकोषीय अनुशासन रखने व राजस्व/राजकोषीय घाटे को नियंत्रित रखने हेतु बनाया गया।",
+        "कल्याणकारी सब्सिडी व मनरेगा गरीबों की क्रय शक्ति व समता बढ़ाने के बजट उपकरण हैं।",
+        "सारणी त्वरित बिंदु: राजस्व प्राप्ति — न देयता बढ़े, न परिसंपत्ति घटे (आयकर, GST, फीस, PSU लाभांश); पूँजीगत प्राप्ति — देयता बढ़े या परिसंपत्ति घटे (बाजार उधार, विनिवेश, ऋण वसूली); राजकोषीय घाटा — कुल व्यय - (राजस्व + गैर-ऋण पूँजी प्राप्ति) (वर्ष की कुल उधार आवश्यकता); प्राथमिक घाटा — राजकोषीय घाटा - ब्याज भुगतान (ब्याज छोड़कर वर्तमान वर्ष की उधार जरूरत)।"
+      ],
+      "pointsEn": [
+        "Capital expenditure on highways, railways and clean power expands long-run productive capacity.",
+        "Disinvestment reduces state equity assets (Capital Receipt); PSU dividends leave assets intact (Revenue Receipt).",
+        "FRBM Act (2003) sets fiscal discipline benchmarks for sustainable public debt.",
+        "Progressive taxation alongside targeted subsidies narrows income inequality.",
+        "Quick table highlight: Revenue Receipt — No liability & no asset drop (Income tax, GST, fees, PSU dividend); Capital Receipt — Creates debt or sells asset (Borrowings, disinvestment, loan recovery); Fiscal Deficit — Total Exp - Non-debt Receipts (Exact net borrowing requirement); Primary Deficit — Fiscal Deficit - Interest Paid (Current-year borrowing excluding legacy interest)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "बजट के 4 मुख्य उद्देश्य — 1. संसाधनों का पुनः आवंटन (कर/सब्सिडी), 2. आय-संपत्ति असमानता घटाना, 3. आर्थिक स्थिरता (मंदी/तेजी नियंत्रण), 4. सार्वजनिक उद्यम प्रबंधन।",
+        "राजस्व प्राप्तियाँ — वे प्राप्तियाँ जो न तो सरकार पर देयता (कर्ज) बढ़ाती हैं और न परिसंपत्ति घटाती हैं — कर राजस्व (प्रत्यक्ष/अप्रत्यक्ष) व गैर-कर राजस्व (शुल्क, लाभांश)।",
+        "पूँजीगत प्राप्तियाँ — वे प्राप्तियाँ जो या तो देयता (ऋण लेना) बढ़ाती हैं या परिसंपत्ति (विनिवेश, ऋण वसूली) घटाती हैं।",
+        "राजस्व बनाम पूँजीगत व्यय — राजस्व व्यय (वेतन, पेंशन, ब्याज, सब्सिडी — परिसंपत्ति नहीं बनाता); पूँजीगत व्यय (हाईवे, अस्पताल, मेट्रो — परिसंपत्ति निर्माण या कर्ज वापसी)।",
+        "प्रत्यक्ष बनाम अप्रत्यक्ष कर — प्रत्यक्ष (करभार टाला नहीं जा सकता: आयकर, निगम कर — प्रगतिशील); अप्रत्यक्ष (भार दूसरे पर टाला जाए: GST, सीमा शुल्क)।",
+        "तीनों बजट घाटे — राजस्व घाटा = राजस्व व्यय - राजस्व प्राप्तियाँ; राजकोषीय घाटा = कुल व्यय - उधार रहित कुल प्राप्तियाँ (= कुल उधार); प्राथमिक घाटा = राजकोषीय घाटा - ब्याज भुगतान।"
+      ],
+      "pointsEn": [
+        "4 Budget Objectives — 1. Reallocation of resources, 2. Income redistribution (progressive tax + welfare), 3. Economic stability, 4. Managing PSUs.",
+        "Revenue Receipts — Neither create liabilities nor reduce assets: Tax revenue (Income tax, GST) & Non-tax (fees, fines, PSU dividends).",
+        "Capital Receipts — Either create liabilities (market borrowings) or reduce assets (disinvestment, recovery of loans).",
+        "Revenue vs Capital Expenditure — Revenue Exp (salaries, interest, subsidies — recurring); Capital Exp (highways, schools, loan repayment — builds assets).",
+        "Direct vs Indirect Taxes — Direct (burden cannot be shifted: Income & Corporate Tax); Indirect (shifted to consumers: GST, Customs).",
+        "Three Budget Deficits — Revenue = Rev Exp - Rev Rec; Fiscal = Total Exp - Non-debt Receipts (= Net Borrowing); Primary = Fiscal - Interest."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "वर्गीकरण अभ्यास: आयकर, ब्याज भुगतान, स्कूल निर्माण, विदेश से ऋण, विनिवेश व पुलिस वेतन को राजस्व/पूँजीगत में बाँटें।",
+        "गणना अभ्यास: राजस्व व पूँजीगत मदों की तालिका से राजस्व घाटा, राजकोषीय घाटा व प्राथमिक घाटा निकालें।",
+        "तुलना: प्रत्यक्ष बनाम अप्रत्यक्ष कर व राजस्व बनाम पूँजीगत प्राप्ति के 3-3 अंतर लिखें।",
+        "परीक्षा टिप: राजकोषीय घाटा सदैव उधार को छोड़कर कुल प्राप्तियों का अंतर होता है — गणना में उधार कभी न घटाएँ (या उधार = राजकोषीय घाटा)।"
+      ],
+      "pointsEn": [
+        "Classify drill: Categorise Income Tax, Interest Paid, Metro Rail Capex, Disinvestment, Loans Recovered & Salaries.",
+        "Numerical drill: Compute Revenue, Fiscal and Primary Deficits from a 6-row budget extract.",
+        "Contrast: Direct vs Indirect tax; Revenue vs Capital receipts.",
+        "Exam tip: Remember Fiscal Deficit = Total Borrowing; Primary Deficit = Fiscal Deficit - Interest Payments."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "राजस्व बनाम पूँजीगत बजट व घाटा सूत्र",
+      "titleEn": "Revenue vs Capital Budget & Deficit Formulae",
+      "headersHi": [
+        "बजट वर्ग / घाटा",
+        "परिभाषा / सूत्र",
+        "उदाहरण / अर्थ"
+      ],
+      "headersEn": [
+        "Item / Deficit",
+        "Formula / Rule",
+        "Example / Significance"
+      ],
+      "rowsHi": [
+        [
+          "राजस्व प्राप्ति",
+          "न देयता बढ़े, न परिसंपत्ति घटे",
+          "आयकर, GST, फीस, PSU लाभांश"
+        ],
+        [
+          "पूँजीगत प्राप्ति",
+          "देयता बढ़े या परिसंपत्ति घटे",
+          "बाजार उधार, विनिवेश, ऋण वसूली"
+        ],
+        [
+          "राजकोषीय घाटा",
+          "कुल व्यय - (राजस्व + गैर-ऋण पूँजी प्राप्ति)",
+          "वर्ष की कुल उधार आवश्यकता"
+        ],
+        [
+          "प्राथमिक घाटा",
+          "राजकोषीय घाटा - ब्याज भुगतान",
+          "ब्याज छोड़कर वर्तमान वर्ष की उधार जरूरत"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Revenue Receipt",
+          "No liability & no asset drop",
+          "Income tax, GST, fees, PSU dividend"
+        ],
+        [
+          "Capital Receipt",
+          "Creates debt or sells asset",
+          "Borrowings, disinvestment, loan recovery"
+        ],
+        [
+          "Fiscal Deficit",
+          "Total Exp - Non-debt Receipts",
+          "Exact net borrowing requirement"
+        ],
+        [
+          "Primary Deficit",
+          "Fiscal Deficit - Interest Paid",
+          "Current-year borrowing excluding legacy interest"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'सरकारी बजट एवं अर्थव्यवस्था' अध्याय के संदर्भ में 'बजट के 4 मुख्य उद्देश्य' को परिभाषित कीजिए।",
+      "questionEn": "Define '4 Budget Objectives' in the context of 'Government Budget and the Economy'.",
+      "answerHi": "बजट के 4 मुख्य उद्देश्य: 1. संसाधनों का पुनः आवंटन (कर/सब्सिडी), 2. आय-संपत्ति असमानता घटाना, 3. आर्थिक स्थिरता (मंदी/तेजी नियंत्रण), 4. सार्वजनिक उद्यम प्रबंधन।",
+      "answerEn": "4 Budget Objectives: 1. Reallocation of resources, 2. Income redistribution (progressive tax + welfare), 3. Economic stability, 4. Managing PSUs."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'राजस्व प्राप्तियाँ' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Revenue Receipts'?",
+      "answerHi": "राजस्व प्राप्तियाँ: वे प्राप्तियाँ जो न तो सरकार पर देयता (कर्ज) बढ़ाती हैं और न परिसंपत्ति घटाती हैं — कर राजस्व (प्रत्यक्ष/अप्रत्यक्ष) व गैर-कर राजस्व (शुल्क, लाभांश)।",
+      "answerEn": "Revenue Receipts: Neither create liabilities nor reduce assets: Tax revenue (Income tax, GST) & Non-tax (fees, fines, PSU dividends)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'सरकारी बजट एवं अर्थव्यवस्था' में 'पूँजीगत प्राप्तियाँ' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Capital Receipts' in 'Government Budget and the Economy' in one sentence.",
+      "answerHi": "पूँजीगत प्राप्तियाँ का अर्थ वे प्राप्तियाँ जो या तो देयता (ऋण लेना) बढ़ाती हैं या परिसंपत्ति (विनिवेश, ऋण वसूली) घटाती हैं है।",
+      "answerEn": "Capital Receipts refers to Either create liabilities (market borrowings) or reduce assets (disinvestment, recovery of loans)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'राजस्व बनाम पूँजीगत व्यय' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Revenue vs Capital Expenditure' used?",
+      "answerHi": "राजस्व बनाम पूँजीगत व्यय: राजस्व व्यय (वेतन, पेंशन, ब्याज, सब्सिडी — परिसंपत्ति नहीं बनाता); पूँजीगत व्यय (हाईवे, अस्पताल, मेट्रो — परिसंपत्ति निर्माण या कर्ज वापसी)।",
+      "answerEn": "Revenue vs Capital Expenditure: Revenue Exp (salaries, interest, subsidies — recurring); Capital Exp (highways, schools, loan repayment — builds assets)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'सरकारी बजट एवं अर्थव्यवस्था' में 'बजट के 4 मुख्य उद्देश्य' और 'राजस्व प्राप्तियाँ' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between '4 Budget Objectives' and 'Revenue Receipts' in 'Government Budget and the Economy'.",
+      "answerHi": "(1) बजट के 4 मुख्य उद्देश्य: 1. संसाधनों का पुनः आवंटन (कर/सब्सिडी), 2. आय-संपत्ति असमानता घटाना, 3. आर्थिक स्थिरता (मंदी/तेजी नियंत्रण), 4. सार्वजनिक उद्यम प्रबंधन। (2) राजस्व प्राप्तियाँ: वे प्राप्तियाँ जो न तो सरकार पर देयता (कर्ज) बढ़ाती हैं और न परिसंपत्ति घटाती हैं — कर राजस्व (प्रत्यक्ष/अप्रत्यक्ष) व गैर-कर राजस्व (शुल्क, लाभांश)। (3) राजकोषीय घाटा सरकार की कुल उधार आवश्यकताओं को दर्शाता है; अधिक राजकोषीय घाटा ऋण जाल (Debt Trap) व मुद्रास्फीति ला सकता है।",
+      "answerEn": "(1) 4 Budget Objectives: 1. Reallocation of resources, 2. Income redistribution (progressive tax + welfare), 3. Economic stability, 4. Managing PSUs. (2) Revenue Receipts: Neither create liabilities nor reduce assets: Tax revenue (Income tax, GST) & Non-tax (fees, fines, PSU dividends). (3) Fiscal Deficit equals the government's total borrowing requirement for the year."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'पूँजीगत प्राप्तियाँ' तथा 'प्रत्यक्ष बनाम अप्रत्यक्ष कर' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Capital Receipts' and 'Direct vs Indirect Taxes'.",
+      "answerHi": "(1) पूँजीगत प्राप्तियाँ: वे प्राप्तियाँ जो या तो देयता (ऋण लेना) बढ़ाती हैं या परिसंपत्ति (विनिवेश, ऋण वसूली) घटाती हैं। (2) प्रत्यक्ष बनाम अप्रत्यक्ष कर: प्रत्यक्ष (करभार टाला नहीं जा सकता: आयकर, निगम कर — प्रगतिशील); अप्रत्यक्ष (भार दूसरे पर टाला जाए: GST, सीमा शुल्क)। (3) व्यावहारिक पक्ष: सड़कों, बांधों और डिजिटल बुनियादी ढाँचे पर पूँजीगत व्यय दीर्घकालिक आर्थिक वृद्धि और रोजगार गुणात्मक रूप से बढ़ाता है।",
+      "answerEn": "(1) Capital Receipts: Either create liabilities (market borrowings) or reduce assets (disinvestment, recovery of loans). (2) Direct vs Indirect Taxes: Direct (burden cannot be shifted: Income & Corporate Tax); Indirect (shifted to consumers: GST, Customs). (3) Practical relevance: Capital expenditure on highways, railways and clean power expands long-run productive capacity."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'सरकारी बजट एवं अर्थव्यवस्था' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Government Budget and the Economy' in three points.",
+      "answerHi": "(1) सड़कों, बांधों और डिजिटल बुनियादी ढाँचे पर पूँजीगत व्यय दीर्घकालिक आर्थिक वृद्धि और रोजगार गुणात्मक रूप से बढ़ाता है। (2) विनिवेश (PSU शेयर बेचना) परिसंपत्ति घटाता है, अतः यह पूँजीगत प्राप्ति है; जबकि PSU से मिला लाभांश राजस्व प्राप्ति है। (3) FRBM अधिनियम (2003) राजकोषीय अनुशासन रखने व राजस्व/राजकोषीय घाटे को नियंत्रित रखने हेतु बनाया गया।",
+      "answerEn": "(1) Capital expenditure on highways, railways and clean power expands long-run productive capacity. (2) Disinvestment reduces state equity assets (Capital Receipt); PSU dividends leave assets intact (Revenue Receipt). (3) FRBM Act (2003) sets fiscal discipline benchmarks for sustainable public debt."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'सरकारी बजट एवं अर्थव्यवस्था' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Government Budget and the Economy'.",
+      "answerHi": "(1) वर्गीकरण अभ्यास: आयकर, ब्याज भुगतान, स्कूल निर्माण, विदेश से ऋण, विनिवेश व पुलिस वेतन को राजस्व/पूँजीगत में बाँटें। (2) गणना अभ्यास: राजस्व व पूँजीगत मदों की तालिका से राजस्व घाटा, राजकोषीय घाटा व प्राथमिक घाटा निकालें। (3) तुलना: प्रत्यक्ष बनाम अप्रत्यक्ष कर व राजस्व बनाम पूँजीगत प्राप्ति के 3-3 अंतर लिखें।",
+      "answerEn": "(1) Classify drill: Categorise Income Tax, Interest Paid, Metro Rail Capex, Disinvestment, Loans Recovered & Salaries. (2) Numerical drill: Compute Revenue, Fiscal and Primary Deficits from a 6-row budget extract. (3) Contrast: Direct vs Indirect tax; Revenue vs Capital receipts."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'सरकारी बजट एवं अर्थव्यवस्था' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Government Budget and the Economy'.",
+      "answerHi": "सरकारी बजट आगामी वित्त वर्ष (1 अप्रैल–31 मार्च) के लिए अनुमानित प्राप्तियों व व्ययों का वार्षिक वित्तीय विवरण है (अनुच्छेद 112)। राजस्व घाटा, राजकोषीय घाटा और प्राथमिक घाटा इसके प्रमुख संकेतक हैं। मुख्य घटक: (1) राजकोषीय घाटा सरकार की कुल उधार आवश्यकताओं को दर्शाता है; अधिक राजकोषीय घाटा ऋण जाल (Debt Trap) व मुद्रास्फीति ला सकता है। (2) शून्य या निम्न प्राथमिक घाटा बताता है कि सरकार वर्तमान खर्च के लिए कम और पुराने कर्जों के ब्याज चुकाने के लिए अधिक उधार ले रही है। (3) राजस्व घाटा बताता है कि सरकार अपनी नियमित आय से अपने दैनिक प्रशासनिक खर्च भी पूरे नहीं कर पा रही है (खतरनाक संकेत)। (4) भारत में जुलाई 2017 से वस्तु एवं सेवा कर (GST) लागू हुआ जिसने अनेक अप्रत्यक्ष करों को एक किया। तुलनात्मक सारणी के अनुसार: राजस्व प्राप्ति — न देयता बढ़े, न परिसंपत्ति घटे (आयकर, GST, फीस, PSU लाभांश); पूँजीगत प्राप्ति — देयता बढ़े या परिसंपत्ति घटे (बाजार उधार, विनिवेश, ऋण वसूली); राजकोषीय घाटा — कुल व्यय - (राजस्व + गैर-ऋण पूँजी प्राप्ति) (वर्ष की कुल उधार आवश्यकता); प्राथमिक घाटा — राजकोषीय घाटा - ब्याज भुगतान (ब्याज छोड़कर वर्तमान वर्ष की उधार जरूरत)।",
+      "answerEn": "The Government Budget is an annual financial statement of estimated receipts and expenditures for April 1–March 31. Revenue Deficit, Fiscal Deficit and Primary Deficit indicate macroeconomic health. Core components: (1) Fiscal Deficit equals the government's total borrowing requirement for the year. (2) Zero or tiny Primary Deficit shows borrowing goes purely to pay past interest rather than fresh programmes. (3) High Revenue Deficit means government borrows merely to fund day-to-day consumption. (4) GST (2017) unified multiple indirect taxes across India under 'One Nation, One Tax'. Key comparison: Revenue Receipt — No liability & no asset drop (Income tax, GST, fees, PSU dividend); Capital Receipt — Creates debt or sells asset (Borrowings, disinvestment, loan recovery); Fiscal Deficit — Total Exp - Non-debt Receipts (Exact net borrowing requirement); Primary Deficit — Fiscal Deficit - Interest Paid (Current-year borrowing excluding legacy interest)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'सरकारी बजट एवं अर्थव्यवस्था' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Government Budget and the Economy' with examples.",
+      "answerHi": "तुलनात्मक विवरण (राजस्व बनाम पूँजीगत बजट व घाटा सूत्र): राजस्व प्राप्ति — न देयता बढ़े, न परिसंपत्ति घटे (आयकर, GST, फीस, PSU लाभांश); पूँजीगत प्राप्ति — देयता बढ़े या परिसंपत्ति घटे (बाजार उधार, विनिवेश, ऋण वसूली); राजकोषीय घाटा — कुल व्यय - (राजस्व + गैर-ऋण पूँजी प्राप्ति) (वर्ष की कुल उधार आवश्यकता); प्राथमिक घाटा — राजकोषीय घाटा - ब्याज भुगतान (ब्याज छोड़कर वर्तमान वर्ष की उधार जरूरत)। इसके अतिरिक्त राजस्व बनाम पूँजीगत व्यय (राजस्व व्यय (वेतन, पेंशन, ब्याज, सब्सिडी — परिसंपत्ति नहीं बनाता); पूँजीगत व्यय (हाईवे, अस्पताल, मेट्रो — परिसंपत्ति निर्माण या कर्ज वापसी)) तथा तीनों बजट घाटे (राजस्व घाटा = राजस्व व्यय - राजस्व प्राप्तियाँ; राजकोषीय घाटा = कुल व्यय - उधार रहित कुल प्राप्तियाँ (= कुल उधार); प्राथमिक घाटा = राजकोषीय घाटा - ब्याज भुगतान) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Revenue vs Capital Budget & Deficit Formulae): Revenue Receipt — No liability & no asset drop (Income tax, GST, fees, PSU dividend); Capital Receipt — Creates debt or sells asset (Borrowings, disinvestment, loan recovery); Fiscal Deficit — Total Exp - Non-debt Receipts (Exact net borrowing requirement); Primary Deficit — Fiscal Deficit - Interest Paid (Current-year borrowing excluding legacy interest). Furthermore, Revenue vs Capital Expenditure (Revenue Exp (salaries, interest, subsidies — recurring); Capital Exp (highways, schools, loan repayment — builds assets)) and Three Budget Deficits (Revenue = Rev Exp - Rev Rec; Fiscal = Total Exp - Non-debt Receipts (= Net Borrowing); Primary = Fiscal - Interest) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'सरकारी बजट एवं अर्थव्यवस्था' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Government Budget and the Economy' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) सड़कों, बांधों और डिजिटल बुनियादी ढाँचे पर पूँजीगत व्यय दीर्घकालिक आर्थिक वृद्धि और रोजगार गुणात्मक रूप से बढ़ाता है। (2) विनिवेश (PSU शेयर बेचना) परिसंपत्ति घटाता है, अतः यह पूँजीगत प्राप्ति है; जबकि PSU से मिला लाभांश राजस्व प्राप्ति है। (3) FRBM अधिनियम (2003) राजकोषीय अनुशासन रखने व राजस्व/राजकोषीय घाटे को नियंत्रित रखने हेतु बनाया गया। (4) प्रत्यक्ष बनाम अप्रत्यक्ष कर: प्रत्यक्ष (करभार टाला नहीं जा सकता: आयकर, निगम कर — प्रगतिशील); अप्रत्यक्ष (भार दूसरे पर टाला जाए: GST, सीमा शुल्क)। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Capital expenditure on highways, railways and clean power expands long-run productive capacity. (2) Disinvestment reduces state equity assets (Capital Receipt); PSU dividends leave assets intact (Revenue Receipt). (3) FRBM Act (2003) sets fiscal discipline benchmarks for sustainable public debt. (4) Direct vs Indirect Taxes: Direct (burden cannot be shifted: Income & Corporate Tax); Indirect (shifted to consumers: GST, Customs). Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'सरकारी बजट एवं अर्थव्यवस्था' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Government Budget and the Economy'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) वर्गीकरण अभ्यास: आयकर, ब्याज भुगतान, स्कूल निर्माण, विदेश से ऋण, विनिवेश व पुलिस वेतन को राजस्व/पूँजीगत में बाँटें। (2) गणना अभ्यास: राजस्व व पूँजीगत मदों की तालिका से राजस्व घाटा, राजकोषीय घाटा व प्राथमिक घाटा निकालें। (3) तुलना: प्रत्यक्ष बनाम अप्रत्यक्ष कर व राजस्व बनाम पूँजीगत प्राप्ति के 3-3 अंतर लिखें। (4) परीक्षा टिप: राजकोषीय घाटा सदैव उधार को छोड़कर कुल प्राप्तियों का अंतर होता है — गणना में उधार कभी न घटाएँ (या उधार = राजकोषीय घाटा)। मौखिकी हेतु सभी मुख्य शब्द (बजट के 4 मुख्य उद्देश्य, राजस्व प्राप्तियाँ, पूँजीगत प्राप्तियाँ) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Classify drill: Categorise Income Tax, Interest Paid, Metro Rail Capex, Disinvestment, Loans Recovered & Salaries. (2) Numerical drill: Compute Revenue, Fiscal and Primary Deficits from a 6-row budget extract. (3) Contrast: Direct vs Indirect tax; Revenue vs Capital receipts. (4) Exam tip: Remember Fiscal Deficit = Total Borrowing; Primary Deficit = Fiscal Deficit - Interest Payments. Keep core terms (4 Budget Objectives, Revenue Receipts, Capital Receipts) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'सरकारी बजट एवं अर्थव्यवस्था' के अंतर्गत किसका अर्थ \"1. संसाधनों का पुनः आवंटन (कर/सब्सिडी), 2. आय-संपत्ति असमानता घटाना, 3. आर्थिक स्थिरता (मंदी/तेजी नियंत्रण), 4. सार्वजनिक उद्यम प्रबंधन\" है?",
+      "questionEn": "Under 'Government Budget and the Economy', which concept means \"1. Reallocation of resources, 2. Income redistribution (progressive tax + welfare), 3. Economic stability, 4. Managing PSUs\"?",
+      "optionsHi": [
+        "राजस्व प्राप्तियाँ",
+        "बजट के 4 मुख्य उद्देश्य",
+        "पूँजीगत प्राप्तियाँ",
+        "राजस्व बनाम पूँजीगत व्यय"
+      ],
+      "optionsEn": [
+        "Revenue Receipts",
+        "4 Budget Objectives",
+        "Capital Receipts",
+        "Revenue vs Capital Expenditure"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "बजट के 4 मुख्य उद्देश्य: 1. संसाधनों का पुनः आवंटन (कर/सब्सिडी), 2. आय-संपत्ति असमानता घटाना, 3. आर्थिक स्थिरता (मंदी/तेजी नियंत्रण), 4. सार्वजनिक उद्यम प्रबंधन।",
+      "explanationEn": "4 Budget Objectives: 1. Reallocation of resources, 2. Income redistribution (progressive tax + welfare), 3. Economic stability, 4. Managing PSUs."
+    },
+    {
+      "id": 2,
+      "questionHi": "'सरकारी बजट एवं अर्थव्यवस्था' के अंतर्गत किसका अर्थ \"वे प्राप्तियाँ जो न तो सरकार पर देयता (कर्ज) बढ़ाती हैं और न परिसंपत्ति घटाती हैं — कर राजस्व (प्रत्यक्ष/अप्रत्यक्ष) व गैर-कर राजस्व (शुल्क, लाभांश)\" है?",
+      "questionEn": "Under 'Government Budget and the Economy', which concept means \"Neither create liabilities nor reduce assets: Tax revenue (Income tax, GST) & Non-tax (fees, fines, PSU dividends)\"?",
+      "optionsHi": [
+        "पूँजीगत प्राप्तियाँ",
+        "राजस्व बनाम पूँजीगत व्यय",
+        "राजस्व प्राप्तियाँ",
+        "प्रत्यक्ष बनाम अप्रत्यक्ष कर"
+      ],
+      "optionsEn": [
+        "Capital Receipts",
+        "Revenue vs Capital Expenditure",
+        "Revenue Receipts",
+        "Direct vs Indirect Taxes"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "राजस्व प्राप्तियाँ: वे प्राप्तियाँ जो न तो सरकार पर देयता (कर्ज) बढ़ाती हैं और न परिसंपत्ति घटाती हैं — कर राजस्व (प्रत्यक्ष/अप्रत्यक्ष) व गैर-कर राजस्व (शुल्क, लाभांश)।",
+      "explanationEn": "Revenue Receipts: Neither create liabilities nor reduce assets: Tax revenue (Income tax, GST) & Non-tax (fees, fines, PSU dividends)."
+    },
+    {
+      "id": 3,
+      "questionHi": "'सरकारी बजट एवं अर्थव्यवस्था' के अंतर्गत किसका अर्थ \"वे प्राप्तियाँ जो या तो देयता (ऋण लेना) बढ़ाती हैं या परिसंपत्ति (विनिवेश, ऋण वसूली) घटाती हैं\" है?",
+      "questionEn": "Under 'Government Budget and the Economy', which concept means \"Either create liabilities (market borrowings) or reduce assets (disinvestment, recovery of loans)\"?",
+      "optionsHi": [
+        "राजस्व बनाम पूँजीगत व्यय",
+        "प्रत्यक्ष बनाम अप्रत्यक्ष कर",
+        "तीनों बजट घाटे",
+        "पूँजीगत प्राप्तियाँ"
+      ],
+      "optionsEn": [
+        "Revenue vs Capital Expenditure",
+        "Direct vs Indirect Taxes",
+        "Three Budget Deficits",
+        "Capital Receipts"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "पूँजीगत प्राप्तियाँ: वे प्राप्तियाँ जो या तो देयता (ऋण लेना) बढ़ाती हैं या परिसंपत्ति (विनिवेश, ऋण वसूली) घटाती हैं।",
+      "explanationEn": "Capital Receipts: Either create liabilities (market borrowings) or reduce assets (disinvestment, recovery of loans)."
+    },
+    {
+      "id": 4,
+      "questionHi": "'सरकारी बजट एवं अर्थव्यवस्था' के अंतर्गत किसका अर्थ \"राजस्व व्यय (वेतन, पेंशन, ब्याज, सब्सिडी — परिसंपत्ति नहीं बनाता); पूँजीगत व्यय (हाईवे, अस्पताल, मेट्रो — परिसंपत्ति निर्माण या कर्ज वापसी)\" है?",
+      "questionEn": "Under 'Government Budget and the Economy', which concept means \"Revenue Exp (salaries, interest, subsidies — recurring); Capital Exp (highways, schools, loan repayment — builds assets)\"?",
+      "optionsHi": [
+        "राजस्व बनाम पूँजीगत व्यय",
+        "प्रत्यक्ष बनाम अप्रत्यक्ष कर",
+        "तीनों बजट घाटे",
+        "बजट के 4 मुख्य उद्देश्य"
+      ],
+      "optionsEn": [
+        "Revenue vs Capital Expenditure",
+        "Direct vs Indirect Taxes",
+        "Three Budget Deficits",
+        "4 Budget Objectives"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "राजस्व बनाम पूँजीगत व्यय: राजस्व व्यय (वेतन, पेंशन, ब्याज, सब्सिडी — परिसंपत्ति नहीं बनाता); पूँजीगत व्यय (हाईवे, अस्पताल, मेट्रो — परिसंपत्ति निर्माण या कर्ज वापसी)।",
+      "explanationEn": "Revenue vs Capital Expenditure: Revenue Exp (salaries, interest, subsidies — recurring); Capital Exp (highways, schools, loan repayment — builds assets)."
+    },
+    {
+      "id": 5,
+      "questionHi": "'सरकारी बजट एवं अर्थव्यवस्था' के अंतर्गत किसका अर्थ \"प्रत्यक्ष (करभार टाला नहीं जा सकता: आयकर, निगम कर — प्रगतिशील); अप्रत्यक्ष (भार दूसरे पर टाला जाए: GST, सीमा शुल्क)\" है?",
+      "questionEn": "Under 'Government Budget and the Economy', which concept means \"Direct (burden cannot be shifted: Income & Corporate Tax); Indirect (shifted to consumers: GST, Customs)\"?",
+      "optionsHi": [
+        "तीनों बजट घाटे",
+        "प्रत्यक्ष बनाम अप्रत्यक्ष कर",
+        "बजट के 4 मुख्य उद्देश्य",
+        "राजस्व प्राप्तियाँ"
+      ],
+      "optionsEn": [
+        "Three Budget Deficits",
+        "Direct vs Indirect Taxes",
+        "4 Budget Objectives",
+        "Revenue Receipts"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "प्रत्यक्ष बनाम अप्रत्यक्ष कर: प्रत्यक्ष (करभार टाला नहीं जा सकता: आयकर, निगम कर — प्रगतिशील); अप्रत्यक्ष (भार दूसरे पर टाला जाए: GST, सीमा शुल्क)।",
+      "explanationEn": "Direct vs Indirect Taxes: Direct (burden cannot be shifted: Income & Corporate Tax); Indirect (shifted to consumers: GST, Customs)."
+    },
+    {
+      "id": 6,
+      "questionHi": "'सरकारी बजट एवं अर्थव्यवस्था' के अंतर्गत किसका अर्थ \"राजस्व घाटा = राजस्व व्यय - राजस्व प्राप्तियाँ; राजकोषीय घाटा = कुल व्यय - उधार रहित कुल प्राप्तियाँ (= कुल उधार); प्राथमिक घाटा = राजकोषीय घाटा - ब्याज भुगतान\" है?",
+      "questionEn": "Under 'Government Budget and the Economy', which concept means \"Revenue = Rev Exp - Rev Rec; Fiscal = Total Exp - Non-debt Receipts (= Net Borrowing); Primary = Fiscal - Interest\"?",
+      "optionsHi": [
+        "बजट के 4 मुख्य उद्देश्य",
+        "राजस्व प्राप्तियाँ",
+        "तीनों बजट घाटे",
+        "पूँजीगत प्राप्तियाँ"
+      ],
+      "optionsEn": [
+        "4 Budget Objectives",
+        "Revenue Receipts",
+        "Three Budget Deficits",
+        "Capital Receipts"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "तीनों बजट घाटे: राजस्व घाटा = राजस्व व्यय - राजस्व प्राप्तियाँ; राजकोषीय घाटा = कुल व्यय - उधार रहित कुल प्राप्तियाँ (= कुल उधार); प्राथमिक घाटा = राजकोषीय घाटा - ब्याज भुगतान।",
+      "explanationEn": "Three Budget Deficits: Revenue = Rev Exp - Rev Rec; Fiscal = Total Exp - Non-debt Receipts (= Net Borrowing); Primary = Fiscal - Interest."
+    },
+    {
+      "id": 7,
+      "questionHi": "'बजट के 4 मुख्य उद्देश्य' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes '4 Budget Objectives'?",
+      "optionsHi": [
+        "वे प्राप्तियाँ जो न तो सरकार पर देयता (कर्ज) बढ़ाती हैं और न परिसंपत्ति घटाती हैं — कर राजस्व (प्रत्यक्ष/अप्रत्यक्ष) व गैर-कर राजस्व (शुल्क, लाभांश)",
+        "वे प्राप्तियाँ जो या तो देयता (ऋण लेना) बढ़ाती हैं या परिसंपत्ति (विनिवेश, ऋण वसूली) घटाती हैं",
+        "राजस्व व्यय (वेतन, पेंशन, ब्याज, सब्सिडी — परिसंपत्ति नहीं बनाता); पूँजीगत व्यय (हाईवे, अस्पताल, मेट्रो — परिसंपत्ति निर्माण या कर्ज वापसी)",
+        "1. संसाधनों का पुनः आवंटन (कर/सब्सिडी), 2. आय-संपत्ति असमानता घटाना, 3. आर्थिक स्थिरता (मंदी/तेजी नियंत्रण), 4. सार्वजनिक उद्यम प्रबंधन"
+      ],
+      "optionsEn": [
+        "Neither create liabilities nor reduce assets: Tax revenue (Income tax, GST) & Non-tax (fees, fines, PSU dividends)",
+        "Either create liabilities (market borrowings) or reduce assets (disinvestment, recovery of loans)",
+        "Revenue Exp (salaries, interest, subsidies — recurring); Capital Exp (highways, schools, loan repayment — builds assets)",
+        "1. Reallocation of resources, 2. Income redistribution (progressive tax + welfare), 3. Economic stability, 4. Managing PSUs"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: बजट के 4 मुख्य उद्देश्य का तात्पर्य 1. संसाधनों का पुनः आवंटन (कर/सब्सिडी), 2. आय-संपत्ति असमानता घटाना, 3. आर्थिक स्थिरता (मंदी/तेजी नियंत्रण), 4. सार्वजनिक उद्यम प्रबंधन है।",
+      "explanationEn": "Correct: 4 Budget Objectives means 1. Reallocation of resources, 2. Income redistribution (progressive tax + welfare), 3. Economic stability, 4. Managing PSUs."
+    },
+    {
+      "id": 8,
+      "questionHi": "'राजस्व प्राप्तियाँ' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Revenue Receipts'?",
+      "optionsHi": [
+        "वे प्राप्तियाँ जो न तो सरकार पर देयता (कर्ज) बढ़ाती हैं और न परिसंपत्ति घटाती हैं — कर राजस्व (प्रत्यक्ष/अप्रत्यक्ष) व गैर-कर राजस्व (शुल्क, लाभांश)",
+        "वे प्राप्तियाँ जो या तो देयता (ऋण लेना) बढ़ाती हैं या परिसंपत्ति (विनिवेश, ऋण वसूली) घटाती हैं",
+        "राजस्व व्यय (वेतन, पेंशन, ब्याज, सब्सिडी — परिसंपत्ति नहीं बनाता); पूँजीगत व्यय (हाईवे, अस्पताल, मेट्रो — परिसंपत्ति निर्माण या कर्ज वापसी)",
+        "प्रत्यक्ष (करभार टाला नहीं जा सकता: आयकर, निगम कर — प्रगतिशील); अप्रत्यक्ष (भार दूसरे पर टाला जाए: GST, सीमा शुल्क)"
+      ],
+      "optionsEn": [
+        "Neither create liabilities nor reduce assets: Tax revenue (Income tax, GST) & Non-tax (fees, fines, PSU dividends)",
+        "Either create liabilities (market borrowings) or reduce assets (disinvestment, recovery of loans)",
+        "Revenue Exp (salaries, interest, subsidies — recurring); Capital Exp (highways, schools, loan repayment — builds assets)",
+        "Direct (burden cannot be shifted: Income & Corporate Tax); Indirect (shifted to consumers: GST, Customs)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: राजस्व प्राप्तियाँ का तात्पर्य वे प्राप्तियाँ जो न तो सरकार पर देयता (कर्ज) बढ़ाती हैं और न परिसंपत्ति घटाती हैं — कर राजस्व (प्रत्यक्ष/अप्रत्यक्ष) व गैर-कर राजस्व (शुल्क, लाभांश) है।",
+      "explanationEn": "Correct: Revenue Receipts means Neither create liabilities nor reduce assets: Tax revenue (Income tax, GST) & Non-tax (fees, fines, PSU dividends)."
+    },
+    {
+      "id": 9,
+      "questionHi": "'पूँजीगत प्राप्तियाँ' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Capital Receipts'?",
+      "optionsHi": [
+        "राजस्व व्यय (वेतन, पेंशन, ब्याज, सब्सिडी — परिसंपत्ति नहीं बनाता); पूँजीगत व्यय (हाईवे, अस्पताल, मेट्रो — परिसंपत्ति निर्माण या कर्ज वापसी)",
+        "वे प्राप्तियाँ जो या तो देयता (ऋण लेना) बढ़ाती हैं या परिसंपत्ति (विनिवेश, ऋण वसूली) घटाती हैं",
+        "प्रत्यक्ष (करभार टाला नहीं जा सकता: आयकर, निगम कर — प्रगतिशील); अप्रत्यक्ष (भार दूसरे पर टाला जाए: GST, सीमा शुल्क)",
+        "राजस्व घाटा = राजस्व व्यय - राजस्व प्राप्तियाँ; राजकोषीय घाटा = कुल व्यय - उधार रहित कुल प्राप्तियाँ (= कुल उधार); प्राथमिक घाटा = राजकोषीय घाटा - ब्याज भुगतान"
+      ],
+      "optionsEn": [
+        "Revenue Exp (salaries, interest, subsidies — recurring); Capital Exp (highways, schools, loan repayment — builds assets)",
+        "Either create liabilities (market borrowings) or reduce assets (disinvestment, recovery of loans)",
+        "Direct (burden cannot be shifted: Income & Corporate Tax); Indirect (shifted to consumers: GST, Customs)",
+        "Revenue = Rev Exp - Rev Rec; Fiscal = Total Exp - Non-debt Receipts (= Net Borrowing); Primary = Fiscal - Interest"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: पूँजीगत प्राप्तियाँ का तात्पर्य वे प्राप्तियाँ जो या तो देयता (ऋण लेना) बढ़ाती हैं या परिसंपत्ति (विनिवेश, ऋण वसूली) घटाती हैं है।",
+      "explanationEn": "Correct: Capital Receipts means Either create liabilities (market borrowings) or reduce assets (disinvestment, recovery of loans)."
+    },
+    {
+      "id": 10,
+      "questionHi": "'राजस्व बनाम पूँजीगत व्यय' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Revenue vs Capital Expenditure'?",
+      "optionsHi": [
+        "प्रत्यक्ष (करभार टाला नहीं जा सकता: आयकर, निगम कर — प्रगतिशील); अप्रत्यक्ष (भार दूसरे पर टाला जाए: GST, सीमा शुल्क)",
+        "राजस्व घाटा = राजस्व व्यय - राजस्व प्राप्तियाँ; राजकोषीय घाटा = कुल व्यय - उधार रहित कुल प्राप्तियाँ (= कुल उधार); प्राथमिक घाटा = राजकोषीय घाटा - ब्याज भुगतान",
+        "राजस्व व्यय (वेतन, पेंशन, ब्याज, सब्सिडी — परिसंपत्ति नहीं बनाता); पूँजीगत व्यय (हाईवे, अस्पताल, मेट्रो — परिसंपत्ति निर्माण या कर्ज वापसी)",
+        "1. संसाधनों का पुनः आवंटन (कर/सब्सिडी), 2. आय-संपत्ति असमानता घटाना, 3. आर्थिक स्थिरता (मंदी/तेजी नियंत्रण), 4. सार्वजनिक उद्यम प्रबंधन"
+      ],
+      "optionsEn": [
+        "Direct (burden cannot be shifted: Income & Corporate Tax); Indirect (shifted to consumers: GST, Customs)",
+        "Revenue = Rev Exp - Rev Rec; Fiscal = Total Exp - Non-debt Receipts (= Net Borrowing); Primary = Fiscal - Interest",
+        "Revenue Exp (salaries, interest, subsidies — recurring); Capital Exp (highways, schools, loan repayment — builds assets)",
+        "1. Reallocation of resources, 2. Income redistribution (progressive tax + welfare), 3. Economic stability, 4. Managing PSUs"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: राजस्व बनाम पूँजीगत व्यय का तात्पर्य राजस्व व्यय (वेतन, पेंशन, ब्याज, सब्सिडी — परिसंपत्ति नहीं बनाता); पूँजीगत व्यय (हाईवे, अस्पताल, मेट्रो — परिसंपत्ति निर्माण या कर्ज वापसी) है।",
+      "explanationEn": "Correct: Revenue vs Capital Expenditure means Revenue Exp (salaries, interest, subsidies — recurring); Capital Exp (highways, schools, loan repayment — builds assets)."
+    },
+    {
+      "id": 11,
+      "questionHi": "'प्रत्यक्ष बनाम अप्रत्यक्ष कर' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Direct vs Indirect Taxes'?",
+      "optionsHi": [
+        "राजस्व घाटा = राजस्व व्यय - राजस्व प्राप्तियाँ; राजकोषीय घाटा = कुल व्यय - उधार रहित कुल प्राप्तियाँ (= कुल उधार); प्राथमिक घाटा = राजकोषीय घाटा - ब्याज भुगतान",
+        "1. संसाधनों का पुनः आवंटन (कर/सब्सिडी), 2. आय-संपत्ति असमानता घटाना, 3. आर्थिक स्थिरता (मंदी/तेजी नियंत्रण), 4. सार्वजनिक उद्यम प्रबंधन",
+        "वे प्राप्तियाँ जो न तो सरकार पर देयता (कर्ज) बढ़ाती हैं और न परिसंपत्ति घटाती हैं — कर राजस्व (प्रत्यक्ष/अप्रत्यक्ष) व गैर-कर राजस्व (शुल्क, लाभांश)",
+        "प्रत्यक्ष (करभार टाला नहीं जा सकता: आयकर, निगम कर — प्रगतिशील); अप्रत्यक्ष (भार दूसरे पर टाला जाए: GST, सीमा शुल्क)"
+      ],
+      "optionsEn": [
+        "Revenue = Rev Exp - Rev Rec; Fiscal = Total Exp - Non-debt Receipts (= Net Borrowing); Primary = Fiscal - Interest",
+        "1. Reallocation of resources, 2. Income redistribution (progressive tax + welfare), 3. Economic stability, 4. Managing PSUs",
+        "Neither create liabilities nor reduce assets: Tax revenue (Income tax, GST) & Non-tax (fees, fines, PSU dividends)",
+        "Direct (burden cannot be shifted: Income & Corporate Tax); Indirect (shifted to consumers: GST, Customs)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: प्रत्यक्ष बनाम अप्रत्यक्ष कर का तात्पर्य प्रत्यक्ष (करभार टाला नहीं जा सकता: आयकर, निगम कर — प्रगतिशील); अप्रत्यक्ष (भार दूसरे पर टाला जाए: GST, सीमा शुल्क) है।",
+      "explanationEn": "Correct: Direct vs Indirect Taxes means Direct (burden cannot be shifted: Income & Corporate Tax); Indirect (shifted to consumers: GST, Customs)."
+    },
+    {
+      "id": 12,
+      "questionHi": "'सरकारी बजट एवं अर्थव्यवस्था' की मुख्य सारणी के अनुसार \"न देयता बढ़े, न परिसंपत्ति घटे — आयकर, GST, फीस, PSU लाभांश\" किससे जुड़ा है?",
+      "questionEn": "According to 'Government Budget and the Economy' summary, which matches \"No liability & no asset drop — Income tax, GST, fees, PSU dividend\"?",
+      "optionsHi": [
+        "पूँजीगत प्राप्ति",
+        "राजस्व प्राप्ति",
+        "राजकोषीय घाटा",
+        "प्राथमिक घाटा"
+      ],
+      "optionsEn": [
+        "Capital Receipt",
+        "Revenue Receipt",
+        "Fiscal Deficit",
+        "Primary Deficit"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार राजस्व प्राप्ति की विशेषता 'न देयता बढ़े, न परिसंपत्ति घटे' (आयकर, GST, फीस, PSU लाभांश) है।",
+      "explanationEn": "From the table, Revenue Receipt corresponds to 'No liability & no asset drop' (Income tax, GST, fees, PSU dividend)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'सरकारी बजट एवं अर्थव्यवस्था' की मुख्य सारणी के अनुसार \"देयता बढ़े या परिसंपत्ति घटे — बाजार उधार, विनिवेश, ऋण वसूली\" किससे जुड़ा है?",
+      "questionEn": "According to 'Government Budget and the Economy' summary, which matches \"Creates debt or sells asset — Borrowings, disinvestment, loan recovery\"?",
+      "optionsHi": [
+        "राजकोषीय घाटा",
+        "प्राथमिक घाटा",
+        "पूँजीगत प्राप्ति",
+        "राजस्व प्राप्ति"
+      ],
+      "optionsEn": [
+        "Fiscal Deficit",
+        "Primary Deficit",
+        "Capital Receipt",
+        "Revenue Receipt"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार पूँजीगत प्राप्ति की विशेषता 'देयता बढ़े या परिसंपत्ति घटे' (बाजार उधार, विनिवेश, ऋण वसूली) है।",
+      "explanationEn": "From the table, Capital Receipt corresponds to 'Creates debt or sells asset' (Borrowings, disinvestment, loan recovery)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'सरकारी बजट एवं अर्थव्यवस्था' की मुख्य सारणी के अनुसार \"कुल व्यय - (राजस्व + गैर-ऋण पूँजी प्राप्ति) — वर्ष की कुल उधार आवश्यकता\" किससे जुड़ा है?",
+      "questionEn": "According to 'Government Budget and the Economy' summary, which matches \"Total Exp - Non-debt Receipts — Exact net borrowing requirement\"?",
+      "optionsHi": [
+        "प्राथमिक घाटा",
+        "राजस्व प्राप्ति",
+        "पूँजीगत प्राप्ति",
+        "राजकोषीय घाटा"
+      ],
+      "optionsEn": [
+        "Primary Deficit",
+        "Revenue Receipt",
+        "Capital Receipt",
+        "Fiscal Deficit"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार राजकोषीय घाटा की विशेषता 'कुल व्यय - (राजस्व + गैर-ऋण पूँजी प्राप्ति)' (वर्ष की कुल उधार आवश्यकता) है।",
+      "explanationEn": "From the table, Fiscal Deficit corresponds to 'Total Exp - Non-debt Receipts' (Exact net borrowing requirement)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'सरकारी बजट एवं अर्थव्यवस्था' की मुख्य सारणी के अनुसार \"राजकोषीय घाटा - ब्याज भुगतान — ब्याज छोड़कर वर्तमान वर्ष की उधार जरूरत\" किससे जुड़ा है?",
+      "questionEn": "According to 'Government Budget and the Economy' summary, which matches \"Fiscal Deficit - Interest Paid — Current-year borrowing excluding legacy interest\"?",
+      "optionsHi": [
+        "प्राथमिक घाटा",
+        "राजस्व प्राप्ति",
+        "पूँजीगत प्राप्ति",
+        "राजकोषीय घाटा"
+      ],
+      "optionsEn": [
+        "Primary Deficit",
+        "Revenue Receipt",
+        "Capital Receipt",
+        "Fiscal Deficit"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार प्राथमिक घाटा की विशेषता 'राजकोषीय घाटा - ब्याज भुगतान' (ब्याज छोड़कर वर्तमान वर्ष की उधार जरूरत) है।",
+      "explanationEn": "From the table, Primary Deficit corresponds to 'Fiscal Deficit - Interest Paid' (Current-year borrowing excluding legacy interest)."
+    }
+  ]
+}

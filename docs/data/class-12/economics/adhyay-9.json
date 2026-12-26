@@ -1,0 +1,596 @@
+{
+  "classNumber": 12,
+  "subjectKey": "economics",
+  "adhyayNumber": 9,
+  "labelHi": "अध्याय 9",
+  "labelEn": "Chapter 9",
+  "bookHi": "भारतीय अर्थव्यवस्था का विकास",
+  "bookEn": "Indian Economic Development",
+  "sectionHi": "अध्याय 3 (विकास)",
+  "sectionEn": "IED Ch 3",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "उदारीकरण, निजीकरण और वैश्वीकरण — एक समीक्षा",
+  "titleEn": "Liberalisation, Privatisation and Globalisation — An Appraisal",
+  "subtitleHi": "1991 का आर्थिक संकट, नई आर्थिक नीति (NEP 1991), WTO व सुधारों का मूल्यांकन",
+  "subtitleEn": "1991 BOP crisis, New Economic Policy (NEP 1991), Outsourcing, WTO & Critical Appraisal",
+  "summaryHi": "1991 में विदेशी मुद्रा भंडार केवल दो सप्ताह के आयात लायक रह जाने व खाड़ी युद्ध के दबाव में भारत ने IMF/विश्व बैंक की शर्तों पर नई आर्थिक नीति (LPG: उदारीकरण, निजीकरण, वैश्वीकरण) लागू की।",
+  "summaryEn": "Triggered by a 1991 Balance of Payments crisis leaving barely two weeks of forex reserves, India launched the New Economic Policy (NEP 1991) built on Liberalisation, Privatisation and Globalisation (LPG).",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "1991 संकट के कारण",
+      "termEn": "Causes of 1991 Crisis",
+      "meaningHi": "सार्वजनिक क्षेत्र का भारी घाटा, बढ़ता राजकोषीय घाटा, मुद्रास्फीति, खाड़ी युद्ध से महंगा तेल व विदेशी मुद्रा भंडार संकट (<$1.2B)",
+      "meaningEn": "Mounting fiscal deficits, loss-making PSUs, high inflation, Gulf War oil shock & <2 weeks forex reserves"
+    },
+    {
+      "termHi": "उदारीकरण (Liberalisation)",
+      "termEn": "Liberalisation (Deregulation)",
+      "meaningHi": "औद्योगिक लाइसेंसिंग समाप्ति (केवल कुछ जोखिम उद्योग शेष), MRTP सीमा हटाना, वित्तीय सुधार (RBI 'नियामक' से 'सुविधादाता'), कर व विनिमय दर सुधार",
+      "meaningEn": "Abolished industrial licensing (barring hazardous sectors), eased RBI control to facilitator role, cut taxes & floated Rupee"
+    },
+    {
+      "termHi": "निजीकरण (Privatisation)",
+      "termEn": "Privatisation & Disinvestment",
+      "meaningHi": "सरकारी क्षेत्र से स्वामित्व/प्रबंधन हटाना व विनिवेश द्वारा PSU शेयर बेचना; कुशल कंपनियों को 'महारत्न/नवरत्न/मिनीरत्न' स्वायत्तता",
+      "meaningEn": "Transferring PSU ownership/management or selling equity (Disinvestment); granting Maharatna/Navratna autonomy"
+    },
+    {
+      "termHi": "वैश्वीकरण व बाह्यस्रोतन",
+      "termEn": "Globalisation & Outsourcing",
+      "meaningHi": "भारतीय अर्थव्यवस्था को विश्व से जोड़ना; भारत सस्ते व कुशल आईटी/वित्तीय श्रम के कारण 'वैश्विक बाह्यस्रोतन (Outsourcing) हब' बना",
+      "meaningEn": "Integrating domestic market globally via trade & FDI; India emerged as a global IT/BPO outsourcing hub"
+    },
+    {
+      "termHi": "GST (2017) व विमुद्रीकरण",
+      "termEn": "GST & Modern Reforms",
+      "meaningHi": "जुलाई 2017 में 'एक राष्ट्र, एक कर' अप्रत्यक्ष कर प्रणाली (GST) व 2016 का विमुद्रीकरण कर-अनुपालन व औपचारिकीकरण हेतु",
+      "meaningEn": "GST (2017) unified indirect taxes; 2016 Demonetisation pushed digital payments and formal tax compliance"
+    },
+    {
+      "termHi": "1991 सुधारों का मूल्यांकन",
+      "termEn": "Appraisal of 1991 Reforms",
+      "meaningHi": "सकारात्मक: GDP तेज (6–8%), विदेशी मुद्रा भंडार व IT निर्यात उछाल; नकारात्मक: कृषि उपेक्षा (निवेश घटा), रोजगारहीन संवृद्धि व असमानता",
+      "meaningEn": "Positives: Faster GDP growth, surging forex & services exports; Negatives: Agricultural neglect, jobless growth & inequality"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "1991 में विदेशी मुद्रा भंडार केवल दो सप्ताह के आयात लायक रह जाने व खाड़ी युद्ध के दबाव में भारत ने IMF/विश्व बैंक की शर्तों पर नई आर्थिक नीति (LPG: उदारीकरण, निजीकरण, वैश्वीकरण) लागू की।",
+        "पुस्तक संदर्भ: 'भारतीय अर्थव्यवस्था का विकास' (अध्याय 3 (विकास)) के अंतर्गत 'उदारीकरण, निजीकरण और वैश्वीकरण — एक समीक्षा' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: 1991 संकट के कारण — सार्वजनिक क्षेत्र का भारी घाटा, बढ़ता राजकोषीय घाटा, मुद्रास्फीति, खाड़ी युद्ध से महंगा तेल व विदेशी मुद्रा भंडार संकट (<$1.2B)।",
+        "पूरक सिद्धांत: उदारीकरण (Liberalisation) — औद्योगिक लाइसेंसिंग समाप्ति (केवल कुछ जोखिम उद्योग शेष), MRTP सीमा हटाना, वित्तीय सुधार (RBI 'नियामक' से 'सुविधादाता'), कर व विनिमय दर सुधार।"
+      ],
+      "pointsEn": [
+        "Triggered by a 1991 Balance of Payments crisis leaving barely two weeks of forex reserves, India launched the New Economic Policy (NEP 1991) built on Liberalisation, Privatisation and Globalisation (LPG).",
+        "Textbook context: Within 'Indian Economic Development' (IED Ch 3), 'Liberalisation, Privatisation and Globalisation — An Appraisal' builds foundational mastery.",
+        "Core concept: Causes of 1991 Crisis — Mounting fiscal deficits, loss-making PSUs, high inflation, Gulf War oil shock & <2 weeks forex reserves.",
+        "Supporting idea: Liberalisation (Deregulation) — Abolished industrial licensing (barring hazardous sectors), eased RBI control to facilitator role, cut taxes & floated Rupee."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "NEP 1991 के दो भाग: स्थिरीकरण उपाय (अल्पकालीन — मुद्रास्फीति व BOP नियंत्रण) और संरचनात्मक सुधार (दीर्घकालीन — दक्षता व प्रतिस्पर्धा)।",
+        "वित्तीय क्षेत्र सुधार (नरसिम्हम समिति): निजी व विदेशी बैंकों को अनुमति, SLR/CRR में कमी व FII निवेश खुला।",
+        "1991 में रुपये का तुरंत अवमूल्यन किया गया ताकि निर्यात बढ़े और विदेशी मुद्रा आए।",
+        "भारत WTO (1995) का संस्थापक सदस्य बना और मात्रात्मक आयात प्रतिबंध (Quotas) समाप्त किए।"
+      ],
+      "pointsEn": [
+        "NEP 1991 paired Stabilisation (short-term inflation/BOP control) with Structural Reforms (long-run efficiency).",
+        "Financial reforms permitted private/foreign banks, lowered SLR/CRR and opened stock markets to FIIs.",
+        "Initial Rupee devaluation in 1991 sparked an immediate export competitiveness boost.",
+        "As a founding WTO member (1995), India dismantled quantitative quotas and slashed peak tariffs."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "सुधारों के बाद सेवा क्षेत्र (IT, बैंकिंग, दूरसंचार) तेजी से बढ़ा, लेकिन विनिर्माण में सस्ते चीनी आयात से कुछ देशी लघु उद्योगों को चुनौती मिली।",
+        "कृषि क्षेत्र में सार्वजनिक सिंचाई निवेश घटने और MSP/अंतर्राष्ट्रीय कीमत प्रतिस्पर्धा से छोटे किसान दबाव में आए।",
+        "PSU विनिवेश की आलोचना होती है कि कई बार लाभ कमाती सरकारी संपत्तियों का कम मूल्यांकन कर दिया गया और पैसा घाटा पाटने में खर्चा गया।",
+        "नवरत्न (जैसे HAL, BEL) व महारत्न (ONGC, IOCL, NTPC, BHEL, SAIL) कंपनियों ने वैश्विक प्रतिस्पर्धा में उत्कृष्ट प्रदर्शन किया।",
+        "सारणी त्वरित बिंदु: उदारीकरण — लाइसेंस समाप्ति, कर कटौती, बैंक/रुपया सुधार (निजी निवेश बढ़ा; RBI सुविधादाता बना); निजीकरण — विनिवेश, महारत्न-नवरत्न स्वायत्तता (दक्षता बढ़ी; पर रणनीतिक संपत्ति बिक्री विवाद); वैश्वीकरण — FDI खुला, शुल्क घटा, WTO व बाह्यस्रोतन (विदेशी मुद्रा रिकॉर्ड स्तर व IT क्रांति); समेकित समीक्षा — उच्च GDP व सेवा उछाल बनाम कृषि सुस्ती (कृषि-ग्रामीण रोजगार व असमानता पर ध्यान जरूरी)।"
+      ],
+      "pointsEn": [
+        "Services boomed post-1991 while domestic small manufacturers faced tough Chinese/import competition.",
+        "Lower public farm capital spending exposed smallholders to volatile global crop prices.",
+        "Critics note disinvestment proceeds often plugged fiscal revenue deficits instead of funding PSU modernisation.",
+        "Maharatna & Navratna status empowered top PSUs like ONGC, NTPC and BHEL to compete globally.",
+        "Quick table highlight: Liberalisation — Ended licensing, lowered taxes, freed Rupee (Unleashed private entrepreneurship & banking); Privatisation — Disinvestment & Maharatna autonomy (Raised efficiency; debated PSU valuation); Globalisation — Lower tariffs, FDI, WTO & IT outsourcing (Surge in forex reserves & services exports); Overall Appraisal — Fast GDP growth vs slower farm/job growth (Requires stronger rural/manufacturing focus)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "1991 संकट के कारण — सार्वजनिक क्षेत्र का भारी घाटा, बढ़ता राजकोषीय घाटा, मुद्रास्फीति, खाड़ी युद्ध से महंगा तेल व विदेशी मुद्रा भंडार संकट (<$1.2B)।",
+        "उदारीकरण (Liberalisation) — औद्योगिक लाइसेंसिंग समाप्ति (केवल कुछ जोखिम उद्योग शेष), MRTP सीमा हटाना, वित्तीय सुधार (RBI 'नियामक' से 'सुविधादाता'), कर व विनिमय दर सुधार।",
+        "निजीकरण (Privatisation) — सरकारी क्षेत्र से स्वामित्व/प्रबंधन हटाना व विनिवेश द्वारा PSU शेयर बेचना; कुशल कंपनियों को 'महारत्न/नवरत्न/मिनीरत्न' स्वायत्तता।",
+        "वैश्वीकरण व बाह्यस्रोतन — भारतीय अर्थव्यवस्था को विश्व से जोड़ना; भारत सस्ते व कुशल आईटी/वित्तीय श्रम के कारण 'वैश्विक बाह्यस्रोतन (Outsourcing) हब' बना।",
+        "GST (2017) व विमुद्रीकरण — जुलाई 2017 में 'एक राष्ट्र, एक कर' अप्रत्यक्ष कर प्रणाली (GST) व 2016 का विमुद्रीकरण कर-अनुपालन व औपचारिकीकरण हेतु।",
+        "1991 सुधारों का मूल्यांकन — सकारात्मक: GDP तेज (6–8%), विदेशी मुद्रा भंडार व IT निर्यात उछाल; नकारात्मक: कृषि उपेक्षा (निवेश घटा), रोजगारहीन संवृद्धि व असमानता।"
+      ],
+      "pointsEn": [
+        "Causes of 1991 Crisis — Mounting fiscal deficits, loss-making PSUs, high inflation, Gulf War oil shock & <2 weeks forex reserves.",
+        "Liberalisation (Deregulation) — Abolished industrial licensing (barring hazardous sectors), eased RBI control to facilitator role, cut taxes & floated Rupee.",
+        "Privatisation & Disinvestment — Transferring PSU ownership/management or selling equity (Disinvestment); granting Maharatna/Navratna autonomy.",
+        "Globalisation & Outsourcing — Integrating domestic market globally via trade & FDI; India emerged as a global IT/BPO outsourcing hub.",
+        "GST & Modern Reforms — GST (2017) unified indirect taxes; 2016 Demonetisation pushed digital payments and formal tax compliance.",
+        "Appraisal of 1991 Reforms — Positives: Faster GDP growth, surging forex & services exports; Negatives: Agricultural neglect, jobless growth & inequality."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "तुलना तालिका: 1991 सुधारों के 4 सकारात्मक परिणाम बनाम 4 आलोचनात्मक बिंदु याद करें।",
+        "वर्गीकरण अभ्यास: उदारीकरण (लाइसेंस अंत, कर कटौती), निजीकरण (विनिवेश) व वैश्वीकरण (FDI, बाह्यस्रोतन, WTO) अलग करें।",
+        "प्रोजेक्ट: 'भारत वैश्वीकरण में आउटसोर्सिंग का प्रमुख गंतव्य क्यों बना?' — 4 कारण लिखें।",
+        "परीक्षा टिप: 'स्थिरीकरण बनाम संरचनात्मक सुधार' और महारत्न/नवरत्न उदाहरण अवश्य शामिल करें।"
+      ],
+      "pointsEn": [
+        "Balanced critique: Contrast 4 achievements of LPG reforms against 4 socioeconomic shortcomings.",
+        "Categorise cleanly: Liberalisation (deregulation), Privatisation (disinvestment), Globalisation (FDI/WTO/outsourcing).",
+        "Project: Explain 4 factors behind India's IT/BPO outsourcing leadership.",
+        "Exam tip: Distinguish short-term Stabilisation from long-term Structural Adjustment measures."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "1991 के LPG सुधार — प्रमुख स्तंभ व प्रभाव",
+      "titleEn": "1991 LPG Reforms — Pillars & Impact Assessment",
+      "headersHi": [
+        "सुधार स्तंभ",
+        "प्रमुख कदम",
+        "प्रभाव / समीक्षा"
+      ],
+      "headersEn": [
+        "Reform Pillar",
+        "Key Policy Measures",
+        "Outcome / Critique"
+      ],
+      "rowsHi": [
+        [
+          "उदारीकरण",
+          "लाइसेंस समाप्ति, कर कटौती, बैंक/रुपया सुधार",
+          "निजी निवेश बढ़ा; RBI सुविधादाता बना"
+        ],
+        [
+          "निजीकरण",
+          "विनिवेश, महारत्न-नवरत्न स्वायत्तता",
+          "दक्षता बढ़ी; पर रणनीतिक संपत्ति बिक्री विवाद"
+        ],
+        [
+          "वैश्वीकरण",
+          "FDI खुला, शुल्क घटा, WTO व बाह्यस्रोतन",
+          "विदेशी मुद्रा रिकॉर्ड स्तर व IT क्रांति"
+        ],
+        [
+          "समेकित समीक्षा",
+          "उच्च GDP व सेवा उछाल बनाम कृषि सुस्ती",
+          "कृषि-ग्रामीण रोजगार व असमानता पर ध्यान जरूरी"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Liberalisation",
+          "Ended licensing, lowered taxes, freed Rupee",
+          "Unleashed private entrepreneurship & banking"
+        ],
+        [
+          "Privatisation",
+          "Disinvestment & Maharatna autonomy",
+          "Raised efficiency; debated PSU valuation"
+        ],
+        [
+          "Globalisation",
+          "Lower tariffs, FDI, WTO & IT outsourcing",
+          "Surge in forex reserves & services exports"
+        ],
+        [
+          "Overall Appraisal",
+          "Fast GDP growth vs slower farm/job growth",
+          "Requires stronger rural/manufacturing focus"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'उदारीकरण, निजीकरण और वैश्वीकरण — एक समीक्षा' अध्याय के संदर्भ में '1991 संकट के कारण' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Causes of 1991 Crisis' in the context of 'Liberalisation, Privatisation and Globalisation — An Appraisal'.",
+      "answerHi": "1991 संकट के कारण: सार्वजनिक क्षेत्र का भारी घाटा, बढ़ता राजकोषीय घाटा, मुद्रास्फीति, खाड़ी युद्ध से महंगा तेल व विदेशी मुद्रा भंडार संकट (<$1.2B)।",
+      "answerEn": "Causes of 1991 Crisis: Mounting fiscal deficits, loss-making PSUs, high inflation, Gulf War oil shock & <2 weeks forex reserves."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'उदारीकरण (Liberalisation)' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Liberalisation (Deregulation)'?",
+      "answerHi": "उदारीकरण (Liberalisation): औद्योगिक लाइसेंसिंग समाप्ति (केवल कुछ जोखिम उद्योग शेष), MRTP सीमा हटाना, वित्तीय सुधार (RBI 'नियामक' से 'सुविधादाता'), कर व विनिमय दर सुधार।",
+      "answerEn": "Liberalisation (Deregulation): Abolished industrial licensing (barring hazardous sectors), eased RBI control to facilitator role, cut taxes & floated Rupee."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'उदारीकरण, निजीकरण और वैश्वीकरण — एक समीक्षा' में 'निजीकरण (Privatisation)' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Privatisation & Disinvestment' in 'Liberalisation, Privatisation and Globalisation — An Appraisal' in one sentence.",
+      "answerHi": "निजीकरण (Privatisation) का अर्थ सरकारी क्षेत्र से स्वामित्व/प्रबंधन हटाना व विनिवेश द्वारा PSU शेयर बेचना; कुशल कंपनियों को 'महारत्न/नवरत्न/मिनीरत्न' स्वायत्तता है।",
+      "answerEn": "Privatisation & Disinvestment refers to Transferring PSU ownership/management or selling equity (Disinvestment); granting Maharatna/Navratna autonomy."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'वैश्वीकरण व बाह्यस्रोतन' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Globalisation & Outsourcing' used?",
+      "answerHi": "वैश्वीकरण व बाह्यस्रोतन: भारतीय अर्थव्यवस्था को विश्व से जोड़ना; भारत सस्ते व कुशल आईटी/वित्तीय श्रम के कारण 'वैश्विक बाह्यस्रोतन (Outsourcing) हब' बना।",
+      "answerEn": "Globalisation & Outsourcing: Integrating domestic market globally via trade & FDI; India emerged as a global IT/BPO outsourcing hub."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'उदारीकरण, निजीकरण और वैश्वीकरण — एक समीक्षा' में '1991 संकट के कारण' और 'उदारीकरण (Liberalisation)' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Causes of 1991 Crisis' and 'Liberalisation (Deregulation)' in 'Liberalisation, Privatisation and Globalisation — An Appraisal'.",
+      "answerHi": "(1) 1991 संकट के कारण: सार्वजनिक क्षेत्र का भारी घाटा, बढ़ता राजकोषीय घाटा, मुद्रास्फीति, खाड़ी युद्ध से महंगा तेल व विदेशी मुद्रा भंडार संकट (<$1.2B)। (2) उदारीकरण (Liberalisation): औद्योगिक लाइसेंसिंग समाप्ति (केवल कुछ जोखिम उद्योग शेष), MRTP सीमा हटाना, वित्तीय सुधार (RBI 'नियामक' से 'सुविधादाता'), कर व विनिमय दर सुधार। (3) NEP 1991 के दो भाग: स्थिरीकरण उपाय (अल्पकालीन — मुद्रास्फीति व BOP नियंत्रण) और संरचनात्मक सुधार (दीर्घकालीन — दक्षता व प्रतिस्पर्धा)।",
+      "answerEn": "(1) Causes of 1991 Crisis: Mounting fiscal deficits, loss-making PSUs, high inflation, Gulf War oil shock & <2 weeks forex reserves. (2) Liberalisation (Deregulation): Abolished industrial licensing (barring hazardous sectors), eased RBI control to facilitator role, cut taxes & floated Rupee. (3) NEP 1991 paired Stabilisation (short-term inflation/BOP control) with Structural Reforms (long-run efficiency)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'निजीकरण (Privatisation)' तथा 'GST (2017) व विमुद्रीकरण' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Privatisation & Disinvestment' and 'GST & Modern Reforms'.",
+      "answerHi": "(1) निजीकरण (Privatisation): सरकारी क्षेत्र से स्वामित्व/प्रबंधन हटाना व विनिवेश द्वारा PSU शेयर बेचना; कुशल कंपनियों को 'महारत्न/नवरत्न/मिनीरत्न' स्वायत्तता। (2) GST (2017) व विमुद्रीकरण: जुलाई 2017 में 'एक राष्ट्र, एक कर' अप्रत्यक्ष कर प्रणाली (GST) व 2016 का विमुद्रीकरण कर-अनुपालन व औपचारिकीकरण हेतु। (3) व्यावहारिक पक्ष: सुधारों के बाद सेवा क्षेत्र (IT, बैंकिंग, दूरसंचार) तेजी से बढ़ा, लेकिन विनिर्माण में सस्ते चीनी आयात से कुछ देशी लघु उद्योगों को चुनौती मिली।",
+      "answerEn": "(1) Privatisation & Disinvestment: Transferring PSU ownership/management or selling equity (Disinvestment); granting Maharatna/Navratna autonomy. (2) GST & Modern Reforms: GST (2017) unified indirect taxes; 2016 Demonetisation pushed digital payments and formal tax compliance. (3) Practical relevance: Services boomed post-1991 while domestic small manufacturers faced tough Chinese/import competition."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'उदारीकरण, निजीकरण और वैश्वीकरण — एक समीक्षा' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Liberalisation, Privatisation and Globalisation — An Appraisal' in three points.",
+      "answerHi": "(1) सुधारों के बाद सेवा क्षेत्र (IT, बैंकिंग, दूरसंचार) तेजी से बढ़ा, लेकिन विनिर्माण में सस्ते चीनी आयात से कुछ देशी लघु उद्योगों को चुनौती मिली। (2) कृषि क्षेत्र में सार्वजनिक सिंचाई निवेश घटने और MSP/अंतर्राष्ट्रीय कीमत प्रतिस्पर्धा से छोटे किसान दबाव में आए। (3) PSU विनिवेश की आलोचना होती है कि कई बार लाभ कमाती सरकारी संपत्तियों का कम मूल्यांकन कर दिया गया और पैसा घाटा पाटने में खर्चा गया।",
+      "answerEn": "(1) Services boomed post-1991 while domestic small manufacturers faced tough Chinese/import competition. (2) Lower public farm capital spending exposed smallholders to volatile global crop prices. (3) Critics note disinvestment proceeds often plugged fiscal revenue deficits instead of funding PSU modernisation."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'उदारीकरण, निजीकरण और वैश्वीकरण — एक समीक्षा' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Liberalisation, Privatisation and Globalisation — An Appraisal'.",
+      "answerHi": "(1) तुलना तालिका: 1991 सुधारों के 4 सकारात्मक परिणाम बनाम 4 आलोचनात्मक बिंदु याद करें। (2) वर्गीकरण अभ्यास: उदारीकरण (लाइसेंस अंत, कर कटौती), निजीकरण (विनिवेश) व वैश्वीकरण (FDI, बाह्यस्रोतन, WTO) अलग करें। (3) प्रोजेक्ट: 'भारत वैश्वीकरण में आउटसोर्सिंग का प्रमुख गंतव्य क्यों बना?' — 4 कारण लिखें।",
+      "answerEn": "(1) Balanced critique: Contrast 4 achievements of LPG reforms against 4 socioeconomic shortcomings. (2) Categorise cleanly: Liberalisation (deregulation), Privatisation (disinvestment), Globalisation (FDI/WTO/outsourcing). (3) Project: Explain 4 factors behind India's IT/BPO outsourcing leadership."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'उदारीकरण, निजीकरण और वैश्वीकरण — एक समीक्षा' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Liberalisation, Privatisation and Globalisation — An Appraisal'.",
+      "answerHi": "1991 में विदेशी मुद्रा भंडार केवल दो सप्ताह के आयात लायक रह जाने व खाड़ी युद्ध के दबाव में भारत ने IMF/विश्व बैंक की शर्तों पर नई आर्थिक नीति (LPG: उदारीकरण, निजीकरण, वैश्वीकरण) लागू की। मुख्य घटक: (1) NEP 1991 के दो भाग: स्थिरीकरण उपाय (अल्पकालीन — मुद्रास्फीति व BOP नियंत्रण) और संरचनात्मक सुधार (दीर्घकालीन — दक्षता व प्रतिस्पर्धा)। (2) वित्तीय क्षेत्र सुधार (नरसिम्हम समिति): निजी व विदेशी बैंकों को अनुमति, SLR/CRR में कमी व FII निवेश खुला। (3) 1991 में रुपये का तुरंत अवमूल्यन किया गया ताकि निर्यात बढ़े और विदेशी मुद्रा आए। (4) भारत WTO (1995) का संस्थापक सदस्य बना और मात्रात्मक आयात प्रतिबंध (Quotas) समाप्त किए। तुलनात्मक सारणी के अनुसार: उदारीकरण — लाइसेंस समाप्ति, कर कटौती, बैंक/रुपया सुधार (निजी निवेश बढ़ा; RBI सुविधादाता बना); निजीकरण — विनिवेश, महारत्न-नवरत्न स्वायत्तता (दक्षता बढ़ी; पर रणनीतिक संपत्ति बिक्री विवाद); वैश्वीकरण — FDI खुला, शुल्क घटा, WTO व बाह्यस्रोतन (विदेशी मुद्रा रिकॉर्ड स्तर व IT क्रांति); समेकित समीक्षा — उच्च GDP व सेवा उछाल बनाम कृषि सुस्ती (कृषि-ग्रामीण रोजगार व असमानता पर ध्यान जरूरी)।",
+      "answerEn": "Triggered by a 1991 Balance of Payments crisis leaving barely two weeks of forex reserves, India launched the New Economic Policy (NEP 1991) built on Liberalisation, Privatisation and Globalisation (LPG). Core components: (1) NEP 1991 paired Stabilisation (short-term inflation/BOP control) with Structural Reforms (long-run efficiency). (2) Financial reforms permitted private/foreign banks, lowered SLR/CRR and opened stock markets to FIIs. (3) Initial Rupee devaluation in 1991 sparked an immediate export competitiveness boost. (4) As a founding WTO member (1995), India dismantled quantitative quotas and slashed peak tariffs. Key comparison: Liberalisation — Ended licensing, lowered taxes, freed Rupee (Unleashed private entrepreneurship & banking); Privatisation — Disinvestment & Maharatna autonomy (Raised efficiency; debated PSU valuation); Globalisation — Lower tariffs, FDI, WTO & IT outsourcing (Surge in forex reserves & services exports); Overall Appraisal — Fast GDP growth vs slower farm/job growth (Requires stronger rural/manufacturing focus)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'उदारीकरण, निजीकरण और वैश्वीकरण — एक समीक्षा' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Liberalisation, Privatisation and Globalisation — An Appraisal' with examples.",
+      "answerHi": "तुलनात्मक विवरण (1991 के LPG सुधार — प्रमुख स्तंभ व प्रभाव): उदारीकरण — लाइसेंस समाप्ति, कर कटौती, बैंक/रुपया सुधार (निजी निवेश बढ़ा; RBI सुविधादाता बना); निजीकरण — विनिवेश, महारत्न-नवरत्न स्वायत्तता (दक्षता बढ़ी; पर रणनीतिक संपत्ति बिक्री विवाद); वैश्वीकरण — FDI खुला, शुल्क घटा, WTO व बाह्यस्रोतन (विदेशी मुद्रा रिकॉर्ड स्तर व IT क्रांति); समेकित समीक्षा — उच्च GDP व सेवा उछाल बनाम कृषि सुस्ती (कृषि-ग्रामीण रोजगार व असमानता पर ध्यान जरूरी)। इसके अतिरिक्त वैश्वीकरण व बाह्यस्रोतन (भारतीय अर्थव्यवस्था को विश्व से जोड़ना; भारत सस्ते व कुशल आईटी/वित्तीय श्रम के कारण 'वैश्विक बाह्यस्रोतन (Outsourcing) हब' बना) तथा 1991 सुधारों का मूल्यांकन (सकारात्मक: GDP तेज (6–8%), विदेशी मुद्रा भंडार व IT निर्यात उछाल; नकारात्मक: कृषि उपेक्षा (निवेश घटा), रोजगारहीन संवृद्धि व असमानता) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (1991 LPG Reforms — Pillars & Impact Assessment): Liberalisation — Ended licensing, lowered taxes, freed Rupee (Unleashed private entrepreneurship & banking); Privatisation — Disinvestment & Maharatna autonomy (Raised efficiency; debated PSU valuation); Globalisation — Lower tariffs, FDI, WTO & IT outsourcing (Surge in forex reserves & services exports); Overall Appraisal — Fast GDP growth vs slower farm/job growth (Requires stronger rural/manufacturing focus). Furthermore, Globalisation & Outsourcing (Integrating domestic market globally via trade & FDI; India emerged as a global IT/BPO outsourcing hub) and Appraisal of 1991 Reforms (Positives: Faster GDP growth, surging forex & services exports; Negatives: Agricultural neglect, jobless growth & inequality) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'उदारीकरण, निजीकरण और वैश्वीकरण — एक समीक्षा' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Liberalisation, Privatisation and Globalisation — An Appraisal' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) सुधारों के बाद सेवा क्षेत्र (IT, बैंकिंग, दूरसंचार) तेजी से बढ़ा, लेकिन विनिर्माण में सस्ते चीनी आयात से कुछ देशी लघु उद्योगों को चुनौती मिली। (2) कृषि क्षेत्र में सार्वजनिक सिंचाई निवेश घटने और MSP/अंतर्राष्ट्रीय कीमत प्रतिस्पर्धा से छोटे किसान दबाव में आए। (3) PSU विनिवेश की आलोचना होती है कि कई बार लाभ कमाती सरकारी संपत्तियों का कम मूल्यांकन कर दिया गया और पैसा घाटा पाटने में खर्चा गया। (4) GST (2017) व विमुद्रीकरण: जुलाई 2017 में 'एक राष्ट्र, एक कर' अप्रत्यक्ष कर प्रणाली (GST) व 2016 का विमुद्रीकरण कर-अनुपालन व औपचारिकीकरण हेतु। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Services boomed post-1991 while domestic small manufacturers faced tough Chinese/import competition. (2) Lower public farm capital spending exposed smallholders to volatile global crop prices. (3) Critics note disinvestment proceeds often plugged fiscal revenue deficits instead of funding PSU modernisation. (4) GST & Modern Reforms: GST (2017) unified indirect taxes; 2016 Demonetisation pushed digital payments and formal tax compliance. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'उदारीकरण, निजीकरण और वैश्वीकरण — एक समीक्षा' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Liberalisation, Privatisation and Globalisation — An Appraisal'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) तुलना तालिका: 1991 सुधारों के 4 सकारात्मक परिणाम बनाम 4 आलोचनात्मक बिंदु याद करें। (2) वर्गीकरण अभ्यास: उदारीकरण (लाइसेंस अंत, कर कटौती), निजीकरण (विनिवेश) व वैश्वीकरण (FDI, बाह्यस्रोतन, WTO) अलग करें। (3) प्रोजेक्ट: 'भारत वैश्वीकरण में आउटसोर्सिंग का प्रमुख गंतव्य क्यों बना?' — 4 कारण लिखें। (4) परीक्षा टिप: 'स्थिरीकरण बनाम संरचनात्मक सुधार' और महारत्न/नवरत्न उदाहरण अवश्य शामिल करें। मौखिकी हेतु सभी मुख्य शब्द (1991 संकट के कारण, उदारीकरण (Liberalisation), निजीकरण (Privatisation)) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Balanced critique: Contrast 4 achievements of LPG reforms against 4 socioeconomic shortcomings. (2) Categorise cleanly: Liberalisation (deregulation), Privatisation (disinvestment), Globalisation (FDI/WTO/outsourcing). (3) Project: Explain 4 factors behind India's IT/BPO outsourcing leadership. (4) Exam tip: Distinguish short-term Stabilisation from long-term Structural Adjustment measures. Keep core terms (Causes of 1991 Crisis, Liberalisation (Deregulation), Privatisation & Disinvestment) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'उदारीकरण, निजीकरण और वैश्वीकरण — एक समीक्षा' के अंतर्गत किसका अर्थ \"सार्वजनिक क्षेत्र का भारी घाटा, बढ़ता राजकोषीय घाटा, मुद्रास्फीति, खाड़ी युद्ध से महंगा तेल व विदेशी मुद्रा भंडार संकट (<$1.2B)\" है?",
+      "questionEn": "Under 'Liberalisation, Privatisation and Globalisation — An Appraisal', which concept means \"Mounting fiscal deficits, loss-making PSUs, high inflation, Gulf War oil shock & <2 weeks forex reserves\"?",
+      "optionsHi": [
+        "उदारीकरण (Liberalisation)",
+        "1991 संकट के कारण",
+        "निजीकरण (Privatisation)",
+        "वैश्वीकरण व बाह्यस्रोतन"
+      ],
+      "optionsEn": [
+        "Liberalisation (Deregulation)",
+        "Causes of 1991 Crisis",
+        "Privatisation & Disinvestment",
+        "Globalisation & Outsourcing"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "1991 संकट के कारण: सार्वजनिक क्षेत्र का भारी घाटा, बढ़ता राजकोषीय घाटा, मुद्रास्फीति, खाड़ी युद्ध से महंगा तेल व विदेशी मुद्रा भंडार संकट (<$1.2B)।",
+      "explanationEn": "Causes of 1991 Crisis: Mounting fiscal deficits, loss-making PSUs, high inflation, Gulf War oil shock & <2 weeks forex reserves."
+    },
+    {
+      "id": 2,
+      "questionHi": "'उदारीकरण, निजीकरण और वैश्वीकरण — एक समीक्षा' के अंतर्गत किसका अर्थ \"औद्योगिक लाइसेंसिंग समाप्ति (केवल कुछ जोखिम उद्योग शेष), MRTP सीमा हटाना, वित्तीय सुधार (RBI 'नियामक' से 'सुविधादाता'), कर व विनिमय दर सुधार\" है?",
+      "questionEn": "Under 'Liberalisation, Privatisation and Globalisation — An Appraisal', which concept means \"Abolished industrial licensing (barring hazardous sectors), eased RBI control to facilitator role, cut taxes & floated Rupee\"?",
+      "optionsHi": [
+        "निजीकरण (Privatisation)",
+        "वैश्वीकरण व बाह्यस्रोतन",
+        "उदारीकरण (Liberalisation)",
+        "GST (2017) व विमुद्रीकरण"
+      ],
+      "optionsEn": [
+        "Privatisation & Disinvestment",
+        "Globalisation & Outsourcing",
+        "Liberalisation (Deregulation)",
+        "GST & Modern Reforms"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "उदारीकरण (Liberalisation): औद्योगिक लाइसेंसिंग समाप्ति (केवल कुछ जोखिम उद्योग शेष), MRTP सीमा हटाना, वित्तीय सुधार (RBI 'नियामक' से 'सुविधादाता'), कर व विनिमय दर सुधार।",
+      "explanationEn": "Liberalisation (Deregulation): Abolished industrial licensing (barring hazardous sectors), eased RBI control to facilitator role, cut taxes & floated Rupee."
+    },
+    {
+      "id": 3,
+      "questionHi": "'उदारीकरण, निजीकरण और वैश्वीकरण — एक समीक्षा' के अंतर्गत किसका अर्थ \"सरकारी क्षेत्र से स्वामित्व/प्रबंधन हटाना व विनिवेश द्वारा PSU शेयर बेचना; कुशल कंपनियों को 'महारत्न/नवरत्न/मिनीरत्न' स्वायत्तता\" है?",
+      "questionEn": "Under 'Liberalisation, Privatisation and Globalisation — An Appraisal', which concept means \"Transferring PSU ownership/management or selling equity (Disinvestment); granting Maharatna/Navratna autonomy\"?",
+      "optionsHi": [
+        "वैश्वीकरण व बाह्यस्रोतन",
+        "GST (2017) व विमुद्रीकरण",
+        "1991 सुधारों का मूल्यांकन",
+        "निजीकरण (Privatisation)"
+      ],
+      "optionsEn": [
+        "Globalisation & Outsourcing",
+        "GST & Modern Reforms",
+        "Appraisal of 1991 Reforms",
+        "Privatisation & Disinvestment"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "निजीकरण (Privatisation): सरकारी क्षेत्र से स्वामित्व/प्रबंधन हटाना व विनिवेश द्वारा PSU शेयर बेचना; कुशल कंपनियों को 'महारत्न/नवरत्न/मिनीरत्न' स्वायत्तता।",
+      "explanationEn": "Privatisation & Disinvestment: Transferring PSU ownership/management or selling equity (Disinvestment); granting Maharatna/Navratna autonomy."
+    },
+    {
+      "id": 4,
+      "questionHi": "'उदारीकरण, निजीकरण और वैश्वीकरण — एक समीक्षा' के अंतर्गत किसका अर्थ \"भारतीय अर्थव्यवस्था को विश्व से जोड़ना; भारत सस्ते व कुशल आईटी/वित्तीय श्रम के कारण 'वैश्विक बाह्यस्रोतन (Outsourcing) हब' बना\" है?",
+      "questionEn": "Under 'Liberalisation, Privatisation and Globalisation — An Appraisal', which concept means \"Integrating domestic market globally via trade & FDI; India emerged as a global IT/BPO outsourcing hub\"?",
+      "optionsHi": [
+        "वैश्वीकरण व बाह्यस्रोतन",
+        "GST (2017) व विमुद्रीकरण",
+        "1991 सुधारों का मूल्यांकन",
+        "1991 संकट के कारण"
+      ],
+      "optionsEn": [
+        "Globalisation & Outsourcing",
+        "GST & Modern Reforms",
+        "Appraisal of 1991 Reforms",
+        "Causes of 1991 Crisis"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "वैश्वीकरण व बाह्यस्रोतन: भारतीय अर्थव्यवस्था को विश्व से जोड़ना; भारत सस्ते व कुशल आईटी/वित्तीय श्रम के कारण 'वैश्विक बाह्यस्रोतन (Outsourcing) हब' बना।",
+      "explanationEn": "Globalisation & Outsourcing: Integrating domestic market globally via trade & FDI; India emerged as a global IT/BPO outsourcing hub."
+    },
+    {
+      "id": 5,
+      "questionHi": "'उदारीकरण, निजीकरण और वैश्वीकरण — एक समीक्षा' के अंतर्गत किसका अर्थ \"जुलाई 2017 में 'एक राष्ट्र, एक कर' अप्रत्यक्ष कर प्रणाली (GST) व 2016 का विमुद्रीकरण कर-अनुपालन व औपचारिकीकरण हेतु\" है?",
+      "questionEn": "Under 'Liberalisation, Privatisation and Globalisation — An Appraisal', which concept means \"GST (2017) unified indirect taxes; 2016 Demonetisation pushed digital payments and formal tax compliance\"?",
+      "optionsHi": [
+        "1991 सुधारों का मूल्यांकन",
+        "GST (2017) व विमुद्रीकरण",
+        "1991 संकट के कारण",
+        "उदारीकरण (Liberalisation)"
+      ],
+      "optionsEn": [
+        "Appraisal of 1991 Reforms",
+        "GST & Modern Reforms",
+        "Causes of 1991 Crisis",
+        "Liberalisation (Deregulation)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "GST (2017) व विमुद्रीकरण: जुलाई 2017 में 'एक राष्ट्र, एक कर' अप्रत्यक्ष कर प्रणाली (GST) व 2016 का विमुद्रीकरण कर-अनुपालन व औपचारिकीकरण हेतु।",
+      "explanationEn": "GST & Modern Reforms: GST (2017) unified indirect taxes; 2016 Demonetisation pushed digital payments and formal tax compliance."
+    },
+    {
+      "id": 6,
+      "questionHi": "'उदारीकरण, निजीकरण और वैश्वीकरण — एक समीक्षा' के अंतर्गत किसका अर्थ \"सकारात्मक: GDP तेज (6–8%), विदेशी मुद्रा भंडार व IT निर्यात उछाल; नकारात्मक: कृषि उपेक्षा (निवेश घटा), रोजगारहीन संवृद्धि व असमानता\" है?",
+      "questionEn": "Under 'Liberalisation, Privatisation and Globalisation — An Appraisal', which concept means \"Positives: Faster GDP growth, surging forex & services exports; Negatives: Agricultural neglect, jobless growth & inequality\"?",
+      "optionsHi": [
+        "1991 संकट के कारण",
+        "उदारीकरण (Liberalisation)",
+        "1991 सुधारों का मूल्यांकन",
+        "निजीकरण (Privatisation)"
+      ],
+      "optionsEn": [
+        "Causes of 1991 Crisis",
+        "Liberalisation (Deregulation)",
+        "Appraisal of 1991 Reforms",
+        "Privatisation & Disinvestment"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "1991 सुधारों का मूल्यांकन: सकारात्मक: GDP तेज (6–8%), विदेशी मुद्रा भंडार व IT निर्यात उछाल; नकारात्मक: कृषि उपेक्षा (निवेश घटा), रोजगारहीन संवृद्धि व असमानता।",
+      "explanationEn": "Appraisal of 1991 Reforms: Positives: Faster GDP growth, surging forex & services exports; Negatives: Agricultural neglect, jobless growth & inequality."
+    },
+    {
+      "id": 7,
+      "questionHi": "'1991 संकट के कारण' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Causes of 1991 Crisis'?",
+      "optionsHi": [
+        "औद्योगिक लाइसेंसिंग समाप्ति (केवल कुछ जोखिम उद्योग शेष), MRTP सीमा हटाना, वित्तीय सुधार (RBI 'नियामक' से 'सुविधादाता'), कर व विनिमय दर सुधार",
+        "सरकारी क्षेत्र से स्वामित्व/प्रबंधन हटाना व विनिवेश द्वारा PSU शेयर बेचना; कुशल कंपनियों को 'महारत्न/नवरत्न/मिनीरत्न' स्वायत्तता",
+        "भारतीय अर्थव्यवस्था को विश्व से जोड़ना; भारत सस्ते व कुशल आईटी/वित्तीय श्रम के कारण 'वैश्विक बाह्यस्रोतन (Outsourcing) हब' बना",
+        "सार्वजनिक क्षेत्र का भारी घाटा, बढ़ता राजकोषीय घाटा, मुद्रास्फीति, खाड़ी युद्ध से महंगा तेल व विदेशी मुद्रा भंडार संकट (<$1.2B)"
+      ],
+      "optionsEn": [
+        "Abolished industrial licensing (barring hazardous sectors), eased RBI control to facilitator role, cut taxes & floated Rupee",
+        "Transferring PSU ownership/management or selling equity (Disinvestment); granting Maharatna/Navratna autonomy",
+        "Integrating domestic market globally via trade & FDI; India emerged as a global IT/BPO outsourcing hub",
+        "Mounting fiscal deficits, loss-making PSUs, high inflation, Gulf War oil shock & <2 weeks forex reserves"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: 1991 संकट के कारण का तात्पर्य सार्वजनिक क्षेत्र का भारी घाटा, बढ़ता राजकोषीय घाटा, मुद्रास्फीति, खाड़ी युद्ध से महंगा तेल व विदेशी मुद्रा भंडार संकट (<$1.2B) है।",
+      "explanationEn": "Correct: Causes of 1991 Crisis means Mounting fiscal deficits, loss-making PSUs, high inflation, Gulf War oil shock & <2 weeks forex reserves."
+    },
+    {
+      "id": 8,
+      "questionHi": "'उदारीकरण (Liberalisation)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Liberalisation (Deregulation)'?",
+      "optionsHi": [
+        "औद्योगिक लाइसेंसिंग समाप्ति (केवल कुछ जोखिम उद्योग शेष), MRTP सीमा हटाना, वित्तीय सुधार (RBI 'नियामक' से 'सुविधादाता'), कर व विनिमय दर सुधार",
+        "सरकारी क्षेत्र से स्वामित्व/प्रबंधन हटाना व विनिवेश द्वारा PSU शेयर बेचना; कुशल कंपनियों को 'महारत्न/नवरत्न/मिनीरत्न' स्वायत्तता",
+        "भारतीय अर्थव्यवस्था को विश्व से जोड़ना; भारत सस्ते व कुशल आईटी/वित्तीय श्रम के कारण 'वैश्विक बाह्यस्रोतन (Outsourcing) हब' बना",
+        "जुलाई 2017 में 'एक राष्ट्र, एक कर' अप्रत्यक्ष कर प्रणाली (GST) व 2016 का विमुद्रीकरण कर-अनुपालन व औपचारिकीकरण हेतु"
+      ],
+      "optionsEn": [
+        "Abolished industrial licensing (barring hazardous sectors), eased RBI control to facilitator role, cut taxes & floated Rupee",
+        "Transferring PSU ownership/management or selling equity (Disinvestment); granting Maharatna/Navratna autonomy",
+        "Integrating domestic market globally via trade & FDI; India emerged as a global IT/BPO outsourcing hub",
+        "GST (2017) unified indirect taxes; 2016 Demonetisation pushed digital payments and formal tax compliance"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: उदारीकरण (Liberalisation) का तात्पर्य औद्योगिक लाइसेंसिंग समाप्ति (केवल कुछ जोखिम उद्योग शेष), MRTP सीमा हटाना, वित्तीय सुधार (RBI 'नियामक' से 'सुविधादाता'), कर व विनिमय दर सुधार है।",
+      "explanationEn": "Correct: Liberalisation (Deregulation) means Abolished industrial licensing (barring hazardous sectors), eased RBI control to facilitator role, cut taxes & floated Rupee."
+    },
+    {
+      "id": 9,
+      "questionHi": "'निजीकरण (Privatisation)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Privatisation & Disinvestment'?",
+      "optionsHi": [
+        "भारतीय अर्थव्यवस्था को विश्व से जोड़ना; भारत सस्ते व कुशल आईटी/वित्तीय श्रम के कारण 'वैश्विक बाह्यस्रोतन (Outsourcing) हब' बना",
+        "सरकारी क्षेत्र से स्वामित्व/प्रबंधन हटाना व विनिवेश द्वारा PSU शेयर बेचना; कुशल कंपनियों को 'महारत्न/नवरत्न/मिनीरत्न' स्वायत्तता",
+        "जुलाई 2017 में 'एक राष्ट्र, एक कर' अप्रत्यक्ष कर प्रणाली (GST) व 2016 का विमुद्रीकरण कर-अनुपालन व औपचारिकीकरण हेतु",
+        "सकारात्मक: GDP तेज (6–8%), विदेशी मुद्रा भंडार व IT निर्यात उछाल; नकारात्मक: कृषि उपेक्षा (निवेश घटा), रोजगारहीन संवृद्धि व असमानता"
+      ],
+      "optionsEn": [
+        "Integrating domestic market globally via trade & FDI; India emerged as a global IT/BPO outsourcing hub",
+        "Transferring PSU ownership/management or selling equity (Disinvestment); granting Maharatna/Navratna autonomy",
+        "GST (2017) unified indirect taxes; 2016 Demonetisation pushed digital payments and formal tax compliance",
+        "Positives: Faster GDP growth, surging forex & services exports; Negatives: Agricultural neglect, jobless growth & inequality"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: निजीकरण (Privatisation) का तात्पर्य सरकारी क्षेत्र से स्वामित्व/प्रबंधन हटाना व विनिवेश द्वारा PSU शेयर बेचना; कुशल कंपनियों को 'महारत्न/नवरत्न/मिनीरत्न' स्वायत्तता है।",
+      "explanationEn": "Correct: Privatisation & Disinvestment means Transferring PSU ownership/management or selling equity (Disinvestment); granting Maharatna/Navratna autonomy."
+    },
+    {
+      "id": 10,
+      "questionHi": "'वैश्वीकरण व बाह्यस्रोतन' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Globalisation & Outsourcing'?",
+      "optionsHi": [
+        "जुलाई 2017 में 'एक राष्ट्र, एक कर' अप्रत्यक्ष कर प्रणाली (GST) व 2016 का विमुद्रीकरण कर-अनुपालन व औपचारिकीकरण हेतु",
+        "सकारात्मक: GDP तेज (6–8%), विदेशी मुद्रा भंडार व IT निर्यात उछाल; नकारात्मक: कृषि उपेक्षा (निवेश घटा), रोजगारहीन संवृद्धि व असमानता",
+        "भारतीय अर्थव्यवस्था को विश्व से जोड़ना; भारत सस्ते व कुशल आईटी/वित्तीय श्रम के कारण 'वैश्विक बाह्यस्रोतन (Outsourcing) हब' बना",
+        "सार्वजनिक क्षेत्र का भारी घाटा, बढ़ता राजकोषीय घाटा, मुद्रास्फीति, खाड़ी युद्ध से महंगा तेल व विदेशी मुद्रा भंडार संकट (<$1.2B)"
+      ],
+      "optionsEn": [
+        "GST (2017) unified indirect taxes; 2016 Demonetisation pushed digital payments and formal tax compliance",
+        "Positives: Faster GDP growth, surging forex & services exports; Negatives: Agricultural neglect, jobless growth & inequality",
+        "Integrating domestic market globally via trade & FDI; India emerged as a global IT/BPO outsourcing hub",
+        "Mounting fiscal deficits, loss-making PSUs, high inflation, Gulf War oil shock & <2 weeks forex reserves"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: वैश्वीकरण व बाह्यस्रोतन का तात्पर्य भारतीय अर्थव्यवस्था को विश्व से जोड़ना; भारत सस्ते व कुशल आईटी/वित्तीय श्रम के कारण 'वैश्विक बाह्यस्रोतन (Outsourcing) हब' बना है।",
+      "explanationEn": "Correct: Globalisation & Outsourcing means Integrating domestic market globally via trade & FDI; India emerged as a global IT/BPO outsourcing hub."
+    },
+    {
+      "id": 11,
+      "questionHi": "'GST (2017) व विमुद्रीकरण' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'GST & Modern Reforms'?",
+      "optionsHi": [
+        "सकारात्मक: GDP तेज (6–8%), विदेशी मुद्रा भंडार व IT निर्यात उछाल; नकारात्मक: कृषि उपेक्षा (निवेश घटा), रोजगारहीन संवृद्धि व असमानता",
+        "सार्वजनिक क्षेत्र का भारी घाटा, बढ़ता राजकोषीय घाटा, मुद्रास्फीति, खाड़ी युद्ध से महंगा तेल व विदेशी मुद्रा भंडार संकट (<$1.2B)",
+        "औद्योगिक लाइसेंसिंग समाप्ति (केवल कुछ जोखिम उद्योग शेष), MRTP सीमा हटाना, वित्तीय सुधार (RBI 'नियामक' से 'सुविधादाता'), कर व विनिमय दर सुधार",
+        "जुलाई 2017 में 'एक राष्ट्र, एक कर' अप्रत्यक्ष कर प्रणाली (GST) व 2016 का विमुद्रीकरण कर-अनुपालन व औपचारिकीकरण हेतु"
+      ],
+      "optionsEn": [
+        "Positives: Faster GDP growth, surging forex & services exports; Negatives: Agricultural neglect, jobless growth & inequality",
+        "Mounting fiscal deficits, loss-making PSUs, high inflation, Gulf War oil shock & <2 weeks forex reserves",
+        "Abolished industrial licensing (barring hazardous sectors), eased RBI control to facilitator role, cut taxes & floated Rupee",
+        "GST (2017) unified indirect taxes; 2016 Demonetisation pushed digital payments and formal tax compliance"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: GST (2017) व विमुद्रीकरण का तात्पर्य जुलाई 2017 में 'एक राष्ट्र, एक कर' अप्रत्यक्ष कर प्रणाली (GST) व 2016 का विमुद्रीकरण कर-अनुपालन व औपचारिकीकरण हेतु है।",
+      "explanationEn": "Correct: GST & Modern Reforms means GST (2017) unified indirect taxes; 2016 Demonetisation pushed digital payments and formal tax compliance."
+    },
+    {
+      "id": 12,
+      "questionHi": "'उदारीकरण, निजीकरण और वैश्वीकरण — एक समीक्षा' की मुख्य सारणी के अनुसार \"लाइसेंस समाप्ति, कर कटौती, बैंक/रुपया सुधार — निजी निवेश बढ़ा; RBI सुविधादाता बना\" किससे जुड़ा है?",
+      "questionEn": "According to 'Liberalisation, Privatisation and Globalisation — An Appraisal' summary, which matches \"Ended licensing, lowered taxes, freed Rupee — Unleashed private entrepreneurship & banking\"?",
+      "optionsHi": [
+        "निजीकरण",
+        "उदारीकरण",
+        "वैश्वीकरण",
+        "समेकित समीक्षा"
+      ],
+      "optionsEn": [
+        "Privatisation",
+        "Liberalisation",
+        "Globalisation",
+        "Overall Appraisal"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार उदारीकरण की विशेषता 'लाइसेंस समाप्ति, कर कटौती, बैंक/रुपया सुधार' (निजी निवेश बढ़ा; RBI सुविधादाता बना) है।",
+      "explanationEn": "From the table, Liberalisation corresponds to 'Ended licensing, lowered taxes, freed Rupee' (Unleashed private entrepreneurship & banking)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'उदारीकरण, निजीकरण और वैश्वीकरण — एक समीक्षा' की मुख्य सारणी के अनुसार \"विनिवेश, महारत्न-नवरत्न स्वायत्तता — दक्षता बढ़ी; पर रणनीतिक संपत्ति बिक्री विवाद\" किससे जुड़ा है?",
+      "questionEn": "According to 'Liberalisation, Privatisation and Globalisation — An Appraisal' summary, which matches \"Disinvestment & Maharatna autonomy — Raised efficiency; debated PSU valuation\"?",
+      "optionsHi": [
+        "वैश्वीकरण",
+        "समेकित समीक्षा",
+        "निजीकरण",
+        "उदारीकरण"
+      ],
+      "optionsEn": [
+        "Globalisation",
+        "Overall Appraisal",
+        "Privatisation",
+        "Liberalisation"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार निजीकरण की विशेषता 'विनिवेश, महारत्न-नवरत्न स्वायत्तता' (दक्षता बढ़ी; पर रणनीतिक संपत्ति बिक्री विवाद) है।",
+      "explanationEn": "From the table, Privatisation corresponds to 'Disinvestment & Maharatna autonomy' (Raised efficiency; debated PSU valuation)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'उदारीकरण, निजीकरण और वैश्वीकरण — एक समीक्षा' की मुख्य सारणी के अनुसार \"FDI खुला, शुल्क घटा, WTO व बाह्यस्रोतन — विदेशी मुद्रा रिकॉर्ड स्तर व IT क्रांति\" किससे जुड़ा है?",
+      "questionEn": "According to 'Liberalisation, Privatisation and Globalisation — An Appraisal' summary, which matches \"Lower tariffs, FDI, WTO & IT outsourcing — Surge in forex reserves & services exports\"?",
+      "optionsHi": [
+        "समेकित समीक्षा",
+        "उदारीकरण",
+        "निजीकरण",
+        "वैश्वीकरण"
+      ],
+      "optionsEn": [
+        "Overall Appraisal",
+        "Liberalisation",
+        "Privatisation",
+        "Globalisation"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार वैश्वीकरण की विशेषता 'FDI खुला, शुल्क घटा, WTO व बाह्यस्रोतन' (विदेशी मुद्रा रिकॉर्ड स्तर व IT क्रांति) है।",
+      "explanationEn": "From the table, Globalisation corresponds to 'Lower tariffs, FDI, WTO & IT outsourcing' (Surge in forex reserves & services exports)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'उदारीकरण, निजीकरण और वैश्वीकरण — एक समीक्षा' की मुख्य सारणी के अनुसार \"उच्च GDP व सेवा उछाल बनाम कृषि सुस्ती — कृषि-ग्रामीण रोजगार व असमानता पर ध्यान जरूरी\" किससे जुड़ा है?",
+      "questionEn": "According to 'Liberalisation, Privatisation and Globalisation — An Appraisal' summary, which matches \"Fast GDP growth vs slower farm/job growth — Requires stronger rural/manufacturing focus\"?",
+      "optionsHi": [
+        "समेकित समीक्षा",
+        "उदारीकरण",
+        "निजीकरण",
+        "वैश्वीकरण"
+      ],
+      "optionsEn": [
+        "Overall Appraisal",
+        "Liberalisation",
+        "Privatisation",
+        "Globalisation"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार समेकित समीक्षा की विशेषता 'उच्च GDP व सेवा उछाल बनाम कृषि सुस्ती' (कृषि-ग्रामीण रोजगार व असमानता पर ध्यान जरूरी) है।",
+      "explanationEn": "From the table, Overall Appraisal corresponds to 'Fast GDP growth vs slower farm/job growth' (Requires stronger rural/manufacturing focus)."
+    }
+  ]
+}

@@ -1,0 +1,596 @@
+{
+  "classNumber": 11,
+  "subjectKey": "economics",
+  "adhyayNumber": 10,
+  "labelHi": "अध्याय 10",
+  "labelEn": "Chapter 10",
+  "bookHi": "व्यष्टि अर्थशास्त्र — एक परिचय",
+  "bookEn": "Introductory Microeconomics",
+  "sectionHi": "अध्याय 2 (व्यष्टि)",
+  "sectionEn": "Micro Ch 2",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "उपभोक्ता के व्यवहार का सिद्धांत",
+  "titleEn": "Theory of Consumer Behaviour",
+  "subtitleHi": "उपयोगिता विश्लेषण (MU-TU), अनधिमान वक्र (IC), बजट रेखा, माँग व लोच",
+  "subtitleEn": "Utility analysis (MU-TU), Indifference Curve (IC), Budget Line, Demand & Elasticity",
+  "summaryHi": "उपभोक्ता अपनी सीमित आय से अधिकतम संतुष्टि प्राप्त करना चाहता है। इसे गणनावाचक उपयोगिता (ह्रासमान सीमांत उपयोगिता) व क्रमवाचक अनधिमान वक्र (IC) विश्लेषण द्वारा समझाया गया है; माँग की कीमत लोच मूल्य संवेदनशीलता मापती है।",
+  "summaryEn": "Rational consumers maximise satisfaction within a fixed budget. Explained via Cardinal Utility (Diminishing MU) and Ordinal Indifference Curves (MRS = Price Ratio), followed by Law of Demand and Price Elasticity.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "ह्रासमान सीमांत उपयोगिता (DMU)",
+      "termEn": "Law of Diminishing MU",
+      "meaningHi": "जैसे-जैसे किसी वस्तु का लगातार उपभोग बढ़ता है, प्रत्येक अगली मात्रा से मिलने वाली अतिरिक्त संतुष्टि (MU) घटती जाती है",
+      "meaningEn": "As consumption increases continuously, extra satisfaction (MU) from each additional piece declines"
+    },
+    {
+      "termHi": "उपभोक्ता संतुलन (1 व 2 वस्तु)",
+      "termEn": "Consumer Equilibrium (Utility)",
+      "meaningHi": "1 वस्तु में: MUx = Px; 2 वस्तुओं में: MUx/Px = MUy/Py (तथा आय पूर्ण व्यय हो)",
+      "meaningEn": "Single good: MUx = Px; Two goods: MUx/Px = MUy/Py alongside full budget spending"
+    },
+    {
+      "termHi": "अनधिमान वक्र (Indifference Curve)",
+      "termEn": "Indifference Curve (IC)",
+      "meaningHi": "दो वस्तुओं के वे सभी संयोग जो उपभोक्ता को समान संतुष्टि दें — विशेषताएँ: नीचे ढालू, मूल की ओर उत्तल (Convex), कभी काटते नहीं, ऊँचा IC अधिक संतुष्टि",
+      "meaningEn": "Locus of bundles giving equal satisfaction — downward sloping, convex to origin, non-intersecting, higher = more utility"
+    },
+    {
+      "termHi": "बजट रेखा व IC संतुलन",
+      "termEn": "Budget Line & IC Equilibrium",
+      "meaningHi": "बजट समीकरण: P₁X₁ + P₂X₂ = M; संतुलन तब जब बजट रेखा IC को स्पर्श करे अर्थात् MRSxy = Px / Py",
+      "meaningEn": "Budget constraint P₁X₁ + P₂X₂ = M; optimum at tangency where MRS = Px/Py and MRS is diminishing"
+    },
+    {
+      "termHi": "माँग का नियम व अपवाद",
+      "termEn": "Law of Demand & Exceptions",
+      "meaningHi": "अन्य बातें समान रहने पर कीमत घटने से माँग बढ़ती है (आय प्रभाव, प्रतिस्थापन प्रभाव); अपवाद: गिफिन वस्तुएँ, प्रतिष्ठा वस्तुएँ",
+      "meaningEn": "Inverse relation between price and quantity demanded, ceteris paribus; Giffen & prestige goods are exceptions"
+    },
+    {
+      "termHi": "माँग की कीमत लोच (Ed)",
+      "termEn": "Price Elasticity of Demand (Ed)",
+      "meaningHi": "प्रतिशत परिवर्तन विधि: Ed = (-)(%ΔQ / %ΔP) = (-)(ΔQ/ΔP)×(P/Q); कुल व्यय विधि व ज्यामितीय (निचला भाग/ऊपरी भाग) विधि",
+      "meaningEn": "Percentage formula Ed = -(ΔQ/ΔP)×(P/Q); classified into Ed=0, <1, 1, >1, ∞ depending on substitutes & share of budget"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "उपभोक्ता अपनी सीमित आय से अधिकतम संतुष्टि प्राप्त करना चाहता है। इसे गणनावाचक उपयोगिता (ह्रासमान सीमांत उपयोगिता) व क्रमवाचक अनधिमान वक्र (IC) विश्लेषण द्वारा समझाया गया है; माँग की कीमत लोच मूल्य संवेदनशीलता मापती है।",
+        "पुस्तक संदर्भ: 'व्यष्टि अर्थशास्त्र — एक परिचय' (अध्याय 2 (व्यष्टि)) के अंतर्गत 'उपभोक्ता के व्यवहार का सिद्धांत' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: ह्रासमान सीमांत उपयोगिता (DMU) — जैसे-जैसे किसी वस्तु का लगातार उपभोग बढ़ता है, प्रत्येक अगली मात्रा से मिलने वाली अतिरिक्त संतुष्टि (MU) घटती जाती है।",
+        "पूरक सिद्धांत: उपभोक्ता संतुलन (1 व 2 वस्तु) — 1 वस्तु में: MUx = Px; 2 वस्तुओं में: MUx/Px = MUy/Py (तथा आय पूर्ण व्यय हो)।"
+      ],
+      "pointsEn": [
+        "Rational consumers maximise satisfaction within a fixed budget. Explained via Cardinal Utility (Diminishing MU) and Ordinal Indifference Curves (MRS = Price Ratio), followed by Law of Demand and Price Elasticity.",
+        "Textbook context: Within 'Introductory Microeconomics' (Micro Ch 2), 'Theory of Consumer Behaviour' builds foundational mastery.",
+        "Core concept: Law of Diminishing MU — As consumption increases continuously, extra satisfaction (MU) from each additional piece declines.",
+        "Supporting idea: Consumer Equilibrium (Utility) — Single good: MUx = Px; Two goods: MUx/Px = MUy/Py alongside full budget spending."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "सीमांत प्रतिस्थापन दर (MRS = ΔY / ΔX) घटने के कारण अनधिमान वक्र मूल बिंदु की ओर उत्तल (Convex) होता है।",
+        "सामान्य वस्तुओं में आय बढ़ने पर माँग बढ़ती है (धनात्मक संबंध), जबकि घटिया/निम्न कोटि (Inferior) वस्तुओं में आय बढ़ने पर माँग घटती है।",
+        "स्थानापन्न वस्तुएँ (चाय-कॉफी): एक की कीमत बढ़ने पर दूसरे की माँग बढ़ती है; पूरक वस्तुएँ (कार-पेट्रोल): एक की कीमत बढ़ने पर दूसरे की माँग घटती है।",
+        "आवश्यक वस्तुओं (नमक, दवा) की माँग बेलोचदार (Ed < 1) होती है जबकि विलासिता व कई विकल्पों वाली वस्तुओं की माँग लोचदार (Ed > 1) होती है।"
+      ],
+      "pointsEn": [
+        "Convexity of IC stems from diminishing Marginal Rate of Substitution (MRS).",
+        "Normal goods rise in demand with income; Inferior goods fall as consumer income increases.",
+        "Substitutes (tea/coffee) move positively with rival price; Complements (car/petrol) move inversely.",
+        "Necessities (salt, insulin) have inelastic demand (Ed<1); luxuries with close substitutes are elastic (Ed>1)."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "जब TU अधिकतम होती है तब MU शून्य होती है; जब MU ऋणात्मक होती है तब TU घटने लगती है।",
+        "माँग की मात्रा में परिवर्तन (कीमत के कारण वक्र पर संचालन) बनाम माँग में परिवर्तन (आय/रुचि/संबंधित वस्तु कीमत से वक्र का खिसकाव)।",
+        "ज्यामितीय विधि से सीधी माँग रेखा के मध्य बिंदु पर Ed = 1, ऊपर Ed > 1 व नीचे Ed < 1 होती है।",
+        "आय में वृद्धि या स्थानापन्न कीमत वृद्धि से बजट रेखा/माँग वक्र दाईं ओर खिसकता है।",
+        "सारणी त्वरित बिंदु: पूर्णतः बेलोचदार (Ed = 0) — Y-अक्ष के समानांतर खड़ी रेखा (जीवन रक्षक दवा — कीमत बदलने पर माँग स्थिर); बेलोचदार (Ed < 1) — तीव्र ढाल वाला वक्र (नमक, माचिस, आटा — कीमत की तुलना में कम बदलाव); समान लोच के बराबर (Ed = 1) — आयताकार अतिपरवलय (कीमत व माँग में ठीक समान अनुपात में बदलाव); अधिक लोचदार (Ed > 1) — चपटा (मन्द ढाल) वक्र (एसी, कार, ब्रांडेड उत्पाद — कीमत घटते ही भारी माँग)।"
+      ],
+      "pointsEn": [
+        "TU peaks when MU = 0 and falls once MU turns negative.",
+        "Movement along demand curve stems solely from own price; Shift comes from income, tastes or related prices.",
+        "On a linear demand curve, Ed=1 at mid-point, >1 above mid-point, <1 below.",
+        "Lower price of good X rotates the budget line outward along the X-axis.",
+        "Quick table highlight: Perfectly Inelastic (Ed = 0) — Vertical parallel to Y-axis (Life-saving insulin — zero quantity change); Inelastic (Ed < 1) — Steeper downward curve (Salt, matches — small % quantity shift); Unitary Elastic (Ed = 1) — Rectangular hyperbola (Equal % change in quantity & price); Highly Elastic (Ed > 1) — Flatter downward curve (ACs, branded electronics — large quantity response)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "ह्रासमान सीमांत उपयोगिता (DMU) — जैसे-जैसे किसी वस्तु का लगातार उपभोग बढ़ता है, प्रत्येक अगली मात्रा से मिलने वाली अतिरिक्त संतुष्टि (MU) घटती जाती है।",
+        "उपभोक्ता संतुलन (1 व 2 वस्तु) — 1 वस्तु में: MUx = Px; 2 वस्तुओं में: MUx/Px = MUy/Py (तथा आय पूर्ण व्यय हो)।",
+        "अनधिमान वक्र (Indifference Curve) — दो वस्तुओं के वे सभी संयोग जो उपभोक्ता को समान संतुष्टि दें — विशेषताएँ: नीचे ढालू, मूल की ओर उत्तल (Convex), कभी काटते नहीं, ऊँचा IC अधिक संतुष्टि।",
+        "बजट रेखा व IC संतुलन — बजट समीकरण: P₁X₁ + P₂X₂ = M; संतुलन तब जब बजट रेखा IC को स्पर्श करे अर्थात् MRSxy = Px / Py।",
+        "माँग का नियम व अपवाद — अन्य बातें समान रहने पर कीमत घटने से माँग बढ़ती है (आय प्रभाव, प्रतिस्थापन प्रभाव); अपवाद: गिफिन वस्तुएँ, प्रतिष्ठा वस्तुएँ।",
+        "माँग की कीमत लोच (Ed) — प्रतिशत परिवर्तन विधि: Ed = (-)(%ΔQ / %ΔP) = (-)(ΔQ/ΔP)×(P/Q); कुल व्यय विधि व ज्यामितीय (निचला भाग/ऊपरी भाग) विधि।"
+      ],
+      "pointsEn": [
+        "Law of Diminishing MU — As consumption increases continuously, extra satisfaction (MU) from each additional piece declines.",
+        "Consumer Equilibrium (Utility) — Single good: MUx = Px; Two goods: MUx/Px = MUy/Py alongside full budget spending.",
+        "Indifference Curve (IC) — Locus of bundles giving equal satisfaction — downward sloping, convex to origin, non-intersecting, higher = more utility.",
+        "Budget Line & IC Equilibrium — Budget constraint P₁X₁ + P₂X₂ = M; optimum at tangency where MRS = Px/Py and MRS is diminishing.",
+        "Law of Demand & Exceptions — Inverse relation between price and quantity demanded, ceteris paribus; Giffen & prestige goods are exceptions.",
+        "Price Elasticity of Demand (Ed) — Percentage formula Ed = -(ΔQ/ΔP)×(P/Q); classified into Ed=0, <1, 1, >1, ∞ depending on substitutes & share of budget."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "आरेख अभ्यास: बजट रेखा को स्पर्श करता हुआ IC संतुलन (MRS = Px/Py) व दो वस्तुओं के खिसकाव चित्र बनाएँ।",
+        "गणना अभ्यास: यदि कीमत ₹10 से ₹8 होने पर माँग 40 से 60 हो जाए, तो Ed = (20/-2)×(10/40) = -2.5 (अत्यधिक लोचदार)।",
+        "तुलना: स्थानापन्न बनाम पूरक वस्तुएँ तथा माँग में खिसकाव बनाम माँग में संचलन स्पष्ट लिखें।",
+        "परीक्षा टिप: अनधिमान वक्र की चारों विशेषताएँ व संतुलन की दोनों शर्तें (MRS = Px/Py व ह्रासमान MRS) अनिवार्य लिखें।"
+      ],
+      "pointsEn": [
+        "Diagrams: Sketch IC tangency equilibrium (MRS=Px/Py) and budget line rotation.",
+        "Numerical: P falls ₹10->₹8, Q rises 40->60 => Ed = (20/-2)×(10/40) = (-)2.5 (elastic).",
+        "Contrast: Substitutes vs Complements; Change in Demand (shift) vs Change in Quantity Demanded.",
+        "Exam tip: Always write BOTH consumer equilibrium conditions (tangency + diminishing MRS)."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "माँग की कीमत लोच (Ed) की 5 श्रेणियाँ",
+      "titleEn": "Five Degrees of Price Elasticity of Demand",
+      "headersHi": [
+        "श्रेणी (Ed मान)",
+        "वक्र आकृति",
+        "उदाहरण व अर्थ"
+      ],
+      "headersEn": [
+        "Degree (Ed)",
+        "Curve Shape",
+        "Example & Meaning"
+      ],
+      "rowsHi": [
+        [
+          "पूर्णतः बेलोचदार (Ed = 0)",
+          "Y-अक्ष के समानांतर खड़ी रेखा",
+          "जीवन रक्षक दवा — कीमत बदलने पर माँग स्थिर"
+        ],
+        [
+          "बेलोचदार (Ed < 1)",
+          "तीव्र ढाल वाला वक्र",
+          "नमक, माचिस, आटा — कीमत की तुलना में कम बदलाव"
+        ],
+        [
+          "समान लोच के बराबर (Ed = 1)",
+          "आयताकार अतिपरवलय",
+          "कीमत व माँग में ठीक समान अनुपात में बदलाव"
+        ],
+        [
+          "अधिक लोचदार (Ed > 1)",
+          "चपटा (मन्द ढाल) वक्र",
+          "एसी, कार, ब्रांडेड उत्पाद — कीमत घटते ही भारी माँग"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Perfectly Inelastic (Ed = 0)",
+          "Vertical parallel to Y-axis",
+          "Life-saving insulin — zero quantity change"
+        ],
+        [
+          "Inelastic (Ed < 1)",
+          "Steeper downward curve",
+          "Salt, matches — small % quantity shift"
+        ],
+        [
+          "Unitary Elastic (Ed = 1)",
+          "Rectangular hyperbola",
+          "Equal % change in quantity & price"
+        ],
+        [
+          "Highly Elastic (Ed > 1)",
+          "Flatter downward curve",
+          "ACs, branded electronics — large quantity response"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'उपभोक्ता के व्यवहार का सिद्धांत' अध्याय के संदर्भ में 'ह्रासमान सीमांत उपयोगिता (DMU)' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Law of Diminishing MU' in the context of 'Theory of Consumer Behaviour'.",
+      "answerHi": "ह्रासमान सीमांत उपयोगिता (DMU): जैसे-जैसे किसी वस्तु का लगातार उपभोग बढ़ता है, प्रत्येक अगली मात्रा से मिलने वाली अतिरिक्त संतुष्टि (MU) घटती जाती है।",
+      "answerEn": "Law of Diminishing MU: As consumption increases continuously, extra satisfaction (MU) from each additional piece declines."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'उपभोक्ता संतुलन (1 व 2 वस्तु)' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Consumer Equilibrium (Utility)'?",
+      "answerHi": "उपभोक्ता संतुलन (1 व 2 वस्तु): 1 वस्तु में: MUx = Px; 2 वस्तुओं में: MUx/Px = MUy/Py (तथा आय पूर्ण व्यय हो)।",
+      "answerEn": "Consumer Equilibrium (Utility): Single good: MUx = Px; Two goods: MUx/Px = MUy/Py alongside full budget spending."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'उपभोक्ता के व्यवहार का सिद्धांत' में 'अनधिमान वक्र (Indifference Curve)' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Indifference Curve (IC)' in 'Theory of Consumer Behaviour' in one sentence.",
+      "answerHi": "अनधिमान वक्र (Indifference Curve) का अर्थ दो वस्तुओं के वे सभी संयोग जो उपभोक्ता को समान संतुष्टि दें — विशेषताएँ: नीचे ढालू, मूल की ओर उत्तल (Convex), कभी काटते नहीं, ऊँचा IC अधिक संतुष्टि है।",
+      "answerEn": "Indifference Curve (IC) refers to Locus of bundles giving equal satisfaction — downward sloping, convex to origin, non-intersecting, higher = more utility."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'बजट रेखा व IC संतुलन' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Budget Line & IC Equilibrium' used?",
+      "answerHi": "बजट रेखा व IC संतुलन: बजट समीकरण: P₁X₁ + P₂X₂ = M; संतुलन तब जब बजट रेखा IC को स्पर्श करे अर्थात् MRSxy = Px / Py।",
+      "answerEn": "Budget Line & IC Equilibrium: Budget constraint P₁X₁ + P₂X₂ = M; optimum at tangency where MRS = Px/Py and MRS is diminishing."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'उपभोक्ता के व्यवहार का सिद्धांत' में 'ह्रासमान सीमांत उपयोगिता (DMU)' और 'उपभोक्ता संतुलन (1 व 2 वस्तु)' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Law of Diminishing MU' and 'Consumer Equilibrium (Utility)' in 'Theory of Consumer Behaviour'.",
+      "answerHi": "(1) ह्रासमान सीमांत उपयोगिता (DMU): जैसे-जैसे किसी वस्तु का लगातार उपभोग बढ़ता है, प्रत्येक अगली मात्रा से मिलने वाली अतिरिक्त संतुष्टि (MU) घटती जाती है। (2) उपभोक्ता संतुलन (1 व 2 वस्तु): 1 वस्तु में: MUx = Px; 2 वस्तुओं में: MUx/Px = MUy/Py (तथा आय पूर्ण व्यय हो)। (3) सीमांत प्रतिस्थापन दर (MRS = ΔY / ΔX) घटने के कारण अनधिमान वक्र मूल बिंदु की ओर उत्तल (Convex) होता है।",
+      "answerEn": "(1) Law of Diminishing MU: As consumption increases continuously, extra satisfaction (MU) from each additional piece declines. (2) Consumer Equilibrium (Utility): Single good: MUx = Px; Two goods: MUx/Px = MUy/Py alongside full budget spending. (3) Convexity of IC stems from diminishing Marginal Rate of Substitution (MRS)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'अनधिमान वक्र (Indifference Curve)' तथा 'माँग का नियम व अपवाद' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Indifference Curve (IC)' and 'Law of Demand & Exceptions'.",
+      "answerHi": "(1) अनधिमान वक्र (Indifference Curve): दो वस्तुओं के वे सभी संयोग जो उपभोक्ता को समान संतुष्टि दें — विशेषताएँ: नीचे ढालू, मूल की ओर उत्तल (Convex), कभी काटते नहीं, ऊँचा IC अधिक संतुष्टि। (2) माँग का नियम व अपवाद: अन्य बातें समान रहने पर कीमत घटने से माँग बढ़ती है (आय प्रभाव, प्रतिस्थापन प्रभाव); अपवाद: गिफिन वस्तुएँ, प्रतिष्ठा वस्तुएँ। (3) व्यावहारिक पक्ष: जब TU अधिकतम होती है तब MU शून्य होती है; जब MU ऋणात्मक होती है तब TU घटने लगती है।",
+      "answerEn": "(1) Indifference Curve (IC): Locus of bundles giving equal satisfaction — downward sloping, convex to origin, non-intersecting, higher = more utility. (2) Law of Demand & Exceptions: Inverse relation between price and quantity demanded, ceteris paribus; Giffen & prestige goods are exceptions. (3) Practical relevance: TU peaks when MU = 0 and falls once MU turns negative."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'उपभोक्ता के व्यवहार का सिद्धांत' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Theory of Consumer Behaviour' in three points.",
+      "answerHi": "(1) जब TU अधिकतम होती है तब MU शून्य होती है; जब MU ऋणात्मक होती है तब TU घटने लगती है। (2) माँग की मात्रा में परिवर्तन (कीमत के कारण वक्र पर संचालन) बनाम माँग में परिवर्तन (आय/रुचि/संबंधित वस्तु कीमत से वक्र का खिसकाव)। (3) ज्यामितीय विधि से सीधी माँग रेखा के मध्य बिंदु पर Ed = 1, ऊपर Ed > 1 व नीचे Ed < 1 होती है।",
+      "answerEn": "(1) TU peaks when MU = 0 and falls once MU turns negative. (2) Movement along demand curve stems solely from own price; Shift comes from income, tastes or related prices. (3) On a linear demand curve, Ed=1 at mid-point, >1 above mid-point, <1 below."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'उपभोक्ता के व्यवहार का सिद्धांत' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Theory of Consumer Behaviour'.",
+      "answerHi": "(1) आरेख अभ्यास: बजट रेखा को स्पर्श करता हुआ IC संतुलन (MRS = Px/Py) व दो वस्तुओं के खिसकाव चित्र बनाएँ। (2) गणना अभ्यास: यदि कीमत ₹10 से ₹8 होने पर माँग 40 से 60 हो जाए, तो Ed = (20/-2)×(10/40) = -2.5 (अत्यधिक लोचदार)। (3) तुलना: स्थानापन्न बनाम पूरक वस्तुएँ तथा माँग में खिसकाव बनाम माँग में संचलन स्पष्ट लिखें।",
+      "answerEn": "(1) Diagrams: Sketch IC tangency equilibrium (MRS=Px/Py) and budget line rotation. (2) Numerical: P falls ₹10->₹8, Q rises 40->60 => Ed = (20/-2)×(10/40) = (-)2.5 (elastic). (3) Contrast: Substitutes vs Complements; Change in Demand (shift) vs Change in Quantity Demanded."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'उपभोक्ता के व्यवहार का सिद्धांत' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Theory of Consumer Behaviour'.",
+      "answerHi": "उपभोक्ता अपनी सीमित आय से अधिकतम संतुष्टि प्राप्त करना चाहता है। इसे गणनावाचक उपयोगिता (ह्रासमान सीमांत उपयोगिता) व क्रमवाचक अनधिमान वक्र (IC) विश्लेषण द्वारा समझाया गया है; माँग की कीमत लोच मूल्य संवेदनशीलता मापती है। मुख्य घटक: (1) सीमांत प्रतिस्थापन दर (MRS = ΔY / ΔX) घटने के कारण अनधिमान वक्र मूल बिंदु की ओर उत्तल (Convex) होता है। (2) सामान्य वस्तुओं में आय बढ़ने पर माँग बढ़ती है (धनात्मक संबंध), जबकि घटिया/निम्न कोटि (Inferior) वस्तुओं में आय बढ़ने पर माँग घटती है। (3) स्थानापन्न वस्तुएँ (चाय-कॉफी): एक की कीमत बढ़ने पर दूसरे की माँग बढ़ती है; पूरक वस्तुएँ (कार-पेट्रोल): एक की कीमत बढ़ने पर दूसरे की माँग घटती है। (4) आवश्यक वस्तुओं (नमक, दवा) की माँग बेलोचदार (Ed < 1) होती है जबकि विलासिता व कई विकल्पों वाली वस्तुओं की माँग लोचदार (Ed > 1) होती है। तुलनात्मक सारणी के अनुसार: पूर्णतः बेलोचदार (Ed = 0) — Y-अक्ष के समानांतर खड़ी रेखा (जीवन रक्षक दवा — कीमत बदलने पर माँग स्थिर); बेलोचदार (Ed < 1) — तीव्र ढाल वाला वक्र (नमक, माचिस, आटा — कीमत की तुलना में कम बदलाव); समान लोच के बराबर (Ed = 1) — आयताकार अतिपरवलय (कीमत व माँग में ठीक समान अनुपात में बदलाव); अधिक लोचदार (Ed > 1) — चपटा (मन्द ढाल) वक्र (एसी, कार, ब्रांडेड उत्पाद — कीमत घटते ही भारी माँग)।",
+      "answerEn": "Rational consumers maximise satisfaction within a fixed budget. Explained via Cardinal Utility (Diminishing MU) and Ordinal Indifference Curves (MRS = Price Ratio), followed by Law of Demand and Price Elasticity. Core components: (1) Convexity of IC stems from diminishing Marginal Rate of Substitution (MRS). (2) Normal goods rise in demand with income; Inferior goods fall as consumer income increases. (3) Substitutes (tea/coffee) move positively with rival price; Complements (car/petrol) move inversely. (4) Necessities (salt, insulin) have inelastic demand (Ed<1); luxuries with close substitutes are elastic (Ed>1). Key comparison: Perfectly Inelastic (Ed = 0) — Vertical parallel to Y-axis (Life-saving insulin — zero quantity change); Inelastic (Ed < 1) — Steeper downward curve (Salt, matches — small % quantity shift); Unitary Elastic (Ed = 1) — Rectangular hyperbola (Equal % change in quantity & price); Highly Elastic (Ed > 1) — Flatter downward curve (ACs, branded electronics — large quantity response)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'उपभोक्ता के व्यवहार का सिद्धांत' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Theory of Consumer Behaviour' with examples.",
+      "answerHi": "तुलनात्मक विवरण (माँग की कीमत लोच (Ed) की 5 श्रेणियाँ): पूर्णतः बेलोचदार (Ed = 0) — Y-अक्ष के समानांतर खड़ी रेखा (जीवन रक्षक दवा — कीमत बदलने पर माँग स्थिर); बेलोचदार (Ed < 1) — तीव्र ढाल वाला वक्र (नमक, माचिस, आटा — कीमत की तुलना में कम बदलाव); समान लोच के बराबर (Ed = 1) — आयताकार अतिपरवलय (कीमत व माँग में ठीक समान अनुपात में बदलाव); अधिक लोचदार (Ed > 1) — चपटा (मन्द ढाल) वक्र (एसी, कार, ब्रांडेड उत्पाद — कीमत घटते ही भारी माँग)। इसके अतिरिक्त बजट रेखा व IC संतुलन (बजट समीकरण: P₁X₁ + P₂X₂ = M; संतुलन तब जब बजट रेखा IC को स्पर्श करे अर्थात् MRSxy = Px / Py) तथा माँग की कीमत लोच (Ed) (प्रतिशत परिवर्तन विधि: Ed = (-)(%ΔQ / %ΔP) = (-)(ΔQ/ΔP)×(P/Q); कुल व्यय विधि व ज्यामितीय (निचला भाग/ऊपरी भाग) विधि) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Five Degrees of Price Elasticity of Demand): Perfectly Inelastic (Ed = 0) — Vertical parallel to Y-axis (Life-saving insulin — zero quantity change); Inelastic (Ed < 1) — Steeper downward curve (Salt, matches — small % quantity shift); Unitary Elastic (Ed = 1) — Rectangular hyperbola (Equal % change in quantity & price); Highly Elastic (Ed > 1) — Flatter downward curve (ACs, branded electronics — large quantity response). Furthermore, Budget Line & IC Equilibrium (Budget constraint P₁X₁ + P₂X₂ = M; optimum at tangency where MRS = Px/Py and MRS is diminishing) and Price Elasticity of Demand (Ed) (Percentage formula Ed = -(ΔQ/ΔP)×(P/Q); classified into Ed=0, <1, 1, >1, ∞ depending on substitutes & share of budget) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'उपभोक्ता के व्यवहार का सिद्धांत' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Theory of Consumer Behaviour' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) जब TU अधिकतम होती है तब MU शून्य होती है; जब MU ऋणात्मक होती है तब TU घटने लगती है। (2) माँग की मात्रा में परिवर्तन (कीमत के कारण वक्र पर संचालन) बनाम माँग में परिवर्तन (आय/रुचि/संबंधित वस्तु कीमत से वक्र का खिसकाव)। (3) ज्यामितीय विधि से सीधी माँग रेखा के मध्य बिंदु पर Ed = 1, ऊपर Ed > 1 व नीचे Ed < 1 होती है। (4) माँग का नियम व अपवाद: अन्य बातें समान रहने पर कीमत घटने से माँग बढ़ती है (आय प्रभाव, प्रतिस्थापन प्रभाव); अपवाद: गिफिन वस्तुएँ, प्रतिष्ठा वस्तुएँ। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) TU peaks when MU = 0 and falls once MU turns negative. (2) Movement along demand curve stems solely from own price; Shift comes from income, tastes or related prices. (3) On a linear demand curve, Ed=1 at mid-point, >1 above mid-point, <1 below. (4) Law of Demand & Exceptions: Inverse relation between price and quantity demanded, ceteris paribus; Giffen & prestige goods are exceptions. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'उपभोक्ता के व्यवहार का सिद्धांत' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Theory of Consumer Behaviour'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) आरेख अभ्यास: बजट रेखा को स्पर्श करता हुआ IC संतुलन (MRS = Px/Py) व दो वस्तुओं के खिसकाव चित्र बनाएँ। (2) गणना अभ्यास: यदि कीमत ₹10 से ₹8 होने पर माँग 40 से 60 हो जाए, तो Ed = (20/-2)×(10/40) = -2.5 (अत्यधिक लोचदार)। (3) तुलना: स्थानापन्न बनाम पूरक वस्तुएँ तथा माँग में खिसकाव बनाम माँग में संचलन स्पष्ट लिखें। (4) परीक्षा टिप: अनधिमान वक्र की चारों विशेषताएँ व संतुलन की दोनों शर्तें (MRS = Px/Py व ह्रासमान MRS) अनिवार्य लिखें। मौखिकी हेतु सभी मुख्य शब्द (ह्रासमान सीमांत उपयोगिता (DMU), उपभोक्ता संतुलन (1 व 2 वस्तु), अनधिमान वक्र (Indifference Curve)) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Diagrams: Sketch IC tangency equilibrium (MRS=Px/Py) and budget line rotation. (2) Numerical: P falls ₹10->₹8, Q rises 40->60 => Ed = (20/-2)×(10/40) = (-)2.5 (elastic). (3) Contrast: Substitutes vs Complements; Change in Demand (shift) vs Change in Quantity Demanded. (4) Exam tip: Always write BOTH consumer equilibrium conditions (tangency + diminishing MRS). Keep core terms (Law of Diminishing MU, Consumer Equilibrium (Utility), Indifference Curve (IC)) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'उपभोक्ता के व्यवहार का सिद्धांत' के अंतर्गत किसका अर्थ \"जैसे-जैसे किसी वस्तु का लगातार उपभोग बढ़ता है, प्रत्येक अगली मात्रा से मिलने वाली अतिरिक्त संतुष्टि (MU) घटती जाती है\" है?",
+      "questionEn": "Under 'Theory of Consumer Behaviour', which concept means \"As consumption increases continuously, extra satisfaction (MU) from each additional piece declines\"?",
+      "optionsHi": [
+        "उपभोक्ता संतुलन (1 व 2 वस्तु)",
+        "अनधिमान वक्र (Indifference Curve)",
+        "ह्रासमान सीमांत उपयोगिता (DMU)",
+        "बजट रेखा व IC संतुलन"
+      ],
+      "optionsEn": [
+        "Consumer Equilibrium (Utility)",
+        "Indifference Curve (IC)",
+        "Law of Diminishing MU",
+        "Budget Line & IC Equilibrium"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "ह्रासमान सीमांत उपयोगिता (DMU): जैसे-जैसे किसी वस्तु का लगातार उपभोग बढ़ता है, प्रत्येक अगली मात्रा से मिलने वाली अतिरिक्त संतुष्टि (MU) घटती जाती है।",
+      "explanationEn": "Law of Diminishing MU: As consumption increases continuously, extra satisfaction (MU) from each additional piece declines."
+    },
+    {
+      "id": 2,
+      "questionHi": "'उपभोक्ता के व्यवहार का सिद्धांत' के अंतर्गत किसका अर्थ \"1 वस्तु में: MUx = Px; 2 वस्तुओं में: MUx/Px = MUy/Py (तथा आय पूर्ण व्यय हो)\" है?",
+      "questionEn": "Under 'Theory of Consumer Behaviour', which concept means \"Single good: MUx = Px; Two goods: MUx/Px = MUy/Py alongside full budget spending\"?",
+      "optionsHi": [
+        "अनधिमान वक्र (Indifference Curve)",
+        "बजट रेखा व IC संतुलन",
+        "माँग का नियम व अपवाद",
+        "उपभोक्ता संतुलन (1 व 2 वस्तु)"
+      ],
+      "optionsEn": [
+        "Indifference Curve (IC)",
+        "Budget Line & IC Equilibrium",
+        "Law of Demand & Exceptions",
+        "Consumer Equilibrium (Utility)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "उपभोक्ता संतुलन (1 व 2 वस्तु): 1 वस्तु में: MUx = Px; 2 वस्तुओं में: MUx/Px = MUy/Py (तथा आय पूर्ण व्यय हो)।",
+      "explanationEn": "Consumer Equilibrium (Utility): Single good: MUx = Px; Two goods: MUx/Px = MUy/Py alongside full budget spending."
+    },
+    {
+      "id": 3,
+      "questionHi": "'उपभोक्ता के व्यवहार का सिद्धांत' के अंतर्गत किसका अर्थ \"दो वस्तुओं के वे सभी संयोग जो उपभोक्ता को समान संतुष्टि दें — विशेषताएँ: नीचे ढालू, मूल की ओर उत्तल (Convex), कभी काटते नहीं, ऊँचा IC अधिक संतुष्टि\" है?",
+      "questionEn": "Under 'Theory of Consumer Behaviour', which concept means \"Locus of bundles giving equal satisfaction — downward sloping, convex to origin, non-intersecting, higher = more utility\"?",
+      "optionsHi": [
+        "अनधिमान वक्र (Indifference Curve)",
+        "बजट रेखा व IC संतुलन",
+        "माँग का नियम व अपवाद",
+        "माँग की कीमत लोच (Ed)"
+      ],
+      "optionsEn": [
+        "Indifference Curve (IC)",
+        "Budget Line & IC Equilibrium",
+        "Law of Demand & Exceptions",
+        "Price Elasticity of Demand (Ed)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "अनधिमान वक्र (Indifference Curve): दो वस्तुओं के वे सभी संयोग जो उपभोक्ता को समान संतुष्टि दें — विशेषताएँ: नीचे ढालू, मूल की ओर उत्तल (Convex), कभी काटते नहीं, ऊँचा IC अधिक संतुष्टि।",
+      "explanationEn": "Indifference Curve (IC): Locus of bundles giving equal satisfaction — downward sloping, convex to origin, non-intersecting, higher = more utility."
+    },
+    {
+      "id": 4,
+      "questionHi": "'उपभोक्ता के व्यवहार का सिद्धांत' के अंतर्गत किसका अर्थ \"बजट समीकरण: P₁X₁ + P₂X₂ = M; संतुलन तब जब बजट रेखा IC को स्पर्श करे अर्थात् MRSxy = Px / Py\" है?",
+      "questionEn": "Under 'Theory of Consumer Behaviour', which concept means \"Budget constraint P₁X₁ + P₂X₂ = M; optimum at tangency where MRS = Px/Py and MRS is diminishing\"?",
+      "optionsHi": [
+        "माँग का नियम व अपवाद",
+        "बजट रेखा व IC संतुलन",
+        "माँग की कीमत लोच (Ed)",
+        "ह्रासमान सीमांत उपयोगिता (DMU)"
+      ],
+      "optionsEn": [
+        "Law of Demand & Exceptions",
+        "Budget Line & IC Equilibrium",
+        "Price Elasticity of Demand (Ed)",
+        "Law of Diminishing MU"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "बजट रेखा व IC संतुलन: बजट समीकरण: P₁X₁ + P₂X₂ = M; संतुलन तब जब बजट रेखा IC को स्पर्श करे अर्थात् MRSxy = Px / Py।",
+      "explanationEn": "Budget Line & IC Equilibrium: Budget constraint P₁X₁ + P₂X₂ = M; optimum at tangency where MRS = Px/Py and MRS is diminishing."
+    },
+    {
+      "id": 5,
+      "questionHi": "'उपभोक्ता के व्यवहार का सिद्धांत' के अंतर्गत किसका अर्थ \"अन्य बातें समान रहने पर कीमत घटने से माँग बढ़ती है (आय प्रभाव, प्रतिस्थापन प्रभाव); अपवाद: गिफिन वस्तुएँ, प्रतिष्ठा वस्तुएँ\" है?",
+      "questionEn": "Under 'Theory of Consumer Behaviour', which concept means \"Inverse relation between price and quantity demanded, ceteris paribus; Giffen & prestige goods are exceptions\"?",
+      "optionsHi": [
+        "माँग की कीमत लोच (Ed)",
+        "ह्रासमान सीमांत उपयोगिता (DMU)",
+        "माँग का नियम व अपवाद",
+        "उपभोक्ता संतुलन (1 व 2 वस्तु)"
+      ],
+      "optionsEn": [
+        "Price Elasticity of Demand (Ed)",
+        "Law of Diminishing MU",
+        "Law of Demand & Exceptions",
+        "Consumer Equilibrium (Utility)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "माँग का नियम व अपवाद: अन्य बातें समान रहने पर कीमत घटने से माँग बढ़ती है (आय प्रभाव, प्रतिस्थापन प्रभाव); अपवाद: गिफिन वस्तुएँ, प्रतिष्ठा वस्तुएँ।",
+      "explanationEn": "Law of Demand & Exceptions: Inverse relation between price and quantity demanded, ceteris paribus; Giffen & prestige goods are exceptions."
+    },
+    {
+      "id": 6,
+      "questionHi": "'उपभोक्ता के व्यवहार का सिद्धांत' के अंतर्गत किसका अर्थ \"प्रतिशत परिवर्तन विधि: Ed = (-)(%ΔQ / %ΔP) = (-)(ΔQ/ΔP)×(P/Q); कुल व्यय विधि व ज्यामितीय (निचला भाग/ऊपरी भाग) विधि\" है?",
+      "questionEn": "Under 'Theory of Consumer Behaviour', which concept means \"Percentage formula Ed = -(ΔQ/ΔP)×(P/Q); classified into Ed=0, <1, 1, >1, ∞ depending on substitutes & share of budget\"?",
+      "optionsHi": [
+        "ह्रासमान सीमांत उपयोगिता (DMU)",
+        "उपभोक्ता संतुलन (1 व 2 वस्तु)",
+        "अनधिमान वक्र (Indifference Curve)",
+        "माँग की कीमत लोच (Ed)"
+      ],
+      "optionsEn": [
+        "Law of Diminishing MU",
+        "Consumer Equilibrium (Utility)",
+        "Indifference Curve (IC)",
+        "Price Elasticity of Demand (Ed)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "माँग की कीमत लोच (Ed): प्रतिशत परिवर्तन विधि: Ed = (-)(%ΔQ / %ΔP) = (-)(ΔQ/ΔP)×(P/Q); कुल व्यय विधि व ज्यामितीय (निचला भाग/ऊपरी भाग) विधि।",
+      "explanationEn": "Price Elasticity of Demand (Ed): Percentage formula Ed = -(ΔQ/ΔP)×(P/Q); classified into Ed=0, <1, 1, >1, ∞ depending on substitutes & share of budget."
+    },
+    {
+      "id": 7,
+      "questionHi": "'ह्रासमान सीमांत उपयोगिता (DMU)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Law of Diminishing MU'?",
+      "optionsHi": [
+        "जैसे-जैसे किसी वस्तु का लगातार उपभोग बढ़ता है, प्रत्येक अगली मात्रा से मिलने वाली अतिरिक्त संतुष्टि (MU) घटती जाती है",
+        "1 वस्तु में: MUx = Px; 2 वस्तुओं में: MUx/Px = MUy/Py (तथा आय पूर्ण व्यय हो)",
+        "दो वस्तुओं के वे सभी संयोग जो उपभोक्ता को समान संतुष्टि दें — विशेषताएँ: नीचे ढालू, मूल की ओर उत्तल (Convex), कभी काटते नहीं, ऊँचा IC अधिक संतुष्टि",
+        "बजट समीकरण: P₁X₁ + P₂X₂ = M; संतुलन तब जब बजट रेखा IC को स्पर्श करे अर्थात् MRSxy = Px / Py"
+      ],
+      "optionsEn": [
+        "As consumption increases continuously, extra satisfaction (MU) from each additional piece declines",
+        "Single good: MUx = Px; Two goods: MUx/Px = MUy/Py alongside full budget spending",
+        "Locus of bundles giving equal satisfaction — downward sloping, convex to origin, non-intersecting, higher = more utility",
+        "Budget constraint P₁X₁ + P₂X₂ = M; optimum at tangency where MRS = Px/Py and MRS is diminishing"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: ह्रासमान सीमांत उपयोगिता (DMU) का तात्पर्य जैसे-जैसे किसी वस्तु का लगातार उपभोग बढ़ता है, प्रत्येक अगली मात्रा से मिलने वाली अतिरिक्त संतुष्टि (MU) घटती जाती है है।",
+      "explanationEn": "Correct: Law of Diminishing MU means As consumption increases continuously, extra satisfaction (MU) from each additional piece declines."
+    },
+    {
+      "id": 8,
+      "questionHi": "'उपभोक्ता संतुलन (1 व 2 वस्तु)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Consumer Equilibrium (Utility)'?",
+      "optionsHi": [
+        "दो वस्तुओं के वे सभी संयोग जो उपभोक्ता को समान संतुष्टि दें — विशेषताएँ: नीचे ढालू, मूल की ओर उत्तल (Convex), कभी काटते नहीं, ऊँचा IC अधिक संतुष्टि",
+        "1 वस्तु में: MUx = Px; 2 वस्तुओं में: MUx/Px = MUy/Py (तथा आय पूर्ण व्यय हो)",
+        "बजट समीकरण: P₁X₁ + P₂X₂ = M; संतुलन तब जब बजट रेखा IC को स्पर्श करे अर्थात् MRSxy = Px / Py",
+        "अन्य बातें समान रहने पर कीमत घटने से माँग बढ़ती है (आय प्रभाव, प्रतिस्थापन प्रभाव); अपवाद: गिफिन वस्तुएँ, प्रतिष्ठा वस्तुएँ"
+      ],
+      "optionsEn": [
+        "Locus of bundles giving equal satisfaction — downward sloping, convex to origin, non-intersecting, higher = more utility",
+        "Single good: MUx = Px; Two goods: MUx/Px = MUy/Py alongside full budget spending",
+        "Budget constraint P₁X₁ + P₂X₂ = M; optimum at tangency where MRS = Px/Py and MRS is diminishing",
+        "Inverse relation between price and quantity demanded, ceteris paribus; Giffen & prestige goods are exceptions"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: उपभोक्ता संतुलन (1 व 2 वस्तु) का तात्पर्य 1 वस्तु में: MUx = Px; 2 वस्तुओं में: MUx/Px = MUy/Py (तथा आय पूर्ण व्यय हो) है।",
+      "explanationEn": "Correct: Consumer Equilibrium (Utility) means Single good: MUx = Px; Two goods: MUx/Px = MUy/Py alongside full budget spending."
+    },
+    {
+      "id": 9,
+      "questionHi": "'अनधिमान वक्र (Indifference Curve)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Indifference Curve (IC)'?",
+      "optionsHi": [
+        "बजट समीकरण: P₁X₁ + P₂X₂ = M; संतुलन तब जब बजट रेखा IC को स्पर्श करे अर्थात् MRSxy = Px / Py",
+        "अन्य बातें समान रहने पर कीमत घटने से माँग बढ़ती है (आय प्रभाव, प्रतिस्थापन प्रभाव); अपवाद: गिफिन वस्तुएँ, प्रतिष्ठा वस्तुएँ",
+        "दो वस्तुओं के वे सभी संयोग जो उपभोक्ता को समान संतुष्टि दें — विशेषताएँ: नीचे ढालू, मूल की ओर उत्तल (Convex), कभी काटते नहीं, ऊँचा IC अधिक संतुष्टि",
+        "प्रतिशत परिवर्तन विधि: Ed = (-)(%ΔQ / %ΔP) = (-)(ΔQ/ΔP)×(P/Q); कुल व्यय विधि व ज्यामितीय (निचला भाग/ऊपरी भाग) विधि"
+      ],
+      "optionsEn": [
+        "Budget constraint P₁X₁ + P₂X₂ = M; optimum at tangency where MRS = Px/Py and MRS is diminishing",
+        "Inverse relation between price and quantity demanded, ceteris paribus; Giffen & prestige goods are exceptions",
+        "Locus of bundles giving equal satisfaction — downward sloping, convex to origin, non-intersecting, higher = more utility",
+        "Percentage formula Ed = -(ΔQ/ΔP)×(P/Q); classified into Ed=0, <1, 1, >1, ∞ depending on substitutes & share of budget"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: अनधिमान वक्र (Indifference Curve) का तात्पर्य दो वस्तुओं के वे सभी संयोग जो उपभोक्ता को समान संतुष्टि दें — विशेषताएँ: नीचे ढालू, मूल की ओर उत्तल (Convex), कभी काटते नहीं, ऊँचा IC अधिक संतुष्टि है।",
+      "explanationEn": "Correct: Indifference Curve (IC) means Locus of bundles giving equal satisfaction — downward sloping, convex to origin, non-intersecting, higher = more utility."
+    },
+    {
+      "id": 10,
+      "questionHi": "'बजट रेखा व IC संतुलन' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Budget Line & IC Equilibrium'?",
+      "optionsHi": [
+        "अन्य बातें समान रहने पर कीमत घटने से माँग बढ़ती है (आय प्रभाव, प्रतिस्थापन प्रभाव); अपवाद: गिफिन वस्तुएँ, प्रतिष्ठा वस्तुएँ",
+        "प्रतिशत परिवर्तन विधि: Ed = (-)(%ΔQ / %ΔP) = (-)(ΔQ/ΔP)×(P/Q); कुल व्यय विधि व ज्यामितीय (निचला भाग/ऊपरी भाग) विधि",
+        "जैसे-जैसे किसी वस्तु का लगातार उपभोग बढ़ता है, प्रत्येक अगली मात्रा से मिलने वाली अतिरिक्त संतुष्टि (MU) घटती जाती है",
+        "बजट समीकरण: P₁X₁ + P₂X₂ = M; संतुलन तब जब बजट रेखा IC को स्पर्श करे अर्थात् MRSxy = Px / Py"
+      ],
+      "optionsEn": [
+        "Inverse relation between price and quantity demanded, ceteris paribus; Giffen & prestige goods are exceptions",
+        "Percentage formula Ed = -(ΔQ/ΔP)×(P/Q); classified into Ed=0, <1, 1, >1, ∞ depending on substitutes & share of budget",
+        "As consumption increases continuously, extra satisfaction (MU) from each additional piece declines",
+        "Budget constraint P₁X₁ + P₂X₂ = M; optimum at tangency where MRS = Px/Py and MRS is diminishing"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: बजट रेखा व IC संतुलन का तात्पर्य बजट समीकरण: P₁X₁ + P₂X₂ = M; संतुलन तब जब बजट रेखा IC को स्पर्श करे अर्थात् MRSxy = Px / Py है।",
+      "explanationEn": "Correct: Budget Line & IC Equilibrium means Budget constraint P₁X₁ + P₂X₂ = M; optimum at tangency where MRS = Px/Py and MRS is diminishing."
+    },
+    {
+      "id": 11,
+      "questionHi": "'माँग का नियम व अपवाद' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Law of Demand & Exceptions'?",
+      "optionsHi": [
+        "अन्य बातें समान रहने पर कीमत घटने से माँग बढ़ती है (आय प्रभाव, प्रतिस्थापन प्रभाव); अपवाद: गिफिन वस्तुएँ, प्रतिष्ठा वस्तुएँ",
+        "प्रतिशत परिवर्तन विधि: Ed = (-)(%ΔQ / %ΔP) = (-)(ΔQ/ΔP)×(P/Q); कुल व्यय विधि व ज्यामितीय (निचला भाग/ऊपरी भाग) विधि",
+        "जैसे-जैसे किसी वस्तु का लगातार उपभोग बढ़ता है, प्रत्येक अगली मात्रा से मिलने वाली अतिरिक्त संतुष्टि (MU) घटती जाती है",
+        "1 वस्तु में: MUx = Px; 2 वस्तुओं में: MUx/Px = MUy/Py (तथा आय पूर्ण व्यय हो)"
+      ],
+      "optionsEn": [
+        "Inverse relation between price and quantity demanded, ceteris paribus; Giffen & prestige goods are exceptions",
+        "Percentage formula Ed = -(ΔQ/ΔP)×(P/Q); classified into Ed=0, <1, 1, >1, ∞ depending on substitutes & share of budget",
+        "As consumption increases continuously, extra satisfaction (MU) from each additional piece declines",
+        "Single good: MUx = Px; Two goods: MUx/Px = MUy/Py alongside full budget spending"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: माँग का नियम व अपवाद का तात्पर्य अन्य बातें समान रहने पर कीमत घटने से माँग बढ़ती है (आय प्रभाव, प्रतिस्थापन प्रभाव); अपवाद: गिफिन वस्तुएँ, प्रतिष्ठा वस्तुएँ है।",
+      "explanationEn": "Correct: Law of Demand & Exceptions means Inverse relation between price and quantity demanded, ceteris paribus; Giffen & prestige goods are exceptions."
+    },
+    {
+      "id": 12,
+      "questionHi": "'उपभोक्ता के व्यवहार का सिद्धांत' की मुख्य सारणी के अनुसार \"Y-अक्ष के समानांतर खड़ी रेखा — जीवन रक्षक दवा — कीमत बदलने पर माँग स्थिर\" किससे जुड़ा है?",
+      "questionEn": "According to 'Theory of Consumer Behaviour' summary, which matches \"Vertical parallel to Y-axis — Life-saving insulin — zero quantity change\"?",
+      "optionsHi": [
+        "बेलोचदार (Ed < 1)",
+        "समान लोच के बराबर (Ed = 1)",
+        "पूर्णतः बेलोचदार (Ed = 0)",
+        "अधिक लोचदार (Ed > 1)"
+      ],
+      "optionsEn": [
+        "Inelastic (Ed < 1)",
+        "Unitary Elastic (Ed = 1)",
+        "Perfectly Inelastic (Ed = 0)",
+        "Highly Elastic (Ed > 1)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार पूर्णतः बेलोचदार (Ed = 0) की विशेषता 'Y-अक्ष के समानांतर खड़ी रेखा' (जीवन रक्षक दवा — कीमत बदलने पर माँग स्थिर) है।",
+      "explanationEn": "From the table, Perfectly Inelastic (Ed = 0) corresponds to 'Vertical parallel to Y-axis' (Life-saving insulin — zero quantity change)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'उपभोक्ता के व्यवहार का सिद्धांत' की मुख्य सारणी के अनुसार \"तीव्र ढाल वाला वक्र — नमक, माचिस, आटा — कीमत की तुलना में कम बदलाव\" किससे जुड़ा है?",
+      "questionEn": "According to 'Theory of Consumer Behaviour' summary, which matches \"Steeper downward curve — Salt, matches — small % quantity shift\"?",
+      "optionsHi": [
+        "समान लोच के बराबर (Ed = 1)",
+        "अधिक लोचदार (Ed > 1)",
+        "पूर्णतः बेलोचदार (Ed = 0)",
+        "बेलोचदार (Ed < 1)"
+      ],
+      "optionsEn": [
+        "Unitary Elastic (Ed = 1)",
+        "Highly Elastic (Ed > 1)",
+        "Perfectly Inelastic (Ed = 0)",
+        "Inelastic (Ed < 1)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार बेलोचदार (Ed < 1) की विशेषता 'तीव्र ढाल वाला वक्र' (नमक, माचिस, आटा — कीमत की तुलना में कम बदलाव) है।",
+      "explanationEn": "From the table, Inelastic (Ed < 1) corresponds to 'Steeper downward curve' (Salt, matches — small % quantity shift)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'उपभोक्ता के व्यवहार का सिद्धांत' की मुख्य सारणी के अनुसार \"आयताकार अतिपरवलय — कीमत व माँग में ठीक समान अनुपात में बदलाव\" किससे जुड़ा है?",
+      "questionEn": "According to 'Theory of Consumer Behaviour' summary, which matches \"Rectangular hyperbola — Equal % change in quantity & price\"?",
+      "optionsHi": [
+        "समान लोच के बराबर (Ed = 1)",
+        "अधिक लोचदार (Ed > 1)",
+        "पूर्णतः बेलोचदार (Ed = 0)",
+        "बेलोचदार (Ed < 1)"
+      ],
+      "optionsEn": [
+        "Unitary Elastic (Ed = 1)",
+        "Highly Elastic (Ed > 1)",
+        "Perfectly Inelastic (Ed = 0)",
+        "Inelastic (Ed < 1)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार समान लोच के बराबर (Ed = 1) की विशेषता 'आयताकार अतिपरवलय' (कीमत व माँग में ठीक समान अनुपात में बदलाव) है।",
+      "explanationEn": "From the table, Unitary Elastic (Ed = 1) corresponds to 'Rectangular hyperbola' (Equal % change in quantity & price)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'उपभोक्ता के व्यवहार का सिद्धांत' की मुख्य सारणी के अनुसार \"चपटा (मन्द ढाल) वक्र — एसी, कार, ब्रांडेड उत्पाद — कीमत घटते ही भारी माँग\" किससे जुड़ा है?",
+      "questionEn": "According to 'Theory of Consumer Behaviour' summary, which matches \"Flatter downward curve — ACs, branded electronics — large quantity response\"?",
+      "optionsHi": [
+        "पूर्णतः बेलोचदार (Ed = 0)",
+        "अधिक लोचदार (Ed > 1)",
+        "बेलोचदार (Ed < 1)",
+        "समान लोच के बराबर (Ed = 1)"
+      ],
+      "optionsEn": [
+        "Perfectly Inelastic (Ed = 0)",
+        "Highly Elastic (Ed > 1)",
+        "Inelastic (Ed < 1)",
+        "Unitary Elastic (Ed = 1)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार अधिक लोचदार (Ed > 1) की विशेषता 'चपटा (मन्द ढाल) वक्र' (एसी, कार, ब्रांडेड उत्पाद — कीमत घटते ही भारी माँग) है।",
+      "explanationEn": "From the table, Highly Elastic (Ed > 1) corresponds to 'Flatter downward curve' (ACs, branded electronics — large quantity response)."
+    }
+  ]
+}

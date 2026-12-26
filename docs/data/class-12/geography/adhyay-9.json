@@ -1,0 +1,596 @@
+{
+  "classNumber": 12,
+  "subjectKey": "geography",
+  "adhyayNumber": 9,
+  "labelHi": "अध्याय 9",
+  "labelEn": "Chapter 9",
+  "bookHi": "भारत: लोग और अर्थव्यवस्था",
+  "bookEn": "India: People and Economy",
+  "sectionHi": "अध्याय 1 (भारत)",
+  "sectionEn": "India Ch 1",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "जनसंख्या — वितरण, घनत्व, वृद्धि और संघटन",
+  "titleEn": "Population — Distribution, Density, Growth & Composition",
+  "subtitleHi": "भारत की जनगणना, चार वृद्धि प्रावस्थाएँ, भाषाई-व्यावसायिक व लिंग संघटन",
+  "subtitleEn": "Census of India, 4 growth phases, linguistic, occupational & age-sex composition",
+  "summaryHi": "2011 की जनगणना के अनुसार भारत की जनसंख्या 121 करोड़ (घनत्व 382 व्यक्ति/वर्ग किमी) थी। यह अध्याय भारत में स्थानिक वितरण, 1901–2011 की 4 वृद्धि प्रावस्थाओं व श्रमजीवी वर्ग की व्याख्या करता है।",
+  "summaryEn": "India's 2011 Census recorded 1.21 billion people (density 382/sq km). This chapter examines spatial concentration, four growth phases (1901–2011), linguistic families and occupational structure.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "भारत का जनसंख्या घनत्व",
+      "termEn": "Population Density (India)",
+      "meaningHi": "2011 के अनुसार 382 व्यक्ति/वर्ग किमी; बिहार (1,106) सर्वाधिक और अरुणाचल (17) न्यूनतम घनत्व वाला राज्य",
+      "meaningEn": "382 persons/sq km (2011); highest state Bihar (1,106) and lowest Arunachal Pradesh (17)"
+    },
+    {
+      "termHi": "जनसंख्या वृद्धि की 4 प्रावस्थाएँ",
+      "termEn": "4 Phases of Growth",
+      "meaningHi": "1901-21 (स्थिर/नकारात्मक 1921 'महान विभाजक'), 1921-51 (नियमित), 1951-81 (जनसंख्या विस्फोट), 1981-वर्तमान (मंदी)",
+      "meaningEn": "1901–21 (stagnant, 1921 Great Divide), 1921–51 (steady), 1951–81 (explosion), 1981+ (slowing growth)"
+    },
+    {
+      "termHi": "कायिक व कृषि घनत्व",
+      "termEn": "Physiological & Agricultural Density",
+      "meaningHi": "कायिक घनत्व = कुल जनसंख्या / निवल बोया क्षेत्र; कृषि घनत्व = कुल कृषक जनसंख्या / निवल बोया क्षेत्र",
+      "meaningEn": "Physiological = Total Pop / Net Sown Area; Agricultural = Agricultural Pop / Net Sown Area"
+    },
+    {
+      "termHi": "4 भाषाई परिवार",
+      "termEn": "4 Linguistic Families",
+      "meaningHi": "भारतीय-यूरोपीय/आर्य (73%), द्रविड़ (20%), ऑस्ट्रिक/निषाद (1.38%), चीनी-तिब्बती/किरात (0.85%)",
+      "meaningEn": "Indo-European/Aryan (73%), Dravidian (20%), Austric/Nishada (1.38%), Sino-Tibetan/Kirata (0.85%)"
+    },
+    {
+      "termHi": "श्रमजीवी वर्गीकरण",
+      "termEn": "Work Participation Groups",
+      "meaningHi": "मुख्य श्रमिक (वर्ष में ≥183 दिन कार्य), सीमांत श्रमिक (<183 दिन कार्य) व अश्रमिक (~60%)",
+      "meaningEn": "Main workers (≥183 days/year), Marginal workers (<183 days/year) and Non-workers (~60%)"
+    },
+    {
+      "termHi": "युवा जनसंख्या व कौशल",
+      "termEn": "National Youth Policy (2014)",
+      "meaningHi": "15–29 वर्ष आयु वर्ग के युवाओं का सशक्तिकरण व 'बेटी बचाओ-बेटी पढ़ाओ' से लिंगानुपात सुधार",
+      "meaningEn": "Empowering 15–29 age youth for demographic dividend; Beti Bachao Beti Padhao for sex ratio parity"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "2011 की जनगणना के अनुसार भारत की जनसंख्या 121 करोड़ (घनत्व 382 व्यक्ति/वर्ग किमी) थी। यह अध्याय भारत में स्थानिक वितरण, 1901–2011 की 4 वृद्धि प्रावस्थाओं व श्रमजीवी वर्ग की व्याख्या करता है।",
+        "पुस्तक संदर्भ: 'भारत: लोग और अर्थव्यवस्था' (अध्याय 1 (भारत)) के अंतर्गत 'जनसंख्या — वितरण, घनत्व, वृद्धि और संघटन' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: भारत का जनसंख्या घनत्व — 2011 के अनुसार 382 व्यक्ति/वर्ग किमी; बिहार (1,106) सर्वाधिक और अरुणाचल (17) न्यूनतम घनत्व वाला राज्य।",
+        "पूरक सिद्धांत: जनसंख्या वृद्धि की 4 प्रावस्थाएँ — 1901-21 (स्थिर/नकारात्मक 1921 'महान विभाजक'), 1921-51 (नियमित), 1951-81 (जनसंख्या विस्फोट), 1981-वर्तमान (मंदी)।"
+      ],
+      "pointsEn": [
+        "India's 2011 Census recorded 1.21 billion people (density 382/sq km). This chapter examines spatial concentration, four growth phases (1901–2011), linguistic families and occupational structure.",
+        "Textbook context: Within 'India: People and Economy' (India Ch 1), 'Population — Distribution, Density, Growth & Composition' builds foundational mastery.",
+        "Core concept: Population Density (India) — 382 persons/sq km (2011); highest state Bihar (1,106) and lowest Arunachal Pradesh (17).",
+        "Supporting idea: 4 Phases of Growth — 1901–21 (stagnant, 1921 Great Divide), 1921–51 (steady), 1951–81 (explosion), 1981+ (slowing growth)."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "भारत में पहली जनगणना 1872 में हुई तथा पहली संपूर्ण जनगणना 1881 में प्रारंभ हुई; तब से हर 10 वर्ष में होती है।",
+        "उत्तर प्रदेश, महाराष्ट्र, बिहार और पश्चिम बंगाल मिलकर देश की बड़ी आबादी का बड़ा हिस्सा रखते हैं।",
+        "भारत में श्रमजीवी जनसंख्या के चार वर्ग: कृषक, कृषि मजदूर, घरेलू औद्योगिक श्रमिक व अन्य श्रमिक (~54.6% कृषि क्षेत्र में)।",
+        "केरल में साक्षरता व लिंगानुपात उच्च है जबकि उत्तर भारत के कुछ राज्यों में घटती जन्म दर के साथ सुधार हो रहा है।"
+      ],
+      "pointsEn": [
+        "First Indian census occurred in 1872; first complete synchronous census in 1881 (decennial since).",
+        "UP, Maharashtra, Bihar and West Bengal together hold a massive share of India's people.",
+        "Census occupational groups: Cultivators, Agricultural Labourers, Household Industry workers & Other Workers (~54.6% in agriculture).",
+        "High female literacy in states like Kerala correlates directly with balanced sex ratio and slower growth."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "1921 को जनसंख्या इतिहास में 'महान विभाजक वर्ष' (Great Divide) कहते हैं क्योंकि 1911-21 में अकाल व महामारी से जनसंख्या घटी थी।",
+        "2011 में भारत की औसत किशोर (10-19 वर्ष) हिस्सेदारी लगभग 20.9% थी — जो उच्च श्रमशक्ति संभावना दर्शाती है।",
+        "भारत में लिंगानुपात (2011) 943 महिलाएं प्रति 1000 पुरुष रहा।",
+        "अनुसूचित भाषाएँ (22) संविधान की आठवीं अनुसूची में शामिल हैं।",
+        "सारणी त्वरित बिंदु: प्रथम (स्थिर) — 1901–1921 (उच्च जन्म व उच्च मृत्यु दर; अकाल/महामारी से धीमी वृद्धि); द्वितीय (नियमित) — 1921–1951 (स्वास्थ्य सुधार से मृत्यु दर घटी, जन्म दर उच्च बनी रही); तृतीय (विस्फोटक) — 1951–1981 (तेजी से घटती मृत्यु दर व विकास कार्यों से तीव्र वृद्धि); चतुर्थ (मंदी) — 1981–वर्तमान (शिक्षा, विवाह आयु व परिवार नियोजन से जन्म दर में गिरावट)।"
+      ],
+      "pointsEn": [
+        "1921 is the 'Year of Great Demographic Divide' as 1911–21 saw net population decline due to famines/influenza.",
+        "Adolescents (10–19 years) formed ~20.9% of India's 2011 population, offering immense potential.",
+        "Overall Sex Ratio stood at 943 females per 1,000 males in Census 2011.",
+        "22 Scheduled Languages are listed under the 8th Schedule of India's Constitution.",
+        "Quick table highlight: Phase I (Stagnant) — 1901–1921 (High birth & death rates; famines/epidemics slowed growth); Phase II (Steady) — 1921–1951 (Better sanitation/health lowered mortality; high fertility); Phase III (Explosion) — 1951–1981 (Sharp mortality drop with developmental surge); Phase IV (Slowing) — 1981–Present (Rising literacy & delayed marriage slowly lower birth rates)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "भारत का जनसंख्या घनत्व — 2011 के अनुसार 382 व्यक्ति/वर्ग किमी; बिहार (1,106) सर्वाधिक और अरुणाचल (17) न्यूनतम घनत्व वाला राज्य।",
+        "जनसंख्या वृद्धि की 4 प्रावस्थाएँ — 1901-21 (स्थिर/नकारात्मक 1921 'महान विभाजक'), 1921-51 (नियमित), 1951-81 (जनसंख्या विस्फोट), 1981-वर्तमान (मंदी)।",
+        "कायिक व कृषि घनत्व — कायिक घनत्व = कुल जनसंख्या / निवल बोया क्षेत्र; कृषि घनत्व = कुल कृषक जनसंख्या / निवल बोया क्षेत्र।",
+        "4 भाषाई परिवार — भारतीय-यूरोपीय/आर्य (73%), द्रविड़ (20%), ऑस्ट्रिक/निषाद (1.38%), चीनी-तिब्बती/किरात (0.85%)।",
+        "श्रमजीवी वर्गीकरण — मुख्य श्रमिक (वर्ष में ≥183 दिन कार्य), सीमांत श्रमिक (<183 दिन कार्य) व अश्रमिक (~60%)।",
+        "युवा जनसंख्या व कौशल — 15–29 वर्ष आयु वर्ग के युवाओं का सशक्तिकरण व 'बेटी बचाओ-बेटी पढ़ाओ' से लिंगानुपात सुधार।"
+      ],
+      "pointsEn": [
+        "Population Density (India) — 382 persons/sq km (2011); highest state Bihar (1,106) and lowest Arunachal Pradesh (17).",
+        "4 Phases of Growth — 1901–21 (stagnant, 1921 Great Divide), 1921–51 (steady), 1951–81 (explosion), 1981+ (slowing growth).",
+        "Physiological & Agricultural Density — Physiological = Total Pop / Net Sown Area; Agricultural = Agricultural Pop / Net Sown Area.",
+        "4 Linguistic Families — Indo-European/Aryan (73%), Dravidian (20%), Austric/Nishada (1.38%), Sino-Tibetan/Kirata (0.85%).",
+        "Work Participation Groups — Main workers (≥183 days/year), Marginal workers (<183 days/year) and Non-workers (~60%).",
+        "National Youth Policy (2014) — Empowering 15–29 age youth for demographic dividend; Beti Bachao Beti Padhao for sex ratio parity."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "मानचित्र: भारत के मानचित्र पर सर्वाधिक व न्यूनतम घनत्व वाले राज्य (बिहार, प.बंगाल, अरुणाचल, मिजोरम) दर्शाएँ।",
+        "गणना अभ्यास: यदि जनसंख्या = 10 लाख, निवल बोया क्षेत्र = 2000 वर्ग किमी हो, तो कायिक घनत्व (= 500) निकालें।",
+        "तालिका: भारत के चारों भाषाई परिवार व उनकी बोलियों की तालिका बनाएँ।",
+        "परीक्षा टिप: 1901 से 2011 की चारों वृद्धि प्रावस्थाएँ (कारण सहित) 5-अंक प्रश्न हेतु अनिवार्य याद करें।"
+      ],
+      "pointsEn": [
+        "Map work: Shade highest-density (Bihar, WB) and lowest-density (Arunachal, Mizoram) states.",
+        "Calculation drill: Practice Physiological & Agricultural density problems with net sown area.",
+        "Chart: Summarise India's 4 language families and their regional clusters.",
+        "Exam tip: Write all 4 population growth phases (1901–2011) with demographic causes for 5-mark answers."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "भारत की जनसंख्या वृद्धि की 4 प्रावस्थाएँ",
+      "titleEn": "Four Phases of India's Population Growth (1901–2011)",
+      "headersHi": [
+        "प्रावस्था",
+        "अवधि",
+        "प्रमुख विशेषता व कारण"
+      ],
+      "headersEn": [
+        "Phase",
+        "Period",
+        "Trend & Drivers"
+      ],
+      "rowsHi": [
+        [
+          "प्रथम (स्थिर)",
+          "1901–1921",
+          "उच्च जन्म व उच्च मृत्यु दर; अकाल/महामारी से धीमी वृद्धि"
+        ],
+        [
+          "द्वितीय (नियमित)",
+          "1921–1951",
+          "स्वास्थ्य सुधार से मृत्यु दर घटी, जन्म दर उच्च बनी रही"
+        ],
+        [
+          "तृतीय (विस्फोटक)",
+          "1951–1981",
+          "तेजी से घटती मृत्यु दर व विकास कार्यों से तीव्र वृद्धि"
+        ],
+        [
+          "चतुर्थ (मंदी)",
+          "1981–वर्तमान",
+          "शिक्षा, विवाह आयु व परिवार नियोजन से जन्म दर में गिरावट"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Phase I (Stagnant)",
+          "1901–1921",
+          "High birth & death rates; famines/epidemics slowed growth"
+        ],
+        [
+          "Phase II (Steady)",
+          "1921–1951",
+          "Better sanitation/health lowered mortality; high fertility"
+        ],
+        [
+          "Phase III (Explosion)",
+          "1951–1981",
+          "Sharp mortality drop with developmental surge"
+        ],
+        [
+          "Phase IV (Slowing)",
+          "1981–Present",
+          "Rising literacy & delayed marriage slowly lower birth rates"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'जनसंख्या — वितरण, घनत्व, वृद्धि और संघटन' अध्याय के संदर्भ में 'भारत का जनसंख्या घनत्व' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Population Density (India)' in the context of 'Population — Distribution, Density, Growth & Composition'.",
+      "answerHi": "भारत का जनसंख्या घनत्व: 2011 के अनुसार 382 व्यक्ति/वर्ग किमी; बिहार (1,106) सर्वाधिक और अरुणाचल (17) न्यूनतम घनत्व वाला राज्य।",
+      "answerEn": "Population Density (India): 382 persons/sq km (2011); highest state Bihar (1,106) and lowest Arunachal Pradesh (17)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'जनसंख्या वृद्धि की 4 प्रावस्थाएँ' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by '4 Phases of Growth'?",
+      "answerHi": "जनसंख्या वृद्धि की 4 प्रावस्थाएँ: 1901-21 (स्थिर/नकारात्मक 1921 'महान विभाजक'), 1921-51 (नियमित), 1951-81 (जनसंख्या विस्फोट), 1981-वर्तमान (मंदी)।",
+      "answerEn": "4 Phases of Growth: 1901–21 (stagnant, 1921 Great Divide), 1921–51 (steady), 1951–81 (explosion), 1981+ (slowing growth)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'जनसंख्या — वितरण, घनत्व, वृद्धि और संघटन' में 'कायिक व कृषि घनत्व' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Physiological & Agricultural Density' in 'Population — Distribution, Density, Growth & Composition' in one sentence.",
+      "answerHi": "कायिक व कृषि घनत्व का अर्थ कायिक घनत्व = कुल जनसंख्या / निवल बोया क्षेत्र; कृषि घनत्व = कुल कृषक जनसंख्या / निवल बोया क्षेत्र है।",
+      "answerEn": "Physiological & Agricultural Density refers to Physiological = Total Pop / Net Sown Area; Agricultural = Agricultural Pop / Net Sown Area."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'4 भाषाई परिवार' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is '4 Linguistic Families' used?",
+      "answerHi": "4 भाषाई परिवार: भारतीय-यूरोपीय/आर्य (73%), द्रविड़ (20%), ऑस्ट्रिक/निषाद (1.38%), चीनी-तिब्बती/किरात (0.85%)।",
+      "answerEn": "4 Linguistic Families: Indo-European/Aryan (73%), Dravidian (20%), Austric/Nishada (1.38%), Sino-Tibetan/Kirata (0.85%)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'जनसंख्या — वितरण, घनत्व, वृद्धि और संघटन' में 'भारत का जनसंख्या घनत्व' और 'जनसंख्या वृद्धि की 4 प्रावस्थाएँ' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Population Density (India)' and '4 Phases of Growth' in 'Population — Distribution, Density, Growth & Composition'.",
+      "answerHi": "(1) भारत का जनसंख्या घनत्व: 2011 के अनुसार 382 व्यक्ति/वर्ग किमी; बिहार (1,106) सर्वाधिक और अरुणाचल (17) न्यूनतम घनत्व वाला राज्य। (2) जनसंख्या वृद्धि की 4 प्रावस्थाएँ: 1901-21 (स्थिर/नकारात्मक 1921 'महान विभाजक'), 1921-51 (नियमित), 1951-81 (जनसंख्या विस्फोट), 1981-वर्तमान (मंदी)। (3) भारत में पहली जनगणना 1872 में हुई तथा पहली संपूर्ण जनगणना 1881 में प्रारंभ हुई; तब से हर 10 वर्ष में होती है।",
+      "answerEn": "(1) Population Density (India): 382 persons/sq km (2011); highest state Bihar (1,106) and lowest Arunachal Pradesh (17). (2) 4 Phases of Growth: 1901–21 (stagnant, 1921 Great Divide), 1921–51 (steady), 1951–81 (explosion), 1981+ (slowing growth). (3) First Indian census occurred in 1872; first complete synchronous census in 1881 (decennial since)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'कायिक व कृषि घनत्व' तथा 'श्रमजीवी वर्गीकरण' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Physiological & Agricultural Density' and 'Work Participation Groups'.",
+      "answerHi": "(1) कायिक व कृषि घनत्व: कायिक घनत्व = कुल जनसंख्या / निवल बोया क्षेत्र; कृषि घनत्व = कुल कृषक जनसंख्या / निवल बोया क्षेत्र। (2) श्रमजीवी वर्गीकरण: मुख्य श्रमिक (वर्ष में ≥183 दिन कार्य), सीमांत श्रमिक (<183 दिन कार्य) व अश्रमिक (~60%)। (3) व्यावहारिक पक्ष: 1921 को जनसंख्या इतिहास में 'महान विभाजक वर्ष' (Great Divide) कहते हैं क्योंकि 1911-21 में अकाल व महामारी से जनसंख्या घटी थी।",
+      "answerEn": "(1) Physiological & Agricultural Density: Physiological = Total Pop / Net Sown Area; Agricultural = Agricultural Pop / Net Sown Area. (2) Work Participation Groups: Main workers (≥183 days/year), Marginal workers (<183 days/year) and Non-workers (~60%). (3) Practical relevance: 1921 is the 'Year of Great Demographic Divide' as 1911–21 saw net population decline due to famines/influenza."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'जनसंख्या — वितरण, घनत्व, वृद्धि और संघटन' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Population — Distribution, Density, Growth & Composition' in three points.",
+      "answerHi": "(1) 1921 को जनसंख्या इतिहास में 'महान विभाजक वर्ष' (Great Divide) कहते हैं क्योंकि 1911-21 में अकाल व महामारी से जनसंख्या घटी थी। (2) 2011 में भारत की औसत किशोर (10-19 वर्ष) हिस्सेदारी लगभग 20.9% थी — जो उच्च श्रमशक्ति संभावना दर्शाती है। (3) भारत में लिंगानुपात (2011) 943 महिलाएं प्रति 1000 पुरुष रहा।",
+      "answerEn": "(1) 1921 is the 'Year of Great Demographic Divide' as 1911–21 saw net population decline due to famines/influenza. (2) Adolescents (10–19 years) formed ~20.9% of India's 2011 population, offering immense potential. (3) Overall Sex Ratio stood at 943 females per 1,000 males in Census 2011."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'जनसंख्या — वितरण, घनत्व, वृद्धि और संघटन' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Population — Distribution, Density, Growth & Composition'.",
+      "answerHi": "(1) मानचित्र: भारत के मानचित्र पर सर्वाधिक व न्यूनतम घनत्व वाले राज्य (बिहार, प.बंगाल, अरुणाचल, मिजोरम) दर्शाएँ। (2) गणना अभ्यास: यदि जनसंख्या = 10 लाख, निवल बोया क्षेत्र = 2000 वर्ग किमी हो, तो कायिक घनत्व (= 500) निकालें। (3) तालिका: भारत के चारों भाषाई परिवार व उनकी बोलियों की तालिका बनाएँ।",
+      "answerEn": "(1) Map work: Shade highest-density (Bihar, WB) and lowest-density (Arunachal, Mizoram) states. (2) Calculation drill: Practice Physiological & Agricultural density problems with net sown area. (3) Chart: Summarise India's 4 language families and their regional clusters."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'जनसंख्या — वितरण, घनत्व, वृद्धि और संघटन' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Population — Distribution, Density, Growth & Composition'.",
+      "answerHi": "2011 की जनगणना के अनुसार भारत की जनसंख्या 121 करोड़ (घनत्व 382 व्यक्ति/वर्ग किमी) थी। यह अध्याय भारत में स्थानिक वितरण, 1901–2011 की 4 वृद्धि प्रावस्थाओं व श्रमजीवी वर्ग की व्याख्या करता है। मुख्य घटक: (1) भारत में पहली जनगणना 1872 में हुई तथा पहली संपूर्ण जनगणना 1881 में प्रारंभ हुई; तब से हर 10 वर्ष में होती है। (2) उत्तर प्रदेश, महाराष्ट्र, बिहार और पश्चिम बंगाल मिलकर देश की बड़ी आबादी का बड़ा हिस्सा रखते हैं। (3) भारत में श्रमजीवी जनसंख्या के चार वर्ग: कृषक, कृषि मजदूर, घरेलू औद्योगिक श्रमिक व अन्य श्रमिक (~54.6% कृषि क्षेत्र में)। (4) केरल में साक्षरता व लिंगानुपात उच्च है जबकि उत्तर भारत के कुछ राज्यों में घटती जन्म दर के साथ सुधार हो रहा है। तुलनात्मक सारणी के अनुसार: प्रथम (स्थिर) — 1901–1921 (उच्च जन्म व उच्च मृत्यु दर; अकाल/महामारी से धीमी वृद्धि); द्वितीय (नियमित) — 1921–1951 (स्वास्थ्य सुधार से मृत्यु दर घटी, जन्म दर उच्च बनी रही); तृतीय (विस्फोटक) — 1951–1981 (तेजी से घटती मृत्यु दर व विकास कार्यों से तीव्र वृद्धि); चतुर्थ (मंदी) — 1981–वर्तमान (शिक्षा, विवाह आयु व परिवार नियोजन से जन्म दर में गिरावट)।",
+      "answerEn": "India's 2011 Census recorded 1.21 billion people (density 382/sq km). This chapter examines spatial concentration, four growth phases (1901–2011), linguistic families and occupational structure. Core components: (1) First Indian census occurred in 1872; first complete synchronous census in 1881 (decennial since). (2) UP, Maharashtra, Bihar and West Bengal together hold a massive share of India's people. (3) Census occupational groups: Cultivators, Agricultural Labourers, Household Industry workers & Other Workers (~54.6% in agriculture). (4) High female literacy in states like Kerala correlates directly with balanced sex ratio and slower growth. Key comparison: Phase I (Stagnant) — 1901–1921 (High birth & death rates; famines/epidemics slowed growth); Phase II (Steady) — 1921–1951 (Better sanitation/health lowered mortality; high fertility); Phase III (Explosion) — 1951–1981 (Sharp mortality drop with developmental surge); Phase IV (Slowing) — 1981–Present (Rising literacy & delayed marriage slowly lower birth rates)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'जनसंख्या — वितरण, घनत्व, वृद्धि और संघटन' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Population — Distribution, Density, Growth & Composition' with examples.",
+      "answerHi": "तुलनात्मक विवरण (भारत की जनसंख्या वृद्धि की 4 प्रावस्थाएँ): प्रथम (स्थिर) — 1901–1921 (उच्च जन्म व उच्च मृत्यु दर; अकाल/महामारी से धीमी वृद्धि); द्वितीय (नियमित) — 1921–1951 (स्वास्थ्य सुधार से मृत्यु दर घटी, जन्म दर उच्च बनी रही); तृतीय (विस्फोटक) — 1951–1981 (तेजी से घटती मृत्यु दर व विकास कार्यों से तीव्र वृद्धि); चतुर्थ (मंदी) — 1981–वर्तमान (शिक्षा, विवाह आयु व परिवार नियोजन से जन्म दर में गिरावट)। इसके अतिरिक्त 4 भाषाई परिवार (भारतीय-यूरोपीय/आर्य (73%), द्रविड़ (20%), ऑस्ट्रिक/निषाद (1.38%), चीनी-तिब्बती/किरात (0.85%)) तथा युवा जनसंख्या व कौशल (15–29 वर्ष आयु वर्ग के युवाओं का सशक्तिकरण व 'बेटी बचाओ-बेटी पढ़ाओ' से लिंगानुपात सुधार) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Four Phases of India's Population Growth (1901–2011)): Phase I (Stagnant) — 1901–1921 (High birth & death rates; famines/epidemics slowed growth); Phase II (Steady) — 1921–1951 (Better sanitation/health lowered mortality; high fertility); Phase III (Explosion) — 1951–1981 (Sharp mortality drop with developmental surge); Phase IV (Slowing) — 1981–Present (Rising literacy & delayed marriage slowly lower birth rates). Furthermore, 4 Linguistic Families (Indo-European/Aryan (73%), Dravidian (20%), Austric/Nishada (1.38%), Sino-Tibetan/Kirata (0.85%)) and National Youth Policy (2014) (Empowering 15–29 age youth for demographic dividend; Beti Bachao Beti Padhao for sex ratio parity) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'जनसंख्या — वितरण, घनत्व, वृद्धि और संघटन' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Population — Distribution, Density, Growth & Composition' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) 1921 को जनसंख्या इतिहास में 'महान विभाजक वर्ष' (Great Divide) कहते हैं क्योंकि 1911-21 में अकाल व महामारी से जनसंख्या घटी थी। (2) 2011 में भारत की औसत किशोर (10-19 वर्ष) हिस्सेदारी लगभग 20.9% थी — जो उच्च श्रमशक्ति संभावना दर्शाती है। (3) भारत में लिंगानुपात (2011) 943 महिलाएं प्रति 1000 पुरुष रहा। (4) श्रमजीवी वर्गीकरण: मुख्य श्रमिक (वर्ष में ≥183 दिन कार्य), सीमांत श्रमिक (<183 दिन कार्य) व अश्रमिक (~60%)। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) 1921 is the 'Year of Great Demographic Divide' as 1911–21 saw net population decline due to famines/influenza. (2) Adolescents (10–19 years) formed ~20.9% of India's 2011 population, offering immense potential. (3) Overall Sex Ratio stood at 943 females per 1,000 males in Census 2011. (4) Work Participation Groups: Main workers (≥183 days/year), Marginal workers (<183 days/year) and Non-workers (~60%). Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'जनसंख्या — वितरण, घनत्व, वृद्धि और संघटन' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Population — Distribution, Density, Growth & Composition'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) मानचित्र: भारत के मानचित्र पर सर्वाधिक व न्यूनतम घनत्व वाले राज्य (बिहार, प.बंगाल, अरुणाचल, मिजोरम) दर्शाएँ। (2) गणना अभ्यास: यदि जनसंख्या = 10 लाख, निवल बोया क्षेत्र = 2000 वर्ग किमी हो, तो कायिक घनत्व (= 500) निकालें। (3) तालिका: भारत के चारों भाषाई परिवार व उनकी बोलियों की तालिका बनाएँ। (4) परीक्षा टिप: 1901 से 2011 की चारों वृद्धि प्रावस्थाएँ (कारण सहित) 5-अंक प्रश्न हेतु अनिवार्य याद करें। मौखिकी हेतु सभी मुख्य शब्द (भारत का जनसंख्या घनत्व, जनसंख्या वृद्धि की 4 प्रावस्थाएँ, कायिक व कृषि घनत्व) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Map work: Shade highest-density (Bihar, WB) and lowest-density (Arunachal, Mizoram) states. (2) Calculation drill: Practice Physiological & Agricultural density problems with net sown area. (3) Chart: Summarise India's 4 language families and their regional clusters. (4) Exam tip: Write all 4 population growth phases (1901–2011) with demographic causes for 5-mark answers. Keep core terms (Population Density (India), 4 Phases of Growth, Physiological & Agricultural Density) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'जनसंख्या — वितरण, घनत्व, वृद्धि और संघटन' के अंतर्गत किसका अर्थ \"2011 के अनुसार 382 व्यक्ति/वर्ग किमी; बिहार (1,106) सर्वाधिक और अरुणाचल (17) न्यूनतम घनत्व वाला राज्य\" है?",
+      "questionEn": "Under 'Population — Distribution, Density, Growth & Composition', which concept means \"382 persons/sq km (2011); highest state Bihar (1,106) and lowest Arunachal Pradesh (17)\"?",
+      "optionsHi": [
+        "जनसंख्या वृद्धि की 4 प्रावस्थाएँ",
+        "भारत का जनसंख्या घनत्व",
+        "कायिक व कृषि घनत्व",
+        "4 भाषाई परिवार"
+      ],
+      "optionsEn": [
+        "4 Phases of Growth",
+        "Population Density (India)",
+        "Physiological & Agricultural Density",
+        "4 Linguistic Families"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "भारत का जनसंख्या घनत्व: 2011 के अनुसार 382 व्यक्ति/वर्ग किमी; बिहार (1,106) सर्वाधिक और अरुणाचल (17) न्यूनतम घनत्व वाला राज्य।",
+      "explanationEn": "Population Density (India): 382 persons/sq km (2011); highest state Bihar (1,106) and lowest Arunachal Pradesh (17)."
+    },
+    {
+      "id": 2,
+      "questionHi": "'जनसंख्या — वितरण, घनत्व, वृद्धि और संघटन' के अंतर्गत किसका अर्थ \"1901-21 (स्थिर/नकारात्मक 1921 'महान विभाजक'), 1921-51 (नियमित), 1951-81 (जनसंख्या विस्फोट), 1981-वर्तमान (मंदी)\" है?",
+      "questionEn": "Under 'Population — Distribution, Density, Growth & Composition', which concept means \"1901–21 (stagnant, 1921 Great Divide), 1921–51 (steady), 1951–81 (explosion), 1981+ (slowing growth)\"?",
+      "optionsHi": [
+        "कायिक व कृषि घनत्व",
+        "4 भाषाई परिवार",
+        "जनसंख्या वृद्धि की 4 प्रावस्थाएँ",
+        "श्रमजीवी वर्गीकरण"
+      ],
+      "optionsEn": [
+        "Physiological & Agricultural Density",
+        "4 Linguistic Families",
+        "4 Phases of Growth",
+        "Work Participation Groups"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "जनसंख्या वृद्धि की 4 प्रावस्थाएँ: 1901-21 (स्थिर/नकारात्मक 1921 'महान विभाजक'), 1921-51 (नियमित), 1951-81 (जनसंख्या विस्फोट), 1981-वर्तमान (मंदी)।",
+      "explanationEn": "4 Phases of Growth: 1901–21 (stagnant, 1921 Great Divide), 1921–51 (steady), 1951–81 (explosion), 1981+ (slowing growth)."
+    },
+    {
+      "id": 3,
+      "questionHi": "'जनसंख्या — वितरण, घनत्व, वृद्धि और संघटन' के अंतर्गत किसका अर्थ \"कायिक घनत्व = कुल जनसंख्या / निवल बोया क्षेत्र; कृषि घनत्व = कुल कृषक जनसंख्या / निवल बोया क्षेत्र\" है?",
+      "questionEn": "Under 'Population — Distribution, Density, Growth & Composition', which concept means \"Physiological = Total Pop / Net Sown Area; Agricultural = Agricultural Pop / Net Sown Area\"?",
+      "optionsHi": [
+        "4 भाषाई परिवार",
+        "श्रमजीवी वर्गीकरण",
+        "युवा जनसंख्या व कौशल",
+        "कायिक व कृषि घनत्व"
+      ],
+      "optionsEn": [
+        "4 Linguistic Families",
+        "Work Participation Groups",
+        "National Youth Policy (2014)",
+        "Physiological & Agricultural Density"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "कायिक व कृषि घनत्व: कायिक घनत्व = कुल जनसंख्या / निवल बोया क्षेत्र; कृषि घनत्व = कुल कृषक जनसंख्या / निवल बोया क्षेत्र।",
+      "explanationEn": "Physiological & Agricultural Density: Physiological = Total Pop / Net Sown Area; Agricultural = Agricultural Pop / Net Sown Area."
+    },
+    {
+      "id": 4,
+      "questionHi": "'जनसंख्या — वितरण, घनत्व, वृद्धि और संघटन' के अंतर्गत किसका अर्थ \"भारतीय-यूरोपीय/आर्य (73%), द्रविड़ (20%), ऑस्ट्रिक/निषाद (1.38%), चीनी-तिब्बती/किरात (0.85%)\" है?",
+      "questionEn": "Under 'Population — Distribution, Density, Growth & Composition', which concept means \"Indo-European/Aryan (73%), Dravidian (20%), Austric/Nishada (1.38%), Sino-Tibetan/Kirata (0.85%)\"?",
+      "optionsHi": [
+        "4 भाषाई परिवार",
+        "श्रमजीवी वर्गीकरण",
+        "युवा जनसंख्या व कौशल",
+        "भारत का जनसंख्या घनत्व"
+      ],
+      "optionsEn": [
+        "4 Linguistic Families",
+        "Work Participation Groups",
+        "National Youth Policy (2014)",
+        "Population Density (India)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "4 भाषाई परिवार: भारतीय-यूरोपीय/आर्य (73%), द्रविड़ (20%), ऑस्ट्रिक/निषाद (1.38%), चीनी-तिब्बती/किरात (0.85%)।",
+      "explanationEn": "4 Linguistic Families: Indo-European/Aryan (73%), Dravidian (20%), Austric/Nishada (1.38%), Sino-Tibetan/Kirata (0.85%)."
+    },
+    {
+      "id": 5,
+      "questionHi": "'जनसंख्या — वितरण, घनत्व, वृद्धि और संघटन' के अंतर्गत किसका अर्थ \"मुख्य श्रमिक (वर्ष में ≥183 दिन कार्य), सीमांत श्रमिक (<183 दिन कार्य) व अश्रमिक (~60%)\" है?",
+      "questionEn": "Under 'Population — Distribution, Density, Growth & Composition', which concept means \"Main workers (≥183 days/year), Marginal workers (<183 days/year) and Non-workers (~60%)\"?",
+      "optionsHi": [
+        "युवा जनसंख्या व कौशल",
+        "श्रमजीवी वर्गीकरण",
+        "भारत का जनसंख्या घनत्व",
+        "जनसंख्या वृद्धि की 4 प्रावस्थाएँ"
+      ],
+      "optionsEn": [
+        "National Youth Policy (2014)",
+        "Work Participation Groups",
+        "Population Density (India)",
+        "4 Phases of Growth"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "श्रमजीवी वर्गीकरण: मुख्य श्रमिक (वर्ष में ≥183 दिन कार्य), सीमांत श्रमिक (<183 दिन कार्य) व अश्रमिक (~60%)।",
+      "explanationEn": "Work Participation Groups: Main workers (≥183 days/year), Marginal workers (<183 days/year) and Non-workers (~60%)."
+    },
+    {
+      "id": 6,
+      "questionHi": "'जनसंख्या — वितरण, घनत्व, वृद्धि और संघटन' के अंतर्गत किसका अर्थ \"15–29 वर्ष आयु वर्ग के युवाओं का सशक्तिकरण व 'बेटी बचाओ-बेटी पढ़ाओ' से लिंगानुपात सुधार\" है?",
+      "questionEn": "Under 'Population — Distribution, Density, Growth & Composition', which concept means \"Empowering 15–29 age youth for demographic dividend; Beti Bachao Beti Padhao for sex ratio parity\"?",
+      "optionsHi": [
+        "भारत का जनसंख्या घनत्व",
+        "जनसंख्या वृद्धि की 4 प्रावस्थाएँ",
+        "युवा जनसंख्या व कौशल",
+        "कायिक व कृषि घनत्व"
+      ],
+      "optionsEn": [
+        "Population Density (India)",
+        "4 Phases of Growth",
+        "National Youth Policy (2014)",
+        "Physiological & Agricultural Density"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "युवा जनसंख्या व कौशल: 15–29 वर्ष आयु वर्ग के युवाओं का सशक्तिकरण व 'बेटी बचाओ-बेटी पढ़ाओ' से लिंगानुपात सुधार।",
+      "explanationEn": "National Youth Policy (2014): Empowering 15–29 age youth for demographic dividend; Beti Bachao Beti Padhao for sex ratio parity."
+    },
+    {
+      "id": 7,
+      "questionHi": "'भारत का जनसंख्या घनत्व' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Population Density (India)'?",
+      "optionsHi": [
+        "1901-21 (स्थिर/नकारात्मक 1921 'महान विभाजक'), 1921-51 (नियमित), 1951-81 (जनसंख्या विस्फोट), 1981-वर्तमान (मंदी)",
+        "कायिक घनत्व = कुल जनसंख्या / निवल बोया क्षेत्र; कृषि घनत्व = कुल कृषक जनसंख्या / निवल बोया क्षेत्र",
+        "भारतीय-यूरोपीय/आर्य (73%), द्रविड़ (20%), ऑस्ट्रिक/निषाद (1.38%), चीनी-तिब्बती/किरात (0.85%)",
+        "2011 के अनुसार 382 व्यक्ति/वर्ग किमी; बिहार (1,106) सर्वाधिक और अरुणाचल (17) न्यूनतम घनत्व वाला राज्य"
+      ],
+      "optionsEn": [
+        "1901–21 (stagnant, 1921 Great Divide), 1921–51 (steady), 1951–81 (explosion), 1981+ (slowing growth)",
+        "Physiological = Total Pop / Net Sown Area; Agricultural = Agricultural Pop / Net Sown Area",
+        "Indo-European/Aryan (73%), Dravidian (20%), Austric/Nishada (1.38%), Sino-Tibetan/Kirata (0.85%)",
+        "382 persons/sq km (2011); highest state Bihar (1,106) and lowest Arunachal Pradesh (17)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: भारत का जनसंख्या घनत्व का तात्पर्य 2011 के अनुसार 382 व्यक्ति/वर्ग किमी; बिहार (1,106) सर्वाधिक और अरुणाचल (17) न्यूनतम घनत्व वाला राज्य है।",
+      "explanationEn": "Correct: Population Density (India) means 382 persons/sq km (2011); highest state Bihar (1,106) and lowest Arunachal Pradesh (17)."
+    },
+    {
+      "id": 8,
+      "questionHi": "'जनसंख्या वृद्धि की 4 प्रावस्थाएँ' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes '4 Phases of Growth'?",
+      "optionsHi": [
+        "1901-21 (स्थिर/नकारात्मक 1921 'महान विभाजक'), 1921-51 (नियमित), 1951-81 (जनसंख्या विस्फोट), 1981-वर्तमान (मंदी)",
+        "कायिक घनत्व = कुल जनसंख्या / निवल बोया क्षेत्र; कृषि घनत्व = कुल कृषक जनसंख्या / निवल बोया क्षेत्र",
+        "भारतीय-यूरोपीय/आर्य (73%), द्रविड़ (20%), ऑस्ट्रिक/निषाद (1.38%), चीनी-तिब्बती/किरात (0.85%)",
+        "मुख्य श्रमिक (वर्ष में ≥183 दिन कार्य), सीमांत श्रमिक (<183 दिन कार्य) व अश्रमिक (~60%)"
+      ],
+      "optionsEn": [
+        "1901–21 (stagnant, 1921 Great Divide), 1921–51 (steady), 1951–81 (explosion), 1981+ (slowing growth)",
+        "Physiological = Total Pop / Net Sown Area; Agricultural = Agricultural Pop / Net Sown Area",
+        "Indo-European/Aryan (73%), Dravidian (20%), Austric/Nishada (1.38%), Sino-Tibetan/Kirata (0.85%)",
+        "Main workers (≥183 days/year), Marginal workers (<183 days/year) and Non-workers (~60%)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: जनसंख्या वृद्धि की 4 प्रावस्थाएँ का तात्पर्य 1901-21 (स्थिर/नकारात्मक 1921 'महान विभाजक'), 1921-51 (नियमित), 1951-81 (जनसंख्या विस्फोट), 1981-वर्तमान (मंदी) है।",
+      "explanationEn": "Correct: 4 Phases of Growth means 1901–21 (stagnant, 1921 Great Divide), 1921–51 (steady), 1951–81 (explosion), 1981+ (slowing growth)."
+    },
+    {
+      "id": 9,
+      "questionHi": "'कायिक व कृषि घनत्व' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Physiological & Agricultural Density'?",
+      "optionsHi": [
+        "भारतीय-यूरोपीय/आर्य (73%), द्रविड़ (20%), ऑस्ट्रिक/निषाद (1.38%), चीनी-तिब्बती/किरात (0.85%)",
+        "कायिक घनत्व = कुल जनसंख्या / निवल बोया क्षेत्र; कृषि घनत्व = कुल कृषक जनसंख्या / निवल बोया क्षेत्र",
+        "मुख्य श्रमिक (वर्ष में ≥183 दिन कार्य), सीमांत श्रमिक (<183 दिन कार्य) व अश्रमिक (~60%)",
+        "15–29 वर्ष आयु वर्ग के युवाओं का सशक्तिकरण व 'बेटी बचाओ-बेटी पढ़ाओ' से लिंगानुपात सुधार"
+      ],
+      "optionsEn": [
+        "Indo-European/Aryan (73%), Dravidian (20%), Austric/Nishada (1.38%), Sino-Tibetan/Kirata (0.85%)",
+        "Physiological = Total Pop / Net Sown Area; Agricultural = Agricultural Pop / Net Sown Area",
+        "Main workers (≥183 days/year), Marginal workers (<183 days/year) and Non-workers (~60%)",
+        "Empowering 15–29 age youth for demographic dividend; Beti Bachao Beti Padhao for sex ratio parity"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: कायिक व कृषि घनत्व का तात्पर्य कायिक घनत्व = कुल जनसंख्या / निवल बोया क्षेत्र; कृषि घनत्व = कुल कृषक जनसंख्या / निवल बोया क्षेत्र है।",
+      "explanationEn": "Correct: Physiological & Agricultural Density means Physiological = Total Pop / Net Sown Area; Agricultural = Agricultural Pop / Net Sown Area."
+    },
+    {
+      "id": 10,
+      "questionHi": "'4 भाषाई परिवार' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes '4 Linguistic Families'?",
+      "optionsHi": [
+        "मुख्य श्रमिक (वर्ष में ≥183 दिन कार्य), सीमांत श्रमिक (<183 दिन कार्य) व अश्रमिक (~60%)",
+        "15–29 वर्ष आयु वर्ग के युवाओं का सशक्तिकरण व 'बेटी बचाओ-बेटी पढ़ाओ' से लिंगानुपात सुधार",
+        "भारतीय-यूरोपीय/आर्य (73%), द्रविड़ (20%), ऑस्ट्रिक/निषाद (1.38%), चीनी-तिब्बती/किरात (0.85%)",
+        "2011 के अनुसार 382 व्यक्ति/वर्ग किमी; बिहार (1,106) सर्वाधिक और अरुणाचल (17) न्यूनतम घनत्व वाला राज्य"
+      ],
+      "optionsEn": [
+        "Main workers (≥183 days/year), Marginal workers (<183 days/year) and Non-workers (~60%)",
+        "Empowering 15–29 age youth for demographic dividend; Beti Bachao Beti Padhao for sex ratio parity",
+        "Indo-European/Aryan (73%), Dravidian (20%), Austric/Nishada (1.38%), Sino-Tibetan/Kirata (0.85%)",
+        "382 persons/sq km (2011); highest state Bihar (1,106) and lowest Arunachal Pradesh (17)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: 4 भाषाई परिवार का तात्पर्य भारतीय-यूरोपीय/आर्य (73%), द्रविड़ (20%), ऑस्ट्रिक/निषाद (1.38%), चीनी-तिब्बती/किरात (0.85%) है।",
+      "explanationEn": "Correct: 4 Linguistic Families means Indo-European/Aryan (73%), Dravidian (20%), Austric/Nishada (1.38%), Sino-Tibetan/Kirata (0.85%)."
+    },
+    {
+      "id": 11,
+      "questionHi": "'श्रमजीवी वर्गीकरण' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Work Participation Groups'?",
+      "optionsHi": [
+        "15–29 वर्ष आयु वर्ग के युवाओं का सशक्तिकरण व 'बेटी बचाओ-बेटी पढ़ाओ' से लिंगानुपात सुधार",
+        "2011 के अनुसार 382 व्यक्ति/वर्ग किमी; बिहार (1,106) सर्वाधिक और अरुणाचल (17) न्यूनतम घनत्व वाला राज्य",
+        "1901-21 (स्थिर/नकारात्मक 1921 'महान विभाजक'), 1921-51 (नियमित), 1951-81 (जनसंख्या विस्फोट), 1981-वर्तमान (मंदी)",
+        "मुख्य श्रमिक (वर्ष में ≥183 दिन कार्य), सीमांत श्रमिक (<183 दिन कार्य) व अश्रमिक (~60%)"
+      ],
+      "optionsEn": [
+        "Empowering 15–29 age youth for demographic dividend; Beti Bachao Beti Padhao for sex ratio parity",
+        "382 persons/sq km (2011); highest state Bihar (1,106) and lowest Arunachal Pradesh (17)",
+        "1901–21 (stagnant, 1921 Great Divide), 1921–51 (steady), 1951–81 (explosion), 1981+ (slowing growth)",
+        "Main workers (≥183 days/year), Marginal workers (<183 days/year) and Non-workers (~60%)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: श्रमजीवी वर्गीकरण का तात्पर्य मुख्य श्रमिक (वर्ष में ≥183 दिन कार्य), सीमांत श्रमिक (<183 दिन कार्य) व अश्रमिक (~60%) है।",
+      "explanationEn": "Correct: Work Participation Groups means Main workers (≥183 days/year), Marginal workers (<183 days/year) and Non-workers (~60%)."
+    },
+    {
+      "id": 12,
+      "questionHi": "'जनसंख्या — वितरण, घनत्व, वृद्धि और संघटन' की मुख्य सारणी के अनुसार \"1901–1921 — उच्च जन्म व उच्च मृत्यु दर; अकाल/महामारी से धीमी वृद्धि\" किससे जुड़ा है?",
+      "questionEn": "According to 'Population — Distribution, Density, Growth & Composition' summary, which matches \"1901–1921 — High birth & death rates; famines/epidemics slowed growth\"?",
+      "optionsHi": [
+        "द्वितीय (नियमित)",
+        "प्रथम (स्थिर)",
+        "तृतीय (विस्फोटक)",
+        "चतुर्थ (मंदी)"
+      ],
+      "optionsEn": [
+        "Phase II (Steady)",
+        "Phase I (Stagnant)",
+        "Phase III (Explosion)",
+        "Phase IV (Slowing)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार प्रथम (स्थिर) की विशेषता '1901–1921' (उच्च जन्म व उच्च मृत्यु दर; अकाल/महामारी से धीमी वृद्धि) है।",
+      "explanationEn": "From the table, Phase I (Stagnant) corresponds to '1901–1921' (High birth & death rates; famines/epidemics slowed growth)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'जनसंख्या — वितरण, घनत्व, वृद्धि और संघटन' की मुख्य सारणी के अनुसार \"1921–1951 — स्वास्थ्य सुधार से मृत्यु दर घटी, जन्म दर उच्च बनी रही\" किससे जुड़ा है?",
+      "questionEn": "According to 'Population — Distribution, Density, Growth & Composition' summary, which matches \"1921–1951 — Better sanitation/health lowered mortality; high fertility\"?",
+      "optionsHi": [
+        "तृतीय (विस्फोटक)",
+        "चतुर्थ (मंदी)",
+        "द्वितीय (नियमित)",
+        "प्रथम (स्थिर)"
+      ],
+      "optionsEn": [
+        "Phase III (Explosion)",
+        "Phase IV (Slowing)",
+        "Phase II (Steady)",
+        "Phase I (Stagnant)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार द्वितीय (नियमित) की विशेषता '1921–1951' (स्वास्थ्य सुधार से मृत्यु दर घटी, जन्म दर उच्च बनी रही) है।",
+      "explanationEn": "From the table, Phase II (Steady) corresponds to '1921–1951' (Better sanitation/health lowered mortality; high fertility)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'जनसंख्या — वितरण, घनत्व, वृद्धि और संघटन' की मुख्य सारणी के अनुसार \"1951–1981 — तेजी से घटती मृत्यु दर व विकास कार्यों से तीव्र वृद्धि\" किससे जुड़ा है?",
+      "questionEn": "According to 'Population — Distribution, Density, Growth & Composition' summary, which matches \"1951–1981 — Sharp mortality drop with developmental surge\"?",
+      "optionsHi": [
+        "चतुर्थ (मंदी)",
+        "प्रथम (स्थिर)",
+        "द्वितीय (नियमित)",
+        "तृतीय (विस्फोटक)"
+      ],
+      "optionsEn": [
+        "Phase IV (Slowing)",
+        "Phase I (Stagnant)",
+        "Phase II (Steady)",
+        "Phase III (Explosion)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार तृतीय (विस्फोटक) की विशेषता '1951–1981' (तेजी से घटती मृत्यु दर व विकास कार्यों से तीव्र वृद्धि) है।",
+      "explanationEn": "From the table, Phase III (Explosion) corresponds to '1951–1981' (Sharp mortality drop with developmental surge)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'जनसंख्या — वितरण, घनत्व, वृद्धि और संघटन' की मुख्य सारणी के अनुसार \"1981–वर्तमान — शिक्षा, विवाह आयु व परिवार नियोजन से जन्म दर में गिरावट\" किससे जुड़ा है?",
+      "questionEn": "According to 'Population — Distribution, Density, Growth & Composition' summary, which matches \"1981–Present — Rising literacy & delayed marriage slowly lower birth rates\"?",
+      "optionsHi": [
+        "चतुर्थ (मंदी)",
+        "प्रथम (स्थिर)",
+        "द्वितीय (नियमित)",
+        "तृतीय (विस्फोटक)"
+      ],
+      "optionsEn": [
+        "Phase IV (Slowing)",
+        "Phase I (Stagnant)",
+        "Phase II (Steady)",
+        "Phase III (Explosion)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार चतुर्थ (मंदी) की विशेषता '1981–वर्तमान' (शिक्षा, विवाह आयु व परिवार नियोजन से जन्म दर में गिरावट) है।",
+      "explanationEn": "From the table, Phase IV (Slowing) corresponds to '1981–Present' (Rising literacy & delayed marriage slowly lower birth rates)."
+    }
+  ]
+}

@@ -1,0 +1,596 @@
+{
+  "classNumber": 12,
+  "subjectKey": "psychology",
+  "adhyayNumber": 5,
+  "labelHi": "अध्याय 5",
+  "labelEn": "Chapter 5",
+  "bookHi": "मनोविज्ञान — कक्षा 12",
+  "bookEn": "Psychology — Class XII",
+  "sectionHi": "अध्याय 5",
+  "sectionEn": "Chapter 5",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "चिकित्सा उपागम",
+  "titleEn": "Therapeutic Approaches",
+  "subtitleHi": "मनोगतिक, व्यवहार (सदमे/टोकन), संज्ञानात्मक (BECK/RET), मानवतावादी व योग/पुनर्वास",
+  "subtitleEn": "Psychodynamic, Behaviour (Systematic Desensitisation), CBT (Beck/Ellis), Humanistic (Rogers) & Rehabilitation",
+  "summaryHi": "मनोचिकित्सा रोगी व प्रशिक्षित चिकित्सक के बीच चिकित्सीय संबंध पर आधारित स्वैच्छिक प्रक्रिया है। मनोगतिक (फ्रायड), व्यवहार (वॉल्पे/स्किनर), संज्ञानात्मक/CBT (एलिस-बेक), मानवतावादी (रोजर्स) व भारतीय योग-ध्यान प्रमुख चिकित्सा उपागम हैं।",
+  "summaryEn": "Psychotherapy is a voluntary therapeutic alliance between a trained therapist and client to relieve distress and build adaptive patterns. Key modalities include Psychodynamic, Behaviour, Cognitive/CBT, Humanistic-Existential, Biomedical and Yoga/Rehabilitation.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "चिकित्सीय संबंध (Alliance)",
+      "termEn": "Therapeutic Alliance",
+      "meaningHi": "चिकित्सक व रोगी के बीच विश्वास, गोपनीयता और 'बिना शर्त सकारात्मक सम्मान' व सहानुभूति पर टिका व्यावसायिक अनुबंध",
+      "meaningEn": "Trusting, confidential professional partnership built on warmth and Unconditional Positive Regard"
+    },
+    {
+      "termHi": "मनोगतिक चिकित्सा (फ्रायड)",
+      "termEn": "Psychodynamic Therapy",
+      "meaningHi": "मुक्त साहचर्य (Free Association), स्वप्न विश्लेषण, प्रतिरोध व स्थानांतरण (Transference — सकारात्मक/नकारात्मक) द्वारा अचेतन द्वंद्व की अंतर्दृष्टि",
+      "meaningEn": "Uses Free Association, Dream Analysis & Transference resolution to foster emotional & intellectual Insight"
+    },
+    {
+      "termHi": "व्यवहार चिकित्सा (Behaviour Therapy)",
+      "termEn": "Behavioural Techniques",
+      "meaningHi": "दोषपूर्ण सीखे गए व्यवहार बदलना: क्रमबद्ध विसंवेदीकरण (Systematic Desensitisation — पारस्परिक अवरोध), बाढ़ (Flooding), विमुखी अनुबंधन व टोकन इकोनॉमी",
+      "meaningEn": "Systematic Desensitisation (Wolpe's relaxation hierarchy for phobias), Flooding, Aversive conditioning & Token Economy"
+    },
+    {
+      "termHi": "संज्ञानात्मक व RET / CBT",
+      "termEn": "Cognitive, RET & CBT",
+      "meaningHi": "अल्बर्ट एलिस की RET (ABC विश्लेषण — अतार्किक विश्वास 'Irational Beliefs' बदलना); आरोन बेक की संज्ञानात्मक चिकित्सा (स्वतः नकारात्मक विचार बदलना); CBT सबसे प्रभावी व संक्षिप्त",
+      "meaningEn": "Albert Ellis's RET (ABC disputes irrational 'musts'); Aaron Beck targets negative core schemas; CBT combines cognitive + behavioural tools"
+    },
+    {
+      "termHi": "मानवतावादी-अस्तित्ववादी चिकित्सा",
+      "termEn": "Humanistic–Existential Therapy",
+      "meaningHi": "कार्ल रोजर्स की सेवार्थी-केंद्रित चिकित्सा (सहानुभूति, प्रामाणिकता, आत्म-सिद्धि); फ्रिट्ज पर्ल्स की गेस्टाल्ट; विक्टर फ्रैंकल की 'लोगोथेरेपी' (जीवन में अर्थ खोजना)",
+      "meaningEn": "Rogers's Client-Centred therapy (empathy + positive regard), Perls's Gestalt awareness & Frankl's Logotherapy (meaning-making)"
+    },
+    {
+      "termHi": "जैव-चिकित्सा, योग व पुनर्वास",
+      "termEn": "Biomedical, Yoga & Rehabilitation",
+      "meaningHi": "दवाएँ (चिंता-रोधी, अवसाद-रोधी, मनोविकार-रोधी), ECT; सुदर्शन क्रिया योग व विपश्यना; व्यावसायिक व सामाजिक कौशल प्रशिक्षण द्वारा गंभीर रोगी का पुनर्वास",
+      "meaningEn": "Antipsychotics/antidepressants & ECT alongside Sudarshan Kriya Yoga, Vipassana & occupational rehabilitation"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "मनोचिकित्सा रोगी व प्रशिक्षित चिकित्सक के बीच चिकित्सीय संबंध पर आधारित स्वैच्छिक प्रक्रिया है। मनोगतिक (फ्रायड), व्यवहार (वॉल्पे/स्किनर), संज्ञानात्मक/CBT (एलिस-बेक), मानवतावादी (रोजर्स) व भारतीय योग-ध्यान प्रमुख चिकित्सा उपागम हैं।",
+        "पुस्तक संदर्भ: 'मनोविज्ञान — कक्षा 12' (अध्याय 5) के अंतर्गत 'चिकित्सा उपागम' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: चिकित्सीय संबंध (Alliance) — चिकित्सक व रोगी के बीच विश्वास, गोपनीयता और 'बिना शर्त सकारात्मक सम्मान' व सहानुभूति पर टिका व्यावसायिक अनुबंध।",
+        "पूरक सिद्धांत: मनोगतिक चिकित्सा (फ्रायड) — मुक्त साहचर्य (Free Association), स्वप्न विश्लेषण, प्रतिरोध व स्थानांतरण (Transference — सकारात्मक/नकारात्मक) द्वारा अचेतन द्वंद्व की अंतर्दृष्टि।"
+      ],
+      "pointsEn": [
+        "Psychotherapy is a voluntary therapeutic alliance between a trained therapist and client to relieve distress and build adaptive patterns. Key modalities include Psychodynamic, Behaviour, Cognitive/CBT, Humanistic-Existential, Biomedical and Yoga/Rehabilitation.",
+        "Textbook context: Within 'Psychology — Class XII' (Chapter 5), 'Therapeutic Approaches' builds foundational mastery.",
+        "Core concept: Therapeutic Alliance — Trusting, confidential professional partnership built on warmth and Unconditional Positive Regard.",
+        "Supporting idea: Psychodynamic Therapy — Uses Free Association, Dream Analysis & Transference resolution to foster emotional & intellectual Insight."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "क्रमबद्ध विसंवेदीकरण (जोसेफ वॉल्पे): पहले रोगी को गहरा विश्राम (Relaxation) सिखाया जाता है, फिर भय की सबसे हल्की से सबसे डरावनी सीढ़ी (Hierarchy) तक कल्पना करवाकर फोबिया दूर किया जाता है।",
+        "मनोगतिक चिकित्सा 1 से कई वर्षों तक (सप्ताह में कई सत्र) चलती है और अंतर्दृष्टि जगाती है, जबकि CBT केवल 10–20 सत्रों में लक्षित समस्या हल करने वाली व्यावहारिक चिकित्सा है।",
+        "मॉडलिंग (Vicarious Learning) में बच्चा या रोगी बिना डर के किसी मॉडल को कुत्ते/साँप से खेलते देखकर अपना भय दूर करता है।",
+        "स्थानांतरण न्यूरोसिस (Transference) में रोगी अपने माता-पिता के प्रति पुराने प्रेम/क्रोध की भावना चिकित्सक पर आरोपित कर देता है, जिसका विश्लेषण चिकित्सक करता है।"
+      ],
+      "pointsEn": [
+        "Wolpe's Systematic Desensitisation uses Reciprocal Inhibition—relaxation cannot co-exist with fear along a graded hierarchy.",
+        "CBT is short-term, structured and bio-psychosocially evidence-based, contrasting with long-term Freudian Psychodynamic analysis.",
+        "Negative Reinforcement removes an unpleasant state to grow adaptive habits, whereas Aversive Conditioning pairs unwanted alcohol/smoking with mild nausea/shock.",
+        "Transference analysis lets clients re-experience and resolve past unresolved parent-child feelings safely."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "भारत में निमहांस (NIMHANS) बेंगलुरु व कई अस्पतालों में सुदर्शन क्रिया योग (SKY) और कुंडलिनी योग का अवसाद व तनाव उपचार में सफल उपयोग होता है।",
+        "परीक्षा असफलता पर 'मैं बिल्कुल बेकार हूँ' जैसे बेक के नकारात्मक विचार (Cognitive Distortions) को CBT से तार्किक वास्तविकता में बदला जाता है।",
+        "सिजोफ्रेनिया जैसे गंभीर विकारों के बाद दवा के साथ व्यावसायिक चिकित्सा (मोमबत्ती, क्राफ्ट, कंप्यूटर कौशल) व सामाजिक कौशल प्रशिक्षण रोगी को आत्मनिर्भर बनाते हैं।",
+        "थेरपी की नैतिकता में सूचित सहमति, गोपनीयता व मानवाधिकार सम्मान सर्वोपरि हैं।",
+        "सारणी त्वरित बिंदु: मनोगतिक चिकित्सा — सिगमंड फ्रायड (मुक्त साहचर्य, स्वप्न, स्थानांतरण -> अंतर्दृष्टि); व्यवहार चिकित्सा — वॉल्पे, स्किनर (क्रमबद्ध विसंवेदीकरण, टोकन इकोनॉमी -> आदत सुधार); संज्ञानात्मक / CBT — अल्बर्ट एलिस, आरोन बेक (ABC तर्क (RET), नकारात्मक विचार बदलना -> व्यावहारिक राहत); मानवतावादी व योग — रोजर्स, फ्रैंकल, पतंजलि/SKY (बिना शर्त सम्मान, अर्थ खोज, श्वसन-ध्यान -> आत्म-विकास)।"
+      ],
+      "pointsEn": [
+        "NIMHANS Bengaluru integrates Indian Yoga and Mindfulness with modern psychiatric care.",
+        "Beck's Cognitive Therapy challenges catastrophic self-talk ('I failed one test so my life is ruined').",
+        "Vocational therapy and social skills training reintegrate recovering chronic patients with dignity.",
+        "Strict confidentiality and client autonomy anchor ethical psychotherapy practice.",
+        "Quick table highlight: Psychodynamic — Sigmund Freud (Free association, dream & transference insight); Behavioural — Wolpe & Skinner (Systematic Desensitisation, flooding, token economy); Cognitive / CBT — Ellis (RET) & Beck (Dispute irrational beliefs & core negative thoughts); Humanistic & Yoga — Rogers, Frankl & Indian Yoga (Client empathy, Logotherapy & Sudarshan Kriya mindfulness)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "चिकित्सीय संबंध (Alliance) — चिकित्सक व रोगी के बीच विश्वास, गोपनीयता और 'बिना शर्त सकारात्मक सम्मान' व सहानुभूति पर टिका व्यावसायिक अनुबंध।",
+        "मनोगतिक चिकित्सा (फ्रायड) — मुक्त साहचर्य (Free Association), स्वप्न विश्लेषण, प्रतिरोध व स्थानांतरण (Transference — सकारात्मक/नकारात्मक) द्वारा अचेतन द्वंद्व की अंतर्दृष्टि।",
+        "व्यवहार चिकित्सा (Behaviour Therapy) — दोषपूर्ण सीखे गए व्यवहार बदलना: क्रमबद्ध विसंवेदीकरण (Systematic Desensitisation — पारस्परिक अवरोध), बाढ़ (Flooding), विमुखी अनुबंधन व टोकन इकोनॉमी।",
+        "संज्ञानात्मक व RET / CBT — अल्बर्ट एलिस की RET (ABC विश्लेषण — अतार्किक विश्वास 'Irational Beliefs' बदलना); आरोन बेक की संज्ञानात्मक चिकित्सा (स्वतः नकारात्मक विचार बदलना); CBT सबसे प्रभावी व संक्षिप्त।",
+        "मानवतावादी-अस्तित्ववादी चिकित्सा — कार्ल रोजर्स की सेवार्थी-केंद्रित चिकित्सा (सहानुभूति, प्रामाणिकता, आत्म-सिद्धि); फ्रिट्ज पर्ल्स की गेस्टाल्ट; विक्टर फ्रैंकल की 'लोगोथेरेपी' (जीवन में अर्थ खोजना)।",
+        "जैव-चिकित्सा, योग व पुनर्वास — दवाएँ (चिंता-रोधी, अवसाद-रोधी, मनोविकार-रोधी), ECT; सुदर्शन क्रिया योग व विपश्यना; व्यावसायिक व सामाजिक कौशल प्रशिक्षण द्वारा गंभीर रोगी का पुनर्वास।"
+      ],
+      "pointsEn": [
+        "Therapeutic Alliance — Trusting, confidential professional partnership built on warmth and Unconditional Positive Regard.",
+        "Psychodynamic Therapy — Uses Free Association, Dream Analysis & Transference resolution to foster emotional & intellectual Insight.",
+        "Behavioural Techniques — Systematic Desensitisation (Wolpe's relaxation hierarchy for phobias), Flooding, Aversive conditioning & Token Economy.",
+        "Cognitive, RET & CBT — Albert Ellis's RET (ABC disputes irrational 'musts'); Aaron Beck targets negative core schemas; CBT combines cognitive + behavioural tools.",
+        "Humanistic–Existential Therapy — Rogers's Client-Centred therapy (empathy + positive regard), Perls's Gestalt awareness & Frankl's Logotherapy (meaning-making).",
+        "Biomedical, Yoga & Rehabilitation — Antipsychotics/antidepressants & ECT alongside Sudarshan Kriya Yoga, Vipassana & occupational rehabilitation."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "तुलना तालिका: मनोगतिक, व्यवहार, संज्ञानात्मक (CBT) व मानवतावादी चिकित्सा की तकनीक व अवधि की तुलना लिखें।",
+        "चरण अभ्यास: अल्बर्ट एलिस के RET का ABC मॉडल व जोसेफ वॉल्पे के क्रमबद्ध विसंवेदीकरण के चरण लिखें।",
+        "केस प्रश्न: 'किसी छात्र को लिफ्ट या मंच पर बोलने का फोबिया है — किस व्यवहार चिकित्सा तकनीक से उपचार होगा और कैसे?'",
+        "परीक्षा टिप: कार्ल रोजर्स (Client-Centred), विक्टर फ्रैंकल (Logotherapy) व पुनर्वास के 3 घटक जरूर लिखें।"
+      ],
+      "pointsEn": [
+        "Contrast sheet: Psychodynamic vs Behaviour vs Cognitive/CBT vs Humanistic approaches.",
+        "Step drills: Trace Ellis's ABC RET sequence and Wolpe's Systematic Desensitisation steps.",
+        "Case application: Design a Systematic Desensitisation fear hierarchy for stage fright or lift phobia.",
+        "Exam tip: Reference Rogers's Unconditional Positive Regard, Frankl's Logotherapy & Sudarshan Kriya Yoga."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "मनोचिकित्सा के प्रमुख उपागम एवं तकनीकें",
+      "titleEn": "Psychotherapy Modalities & Core Techniques",
+      "headersHi": [
+        "चिकित्सा उपागम",
+        "प्रमुख प्रवर्तक",
+        "प्रमुख तकनीकें व लक्ष्य"
+      ],
+      "headersEn": [
+        "Therapy",
+        "Key Pioneers",
+        "Core Techniques & Goal"
+      ],
+      "rowsHi": [
+        [
+          "मनोगतिक चिकित्सा",
+          "सिगमंड फ्रायड",
+          "मुक्त साहचर्य, स्वप्न, स्थानांतरण -> अंतर्दृष्टि"
+        ],
+        [
+          "व्यवहार चिकित्सा",
+          "वॉल्पे, स्किनर",
+          "क्रमबद्ध विसंवेदीकरण, टोकन इकोनॉमी -> आदत सुधार"
+        ],
+        [
+          "संज्ञानात्मक / CBT",
+          "अल्बर्ट एलिस, आरोन बेक",
+          "ABC तर्क (RET), नकारात्मक विचार बदलना -> व्यावहारिक राहत"
+        ],
+        [
+          "मानवतावादी व योग",
+          "रोजर्स, फ्रैंकल, पतंजलि/SKY",
+          "बिना शर्त सम्मान, अर्थ खोज, श्वसन-ध्यान -> आत्म-विकास"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Psychodynamic",
+          "Sigmund Freud",
+          "Free association, dream & transference insight"
+        ],
+        [
+          "Behavioural",
+          "Wolpe & Skinner",
+          "Systematic Desensitisation, flooding, token economy"
+        ],
+        [
+          "Cognitive / CBT",
+          "Ellis (RET) & Beck",
+          "Dispute irrational beliefs & core negative thoughts"
+        ],
+        [
+          "Humanistic & Yoga",
+          "Rogers, Frankl & Indian Yoga",
+          "Client empathy, Logotherapy & Sudarshan Kriya mindfulness"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'चिकित्सा उपागम' अध्याय के संदर्भ में 'चिकित्सीय संबंध (Alliance)' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Therapeutic Alliance' in the context of 'Therapeutic Approaches'.",
+      "answerHi": "चिकित्सीय संबंध (Alliance): चिकित्सक व रोगी के बीच विश्वास, गोपनीयता और 'बिना शर्त सकारात्मक सम्मान' व सहानुभूति पर टिका व्यावसायिक अनुबंध।",
+      "answerEn": "Therapeutic Alliance: Trusting, confidential professional partnership built on warmth and Unconditional Positive Regard."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'मनोगतिक चिकित्सा (फ्रायड)' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Psychodynamic Therapy'?",
+      "answerHi": "मनोगतिक चिकित्सा (फ्रायड): मुक्त साहचर्य (Free Association), स्वप्न विश्लेषण, प्रतिरोध व स्थानांतरण (Transference — सकारात्मक/नकारात्मक) द्वारा अचेतन द्वंद्व की अंतर्दृष्टि।",
+      "answerEn": "Psychodynamic Therapy: Uses Free Association, Dream Analysis & Transference resolution to foster emotional & intellectual Insight."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'चिकित्सा उपागम' में 'व्यवहार चिकित्सा (Behaviour Therapy)' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Behavioural Techniques' in 'Therapeutic Approaches' in one sentence.",
+      "answerHi": "व्यवहार चिकित्सा (Behaviour Therapy) का अर्थ दोषपूर्ण सीखे गए व्यवहार बदलना: क्रमबद्ध विसंवेदीकरण (Systematic Desensitisation — पारस्परिक अवरोध), बाढ़ (Flooding), विमुखी अनुबंधन व टोकन इकोनॉमी है।",
+      "answerEn": "Behavioural Techniques refers to Systematic Desensitisation (Wolpe's relaxation hierarchy for phobias), Flooding, Aversive conditioning & Token Economy."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'संज्ञानात्मक व RET / CBT' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Cognitive, RET & CBT' used?",
+      "answerHi": "संज्ञानात्मक व RET / CBT: अल्बर्ट एलिस की RET (ABC विश्लेषण — अतार्किक विश्वास 'Irational Beliefs' बदलना); आरोन बेक की संज्ञानात्मक चिकित्सा (स्वतः नकारात्मक विचार बदलना); CBT सबसे प्रभावी व संक्षिप्त।",
+      "answerEn": "Cognitive, RET & CBT: Albert Ellis's RET (ABC disputes irrational 'musts'); Aaron Beck targets negative core schemas; CBT combines cognitive + behavioural tools."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'चिकित्सा उपागम' में 'चिकित्सीय संबंध (Alliance)' और 'मनोगतिक चिकित्सा (फ्रायड)' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Therapeutic Alliance' and 'Psychodynamic Therapy' in 'Therapeutic Approaches'.",
+      "answerHi": "(1) चिकित्सीय संबंध (Alliance): चिकित्सक व रोगी के बीच विश्वास, गोपनीयता और 'बिना शर्त सकारात्मक सम्मान' व सहानुभूति पर टिका व्यावसायिक अनुबंध। (2) मनोगतिक चिकित्सा (फ्रायड): मुक्त साहचर्य (Free Association), स्वप्न विश्लेषण, प्रतिरोध व स्थानांतरण (Transference — सकारात्मक/नकारात्मक) द्वारा अचेतन द्वंद्व की अंतर्दृष्टि। (3) क्रमबद्ध विसंवेदीकरण (जोसेफ वॉल्पे): पहले रोगी को गहरा विश्राम (Relaxation) सिखाया जाता है, फिर भय की सबसे हल्की से सबसे डरावनी सीढ़ी (Hierarchy) तक कल्पना करवाकर फोबिया दूर किया जाता है।",
+      "answerEn": "(1) Therapeutic Alliance: Trusting, confidential professional partnership built on warmth and Unconditional Positive Regard. (2) Psychodynamic Therapy: Uses Free Association, Dream Analysis & Transference resolution to foster emotional & intellectual Insight. (3) Wolpe's Systematic Desensitisation uses Reciprocal Inhibition—relaxation cannot co-exist with fear along a graded hierarchy."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'व्यवहार चिकित्सा (Behaviour Therapy)' तथा 'मानवतावादी-अस्तित्ववादी चिकित्सा' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Behavioural Techniques' and 'Humanistic–Existential Therapy'.",
+      "answerHi": "(1) व्यवहार चिकित्सा (Behaviour Therapy): दोषपूर्ण सीखे गए व्यवहार बदलना: क्रमबद्ध विसंवेदीकरण (Systematic Desensitisation — पारस्परिक अवरोध), बाढ़ (Flooding), विमुखी अनुबंधन व टोकन इकोनॉमी। (2) मानवतावादी-अस्तित्ववादी चिकित्सा: कार्ल रोजर्स की सेवार्थी-केंद्रित चिकित्सा (सहानुभूति, प्रामाणिकता, आत्म-सिद्धि); फ्रिट्ज पर्ल्स की गेस्टाल्ट; विक्टर फ्रैंकल की 'लोगोथेरेपी' (जीवन में अर्थ खोजना)। (3) व्यावहारिक पक्ष: भारत में निमहांस (NIMHANS) बेंगलुरु व कई अस्पतालों में सुदर्शन क्रिया योग (SKY) और कुंडलिनी योग का अवसाद व तनाव उपचार में सफल उपयोग होता है।",
+      "answerEn": "(1) Behavioural Techniques: Systematic Desensitisation (Wolpe's relaxation hierarchy for phobias), Flooding, Aversive conditioning & Token Economy. (2) Humanistic–Existential Therapy: Rogers's Client-Centred therapy (empathy + positive regard), Perls's Gestalt awareness & Frankl's Logotherapy (meaning-making). (3) Practical relevance: NIMHANS Bengaluru integrates Indian Yoga and Mindfulness with modern psychiatric care."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'चिकित्सा उपागम' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Therapeutic Approaches' in three points.",
+      "answerHi": "(1) भारत में निमहांस (NIMHANS) बेंगलुरु व कई अस्पतालों में सुदर्शन क्रिया योग (SKY) और कुंडलिनी योग का अवसाद व तनाव उपचार में सफल उपयोग होता है। (2) परीक्षा असफलता पर 'मैं बिल्कुल बेकार हूँ' जैसे बेक के नकारात्मक विचार (Cognitive Distortions) को CBT से तार्किक वास्तविकता में बदला जाता है। (3) सिजोफ्रेनिया जैसे गंभीर विकारों के बाद दवा के साथ व्यावसायिक चिकित्सा (मोमबत्ती, क्राफ्ट, कंप्यूटर कौशल) व सामाजिक कौशल प्रशिक्षण रोगी को आत्मनिर्भर बनाते हैं।",
+      "answerEn": "(1) NIMHANS Bengaluru integrates Indian Yoga and Mindfulness with modern psychiatric care. (2) Beck's Cognitive Therapy challenges catastrophic self-talk ('I failed one test so my life is ruined'). (3) Vocational therapy and social skills training reintegrate recovering chronic patients with dignity."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'चिकित्सा उपागम' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Therapeutic Approaches'.",
+      "answerHi": "(1) तुलना तालिका: मनोगतिक, व्यवहार, संज्ञानात्मक (CBT) व मानवतावादी चिकित्सा की तकनीक व अवधि की तुलना लिखें। (2) चरण अभ्यास: अल्बर्ट एलिस के RET का ABC मॉडल व जोसेफ वॉल्पे के क्रमबद्ध विसंवेदीकरण के चरण लिखें। (3) केस प्रश्न: 'किसी छात्र को लिफ्ट या मंच पर बोलने का फोबिया है — किस व्यवहार चिकित्सा तकनीक से उपचार होगा और कैसे?'",
+      "answerEn": "(1) Contrast sheet: Psychodynamic vs Behaviour vs Cognitive/CBT vs Humanistic approaches. (2) Step drills: Trace Ellis's ABC RET sequence and Wolpe's Systematic Desensitisation steps. (3) Case application: Design a Systematic Desensitisation fear hierarchy for stage fright or lift phobia."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'चिकित्सा उपागम' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Therapeutic Approaches'.",
+      "answerHi": "मनोचिकित्सा रोगी व प्रशिक्षित चिकित्सक के बीच चिकित्सीय संबंध पर आधारित स्वैच्छिक प्रक्रिया है। मनोगतिक (फ्रायड), व्यवहार (वॉल्पे/स्किनर), संज्ञानात्मक/CBT (एलिस-बेक), मानवतावादी (रोजर्स) व भारतीय योग-ध्यान प्रमुख चिकित्सा उपागम हैं। मुख्य घटक: (1) क्रमबद्ध विसंवेदीकरण (जोसेफ वॉल्पे): पहले रोगी को गहरा विश्राम (Relaxation) सिखाया जाता है, फिर भय की सबसे हल्की से सबसे डरावनी सीढ़ी (Hierarchy) तक कल्पना करवाकर फोबिया दूर किया जाता है। (2) मनोगतिक चिकित्सा 1 से कई वर्षों तक (सप्ताह में कई सत्र) चलती है और अंतर्दृष्टि जगाती है, जबकि CBT केवल 10–20 सत्रों में लक्षित समस्या हल करने वाली व्यावहारिक चिकित्सा है। (3) मॉडलिंग (Vicarious Learning) में बच्चा या रोगी बिना डर के किसी मॉडल को कुत्ते/साँप से खेलते देखकर अपना भय दूर करता है। (4) स्थानांतरण न्यूरोसिस (Transference) में रोगी अपने माता-पिता के प्रति पुराने प्रेम/क्रोध की भावना चिकित्सक पर आरोपित कर देता है, जिसका विश्लेषण चिकित्सक करता है। तुलनात्मक सारणी के अनुसार: मनोगतिक चिकित्सा — सिगमंड फ्रायड (मुक्त साहचर्य, स्वप्न, स्थानांतरण -> अंतर्दृष्टि); व्यवहार चिकित्सा — वॉल्पे, स्किनर (क्रमबद्ध विसंवेदीकरण, टोकन इकोनॉमी -> आदत सुधार); संज्ञानात्मक / CBT — अल्बर्ट एलिस, आरोन बेक (ABC तर्क (RET), नकारात्मक विचार बदलना -> व्यावहारिक राहत); मानवतावादी व योग — रोजर्स, फ्रैंकल, पतंजलि/SKY (बिना शर्त सम्मान, अर्थ खोज, श्वसन-ध्यान -> आत्म-विकास)।",
+      "answerEn": "Psychotherapy is a voluntary therapeutic alliance between a trained therapist and client to relieve distress and build adaptive patterns. Key modalities include Psychodynamic, Behaviour, Cognitive/CBT, Humanistic-Existential, Biomedical and Yoga/Rehabilitation. Core components: (1) Wolpe's Systematic Desensitisation uses Reciprocal Inhibition—relaxation cannot co-exist with fear along a graded hierarchy. (2) CBT is short-term, structured and bio-psychosocially evidence-based, contrasting with long-term Freudian Psychodynamic analysis. (3) Negative Reinforcement removes an unpleasant state to grow adaptive habits, whereas Aversive Conditioning pairs unwanted alcohol/smoking with mild nausea/shock. (4) Transference analysis lets clients re-experience and resolve past unresolved parent-child feelings safely. Key comparison: Psychodynamic — Sigmund Freud (Free association, dream & transference insight); Behavioural — Wolpe & Skinner (Systematic Desensitisation, flooding, token economy); Cognitive / CBT — Ellis (RET) & Beck (Dispute irrational beliefs & core negative thoughts); Humanistic & Yoga — Rogers, Frankl & Indian Yoga (Client empathy, Logotherapy & Sudarshan Kriya mindfulness)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'चिकित्सा उपागम' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Therapeutic Approaches' with examples.",
+      "answerHi": "तुलनात्मक विवरण (मनोचिकित्सा के प्रमुख उपागम एवं तकनीकें): मनोगतिक चिकित्सा — सिगमंड फ्रायड (मुक्त साहचर्य, स्वप्न, स्थानांतरण -> अंतर्दृष्टि); व्यवहार चिकित्सा — वॉल्पे, स्किनर (क्रमबद्ध विसंवेदीकरण, टोकन इकोनॉमी -> आदत सुधार); संज्ञानात्मक / CBT — अल्बर्ट एलिस, आरोन बेक (ABC तर्क (RET), नकारात्मक विचार बदलना -> व्यावहारिक राहत); मानवतावादी व योग — रोजर्स, फ्रैंकल, पतंजलि/SKY (बिना शर्त सम्मान, अर्थ खोज, श्वसन-ध्यान -> आत्म-विकास)। इसके अतिरिक्त संज्ञानात्मक व RET / CBT (अल्बर्ट एलिस की RET (ABC विश्लेषण — अतार्किक विश्वास 'Irational Beliefs' बदलना); आरोन बेक की संज्ञानात्मक चिकित्सा (स्वतः नकारात्मक विचार बदलना); CBT सबसे प्रभावी व संक्षिप्त) तथा जैव-चिकित्सा, योग व पुनर्वास (दवाएँ (चिंता-रोधी, अवसाद-रोधी, मनोविकार-रोधी), ECT; सुदर्शन क्रिया योग व विपश्यना; व्यावसायिक व सामाजिक कौशल प्रशिक्षण द्वारा गंभीर रोगी का पुनर्वास) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Psychotherapy Modalities & Core Techniques): Psychodynamic — Sigmund Freud (Free association, dream & transference insight); Behavioural — Wolpe & Skinner (Systematic Desensitisation, flooding, token economy); Cognitive / CBT — Ellis (RET) & Beck (Dispute irrational beliefs & core negative thoughts); Humanistic & Yoga — Rogers, Frankl & Indian Yoga (Client empathy, Logotherapy & Sudarshan Kriya mindfulness). Furthermore, Cognitive, RET & CBT (Albert Ellis's RET (ABC disputes irrational 'musts'); Aaron Beck targets negative core schemas; CBT combines cognitive + behavioural tools) and Biomedical, Yoga & Rehabilitation (Antipsychotics/antidepressants & ECT alongside Sudarshan Kriya Yoga, Vipassana & occupational rehabilitation) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'चिकित्सा उपागम' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Therapeutic Approaches' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) भारत में निमहांस (NIMHANS) बेंगलुरु व कई अस्पतालों में सुदर्शन क्रिया योग (SKY) और कुंडलिनी योग का अवसाद व तनाव उपचार में सफल उपयोग होता है। (2) परीक्षा असफलता पर 'मैं बिल्कुल बेकार हूँ' जैसे बेक के नकारात्मक विचार (Cognitive Distortions) को CBT से तार्किक वास्तविकता में बदला जाता है। (3) सिजोफ्रेनिया जैसे गंभीर विकारों के बाद दवा के साथ व्यावसायिक चिकित्सा (मोमबत्ती, क्राफ्ट, कंप्यूटर कौशल) व सामाजिक कौशल प्रशिक्षण रोगी को आत्मनिर्भर बनाते हैं। (4) मानवतावादी-अस्तित्ववादी चिकित्सा: कार्ल रोजर्स की सेवार्थी-केंद्रित चिकित्सा (सहानुभूति, प्रामाणिकता, आत्म-सिद्धि); फ्रिट्ज पर्ल्स की गेस्टाल्ट; विक्टर फ्रैंकल की 'लोगोथेरेपी' (जीवन में अर्थ खोजना)। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) NIMHANS Bengaluru integrates Indian Yoga and Mindfulness with modern psychiatric care. (2) Beck's Cognitive Therapy challenges catastrophic self-talk ('I failed one test so my life is ruined'). (3) Vocational therapy and social skills training reintegrate recovering chronic patients with dignity. (4) Humanistic–Existential Therapy: Rogers's Client-Centred therapy (empathy + positive regard), Perls's Gestalt awareness & Frankl's Logotherapy (meaning-making). Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'चिकित्सा उपागम' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Therapeutic Approaches'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) तुलना तालिका: मनोगतिक, व्यवहार, संज्ञानात्मक (CBT) व मानवतावादी चिकित्सा की तकनीक व अवधि की तुलना लिखें। (2) चरण अभ्यास: अल्बर्ट एलिस के RET का ABC मॉडल व जोसेफ वॉल्पे के क्रमबद्ध विसंवेदीकरण के चरण लिखें। (3) केस प्रश्न: 'किसी छात्र को लिफ्ट या मंच पर बोलने का फोबिया है — किस व्यवहार चिकित्सा तकनीक से उपचार होगा और कैसे?' (4) परीक्षा टिप: कार्ल रोजर्स (Client-Centred), विक्टर फ्रैंकल (Logotherapy) व पुनर्वास के 3 घटक जरूर लिखें। मौखिकी हेतु सभी मुख्य शब्द (चिकित्सीय संबंध (Alliance), मनोगतिक चिकित्सा (फ्रायड), व्यवहार चिकित्सा (Behaviour Therapy)) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Contrast sheet: Psychodynamic vs Behaviour vs Cognitive/CBT vs Humanistic approaches. (2) Step drills: Trace Ellis's ABC RET sequence and Wolpe's Systematic Desensitisation steps. (3) Case application: Design a Systematic Desensitisation fear hierarchy for stage fright or lift phobia. (4) Exam tip: Reference Rogers's Unconditional Positive Regard, Frankl's Logotherapy & Sudarshan Kriya Yoga. Keep core terms (Therapeutic Alliance, Psychodynamic Therapy, Behavioural Techniques) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'चिकित्सा उपागम' के अंतर्गत किसका अर्थ \"चिकित्सक व रोगी के बीच विश्वास, गोपनीयता और 'बिना शर्त सकारात्मक सम्मान' व सहानुभूति पर टिका व्यावसायिक अनुबंध\" है?",
+      "questionEn": "Under 'Therapeutic Approaches', which concept means \"Trusting, confidential professional partnership built on warmth and Unconditional Positive Regard\"?",
+      "optionsHi": [
+        "मनोगतिक चिकित्सा (फ्रायड)",
+        "चिकित्सीय संबंध (Alliance)",
+        "व्यवहार चिकित्सा (Behaviour Therapy)",
+        "संज्ञानात्मक व RET / CBT"
+      ],
+      "optionsEn": [
+        "Psychodynamic Therapy",
+        "Therapeutic Alliance",
+        "Behavioural Techniques",
+        "Cognitive, RET & CBT"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "चिकित्सीय संबंध (Alliance): चिकित्सक व रोगी के बीच विश्वास, गोपनीयता और 'बिना शर्त सकारात्मक सम्मान' व सहानुभूति पर टिका व्यावसायिक अनुबंध।",
+      "explanationEn": "Therapeutic Alliance: Trusting, confidential professional partnership built on warmth and Unconditional Positive Regard."
+    },
+    {
+      "id": 2,
+      "questionHi": "'चिकित्सा उपागम' के अंतर्गत किसका अर्थ \"मुक्त साहचर्य (Free Association), स्वप्न विश्लेषण, प्रतिरोध व स्थानांतरण (Transference — सकारात्मक/नकारात्मक) द्वारा अचेतन द्वंद्व की अंतर्दृष्टि\" है?",
+      "questionEn": "Under 'Therapeutic Approaches', which concept means \"Uses Free Association, Dream Analysis & Transference resolution to foster emotional & intellectual Insight\"?",
+      "optionsHi": [
+        "व्यवहार चिकित्सा (Behaviour Therapy)",
+        "संज्ञानात्मक व RET / CBT",
+        "मनोगतिक चिकित्सा (फ्रायड)",
+        "मानवतावादी-अस्तित्ववादी चिकित्सा"
+      ],
+      "optionsEn": [
+        "Behavioural Techniques",
+        "Cognitive, RET & CBT",
+        "Psychodynamic Therapy",
+        "Humanistic–Existential Therapy"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "मनोगतिक चिकित्सा (फ्रायड): मुक्त साहचर्य (Free Association), स्वप्न विश्लेषण, प्रतिरोध व स्थानांतरण (Transference — सकारात्मक/नकारात्मक) द्वारा अचेतन द्वंद्व की अंतर्दृष्टि।",
+      "explanationEn": "Psychodynamic Therapy: Uses Free Association, Dream Analysis & Transference resolution to foster emotional & intellectual Insight."
+    },
+    {
+      "id": 3,
+      "questionHi": "'चिकित्सा उपागम' के अंतर्गत किसका अर्थ \"दोषपूर्ण सीखे गए व्यवहार बदलना: क्रमबद्ध विसंवेदीकरण (Systematic Desensitisation — पारस्परिक अवरोध), बाढ़ (Flooding), विमुखी अनुबंधन व टोकन इकोनॉमी\" है?",
+      "questionEn": "Under 'Therapeutic Approaches', which concept means \"Systematic Desensitisation (Wolpe's relaxation hierarchy for phobias), Flooding, Aversive conditioning & Token Economy\"?",
+      "optionsHi": [
+        "संज्ञानात्मक व RET / CBT",
+        "मानवतावादी-अस्तित्ववादी चिकित्सा",
+        "जैव-चिकित्सा, योग व पुनर्वास",
+        "व्यवहार चिकित्सा (Behaviour Therapy)"
+      ],
+      "optionsEn": [
+        "Cognitive, RET & CBT",
+        "Humanistic–Existential Therapy",
+        "Biomedical, Yoga & Rehabilitation",
+        "Behavioural Techniques"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "व्यवहार चिकित्सा (Behaviour Therapy): दोषपूर्ण सीखे गए व्यवहार बदलना: क्रमबद्ध विसंवेदीकरण (Systematic Desensitisation — पारस्परिक अवरोध), बाढ़ (Flooding), विमुखी अनुबंधन व टोकन इकोनॉमी।",
+      "explanationEn": "Behavioural Techniques: Systematic Desensitisation (Wolpe's relaxation hierarchy for phobias), Flooding, Aversive conditioning & Token Economy."
+    },
+    {
+      "id": 4,
+      "questionHi": "'चिकित्सा उपागम' के अंतर्गत किसका अर्थ \"अल्बर्ट एलिस की RET (ABC विश्लेषण — अतार्किक विश्वास 'Irational Beliefs' बदलना); आरोन बेक की संज्ञानात्मक चिकित्सा (स्वतः नकारात्मक विचार बदलना); CBT सबसे प्रभावी व संक्षिप्त\" है?",
+      "questionEn": "Under 'Therapeutic Approaches', which concept means \"Albert Ellis's RET (ABC disputes irrational 'musts'); Aaron Beck targets negative core schemas; CBT combines cognitive + behavioural tools\"?",
+      "optionsHi": [
+        "संज्ञानात्मक व RET / CBT",
+        "मानवतावादी-अस्तित्ववादी चिकित्सा",
+        "जैव-चिकित्सा, योग व पुनर्वास",
+        "चिकित्सीय संबंध (Alliance)"
+      ],
+      "optionsEn": [
+        "Cognitive, RET & CBT",
+        "Humanistic–Existential Therapy",
+        "Biomedical, Yoga & Rehabilitation",
+        "Therapeutic Alliance"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "संज्ञानात्मक व RET / CBT: अल्बर्ट एलिस की RET (ABC विश्लेषण — अतार्किक विश्वास 'Irational Beliefs' बदलना); आरोन बेक की संज्ञानात्मक चिकित्सा (स्वतः नकारात्मक विचार बदलना); CBT सबसे प्रभावी व संक्षिप्त।",
+      "explanationEn": "Cognitive, RET & CBT: Albert Ellis's RET (ABC disputes irrational 'musts'); Aaron Beck targets negative core schemas; CBT combines cognitive + behavioural tools."
+    },
+    {
+      "id": 5,
+      "questionHi": "'चिकित्सा उपागम' के अंतर्गत किसका अर्थ \"कार्ल रोजर्स की सेवार्थी-केंद्रित चिकित्सा (सहानुभूति, प्रामाणिकता, आत्म-सिद्धि); फ्रिट्ज पर्ल्स की गेस्टाल्ट; विक्टर फ्रैंकल की 'लोगोथेरेपी' (जीवन में अर्थ खोजना)\" है?",
+      "questionEn": "Under 'Therapeutic Approaches', which concept means \"Rogers's Client-Centred therapy (empathy + positive regard), Perls's Gestalt awareness & Frankl's Logotherapy (meaning-making)\"?",
+      "optionsHi": [
+        "जैव-चिकित्सा, योग व पुनर्वास",
+        "मानवतावादी-अस्तित्ववादी चिकित्सा",
+        "चिकित्सीय संबंध (Alliance)",
+        "मनोगतिक चिकित्सा (फ्रायड)"
+      ],
+      "optionsEn": [
+        "Biomedical, Yoga & Rehabilitation",
+        "Humanistic–Existential Therapy",
+        "Therapeutic Alliance",
+        "Psychodynamic Therapy"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "मानवतावादी-अस्तित्ववादी चिकित्सा: कार्ल रोजर्स की सेवार्थी-केंद्रित चिकित्सा (सहानुभूति, प्रामाणिकता, आत्म-सिद्धि); फ्रिट्ज पर्ल्स की गेस्टाल्ट; विक्टर फ्रैंकल की 'लोगोथेरेपी' (जीवन में अर्थ खोजना)।",
+      "explanationEn": "Humanistic–Existential Therapy: Rogers's Client-Centred therapy (empathy + positive regard), Perls's Gestalt awareness & Frankl's Logotherapy (meaning-making)."
+    },
+    {
+      "id": 6,
+      "questionHi": "'चिकित्सा उपागम' के अंतर्गत किसका अर्थ \"दवाएँ (चिंता-रोधी, अवसाद-रोधी, मनोविकार-रोधी), ECT; सुदर्शन क्रिया योग व विपश्यना; व्यावसायिक व सामाजिक कौशल प्रशिक्षण द्वारा गंभीर रोगी का पुनर्वास\" है?",
+      "questionEn": "Under 'Therapeutic Approaches', which concept means \"Antipsychotics/antidepressants & ECT alongside Sudarshan Kriya Yoga, Vipassana & occupational rehabilitation\"?",
+      "optionsHi": [
+        "चिकित्सीय संबंध (Alliance)",
+        "मनोगतिक चिकित्सा (फ्रायड)",
+        "जैव-चिकित्सा, योग व पुनर्वास",
+        "व्यवहार चिकित्सा (Behaviour Therapy)"
+      ],
+      "optionsEn": [
+        "Therapeutic Alliance",
+        "Psychodynamic Therapy",
+        "Biomedical, Yoga & Rehabilitation",
+        "Behavioural Techniques"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "जैव-चिकित्सा, योग व पुनर्वास: दवाएँ (चिंता-रोधी, अवसाद-रोधी, मनोविकार-रोधी), ECT; सुदर्शन क्रिया योग व विपश्यना; व्यावसायिक व सामाजिक कौशल प्रशिक्षण द्वारा गंभीर रोगी का पुनर्वास।",
+      "explanationEn": "Biomedical, Yoga & Rehabilitation: Antipsychotics/antidepressants & ECT alongside Sudarshan Kriya Yoga, Vipassana & occupational rehabilitation."
+    },
+    {
+      "id": 7,
+      "questionHi": "'चिकित्सीय संबंध (Alliance)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Therapeutic Alliance'?",
+      "optionsHi": [
+        "मुक्त साहचर्य (Free Association), स्वप्न विश्लेषण, प्रतिरोध व स्थानांतरण (Transference — सकारात्मक/नकारात्मक) द्वारा अचेतन द्वंद्व की अंतर्दृष्टि",
+        "दोषपूर्ण सीखे गए व्यवहार बदलना: क्रमबद्ध विसंवेदीकरण (Systematic Desensitisation — पारस्परिक अवरोध), बाढ़ (Flooding), विमुखी अनुबंधन व टोकन इकोनॉमी",
+        "अल्बर्ट एलिस की RET (ABC विश्लेषण — अतार्किक विश्वास 'Irational Beliefs' बदलना); आरोन बेक की संज्ञानात्मक चिकित्सा (स्वतः नकारात्मक विचार बदलना); CBT सबसे प्रभावी व संक्षिप्त",
+        "चिकित्सक व रोगी के बीच विश्वास, गोपनीयता और 'बिना शर्त सकारात्मक सम्मान' व सहानुभूति पर टिका व्यावसायिक अनुबंध"
+      ],
+      "optionsEn": [
+        "Uses Free Association, Dream Analysis & Transference resolution to foster emotional & intellectual Insight",
+        "Systematic Desensitisation (Wolpe's relaxation hierarchy for phobias), Flooding, Aversive conditioning & Token Economy",
+        "Albert Ellis's RET (ABC disputes irrational 'musts'); Aaron Beck targets negative core schemas; CBT combines cognitive + behavioural tools",
+        "Trusting, confidential professional partnership built on warmth and Unconditional Positive Regard"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: चिकित्सीय संबंध (Alliance) का तात्पर्य चिकित्सक व रोगी के बीच विश्वास, गोपनीयता और 'बिना शर्त सकारात्मक सम्मान' व सहानुभूति पर टिका व्यावसायिक अनुबंध है।",
+      "explanationEn": "Correct: Therapeutic Alliance means Trusting, confidential professional partnership built on warmth and Unconditional Positive Regard."
+    },
+    {
+      "id": 8,
+      "questionHi": "'मनोगतिक चिकित्सा (फ्रायड)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Psychodynamic Therapy'?",
+      "optionsHi": [
+        "मुक्त साहचर्य (Free Association), स्वप्न विश्लेषण, प्रतिरोध व स्थानांतरण (Transference — सकारात्मक/नकारात्मक) द्वारा अचेतन द्वंद्व की अंतर्दृष्टि",
+        "दोषपूर्ण सीखे गए व्यवहार बदलना: क्रमबद्ध विसंवेदीकरण (Systematic Desensitisation — पारस्परिक अवरोध), बाढ़ (Flooding), विमुखी अनुबंधन व टोकन इकोनॉमी",
+        "अल्बर्ट एलिस की RET (ABC विश्लेषण — अतार्किक विश्वास 'Irational Beliefs' बदलना); आरोन बेक की संज्ञानात्मक चिकित्सा (स्वतः नकारात्मक विचार बदलना); CBT सबसे प्रभावी व संक्षिप्त",
+        "कार्ल रोजर्स की सेवार्थी-केंद्रित चिकित्सा (सहानुभूति, प्रामाणिकता, आत्म-सिद्धि); फ्रिट्ज पर्ल्स की गेस्टाल्ट; विक्टर फ्रैंकल की 'लोगोथेरेपी' (जीवन में अर्थ खोजना)"
+      ],
+      "optionsEn": [
+        "Uses Free Association, Dream Analysis & Transference resolution to foster emotional & intellectual Insight",
+        "Systematic Desensitisation (Wolpe's relaxation hierarchy for phobias), Flooding, Aversive conditioning & Token Economy",
+        "Albert Ellis's RET (ABC disputes irrational 'musts'); Aaron Beck targets negative core schemas; CBT combines cognitive + behavioural tools",
+        "Rogers's Client-Centred therapy (empathy + positive regard), Perls's Gestalt awareness & Frankl's Logotherapy (meaning-making)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: मनोगतिक चिकित्सा (फ्रायड) का तात्पर्य मुक्त साहचर्य (Free Association), स्वप्न विश्लेषण, प्रतिरोध व स्थानांतरण (Transference — सकारात्मक/नकारात्मक) द्वारा अचेतन द्वंद्व की अंतर्दृष्टि है।",
+      "explanationEn": "Correct: Psychodynamic Therapy means Uses Free Association, Dream Analysis & Transference resolution to foster emotional & intellectual Insight."
+    },
+    {
+      "id": 9,
+      "questionHi": "'व्यवहार चिकित्सा (Behaviour Therapy)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Behavioural Techniques'?",
+      "optionsHi": [
+        "अल्बर्ट एलिस की RET (ABC विश्लेषण — अतार्किक विश्वास 'Irational Beliefs' बदलना); आरोन बेक की संज्ञानात्मक चिकित्सा (स्वतः नकारात्मक विचार बदलना); CBT सबसे प्रभावी व संक्षिप्त",
+        "दोषपूर्ण सीखे गए व्यवहार बदलना: क्रमबद्ध विसंवेदीकरण (Systematic Desensitisation — पारस्परिक अवरोध), बाढ़ (Flooding), विमुखी अनुबंधन व टोकन इकोनॉमी",
+        "कार्ल रोजर्स की सेवार्थी-केंद्रित चिकित्सा (सहानुभूति, प्रामाणिकता, आत्म-सिद्धि); फ्रिट्ज पर्ल्स की गेस्टाल्ट; विक्टर फ्रैंकल की 'लोगोथेरेपी' (जीवन में अर्थ खोजना)",
+        "दवाएँ (चिंता-रोधी, अवसाद-रोधी, मनोविकार-रोधी), ECT; सुदर्शन क्रिया योग व विपश्यना; व्यावसायिक व सामाजिक कौशल प्रशिक्षण द्वारा गंभीर रोगी का पुनर्वास"
+      ],
+      "optionsEn": [
+        "Albert Ellis's RET (ABC disputes irrational 'musts'); Aaron Beck targets negative core schemas; CBT combines cognitive + behavioural tools",
+        "Systematic Desensitisation (Wolpe's relaxation hierarchy for phobias), Flooding, Aversive conditioning & Token Economy",
+        "Rogers's Client-Centred therapy (empathy + positive regard), Perls's Gestalt awareness & Frankl's Logotherapy (meaning-making)",
+        "Antipsychotics/antidepressants & ECT alongside Sudarshan Kriya Yoga, Vipassana & occupational rehabilitation"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: व्यवहार चिकित्सा (Behaviour Therapy) का तात्पर्य दोषपूर्ण सीखे गए व्यवहार बदलना: क्रमबद्ध विसंवेदीकरण (Systematic Desensitisation — पारस्परिक अवरोध), बाढ़ (Flooding), विमुखी अनुबंधन व टोकन इकोनॉमी है।",
+      "explanationEn": "Correct: Behavioural Techniques means Systematic Desensitisation (Wolpe's relaxation hierarchy for phobias), Flooding, Aversive conditioning & Token Economy."
+    },
+    {
+      "id": 10,
+      "questionHi": "'संज्ञानात्मक व RET / CBT' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Cognitive, RET & CBT'?",
+      "optionsHi": [
+        "कार्ल रोजर्स की सेवार्थी-केंद्रित चिकित्सा (सहानुभूति, प्रामाणिकता, आत्म-सिद्धि); फ्रिट्ज पर्ल्स की गेस्टाल्ट; विक्टर फ्रैंकल की 'लोगोथेरेपी' (जीवन में अर्थ खोजना)",
+        "दवाएँ (चिंता-रोधी, अवसाद-रोधी, मनोविकार-रोधी), ECT; सुदर्शन क्रिया योग व विपश्यना; व्यावसायिक व सामाजिक कौशल प्रशिक्षण द्वारा गंभीर रोगी का पुनर्वास",
+        "अल्बर्ट एलिस की RET (ABC विश्लेषण — अतार्किक विश्वास 'Irational Beliefs' बदलना); आरोन बेक की संज्ञानात्मक चिकित्सा (स्वतः नकारात्मक विचार बदलना); CBT सबसे प्रभावी व संक्षिप्त",
+        "चिकित्सक व रोगी के बीच विश्वास, गोपनीयता और 'बिना शर्त सकारात्मक सम्मान' व सहानुभूति पर टिका व्यावसायिक अनुबंध"
+      ],
+      "optionsEn": [
+        "Rogers's Client-Centred therapy (empathy + positive regard), Perls's Gestalt awareness & Frankl's Logotherapy (meaning-making)",
+        "Antipsychotics/antidepressants & ECT alongside Sudarshan Kriya Yoga, Vipassana & occupational rehabilitation",
+        "Albert Ellis's RET (ABC disputes irrational 'musts'); Aaron Beck targets negative core schemas; CBT combines cognitive + behavioural tools",
+        "Trusting, confidential professional partnership built on warmth and Unconditional Positive Regard"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: संज्ञानात्मक व RET / CBT का तात्पर्य अल्बर्ट एलिस की RET (ABC विश्लेषण — अतार्किक विश्वास 'Irational Beliefs' बदलना); आरोन बेक की संज्ञानात्मक चिकित्सा (स्वतः नकारात्मक विचार बदलना); CBT सबसे प्रभावी व संक्षिप्त है।",
+      "explanationEn": "Correct: Cognitive, RET & CBT means Albert Ellis's RET (ABC disputes irrational 'musts'); Aaron Beck targets negative core schemas; CBT combines cognitive + behavioural tools."
+    },
+    {
+      "id": 11,
+      "questionHi": "'मानवतावादी-अस्तित्ववादी चिकित्सा' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Humanistic–Existential Therapy'?",
+      "optionsHi": [
+        "दवाएँ (चिंता-रोधी, अवसाद-रोधी, मनोविकार-रोधी), ECT; सुदर्शन क्रिया योग व विपश्यना; व्यावसायिक व सामाजिक कौशल प्रशिक्षण द्वारा गंभीर रोगी का पुनर्वास",
+        "चिकित्सक व रोगी के बीच विश्वास, गोपनीयता और 'बिना शर्त सकारात्मक सम्मान' व सहानुभूति पर टिका व्यावसायिक अनुबंध",
+        "मुक्त साहचर्य (Free Association), स्वप्न विश्लेषण, प्रतिरोध व स्थानांतरण (Transference — सकारात्मक/नकारात्मक) द्वारा अचेतन द्वंद्व की अंतर्दृष्टि",
+        "कार्ल रोजर्स की सेवार्थी-केंद्रित चिकित्सा (सहानुभूति, प्रामाणिकता, आत्म-सिद्धि); फ्रिट्ज पर्ल्स की गेस्टाल्ट; विक्टर फ्रैंकल की 'लोगोथेरेपी' (जीवन में अर्थ खोजना)"
+      ],
+      "optionsEn": [
+        "Antipsychotics/antidepressants & ECT alongside Sudarshan Kriya Yoga, Vipassana & occupational rehabilitation",
+        "Trusting, confidential professional partnership built on warmth and Unconditional Positive Regard",
+        "Uses Free Association, Dream Analysis & Transference resolution to foster emotional & intellectual Insight",
+        "Rogers's Client-Centred therapy (empathy + positive regard), Perls's Gestalt awareness & Frankl's Logotherapy (meaning-making)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: मानवतावादी-अस्तित्ववादी चिकित्सा का तात्पर्य कार्ल रोजर्स की सेवार्थी-केंद्रित चिकित्सा (सहानुभूति, प्रामाणिकता, आत्म-सिद्धि); फ्रिट्ज पर्ल्स की गेस्टाल्ट; विक्टर फ्रैंकल की 'लोगोथेरेपी' (जीवन में अर्थ खोजना) है।",
+      "explanationEn": "Correct: Humanistic–Existential Therapy means Rogers's Client-Centred therapy (empathy + positive regard), Perls's Gestalt awareness & Frankl's Logotherapy (meaning-making)."
+    },
+    {
+      "id": 12,
+      "questionHi": "'चिकित्सा उपागम' की मुख्य सारणी के अनुसार \"सिगमंड फ्रायड — मुक्त साहचर्य, स्वप्न, स्थानांतरण -> अंतर्दृष्टि\" किससे जुड़ा है?",
+      "questionEn": "According to 'Therapeutic Approaches' summary, which matches \"Sigmund Freud — Free association, dream & transference insight\"?",
+      "optionsHi": [
+        "व्यवहार चिकित्सा",
+        "मनोगतिक चिकित्सा",
+        "संज्ञानात्मक / CBT",
+        "मानवतावादी व योग"
+      ],
+      "optionsEn": [
+        "Behavioural",
+        "Psychodynamic",
+        "Cognitive / CBT",
+        "Humanistic & Yoga"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार मनोगतिक चिकित्सा की विशेषता 'सिगमंड फ्रायड' (मुक्त साहचर्य, स्वप्न, स्थानांतरण -> अंतर्दृष्टि) है।",
+      "explanationEn": "From the table, Psychodynamic corresponds to 'Sigmund Freud' (Free association, dream & transference insight)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'चिकित्सा उपागम' की मुख्य सारणी के अनुसार \"वॉल्पे, स्किनर — क्रमबद्ध विसंवेदीकरण, टोकन इकोनॉमी -> आदत सुधार\" किससे जुड़ा है?",
+      "questionEn": "According to 'Therapeutic Approaches' summary, which matches \"Wolpe & Skinner — Systematic Desensitisation, flooding, token economy\"?",
+      "optionsHi": [
+        "संज्ञानात्मक / CBT",
+        "मानवतावादी व योग",
+        "व्यवहार चिकित्सा",
+        "मनोगतिक चिकित्सा"
+      ],
+      "optionsEn": [
+        "Cognitive / CBT",
+        "Humanistic & Yoga",
+        "Behavioural",
+        "Psychodynamic"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार व्यवहार चिकित्सा की विशेषता 'वॉल्पे, स्किनर' (क्रमबद्ध विसंवेदीकरण, टोकन इकोनॉमी -> आदत सुधार) है।",
+      "explanationEn": "From the table, Behavioural corresponds to 'Wolpe & Skinner' (Systematic Desensitisation, flooding, token economy)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'चिकित्सा उपागम' की मुख्य सारणी के अनुसार \"अल्बर्ट एलिस, आरोन बेक — ABC तर्क (RET), नकारात्मक विचार बदलना -> व्यावहारिक राहत\" किससे जुड़ा है?",
+      "questionEn": "According to 'Therapeutic Approaches' summary, which matches \"Ellis (RET) & Beck — Dispute irrational beliefs & core negative thoughts\"?",
+      "optionsHi": [
+        "मानवतावादी व योग",
+        "मनोगतिक चिकित्सा",
+        "व्यवहार चिकित्सा",
+        "संज्ञानात्मक / CBT"
+      ],
+      "optionsEn": [
+        "Humanistic & Yoga",
+        "Psychodynamic",
+        "Behavioural",
+        "Cognitive / CBT"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार संज्ञानात्मक / CBT की विशेषता 'अल्बर्ट एलिस, आरोन बेक' (ABC तर्क (RET), नकारात्मक विचार बदलना -> व्यावहारिक राहत) है।",
+      "explanationEn": "From the table, Cognitive / CBT corresponds to 'Ellis (RET) & Beck' (Dispute irrational beliefs & core negative thoughts)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'चिकित्सा उपागम' की मुख्य सारणी के अनुसार \"रोजर्स, फ्रैंकल, पतंजलि/SKY — बिना शर्त सम्मान, अर्थ खोज, श्वसन-ध्यान -> आत्म-विकास\" किससे जुड़ा है?",
+      "questionEn": "According to 'Therapeutic Approaches' summary, which matches \"Rogers, Frankl & Indian Yoga — Client empathy, Logotherapy & Sudarshan Kriya mindfulness\"?",
+      "optionsHi": [
+        "मानवतावादी व योग",
+        "मनोगतिक चिकित्सा",
+        "व्यवहार चिकित्सा",
+        "संज्ञानात्मक / CBT"
+      ],
+      "optionsEn": [
+        "Humanistic & Yoga",
+        "Psychodynamic",
+        "Behavioural",
+        "Cognitive / CBT"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार मानवतावादी व योग की विशेषता 'रोजर्स, फ्रैंकल, पतंजलि/SKY' (बिना शर्त सम्मान, अर्थ खोज, श्वसन-ध्यान -> आत्म-विकास) है।",
+      "explanationEn": "From the table, Humanistic & Yoga corresponds to 'Rogers, Frankl & Indian Yoga' (Client empathy, Logotherapy & Sudarshan Kriya mindfulness)."
+    }
+  ]
+}

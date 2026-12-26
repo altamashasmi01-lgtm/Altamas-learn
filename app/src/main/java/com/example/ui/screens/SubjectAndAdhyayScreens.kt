@@ -23,10 +23,15 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowForward
 import androidx.compose.material.icons.rounded.AccountBalance
 import androidx.compose.material.icons.rounded.AutoStories
+import androidx.compose.material.icons.rounded.Category
 import androidx.compose.material.icons.rounded.CheckCircle
 import androidx.compose.material.icons.rounded.FitnessCenter
 import androidx.compose.material.icons.rounded.Gavel
+import androidx.compose.material.icons.rounded.Groups
 import androidx.compose.material.icons.rounded.HistoryEdu
+import androidx.compose.material.icons.rounded.Psychology
+import androidx.compose.material.icons.rounded.Public
+import androidx.compose.material.icons.rounded.QueryStats
 import androidx.compose.material.icons.rounded.Quiz
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
@@ -46,23 +51,30 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.example.data.ChapterMeta
 import com.example.data.SubjectType
+import com.example.data.SubjectUiModel
 import com.example.ui.components.GlassCard
 import com.example.ui.components.subjectAccentColor
 import com.example.ui.theme.LocalAdhyayanTokens
 
-private fun subjectIcon(subject: SubjectType): ImageVector = when (subject) {
-    SubjectType.HISTORY -> Icons.Rounded.HistoryEdu
-    SubjectType.HINDI -> Icons.Rounded.AutoStories
-    SubjectType.PE -> Icons.Rounded.FitnessCenter
-    SubjectType.POLSCI -> Icons.Rounded.Gavel
+private fun subjectIcon(subjectKey: String): ImageVector = when (subjectKey) {
+    SubjectType.HISTORY.key -> Icons.Rounded.HistoryEdu
+    SubjectType.HINDI.key -> Icons.Rounded.AutoStories
+    SubjectType.PE.key -> Icons.Rounded.FitnessCenter
+    SubjectType.POLSCI.key -> Icons.Rounded.Gavel
+    SubjectType.SOCIOLOGY.key -> Icons.Rounded.Groups
+    SubjectType.PSYCHOLOGY.key -> Icons.Rounded.Psychology
+    SubjectType.GEOGRAPHY.key -> Icons.Rounded.Public
+    SubjectType.ECONOMICS.key -> Icons.Rounded.QueryStats
+    else -> Icons.Rounded.Category
 }
 
 @Composable
 fun SubjectListScreen(
     classNumber: Int,
+    subjects: List<SubjectUiModel>,
     catalog: List<ChapterMeta>,
     isHindi: Boolean,
-    onSelectSubject: (SubjectType) -> Unit,
+    onSelectSubject: (String) -> Unit,
     modifier: Modifier = Modifier,
 ) {
     val tokens = LocalAdhyayanTokens.current
@@ -85,9 +97,9 @@ fun SubjectListScreen(
                     )
                     Text(
                         text = if (isHindi) {
-                            "सभी 4 मुख्य विषयों की पूर्ण अध्याय सूची"
+                            "सभी ${subjects.size} विषयों की पूर्ण अध्याय सूची"
                         } else {
-                            "Complete chapter lists for all 4 core subjects"
+                            "Complete chapter lists for all ${subjects.size} subjects"
                         },
                         style = MaterialTheme.typography.bodySmall,
                         color = tokens.textSecondary,
@@ -95,9 +107,9 @@ fun SubjectListScreen(
                 }
             }
 
-            items(SubjectType.entries, key = { it.key }) { subject ->
+            items(subjects, key = { it.key }) { subject ->
                 val accent = subjectAccentColor(subject)
-                val chapters = remember(catalog, classNumber, subject) {
+                val chapters = remember(catalog, classNumber, subject.key) {
                     catalog.filter { it.classNumber == classNumber && it.subjectKey == subject.key }
                 }
                 val booksSummary = remember(chapters, isHindi) {
@@ -106,7 +118,7 @@ fun SubjectListScreen(
                 GlassCard(
                     strong = true,
                     accentBorder = accent,
-                    onClick = { onSelectSubject(subject) },
+                    onClick = { onSelectSubject(subject.key) },
                     modifier = Modifier
                         .fillMaxWidth()
                         .testTag("subject_card_${subject.key}"),
@@ -129,7 +141,7 @@ fun SubjectListScreen(
                             contentAlignment = Alignment.Center,
                         ) {
                             Icon(
-                                imageVector = subjectIcon(subject),
+                                imageVector = subjectIcon(subject.key),
                                 contentDescription = null,
                                 tint = Color.White,
                                 modifier = Modifier.size(28.dp),
@@ -200,7 +212,7 @@ fun SubjectListScreen(
 @Composable
 fun AdhyayListScreen(
     classNumber: Int,
-    subject: SubjectType,
+    subject: SubjectUiModel,
     catalog: List<ChapterMeta>,
     quizScores: Map<String, Int>,
     isHindi: Boolean,
@@ -210,17 +222,17 @@ fun AdhyayListScreen(
     val tokens = LocalAdhyayanTokens.current
     val accent = subjectAccentColor(subject)
 
-    val chapters = remember(catalog, classNumber, subject) {
+    val chapters = remember(catalog, classNumber, subject.key) {
         catalog
             .filter { it.classNumber == classNumber && it.subjectKey == subject.key }
             .sortedBy { it.adhyayNumber }
     }
 
-    val grouped = remember(chapters, isHindi) {
+    val grouped = remember(chapters, isHindi, subject.key, classNumber) {
         chapters.groupBy { meta ->
             val bk = if (isHindi) meta.bookHi else meta.bookEn
             val sec = if (isHindi) meta.sectionHi else meta.sectionEn
-            if (subject == SubjectType.HINDI || subject == SubjectType.HISTORY && classNumber == 12) {
+            if (subject.key == SubjectType.HINDI.key || (subject.key == SubjectType.HISTORY.key && classNumber == 12)) {
                 "$bk — $sec"
             } else {
                 bk
@@ -271,6 +283,41 @@ fun AdhyayListScreen(
                                     "प्रत्येक अध्याय में मुख्य नोट्स, 1/3/5 अंक प्रश्न एवं 15 MCQ"
                                 } else {
                                     "Each chapter includes Notes, 1/3/5-mark Q&A & 15 MCQs"
+                                },
+                                style = MaterialTheme.typography.bodySmall,
+                                color = tokens.textSecondary,
+                            )
+                        }
+                    }
+                }
+            }
+
+            if (chapters.isEmpty()) {
+                item {
+                    GlassCard(accentBorder = accent, modifier = Modifier.fillMaxWidth()) {
+                        Column(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .padding(24.dp),
+                            horizontalAlignment = Alignment.CenterHorizontally,
+                            verticalArrangement = Arrangement.spacedBy(8.dp),
+                        ) {
+                            Icon(
+                                imageVector = subjectIcon(subject.key),
+                                contentDescription = null,
+                                tint = accent,
+                                modifier = Modifier.size(36.dp),
+                            )
+                            Text(
+                                text = if (isHindi) "अभी कोई अध्याय नहीं जोड़ा गया है" else "No chapters added yet",
+                                style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold),
+                                color = tokens.textPrimary,
+                            )
+                            Text(
+                                text = if (isHindi) {
+                                    "एडमिन लॉगिन के माध्यम से इस विषय में नए अध्याय, नोट्स, प्रश्न और MCQ जोड़े जा सकते हैं।"
+                                } else {
+                                    "Use Admin Login to add new chapters, notes, questions & MCQs to this subject."
                                 },
                                 style = MaterialTheme.typography.bodySmall,
                                 color = tokens.textSecondary,

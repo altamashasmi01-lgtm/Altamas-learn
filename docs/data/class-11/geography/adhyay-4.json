@@ -1,0 +1,594 @@
+{
+  "classNumber": 11,
+  "subjectKey": "geography",
+  "adhyayNumber": 4,
+  "labelHi": "अध्याय 4",
+  "labelEn": "Chapter 4",
+  "bookHi": "भौतिक भूगोल के मूल सिद्धांत",
+  "bookEn": "Fundamentals of Physical Geography",
+  "sectionHi": "महाद्वीप एवं प्लेटें",
+  "sectionEn": "Continents & Plates",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "महासागरों और महाद्वीपों का वितरण",
+  "titleEn": "Distribution of Oceans and Continents",
+  "subtitleHi": "महाद्वीपीय विस्थापन सिद्धांत, सागर नितल प्रसरण और प्लेट विवर्तनिकी",
+  "subtitleEn": "Continental drift, sea floor spreading and plate tectonics",
+  "summaryHi": "अल्फ्रेड वेगनर (1912) ने पैंजिया और पैंथालासा के आधार पर महाद्वीपीय विस्थापन सिद्धांत दिया। बाद में हैरी हेस के सागर नितल प्रसरण और प्लेट विवर्तनिकी (1967) ने महाद्वीपों व महासागरों की गतिशीलता सिद्ध की।",
+  "summaryEn": "Alfred Wegener (1912) proposed Continental Drift from Pangaea and Panthalassa. Later, Harry Hess's Sea Floor Spreading and Plate Tectonics (1967) explained lithospheric plate dynamics.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "पैंजिया व पैंथालासा",
+      "termEn": "Pangaea & Panthalassa",
+      "meaningHi": "प्राचीन एकीकृत महाद्वीप (पैंजिया) और उसके चारों ओर फैला महासागर (पैंथालासा)",
+      "meaningEn": "Ancient supercontinent Pangaea surrounded by mega-ocean Panthalassa"
+    },
+    {
+      "termHi": "महाद्वीपीय विस्थापन प्रमाण",
+      "termEn": "Continental Drift Evidence",
+      "meaningHi": "जिग-सॉ फिट, समआयु की चट्टानें, टिलाइट व प्लेसर निक्षेप तथा जीवाश्म साम्यता",
+      "meaningEn": "Jig-saw fit, matching rocks across oceans, tillite, placer deposits, fossils"
+    },
+    {
+      "termHi": "सागर नितल प्रसरण",
+      "termEn": "Sea Floor Spreading",
+      "meaningHi": "मध्य-महासागरीय कटक पर नए लावा द्वारा महासागरीय तली का निरंतर विस्तार",
+      "meaningEn": "Continuous creation of new oceanic crust along mid-oceanic ridges"
+    },
+    {
+      "termHi": "अपसारी सीमा (Divergent)",
+      "termEn": "Divergent Boundary",
+      "meaningHi": "जहाँ दो प्लेटें एक-दूसरे से दूर हटती हैं और नई भूपर्पटी बनती है",
+      "meaningEn": "Boundary where plates pull apart and new crust forms"
+    },
+    {
+      "termHi": "अभिसारी सीमा (Convergent)",
+      "termEn": "Convergent Boundary",
+      "meaningHi": "जहाँ दो प्लेटें टकराती हैं तथा भारी प्लेट का क्षेपण (Subduction) होता है",
+      "meaningEn": "Boundary where plates collide and denser crust subducts"
+    },
+    {
+      "termHi": "रूपांतर सीमा (Transform)",
+      "termEn": "Transform Boundary",
+      "meaningHi": "जहाँ प्लेटें क्षैतिज रूप से रगड़कर सरकती हैं (कोई नई पर्पटी नहीं बनती)",
+      "meaningEn": "Boundary where plates slide horizontally past each other"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "अल्फ्रेड वेगनर (1912) ने पैंजिया और पैंथालासा के आधार पर महाद्वीपीय विस्थापन सिद्धांत दिया। बाद में हैरी हेस के सागर नितल प्रसरण और प्लेट विवर्तनिकी (1967) ने महाद्वीपों व महासागरों की गतिशीलता सिद्ध की।",
+        "पुस्तक संदर्भ: 'भौतिक भूगोल के मूल सिद्धांत' (महाद्वीप एवं प्लेटें) के अंतर्गत 'महासागरों और महाद्वीपों का वितरण' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: पैंजिया व पैंथालासा — प्राचीन एकीकृत महाद्वीप (पैंजिया) और उसके चारों ओर फैला महासागर (पैंथालासा)।",
+        "पूरक सिद्धांत: महाद्वीपीय विस्थापन प्रमाण — जिग-सॉ फिट, समआयु की चट्टानें, टिलाइट व प्लेसर निक्षेप तथा जीवाश्म साम्यता।"
+      ],
+      "pointsEn": [
+        "Alfred Wegener (1912) proposed Continental Drift from Pangaea and Panthalassa. Later, Harry Hess's Sea Floor Spreading and Plate Tectonics (1967) explained lithospheric plate dynamics.",
+        "Textbook context: Within 'Fundamentals of Physical Geography' (Continents & Plates), 'Distribution of Oceans and Continents' builds foundational mastery.",
+        "Core concept: Pangaea & Panthalassa — Ancient supercontinent Pangaea surrounded by mega-ocean Panthalassa.",
+        "Supporting idea: Continental Drift Evidence — Jig-saw fit, matching rocks across oceans, tillite, placer deposits, fossils."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "7 प्रमुख विवर्तनिक प्लेटें: प्रशांत, उत्तर अमेरिकी, दक्षिण अमेरिकी, यूरेशियाई, अफ्रीकी, इंडो-ऑस्ट्रेलियन व अंटार्कटिका।",
+        "भारतीय प्लेट का उत्तर की ओर संचलन: लगभग 7.1 करोड़ वर्ष पहले प्रारंभ; 4–5 करोड़ वर्ष पहले यूरेशिया से टक्कर से हिमालय बना।",
+        "संवहन धाराएँ (आर्थर होम्स, 1930) मेंटल में रेडियोधर्मी ऊष्मा से उत्पन्न होकर प्लेटों को चलाती हैं।",
+        "लौरेशिया (उत्तर) तथा गोंडवानालैंड (दक्षिण) पैंजिया के दो भाग थे जिनके बीच टेथिस सागर स्थित था।"
+      ],
+      "pointsEn": [
+        "7 major tectonic plates: Pacific, North American, South American, Eurasian, African, Indo-Australian, Antarctic.",
+        "Indian Plate migrated northward ~71 million years ago and collided with Eurasia 40–50 mya to uplift the Himalayas.",
+        "Arthur Holmes' thermal convection currents in the mantle drive lithospheric plate motion.",
+        "Pangaea split into Laurasia (north) and Gondwanaland (south) separated by the Tethys Sea."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "भारत का प्रायद्वीपीय भाग प्राचीन गोंडवानालैंड का हिस्सा है, जबकि हिमालय टेथिस भू-सन्नति के वलन से बना।",
+        "हिमालय आज भी उत्तर की ओर खिसकती भारतीय प्लेट के कारण ऊँचा उठ रहा है।",
+        "मध्य-हिंद महासागरीय कटक (Mid-Indian Ridge) सागर नितल प्रसरण का निकटवर्ती उदाहरण है।",
+        "सारणी त्वरित बिंदु: अपसारी (Divergent) — विपरीत दिशा में अलगाव (मध्य-महासागरीय कटक (अटलांटिक)); अभिसारी (Convergent) — आमने-सामने टकराव (हिमालय पर्वत, महासागरीय गर्त); रूपांतर (Transform) — क्षैतिज सरकन (सैन एंड्रियास भ्रंश, भूकंप); हॉटस्पॉट ज्वालामुखी — स्थिर मैग्मा प्लूम (हवाई द्वीप, दक्कन लावा)।"
+      ],
+      "pointsEn": [
+        "Peninsular India belongs to ancient Gondwanaland, while the Himalayas folded from the Tethys Sea.",
+        "Ongoing Indian Plate push keeps the Himalayas tectonically active and rising.",
+        "The Mid-Indian Ridge illustrates active sea-floor spreading near the Indian subcontinent.",
+        "Quick table highlight: Divergent — Plates pull apart (Mid-Atlantic Ridge, rift valleys); Convergent — Plates collide / subduct (Himalayas, Mariana Trench); Transform — Horizontal sliding (San Andreas Fault, earthquakes); Hotspot Plume — Stationary mantle plume (Hawaiian Islands, Deccan Traps)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "पैंजिया व पैंथालासा — प्राचीन एकीकृत महाद्वीप (पैंजिया) और उसके चारों ओर फैला महासागर (पैंथालासा)।",
+        "महाद्वीपीय विस्थापन प्रमाण — जिग-सॉ फिट, समआयु की चट्टानें, टिलाइट व प्लेसर निक्षेप तथा जीवाश्म साम्यता।",
+        "सागर नितल प्रसरण — मध्य-महासागरीय कटक पर नए लावा द्वारा महासागरीय तली का निरंतर विस्तार।",
+        "अपसारी सीमा (Divergent) — जहाँ दो प्लेटें एक-दूसरे से दूर हटती हैं और नई भूपर्पटी बनती है।",
+        "अभिसारी सीमा (Convergent) — जहाँ दो प्लेटें टकराती हैं तथा भारी प्लेट का क्षेपण (Subduction) होता है।",
+        "रूपांतर सीमा (Transform) — जहाँ प्लेटें क्षैतिज रूप से रगड़कर सरकती हैं (कोई नई पर्पटी नहीं बनती)।"
+      ],
+      "pointsEn": [
+        "Pangaea & Panthalassa — Ancient supercontinent Pangaea surrounded by mega-ocean Panthalassa.",
+        "Continental Drift Evidence — Jig-saw fit, matching rocks across oceans, tillite, placer deposits, fossils.",
+        "Sea Floor Spreading — Continuous creation of new oceanic crust along mid-oceanic ridges.",
+        "Divergent Boundary — Boundary where plates pull apart and new crust forms.",
+        "Convergent Boundary — Boundary where plates collide and denser crust subducts.",
+        "Transform Boundary — Boundary where plates slide horizontally past each other."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "प्रायोगिक कार्य: विश्व मानचित्र पर 7 प्रमुख प्लेटें और तीन प्रकार की प्लेट सीमाएँ रंगों से अंकित करें।",
+        "प्रोजेक्ट कार्य: भारतीय प्लेट के 7.1 करोड़ वर्ष पूर्व से वर्तमान तक के उत्तरगामी पथ का आरेख बनाएँ।",
+        "परीक्षा टिप: वेगनर के 4 प्रमाण (जिग-सॉ फिट, टिलाइट, प्लेसर निक्षेप, लेमूरिया जीवाश्म) अवश्य लिखें।",
+        "मौखिकी बिंदु: 'रिंग ऑफ फायर' किस महासागर के चारों ओर स्थित है? (प्रशांत महासागर)।"
+      ],
+      "pointsEn": [
+        "Practical activity: Shade the 7 major plates and 3 plate boundary types on a world outline map.",
+        "Project work: Illustrate the northward drift of the Indian Plate from 71 million years ago to present.",
+        "Exam tip: Cite Wegener's 4 proofs (jig-saw fit, tillite, placer deposits, fossil distribution).",
+        "Viva point: Identify which ocean encircles the 'Ring of Fire' (Pacific Ocean)."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "प्लेट सीमाओं के प्रकार",
+      "titleEn": "Types of Plate Boundaries",
+      "headersHi": [
+        "सीमा प्रकार",
+        "प्लेट गति",
+        "निर्मित स्थलाकृति"
+      ],
+      "headersEn": [
+        "Boundary",
+        "Plate Motion",
+        "Landforms Formed"
+      ],
+      "rowsHi": [
+        [
+          "अपसारी (Divergent)",
+          "विपरीत दिशा में अलगाव",
+          "मध्य-महासागरीय कटक (अटलांटिक)"
+        ],
+        [
+          "अभिसारी (Convergent)",
+          "आमने-सामने टकराव",
+          "हिमालय पर्वत, महासागरीय गर्त"
+        ],
+        [
+          "रूपांतर (Transform)",
+          "क्षैतिज सरकन",
+          "सैन एंड्रियास भ्रंश, भूकंप"
+        ],
+        [
+          "हॉटस्पॉट ज्वालामुखी",
+          "स्थिर मैग्मा प्लूम",
+          "हवाई द्वीप, दक्कन लावा"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Divergent",
+          "Plates pull apart",
+          "Mid-Atlantic Ridge, rift valleys"
+        ],
+        [
+          "Convergent",
+          "Plates collide / subduct",
+          "Himalayas, Mariana Trench"
+        ],
+        [
+          "Transform",
+          "Horizontal sliding",
+          "San Andreas Fault, earthquakes"
+        ],
+        [
+          "Hotspot Plume",
+          "Stationary mantle plume",
+          "Hawaiian Islands, Deccan Traps"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'महासागरों और महाद्वीपों का वितरण' अध्याय के संदर्भ में 'पैंजिया व पैंथालासा' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Pangaea & Panthalassa' in the context of 'Distribution of Oceans and Continents'.",
+      "answerHi": "पैंजिया व पैंथालासा: प्राचीन एकीकृत महाद्वीप (पैंजिया) और उसके चारों ओर फैला महासागर (पैंथालासा)।",
+      "answerEn": "Pangaea & Panthalassa: Ancient supercontinent Pangaea surrounded by mega-ocean Panthalassa."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'महाद्वीपीय विस्थापन प्रमाण' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Continental Drift Evidence'?",
+      "answerHi": "महाद्वीपीय विस्थापन प्रमाण: जिग-सॉ फिट, समआयु की चट्टानें, टिलाइट व प्लेसर निक्षेप तथा जीवाश्म साम्यता।",
+      "answerEn": "Continental Drift Evidence: Jig-saw fit, matching rocks across oceans, tillite, placer deposits, fossils."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'महासागरों और महाद्वीपों का वितरण' में 'सागर नितल प्रसरण' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Sea Floor Spreading' in 'Distribution of Oceans and Continents' in one sentence.",
+      "answerHi": "सागर नितल प्रसरण का अर्थ मध्य-महासागरीय कटक पर नए लावा द्वारा महासागरीय तली का निरंतर विस्तार है।",
+      "answerEn": "Sea Floor Spreading refers to Continuous creation of new oceanic crust along mid-oceanic ridges."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'अपसारी सीमा (Divergent)' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Divergent Boundary' used?",
+      "answerHi": "अपसारी सीमा (Divergent): जहाँ दो प्लेटें एक-दूसरे से दूर हटती हैं और नई भूपर्पटी बनती है।",
+      "answerEn": "Divergent Boundary: Boundary where plates pull apart and new crust forms."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'महासागरों और महाद्वीपों का वितरण' में 'पैंजिया व पैंथालासा' और 'महाद्वीपीय विस्थापन प्रमाण' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Pangaea & Panthalassa' and 'Continental Drift Evidence' in 'Distribution of Oceans and Continents'.",
+      "answerHi": "(1) पैंजिया व पैंथालासा: प्राचीन एकीकृत महाद्वीप (पैंजिया) और उसके चारों ओर फैला महासागर (पैंथालासा)। (2) महाद्वीपीय विस्थापन प्रमाण: जिग-सॉ फिट, समआयु की चट्टानें, टिलाइट व प्लेसर निक्षेप तथा जीवाश्म साम्यता। (3) 7 प्रमुख विवर्तनिक प्लेटें: प्रशांत, उत्तर अमेरिकी, दक्षिण अमेरिकी, यूरेशियाई, अफ्रीकी, इंडो-ऑस्ट्रेलियन व अंटार्कटिका।",
+      "answerEn": "(1) Pangaea & Panthalassa: Ancient supercontinent Pangaea surrounded by mega-ocean Panthalassa. (2) Continental Drift Evidence: Jig-saw fit, matching rocks across oceans, tillite, placer deposits, fossils. (3) 7 major tectonic plates: Pacific, North American, South American, Eurasian, African, Indo-Australian, Antarctic."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'सागर नितल प्रसरण' तथा 'अभिसारी सीमा (Convergent)' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Sea Floor Spreading' and 'Convergent Boundary'.",
+      "answerHi": "(1) सागर नितल प्रसरण: मध्य-महासागरीय कटक पर नए लावा द्वारा महासागरीय तली का निरंतर विस्तार। (2) अभिसारी सीमा (Convergent): जहाँ दो प्लेटें टकराती हैं तथा भारी प्लेट का क्षेपण (Subduction) होता है। (3) व्यावहारिक पक्ष: भारत का प्रायद्वीपीय भाग प्राचीन गोंडवानालैंड का हिस्सा है, जबकि हिमालय टेथिस भू-सन्नति के वलन से बना।",
+      "answerEn": "(1) Sea Floor Spreading: Continuous creation of new oceanic crust along mid-oceanic ridges. (2) Convergent Boundary: Boundary where plates collide and denser crust subducts. (3) Practical relevance: Peninsular India belongs to ancient Gondwanaland, while the Himalayas folded from the Tethys Sea."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'महासागरों और महाद्वीपों का वितरण' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Distribution of Oceans and Continents' in three points.",
+      "answerHi": "(1) भारत का प्रायद्वीपीय भाग प्राचीन गोंडवानालैंड का हिस्सा है, जबकि हिमालय टेथिस भू-सन्नति के वलन से बना। (2) हिमालय आज भी उत्तर की ओर खिसकती भारतीय प्लेट के कारण ऊँचा उठ रहा है। (3) मध्य-हिंद महासागरीय कटक (Mid-Indian Ridge) सागर नितल प्रसरण का निकटवर्ती उदाहरण है।",
+      "answerEn": "(1) Peninsular India belongs to ancient Gondwanaland, while the Himalayas folded from the Tethys Sea. (2) Ongoing Indian Plate push keeps the Himalayas tectonically active and rising. (3) The Mid-Indian Ridge illustrates active sea-floor spreading near the Indian subcontinent."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'महासागरों और महाद्वीपों का वितरण' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Distribution of Oceans and Continents'.",
+      "answerHi": "(1) प्रायोगिक कार्य: विश्व मानचित्र पर 7 प्रमुख प्लेटें और तीन प्रकार की प्लेट सीमाएँ रंगों से अंकित करें। (2) प्रोजेक्ट कार्य: भारतीय प्लेट के 7.1 करोड़ वर्ष पूर्व से वर्तमान तक के उत्तरगामी पथ का आरेख बनाएँ। (3) परीक्षा टिप: वेगनर के 4 प्रमाण (जिग-सॉ फिट, टिलाइट, प्लेसर निक्षेप, लेमूरिया जीवाश्म) अवश्य लिखें।",
+      "answerEn": "(1) Practical activity: Shade the 7 major plates and 3 plate boundary types on a world outline map. (2) Project work: Illustrate the northward drift of the Indian Plate from 71 million years ago to present. (3) Exam tip: Cite Wegener's 4 proofs (jig-saw fit, tillite, placer deposits, fossil distribution)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'महासागरों और महाद्वीपों का वितरण' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Distribution of Oceans and Continents'.",
+      "answerHi": "अल्फ्रेड वेगनर (1912) ने पैंजिया और पैंथालासा के आधार पर महाद्वीपीय विस्थापन सिद्धांत दिया। बाद में हैरी हेस के सागर नितल प्रसरण और प्लेट विवर्तनिकी (1967) ने महाद्वीपों व महासागरों की गतिशीलता सिद्ध की। मुख्य घटक: (1) 7 प्रमुख विवर्तनिक प्लेटें: प्रशांत, उत्तर अमेरिकी, दक्षिण अमेरिकी, यूरेशियाई, अफ्रीकी, इंडो-ऑस्ट्रेलियन व अंटार्कटिका। (2) भारतीय प्लेट का उत्तर की ओर संचलन: लगभग 7.1 करोड़ वर्ष पहले प्रारंभ; 4–5 करोड़ वर्ष पहले यूरेशिया से टक्कर से हिमालय बना। (3) संवहन धाराएँ (आर्थर होम्स, 1930) मेंटल में रेडियोधर्मी ऊष्मा से उत्पन्न होकर प्लेटों को चलाती हैं। (4) लौरेशिया (उत्तर) तथा गोंडवानालैंड (दक्षिण) पैंजिया के दो भाग थे जिनके बीच टेथिस सागर स्थित था। तुलनात्मक सारणी के अनुसार: अपसारी (Divergent) — विपरीत दिशा में अलगाव (मध्य-महासागरीय कटक (अटलांटिक)); अभिसारी (Convergent) — आमने-सामने टकराव (हिमालय पर्वत, महासागरीय गर्त); रूपांतर (Transform) — क्षैतिज सरकन (सैन एंड्रियास भ्रंश, भूकंप); हॉटस्पॉट ज्वालामुखी — स्थिर मैग्मा प्लूम (हवाई द्वीप, दक्कन लावा)।",
+      "answerEn": "Alfred Wegener (1912) proposed Continental Drift from Pangaea and Panthalassa. Later, Harry Hess's Sea Floor Spreading and Plate Tectonics (1967) explained lithospheric plate dynamics. Core components: (1) 7 major tectonic plates: Pacific, North American, South American, Eurasian, African, Indo-Australian, Antarctic. (2) Indian Plate migrated northward ~71 million years ago and collided with Eurasia 40–50 mya to uplift the Himalayas. (3) Arthur Holmes' thermal convection currents in the mantle drive lithospheric plate motion. (4) Pangaea split into Laurasia (north) and Gondwanaland (south) separated by the Tethys Sea. Key comparison: Divergent — Plates pull apart (Mid-Atlantic Ridge, rift valleys); Convergent — Plates collide / subduct (Himalayas, Mariana Trench); Transform — Horizontal sliding (San Andreas Fault, earthquakes); Hotspot Plume — Stationary mantle plume (Hawaiian Islands, Deccan Traps)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'महासागरों और महाद्वीपों का वितरण' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Distribution of Oceans and Continents' with examples.",
+      "answerHi": "तुलनात्मक विवरण (प्लेट सीमाओं के प्रकार): अपसारी (Divergent) — विपरीत दिशा में अलगाव (मध्य-महासागरीय कटक (अटलांटिक)); अभिसारी (Convergent) — आमने-सामने टकराव (हिमालय पर्वत, महासागरीय गर्त); रूपांतर (Transform) — क्षैतिज सरकन (सैन एंड्रियास भ्रंश, भूकंप); हॉटस्पॉट ज्वालामुखी — स्थिर मैग्मा प्लूम (हवाई द्वीप, दक्कन लावा)। इसके अतिरिक्त अपसारी सीमा (Divergent) (जहाँ दो प्लेटें एक-दूसरे से दूर हटती हैं और नई भूपर्पटी बनती है) तथा रूपांतर सीमा (Transform) (जहाँ प्लेटें क्षैतिज रूप से रगड़कर सरकती हैं (कोई नई पर्पटी नहीं बनती)) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Types of Plate Boundaries): Divergent — Plates pull apart (Mid-Atlantic Ridge, rift valleys); Convergent — Plates collide / subduct (Himalayas, Mariana Trench); Transform — Horizontal sliding (San Andreas Fault, earthquakes); Hotspot Plume — Stationary mantle plume (Hawaiian Islands, Deccan Traps). Furthermore, Divergent Boundary (Boundary where plates pull apart and new crust forms) and Transform Boundary (Boundary where plates slide horizontally past each other) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'महासागरों और महाद्वीपों का वितरण' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Distribution of Oceans and Continents' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) भारत का प्रायद्वीपीय भाग प्राचीन गोंडवानालैंड का हिस्सा है, जबकि हिमालय टेथिस भू-सन्नति के वलन से बना। (2) हिमालय आज भी उत्तर की ओर खिसकती भारतीय प्लेट के कारण ऊँचा उठ रहा है। (3) मध्य-हिंद महासागरीय कटक (Mid-Indian Ridge) सागर नितल प्रसरण का निकटवर्ती उदाहरण है। (4) अभिसारी सीमा (Convergent): जहाँ दो प्लेटें टकराती हैं तथा भारी प्लेट का क्षेपण (Subduction) होता है। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Peninsular India belongs to ancient Gondwanaland, while the Himalayas folded from the Tethys Sea. (2) Ongoing Indian Plate push keeps the Himalayas tectonically active and rising. (3) The Mid-Indian Ridge illustrates active sea-floor spreading near the Indian subcontinent. (4) Convergent Boundary: Boundary where plates collide and denser crust subducts. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'महासागरों और महाद्वीपों का वितरण' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Distribution of Oceans and Continents'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) प्रायोगिक कार्य: विश्व मानचित्र पर 7 प्रमुख प्लेटें और तीन प्रकार की प्लेट सीमाएँ रंगों से अंकित करें। (2) प्रोजेक्ट कार्य: भारतीय प्लेट के 7.1 करोड़ वर्ष पूर्व से वर्तमान तक के उत्तरगामी पथ का आरेख बनाएँ। (3) परीक्षा टिप: वेगनर के 4 प्रमाण (जिग-सॉ फिट, टिलाइट, प्लेसर निक्षेप, लेमूरिया जीवाश्म) अवश्य लिखें। (4) मौखिकी बिंदु: 'रिंग ऑफ फायर' किस महासागर के चारों ओर स्थित है? (प्रशांत महासागर)। मौखिकी हेतु सभी मुख्य शब्द (पैंजिया व पैंथालासा, महाद्वीपीय विस्थापन प्रमाण, सागर नितल प्रसरण) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Practical activity: Shade the 7 major plates and 3 plate boundary types on a world outline map. (2) Project work: Illustrate the northward drift of the Indian Plate from 71 million years ago to present. (3) Exam tip: Cite Wegener's 4 proofs (jig-saw fit, tillite, placer deposits, fossil distribution). (4) Viva point: Identify which ocean encircles the 'Ring of Fire' (Pacific Ocean). Keep core terms (Pangaea & Panthalassa, Continental Drift Evidence, Sea Floor Spreading) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'महासागरों और महाद्वीपों का वितरण' के अंतर्गत किसका अर्थ \"प्राचीन एकीकृत महाद्वीप (पैंजिया) और उसके चारों ओर फैला महासागर (पैंथालासा)\" है?",
+      "questionEn": "Under 'Distribution of Oceans and Continents', which concept means \"Ancient supercontinent Pangaea surrounded by mega-ocean Panthalassa\"?",
+      "optionsHi": [
+        "पैंजिया व पैंथालासा",
+        "महाद्वीपीय विस्थापन प्रमाण",
+        "सागर नितल प्रसरण",
+        "अपसारी सीमा (Divergent)"
+      ],
+      "optionsEn": [
+        "Pangaea & Panthalassa",
+        "Continental Drift Evidence",
+        "Sea Floor Spreading",
+        "Divergent Boundary"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "पैंजिया व पैंथालासा: प्राचीन एकीकृत महाद्वीप (पैंजिया) और उसके चारों ओर फैला महासागर (पैंथालासा)।",
+      "explanationEn": "Pangaea & Panthalassa: Ancient supercontinent Pangaea surrounded by mega-ocean Panthalassa."
+    },
+    {
+      "id": 2,
+      "questionHi": "'महासागरों और महाद्वीपों का वितरण' के अंतर्गत किसका अर्थ \"जिग-सॉ फिट, समआयु की चट्टानें, टिलाइट व प्लेसर निक्षेप तथा जीवाश्म साम्यता\" है?",
+      "questionEn": "Under 'Distribution of Oceans and Continents', which concept means \"Jig-saw fit, matching rocks across oceans, tillite, placer deposits, fossils\"?",
+      "optionsHi": [
+        "सागर नितल प्रसरण",
+        "महाद्वीपीय विस्थापन प्रमाण",
+        "अपसारी सीमा (Divergent)",
+        "अभिसारी सीमा (Convergent)"
+      ],
+      "optionsEn": [
+        "Sea Floor Spreading",
+        "Continental Drift Evidence",
+        "Divergent Boundary",
+        "Convergent Boundary"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "महाद्वीपीय विस्थापन प्रमाण: जिग-सॉ फिट, समआयु की चट्टानें, टिलाइट व प्लेसर निक्षेप तथा जीवाश्म साम्यता।",
+      "explanationEn": "Continental Drift Evidence: Jig-saw fit, matching rocks across oceans, tillite, placer deposits, fossils."
+    },
+    {
+      "id": 3,
+      "questionHi": "'महासागरों और महाद्वीपों का वितरण' के अंतर्गत किसका अर्थ \"मध्य-महासागरीय कटक पर नए लावा द्वारा महासागरीय तली का निरंतर विस्तार\" है?",
+      "questionEn": "Under 'Distribution of Oceans and Continents', which concept means \"Continuous creation of new oceanic crust along mid-oceanic ridges\"?",
+      "optionsHi": [
+        "अपसारी सीमा (Divergent)",
+        "अभिसारी सीमा (Convergent)",
+        "सागर नितल प्रसरण",
+        "रूपांतर सीमा (Transform)"
+      ],
+      "optionsEn": [
+        "Divergent Boundary",
+        "Convergent Boundary",
+        "Sea Floor Spreading",
+        "Transform Boundary"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सागर नितल प्रसरण: मध्य-महासागरीय कटक पर नए लावा द्वारा महासागरीय तली का निरंतर विस्तार।",
+      "explanationEn": "Sea Floor Spreading: Continuous creation of new oceanic crust along mid-oceanic ridges."
+    },
+    {
+      "id": 4,
+      "questionHi": "'महासागरों और महाद्वीपों का वितरण' के अंतर्गत किसका अर्थ \"जहाँ दो प्लेटें एक-दूसरे से दूर हटती हैं और नई भूपर्पटी बनती है\" है?",
+      "questionEn": "Under 'Distribution of Oceans and Continents', which concept means \"Boundary where plates pull apart and new crust forms\"?",
+      "optionsHi": [
+        "अभिसारी सीमा (Convergent)",
+        "रूपांतर सीमा (Transform)",
+        "पैंजिया व पैंथालासा",
+        "अपसारी सीमा (Divergent)"
+      ],
+      "optionsEn": [
+        "Convergent Boundary",
+        "Transform Boundary",
+        "Pangaea & Panthalassa",
+        "Divergent Boundary"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "अपसारी सीमा (Divergent): जहाँ दो प्लेटें एक-दूसरे से दूर हटती हैं और नई भूपर्पटी बनती है।",
+      "explanationEn": "Divergent Boundary: Boundary where plates pull apart and new crust forms."
+    },
+    {
+      "id": 5,
+      "questionHi": "'महासागरों और महाद्वीपों का वितरण' के अंतर्गत किसका अर्थ \"जहाँ दो प्लेटें टकराती हैं तथा भारी प्लेट का क्षेपण (Subduction) होता है\" है?",
+      "questionEn": "Under 'Distribution of Oceans and Continents', which concept means \"Boundary where plates collide and denser crust subducts\"?",
+      "optionsHi": [
+        "अभिसारी सीमा (Convergent)",
+        "रूपांतर सीमा (Transform)",
+        "पैंजिया व पैंथालासा",
+        "महाद्वीपीय विस्थापन प्रमाण"
+      ],
+      "optionsEn": [
+        "Convergent Boundary",
+        "Transform Boundary",
+        "Pangaea & Panthalassa",
+        "Continental Drift Evidence"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "अभिसारी सीमा (Convergent): जहाँ दो प्लेटें टकराती हैं तथा भारी प्लेट का क्षेपण (Subduction) होता है।",
+      "explanationEn": "Convergent Boundary: Boundary where plates collide and denser crust subducts."
+    },
+    {
+      "id": 6,
+      "questionHi": "'महासागरों और महाद्वीपों का वितरण' के अंतर्गत किसका अर्थ \"जहाँ प्लेटें क्षैतिज रूप से रगड़कर सरकती हैं (कोई नई पर्पटी नहीं बनती)\" है?",
+      "questionEn": "Under 'Distribution of Oceans and Continents', which concept means \"Boundary where plates slide horizontally past each other\"?",
+      "optionsHi": [
+        "पैंजिया व पैंथालासा",
+        "रूपांतर सीमा (Transform)",
+        "महाद्वीपीय विस्थापन प्रमाण",
+        "सागर नितल प्रसरण"
+      ],
+      "optionsEn": [
+        "Pangaea & Panthalassa",
+        "Transform Boundary",
+        "Continental Drift Evidence",
+        "Sea Floor Spreading"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "रूपांतर सीमा (Transform): जहाँ प्लेटें क्षैतिज रूप से रगड़कर सरकती हैं (कोई नई पर्पटी नहीं बनती)।",
+      "explanationEn": "Transform Boundary: Boundary where plates slide horizontally past each other."
+    },
+    {
+      "id": 7,
+      "questionHi": "'पैंजिया व पैंथालासा' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Pangaea & Panthalassa'?",
+      "optionsHi": [
+        "जिग-सॉ फिट, समआयु की चट्टानें, टिलाइट व प्लेसर निक्षेप तथा जीवाश्म साम्यता",
+        "मध्य-महासागरीय कटक पर नए लावा द्वारा महासागरीय तली का निरंतर विस्तार",
+        "प्राचीन एकीकृत महाद्वीप (पैंजिया) और उसके चारों ओर फैला महासागर (पैंथालासा)",
+        "जहाँ दो प्लेटें एक-दूसरे से दूर हटती हैं और नई भूपर्पटी बनती है"
+      ],
+      "optionsEn": [
+        "Jig-saw fit, matching rocks across oceans, tillite, placer deposits, fossils",
+        "Continuous creation of new oceanic crust along mid-oceanic ridges",
+        "Ancient supercontinent Pangaea surrounded by mega-ocean Panthalassa",
+        "Boundary where plates pull apart and new crust forms"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: पैंजिया व पैंथालासा का तात्पर्य प्राचीन एकीकृत महाद्वीप (पैंजिया) और उसके चारों ओर फैला महासागर (पैंथालासा) है।",
+      "explanationEn": "Correct: Pangaea & Panthalassa means Ancient supercontinent Pangaea surrounded by mega-ocean Panthalassa."
+    },
+    {
+      "id": 8,
+      "questionHi": "'महाद्वीपीय विस्थापन प्रमाण' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Continental Drift Evidence'?",
+      "optionsHi": [
+        "मध्य-महासागरीय कटक पर नए लावा द्वारा महासागरीय तली का निरंतर विस्तार",
+        "जहाँ दो प्लेटें एक-दूसरे से दूर हटती हैं और नई भूपर्पटी बनती है",
+        "जहाँ दो प्लेटें टकराती हैं तथा भारी प्लेट का क्षेपण (Subduction) होता है",
+        "जिग-सॉ फिट, समआयु की चट्टानें, टिलाइट व प्लेसर निक्षेप तथा जीवाश्म साम्यता"
+      ],
+      "optionsEn": [
+        "Continuous creation of new oceanic crust along mid-oceanic ridges",
+        "Boundary where plates pull apart and new crust forms",
+        "Boundary where plates collide and denser crust subducts",
+        "Jig-saw fit, matching rocks across oceans, tillite, placer deposits, fossils"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: महाद्वीपीय विस्थापन प्रमाण का तात्पर्य जिग-सॉ फिट, समआयु की चट्टानें, टिलाइट व प्लेसर निक्षेप तथा जीवाश्म साम्यता है।",
+      "explanationEn": "Correct: Continental Drift Evidence means Jig-saw fit, matching rocks across oceans, tillite, placer deposits, fossils."
+    },
+    {
+      "id": 9,
+      "questionHi": "'सागर नितल प्रसरण' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Sea Floor Spreading'?",
+      "optionsHi": [
+        "मध्य-महासागरीय कटक पर नए लावा द्वारा महासागरीय तली का निरंतर विस्तार",
+        "जहाँ दो प्लेटें एक-दूसरे से दूर हटती हैं और नई भूपर्पटी बनती है",
+        "जहाँ दो प्लेटें टकराती हैं तथा भारी प्लेट का क्षेपण (Subduction) होता है",
+        "जहाँ प्लेटें क्षैतिज रूप से रगड़कर सरकती हैं (कोई नई पर्पटी नहीं बनती)"
+      ],
+      "optionsEn": [
+        "Continuous creation of new oceanic crust along mid-oceanic ridges",
+        "Boundary where plates pull apart and new crust forms",
+        "Boundary where plates collide and denser crust subducts",
+        "Boundary where plates slide horizontally past each other"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: सागर नितल प्रसरण का तात्पर्य मध्य-महासागरीय कटक पर नए लावा द्वारा महासागरीय तली का निरंतर विस्तार है।",
+      "explanationEn": "Correct: Sea Floor Spreading means Continuous creation of new oceanic crust along mid-oceanic ridges."
+    },
+    {
+      "id": 10,
+      "questionHi": "'अपसारी सीमा (Divergent)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Divergent Boundary'?",
+      "optionsHi": [
+        "जहाँ दो प्लेटें टकराती हैं तथा भारी प्लेट का क्षेपण (Subduction) होता है",
+        "जहाँ दो प्लेटें एक-दूसरे से दूर हटती हैं और नई भूपर्पटी बनती है",
+        "जहाँ प्लेटें क्षैतिज रूप से रगड़कर सरकती हैं (कोई नई पर्पटी नहीं बनती)",
+        "प्राचीन एकीकृत महाद्वीप (पैंजिया) और उसके चारों ओर फैला महासागर (पैंथालासा)"
+      ],
+      "optionsEn": [
+        "Boundary where plates collide and denser crust subducts",
+        "Boundary where plates pull apart and new crust forms",
+        "Boundary where plates slide horizontally past each other",
+        "Ancient supercontinent Pangaea surrounded by mega-ocean Panthalassa"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: अपसारी सीमा (Divergent) का तात्पर्य जहाँ दो प्लेटें एक-दूसरे से दूर हटती हैं और नई भूपर्पटी बनती है है।",
+      "explanationEn": "Correct: Divergent Boundary means Boundary where plates pull apart and new crust forms."
+    },
+    {
+      "id": 11,
+      "questionHi": "'अभिसारी सीमा (Convergent)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Convergent Boundary'?",
+      "optionsHi": [
+        "जहाँ प्लेटें क्षैतिज रूप से रगड़कर सरकती हैं (कोई नई पर्पटी नहीं बनती)",
+        "प्राचीन एकीकृत महाद्वीप (पैंजिया) और उसके चारों ओर फैला महासागर (पैंथालासा)",
+        "जहाँ दो प्लेटें टकराती हैं तथा भारी प्लेट का क्षेपण (Subduction) होता है",
+        "जिग-सॉ फिट, समआयु की चट्टानें, टिलाइट व प्लेसर निक्षेप तथा जीवाश्म साम्यता"
+      ],
+      "optionsEn": [
+        "Boundary where plates slide horizontally past each other",
+        "Ancient supercontinent Pangaea surrounded by mega-ocean Panthalassa",
+        "Boundary where plates collide and denser crust subducts",
+        "Jig-saw fit, matching rocks across oceans, tillite, placer deposits, fossils"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: अभिसारी सीमा (Convergent) का तात्पर्य जहाँ दो प्लेटें टकराती हैं तथा भारी प्लेट का क्षेपण (Subduction) होता है है।",
+      "explanationEn": "Correct: Convergent Boundary means Boundary where plates collide and denser crust subducts."
+    },
+    {
+      "id": 12,
+      "questionHi": "'महासागरों और महाद्वीपों का वितरण' की मुख्य सारणी के अनुसार \"विपरीत दिशा में अलगाव — मध्य-महासागरीय कटक (अटलांटिक)\" किससे जुड़ा है?",
+      "questionEn": "According to 'Distribution of Oceans and Continents' summary, which matches \"Plates pull apart — Mid-Atlantic Ridge, rift valleys\"?",
+      "optionsHi": [
+        "अपसारी (Divergent)",
+        "अभिसारी (Convergent)",
+        "रूपांतर (Transform)",
+        "हॉटस्पॉट ज्वालामुखी"
+      ],
+      "optionsEn": [
+        "Divergent",
+        "Convergent",
+        "Transform",
+        "Hotspot Plume"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार अपसारी (Divergent) की विशेषता 'विपरीत दिशा में अलगाव' (मध्य-महासागरीय कटक (अटलांटिक)) है।",
+      "explanationEn": "From the table, Divergent corresponds to 'Plates pull apart' (Mid-Atlantic Ridge, rift valleys)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'महासागरों और महाद्वीपों का वितरण' की मुख्य सारणी के अनुसार \"आमने-सामने टकराव — हिमालय पर्वत, महासागरीय गर्त\" किससे जुड़ा है?",
+      "questionEn": "According to 'Distribution of Oceans and Continents' summary, which matches \"Plates collide / subduct — Himalayas, Mariana Trench\"?",
+      "optionsHi": [
+        "रूपांतर (Transform)",
+        "अभिसारी (Convergent)",
+        "हॉटस्पॉट ज्वालामुखी",
+        "अपसारी (Divergent)"
+      ],
+      "optionsEn": [
+        "Transform",
+        "Convergent",
+        "Hotspot Plume",
+        "Divergent"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार अभिसारी (Convergent) की विशेषता 'आमने-सामने टकराव' (हिमालय पर्वत, महासागरीय गर्त) है।",
+      "explanationEn": "From the table, Convergent corresponds to 'Plates collide / subduct' (Himalayas, Mariana Trench)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'महासागरों और महाद्वीपों का वितरण' की मुख्य सारणी के अनुसार \"क्षैतिज सरकन — सैन एंड्रियास भ्रंश, भूकंप\" किससे जुड़ा है?",
+      "questionEn": "According to 'Distribution of Oceans and Continents' summary, which matches \"Horizontal sliding — San Andreas Fault, earthquakes\"?",
+      "optionsHi": [
+        "हॉटस्पॉट ज्वालामुखी",
+        "अपसारी (Divergent)",
+        "रूपांतर (Transform)",
+        "अभिसारी (Convergent)"
+      ],
+      "optionsEn": [
+        "Hotspot Plume",
+        "Divergent",
+        "Transform",
+        "Convergent"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार रूपांतर (Transform) की विशेषता 'क्षैतिज सरकन' (सैन एंड्रियास भ्रंश, भूकंप) है।",
+      "explanationEn": "From the table, Transform corresponds to 'Horizontal sliding' (San Andreas Fault, earthquakes)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'महासागरों और महाद्वीपों का वितरण' की मुख्य सारणी के अनुसार \"स्थिर मैग्मा प्लूम — हवाई द्वीप, दक्कन लावा\" किससे जुड़ा है?",
+      "questionEn": "According to 'Distribution of Oceans and Continents' summary, which matches \"Stationary mantle plume — Hawaiian Islands, Deccan Traps\"?",
+      "optionsHi": [
+        "अपसारी (Divergent)",
+        "अभिसारी (Convergent)",
+        "रूपांतर (Transform)",
+        "हॉटस्पॉट ज्वालामुखी"
+      ],
+      "optionsEn": [
+        "Divergent",
+        "Convergent",
+        "Transform",
+        "Hotspot Plume"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार हॉटस्पॉट ज्वालामुखी की विशेषता 'स्थिर मैग्मा प्लूम' (हवाई द्वीप, दक्कन लावा) है।",
+      "explanationEn": "From the table, Hotspot Plume corresponds to 'Stationary mantle plume' (Hawaiian Islands, Deccan Traps)."
+    }
+  ]
+}

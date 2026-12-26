@@ -1,0 +1,596 @@
+{
+  "classNumber": 11,
+  "subjectKey": "geography",
+  "adhyayNumber": 16,
+  "labelHi": "अध्याय 16",
+  "labelEn": "Chapter 16",
+  "bookHi": "भारत: भौतिक पर्यावरण",
+  "bookEn": "India: Physical Environment",
+  "sectionHi": "अध्याय 2",
+  "sectionEn": "Chapter 2",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "संरचना तथा भूआकृति विज्ञान",
+  "titleEn": "Structure and Physiography",
+  "subtitleHi": "भारत के 6 भू-आकृतिक खंड, हिमालय, मैदान, प्रायद्वीप व द्वीप",
+  "subtitleEn": "6 physiographic divisions of India: Himalayas, Plains, Peninsula & Islands",
+  "summaryHi": "भूगर्भिक दृष्टि से भारत तीन खंडों (प्रायद्वीपीय खंड, हिमालय पर्वतमाला, सिंधु-गंगा-ब्रह्मपुत्र मैदान) में और भूआकृति के आधार पर 6 प्रमुख प्रदेशों में विभाजित है।",
+  "summaryEn": "Geologically India comprises Peninsular Block, Himalayas, and Indo-Ganga-Brahmaputra Plain, and physiographically 6 major divisions from northern mountains to island groups.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "भू-आकृतिक 6 प्रदेश",
+      "termEn": "6 Physiographic Divisions",
+      "meaningHi": "1. उत्तर पर्वत, 2. उत्तरी मैदान, 3. प्रायद्वीपीय पठार, 4. मरुस्थल, 5. तटीय मैदान, 6. द्वीप समूह",
+      "meaningEn": "Northern Mountains, Northern Plains, Peninsular Plateau, Desert, Coastal Plains, Islands"
+    },
+    {
+      "termHi": "हिमालय के 3 भाग",
+      "termEn": "Three Ranges of Himalayas",
+      "meaningHi": "वृहद हिमालय (हिमाद्रि), लघु हिमालय (हिमाचल), तथा शिवालिक (बाह्य हिमालय)",
+      "meaningEn": "Great Himalayas (Himadri), Lesser Himalayas (Himachal), and Outer Himalayas (Shiwaliks)"
+    },
+    {
+      "termHi": "भाबर, तराई, खादर, बांगर",
+      "termEn": "Bhabar, Tarai, Khadar, Bhangar",
+      "meaningHi": "भाबर (कंकड़ पट्टी), तराई (दलदली), बांगर (पुरानी जलोढ़), खादर (नई उपजाऊ जलोढ़)",
+      "meaningEn": "Bhabar (pebble belt), Tarai (marshy), Bhangar (old alluvium), Khadar (fertile new alluvium)"
+    },
+    {
+      "termHi": "दक्कन का पठार",
+      "termEn": "Deccan Plateau",
+      "meaningHi": "बेसाल्ट लावा निर्मित काली मिट्टी (रेगुर) वाला प्राचीन स्थिर भूखंड",
+      "meaningEn": "Ancient stable block with basaltic lava flows and black regur soil"
+    },
+    {
+      "termHi": "पश्चिमी व पूर्वी घाट",
+      "termEn": "Western & Eastern Ghats",
+      "meaningHi": "पश्चिमी घाट (सह्याद्रि, ऊँचे व सतत — अनाईमुडी 2,695 मी); पूर्वी घाट (असतत — महेंद्रगिरि)",
+      "meaningEn": "Western Ghats (continuous Sahyadri — Anaimudi 2,695 m); Eastern Ghats (discontinuous — Mahendragiri)"
+    },
+    {
+      "termHi": "द्वीप समूह",
+      "termEn": "Island Groups",
+      "meaningHi": "अंडमान-निकोबार (बंगाल की खाड़ी, ज्वालामुखी/पर्वतीय, बैरन द्वीप) व लक्षद्वीप (अरब सागर, प्रवाल निर्मित)",
+      "meaningEn": "Andaman-Nicobar (volcanic/submerged mountains, Barren Island) & Lakshadweep (coral atolls)"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "भूगर्भिक दृष्टि से भारत तीन खंडों (प्रायद्वीपीय खंड, हिमालय पर्वतमाला, सिंधु-गंगा-ब्रह्मपुत्र मैदान) में और भूआकृति के आधार पर 6 प्रमुख प्रदेशों में विभाजित है।",
+        "पुस्तक संदर्भ: 'भारत: भौतिक पर्यावरण' (अध्याय 2) के अंतर्गत 'संरचना तथा भूआकृति विज्ञान' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: भू-आकृतिक 6 प्रदेश — 1. उत्तर पर्वत, 2. उत्तरी मैदान, 3. प्रायद्वीपीय पठार, 4. मरुस्थल, 5. तटीय मैदान, 6. द्वीप समूह।",
+        "पूरक सिद्धांत: हिमालय के 3 भाग — वृहद हिमालय (हिमाद्रि), लघु हिमालय (हिमाचल), तथा शिवालिक (बाह्य हिमालय)।"
+      ],
+      "pointsEn": [
+        "Geologically India comprises Peninsular Block, Himalayas, and Indo-Ganga-Brahmaputra Plain, and physiographically 6 major divisions from northern mountains to island groups.",
+        "Textbook context: Within 'India: Physical Environment' (Chapter 2), 'Structure and Physiography' builds foundational mastery.",
+        "Core concept: 6 Physiographic Divisions — Northern Mountains, Northern Plains, Peninsular Plateau, Desert, Coastal Plains, Islands.",
+        "Supporting idea: Three Ranges of Himalayas — Great Himalayas (Himadri), Lesser Himalayas (Himachal), and Outer Himalayas (Shiwaliks)."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "हिमालय टेथिस सागर के अवसादों के वलन (भारतीय व यूरेशियन प्लेट टकराव) से बना युवा वलित पर्वत है।",
+        "कश्मीर घाटी की 'करेवा' (Karewa) हिमनद चिकनी मिट्टी केसर (Zafran) की खेती के लिए प्रसिद्ध है।",
+        "प्रायद्वीपीय पठार गोंडवाना भूमि का हिस्सा है; अरावली विश्व के प्राचीनतम अवशिष्ट पर्वतों में से एक है।",
+        "पश्चिमी तटीय मैदान जलमग्न (कोंकण, कन्नड़, मालाबार) है जबकि पूर्वी तटीय मैदान उभरा हुआ (उत्कल, कोरोमंडल) और डेल्टा युक्त है।"
+      ],
+      "pointsEn": [
+        "Himalayas are young fold mountains formed by collision of Indian and Eurasian plates across Tethys Sea.",
+        "Karewa (glacial clay) formations of Kashmir Valley are famous for saffron (Zafran) cultivation.",
+        "Peninsular Plateau is part of Gondwanaland; Aravali is one of the world's oldest residual ranges.",
+        "Western coast is submerged (Konkan, Kannad, Malabar) favouring natural ports; Eastern coast is emergent (Utkal, Coromandel) with wide deltas."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "10° चैनल अंडमान और निकोबार को तथा 8°/9° चैनल लक्षद्वीप-मिनीकॉय को अलग करते हैं।",
+        "बैरन द्वीप (अंडमान) भारत का एकमात्र सक्रिय ज्वालामुखी है।",
+        "थार मरुस्थल (मरूस्थली) में बरखान रेत के टीले, छत्रक शैल और लूनी मौसमी नदी पाई जाती है।",
+        "प्रायद्वीपीय पठार के 3 मुख्य उप-भाग: दक्कन पठार, मध्य उच्चभूमि व उत्तर-पूर्वी पठार (मेघालय)।",
+        "सारणी त्वरित बिंदु: हिमालय पर्वत — युवा वलित, गहरी घाटियाँ (एवरेस्ट, कंचनजंगा, नंगा पर्वत); उत्तरी मैदान — जलोढ़ निक्षेप, घनी आबादी (पंजाब, गंगा, ब्रह्मपुत्र मैदान); प्रायद्वीपीय पठार — प्राचीन रवेदार चट्टानें, खनिज भंडार (दक्कन, मालवा, छोटा नागपुर); द्वीप समूह — पर्वतीय व प्रवाल मूल (अंडमान-निकोबार, लक्षद्वीप)।"
+      ],
+      "pointsEn": [
+        "10° Channel separates Andaman from Nicobar; 9°/8° Channels divide Lakshadweep-Minicoy.",
+        "Barren Island in Andaman is India's only active volcano.",
+        "Thar Desert (Marusthali) features barchan dunes, mushroom rocks and seasonal Luni River.",
+        "Peninsula subdivides into Deccan Plateau, Central Highlands and North-Eastern Plateau (Meghalaya).",
+        "Quick table highlight: Himalayas — Young fold mountains, deep gorges (Everest, Kanchenjunga, Nanga Parbat); Northern Plains — Alluvial deposits, dense population (Punjab, Ganga, Brahmaputra Plains); Peninsular Plateau — Old crystalline rocks, mineral storehouse (Deccan, Malwa, Chotanagpur); Island Groups — Submerged volcanic & coral origin (Andaman-Nicobar, Lakshadweep)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "भू-आकृतिक 6 प्रदेश — 1. उत्तर पर्वत, 2. उत्तरी मैदान, 3. प्रायद्वीपीय पठार, 4. मरुस्थल, 5. तटीय मैदान, 6. द्वीप समूह।",
+        "हिमालय के 3 भाग — वृहद हिमालय (हिमाद्रि), लघु हिमालय (हिमाचल), तथा शिवालिक (बाह्य हिमालय)।",
+        "भाबर, तराई, खादर, बांगर — भाबर (कंकड़ पट्टी), तराई (दलदली), बांगर (पुरानी जलोढ़), खादर (नई उपजाऊ जलोढ़)।",
+        "दक्कन का पठार — बेसाल्ट लावा निर्मित काली मिट्टी (रेगुर) वाला प्राचीन स्थिर भूखंड।",
+        "पश्चिमी व पूर्वी घाट — पश्चिमी घाट (सह्याद्रि, ऊँचे व सतत — अनाईमुडी 2,695 मी); पूर्वी घाट (असतत — महेंद्रगिरि)।",
+        "द्वीप समूह — अंडमान-निकोबार (बंगाल की खाड़ी, ज्वालामुखी/पर्वतीय, बैरन द्वीप) व लक्षद्वीप (अरब सागर, प्रवाल निर्मित)।"
+      ],
+      "pointsEn": [
+        "6 Physiographic Divisions — Northern Mountains, Northern Plains, Peninsular Plateau, Desert, Coastal Plains, Islands.",
+        "Three Ranges of Himalayas — Great Himalayas (Himadri), Lesser Himalayas (Himachal), and Outer Himalayas (Shiwaliks).",
+        "Bhabar, Tarai, Khadar, Bhangar — Bhabar (pebble belt), Tarai (marshy), Bhangar (old alluvium), Khadar (fertile new alluvium).",
+        "Deccan Plateau — Ancient stable block with basaltic lava flows and black regur soil.",
+        "Western & Eastern Ghats — Western Ghats (continuous Sahyadri — Anaimudi 2,695 m); Eastern Ghats (discontinuous — Mahendragiri).",
+        "Island Groups — Andaman-Nicobar (volcanic/submerged mountains, Barren Island) & Lakshadweep (coral atolls)."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "मानचित्र कार्य: काराकोरम, लद्दाख, पीरपंजाल, अनाईमुडी, कंचनजंगा व पश्चिमी/पूर्वी घाट भरें।",
+        "तुलना: खादर vs बांगर तथा पश्चिमी तटीय मैदान vs पूर्वी तटीय मैदान के 4 अंतर लिखें।",
+        "प्रोजेक्ट: भारत की भूआकृतिक विविधता और कृषि-खनिज संसाधनों के संबंध पर चार्ट बनाएँ।",
+        "परीक्षा टिप: हिमालय के क्षेत्रीय विभाजन (कश्मीर, हिमाचल-उत्तराखंड, दार्जिलिंग-सिक्किम, अरुणाचल) जरूर पढ़ें।"
+      ],
+      "pointsEn": [
+        "Map work: Mark Karakoram, Pir Panjal, Anaimudi, Kanchenjunga, Western & Eastern Ghats.",
+        "Comparison: Write 4 contrasts between Khadar vs Bhangar and Western vs Eastern Coastal Plains.",
+        "Project: Chart linking India's physiography with soil, agriculture and mineral wealth.",
+        "Exam tip: Revise regional Himalayan divisions (Kashmir, Himachal-Uttarakhand, Sikkim, Arunachal)."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "भारत के प्रमुख भू-आकृतिक खंड",
+      "titleEn": "Major Physiographic Divisions",
+      "headersHi": [
+        "प्रदेश",
+        "मुख्य विशेषता",
+        "प्रमुख उदाहरण"
+      ],
+      "headersEn": [
+        "Division",
+        "Key Feature",
+        "Major Examples"
+      ],
+      "rowsHi": [
+        [
+          "हिमालय पर्वत",
+          "युवा वलित, गहरी घाटियाँ",
+          "एवरेस्ट, कंचनजंगा, नंगा पर्वत"
+        ],
+        [
+          "उत्तरी मैदान",
+          "जलोढ़ निक्षेप, घनी आबादी",
+          "पंजाब, गंगा, ब्रह्मपुत्र मैदान"
+        ],
+        [
+          "प्रायद्वीपीय पठार",
+          "प्राचीन रवेदार चट्टानें, खनिज भंडार",
+          "दक्कन, मालवा, छोटा नागपुर"
+        ],
+        [
+          "द्वीप समूह",
+          "पर्वतीय व प्रवाल मूल",
+          "अंडमान-निकोबार, लक्षद्वीप"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Himalayas",
+          "Young fold mountains, deep gorges",
+          "Everest, Kanchenjunga, Nanga Parbat"
+        ],
+        [
+          "Northern Plains",
+          "Alluvial deposits, dense population",
+          "Punjab, Ganga, Brahmaputra Plains"
+        ],
+        [
+          "Peninsular Plateau",
+          "Old crystalline rocks, mineral storehouse",
+          "Deccan, Malwa, Chotanagpur"
+        ],
+        [
+          "Island Groups",
+          "Submerged volcanic & coral origin",
+          "Andaman-Nicobar, Lakshadweep"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'संरचना तथा भूआकृति विज्ञान' अध्याय के संदर्भ में 'भू-आकृतिक 6 प्रदेश' को परिभाषित कीजिए।",
+      "questionEn": "Define '6 Physiographic Divisions' in the context of 'Structure and Physiography'.",
+      "answerHi": "भू-आकृतिक 6 प्रदेश: 1. उत्तर पर्वत, 2. उत्तरी मैदान, 3. प्रायद्वीपीय पठार, 4. मरुस्थल, 5. तटीय मैदान, 6. द्वीप समूह।",
+      "answerEn": "6 Physiographic Divisions: Northern Mountains, Northern Plains, Peninsular Plateau, Desert, Coastal Plains, Islands."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'हिमालय के 3 भाग' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Three Ranges of Himalayas'?",
+      "answerHi": "हिमालय के 3 भाग: वृहद हिमालय (हिमाद्रि), लघु हिमालय (हिमाचल), तथा शिवालिक (बाह्य हिमालय)।",
+      "answerEn": "Three Ranges of Himalayas: Great Himalayas (Himadri), Lesser Himalayas (Himachal), and Outer Himalayas (Shiwaliks)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'संरचना तथा भूआकृति विज्ञान' में 'भाबर, तराई, खादर, बांगर' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Bhabar, Tarai, Khadar, Bhangar' in 'Structure and Physiography' in one sentence.",
+      "answerHi": "भाबर, तराई, खादर, बांगर का अर्थ भाबर (कंकड़ पट्टी), तराई (दलदली), बांगर (पुरानी जलोढ़), खादर (नई उपजाऊ जलोढ़) है।",
+      "answerEn": "Bhabar, Tarai, Khadar, Bhangar refers to Bhabar (pebble belt), Tarai (marshy), Bhangar (old alluvium), Khadar (fertile new alluvium)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'दक्कन का पठार' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Deccan Plateau' used?",
+      "answerHi": "दक्कन का पठार: बेसाल्ट लावा निर्मित काली मिट्टी (रेगुर) वाला प्राचीन स्थिर भूखंड।",
+      "answerEn": "Deccan Plateau: Ancient stable block with basaltic lava flows and black regur soil."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'संरचना तथा भूआकृति विज्ञान' में 'भू-आकृतिक 6 प्रदेश' और 'हिमालय के 3 भाग' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between '6 Physiographic Divisions' and 'Three Ranges of Himalayas' in 'Structure and Physiography'.",
+      "answerHi": "(1) भू-आकृतिक 6 प्रदेश: 1. उत्तर पर्वत, 2. उत्तरी मैदान, 3. प्रायद्वीपीय पठार, 4. मरुस्थल, 5. तटीय मैदान, 6. द्वीप समूह। (2) हिमालय के 3 भाग: वृहद हिमालय (हिमाद्रि), लघु हिमालय (हिमाचल), तथा शिवालिक (बाह्य हिमालय)। (3) हिमालय टेथिस सागर के अवसादों के वलन (भारतीय व यूरेशियन प्लेट टकराव) से बना युवा वलित पर्वत है।",
+      "answerEn": "(1) 6 Physiographic Divisions: Northern Mountains, Northern Plains, Peninsular Plateau, Desert, Coastal Plains, Islands. (2) Three Ranges of Himalayas: Great Himalayas (Himadri), Lesser Himalayas (Himachal), and Outer Himalayas (Shiwaliks). (3) Himalayas are young fold mountains formed by collision of Indian and Eurasian plates across Tethys Sea."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'भाबर, तराई, खादर, बांगर' तथा 'पश्चिमी व पूर्वी घाट' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Bhabar, Tarai, Khadar, Bhangar' and 'Western & Eastern Ghats'.",
+      "answerHi": "(1) भाबर, तराई, खादर, बांगर: भाबर (कंकड़ पट्टी), तराई (दलदली), बांगर (पुरानी जलोढ़), खादर (नई उपजाऊ जलोढ़)। (2) पश्चिमी व पूर्वी घाट: पश्चिमी घाट (सह्याद्रि, ऊँचे व सतत — अनाईमुडी 2,695 मी); पूर्वी घाट (असतत — महेंद्रगिरि)। (3) व्यावहारिक पक्ष: 10° चैनल अंडमान और निकोबार को तथा 8°/9° चैनल लक्षद्वीप-मिनीकॉय को अलग करते हैं।",
+      "answerEn": "(1) Bhabar, Tarai, Khadar, Bhangar: Bhabar (pebble belt), Tarai (marshy), Bhangar (old alluvium), Khadar (fertile new alluvium). (2) Western & Eastern Ghats: Western Ghats (continuous Sahyadri — Anaimudi 2,695 m); Eastern Ghats (discontinuous — Mahendragiri). (3) Practical relevance: 10° Channel separates Andaman from Nicobar; 9°/8° Channels divide Lakshadweep-Minicoy."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'संरचना तथा भूआकृति विज्ञान' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Structure and Physiography' in three points.",
+      "answerHi": "(1) 10° चैनल अंडमान और निकोबार को तथा 8°/9° चैनल लक्षद्वीप-मिनीकॉय को अलग करते हैं। (2) बैरन द्वीप (अंडमान) भारत का एकमात्र सक्रिय ज्वालामुखी है। (3) थार मरुस्थल (मरूस्थली) में बरखान रेत के टीले, छत्रक शैल और लूनी मौसमी नदी पाई जाती है।",
+      "answerEn": "(1) 10° Channel separates Andaman from Nicobar; 9°/8° Channels divide Lakshadweep-Minicoy. (2) Barren Island in Andaman is India's only active volcano. (3) Thar Desert (Marusthali) features barchan dunes, mushroom rocks and seasonal Luni River."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'संरचना तथा भूआकृति विज्ञान' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Structure and Physiography'.",
+      "answerHi": "(1) मानचित्र कार्य: काराकोरम, लद्दाख, पीरपंजाल, अनाईमुडी, कंचनजंगा व पश्चिमी/पूर्वी घाट भरें। (2) तुलना: खादर vs बांगर तथा पश्चिमी तटीय मैदान vs पूर्वी तटीय मैदान के 4 अंतर लिखें। (3) प्रोजेक्ट: भारत की भूआकृतिक विविधता और कृषि-खनिज संसाधनों के संबंध पर चार्ट बनाएँ।",
+      "answerEn": "(1) Map work: Mark Karakoram, Pir Panjal, Anaimudi, Kanchenjunga, Western & Eastern Ghats. (2) Comparison: Write 4 contrasts between Khadar vs Bhangar and Western vs Eastern Coastal Plains. (3) Project: Chart linking India's physiography with soil, agriculture and mineral wealth."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'संरचना तथा भूआकृति विज्ञान' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Structure and Physiography'.",
+      "answerHi": "भूगर्भिक दृष्टि से भारत तीन खंडों (प्रायद्वीपीय खंड, हिमालय पर्वतमाला, सिंधु-गंगा-ब्रह्मपुत्र मैदान) में और भूआकृति के आधार पर 6 प्रमुख प्रदेशों में विभाजित है। मुख्य घटक: (1) हिमालय टेथिस सागर के अवसादों के वलन (भारतीय व यूरेशियन प्लेट टकराव) से बना युवा वलित पर्वत है। (2) कश्मीर घाटी की 'करेवा' (Karewa) हिमनद चिकनी मिट्टी केसर (Zafran) की खेती के लिए प्रसिद्ध है। (3) प्रायद्वीपीय पठार गोंडवाना भूमि का हिस्सा है; अरावली विश्व के प्राचीनतम अवशिष्ट पर्वतों में से एक है। (4) पश्चिमी तटीय मैदान जलमग्न (कोंकण, कन्नड़, मालाबार) है जबकि पूर्वी तटीय मैदान उभरा हुआ (उत्कल, कोरोमंडल) और डेल्टा युक्त है। तुलनात्मक सारणी के अनुसार: हिमालय पर्वत — युवा वलित, गहरी घाटियाँ (एवरेस्ट, कंचनजंगा, नंगा पर्वत); उत्तरी मैदान — जलोढ़ निक्षेप, घनी आबादी (पंजाब, गंगा, ब्रह्मपुत्र मैदान); प्रायद्वीपीय पठार — प्राचीन रवेदार चट्टानें, खनिज भंडार (दक्कन, मालवा, छोटा नागपुर); द्वीप समूह — पर्वतीय व प्रवाल मूल (अंडमान-निकोबार, लक्षद्वीप)।",
+      "answerEn": "Geologically India comprises Peninsular Block, Himalayas, and Indo-Ganga-Brahmaputra Plain, and physiographically 6 major divisions from northern mountains to island groups. Core components: (1) Himalayas are young fold mountains formed by collision of Indian and Eurasian plates across Tethys Sea. (2) Karewa (glacial clay) formations of Kashmir Valley are famous for saffron (Zafran) cultivation. (3) Peninsular Plateau is part of Gondwanaland; Aravali is one of the world's oldest residual ranges. (4) Western coast is submerged (Konkan, Kannad, Malabar) favouring natural ports; Eastern coast is emergent (Utkal, Coromandel) with wide deltas. Key comparison: Himalayas — Young fold mountains, deep gorges (Everest, Kanchenjunga, Nanga Parbat); Northern Plains — Alluvial deposits, dense population (Punjab, Ganga, Brahmaputra Plains); Peninsular Plateau — Old crystalline rocks, mineral storehouse (Deccan, Malwa, Chotanagpur); Island Groups — Submerged volcanic & coral origin (Andaman-Nicobar, Lakshadweep)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'संरचना तथा भूआकृति विज्ञान' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Structure and Physiography' with examples.",
+      "answerHi": "तुलनात्मक विवरण (भारत के प्रमुख भू-आकृतिक खंड): हिमालय पर्वत — युवा वलित, गहरी घाटियाँ (एवरेस्ट, कंचनजंगा, नंगा पर्वत); उत्तरी मैदान — जलोढ़ निक्षेप, घनी आबादी (पंजाब, गंगा, ब्रह्मपुत्र मैदान); प्रायद्वीपीय पठार — प्राचीन रवेदार चट्टानें, खनिज भंडार (दक्कन, मालवा, छोटा नागपुर); द्वीप समूह — पर्वतीय व प्रवाल मूल (अंडमान-निकोबार, लक्षद्वीप)। इसके अतिरिक्त दक्कन का पठार (बेसाल्ट लावा निर्मित काली मिट्टी (रेगुर) वाला प्राचीन स्थिर भूखंड) तथा द्वीप समूह (अंडमान-निकोबार (बंगाल की खाड़ी, ज्वालामुखी/पर्वतीय, बैरन द्वीप) व लक्षद्वीप (अरब सागर, प्रवाल निर्मित)) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Major Physiographic Divisions): Himalayas — Young fold mountains, deep gorges (Everest, Kanchenjunga, Nanga Parbat); Northern Plains — Alluvial deposits, dense population (Punjab, Ganga, Brahmaputra Plains); Peninsular Plateau — Old crystalline rocks, mineral storehouse (Deccan, Malwa, Chotanagpur); Island Groups — Submerged volcanic & coral origin (Andaman-Nicobar, Lakshadweep). Furthermore, Deccan Plateau (Ancient stable block with basaltic lava flows and black regur soil) and Island Groups (Andaman-Nicobar (volcanic/submerged mountains, Barren Island) & Lakshadweep (coral atolls)) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'संरचना तथा भूआकृति विज्ञान' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Structure and Physiography' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) 10° चैनल अंडमान और निकोबार को तथा 8°/9° चैनल लक्षद्वीप-मिनीकॉय को अलग करते हैं। (2) बैरन द्वीप (अंडमान) भारत का एकमात्र सक्रिय ज्वालामुखी है। (3) थार मरुस्थल (मरूस्थली) में बरखान रेत के टीले, छत्रक शैल और लूनी मौसमी नदी पाई जाती है। (4) पश्चिमी व पूर्वी घाट: पश्चिमी घाट (सह्याद्रि, ऊँचे व सतत — अनाईमुडी 2,695 मी); पूर्वी घाट (असतत — महेंद्रगिरि)। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) 10° Channel separates Andaman from Nicobar; 9°/8° Channels divide Lakshadweep-Minicoy. (2) Barren Island in Andaman is India's only active volcano. (3) Thar Desert (Marusthali) features barchan dunes, mushroom rocks and seasonal Luni River. (4) Western & Eastern Ghats: Western Ghats (continuous Sahyadri — Anaimudi 2,695 m); Eastern Ghats (discontinuous — Mahendragiri). Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'संरचना तथा भूआकृति विज्ञान' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Structure and Physiography'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) मानचित्र कार्य: काराकोरम, लद्दाख, पीरपंजाल, अनाईमुडी, कंचनजंगा व पश्चिमी/पूर्वी घाट भरें। (2) तुलना: खादर vs बांगर तथा पश्चिमी तटीय मैदान vs पूर्वी तटीय मैदान के 4 अंतर लिखें। (3) प्रोजेक्ट: भारत की भूआकृतिक विविधता और कृषि-खनिज संसाधनों के संबंध पर चार्ट बनाएँ। (4) परीक्षा टिप: हिमालय के क्षेत्रीय विभाजन (कश्मीर, हिमाचल-उत्तराखंड, दार्जिलिंग-सिक्किम, अरुणाचल) जरूर पढ़ें। मौखिकी हेतु सभी मुख्य शब्द (भू-आकृतिक 6 प्रदेश, हिमालय के 3 भाग, भाबर, तराई, खादर, बांगर) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Map work: Mark Karakoram, Pir Panjal, Anaimudi, Kanchenjunga, Western & Eastern Ghats. (2) Comparison: Write 4 contrasts between Khadar vs Bhangar and Western vs Eastern Coastal Plains. (3) Project: Chart linking India's physiography with soil, agriculture and mineral wealth. (4) Exam tip: Revise regional Himalayan divisions (Kashmir, Himachal-Uttarakhand, Sikkim, Arunachal). Keep core terms (6 Physiographic Divisions, Three Ranges of Himalayas, Bhabar, Tarai, Khadar, Bhangar) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'संरचना तथा भूआकृति विज्ञान' के अंतर्गत किसका अर्थ \"1. उत्तर पर्वत, 2. उत्तरी मैदान, 3. प्रायद्वीपीय पठार, 4. मरुस्थल, 5. तटीय मैदान, 6. द्वीप समूह\" है?",
+      "questionEn": "Under 'Structure and Physiography', which concept means \"Northern Mountains, Northern Plains, Peninsular Plateau, Desert, Coastal Plains, Islands\"?",
+      "optionsHi": [
+        "भू-आकृतिक 6 प्रदेश",
+        "हिमालय के 3 भाग",
+        "भाबर, तराई, खादर, बांगर",
+        "दक्कन का पठार"
+      ],
+      "optionsEn": [
+        "6 Physiographic Divisions",
+        "Three Ranges of Himalayas",
+        "Bhabar, Tarai, Khadar, Bhangar",
+        "Deccan Plateau"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "भू-आकृतिक 6 प्रदेश: 1. उत्तर पर्वत, 2. उत्तरी मैदान, 3. प्रायद्वीपीय पठार, 4. मरुस्थल, 5. तटीय मैदान, 6. द्वीप समूह।",
+      "explanationEn": "6 Physiographic Divisions: Northern Mountains, Northern Plains, Peninsular Plateau, Desert, Coastal Plains, Islands."
+    },
+    {
+      "id": 2,
+      "questionHi": "'संरचना तथा भूआकृति विज्ञान' के अंतर्गत किसका अर्थ \"वृहद हिमालय (हिमाद्रि), लघु हिमालय (हिमाचल), तथा शिवालिक (बाह्य हिमालय)\" है?",
+      "questionEn": "Under 'Structure and Physiography', which concept means \"Great Himalayas (Himadri), Lesser Himalayas (Himachal), and Outer Himalayas (Shiwaliks)\"?",
+      "optionsHi": [
+        "भाबर, तराई, खादर, बांगर",
+        "हिमालय के 3 भाग",
+        "दक्कन का पठार",
+        "पश्चिमी व पूर्वी घाट"
+      ],
+      "optionsEn": [
+        "Bhabar, Tarai, Khadar, Bhangar",
+        "Three Ranges of Himalayas",
+        "Deccan Plateau",
+        "Western & Eastern Ghats"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "हिमालय के 3 भाग: वृहद हिमालय (हिमाद्रि), लघु हिमालय (हिमाचल), तथा शिवालिक (बाह्य हिमालय)।",
+      "explanationEn": "Three Ranges of Himalayas: Great Himalayas (Himadri), Lesser Himalayas (Himachal), and Outer Himalayas (Shiwaliks)."
+    },
+    {
+      "id": 3,
+      "questionHi": "'संरचना तथा भूआकृति विज्ञान' के अंतर्गत किसका अर्थ \"भाबर (कंकड़ पट्टी), तराई (दलदली), बांगर (पुरानी जलोढ़), खादर (नई उपजाऊ जलोढ़)\" है?",
+      "questionEn": "Under 'Structure and Physiography', which concept means \"Bhabar (pebble belt), Tarai (marshy), Bhangar (old alluvium), Khadar (fertile new alluvium)\"?",
+      "optionsHi": [
+        "दक्कन का पठार",
+        "पश्चिमी व पूर्वी घाट",
+        "भाबर, तराई, खादर, बांगर",
+        "द्वीप समूह"
+      ],
+      "optionsEn": [
+        "Deccan Plateau",
+        "Western & Eastern Ghats",
+        "Bhabar, Tarai, Khadar, Bhangar",
+        "Island Groups"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "भाबर, तराई, खादर, बांगर: भाबर (कंकड़ पट्टी), तराई (दलदली), बांगर (पुरानी जलोढ़), खादर (नई उपजाऊ जलोढ़)।",
+      "explanationEn": "Bhabar, Tarai, Khadar, Bhangar: Bhabar (pebble belt), Tarai (marshy), Bhangar (old alluvium), Khadar (fertile new alluvium)."
+    },
+    {
+      "id": 4,
+      "questionHi": "'संरचना तथा भूआकृति विज्ञान' के अंतर्गत किसका अर्थ \"बेसाल्ट लावा निर्मित काली मिट्टी (रेगुर) वाला प्राचीन स्थिर भूखंड\" है?",
+      "questionEn": "Under 'Structure and Physiography', which concept means \"Ancient stable block with basaltic lava flows and black regur soil\"?",
+      "optionsHi": [
+        "पश्चिमी व पूर्वी घाट",
+        "द्वीप समूह",
+        "भू-आकृतिक 6 प्रदेश",
+        "दक्कन का पठार"
+      ],
+      "optionsEn": [
+        "Western & Eastern Ghats",
+        "Island Groups",
+        "6 Physiographic Divisions",
+        "Deccan Plateau"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "दक्कन का पठार: बेसाल्ट लावा निर्मित काली मिट्टी (रेगुर) वाला प्राचीन स्थिर भूखंड।",
+      "explanationEn": "Deccan Plateau: Ancient stable block with basaltic lava flows and black regur soil."
+    },
+    {
+      "id": 5,
+      "questionHi": "'संरचना तथा भूआकृति विज्ञान' के अंतर्गत किसका अर्थ \"पश्चिमी घाट (सह्याद्रि, ऊँचे व सतत — अनाईमुडी 2,695 मी); पूर्वी घाट (असतत — महेंद्रगिरि)\" है?",
+      "questionEn": "Under 'Structure and Physiography', which concept means \"Western Ghats (continuous Sahyadri — Anaimudi 2,695 m); Eastern Ghats (discontinuous — Mahendragiri)\"?",
+      "optionsHi": [
+        "पश्चिमी व पूर्वी घाट",
+        "द्वीप समूह",
+        "भू-आकृतिक 6 प्रदेश",
+        "हिमालय के 3 भाग"
+      ],
+      "optionsEn": [
+        "Western & Eastern Ghats",
+        "Island Groups",
+        "6 Physiographic Divisions",
+        "Three Ranges of Himalayas"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "पश्चिमी व पूर्वी घाट: पश्चिमी घाट (सह्याद्रि, ऊँचे व सतत — अनाईमुडी 2,695 मी); पूर्वी घाट (असतत — महेंद्रगिरि)।",
+      "explanationEn": "Western & Eastern Ghats: Western Ghats (continuous Sahyadri — Anaimudi 2,695 m); Eastern Ghats (discontinuous — Mahendragiri)."
+    },
+    {
+      "id": 6,
+      "questionHi": "'संरचना तथा भूआकृति विज्ञान' के अंतर्गत किसका अर्थ \"अंडमान-निकोबार (बंगाल की खाड़ी, ज्वालामुखी/पर्वतीय, बैरन द्वीप) व लक्षद्वीप (अरब सागर, प्रवाल निर्मित)\" है?",
+      "questionEn": "Under 'Structure and Physiography', which concept means \"Andaman-Nicobar (volcanic/submerged mountains, Barren Island) & Lakshadweep (coral atolls)\"?",
+      "optionsHi": [
+        "भू-आकृतिक 6 प्रदेश",
+        "द्वीप समूह",
+        "हिमालय के 3 भाग",
+        "भाबर, तराई, खादर, बांगर"
+      ],
+      "optionsEn": [
+        "6 Physiographic Divisions",
+        "Island Groups",
+        "Three Ranges of Himalayas",
+        "Bhabar, Tarai, Khadar, Bhangar"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "द्वीप समूह: अंडमान-निकोबार (बंगाल की खाड़ी, ज्वालामुखी/पर्वतीय, बैरन द्वीप) व लक्षद्वीप (अरब सागर, प्रवाल निर्मित)।",
+      "explanationEn": "Island Groups: Andaman-Nicobar (volcanic/submerged mountains, Barren Island) & Lakshadweep (coral atolls)."
+    },
+    {
+      "id": 7,
+      "questionHi": "'भू-आकृतिक 6 प्रदेश' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes '6 Physiographic Divisions'?",
+      "optionsHi": [
+        "वृहद हिमालय (हिमाद्रि), लघु हिमालय (हिमाचल), तथा शिवालिक (बाह्य हिमालय)",
+        "भाबर (कंकड़ पट्टी), तराई (दलदली), बांगर (पुरानी जलोढ़), खादर (नई उपजाऊ जलोढ़)",
+        "1. उत्तर पर्वत, 2. उत्तरी मैदान, 3. प्रायद्वीपीय पठार, 4. मरुस्थल, 5. तटीय मैदान, 6. द्वीप समूह",
+        "बेसाल्ट लावा निर्मित काली मिट्टी (रेगुर) वाला प्राचीन स्थिर भूखंड"
+      ],
+      "optionsEn": [
+        "Great Himalayas (Himadri), Lesser Himalayas (Himachal), and Outer Himalayas (Shiwaliks)",
+        "Bhabar (pebble belt), Tarai (marshy), Bhangar (old alluvium), Khadar (fertile new alluvium)",
+        "Northern Mountains, Northern Plains, Peninsular Plateau, Desert, Coastal Plains, Islands",
+        "Ancient stable block with basaltic lava flows and black regur soil"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: भू-आकृतिक 6 प्रदेश का तात्पर्य 1. उत्तर पर्वत, 2. उत्तरी मैदान, 3. प्रायद्वीपीय पठार, 4. मरुस्थल, 5. तटीय मैदान, 6. द्वीप समूह है।",
+      "explanationEn": "Correct: 6 Physiographic Divisions means Northern Mountains, Northern Plains, Peninsular Plateau, Desert, Coastal Plains, Islands."
+    },
+    {
+      "id": 8,
+      "questionHi": "'हिमालय के 3 भाग' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Three Ranges of Himalayas'?",
+      "optionsHi": [
+        "भाबर (कंकड़ पट्टी), तराई (दलदली), बांगर (पुरानी जलोढ़), खादर (नई उपजाऊ जलोढ़)",
+        "बेसाल्ट लावा निर्मित काली मिट्टी (रेगुर) वाला प्राचीन स्थिर भूखंड",
+        "पश्चिमी घाट (सह्याद्रि, ऊँचे व सतत — अनाईमुडी 2,695 मी); पूर्वी घाट (असतत — महेंद्रगिरि)",
+        "वृहद हिमालय (हिमाद्रि), लघु हिमालय (हिमाचल), तथा शिवालिक (बाह्य हिमालय)"
+      ],
+      "optionsEn": [
+        "Bhabar (pebble belt), Tarai (marshy), Bhangar (old alluvium), Khadar (fertile new alluvium)",
+        "Ancient stable block with basaltic lava flows and black regur soil",
+        "Western Ghats (continuous Sahyadri — Anaimudi 2,695 m); Eastern Ghats (discontinuous — Mahendragiri)",
+        "Great Himalayas (Himadri), Lesser Himalayas (Himachal), and Outer Himalayas (Shiwaliks)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: हिमालय के 3 भाग का तात्पर्य वृहद हिमालय (हिमाद्रि), लघु हिमालय (हिमाचल), तथा शिवालिक (बाह्य हिमालय) है।",
+      "explanationEn": "Correct: Three Ranges of Himalayas means Great Himalayas (Himadri), Lesser Himalayas (Himachal), and Outer Himalayas (Shiwaliks)."
+    },
+    {
+      "id": 9,
+      "questionHi": "'भाबर, तराई, खादर, बांगर' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Bhabar, Tarai, Khadar, Bhangar'?",
+      "optionsHi": [
+        "भाबर (कंकड़ पट्टी), तराई (दलदली), बांगर (पुरानी जलोढ़), खादर (नई उपजाऊ जलोढ़)",
+        "बेसाल्ट लावा निर्मित काली मिट्टी (रेगुर) वाला प्राचीन स्थिर भूखंड",
+        "पश्चिमी घाट (सह्याद्रि, ऊँचे व सतत — अनाईमुडी 2,695 मी); पूर्वी घाट (असतत — महेंद्रगिरि)",
+        "अंडमान-निकोबार (बंगाल की खाड़ी, ज्वालामुखी/पर्वतीय, बैरन द्वीप) व लक्षद्वीप (अरब सागर, प्रवाल निर्मित)"
+      ],
+      "optionsEn": [
+        "Bhabar (pebble belt), Tarai (marshy), Bhangar (old alluvium), Khadar (fertile new alluvium)",
+        "Ancient stable block with basaltic lava flows and black regur soil",
+        "Western Ghats (continuous Sahyadri — Anaimudi 2,695 m); Eastern Ghats (discontinuous — Mahendragiri)",
+        "Andaman-Nicobar (volcanic/submerged mountains, Barren Island) & Lakshadweep (coral atolls)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: भाबर, तराई, खादर, बांगर का तात्पर्य भाबर (कंकड़ पट्टी), तराई (दलदली), बांगर (पुरानी जलोढ़), खादर (नई उपजाऊ जलोढ़) है।",
+      "explanationEn": "Correct: Bhabar, Tarai, Khadar, Bhangar means Bhabar (pebble belt), Tarai (marshy), Bhangar (old alluvium), Khadar (fertile new alluvium)."
+    },
+    {
+      "id": 10,
+      "questionHi": "'दक्कन का पठार' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Deccan Plateau'?",
+      "optionsHi": [
+        "पश्चिमी घाट (सह्याद्रि, ऊँचे व सतत — अनाईमुडी 2,695 मी); पूर्वी घाट (असतत — महेंद्रगिरि)",
+        "बेसाल्ट लावा निर्मित काली मिट्टी (रेगुर) वाला प्राचीन स्थिर भूखंड",
+        "अंडमान-निकोबार (बंगाल की खाड़ी, ज्वालामुखी/पर्वतीय, बैरन द्वीप) व लक्षद्वीप (अरब सागर, प्रवाल निर्मित)",
+        "1. उत्तर पर्वत, 2. उत्तरी मैदान, 3. प्रायद्वीपीय पठार, 4. मरुस्थल, 5. तटीय मैदान, 6. द्वीप समूह"
+      ],
+      "optionsEn": [
+        "Western Ghats (continuous Sahyadri — Anaimudi 2,695 m); Eastern Ghats (discontinuous — Mahendragiri)",
+        "Ancient stable block with basaltic lava flows and black regur soil",
+        "Andaman-Nicobar (volcanic/submerged mountains, Barren Island) & Lakshadweep (coral atolls)",
+        "Northern Mountains, Northern Plains, Peninsular Plateau, Desert, Coastal Plains, Islands"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: दक्कन का पठार का तात्पर्य बेसाल्ट लावा निर्मित काली मिट्टी (रेगुर) वाला प्राचीन स्थिर भूखंड है।",
+      "explanationEn": "Correct: Deccan Plateau means Ancient stable block with basaltic lava flows and black regur soil."
+    },
+    {
+      "id": 11,
+      "questionHi": "'पश्चिमी व पूर्वी घाट' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Western & Eastern Ghats'?",
+      "optionsHi": [
+        "अंडमान-निकोबार (बंगाल की खाड़ी, ज्वालामुखी/पर्वतीय, बैरन द्वीप) व लक्षद्वीप (अरब सागर, प्रवाल निर्मित)",
+        "1. उत्तर पर्वत, 2. उत्तरी मैदान, 3. प्रायद्वीपीय पठार, 4. मरुस्थल, 5. तटीय मैदान, 6. द्वीप समूह",
+        "पश्चिमी घाट (सह्याद्रि, ऊँचे व सतत — अनाईमुडी 2,695 मी); पूर्वी घाट (असतत — महेंद्रगिरि)",
+        "वृहद हिमालय (हिमाद्रि), लघु हिमालय (हिमाचल), तथा शिवालिक (बाह्य हिमालय)"
+      ],
+      "optionsEn": [
+        "Andaman-Nicobar (volcanic/submerged mountains, Barren Island) & Lakshadweep (coral atolls)",
+        "Northern Mountains, Northern Plains, Peninsular Plateau, Desert, Coastal Plains, Islands",
+        "Western Ghats (continuous Sahyadri — Anaimudi 2,695 m); Eastern Ghats (discontinuous — Mahendragiri)",
+        "Great Himalayas (Himadri), Lesser Himalayas (Himachal), and Outer Himalayas (Shiwaliks)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: पश्चिमी व पूर्वी घाट का तात्पर्य पश्चिमी घाट (सह्याद्रि, ऊँचे व सतत — अनाईमुडी 2,695 मी); पूर्वी घाट (असतत — महेंद्रगिरि) है।",
+      "explanationEn": "Correct: Western & Eastern Ghats means Western Ghats (continuous Sahyadri — Anaimudi 2,695 m); Eastern Ghats (discontinuous — Mahendragiri)."
+    },
+    {
+      "id": 12,
+      "questionHi": "'संरचना तथा भूआकृति विज्ञान' की मुख्य सारणी के अनुसार \"युवा वलित, गहरी घाटियाँ — एवरेस्ट, कंचनजंगा, नंगा पर्वत\" किससे जुड़ा है?",
+      "questionEn": "According to 'Structure and Physiography' summary, which matches \"Young fold mountains, deep gorges — Everest, Kanchenjunga, Nanga Parbat\"?",
+      "optionsHi": [
+        "हिमालय पर्वत",
+        "उत्तरी मैदान",
+        "प्रायद्वीपीय पठार",
+        "द्वीप समूह"
+      ],
+      "optionsEn": [
+        "Himalayas",
+        "Northern Plains",
+        "Peninsular Plateau",
+        "Island Groups"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार हिमालय पर्वत की विशेषता 'युवा वलित, गहरी घाटियाँ' (एवरेस्ट, कंचनजंगा, नंगा पर्वत) है।",
+      "explanationEn": "From the table, Himalayas corresponds to 'Young fold mountains, deep gorges' (Everest, Kanchenjunga, Nanga Parbat)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'संरचना तथा भूआकृति विज्ञान' की मुख्य सारणी के अनुसार \"जलोढ़ निक्षेप, घनी आबादी — पंजाब, गंगा, ब्रह्मपुत्र मैदान\" किससे जुड़ा है?",
+      "questionEn": "According to 'Structure and Physiography' summary, which matches \"Alluvial deposits, dense population — Punjab, Ganga, Brahmaputra Plains\"?",
+      "optionsHi": [
+        "प्रायद्वीपीय पठार",
+        "उत्तरी मैदान",
+        "द्वीप समूह",
+        "हिमालय पर्वत"
+      ],
+      "optionsEn": [
+        "Peninsular Plateau",
+        "Northern Plains",
+        "Island Groups",
+        "Himalayas"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार उत्तरी मैदान की विशेषता 'जलोढ़ निक्षेप, घनी आबादी' (पंजाब, गंगा, ब्रह्मपुत्र मैदान) है।",
+      "explanationEn": "From the table, Northern Plains corresponds to 'Alluvial deposits, dense population' (Punjab, Ganga, Brahmaputra Plains)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'संरचना तथा भूआकृति विज्ञान' की मुख्य सारणी के अनुसार \"प्राचीन रवेदार चट्टानें, खनिज भंडार — दक्कन, मालवा, छोटा नागपुर\" किससे जुड़ा है?",
+      "questionEn": "According to 'Structure and Physiography' summary, which matches \"Old crystalline rocks, mineral storehouse — Deccan, Malwa, Chotanagpur\"?",
+      "optionsHi": [
+        "द्वीप समूह",
+        "हिमालय पर्वत",
+        "प्रायद्वीपीय पठार",
+        "उत्तरी मैदान"
+      ],
+      "optionsEn": [
+        "Island Groups",
+        "Himalayas",
+        "Peninsular Plateau",
+        "Northern Plains"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार प्रायद्वीपीय पठार की विशेषता 'प्राचीन रवेदार चट्टानें, खनिज भंडार' (दक्कन, मालवा, छोटा नागपुर) है।",
+      "explanationEn": "From the table, Peninsular Plateau corresponds to 'Old crystalline rocks, mineral storehouse' (Deccan, Malwa, Chotanagpur)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'संरचना तथा भूआकृति विज्ञान' की मुख्य सारणी के अनुसार \"पर्वतीय व प्रवाल मूल — अंडमान-निकोबार, लक्षद्वीप\" किससे जुड़ा है?",
+      "questionEn": "According to 'Structure and Physiography' summary, which matches \"Submerged volcanic & coral origin — Andaman-Nicobar, Lakshadweep\"?",
+      "optionsHi": [
+        "हिमालय पर्वत",
+        "उत्तरी मैदान",
+        "प्रायद्वीपीय पठार",
+        "द्वीप समूह"
+      ],
+      "optionsEn": [
+        "Himalayas",
+        "Northern Plains",
+        "Peninsular Plateau",
+        "Island Groups"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार द्वीप समूह की विशेषता 'पर्वतीय व प्रवाल मूल' (अंडमान-निकोबार, लक्षद्वीप) है।",
+      "explanationEn": "From the table, Island Groups corresponds to 'Submerged volcanic & coral origin' (Andaman-Nicobar, Lakshadweep)."
+    }
+  ]
+}

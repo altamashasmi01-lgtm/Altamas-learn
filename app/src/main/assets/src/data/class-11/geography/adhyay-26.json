@@ -1,0 +1,596 @@
+{
+  "classNumber": 11,
+  "subjectKey": "geography",
+  "adhyayNumber": 26,
+  "labelHi": "अध्याय 26",
+  "labelEn": "Chapter 26",
+  "bookHi": "भूगोल में प्रयोगात्मक कार्य (भाग-1)",
+  "bookEn": "Practical Work in Geography (Part-I)",
+  "sectionHi": "प्रायोगिक अध्याय 6",
+  "sectionEn": "Practical 6",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "वायव फोटो, सुदूर संवेदन एवं मौसम मानचित्र",
+  "titleEn": "Aerial Photos, Remote Sensing & Weather Charts",
+  "subtitleHi": "वायव फोटोग्राफी, उपग्रह सुदूर संवेदन व IMD मौसम मानचित्र अध्ययन",
+  "subtitleEn": "Aerial photography, satellite remote sensing & IMD weather maps",
+  "summaryHi": "बिना भौतिक संपर्क के दूर से धरातल की जानकारी प्राप्त करना सुदूर संवेदन कहलाता है। साथ ही मौसम उपकरणों व IMD मौसम मानचित्रों से दाब, पवन व वर्षा का पूर्वानुमान लगाया जाता है।",
+  "summaryEn": "Remote Sensing gathers Earth surface data without physical contact via aerial cameras and satellites, while IMD weather instruments and synoptic charts track pressure, winds and rainfall.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "वायव फोटोग्राफी",
+      "termEn": "Aerial Photography",
+      "meaningHi": "हवाई जहाज से ऊर्ध्वाधर (Vertical, <3° झुकाव) या तिर्यक (Oblique) कैमरे द्वारा लिए गए धरातलीय चित्र",
+      "meaningEn": "Vertical (<3° tilt) or oblique photographs captured from aircraft for mapping"
+    },
+    {
+      "termHi": "सुदूर संवेदन (Remote Sensing)",
+      "termEn": "Remote Sensing",
+      "meaningHi": "विद्युत-चुंबकीय विकिरण (EMR) व उपग्रह संवेदकों (IRS, Cartosat, Landsat) द्वारा डेटा संग्रह",
+      "meaningEn": "Acquiring Earth observations via electromagnetic energy (EMR) sensors aboard satellites (IRS, Landsat)"
+    },
+    {
+      "termHi": "विभेदन (Resolution)",
+      "termEn": "Resolution Types",
+      "meaningHi": "स्थानिक (Pixel आकार), वर्णक्रमी (Spectral बैंड), रेडियोमीट्रिक व कालिक (Temporal पुनरावृत्ति)",
+      "meaningEn": "Spatial (pixel detail), Spectral (wavelength bands), Radiometric & Temporal (revisit frequency)"
+    },
+    {
+      "termHi": "FCC (आभासी रंग संयोजन)",
+      "termEn": "False Colour Composite",
+      "meaningHi": "सुदूर संवेदन में अवरक्त (NIR) के उपयोग से स्वस्थ वनस्पति का 'चमकीला लाल' दिखना व जल का गहरा नीला/काला दिखना",
+      "meaningEn": "NIR band rendering healthy vegetation bright red and clear water dark blue/black"
+    },
+    {
+      "termHi": "मौसम उपकरण",
+      "termEn": "Weather Instruments",
+      "meaningHi": "थर्मामीटर (तापमान), बैरोमीटर (वायुदाब), एनीमोमीटर (पवन गति), विंड वेन (दिशा), रेन गेज (वर्षा), हाइग्रोमीटर (आर्द्रता)",
+      "meaningEn": "Thermometer, Barometer, Anemometer, Wind Vane, Rain Gauge & Hygrometer"
+    },
+    {
+      "termHi": "समदाब रेखाएँ (Isobars)",
+      "termEn": "Isobars on Weather Charts",
+      "meaningHi": "समान वायुदाब (मिलीबार/hPa) वाले स्थानों को मिलाने वाली रेखाएँ — पास-पास समदाब रेखाएँ तेज हवा का संकेत हैं",
+      "meaningEn": "Lines joining equal atmospheric pressure (hPa/mb) — steep gradient signals strong winds"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "बिना भौतिक संपर्क के दूर से धरातल की जानकारी प्राप्त करना सुदूर संवेदन कहलाता है। साथ ही मौसम उपकरणों व IMD मौसम मानचित्रों से दाब, पवन व वर्षा का पूर्वानुमान लगाया जाता है।",
+        "पुस्तक संदर्भ: 'भूगोल में प्रयोगात्मक कार्य (भाग-1)' (प्रायोगिक अध्याय 6) के अंतर्गत 'वायव फोटो, सुदूर संवेदन एवं मौसम मानचित्र' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: वायव फोटोग्राफी — हवाई जहाज से ऊर्ध्वाधर (Vertical, <3° झुकाव) या तिर्यक (Oblique) कैमरे द्वारा लिए गए धरातलीय चित्र।",
+        "पूरक सिद्धांत: सुदूर संवेदन (Remote Sensing) — विद्युत-चुंबकीय विकिरण (EMR) व उपग्रह संवेदकों (IRS, Cartosat, Landsat) द्वारा डेटा संग्रह।"
+      ],
+      "pointsEn": [
+        "Remote Sensing gathers Earth surface data without physical contact via aerial cameras and satellites, while IMD weather instruments and synoptic charts track pressure, winds and rainfall.",
+        "Textbook context: Within 'Practical Work in Geography (Part-I)' (Practical 6), 'Aerial Photos, Remote Sensing & Weather Charts' builds foundational mastery.",
+        "Core concept: Aerial Photography — Vertical (<3° tilt) or oblique photographs captured from aircraft for mapping.",
+        "Supporting idea: Remote Sensing — Acquiring Earth observations via electromagnetic energy (EMR) sensors aboard satellites (IRS, Landsat)."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "भारत में भारतीय अंतरिक्ष अनुसंधान संगठन (ISRO) के IRS, Cartosat व Resourcesat उपग्रह कृषि, वन व आपदा निगरानी करते हैं।",
+        "सक्रिय संवेदक (RADAR) स्वयं ऊर्जा भेजते हैं (रात/बादलों में भी काम), जबकि निष्क्रिय संवेदक सूर्य प्रकाश का परावर्तन मापते हैं।",
+        "भारतीय मौसम विज्ञान विभाग (IMD, नई दिल्ली) दैनिक सिनॉप्टिक मौसम मानचित्र जारी करता है।",
+        "मौसम चार्ट पर छोटे वृत्त (0/8 से 8/8 छायांकित) मेघाच्छादन (Cloud cover) व पंखदार तीर (Wind barbs) पवन गति-दिशा दिखाते हैं।"
+      ],
+      "pointsEn": [
+        "ISRO's IRS, Cartosat and Resourcesat satellites support Indian agriculture, forestry and flood monitoring.",
+        "Active sensors (RADAR/LiDAR) emit their own signal (all-weather); Passive sensors rely on reflected sunlight.",
+        "India Meteorological Department (IMD, New Delhi) publishes daily synoptic weather charts.",
+        "Weather symbols use shaded circles (okta cloud cover) and feathered arrows (wind speed in knots)."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "स्पेक्ट्रल हस्ताक्षर (Spectral Signature) द्वारा सूखी मिट्टी, स्वस्थ फसल और प्रदूषित जल में स्पष्ट अंतर पहचाना जाता है।",
+        "बैरोमीटर में दाब का अचानक गिरना तूफान/चक्रवात आने की चेतावनी है।",
+        "स्टीरियोस्कोप की सहायता से अतिव्यापी (Overlapping) वायव फोटो को 3D में देखा जाता है।",
+        "GIS + GPS + सुदूर संवेदन (भू-सूचना विज्ञान) आधुनिक स्मार्ट सिटी व आपदा मानचित्रण की रीढ़ हैं।",
+        "सारणी त्वरित बिंदु: बैरोमीटर — वायुमंडलीय दाब (mb/hPa) (चक्रवात व मौसम बदलाव पूर्वानुमान); एनीमोमीटर व विंड वेन — पवन गति व दिशा (मानसून पवन तंत्र व विमानन); IRS / Cartosat (निष्क्रिय) — विद्युत-चुंबकीय परावर्तन (फसल स्वास्थ्य, शहरी व वन मानचित्रण); IMD सिनॉप्टिक चार्ट — समदाब रेखाएँ व वाताग्र (दैनिक राष्ट्रीय मौसम पूर्वानुमान)।"
+      ],
+      "pointsEn": [
+        "Unique spectral signatures distinguish healthy crops, barren soil and turbid water.",
+        "A sharp barometric pressure drop warns of approaching storm or cyclone.",
+        "Stereoscopes enable 3D terrain viewing from overlapping vertical aerial photo pairs.",
+        "Integration of RS, GIS and GPS forms Geoinformatics used in urban planning and disaster response.",
+        "Quick table highlight: Barometer — Atmospheric pressure (mb/hPa) (Cyclone & storm forecasting); Anemometer & Wind Vane — Wind speed & direction (Aviation & monsoon tracking); IRS / Cartosat — Reflected EMR bands (Crop health, urban & forest mapping); IMD Synoptic Chart — Isobars, cloud okta & fronts (Daily national weather prediction)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "वायव फोटोग्राफी — हवाई जहाज से ऊर्ध्वाधर (Vertical, <3° झुकाव) या तिर्यक (Oblique) कैमरे द्वारा लिए गए धरातलीय चित्र।",
+        "सुदूर संवेदन (Remote Sensing) — विद्युत-चुंबकीय विकिरण (EMR) व उपग्रह संवेदकों (IRS, Cartosat, Landsat) द्वारा डेटा संग्रह।",
+        "विभेदन (Resolution) — स्थानिक (Pixel आकार), वर्णक्रमी (Spectral बैंड), रेडियोमीट्रिक व कालिक (Temporal पुनरावृत्ति)।",
+        "FCC (आभासी रंग संयोजन) — सुदूर संवेदन में अवरक्त (NIR) के उपयोग से स्वस्थ वनस्पति का 'चमकीला लाल' दिखना व जल का गहरा नीला/काला दिखना।",
+        "मौसम उपकरण — थर्मामीटर (तापमान), बैरोमीटर (वायुदाब), एनीमोमीटर (पवन गति), विंड वेन (दिशा), रेन गेज (वर्षा), हाइग्रोमीटर (आर्द्रता)।",
+        "समदाब रेखाएँ (Isobars) — समान वायुदाब (मिलीबार/hPa) वाले स्थानों को मिलाने वाली रेखाएँ — पास-पास समदाब रेखाएँ तेज हवा का संकेत हैं।"
+      ],
+      "pointsEn": [
+        "Aerial Photography — Vertical (<3° tilt) or oblique photographs captured from aircraft for mapping.",
+        "Remote Sensing — Acquiring Earth observations via electromagnetic energy (EMR) sensors aboard satellites (IRS, Landsat).",
+        "Resolution Types — Spatial (pixel detail), Spectral (wavelength bands), Radiometric & Temporal (revisit frequency).",
+        "False Colour Composite — NIR band rendering healthy vegetation bright red and clear water dark blue/black.",
+        "Weather Instruments — Thermometer, Barometer, Anemometer, Wind Vane, Rain Gauge & Hygrometer.",
+        "Isobars on Weather Charts — Lines joining equal atmospheric pressure (hPa/mb) — steep gradient signals strong winds."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "प्रायोगिक अभ्यास: जनवरी व जुलाई के एक-एक IMD मौसम मानचित्र से उच्च दाब (H), निम्न दाब (L) व पवन दिशा की व्याख्या करें।",
+        "गतिविधि: वर्णक्रमी परावर्तन आरेख (वनस्पति, मिट्टी, जल) बनाकर FCC रंग समझें।",
+        "प्रतीक चार्ट: ओलावृष्टि, कोहरा, धूल भरी आंधी व शांत पवन के 8 IMD मौसम चिह्न अभ्यास पुस्तिका में बनाएँ।",
+        "वाइवा टिप: 'FCC में पेड़ लाल क्यों दिखते हैं?' — क्योंकि क्लोरोफिल नियर-इंफ्रारेड (NIR) को तीव्र परावर्तित करता है जिसे लाल चैनल से जोड़ा जाता है।"
+      ],
+      "pointsEn": [
+        "Lab interpretation: Read January (winter high pressure) and July (monsoon trough 'L') IMD weather charts.",
+        "Activity: Plot spectral reflectance curves of water, dry soil and green vegetation.",
+        "Symbol sheet: Draw 8 IMD weather symbols (mist, fog, hail, thunderstorm, calm, Beaufort barbs).",
+        "Viva tip: Explain clearly why healthy vegetation appears bright red in False Colour Composites."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "सुदूर संवेदन संवेदक एवं मौसम उपकरण सारणी",
+      "titleEn": "Remote Sensing & Meteorological Instruments",
+      "headersHi": [
+        "उपकरण / तकनीक",
+        "मापन विषय",
+        "प्रमुख उपयोग"
+      ],
+      "headersEn": [
+        "Instrument / Tech",
+        "Measures",
+        "Key Application"
+      ],
+      "rowsHi": [
+        [
+          "बैरोमीटर",
+          "वायुमंडलीय दाब (mb/hPa)",
+          "चक्रवात व मौसम बदलाव पूर्वानुमान"
+        ],
+        [
+          "एनीमोमीटर व विंड वेन",
+          "पवन गति व दिशा",
+          "मानसून पवन तंत्र व विमानन"
+        ],
+        [
+          "IRS / Cartosat (निष्क्रिय)",
+          "विद्युत-चुंबकीय परावर्तन",
+          "फसल स्वास्थ्य, शहरी व वन मानचित्रण"
+        ],
+        [
+          "IMD सिनॉप्टिक चार्ट",
+          "समदाब रेखाएँ व वाताग्र",
+          "दैनिक राष्ट्रीय मौसम पूर्वानुमान"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Barometer",
+          "Atmospheric pressure (mb/hPa)",
+          "Cyclone & storm forecasting"
+        ],
+        [
+          "Anemometer & Wind Vane",
+          "Wind speed & direction",
+          "Aviation & monsoon tracking"
+        ],
+        [
+          "IRS / Cartosat",
+          "Reflected EMR bands",
+          "Crop health, urban & forest mapping"
+        ],
+        [
+          "IMD Synoptic Chart",
+          "Isobars, cloud okta & fronts",
+          "Daily national weather prediction"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'वायव फोटो, सुदूर संवेदन एवं मौसम मानचित्र' अध्याय के संदर्भ में 'वायव फोटोग्राफी' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Aerial Photography' in the context of 'Aerial Photos, Remote Sensing & Weather Charts'.",
+      "answerHi": "वायव फोटोग्राफी: हवाई जहाज से ऊर्ध्वाधर (Vertical, <3° झुकाव) या तिर्यक (Oblique) कैमरे द्वारा लिए गए धरातलीय चित्र।",
+      "answerEn": "Aerial Photography: Vertical (<3° tilt) or oblique photographs captured from aircraft for mapping."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'सुदूर संवेदन (Remote Sensing)' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Remote Sensing'?",
+      "answerHi": "सुदूर संवेदन (Remote Sensing): विद्युत-चुंबकीय विकिरण (EMR) व उपग्रह संवेदकों (IRS, Cartosat, Landsat) द्वारा डेटा संग्रह।",
+      "answerEn": "Remote Sensing: Acquiring Earth observations via electromagnetic energy (EMR) sensors aboard satellites (IRS, Landsat)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'वायव फोटो, सुदूर संवेदन एवं मौसम मानचित्र' में 'विभेदन (Resolution)' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Resolution Types' in 'Aerial Photos, Remote Sensing & Weather Charts' in one sentence.",
+      "answerHi": "विभेदन (Resolution) का अर्थ स्थानिक (Pixel आकार), वर्णक्रमी (Spectral बैंड), रेडियोमीट्रिक व कालिक (Temporal पुनरावृत्ति) है।",
+      "answerEn": "Resolution Types refers to Spatial (pixel detail), Spectral (wavelength bands), Radiometric & Temporal (revisit frequency)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'FCC (आभासी रंग संयोजन)' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'False Colour Composite' used?",
+      "answerHi": "FCC (आभासी रंग संयोजन): सुदूर संवेदन में अवरक्त (NIR) के उपयोग से स्वस्थ वनस्पति का 'चमकीला लाल' दिखना व जल का गहरा नीला/काला दिखना।",
+      "answerEn": "False Colour Composite: NIR band rendering healthy vegetation bright red and clear water dark blue/black."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'वायव फोटो, सुदूर संवेदन एवं मौसम मानचित्र' में 'वायव फोटोग्राफी' और 'सुदूर संवेदन (Remote Sensing)' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Aerial Photography' and 'Remote Sensing' in 'Aerial Photos, Remote Sensing & Weather Charts'.",
+      "answerHi": "(1) वायव फोटोग्राफी: हवाई जहाज से ऊर्ध्वाधर (Vertical, <3° झुकाव) या तिर्यक (Oblique) कैमरे द्वारा लिए गए धरातलीय चित्र। (2) सुदूर संवेदन (Remote Sensing): विद्युत-चुंबकीय विकिरण (EMR) व उपग्रह संवेदकों (IRS, Cartosat, Landsat) द्वारा डेटा संग्रह। (3) भारत में भारतीय अंतरिक्ष अनुसंधान संगठन (ISRO) के IRS, Cartosat व Resourcesat उपग्रह कृषि, वन व आपदा निगरानी करते हैं।",
+      "answerEn": "(1) Aerial Photography: Vertical (<3° tilt) or oblique photographs captured from aircraft for mapping. (2) Remote Sensing: Acquiring Earth observations via electromagnetic energy (EMR) sensors aboard satellites (IRS, Landsat). (3) ISRO's IRS, Cartosat and Resourcesat satellites support Indian agriculture, forestry and flood monitoring."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'विभेदन (Resolution)' तथा 'मौसम उपकरण' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Resolution Types' and 'Weather Instruments'.",
+      "answerHi": "(1) विभेदन (Resolution): स्थानिक (Pixel आकार), वर्णक्रमी (Spectral बैंड), रेडियोमीट्रिक व कालिक (Temporal पुनरावृत्ति)। (2) मौसम उपकरण: थर्मामीटर (तापमान), बैरोमीटर (वायुदाब), एनीमोमीटर (पवन गति), विंड वेन (दिशा), रेन गेज (वर्षा), हाइग्रोमीटर (आर्द्रता)। (3) व्यावहारिक पक्ष: स्पेक्ट्रल हस्ताक्षर (Spectral Signature) द्वारा सूखी मिट्टी, स्वस्थ फसल और प्रदूषित जल में स्पष्ट अंतर पहचाना जाता है।",
+      "answerEn": "(1) Resolution Types: Spatial (pixel detail), Spectral (wavelength bands), Radiometric & Temporal (revisit frequency). (2) Weather Instruments: Thermometer, Barometer, Anemometer, Wind Vane, Rain Gauge & Hygrometer. (3) Practical relevance: Unique spectral signatures distinguish healthy crops, barren soil and turbid water."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'वायव फोटो, सुदूर संवेदन एवं मौसम मानचित्र' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Aerial Photos, Remote Sensing & Weather Charts' in three points.",
+      "answerHi": "(1) स्पेक्ट्रल हस्ताक्षर (Spectral Signature) द्वारा सूखी मिट्टी, स्वस्थ फसल और प्रदूषित जल में स्पष्ट अंतर पहचाना जाता है। (2) बैरोमीटर में दाब का अचानक गिरना तूफान/चक्रवात आने की चेतावनी है। (3) स्टीरियोस्कोप की सहायता से अतिव्यापी (Overlapping) वायव फोटो को 3D में देखा जाता है।",
+      "answerEn": "(1) Unique spectral signatures distinguish healthy crops, barren soil and turbid water. (2) A sharp barometric pressure drop warns of approaching storm or cyclone. (3) Stereoscopes enable 3D terrain viewing from overlapping vertical aerial photo pairs."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'वायव फोटो, सुदूर संवेदन एवं मौसम मानचित्र' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Aerial Photos, Remote Sensing & Weather Charts'.",
+      "answerHi": "(1) प्रायोगिक अभ्यास: जनवरी व जुलाई के एक-एक IMD मौसम मानचित्र से उच्च दाब (H), निम्न दाब (L) व पवन दिशा की व्याख्या करें। (2) गतिविधि: वर्णक्रमी परावर्तन आरेख (वनस्पति, मिट्टी, जल) बनाकर FCC रंग समझें। (3) प्रतीक चार्ट: ओलावृष्टि, कोहरा, धूल भरी आंधी व शांत पवन के 8 IMD मौसम चिह्न अभ्यास पुस्तिका में बनाएँ।",
+      "answerEn": "(1) Lab interpretation: Read January (winter high pressure) and July (monsoon trough 'L') IMD weather charts. (2) Activity: Plot spectral reflectance curves of water, dry soil and green vegetation. (3) Symbol sheet: Draw 8 IMD weather symbols (mist, fog, hail, thunderstorm, calm, Beaufort barbs)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'वायव फोटो, सुदूर संवेदन एवं मौसम मानचित्र' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Aerial Photos, Remote Sensing & Weather Charts'.",
+      "answerHi": "बिना भौतिक संपर्क के दूर से धरातल की जानकारी प्राप्त करना सुदूर संवेदन कहलाता है। साथ ही मौसम उपकरणों व IMD मौसम मानचित्रों से दाब, पवन व वर्षा का पूर्वानुमान लगाया जाता है। मुख्य घटक: (1) भारत में भारतीय अंतरिक्ष अनुसंधान संगठन (ISRO) के IRS, Cartosat व Resourcesat उपग्रह कृषि, वन व आपदा निगरानी करते हैं। (2) सक्रिय संवेदक (RADAR) स्वयं ऊर्जा भेजते हैं (रात/बादलों में भी काम), जबकि निष्क्रिय संवेदक सूर्य प्रकाश का परावर्तन मापते हैं। (3) भारतीय मौसम विज्ञान विभाग (IMD, नई दिल्ली) दैनिक सिनॉप्टिक मौसम मानचित्र जारी करता है। (4) मौसम चार्ट पर छोटे वृत्त (0/8 से 8/8 छायांकित) मेघाच्छादन (Cloud cover) व पंखदार तीर (Wind barbs) पवन गति-दिशा दिखाते हैं। तुलनात्मक सारणी के अनुसार: बैरोमीटर — वायुमंडलीय दाब (mb/hPa) (चक्रवात व मौसम बदलाव पूर्वानुमान); एनीमोमीटर व विंड वेन — पवन गति व दिशा (मानसून पवन तंत्र व विमानन); IRS / Cartosat (निष्क्रिय) — विद्युत-चुंबकीय परावर्तन (फसल स्वास्थ्य, शहरी व वन मानचित्रण); IMD सिनॉप्टिक चार्ट — समदाब रेखाएँ व वाताग्र (दैनिक राष्ट्रीय मौसम पूर्वानुमान)।",
+      "answerEn": "Remote Sensing gathers Earth surface data without physical contact via aerial cameras and satellites, while IMD weather instruments and synoptic charts track pressure, winds and rainfall. Core components: (1) ISRO's IRS, Cartosat and Resourcesat satellites support Indian agriculture, forestry and flood monitoring. (2) Active sensors (RADAR/LiDAR) emit their own signal (all-weather); Passive sensors rely on reflected sunlight. (3) India Meteorological Department (IMD, New Delhi) publishes daily synoptic weather charts. (4) Weather symbols use shaded circles (okta cloud cover) and feathered arrows (wind speed in knots). Key comparison: Barometer — Atmospheric pressure (mb/hPa) (Cyclone & storm forecasting); Anemometer & Wind Vane — Wind speed & direction (Aviation & monsoon tracking); IRS / Cartosat — Reflected EMR bands (Crop health, urban & forest mapping); IMD Synoptic Chart — Isobars, cloud okta & fronts (Daily national weather prediction)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'वायव फोटो, सुदूर संवेदन एवं मौसम मानचित्र' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Aerial Photos, Remote Sensing & Weather Charts' with examples.",
+      "answerHi": "तुलनात्मक विवरण (सुदूर संवेदन संवेदक एवं मौसम उपकरण सारणी): बैरोमीटर — वायुमंडलीय दाब (mb/hPa) (चक्रवात व मौसम बदलाव पूर्वानुमान); एनीमोमीटर व विंड वेन — पवन गति व दिशा (मानसून पवन तंत्र व विमानन); IRS / Cartosat (निष्क्रिय) — विद्युत-चुंबकीय परावर्तन (फसल स्वास्थ्य, शहरी व वन मानचित्रण); IMD सिनॉप्टिक चार्ट — समदाब रेखाएँ व वाताग्र (दैनिक राष्ट्रीय मौसम पूर्वानुमान)। इसके अतिरिक्त FCC (आभासी रंग संयोजन) (सुदूर संवेदन में अवरक्त (NIR) के उपयोग से स्वस्थ वनस्पति का 'चमकीला लाल' दिखना व जल का गहरा नीला/काला दिखना) तथा समदाब रेखाएँ (Isobars) (समान वायुदाब (मिलीबार/hPa) वाले स्थानों को मिलाने वाली रेखाएँ — पास-पास समदाब रेखाएँ तेज हवा का संकेत हैं) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Remote Sensing & Meteorological Instruments): Barometer — Atmospheric pressure (mb/hPa) (Cyclone & storm forecasting); Anemometer & Wind Vane — Wind speed & direction (Aviation & monsoon tracking); IRS / Cartosat — Reflected EMR bands (Crop health, urban & forest mapping); IMD Synoptic Chart — Isobars, cloud okta & fronts (Daily national weather prediction). Furthermore, False Colour Composite (NIR band rendering healthy vegetation bright red and clear water dark blue/black) and Isobars on Weather Charts (Lines joining equal atmospheric pressure (hPa/mb) — steep gradient signals strong winds) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'वायव फोटो, सुदूर संवेदन एवं मौसम मानचित्र' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Aerial Photos, Remote Sensing & Weather Charts' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) स्पेक्ट्रल हस्ताक्षर (Spectral Signature) द्वारा सूखी मिट्टी, स्वस्थ फसल और प्रदूषित जल में स्पष्ट अंतर पहचाना जाता है। (2) बैरोमीटर में दाब का अचानक गिरना तूफान/चक्रवात आने की चेतावनी है। (3) स्टीरियोस्कोप की सहायता से अतिव्यापी (Overlapping) वायव फोटो को 3D में देखा जाता है। (4) मौसम उपकरण: थर्मामीटर (तापमान), बैरोमीटर (वायुदाब), एनीमोमीटर (पवन गति), विंड वेन (दिशा), रेन गेज (वर्षा), हाइग्रोमीटर (आर्द्रता)। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Unique spectral signatures distinguish healthy crops, barren soil and turbid water. (2) A sharp barometric pressure drop warns of approaching storm or cyclone. (3) Stereoscopes enable 3D terrain viewing from overlapping vertical aerial photo pairs. (4) Weather Instruments: Thermometer, Barometer, Anemometer, Wind Vane, Rain Gauge & Hygrometer. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'वायव फोटो, सुदूर संवेदन एवं मौसम मानचित्र' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Aerial Photos, Remote Sensing & Weather Charts'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) प्रायोगिक अभ्यास: जनवरी व जुलाई के एक-एक IMD मौसम मानचित्र से उच्च दाब (H), निम्न दाब (L) व पवन दिशा की व्याख्या करें। (2) गतिविधि: वर्णक्रमी परावर्तन आरेख (वनस्पति, मिट्टी, जल) बनाकर FCC रंग समझें। (3) प्रतीक चार्ट: ओलावृष्टि, कोहरा, धूल भरी आंधी व शांत पवन के 8 IMD मौसम चिह्न अभ्यास पुस्तिका में बनाएँ। (4) वाइवा टिप: 'FCC में पेड़ लाल क्यों दिखते हैं?' — क्योंकि क्लोरोफिल नियर-इंफ्रारेड (NIR) को तीव्र परावर्तित करता है जिसे लाल चैनल से जोड़ा जाता है। मौखिकी हेतु सभी मुख्य शब्द (वायव फोटोग्राफी, सुदूर संवेदन (Remote Sensing), विभेदन (Resolution)) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Lab interpretation: Read January (winter high pressure) and July (monsoon trough 'L') IMD weather charts. (2) Activity: Plot spectral reflectance curves of water, dry soil and green vegetation. (3) Symbol sheet: Draw 8 IMD weather symbols (mist, fog, hail, thunderstorm, calm, Beaufort barbs). (4) Viva tip: Explain clearly why healthy vegetation appears bright red in False Colour Composites. Keep core terms (Aerial Photography, Remote Sensing, Resolution Types) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'वायव फोटो, सुदूर संवेदन एवं मौसम मानचित्र' के अंतर्गत किसका अर्थ \"हवाई जहाज से ऊर्ध्वाधर (Vertical, <3° झुकाव) या तिर्यक (Oblique) कैमरे द्वारा लिए गए धरातलीय चित्र\" है?",
+      "questionEn": "Under 'Aerial Photos, Remote Sensing & Weather Charts', which concept means \"Vertical (<3° tilt) or oblique photographs captured from aircraft for mapping\"?",
+      "optionsHi": [
+        "सुदूर संवेदन (Remote Sensing)",
+        "विभेदन (Resolution)",
+        "वायव फोटोग्राफी",
+        "FCC (आभासी रंग संयोजन)"
+      ],
+      "optionsEn": [
+        "Remote Sensing",
+        "Resolution Types",
+        "Aerial Photography",
+        "False Colour Composite"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "वायव फोटोग्राफी: हवाई जहाज से ऊर्ध्वाधर (Vertical, <3° झुकाव) या तिर्यक (Oblique) कैमरे द्वारा लिए गए धरातलीय चित्र।",
+      "explanationEn": "Aerial Photography: Vertical (<3° tilt) or oblique photographs captured from aircraft for mapping."
+    },
+    {
+      "id": 2,
+      "questionHi": "'वायव फोटो, सुदूर संवेदन एवं मौसम मानचित्र' के अंतर्गत किसका अर्थ \"विद्युत-चुंबकीय विकिरण (EMR) व उपग्रह संवेदकों (IRS, Cartosat, Landsat) द्वारा डेटा संग्रह\" है?",
+      "questionEn": "Under 'Aerial Photos, Remote Sensing & Weather Charts', which concept means \"Acquiring Earth observations via electromagnetic energy (EMR) sensors aboard satellites (IRS, Landsat)\"?",
+      "optionsHi": [
+        "विभेदन (Resolution)",
+        "FCC (आभासी रंग संयोजन)",
+        "मौसम उपकरण",
+        "सुदूर संवेदन (Remote Sensing)"
+      ],
+      "optionsEn": [
+        "Resolution Types",
+        "False Colour Composite",
+        "Weather Instruments",
+        "Remote Sensing"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सुदूर संवेदन (Remote Sensing): विद्युत-चुंबकीय विकिरण (EMR) व उपग्रह संवेदकों (IRS, Cartosat, Landsat) द्वारा डेटा संग्रह।",
+      "explanationEn": "Remote Sensing: Acquiring Earth observations via electromagnetic energy (EMR) sensors aboard satellites (IRS, Landsat)."
+    },
+    {
+      "id": 3,
+      "questionHi": "'वायव फोटो, सुदूर संवेदन एवं मौसम मानचित्र' के अंतर्गत किसका अर्थ \"स्थानिक (Pixel आकार), वर्णक्रमी (Spectral बैंड), रेडियोमीट्रिक व कालिक (Temporal पुनरावृत्ति)\" है?",
+      "questionEn": "Under 'Aerial Photos, Remote Sensing & Weather Charts', which concept means \"Spatial (pixel detail), Spectral (wavelength bands), Radiometric & Temporal (revisit frequency)\"?",
+      "optionsHi": [
+        "विभेदन (Resolution)",
+        "FCC (आभासी रंग संयोजन)",
+        "मौसम उपकरण",
+        "समदाब रेखाएँ (Isobars)"
+      ],
+      "optionsEn": [
+        "Resolution Types",
+        "False Colour Composite",
+        "Weather Instruments",
+        "Isobars on Weather Charts"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "विभेदन (Resolution): स्थानिक (Pixel आकार), वर्णक्रमी (Spectral बैंड), रेडियोमीट्रिक व कालिक (Temporal पुनरावृत्ति)।",
+      "explanationEn": "Resolution Types: Spatial (pixel detail), Spectral (wavelength bands), Radiometric & Temporal (revisit frequency)."
+    },
+    {
+      "id": 4,
+      "questionHi": "'वायव फोटो, सुदूर संवेदन एवं मौसम मानचित्र' के अंतर्गत किसका अर्थ \"सुदूर संवेदन में अवरक्त (NIR) के उपयोग से स्वस्थ वनस्पति का 'चमकीला लाल' दिखना व जल का गहरा नीला/काला दिखना\" है?",
+      "questionEn": "Under 'Aerial Photos, Remote Sensing & Weather Charts', which concept means \"NIR band rendering healthy vegetation bright red and clear water dark blue/black\"?",
+      "optionsHi": [
+        "मौसम उपकरण",
+        "FCC (आभासी रंग संयोजन)",
+        "समदाब रेखाएँ (Isobars)",
+        "वायव फोटोग्राफी"
+      ],
+      "optionsEn": [
+        "Weather Instruments",
+        "False Colour Composite",
+        "Isobars on Weather Charts",
+        "Aerial Photography"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "FCC (आभासी रंग संयोजन): सुदूर संवेदन में अवरक्त (NIR) के उपयोग से स्वस्थ वनस्पति का 'चमकीला लाल' दिखना व जल का गहरा नीला/काला दिखना।",
+      "explanationEn": "False Colour Composite: NIR band rendering healthy vegetation bright red and clear water dark blue/black."
+    },
+    {
+      "id": 5,
+      "questionHi": "'वायव फोटो, सुदूर संवेदन एवं मौसम मानचित्र' के अंतर्गत किसका अर्थ \"थर्मामीटर (तापमान), बैरोमीटर (वायुदाब), एनीमोमीटर (पवन गति), विंड वेन (दिशा), रेन गेज (वर्षा), हाइग्रोमीटर (आर्द्रता)\" है?",
+      "questionEn": "Under 'Aerial Photos, Remote Sensing & Weather Charts', which concept means \"Thermometer, Barometer, Anemometer, Wind Vane, Rain Gauge & Hygrometer\"?",
+      "optionsHi": [
+        "समदाब रेखाएँ (Isobars)",
+        "वायव फोटोग्राफी",
+        "मौसम उपकरण",
+        "सुदूर संवेदन (Remote Sensing)"
+      ],
+      "optionsEn": [
+        "Isobars on Weather Charts",
+        "Aerial Photography",
+        "Weather Instruments",
+        "Remote Sensing"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "मौसम उपकरण: थर्मामीटर (तापमान), बैरोमीटर (वायुदाब), एनीमोमीटर (पवन गति), विंड वेन (दिशा), रेन गेज (वर्षा), हाइग्रोमीटर (आर्द्रता)।",
+      "explanationEn": "Weather Instruments: Thermometer, Barometer, Anemometer, Wind Vane, Rain Gauge & Hygrometer."
+    },
+    {
+      "id": 6,
+      "questionHi": "'वायव फोटो, सुदूर संवेदन एवं मौसम मानचित्र' के अंतर्गत किसका अर्थ \"समान वायुदाब (मिलीबार/hPa) वाले स्थानों को मिलाने वाली रेखाएँ — पास-पास समदाब रेखाएँ तेज हवा का संकेत हैं\" है?",
+      "questionEn": "Under 'Aerial Photos, Remote Sensing & Weather Charts', which concept means \"Lines joining equal atmospheric pressure (hPa/mb) — steep gradient signals strong winds\"?",
+      "optionsHi": [
+        "वायव फोटोग्राफी",
+        "सुदूर संवेदन (Remote Sensing)",
+        "विभेदन (Resolution)",
+        "समदाब रेखाएँ (Isobars)"
+      ],
+      "optionsEn": [
+        "Aerial Photography",
+        "Remote Sensing",
+        "Resolution Types",
+        "Isobars on Weather Charts"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "समदाब रेखाएँ (Isobars): समान वायुदाब (मिलीबार/hPa) वाले स्थानों को मिलाने वाली रेखाएँ — पास-पास समदाब रेखाएँ तेज हवा का संकेत हैं।",
+      "explanationEn": "Isobars on Weather Charts: Lines joining equal atmospheric pressure (hPa/mb) — steep gradient signals strong winds."
+    },
+    {
+      "id": 7,
+      "questionHi": "'वायव फोटोग्राफी' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Aerial Photography'?",
+      "optionsHi": [
+        "हवाई जहाज से ऊर्ध्वाधर (Vertical, <3° झुकाव) या तिर्यक (Oblique) कैमरे द्वारा लिए गए धरातलीय चित्र",
+        "विद्युत-चुंबकीय विकिरण (EMR) व उपग्रह संवेदकों (IRS, Cartosat, Landsat) द्वारा डेटा संग्रह",
+        "स्थानिक (Pixel आकार), वर्णक्रमी (Spectral बैंड), रेडियोमीट्रिक व कालिक (Temporal पुनरावृत्ति)",
+        "सुदूर संवेदन में अवरक्त (NIR) के उपयोग से स्वस्थ वनस्पति का 'चमकीला लाल' दिखना व जल का गहरा नीला/काला दिखना"
+      ],
+      "optionsEn": [
+        "Vertical (<3° tilt) or oblique photographs captured from aircraft for mapping",
+        "Acquiring Earth observations via electromagnetic energy (EMR) sensors aboard satellites (IRS, Landsat)",
+        "Spatial (pixel detail), Spectral (wavelength bands), Radiometric & Temporal (revisit frequency)",
+        "NIR band rendering healthy vegetation bright red and clear water dark blue/black"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: वायव फोटोग्राफी का तात्पर्य हवाई जहाज से ऊर्ध्वाधर (Vertical, <3° झुकाव) या तिर्यक (Oblique) कैमरे द्वारा लिए गए धरातलीय चित्र है।",
+      "explanationEn": "Correct: Aerial Photography means Vertical (<3° tilt) or oblique photographs captured from aircraft for mapping."
+    },
+    {
+      "id": 8,
+      "questionHi": "'सुदूर संवेदन (Remote Sensing)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Remote Sensing'?",
+      "optionsHi": [
+        "स्थानिक (Pixel आकार), वर्णक्रमी (Spectral बैंड), रेडियोमीट्रिक व कालिक (Temporal पुनरावृत्ति)",
+        "विद्युत-चुंबकीय विकिरण (EMR) व उपग्रह संवेदकों (IRS, Cartosat, Landsat) द्वारा डेटा संग्रह",
+        "सुदूर संवेदन में अवरक्त (NIR) के उपयोग से स्वस्थ वनस्पति का 'चमकीला लाल' दिखना व जल का गहरा नीला/काला दिखना",
+        "थर्मामीटर (तापमान), बैरोमीटर (वायुदाब), एनीमोमीटर (पवन गति), विंड वेन (दिशा), रेन गेज (वर्षा), हाइग्रोमीटर (आर्द्रता)"
+      ],
+      "optionsEn": [
+        "Spatial (pixel detail), Spectral (wavelength bands), Radiometric & Temporal (revisit frequency)",
+        "Acquiring Earth observations via electromagnetic energy (EMR) sensors aboard satellites (IRS, Landsat)",
+        "NIR band rendering healthy vegetation bright red and clear water dark blue/black",
+        "Thermometer, Barometer, Anemometer, Wind Vane, Rain Gauge & Hygrometer"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: सुदूर संवेदन (Remote Sensing) का तात्पर्य विद्युत-चुंबकीय विकिरण (EMR) व उपग्रह संवेदकों (IRS, Cartosat, Landsat) द्वारा डेटा संग्रह है।",
+      "explanationEn": "Correct: Remote Sensing means Acquiring Earth observations via electromagnetic energy (EMR) sensors aboard satellites (IRS, Landsat)."
+    },
+    {
+      "id": 9,
+      "questionHi": "'विभेदन (Resolution)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Resolution Types'?",
+      "optionsHi": [
+        "सुदूर संवेदन में अवरक्त (NIR) के उपयोग से स्वस्थ वनस्पति का 'चमकीला लाल' दिखना व जल का गहरा नीला/काला दिखना",
+        "थर्मामीटर (तापमान), बैरोमीटर (वायुदाब), एनीमोमीटर (पवन गति), विंड वेन (दिशा), रेन गेज (वर्षा), हाइग्रोमीटर (आर्द्रता)",
+        "स्थानिक (Pixel आकार), वर्णक्रमी (Spectral बैंड), रेडियोमीट्रिक व कालिक (Temporal पुनरावृत्ति)",
+        "समान वायुदाब (मिलीबार/hPa) वाले स्थानों को मिलाने वाली रेखाएँ — पास-पास समदाब रेखाएँ तेज हवा का संकेत हैं"
+      ],
+      "optionsEn": [
+        "NIR band rendering healthy vegetation bright red and clear water dark blue/black",
+        "Thermometer, Barometer, Anemometer, Wind Vane, Rain Gauge & Hygrometer",
+        "Spatial (pixel detail), Spectral (wavelength bands), Radiometric & Temporal (revisit frequency)",
+        "Lines joining equal atmospheric pressure (hPa/mb) — steep gradient signals strong winds"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: विभेदन (Resolution) का तात्पर्य स्थानिक (Pixel आकार), वर्णक्रमी (Spectral बैंड), रेडियोमीट्रिक व कालिक (Temporal पुनरावृत्ति) है।",
+      "explanationEn": "Correct: Resolution Types means Spatial (pixel detail), Spectral (wavelength bands), Radiometric & Temporal (revisit frequency)."
+    },
+    {
+      "id": 10,
+      "questionHi": "'FCC (आभासी रंग संयोजन)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'False Colour Composite'?",
+      "optionsHi": [
+        "थर्मामीटर (तापमान), बैरोमीटर (वायुदाब), एनीमोमीटर (पवन गति), विंड वेन (दिशा), रेन गेज (वर्षा), हाइग्रोमीटर (आर्द्रता)",
+        "समान वायुदाब (मिलीबार/hPa) वाले स्थानों को मिलाने वाली रेखाएँ — पास-पास समदाब रेखाएँ तेज हवा का संकेत हैं",
+        "हवाई जहाज से ऊर्ध्वाधर (Vertical, <3° झुकाव) या तिर्यक (Oblique) कैमरे द्वारा लिए गए धरातलीय चित्र",
+        "सुदूर संवेदन में अवरक्त (NIR) के उपयोग से स्वस्थ वनस्पति का 'चमकीला लाल' दिखना व जल का गहरा नीला/काला दिखना"
+      ],
+      "optionsEn": [
+        "Thermometer, Barometer, Anemometer, Wind Vane, Rain Gauge & Hygrometer",
+        "Lines joining equal atmospheric pressure (hPa/mb) — steep gradient signals strong winds",
+        "Vertical (<3° tilt) or oblique photographs captured from aircraft for mapping",
+        "NIR band rendering healthy vegetation bright red and clear water dark blue/black"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: FCC (आभासी रंग संयोजन) का तात्पर्य सुदूर संवेदन में अवरक्त (NIR) के उपयोग से स्वस्थ वनस्पति का 'चमकीला लाल' दिखना व जल का गहरा नीला/काला दिखना है।",
+      "explanationEn": "Correct: False Colour Composite means NIR band rendering healthy vegetation bright red and clear water dark blue/black."
+    },
+    {
+      "id": 11,
+      "questionHi": "'मौसम उपकरण' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Weather Instruments'?",
+      "optionsHi": [
+        "थर्मामीटर (तापमान), बैरोमीटर (वायुदाब), एनीमोमीटर (पवन गति), विंड वेन (दिशा), रेन गेज (वर्षा), हाइग्रोमीटर (आर्द्रता)",
+        "समान वायुदाब (मिलीबार/hPa) वाले स्थानों को मिलाने वाली रेखाएँ — पास-पास समदाब रेखाएँ तेज हवा का संकेत हैं",
+        "हवाई जहाज से ऊर्ध्वाधर (Vertical, <3° झुकाव) या तिर्यक (Oblique) कैमरे द्वारा लिए गए धरातलीय चित्र",
+        "विद्युत-चुंबकीय विकिरण (EMR) व उपग्रह संवेदकों (IRS, Cartosat, Landsat) द्वारा डेटा संग्रह"
+      ],
+      "optionsEn": [
+        "Thermometer, Barometer, Anemometer, Wind Vane, Rain Gauge & Hygrometer",
+        "Lines joining equal atmospheric pressure (hPa/mb) — steep gradient signals strong winds",
+        "Vertical (<3° tilt) or oblique photographs captured from aircraft for mapping",
+        "Acquiring Earth observations via electromagnetic energy (EMR) sensors aboard satellites (IRS, Landsat)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: मौसम उपकरण का तात्पर्य थर्मामीटर (तापमान), बैरोमीटर (वायुदाब), एनीमोमीटर (पवन गति), विंड वेन (दिशा), रेन गेज (वर्षा), हाइग्रोमीटर (आर्द्रता) है।",
+      "explanationEn": "Correct: Weather Instruments means Thermometer, Barometer, Anemometer, Wind Vane, Rain Gauge & Hygrometer."
+    },
+    {
+      "id": 12,
+      "questionHi": "'वायव फोटो, सुदूर संवेदन एवं मौसम मानचित्र' की मुख्य सारणी के अनुसार \"वायुमंडलीय दाब (mb/hPa) — चक्रवात व मौसम बदलाव पूर्वानुमान\" किससे जुड़ा है?",
+      "questionEn": "According to 'Aerial Photos, Remote Sensing & Weather Charts' summary, which matches \"Atmospheric pressure (mb/hPa) — Cyclone & storm forecasting\"?",
+      "optionsHi": [
+        "एनीमोमीटर व विंड वेन",
+        "IRS / Cartosat (निष्क्रिय)",
+        "बैरोमीटर",
+        "IMD सिनॉप्टिक चार्ट"
+      ],
+      "optionsEn": [
+        "Anemometer & Wind Vane",
+        "IRS / Cartosat",
+        "Barometer",
+        "IMD Synoptic Chart"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार बैरोमीटर की विशेषता 'वायुमंडलीय दाब (mb/hPa)' (चक्रवात व मौसम बदलाव पूर्वानुमान) है।",
+      "explanationEn": "From the table, Barometer corresponds to 'Atmospheric pressure (mb/hPa)' (Cyclone & storm forecasting)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'वायव फोटो, सुदूर संवेदन एवं मौसम मानचित्र' की मुख्य सारणी के अनुसार \"पवन गति व दिशा — मानसून पवन तंत्र व विमानन\" किससे जुड़ा है?",
+      "questionEn": "According to 'Aerial Photos, Remote Sensing & Weather Charts' summary, which matches \"Wind speed & direction — Aviation & monsoon tracking\"?",
+      "optionsHi": [
+        "IRS / Cartosat (निष्क्रिय)",
+        "IMD सिनॉप्टिक चार्ट",
+        "बैरोमीटर",
+        "एनीमोमीटर व विंड वेन"
+      ],
+      "optionsEn": [
+        "IRS / Cartosat",
+        "IMD Synoptic Chart",
+        "Barometer",
+        "Anemometer & Wind Vane"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार एनीमोमीटर व विंड वेन की विशेषता 'पवन गति व दिशा' (मानसून पवन तंत्र व विमानन) है।",
+      "explanationEn": "From the table, Anemometer & Wind Vane corresponds to 'Wind speed & direction' (Aviation & monsoon tracking)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'वायव फोटो, सुदूर संवेदन एवं मौसम मानचित्र' की मुख्य सारणी के अनुसार \"विद्युत-चुंबकीय परावर्तन — फसल स्वास्थ्य, शहरी व वन मानचित्रण\" किससे जुड़ा है?",
+      "questionEn": "According to 'Aerial Photos, Remote Sensing & Weather Charts' summary, which matches \"Reflected EMR bands — Crop health, urban & forest mapping\"?",
+      "optionsHi": [
+        "IRS / Cartosat (निष्क्रिय)",
+        "IMD सिनॉप्टिक चार्ट",
+        "बैरोमीटर",
+        "एनीमोमीटर व विंड वेन"
+      ],
+      "optionsEn": [
+        "IRS / Cartosat",
+        "IMD Synoptic Chart",
+        "Barometer",
+        "Anemometer & Wind Vane"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार IRS / Cartosat (निष्क्रिय) की विशेषता 'विद्युत-चुंबकीय परावर्तन' (फसल स्वास्थ्य, शहरी व वन मानचित्रण) है।",
+      "explanationEn": "From the table, IRS / Cartosat corresponds to 'Reflected EMR bands' (Crop health, urban & forest mapping)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'वायव फोटो, सुदूर संवेदन एवं मौसम मानचित्र' की मुख्य सारणी के अनुसार \"समदाब रेखाएँ व वाताग्र — दैनिक राष्ट्रीय मौसम पूर्वानुमान\" किससे जुड़ा है?",
+      "questionEn": "According to 'Aerial Photos, Remote Sensing & Weather Charts' summary, which matches \"Isobars, cloud okta & fronts — Daily national weather prediction\"?",
+      "optionsHi": [
+        "बैरोमीटर",
+        "IMD सिनॉप्टिक चार्ट",
+        "एनीमोमीटर व विंड वेन",
+        "IRS / Cartosat (निष्क्रिय)"
+      ],
+      "optionsEn": [
+        "Barometer",
+        "IMD Synoptic Chart",
+        "Anemometer & Wind Vane",
+        "IRS / Cartosat"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार IMD सिनॉप्टिक चार्ट की विशेषता 'समदाब रेखाएँ व वाताग्र' (दैनिक राष्ट्रीय मौसम पूर्वानुमान) है।",
+      "explanationEn": "From the table, IMD Synoptic Chart corresponds to 'Isobars, cloud okta & fronts' (Daily national weather prediction)."
+    }
+  ]
+}

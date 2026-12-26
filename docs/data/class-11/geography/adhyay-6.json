@@ -1,0 +1,594 @@
+{
+  "classNumber": 11,
+  "subjectKey": "geography",
+  "adhyayNumber": 6,
+  "labelHi": "अध्याय 6",
+  "labelEn": "Chapter 6",
+  "bookHi": "भौतिक भूगोल के मूल सिद्धांत",
+  "bookEn": "Fundamentals of Physical Geography",
+  "sectionHi": "भू-आकृतियाँ",
+  "sectionEn": "Landforms",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "भू-आकृतियाँ तथा उनका विकास",
+  "titleEn": "Landforms and their Evolution",
+  "subtitleHi": "नदी, भूमिगत जल, हिमानी, समुद्री तरंगों और पवन द्वारा निर्मित स्थलरूप",
+  "subtitleEn": "Landforms carved by rivers, groundwater, glaciers, waves and wind",
+  "summaryHi": "प्रवाहित जल, भूमिगत जल, हिमानी, समुद्री तरंगें तथा पवन अपने अपरदन व निक्षेपण कार्यों से युवा, प्रौढ़ और वृद्धावस्था में क्रमशः विविध स्थलाकृतियाँ बनाते हैं।",
+  "summaryEn": "Running water, groundwater, glaciers, waves, and winds reshape Earth across youth, mature, and old stages, creating distinct erosional and depositional landforms.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "जलोढ़ पंख व डेल्टा",
+      "termEn": "Alluvial Fan & Delta",
+      "meaningHi": "पर्वत पाद पर नदी द्वारा बना पंखाकार जमाव (पंख) तथा मुहाने पर बना त्रिभुजाकार जमाव (डेल्टा)",
+      "meaningEn": "Cone-shaped river deposit at foothills (fan) and triangular deposit at mouth (delta)"
+    },
+    {
+      "termHi": "नदी विसर्प व गोखुर झील",
+      "termEn": "Meander & Ox-bow Lake",
+      "meaningHi": "मैदान में नदी के टेढ़े-मेढ़े मोड़ (विसर्प) और कटने से बनी अर्धचंद्राकार झील",
+      "meaningEn": "Sinuous river bends in floodplains; cut-off loop forms an ox-bow lake"
+    },
+    {
+      "termHi": "कार्स्ट स्थलाकृति",
+      "termEn": "Karst Topography",
+      "meaningHi": "चूना पत्थर प्रदेश में भूमिगत जल द्वारा निर्मित घोल रंध्र, लैपीज़, स्टैलैक्टाइट व स्टैलैग्माइट",
+      "meaningEn": "Limestone landforms (sinkholes, lapies, stalactites, stalagmites) by groundwater"
+    },
+    {
+      "termHi": "सर्क व हिमोढ़ (Moraine)",
+      "termEn": "Cirque & Moraine",
+      "meaningHi": "हिमानी द्वारा पर्वत शिखर पर बना आरामकुर्सीनुमा गर्त (सर्क) व जमा मलबा (हिमोढ़)",
+      "meaningEn": "Armchair-like glacial hollow (cirque) and deposited glacial till ridges (moraines)"
+    },
+    {
+      "termHi": "बरखान (Barchan)",
+      "termEn": "Barchan",
+      "meaningHi": "मरुस्थल में पवन द्वारा निर्मित अर्धचंद्राकार बालुका स्तूप जिनकी भुजाएँ पवन दिशा में होती हैं",
+      "meaningEn": "Crescent-shaped sand dunes with horns pointing downwind"
+    },
+    {
+      "termHi": "भृगु व तरंग-घर्षित चबूतरा",
+      "termEn": "Sea Cliff & Wave-Cut Platform",
+      "meaningHi": "समुद्री तरंगों के अपरदन से बनी खड़ी तटीय चट्टान व सपाट चबूतरा",
+      "meaningEn": "Steep coastal rock face and flat bedrock bench carved by breaking waves"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "प्रवाहित जल, भूमिगत जल, हिमानी, समुद्री तरंगें तथा पवन अपने अपरदन व निक्षेपण कार्यों से युवा, प्रौढ़ और वृद्धावस्था में क्रमशः विविध स्थलाकृतियाँ बनाते हैं।",
+        "पुस्तक संदर्भ: 'भौतिक भूगोल के मूल सिद्धांत' (भू-आकृतियाँ) के अंतर्गत 'भू-आकृतियाँ तथा उनका विकास' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: जलोढ़ पंख व डेल्टा — पर्वत पाद पर नदी द्वारा बना पंखाकार जमाव (पंख) तथा मुहाने पर बना त्रिभुजाकार जमाव (डेल्टा)।",
+        "पूरक सिद्धांत: नदी विसर्प व गोखुर झील — मैदान में नदी के टेढ़े-मेढ़े मोड़ (विसर्प) और कटने से बनी अर्धचंद्राकार झील।"
+      ],
+      "pointsEn": [
+        "Running water, groundwater, glaciers, waves, and winds reshape Earth across youth, mature, and old stages, creating distinct erosional and depositional landforms.",
+        "Textbook context: Within 'Fundamentals of Physical Geography' (Landforms), 'Landforms and their Evolution' builds foundational mastery.",
+        "Core concept: Alluvial Fan & Delta — Cone-shaped river deposit at foothills (fan) and triangular deposit at mouth (delta).",
+        "Supporting idea: Meander & Ox-bow Lake — Sinuous river bends in floodplains; cut-off loop forms an ox-bow lake."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "नदी अपरदनात्मक स्थलरूप: V-आकार की घाटी, गॉर्ज, कैनियन, जलप्रपात व नदी वेदिकाएँ।",
+        "हिमानी अपरदनात्मक स्थलरूप: U-आकार की घाटी, लटकती घाटी, हॉर्न व अरेत; निक्षेप: ड्रमलिन व एस्कर।",
+        "पवन अपरदनात्मक स्थलरूप: छत्रक शैल (Mushroom rock), यार्डांग व अपवाहन गर्त; निक्षेप: लोएस व बालुका स्तूप।",
+        "तटीय निक्षेपात्मक स्थलरूप: पुलिन (Beach), रोधिका (Bar), स्पिट (Spit) तथा लैगून।"
+      ],
+      "pointsEn": [
+        "Fluvial erosional landforms: V-shaped valleys, gorges, canyons, waterfalls, river terraces.",
+        "Glacial erosional forms: U-shaped valleys, hanging valleys, horns, aretes; depositional: drumlins, eskers.",
+        "Aeolian erosional forms: mushroom rocks, yardangs, deflation hollows; depositional: dunes, loess.",
+        "Coastal depositional forms: beaches, sandbars, spits, and lagoons."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "सुंदरबन (गंगा-ब्रह्मपुत्र) विश्व का सबसे बड़ा डेल्टा है, जबकि नर्मदा व तापी ज्वारनदमुख (Estuary) बनाती हैं।",
+        "थार मरुस्थल (राजस्थान) में बरखान व अनुदैर्ध्य बालुका स्तूप तथा चिल्का/वेम्बनाड में तटीय लैगून मिलते हैं।",
+        "कश्मीर की करेवा व लद्दाख की घाटियाँ हिमानी व सरोवरीय निक्षेपण के सुंदर उदाहरण हैं।",
+        "सारणी त्वरित बिंदु: प्रवाहित जल — V-घाटी, गॉर्ज, जलप्रपात (जलोढ़ पंख, डेल्टा, प्राकृतिक तटबंध); भूमिगत जल — घोल रंध्र, लैपीज़, कंदरा (स्टैलैक्टाइट, स्टैलैग्माइट, स्तंभ); हिमानी — सर्क, U-घाटी, हॉर्न (हिमोढ़, एस्कर, ड्रमलिन); पवन — छत्रक शैल, पेडिमेंट (बरखान, सीफ, लोएस मैदान)।"
+      ],
+      "pointsEn": [
+        "Sundarbans (Ganga-Brahmaputra) is the world's largest delta, whereas Narmada and Tapi form estuaries.",
+        "Thar Desert features barchans and seif dunes; Chilika and Vembanad exemplify coastal lagoons.",
+        "Kashmir Karewas and Ladakh valleys showcase glacio-lacustrine deposits.",
+        "Quick table highlight: Running Water — V-valley, gorge, waterfall (Alluvial fan, delta, levees); Groundwater — Sinkholes, lapies, caves (Stalactites, stalagmites, pillars); Glaciers — Cirque, U-valley, horn (Moraines, eskers, drumlins); Wind — Mushroom rock, pediment (Barchans, seif dunes, loess)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "जलोढ़ पंख व डेल्टा — पर्वत पाद पर नदी द्वारा बना पंखाकार जमाव (पंख) तथा मुहाने पर बना त्रिभुजाकार जमाव (डेल्टा)।",
+        "नदी विसर्प व गोखुर झील — मैदान में नदी के टेढ़े-मेढ़े मोड़ (विसर्प) और कटने से बनी अर्धचंद्राकार झील।",
+        "कार्स्ट स्थलाकृति — चूना पत्थर प्रदेश में भूमिगत जल द्वारा निर्मित घोल रंध्र, लैपीज़, स्टैलैक्टाइट व स्टैलैग्माइट।",
+        "सर्क व हिमोढ़ (Moraine) — हिमानी द्वारा पर्वत शिखर पर बना आरामकुर्सीनुमा गर्त (सर्क) व जमा मलबा (हिमोढ़)।",
+        "बरखान (Barchan) — मरुस्थल में पवन द्वारा निर्मित अर्धचंद्राकार बालुका स्तूप जिनकी भुजाएँ पवन दिशा में होती हैं।",
+        "भृगु व तरंग-घर्षित चबूतरा — समुद्री तरंगों के अपरदन से बनी खड़ी तटीय चट्टान व सपाट चबूतरा।"
+      ],
+      "pointsEn": [
+        "Alluvial Fan & Delta — Cone-shaped river deposit at foothills (fan) and triangular deposit at mouth (delta).",
+        "Meander & Ox-bow Lake — Sinuous river bends in floodplains; cut-off loop forms an ox-bow lake.",
+        "Karst Topography — Limestone landforms (sinkholes, lapies, stalactites, stalagmites) by groundwater.",
+        "Cirque & Moraine — Armchair-like glacial hollow (cirque) and deposited glacial till ridges (moraines).",
+        "Barchan — Crescent-shaped sand dunes with horns pointing downwind.",
+        "Sea Cliff & Wave-Cut Platform — Steep coastal rock face and flat bedrock bench carved by breaking waves."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "प्रायोगिक कार्य: नदी के गोखुर झील, सर्क, बरखान और स्टैलैक्टाइट-स्टैलैग्माइट के स्वच्छ चित्र बनाएँ।",
+        "प्रोजेक्ट कार्य: 5 भू-आकृतिक कारकों के अपरदनात्मक बनाम निक्षेपात्मक स्थलरूपों की चार्ट तालिका तैयार करें।",
+        "परीक्षा टिप: हर कारक की कम से कम 3 अपरदनात्मक और 3 निक्षेपात्मक आकृतियाँ याद रखें।",
+        "मौखिकी बिंदु: लटकते स्तंभ को स्टैलैक्टाइट और फर्श से उठते स्तंभ को स्टैलैग्माइट कहते हैं।"
+      ],
+      "pointsEn": [
+        "Practical activity: Draw neat diagrams of an ox-bow lake, cirque, barchan, and stalactite-stalagmite.",
+        "Project work: Build a master chart separating erosional vs depositional forms for all 5 agents.",
+        "Exam tip: Memorise at least 3 erosional and 3 depositional landforms for each agent.",
+        "Viva point: Stalactites hang from cave ceilings while stalagmites grow upward from the floor."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "अपरदनात्मक बनाम निक्षेपात्मक स्थलरूप",
+      "titleEn": "Erosional vs Depositional Landforms",
+      "headersHi": [
+        "कारक",
+        "अपरदनात्मक रूप",
+        "निक्षेपात्मक रूप"
+      ],
+      "headersEn": [
+        "Agent",
+        "Erosional Forms",
+        "Depositional Forms"
+      ],
+      "rowsHi": [
+        [
+          "प्रवाहित जल",
+          "V-घाटी, गॉर्ज, जलप्रपात",
+          "जलोढ़ पंख, डेल्टा, प्राकृतिक तटबंध"
+        ],
+        [
+          "भूमिगत जल",
+          "घोल रंध्र, लैपीज़, कंदरा",
+          "स्टैलैक्टाइट, स्टैलैग्माइट, स्तंभ"
+        ],
+        [
+          "हिमानी",
+          "सर्क, U-घाटी, हॉर्न",
+          "हिमोढ़, एस्कर, ड्रमलिन"
+        ],
+        [
+          "पवन",
+          "छत्रक शैल, पेडिमेंट",
+          "बरखान, सीफ, लोएस मैदान"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Running Water",
+          "V-valley, gorge, waterfall",
+          "Alluvial fan, delta, levees"
+        ],
+        [
+          "Groundwater",
+          "Sinkholes, lapies, caves",
+          "Stalactites, stalagmites, pillars"
+        ],
+        [
+          "Glaciers",
+          "Cirque, U-valley, horn",
+          "Moraines, eskers, drumlins"
+        ],
+        [
+          "Wind",
+          "Mushroom rock, pediment",
+          "Barchans, seif dunes, loess"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'भू-आकृतियाँ तथा उनका विकास' अध्याय के संदर्भ में 'जलोढ़ पंख व डेल्टा' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Alluvial Fan & Delta' in the context of 'Landforms and their Evolution'.",
+      "answerHi": "जलोढ़ पंख व डेल्टा: पर्वत पाद पर नदी द्वारा बना पंखाकार जमाव (पंख) तथा मुहाने पर बना त्रिभुजाकार जमाव (डेल्टा)।",
+      "answerEn": "Alluvial Fan & Delta: Cone-shaped river deposit at foothills (fan) and triangular deposit at mouth (delta)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'नदी विसर्प व गोखुर झील' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Meander & Ox-bow Lake'?",
+      "answerHi": "नदी विसर्प व गोखुर झील: मैदान में नदी के टेढ़े-मेढ़े मोड़ (विसर्प) और कटने से बनी अर्धचंद्राकार झील।",
+      "answerEn": "Meander & Ox-bow Lake: Sinuous river bends in floodplains; cut-off loop forms an ox-bow lake."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'भू-आकृतियाँ तथा उनका विकास' में 'कार्स्ट स्थलाकृति' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Karst Topography' in 'Landforms and their Evolution' in one sentence.",
+      "answerHi": "कार्स्ट स्थलाकृति का अर्थ चूना पत्थर प्रदेश में भूमिगत जल द्वारा निर्मित घोल रंध्र, लैपीज़, स्टैलैक्टाइट व स्टैलैग्माइट है।",
+      "answerEn": "Karst Topography refers to Limestone landforms (sinkholes, lapies, stalactites, stalagmites) by groundwater."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'सर्क व हिमोढ़ (Moraine)' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Cirque & Moraine' used?",
+      "answerHi": "सर्क व हिमोढ़ (Moraine): हिमानी द्वारा पर्वत शिखर पर बना आरामकुर्सीनुमा गर्त (सर्क) व जमा मलबा (हिमोढ़)।",
+      "answerEn": "Cirque & Moraine: Armchair-like glacial hollow (cirque) and deposited glacial till ridges (moraines)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'भू-आकृतियाँ तथा उनका विकास' में 'जलोढ़ पंख व डेल्टा' और 'नदी विसर्प व गोखुर झील' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Alluvial Fan & Delta' and 'Meander & Ox-bow Lake' in 'Landforms and their Evolution'.",
+      "answerHi": "(1) जलोढ़ पंख व डेल्टा: पर्वत पाद पर नदी द्वारा बना पंखाकार जमाव (पंख) तथा मुहाने पर बना त्रिभुजाकार जमाव (डेल्टा)। (2) नदी विसर्प व गोखुर झील: मैदान में नदी के टेढ़े-मेढ़े मोड़ (विसर्प) और कटने से बनी अर्धचंद्राकार झील। (3) नदी अपरदनात्मक स्थलरूप: V-आकार की घाटी, गॉर्ज, कैनियन, जलप्रपात व नदी वेदिकाएँ।",
+      "answerEn": "(1) Alluvial Fan & Delta: Cone-shaped river deposit at foothills (fan) and triangular deposit at mouth (delta). (2) Meander & Ox-bow Lake: Sinuous river bends in floodplains; cut-off loop forms an ox-bow lake. (3) Fluvial erosional landforms: V-shaped valleys, gorges, canyons, waterfalls, river terraces."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'कार्स्ट स्थलाकृति' तथा 'बरखान (Barchan)' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Karst Topography' and 'Barchan'.",
+      "answerHi": "(1) कार्स्ट स्थलाकृति: चूना पत्थर प्रदेश में भूमिगत जल द्वारा निर्मित घोल रंध्र, लैपीज़, स्टैलैक्टाइट व स्टैलैग्माइट। (2) बरखान (Barchan): मरुस्थल में पवन द्वारा निर्मित अर्धचंद्राकार बालुका स्तूप जिनकी भुजाएँ पवन दिशा में होती हैं। (3) व्यावहारिक पक्ष: सुंदरबन (गंगा-ब्रह्मपुत्र) विश्व का सबसे बड़ा डेल्टा है, जबकि नर्मदा व तापी ज्वारनदमुख (Estuary) बनाती हैं।",
+      "answerEn": "(1) Karst Topography: Limestone landforms (sinkholes, lapies, stalactites, stalagmites) by groundwater. (2) Barchan: Crescent-shaped sand dunes with horns pointing downwind. (3) Practical relevance: Sundarbans (Ganga-Brahmaputra) is the world's largest delta, whereas Narmada and Tapi form estuaries."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'भू-आकृतियाँ तथा उनका विकास' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Landforms and their Evolution' in three points.",
+      "answerHi": "(1) सुंदरबन (गंगा-ब्रह्मपुत्र) विश्व का सबसे बड़ा डेल्टा है, जबकि नर्मदा व तापी ज्वारनदमुख (Estuary) बनाती हैं। (2) थार मरुस्थल (राजस्थान) में बरखान व अनुदैर्ध्य बालुका स्तूप तथा चिल्का/वेम्बनाड में तटीय लैगून मिलते हैं। (3) कश्मीर की करेवा व लद्दाख की घाटियाँ हिमानी व सरोवरीय निक्षेपण के सुंदर उदाहरण हैं।",
+      "answerEn": "(1) Sundarbans (Ganga-Brahmaputra) is the world's largest delta, whereas Narmada and Tapi form estuaries. (2) Thar Desert features barchans and seif dunes; Chilika and Vembanad exemplify coastal lagoons. (3) Kashmir Karewas and Ladakh valleys showcase glacio-lacustrine deposits."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'भू-आकृतियाँ तथा उनका विकास' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Landforms and their Evolution'.",
+      "answerHi": "(1) प्रायोगिक कार्य: नदी के गोखुर झील, सर्क, बरखान और स्टैलैक्टाइट-स्टैलैग्माइट के स्वच्छ चित्र बनाएँ। (2) प्रोजेक्ट कार्य: 5 भू-आकृतिक कारकों के अपरदनात्मक बनाम निक्षेपात्मक स्थलरूपों की चार्ट तालिका तैयार करें। (3) परीक्षा टिप: हर कारक की कम से कम 3 अपरदनात्मक और 3 निक्षेपात्मक आकृतियाँ याद रखें।",
+      "answerEn": "(1) Practical activity: Draw neat diagrams of an ox-bow lake, cirque, barchan, and stalactite-stalagmite. (2) Project work: Build a master chart separating erosional vs depositional forms for all 5 agents. (3) Exam tip: Memorise at least 3 erosional and 3 depositional landforms for each agent."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'भू-आकृतियाँ तथा उनका विकास' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Landforms and their Evolution'.",
+      "answerHi": "प्रवाहित जल, भूमिगत जल, हिमानी, समुद्री तरंगें तथा पवन अपने अपरदन व निक्षेपण कार्यों से युवा, प्रौढ़ और वृद्धावस्था में क्रमशः विविध स्थलाकृतियाँ बनाते हैं। मुख्य घटक: (1) नदी अपरदनात्मक स्थलरूप: V-आकार की घाटी, गॉर्ज, कैनियन, जलप्रपात व नदी वेदिकाएँ। (2) हिमानी अपरदनात्मक स्थलरूप: U-आकार की घाटी, लटकती घाटी, हॉर्न व अरेत; निक्षेप: ड्रमलिन व एस्कर। (3) पवन अपरदनात्मक स्थलरूप: छत्रक शैल (Mushroom rock), यार्डांग व अपवाहन गर्त; निक्षेप: लोएस व बालुका स्तूप। (4) तटीय निक्षेपात्मक स्थलरूप: पुलिन (Beach), रोधिका (Bar), स्पिट (Spit) तथा लैगून। तुलनात्मक सारणी के अनुसार: प्रवाहित जल — V-घाटी, गॉर्ज, जलप्रपात (जलोढ़ पंख, डेल्टा, प्राकृतिक तटबंध); भूमिगत जल — घोल रंध्र, लैपीज़, कंदरा (स्टैलैक्टाइट, स्टैलैग्माइट, स्तंभ); हिमानी — सर्क, U-घाटी, हॉर्न (हिमोढ़, एस्कर, ड्रमलिन); पवन — छत्रक शैल, पेडिमेंट (बरखान, सीफ, लोएस मैदान)।",
+      "answerEn": "Running water, groundwater, glaciers, waves, and winds reshape Earth across youth, mature, and old stages, creating distinct erosional and depositional landforms. Core components: (1) Fluvial erosional landforms: V-shaped valleys, gorges, canyons, waterfalls, river terraces. (2) Glacial erosional forms: U-shaped valleys, hanging valleys, horns, aretes; depositional: drumlins, eskers. (3) Aeolian erosional forms: mushroom rocks, yardangs, deflation hollows; depositional: dunes, loess. (4) Coastal depositional forms: beaches, sandbars, spits, and lagoons. Key comparison: Running Water — V-valley, gorge, waterfall (Alluvial fan, delta, levees); Groundwater — Sinkholes, lapies, caves (Stalactites, stalagmites, pillars); Glaciers — Cirque, U-valley, horn (Moraines, eskers, drumlins); Wind — Mushroom rock, pediment (Barchans, seif dunes, loess)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'भू-आकृतियाँ तथा उनका विकास' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Landforms and their Evolution' with examples.",
+      "answerHi": "तुलनात्मक विवरण (अपरदनात्मक बनाम निक्षेपात्मक स्थलरूप): प्रवाहित जल — V-घाटी, गॉर्ज, जलप्रपात (जलोढ़ पंख, डेल्टा, प्राकृतिक तटबंध); भूमिगत जल — घोल रंध्र, लैपीज़, कंदरा (स्टैलैक्टाइट, स्टैलैग्माइट, स्तंभ); हिमानी — सर्क, U-घाटी, हॉर्न (हिमोढ़, एस्कर, ड्रमलिन); पवन — छत्रक शैल, पेडिमेंट (बरखान, सीफ, लोएस मैदान)। इसके अतिरिक्त सर्क व हिमोढ़ (Moraine) (हिमानी द्वारा पर्वत शिखर पर बना आरामकुर्सीनुमा गर्त (सर्क) व जमा मलबा (हिमोढ़)) तथा भृगु व तरंग-घर्षित चबूतरा (समुद्री तरंगों के अपरदन से बनी खड़ी तटीय चट्टान व सपाट चबूतरा) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Erosional vs Depositional Landforms): Running Water — V-valley, gorge, waterfall (Alluvial fan, delta, levees); Groundwater — Sinkholes, lapies, caves (Stalactites, stalagmites, pillars); Glaciers — Cirque, U-valley, horn (Moraines, eskers, drumlins); Wind — Mushroom rock, pediment (Barchans, seif dunes, loess). Furthermore, Cirque & Moraine (Armchair-like glacial hollow (cirque) and deposited glacial till ridges (moraines)) and Sea Cliff & Wave-Cut Platform (Steep coastal rock face and flat bedrock bench carved by breaking waves) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'भू-आकृतियाँ तथा उनका विकास' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Landforms and their Evolution' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) सुंदरबन (गंगा-ब्रह्मपुत्र) विश्व का सबसे बड़ा डेल्टा है, जबकि नर्मदा व तापी ज्वारनदमुख (Estuary) बनाती हैं। (2) थार मरुस्थल (राजस्थान) में बरखान व अनुदैर्ध्य बालुका स्तूप तथा चिल्का/वेम्बनाड में तटीय लैगून मिलते हैं। (3) कश्मीर की करेवा व लद्दाख की घाटियाँ हिमानी व सरोवरीय निक्षेपण के सुंदर उदाहरण हैं। (4) बरखान (Barchan): मरुस्थल में पवन द्वारा निर्मित अर्धचंद्राकार बालुका स्तूप जिनकी भुजाएँ पवन दिशा में होती हैं। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Sundarbans (Ganga-Brahmaputra) is the world's largest delta, whereas Narmada and Tapi form estuaries. (2) Thar Desert features barchans and seif dunes; Chilika and Vembanad exemplify coastal lagoons. (3) Kashmir Karewas and Ladakh valleys showcase glacio-lacustrine deposits. (4) Barchan: Crescent-shaped sand dunes with horns pointing downwind. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'भू-आकृतियाँ तथा उनका विकास' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Landforms and their Evolution'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) प्रायोगिक कार्य: नदी के गोखुर झील, सर्क, बरखान और स्टैलैक्टाइट-स्टैलैग्माइट के स्वच्छ चित्र बनाएँ। (2) प्रोजेक्ट कार्य: 5 भू-आकृतिक कारकों के अपरदनात्मक बनाम निक्षेपात्मक स्थलरूपों की चार्ट तालिका तैयार करें। (3) परीक्षा टिप: हर कारक की कम से कम 3 अपरदनात्मक और 3 निक्षेपात्मक आकृतियाँ याद रखें। (4) मौखिकी बिंदु: लटकते स्तंभ को स्टैलैक्टाइट और फर्श से उठते स्तंभ को स्टैलैग्माइट कहते हैं। मौखिकी हेतु सभी मुख्य शब्द (जलोढ़ पंख व डेल्टा, नदी विसर्प व गोखुर झील, कार्स्ट स्थलाकृति) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Practical activity: Draw neat diagrams of an ox-bow lake, cirque, barchan, and stalactite-stalagmite. (2) Project work: Build a master chart separating erosional vs depositional forms for all 5 agents. (3) Exam tip: Memorise at least 3 erosional and 3 depositional landforms for each agent. (4) Viva point: Stalactites hang from cave ceilings while stalagmites grow upward from the floor. Keep core terms (Alluvial Fan & Delta, Meander & Ox-bow Lake, Karst Topography) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'भू-आकृतियाँ तथा उनका विकास' के अंतर्गत किसका अर्थ \"पर्वत पाद पर नदी द्वारा बना पंखाकार जमाव (पंख) तथा मुहाने पर बना त्रिभुजाकार जमाव (डेल्टा)\" है?",
+      "questionEn": "Under 'Landforms and their Evolution', which concept means \"Cone-shaped river deposit at foothills (fan) and triangular deposit at mouth (delta)\"?",
+      "optionsHi": [
+        "नदी विसर्प व गोखुर झील",
+        "कार्स्ट स्थलाकृति",
+        "जलोढ़ पंख व डेल्टा",
+        "सर्क व हिमोढ़ (Moraine)"
+      ],
+      "optionsEn": [
+        "Meander & Ox-bow Lake",
+        "Karst Topography",
+        "Alluvial Fan & Delta",
+        "Cirque & Moraine"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "जलोढ़ पंख व डेल्टा: पर्वत पाद पर नदी द्वारा बना पंखाकार जमाव (पंख) तथा मुहाने पर बना त्रिभुजाकार जमाव (डेल्टा)।",
+      "explanationEn": "Alluvial Fan & Delta: Cone-shaped river deposit at foothills (fan) and triangular deposit at mouth (delta)."
+    },
+    {
+      "id": 2,
+      "questionHi": "'भू-आकृतियाँ तथा उनका विकास' के अंतर्गत किसका अर्थ \"मैदान में नदी के टेढ़े-मेढ़े मोड़ (विसर्प) और कटने से बनी अर्धचंद्राकार झील\" है?",
+      "questionEn": "Under 'Landforms and their Evolution', which concept means \"Sinuous river bends in floodplains; cut-off loop forms an ox-bow lake\"?",
+      "optionsHi": [
+        "कार्स्ट स्थलाकृति",
+        "सर्क व हिमोढ़ (Moraine)",
+        "बरखान (Barchan)",
+        "नदी विसर्प व गोखुर झील"
+      ],
+      "optionsEn": [
+        "Karst Topography",
+        "Cirque & Moraine",
+        "Barchan",
+        "Meander & Ox-bow Lake"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "नदी विसर्प व गोखुर झील: मैदान में नदी के टेढ़े-मेढ़े मोड़ (विसर्प) और कटने से बनी अर्धचंद्राकार झील।",
+      "explanationEn": "Meander & Ox-bow Lake: Sinuous river bends in floodplains; cut-off loop forms an ox-bow lake."
+    },
+    {
+      "id": 3,
+      "questionHi": "'भू-आकृतियाँ तथा उनका विकास' के अंतर्गत किसका अर्थ \"चूना पत्थर प्रदेश में भूमिगत जल द्वारा निर्मित घोल रंध्र, लैपीज़, स्टैलैक्टाइट व स्टैलैग्माइट\" है?",
+      "questionEn": "Under 'Landforms and their Evolution', which concept means \"Limestone landforms (sinkholes, lapies, stalactites, stalagmites) by groundwater\"?",
+      "optionsHi": [
+        "कार्स्ट स्थलाकृति",
+        "सर्क व हिमोढ़ (Moraine)",
+        "बरखान (Barchan)",
+        "भृगु व तरंग-घर्षित चबूतरा"
+      ],
+      "optionsEn": [
+        "Karst Topography",
+        "Cirque & Moraine",
+        "Barchan",
+        "Sea Cliff & Wave-Cut Platform"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "कार्स्ट स्थलाकृति: चूना पत्थर प्रदेश में भूमिगत जल द्वारा निर्मित घोल रंध्र, लैपीज़, स्टैलैक्टाइट व स्टैलैग्माइट।",
+      "explanationEn": "Karst Topography: Limestone landforms (sinkholes, lapies, stalactites, stalagmites) by groundwater."
+    },
+    {
+      "id": 4,
+      "questionHi": "'भू-आकृतियाँ तथा उनका विकास' के अंतर्गत किसका अर्थ \"हिमानी द्वारा पर्वत शिखर पर बना आरामकुर्सीनुमा गर्त (सर्क) व जमा मलबा (हिमोढ़)\" है?",
+      "questionEn": "Under 'Landforms and their Evolution', which concept means \"Armchair-like glacial hollow (cirque) and deposited glacial till ridges (moraines)\"?",
+      "optionsHi": [
+        "बरखान (Barchan)",
+        "सर्क व हिमोढ़ (Moraine)",
+        "भृगु व तरंग-घर्षित चबूतरा",
+        "जलोढ़ पंख व डेल्टा"
+      ],
+      "optionsEn": [
+        "Barchan",
+        "Cirque & Moraine",
+        "Sea Cliff & Wave-Cut Platform",
+        "Alluvial Fan & Delta"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सर्क व हिमोढ़ (Moraine): हिमानी द्वारा पर्वत शिखर पर बना आरामकुर्सीनुमा गर्त (सर्क) व जमा मलबा (हिमोढ़)।",
+      "explanationEn": "Cirque & Moraine: Armchair-like glacial hollow (cirque) and deposited glacial till ridges (moraines)."
+    },
+    {
+      "id": 5,
+      "questionHi": "'भू-आकृतियाँ तथा उनका विकास' के अंतर्गत किसका अर्थ \"मरुस्थल में पवन द्वारा निर्मित अर्धचंद्राकार बालुका स्तूप जिनकी भुजाएँ पवन दिशा में होती हैं\" है?",
+      "questionEn": "Under 'Landforms and their Evolution', which concept means \"Crescent-shaped sand dunes with horns pointing downwind\"?",
+      "optionsHi": [
+        "भृगु व तरंग-घर्षित चबूतरा",
+        "जलोढ़ पंख व डेल्टा",
+        "बरखान (Barchan)",
+        "नदी विसर्प व गोखुर झील"
+      ],
+      "optionsEn": [
+        "Sea Cliff & Wave-Cut Platform",
+        "Alluvial Fan & Delta",
+        "Barchan",
+        "Meander & Ox-bow Lake"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "बरखान (Barchan): मरुस्थल में पवन द्वारा निर्मित अर्धचंद्राकार बालुका स्तूप जिनकी भुजाएँ पवन दिशा में होती हैं।",
+      "explanationEn": "Barchan: Crescent-shaped sand dunes with horns pointing downwind."
+    },
+    {
+      "id": 6,
+      "questionHi": "'भू-आकृतियाँ तथा उनका विकास' के अंतर्गत किसका अर्थ \"समुद्री तरंगों के अपरदन से बनी खड़ी तटीय चट्टान व सपाट चबूतरा\" है?",
+      "questionEn": "Under 'Landforms and their Evolution', which concept means \"Steep coastal rock face and flat bedrock bench carved by breaking waves\"?",
+      "optionsHi": [
+        "जलोढ़ पंख व डेल्टा",
+        "नदी विसर्प व गोखुर झील",
+        "कार्स्ट स्थलाकृति",
+        "भृगु व तरंग-घर्षित चबूतरा"
+      ],
+      "optionsEn": [
+        "Alluvial Fan & Delta",
+        "Meander & Ox-bow Lake",
+        "Karst Topography",
+        "Sea Cliff & Wave-Cut Platform"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "भृगु व तरंग-घर्षित चबूतरा: समुद्री तरंगों के अपरदन से बनी खड़ी तटीय चट्टान व सपाट चबूतरा।",
+      "explanationEn": "Sea Cliff & Wave-Cut Platform: Steep coastal rock face and flat bedrock bench carved by breaking waves."
+    },
+    {
+      "id": 7,
+      "questionHi": "'जलोढ़ पंख व डेल्टा' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Alluvial Fan & Delta'?",
+      "optionsHi": [
+        "पर्वत पाद पर नदी द्वारा बना पंखाकार जमाव (पंख) तथा मुहाने पर बना त्रिभुजाकार जमाव (डेल्टा)",
+        "मैदान में नदी के टेढ़े-मेढ़े मोड़ (विसर्प) और कटने से बनी अर्धचंद्राकार झील",
+        "चूना पत्थर प्रदेश में भूमिगत जल द्वारा निर्मित घोल रंध्र, लैपीज़, स्टैलैक्टाइट व स्टैलैग्माइट",
+        "हिमानी द्वारा पर्वत शिखर पर बना आरामकुर्सीनुमा गर्त (सर्क) व जमा मलबा (हिमोढ़)"
+      ],
+      "optionsEn": [
+        "Cone-shaped river deposit at foothills (fan) and triangular deposit at mouth (delta)",
+        "Sinuous river bends in floodplains; cut-off loop forms an ox-bow lake",
+        "Limestone landforms (sinkholes, lapies, stalactites, stalagmites) by groundwater",
+        "Armchair-like glacial hollow (cirque) and deposited glacial till ridges (moraines)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: जलोढ़ पंख व डेल्टा का तात्पर्य पर्वत पाद पर नदी द्वारा बना पंखाकार जमाव (पंख) तथा मुहाने पर बना त्रिभुजाकार जमाव (डेल्टा) है।",
+      "explanationEn": "Correct: Alluvial Fan & Delta means Cone-shaped river deposit at foothills (fan) and triangular deposit at mouth (delta)."
+    },
+    {
+      "id": 8,
+      "questionHi": "'नदी विसर्प व गोखुर झील' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Meander & Ox-bow Lake'?",
+      "optionsHi": [
+        "चूना पत्थर प्रदेश में भूमिगत जल द्वारा निर्मित घोल रंध्र, लैपीज़, स्टैलैक्टाइट व स्टैलैग्माइट",
+        "मैदान में नदी के टेढ़े-मेढ़े मोड़ (विसर्प) और कटने से बनी अर्धचंद्राकार झील",
+        "हिमानी द्वारा पर्वत शिखर पर बना आरामकुर्सीनुमा गर्त (सर्क) व जमा मलबा (हिमोढ़)",
+        "मरुस्थल में पवन द्वारा निर्मित अर्धचंद्राकार बालुका स्तूप जिनकी भुजाएँ पवन दिशा में होती हैं"
+      ],
+      "optionsEn": [
+        "Limestone landforms (sinkholes, lapies, stalactites, stalagmites) by groundwater",
+        "Sinuous river bends in floodplains; cut-off loop forms an ox-bow lake",
+        "Armchair-like glacial hollow (cirque) and deposited glacial till ridges (moraines)",
+        "Crescent-shaped sand dunes with horns pointing downwind"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: नदी विसर्प व गोखुर झील का तात्पर्य मैदान में नदी के टेढ़े-मेढ़े मोड़ (विसर्प) और कटने से बनी अर्धचंद्राकार झील है।",
+      "explanationEn": "Correct: Meander & Ox-bow Lake means Sinuous river bends in floodplains; cut-off loop forms an ox-bow lake."
+    },
+    {
+      "id": 9,
+      "questionHi": "'कार्स्ट स्थलाकृति' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Karst Topography'?",
+      "optionsHi": [
+        "हिमानी द्वारा पर्वत शिखर पर बना आरामकुर्सीनुमा गर्त (सर्क) व जमा मलबा (हिमोढ़)",
+        "मरुस्थल में पवन द्वारा निर्मित अर्धचंद्राकार बालुका स्तूप जिनकी भुजाएँ पवन दिशा में होती हैं",
+        "चूना पत्थर प्रदेश में भूमिगत जल द्वारा निर्मित घोल रंध्र, लैपीज़, स्टैलैक्टाइट व स्टैलैग्माइट",
+        "समुद्री तरंगों के अपरदन से बनी खड़ी तटीय चट्टान व सपाट चबूतरा"
+      ],
+      "optionsEn": [
+        "Armchair-like glacial hollow (cirque) and deposited glacial till ridges (moraines)",
+        "Crescent-shaped sand dunes with horns pointing downwind",
+        "Limestone landforms (sinkholes, lapies, stalactites, stalagmites) by groundwater",
+        "Steep coastal rock face and flat bedrock bench carved by breaking waves"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: कार्स्ट स्थलाकृति का तात्पर्य चूना पत्थर प्रदेश में भूमिगत जल द्वारा निर्मित घोल रंध्र, लैपीज़, स्टैलैक्टाइट व स्टैलैग्माइट है।",
+      "explanationEn": "Correct: Karst Topography means Limestone landforms (sinkholes, lapies, stalactites, stalagmites) by groundwater."
+    },
+    {
+      "id": 10,
+      "questionHi": "'सर्क व हिमोढ़ (Moraine)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Cirque & Moraine'?",
+      "optionsHi": [
+        "मरुस्थल में पवन द्वारा निर्मित अर्धचंद्राकार बालुका स्तूप जिनकी भुजाएँ पवन दिशा में होती हैं",
+        "समुद्री तरंगों के अपरदन से बनी खड़ी तटीय चट्टान व सपाट चबूतरा",
+        "पर्वत पाद पर नदी द्वारा बना पंखाकार जमाव (पंख) तथा मुहाने पर बना त्रिभुजाकार जमाव (डेल्टा)",
+        "हिमानी द्वारा पर्वत शिखर पर बना आरामकुर्सीनुमा गर्त (सर्क) व जमा मलबा (हिमोढ़)"
+      ],
+      "optionsEn": [
+        "Crescent-shaped sand dunes with horns pointing downwind",
+        "Steep coastal rock face and flat bedrock bench carved by breaking waves",
+        "Cone-shaped river deposit at foothills (fan) and triangular deposit at mouth (delta)",
+        "Armchair-like glacial hollow (cirque) and deposited glacial till ridges (moraines)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: सर्क व हिमोढ़ (Moraine) का तात्पर्य हिमानी द्वारा पर्वत शिखर पर बना आरामकुर्सीनुमा गर्त (सर्क) व जमा मलबा (हिमोढ़) है।",
+      "explanationEn": "Correct: Cirque & Moraine means Armchair-like glacial hollow (cirque) and deposited glacial till ridges (moraines)."
+    },
+    {
+      "id": 11,
+      "questionHi": "'बरखान (Barchan)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Barchan'?",
+      "optionsHi": [
+        "मरुस्थल में पवन द्वारा निर्मित अर्धचंद्राकार बालुका स्तूप जिनकी भुजाएँ पवन दिशा में होती हैं",
+        "समुद्री तरंगों के अपरदन से बनी खड़ी तटीय चट्टान व सपाट चबूतरा",
+        "पर्वत पाद पर नदी द्वारा बना पंखाकार जमाव (पंख) तथा मुहाने पर बना त्रिभुजाकार जमाव (डेल्टा)",
+        "मैदान में नदी के टेढ़े-मेढ़े मोड़ (विसर्प) और कटने से बनी अर्धचंद्राकार झील"
+      ],
+      "optionsEn": [
+        "Crescent-shaped sand dunes with horns pointing downwind",
+        "Steep coastal rock face and flat bedrock bench carved by breaking waves",
+        "Cone-shaped river deposit at foothills (fan) and triangular deposit at mouth (delta)",
+        "Sinuous river bends in floodplains; cut-off loop forms an ox-bow lake"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: बरखान (Barchan) का तात्पर्य मरुस्थल में पवन द्वारा निर्मित अर्धचंद्राकार बालुका स्तूप जिनकी भुजाएँ पवन दिशा में होती हैं है।",
+      "explanationEn": "Correct: Barchan means Crescent-shaped sand dunes with horns pointing downwind."
+    },
+    {
+      "id": 12,
+      "questionHi": "'भू-आकृतियाँ तथा उनका विकास' की मुख्य सारणी के अनुसार \"V-घाटी, गॉर्ज, जलप्रपात — जलोढ़ पंख, डेल्टा, प्राकृतिक तटबंध\" किससे जुड़ा है?",
+      "questionEn": "According to 'Landforms and their Evolution' summary, which matches \"V-valley, gorge, waterfall — Alluvial fan, delta, levees\"?",
+      "optionsHi": [
+        "भूमिगत जल",
+        "हिमानी",
+        "प्रवाहित जल",
+        "पवन"
+      ],
+      "optionsEn": [
+        "Groundwater",
+        "Glaciers",
+        "Running Water",
+        "Wind"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार प्रवाहित जल की विशेषता 'V-घाटी, गॉर्ज, जलप्रपात' (जलोढ़ पंख, डेल्टा, प्राकृतिक तटबंध) है।",
+      "explanationEn": "From the table, Running Water corresponds to 'V-valley, gorge, waterfall' (Alluvial fan, delta, levees)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'भू-आकृतियाँ तथा उनका विकास' की मुख्य सारणी के अनुसार \"घोल रंध्र, लैपीज़, कंदरा — स्टैलैक्टाइट, स्टैलैग्माइट, स्तंभ\" किससे जुड़ा है?",
+      "questionEn": "According to 'Landforms and their Evolution' summary, which matches \"Sinkholes, lapies, caves — Stalactites, stalagmites, pillars\"?",
+      "optionsHi": [
+        "हिमानी",
+        "पवन",
+        "प्रवाहित जल",
+        "भूमिगत जल"
+      ],
+      "optionsEn": [
+        "Glaciers",
+        "Wind",
+        "Running Water",
+        "Groundwater"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार भूमिगत जल की विशेषता 'घोल रंध्र, लैपीज़, कंदरा' (स्टैलैक्टाइट, स्टैलैग्माइट, स्तंभ) है।",
+      "explanationEn": "From the table, Groundwater corresponds to 'Sinkholes, lapies, caves' (Stalactites, stalagmites, pillars)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'भू-आकृतियाँ तथा उनका विकास' की मुख्य सारणी के अनुसार \"सर्क, U-घाटी, हॉर्न — हिमोढ़, एस्कर, ड्रमलिन\" किससे जुड़ा है?",
+      "questionEn": "According to 'Landforms and their Evolution' summary, which matches \"Cirque, U-valley, horn — Moraines, eskers, drumlins\"?",
+      "optionsHi": [
+        "हिमानी",
+        "पवन",
+        "प्रवाहित जल",
+        "भूमिगत जल"
+      ],
+      "optionsEn": [
+        "Glaciers",
+        "Wind",
+        "Running Water",
+        "Groundwater"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार हिमानी की विशेषता 'सर्क, U-घाटी, हॉर्न' (हिमोढ़, एस्कर, ड्रमलिन) है।",
+      "explanationEn": "From the table, Glaciers corresponds to 'Cirque, U-valley, horn' (Moraines, eskers, drumlins)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'भू-आकृतियाँ तथा उनका विकास' की मुख्य सारणी के अनुसार \"छत्रक शैल, पेडिमेंट — बरखान, सीफ, लोएस मैदान\" किससे जुड़ा है?",
+      "questionEn": "According to 'Landforms and their Evolution' summary, which matches \"Mushroom rock, pediment — Barchans, seif dunes, loess\"?",
+      "optionsHi": [
+        "प्रवाहित जल",
+        "पवन",
+        "भूमिगत जल",
+        "हिमानी"
+      ],
+      "optionsEn": [
+        "Running Water",
+        "Wind",
+        "Groundwater",
+        "Glaciers"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार पवन की विशेषता 'छत्रक शैल, पेडिमेंट' (बरखान, सीफ, लोएस मैदान) है।",
+      "explanationEn": "From the table, Wind corresponds to 'Mushroom rock, pediment' (Barchans, seif dunes, loess)."
+    }
+  ]
+}

@@ -1,0 +1,596 @@
+{
+  "classNumber": 11,
+  "subjectKey": "geography",
+  "adhyayNumber": 20,
+  "labelHi": "अध्याय 20",
+  "labelEn": "Chapter 20",
+  "bookHi": "भारत: भौतिक पर्यावरण",
+  "bookEn": "India: Physical Environment",
+  "sectionHi": "अध्याय 6",
+  "sectionEn": "Chapter 6",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "प्राकृतिक संकट तथा आपदाएँ",
+  "titleEn": "Natural Hazards and Disasters",
+  "subtitleHi": "भूकंप, सुनामी, चक्रवात, बाढ़, सूखा व भूस्खलन प्रबंधन",
+  "subtitleEn": "Earthquakes, tsunamis, cyclones, floods, droughts & disaster management",
+  "summaryHi": "प्राकृतिक संकट संभावित खतरे हैं जो बड़े पैमाने पर जान-माल की हानि करने पर 'आपदा' बन जाते हैं। भारत को 4 भूकंपीय क्षेत्रों (Zone II–V) व विविध आपदा क्षेत्रों में वर्गीकृत किया गया है।",
+  "summaryEn": "Natural hazards are potential threats that turn into disasters when causing widespread life/property loss. India faces seismic zones (II–V), cyclones, floods, droughts and landslides.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "संकट बनाम आपदा",
+      "termEn": "Hazard vs Disaster",
+      "meaningHi": "संकट संभावित खतरनाक परिस्थिति है; आपदा वह संकट है जो समाज को गंभीर क्षति पहुँचाकर सामान्य जीवन ठप कर दे",
+      "meaningEn": "Hazard is a dangerous condition; disaster is its actual severe disruption of human life and property"
+    },
+    {
+      "termHi": "भारत के भूकंप जोन",
+      "termEn": "Seismic Zones of India",
+      "meaningHi": "BIS द्वारा 4 जोन: II (न्यूनतम), III (मध्यम), IV (उच्च), V (अति उच्च — हिमालय, उत्तर-पूर्व, कच्छ)",
+      "meaningEn": "4 BIS zones: II (Low), III (Moderate), IV (High — Delhi/Ganga), V (Very High — Himalayas, NE, Kutch)"
+    },
+    {
+      "termHi": "सुनामी (Tsunami)",
+      "termEn": "Tsunami",
+      "meaningHi": "समुद्री तल पर भूकंप या भूस्खलन से उत्पन्न विशाल विनाशकारी तरंगें (26 दिसंबर 2004 हिंद महासागर)",
+      "meaningEn": "Giant sea waves triggered by undersea quakes/landslides (e.g., 26 Dec 2004 Indian Ocean tsunami)"
+    },
+    {
+      "termHi": "उष्णकटिबंधीय चक्रवात",
+      "termEn": "Tropical Cyclones",
+      "meaningHi": "गरम समुद्र (>27°C) पर निम्न दाब केंद्र के चारों ओर घूमते भयंकर तूफान — बंगाल की खाड़ी में सर्वाधिक",
+      "meaningEn": "Intense low-pressure storms over warm (>27°C) seas — frequent in Bay of Bengal (Odisha, AP, WB)"
+    },
+    {
+      "termHi": "सूखे के प्रकार",
+      "termEn": "Types of Drought",
+      "meaningHi": "मौसम विज्ञानी (>25% कम वर्षा), कृषि (मृदा नमी की कमी), जल विज्ञान (नदी-जलस्तर गिरावट) व पारिस्थितिक सूखा",
+      "meaningEn": "Meteorological, Agricultural, Hydrological, and Ecological droughts"
+    },
+    {
+      "termHi": "आपदा न्यूनीकरण चरण",
+      "termEn": "Disaster Mitigation Stages",
+      "meaningHi": "तीन मुख्य चरण: 1. पूर्व-आपदा तैयारी, 2. आपातकालीन प्रतिक्रिया/राहत, 3. आपदा पश्चात पुनर्निर्माण",
+      "meaningEn": "Three phases: Pre-disaster preparedness, Emergency response & rescue, Post-disaster recovery"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "प्राकृतिक संकट संभावित खतरे हैं जो बड़े पैमाने पर जान-माल की हानि करने पर 'आपदा' बन जाते हैं। भारत को 4 भूकंपीय क्षेत्रों (Zone II–V) व विविध आपदा क्षेत्रों में वर्गीकृत किया गया है।",
+        "पुस्तक संदर्भ: 'भारत: भौतिक पर्यावरण' (अध्याय 6) के अंतर्गत 'प्राकृतिक संकट तथा आपदाएँ' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: संकट बनाम आपदा — संकट संभावित खतरनाक परिस्थिति है; आपदा वह संकट है जो समाज को गंभीर क्षति पहुँचाकर सामान्य जीवन ठप कर दे।",
+        "पूरक सिद्धांत: भारत के भूकंप जोन — BIS द्वारा 4 जोन: II (न्यूनतम), III (मध्यम), IV (उच्च), V (अति उच्च — हिमालय, उत्तर-पूर्व, कच्छ)।"
+      ],
+      "pointsEn": [
+        "Natural hazards are potential threats that turn into disasters when causing widespread life/property loss. India faces seismic zones (II–V), cyclones, floods, droughts and landslides.",
+        "Textbook context: Within 'India: Physical Environment' (Chapter 6), 'Natural Hazards and Disasters' builds foundational mastery.",
+        "Core concept: Hazard vs Disaster — Hazard is a dangerous condition; disaster is its actual severe disruption of human life and property.",
+        "Supporting idea: Seismic Zones of India — 4 BIS zones: II (Low), III (Moderate), IV (High — Delhi/Ganga), V (Very High — Himalayas, NE, Kutch)."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "बाढ़ केवल वर्षा से नहीं बल्कि गाद जमाव, वनों की कटाई, तटबंध टूटने व शहरी अतिक्रमण से भी भयंकर होती है।",
+        "हिमालय व पश्चिमी घाट की खड़ी ढलानों पर सड़कों का अस्थिर कटान व बादल फटना भूस्खलन (Landslide) बढ़ाते हैं।",
+        "भारत सरकार ने आपदा प्रबंधन अधिनियम 2005 तथा NDMA (राष्ट्रीय आपदा प्रबंधन प्राधिकरण) की स्थापना की है।",
+        "सूखा प्रवण क्षेत्रों (राजस्थान, मराठवाड़ा, रायलसीमा) में वर्षा जल संचयन, ड्रिप सिंचाई व सूखारोधी फसलें आवश्यक हैं।"
+      ],
+      "pointsEn": [
+        "Flood severity rises due to siltation, deforestation, poor drainage and floodplain encroachment.",
+        "Steep Himalayan slopes, unscientific road cutting and cloudbursts trigger severe landslides.",
+        "Disaster Management Act (2005) established NDMA for proactive mitigation rather than only post-event relief.",
+        "Drought-prone areas need rainwater harvesting, micro-irrigation and drought-tolerant millets."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "भारत में ~58.6% भूभाग मध्यम से अति उच्च भूकंप जोखिम क्षेत्रों में आता है।",
+        "1999 ओडिशा सुपर साइक्लोन और 2013 उत्तराखंड केदारनाथ त्रासदी ने पूर्व चेतावनी प्रणाली (Early Warning) को सुदृढ़ किया।",
+        "भूकंपरोधी भवन निर्माण, मैंग्रोव तटीय पट्टी और भूस्खलन ज़ोनिंग सस्ते व प्रभावी बचाव उपाय हैं।",
+        "सेंदाई फ्रेमवर्क (2015–2030) वैश्विक आपदा जोखिम न्यूनीकरण का मार्गदर्शन करता है।",
+        "सारणी त्वरित बिंदु: भूकंप (Zone V) — हिमालय, कच्छ, पूर्वोत्तर (भूकंपरोधी कोड, हल्के निर्माण); उष्णकटिबंधीय चक्रवात — ओडिशा, आंध्र, तमिलनाडु तट (सैटेलाइट चेतावनी, चक्रवात आश्रय, मैंग्रोव); बाढ़ — असम, बिहार, पूर्वी उ.प्र. (बाढ़ मैदान क्षेत्रीकरण, जलाशय, वनीकरण); भूस्खलन — हिमाचल, उत्तराखंड, पश्चिमी घाट (ढाल स्थिरीकरण, जल निकासी, पक्का वन आवरण)।"
+      ],
+      "pointsEn": [
+        "Around 58.6% of India's landmass is prone to moderate-to-very-high seismic hazard.",
+        "Events like 1999 Odisha Super Cyclone led to accurate IMD early warning and zero-casualty evacuations.",
+        "Earthquake-resistant codes, mangrove bio-shields and slope drainage reduce structural damage.",
+        "Sendai Framework (2015–2030) guides global disaster risk reduction targets.",
+        "Quick table highlight: Earthquake (Zone V) — Himalayas, Kutch, NE India (Seismic building codes, retrofitting); Tropical Cyclone — Odisha, AP, TN, WB Coasts (IMD warning, cyclone shelters, mangroves); Floods — Assam, Bihar, East UP (Floodplain zoning, embankments, afforestation); Landslides — HP, Uttarakhand, W. Ghats (Retaining walls, drainage control, terrace farming)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "संकट बनाम आपदा — संकट संभावित खतरनाक परिस्थिति है; आपदा वह संकट है जो समाज को गंभीर क्षति पहुँचाकर सामान्य जीवन ठप कर दे।",
+        "भारत के भूकंप जोन — BIS द्वारा 4 जोन: II (न्यूनतम), III (मध्यम), IV (उच्च), V (अति उच्च — हिमालय, उत्तर-पूर्व, कच्छ)।",
+        "सुनामी (Tsunami) — समुद्री तल पर भूकंप या भूस्खलन से उत्पन्न विशाल विनाशकारी तरंगें (26 दिसंबर 2004 हिंद महासागर)।",
+        "उष्णकटिबंधीय चक्रवात — गरम समुद्र (>27°C) पर निम्न दाब केंद्र के चारों ओर घूमते भयंकर तूफान — बंगाल की खाड़ी में सर्वाधिक।",
+        "सूखे के प्रकार — मौसम विज्ञानी (>25% कम वर्षा), कृषि (मृदा नमी की कमी), जल विज्ञान (नदी-जलस्तर गिरावट) व पारिस्थितिक सूखा।",
+        "आपदा न्यूनीकरण चरण — तीन मुख्य चरण: 1. पूर्व-आपदा तैयारी, 2. आपातकालीन प्रतिक्रिया/राहत, 3. आपदा पश्चात पुनर्निर्माण।"
+      ],
+      "pointsEn": [
+        "Hazard vs Disaster — Hazard is a dangerous condition; disaster is its actual severe disruption of human life and property.",
+        "Seismic Zones of India — 4 BIS zones: II (Low), III (Moderate), IV (High — Delhi/Ganga), V (Very High — Himalayas, NE, Kutch).",
+        "Tsunami — Giant sea waves triggered by undersea quakes/landslides (e.g., 26 Dec 2004 Indian Ocean tsunami).",
+        "Tropical Cyclones — Intense low-pressure storms over warm (>27°C) seas — frequent in Bay of Bengal (Odisha, AP, WB).",
+        "Types of Drought — Meteorological, Agricultural, Hydrological, and Ecological droughts.",
+        "Disaster Mitigation Stages — Three phases: Pre-disaster preparedness, Emergency response & rescue, Post-disaster recovery."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "मानचित्र: भारत के भूकंप जोन V, बाढ़ संभावित क्षेत्र (बिहार-असम) व सूखा क्षेत्र (पश्चिमी राजस्थान) चिह्नित करें।",
+        "प्रोजेक्ट: विद्यालय/घर के लिए 'भूकंप व आग आपदा सुरक्षा किट एवं निकासी योजना' तैयार करें।",
+        "अभ्यास: मौसम विज्ञानी, कृषि और जल विज्ञान सूखे का उदाहरण सहित अंतर लिखें।",
+        "परीक्षा टिप: आपदा प्रबंधन के तीन चरण (पूर्व, दौरान, पश्चात) स्पष्ट रूप से लिखें।"
+      ],
+      "pointsEn": [
+        "Map work: Shade Seismic Zone V, flood-prone Ganga-Brahmaputra plains and drought regions.",
+        "Project: Design a school/home Emergency Kit & Evacuation Plan for earthquakes and fires.",
+        "Practice: Distinguish Meteorological, Agricultural and Hydrological droughts with examples.",
+        "Exam tip: Structure answers around Pre-disaster, Response and Post-disaster phases."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "भारत में प्रमुख प्राकृतिक आपदाएँ एवं प्रभावित क्षेत्र",
+      "titleEn": "Major Disasters & Vulnerable Regions in India",
+      "headersHi": [
+        "आपदा",
+        "प्रमुख प्रभावित क्षेत्र",
+        "प्रमुख निवारण उपाय"
+      ],
+      "headersEn": [
+        "Disaster",
+        "Vulnerable Region",
+        "Key Mitigation"
+      ],
+      "rowsHi": [
+        [
+          "भूकंप (Zone V)",
+          "हिमालय, कच्छ, पूर्वोत्तर",
+          "भूकंपरोधी कोड, हल्के निर्माण"
+        ],
+        [
+          "उष्णकटिबंधीय चक्रवात",
+          "ओडिशा, आंध्र, तमिलनाडु तट",
+          "सैटेलाइट चेतावनी, चक्रवात आश्रय, मैंग्रोव"
+        ],
+        [
+          "बाढ़",
+          "असम, बिहार, पूर्वी उ.प्र.",
+          "बाढ़ मैदान क्षेत्रीकरण, जलाशय, वनीकरण"
+        ],
+        [
+          "भूस्खलन",
+          "हिमाचल, उत्तराखंड, पश्चिमी घाट",
+          "ढाल स्थिरीकरण, जल निकासी, पक्का वन आवरण"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Earthquake (Zone V)",
+          "Himalayas, Kutch, NE India",
+          "Seismic building codes, retrofitting"
+        ],
+        [
+          "Tropical Cyclone",
+          "Odisha, AP, TN, WB Coasts",
+          "IMD warning, cyclone shelters, mangroves"
+        ],
+        [
+          "Floods",
+          "Assam, Bihar, East UP",
+          "Floodplain zoning, embankments, afforestation"
+        ],
+        [
+          "Landslides",
+          "HP, Uttarakhand, W. Ghats",
+          "Retaining walls, drainage control, terrace farming"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'प्राकृतिक संकट तथा आपदाएँ' अध्याय के संदर्भ में 'संकट बनाम आपदा' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Hazard vs Disaster' in the context of 'Natural Hazards and Disasters'.",
+      "answerHi": "संकट बनाम आपदा: संकट संभावित खतरनाक परिस्थिति है; आपदा वह संकट है जो समाज को गंभीर क्षति पहुँचाकर सामान्य जीवन ठप कर दे।",
+      "answerEn": "Hazard vs Disaster: Hazard is a dangerous condition; disaster is its actual severe disruption of human life and property."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'भारत के भूकंप जोन' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Seismic Zones of India'?",
+      "answerHi": "भारत के भूकंप जोन: BIS द्वारा 4 जोन: II (न्यूनतम), III (मध्यम), IV (उच्च), V (अति उच्च — हिमालय, उत्तर-पूर्व, कच्छ)।",
+      "answerEn": "Seismic Zones of India: 4 BIS zones: II (Low), III (Moderate), IV (High — Delhi/Ganga), V (Very High — Himalayas, NE, Kutch)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'प्राकृतिक संकट तथा आपदाएँ' में 'सुनामी (Tsunami)' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Tsunami' in 'Natural Hazards and Disasters' in one sentence.",
+      "answerHi": "सुनामी (Tsunami) का अर्थ समुद्री तल पर भूकंप या भूस्खलन से उत्पन्न विशाल विनाशकारी तरंगें (26 दिसंबर 2004 हिंद महासागर) है।",
+      "answerEn": "Tsunami refers to Giant sea waves triggered by undersea quakes/landslides (e.g., 26 Dec 2004 Indian Ocean tsunami)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'उष्णकटिबंधीय चक्रवात' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Tropical Cyclones' used?",
+      "answerHi": "उष्णकटिबंधीय चक्रवात: गरम समुद्र (>27°C) पर निम्न दाब केंद्र के चारों ओर घूमते भयंकर तूफान — बंगाल की खाड़ी में सर्वाधिक।",
+      "answerEn": "Tropical Cyclones: Intense low-pressure storms over warm (>27°C) seas — frequent in Bay of Bengal (Odisha, AP, WB)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'प्राकृतिक संकट तथा आपदाएँ' में 'संकट बनाम आपदा' और 'भारत के भूकंप जोन' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Hazard vs Disaster' and 'Seismic Zones of India' in 'Natural Hazards and Disasters'.",
+      "answerHi": "(1) संकट बनाम आपदा: संकट संभावित खतरनाक परिस्थिति है; आपदा वह संकट है जो समाज को गंभीर क्षति पहुँचाकर सामान्य जीवन ठप कर दे। (2) भारत के भूकंप जोन: BIS द्वारा 4 जोन: II (न्यूनतम), III (मध्यम), IV (उच्च), V (अति उच्च — हिमालय, उत्तर-पूर्व, कच्छ)। (3) बाढ़ केवल वर्षा से नहीं बल्कि गाद जमाव, वनों की कटाई, तटबंध टूटने व शहरी अतिक्रमण से भी भयंकर होती है।",
+      "answerEn": "(1) Hazard vs Disaster: Hazard is a dangerous condition; disaster is its actual severe disruption of human life and property. (2) Seismic Zones of India: 4 BIS zones: II (Low), III (Moderate), IV (High — Delhi/Ganga), V (Very High — Himalayas, NE, Kutch). (3) Flood severity rises due to siltation, deforestation, poor drainage and floodplain encroachment."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'सुनामी (Tsunami)' तथा 'सूखे के प्रकार' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Tsunami' and 'Types of Drought'.",
+      "answerHi": "(1) सुनामी (Tsunami): समुद्री तल पर भूकंप या भूस्खलन से उत्पन्न विशाल विनाशकारी तरंगें (26 दिसंबर 2004 हिंद महासागर)। (2) सूखे के प्रकार: मौसम विज्ञानी (>25% कम वर्षा), कृषि (मृदा नमी की कमी), जल विज्ञान (नदी-जलस्तर गिरावट) व पारिस्थितिक सूखा। (3) व्यावहारिक पक्ष: भारत में ~58.6% भूभाग मध्यम से अति उच्च भूकंप जोखिम क्षेत्रों में आता है।",
+      "answerEn": "(1) Tsunami: Giant sea waves triggered by undersea quakes/landslides (e.g., 26 Dec 2004 Indian Ocean tsunami). (2) Types of Drought: Meteorological, Agricultural, Hydrological, and Ecological droughts. (3) Practical relevance: Around 58.6% of India's landmass is prone to moderate-to-very-high seismic hazard."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'प्राकृतिक संकट तथा आपदाएँ' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Natural Hazards and Disasters' in three points.",
+      "answerHi": "(1) भारत में ~58.6% भूभाग मध्यम से अति उच्च भूकंप जोखिम क्षेत्रों में आता है। (2) 1999 ओडिशा सुपर साइक्लोन और 2013 उत्तराखंड केदारनाथ त्रासदी ने पूर्व चेतावनी प्रणाली (Early Warning) को सुदृढ़ किया। (3) भूकंपरोधी भवन निर्माण, मैंग्रोव तटीय पट्टी और भूस्खलन ज़ोनिंग सस्ते व प्रभावी बचाव उपाय हैं।",
+      "answerEn": "(1) Around 58.6% of India's landmass is prone to moderate-to-very-high seismic hazard. (2) Events like 1999 Odisha Super Cyclone led to accurate IMD early warning and zero-casualty evacuations. (3) Earthquake-resistant codes, mangrove bio-shields and slope drainage reduce structural damage."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'प्राकृतिक संकट तथा आपदाएँ' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Natural Hazards and Disasters'.",
+      "answerHi": "(1) मानचित्र: भारत के भूकंप जोन V, बाढ़ संभावित क्षेत्र (बिहार-असम) व सूखा क्षेत्र (पश्चिमी राजस्थान) चिह्नित करें। (2) प्रोजेक्ट: विद्यालय/घर के लिए 'भूकंप व आग आपदा सुरक्षा किट एवं निकासी योजना' तैयार करें। (3) अभ्यास: मौसम विज्ञानी, कृषि और जल विज्ञान सूखे का उदाहरण सहित अंतर लिखें।",
+      "answerEn": "(1) Map work: Shade Seismic Zone V, flood-prone Ganga-Brahmaputra plains and drought regions. (2) Project: Design a school/home Emergency Kit & Evacuation Plan for earthquakes and fires. (3) Practice: Distinguish Meteorological, Agricultural and Hydrological droughts with examples."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'प्राकृतिक संकट तथा आपदाएँ' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Natural Hazards and Disasters'.",
+      "answerHi": "प्राकृतिक संकट संभावित खतरे हैं जो बड़े पैमाने पर जान-माल की हानि करने पर 'आपदा' बन जाते हैं। भारत को 4 भूकंपीय क्षेत्रों (Zone II–V) व विविध आपदा क्षेत्रों में वर्गीकृत किया गया है। मुख्य घटक: (1) बाढ़ केवल वर्षा से नहीं बल्कि गाद जमाव, वनों की कटाई, तटबंध टूटने व शहरी अतिक्रमण से भी भयंकर होती है। (2) हिमालय व पश्चिमी घाट की खड़ी ढलानों पर सड़कों का अस्थिर कटान व बादल फटना भूस्खलन (Landslide) बढ़ाते हैं। (3) भारत सरकार ने आपदा प्रबंधन अधिनियम 2005 तथा NDMA (राष्ट्रीय आपदा प्रबंधन प्राधिकरण) की स्थापना की है। (4) सूखा प्रवण क्षेत्रों (राजस्थान, मराठवाड़ा, रायलसीमा) में वर्षा जल संचयन, ड्रिप सिंचाई व सूखारोधी फसलें आवश्यक हैं। तुलनात्मक सारणी के अनुसार: भूकंप (Zone V) — हिमालय, कच्छ, पूर्वोत्तर (भूकंपरोधी कोड, हल्के निर्माण); उष्णकटिबंधीय चक्रवात — ओडिशा, आंध्र, तमिलनाडु तट (सैटेलाइट चेतावनी, चक्रवात आश्रय, मैंग्रोव); बाढ़ — असम, बिहार, पूर्वी उ.प्र. (बाढ़ मैदान क्षेत्रीकरण, जलाशय, वनीकरण); भूस्खलन — हिमाचल, उत्तराखंड, पश्चिमी घाट (ढाल स्थिरीकरण, जल निकासी, पक्का वन आवरण)।",
+      "answerEn": "Natural hazards are potential threats that turn into disasters when causing widespread life/property loss. India faces seismic zones (II–V), cyclones, floods, droughts and landslides. Core components: (1) Flood severity rises due to siltation, deforestation, poor drainage and floodplain encroachment. (2) Steep Himalayan slopes, unscientific road cutting and cloudbursts trigger severe landslides. (3) Disaster Management Act (2005) established NDMA for proactive mitigation rather than only post-event relief. (4) Drought-prone areas need rainwater harvesting, micro-irrigation and drought-tolerant millets. Key comparison: Earthquake (Zone V) — Himalayas, Kutch, NE India (Seismic building codes, retrofitting); Tropical Cyclone — Odisha, AP, TN, WB Coasts (IMD warning, cyclone shelters, mangroves); Floods — Assam, Bihar, East UP (Floodplain zoning, embankments, afforestation); Landslides — HP, Uttarakhand, W. Ghats (Retaining walls, drainage control, terrace farming)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'प्राकृतिक संकट तथा आपदाएँ' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Natural Hazards and Disasters' with examples.",
+      "answerHi": "तुलनात्मक विवरण (भारत में प्रमुख प्राकृतिक आपदाएँ एवं प्रभावित क्षेत्र): भूकंप (Zone V) — हिमालय, कच्छ, पूर्वोत्तर (भूकंपरोधी कोड, हल्के निर्माण); उष्णकटिबंधीय चक्रवात — ओडिशा, आंध्र, तमिलनाडु तट (सैटेलाइट चेतावनी, चक्रवात आश्रय, मैंग्रोव); बाढ़ — असम, बिहार, पूर्वी उ.प्र. (बाढ़ मैदान क्षेत्रीकरण, जलाशय, वनीकरण); भूस्खलन — हिमाचल, उत्तराखंड, पश्चिमी घाट (ढाल स्थिरीकरण, जल निकासी, पक्का वन आवरण)। इसके अतिरिक्त उष्णकटिबंधीय चक्रवात (गरम समुद्र (>27°C) पर निम्न दाब केंद्र के चारों ओर घूमते भयंकर तूफान — बंगाल की खाड़ी में सर्वाधिक) तथा आपदा न्यूनीकरण चरण (तीन मुख्य चरण: 1. पूर्व-आपदा तैयारी, 2. आपातकालीन प्रतिक्रिया/राहत, 3. आपदा पश्चात पुनर्निर्माण) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Major Disasters & Vulnerable Regions in India): Earthquake (Zone V) — Himalayas, Kutch, NE India (Seismic building codes, retrofitting); Tropical Cyclone — Odisha, AP, TN, WB Coasts (IMD warning, cyclone shelters, mangroves); Floods — Assam, Bihar, East UP (Floodplain zoning, embankments, afforestation); Landslides — HP, Uttarakhand, W. Ghats (Retaining walls, drainage control, terrace farming). Furthermore, Tropical Cyclones (Intense low-pressure storms over warm (>27°C) seas — frequent in Bay of Bengal (Odisha, AP, WB)) and Disaster Mitigation Stages (Three phases: Pre-disaster preparedness, Emergency response & rescue, Post-disaster recovery) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'प्राकृतिक संकट तथा आपदाएँ' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Natural Hazards and Disasters' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) भारत में ~58.6% भूभाग मध्यम से अति उच्च भूकंप जोखिम क्षेत्रों में आता है। (2) 1999 ओडिशा सुपर साइक्लोन और 2013 उत्तराखंड केदारनाथ त्रासदी ने पूर्व चेतावनी प्रणाली (Early Warning) को सुदृढ़ किया। (3) भूकंपरोधी भवन निर्माण, मैंग्रोव तटीय पट्टी और भूस्खलन ज़ोनिंग सस्ते व प्रभावी बचाव उपाय हैं। (4) सूखे के प्रकार: मौसम विज्ञानी (>25% कम वर्षा), कृषि (मृदा नमी की कमी), जल विज्ञान (नदी-जलस्तर गिरावट) व पारिस्थितिक सूखा। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Around 58.6% of India's landmass is prone to moderate-to-very-high seismic hazard. (2) Events like 1999 Odisha Super Cyclone led to accurate IMD early warning and zero-casualty evacuations. (3) Earthquake-resistant codes, mangrove bio-shields and slope drainage reduce structural damage. (4) Types of Drought: Meteorological, Agricultural, Hydrological, and Ecological droughts. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'प्राकृतिक संकट तथा आपदाएँ' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Natural Hazards and Disasters'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) मानचित्र: भारत के भूकंप जोन V, बाढ़ संभावित क्षेत्र (बिहार-असम) व सूखा क्षेत्र (पश्चिमी राजस्थान) चिह्नित करें। (2) प्रोजेक्ट: विद्यालय/घर के लिए 'भूकंप व आग आपदा सुरक्षा किट एवं निकासी योजना' तैयार करें। (3) अभ्यास: मौसम विज्ञानी, कृषि और जल विज्ञान सूखे का उदाहरण सहित अंतर लिखें। (4) परीक्षा टिप: आपदा प्रबंधन के तीन चरण (पूर्व, दौरान, पश्चात) स्पष्ट रूप से लिखें। मौखिकी हेतु सभी मुख्य शब्द (संकट बनाम आपदा, भारत के भूकंप जोन, सुनामी (Tsunami)) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Map work: Shade Seismic Zone V, flood-prone Ganga-Brahmaputra plains and drought regions. (2) Project: Design a school/home Emergency Kit & Evacuation Plan for earthquakes and fires. (3) Practice: Distinguish Meteorological, Agricultural and Hydrological droughts with examples. (4) Exam tip: Structure answers around Pre-disaster, Response and Post-disaster phases. Keep core terms (Hazard vs Disaster, Seismic Zones of India, Tsunami) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'प्राकृतिक संकट तथा आपदाएँ' के अंतर्गत किसका अर्थ \"संकट संभावित खतरनाक परिस्थिति है; आपदा वह संकट है जो समाज को गंभीर क्षति पहुँचाकर सामान्य जीवन ठप कर दे\" है?",
+      "questionEn": "Under 'Natural Hazards and Disasters', which concept means \"Hazard is a dangerous condition; disaster is its actual severe disruption of human life and property\"?",
+      "optionsHi": [
+        "संकट बनाम आपदा",
+        "भारत के भूकंप जोन",
+        "सुनामी (Tsunami)",
+        "उष्णकटिबंधीय चक्रवात"
+      ],
+      "optionsEn": [
+        "Hazard vs Disaster",
+        "Seismic Zones of India",
+        "Tsunami",
+        "Tropical Cyclones"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "संकट बनाम आपदा: संकट संभावित खतरनाक परिस्थिति है; आपदा वह संकट है जो समाज को गंभीर क्षति पहुँचाकर सामान्य जीवन ठप कर दे।",
+      "explanationEn": "Hazard vs Disaster: Hazard is a dangerous condition; disaster is its actual severe disruption of human life and property."
+    },
+    {
+      "id": 2,
+      "questionHi": "'प्राकृतिक संकट तथा आपदाएँ' के अंतर्गत किसका अर्थ \"BIS द्वारा 4 जोन: II (न्यूनतम), III (मध्यम), IV (उच्च), V (अति उच्च — हिमालय, उत्तर-पूर्व, कच्छ)\" है?",
+      "questionEn": "Under 'Natural Hazards and Disasters', which concept means \"4 BIS zones: II (Low), III (Moderate), IV (High — Delhi/Ganga), V (Very High — Himalayas, NE, Kutch)\"?",
+      "optionsHi": [
+        "सुनामी (Tsunami)",
+        "भारत के भूकंप जोन",
+        "उष्णकटिबंधीय चक्रवात",
+        "सूखे के प्रकार"
+      ],
+      "optionsEn": [
+        "Tsunami",
+        "Seismic Zones of India",
+        "Tropical Cyclones",
+        "Types of Drought"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "भारत के भूकंप जोन: BIS द्वारा 4 जोन: II (न्यूनतम), III (मध्यम), IV (उच्च), V (अति उच्च — हिमालय, उत्तर-पूर्व, कच्छ)।",
+      "explanationEn": "Seismic Zones of India: 4 BIS zones: II (Low), III (Moderate), IV (High — Delhi/Ganga), V (Very High — Himalayas, NE, Kutch)."
+    },
+    {
+      "id": 3,
+      "questionHi": "'प्राकृतिक संकट तथा आपदाएँ' के अंतर्गत किसका अर्थ \"समुद्री तल पर भूकंप या भूस्खलन से उत्पन्न विशाल विनाशकारी तरंगें (26 दिसंबर 2004 हिंद महासागर)\" है?",
+      "questionEn": "Under 'Natural Hazards and Disasters', which concept means \"Giant sea waves triggered by undersea quakes/landslides (e.g., 26 Dec 2004 Indian Ocean tsunami)\"?",
+      "optionsHi": [
+        "उष्णकटिबंधीय चक्रवात",
+        "सूखे के प्रकार",
+        "सुनामी (Tsunami)",
+        "आपदा न्यूनीकरण चरण"
+      ],
+      "optionsEn": [
+        "Tropical Cyclones",
+        "Types of Drought",
+        "Tsunami",
+        "Disaster Mitigation Stages"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सुनामी (Tsunami): समुद्री तल पर भूकंप या भूस्खलन से उत्पन्न विशाल विनाशकारी तरंगें (26 दिसंबर 2004 हिंद महासागर)।",
+      "explanationEn": "Tsunami: Giant sea waves triggered by undersea quakes/landslides (e.g., 26 Dec 2004 Indian Ocean tsunami)."
+    },
+    {
+      "id": 4,
+      "questionHi": "'प्राकृतिक संकट तथा आपदाएँ' के अंतर्गत किसका अर्थ \"गरम समुद्र (>27°C) पर निम्न दाब केंद्र के चारों ओर घूमते भयंकर तूफान — बंगाल की खाड़ी में सर्वाधिक\" है?",
+      "questionEn": "Under 'Natural Hazards and Disasters', which concept means \"Intense low-pressure storms over warm (>27°C) seas — frequent in Bay of Bengal (Odisha, AP, WB)\"?",
+      "optionsHi": [
+        "सूखे के प्रकार",
+        "आपदा न्यूनीकरण चरण",
+        "संकट बनाम आपदा",
+        "उष्णकटिबंधीय चक्रवात"
+      ],
+      "optionsEn": [
+        "Types of Drought",
+        "Disaster Mitigation Stages",
+        "Hazard vs Disaster",
+        "Tropical Cyclones"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "उष्णकटिबंधीय चक्रवात: गरम समुद्र (>27°C) पर निम्न दाब केंद्र के चारों ओर घूमते भयंकर तूफान — बंगाल की खाड़ी में सर्वाधिक।",
+      "explanationEn": "Tropical Cyclones: Intense low-pressure storms over warm (>27°C) seas — frequent in Bay of Bengal (Odisha, AP, WB)."
+    },
+    {
+      "id": 5,
+      "questionHi": "'प्राकृतिक संकट तथा आपदाएँ' के अंतर्गत किसका अर्थ \"मौसम विज्ञानी (>25% कम वर्षा), कृषि (मृदा नमी की कमी), जल विज्ञान (नदी-जलस्तर गिरावट) व पारिस्थितिक सूखा\" है?",
+      "questionEn": "Under 'Natural Hazards and Disasters', which concept means \"Meteorological, Agricultural, Hydrological, and Ecological droughts\"?",
+      "optionsHi": [
+        "सूखे के प्रकार",
+        "आपदा न्यूनीकरण चरण",
+        "संकट बनाम आपदा",
+        "भारत के भूकंप जोन"
+      ],
+      "optionsEn": [
+        "Types of Drought",
+        "Disaster Mitigation Stages",
+        "Hazard vs Disaster",
+        "Seismic Zones of India"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सूखे के प्रकार: मौसम विज्ञानी (>25% कम वर्षा), कृषि (मृदा नमी की कमी), जल विज्ञान (नदी-जलस्तर गिरावट) व पारिस्थितिक सूखा।",
+      "explanationEn": "Types of Drought: Meteorological, Agricultural, Hydrological, and Ecological droughts."
+    },
+    {
+      "id": 6,
+      "questionHi": "'प्राकृतिक संकट तथा आपदाएँ' के अंतर्गत किसका अर्थ \"तीन मुख्य चरण: 1. पूर्व-आपदा तैयारी, 2. आपातकालीन प्रतिक्रिया/राहत, 3. आपदा पश्चात पुनर्निर्माण\" है?",
+      "questionEn": "Under 'Natural Hazards and Disasters', which concept means \"Three phases: Pre-disaster preparedness, Emergency response & rescue, Post-disaster recovery\"?",
+      "optionsHi": [
+        "संकट बनाम आपदा",
+        "आपदा न्यूनीकरण चरण",
+        "भारत के भूकंप जोन",
+        "सुनामी (Tsunami)"
+      ],
+      "optionsEn": [
+        "Hazard vs Disaster",
+        "Disaster Mitigation Stages",
+        "Seismic Zones of India",
+        "Tsunami"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "आपदा न्यूनीकरण चरण: तीन मुख्य चरण: 1. पूर्व-आपदा तैयारी, 2. आपातकालीन प्रतिक्रिया/राहत, 3. आपदा पश्चात पुनर्निर्माण।",
+      "explanationEn": "Disaster Mitigation Stages: Three phases: Pre-disaster preparedness, Emergency response & rescue, Post-disaster recovery."
+    },
+    {
+      "id": 7,
+      "questionHi": "'संकट बनाम आपदा' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Hazard vs Disaster'?",
+      "optionsHi": [
+        "BIS द्वारा 4 जोन: II (न्यूनतम), III (मध्यम), IV (उच्च), V (अति उच्च — हिमालय, उत्तर-पूर्व, कच्छ)",
+        "समुद्री तल पर भूकंप या भूस्खलन से उत्पन्न विशाल विनाशकारी तरंगें (26 दिसंबर 2004 हिंद महासागर)",
+        "संकट संभावित खतरनाक परिस्थिति है; आपदा वह संकट है जो समाज को गंभीर क्षति पहुँचाकर सामान्य जीवन ठप कर दे",
+        "गरम समुद्र (>27°C) पर निम्न दाब केंद्र के चारों ओर घूमते भयंकर तूफान — बंगाल की खाड़ी में सर्वाधिक"
+      ],
+      "optionsEn": [
+        "4 BIS zones: II (Low), III (Moderate), IV (High — Delhi/Ganga), V (Very High — Himalayas, NE, Kutch)",
+        "Giant sea waves triggered by undersea quakes/landslides (e.g., 26 Dec 2004 Indian Ocean tsunami)",
+        "Hazard is a dangerous condition; disaster is its actual severe disruption of human life and property",
+        "Intense low-pressure storms over warm (>27°C) seas — frequent in Bay of Bengal (Odisha, AP, WB)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: संकट बनाम आपदा का तात्पर्य संकट संभावित खतरनाक परिस्थिति है; आपदा वह संकट है जो समाज को गंभीर क्षति पहुँचाकर सामान्य जीवन ठप कर दे है।",
+      "explanationEn": "Correct: Hazard vs Disaster means Hazard is a dangerous condition; disaster is its actual severe disruption of human life and property."
+    },
+    {
+      "id": 8,
+      "questionHi": "'भारत के भूकंप जोन' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Seismic Zones of India'?",
+      "optionsHi": [
+        "समुद्री तल पर भूकंप या भूस्खलन से उत्पन्न विशाल विनाशकारी तरंगें (26 दिसंबर 2004 हिंद महासागर)",
+        "गरम समुद्र (>27°C) पर निम्न दाब केंद्र के चारों ओर घूमते भयंकर तूफान — बंगाल की खाड़ी में सर्वाधिक",
+        "मौसम विज्ञानी (>25% कम वर्षा), कृषि (मृदा नमी की कमी), जल विज्ञान (नदी-जलस्तर गिरावट) व पारिस्थितिक सूखा",
+        "BIS द्वारा 4 जोन: II (न्यूनतम), III (मध्यम), IV (उच्च), V (अति उच्च — हिमालय, उत्तर-पूर्व, कच्छ)"
+      ],
+      "optionsEn": [
+        "Giant sea waves triggered by undersea quakes/landslides (e.g., 26 Dec 2004 Indian Ocean tsunami)",
+        "Intense low-pressure storms over warm (>27°C) seas — frequent in Bay of Bengal (Odisha, AP, WB)",
+        "Meteorological, Agricultural, Hydrological, and Ecological droughts",
+        "4 BIS zones: II (Low), III (Moderate), IV (High — Delhi/Ganga), V (Very High — Himalayas, NE, Kutch)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: भारत के भूकंप जोन का तात्पर्य BIS द्वारा 4 जोन: II (न्यूनतम), III (मध्यम), IV (उच्च), V (अति उच्च — हिमालय, उत्तर-पूर्व, कच्छ) है।",
+      "explanationEn": "Correct: Seismic Zones of India means 4 BIS zones: II (Low), III (Moderate), IV (High — Delhi/Ganga), V (Very High — Himalayas, NE, Kutch)."
+    },
+    {
+      "id": 9,
+      "questionHi": "'सुनामी (Tsunami)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Tsunami'?",
+      "optionsHi": [
+        "समुद्री तल पर भूकंप या भूस्खलन से उत्पन्न विशाल विनाशकारी तरंगें (26 दिसंबर 2004 हिंद महासागर)",
+        "गरम समुद्र (>27°C) पर निम्न दाब केंद्र के चारों ओर घूमते भयंकर तूफान — बंगाल की खाड़ी में सर्वाधिक",
+        "मौसम विज्ञानी (>25% कम वर्षा), कृषि (मृदा नमी की कमी), जल विज्ञान (नदी-जलस्तर गिरावट) व पारिस्थितिक सूखा",
+        "तीन मुख्य चरण: 1. पूर्व-आपदा तैयारी, 2. आपातकालीन प्रतिक्रिया/राहत, 3. आपदा पश्चात पुनर्निर्माण"
+      ],
+      "optionsEn": [
+        "Giant sea waves triggered by undersea quakes/landslides (e.g., 26 Dec 2004 Indian Ocean tsunami)",
+        "Intense low-pressure storms over warm (>27°C) seas — frequent in Bay of Bengal (Odisha, AP, WB)",
+        "Meteorological, Agricultural, Hydrological, and Ecological droughts",
+        "Three phases: Pre-disaster preparedness, Emergency response & rescue, Post-disaster recovery"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: सुनामी (Tsunami) का तात्पर्य समुद्री तल पर भूकंप या भूस्खलन से उत्पन्न विशाल विनाशकारी तरंगें (26 दिसंबर 2004 हिंद महासागर) है।",
+      "explanationEn": "Correct: Tsunami means Giant sea waves triggered by undersea quakes/landslides (e.g., 26 Dec 2004 Indian Ocean tsunami)."
+    },
+    {
+      "id": 10,
+      "questionHi": "'उष्णकटिबंधीय चक्रवात' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Tropical Cyclones'?",
+      "optionsHi": [
+        "मौसम विज्ञानी (>25% कम वर्षा), कृषि (मृदा नमी की कमी), जल विज्ञान (नदी-जलस्तर गिरावट) व पारिस्थितिक सूखा",
+        "गरम समुद्र (>27°C) पर निम्न दाब केंद्र के चारों ओर घूमते भयंकर तूफान — बंगाल की खाड़ी में सर्वाधिक",
+        "तीन मुख्य चरण: 1. पूर्व-आपदा तैयारी, 2. आपातकालीन प्रतिक्रिया/राहत, 3. आपदा पश्चात पुनर्निर्माण",
+        "संकट संभावित खतरनाक परिस्थिति है; आपदा वह संकट है जो समाज को गंभीर क्षति पहुँचाकर सामान्य जीवन ठप कर दे"
+      ],
+      "optionsEn": [
+        "Meteorological, Agricultural, Hydrological, and Ecological droughts",
+        "Intense low-pressure storms over warm (>27°C) seas — frequent in Bay of Bengal (Odisha, AP, WB)",
+        "Three phases: Pre-disaster preparedness, Emergency response & rescue, Post-disaster recovery",
+        "Hazard is a dangerous condition; disaster is its actual severe disruption of human life and property"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: उष्णकटिबंधीय चक्रवात का तात्पर्य गरम समुद्र (>27°C) पर निम्न दाब केंद्र के चारों ओर घूमते भयंकर तूफान — बंगाल की खाड़ी में सर्वाधिक है।",
+      "explanationEn": "Correct: Tropical Cyclones means Intense low-pressure storms over warm (>27°C) seas — frequent in Bay of Bengal (Odisha, AP, WB)."
+    },
+    {
+      "id": 11,
+      "questionHi": "'सूखे के प्रकार' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Types of Drought'?",
+      "optionsHi": [
+        "तीन मुख्य चरण: 1. पूर्व-आपदा तैयारी, 2. आपातकालीन प्रतिक्रिया/राहत, 3. आपदा पश्चात पुनर्निर्माण",
+        "संकट संभावित खतरनाक परिस्थिति है; आपदा वह संकट है जो समाज को गंभीर क्षति पहुँचाकर सामान्य जीवन ठप कर दे",
+        "मौसम विज्ञानी (>25% कम वर्षा), कृषि (मृदा नमी की कमी), जल विज्ञान (नदी-जलस्तर गिरावट) व पारिस्थितिक सूखा",
+        "BIS द्वारा 4 जोन: II (न्यूनतम), III (मध्यम), IV (उच्च), V (अति उच्च — हिमालय, उत्तर-पूर्व, कच्छ)"
+      ],
+      "optionsEn": [
+        "Three phases: Pre-disaster preparedness, Emergency response & rescue, Post-disaster recovery",
+        "Hazard is a dangerous condition; disaster is its actual severe disruption of human life and property",
+        "Meteorological, Agricultural, Hydrological, and Ecological droughts",
+        "4 BIS zones: II (Low), III (Moderate), IV (High — Delhi/Ganga), V (Very High — Himalayas, NE, Kutch)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: सूखे के प्रकार का तात्पर्य मौसम विज्ञानी (>25% कम वर्षा), कृषि (मृदा नमी की कमी), जल विज्ञान (नदी-जलस्तर गिरावट) व पारिस्थितिक सूखा है।",
+      "explanationEn": "Correct: Types of Drought means Meteorological, Agricultural, Hydrological, and Ecological droughts."
+    },
+    {
+      "id": 12,
+      "questionHi": "'प्राकृतिक संकट तथा आपदाएँ' की मुख्य सारणी के अनुसार \"हिमालय, कच्छ, पूर्वोत्तर — भूकंपरोधी कोड, हल्के निर्माण\" किससे जुड़ा है?",
+      "questionEn": "According to 'Natural Hazards and Disasters' summary, which matches \"Himalayas, Kutch, NE India — Seismic building codes, retrofitting\"?",
+      "optionsHi": [
+        "भूकंप (Zone V)",
+        "उष्णकटिबंधीय चक्रवात",
+        "बाढ़",
+        "भूस्खलन"
+      ],
+      "optionsEn": [
+        "Earthquake (Zone V)",
+        "Tropical Cyclone",
+        "Floods",
+        "Landslides"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार भूकंप (Zone V) की विशेषता 'हिमालय, कच्छ, पूर्वोत्तर' (भूकंपरोधी कोड, हल्के निर्माण) है।",
+      "explanationEn": "From the table, Earthquake (Zone V) corresponds to 'Himalayas, Kutch, NE India' (Seismic building codes, retrofitting)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'प्राकृतिक संकट तथा आपदाएँ' की मुख्य सारणी के अनुसार \"ओडिशा, आंध्र, तमिलनाडु तट — सैटेलाइट चेतावनी, चक्रवात आश्रय, मैंग्रोव\" किससे जुड़ा है?",
+      "questionEn": "According to 'Natural Hazards and Disasters' summary, which matches \"Odisha, AP, TN, WB Coasts — IMD warning, cyclone shelters, mangroves\"?",
+      "optionsHi": [
+        "बाढ़",
+        "उष्णकटिबंधीय चक्रवात",
+        "भूस्खलन",
+        "भूकंप (Zone V)"
+      ],
+      "optionsEn": [
+        "Floods",
+        "Tropical Cyclone",
+        "Landslides",
+        "Earthquake (Zone V)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार उष्णकटिबंधीय चक्रवात की विशेषता 'ओडिशा, आंध्र, तमिलनाडु तट' (सैटेलाइट चेतावनी, चक्रवात आश्रय, मैंग्रोव) है।",
+      "explanationEn": "From the table, Tropical Cyclone corresponds to 'Odisha, AP, TN, WB Coasts' (IMD warning, cyclone shelters, mangroves)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'प्राकृतिक संकट तथा आपदाएँ' की मुख्य सारणी के अनुसार \"असम, बिहार, पूर्वी उ.प्र. — बाढ़ मैदान क्षेत्रीकरण, जलाशय, वनीकरण\" किससे जुड़ा है?",
+      "questionEn": "According to 'Natural Hazards and Disasters' summary, which matches \"Assam, Bihar, East UP — Floodplain zoning, embankments, afforestation\"?",
+      "optionsHi": [
+        "भूस्खलन",
+        "भूकंप (Zone V)",
+        "बाढ़",
+        "उष्णकटिबंधीय चक्रवात"
+      ],
+      "optionsEn": [
+        "Landslides",
+        "Earthquake (Zone V)",
+        "Floods",
+        "Tropical Cyclone"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार बाढ़ की विशेषता 'असम, बिहार, पूर्वी उ.प्र.' (बाढ़ मैदान क्षेत्रीकरण, जलाशय, वनीकरण) है।",
+      "explanationEn": "From the table, Floods corresponds to 'Assam, Bihar, East UP' (Floodplain zoning, embankments, afforestation)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'प्राकृतिक संकट तथा आपदाएँ' की मुख्य सारणी के अनुसार \"हिमाचल, उत्तराखंड, पश्चिमी घाट — ढाल स्थिरीकरण, जल निकासी, पक्का वन आवरण\" किससे जुड़ा है?",
+      "questionEn": "According to 'Natural Hazards and Disasters' summary, which matches \"HP, Uttarakhand, W. Ghats — Retaining walls, drainage control, terrace farming\"?",
+      "optionsHi": [
+        "भूकंप (Zone V)",
+        "उष्णकटिबंधीय चक्रवात",
+        "बाढ़",
+        "भूस्खलन"
+      ],
+      "optionsEn": [
+        "Earthquake (Zone V)",
+        "Tropical Cyclone",
+        "Floods",
+        "Landslides"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार भूस्खलन की विशेषता 'हिमाचल, उत्तराखंड, पश्चिमी घाट' (ढाल स्थिरीकरण, जल निकासी, पक्का वन आवरण) है।",
+      "explanationEn": "From the table, Landslides corresponds to 'HP, Uttarakhand, W. Ghats' (Retaining walls, drainage control, terrace farming)."
+    }
+  ]
+}

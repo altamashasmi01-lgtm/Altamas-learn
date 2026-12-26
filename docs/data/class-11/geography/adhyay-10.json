@@ -1,0 +1,594 @@
+{
+  "classNumber": 11,
+  "subjectKey": "geography",
+  "adhyayNumber": 10,
+  "labelHi": "अध्याय 10",
+  "labelEn": "Chapter 10",
+  "bookHi": "भौतिक भूगोल के मूल सिद्धांत",
+  "bookEn": "Fundamentals of Physical Geography",
+  "sectionHi": "वायुमंडल में जल",
+  "sectionEn": "Atmospheric Water",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "वायुमंडल में जल",
+  "titleEn": "Water in the Atmosphere",
+  "subtitleHi": "आर्द्रता, संघनन, ओस-कोहरा, बादलों के प्रकार और वर्षा",
+  "subtitleEn": "Humidity, condensation, dew-fog, cloud types and precipitation",
+  "summaryHi": "वायुमंडल में जल ठोस, द्रव और गैस तीनों रूपों में रहता है। वाष्पीकरण, संघनन और वर्षण जल चक्र के मुख्य चरण हैं जिनसे ओस, पाला, कोहरा, बादल व विभिन्न प्रकार की वर्षा होती है।",
+  "summaryEn": "Atmospheric water exists as vapour, liquid, and ice. Evaporation, condensation, and precipitation drive clouds, dew, frost, fog, and rainfall.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "निरपेक्ष आर्द्रता",
+      "termEn": "Absolute Humidity",
+      "meaningHi": "प्रति घन मीटर वायु में उपस्थित जलवाष्प का वास्तविक भार (ग्राम/घन मी)",
+      "meaningEn": "Actual weight of water vapour present per cubic volume of air (g/m³)"
+    },
+    {
+      "termHi": "सापेक्ष आर्द्रता",
+      "termEn": "Relative Humidity",
+      "meaningHi": "वायु की वास्तविक नमी व उसकी अधिकतम धारण क्षमता का प्रतिशत अनुपात",
+      "meaningEn": "Percentage ratio of actual moisture to maximum capacity at that temperature"
+    },
+    {
+      "termHi": "ओसांक (Dew Point)",
+      "termEn": "Dew Point",
+      "meaningHi": "वह तापमान जिस पर हवा पूर्णतः संतृप्त (100% सापेक्ष आर्द्रता) हो जाती है",
+      "meaningEn": "Temperature at which air becomes fully saturated (100% relative humidity)"
+    },
+    {
+      "termHi": "संघनन (Condensation)",
+      "termEn": "Condensation",
+      "meaningHi": "शीतलन द्वारा जलवाष्प का द्रव या ठोस रूप में बदलना (ओस, पाला, कोहरा, बादल)",
+      "meaningEn": "Transformation of water vapour into liquid droplets or ice crystals upon cooling"
+    },
+    {
+      "termHi": "पर्वतीय वर्षा",
+      "termEn": "Orographic Rainfall",
+      "meaningHi": "पर्वतीय ढाल से टकराकर आर्द्र हवा के ऊपर उठने व ठंडा होने से होने वाली वर्षा",
+      "meaningEn": "Rainfall forced when moist air rises up windward mountain slopes"
+    },
+    {
+      "termHi": "वृष्टि छाया प्रदेश",
+      "termEn": "Rain-Shadow Area",
+      "meaningHi": "पर्वत के पवन-विमुख ढाल पर स्थित कम वर्षा वाला शुष्क क्षेत्र",
+      "meaningEn": "Dry leeward slope receiving scanty rainfall after air descends and warms"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "वायुमंडल में जल ठोस, द्रव और गैस तीनों रूपों में रहता है। वाष्पीकरण, संघनन और वर्षण जल चक्र के मुख्य चरण हैं जिनसे ओस, पाला, कोहरा, बादल व विभिन्न प्रकार की वर्षा होती है।",
+        "पुस्तक संदर्भ: 'भौतिक भूगोल के मूल सिद्धांत' (वायुमंडल में जल) के अंतर्गत 'वायुमंडल में जल' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: निरपेक्ष आर्द्रता — प्रति घन मीटर वायु में उपस्थित जलवाष्प का वास्तविक भार (ग्राम/घन मी)।",
+        "पूरक सिद्धांत: सापेक्ष आर्द्रता — वायु की वास्तविक नमी व उसकी अधिकतम धारण क्षमता का प्रतिशत अनुपात।"
+      ],
+      "pointsEn": [
+        "Atmospheric water exists as vapour, liquid, and ice. Evaporation, condensation, and precipitation drive clouds, dew, frost, fog, and rainfall.",
+        "Textbook context: Within 'Fundamentals of Physical Geography' (Atmospheric Water), 'Water in the Atmosphere' builds foundational mastery.",
+        "Core concept: Absolute Humidity — Actual weight of water vapour present per cubic volume of air (g/m³).",
+        "Supporting idea: Relative Humidity — Percentage ratio of actual moisture to maximum capacity at that temperature."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "बादलों के 4 मुख्य रूप: पक्षाभ (Cirrus — ऊँचे पंख जैसे), कपासी (Cumulus — रुई जैसे), स्तरी (Stratus — परतदार), वर्षा-स्तरी (Nimbus — काले घने)।",
+        "ओस (0°C से ऊपर) तथा तुषार/पाला (0°C या नीचे हिमांक पर) बनते हैं।",
+        "वर्षा के तीन प्रकार: संवहनीय वर्षा (विषुवतीय दोपहर), पर्वतीय वर्षा (सहाद्री/हिमालय), चक्रवाती/वाताग्री वर्षा।",
+        "वर्षण के अन्य रूप: हिमपात, सहिम वृष्टि (Sleet) तथा ओलावृष्टि (Hailstones)।"
+      ],
+      "pointsEn": [
+        "Four basic cloud types: Cirrus (high feathery), Cumulus (cotton-wool), Stratus (layered), Nimbus (dark rain-bearing).",
+        "Dew forms above 0°C while frost forms when condensation occurs at or below freezing (0°C).",
+        "Three rainfall types: Convectional (equatorial afternoon), Orographic (mountain slopes), Cyclonic/Frontal.",
+        "Forms of precipitation: Rain, Snow, Sleet, and Hailstones."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "पश्चिमी घाट का पश्चिमी ढाल (महाबलेश्वर) भारी पर्वतीय वर्षा पाता है, जबकि पूर्वी ढाल (पुणे) वृष्टि छाया क्षेत्र है।",
+        "मेघालय की खासी पहाड़ियों में स्थित मौसिनराम व चेरापूंजी पर्वतीय वर्षा के कारण विश्व में सर्वाधिक वर्षा प्राप्त करते हैं।",
+        "सर्दियों में उत्तर भारत के मैदानी इलाकों में विकिरण कोहरा (Radiation Fog) रेल व हवाई यातायात प्रभावित करता है।",
+        "सारणी त्वरित बिंदु: पक्षाभ (Cirrus) — 8,000–12,000 मी. (हिमकणों से बने पतले श्वेत बादल); वर्षा-स्तरी (Nimbus) — धरातल के निकट (काले घने मूसलाधार वर्षा मेघ); संवहनीय वर्षा — तीव्र दोपहर तापन (विषुवतीय प्रदेश, केरल की प्री-मानसून); पर्वतीय वर्षा — पर्वत अवरोध द्वारा ऊर्ध्व गमन (पश्चिमी घाट, मेघालय की पहाड़ियाँ)।"
+      ],
+      "pointsEn": [
+        "Windward Western Ghats (Mahabaleshwar) receive heavy orographic rain while leeward Pune lies in a rain shadow.",
+        "Mawsynram and Cherrapunji in Meghalaya funnel monsoon winds to record Earth's highest rainfall.",
+        "Winter radiation fog across the Indo-Gangetic plain disrupts rail and air transport.",
+        "Quick table highlight: Cirrus Clouds — 8,000–12,000 m (Thin feathery ice-crystal clouds); Nimbus Clouds — Low / near surface (Dark dense continuous rain clouds); Convectional Rain — Intense surface heating (Equatorial regions, afternoon showers); Orographic Rain — Forced mountain uplift (Western Ghats, Meghalaya hills)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "निरपेक्ष आर्द्रता — प्रति घन मीटर वायु में उपस्थित जलवाष्प का वास्तविक भार (ग्राम/घन मी)।",
+        "सापेक्ष आर्द्रता — वायु की वास्तविक नमी व उसकी अधिकतम धारण क्षमता का प्रतिशत अनुपात।",
+        "ओसांक (Dew Point) — वह तापमान जिस पर हवा पूर्णतः संतृप्त (100% सापेक्ष आर्द्रता) हो जाती है।",
+        "संघनन (Condensation) — शीतलन द्वारा जलवाष्प का द्रव या ठोस रूप में बदलना (ओस, पाला, कोहरा, बादल)।",
+        "पर्वतीय वर्षा — पर्वतीय ढाल से टकराकर आर्द्र हवा के ऊपर उठने व ठंडा होने से होने वाली वर्षा।",
+        "वृष्टि छाया प्रदेश — पर्वत के पवन-विमुख ढाल पर स्थित कम वर्षा वाला शुष्क क्षेत्र।"
+      ],
+      "pointsEn": [
+        "Absolute Humidity — Actual weight of water vapour present per cubic volume of air (g/m³).",
+        "Relative Humidity — Percentage ratio of actual moisture to maximum capacity at that temperature.",
+        "Dew Point — Temperature at which air becomes fully saturated (100% relative humidity).",
+        "Condensation — Transformation of water vapour into liquid droplets or ice crystals upon cooling.",
+        "Orographic Rainfall — Rainfall forced when moist air rises up windward mountain slopes.",
+        "Rain-Shadow Area — Dry leeward slope receiving scanty rainfall after air descends and warms."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "प्रायोगिक कार्य: 4 प्रमुख बादलों (पक्षाभ, कपासी, स्तरी, वर्षा) के आकृति चित्र व ऊँचाई चार्ट बनाएँ।",
+        "प्रोजेक्ट कार्य: संवहनीय, पर्वतीय व चक्रवाती वर्षा का तुलनात्मक आरेख तैयार करें।",
+        "परीक्षा टिप: सापेक्ष आर्द्रता का सूत्र (वास्तविक आर्द्रता ÷ धारण क्षमता × 100) और वृष्टि छाया क्षेत्र अवश्य लिखें।",
+        "मौखिकी बिंदु: बादल किस प्रक्रिया से बनते हैं (रूद्धोष्म शीतलन व संघनन) और ओलावृष्टि क्यों होती है?"
+      ],
+      "pointsEn": [
+        "Practical activity: Sketch the 4 cloud forms (Cirrus, Cumulus, Stratus, Nimbus) by altitude.",
+        "Project work: Draw cross-sections illustrating Convectional, Orographic, and Cyclonic rainfall.",
+        "Exam tip: State the Relative Humidity formula and explain Rain-Shadow regions clearly.",
+        "Viva point: Clouds form via adiabatic cooling and condensation around hygroscopic nuclei."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "बादल एवं वर्षा के प्रकार",
+      "titleEn": "Clouds & Rainfall Types",
+      "headersHi": [
+        "प्रकार",
+        "ऊँचाई / प्रक्रिया",
+        "मुख्य उदाहरण"
+      ],
+      "headersEn": [
+        "Type",
+        "Altitude / Mechanism",
+        "Example"
+      ],
+      "rowsHi": [
+        [
+          "पक्षाभ (Cirrus)",
+          "8,000–12,000 मी.",
+          "हिमकणों से बने पतले श्वेत बादल"
+        ],
+        [
+          "वर्षा-स्तरी (Nimbus)",
+          "धरातल के निकट",
+          "काले घने मूसलाधार वर्षा मेघ"
+        ],
+        [
+          "संवहनीय वर्षा",
+          "तीव्र दोपहर तापन",
+          "विषुवतीय प्रदेश, केरल की प्री-मानसून"
+        ],
+        [
+          "पर्वतीय वर्षा",
+          "पर्वत अवरोध द्वारा ऊर्ध्व गमन",
+          "पश्चिमी घाट, मेघालय की पहाड़ियाँ"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Cirrus Clouds",
+          "8,000–12,000 m",
+          "Thin feathery ice-crystal clouds"
+        ],
+        [
+          "Nimbus Clouds",
+          "Low / near surface",
+          "Dark dense continuous rain clouds"
+        ],
+        [
+          "Convectional Rain",
+          "Intense surface heating",
+          "Equatorial regions, afternoon showers"
+        ],
+        [
+          "Orographic Rain",
+          "Forced mountain uplift",
+          "Western Ghats, Meghalaya hills"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'वायुमंडल में जल' अध्याय के संदर्भ में 'निरपेक्ष आर्द्रता' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Absolute Humidity' in the context of 'Water in the Atmosphere'.",
+      "answerHi": "निरपेक्ष आर्द्रता: प्रति घन मीटर वायु में उपस्थित जलवाष्प का वास्तविक भार (ग्राम/घन मी)।",
+      "answerEn": "Absolute Humidity: Actual weight of water vapour present per cubic volume of air (g/m³)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'सापेक्ष आर्द्रता' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Relative Humidity'?",
+      "answerHi": "सापेक्ष आर्द्रता: वायु की वास्तविक नमी व उसकी अधिकतम धारण क्षमता का प्रतिशत अनुपात।",
+      "answerEn": "Relative Humidity: Percentage ratio of actual moisture to maximum capacity at that temperature."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'वायुमंडल में जल' में 'ओसांक (Dew Point)' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Dew Point' in 'Water in the Atmosphere' in one sentence.",
+      "answerHi": "ओसांक (Dew Point) का अर्थ वह तापमान जिस पर हवा पूर्णतः संतृप्त (100% सापेक्ष आर्द्रता) हो जाती है है।",
+      "answerEn": "Dew Point refers to Temperature at which air becomes fully saturated (100% relative humidity)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'संघनन (Condensation)' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Condensation' used?",
+      "answerHi": "संघनन (Condensation): शीतलन द्वारा जलवाष्प का द्रव या ठोस रूप में बदलना (ओस, पाला, कोहरा, बादल)।",
+      "answerEn": "Condensation: Transformation of water vapour into liquid droplets or ice crystals upon cooling."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'वायुमंडल में जल' में 'निरपेक्ष आर्द्रता' और 'सापेक्ष आर्द्रता' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Absolute Humidity' and 'Relative Humidity' in 'Water in the Atmosphere'.",
+      "answerHi": "(1) निरपेक्ष आर्द्रता: प्रति घन मीटर वायु में उपस्थित जलवाष्प का वास्तविक भार (ग्राम/घन मी)। (2) सापेक्ष आर्द्रता: वायु की वास्तविक नमी व उसकी अधिकतम धारण क्षमता का प्रतिशत अनुपात। (3) बादलों के 4 मुख्य रूप: पक्षाभ (Cirrus — ऊँचे पंख जैसे), कपासी (Cumulus — रुई जैसे), स्तरी (Stratus — परतदार), वर्षा-स्तरी (Nimbus — काले घने)।",
+      "answerEn": "(1) Absolute Humidity: Actual weight of water vapour present per cubic volume of air (g/m³). (2) Relative Humidity: Percentage ratio of actual moisture to maximum capacity at that temperature. (3) Four basic cloud types: Cirrus (high feathery), Cumulus (cotton-wool), Stratus (layered), Nimbus (dark rain-bearing)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'ओसांक (Dew Point)' तथा 'पर्वतीय वर्षा' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Dew Point' and 'Orographic Rainfall'.",
+      "answerHi": "(1) ओसांक (Dew Point): वह तापमान जिस पर हवा पूर्णतः संतृप्त (100% सापेक्ष आर्द्रता) हो जाती है। (2) पर्वतीय वर्षा: पर्वतीय ढाल से टकराकर आर्द्र हवा के ऊपर उठने व ठंडा होने से होने वाली वर्षा। (3) व्यावहारिक पक्ष: पश्चिमी घाट का पश्चिमी ढाल (महाबलेश्वर) भारी पर्वतीय वर्षा पाता है, जबकि पूर्वी ढाल (पुणे) वृष्टि छाया क्षेत्र है।",
+      "answerEn": "(1) Dew Point: Temperature at which air becomes fully saturated (100% relative humidity). (2) Orographic Rainfall: Rainfall forced when moist air rises up windward mountain slopes. (3) Practical relevance: Windward Western Ghats (Mahabaleshwar) receive heavy orographic rain while leeward Pune lies in a rain shadow."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'वायुमंडल में जल' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Water in the Atmosphere' in three points.",
+      "answerHi": "(1) पश्चिमी घाट का पश्चिमी ढाल (महाबलेश्वर) भारी पर्वतीय वर्षा पाता है, जबकि पूर्वी ढाल (पुणे) वृष्टि छाया क्षेत्र है। (2) मेघालय की खासी पहाड़ियों में स्थित मौसिनराम व चेरापूंजी पर्वतीय वर्षा के कारण विश्व में सर्वाधिक वर्षा प्राप्त करते हैं। (3) सर्दियों में उत्तर भारत के मैदानी इलाकों में विकिरण कोहरा (Radiation Fog) रेल व हवाई यातायात प्रभावित करता है।",
+      "answerEn": "(1) Windward Western Ghats (Mahabaleshwar) receive heavy orographic rain while leeward Pune lies in a rain shadow. (2) Mawsynram and Cherrapunji in Meghalaya funnel monsoon winds to record Earth's highest rainfall. (3) Winter radiation fog across the Indo-Gangetic plain disrupts rail and air transport."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'वायुमंडल में जल' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Water in the Atmosphere'.",
+      "answerHi": "(1) प्रायोगिक कार्य: 4 प्रमुख बादलों (पक्षाभ, कपासी, स्तरी, वर्षा) के आकृति चित्र व ऊँचाई चार्ट बनाएँ। (2) प्रोजेक्ट कार्य: संवहनीय, पर्वतीय व चक्रवाती वर्षा का तुलनात्मक आरेख तैयार करें। (3) परीक्षा टिप: सापेक्ष आर्द्रता का सूत्र (वास्तविक आर्द्रता ÷ धारण क्षमता × 100) और वृष्टि छाया क्षेत्र अवश्य लिखें।",
+      "answerEn": "(1) Practical activity: Sketch the 4 cloud forms (Cirrus, Cumulus, Stratus, Nimbus) by altitude. (2) Project work: Draw cross-sections illustrating Convectional, Orographic, and Cyclonic rainfall. (3) Exam tip: State the Relative Humidity formula and explain Rain-Shadow regions clearly."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'वायुमंडल में जल' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Water in the Atmosphere'.",
+      "answerHi": "वायुमंडल में जल ठोस, द्रव और गैस तीनों रूपों में रहता है। वाष्पीकरण, संघनन और वर्षण जल चक्र के मुख्य चरण हैं जिनसे ओस, पाला, कोहरा, बादल व विभिन्न प्रकार की वर्षा होती है। मुख्य घटक: (1) बादलों के 4 मुख्य रूप: पक्षाभ (Cirrus — ऊँचे पंख जैसे), कपासी (Cumulus — रुई जैसे), स्तरी (Stratus — परतदार), वर्षा-स्तरी (Nimbus — काले घने)। (2) ओस (0°C से ऊपर) तथा तुषार/पाला (0°C या नीचे हिमांक पर) बनते हैं। (3) वर्षा के तीन प्रकार: संवहनीय वर्षा (विषुवतीय दोपहर), पर्वतीय वर्षा (सहाद्री/हिमालय), चक्रवाती/वाताग्री वर्षा। (4) वर्षण के अन्य रूप: हिमपात, सहिम वृष्टि (Sleet) तथा ओलावृष्टि (Hailstones)। तुलनात्मक सारणी के अनुसार: पक्षाभ (Cirrus) — 8,000–12,000 मी. (हिमकणों से बने पतले श्वेत बादल); वर्षा-स्तरी (Nimbus) — धरातल के निकट (काले घने मूसलाधार वर्षा मेघ); संवहनीय वर्षा — तीव्र दोपहर तापन (विषुवतीय प्रदेश, केरल की प्री-मानसून); पर्वतीय वर्षा — पर्वत अवरोध द्वारा ऊर्ध्व गमन (पश्चिमी घाट, मेघालय की पहाड़ियाँ)।",
+      "answerEn": "Atmospheric water exists as vapour, liquid, and ice. Evaporation, condensation, and precipitation drive clouds, dew, frost, fog, and rainfall. Core components: (1) Four basic cloud types: Cirrus (high feathery), Cumulus (cotton-wool), Stratus (layered), Nimbus (dark rain-bearing). (2) Dew forms above 0°C while frost forms when condensation occurs at or below freezing (0°C). (3) Three rainfall types: Convectional (equatorial afternoon), Orographic (mountain slopes), Cyclonic/Frontal. (4) Forms of precipitation: Rain, Snow, Sleet, and Hailstones. Key comparison: Cirrus Clouds — 8,000–12,000 m (Thin feathery ice-crystal clouds); Nimbus Clouds — Low / near surface (Dark dense continuous rain clouds); Convectional Rain — Intense surface heating (Equatorial regions, afternoon showers); Orographic Rain — Forced mountain uplift (Western Ghats, Meghalaya hills)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'वायुमंडल में जल' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Water in the Atmosphere' with examples.",
+      "answerHi": "तुलनात्मक विवरण (बादल एवं वर्षा के प्रकार): पक्षाभ (Cirrus) — 8,000–12,000 मी. (हिमकणों से बने पतले श्वेत बादल); वर्षा-स्तरी (Nimbus) — धरातल के निकट (काले घने मूसलाधार वर्षा मेघ); संवहनीय वर्षा — तीव्र दोपहर तापन (विषुवतीय प्रदेश, केरल की प्री-मानसून); पर्वतीय वर्षा — पर्वत अवरोध द्वारा ऊर्ध्व गमन (पश्चिमी घाट, मेघालय की पहाड़ियाँ)। इसके अतिरिक्त संघनन (Condensation) (शीतलन द्वारा जलवाष्प का द्रव या ठोस रूप में बदलना (ओस, पाला, कोहरा, बादल)) तथा वृष्टि छाया प्रदेश (पर्वत के पवन-विमुख ढाल पर स्थित कम वर्षा वाला शुष्क क्षेत्र) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Clouds & Rainfall Types): Cirrus Clouds — 8,000–12,000 m (Thin feathery ice-crystal clouds); Nimbus Clouds — Low / near surface (Dark dense continuous rain clouds); Convectional Rain — Intense surface heating (Equatorial regions, afternoon showers); Orographic Rain — Forced mountain uplift (Western Ghats, Meghalaya hills). Furthermore, Condensation (Transformation of water vapour into liquid droplets or ice crystals upon cooling) and Rain-Shadow Area (Dry leeward slope receiving scanty rainfall after air descends and warms) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'वायुमंडल में जल' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Water in the Atmosphere' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) पश्चिमी घाट का पश्चिमी ढाल (महाबलेश्वर) भारी पर्वतीय वर्षा पाता है, जबकि पूर्वी ढाल (पुणे) वृष्टि छाया क्षेत्र है। (2) मेघालय की खासी पहाड़ियों में स्थित मौसिनराम व चेरापूंजी पर्वतीय वर्षा के कारण विश्व में सर्वाधिक वर्षा प्राप्त करते हैं। (3) सर्दियों में उत्तर भारत के मैदानी इलाकों में विकिरण कोहरा (Radiation Fog) रेल व हवाई यातायात प्रभावित करता है। (4) पर्वतीय वर्षा: पर्वतीय ढाल से टकराकर आर्द्र हवा के ऊपर उठने व ठंडा होने से होने वाली वर्षा। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Windward Western Ghats (Mahabaleshwar) receive heavy orographic rain while leeward Pune lies in a rain shadow. (2) Mawsynram and Cherrapunji in Meghalaya funnel monsoon winds to record Earth's highest rainfall. (3) Winter radiation fog across the Indo-Gangetic plain disrupts rail and air transport. (4) Orographic Rainfall: Rainfall forced when moist air rises up windward mountain slopes. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'वायुमंडल में जल' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Water in the Atmosphere'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) प्रायोगिक कार्य: 4 प्रमुख बादलों (पक्षाभ, कपासी, स्तरी, वर्षा) के आकृति चित्र व ऊँचाई चार्ट बनाएँ। (2) प्रोजेक्ट कार्य: संवहनीय, पर्वतीय व चक्रवाती वर्षा का तुलनात्मक आरेख तैयार करें। (3) परीक्षा टिप: सापेक्ष आर्द्रता का सूत्र (वास्तविक आर्द्रता ÷ धारण क्षमता × 100) और वृष्टि छाया क्षेत्र अवश्य लिखें। (4) मौखिकी बिंदु: बादल किस प्रक्रिया से बनते हैं (रूद्धोष्म शीतलन व संघनन) और ओलावृष्टि क्यों होती है? मौखिकी हेतु सभी मुख्य शब्द (निरपेक्ष आर्द्रता, सापेक्ष आर्द्रता, ओसांक (Dew Point)) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Practical activity: Sketch the 4 cloud forms (Cirrus, Cumulus, Stratus, Nimbus) by altitude. (2) Project work: Draw cross-sections illustrating Convectional, Orographic, and Cyclonic rainfall. (3) Exam tip: State the Relative Humidity formula and explain Rain-Shadow regions clearly. (4) Viva point: Clouds form via adiabatic cooling and condensation around hygroscopic nuclei. Keep core terms (Absolute Humidity, Relative Humidity, Dew Point) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'वायुमंडल में जल' के अंतर्गत किसका अर्थ \"प्रति घन मीटर वायु में उपस्थित जलवाष्प का वास्तविक भार (ग्राम/घन मी)\" है?",
+      "questionEn": "Under 'Water in the Atmosphere', which concept means \"Actual weight of water vapour present per cubic volume of air (g/m³)\"?",
+      "optionsHi": [
+        "सापेक्ष आर्द्रता",
+        "ओसांक (Dew Point)",
+        "निरपेक्ष आर्द्रता",
+        "संघनन (Condensation)"
+      ],
+      "optionsEn": [
+        "Relative Humidity",
+        "Dew Point",
+        "Absolute Humidity",
+        "Condensation"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "निरपेक्ष आर्द्रता: प्रति घन मीटर वायु में उपस्थित जलवाष्प का वास्तविक भार (ग्राम/घन मी)।",
+      "explanationEn": "Absolute Humidity: Actual weight of water vapour present per cubic volume of air (g/m³)."
+    },
+    {
+      "id": 2,
+      "questionHi": "'वायुमंडल में जल' के अंतर्गत किसका अर्थ \"वायु की वास्तविक नमी व उसकी अधिकतम धारण क्षमता का प्रतिशत अनुपात\" है?",
+      "questionEn": "Under 'Water in the Atmosphere', which concept means \"Percentage ratio of actual moisture to maximum capacity at that temperature\"?",
+      "optionsHi": [
+        "ओसांक (Dew Point)",
+        "संघनन (Condensation)",
+        "पर्वतीय वर्षा",
+        "सापेक्ष आर्द्रता"
+      ],
+      "optionsEn": [
+        "Dew Point",
+        "Condensation",
+        "Orographic Rainfall",
+        "Relative Humidity"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सापेक्ष आर्द्रता: वायु की वास्तविक नमी व उसकी अधिकतम धारण क्षमता का प्रतिशत अनुपात।",
+      "explanationEn": "Relative Humidity: Percentage ratio of actual moisture to maximum capacity at that temperature."
+    },
+    {
+      "id": 3,
+      "questionHi": "'वायुमंडल में जल' के अंतर्गत किसका अर्थ \"वह तापमान जिस पर हवा पूर्णतः संतृप्त (100% सापेक्ष आर्द्रता) हो जाती है\" है?",
+      "questionEn": "Under 'Water in the Atmosphere', which concept means \"Temperature at which air becomes fully saturated (100% relative humidity)\"?",
+      "optionsHi": [
+        "ओसांक (Dew Point)",
+        "संघनन (Condensation)",
+        "पर्वतीय वर्षा",
+        "वृष्टि छाया प्रदेश"
+      ],
+      "optionsEn": [
+        "Dew Point",
+        "Condensation",
+        "Orographic Rainfall",
+        "Rain-Shadow Area"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "ओसांक (Dew Point): वह तापमान जिस पर हवा पूर्णतः संतृप्त (100% सापेक्ष आर्द्रता) हो जाती है।",
+      "explanationEn": "Dew Point: Temperature at which air becomes fully saturated (100% relative humidity)."
+    },
+    {
+      "id": 4,
+      "questionHi": "'वायुमंडल में जल' के अंतर्गत किसका अर्थ \"शीतलन द्वारा जलवाष्प का द्रव या ठोस रूप में बदलना (ओस, पाला, कोहरा, बादल)\" है?",
+      "questionEn": "Under 'Water in the Atmosphere', which concept means \"Transformation of water vapour into liquid droplets or ice crystals upon cooling\"?",
+      "optionsHi": [
+        "पर्वतीय वर्षा",
+        "संघनन (Condensation)",
+        "वृष्टि छाया प्रदेश",
+        "निरपेक्ष आर्द्रता"
+      ],
+      "optionsEn": [
+        "Orographic Rainfall",
+        "Condensation",
+        "Rain-Shadow Area",
+        "Absolute Humidity"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "संघनन (Condensation): शीतलन द्वारा जलवाष्प का द्रव या ठोस रूप में बदलना (ओस, पाला, कोहरा, बादल)।",
+      "explanationEn": "Condensation: Transformation of water vapour into liquid droplets or ice crystals upon cooling."
+    },
+    {
+      "id": 5,
+      "questionHi": "'वायुमंडल में जल' के अंतर्गत किसका अर्थ \"पर्वतीय ढाल से टकराकर आर्द्र हवा के ऊपर उठने व ठंडा होने से होने वाली वर्षा\" है?",
+      "questionEn": "Under 'Water in the Atmosphere', which concept means \"Rainfall forced when moist air rises up windward mountain slopes\"?",
+      "optionsHi": [
+        "वृष्टि छाया प्रदेश",
+        "निरपेक्ष आर्द्रता",
+        "पर्वतीय वर्षा",
+        "सापेक्ष आर्द्रता"
+      ],
+      "optionsEn": [
+        "Rain-Shadow Area",
+        "Absolute Humidity",
+        "Orographic Rainfall",
+        "Relative Humidity"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "पर्वतीय वर्षा: पर्वतीय ढाल से टकराकर आर्द्र हवा के ऊपर उठने व ठंडा होने से होने वाली वर्षा।",
+      "explanationEn": "Orographic Rainfall: Rainfall forced when moist air rises up windward mountain slopes."
+    },
+    {
+      "id": 6,
+      "questionHi": "'वायुमंडल में जल' के अंतर्गत किसका अर्थ \"पर्वत के पवन-विमुख ढाल पर स्थित कम वर्षा वाला शुष्क क्षेत्र\" है?",
+      "questionEn": "Under 'Water in the Atmosphere', which concept means \"Dry leeward slope receiving scanty rainfall after air descends and warms\"?",
+      "optionsHi": [
+        "निरपेक्ष आर्द्रता",
+        "सापेक्ष आर्द्रता",
+        "ओसांक (Dew Point)",
+        "वृष्टि छाया प्रदेश"
+      ],
+      "optionsEn": [
+        "Absolute Humidity",
+        "Relative Humidity",
+        "Dew Point",
+        "Rain-Shadow Area"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "वृष्टि छाया प्रदेश: पर्वत के पवन-विमुख ढाल पर स्थित कम वर्षा वाला शुष्क क्षेत्र।",
+      "explanationEn": "Rain-Shadow Area: Dry leeward slope receiving scanty rainfall after air descends and warms."
+    },
+    {
+      "id": 7,
+      "questionHi": "'निरपेक्ष आर्द्रता' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Absolute Humidity'?",
+      "optionsHi": [
+        "प्रति घन मीटर वायु में उपस्थित जलवाष्प का वास्तविक भार (ग्राम/घन मी)",
+        "वायु की वास्तविक नमी व उसकी अधिकतम धारण क्षमता का प्रतिशत अनुपात",
+        "वह तापमान जिस पर हवा पूर्णतः संतृप्त (100% सापेक्ष आर्द्रता) हो जाती है",
+        "शीतलन द्वारा जलवाष्प का द्रव या ठोस रूप में बदलना (ओस, पाला, कोहरा, बादल)"
+      ],
+      "optionsEn": [
+        "Actual weight of water vapour present per cubic volume of air (g/m³)",
+        "Percentage ratio of actual moisture to maximum capacity at that temperature",
+        "Temperature at which air becomes fully saturated (100% relative humidity)",
+        "Transformation of water vapour into liquid droplets or ice crystals upon cooling"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: निरपेक्ष आर्द्रता का तात्पर्य प्रति घन मीटर वायु में उपस्थित जलवाष्प का वास्तविक भार (ग्राम/घन मी) है।",
+      "explanationEn": "Correct: Absolute Humidity means Actual weight of water vapour present per cubic volume of air (g/m³)."
+    },
+    {
+      "id": 8,
+      "questionHi": "'सापेक्ष आर्द्रता' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Relative Humidity'?",
+      "optionsHi": [
+        "वह तापमान जिस पर हवा पूर्णतः संतृप्त (100% सापेक्ष आर्द्रता) हो जाती है",
+        "वायु की वास्तविक नमी व उसकी अधिकतम धारण क्षमता का प्रतिशत अनुपात",
+        "शीतलन द्वारा जलवाष्प का द्रव या ठोस रूप में बदलना (ओस, पाला, कोहरा, बादल)",
+        "पर्वतीय ढाल से टकराकर आर्द्र हवा के ऊपर उठने व ठंडा होने से होने वाली वर्षा"
+      ],
+      "optionsEn": [
+        "Temperature at which air becomes fully saturated (100% relative humidity)",
+        "Percentage ratio of actual moisture to maximum capacity at that temperature",
+        "Transformation of water vapour into liquid droplets or ice crystals upon cooling",
+        "Rainfall forced when moist air rises up windward mountain slopes"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: सापेक्ष आर्द्रता का तात्पर्य वायु की वास्तविक नमी व उसकी अधिकतम धारण क्षमता का प्रतिशत अनुपात है।",
+      "explanationEn": "Correct: Relative Humidity means Percentage ratio of actual moisture to maximum capacity at that temperature."
+    },
+    {
+      "id": 9,
+      "questionHi": "'ओसांक (Dew Point)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Dew Point'?",
+      "optionsHi": [
+        "शीतलन द्वारा जलवाष्प का द्रव या ठोस रूप में बदलना (ओस, पाला, कोहरा, बादल)",
+        "पर्वतीय ढाल से टकराकर आर्द्र हवा के ऊपर उठने व ठंडा होने से होने वाली वर्षा",
+        "वह तापमान जिस पर हवा पूर्णतः संतृप्त (100% सापेक्ष आर्द्रता) हो जाती है",
+        "पर्वत के पवन-विमुख ढाल पर स्थित कम वर्षा वाला शुष्क क्षेत्र"
+      ],
+      "optionsEn": [
+        "Transformation of water vapour into liquid droplets or ice crystals upon cooling",
+        "Rainfall forced when moist air rises up windward mountain slopes",
+        "Temperature at which air becomes fully saturated (100% relative humidity)",
+        "Dry leeward slope receiving scanty rainfall after air descends and warms"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: ओसांक (Dew Point) का तात्पर्य वह तापमान जिस पर हवा पूर्णतः संतृप्त (100% सापेक्ष आर्द्रता) हो जाती है है।",
+      "explanationEn": "Correct: Dew Point means Temperature at which air becomes fully saturated (100% relative humidity)."
+    },
+    {
+      "id": 10,
+      "questionHi": "'संघनन (Condensation)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Condensation'?",
+      "optionsHi": [
+        "पर्वतीय ढाल से टकराकर आर्द्र हवा के ऊपर उठने व ठंडा होने से होने वाली वर्षा",
+        "पर्वत के पवन-विमुख ढाल पर स्थित कम वर्षा वाला शुष्क क्षेत्र",
+        "प्रति घन मीटर वायु में उपस्थित जलवाष्प का वास्तविक भार (ग्राम/घन मी)",
+        "शीतलन द्वारा जलवाष्प का द्रव या ठोस रूप में बदलना (ओस, पाला, कोहरा, बादल)"
+      ],
+      "optionsEn": [
+        "Rainfall forced when moist air rises up windward mountain slopes",
+        "Dry leeward slope receiving scanty rainfall after air descends and warms",
+        "Actual weight of water vapour present per cubic volume of air (g/m³)",
+        "Transformation of water vapour into liquid droplets or ice crystals upon cooling"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: संघनन (Condensation) का तात्पर्य शीतलन द्वारा जलवाष्प का द्रव या ठोस रूप में बदलना (ओस, पाला, कोहरा, बादल) है।",
+      "explanationEn": "Correct: Condensation means Transformation of water vapour into liquid droplets or ice crystals upon cooling."
+    },
+    {
+      "id": 11,
+      "questionHi": "'पर्वतीय वर्षा' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Orographic Rainfall'?",
+      "optionsHi": [
+        "पर्वतीय ढाल से टकराकर आर्द्र हवा के ऊपर उठने व ठंडा होने से होने वाली वर्षा",
+        "पर्वत के पवन-विमुख ढाल पर स्थित कम वर्षा वाला शुष्क क्षेत्र",
+        "प्रति घन मीटर वायु में उपस्थित जलवाष्प का वास्तविक भार (ग्राम/घन मी)",
+        "वायु की वास्तविक नमी व उसकी अधिकतम धारण क्षमता का प्रतिशत अनुपात"
+      ],
+      "optionsEn": [
+        "Rainfall forced when moist air rises up windward mountain slopes",
+        "Dry leeward slope receiving scanty rainfall after air descends and warms",
+        "Actual weight of water vapour present per cubic volume of air (g/m³)",
+        "Percentage ratio of actual moisture to maximum capacity at that temperature"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: पर्वतीय वर्षा का तात्पर्य पर्वतीय ढाल से टकराकर आर्द्र हवा के ऊपर उठने व ठंडा होने से होने वाली वर्षा है।",
+      "explanationEn": "Correct: Orographic Rainfall means Rainfall forced when moist air rises up windward mountain slopes."
+    },
+    {
+      "id": 12,
+      "questionHi": "'वायुमंडल में जल' की मुख्य सारणी के अनुसार \"8,000–12,000 मी. — हिमकणों से बने पतले श्वेत बादल\" किससे जुड़ा है?",
+      "questionEn": "According to 'Water in the Atmosphere' summary, which matches \"8,000–12,000 m — Thin feathery ice-crystal clouds\"?",
+      "optionsHi": [
+        "वर्षा-स्तरी (Nimbus)",
+        "संवहनीय वर्षा",
+        "पक्षाभ (Cirrus)",
+        "पर्वतीय वर्षा"
+      ],
+      "optionsEn": [
+        "Nimbus Clouds",
+        "Convectional Rain",
+        "Cirrus Clouds",
+        "Orographic Rain"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार पक्षाभ (Cirrus) की विशेषता '8,000–12,000 मी.' (हिमकणों से बने पतले श्वेत बादल) है।",
+      "explanationEn": "From the table, Cirrus Clouds corresponds to '8,000–12,000 m' (Thin feathery ice-crystal clouds)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'वायुमंडल में जल' की मुख्य सारणी के अनुसार \"धरातल के निकट — काले घने मूसलाधार वर्षा मेघ\" किससे जुड़ा है?",
+      "questionEn": "According to 'Water in the Atmosphere' summary, which matches \"Low / near surface — Dark dense continuous rain clouds\"?",
+      "optionsHi": [
+        "संवहनीय वर्षा",
+        "पर्वतीय वर्षा",
+        "पक्षाभ (Cirrus)",
+        "वर्षा-स्तरी (Nimbus)"
+      ],
+      "optionsEn": [
+        "Convectional Rain",
+        "Orographic Rain",
+        "Cirrus Clouds",
+        "Nimbus Clouds"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार वर्षा-स्तरी (Nimbus) की विशेषता 'धरातल के निकट' (काले घने मूसलाधार वर्षा मेघ) है।",
+      "explanationEn": "From the table, Nimbus Clouds corresponds to 'Low / near surface' (Dark dense continuous rain clouds)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'वायुमंडल में जल' की मुख्य सारणी के अनुसार \"तीव्र दोपहर तापन — विषुवतीय प्रदेश, केरल की प्री-मानसून\" किससे जुड़ा है?",
+      "questionEn": "According to 'Water in the Atmosphere' summary, which matches \"Intense surface heating — Equatorial regions, afternoon showers\"?",
+      "optionsHi": [
+        "संवहनीय वर्षा",
+        "पर्वतीय वर्षा",
+        "पक्षाभ (Cirrus)",
+        "वर्षा-स्तरी (Nimbus)"
+      ],
+      "optionsEn": [
+        "Convectional Rain",
+        "Orographic Rain",
+        "Cirrus Clouds",
+        "Nimbus Clouds"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार संवहनीय वर्षा की विशेषता 'तीव्र दोपहर तापन' (विषुवतीय प्रदेश, केरल की प्री-मानसून) है।",
+      "explanationEn": "From the table, Convectional Rain corresponds to 'Intense surface heating' (Equatorial regions, afternoon showers)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'वायुमंडल में जल' की मुख्य सारणी के अनुसार \"पर्वत अवरोध द्वारा ऊर्ध्व गमन — पश्चिमी घाट, मेघालय की पहाड़ियाँ\" किससे जुड़ा है?",
+      "questionEn": "According to 'Water in the Atmosphere' summary, which matches \"Forced mountain uplift — Western Ghats, Meghalaya hills\"?",
+      "optionsHi": [
+        "पक्षाभ (Cirrus)",
+        "पर्वतीय वर्षा",
+        "वर्षा-स्तरी (Nimbus)",
+        "संवहनीय वर्षा"
+      ],
+      "optionsEn": [
+        "Cirrus Clouds",
+        "Orographic Rain",
+        "Nimbus Clouds",
+        "Convectional Rain"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार पर्वतीय वर्षा की विशेषता 'पर्वत अवरोध द्वारा ऊर्ध्व गमन' (पश्चिमी घाट, मेघालय की पहाड़ियाँ) है।",
+      "explanationEn": "From the table, Orographic Rain corresponds to 'Forced mountain uplift' (Western Ghats, Meghalaya hills)."
+    }
+  ]
+}

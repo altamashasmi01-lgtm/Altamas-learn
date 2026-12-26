@@ -1,0 +1,586 @@
+{
+  "classNumber": 11,
+  "subjectKey": "sociology",
+  "adhyayNumber": 9,
+  "labelHi": "अध्याय 9",
+  "labelEn": "Chapter 9",
+  "bookHi": "समाज का बोध",
+  "bookEn": "Understanding Society",
+  "sectionHi": "अध्याय 4 (बोध)",
+  "sectionEn": "Understanding Ch 4",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "पाश्चात्य समाजशास्त्री — एक परिचय",
+  "titleEn": "Introducing Western Sociologists",
+  "subtitleHi": "कार्ल मार्क्स (वर्ग संघर्ष), एमाइल दुर्खीम (सामाजिक तथ्य, एकता) व मैक्स वेबर (नौकरशाही)",
+  "subtitleEn": "Karl Marx (Class Conflict), Emile Durkheim (Social Facts, Solidarity) & Max Weber (Verstehen, Bureaucracy)",
+  "summaryHi": "समाजशास्त्र की तीन क्लासिक नींव स्तंभ—कार्ल मार्क्स (ऐतिहासिक भौतिकवाद व वर्ग संघर्ष), एमाइल दुर्खीम (सामाजिक तथ्य व श्रम विभाजन) तथा मैक्स वेबर (व्याख्यात्मक समाजशास्त्र व नौकरशाही)—आधुनिक समाजशास्त्र को दिशा देते हैं।",
+  "summaryEn": "Three classical founders shaped modern Sociology: Karl Marx (historical materialism, class struggle, alienation), Emile Durkheim (social facts, division of labour, mechanical/organic solidarity) and Max Weber (Verstehen, ideal types, bureaucracy).",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "कार्ल मार्क्स: ऐतिहासिक भौतिकवाद",
+      "termEn": "Marx: Historical Materialism",
+      "meaningHi": "समाज का आधार 'आर्थिक उत्पादन प्रणाली' (उत्पादन की शक्तियाँ + उत्पादन संबंध) है; इसी पर कानून, राजनीति व विचार की अधिसंरचना खड़ी है",
+      "meaningEn": "Economic mode of production (forces + relations) forms society's base shaping political/legal superstructure"
+    },
+    {
+      "termHi": "मार्क्स: वर्ग संघर्ष व अलगाव",
+      "termEn": "Marx: Class Conflict & Alienation",
+      "meaningHi": "इतिहास वर्ग संघर्ष का इतिहास है (पूंजीपति 'बुर्जुआ' बनाम श्रमिक 'सर्वहारा'); पूंजीवाद में श्रमिक अपने उत्पाद व सृजन से अलग (Alienated) हो जाता है",
+      "meaningEn": "History of class struggle (Bourgeoisie vs Proletariat); capitalism alienates workers from product, process, species & peers"
+    },
+    {
+      "termHi": "एमाइल दुर्खीम: सामाजिक तथ्य",
+      "termEn": "Durkheim: Social Facts",
+      "meaningHi": "सोचने, महसूस करने व कार्य करने के वे तरीके जो व्यक्ति से 'बाहर' (External) व 'बाध्यकारी' (Coercive) होते हैं (जैसे भाषा, कानून, आत्महत्या दरें)",
+      "meaningEn": "Ways of acting/thinking external to the individual exerting coercive power (language, religion, suicide rates)"
+    },
+    {
+      "termHi": "दुर्खीम: श्रम विभाजन व एकता",
+      "termEn": "Durkheim: Division of Labour",
+      "meaningHi": "यांत्रिक एकता (पारंपरिक, कम आबादी, दमनकारी कानून, समान मूल्य) से सावयवी एकता (आधुनिक, उच्च विशिष्टीकरण, क्षतिपूर्ति कानून, परस्पर निर्भरता)",
+      "meaningEn": "Shift from Mechanical Solidarity (similarity, repressive law) to Organic Solidarity (specialisation, restitutive law)"
+    },
+    {
+      "termHi": "मैक्स वेबर: वर्स्तेहेन (Verstehen)",
+      "termEn": "Weber: Interpretive Verstehen",
+      "meaningHi": "सामाजिक क्रिया को समझने हेतु कर्ता के दृष्टिकोण व अर्थ को सहानुभूतिपूर्वक समझना (Empathetic Understanding) तथा 'आदर्श प्रारूप' (Ideal Type) विधि",
+      "meaningEn": "Understanding subjective meanings actors attach to social action via Verstehen and analytical 'Ideal Types'"
+    },
+    {
+      "termHi": "वेबर: नौकरशाही (Bureaucracy)",
+      "termEn": "Weber: Rational-Legal Bureaucracy",
+      "meaningHi": "तर्कसंगत-वैधानिक सत्ता का आधुनिक प्रशासन रूप — लिखित नियम, पदसोपान (Hierarchy), निश्चित वेतन, विशेषज्ञता व फाइल-प्रणाली, पर 'लौह पिंजरा' खतरा",
+      "meaningEn": "Modern administration marked by hierarchy, written files, merit recruitment & impersonal rules — risking an 'Iron Cage'"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "समाजशास्त्र की तीन क्लासिक नींव स्तंभ—कार्ल मार्क्स (ऐतिहासिक भौतिकवाद व वर्ग संघर्ष), एमाइल दुर्खीम (सामाजिक तथ्य व श्रम विभाजन) तथा मैक्स वेबर (व्याख्यात्मक समाजशास्त्र व नौकरशाही)—आधुनिक समाजशास्त्र को दिशा देते हैं।",
+        "पुस्तक संदर्भ: 'समाज का बोध' (अध्याय 4 (बोध)) के अंतर्गत 'पाश्चात्य समाजशास्त्री — एक परिचय' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: कार्ल मार्क्स: ऐतिहासिक भौतिकवाद — समाज का आधार 'आर्थिक उत्पादन प्रणाली' (उत्पादन की शक्तियाँ + उत्पादन संबंध) है; इसी पर कानून, राजनीति व विचार की अधिसंरचना खड़ी है।",
+        "पूरक सिद्धांत: मार्क्स: वर्ग संघर्ष व अलगाव — इतिहास वर्ग संघर्ष का इतिहास है (पूंजीपति 'बुर्जुआ' बनाम श्रमिक 'सर्वहारा'); पूंजीवाद में श्रमिक अपने उत्पाद व सृजन से अलग (Alienated) हो जाता है।"
+      ],
+      "pointsEn": [
+        "Three classical founders shaped modern Sociology: Karl Marx (historical materialism, class struggle, alienation), Emile Durkheim (social facts, division of labour, mechanical/organic solidarity) and Max Weber (Verstehen, ideal types, bureaucracy).",
+        "Textbook context: Within 'Understanding Society' (Understanding Ch 4), 'Introducing Western Sociologists' builds foundational mastery.",
+        "Core concept: Marx: Historical Materialism — Economic mode of production (forces + relations) forms society's base shaping political/legal superstructure.",
+        "Supporting idea: Marx: Class Conflict & Alienation — History of class struggle (Bourgeoisie vs Proletariat); capitalism alienates workers from product, process, species & peers."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "तीनों विचारकों ने तीन यूरोपीय क्रांतियों (ज्ञानोदय, फ्रांसीसी व औद्योगिक क्रांति) की उथल-पुथल के जवाब में समाजशास्त्र रचा।",
+        "दुर्खीम ने 'स्यूसाइड (1897)' अध्ययन में सिद्ध किया कि आत्महत्या जैसा निजी कृत्य भी सामाजिक एकीकरण व नियमन (Anomie - मानदंडहीनता) से तय होता है।",
+        "वेबर के तीन सत्ता प्रकार: पारंपरिक (राजा/परंपरा), करिश्माई (असाधारण नेता), और तर्कसंगत-वैधानिक (संविधान, IAS प्रशासन)।",
+        "मार्क्स ने संघर्ष पर, दुर्खीम ने सामाजिक एकता पर, और वेबर ने व्यक्तिपरक अर्थ व तार्किकता (Rationalisation) पर बल दिया।"
+      ],
+      "pointsEn": [
+        "All three thinkers responded to the upheavals of Industrial Capitalism and Democratic Revolutions.",
+        "Durkheim's Suicide (1897) proved even deeply personal acts depend on social integration and Anomie (normlessness).",
+        "Weber's Ideal Type is a purified analytical benchmark (like pure bureaucracy) to measure real institutions against.",
+        "Together they offer complementary lenses: Material Conflict (Marx), Social Solidarity (Durkheim), Meaningful Action (Weber)."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "भारत की आधुनिक प्रशासनिक सेवा (UPSC/IAS) मैक्स वेबर की 'नौकरशाही' (लिखित नियम, पदसोपान, योग्यता परीक्षा) का सटीक उदाहरण है।",
+        "शहरों में विशेषज्ञ पेशों (डॉक्टर, कोड डेवलपर, डिलीवरी पार्टनर) के बीच परस्पर निर्भरता दुर्खीम की 'सावयवी एकता' दर्शाती है।",
+        "औद्योगिक हड़ताल और मजदूर वेतन विवादों को समझने में मार्क्स का वर्ग-संघर्ष विश्लेषण सहायक है।",
+        "वेबर का 'प्रोटेस्टेंट नैतिकता' अध्ययन भारत में मारवाड़ी, पारसी व जैन व्यापारिक समुदायों के उद्यमशील मूल्यों की तुलना में पढ़ा जाता है।",
+        "सारणी त्वरित बिंदु: कार्ल मार्क्स (1818–1883) — ऐतिहासिक भौतिकवाद, वर्ग संघर्ष, अलगाव (दास कैपिटल; आर्थिक संरचना को मुख्य आधार माना); एमाइल दुर्खीम (1858–1917) — सामाजिक तथ्य, यांत्रिक/सावयवी एकता, एनोमी (द डिवीजन ऑफ लेबर, सुसाइड; प्रत्यक्षवाद); मैक्स वेबर (1864–1920) — वर्स्तेहेन, आदर्श प्रारूप, नौकरशाही, सत्ता प्रकार (प्रोटेस्टेंट एथिक; व्याख्यात्मक समाजशास्त्र)।"
+      ],
+      "pointsEn": [
+        "India's UPSC civil service embodies Weber's merit-based, rule-bound Rational-Legal Bureaucracy.",
+        "Specialised urban careers relying on strangers show Durkheim's Organic Solidarity in action.",
+        "Industrial labour strikes reflect Marx's insights into capital–labour class tension.",
+        "Weber's religious-ethic thesis inspired comparative studies of Jain, Parsi and Marwari trading ethics in India.",
+        "Quick table highlight: Karl Marx (1818–1883) — Historical Materialism, Class Struggle, Alienation (Das Kapital; economy drives historical change); Emile Durkheim (1858–1917) — Social Facts, Mechanical/Organic Solidarity, Anomie (Suicide, Division of Labour; structural functionalism); Max Weber (1864–1920) — Verstehen, Ideal Type, Bureaucracy, 3 Authorities (Protestant Ethic; interpretive sociology)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "कार्ल मार्क्स: ऐतिहासिक भौतिकवाद — समाज का आधार 'आर्थिक उत्पादन प्रणाली' (उत्पादन की शक्तियाँ + उत्पादन संबंध) है; इसी पर कानून, राजनीति व विचार की अधिसंरचना खड़ी है।",
+        "मार्क्स: वर्ग संघर्ष व अलगाव — इतिहास वर्ग संघर्ष का इतिहास है (पूंजीपति 'बुर्जुआ' बनाम श्रमिक 'सर्वहारा'); पूंजीवाद में श्रमिक अपने उत्पाद व सृजन से अलग (Alienated) हो जाता है।",
+        "एमाइल दुर्खीम: सामाजिक तथ्य — सोचने, महसूस करने व कार्य करने के वे तरीके जो व्यक्ति से 'बाहर' (External) व 'बाध्यकारी' (Coercive) होते हैं (जैसे भाषा, कानून, आत्महत्या दरें)।",
+        "दुर्खीम: श्रम विभाजन व एकता — यांत्रिक एकता (पारंपरिक, कम आबादी, दमनकारी कानून, समान मूल्य) से सावयवी एकता (आधुनिक, उच्च विशिष्टीकरण, क्षतिपूर्ति कानून, परस्पर निर्भरता)।",
+        "मैक्स वेबर: वर्स्तेहेन (Verstehen) — सामाजिक क्रिया को समझने हेतु कर्ता के दृष्टिकोण व अर्थ को सहानुभूतिपूर्वक समझना (Empathetic Understanding) तथा 'आदर्श प्रारूप' (Ideal Type) विधि।",
+        "वेबर: नौकरशाही (Bureaucracy) — तर्कसंगत-वैधानिक सत्ता का आधुनिक प्रशासन रूप — लिखित नियम, पदसोपान (Hierarchy), निश्चित वेतन, विशेषज्ञता व फाइल-प्रणाली, पर 'लौह पिंजरा' खतरा।"
+      ],
+      "pointsEn": [
+        "Marx: Historical Materialism — Economic mode of production (forces + relations) forms society's base shaping political/legal superstructure.",
+        "Marx: Class Conflict & Alienation — History of class struggle (Bourgeoisie vs Proletariat); capitalism alienates workers from product, process, species & peers.",
+        "Durkheim: Social Facts — Ways of acting/thinking external to the individual exerting coercive power (language, religion, suicide rates).",
+        "Durkheim: Division of Labour — Shift from Mechanical Solidarity (similarity, repressive law) to Organic Solidarity (specialisation, restitutive law).",
+        "Weber: Interpretive Verstehen — Understanding subjective meanings actors attach to social action via Verstehen and analytical 'Ideal Types'.",
+        "Weber: Rational-Legal Bureaucracy — Modern administration marked by hierarchy, written files, merit recruitment & impersonal rules — risking an 'Iron Cage'."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "तुलना तालिका: मार्क्स, दुर्खीम व वेबर के प्रमुख ग्रंथ, मूल अवधारणाएँ व पद्धति एक चार्ट में याद करें।",
+        "अंतर लिखें: यांत्रिक एकता बनाम सावयवी एकता तथा नौकरशाही की 5 मुख्य विशेषताएँ।",
+        "विश्लेषण: 'कार्ल मार्क्स के अनुसार श्रमिक का चार स्तरों पर अलगाव (Alienation) कैसे होता है?'",
+        "परीक्षा टिप: 'सामाजिक तथ्य' (बाह्यता + बाध्यता), 'वर्स्तेहेन' व 'आदर्श प्रारूप' शब्द परिभाषा सहित जरूर याद करें।"
+      ],
+      "pointsEn": [
+        "Master table: Match Marx, Durkheim and Weber to their core concepts, books and methodologies.",
+        "Drill: Contrast Mechanical vs Organic Solidarity; list 5 pillars of Weberian Bureaucracy.",
+        "Short note: Explain 4 dimensions of Marxian Alienation cleanly.",
+        "Exam tip: Highlight 'Social Facts' (exteriority & constraint), 'Verstehen' and 'Ideal Types'."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "तीन पाश्चात्य समाजशास्त्रियों की तुलनात्मक सारणी",
+      "titleEn": "Comparative Profile of Marx, Durkheim & Weber",
+      "headersHi": [
+        "विचारक",
+        "प्रमुख अवधारणाएँ",
+        "मुख्य कृति / योगदान"
+      ],
+      "headersEn": [
+        "Thinker",
+        "Core Concepts",
+        "Key Focus / Method"
+      ],
+      "rowsHi": [
+        [
+          "कार्ल मार्क्स (1818–1883)",
+          "ऐतिहासिक भौतिकवाद, वर्ग संघर्ष, अलगाव",
+          "दास कैपिटल; आर्थिक संरचना को मुख्य आधार माना"
+        ],
+        [
+          "एमाइल दुर्खीम (1858–1917)",
+          "सामाजिक तथ्य, यांत्रिक/सावयवी एकता, एनोमी",
+          "द डिवीजन ऑफ लेबर, सुसाइड; प्रत्यक्षवाद"
+        ],
+        [
+          "मैक्स वेबर (1864–1920)",
+          "वर्स्तेहेन, आदर्श प्रारूप, नौकरशाही, सत्ता प्रकार",
+          "प्रोटेस्टेंट एथिक; व्याख्यात्मक समाजशास्त्र"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Karl Marx (1818–1883)",
+          "Historical Materialism, Class Struggle, Alienation",
+          "Das Kapital; economy drives historical change"
+        ],
+        [
+          "Emile Durkheim (1858–1917)",
+          "Social Facts, Mechanical/Organic Solidarity, Anomie",
+          "Suicide, Division of Labour; structural functionalism"
+        ],
+        [
+          "Max Weber (1864–1920)",
+          "Verstehen, Ideal Type, Bureaucracy, 3 Authorities",
+          "Protestant Ethic; interpretive sociology"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'पाश्चात्य समाजशास्त्री — एक परिचय' अध्याय के संदर्भ में 'कार्ल मार्क्स: ऐतिहासिक भौतिकवाद' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Marx: Historical Materialism' in the context of 'Introducing Western Sociologists'.",
+      "answerHi": "कार्ल मार्क्स: ऐतिहासिक भौतिकवाद: समाज का आधार 'आर्थिक उत्पादन प्रणाली' (उत्पादन की शक्तियाँ + उत्पादन संबंध) है; इसी पर कानून, राजनीति व विचार की अधिसंरचना खड़ी है।",
+      "answerEn": "Marx: Historical Materialism: Economic mode of production (forces + relations) forms society's base shaping political/legal superstructure."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'मार्क्स: वर्ग संघर्ष व अलगाव' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Marx: Class Conflict & Alienation'?",
+      "answerHi": "मार्क्स: वर्ग संघर्ष व अलगाव: इतिहास वर्ग संघर्ष का इतिहास है (पूंजीपति 'बुर्जुआ' बनाम श्रमिक 'सर्वहारा'); पूंजीवाद में श्रमिक अपने उत्पाद व सृजन से अलग (Alienated) हो जाता है।",
+      "answerEn": "Marx: Class Conflict & Alienation: History of class struggle (Bourgeoisie vs Proletariat); capitalism alienates workers from product, process, species & peers."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'पाश्चात्य समाजशास्त्री — एक परिचय' में 'एमाइल दुर्खीम: सामाजिक तथ्य' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Durkheim: Social Facts' in 'Introducing Western Sociologists' in one sentence.",
+      "answerHi": "एमाइल दुर्खीम: सामाजिक तथ्य का अर्थ सोचने, महसूस करने व कार्य करने के वे तरीके जो व्यक्ति से 'बाहर' (External) व 'बाध्यकारी' (Coercive) होते हैं (जैसे भाषा, कानून, आत्महत्या दरें) है।",
+      "answerEn": "Durkheim: Social Facts refers to Ways of acting/thinking external to the individual exerting coercive power (language, religion, suicide rates)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'दुर्खीम: श्रम विभाजन व एकता' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Durkheim: Division of Labour' used?",
+      "answerHi": "दुर्खीम: श्रम विभाजन व एकता: यांत्रिक एकता (पारंपरिक, कम आबादी, दमनकारी कानून, समान मूल्य) से सावयवी एकता (आधुनिक, उच्च विशिष्टीकरण, क्षतिपूर्ति कानून, परस्पर निर्भरता)।",
+      "answerEn": "Durkheim: Division of Labour: Shift from Mechanical Solidarity (similarity, repressive law) to Organic Solidarity (specialisation, restitutive law)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'पाश्चात्य समाजशास्त्री — एक परिचय' में 'कार्ल मार्क्स: ऐतिहासिक भौतिकवाद' और 'मार्क्स: वर्ग संघर्ष व अलगाव' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Marx: Historical Materialism' and 'Marx: Class Conflict & Alienation' in 'Introducing Western Sociologists'.",
+      "answerHi": "(1) कार्ल मार्क्स: ऐतिहासिक भौतिकवाद: समाज का आधार 'आर्थिक उत्पादन प्रणाली' (उत्पादन की शक्तियाँ + उत्पादन संबंध) है; इसी पर कानून, राजनीति व विचार की अधिसंरचना खड़ी है। (2) मार्क्स: वर्ग संघर्ष व अलगाव: इतिहास वर्ग संघर्ष का इतिहास है (पूंजीपति 'बुर्जुआ' बनाम श्रमिक 'सर्वहारा'); पूंजीवाद में श्रमिक अपने उत्पाद व सृजन से अलग (Alienated) हो जाता है। (3) तीनों विचारकों ने तीन यूरोपीय क्रांतियों (ज्ञानोदय, फ्रांसीसी व औद्योगिक क्रांति) की उथल-पुथल के जवाब में समाजशास्त्र रचा।",
+      "answerEn": "(1) Marx: Historical Materialism: Economic mode of production (forces + relations) forms society's base shaping political/legal superstructure. (2) Marx: Class Conflict & Alienation: History of class struggle (Bourgeoisie vs Proletariat); capitalism alienates workers from product, process, species & peers. (3) All three thinkers responded to the upheavals of Industrial Capitalism and Democratic Revolutions."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'एमाइल दुर्खीम: सामाजिक तथ्य' तथा 'मैक्स वेबर: वर्स्तेहेन (Verstehen)' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Durkheim: Social Facts' and 'Weber: Interpretive Verstehen'.",
+      "answerHi": "(1) एमाइल दुर्खीम: सामाजिक तथ्य: सोचने, महसूस करने व कार्य करने के वे तरीके जो व्यक्ति से 'बाहर' (External) व 'बाध्यकारी' (Coercive) होते हैं (जैसे भाषा, कानून, आत्महत्या दरें)। (2) मैक्स वेबर: वर्स्तेहेन (Verstehen): सामाजिक क्रिया को समझने हेतु कर्ता के दृष्टिकोण व अर्थ को सहानुभूतिपूर्वक समझना (Empathetic Understanding) तथा 'आदर्श प्रारूप' (Ideal Type) विधि। (3) व्यावहारिक पक्ष: भारत की आधुनिक प्रशासनिक सेवा (UPSC/IAS) मैक्स वेबर की 'नौकरशाही' (लिखित नियम, पदसोपान, योग्यता परीक्षा) का सटीक उदाहरण है।",
+      "answerEn": "(1) Durkheim: Social Facts: Ways of acting/thinking external to the individual exerting coercive power (language, religion, suicide rates). (2) Weber: Interpretive Verstehen: Understanding subjective meanings actors attach to social action via Verstehen and analytical 'Ideal Types'. (3) Practical relevance: India's UPSC civil service embodies Weber's merit-based, rule-bound Rational-Legal Bureaucracy."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'पाश्चात्य समाजशास्त्री — एक परिचय' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Introducing Western Sociologists' in three points.",
+      "answerHi": "(1) भारत की आधुनिक प्रशासनिक सेवा (UPSC/IAS) मैक्स वेबर की 'नौकरशाही' (लिखित नियम, पदसोपान, योग्यता परीक्षा) का सटीक उदाहरण है। (2) शहरों में विशेषज्ञ पेशों (डॉक्टर, कोड डेवलपर, डिलीवरी पार्टनर) के बीच परस्पर निर्भरता दुर्खीम की 'सावयवी एकता' दर्शाती है। (3) औद्योगिक हड़ताल और मजदूर वेतन विवादों को समझने में मार्क्स का वर्ग-संघर्ष विश्लेषण सहायक है।",
+      "answerEn": "(1) India's UPSC civil service embodies Weber's merit-based, rule-bound Rational-Legal Bureaucracy. (2) Specialised urban careers relying on strangers show Durkheim's Organic Solidarity in action. (3) Industrial labour strikes reflect Marx's insights into capital–labour class tension."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'पाश्चात्य समाजशास्त्री — एक परिचय' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Introducing Western Sociologists'.",
+      "answerHi": "(1) तुलना तालिका: मार्क्स, दुर्खीम व वेबर के प्रमुख ग्रंथ, मूल अवधारणाएँ व पद्धति एक चार्ट में याद करें। (2) अंतर लिखें: यांत्रिक एकता बनाम सावयवी एकता तथा नौकरशाही की 5 मुख्य विशेषताएँ। (3) विश्लेषण: 'कार्ल मार्क्स के अनुसार श्रमिक का चार स्तरों पर अलगाव (Alienation) कैसे होता है?'",
+      "answerEn": "(1) Master table: Match Marx, Durkheim and Weber to their core concepts, books and methodologies. (2) Drill: Contrast Mechanical vs Organic Solidarity; list 5 pillars of Weberian Bureaucracy. (3) Short note: Explain 4 dimensions of Marxian Alienation cleanly."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'पाश्चात्य समाजशास्त्री — एक परिचय' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Introducing Western Sociologists'.",
+      "answerHi": "समाजशास्त्र की तीन क्लासिक नींव स्तंभ—कार्ल मार्क्स (ऐतिहासिक भौतिकवाद व वर्ग संघर्ष), एमाइल दुर्खीम (सामाजिक तथ्य व श्रम विभाजन) तथा मैक्स वेबर (व्याख्यात्मक समाजशास्त्र व नौकरशाही)—आधुनिक समाजशास्त्र को दिशा देते हैं। मुख्य घटक: (1) तीनों विचारकों ने तीन यूरोपीय क्रांतियों (ज्ञानोदय, फ्रांसीसी व औद्योगिक क्रांति) की उथल-पुथल के जवाब में समाजशास्त्र रचा। (2) दुर्खीम ने 'स्यूसाइड (1897)' अध्ययन में सिद्ध किया कि आत्महत्या जैसा निजी कृत्य भी सामाजिक एकीकरण व नियमन (Anomie - मानदंडहीनता) से तय होता है। (3) वेबर के तीन सत्ता प्रकार: पारंपरिक (राजा/परंपरा), करिश्माई (असाधारण नेता), और तर्कसंगत-वैधानिक (संविधान, IAS प्रशासन)। (4) मार्क्स ने संघर्ष पर, दुर्खीम ने सामाजिक एकता पर, और वेबर ने व्यक्तिपरक अर्थ व तार्किकता (Rationalisation) पर बल दिया। तुलनात्मक सारणी के अनुसार: कार्ल मार्क्स (1818–1883) — ऐतिहासिक भौतिकवाद, वर्ग संघर्ष, अलगाव (दास कैपिटल; आर्थिक संरचना को मुख्य आधार माना); एमाइल दुर्खीम (1858–1917) — सामाजिक तथ्य, यांत्रिक/सावयवी एकता, एनोमी (द डिवीजन ऑफ लेबर, सुसाइड; प्रत्यक्षवाद); मैक्स वेबर (1864–1920) — वर्स्तेहेन, आदर्श प्रारूप, नौकरशाही, सत्ता प्रकार (प्रोटेस्टेंट एथिक; व्याख्यात्मक समाजशास्त्र)।",
+      "answerEn": "Three classical founders shaped modern Sociology: Karl Marx (historical materialism, class struggle, alienation), Emile Durkheim (social facts, division of labour, mechanical/organic solidarity) and Max Weber (Verstehen, ideal types, bureaucracy). Core components: (1) All three thinkers responded to the upheavals of Industrial Capitalism and Democratic Revolutions. (2) Durkheim's Suicide (1897) proved even deeply personal acts depend on social integration and Anomie (normlessness). (3) Weber's Ideal Type is a purified analytical benchmark (like pure bureaucracy) to measure real institutions against. (4) Together they offer complementary lenses: Material Conflict (Marx), Social Solidarity (Durkheim), Meaningful Action (Weber). Key comparison: Karl Marx (1818–1883) — Historical Materialism, Class Struggle, Alienation (Das Kapital; economy drives historical change); Emile Durkheim (1858–1917) — Social Facts, Mechanical/Organic Solidarity, Anomie (Suicide, Division of Labour; structural functionalism); Max Weber (1864–1920) — Verstehen, Ideal Type, Bureaucracy, 3 Authorities (Protestant Ethic; interpretive sociology)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'पाश्चात्य समाजशास्त्री — एक परिचय' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Introducing Western Sociologists' with examples.",
+      "answerHi": "तुलनात्मक विवरण (तीन पाश्चात्य समाजशास्त्रियों की तुलनात्मक सारणी): कार्ल मार्क्स (1818–1883) — ऐतिहासिक भौतिकवाद, वर्ग संघर्ष, अलगाव (दास कैपिटल; आर्थिक संरचना को मुख्य आधार माना); एमाइल दुर्खीम (1858–1917) — सामाजिक तथ्य, यांत्रिक/सावयवी एकता, एनोमी (द डिवीजन ऑफ लेबर, सुसाइड; प्रत्यक्षवाद); मैक्स वेबर (1864–1920) — वर्स्तेहेन, आदर्श प्रारूप, नौकरशाही, सत्ता प्रकार (प्रोटेस्टेंट एथिक; व्याख्यात्मक समाजशास्त्र)। इसके अतिरिक्त दुर्खीम: श्रम विभाजन व एकता (यांत्रिक एकता (पारंपरिक, कम आबादी, दमनकारी कानून, समान मूल्य) से सावयवी एकता (आधुनिक, उच्च विशिष्टीकरण, क्षतिपूर्ति कानून, परस्पर निर्भरता)) तथा वेबर: नौकरशाही (Bureaucracy) (तर्कसंगत-वैधानिक सत्ता का आधुनिक प्रशासन रूप — लिखित नियम, पदसोपान (Hierarchy), निश्चित वेतन, विशेषज्ञता व फाइल-प्रणाली, पर 'लौह पिंजरा' खतरा) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Comparative Profile of Marx, Durkheim & Weber): Karl Marx (1818–1883) — Historical Materialism, Class Struggle, Alienation (Das Kapital; economy drives historical change); Emile Durkheim (1858–1917) — Social Facts, Mechanical/Organic Solidarity, Anomie (Suicide, Division of Labour; structural functionalism); Max Weber (1864–1920) — Verstehen, Ideal Type, Bureaucracy, 3 Authorities (Protestant Ethic; interpretive sociology). Furthermore, Durkheim: Division of Labour (Shift from Mechanical Solidarity (similarity, repressive law) to Organic Solidarity (specialisation, restitutive law)) and Weber: Rational-Legal Bureaucracy (Modern administration marked by hierarchy, written files, merit recruitment & impersonal rules — risking an 'Iron Cage') provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'पाश्चात्य समाजशास्त्री — एक परिचय' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Introducing Western Sociologists' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) भारत की आधुनिक प्रशासनिक सेवा (UPSC/IAS) मैक्स वेबर की 'नौकरशाही' (लिखित नियम, पदसोपान, योग्यता परीक्षा) का सटीक उदाहरण है। (2) शहरों में विशेषज्ञ पेशों (डॉक्टर, कोड डेवलपर, डिलीवरी पार्टनर) के बीच परस्पर निर्भरता दुर्खीम की 'सावयवी एकता' दर्शाती है। (3) औद्योगिक हड़ताल और मजदूर वेतन विवादों को समझने में मार्क्स का वर्ग-संघर्ष विश्लेषण सहायक है। (4) मैक्स वेबर: वर्स्तेहेन (Verstehen): सामाजिक क्रिया को समझने हेतु कर्ता के दृष्टिकोण व अर्थ को सहानुभूतिपूर्वक समझना (Empathetic Understanding) तथा 'आदर्श प्रारूप' (Ideal Type) विधि। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) India's UPSC civil service embodies Weber's merit-based, rule-bound Rational-Legal Bureaucracy. (2) Specialised urban careers relying on strangers show Durkheim's Organic Solidarity in action. (3) Industrial labour strikes reflect Marx's insights into capital–labour class tension. (4) Weber: Interpretive Verstehen: Understanding subjective meanings actors attach to social action via Verstehen and analytical 'Ideal Types'. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'पाश्चात्य समाजशास्त्री — एक परिचय' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Introducing Western Sociologists'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) तुलना तालिका: मार्क्स, दुर्खीम व वेबर के प्रमुख ग्रंथ, मूल अवधारणाएँ व पद्धति एक चार्ट में याद करें। (2) अंतर लिखें: यांत्रिक एकता बनाम सावयवी एकता तथा नौकरशाही की 5 मुख्य विशेषताएँ। (3) विश्लेषण: 'कार्ल मार्क्स के अनुसार श्रमिक का चार स्तरों पर अलगाव (Alienation) कैसे होता है?' (4) परीक्षा टिप: 'सामाजिक तथ्य' (बाह्यता + बाध्यता), 'वर्स्तेहेन' व 'आदर्श प्रारूप' शब्द परिभाषा सहित जरूर याद करें। मौखिकी हेतु सभी मुख्य शब्द (कार्ल मार्क्स: ऐतिहासिक भौतिकवाद, मार्क्स: वर्ग संघर्ष व अलगाव, एमाइल दुर्खीम: सामाजिक तथ्य) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Master table: Match Marx, Durkheim and Weber to their core concepts, books and methodologies. (2) Drill: Contrast Mechanical vs Organic Solidarity; list 5 pillars of Weberian Bureaucracy. (3) Short note: Explain 4 dimensions of Marxian Alienation cleanly. (4) Exam tip: Highlight 'Social Facts' (exteriority & constraint), 'Verstehen' and 'Ideal Types'. Keep core terms (Marx: Historical Materialism, Marx: Class Conflict & Alienation, Durkheim: Social Facts) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'पाश्चात्य समाजशास्त्री — एक परिचय' के अंतर्गत किसका अर्थ \"समाज का आधार 'आर्थिक उत्पादन प्रणाली' (उत्पादन की शक्तियाँ + उत्पादन संबंध) है; इसी पर कानून, राजनीति व विचार की अधिसंरचना खड़ी है\" है?",
+      "questionEn": "Under 'Introducing Western Sociologists', which concept means \"Economic mode of production (forces + relations) forms society's base shaping political/legal superstructure\"?",
+      "optionsHi": [
+        "मार्क्स: वर्ग संघर्ष व अलगाव",
+        "कार्ल मार्क्स: ऐतिहासिक भौतिकवाद",
+        "एमाइल दुर्खीम: सामाजिक तथ्य",
+        "दुर्खीम: श्रम विभाजन व एकता"
+      ],
+      "optionsEn": [
+        "Marx: Class Conflict & Alienation",
+        "Marx: Historical Materialism",
+        "Durkheim: Social Facts",
+        "Durkheim: Division of Labour"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "कार्ल मार्क्स: ऐतिहासिक भौतिकवाद: समाज का आधार 'आर्थिक उत्पादन प्रणाली' (उत्पादन की शक्तियाँ + उत्पादन संबंध) है; इसी पर कानून, राजनीति व विचार की अधिसंरचना खड़ी है।",
+      "explanationEn": "Marx: Historical Materialism: Economic mode of production (forces + relations) forms society's base shaping political/legal superstructure."
+    },
+    {
+      "id": 2,
+      "questionHi": "'पाश्चात्य समाजशास्त्री — एक परिचय' के अंतर्गत किसका अर्थ \"इतिहास वर्ग संघर्ष का इतिहास है (पूंजीपति 'बुर्जुआ' बनाम श्रमिक 'सर्वहारा'); पूंजीवाद में श्रमिक अपने उत्पाद व सृजन से अलग (Alienated) हो जाता है\" है?",
+      "questionEn": "Under 'Introducing Western Sociologists', which concept means \"History of class struggle (Bourgeoisie vs Proletariat); capitalism alienates workers from product, process, species & peers\"?",
+      "optionsHi": [
+        "एमाइल दुर्खीम: सामाजिक तथ्य",
+        "दुर्खीम: श्रम विभाजन व एकता",
+        "मार्क्स: वर्ग संघर्ष व अलगाव",
+        "मैक्स वेबर: वर्स्तेहेन (Verstehen)"
+      ],
+      "optionsEn": [
+        "Durkheim: Social Facts",
+        "Durkheim: Division of Labour",
+        "Marx: Class Conflict & Alienation",
+        "Weber: Interpretive Verstehen"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "मार्क्स: वर्ग संघर्ष व अलगाव: इतिहास वर्ग संघर्ष का इतिहास है (पूंजीपति 'बुर्जुआ' बनाम श्रमिक 'सर्वहारा'); पूंजीवाद में श्रमिक अपने उत्पाद व सृजन से अलग (Alienated) हो जाता है।",
+      "explanationEn": "Marx: Class Conflict & Alienation: History of class struggle (Bourgeoisie vs Proletariat); capitalism alienates workers from product, process, species & peers."
+    },
+    {
+      "id": 3,
+      "questionHi": "'पाश्चात्य समाजशास्त्री — एक परिचय' के अंतर्गत किसका अर्थ \"सोचने, महसूस करने व कार्य करने के वे तरीके जो व्यक्ति से 'बाहर' (External) व 'बाध्यकारी' (Coercive) होते हैं (जैसे भाषा, कानून, आत्महत्या दरें)\" है?",
+      "questionEn": "Under 'Introducing Western Sociologists', which concept means \"Ways of acting/thinking external to the individual exerting coercive power (language, religion, suicide rates)\"?",
+      "optionsHi": [
+        "दुर्खीम: श्रम विभाजन व एकता",
+        "मैक्स वेबर: वर्स्तेहेन (Verstehen)",
+        "वेबर: नौकरशाही (Bureaucracy)",
+        "एमाइल दुर्खीम: सामाजिक तथ्य"
+      ],
+      "optionsEn": [
+        "Durkheim: Division of Labour",
+        "Weber: Interpretive Verstehen",
+        "Weber: Rational-Legal Bureaucracy",
+        "Durkheim: Social Facts"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "एमाइल दुर्खीम: सामाजिक तथ्य: सोचने, महसूस करने व कार्य करने के वे तरीके जो व्यक्ति से 'बाहर' (External) व 'बाध्यकारी' (Coercive) होते हैं (जैसे भाषा, कानून, आत्महत्या दरें)।",
+      "explanationEn": "Durkheim: Social Facts: Ways of acting/thinking external to the individual exerting coercive power (language, religion, suicide rates)."
+    },
+    {
+      "id": 4,
+      "questionHi": "'पाश्चात्य समाजशास्त्री — एक परिचय' के अंतर्गत किसका अर्थ \"यांत्रिक एकता (पारंपरिक, कम आबादी, दमनकारी कानून, समान मूल्य) से सावयवी एकता (आधुनिक, उच्च विशिष्टीकरण, क्षतिपूर्ति कानून, परस्पर निर्भरता)\" है?",
+      "questionEn": "Under 'Introducing Western Sociologists', which concept means \"Shift from Mechanical Solidarity (similarity, repressive law) to Organic Solidarity (specialisation, restitutive law)\"?",
+      "optionsHi": [
+        "दुर्खीम: श्रम विभाजन व एकता",
+        "मैक्स वेबर: वर्स्तेहेन (Verstehen)",
+        "वेबर: नौकरशाही (Bureaucracy)",
+        "कार्ल मार्क्स: ऐतिहासिक भौतिकवाद"
+      ],
+      "optionsEn": [
+        "Durkheim: Division of Labour",
+        "Weber: Interpretive Verstehen",
+        "Weber: Rational-Legal Bureaucracy",
+        "Marx: Historical Materialism"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "दुर्खीम: श्रम विभाजन व एकता: यांत्रिक एकता (पारंपरिक, कम आबादी, दमनकारी कानून, समान मूल्य) से सावयवी एकता (आधुनिक, उच्च विशिष्टीकरण, क्षतिपूर्ति कानून, परस्पर निर्भरता)।",
+      "explanationEn": "Durkheim: Division of Labour: Shift from Mechanical Solidarity (similarity, repressive law) to Organic Solidarity (specialisation, restitutive law)."
+    },
+    {
+      "id": 5,
+      "questionHi": "'पाश्चात्य समाजशास्त्री — एक परिचय' के अंतर्गत किसका अर्थ \"सामाजिक क्रिया को समझने हेतु कर्ता के दृष्टिकोण व अर्थ को सहानुभूतिपूर्वक समझना (Empathetic Understanding) तथा 'आदर्श प्रारूप' (Ideal Type) विधि\" है?",
+      "questionEn": "Under 'Introducing Western Sociologists', which concept means \"Understanding subjective meanings actors attach to social action via Verstehen and analytical 'Ideal Types'\"?",
+      "optionsHi": [
+        "वेबर: नौकरशाही (Bureaucracy)",
+        "मैक्स वेबर: वर्स्तेहेन (Verstehen)",
+        "कार्ल मार्क्स: ऐतिहासिक भौतिकवाद",
+        "मार्क्स: वर्ग संघर्ष व अलगाव"
+      ],
+      "optionsEn": [
+        "Weber: Rational-Legal Bureaucracy",
+        "Weber: Interpretive Verstehen",
+        "Marx: Historical Materialism",
+        "Marx: Class Conflict & Alienation"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "मैक्स वेबर: वर्स्तेहेन (Verstehen): सामाजिक क्रिया को समझने हेतु कर्ता के दृष्टिकोण व अर्थ को सहानुभूतिपूर्वक समझना (Empathetic Understanding) तथा 'आदर्श प्रारूप' (Ideal Type) विधि।",
+      "explanationEn": "Weber: Interpretive Verstehen: Understanding subjective meanings actors attach to social action via Verstehen and analytical 'Ideal Types'."
+    },
+    {
+      "id": 6,
+      "questionHi": "'पाश्चात्य समाजशास्त्री — एक परिचय' के अंतर्गत किसका अर्थ \"तर्कसंगत-वैधानिक सत्ता का आधुनिक प्रशासन रूप — लिखित नियम, पदसोपान (Hierarchy), निश्चित वेतन, विशेषज्ञता व फाइल-प्रणाली, पर 'लौह पिंजरा' खतरा\" है?",
+      "questionEn": "Under 'Introducing Western Sociologists', which concept means \"Modern administration marked by hierarchy, written files, merit recruitment & impersonal rules — risking an 'Iron Cage'\"?",
+      "optionsHi": [
+        "कार्ल मार्क्स: ऐतिहासिक भौतिकवाद",
+        "मार्क्स: वर्ग संघर्ष व अलगाव",
+        "वेबर: नौकरशाही (Bureaucracy)",
+        "एमाइल दुर्खीम: सामाजिक तथ्य"
+      ],
+      "optionsEn": [
+        "Marx: Historical Materialism",
+        "Marx: Class Conflict & Alienation",
+        "Weber: Rational-Legal Bureaucracy",
+        "Durkheim: Social Facts"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "वेबर: नौकरशाही (Bureaucracy): तर्कसंगत-वैधानिक सत्ता का आधुनिक प्रशासन रूप — लिखित नियम, पदसोपान (Hierarchy), निश्चित वेतन, विशेषज्ञता व फाइल-प्रणाली, पर 'लौह पिंजरा' खतरा।",
+      "explanationEn": "Weber: Rational-Legal Bureaucracy: Modern administration marked by hierarchy, written files, merit recruitment & impersonal rules — risking an 'Iron Cage'."
+    },
+    {
+      "id": 7,
+      "questionHi": "'कार्ल मार्क्स: ऐतिहासिक भौतिकवाद' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Marx: Historical Materialism'?",
+      "optionsHi": [
+        "इतिहास वर्ग संघर्ष का इतिहास है (पूंजीपति 'बुर्जुआ' बनाम श्रमिक 'सर्वहारा'); पूंजीवाद में श्रमिक अपने उत्पाद व सृजन से अलग (Alienated) हो जाता है",
+        "सोचने, महसूस करने व कार्य करने के वे तरीके जो व्यक्ति से 'बाहर' (External) व 'बाध्यकारी' (Coercive) होते हैं (जैसे भाषा, कानून, आत्महत्या दरें)",
+        "यांत्रिक एकता (पारंपरिक, कम आबादी, दमनकारी कानून, समान मूल्य) से सावयवी एकता (आधुनिक, उच्च विशिष्टीकरण, क्षतिपूर्ति कानून, परस्पर निर्भरता)",
+        "समाज का आधार 'आर्थिक उत्पादन प्रणाली' (उत्पादन की शक्तियाँ + उत्पादन संबंध) है; इसी पर कानून, राजनीति व विचार की अधिसंरचना खड़ी है"
+      ],
+      "optionsEn": [
+        "History of class struggle (Bourgeoisie vs Proletariat); capitalism alienates workers from product, process, species & peers",
+        "Ways of acting/thinking external to the individual exerting coercive power (language, religion, suicide rates)",
+        "Shift from Mechanical Solidarity (similarity, repressive law) to Organic Solidarity (specialisation, restitutive law)",
+        "Economic mode of production (forces + relations) forms society's base shaping political/legal superstructure"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: कार्ल मार्क्स: ऐतिहासिक भौतिकवाद का तात्पर्य समाज का आधार 'आर्थिक उत्पादन प्रणाली' (उत्पादन की शक्तियाँ + उत्पादन संबंध) है; इसी पर कानून, राजनीति व विचार की अधिसंरचना खड़ी है है।",
+      "explanationEn": "Correct: Marx: Historical Materialism means Economic mode of production (forces + relations) forms society's base shaping political/legal superstructure."
+    },
+    {
+      "id": 8,
+      "questionHi": "'मार्क्स: वर्ग संघर्ष व अलगाव' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Marx: Class Conflict & Alienation'?",
+      "optionsHi": [
+        "इतिहास वर्ग संघर्ष का इतिहास है (पूंजीपति 'बुर्जुआ' बनाम श्रमिक 'सर्वहारा'); पूंजीवाद में श्रमिक अपने उत्पाद व सृजन से अलग (Alienated) हो जाता है",
+        "सोचने, महसूस करने व कार्य करने के वे तरीके जो व्यक्ति से 'बाहर' (External) व 'बाध्यकारी' (Coercive) होते हैं (जैसे भाषा, कानून, आत्महत्या दरें)",
+        "यांत्रिक एकता (पारंपरिक, कम आबादी, दमनकारी कानून, समान मूल्य) से सावयवी एकता (आधुनिक, उच्च विशिष्टीकरण, क्षतिपूर्ति कानून, परस्पर निर्भरता)",
+        "सामाजिक क्रिया को समझने हेतु कर्ता के दृष्टिकोण व अर्थ को सहानुभूतिपूर्वक समझना (Empathetic Understanding) तथा 'आदर्श प्रारूप' (Ideal Type) विधि"
+      ],
+      "optionsEn": [
+        "History of class struggle (Bourgeoisie vs Proletariat); capitalism alienates workers from product, process, species & peers",
+        "Ways of acting/thinking external to the individual exerting coercive power (language, religion, suicide rates)",
+        "Shift from Mechanical Solidarity (similarity, repressive law) to Organic Solidarity (specialisation, restitutive law)",
+        "Understanding subjective meanings actors attach to social action via Verstehen and analytical 'Ideal Types'"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: मार्क्स: वर्ग संघर्ष व अलगाव का तात्पर्य इतिहास वर्ग संघर्ष का इतिहास है (पूंजीपति 'बुर्जुआ' बनाम श्रमिक 'सर्वहारा'); पूंजीवाद में श्रमिक अपने उत्पाद व सृजन से अलग (Alienated) हो जाता है है।",
+      "explanationEn": "Correct: Marx: Class Conflict & Alienation means History of class struggle (Bourgeoisie vs Proletariat); capitalism alienates workers from product, process, species & peers."
+    },
+    {
+      "id": 9,
+      "questionHi": "'एमाइल दुर्खीम: सामाजिक तथ्य' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Durkheim: Social Facts'?",
+      "optionsHi": [
+        "यांत्रिक एकता (पारंपरिक, कम आबादी, दमनकारी कानून, समान मूल्य) से सावयवी एकता (आधुनिक, उच्च विशिष्टीकरण, क्षतिपूर्ति कानून, परस्पर निर्भरता)",
+        "सोचने, महसूस करने व कार्य करने के वे तरीके जो व्यक्ति से 'बाहर' (External) व 'बाध्यकारी' (Coercive) होते हैं (जैसे भाषा, कानून, आत्महत्या दरें)",
+        "सामाजिक क्रिया को समझने हेतु कर्ता के दृष्टिकोण व अर्थ को सहानुभूतिपूर्वक समझना (Empathetic Understanding) तथा 'आदर्श प्रारूप' (Ideal Type) विधि",
+        "तर्कसंगत-वैधानिक सत्ता का आधुनिक प्रशासन रूप — लिखित नियम, पदसोपान (Hierarchy), निश्चित वेतन, विशेषज्ञता व फाइल-प्रणाली, पर 'लौह पिंजरा' खतरा"
+      ],
+      "optionsEn": [
+        "Shift from Mechanical Solidarity (similarity, repressive law) to Organic Solidarity (specialisation, restitutive law)",
+        "Ways of acting/thinking external to the individual exerting coercive power (language, religion, suicide rates)",
+        "Understanding subjective meanings actors attach to social action via Verstehen and analytical 'Ideal Types'",
+        "Modern administration marked by hierarchy, written files, merit recruitment & impersonal rules — risking an 'Iron Cage'"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: एमाइल दुर्खीम: सामाजिक तथ्य का तात्पर्य सोचने, महसूस करने व कार्य करने के वे तरीके जो व्यक्ति से 'बाहर' (External) व 'बाध्यकारी' (Coercive) होते हैं (जैसे भाषा, कानून, आत्महत्या दरें) है।",
+      "explanationEn": "Correct: Durkheim: Social Facts means Ways of acting/thinking external to the individual exerting coercive power (language, religion, suicide rates)."
+    },
+    {
+      "id": 10,
+      "questionHi": "'दुर्खीम: श्रम विभाजन व एकता' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Durkheim: Division of Labour'?",
+      "optionsHi": [
+        "सामाजिक क्रिया को समझने हेतु कर्ता के दृष्टिकोण व अर्थ को सहानुभूतिपूर्वक समझना (Empathetic Understanding) तथा 'आदर्श प्रारूप' (Ideal Type) विधि",
+        "तर्कसंगत-वैधानिक सत्ता का आधुनिक प्रशासन रूप — लिखित नियम, पदसोपान (Hierarchy), निश्चित वेतन, विशेषज्ञता व फाइल-प्रणाली, पर 'लौह पिंजरा' खतरा",
+        "यांत्रिक एकता (पारंपरिक, कम आबादी, दमनकारी कानून, समान मूल्य) से सावयवी एकता (आधुनिक, उच्च विशिष्टीकरण, क्षतिपूर्ति कानून, परस्पर निर्भरता)",
+        "समाज का आधार 'आर्थिक उत्पादन प्रणाली' (उत्पादन की शक्तियाँ + उत्पादन संबंध) है; इसी पर कानून, राजनीति व विचार की अधिसंरचना खड़ी है"
+      ],
+      "optionsEn": [
+        "Understanding subjective meanings actors attach to social action via Verstehen and analytical 'Ideal Types'",
+        "Modern administration marked by hierarchy, written files, merit recruitment & impersonal rules — risking an 'Iron Cage'",
+        "Shift from Mechanical Solidarity (similarity, repressive law) to Organic Solidarity (specialisation, restitutive law)",
+        "Economic mode of production (forces + relations) forms society's base shaping political/legal superstructure"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: दुर्खीम: श्रम विभाजन व एकता का तात्पर्य यांत्रिक एकता (पारंपरिक, कम आबादी, दमनकारी कानून, समान मूल्य) से सावयवी एकता (आधुनिक, उच्च विशिष्टीकरण, क्षतिपूर्ति कानून, परस्पर निर्भरता) है।",
+      "explanationEn": "Correct: Durkheim: Division of Labour means Shift from Mechanical Solidarity (similarity, repressive law) to Organic Solidarity (specialisation, restitutive law)."
+    },
+    {
+      "id": 11,
+      "questionHi": "'मैक्स वेबर: वर्स्तेहेन (Verstehen)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Weber: Interpretive Verstehen'?",
+      "optionsHi": [
+        "तर्कसंगत-वैधानिक सत्ता का आधुनिक प्रशासन रूप — लिखित नियम, पदसोपान (Hierarchy), निश्चित वेतन, विशेषज्ञता व फाइल-प्रणाली, पर 'लौह पिंजरा' खतरा",
+        "समाज का आधार 'आर्थिक उत्पादन प्रणाली' (उत्पादन की शक्तियाँ + उत्पादन संबंध) है; इसी पर कानून, राजनीति व विचार की अधिसंरचना खड़ी है",
+        "इतिहास वर्ग संघर्ष का इतिहास है (पूंजीपति 'बुर्जुआ' बनाम श्रमिक 'सर्वहारा'); पूंजीवाद में श्रमिक अपने उत्पाद व सृजन से अलग (Alienated) हो जाता है",
+        "सामाजिक क्रिया को समझने हेतु कर्ता के दृष्टिकोण व अर्थ को सहानुभूतिपूर्वक समझना (Empathetic Understanding) तथा 'आदर्श प्रारूप' (Ideal Type) विधि"
+      ],
+      "optionsEn": [
+        "Modern administration marked by hierarchy, written files, merit recruitment & impersonal rules — risking an 'Iron Cage'",
+        "Economic mode of production (forces + relations) forms society's base shaping political/legal superstructure",
+        "History of class struggle (Bourgeoisie vs Proletariat); capitalism alienates workers from product, process, species & peers",
+        "Understanding subjective meanings actors attach to social action via Verstehen and analytical 'Ideal Types'"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: मैक्स वेबर: वर्स्तेहेन (Verstehen) का तात्पर्य सामाजिक क्रिया को समझने हेतु कर्ता के दृष्टिकोण व अर्थ को सहानुभूतिपूर्वक समझना (Empathetic Understanding) तथा 'आदर्श प्रारूप' (Ideal Type) विधि है।",
+      "explanationEn": "Correct: Weber: Interpretive Verstehen means Understanding subjective meanings actors attach to social action via Verstehen and analytical 'Ideal Types'."
+    },
+    {
+      "id": 12,
+      "questionHi": "'पाश्चात्य समाजशास्त्री — एक परिचय' में 'यांत्रिक एकता (पारंपरिक, कम आबादी, दमनकारी कानून, समान मूल्य) से सावयवी एकता (आधुनिक, उच्च विशिष्टीकरण, क्षतिपूर्ति कानून, परस्पर निर्भरता)' किससे संबंधित है?",
+      "questionEn": "In 'Introducing Western Sociologists', what matches 'Shift from Mechanical Solidarity (similarity, repressive law) to Organic Solidarity (specialisation, restitutive law)'?",
+      "optionsHi": [
+        "मैक्स वेबर: वर्स्तेहेन (Verstehen)",
+        "दुर्खीम: श्रम विभाजन व एकता",
+        "वेबर: नौकरशाही (Bureaucracy)",
+        "कार्ल मार्क्स: ऐतिहासिक भौतिकवाद"
+      ],
+      "optionsEn": [
+        "Weber: Interpretive Verstehen",
+        "Durkheim: Division of Labour",
+        "Weber: Rational-Legal Bureaucracy",
+        "Marx: Historical Materialism"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "दुर्खीम: श्रम विभाजन व एकता सीधे 'यांत्रिक एकता (पारंपरिक, कम आबादी, दमनकारी कानून, समान मूल्य) से सावयवी एकता (आधुनिक, उच्च विशिष्टीकरण, क्षतिपूर्ति कानून, परस्पर निर्भरता)' से जुड़ा है।",
+      "explanationEn": "Durkheim: Division of Labour directly relates to 'Shift from Mechanical Solidarity (similarity, repressive law) to Organic Solidarity (specialisation, restitutive law)'."
+    },
+    {
+      "id": 13,
+      "questionHi": "'पाश्चात्य समाजशास्त्री — एक परिचय' में 'सामाजिक क्रिया को समझने हेतु कर्ता के दृष्टिकोण व अर्थ को सहानुभूतिपूर्वक समझना (Empathetic Understanding) तथा 'आदर्श प्रारूप' (Ideal Type) विधि' किससे संबंधित है?",
+      "questionEn": "In 'Introducing Western Sociologists', what matches 'Understanding subjective meanings actors attach to social action via Verstehen and analytical 'Ideal Types''?",
+      "optionsHi": [
+        "वेबर: नौकरशाही (Bureaucracy)",
+        "कार्ल मार्क्स: ऐतिहासिक भौतिकवाद",
+        "मैक्स वेबर: वर्स्तेहेन (Verstehen)",
+        "मार्क्स: वर्ग संघर्ष व अलगाव"
+      ],
+      "optionsEn": [
+        "Weber: Rational-Legal Bureaucracy",
+        "Marx: Historical Materialism",
+        "Weber: Interpretive Verstehen",
+        "Marx: Class Conflict & Alienation"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "मैक्स वेबर: वर्स्तेहेन (Verstehen) सीधे 'सामाजिक क्रिया को समझने हेतु कर्ता के दृष्टिकोण व अर्थ को सहानुभूतिपूर्वक समझना (Empathetic Understanding) तथा 'आदर्श प्रारूप' (Ideal Type) विधि' से जुड़ा है।",
+      "explanationEn": "Weber: Interpretive Verstehen directly relates to 'Understanding subjective meanings actors attach to social action via Verstehen and analytical 'Ideal Types''."
+    },
+    {
+      "id": 14,
+      "questionHi": "'पाश्चात्य समाजशास्त्री — एक परिचय' में 'तर्कसंगत-वैधानिक सत्ता का आधुनिक प्रशासन रूप — लिखित नियम, पदसोपान (Hierarchy), निश्चित वेतन, विशेषज्ञता व फाइल-प्रणाली, पर 'लौह पिंजरा' खतरा' किससे संबंधित है?",
+      "questionEn": "In 'Introducing Western Sociologists', what matches 'Modern administration marked by hierarchy, written files, merit recruitment & impersonal rules — risking an 'Iron Cage''?",
+      "optionsHi": [
+        "कार्ल मार्क्स: ऐतिहासिक भौतिकवाद",
+        "मार्क्स: वर्ग संघर्ष व अलगाव",
+        "एमाइल दुर्खीम: सामाजिक तथ्य",
+        "वेबर: नौकरशाही (Bureaucracy)"
+      ],
+      "optionsEn": [
+        "Marx: Historical Materialism",
+        "Marx: Class Conflict & Alienation",
+        "Durkheim: Social Facts",
+        "Weber: Rational-Legal Bureaucracy"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "वेबर: नौकरशाही (Bureaucracy) सीधे 'तर्कसंगत-वैधानिक सत्ता का आधुनिक प्रशासन रूप — लिखित नियम, पदसोपान (Hierarchy), निश्चित वेतन, विशेषज्ञता व फाइल-प्रणाली, पर 'लौह पिंजरा' खतरा' से जुड़ा है।",
+      "explanationEn": "Weber: Rational-Legal Bureaucracy directly relates to 'Modern administration marked by hierarchy, written files, merit recruitment & impersonal rules — risking an 'Iron Cage''."
+    },
+    {
+      "id": 15,
+      "questionHi": "कक्षा 11 के अध्याय 'पाश्चात्य समाजशास्त्री — एक परिचय' में परीक्षा की दृष्टि से कौन-सा पद 'सोचने, महसूस करने व कार्य करने के वे तरीके जो व्यक्ति से 'बाहर' (External) व 'बाध्यकारी' (Coercive) होते हैं (जैसे भाषा, कानून, आत्महत्या दरें)' को दर्शाता है?",
+      "questionEn": "In Class 11 'Introducing Western Sociologists', which term represents 'Ways of acting/thinking external to the individual exerting coercive power (language, religion, suicide rates)'?",
+      "optionsHi": [
+        "दुर्खीम: श्रम विभाजन व एकता",
+        "मैक्स वेबर: वर्स्तेहेन (Verstehen)",
+        "एमाइल दुर्खीम: सामाजिक तथ्य",
+        "वेबर: नौकरशाही (Bureaucracy)"
+      ],
+      "optionsEn": [
+        "Durkheim: Division of Labour",
+        "Weber: Interpretive Verstehen",
+        "Durkheim: Social Facts",
+        "Weber: Rational-Legal Bureaucracy"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "एमाइल दुर्खीम: सामाजिक तथ्य: सोचने, महसूस करने व कार्य करने के वे तरीके जो व्यक्ति से 'बाहर' (External) व 'बाध्यकारी' (Coercive) होते हैं (जैसे भाषा, कानून, आत्महत्या दरें)।",
+      "explanationEn": "Durkheim: Social Facts: Ways of acting/thinking external to the individual exerting coercive power (language, religion, suicide rates)."
+    }
+  ]
+}

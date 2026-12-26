@@ -1,0 +1,594 @@
+{
+  "classNumber": 11,
+  "subjectKey": "geography",
+  "adhyayNumber": 11,
+  "labelHi": "अध्याय 11",
+  "labelEn": "Chapter 11",
+  "bookHi": "भौतिक भूगोल के मूल सिद्धांत",
+  "bookEn": "Fundamentals of Physical Geography",
+  "sectionHi": "विश्व जलवायु",
+  "sectionEn": "World Climate",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "विश्व की जलवायु एवं जलवायु परिवर्तन",
+  "titleEn": "World Climate and Climate Change",
+  "subtitleHi": "कोपेन का जलवायु वर्गीकरण (A-B-C-D-E), ग्रीनहाउस प्रभाव और ग्लोबल वार्मिंग",
+  "subtitleEn": "Koeppen's climate classification (A-B-C-D-E), greenhouse effect and global warming",
+  "summaryHi": "व्लादिमीर कोपेन (1918) ने तापमान और वर्षा के औसत मासिक मानों तथा वनस्पति वितरण के आधार पर विश्व जलवायु को पांच प्रमुख समूहों (A, B, C, D, E) में वर्गीकृत किया।",
+  "summaryEn": "Vladimir Koeppen (1918) classified world climates into five major groups (A, B, C, D, E) by linking monthly temperature and precipitation patterns to natural vegetation.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "कोपेन समूह A (उष्णकटिबंधीय)",
+      "termEn": "Koeppen Group A",
+      "meaningHi": "सभी महीनों का औसत तापमान 18°C से अधिक (Af, Am, Aw)",
+      "meaningEn": "Tropical humid climates where every month averages above 18°C"
+    },
+    {
+      "termHi": "कोपेन समूह B (शुष्क)",
+      "termEn": "Koeppen Group B",
+      "meaningHi": "वर्षा की तुलना में संभावित वाष्पीकरण अधिक (BWh मरुस्थल, BSh स्टेपी)",
+      "meaningEn": "Dry climates where potential evaporation exceeds rainfall"
+    },
+    {
+      "termHi": "कोपेन समूह C (कोष्ण शीतोष्ण)",
+      "termEn": "Koeppen Group C",
+      "meaningHi": "सबसे ठंडे महीने का तापमान -3°C से 18°C के बीच (जैसे Cs भूमध्यसागरीय)",
+      "meaningEn": "Warm temperate mid-latitude climates (-3°C to 18°C in coldest month)"
+    },
+    {
+      "termHi": "कोपेन समूह D व E",
+      "termEn": "Koeppen Groups D & E",
+      "meaningHi": "शीत हिम-वन जलवायु (D, <-3°C) तथा ध्रुवीय टुंड्रा/हिमटोपी (E, <10°C)",
+      "meaningEn": "Cold snow-forest (D) and Polar tundra/ice-cap (E) climates"
+    },
+    {
+      "termHi": "ग्रीनहाउस प्रभाव",
+      "termEn": "Greenhouse Effect",
+      "meaningHi": "CO2, CH4, N2O व CFC द्वारा पार्थिव विकिरण रोककर पृथ्वी को गर्म रखने की प्राकृतिक/मानवजनित क्रिया",
+      "meaningEn": "Trapping of outgoing terrestrial infrared radiation by CO2, CH4, N2O, CFCs"
+    },
+    {
+      "termHi": "क्योटो व पेरिस समझौते",
+      "termEn": "Kyoto & Paris Accords",
+      "meaningHi": "ग्रीनहाउस गैस उत्सर्जन घटाने व तापन 1.5°C–2°C तक सीमित करने हेतु वैश्विक संधियाँ",
+      "meaningEn": "Global treaties to curb GHG emissions and cap warming below 1.5°C–2°C"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "व्लादिमीर कोपेन (1918) ने तापमान और वर्षा के औसत मासिक मानों तथा वनस्पति वितरण के आधार पर विश्व जलवायु को पांच प्रमुख समूहों (A, B, C, D, E) में वर्गीकृत किया।",
+        "पुस्तक संदर्भ: 'भौतिक भूगोल के मूल सिद्धांत' (विश्व जलवायु) के अंतर्गत 'विश्व की जलवायु एवं जलवायु परिवर्तन' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: कोपेन समूह A (उष्णकटिबंधीय) — सभी महीनों का औसत तापमान 18°C से अधिक (Af, Am, Aw)।",
+        "पूरक सिद्धांत: कोपेन समूह B (शुष्क) — वर्षा की तुलना में संभावित वाष्पीकरण अधिक (BWh मरुस्थल, BSh स्टेपी)।"
+      ],
+      "pointsEn": [
+        "Vladimir Koeppen (1918) classified world climates into five major groups (A, B, C, D, E) by linking monthly temperature and precipitation patterns to natural vegetation.",
+        "Textbook context: Within 'Fundamentals of Physical Geography' (World Climate), 'World Climate and Climate Change' builds foundational mastery.",
+        "Core concept: Koeppen Group A — Tropical humid climates where every month averages above 18°C.",
+        "Supporting idea: Koeppen Group B — Dry climates where potential evaporation exceeds rainfall."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "भूमध्यसागरीय जलवायु (Cs) में ग्रीष्म ऋतु शुष्क तथा शीत ऋतु में वर्षा होती है; खट्टे फलों हेतु प्रसिद्ध है।",
+        "जलवायु परिवर्तन के खगोलीय कारण: सौर कलंक चक्र (Sunspots) व मिलनकोविच कक्षीय परिवर्तन।",
+        "पार्थिव कारण: ज्वालामुखी एरोसोल, महाद्वीपीय विस्थापन तथा जीवाश्म ईंधन दहन से CO2 वृद्धि।",
+        "ग्लोबल वार्मिंग के प्रभाव: ग्लेशियर पिघलना, समुद्र जलस्तर बढ़ना, लू व बाढ़ की आवृत्ति बढ़ना।"
+      ],
+      "pointsEn": [
+        "Mediterranean climate (Cs) has dry summers and mild rainy winters, ideal for citrus orchards.",
+        "Astronomical climate drivers include sunspot cycles and Milankovitch orbital variations.",
+        "Terrestrial drivers include volcanic aerosols, continental drift, and fossil fuel emissions.",
+        "Global warming impacts: glacier retreat, sea-level rise, and more frequent heatwaves and floods."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "कोपेन के अनुसार भारत में Am (मॉनसून - केरल), Aw (उष्ण सवाना - प्रायद्वीप), BWh (थार मरुस्थल) और Cwg (गंगा मैदान) जलवायु मिलती है।",
+        "भारत ने 2070 तक 'नेट ज़ीरो' (Net Zero) कार्बन उत्सर्जन और अंतर्राष्ट्रीय सौर गठबंधन (ISA) का लक्ष्य रखा है।",
+        "हिमालयी ग्लेशियरों का पीछे हटना भारत की बारहमासी नदियों और तटीय सुंदरबन के लिए गंभीर चुनौती है।",
+        "सारणी त्वरित बिंदु: A (Af, Am, Aw) — उष्णकटिबंधीय आर्द्र (सभी माह औसत तापमान > 18°C); B (BW, BS) — शुष्क मरुस्थल व स्टेपी (वाष्पीकरण > वर्षण); C (Cfa, Cs, Cwa) — कोष्ण शीतोष्ण (शीततम माह -3°C से 18°C); D व E — शीत हिम-वन व ध्रुवीय (E में सभी माह < 10°C)।"
+      ],
+      "pointsEn": [
+        "India spans Am (Kerala monsoon), Aw (Peninsular savanna), BWh (Thar desert), and Cwg (Ganga plain).",
+        "India committed to Net Zero emissions by 2070 and leads the International Solar Alliance (ISA).",
+        "Himalayan glacier melt poses long-term risks to perennial North Indian rivers and coastal deltas.",
+        "Quick table highlight: A (Af, Am, Aw) — Tropical Humid (Coldest month mean > 18°C); B (BW, BS) — Dry Desert & Steppe (Evaporation exceeds precipitation); C (Cfa, Cs, Cwa) — Warm Temperate (Coldest month -3°C to 18°C); D & E — Cold Snow & Polar (Warmest month < 10°C in Group E)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "कोपेन समूह A (उष्णकटिबंधीय) — सभी महीनों का औसत तापमान 18°C से अधिक (Af, Am, Aw)।",
+        "कोपेन समूह B (शुष्क) — वर्षा की तुलना में संभावित वाष्पीकरण अधिक (BWh मरुस्थल, BSh स्टेपी)।",
+        "कोपेन समूह C (कोष्ण शीतोष्ण) — सबसे ठंडे महीने का तापमान -3°C से 18°C के बीच (जैसे Cs भूमध्यसागरीय)।",
+        "कोपेन समूह D व E — शीत हिम-वन जलवायु (D, <-3°C) तथा ध्रुवीय टुंड्रा/हिमटोपी (E, <10°C)।",
+        "ग्रीनहाउस प्रभाव — CO2, CH4, N2O व CFC द्वारा पार्थिव विकिरण रोककर पृथ्वी को गर्म रखने की प्राकृतिक/मानवजनित क्रिया।",
+        "क्योटो व पेरिस समझौते — ग्रीनहाउस गैस उत्सर्जन घटाने व तापन 1.5°C–2°C तक सीमित करने हेतु वैश्विक संधियाँ।"
+      ],
+      "pointsEn": [
+        "Koeppen Group A — Tropical humid climates where every month averages above 18°C.",
+        "Koeppen Group B — Dry climates where potential evaporation exceeds rainfall.",
+        "Koeppen Group C — Warm temperate mid-latitude climates (-3°C to 18°C in coldest month).",
+        "Koeppen Groups D & E — Cold snow-forest (D) and Polar tundra/ice-cap (E) climates.",
+        "Greenhouse Effect — Trapping of outgoing terrestrial infrared radiation by CO2, CH4, N2O, CFCs.",
+        "Kyoto & Paris Accords — Global treaties to curb GHG emissions and cap warming below 1.5°C–2°C."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "प्रायोगिक कार्य: कोपेन के A, B, C, D, E, H जलवायु समूहों और उनके अक्षांशीय क्षेत्र का चार्ट बनाएँ।",
+        "प्रोजेक्ट कार्य: भारत के विभिन्न राज्यों में पाई जाने वाली कोपेन जलवायु प्रकारों का मानचित्र तैयार करें।",
+        "परीक्षा टिप: Cs (भूमध्यसागरीय — शीतकालीन वर्षा) और Am (मानसूनी — ग्रीष्मकालीन वर्षा) का भेद याद रखें।",
+        "मौखिकी बिंदु: ग्रीनहाउस प्रभाव के लिए उत्तरदायी 4 प्रमुख गैसों के नाम बताइए (CO2, CH4, N2O, CFC)।"
+      ],
+      "pointsEn": [
+        "Practical activity: Create a master chart of Koeppen's A, B, C, D, E, H climate groups and codes.",
+        "Project work: Map India's major Koeppen climatic zones (Amw, Aw, BWhw, Cwg, E) on an outline map.",
+        "Exam tip: Distinguish Cs (Mediterranean winter rain) from Am (Monsoon summer rain).",
+        "Viva point: Name 4 major greenhouse gases (CO2, CH4, N2O, CFCs)."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "कोपेन जलवायु वर्गीकरण",
+      "titleEn": "Koeppen Climate Groups",
+      "headersHi": [
+        "समूह कोड",
+        "जलवायु नाम",
+        "तापमान / वर्षा मानदंड"
+      ],
+      "headersEn": [
+        "Group",
+        "Climate Name",
+        "Temperature / Rainfall Criterion"
+      ],
+      "rowsHi": [
+        [
+          "A (Af, Am, Aw)",
+          "उष्णकटिबंधीय आर्द्र",
+          "सभी माह औसत तापमान > 18°C"
+        ],
+        [
+          "B (BW, BS)",
+          "शुष्क मरुस्थल व स्टेपी",
+          "वाष्पीकरण > वर्षण"
+        ],
+        [
+          "C (Cfa, Cs, Cwa)",
+          "कोष्ण शीतोष्ण",
+          "शीततम माह -3°C से 18°C"
+        ],
+        [
+          "D व E",
+          "शीत हिम-वन व ध्रुवीय",
+          "E में सभी माह < 10°C"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "A (Af, Am, Aw)",
+          "Tropical Humid",
+          "Coldest month mean > 18°C"
+        ],
+        [
+          "B (BW, BS)",
+          "Dry Desert & Steppe",
+          "Evaporation exceeds precipitation"
+        ],
+        [
+          "C (Cfa, Cs, Cwa)",
+          "Warm Temperate",
+          "Coldest month -3°C to 18°C"
+        ],
+        [
+          "D & E",
+          "Cold Snow & Polar",
+          "Warmest month < 10°C in Group E"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'विश्व की जलवायु एवं जलवायु परिवर्तन' अध्याय के संदर्भ में 'कोपेन समूह A (उष्णकटिबंधीय)' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Koeppen Group A' in the context of 'World Climate and Climate Change'.",
+      "answerHi": "कोपेन समूह A (उष्णकटिबंधीय): सभी महीनों का औसत तापमान 18°C से अधिक (Af, Am, Aw)।",
+      "answerEn": "Koeppen Group A: Tropical humid climates where every month averages above 18°C."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'कोपेन समूह B (शुष्क)' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Koeppen Group B'?",
+      "answerHi": "कोपेन समूह B (शुष्क): वर्षा की तुलना में संभावित वाष्पीकरण अधिक (BWh मरुस्थल, BSh स्टेपी)।",
+      "answerEn": "Koeppen Group B: Dry climates where potential evaporation exceeds rainfall."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'विश्व की जलवायु एवं जलवायु परिवर्तन' में 'कोपेन समूह C (कोष्ण शीतोष्ण)' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Koeppen Group C' in 'World Climate and Climate Change' in one sentence.",
+      "answerHi": "कोपेन समूह C (कोष्ण शीतोष्ण) का अर्थ सबसे ठंडे महीने का तापमान -3°C से 18°C के बीच (जैसे Cs भूमध्यसागरीय) है।",
+      "answerEn": "Koeppen Group C refers to Warm temperate mid-latitude climates (-3°C to 18°C in coldest month)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'कोपेन समूह D व E' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Koeppen Groups D & E' used?",
+      "answerHi": "कोपेन समूह D व E: शीत हिम-वन जलवायु (D, <-3°C) तथा ध्रुवीय टुंड्रा/हिमटोपी (E, <10°C)।",
+      "answerEn": "Koeppen Groups D & E: Cold snow-forest (D) and Polar tundra/ice-cap (E) climates."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'विश्व की जलवायु एवं जलवायु परिवर्तन' में 'कोपेन समूह A (उष्णकटिबंधीय)' और 'कोपेन समूह B (शुष्क)' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Koeppen Group A' and 'Koeppen Group B' in 'World Climate and Climate Change'.",
+      "answerHi": "(1) कोपेन समूह A (उष्णकटिबंधीय): सभी महीनों का औसत तापमान 18°C से अधिक (Af, Am, Aw)। (2) कोपेन समूह B (शुष्क): वर्षा की तुलना में संभावित वाष्पीकरण अधिक (BWh मरुस्थल, BSh स्टेपी)। (3) भूमध्यसागरीय जलवायु (Cs) में ग्रीष्म ऋतु शुष्क तथा शीत ऋतु में वर्षा होती है; खट्टे फलों हेतु प्रसिद्ध है।",
+      "answerEn": "(1) Koeppen Group A: Tropical humid climates where every month averages above 18°C. (2) Koeppen Group B: Dry climates where potential evaporation exceeds rainfall. (3) Mediterranean climate (Cs) has dry summers and mild rainy winters, ideal for citrus orchards."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'कोपेन समूह C (कोष्ण शीतोष्ण)' तथा 'ग्रीनहाउस प्रभाव' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Koeppen Group C' and 'Greenhouse Effect'.",
+      "answerHi": "(1) कोपेन समूह C (कोष्ण शीतोष्ण): सबसे ठंडे महीने का तापमान -3°C से 18°C के बीच (जैसे Cs भूमध्यसागरीय)। (2) ग्रीनहाउस प्रभाव: CO2, CH4, N2O व CFC द्वारा पार्थिव विकिरण रोककर पृथ्वी को गर्म रखने की प्राकृतिक/मानवजनित क्रिया। (3) व्यावहारिक पक्ष: कोपेन के अनुसार भारत में Am (मॉनसून - केरल), Aw (उष्ण सवाना - प्रायद्वीप), BWh (थार मरुस्थल) और Cwg (गंगा मैदान) जलवायु मिलती है।",
+      "answerEn": "(1) Koeppen Group C: Warm temperate mid-latitude climates (-3°C to 18°C in coldest month). (2) Greenhouse Effect: Trapping of outgoing terrestrial infrared radiation by CO2, CH4, N2O, CFCs. (3) Practical relevance: India spans Am (Kerala monsoon), Aw (Peninsular savanna), BWh (Thar desert), and Cwg (Ganga plain)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'विश्व की जलवायु एवं जलवायु परिवर्तन' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'World Climate and Climate Change' in three points.",
+      "answerHi": "(1) कोपेन के अनुसार भारत में Am (मॉनसून - केरल), Aw (उष्ण सवाना - प्रायद्वीप), BWh (थार मरुस्थल) और Cwg (गंगा मैदान) जलवायु मिलती है। (2) भारत ने 2070 तक 'नेट ज़ीरो' (Net Zero) कार्बन उत्सर्जन और अंतर्राष्ट्रीय सौर गठबंधन (ISA) का लक्ष्य रखा है। (3) हिमालयी ग्लेशियरों का पीछे हटना भारत की बारहमासी नदियों और तटीय सुंदरबन के लिए गंभीर चुनौती है।",
+      "answerEn": "(1) India spans Am (Kerala monsoon), Aw (Peninsular savanna), BWh (Thar desert), and Cwg (Ganga plain). (2) India committed to Net Zero emissions by 2070 and leads the International Solar Alliance (ISA). (3) Himalayan glacier melt poses long-term risks to perennial North Indian rivers and coastal deltas."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'विश्व की जलवायु एवं जलवायु परिवर्तन' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'World Climate and Climate Change'.",
+      "answerHi": "(1) प्रायोगिक कार्य: कोपेन के A, B, C, D, E, H जलवायु समूहों और उनके अक्षांशीय क्षेत्र का चार्ट बनाएँ। (2) प्रोजेक्ट कार्य: भारत के विभिन्न राज्यों में पाई जाने वाली कोपेन जलवायु प्रकारों का मानचित्र तैयार करें। (3) परीक्षा टिप: Cs (भूमध्यसागरीय — शीतकालीन वर्षा) और Am (मानसूनी — ग्रीष्मकालीन वर्षा) का भेद याद रखें।",
+      "answerEn": "(1) Practical activity: Create a master chart of Koeppen's A, B, C, D, E, H climate groups and codes. (2) Project work: Map India's major Koeppen climatic zones (Amw, Aw, BWhw, Cwg, E) on an outline map. (3) Exam tip: Distinguish Cs (Mediterranean winter rain) from Am (Monsoon summer rain)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'विश्व की जलवायु एवं जलवायु परिवर्तन' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'World Climate and Climate Change'.",
+      "answerHi": "व्लादिमीर कोपेन (1918) ने तापमान और वर्षा के औसत मासिक मानों तथा वनस्पति वितरण के आधार पर विश्व जलवायु को पांच प्रमुख समूहों (A, B, C, D, E) में वर्गीकृत किया। मुख्य घटक: (1) भूमध्यसागरीय जलवायु (Cs) में ग्रीष्म ऋतु शुष्क तथा शीत ऋतु में वर्षा होती है; खट्टे फलों हेतु प्रसिद्ध है। (2) जलवायु परिवर्तन के खगोलीय कारण: सौर कलंक चक्र (Sunspots) व मिलनकोविच कक्षीय परिवर्तन। (3) पार्थिव कारण: ज्वालामुखी एरोसोल, महाद्वीपीय विस्थापन तथा जीवाश्म ईंधन दहन से CO2 वृद्धि। (4) ग्लोबल वार्मिंग के प्रभाव: ग्लेशियर पिघलना, समुद्र जलस्तर बढ़ना, लू व बाढ़ की आवृत्ति बढ़ना। तुलनात्मक सारणी के अनुसार: A (Af, Am, Aw) — उष्णकटिबंधीय आर्द्र (सभी माह औसत तापमान > 18°C); B (BW, BS) — शुष्क मरुस्थल व स्टेपी (वाष्पीकरण > वर्षण); C (Cfa, Cs, Cwa) — कोष्ण शीतोष्ण (शीततम माह -3°C से 18°C); D व E — शीत हिम-वन व ध्रुवीय (E में सभी माह < 10°C)।",
+      "answerEn": "Vladimir Koeppen (1918) classified world climates into five major groups (A, B, C, D, E) by linking monthly temperature and precipitation patterns to natural vegetation. Core components: (1) Mediterranean climate (Cs) has dry summers and mild rainy winters, ideal for citrus orchards. (2) Astronomical climate drivers include sunspot cycles and Milankovitch orbital variations. (3) Terrestrial drivers include volcanic aerosols, continental drift, and fossil fuel emissions. (4) Global warming impacts: glacier retreat, sea-level rise, and more frequent heatwaves and floods. Key comparison: A (Af, Am, Aw) — Tropical Humid (Coldest month mean > 18°C); B (BW, BS) — Dry Desert & Steppe (Evaporation exceeds precipitation); C (Cfa, Cs, Cwa) — Warm Temperate (Coldest month -3°C to 18°C); D & E — Cold Snow & Polar (Warmest month < 10°C in Group E)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'विश्व की जलवायु एवं जलवायु परिवर्तन' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'World Climate and Climate Change' with examples.",
+      "answerHi": "तुलनात्मक विवरण (कोपेन जलवायु वर्गीकरण): A (Af, Am, Aw) — उष्णकटिबंधीय आर्द्र (सभी माह औसत तापमान > 18°C); B (BW, BS) — शुष्क मरुस्थल व स्टेपी (वाष्पीकरण > वर्षण); C (Cfa, Cs, Cwa) — कोष्ण शीतोष्ण (शीततम माह -3°C से 18°C); D व E — शीत हिम-वन व ध्रुवीय (E में सभी माह < 10°C)। इसके अतिरिक्त कोपेन समूह D व E (शीत हिम-वन जलवायु (D, <-3°C) तथा ध्रुवीय टुंड्रा/हिमटोपी (E, <10°C)) तथा क्योटो व पेरिस समझौते (ग्रीनहाउस गैस उत्सर्जन घटाने व तापन 1.5°C–2°C तक सीमित करने हेतु वैश्विक संधियाँ) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Koeppen Climate Groups): A (Af, Am, Aw) — Tropical Humid (Coldest month mean > 18°C); B (BW, BS) — Dry Desert & Steppe (Evaporation exceeds precipitation); C (Cfa, Cs, Cwa) — Warm Temperate (Coldest month -3°C to 18°C); D & E — Cold Snow & Polar (Warmest month < 10°C in Group E). Furthermore, Koeppen Groups D & E (Cold snow-forest (D) and Polar tundra/ice-cap (E) climates) and Kyoto & Paris Accords (Global treaties to curb GHG emissions and cap warming below 1.5°C–2°C) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'विश्व की जलवायु एवं जलवायु परिवर्तन' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'World Climate and Climate Change' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) कोपेन के अनुसार भारत में Am (मॉनसून - केरल), Aw (उष्ण सवाना - प्रायद्वीप), BWh (थार मरुस्थल) और Cwg (गंगा मैदान) जलवायु मिलती है। (2) भारत ने 2070 तक 'नेट ज़ीरो' (Net Zero) कार्बन उत्सर्जन और अंतर्राष्ट्रीय सौर गठबंधन (ISA) का लक्ष्य रखा है। (3) हिमालयी ग्लेशियरों का पीछे हटना भारत की बारहमासी नदियों और तटीय सुंदरबन के लिए गंभीर चुनौती है। (4) ग्रीनहाउस प्रभाव: CO2, CH4, N2O व CFC द्वारा पार्थिव विकिरण रोककर पृथ्वी को गर्म रखने की प्राकृतिक/मानवजनित क्रिया। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) India spans Am (Kerala monsoon), Aw (Peninsular savanna), BWh (Thar desert), and Cwg (Ganga plain). (2) India committed to Net Zero emissions by 2070 and leads the International Solar Alliance (ISA). (3) Himalayan glacier melt poses long-term risks to perennial North Indian rivers and coastal deltas. (4) Greenhouse Effect: Trapping of outgoing terrestrial infrared radiation by CO2, CH4, N2O, CFCs. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'विश्व की जलवायु एवं जलवायु परिवर्तन' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'World Climate and Climate Change'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) प्रायोगिक कार्य: कोपेन के A, B, C, D, E, H जलवायु समूहों और उनके अक्षांशीय क्षेत्र का चार्ट बनाएँ। (2) प्रोजेक्ट कार्य: भारत के विभिन्न राज्यों में पाई जाने वाली कोपेन जलवायु प्रकारों का मानचित्र तैयार करें। (3) परीक्षा टिप: Cs (भूमध्यसागरीय — शीतकालीन वर्षा) और Am (मानसूनी — ग्रीष्मकालीन वर्षा) का भेद याद रखें। (4) मौखिकी बिंदु: ग्रीनहाउस प्रभाव के लिए उत्तरदायी 4 प्रमुख गैसों के नाम बताइए (CO2, CH4, N2O, CFC)। मौखिकी हेतु सभी मुख्य शब्द (कोपेन समूह A (उष्णकटिबंधीय), कोपेन समूह B (शुष्क), कोपेन समूह C (कोष्ण शीतोष्ण)) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Practical activity: Create a master chart of Koeppen's A, B, C, D, E, H climate groups and codes. (2) Project work: Map India's major Koeppen climatic zones (Amw, Aw, BWhw, Cwg, E) on an outline map. (3) Exam tip: Distinguish Cs (Mediterranean winter rain) from Am (Monsoon summer rain). (4) Viva point: Name 4 major greenhouse gases (CO2, CH4, N2O, CFCs). Keep core terms (Koeppen Group A, Koeppen Group B, Koeppen Group C) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'विश्व की जलवायु एवं जलवायु परिवर्तन' के अंतर्गत किसका अर्थ \"सभी महीनों का औसत तापमान 18°C से अधिक (Af, Am, Aw)\" है?",
+      "questionEn": "Under 'World Climate and Climate Change', which concept means \"Tropical humid climates where every month averages above 18°C\"?",
+      "optionsHi": [
+        "कोपेन समूह B (शुष्क)",
+        "कोपेन समूह C (कोष्ण शीतोष्ण)",
+        "कोपेन समूह D व E",
+        "कोपेन समूह A (उष्णकटिबंधीय)"
+      ],
+      "optionsEn": [
+        "Koeppen Group B",
+        "Koeppen Group C",
+        "Koeppen Groups D & E",
+        "Koeppen Group A"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "कोपेन समूह A (उष्णकटिबंधीय): सभी महीनों का औसत तापमान 18°C से अधिक (Af, Am, Aw)।",
+      "explanationEn": "Koeppen Group A: Tropical humid climates where every month averages above 18°C."
+    },
+    {
+      "id": 2,
+      "questionHi": "'विश्व की जलवायु एवं जलवायु परिवर्तन' के अंतर्गत किसका अर्थ \"वर्षा की तुलना में संभावित वाष्पीकरण अधिक (BWh मरुस्थल, BSh स्टेपी)\" है?",
+      "questionEn": "Under 'World Climate and Climate Change', which concept means \"Dry climates where potential evaporation exceeds rainfall\"?",
+      "optionsHi": [
+        "कोपेन समूह B (शुष्क)",
+        "कोपेन समूह C (कोष्ण शीतोष्ण)",
+        "कोपेन समूह D व E",
+        "ग्रीनहाउस प्रभाव"
+      ],
+      "optionsEn": [
+        "Koeppen Group B",
+        "Koeppen Group C",
+        "Koeppen Groups D & E",
+        "Greenhouse Effect"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "कोपेन समूह B (शुष्क): वर्षा की तुलना में संभावित वाष्पीकरण अधिक (BWh मरुस्थल, BSh स्टेपी)।",
+      "explanationEn": "Koeppen Group B: Dry climates where potential evaporation exceeds rainfall."
+    },
+    {
+      "id": 3,
+      "questionHi": "'विश्व की जलवायु एवं जलवायु परिवर्तन' के अंतर्गत किसका अर्थ \"सबसे ठंडे महीने का तापमान -3°C से 18°C के बीच (जैसे Cs भूमध्यसागरीय)\" है?",
+      "questionEn": "Under 'World Climate and Climate Change', which concept means \"Warm temperate mid-latitude climates (-3°C to 18°C in coldest month)\"?",
+      "optionsHi": [
+        "कोपेन समूह D व E",
+        "कोपेन समूह C (कोष्ण शीतोष्ण)",
+        "ग्रीनहाउस प्रभाव",
+        "क्योटो व पेरिस समझौते"
+      ],
+      "optionsEn": [
+        "Koeppen Groups D & E",
+        "Koeppen Group C",
+        "Greenhouse Effect",
+        "Kyoto & Paris Accords"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "कोपेन समूह C (कोष्ण शीतोष्ण): सबसे ठंडे महीने का तापमान -3°C से 18°C के बीच (जैसे Cs भूमध्यसागरीय)।",
+      "explanationEn": "Koeppen Group C: Warm temperate mid-latitude climates (-3°C to 18°C in coldest month)."
+    },
+    {
+      "id": 4,
+      "questionHi": "'विश्व की जलवायु एवं जलवायु परिवर्तन' के अंतर्गत किसका अर्थ \"शीत हिम-वन जलवायु (D, <-3°C) तथा ध्रुवीय टुंड्रा/हिमटोपी (E, <10°C)\" है?",
+      "questionEn": "Under 'World Climate and Climate Change', which concept means \"Cold snow-forest (D) and Polar tundra/ice-cap (E) climates\"?",
+      "optionsHi": [
+        "ग्रीनहाउस प्रभाव",
+        "क्योटो व पेरिस समझौते",
+        "कोपेन समूह D व E",
+        "कोपेन समूह A (उष्णकटिबंधीय)"
+      ],
+      "optionsEn": [
+        "Greenhouse Effect",
+        "Kyoto & Paris Accords",
+        "Koeppen Groups D & E",
+        "Koeppen Group A"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "कोपेन समूह D व E: शीत हिम-वन जलवायु (D, <-3°C) तथा ध्रुवीय टुंड्रा/हिमटोपी (E, <10°C)।",
+      "explanationEn": "Koeppen Groups D & E: Cold snow-forest (D) and Polar tundra/ice-cap (E) climates."
+    },
+    {
+      "id": 5,
+      "questionHi": "'विश्व की जलवायु एवं जलवायु परिवर्तन' के अंतर्गत किसका अर्थ \"CO2, CH4, N2O व CFC द्वारा पार्थिव विकिरण रोककर पृथ्वी को गर्म रखने की प्राकृतिक/मानवजनित क्रिया\" है?",
+      "questionEn": "Under 'World Climate and Climate Change', which concept means \"Trapping of outgoing terrestrial infrared radiation by CO2, CH4, N2O, CFCs\"?",
+      "optionsHi": [
+        "क्योटो व पेरिस समझौते",
+        "कोपेन समूह A (उष्णकटिबंधीय)",
+        "कोपेन समूह B (शुष्क)",
+        "ग्रीनहाउस प्रभाव"
+      ],
+      "optionsEn": [
+        "Kyoto & Paris Accords",
+        "Koeppen Group A",
+        "Koeppen Group B",
+        "Greenhouse Effect"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "ग्रीनहाउस प्रभाव: CO2, CH4, N2O व CFC द्वारा पार्थिव विकिरण रोककर पृथ्वी को गर्म रखने की प्राकृतिक/मानवजनित क्रिया।",
+      "explanationEn": "Greenhouse Effect: Trapping of outgoing terrestrial infrared radiation by CO2, CH4, N2O, CFCs."
+    },
+    {
+      "id": 6,
+      "questionHi": "'विश्व की जलवायु एवं जलवायु परिवर्तन' के अंतर्गत किसका अर्थ \"ग्रीनहाउस गैस उत्सर्जन घटाने व तापन 1.5°C–2°C तक सीमित करने हेतु वैश्विक संधियाँ\" है?",
+      "questionEn": "Under 'World Climate and Climate Change', which concept means \"Global treaties to curb GHG emissions and cap warming below 1.5°C–2°C\"?",
+      "optionsHi": [
+        "क्योटो व पेरिस समझौते",
+        "कोपेन समूह A (उष्णकटिबंधीय)",
+        "कोपेन समूह B (शुष्क)",
+        "कोपेन समूह C (कोष्ण शीतोष्ण)"
+      ],
+      "optionsEn": [
+        "Kyoto & Paris Accords",
+        "Koeppen Group A",
+        "Koeppen Group B",
+        "Koeppen Group C"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "क्योटो व पेरिस समझौते: ग्रीनहाउस गैस उत्सर्जन घटाने व तापन 1.5°C–2°C तक सीमित करने हेतु वैश्विक संधियाँ।",
+      "explanationEn": "Kyoto & Paris Accords: Global treaties to curb GHG emissions and cap warming below 1.5°C–2°C."
+    },
+    {
+      "id": 7,
+      "questionHi": "'कोपेन समूह A (उष्णकटिबंधीय)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Koeppen Group A'?",
+      "optionsHi": [
+        "वर्षा की तुलना में संभावित वाष्पीकरण अधिक (BWh मरुस्थल, BSh स्टेपी)",
+        "सभी महीनों का औसत तापमान 18°C से अधिक (Af, Am, Aw)",
+        "सबसे ठंडे महीने का तापमान -3°C से 18°C के बीच (जैसे Cs भूमध्यसागरीय)",
+        "शीत हिम-वन जलवायु (D, <-3°C) तथा ध्रुवीय टुंड्रा/हिमटोपी (E, <10°C)"
+      ],
+      "optionsEn": [
+        "Dry climates where potential evaporation exceeds rainfall",
+        "Tropical humid climates where every month averages above 18°C",
+        "Warm temperate mid-latitude climates (-3°C to 18°C in coldest month)",
+        "Cold snow-forest (D) and Polar tundra/ice-cap (E) climates"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: कोपेन समूह A (उष्णकटिबंधीय) का तात्पर्य सभी महीनों का औसत तापमान 18°C से अधिक (Af, Am, Aw) है।",
+      "explanationEn": "Correct: Koeppen Group A means Tropical humid climates where every month averages above 18°C."
+    },
+    {
+      "id": 8,
+      "questionHi": "'कोपेन समूह B (शुष्क)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Koeppen Group B'?",
+      "optionsHi": [
+        "सबसे ठंडे महीने का तापमान -3°C से 18°C के बीच (जैसे Cs भूमध्यसागरीय)",
+        "शीत हिम-वन जलवायु (D, <-3°C) तथा ध्रुवीय टुंड्रा/हिमटोपी (E, <10°C)",
+        "वर्षा की तुलना में संभावित वाष्पीकरण अधिक (BWh मरुस्थल, BSh स्टेपी)",
+        "CO2, CH4, N2O व CFC द्वारा पार्थिव विकिरण रोककर पृथ्वी को गर्म रखने की प्राकृतिक/मानवजनित क्रिया"
+      ],
+      "optionsEn": [
+        "Warm temperate mid-latitude climates (-3°C to 18°C in coldest month)",
+        "Cold snow-forest (D) and Polar tundra/ice-cap (E) climates",
+        "Dry climates where potential evaporation exceeds rainfall",
+        "Trapping of outgoing terrestrial infrared radiation by CO2, CH4, N2O, CFCs"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: कोपेन समूह B (शुष्क) का तात्पर्य वर्षा की तुलना में संभावित वाष्पीकरण अधिक (BWh मरुस्थल, BSh स्टेपी) है।",
+      "explanationEn": "Correct: Koeppen Group B means Dry climates where potential evaporation exceeds rainfall."
+    },
+    {
+      "id": 9,
+      "questionHi": "'कोपेन समूह C (कोष्ण शीतोष्ण)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Koeppen Group C'?",
+      "optionsHi": [
+        "शीत हिम-वन जलवायु (D, <-3°C) तथा ध्रुवीय टुंड्रा/हिमटोपी (E, <10°C)",
+        "CO2, CH4, N2O व CFC द्वारा पार्थिव विकिरण रोककर पृथ्वी को गर्म रखने की प्राकृतिक/मानवजनित क्रिया",
+        "ग्रीनहाउस गैस उत्सर्जन घटाने व तापन 1.5°C–2°C तक सीमित करने हेतु वैश्विक संधियाँ",
+        "सबसे ठंडे महीने का तापमान -3°C से 18°C के बीच (जैसे Cs भूमध्यसागरीय)"
+      ],
+      "optionsEn": [
+        "Cold snow-forest (D) and Polar tundra/ice-cap (E) climates",
+        "Trapping of outgoing terrestrial infrared radiation by CO2, CH4, N2O, CFCs",
+        "Global treaties to curb GHG emissions and cap warming below 1.5°C–2°C",
+        "Warm temperate mid-latitude climates (-3°C to 18°C in coldest month)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: कोपेन समूह C (कोष्ण शीतोष्ण) का तात्पर्य सबसे ठंडे महीने का तापमान -3°C से 18°C के बीच (जैसे Cs भूमध्यसागरीय) है।",
+      "explanationEn": "Correct: Koeppen Group C means Warm temperate mid-latitude climates (-3°C to 18°C in coldest month)."
+    },
+    {
+      "id": 10,
+      "questionHi": "'कोपेन समूह D व E' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Koeppen Groups D & E'?",
+      "optionsHi": [
+        "शीत हिम-वन जलवायु (D, <-3°C) तथा ध्रुवीय टुंड्रा/हिमटोपी (E, <10°C)",
+        "CO2, CH4, N2O व CFC द्वारा पार्थिव विकिरण रोककर पृथ्वी को गर्म रखने की प्राकृतिक/मानवजनित क्रिया",
+        "ग्रीनहाउस गैस उत्सर्जन घटाने व तापन 1.5°C–2°C तक सीमित करने हेतु वैश्विक संधियाँ",
+        "सभी महीनों का औसत तापमान 18°C से अधिक (Af, Am, Aw)"
+      ],
+      "optionsEn": [
+        "Cold snow-forest (D) and Polar tundra/ice-cap (E) climates",
+        "Trapping of outgoing terrestrial infrared radiation by CO2, CH4, N2O, CFCs",
+        "Global treaties to curb GHG emissions and cap warming below 1.5°C–2°C",
+        "Tropical humid climates where every month averages above 18°C"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: कोपेन समूह D व E का तात्पर्य शीत हिम-वन जलवायु (D, <-3°C) तथा ध्रुवीय टुंड्रा/हिमटोपी (E, <10°C) है।",
+      "explanationEn": "Correct: Koeppen Groups D & E means Cold snow-forest (D) and Polar tundra/ice-cap (E) climates."
+    },
+    {
+      "id": 11,
+      "questionHi": "'ग्रीनहाउस प्रभाव' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Greenhouse Effect'?",
+      "optionsHi": [
+        "ग्रीनहाउस गैस उत्सर्जन घटाने व तापन 1.5°C–2°C तक सीमित करने हेतु वैश्विक संधियाँ",
+        "CO2, CH4, N2O व CFC द्वारा पार्थिव विकिरण रोककर पृथ्वी को गर्म रखने की प्राकृतिक/मानवजनित क्रिया",
+        "सभी महीनों का औसत तापमान 18°C से अधिक (Af, Am, Aw)",
+        "वर्षा की तुलना में संभावित वाष्पीकरण अधिक (BWh मरुस्थल, BSh स्टेपी)"
+      ],
+      "optionsEn": [
+        "Global treaties to curb GHG emissions and cap warming below 1.5°C–2°C",
+        "Trapping of outgoing terrestrial infrared radiation by CO2, CH4, N2O, CFCs",
+        "Tropical humid climates where every month averages above 18°C",
+        "Dry climates where potential evaporation exceeds rainfall"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: ग्रीनहाउस प्रभाव का तात्पर्य CO2, CH4, N2O व CFC द्वारा पार्थिव विकिरण रोककर पृथ्वी को गर्म रखने की प्राकृतिक/मानवजनित क्रिया है।",
+      "explanationEn": "Correct: Greenhouse Effect means Trapping of outgoing terrestrial infrared radiation by CO2, CH4, N2O, CFCs."
+    },
+    {
+      "id": 12,
+      "questionHi": "'विश्व की जलवायु एवं जलवायु परिवर्तन' की मुख्य सारणी के अनुसार \"उष्णकटिबंधीय आर्द्र — सभी माह औसत तापमान > 18°C\" किससे जुड़ा है?",
+      "questionEn": "According to 'World Climate and Climate Change' summary, which matches \"Tropical Humid — Coldest month mean > 18°C\"?",
+      "optionsHi": [
+        "B (BW, BS)",
+        "C (Cfa, Cs, Cwa)",
+        "D व E",
+        "A (Af, Am, Aw)"
+      ],
+      "optionsEn": [
+        "B (BW, BS)",
+        "C (Cfa, Cs, Cwa)",
+        "D & E",
+        "A (Af, Am, Aw)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार A (Af, Am, Aw) की विशेषता 'उष्णकटिबंधीय आर्द्र' (सभी माह औसत तापमान > 18°C) है।",
+      "explanationEn": "From the table, A (Af, Am, Aw) corresponds to 'Tropical Humid' (Coldest month mean > 18°C)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'विश्व की जलवायु एवं जलवायु परिवर्तन' की मुख्य सारणी के अनुसार \"शुष्क मरुस्थल व स्टेपी — वाष्पीकरण > वर्षण\" किससे जुड़ा है?",
+      "questionEn": "According to 'World Climate and Climate Change' summary, which matches \"Dry Desert & Steppe — Evaporation exceeds precipitation\"?",
+      "optionsHi": [
+        "B (BW, BS)",
+        "C (Cfa, Cs, Cwa)",
+        "D व E",
+        "A (Af, Am, Aw)"
+      ],
+      "optionsEn": [
+        "B (BW, BS)",
+        "C (Cfa, Cs, Cwa)",
+        "D & E",
+        "A (Af, Am, Aw)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार B (BW, BS) की विशेषता 'शुष्क मरुस्थल व स्टेपी' (वाष्पीकरण > वर्षण) है।",
+      "explanationEn": "From the table, B (BW, BS) corresponds to 'Dry Desert & Steppe' (Evaporation exceeds precipitation)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'विश्व की जलवायु एवं जलवायु परिवर्तन' की मुख्य सारणी के अनुसार \"कोष्ण शीतोष्ण — शीततम माह -3°C से 18°C\" किससे जुड़ा है?",
+      "questionEn": "According to 'World Climate and Climate Change' summary, which matches \"Warm Temperate — Coldest month -3°C to 18°C\"?",
+      "optionsHi": [
+        "D व E",
+        "C (Cfa, Cs, Cwa)",
+        "A (Af, Am, Aw)",
+        "B (BW, BS)"
+      ],
+      "optionsEn": [
+        "D & E",
+        "C (Cfa, Cs, Cwa)",
+        "A (Af, Am, Aw)",
+        "B (BW, BS)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार C (Cfa, Cs, Cwa) की विशेषता 'कोष्ण शीतोष्ण' (शीततम माह -3°C से 18°C) है।",
+      "explanationEn": "From the table, C (Cfa, Cs, Cwa) corresponds to 'Warm Temperate' (Coldest month -3°C to 18°C)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'विश्व की जलवायु एवं जलवायु परिवर्तन' की मुख्य सारणी के अनुसार \"शीत हिम-वन व ध्रुवीय — E में सभी माह < 10°C\" किससे जुड़ा है?",
+      "questionEn": "According to 'World Climate and Climate Change' summary, which matches \"Cold Snow & Polar — Warmest month < 10°C in Group E\"?",
+      "optionsHi": [
+        "A (Af, Am, Aw)",
+        "B (BW, BS)",
+        "D व E",
+        "C (Cfa, Cs, Cwa)"
+      ],
+      "optionsEn": [
+        "A (Af, Am, Aw)",
+        "B (BW, BS)",
+        "D & E",
+        "C (Cfa, Cs, Cwa)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार D व E की विशेषता 'शीत हिम-वन व ध्रुवीय' (E में सभी माह < 10°C) है।",
+      "explanationEn": "From the table, D & E corresponds to 'Cold Snow & Polar' (Warmest month < 10°C in Group E)."
+    }
+  ]
+}

@@ -1,0 +1,596 @@
+{
+  "classNumber": 11,
+  "subjectKey": "psychology",
+  "adhyayNumber": 10,
+  "labelHi": "अध्याय 10",
+  "labelEn": "Chapter 10",
+  "bookHi": "मनोविज्ञान — कक्षा 11",
+  "bookEn": "Psychology — Class XI",
+  "sectionHi": "अध्याय 10 (प्रायोगिक)",
+  "sectionEn": "Practical 10",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "कक्षा 11 मनोविज्ञान प्रायोगिक एवं प्रयोग फाइल गाइड",
+  "titleEn": "Class 11 Psychology Practicals & Experiment File Guide",
+  "subtitleHi": "प्रयोग रिपोर्ट के 10 मानक खंड, चंकिंग, मुलर-लायर भ्रम, द्विपक्षीय स्थानांतरण व सर्वेक्षण",
+  "subtitleEn": "Standard 10-step Lab Report format, Miller's Chunking, Müller-Lyer, Mirror Drawing & Survey practicals",
+  "summaryHi": "कक्षा 11 मनोविज्ञान में 30 अंकों का प्रायोगिक मूल्यांकन होता है। इसमें मानक मनोवैज्ञानिक प्रयोग (जैसे मुलर-लायर भ्रम, स्मृति चंकिंग, द्विपक्षीय स्थानांतरण, प्रतिक्रिया समय) और क्षेत्रीय जाँच परियोजना को वैज्ञानिक प्रारूप में लिखना होता है।",
+  "summaryEn": "Class 11 Psychology includes a 30-mark Practical evaluation. Students conduct classic experiments (Müller-Lyer Illusion, Chunking/Span of Attention, Bilateral Transfer, Reaction Time) plus a Field Survey, documented in the standard 10-heading format.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "प्रयोग रिपोर्ट के मानक खंड",
+      "termEn": "Standard Experiment Format",
+      "meaningHi": "1. शीर्षक, 2. समस्या, 3. परिचय, 4. परिकल्पना, 5. अभिकल्पना (IV/DV/नियंत्रण), 6. सामग्री, 7. प्रतिभागी (Subject) विवरण, 8. प्रक्रिया व सावधानियाँ, 9. परिणाम सारणी/अंतर्निरीक्षण, 10. चर्चा व निष्कर्ष",
+      "meaningEn": "Title -> Problem -> Intro -> Hypothesis -> Design (IV/DV) -> Materials -> Subject -> Procedure -> Results & Introspection -> Discussion & Conclusion"
+    },
+    {
+      "termHi": "प्रयोग 1: ध्यान विस्तार / चंकिंग",
+      "termEn": "Exp 1: Span of Attention / Chunking",
+      "meaningHi": "टैचिस्टोस्कोप या फ्लैश कार्ड पर सार्थक बनाम निरर्थक शब्दों/अंकों को दिखाकर सिद्ध करना कि चंकिंग (सार्थक समूहन) से स्मृति/ध्यान क्षमता (7±2) बढ़ जाती है",
+      "meaningEn": "Demonstrates via flashcards/tachistoscope that grouping digits into meaningful chunks beats raw rote recall"
+    },
+    {
+      "termHi": "प्रयोग 2: मुलर-लायर दृष्टि भ्रम",
+      "termEn": "Exp 2: Müller-Lyer Illusion",
+      "meaningHi": "समान लंबाई की दो रेखाओं (तीर-सिर बनाम पंख-सिर) में संकोचन/विस्तार त्रुटि मापकर 'औसत त्रुटि' की गणना — पंख वाली रेखा लंबी दिखती है",
+      "meaningEn": "Measures Method of Average Error comparing arrowhead vs featherhead lines; proves featherhead looks longer"
+    },
+    {
+      "termHi": "प्रयोग 3: द्विपक्षीय स्थानांतरण",
+      "termEn": "Exp 3: Bilateral Transfer (Mirror)",
+      "meaningHi": "दर्पण में देखकर स्टार ट्रेसिंग: बाएँ हाथ से प्रारंभ-अंतिम त्रुटि मापकर देखना कि दाएँ हाथ के अभ्यास का कौशल बाएँ हाथ में भी स्थानांतरित हुआ",
+      "meaningEn": "Star-tracing via Mirror Drawing Apparati testing how right-hand practice speeds up left-hand accuracy & cuts errors"
+    },
+    {
+      "termHi": "लघु क्षेत्रीय सर्वेक्षण / साक्षात्कार",
+      "termEn": "Field Survey / Observation Project",
+      "meaningHi": "कक्षा या पड़ोस के 15–20 विद्यार्थियों पर 'परीक्षा तनाव/नींद या सोशल मीडिया उपयोग' पर संक्षिप्त प्रश्नावली व 3 निष्कर्ष",
+      "meaningEn": "Administer a short 10-item survey or observation checklist to 15–20 peers on sleep, screen use or study stress"
+    },
+    {
+      "termHi": "अंतर्निरीक्षण रिपोर्ट (Introspection)",
+      "termEn": "Subject's Introspection Report",
+      "meaningHi": "प्रयोग पूरा होने के तुरंत बाद प्रतिभागी से पूछकर उसके मानसिक अनुभव (जैसे तनाव, एकाग्रता, रणनीति) को फाइल में दर्ज करना",
+      "meaningEn": "Recording the participant's immediate subjective thoughts, fatigue or strategies right after trial completion"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "कक्षा 11 मनोविज्ञान में 30 अंकों का प्रायोगिक मूल्यांकन होता है। इसमें मानक मनोवैज्ञानिक प्रयोग (जैसे मुलर-लायर भ्रम, स्मृति चंकिंग, द्विपक्षीय स्थानांतरण, प्रतिक्रिया समय) और क्षेत्रीय जाँच परियोजना को वैज्ञानिक प्रारूप में लिखना होता है।",
+        "पुस्तक संदर्भ: 'मनोविज्ञान — कक्षा 11' (अध्याय 10 (प्रायोगिक)) के अंतर्गत 'कक्षा 11 मनोविज्ञान प्रायोगिक एवं प्रयोग फाइल गाइड' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: प्रयोग रिपोर्ट के मानक खंड — 1. शीर्षक, 2. समस्या, 3. परिचय, 4. परिकल्पना, 5. अभिकल्पना (IV/DV/नियंत्रण), 6. सामग्री, 7. प्रतिभागी (Subject) विवरण, 8. प्रक्रिया व सावधानियाँ, 9. परिणाम सारणी/अंतर्निरीक्षण, 10. चर्चा व निष्कर्ष।",
+        "पूरक सिद्धांत: प्रयोग 1: ध्यान विस्तार / चंकिंग — टैचिस्टोस्कोप या फ्लैश कार्ड पर सार्थक बनाम निरर्थक शब्दों/अंकों को दिखाकर सिद्ध करना कि चंकिंग (सार्थक समूहन) से स्मृति/ध्यान क्षमता (7±2) बढ़ जाती है।"
+      ],
+      "pointsEn": [
+        "Class 11 Psychology includes a 30-mark Practical evaluation. Students conduct classic experiments (Müller-Lyer Illusion, Chunking/Span of Attention, Bilateral Transfer, Reaction Time) plus a Field Survey, documented in the standard 10-heading format.",
+        "Textbook context: Within 'Psychology — Class XI' (Practical 10), 'Class 11 Psychology Practicals & Experiment File Guide' builds foundational mastery.",
+        "Core concept: Standard Experiment Format — Title -> Problem -> Intro -> Hypothesis -> Design (IV/DV) -> Materials -> Subject -> Procedure -> Results & Introspection -> Discussion & Conclusion.",
+        "Supporting idea: Exp 1: Span of Attention / Chunking — Demonstrates via flashcards/tachistoscope that grouping digits into meaningful chunks beats raw rote recall."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "प्रयोग करते समय 'प्रयोगकर्ता' (Experimenter) व 'प्रतिभागी' (Subject) के बीच सहज संबंध (Rapport) बनाना और कमरे में शोर-रोशनी नियंत्रित रखना अनिवार्य है।",
+        "हर प्रयोग में स्वतंत्र चर (IV — जैसे सार्थक बनाम निरर्थक शब्द सूची), परतंत्र चर (DV — सही याद किए शब्दों की संख्या) और नियंत्रण चर स्पष्ट लिखें।",
+        "परिणाम तालिका के साथ एक साफ बार-ग्राफ या लर्निंग कर्व बनाना परीक्षा में उत्कृष्ट प्रभाव डालता है।",
+        "प्रयोग केवल दिखावा नहीं — उसके अंत में वास्तविक जीवन से जुड़ाव (जैसे 'चंकिंग पढ़ाई में कैसे उपयोगी है?') अवश्य लिखें।"
+      ],
+      "pointsEn": [
+        "Establish warm Rapport with the Subject and control lighting, noise and distractions across trials.",
+        "State IV, DV and Controls explicitly in every experimental design section.",
+        "Plotting individual trials vs errors on graph paper elevates presentation quality.",
+        "Always link findings in Discussion back to textbook theory (e.g. Müller-Lyer carpentered world or Miller's 7±2)."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "प्रायोगिक वाइवा में अक्सर पूछा जाता है: 'प्रतिक्रिया समय (Reaction Time) और भूल करने की प्रवृत्ति किन कारणों से प्रभावित होती है?'",
+        "यदि उपकरण उपलब्ध न हों तो कार्डबोर्ड/कागज के मानक फ्लैश कार्ड व मुलर-लायर स्लाइड से भी यह प्रयोग प्रामाणिक रूप से किए जाते हैं।",
+        "दो प्रयास स्थितियों (Condition A बनाम Condition B) में अभ्यास प्रभाव (Practice Effect) रोकने हेतु ABBA प्रतिसंतुलन अपनाया जाता है।",
+        "सर्वेक्षण डेटा में प्रतिशत, माध्य और पाई/दंड आरेख स्पष्ट दिखना चाहिए।",
+        "सारणी त्वरित बिंदु: ध्यान / स्मृति चंकिंग — अनियमित अंक बनाम चंक्ड समूह (सही पुनःस्मरण किए गए अंक/शब्द संख्या); मुलर-लायर दृष्टि भ्रम — तीर-सिर बनाम पंख-सिर रेखा (व्यक्तिनिष्ठ समानता बिंदु (PSE) व औसत त्रुटि); दर्पण चित्रण (स्थानांतरण) — दाएँ हाथ का अभ्यास प्रयास (बाएँ हाथ में लिया गया समय व सीमा-त्रुटियाँ); प्रायोगिक फाइल 10 चरण — शीर्षक -> परिकल्पना -> प्रक्रिया (परिणाम सारणी, अंतर्निरीक्षण व निष्कर्ष)।"
+      ],
+      "pointsEn": [
+        "Be ready for Viva questions on Practice Effect, Fatigue Effect and Counterbalancing (ABBA order).",
+        "Standard printed flashcards and handmade sliding Müller-Lyer cards reproduce authentic psychophysical measurements.",
+        "Pair quantitative tables with Subject's qualitative Introspection notes.",
+        "Keep all pages handwritten, neatly underlined and indexed.",
+        "Quick table highlight: Chunking / Attention Span — Unchunked vs Meaningful chunks (Correctly recalled items (Miller 7±2)); Müller-Lyer Illusion — Arrowhead vs Featherhead orientation (Point of Subjective Equality (PSE) & Constant Error); Mirror Drawing Transfer — Practice trials with preferred hand (Time & error reduction in non-preferred hand); 10-Step Report Structure — Problem -> Design -> Procedure (Quantitative table, Introspection & Conclusion)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "प्रयोग रिपोर्ट के मानक खंड — 1. शीर्षक, 2. समस्या, 3. परिचय, 4. परिकल्पना, 5. अभिकल्पना (IV/DV/नियंत्रण), 6. सामग्री, 7. प्रतिभागी (Subject) विवरण, 8. प्रक्रिया व सावधानियाँ, 9. परिणाम सारणी/अंतर्निरीक्षण, 10. चर्चा व निष्कर्ष।",
+        "प्रयोग 1: ध्यान विस्तार / चंकिंग — टैचिस्टोस्कोप या फ्लैश कार्ड पर सार्थक बनाम निरर्थक शब्दों/अंकों को दिखाकर सिद्ध करना कि चंकिंग (सार्थक समूहन) से स्मृति/ध्यान क्षमता (7±2) बढ़ जाती है।",
+        "प्रयोग 2: मुलर-लायर दृष्टि भ्रम — समान लंबाई की दो रेखाओं (तीर-सिर बनाम पंख-सिर) में संकोचन/विस्तार त्रुटि मापकर 'औसत त्रुटि' की गणना — पंख वाली रेखा लंबी दिखती है।",
+        "प्रयोग 3: द्विपक्षीय स्थानांतरण — दर्पण में देखकर स्टार ट्रेसिंग: बाएँ हाथ से प्रारंभ-अंतिम त्रुटि मापकर देखना कि दाएँ हाथ के अभ्यास का कौशल बाएँ हाथ में भी स्थानांतरित हुआ।",
+        "लघु क्षेत्रीय सर्वेक्षण / साक्षात्कार — कक्षा या पड़ोस के 15–20 विद्यार्थियों पर 'परीक्षा तनाव/नींद या सोशल मीडिया उपयोग' पर संक्षिप्त प्रश्नावली व 3 निष्कर्ष।",
+        "अंतर्निरीक्षण रिपोर्ट (Introspection) — प्रयोग पूरा होने के तुरंत बाद प्रतिभागी से पूछकर उसके मानसिक अनुभव (जैसे तनाव, एकाग्रता, रणनीति) को फाइल में दर्ज करना।"
+      ],
+      "pointsEn": [
+        "Standard Experiment Format — Title -> Problem -> Intro -> Hypothesis -> Design (IV/DV) -> Materials -> Subject -> Procedure -> Results & Introspection -> Discussion & Conclusion.",
+        "Exp 1: Span of Attention / Chunking — Demonstrates via flashcards/tachistoscope that grouping digits into meaningful chunks beats raw rote recall.",
+        "Exp 2: Müller-Lyer Illusion — Measures Method of Average Error comparing arrowhead vs featherhead lines; proves featherhead looks longer.",
+        "Exp 3: Bilateral Transfer (Mirror) — Star-tracing via Mirror Drawing Apparati testing how right-hand practice speeds up left-hand accuracy & cuts errors.",
+        "Field Survey / Observation Project — Administer a short 10-item survey or observation checklist to 15–20 peers on sleep, screen use or study stress.",
+        "Subject's Introspection Report — Recording the participant's immediate subjective thoughts, fatigue or strategies right after trial completion."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "फाइल अभ्यास: 10 मानक शीर्षकों के अंतर्गत 'स्मृति में चंकिंग का प्रभाव' प्रयोग का पूरा प्रारूप लिखें।",
+        "गणना अभ्यास: यदि मानक रेखा = 10 सेमी व प्रतिभागी की औसत सेटिंग = 11.4 सेमी हो, तो 'स्थिर त्रुटि (Constant Error)' = +1.4 सेमी निकालें।",
+        "वाइवा तैयारी: IV, DV, नियंत्रण समूह, परिकल्पना और अंतर्निरीक्षण की परिभाषाएँ अपने प्रयोग के उदाहरण से सुनाएँ।",
+        "परीक्षा टिप: प्रयोग में कभी डेटा बदलकर 'आदर्श परिणाम' न गढ़ें — वास्तविक प्राप्त त्रुटि की व्याख्या करना ही विज्ञान है।"
+      ],
+      "pointsEn": [
+        "File drill: Draft a complete 10-heading practical report for 'Effect of Chunking on Recall'.",
+        "Calculation check: Standard line = 10 cm, Mean PSE = 11.4 cm -> Constant Error = +1.4 cm.",
+        "Viva prep: Quote exact IV, DV, Hypothesis & Precautions from your own lab file.",
+        "Exam tip: Explain genuine outlier scores honestly in Discussion instead of altering raw data."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "कक्षा 11 मनोविज्ञान प्रायोगिक फाइल व प्रयोग सारणी",
+      "titleEn": "Class 11 Psychology Experiments & Practical Format",
+      "headersHi": [
+        "प्रयोग / खंड",
+        "IV (स्वतंत्र चर)",
+        "DV (परतंत्र चर) / उद्देश्य"
+      ],
+      "headersEn": [
+        "Experiment / Section",
+        "Independent Variable (IV)",
+        "Dependent Variable (DV) / Aim"
+      ],
+      "rowsHi": [
+        [
+          "ध्यान / स्मृति चंकिंग",
+          "अनियमित अंक बनाम चंक्ड समूह",
+          "सही पुनःस्मरण किए गए अंक/शब्द संख्या"
+        ],
+        [
+          "मुलर-लायर दृष्टि भ्रम",
+          "तीर-सिर बनाम पंख-सिर रेखा",
+          "व्यक्तिनिष्ठ समानता बिंदु (PSE) व औसत त्रुटि"
+        ],
+        [
+          "दर्पण चित्रण (स्थानांतरण)",
+          "दाएँ हाथ का अभ्यास प्रयास",
+          "बाएँ हाथ में लिया गया समय व सीमा-त्रुटियाँ"
+        ],
+        [
+          "प्रायोगिक फाइल 10 चरण",
+          "शीर्षक -> परिकल्पना -> प्रक्रिया",
+          "परिणाम सारणी, अंतर्निरीक्षण व निष्कर्ष"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Chunking / Attention Span",
+          "Unchunked vs Meaningful chunks",
+          "Correctly recalled items (Miller 7±2)"
+        ],
+        [
+          "Müller-Lyer Illusion",
+          "Arrowhead vs Featherhead orientation",
+          "Point of Subjective Equality (PSE) & Constant Error"
+        ],
+        [
+          "Mirror Drawing Transfer",
+          "Practice trials with preferred hand",
+          "Time & error reduction in non-preferred hand"
+        ],
+        [
+          "10-Step Report Structure",
+          "Problem -> Design -> Procedure",
+          "Quantitative table, Introspection & Conclusion"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'कक्षा 11 मनोविज्ञान प्रायोगिक एवं प्रयोग फाइल गाइड' अध्याय के संदर्भ में 'प्रयोग रिपोर्ट के मानक खंड' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Standard Experiment Format' in the context of 'Class 11 Psychology Practicals & Experiment File Guide'.",
+      "answerHi": "प्रयोग रिपोर्ट के मानक खंड: 1. शीर्षक, 2. समस्या, 3. परिचय, 4. परिकल्पना, 5. अभिकल्पना (IV/DV/नियंत्रण), 6. सामग्री, 7. प्रतिभागी (Subject) विवरण, 8. प्रक्रिया व सावधानियाँ, 9. परिणाम सारणी/अंतर्निरीक्षण, 10. चर्चा व निष्कर्ष।",
+      "answerEn": "Standard Experiment Format: Title -> Problem -> Intro -> Hypothesis -> Design (IV/DV) -> Materials -> Subject -> Procedure -> Results & Introspection -> Discussion & Conclusion."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'प्रयोग 1: ध्यान विस्तार / चंकिंग' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Exp 1: Span of Attention / Chunking'?",
+      "answerHi": "प्रयोग 1: ध्यान विस्तार / चंकिंग: टैचिस्टोस्कोप या फ्लैश कार्ड पर सार्थक बनाम निरर्थक शब्दों/अंकों को दिखाकर सिद्ध करना कि चंकिंग (सार्थक समूहन) से स्मृति/ध्यान क्षमता (7±2) बढ़ जाती है।",
+      "answerEn": "Exp 1: Span of Attention / Chunking: Demonstrates via flashcards/tachistoscope that grouping digits into meaningful chunks beats raw rote recall."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'कक्षा 11 मनोविज्ञान प्रायोगिक एवं प्रयोग फाइल गाइड' में 'प्रयोग 2: मुलर-लायर दृष्टि भ्रम' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Exp 2: Müller-Lyer Illusion' in 'Class 11 Psychology Practicals & Experiment File Guide' in one sentence.",
+      "answerHi": "प्रयोग 2: मुलर-लायर दृष्टि भ्रम का अर्थ समान लंबाई की दो रेखाओं (तीर-सिर बनाम पंख-सिर) में संकोचन/विस्तार त्रुटि मापकर 'औसत त्रुटि' की गणना — पंख वाली रेखा लंबी दिखती है है।",
+      "answerEn": "Exp 2: Müller-Lyer Illusion refers to Measures Method of Average Error comparing arrowhead vs featherhead lines; proves featherhead looks longer."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'प्रयोग 3: द्विपक्षीय स्थानांतरण' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Exp 3: Bilateral Transfer (Mirror)' used?",
+      "answerHi": "प्रयोग 3: द्विपक्षीय स्थानांतरण: दर्पण में देखकर स्टार ट्रेसिंग: बाएँ हाथ से प्रारंभ-अंतिम त्रुटि मापकर देखना कि दाएँ हाथ के अभ्यास का कौशल बाएँ हाथ में भी स्थानांतरित हुआ।",
+      "answerEn": "Exp 3: Bilateral Transfer (Mirror): Star-tracing via Mirror Drawing Apparati testing how right-hand practice speeds up left-hand accuracy & cuts errors."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'कक्षा 11 मनोविज्ञान प्रायोगिक एवं प्रयोग फाइल गाइड' में 'प्रयोग रिपोर्ट के मानक खंड' और 'प्रयोग 1: ध्यान विस्तार / चंकिंग' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Standard Experiment Format' and 'Exp 1: Span of Attention / Chunking' in 'Class 11 Psychology Practicals & Experiment File Guide'.",
+      "answerHi": "(1) प्रयोग रिपोर्ट के मानक खंड: 1. शीर्षक, 2. समस्या, 3. परिचय, 4. परिकल्पना, 5. अभिकल्पना (IV/DV/नियंत्रण), 6. सामग्री, 7. प्रतिभागी (Subject) विवरण, 8. प्रक्रिया व सावधानियाँ, 9. परिणाम सारणी/अंतर्निरीक्षण, 10. चर्चा व निष्कर्ष। (2) प्रयोग 1: ध्यान विस्तार / चंकिंग: टैचिस्टोस्कोप या फ्लैश कार्ड पर सार्थक बनाम निरर्थक शब्दों/अंकों को दिखाकर सिद्ध करना कि चंकिंग (सार्थक समूहन) से स्मृति/ध्यान क्षमता (7±2) बढ़ जाती है। (3) प्रयोग करते समय 'प्रयोगकर्ता' (Experimenter) व 'प्रतिभागी' (Subject) के बीच सहज संबंध (Rapport) बनाना और कमरे में शोर-रोशनी नियंत्रित रखना अनिवार्य है।",
+      "answerEn": "(1) Standard Experiment Format: Title -> Problem -> Intro -> Hypothesis -> Design (IV/DV) -> Materials -> Subject -> Procedure -> Results & Introspection -> Discussion & Conclusion. (2) Exp 1: Span of Attention / Chunking: Demonstrates via flashcards/tachistoscope that grouping digits into meaningful chunks beats raw rote recall. (3) Establish warm Rapport with the Subject and control lighting, noise and distractions across trials."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'प्रयोग 2: मुलर-लायर दृष्टि भ्रम' तथा 'लघु क्षेत्रीय सर्वेक्षण / साक्षात्कार' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Exp 2: Müller-Lyer Illusion' and 'Field Survey / Observation Project'.",
+      "answerHi": "(1) प्रयोग 2: मुलर-लायर दृष्टि भ्रम: समान लंबाई की दो रेखाओं (तीर-सिर बनाम पंख-सिर) में संकोचन/विस्तार त्रुटि मापकर 'औसत त्रुटि' की गणना — पंख वाली रेखा लंबी दिखती है। (2) लघु क्षेत्रीय सर्वेक्षण / साक्षात्कार: कक्षा या पड़ोस के 15–20 विद्यार्थियों पर 'परीक्षा तनाव/नींद या सोशल मीडिया उपयोग' पर संक्षिप्त प्रश्नावली व 3 निष्कर्ष। (3) व्यावहारिक पक्ष: प्रायोगिक वाइवा में अक्सर पूछा जाता है: 'प्रतिक्रिया समय (Reaction Time) और भूल करने की प्रवृत्ति किन कारणों से प्रभावित होती है?'",
+      "answerEn": "(1) Exp 2: Müller-Lyer Illusion: Measures Method of Average Error comparing arrowhead vs featherhead lines; proves featherhead looks longer. (2) Field Survey / Observation Project: Administer a short 10-item survey or observation checklist to 15–20 peers on sleep, screen use or study stress. (3) Practical relevance: Be ready for Viva questions on Practice Effect, Fatigue Effect and Counterbalancing (ABBA order)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'कक्षा 11 मनोविज्ञान प्रायोगिक एवं प्रयोग फाइल गाइड' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Class 11 Psychology Practicals & Experiment File Guide' in three points.",
+      "answerHi": "(1) प्रायोगिक वाइवा में अक्सर पूछा जाता है: 'प्रतिक्रिया समय (Reaction Time) और भूल करने की प्रवृत्ति किन कारणों से प्रभावित होती है?' (2) यदि उपकरण उपलब्ध न हों तो कार्डबोर्ड/कागज के मानक फ्लैश कार्ड व मुलर-लायर स्लाइड से भी यह प्रयोग प्रामाणिक रूप से किए जाते हैं। (3) दो प्रयास स्थितियों (Condition A बनाम Condition B) में अभ्यास प्रभाव (Practice Effect) रोकने हेतु ABBA प्रतिसंतुलन अपनाया जाता है।",
+      "answerEn": "(1) Be ready for Viva questions on Practice Effect, Fatigue Effect and Counterbalancing (ABBA order). (2) Standard printed flashcards and handmade sliding Müller-Lyer cards reproduce authentic psychophysical measurements. (3) Pair quantitative tables with Subject's qualitative Introspection notes."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'कक्षा 11 मनोविज्ञान प्रायोगिक एवं प्रयोग फाइल गाइड' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Class 11 Psychology Practicals & Experiment File Guide'.",
+      "answerHi": "(1) फाइल अभ्यास: 10 मानक शीर्षकों के अंतर्गत 'स्मृति में चंकिंग का प्रभाव' प्रयोग का पूरा प्रारूप लिखें। (2) गणना अभ्यास: यदि मानक रेखा = 10 सेमी व प्रतिभागी की औसत सेटिंग = 11.4 सेमी हो, तो 'स्थिर त्रुटि (Constant Error)' = +1.4 सेमी निकालें। (3) वाइवा तैयारी: IV, DV, नियंत्रण समूह, परिकल्पना और अंतर्निरीक्षण की परिभाषाएँ अपने प्रयोग के उदाहरण से सुनाएँ।",
+      "answerEn": "(1) File drill: Draft a complete 10-heading practical report for 'Effect of Chunking on Recall'. (2) Calculation check: Standard line = 10 cm, Mean PSE = 11.4 cm -> Constant Error = +1.4 cm. (3) Viva prep: Quote exact IV, DV, Hypothesis & Precautions from your own lab file."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'कक्षा 11 मनोविज्ञान प्रायोगिक एवं प्रयोग फाइल गाइड' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Class 11 Psychology Practicals & Experiment File Guide'.",
+      "answerHi": "कक्षा 11 मनोविज्ञान में 30 अंकों का प्रायोगिक मूल्यांकन होता है। इसमें मानक मनोवैज्ञानिक प्रयोग (जैसे मुलर-लायर भ्रम, स्मृति चंकिंग, द्विपक्षीय स्थानांतरण, प्रतिक्रिया समय) और क्षेत्रीय जाँच परियोजना को वैज्ञानिक प्रारूप में लिखना होता है। मुख्य घटक: (1) प्रयोग करते समय 'प्रयोगकर्ता' (Experimenter) व 'प्रतिभागी' (Subject) के बीच सहज संबंध (Rapport) बनाना और कमरे में शोर-रोशनी नियंत्रित रखना अनिवार्य है। (2) हर प्रयोग में स्वतंत्र चर (IV — जैसे सार्थक बनाम निरर्थक शब्द सूची), परतंत्र चर (DV — सही याद किए शब्दों की संख्या) और नियंत्रण चर स्पष्ट लिखें। (3) परिणाम तालिका के साथ एक साफ बार-ग्राफ या लर्निंग कर्व बनाना परीक्षा में उत्कृष्ट प्रभाव डालता है। (4) प्रयोग केवल दिखावा नहीं — उसके अंत में वास्तविक जीवन से जुड़ाव (जैसे 'चंकिंग पढ़ाई में कैसे उपयोगी है?') अवश्य लिखें। तुलनात्मक सारणी के अनुसार: ध्यान / स्मृति चंकिंग — अनियमित अंक बनाम चंक्ड समूह (सही पुनःस्मरण किए गए अंक/शब्द संख्या); मुलर-लायर दृष्टि भ्रम — तीर-सिर बनाम पंख-सिर रेखा (व्यक्तिनिष्ठ समानता बिंदु (PSE) व औसत त्रुटि); दर्पण चित्रण (स्थानांतरण) — दाएँ हाथ का अभ्यास प्रयास (बाएँ हाथ में लिया गया समय व सीमा-त्रुटियाँ); प्रायोगिक फाइल 10 चरण — शीर्षक -> परिकल्पना -> प्रक्रिया (परिणाम सारणी, अंतर्निरीक्षण व निष्कर्ष)।",
+      "answerEn": "Class 11 Psychology includes a 30-mark Practical evaluation. Students conduct classic experiments (Müller-Lyer Illusion, Chunking/Span of Attention, Bilateral Transfer, Reaction Time) plus a Field Survey, documented in the standard 10-heading format. Core components: (1) Establish warm Rapport with the Subject and control lighting, noise and distractions across trials. (2) State IV, DV and Controls explicitly in every experimental design section. (3) Plotting individual trials vs errors on graph paper elevates presentation quality. (4) Always link findings in Discussion back to textbook theory (e.g. Müller-Lyer carpentered world or Miller's 7±2). Key comparison: Chunking / Attention Span — Unchunked vs Meaningful chunks (Correctly recalled items (Miller 7±2)); Müller-Lyer Illusion — Arrowhead vs Featherhead orientation (Point of Subjective Equality (PSE) & Constant Error); Mirror Drawing Transfer — Practice trials with preferred hand (Time & error reduction in non-preferred hand); 10-Step Report Structure — Problem -> Design -> Procedure (Quantitative table, Introspection & Conclusion)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'कक्षा 11 मनोविज्ञान प्रायोगिक एवं प्रयोग फाइल गाइड' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Class 11 Psychology Practicals & Experiment File Guide' with examples.",
+      "answerHi": "तुलनात्मक विवरण (कक्षा 11 मनोविज्ञान प्रायोगिक फाइल व प्रयोग सारणी): ध्यान / स्मृति चंकिंग — अनियमित अंक बनाम चंक्ड समूह (सही पुनःस्मरण किए गए अंक/शब्द संख्या); मुलर-लायर दृष्टि भ्रम — तीर-सिर बनाम पंख-सिर रेखा (व्यक्तिनिष्ठ समानता बिंदु (PSE) व औसत त्रुटि); दर्पण चित्रण (स्थानांतरण) — दाएँ हाथ का अभ्यास प्रयास (बाएँ हाथ में लिया गया समय व सीमा-त्रुटियाँ); प्रायोगिक फाइल 10 चरण — शीर्षक -> परिकल्पना -> प्रक्रिया (परिणाम सारणी, अंतर्निरीक्षण व निष्कर्ष)। इसके अतिरिक्त प्रयोग 3: द्विपक्षीय स्थानांतरण (दर्पण में देखकर स्टार ट्रेसिंग: बाएँ हाथ से प्रारंभ-अंतिम त्रुटि मापकर देखना कि दाएँ हाथ के अभ्यास का कौशल बाएँ हाथ में भी स्थानांतरित हुआ) तथा अंतर्निरीक्षण रिपोर्ट (Introspection) (प्रयोग पूरा होने के तुरंत बाद प्रतिभागी से पूछकर उसके मानसिक अनुभव (जैसे तनाव, एकाग्रता, रणनीति) को फाइल में दर्ज करना) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Class 11 Psychology Experiments & Practical Format): Chunking / Attention Span — Unchunked vs Meaningful chunks (Correctly recalled items (Miller 7±2)); Müller-Lyer Illusion — Arrowhead vs Featherhead orientation (Point of Subjective Equality (PSE) & Constant Error); Mirror Drawing Transfer — Practice trials with preferred hand (Time & error reduction in non-preferred hand); 10-Step Report Structure — Problem -> Design -> Procedure (Quantitative table, Introspection & Conclusion). Furthermore, Exp 3: Bilateral Transfer (Mirror) (Star-tracing via Mirror Drawing Apparati testing how right-hand practice speeds up left-hand accuracy & cuts errors) and Subject's Introspection Report (Recording the participant's immediate subjective thoughts, fatigue or strategies right after trial completion) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'कक्षा 11 मनोविज्ञान प्रायोगिक एवं प्रयोग फाइल गाइड' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Class 11 Psychology Practicals & Experiment File Guide' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) प्रायोगिक वाइवा में अक्सर पूछा जाता है: 'प्रतिक्रिया समय (Reaction Time) और भूल करने की प्रवृत्ति किन कारणों से प्रभावित होती है?' (2) यदि उपकरण उपलब्ध न हों तो कार्डबोर्ड/कागज के मानक फ्लैश कार्ड व मुलर-लायर स्लाइड से भी यह प्रयोग प्रामाणिक रूप से किए जाते हैं। (3) दो प्रयास स्थितियों (Condition A बनाम Condition B) में अभ्यास प्रभाव (Practice Effect) रोकने हेतु ABBA प्रतिसंतुलन अपनाया जाता है। (4) लघु क्षेत्रीय सर्वेक्षण / साक्षात्कार: कक्षा या पड़ोस के 15–20 विद्यार्थियों पर 'परीक्षा तनाव/नींद या सोशल मीडिया उपयोग' पर संक्षिप्त प्रश्नावली व 3 निष्कर्ष। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Be ready for Viva questions on Practice Effect, Fatigue Effect and Counterbalancing (ABBA order). (2) Standard printed flashcards and handmade sliding Müller-Lyer cards reproduce authentic psychophysical measurements. (3) Pair quantitative tables with Subject's qualitative Introspection notes. (4) Field Survey / Observation Project: Administer a short 10-item survey or observation checklist to 15–20 peers on sleep, screen use or study stress. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'कक्षा 11 मनोविज्ञान प्रायोगिक एवं प्रयोग फाइल गाइड' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Class 11 Psychology Practicals & Experiment File Guide'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) फाइल अभ्यास: 10 मानक शीर्षकों के अंतर्गत 'स्मृति में चंकिंग का प्रभाव' प्रयोग का पूरा प्रारूप लिखें। (2) गणना अभ्यास: यदि मानक रेखा = 10 सेमी व प्रतिभागी की औसत सेटिंग = 11.4 सेमी हो, तो 'स्थिर त्रुटि (Constant Error)' = +1.4 सेमी निकालें। (3) वाइवा तैयारी: IV, DV, नियंत्रण समूह, परिकल्पना और अंतर्निरीक्षण की परिभाषाएँ अपने प्रयोग के उदाहरण से सुनाएँ। (4) परीक्षा टिप: प्रयोग में कभी डेटा बदलकर 'आदर्श परिणाम' न गढ़ें — वास्तविक प्राप्त त्रुटि की व्याख्या करना ही विज्ञान है। मौखिकी हेतु सभी मुख्य शब्द (प्रयोग रिपोर्ट के मानक खंड, प्रयोग 1: ध्यान विस्तार / चंकिंग, प्रयोग 2: मुलर-लायर दृष्टि भ्रम) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) File drill: Draft a complete 10-heading practical report for 'Effect of Chunking on Recall'. (2) Calculation check: Standard line = 10 cm, Mean PSE = 11.4 cm -> Constant Error = +1.4 cm. (3) Viva prep: Quote exact IV, DV, Hypothesis & Precautions from your own lab file. (4) Exam tip: Explain genuine outlier scores honestly in Discussion instead of altering raw data. Keep core terms (Standard Experiment Format, Exp 1: Span of Attention / Chunking, Exp 2: Müller-Lyer Illusion) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'कक्षा 11 मनोविज्ञान प्रायोगिक एवं प्रयोग फाइल गाइड' के अंतर्गत किसका अर्थ \"1. शीर्षक, 2. समस्या, 3. परिचय, 4. परिकल्पना, 5. अभिकल्पना (IV/DV/नियंत्रण), 6. सामग्री, 7. प्रतिभागी (Subject) विवरण, 8. प्रक्रिया व सावधानियाँ, 9. परिणाम सारणी/अंतर्निरीक्षण, 10. चर्चा व निष्कर्ष\" है?",
+      "questionEn": "Under 'Class 11 Psychology Practicals & Experiment File Guide', which concept means \"Title -> Problem -> Intro -> Hypothesis -> Design (IV/DV) -> Materials -> Subject -> Procedure -> Results & Introspection -> Discussion & Conclusion\"?",
+      "optionsHi": [
+        "प्रयोग 1: ध्यान विस्तार / चंकिंग",
+        "प्रयोग 2: मुलर-लायर दृष्टि भ्रम",
+        "प्रयोग रिपोर्ट के मानक खंड",
+        "प्रयोग 3: द्विपक्षीय स्थानांतरण"
+      ],
+      "optionsEn": [
+        "Exp 1: Span of Attention / Chunking",
+        "Exp 2: Müller-Lyer Illusion",
+        "Standard Experiment Format",
+        "Exp 3: Bilateral Transfer (Mirror)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "प्रयोग रिपोर्ट के मानक खंड: 1. शीर्षक, 2. समस्या, 3. परिचय, 4. परिकल्पना, 5. अभिकल्पना (IV/DV/नियंत्रण), 6. सामग्री, 7. प्रतिभागी (Subject) विवरण, 8. प्रक्रिया व सावधानियाँ, 9. परिणाम सारणी/अंतर्निरीक्षण, 10. चर्चा व निष्कर्ष।",
+      "explanationEn": "Standard Experiment Format: Title -> Problem -> Intro -> Hypothesis -> Design (IV/DV) -> Materials -> Subject -> Procedure -> Results & Introspection -> Discussion & Conclusion."
+    },
+    {
+      "id": 2,
+      "questionHi": "'कक्षा 11 मनोविज्ञान प्रायोगिक एवं प्रयोग फाइल गाइड' के अंतर्गत किसका अर्थ \"टैचिस्टोस्कोप या फ्लैश कार्ड पर सार्थक बनाम निरर्थक शब्दों/अंकों को दिखाकर सिद्ध करना कि चंकिंग (सार्थक समूहन) से स्मृति/ध्यान क्षमता (7±2) बढ़ जाती है\" है?",
+      "questionEn": "Under 'Class 11 Psychology Practicals & Experiment File Guide', which concept means \"Demonstrates via flashcards/tachistoscope that grouping digits into meaningful chunks beats raw rote recall\"?",
+      "optionsHi": [
+        "प्रयोग 2: मुलर-लायर दृष्टि भ्रम",
+        "प्रयोग 3: द्विपक्षीय स्थानांतरण",
+        "लघु क्षेत्रीय सर्वेक्षण / साक्षात्कार",
+        "प्रयोग 1: ध्यान विस्तार / चंकिंग"
+      ],
+      "optionsEn": [
+        "Exp 2: Müller-Lyer Illusion",
+        "Exp 3: Bilateral Transfer (Mirror)",
+        "Field Survey / Observation Project",
+        "Exp 1: Span of Attention / Chunking"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "प्रयोग 1: ध्यान विस्तार / चंकिंग: टैचिस्टोस्कोप या फ्लैश कार्ड पर सार्थक बनाम निरर्थक शब्दों/अंकों को दिखाकर सिद्ध करना कि चंकिंग (सार्थक समूहन) से स्मृति/ध्यान क्षमता (7±2) बढ़ जाती है।",
+      "explanationEn": "Exp 1: Span of Attention / Chunking: Demonstrates via flashcards/tachistoscope that grouping digits into meaningful chunks beats raw rote recall."
+    },
+    {
+      "id": 3,
+      "questionHi": "'कक्षा 11 मनोविज्ञान प्रायोगिक एवं प्रयोग फाइल गाइड' के अंतर्गत किसका अर्थ \"समान लंबाई की दो रेखाओं (तीर-सिर बनाम पंख-सिर) में संकोचन/विस्तार त्रुटि मापकर 'औसत त्रुटि' की गणना — पंख वाली रेखा लंबी दिखती है\" है?",
+      "questionEn": "Under 'Class 11 Psychology Practicals & Experiment File Guide', which concept means \"Measures Method of Average Error comparing arrowhead vs featherhead lines; proves featherhead looks longer\"?",
+      "optionsHi": [
+        "प्रयोग 2: मुलर-लायर दृष्टि भ्रम",
+        "प्रयोग 3: द्विपक्षीय स्थानांतरण",
+        "लघु क्षेत्रीय सर्वेक्षण / साक्षात्कार",
+        "अंतर्निरीक्षण रिपोर्ट (Introspection)"
+      ],
+      "optionsEn": [
+        "Exp 2: Müller-Lyer Illusion",
+        "Exp 3: Bilateral Transfer (Mirror)",
+        "Field Survey / Observation Project",
+        "Subject's Introspection Report"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "प्रयोग 2: मुलर-लायर दृष्टि भ्रम: समान लंबाई की दो रेखाओं (तीर-सिर बनाम पंख-सिर) में संकोचन/विस्तार त्रुटि मापकर 'औसत त्रुटि' की गणना — पंख वाली रेखा लंबी दिखती है।",
+      "explanationEn": "Exp 2: Müller-Lyer Illusion: Measures Method of Average Error comparing arrowhead vs featherhead lines; proves featherhead looks longer."
+    },
+    {
+      "id": 4,
+      "questionHi": "'कक्षा 11 मनोविज्ञान प्रायोगिक एवं प्रयोग फाइल गाइड' के अंतर्गत किसका अर्थ \"दर्पण में देखकर स्टार ट्रेसिंग: बाएँ हाथ से प्रारंभ-अंतिम त्रुटि मापकर देखना कि दाएँ हाथ के अभ्यास का कौशल बाएँ हाथ में भी स्थानांतरित हुआ\" है?",
+      "questionEn": "Under 'Class 11 Psychology Practicals & Experiment File Guide', which concept means \"Star-tracing via Mirror Drawing Apparati testing how right-hand practice speeds up left-hand accuracy & cuts errors\"?",
+      "optionsHi": [
+        "लघु क्षेत्रीय सर्वेक्षण / साक्षात्कार",
+        "प्रयोग 3: द्विपक्षीय स्थानांतरण",
+        "अंतर्निरीक्षण रिपोर्ट (Introspection)",
+        "प्रयोग रिपोर्ट के मानक खंड"
+      ],
+      "optionsEn": [
+        "Field Survey / Observation Project",
+        "Exp 3: Bilateral Transfer (Mirror)",
+        "Subject's Introspection Report",
+        "Standard Experiment Format"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "प्रयोग 3: द्विपक्षीय स्थानांतरण: दर्पण में देखकर स्टार ट्रेसिंग: बाएँ हाथ से प्रारंभ-अंतिम त्रुटि मापकर देखना कि दाएँ हाथ के अभ्यास का कौशल बाएँ हाथ में भी स्थानांतरित हुआ।",
+      "explanationEn": "Exp 3: Bilateral Transfer (Mirror): Star-tracing via Mirror Drawing Apparati testing how right-hand practice speeds up left-hand accuracy & cuts errors."
+    },
+    {
+      "id": 5,
+      "questionHi": "'कक्षा 11 मनोविज्ञान प्रायोगिक एवं प्रयोग फाइल गाइड' के अंतर्गत किसका अर्थ \"कक्षा या पड़ोस के 15–20 विद्यार्थियों पर 'परीक्षा तनाव/नींद या सोशल मीडिया उपयोग' पर संक्षिप्त प्रश्नावली व 3 निष्कर्ष\" है?",
+      "questionEn": "Under 'Class 11 Psychology Practicals & Experiment File Guide', which concept means \"Administer a short 10-item survey or observation checklist to 15–20 peers on sleep, screen use or study stress\"?",
+      "optionsHi": [
+        "अंतर्निरीक्षण रिपोर्ट (Introspection)",
+        "प्रयोग रिपोर्ट के मानक खंड",
+        "लघु क्षेत्रीय सर्वेक्षण / साक्षात्कार",
+        "प्रयोग 1: ध्यान विस्तार / चंकिंग"
+      ],
+      "optionsEn": [
+        "Subject's Introspection Report",
+        "Standard Experiment Format",
+        "Field Survey / Observation Project",
+        "Exp 1: Span of Attention / Chunking"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "लघु क्षेत्रीय सर्वेक्षण / साक्षात्कार: कक्षा या पड़ोस के 15–20 विद्यार्थियों पर 'परीक्षा तनाव/नींद या सोशल मीडिया उपयोग' पर संक्षिप्त प्रश्नावली व 3 निष्कर्ष।",
+      "explanationEn": "Field Survey / Observation Project: Administer a short 10-item survey or observation checklist to 15–20 peers on sleep, screen use or study stress."
+    },
+    {
+      "id": 6,
+      "questionHi": "'कक्षा 11 मनोविज्ञान प्रायोगिक एवं प्रयोग फाइल गाइड' के अंतर्गत किसका अर्थ \"प्रयोग पूरा होने के तुरंत बाद प्रतिभागी से पूछकर उसके मानसिक अनुभव (जैसे तनाव, एकाग्रता, रणनीति) को फाइल में दर्ज करना\" है?",
+      "questionEn": "Under 'Class 11 Psychology Practicals & Experiment File Guide', which concept means \"Recording the participant's immediate subjective thoughts, fatigue or strategies right after trial completion\"?",
+      "optionsHi": [
+        "प्रयोग रिपोर्ट के मानक खंड",
+        "प्रयोग 1: ध्यान विस्तार / चंकिंग",
+        "प्रयोग 2: मुलर-लायर दृष्टि भ्रम",
+        "अंतर्निरीक्षण रिपोर्ट (Introspection)"
+      ],
+      "optionsEn": [
+        "Standard Experiment Format",
+        "Exp 1: Span of Attention / Chunking",
+        "Exp 2: Müller-Lyer Illusion",
+        "Subject's Introspection Report"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "अंतर्निरीक्षण रिपोर्ट (Introspection): प्रयोग पूरा होने के तुरंत बाद प्रतिभागी से पूछकर उसके मानसिक अनुभव (जैसे तनाव, एकाग्रता, रणनीति) को फाइल में दर्ज करना।",
+      "explanationEn": "Subject's Introspection Report: Recording the participant's immediate subjective thoughts, fatigue or strategies right after trial completion."
+    },
+    {
+      "id": 7,
+      "questionHi": "'प्रयोग रिपोर्ट के मानक खंड' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Standard Experiment Format'?",
+      "optionsHi": [
+        "1. शीर्षक, 2. समस्या, 3. परिचय, 4. परिकल्पना, 5. अभिकल्पना (IV/DV/नियंत्रण), 6. सामग्री, 7. प्रतिभागी (Subject) विवरण, 8. प्रक्रिया व सावधानियाँ, 9. परिणाम सारणी/अंतर्निरीक्षण, 10. चर्चा व निष्कर्ष",
+        "टैचिस्टोस्कोप या फ्लैश कार्ड पर सार्थक बनाम निरर्थक शब्दों/अंकों को दिखाकर सिद्ध करना कि चंकिंग (सार्थक समूहन) से स्मृति/ध्यान क्षमता (7±2) बढ़ जाती है",
+        "समान लंबाई की दो रेखाओं (तीर-सिर बनाम पंख-सिर) में संकोचन/विस्तार त्रुटि मापकर 'औसत त्रुटि' की गणना — पंख वाली रेखा लंबी दिखती है",
+        "दर्पण में देखकर स्टार ट्रेसिंग: बाएँ हाथ से प्रारंभ-अंतिम त्रुटि मापकर देखना कि दाएँ हाथ के अभ्यास का कौशल बाएँ हाथ में भी स्थानांतरित हुआ"
+      ],
+      "optionsEn": [
+        "Title -> Problem -> Intro -> Hypothesis -> Design (IV/DV) -> Materials -> Subject -> Procedure -> Results & Introspection -> Discussion & Conclusion",
+        "Demonstrates via flashcards/tachistoscope that grouping digits into meaningful chunks beats raw rote recall",
+        "Measures Method of Average Error comparing arrowhead vs featherhead lines; proves featherhead looks longer",
+        "Star-tracing via Mirror Drawing Apparati testing how right-hand practice speeds up left-hand accuracy & cuts errors"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: प्रयोग रिपोर्ट के मानक खंड का तात्पर्य 1. शीर्षक, 2. समस्या, 3. परिचय, 4. परिकल्पना, 5. अभिकल्पना (IV/DV/नियंत्रण), 6. सामग्री, 7. प्रतिभागी (Subject) विवरण, 8. प्रक्रिया व सावधानियाँ, 9. परिणाम सारणी/अंतर्निरीक्षण, 10. चर्चा व निष्कर्ष है।",
+      "explanationEn": "Correct: Standard Experiment Format means Title -> Problem -> Intro -> Hypothesis -> Design (IV/DV) -> Materials -> Subject -> Procedure -> Results & Introspection -> Discussion & Conclusion."
+    },
+    {
+      "id": 8,
+      "questionHi": "'प्रयोग 1: ध्यान विस्तार / चंकिंग' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Exp 1: Span of Attention / Chunking'?",
+      "optionsHi": [
+        "समान लंबाई की दो रेखाओं (तीर-सिर बनाम पंख-सिर) में संकोचन/विस्तार त्रुटि मापकर 'औसत त्रुटि' की गणना — पंख वाली रेखा लंबी दिखती है",
+        "टैचिस्टोस्कोप या फ्लैश कार्ड पर सार्थक बनाम निरर्थक शब्दों/अंकों को दिखाकर सिद्ध करना कि चंकिंग (सार्थक समूहन) से स्मृति/ध्यान क्षमता (7±2) बढ़ जाती है",
+        "दर्पण में देखकर स्टार ट्रेसिंग: बाएँ हाथ से प्रारंभ-अंतिम त्रुटि मापकर देखना कि दाएँ हाथ के अभ्यास का कौशल बाएँ हाथ में भी स्थानांतरित हुआ",
+        "कक्षा या पड़ोस के 15–20 विद्यार्थियों पर 'परीक्षा तनाव/नींद या सोशल मीडिया उपयोग' पर संक्षिप्त प्रश्नावली व 3 निष्कर्ष"
+      ],
+      "optionsEn": [
+        "Measures Method of Average Error comparing arrowhead vs featherhead lines; proves featherhead looks longer",
+        "Demonstrates via flashcards/tachistoscope that grouping digits into meaningful chunks beats raw rote recall",
+        "Star-tracing via Mirror Drawing Apparati testing how right-hand practice speeds up left-hand accuracy & cuts errors",
+        "Administer a short 10-item survey or observation checklist to 15–20 peers on sleep, screen use or study stress"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: प्रयोग 1: ध्यान विस्तार / चंकिंग का तात्पर्य टैचिस्टोस्कोप या फ्लैश कार्ड पर सार्थक बनाम निरर्थक शब्दों/अंकों को दिखाकर सिद्ध करना कि चंकिंग (सार्थक समूहन) से स्मृति/ध्यान क्षमता (7±2) बढ़ जाती है है।",
+      "explanationEn": "Correct: Exp 1: Span of Attention / Chunking means Demonstrates via flashcards/tachistoscope that grouping digits into meaningful chunks beats raw rote recall."
+    },
+    {
+      "id": 9,
+      "questionHi": "'प्रयोग 2: मुलर-लायर दृष्टि भ्रम' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Exp 2: Müller-Lyer Illusion'?",
+      "optionsHi": [
+        "दर्पण में देखकर स्टार ट्रेसिंग: बाएँ हाथ से प्रारंभ-अंतिम त्रुटि मापकर देखना कि दाएँ हाथ के अभ्यास का कौशल बाएँ हाथ में भी स्थानांतरित हुआ",
+        "कक्षा या पड़ोस के 15–20 विद्यार्थियों पर 'परीक्षा तनाव/नींद या सोशल मीडिया उपयोग' पर संक्षिप्त प्रश्नावली व 3 निष्कर्ष",
+        "समान लंबाई की दो रेखाओं (तीर-सिर बनाम पंख-सिर) में संकोचन/विस्तार त्रुटि मापकर 'औसत त्रुटि' की गणना — पंख वाली रेखा लंबी दिखती है",
+        "प्रयोग पूरा होने के तुरंत बाद प्रतिभागी से पूछकर उसके मानसिक अनुभव (जैसे तनाव, एकाग्रता, रणनीति) को फाइल में दर्ज करना"
+      ],
+      "optionsEn": [
+        "Star-tracing via Mirror Drawing Apparati testing how right-hand practice speeds up left-hand accuracy & cuts errors",
+        "Administer a short 10-item survey or observation checklist to 15–20 peers on sleep, screen use or study stress",
+        "Measures Method of Average Error comparing arrowhead vs featherhead lines; proves featherhead looks longer",
+        "Recording the participant's immediate subjective thoughts, fatigue or strategies right after trial completion"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: प्रयोग 2: मुलर-लायर दृष्टि भ्रम का तात्पर्य समान लंबाई की दो रेखाओं (तीर-सिर बनाम पंख-सिर) में संकोचन/विस्तार त्रुटि मापकर 'औसत त्रुटि' की गणना — पंख वाली रेखा लंबी दिखती है है।",
+      "explanationEn": "Correct: Exp 2: Müller-Lyer Illusion means Measures Method of Average Error comparing arrowhead vs featherhead lines; proves featherhead looks longer."
+    },
+    {
+      "id": 10,
+      "questionHi": "'प्रयोग 3: द्विपक्षीय स्थानांतरण' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Exp 3: Bilateral Transfer (Mirror)'?",
+      "optionsHi": [
+        "कक्षा या पड़ोस के 15–20 विद्यार्थियों पर 'परीक्षा तनाव/नींद या सोशल मीडिया उपयोग' पर संक्षिप्त प्रश्नावली व 3 निष्कर्ष",
+        "प्रयोग पूरा होने के तुरंत बाद प्रतिभागी से पूछकर उसके मानसिक अनुभव (जैसे तनाव, एकाग्रता, रणनीति) को फाइल में दर्ज करना",
+        "1. शीर्षक, 2. समस्या, 3. परिचय, 4. परिकल्पना, 5. अभिकल्पना (IV/DV/नियंत्रण), 6. सामग्री, 7. प्रतिभागी (Subject) विवरण, 8. प्रक्रिया व सावधानियाँ, 9. परिणाम सारणी/अंतर्निरीक्षण, 10. चर्चा व निष्कर्ष",
+        "दर्पण में देखकर स्टार ट्रेसिंग: बाएँ हाथ से प्रारंभ-अंतिम त्रुटि मापकर देखना कि दाएँ हाथ के अभ्यास का कौशल बाएँ हाथ में भी स्थानांतरित हुआ"
+      ],
+      "optionsEn": [
+        "Administer a short 10-item survey or observation checklist to 15–20 peers on sleep, screen use or study stress",
+        "Recording the participant's immediate subjective thoughts, fatigue or strategies right after trial completion",
+        "Title -> Problem -> Intro -> Hypothesis -> Design (IV/DV) -> Materials -> Subject -> Procedure -> Results & Introspection -> Discussion & Conclusion",
+        "Star-tracing via Mirror Drawing Apparati testing how right-hand practice speeds up left-hand accuracy & cuts errors"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: प्रयोग 3: द्विपक्षीय स्थानांतरण का तात्पर्य दर्पण में देखकर स्टार ट्रेसिंग: बाएँ हाथ से प्रारंभ-अंतिम त्रुटि मापकर देखना कि दाएँ हाथ के अभ्यास का कौशल बाएँ हाथ में भी स्थानांतरित हुआ है।",
+      "explanationEn": "Correct: Exp 3: Bilateral Transfer (Mirror) means Star-tracing via Mirror Drawing Apparati testing how right-hand practice speeds up left-hand accuracy & cuts errors."
+    },
+    {
+      "id": 11,
+      "questionHi": "'लघु क्षेत्रीय सर्वेक्षण / साक्षात्कार' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Field Survey / Observation Project'?",
+      "optionsHi": [
+        "कक्षा या पड़ोस के 15–20 विद्यार्थियों पर 'परीक्षा तनाव/नींद या सोशल मीडिया उपयोग' पर संक्षिप्त प्रश्नावली व 3 निष्कर्ष",
+        "प्रयोग पूरा होने के तुरंत बाद प्रतिभागी से पूछकर उसके मानसिक अनुभव (जैसे तनाव, एकाग्रता, रणनीति) को फाइल में दर्ज करना",
+        "1. शीर्षक, 2. समस्या, 3. परिचय, 4. परिकल्पना, 5. अभिकल्पना (IV/DV/नियंत्रण), 6. सामग्री, 7. प्रतिभागी (Subject) विवरण, 8. प्रक्रिया व सावधानियाँ, 9. परिणाम सारणी/अंतर्निरीक्षण, 10. चर्चा व निष्कर्ष",
+        "टैचिस्टोस्कोप या फ्लैश कार्ड पर सार्थक बनाम निरर्थक शब्दों/अंकों को दिखाकर सिद्ध करना कि चंकिंग (सार्थक समूहन) से स्मृति/ध्यान क्षमता (7±2) बढ़ जाती है"
+      ],
+      "optionsEn": [
+        "Administer a short 10-item survey or observation checklist to 15–20 peers on sleep, screen use or study stress",
+        "Recording the participant's immediate subjective thoughts, fatigue or strategies right after trial completion",
+        "Title -> Problem -> Intro -> Hypothesis -> Design (IV/DV) -> Materials -> Subject -> Procedure -> Results & Introspection -> Discussion & Conclusion",
+        "Demonstrates via flashcards/tachistoscope that grouping digits into meaningful chunks beats raw rote recall"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: लघु क्षेत्रीय सर्वेक्षण / साक्षात्कार का तात्पर्य कक्षा या पड़ोस के 15–20 विद्यार्थियों पर 'परीक्षा तनाव/नींद या सोशल मीडिया उपयोग' पर संक्षिप्त प्रश्नावली व 3 निष्कर्ष है।",
+      "explanationEn": "Correct: Field Survey / Observation Project means Administer a short 10-item survey or observation checklist to 15–20 peers on sleep, screen use or study stress."
+    },
+    {
+      "id": 12,
+      "questionHi": "'कक्षा 11 मनोविज्ञान प्रायोगिक एवं प्रयोग फाइल गाइड' की मुख्य सारणी के अनुसार \"अनियमित अंक बनाम चंक्ड समूह — सही पुनःस्मरण किए गए अंक/शब्द संख्या\" किससे जुड़ा है?",
+      "questionEn": "According to 'Class 11 Psychology Practicals & Experiment File Guide' summary, which matches \"Unchunked vs Meaningful chunks — Correctly recalled items (Miller 7±2)\"?",
+      "optionsHi": [
+        "मुलर-लायर दृष्टि भ्रम",
+        "दर्पण चित्रण (स्थानांतरण)",
+        "ध्यान / स्मृति चंकिंग",
+        "प्रायोगिक फाइल 10 चरण"
+      ],
+      "optionsEn": [
+        "Müller-Lyer Illusion",
+        "Mirror Drawing Transfer",
+        "Chunking / Attention Span",
+        "10-Step Report Structure"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार ध्यान / स्मृति चंकिंग की विशेषता 'अनियमित अंक बनाम चंक्ड समूह' (सही पुनःस्मरण किए गए अंक/शब्द संख्या) है।",
+      "explanationEn": "From the table, Chunking / Attention Span corresponds to 'Unchunked vs Meaningful chunks' (Correctly recalled items (Miller 7±2))."
+    },
+    {
+      "id": 13,
+      "questionHi": "'कक्षा 11 मनोविज्ञान प्रायोगिक एवं प्रयोग फाइल गाइड' की मुख्य सारणी के अनुसार \"तीर-सिर बनाम पंख-सिर रेखा — व्यक्तिनिष्ठ समानता बिंदु (PSE) व औसत त्रुटि\" किससे जुड़ा है?",
+      "questionEn": "According to 'Class 11 Psychology Practicals & Experiment File Guide' summary, which matches \"Arrowhead vs Featherhead orientation — Point of Subjective Equality (PSE) & Constant Error\"?",
+      "optionsHi": [
+        "दर्पण चित्रण (स्थानांतरण)",
+        "प्रायोगिक फाइल 10 चरण",
+        "ध्यान / स्मृति चंकिंग",
+        "मुलर-लायर दृष्टि भ्रम"
+      ],
+      "optionsEn": [
+        "Mirror Drawing Transfer",
+        "10-Step Report Structure",
+        "Chunking / Attention Span",
+        "Müller-Lyer Illusion"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार मुलर-लायर दृष्टि भ्रम की विशेषता 'तीर-सिर बनाम पंख-सिर रेखा' (व्यक्तिनिष्ठ समानता बिंदु (PSE) व औसत त्रुटि) है।",
+      "explanationEn": "From the table, Müller-Lyer Illusion corresponds to 'Arrowhead vs Featherhead orientation' (Point of Subjective Equality (PSE) & Constant Error)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'कक्षा 11 मनोविज्ञान प्रायोगिक एवं प्रयोग फाइल गाइड' की मुख्य सारणी के अनुसार \"दाएँ हाथ का अभ्यास प्रयास — बाएँ हाथ में लिया गया समय व सीमा-त्रुटियाँ\" किससे जुड़ा है?",
+      "questionEn": "According to 'Class 11 Psychology Practicals & Experiment File Guide' summary, which matches \"Practice trials with preferred hand — Time & error reduction in non-preferred hand\"?",
+      "optionsHi": [
+        "दर्पण चित्रण (स्थानांतरण)",
+        "प्रायोगिक फाइल 10 चरण",
+        "ध्यान / स्मृति चंकिंग",
+        "मुलर-लायर दृष्टि भ्रम"
+      ],
+      "optionsEn": [
+        "Mirror Drawing Transfer",
+        "10-Step Report Structure",
+        "Chunking / Attention Span",
+        "Müller-Lyer Illusion"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार दर्पण चित्रण (स्थानांतरण) की विशेषता 'दाएँ हाथ का अभ्यास प्रयास' (बाएँ हाथ में लिया गया समय व सीमा-त्रुटियाँ) है।",
+      "explanationEn": "From the table, Mirror Drawing Transfer corresponds to 'Practice trials with preferred hand' (Time & error reduction in non-preferred hand)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'कक्षा 11 मनोविज्ञान प्रायोगिक एवं प्रयोग फाइल गाइड' की मुख्य सारणी के अनुसार \"शीर्षक -> परिकल्पना -> प्रक्रिया — परिणाम सारणी, अंतर्निरीक्षण व निष्कर्ष\" किससे जुड़ा है?",
+      "questionEn": "According to 'Class 11 Psychology Practicals & Experiment File Guide' summary, which matches \"Problem -> Design -> Procedure — Quantitative table, Introspection & Conclusion\"?",
+      "optionsHi": [
+        "ध्यान / स्मृति चंकिंग",
+        "प्रायोगिक फाइल 10 चरण",
+        "मुलर-लायर दृष्टि भ्रम",
+        "दर्पण चित्रण (स्थानांतरण)"
+      ],
+      "optionsEn": [
+        "Chunking / Attention Span",
+        "10-Step Report Structure",
+        "Müller-Lyer Illusion",
+        "Mirror Drawing Transfer"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार प्रायोगिक फाइल 10 चरण की विशेषता 'शीर्षक -> परिकल्पना -> प्रक्रिया' (परिणाम सारणी, अंतर्निरीक्षण व निष्कर्ष) है।",
+      "explanationEn": "From the table, 10-Step Report Structure corresponds to 'Problem -> Design -> Procedure' (Quantitative table, Introspection & Conclusion)."
+    }
+  ]
+}

@@ -149,13 +149,95 @@ enum class SubjectType(
         titleEn = "Political Science",
         subtitleHi = "संविधान एवं समकालीन राजनीति",
         subtitleEn = "Constitution & World Politics",
+    ),
+    SOCIOLOGY(
+        key = "sociology",
+        titleHi = "समाजशास्त्र",
+        titleEn = "Sociology",
+        subtitleHi = "समाज, संस्थाएँ एवं परिवर्तन",
+        subtitleEn = "Society, Institutions & Social Change",
+    ),
+    PSYCHOLOGY(
+        key = "psychology",
+        titleHi = "मनोविज्ञान",
+        titleEn = "Psychology",
+        subtitleHi = "मानव व्यवहार, संज्ञान एवं व्यक्तित्व",
+        subtitleEn = "Human Behaviour, Cognition & Personality",
+    ),
+    GEOGRAPHY(
+        key = "geography",
+        titleHi = "भूगोल",
+        titleEn = "Geography",
+        subtitleHi = "भौतिक, मानव एवं भारत का भूगोल",
+        subtitleEn = "Physical, Human & Indian Geography",
+    ),
+    ECONOMICS(
+        key = "economics",
+        titleHi = "अर्थशास्त्र",
+        titleEn = "Economics",
+        subtitleHi = "सांख्यिकी, व्यष्टि एवं समष्टि अर्थशास्त्र",
+        subtitleEn = "Statistics, Micro, Macro & Indian Economy",
     );
 
     companion object {
         fun fromKey(key: String): SubjectType =
             entries.firstOrNull { it.key == key } ?: HISTORY
+
+        fun findOrNull(key: String): SubjectType? =
+            entries.firstOrNull { it.key == key }
     }
 }
+
+@JsonClass(generateAdapter = true)
+data class CustomSubject(
+    val key: String,
+    val titleHi: String,
+    val titleEn: String,
+    val subtitleHi: String = "",
+    val subtitleEn: String = "",
+    val classFilter: Int = 0, // 0 = Both 11 & 12, 11 = Class 11 only, 12 = Class 12 only
+    val accentKey: String = "teal",
+    val createdAtMs: Long = 0L,
+)
+
+data class SubjectUiModel(
+    val key: String,
+    val titleHi: String,
+    val titleEn: String,
+    val subtitleHi: String,
+    val subtitleEn: String,
+    val accentKey: String,
+    val classFilter: Int = 0,
+    val builtInType: SubjectType? = null,
+    val isCustom: Boolean = false,
+) {
+    fun supportsClass(classNumber: Int): Boolean =
+        classFilter == 0 || classFilter == classNumber
+}
+
+fun SubjectType.toUiModel(): SubjectUiModel = SubjectUiModel(
+    key = key,
+    titleHi = titleHi,
+    titleEn = titleEn,
+    subtitleHi = subtitleHi,
+    subtitleEn = subtitleEn,
+    accentKey = key,
+    classFilter = 0,
+    builtInType = this,
+    isCustom = false,
+)
+
+fun CustomSubject.toUiModel(): SubjectUiModel = SubjectUiModel(
+    key = key,
+    titleHi = titleHi,
+    titleEn = titleEn,
+    subtitleHi = subtitleHi.ifBlank { "कस्टम विषय • एडमिन सामग्री" },
+    subtitleEn = subtitleEn.ifBlank { "Custom Subject • Admin Content" },
+    accentKey = accentKey,
+    classFilter = classFilter,
+    builtInType = null,
+    isCustom = true,
+)
 
 data class ContinueReadingRecord(
     val classNumber: Int,
@@ -203,6 +285,7 @@ data class ChapterOverlay(
 
 @JsonClass(generateAdapter = true)
 data class AdminCustomStore(
+    val customSubjects: List<CustomSubject> = emptyList(),
     val customChapters: List<ChapterContent> = emptyList(),
     val chapterOverlays: Map<String, ChapterOverlay> = emptyMap(),
     val notices: List<AdminNotice> = emptyList(),

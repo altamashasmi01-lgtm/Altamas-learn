@@ -1,0 +1,596 @@
+{
+  "classNumber": 12,
+  "subjectKey": "economics",
+  "adhyayNumber": 15,
+  "labelHi": "अध्याय 15",
+  "labelEn": "Chapter 15",
+  "bookHi": "भारतीय अर्थव्यवस्था का विकास",
+  "bookEn": "Indian Economic Development",
+  "sectionHi": "प्रायोगिक व प्रोजेक्ट",
+  "sectionEn": "Project & Practical",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "कक्षा 12 अर्थशास्त्र प्रोजेक्ट फाइल एवं वाइवा गाइड",
+  "titleEn": "Class 12 Economics Project File & Viva Guide",
+  "subtitleHi": "GST, RBI मौद्रिक नीति, सरकारी बजट, आत्मनिर्भर भारत व डिजिटल इंडिया प्रोजेक्ट",
+  "subtitleEn": "CBSE Board Project topics: GST, RBI Monetary Policy, Union Budget, BOP & Organic Farming",
+  "summaryHi": "CBSE बोर्ड कक्षा 12 अर्थशास्त्र में 20 अंकों की प्रोजेक्ट फाइल व बाह्य परीक्षक (External Examiner) द्वारा वाइवा होता है। यह अध्याय समष्टि व भारतीय अर्थव्यवस्था के प्रमुख बोर्ड प्रोजेक्ट्स का पूरा खाका देता है।",
+  "summaryEn": "CBSE Class 12 Economics carries a 20-mark external Practical assessment: a 25–30 page handwritten research Project linking Macroeconomics or Indian Economic Development to real data, plus a Viva-Voce.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "CBSE 20 अंक विभाजन",
+      "termEn": "CBSE 20-Mark Assessment",
+      "meaningHi": "विषय प्रासंगिकता (3), शोध पद्धति व डेटा (6), विश्लेषण/निष्कर्ष/ग्राफ (6), तथा बाह्य परीक्षक वाइवा (5)",
+      "meaningEn": "Topic relevance (3), Research/Data (6), Analysis & Presentation (6), External Viva (5)"
+    },
+    {
+      "termHi": "समष्टि अर्थशास्त्र प्रोजेक्ट विषय",
+      "termEn": "Macroeconomics Project Topics",
+      "meaningHi": "1. RBI मौद्रिक नीति व मुद्रास्फीति, 2. भारत का सरकारी बजट व राजकोषीय घाटा, 3. रुपया-डॉलर विनिमय दर व BOP, 4. डिजिटल बैंकिंग व साख सृजन",
+      "meaningEn": "RBI Monetary Policy vs Inflation, Union Budget & Fiscal Deficit, Rupee/BOP trends, UPI & Digital Banking"
+    },
+    {
+      "termHi": "भारतीय विकास प्रोजेक्ट विषय",
+      "termEn": "IED Project Topics",
+      "meaningHi": "1. GST प्रभाव विश्लेषण, 2. आत्मनिर्भर भारत/मेक इन इंडिया, 3. मनरेगा व ग्रामीण रोजगार, 4. जैविक खेती व धारणीय विकास, 5. भारत-चीन तुलना",
+      "meaningEn": "GST impact on traders, Make in India, MGNREGA rural jobs, Organic farming, India vs China growth"
+    },
+    {
+      "termHi": "आधिकारिक डेटा स्रोत",
+      "termEn": "Authentic Data Sources",
+      "meaningHi": "RBI हैंडबुक ऑफ स्टैटिस्टिक्स, आर्थिक सर्वेक्षण (Economic Survey), केंद्रीय बजट दस्तावेज (indiabudget.gov.in) व NITI Aayog रिपोर्ट",
+      "meaningEn": "RBI Handbook, Union Budget (indiabudget.gov.in), Economic Survey & NSO/NITI Aayog portals"
+    },
+    {
+      "termHi": "प्रस्तुतीकरण व आरेख",
+      "termEn": "Graphs & Case Analysis",
+      "meaningHi": "5–10 वर्ष के वास्तविक आँकड़ों से रेखा ग्राफ, पाई चार्ट (बजट रुपए का आना-जाना) व स्व-निर्मित केस प्रश्नावली शामिल करें",
+      "meaningEn": "Include 5–10 yr trend line charts, Union Budget Pie ('Rupee Comes From/Goes To') and small field surveys"
+    },
+    {
+      "termHi": "बाह्य वाइवा (External Viva)",
+      "termEn": "External Viva Preparation",
+      "meaningHi": "न केवल फाइल से बल्कि समष्टि व IED के मूल सूत्रों (K = 1/MPS, NNP_FC, CRR/SLR, 1991 कारण) से भी प्रश्न पूछे जाते हैं",
+      "meaningEn": "Expect questions both on your project findings AND core theory (Multiplier, NNP_FC, Repo/CRR, 1991 reforms)"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "CBSE बोर्ड कक्षा 12 अर्थशास्त्र में 20 अंकों की प्रोजेक्ट फाइल व बाह्य परीक्षक (External Examiner) द्वारा वाइवा होता है। यह अध्याय समष्टि व भारतीय अर्थव्यवस्था के प्रमुख बोर्ड प्रोजेक्ट्स का पूरा खाका देता है।",
+        "पुस्तक संदर्भ: 'भारतीय अर्थव्यवस्था का विकास' (प्रायोगिक व प्रोजेक्ट) के अंतर्गत 'कक्षा 12 अर्थशास्त्र प्रोजेक्ट फाइल एवं वाइवा गाइड' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: CBSE 20 अंक विभाजन — विषय प्रासंगिकता (3), शोध पद्धति व डेटा (6), विश्लेषण/निष्कर्ष/ग्राफ (6), तथा बाह्य परीक्षक वाइवा (5)।",
+        "पूरक सिद्धांत: समष्टि अर्थशास्त्र प्रोजेक्ट विषय — 1. RBI मौद्रिक नीति व मुद्रास्फीति, 2. भारत का सरकारी बजट व राजकोषीय घाटा, 3. रुपया-डॉलर विनिमय दर व BOP, 4. डिजिटल बैंकिंग व साख सृजन।"
+      ],
+      "pointsEn": [
+        "CBSE Class 12 Economics carries a 20-mark external Practical assessment: a 25–30 page handwritten research Project linking Macroeconomics or Indian Economic Development to real data, plus a Viva-Voce.",
+        "Textbook context: Within 'Indian Economic Development' (Project & Practical), 'Class 12 Economics Project File & Viva Guide' builds foundational mastery.",
+        "Core concept: CBSE 20-Mark Assessment — Topic relevance (3), Research/Data (6), Analysis & Presentation (6), External Viva (5).",
+        "Supporting idea: Macroeconomics Project Topics — RBI Monetary Policy vs Inflation, Union Budget & Fiscal Deficit, Rupee/BOP trends, UPI & Digital Banking."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "यदि आप 'केंद्रीय बजट' चुनते हैं, तो 'रुपया कहाँ से आता है और कहाँ जाता है' का पाई चार्ट व राजस्व-पूँजीगत व्यय तुलना जरूर लगाएँ।",
+        "यदि आप 'GST' या 'UPI डिजिटल भुगतान' चुनते हैं, तो अपने इलाके के 15–20 दुकानदारों/ग्राहकों का सर्वेक्षण जोड़ने से फाइल विशिष्ट बनती है।",
+        "प्रत्येक ग्राफ व तालिका के नीचे उसका स्रोत (जैसे आर्थिक सर्वेक्षण 2024–25) और व्याख्या के 3–4 बुलेट अवश्य लिखें।",
+        "प्रोजेक्ट में कभी भी बिना पढ़े इंटरनेट से कॉपी-पेस्ट न करें — परीक्षक आपके लिखे शब्दों से ही प्रश्न पूछता है।"
+      ],
+      "pointsEn": [
+        "For Union Budget projects, draw the 'Rupee Comes From / Goes To' Pie Charts and Deficit trend bars.",
+        "For GST or UPI projects, adding 15–20 local shopkeeper interviews elevates secondary tables with primary insight.",
+        "Caption every chart with its official data year/source and a 3-line interpretation.",
+        "Read every page of your handwritten file thoroughly before the External Viva."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "स्टार्टअप इंडिया, जन-धन योजना व उज्ज्वला योजना जैसे विषय मानव पूँजी और ग्रामीण विकास से सीधे जुड़ते हैं।",
+        "बेरोजगारी व अनौपचारिकीकरण प्रोजेक्ट में COVID के बाद गिग इकोनॉमी (Zomato/Swiggy डिलीवरी श्रमिक) का केस जोड़ा जा सकता है।",
+        "विदेशी मुद्रा भंडार व रुपया विनिमय दर प्रोजेक्ट में RBI की 'प्रबंधित तैरती नीति' समझाना श्रेष्ठ रहता है।",
+        "हस्तलिखित साफ-सुथरी फाइल, सुस्पष्ट अनुक्रमणिका व सटीक निष्कर्ष पूरे 20/20 दिलाते हैं।",
+        "सारणी त्वरित बिंदु: RBI मौद्रिक नीति — रेपो, CRR, CPI मुद्रास्फीति ग्राफ (महंगाई में RBI रेपो क्यों बढ़ाता है?); भारत का केंद्रीय बजट — राजकोषीय घाटा %, बजट पाई चार्ट (प्राथमिक व राजकोषीय घाटे का अंतर?); GST एवं कर सुधार — मासिक GST संग्रह, दुकानदार सर्वे (GST से क्या लाभ व कौन सा कर समाप्त?); जैविक खेती / धारणीय विकास — किसान लागत-लाभ तुलना, केस (जैविक खेती अपनाने में क्या बाधाएँ हैं?)।"
+      ],
+      "pointsEn": [
+        "Startup India, Jan Dhan & Ujjwala connect directly to Human Capital and Rural Development chapters.",
+        "Employment projects can examine modern Gig Economy informalisation (delivery/platform workers).",
+        "Forex projects should clearly connect crude import bills, IT exports and RBI Managed Floating.",
+        "Clean handwriting, neat headings and confident Viva answers secure a full 20/20.",
+        "Quick table highlight: RBI Monetary Policy — Repo, CRR & CPI inflation line (How does Repo hike control inflation?); Union Budget of India — Fiscal Deficit % & Rupee Pie (Revenue vs Capital Expenditure?); GST & Tax Reform — Monthly GST collection & survey (Difference between Direct & Indirect tax?); Organic / Sustainable Dev — Cost-yield comparison & field case (What limits small farmers from organic shift?)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "CBSE 20 अंक विभाजन — विषय प्रासंगिकता (3), शोध पद्धति व डेटा (6), विश्लेषण/निष्कर्ष/ग्राफ (6), तथा बाह्य परीक्षक वाइवा (5)।",
+        "समष्टि अर्थशास्त्र प्रोजेक्ट विषय — 1. RBI मौद्रिक नीति व मुद्रास्फीति, 2. भारत का सरकारी बजट व राजकोषीय घाटा, 3. रुपया-डॉलर विनिमय दर व BOP, 4. डिजिटल बैंकिंग व साख सृजन।",
+        "भारतीय विकास प्रोजेक्ट विषय — 1. GST प्रभाव विश्लेषण, 2. आत्मनिर्भर भारत/मेक इन इंडिया, 3. मनरेगा व ग्रामीण रोजगार, 4. जैविक खेती व धारणीय विकास, 5. भारत-चीन तुलना।",
+        "आधिकारिक डेटा स्रोत — RBI हैंडबुक ऑफ स्टैटिस्टिक्स, आर्थिक सर्वेक्षण (Economic Survey), केंद्रीय बजट दस्तावेज (indiabudget.gov.in) व NITI Aayog रिपोर्ट।",
+        "प्रस्तुतीकरण व आरेख — 5–10 वर्ष के वास्तविक आँकड़ों से रेखा ग्राफ, पाई चार्ट (बजट रुपए का आना-जाना) व स्व-निर्मित केस प्रश्नावली शामिल करें।",
+        "बाह्य वाइवा (External Viva) — न केवल फाइल से बल्कि समष्टि व IED के मूल सूत्रों (K = 1/MPS, NNP_FC, CRR/SLR, 1991 कारण) से भी प्रश्न पूछे जाते हैं।"
+      ],
+      "pointsEn": [
+        "CBSE 20-Mark Assessment — Topic relevance (3), Research/Data (6), Analysis & Presentation (6), External Viva (5).",
+        "Macroeconomics Project Topics — RBI Monetary Policy vs Inflation, Union Budget & Fiscal Deficit, Rupee/BOP trends, UPI & Digital Banking.",
+        "IED Project Topics — GST impact on traders, Make in India, MGNREGA rural jobs, Organic farming, India vs China growth.",
+        "Authentic Data Sources — RBI Handbook, Union Budget (indiabudget.gov.in), Economic Survey & NSO/NITI Aayog portals.",
+        "Graphs & Case Analysis — Include 5–10 yr trend line charts, Union Budget Pie ('Rupee Comes From/Goes To') and small field surveys.",
+        "External Viva Preparation — Expect questions both on your project findings AND core theory (Multiplier, NNP_FC, Repo/CRR, 1991 reforms)."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "फाइल चेकलिस्ट: 1. कवर/प्रमाण-पत्र, 2. आभार/अनुक्रमणिका, 3. परिचय, 4. नीति/सैद्धांतिक आधार, 5. डेटा व ग्राफ, 6. केस अध्ययन/सर्वे, 7. निष्कर्ष व संदर्भ।",
+        "वाइवा अभ्यास 1: 'राजस्व घाटा व राजकोषीय घाटे में अंतर बताओ' — प्रोजेक्ट उदाहरण सहित उत्तर दें।",
+        "वाइवा अभ्यास 2: 'अपनी फाइल के सबसे महत्वपूर्ण निष्कर्ष 60 सेकंड में सुनाइए'।",
+        "परीक्षा टिप: अपने प्रोजेक्ट के विषय की वर्तमान समाचार घटनाएँ (रेपो रेट, ताजा GDP दर, ताजा बजट) पढ़कर जाएँ।"
+      ],
+      "pointsEn": [
+        "Checklist: Title, Certificate, Acknowledgement, Index, Intro, Data/Tables, Charts, Case/Survey, Findings, Bibliography.",
+        "Viva drill 1: Differentiate Revenue vs Fiscal Deficit using your project numbers.",
+        "Viva drill 2: Practise a crisp 60-second summary of your Project's top 3 findings.",
+        "Board tip: Brush up current Repo Rate, headline GDP growth and recent Union Budget highlights before Viva."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "कक्षा 12 बोर्ड प्रोजेक्ट विषय एवं वाइवा चेकलिस्ट",
+      "titleEn": "Class 12 Board Project Topics & Viva Checklist",
+      "headersHi": [
+        "लोकप्रिय विषय",
+        "मुख्य डेटा / ग्राफ",
+        "संभावित वाइवा प्रश्न"
+      ],
+      "headersEn": [
+        "Popular Topic",
+        "Key Data / Chart",
+        "Likely Viva Question"
+      ],
+      "rowsHi": [
+        [
+          "RBI मौद्रिक नीति",
+          "रेपो, CRR, CPI मुद्रास्फीति ग्राफ",
+          "महंगाई में RBI रेपो क्यों बढ़ाता है?"
+        ],
+        [
+          "भारत का केंद्रीय बजट",
+          "राजकोषीय घाटा %, बजट पाई चार्ट",
+          "प्राथमिक व राजकोषीय घाटे का अंतर?"
+        ],
+        [
+          "GST एवं कर सुधार",
+          "मासिक GST संग्रह, दुकानदार सर्वे",
+          "GST से क्या लाभ व कौन सा कर समाप्त?"
+        ],
+        [
+          "जैविक खेती / धारणीय विकास",
+          "किसान लागत-लाभ तुलना, केस",
+          "जैविक खेती अपनाने में क्या बाधाएँ हैं?"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "RBI Monetary Policy",
+          "Repo, CRR & CPI inflation line",
+          "How does Repo hike control inflation?"
+        ],
+        [
+          "Union Budget of India",
+          "Fiscal Deficit % & Rupee Pie",
+          "Revenue vs Capital Expenditure?"
+        ],
+        [
+          "GST & Tax Reform",
+          "Monthly GST collection & survey",
+          "Difference between Direct & Indirect tax?"
+        ],
+        [
+          "Organic / Sustainable Dev",
+          "Cost-yield comparison & field case",
+          "What limits small farmers from organic shift?"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'कक्षा 12 अर्थशास्त्र प्रोजेक्ट फाइल एवं वाइवा गाइड' अध्याय के संदर्भ में 'CBSE 20 अंक विभाजन' को परिभाषित कीजिए।",
+      "questionEn": "Define 'CBSE 20-Mark Assessment' in the context of 'Class 12 Economics Project File & Viva Guide'.",
+      "answerHi": "CBSE 20 अंक विभाजन: विषय प्रासंगिकता (3), शोध पद्धति व डेटा (6), विश्लेषण/निष्कर्ष/ग्राफ (6), तथा बाह्य परीक्षक वाइवा (5)।",
+      "answerEn": "CBSE 20-Mark Assessment: Topic relevance (3), Research/Data (6), Analysis & Presentation (6), External Viva (5)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'समष्टि अर्थशास्त्र प्रोजेक्ट विषय' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Macroeconomics Project Topics'?",
+      "answerHi": "समष्टि अर्थशास्त्र प्रोजेक्ट विषय: 1. RBI मौद्रिक नीति व मुद्रास्फीति, 2. भारत का सरकारी बजट व राजकोषीय घाटा, 3. रुपया-डॉलर विनिमय दर व BOP, 4. डिजिटल बैंकिंग व साख सृजन।",
+      "answerEn": "Macroeconomics Project Topics: RBI Monetary Policy vs Inflation, Union Budget & Fiscal Deficit, Rupee/BOP trends, UPI & Digital Banking."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'कक्षा 12 अर्थशास्त्र प्रोजेक्ट फाइल एवं वाइवा गाइड' में 'भारतीय विकास प्रोजेक्ट विषय' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'IED Project Topics' in 'Class 12 Economics Project File & Viva Guide' in one sentence.",
+      "answerHi": "भारतीय विकास प्रोजेक्ट विषय का अर्थ 1. GST प्रभाव विश्लेषण, 2. आत्मनिर्भर भारत/मेक इन इंडिया, 3. मनरेगा व ग्रामीण रोजगार, 4. जैविक खेती व धारणीय विकास, 5. भारत-चीन तुलना है।",
+      "answerEn": "IED Project Topics refers to GST impact on traders, Make in India, MGNREGA rural jobs, Organic farming, India vs China growth."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'आधिकारिक डेटा स्रोत' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Authentic Data Sources' used?",
+      "answerHi": "आधिकारिक डेटा स्रोत: RBI हैंडबुक ऑफ स्टैटिस्टिक्स, आर्थिक सर्वेक्षण (Economic Survey), केंद्रीय बजट दस्तावेज (indiabudget.gov.in) व NITI Aayog रिपोर्ट।",
+      "answerEn": "Authentic Data Sources: RBI Handbook, Union Budget (indiabudget.gov.in), Economic Survey & NSO/NITI Aayog portals."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'कक्षा 12 अर्थशास्त्र प्रोजेक्ट फाइल एवं वाइवा गाइड' में 'CBSE 20 अंक विभाजन' और 'समष्टि अर्थशास्त्र प्रोजेक्ट विषय' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'CBSE 20-Mark Assessment' and 'Macroeconomics Project Topics' in 'Class 12 Economics Project File & Viva Guide'.",
+      "answerHi": "(1) CBSE 20 अंक विभाजन: विषय प्रासंगिकता (3), शोध पद्धति व डेटा (6), विश्लेषण/निष्कर्ष/ग्राफ (6), तथा बाह्य परीक्षक वाइवा (5)। (2) समष्टि अर्थशास्त्र प्रोजेक्ट विषय: 1. RBI मौद्रिक नीति व मुद्रास्फीति, 2. भारत का सरकारी बजट व राजकोषीय घाटा, 3. रुपया-डॉलर विनिमय दर व BOP, 4. डिजिटल बैंकिंग व साख सृजन। (3) यदि आप 'केंद्रीय बजट' चुनते हैं, तो 'रुपया कहाँ से आता है और कहाँ जाता है' का पाई चार्ट व राजस्व-पूँजीगत व्यय तुलना जरूर लगाएँ।",
+      "answerEn": "(1) CBSE 20-Mark Assessment: Topic relevance (3), Research/Data (6), Analysis & Presentation (6), External Viva (5). (2) Macroeconomics Project Topics: RBI Monetary Policy vs Inflation, Union Budget & Fiscal Deficit, Rupee/BOP trends, UPI & Digital Banking. (3) For Union Budget projects, draw the 'Rupee Comes From / Goes To' Pie Charts and Deficit trend bars."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'भारतीय विकास प्रोजेक्ट विषय' तथा 'प्रस्तुतीकरण व आरेख' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'IED Project Topics' and 'Graphs & Case Analysis'.",
+      "answerHi": "(1) भारतीय विकास प्रोजेक्ट विषय: 1. GST प्रभाव विश्लेषण, 2. आत्मनिर्भर भारत/मेक इन इंडिया, 3. मनरेगा व ग्रामीण रोजगार, 4. जैविक खेती व धारणीय विकास, 5. भारत-चीन तुलना। (2) प्रस्तुतीकरण व आरेख: 5–10 वर्ष के वास्तविक आँकड़ों से रेखा ग्राफ, पाई चार्ट (बजट रुपए का आना-जाना) व स्व-निर्मित केस प्रश्नावली शामिल करें। (3) व्यावहारिक पक्ष: स्टार्टअप इंडिया, जन-धन योजना व उज्ज्वला योजना जैसे विषय मानव पूँजी और ग्रामीण विकास से सीधे जुड़ते हैं।",
+      "answerEn": "(1) IED Project Topics: GST impact on traders, Make in India, MGNREGA rural jobs, Organic farming, India vs China growth. (2) Graphs & Case Analysis: Include 5–10 yr trend line charts, Union Budget Pie ('Rupee Comes From/Goes To') and small field surveys. (3) Practical relevance: Startup India, Jan Dhan & Ujjwala connect directly to Human Capital and Rural Development chapters."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'कक्षा 12 अर्थशास्त्र प्रोजेक्ट फाइल एवं वाइवा गाइड' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Class 12 Economics Project File & Viva Guide' in three points.",
+      "answerHi": "(1) स्टार्टअप इंडिया, जन-धन योजना व उज्ज्वला योजना जैसे विषय मानव पूँजी और ग्रामीण विकास से सीधे जुड़ते हैं। (2) बेरोजगारी व अनौपचारिकीकरण प्रोजेक्ट में COVID के बाद गिग इकोनॉमी (Zomato/Swiggy डिलीवरी श्रमिक) का केस जोड़ा जा सकता है। (3) विदेशी मुद्रा भंडार व रुपया विनिमय दर प्रोजेक्ट में RBI की 'प्रबंधित तैरती नीति' समझाना श्रेष्ठ रहता है।",
+      "answerEn": "(1) Startup India, Jan Dhan & Ujjwala connect directly to Human Capital and Rural Development chapters. (2) Employment projects can examine modern Gig Economy informalisation (delivery/platform workers). (3) Forex projects should clearly connect crude import bills, IT exports and RBI Managed Floating."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'कक्षा 12 अर्थशास्त्र प्रोजेक्ट फाइल एवं वाइवा गाइड' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Class 12 Economics Project File & Viva Guide'.",
+      "answerHi": "(1) फाइल चेकलिस्ट: 1. कवर/प्रमाण-पत्र, 2. आभार/अनुक्रमणिका, 3. परिचय, 4. नीति/सैद्धांतिक आधार, 5. डेटा व ग्राफ, 6. केस अध्ययन/सर्वे, 7. निष्कर्ष व संदर्भ। (2) वाइवा अभ्यास 1: 'राजस्व घाटा व राजकोषीय घाटे में अंतर बताओ' — प्रोजेक्ट उदाहरण सहित उत्तर दें। (3) वाइवा अभ्यास 2: 'अपनी फाइल के सबसे महत्वपूर्ण निष्कर्ष 60 सेकंड में सुनाइए'।",
+      "answerEn": "(1) Checklist: Title, Certificate, Acknowledgement, Index, Intro, Data/Tables, Charts, Case/Survey, Findings, Bibliography. (2) Viva drill 1: Differentiate Revenue vs Fiscal Deficit using your project numbers. (3) Viva drill 2: Practise a crisp 60-second summary of your Project's top 3 findings."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'कक्षा 12 अर्थशास्त्र प्रोजेक्ट फाइल एवं वाइवा गाइड' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Class 12 Economics Project File & Viva Guide'.",
+      "answerHi": "CBSE बोर्ड कक्षा 12 अर्थशास्त्र में 20 अंकों की प्रोजेक्ट फाइल व बाह्य परीक्षक (External Examiner) द्वारा वाइवा होता है। यह अध्याय समष्टि व भारतीय अर्थव्यवस्था के प्रमुख बोर्ड प्रोजेक्ट्स का पूरा खाका देता है। मुख्य घटक: (1) यदि आप 'केंद्रीय बजट' चुनते हैं, तो 'रुपया कहाँ से आता है और कहाँ जाता है' का पाई चार्ट व राजस्व-पूँजीगत व्यय तुलना जरूर लगाएँ। (2) यदि आप 'GST' या 'UPI डिजिटल भुगतान' चुनते हैं, तो अपने इलाके के 15–20 दुकानदारों/ग्राहकों का सर्वेक्षण जोड़ने से फाइल विशिष्ट बनती है। (3) प्रत्येक ग्राफ व तालिका के नीचे उसका स्रोत (जैसे आर्थिक सर्वेक्षण 2024–25) और व्याख्या के 3–4 बुलेट अवश्य लिखें। (4) प्रोजेक्ट में कभी भी बिना पढ़े इंटरनेट से कॉपी-पेस्ट न करें — परीक्षक आपके लिखे शब्दों से ही प्रश्न पूछता है। तुलनात्मक सारणी के अनुसार: RBI मौद्रिक नीति — रेपो, CRR, CPI मुद्रास्फीति ग्राफ (महंगाई में RBI रेपो क्यों बढ़ाता है?); भारत का केंद्रीय बजट — राजकोषीय घाटा %, बजट पाई चार्ट (प्राथमिक व राजकोषीय घाटे का अंतर?); GST एवं कर सुधार — मासिक GST संग्रह, दुकानदार सर्वे (GST से क्या लाभ व कौन सा कर समाप्त?); जैविक खेती / धारणीय विकास — किसान लागत-लाभ तुलना, केस (जैविक खेती अपनाने में क्या बाधाएँ हैं?)।",
+      "answerEn": "CBSE Class 12 Economics carries a 20-mark external Practical assessment: a 25–30 page handwritten research Project linking Macroeconomics or Indian Economic Development to real data, plus a Viva-Voce. Core components: (1) For Union Budget projects, draw the 'Rupee Comes From / Goes To' Pie Charts and Deficit trend bars. (2) For GST or UPI projects, adding 15–20 local shopkeeper interviews elevates secondary tables with primary insight. (3) Caption every chart with its official data year/source and a 3-line interpretation. (4) Read every page of your handwritten file thoroughly before the External Viva. Key comparison: RBI Monetary Policy — Repo, CRR & CPI inflation line (How does Repo hike control inflation?); Union Budget of India — Fiscal Deficit % & Rupee Pie (Revenue vs Capital Expenditure?); GST & Tax Reform — Monthly GST collection & survey (Difference between Direct & Indirect tax?); Organic / Sustainable Dev — Cost-yield comparison & field case (What limits small farmers from organic shift?)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'कक्षा 12 अर्थशास्त्र प्रोजेक्ट फाइल एवं वाइवा गाइड' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Class 12 Economics Project File & Viva Guide' with examples.",
+      "answerHi": "तुलनात्मक विवरण (कक्षा 12 बोर्ड प्रोजेक्ट विषय एवं वाइवा चेकलिस्ट): RBI मौद्रिक नीति — रेपो, CRR, CPI मुद्रास्फीति ग्राफ (महंगाई में RBI रेपो क्यों बढ़ाता है?); भारत का केंद्रीय बजट — राजकोषीय घाटा %, बजट पाई चार्ट (प्राथमिक व राजकोषीय घाटे का अंतर?); GST एवं कर सुधार — मासिक GST संग्रह, दुकानदार सर्वे (GST से क्या लाभ व कौन सा कर समाप्त?); जैविक खेती / धारणीय विकास — किसान लागत-लाभ तुलना, केस (जैविक खेती अपनाने में क्या बाधाएँ हैं?)। इसके अतिरिक्त आधिकारिक डेटा स्रोत (RBI हैंडबुक ऑफ स्टैटिस्टिक्स, आर्थिक सर्वेक्षण (Economic Survey), केंद्रीय बजट दस्तावेज (indiabudget.gov.in) व NITI Aayog रिपोर्ट) तथा बाह्य वाइवा (External Viva) (न केवल फाइल से बल्कि समष्टि व IED के मूल सूत्रों (K = 1/MPS, NNP_FC, CRR/SLR, 1991 कारण) से भी प्रश्न पूछे जाते हैं) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Class 12 Board Project Topics & Viva Checklist): RBI Monetary Policy — Repo, CRR & CPI inflation line (How does Repo hike control inflation?); Union Budget of India — Fiscal Deficit % & Rupee Pie (Revenue vs Capital Expenditure?); GST & Tax Reform — Monthly GST collection & survey (Difference between Direct & Indirect tax?); Organic / Sustainable Dev — Cost-yield comparison & field case (What limits small farmers from organic shift?). Furthermore, Authentic Data Sources (RBI Handbook, Union Budget (indiabudget.gov.in), Economic Survey & NSO/NITI Aayog portals) and External Viva Preparation (Expect questions both on your project findings AND core theory (Multiplier, NNP_FC, Repo/CRR, 1991 reforms)) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'कक्षा 12 अर्थशास्त्र प्रोजेक्ट फाइल एवं वाइवा गाइड' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Class 12 Economics Project File & Viva Guide' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) स्टार्टअप इंडिया, जन-धन योजना व उज्ज्वला योजना जैसे विषय मानव पूँजी और ग्रामीण विकास से सीधे जुड़ते हैं। (2) बेरोजगारी व अनौपचारिकीकरण प्रोजेक्ट में COVID के बाद गिग इकोनॉमी (Zomato/Swiggy डिलीवरी श्रमिक) का केस जोड़ा जा सकता है। (3) विदेशी मुद्रा भंडार व रुपया विनिमय दर प्रोजेक्ट में RBI की 'प्रबंधित तैरती नीति' समझाना श्रेष्ठ रहता है। (4) प्रस्तुतीकरण व आरेख: 5–10 वर्ष के वास्तविक आँकड़ों से रेखा ग्राफ, पाई चार्ट (बजट रुपए का आना-जाना) व स्व-निर्मित केस प्रश्नावली शामिल करें। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Startup India, Jan Dhan & Ujjwala connect directly to Human Capital and Rural Development chapters. (2) Employment projects can examine modern Gig Economy informalisation (delivery/platform workers). (3) Forex projects should clearly connect crude import bills, IT exports and RBI Managed Floating. (4) Graphs & Case Analysis: Include 5–10 yr trend line charts, Union Budget Pie ('Rupee Comes From/Goes To') and small field surveys. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'कक्षा 12 अर्थशास्त्र प्रोजेक्ट फाइल एवं वाइवा गाइड' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Class 12 Economics Project File & Viva Guide'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) फाइल चेकलिस्ट: 1. कवर/प्रमाण-पत्र, 2. आभार/अनुक्रमणिका, 3. परिचय, 4. नीति/सैद्धांतिक आधार, 5. डेटा व ग्राफ, 6. केस अध्ययन/सर्वे, 7. निष्कर्ष व संदर्भ। (2) वाइवा अभ्यास 1: 'राजस्व घाटा व राजकोषीय घाटे में अंतर बताओ' — प्रोजेक्ट उदाहरण सहित उत्तर दें। (3) वाइवा अभ्यास 2: 'अपनी फाइल के सबसे महत्वपूर्ण निष्कर्ष 60 सेकंड में सुनाइए'। (4) परीक्षा टिप: अपने प्रोजेक्ट के विषय की वर्तमान समाचार घटनाएँ (रेपो रेट, ताजा GDP दर, ताजा बजट) पढ़कर जाएँ। मौखिकी हेतु सभी मुख्य शब्द (CBSE 20 अंक विभाजन, समष्टि अर्थशास्त्र प्रोजेक्ट विषय, भारतीय विकास प्रोजेक्ट विषय) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Checklist: Title, Certificate, Acknowledgement, Index, Intro, Data/Tables, Charts, Case/Survey, Findings, Bibliography. (2) Viva drill 1: Differentiate Revenue vs Fiscal Deficit using your project numbers. (3) Viva drill 2: Practise a crisp 60-second summary of your Project's top 3 findings. (4) Board tip: Brush up current Repo Rate, headline GDP growth and recent Union Budget highlights before Viva. Keep core terms (CBSE 20-Mark Assessment, Macroeconomics Project Topics, IED Project Topics) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'कक्षा 12 अर्थशास्त्र प्रोजेक्ट फाइल एवं वाइवा गाइड' के अंतर्गत किसका अर्थ \"विषय प्रासंगिकता (3), शोध पद्धति व डेटा (6), विश्लेषण/निष्कर्ष/ग्राफ (6), तथा बाह्य परीक्षक वाइवा (5)\" है?",
+      "questionEn": "Under 'Class 12 Economics Project File & Viva Guide', which concept means \"Topic relevance (3), Research/Data (6), Analysis & Presentation (6), External Viva (5)\"?",
+      "optionsHi": [
+        "समष्टि अर्थशास्त्र प्रोजेक्ट विषय",
+        "भारतीय विकास प्रोजेक्ट विषय",
+        "आधिकारिक डेटा स्रोत",
+        "CBSE 20 अंक विभाजन"
+      ],
+      "optionsEn": [
+        "Macroeconomics Project Topics",
+        "IED Project Topics",
+        "Authentic Data Sources",
+        "CBSE 20-Mark Assessment"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "CBSE 20 अंक विभाजन: विषय प्रासंगिकता (3), शोध पद्धति व डेटा (6), विश्लेषण/निष्कर्ष/ग्राफ (6), तथा बाह्य परीक्षक वाइवा (5)।",
+      "explanationEn": "CBSE 20-Mark Assessment: Topic relevance (3), Research/Data (6), Analysis & Presentation (6), External Viva (5)."
+    },
+    {
+      "id": 2,
+      "questionHi": "'कक्षा 12 अर्थशास्त्र प्रोजेक्ट फाइल एवं वाइवा गाइड' के अंतर्गत किसका अर्थ \"1. RBI मौद्रिक नीति व मुद्रास्फीति, 2. भारत का सरकारी बजट व राजकोषीय घाटा, 3. रुपया-डॉलर विनिमय दर व BOP, 4. डिजिटल बैंकिंग व साख सृजन\" है?",
+      "questionEn": "Under 'Class 12 Economics Project File & Viva Guide', which concept means \"RBI Monetary Policy vs Inflation, Union Budget & Fiscal Deficit, Rupee/BOP trends, UPI & Digital Banking\"?",
+      "optionsHi": [
+        "समष्टि अर्थशास्त्र प्रोजेक्ट विषय",
+        "भारतीय विकास प्रोजेक्ट विषय",
+        "आधिकारिक डेटा स्रोत",
+        "प्रस्तुतीकरण व आरेख"
+      ],
+      "optionsEn": [
+        "Macroeconomics Project Topics",
+        "IED Project Topics",
+        "Authentic Data Sources",
+        "Graphs & Case Analysis"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "समष्टि अर्थशास्त्र प्रोजेक्ट विषय: 1. RBI मौद्रिक नीति व मुद्रास्फीति, 2. भारत का सरकारी बजट व राजकोषीय घाटा, 3. रुपया-डॉलर विनिमय दर व BOP, 4. डिजिटल बैंकिंग व साख सृजन।",
+      "explanationEn": "Macroeconomics Project Topics: RBI Monetary Policy vs Inflation, Union Budget & Fiscal Deficit, Rupee/BOP trends, UPI & Digital Banking."
+    },
+    {
+      "id": 3,
+      "questionHi": "'कक्षा 12 अर्थशास्त्र प्रोजेक्ट फाइल एवं वाइवा गाइड' के अंतर्गत किसका अर्थ \"1. GST प्रभाव विश्लेषण, 2. आत्मनिर्भर भारत/मेक इन इंडिया, 3. मनरेगा व ग्रामीण रोजगार, 4. जैविक खेती व धारणीय विकास, 5. भारत-चीन तुलना\" है?",
+      "questionEn": "Under 'Class 12 Economics Project File & Viva Guide', which concept means \"GST impact on traders, Make in India, MGNREGA rural jobs, Organic farming, India vs China growth\"?",
+      "optionsHi": [
+        "आधिकारिक डेटा स्रोत",
+        "भारतीय विकास प्रोजेक्ट विषय",
+        "प्रस्तुतीकरण व आरेख",
+        "बाह्य वाइवा (External Viva)"
+      ],
+      "optionsEn": [
+        "Authentic Data Sources",
+        "IED Project Topics",
+        "Graphs & Case Analysis",
+        "External Viva Preparation"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "भारतीय विकास प्रोजेक्ट विषय: 1. GST प्रभाव विश्लेषण, 2. आत्मनिर्भर भारत/मेक इन इंडिया, 3. मनरेगा व ग्रामीण रोजगार, 4. जैविक खेती व धारणीय विकास, 5. भारत-चीन तुलना।",
+      "explanationEn": "IED Project Topics: GST impact on traders, Make in India, MGNREGA rural jobs, Organic farming, India vs China growth."
+    },
+    {
+      "id": 4,
+      "questionHi": "'कक्षा 12 अर्थशास्त्र प्रोजेक्ट फाइल एवं वाइवा गाइड' के अंतर्गत किसका अर्थ \"RBI हैंडबुक ऑफ स्टैटिस्टिक्स, आर्थिक सर्वेक्षण (Economic Survey), केंद्रीय बजट दस्तावेज (indiabudget.gov.in) व NITI Aayog रिपोर्ट\" है?",
+      "questionEn": "Under 'Class 12 Economics Project File & Viva Guide', which concept means \"RBI Handbook, Union Budget (indiabudget.gov.in), Economic Survey & NSO/NITI Aayog portals\"?",
+      "optionsHi": [
+        "प्रस्तुतीकरण व आरेख",
+        "बाह्य वाइवा (External Viva)",
+        "आधिकारिक डेटा स्रोत",
+        "CBSE 20 अंक विभाजन"
+      ],
+      "optionsEn": [
+        "Graphs & Case Analysis",
+        "External Viva Preparation",
+        "Authentic Data Sources",
+        "CBSE 20-Mark Assessment"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "आधिकारिक डेटा स्रोत: RBI हैंडबुक ऑफ स्टैटिस्टिक्स, आर्थिक सर्वेक्षण (Economic Survey), केंद्रीय बजट दस्तावेज (indiabudget.gov.in) व NITI Aayog रिपोर्ट।",
+      "explanationEn": "Authentic Data Sources: RBI Handbook, Union Budget (indiabudget.gov.in), Economic Survey & NSO/NITI Aayog portals."
+    },
+    {
+      "id": 5,
+      "questionHi": "'कक्षा 12 अर्थशास्त्र प्रोजेक्ट फाइल एवं वाइवा गाइड' के अंतर्गत किसका अर्थ \"5–10 वर्ष के वास्तविक आँकड़ों से रेखा ग्राफ, पाई चार्ट (बजट रुपए का आना-जाना) व स्व-निर्मित केस प्रश्नावली शामिल करें\" है?",
+      "questionEn": "Under 'Class 12 Economics Project File & Viva Guide', which concept means \"Include 5–10 yr trend line charts, Union Budget Pie ('Rupee Comes From/Goes To') and small field surveys\"?",
+      "optionsHi": [
+        "बाह्य वाइवा (External Viva)",
+        "CBSE 20 अंक विभाजन",
+        "समष्टि अर्थशास्त्र प्रोजेक्ट विषय",
+        "प्रस्तुतीकरण व आरेख"
+      ],
+      "optionsEn": [
+        "External Viva Preparation",
+        "CBSE 20-Mark Assessment",
+        "Macroeconomics Project Topics",
+        "Graphs & Case Analysis"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "प्रस्तुतीकरण व आरेख: 5–10 वर्ष के वास्तविक आँकड़ों से रेखा ग्राफ, पाई चार्ट (बजट रुपए का आना-जाना) व स्व-निर्मित केस प्रश्नावली शामिल करें।",
+      "explanationEn": "Graphs & Case Analysis: Include 5–10 yr trend line charts, Union Budget Pie ('Rupee Comes From/Goes To') and small field surveys."
+    },
+    {
+      "id": 6,
+      "questionHi": "'कक्षा 12 अर्थशास्त्र प्रोजेक्ट फाइल एवं वाइवा गाइड' के अंतर्गत किसका अर्थ \"न केवल फाइल से बल्कि समष्टि व IED के मूल सूत्रों (K = 1/MPS, NNP_FC, CRR/SLR, 1991 कारण) से भी प्रश्न पूछे जाते हैं\" है?",
+      "questionEn": "Under 'Class 12 Economics Project File & Viva Guide', which concept means \"Expect questions both on your project findings AND core theory (Multiplier, NNP_FC, Repo/CRR, 1991 reforms)\"?",
+      "optionsHi": [
+        "बाह्य वाइवा (External Viva)",
+        "CBSE 20 अंक विभाजन",
+        "समष्टि अर्थशास्त्र प्रोजेक्ट विषय",
+        "भारतीय विकास प्रोजेक्ट विषय"
+      ],
+      "optionsEn": [
+        "External Viva Preparation",
+        "CBSE 20-Mark Assessment",
+        "Macroeconomics Project Topics",
+        "IED Project Topics"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "बाह्य वाइवा (External Viva): न केवल फाइल से बल्कि समष्टि व IED के मूल सूत्रों (K = 1/MPS, NNP_FC, CRR/SLR, 1991 कारण) से भी प्रश्न पूछे जाते हैं।",
+      "explanationEn": "External Viva Preparation: Expect questions both on your project findings AND core theory (Multiplier, NNP_FC, Repo/CRR, 1991 reforms)."
+    },
+    {
+      "id": 7,
+      "questionHi": "'CBSE 20 अंक विभाजन' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'CBSE 20-Mark Assessment'?",
+      "optionsHi": [
+        "1. RBI मौद्रिक नीति व मुद्रास्फीति, 2. भारत का सरकारी बजट व राजकोषीय घाटा, 3. रुपया-डॉलर विनिमय दर व BOP, 4. डिजिटल बैंकिंग व साख सृजन",
+        "विषय प्रासंगिकता (3), शोध पद्धति व डेटा (6), विश्लेषण/निष्कर्ष/ग्राफ (6), तथा बाह्य परीक्षक वाइवा (5)",
+        "1. GST प्रभाव विश्लेषण, 2. आत्मनिर्भर भारत/मेक इन इंडिया, 3. मनरेगा व ग्रामीण रोजगार, 4. जैविक खेती व धारणीय विकास, 5. भारत-चीन तुलना",
+        "RBI हैंडबुक ऑफ स्टैटिस्टिक्स, आर्थिक सर्वेक्षण (Economic Survey), केंद्रीय बजट दस्तावेज (indiabudget.gov.in) व NITI Aayog रिपोर्ट"
+      ],
+      "optionsEn": [
+        "RBI Monetary Policy vs Inflation, Union Budget & Fiscal Deficit, Rupee/BOP trends, UPI & Digital Banking",
+        "Topic relevance (3), Research/Data (6), Analysis & Presentation (6), External Viva (5)",
+        "GST impact on traders, Make in India, MGNREGA rural jobs, Organic farming, India vs China growth",
+        "RBI Handbook, Union Budget (indiabudget.gov.in), Economic Survey & NSO/NITI Aayog portals"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: CBSE 20 अंक विभाजन का तात्पर्य विषय प्रासंगिकता (3), शोध पद्धति व डेटा (6), विश्लेषण/निष्कर्ष/ग्राफ (6), तथा बाह्य परीक्षक वाइवा (5) है।",
+      "explanationEn": "Correct: CBSE 20-Mark Assessment means Topic relevance (3), Research/Data (6), Analysis & Presentation (6), External Viva (5)."
+    },
+    {
+      "id": 8,
+      "questionHi": "'समष्टि अर्थशास्त्र प्रोजेक्ट विषय' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Macroeconomics Project Topics'?",
+      "optionsHi": [
+        "1. GST प्रभाव विश्लेषण, 2. आत्मनिर्भर भारत/मेक इन इंडिया, 3. मनरेगा व ग्रामीण रोजगार, 4. जैविक खेती व धारणीय विकास, 5. भारत-चीन तुलना",
+        "RBI हैंडबुक ऑफ स्टैटिस्टिक्स, आर्थिक सर्वेक्षण (Economic Survey), केंद्रीय बजट दस्तावेज (indiabudget.gov.in) व NITI Aayog रिपोर्ट",
+        "1. RBI मौद्रिक नीति व मुद्रास्फीति, 2. भारत का सरकारी बजट व राजकोषीय घाटा, 3. रुपया-डॉलर विनिमय दर व BOP, 4. डिजिटल बैंकिंग व साख सृजन",
+        "5–10 वर्ष के वास्तविक आँकड़ों से रेखा ग्राफ, पाई चार्ट (बजट रुपए का आना-जाना) व स्व-निर्मित केस प्रश्नावली शामिल करें"
+      ],
+      "optionsEn": [
+        "GST impact on traders, Make in India, MGNREGA rural jobs, Organic farming, India vs China growth",
+        "RBI Handbook, Union Budget (indiabudget.gov.in), Economic Survey & NSO/NITI Aayog portals",
+        "RBI Monetary Policy vs Inflation, Union Budget & Fiscal Deficit, Rupee/BOP trends, UPI & Digital Banking",
+        "Include 5–10 yr trend line charts, Union Budget Pie ('Rupee Comes From/Goes To') and small field surveys"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: समष्टि अर्थशास्त्र प्रोजेक्ट विषय का तात्पर्य 1. RBI मौद्रिक नीति व मुद्रास्फीति, 2. भारत का सरकारी बजट व राजकोषीय घाटा, 3. रुपया-डॉलर विनिमय दर व BOP, 4. डिजिटल बैंकिंग व साख सृजन है।",
+      "explanationEn": "Correct: Macroeconomics Project Topics means RBI Monetary Policy vs Inflation, Union Budget & Fiscal Deficit, Rupee/BOP trends, UPI & Digital Banking."
+    },
+    {
+      "id": 9,
+      "questionHi": "'भारतीय विकास प्रोजेक्ट विषय' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'IED Project Topics'?",
+      "optionsHi": [
+        "RBI हैंडबुक ऑफ स्टैटिस्टिक्स, आर्थिक सर्वेक्षण (Economic Survey), केंद्रीय बजट दस्तावेज (indiabudget.gov.in) व NITI Aayog रिपोर्ट",
+        "5–10 वर्ष के वास्तविक आँकड़ों से रेखा ग्राफ, पाई चार्ट (बजट रुपए का आना-जाना) व स्व-निर्मित केस प्रश्नावली शामिल करें",
+        "न केवल फाइल से बल्कि समष्टि व IED के मूल सूत्रों (K = 1/MPS, NNP_FC, CRR/SLR, 1991 कारण) से भी प्रश्न पूछे जाते हैं",
+        "1. GST प्रभाव विश्लेषण, 2. आत्मनिर्भर भारत/मेक इन इंडिया, 3. मनरेगा व ग्रामीण रोजगार, 4. जैविक खेती व धारणीय विकास, 5. भारत-चीन तुलना"
+      ],
+      "optionsEn": [
+        "RBI Handbook, Union Budget (indiabudget.gov.in), Economic Survey & NSO/NITI Aayog portals",
+        "Include 5–10 yr trend line charts, Union Budget Pie ('Rupee Comes From/Goes To') and small field surveys",
+        "Expect questions both on your project findings AND core theory (Multiplier, NNP_FC, Repo/CRR, 1991 reforms)",
+        "GST impact on traders, Make in India, MGNREGA rural jobs, Organic farming, India vs China growth"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: भारतीय विकास प्रोजेक्ट विषय का तात्पर्य 1. GST प्रभाव विश्लेषण, 2. आत्मनिर्भर भारत/मेक इन इंडिया, 3. मनरेगा व ग्रामीण रोजगार, 4. जैविक खेती व धारणीय विकास, 5. भारत-चीन तुलना है।",
+      "explanationEn": "Correct: IED Project Topics means GST impact on traders, Make in India, MGNREGA rural jobs, Organic farming, India vs China growth."
+    },
+    {
+      "id": 10,
+      "questionHi": "'आधिकारिक डेटा स्रोत' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Authentic Data Sources'?",
+      "optionsHi": [
+        "RBI हैंडबुक ऑफ स्टैटिस्टिक्स, आर्थिक सर्वेक्षण (Economic Survey), केंद्रीय बजट दस्तावेज (indiabudget.gov.in) व NITI Aayog रिपोर्ट",
+        "5–10 वर्ष के वास्तविक आँकड़ों से रेखा ग्राफ, पाई चार्ट (बजट रुपए का आना-जाना) व स्व-निर्मित केस प्रश्नावली शामिल करें",
+        "न केवल फाइल से बल्कि समष्टि व IED के मूल सूत्रों (K = 1/MPS, NNP_FC, CRR/SLR, 1991 कारण) से भी प्रश्न पूछे जाते हैं",
+        "विषय प्रासंगिकता (3), शोध पद्धति व डेटा (6), विश्लेषण/निष्कर्ष/ग्राफ (6), तथा बाह्य परीक्षक वाइवा (5)"
+      ],
+      "optionsEn": [
+        "RBI Handbook, Union Budget (indiabudget.gov.in), Economic Survey & NSO/NITI Aayog portals",
+        "Include 5–10 yr trend line charts, Union Budget Pie ('Rupee Comes From/Goes To') and small field surveys",
+        "Expect questions both on your project findings AND core theory (Multiplier, NNP_FC, Repo/CRR, 1991 reforms)",
+        "Topic relevance (3), Research/Data (6), Analysis & Presentation (6), External Viva (5)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: आधिकारिक डेटा स्रोत का तात्पर्य RBI हैंडबुक ऑफ स्टैटिस्टिक्स, आर्थिक सर्वेक्षण (Economic Survey), केंद्रीय बजट दस्तावेज (indiabudget.gov.in) व NITI Aayog रिपोर्ट है।",
+      "explanationEn": "Correct: Authentic Data Sources means RBI Handbook, Union Budget (indiabudget.gov.in), Economic Survey & NSO/NITI Aayog portals."
+    },
+    {
+      "id": 11,
+      "questionHi": "'प्रस्तुतीकरण व आरेख' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Graphs & Case Analysis'?",
+      "optionsHi": [
+        "न केवल फाइल से बल्कि समष्टि व IED के मूल सूत्रों (K = 1/MPS, NNP_FC, CRR/SLR, 1991 कारण) से भी प्रश्न पूछे जाते हैं",
+        "5–10 वर्ष के वास्तविक आँकड़ों से रेखा ग्राफ, पाई चार्ट (बजट रुपए का आना-जाना) व स्व-निर्मित केस प्रश्नावली शामिल करें",
+        "विषय प्रासंगिकता (3), शोध पद्धति व डेटा (6), विश्लेषण/निष्कर्ष/ग्राफ (6), तथा बाह्य परीक्षक वाइवा (5)",
+        "1. RBI मौद्रिक नीति व मुद्रास्फीति, 2. भारत का सरकारी बजट व राजकोषीय घाटा, 3. रुपया-डॉलर विनिमय दर व BOP, 4. डिजिटल बैंकिंग व साख सृजन"
+      ],
+      "optionsEn": [
+        "Expect questions both on your project findings AND core theory (Multiplier, NNP_FC, Repo/CRR, 1991 reforms)",
+        "Include 5–10 yr trend line charts, Union Budget Pie ('Rupee Comes From/Goes To') and small field surveys",
+        "Topic relevance (3), Research/Data (6), Analysis & Presentation (6), External Viva (5)",
+        "RBI Monetary Policy vs Inflation, Union Budget & Fiscal Deficit, Rupee/BOP trends, UPI & Digital Banking"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: प्रस्तुतीकरण व आरेख का तात्पर्य 5–10 वर्ष के वास्तविक आँकड़ों से रेखा ग्राफ, पाई चार्ट (बजट रुपए का आना-जाना) व स्व-निर्मित केस प्रश्नावली शामिल करें है।",
+      "explanationEn": "Correct: Graphs & Case Analysis means Include 5–10 yr trend line charts, Union Budget Pie ('Rupee Comes From/Goes To') and small field surveys."
+    },
+    {
+      "id": 12,
+      "questionHi": "'कक्षा 12 अर्थशास्त्र प्रोजेक्ट फाइल एवं वाइवा गाइड' की मुख्य सारणी के अनुसार \"रेपो, CRR, CPI मुद्रास्फीति ग्राफ — महंगाई में RBI रेपो क्यों बढ़ाता है?\" किससे जुड़ा है?",
+      "questionEn": "According to 'Class 12 Economics Project File & Viva Guide' summary, which matches \"Repo, CRR & CPI inflation line — How does Repo hike control inflation?\"?",
+      "optionsHi": [
+        "भारत का केंद्रीय बजट",
+        "GST एवं कर सुधार",
+        "जैविक खेती / धारणीय विकास",
+        "RBI मौद्रिक नीति"
+      ],
+      "optionsEn": [
+        "Union Budget of India",
+        "GST & Tax Reform",
+        "Organic / Sustainable Dev",
+        "RBI Monetary Policy"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार RBI मौद्रिक नीति की विशेषता 'रेपो, CRR, CPI मुद्रास्फीति ग्राफ' (महंगाई में RBI रेपो क्यों बढ़ाता है?) है।",
+      "explanationEn": "From the table, RBI Monetary Policy corresponds to 'Repo, CRR & CPI inflation line' (How does Repo hike control inflation?)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'कक्षा 12 अर्थशास्त्र प्रोजेक्ट फाइल एवं वाइवा गाइड' की मुख्य सारणी के अनुसार \"राजकोषीय घाटा %, बजट पाई चार्ट — प्राथमिक व राजकोषीय घाटे का अंतर?\" किससे जुड़ा है?",
+      "questionEn": "According to 'Class 12 Economics Project File & Viva Guide' summary, which matches \"Fiscal Deficit % & Rupee Pie — Revenue vs Capital Expenditure?\"?",
+      "optionsHi": [
+        "भारत का केंद्रीय बजट",
+        "GST एवं कर सुधार",
+        "जैविक खेती / धारणीय विकास",
+        "RBI मौद्रिक नीति"
+      ],
+      "optionsEn": [
+        "Union Budget of India",
+        "GST & Tax Reform",
+        "Organic / Sustainable Dev",
+        "RBI Monetary Policy"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार भारत का केंद्रीय बजट की विशेषता 'राजकोषीय घाटा %, बजट पाई चार्ट' (प्राथमिक व राजकोषीय घाटे का अंतर?) है।",
+      "explanationEn": "From the table, Union Budget of India corresponds to 'Fiscal Deficit % & Rupee Pie' (Revenue vs Capital Expenditure?)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'कक्षा 12 अर्थशास्त्र प्रोजेक्ट फाइल एवं वाइवा गाइड' की मुख्य सारणी के अनुसार \"मासिक GST संग्रह, दुकानदार सर्वे — GST से क्या लाभ व कौन सा कर समाप्त?\" किससे जुड़ा है?",
+      "questionEn": "According to 'Class 12 Economics Project File & Viva Guide' summary, which matches \"Monthly GST collection & survey — Difference between Direct & Indirect tax?\"?",
+      "optionsHi": [
+        "जैविक खेती / धारणीय विकास",
+        "GST एवं कर सुधार",
+        "RBI मौद्रिक नीति",
+        "भारत का केंद्रीय बजट"
+      ],
+      "optionsEn": [
+        "Organic / Sustainable Dev",
+        "GST & Tax Reform",
+        "RBI Monetary Policy",
+        "Union Budget of India"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार GST एवं कर सुधार की विशेषता 'मासिक GST संग्रह, दुकानदार सर्वे' (GST से क्या लाभ व कौन सा कर समाप्त?) है।",
+      "explanationEn": "From the table, GST & Tax Reform corresponds to 'Monthly GST collection & survey' (Difference between Direct & Indirect tax?)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'कक्षा 12 अर्थशास्त्र प्रोजेक्ट फाइल एवं वाइवा गाइड' की मुख्य सारणी के अनुसार \"किसान लागत-लाभ तुलना, केस — जैविक खेती अपनाने में क्या बाधाएँ हैं?\" किससे जुड़ा है?",
+      "questionEn": "According to 'Class 12 Economics Project File & Viva Guide' summary, which matches \"Cost-yield comparison & field case — What limits small farmers from organic shift?\"?",
+      "optionsHi": [
+        "RBI मौद्रिक नीति",
+        "भारत का केंद्रीय बजट",
+        "जैविक खेती / धारणीय विकास",
+        "GST एवं कर सुधार"
+      ],
+      "optionsEn": [
+        "RBI Monetary Policy",
+        "Union Budget of India",
+        "Organic / Sustainable Dev",
+        "GST & Tax Reform"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार जैविक खेती / धारणीय विकास की विशेषता 'किसान लागत-लाभ तुलना, केस' (जैविक खेती अपनाने में क्या बाधाएँ हैं?) है।",
+      "explanationEn": "From the table, Organic / Sustainable Dev corresponds to 'Cost-yield comparison & field case' (What limits small farmers from organic shift?)."
+    }
+  ]
+}

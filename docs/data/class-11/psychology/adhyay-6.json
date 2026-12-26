@@ -1,0 +1,596 @@
+{
+  "classNumber": 11,
+  "subjectKey": "psychology",
+  "adhyayNumber": 6,
+  "labelHi": "अध्याय 6",
+  "labelEn": "Chapter 6",
+  "bookHi": "मनोविज्ञान — कक्षा 11",
+  "bookEn": "Psychology — Class XI",
+  "sectionHi": "अध्याय 6",
+  "sectionEn": "Chapter 6",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "अधिगम",
+  "titleEn": "Learning",
+  "subtitleHi": "शास्त्रीय अनुबंधन (पावलॉव), क्रियाप्रसूत (स्किनर), प्रेक्षणात्मक (बंडुरा), संज्ञानात्मक व अधिगम अक्षमता",
+  "subtitleEn": "Classical (Pavlov) & Operant (Skinner) conditioning, Observational (Bandura), Cognitive & Learning Disabilities",
+  "summaryHi": "अधिगम अनुभव या अभ्यास से व्यवहार में आया अपेक्षाकृत स्थायी परिवर्तन है। पावलॉव का शास्त्रीय अनुबंधन, स्किनर का क्रियाप्रसूत (पुनर्बलन व दंड), बंडुरा का मॉडलिंग, व टॉलमैन/कोहलर का संज्ञानात्मक अधिगम इसके मुख्य स्तंभ हैं।",
+  "summaryEn": "Learning is any relatively permanent change in behaviour produced by experience. Major paradigms include Pavlov's Classical Conditioning, Skinner's Operant Conditioning, Bandura's Observational Learning, Insight/Latent learning and Skill acquisition.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "शास्त्रीय अनुबंधन (पावलॉव)",
+      "termEn": "Classical Conditioning (Pavlov)",
+      "meaningHi": "तटस्थ घंटी (CS) को भोजन (UCS) के साथ बार-बार जोड़ने पर घंटी से ही लार आना (CR) — S–S अधिगम; विलोपन, स्वतः पुनःप्राप्ति, सामान्यीकरण व विभेदन",
+      "meaningEn": "Pairing neutral bell (CS) with food (UCS) elicits conditioned salivation (CR); includes Extinction, Spontaneous Recovery & Generalisation"
+    },
+    {
+      "termHi": "क्रियाप्रसूत अनुबंधन (स्किनर)",
+      "termEn": "Operant Conditioning (Skinner)",
+      "meaningHi": "जीव द्वारा स्वेच्छा से किए व्यवहार का परिणाम (पुनर्बलन बढ़ाता है, दंड घटाता है) — धनात्मक पुनर्बलन (पुरस्कार देना) व ऋणात्मक पुनर्बलन (पीड़ा हटाना)",
+      "meaningEn": "Voluntary behaviour shaped by consequences: Positive Reinforcement (add reward) vs Negative Reinforcement (remove aversive stimulus) & Punishment"
+    },
+    {
+      "termHi": "पुनर्बलन अनुसूचियाँ",
+      "termEn": "Schedules of Reinforcement",
+      "meaningHi": "सतत बनाम आंशिक अनुसूची — परिवर्ती अनुपात (Variable Ratio — जैसे लॉटरी/सेल्स बोनस) विलोपन के प्रति सर्वाधिक प्रतिरोधी होती है",
+      "meaningEn": "Continuous vs Partial schedules; Variable Ratio schedule produces highest resistance to extinction"
+    },
+    {
+      "termHi": "प्रेक्षणात्मक अधिगम (बंडुरा)",
+      "termEn": "Observational Learning (Bandura)",
+      "meaningHi": "दूसरों (मॉडल) को देखकर अनुकरण से सीखना — 'बोबो डॉल प्रयोग' (अवधान, धारण, पुनरुत्पादन व अभिप्रेरण)",
+      "meaningEn": "Learning by watching models (Bobo Doll study on aggression) involving Attention, Retention, Reproduction & Motivation"
+    },
+    {
+      "termHi": "अंतर्दृष्टि व अव्यक्त अधिगम",
+      "termEn": "Insight & Latent Learning",
+      "meaningHi": "कोहलर (सुल्तान चिंपैंजी — अचानक 'आहा!' समाधान); टॉलमैन (चूहे व भूलभुलैया — संज्ञानात्मक मानचित्र बनाकर बिना तुरंत पुरस्कार के गुप्त अधिगम)",
+      "meaningEn": "Köhler's Insight ('Aha!' problem solution by Sultan chimp) & Tolman's Latent learning (Cognitive Maps revealed upon reward)"
+    },
+    {
+      "termHi": "अधिगम अक्षमता व पठन",
+      "termEn": "Learning Disabilities",
+      "meaningHi": "सामान्य बुद्धि के बावजूद पढ़ने (Dyslexia), लिखने या गणित में तंत्रिका-जनित कठिनाई; उपचारात्मक शिक्षण से सुधार संभव",
+      "meaningEn": "Neurodevelopmental difficulty in reading/writing/maths despite average IQ (e.g. Dyslexia); remediated via specialised coaching"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "अधिगम अनुभव या अभ्यास से व्यवहार में आया अपेक्षाकृत स्थायी परिवर्तन है। पावलॉव का शास्त्रीय अनुबंधन, स्किनर का क्रियाप्रसूत (पुनर्बलन व दंड), बंडुरा का मॉडलिंग, व टॉलमैन/कोहलर का संज्ञानात्मक अधिगम इसके मुख्य स्तंभ हैं।",
+        "पुस्तक संदर्भ: 'मनोविज्ञान — कक्षा 11' (अध्याय 6) के अंतर्गत 'अधिगम' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: शास्त्रीय अनुबंधन (पावलॉव) — तटस्थ घंटी (CS) को भोजन (UCS) के साथ बार-बार जोड़ने पर घंटी से ही लार आना (CR) — S–S अधिगम; विलोपन, स्वतः पुनःप्राप्ति, सामान्यीकरण व विभेदन।",
+        "पूरक सिद्धांत: क्रियाप्रसूत अनुबंधन (स्किनर) — जीव द्वारा स्वेच्छा से किए व्यवहार का परिणाम (पुनर्बलन बढ़ाता है, दंड घटाता है) — धनात्मक पुनर्बलन (पुरस्कार देना) व ऋणात्मक पुनर्बलन (पीड़ा हटाना)।"
+      ],
+      "pointsEn": [
+        "Learning is any relatively permanent change in behaviour produced by experience. Major paradigms include Pavlov's Classical Conditioning, Skinner's Operant Conditioning, Bandura's Observational Learning, Insight/Latent learning and Skill acquisition.",
+        "Textbook context: Within 'Psychology — Class XI' (Chapter 6), 'Learning' builds foundational mastery.",
+        "Core concept: Classical Conditioning (Pavlov) — Pairing neutral bell (CS) with food (UCS) elicits conditioned salivation (CR); includes Extinction, Spontaneous Recovery & Generalisation.",
+        "Supporting idea: Operant Conditioning (Skinner) — Voluntary behaviour shaped by consequences: Positive Reinforcement (add reward) vs Negative Reinforcement (remove aversive stimulus) & Punishment."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "ऋणात्मक पुनर्बलन (Negative Reinforcement) दंड नहीं है! दंड किसी बुरे व्यवहार को दबाता है (जैसे जुर्माना), जबकि ऋणात्मक पुनर्बलन किसी कष्टदायक चीज (जैसे ठंड से बचने हेतु जैकेट पहनना) को हटाकर सही व्यवहार बढ़ाता है।",
+        "अर्जित निस्सहायता (Learned Helplessness - सेलिगमैन): बार-बार अनियंत्रित असफलता या दंड मिलने पर जीव मान लेता है कि वह बच नहीं सकता और प्रयास करना बंद कर देता है।",
+        "आकृति प्रदान करना (Shaping): जटिल व्यवहार को छोटे-छोटे क्रमिक चरणों में पुनर्बलन देकर सिखाना (जैसे सर्कस या बोलना सिखाना)।",
+        "कौशल अधिगम की 3 अवस्थाएँ (पॉल फिट्स): संज्ञानात्मक (समझना), साहचर्यात्मक (त्रुटि घटते हुए अभ्यास), व स्वायत्त अवस्था (बिना सचेत प्रयास के स्वचालित निपुणता)।"
+      ],
+      "pointsEn": [
+        "Negative Reinforcement is NOT Punishment: it removes an unpleasant state to STRENGTHEN a response (e.g. wearing warm coat removes cold).",
+        "Learned Helplessness (Seligman): Repeated inescapable shocks induce passivity and depressive resignation.",
+        "Shaping reinforces successive approximations toward a complex desired behaviour.",
+        "Paul Fitts's 3 skill stages: Cognitive -> Associative -> Autonomous (effortless mastery)."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "स्कूल में अच्छे काम पर स्टार/प्रशंसा 'धनात्मक पुनर्बलन' है; घंटी बजते ही कक्षा से निकलने की तत्परता 'शास्त्रीय अनुबंधन' है।",
+        "टीवी व गेमिंग की हिंसा का बच्चों पर प्रभाव बंडुरा के प्रेक्षणात्मक (मॉडलिंग) अधिगम से समझा जाता है।",
+        "अभिक्रियात्मक अनुबंधन का उपयोग सिस्टेमैटिक डीसेंसिटाइजेशन (फोबिया/डर उपचार) और टोकन इकोनॉमी (बच्चों में अच्छी आदतें) में होता है।",
+        "सफल छात्र केवल रटने (Serial learning) के बजाय सार्थक जुड़ाव (Deep processing) से सीखते हैं।",
+        "सारणी त्वरित बिंदु: शास्त्रीय अनुबंधन — इवान पावलॉव (कुत्ता व घंटी) (साहचर्य: CS + UCS बार-बार जोड़ने से CR); क्रियाप्रसूत अनुबंधन — बी.एफ. स्किनर (स्किनर बॉक्स) (व्यवहार के परिणाम (पुनर्बलन / दंड)); प्रेक्षणात्मक अधिगम — अल्बर्ट बंडुरा (बोबो डॉल) (मॉडल को देखकर अनुकरण व प्रतिरूपी पुनर्बलन); अंतर्दृष्टि / अव्यक्त — कोहलर (सुल्तान) / टॉलमैन (चूहे) (समग्र बोध ('आहा!') व संज्ञानात्मक मानचित्र)।"
+      ],
+      "pointsEn": [
+        "School gold stars apply Positive Reinforcement; responding automatically to school bells reflects Classical Conditioning.",
+        "Observational learning explains how children imitate both helpful empathy and media violence.",
+        "Token economies in classrooms and desensitisation therapy for phobias rest on conditioning science.",
+        "Early screening helps children with Dyslexia thrive via multi-sensory phonetic instruction.",
+        "Quick table highlight: Classical Conditioning — Ivan Pavlov (Dog & Bell) (Associating CS with UCS produces CR); Operant Conditioning — B.F. Skinner (Skinner Box) (Reinforcement & punishment shape voluntary acts); Observational Learning — Albert Bandura (Bobo Doll) (Imitating observed models & vicarious reward); Insight & Latent — Köhler (Sultan) / Tolman (Rats) (Sudden cognitive restructuring & mental maps)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "शास्त्रीय अनुबंधन (पावलॉव) — तटस्थ घंटी (CS) को भोजन (UCS) के साथ बार-बार जोड़ने पर घंटी से ही लार आना (CR) — S–S अधिगम; विलोपन, स्वतः पुनःप्राप्ति, सामान्यीकरण व विभेदन।",
+        "क्रियाप्रसूत अनुबंधन (स्किनर) — जीव द्वारा स्वेच्छा से किए व्यवहार का परिणाम (पुनर्बलन बढ़ाता है, दंड घटाता है) — धनात्मक पुनर्बलन (पुरस्कार देना) व ऋणात्मक पुनर्बलन (पीड़ा हटाना)।",
+        "पुनर्बलन अनुसूचियाँ — सतत बनाम आंशिक अनुसूची — परिवर्ती अनुपात (Variable Ratio — जैसे लॉटरी/सेल्स बोनस) विलोपन के प्रति सर्वाधिक प्रतिरोधी होती है।",
+        "प्रेक्षणात्मक अधिगम (बंडुरा) — दूसरों (मॉडल) को देखकर अनुकरण से सीखना — 'बोबो डॉल प्रयोग' (अवधान, धारण, पुनरुत्पादन व अभिप्रेरण)।",
+        "अंतर्दृष्टि व अव्यक्त अधिगम — कोहलर (सुल्तान चिंपैंजी — अचानक 'आहा!' समाधान); टॉलमैन (चूहे व भूलभुलैया — संज्ञानात्मक मानचित्र बनाकर बिना तुरंत पुरस्कार के गुप्त अधिगम)।",
+        "अधिगम अक्षमता व पठन — सामान्य बुद्धि के बावजूद पढ़ने (Dyslexia), लिखने या गणित में तंत्रिका-जनित कठिनाई; उपचारात्मक शिक्षण से सुधार संभव।"
+      ],
+      "pointsEn": [
+        "Classical Conditioning (Pavlov) — Pairing neutral bell (CS) with food (UCS) elicits conditioned salivation (CR); includes Extinction, Spontaneous Recovery & Generalisation.",
+        "Operant Conditioning (Skinner) — Voluntary behaviour shaped by consequences: Positive Reinforcement (add reward) vs Negative Reinforcement (remove aversive stimulus) & Punishment.",
+        "Schedules of Reinforcement — Continuous vs Partial schedules; Variable Ratio schedule produces highest resistance to extinction.",
+        "Observational Learning (Bandura) — Learning by watching models (Bobo Doll study on aggression) involving Attention, Retention, Reproduction & Motivation.",
+        "Insight & Latent Learning — Köhler's Insight ('Aha!' problem solution by Sultan chimp) & Tolman's Latent learning (Cognitive Maps revealed upon reward).",
+        "Learning Disabilities — Neurodevelopmental difficulty in reading/writing/maths despite average IQ (e.g. Dyslexia); remediated via specialised coaching."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "तुलना तालिका: शास्त्रीय अनुबंधन (पावलॉव) बनाम क्रियाप्रसूत अनुबंधन (स्किनर) के 5 अंतर लिखें।",
+        "अवधारणा जांच: 'ऋणात्मक पुनर्बलन' व 'दंड' में अंतर एक वास्तविक दैनिक उदाहरण से सिद्ध करें।",
+        "प्रयोग सार: बोबो डॉल (बंडुरा), सुल्तान चिंपैंजी (कोहलर) व टॉलमैन के भूलभुलैया प्रयोग 3-अंक हेतु याद करें।",
+        "परीक्षा टिप: UCS, UCR, CS, CR संकेतों के साथ पावलॉव का पूरा अनुबंधन चरण लिखें।"
+      ],
+      "pointsEn": [
+        "Contrast sheet: Classical (Pavlov — involuntary S-S) vs Operant (Skinner — voluntary R-S consequence).",
+        "Concept check: Prove how Negative Reinforcement differs from Punishment with examples.",
+        "Experiments: Summarise Bandura (Bobo doll), Köhler (Sultan insight) & Tolman (Cognitive maps).",
+        "Exam tip: Trace Classical Conditioning carefully with UCS -> UCR, CS + UCS -> CR diagrams."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "अधिगम के प्रमुख सिद्धांत एवं प्रयोग",
+      "titleEn": "Major Theories & Classic Experiments of Learning",
+      "headersHi": [
+        "सिद्धांत",
+        "मनोवैज्ञानिक / प्रयोग",
+        "मुख्य तंत्र"
+      ],
+      "headersEn": [
+        "Theory",
+        "Psychologist / Study",
+        "Core Mechanism"
+      ],
+      "rowsHi": [
+        [
+          "शास्त्रीय अनुबंधन",
+          "इवान पावलॉव (कुत्ता व घंटी)",
+          "साहचर्य: CS + UCS बार-बार जोड़ने से CR"
+        ],
+        [
+          "क्रियाप्रसूत अनुबंधन",
+          "बी.एफ. स्किनर (स्किनर बॉक्स)",
+          "व्यवहार के परिणाम (पुनर्बलन / दंड)"
+        ],
+        [
+          "प्रेक्षणात्मक अधिगम",
+          "अल्बर्ट बंडुरा (बोबो डॉल)",
+          "मॉडल को देखकर अनुकरण व प्रतिरूपी पुनर्बलन"
+        ],
+        [
+          "अंतर्दृष्टि / अव्यक्त",
+          "कोहलर (सुल्तान) / टॉलमैन (चूहे)",
+          "समग्र बोध ('आहा!') व संज्ञानात्मक मानचित्र"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Classical Conditioning",
+          "Ivan Pavlov (Dog & Bell)",
+          "Associating CS with UCS produces CR"
+        ],
+        [
+          "Operant Conditioning",
+          "B.F. Skinner (Skinner Box)",
+          "Reinforcement & punishment shape voluntary acts"
+        ],
+        [
+          "Observational Learning",
+          "Albert Bandura (Bobo Doll)",
+          "Imitating observed models & vicarious reward"
+        ],
+        [
+          "Insight & Latent",
+          "Köhler (Sultan) / Tolman (Rats)",
+          "Sudden cognitive restructuring & mental maps"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'अधिगम' अध्याय के संदर्भ में 'शास्त्रीय अनुबंधन (पावलॉव)' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Classical Conditioning (Pavlov)' in the context of 'Learning'.",
+      "answerHi": "शास्त्रीय अनुबंधन (पावलॉव): तटस्थ घंटी (CS) को भोजन (UCS) के साथ बार-बार जोड़ने पर घंटी से ही लार आना (CR) — S–S अधिगम; विलोपन, स्वतः पुनःप्राप्ति, सामान्यीकरण व विभेदन।",
+      "answerEn": "Classical Conditioning (Pavlov): Pairing neutral bell (CS) with food (UCS) elicits conditioned salivation (CR); includes Extinction, Spontaneous Recovery & Generalisation."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'क्रियाप्रसूत अनुबंधन (स्किनर)' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Operant Conditioning (Skinner)'?",
+      "answerHi": "क्रियाप्रसूत अनुबंधन (स्किनर): जीव द्वारा स्वेच्छा से किए व्यवहार का परिणाम (पुनर्बलन बढ़ाता है, दंड घटाता है) — धनात्मक पुनर्बलन (पुरस्कार देना) व ऋणात्मक पुनर्बलन (पीड़ा हटाना)।",
+      "answerEn": "Operant Conditioning (Skinner): Voluntary behaviour shaped by consequences: Positive Reinforcement (add reward) vs Negative Reinforcement (remove aversive stimulus) & Punishment."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'अधिगम' में 'पुनर्बलन अनुसूचियाँ' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Schedules of Reinforcement' in 'Learning' in one sentence.",
+      "answerHi": "पुनर्बलन अनुसूचियाँ का अर्थ सतत बनाम आंशिक अनुसूची — परिवर्ती अनुपात (Variable Ratio — जैसे लॉटरी/सेल्स बोनस) विलोपन के प्रति सर्वाधिक प्रतिरोधी होती है है।",
+      "answerEn": "Schedules of Reinforcement refers to Continuous vs Partial schedules; Variable Ratio schedule produces highest resistance to extinction."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'प्रेक्षणात्मक अधिगम (बंडुरा)' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Observational Learning (Bandura)' used?",
+      "answerHi": "प्रेक्षणात्मक अधिगम (बंडुरा): दूसरों (मॉडल) को देखकर अनुकरण से सीखना — 'बोबो डॉल प्रयोग' (अवधान, धारण, पुनरुत्पादन व अभिप्रेरण)।",
+      "answerEn": "Observational Learning (Bandura): Learning by watching models (Bobo Doll study on aggression) involving Attention, Retention, Reproduction & Motivation."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'अधिगम' में 'शास्त्रीय अनुबंधन (पावलॉव)' और 'क्रियाप्रसूत अनुबंधन (स्किनर)' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Classical Conditioning (Pavlov)' and 'Operant Conditioning (Skinner)' in 'Learning'.",
+      "answerHi": "(1) शास्त्रीय अनुबंधन (पावलॉव): तटस्थ घंटी (CS) को भोजन (UCS) के साथ बार-बार जोड़ने पर घंटी से ही लार आना (CR) — S–S अधिगम; विलोपन, स्वतः पुनःप्राप्ति, सामान्यीकरण व विभेदन। (2) क्रियाप्रसूत अनुबंधन (स्किनर): जीव द्वारा स्वेच्छा से किए व्यवहार का परिणाम (पुनर्बलन बढ़ाता है, दंड घटाता है) — धनात्मक पुनर्बलन (पुरस्कार देना) व ऋणात्मक पुनर्बलन (पीड़ा हटाना)। (3) ऋणात्मक पुनर्बलन (Negative Reinforcement) दंड नहीं है! दंड किसी बुरे व्यवहार को दबाता है (जैसे जुर्माना), जबकि ऋणात्मक पुनर्बलन किसी कष्टदायक चीज (जैसे ठंड से बचने हेतु जैकेट पहनना) को हटाकर सही व्यवहार बढ़ाता है।",
+      "answerEn": "(1) Classical Conditioning (Pavlov): Pairing neutral bell (CS) with food (UCS) elicits conditioned salivation (CR); includes Extinction, Spontaneous Recovery & Generalisation. (2) Operant Conditioning (Skinner): Voluntary behaviour shaped by consequences: Positive Reinforcement (add reward) vs Negative Reinforcement (remove aversive stimulus) & Punishment. (3) Negative Reinforcement is NOT Punishment: it removes an unpleasant state to STRENGTHEN a response (e.g. wearing warm coat removes cold)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'पुनर्बलन अनुसूचियाँ' तथा 'अंतर्दृष्टि व अव्यक्त अधिगम' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Schedules of Reinforcement' and 'Insight & Latent Learning'.",
+      "answerHi": "(1) पुनर्बलन अनुसूचियाँ: सतत बनाम आंशिक अनुसूची — परिवर्ती अनुपात (Variable Ratio — जैसे लॉटरी/सेल्स बोनस) विलोपन के प्रति सर्वाधिक प्रतिरोधी होती है। (2) अंतर्दृष्टि व अव्यक्त अधिगम: कोहलर (सुल्तान चिंपैंजी — अचानक 'आहा!' समाधान); टॉलमैन (चूहे व भूलभुलैया — संज्ञानात्मक मानचित्र बनाकर बिना तुरंत पुरस्कार के गुप्त अधिगम)। (3) व्यावहारिक पक्ष: स्कूल में अच्छे काम पर स्टार/प्रशंसा 'धनात्मक पुनर्बलन' है; घंटी बजते ही कक्षा से निकलने की तत्परता 'शास्त्रीय अनुबंधन' है।",
+      "answerEn": "(1) Schedules of Reinforcement: Continuous vs Partial schedules; Variable Ratio schedule produces highest resistance to extinction. (2) Insight & Latent Learning: Köhler's Insight ('Aha!' problem solution by Sultan chimp) & Tolman's Latent learning (Cognitive Maps revealed upon reward). (3) Practical relevance: School gold stars apply Positive Reinforcement; responding automatically to school bells reflects Classical Conditioning."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'अधिगम' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Learning' in three points.",
+      "answerHi": "(1) स्कूल में अच्छे काम पर स्टार/प्रशंसा 'धनात्मक पुनर्बलन' है; घंटी बजते ही कक्षा से निकलने की तत्परता 'शास्त्रीय अनुबंधन' है। (2) टीवी व गेमिंग की हिंसा का बच्चों पर प्रभाव बंडुरा के प्रेक्षणात्मक (मॉडलिंग) अधिगम से समझा जाता है। (3) अभिक्रियात्मक अनुबंधन का उपयोग सिस्टेमैटिक डीसेंसिटाइजेशन (फोबिया/डर उपचार) और टोकन इकोनॉमी (बच्चों में अच्छी आदतें) में होता है।",
+      "answerEn": "(1) School gold stars apply Positive Reinforcement; responding automatically to school bells reflects Classical Conditioning. (2) Observational learning explains how children imitate both helpful empathy and media violence. (3) Token economies in classrooms and desensitisation therapy for phobias rest on conditioning science."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'अधिगम' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Learning'.",
+      "answerHi": "(1) तुलना तालिका: शास्त्रीय अनुबंधन (पावलॉव) बनाम क्रियाप्रसूत अनुबंधन (स्किनर) के 5 अंतर लिखें। (2) अवधारणा जांच: 'ऋणात्मक पुनर्बलन' व 'दंड' में अंतर एक वास्तविक दैनिक उदाहरण से सिद्ध करें। (3) प्रयोग सार: बोबो डॉल (बंडुरा), सुल्तान चिंपैंजी (कोहलर) व टॉलमैन के भूलभुलैया प्रयोग 3-अंक हेतु याद करें।",
+      "answerEn": "(1) Contrast sheet: Classical (Pavlov — involuntary S-S) vs Operant (Skinner — voluntary R-S consequence). (2) Concept check: Prove how Negative Reinforcement differs from Punishment with examples. (3) Experiments: Summarise Bandura (Bobo doll), Köhler (Sultan insight) & Tolman (Cognitive maps)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'अधिगम' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Learning'.",
+      "answerHi": "अधिगम अनुभव या अभ्यास से व्यवहार में आया अपेक्षाकृत स्थायी परिवर्तन है। पावलॉव का शास्त्रीय अनुबंधन, स्किनर का क्रियाप्रसूत (पुनर्बलन व दंड), बंडुरा का मॉडलिंग, व टॉलमैन/कोहलर का संज्ञानात्मक अधिगम इसके मुख्य स्तंभ हैं। मुख्य घटक: (1) ऋणात्मक पुनर्बलन (Negative Reinforcement) दंड नहीं है! दंड किसी बुरे व्यवहार को दबाता है (जैसे जुर्माना), जबकि ऋणात्मक पुनर्बलन किसी कष्टदायक चीज (जैसे ठंड से बचने हेतु जैकेट पहनना) को हटाकर सही व्यवहार बढ़ाता है। (2) अर्जित निस्सहायता (Learned Helplessness - सेलिगमैन): बार-बार अनियंत्रित असफलता या दंड मिलने पर जीव मान लेता है कि वह बच नहीं सकता और प्रयास करना बंद कर देता है। (3) आकृति प्रदान करना (Shaping): जटिल व्यवहार को छोटे-छोटे क्रमिक चरणों में पुनर्बलन देकर सिखाना (जैसे सर्कस या बोलना सिखाना)। (4) कौशल अधिगम की 3 अवस्थाएँ (पॉल फिट्स): संज्ञानात्मक (समझना), साहचर्यात्मक (त्रुटि घटते हुए अभ्यास), व स्वायत्त अवस्था (बिना सचेत प्रयास के स्वचालित निपुणता)। तुलनात्मक सारणी के अनुसार: शास्त्रीय अनुबंधन — इवान पावलॉव (कुत्ता व घंटी) (साहचर्य: CS + UCS बार-बार जोड़ने से CR); क्रियाप्रसूत अनुबंधन — बी.एफ. स्किनर (स्किनर बॉक्स) (व्यवहार के परिणाम (पुनर्बलन / दंड)); प्रेक्षणात्मक अधिगम — अल्बर्ट बंडुरा (बोबो डॉल) (मॉडल को देखकर अनुकरण व प्रतिरूपी पुनर्बलन); अंतर्दृष्टि / अव्यक्त — कोहलर (सुल्तान) / टॉलमैन (चूहे) (समग्र बोध ('आहा!') व संज्ञानात्मक मानचित्र)।",
+      "answerEn": "Learning is any relatively permanent change in behaviour produced by experience. Major paradigms include Pavlov's Classical Conditioning, Skinner's Operant Conditioning, Bandura's Observational Learning, Insight/Latent learning and Skill acquisition. Core components: (1) Negative Reinforcement is NOT Punishment: it removes an unpleasant state to STRENGTHEN a response (e.g. wearing warm coat removes cold). (2) Learned Helplessness (Seligman): Repeated inescapable shocks induce passivity and depressive resignation. (3) Shaping reinforces successive approximations toward a complex desired behaviour. (4) Paul Fitts's 3 skill stages: Cognitive -> Associative -> Autonomous (effortless mastery). Key comparison: Classical Conditioning — Ivan Pavlov (Dog & Bell) (Associating CS with UCS produces CR); Operant Conditioning — B.F. Skinner (Skinner Box) (Reinforcement & punishment shape voluntary acts); Observational Learning — Albert Bandura (Bobo Doll) (Imitating observed models & vicarious reward); Insight & Latent — Köhler (Sultan) / Tolman (Rats) (Sudden cognitive restructuring & mental maps)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'अधिगम' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Learning' with examples.",
+      "answerHi": "तुलनात्मक विवरण (अधिगम के प्रमुख सिद्धांत एवं प्रयोग): शास्त्रीय अनुबंधन — इवान पावलॉव (कुत्ता व घंटी) (साहचर्य: CS + UCS बार-बार जोड़ने से CR); क्रियाप्रसूत अनुबंधन — बी.एफ. स्किनर (स्किनर बॉक्स) (व्यवहार के परिणाम (पुनर्बलन / दंड)); प्रेक्षणात्मक अधिगम — अल्बर्ट बंडुरा (बोबो डॉल) (मॉडल को देखकर अनुकरण व प्रतिरूपी पुनर्बलन); अंतर्दृष्टि / अव्यक्त — कोहलर (सुल्तान) / टॉलमैन (चूहे) (समग्र बोध ('आहा!') व संज्ञानात्मक मानचित्र)। इसके अतिरिक्त प्रेक्षणात्मक अधिगम (बंडुरा) (दूसरों (मॉडल) को देखकर अनुकरण से सीखना — 'बोबो डॉल प्रयोग' (अवधान, धारण, पुनरुत्पादन व अभिप्रेरण)) तथा अधिगम अक्षमता व पठन (सामान्य बुद्धि के बावजूद पढ़ने (Dyslexia), लिखने या गणित में तंत्रिका-जनित कठिनाई; उपचारात्मक शिक्षण से सुधार संभव) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Major Theories & Classic Experiments of Learning): Classical Conditioning — Ivan Pavlov (Dog & Bell) (Associating CS with UCS produces CR); Operant Conditioning — B.F. Skinner (Skinner Box) (Reinforcement & punishment shape voluntary acts); Observational Learning — Albert Bandura (Bobo Doll) (Imitating observed models & vicarious reward); Insight & Latent — Köhler (Sultan) / Tolman (Rats) (Sudden cognitive restructuring & mental maps). Furthermore, Observational Learning (Bandura) (Learning by watching models (Bobo Doll study on aggression) involving Attention, Retention, Reproduction & Motivation) and Learning Disabilities (Neurodevelopmental difficulty in reading/writing/maths despite average IQ (e.g. Dyslexia); remediated via specialised coaching) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'अधिगम' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Learning' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) स्कूल में अच्छे काम पर स्टार/प्रशंसा 'धनात्मक पुनर्बलन' है; घंटी बजते ही कक्षा से निकलने की तत्परता 'शास्त्रीय अनुबंधन' है। (2) टीवी व गेमिंग की हिंसा का बच्चों पर प्रभाव बंडुरा के प्रेक्षणात्मक (मॉडलिंग) अधिगम से समझा जाता है। (3) अभिक्रियात्मक अनुबंधन का उपयोग सिस्टेमैटिक डीसेंसिटाइजेशन (फोबिया/डर उपचार) और टोकन इकोनॉमी (बच्चों में अच्छी आदतें) में होता है। (4) अंतर्दृष्टि व अव्यक्त अधिगम: कोहलर (सुल्तान चिंपैंजी — अचानक 'आहा!' समाधान); टॉलमैन (चूहे व भूलभुलैया — संज्ञानात्मक मानचित्र बनाकर बिना तुरंत पुरस्कार के गुप्त अधिगम)। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) School gold stars apply Positive Reinforcement; responding automatically to school bells reflects Classical Conditioning. (2) Observational learning explains how children imitate both helpful empathy and media violence. (3) Token economies in classrooms and desensitisation therapy for phobias rest on conditioning science. (4) Insight & Latent Learning: Köhler's Insight ('Aha!' problem solution by Sultan chimp) & Tolman's Latent learning (Cognitive Maps revealed upon reward). Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'अधिगम' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Learning'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) तुलना तालिका: शास्त्रीय अनुबंधन (पावलॉव) बनाम क्रियाप्रसूत अनुबंधन (स्किनर) के 5 अंतर लिखें। (2) अवधारणा जांच: 'ऋणात्मक पुनर्बलन' व 'दंड' में अंतर एक वास्तविक दैनिक उदाहरण से सिद्ध करें। (3) प्रयोग सार: बोबो डॉल (बंडुरा), सुल्तान चिंपैंजी (कोहलर) व टॉलमैन के भूलभुलैया प्रयोग 3-अंक हेतु याद करें। (4) परीक्षा टिप: UCS, UCR, CS, CR संकेतों के साथ पावलॉव का पूरा अनुबंधन चरण लिखें। मौखिकी हेतु सभी मुख्य शब्द (शास्त्रीय अनुबंधन (पावलॉव), क्रियाप्रसूत अनुबंधन (स्किनर), पुनर्बलन अनुसूचियाँ) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Contrast sheet: Classical (Pavlov — involuntary S-S) vs Operant (Skinner — voluntary R-S consequence). (2) Concept check: Prove how Negative Reinforcement differs from Punishment with examples. (3) Experiments: Summarise Bandura (Bobo doll), Köhler (Sultan insight) & Tolman (Cognitive maps). (4) Exam tip: Trace Classical Conditioning carefully with UCS -> UCR, CS + UCS -> CR diagrams. Keep core terms (Classical Conditioning (Pavlov), Operant Conditioning (Skinner), Schedules of Reinforcement) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'अधिगम' के अंतर्गत किसका अर्थ \"तटस्थ घंटी (CS) को भोजन (UCS) के साथ बार-बार जोड़ने पर घंटी से ही लार आना (CR) — S–S अधिगम; विलोपन, स्वतः पुनःप्राप्ति, सामान्यीकरण व विभेदन\" है?",
+      "questionEn": "Under 'Learning', which concept means \"Pairing neutral bell (CS) with food (UCS) elicits conditioned salivation (CR); includes Extinction, Spontaneous Recovery & Generalisation\"?",
+      "optionsHi": [
+        "क्रियाप्रसूत अनुबंधन (स्किनर)",
+        "पुनर्बलन अनुसूचियाँ",
+        "शास्त्रीय अनुबंधन (पावलॉव)",
+        "प्रेक्षणात्मक अधिगम (बंडुरा)"
+      ],
+      "optionsEn": [
+        "Operant Conditioning (Skinner)",
+        "Schedules of Reinforcement",
+        "Classical Conditioning (Pavlov)",
+        "Observational Learning (Bandura)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "शास्त्रीय अनुबंधन (पावलॉव): तटस्थ घंटी (CS) को भोजन (UCS) के साथ बार-बार जोड़ने पर घंटी से ही लार आना (CR) — S–S अधिगम; विलोपन, स्वतः पुनःप्राप्ति, सामान्यीकरण व विभेदन।",
+      "explanationEn": "Classical Conditioning (Pavlov): Pairing neutral bell (CS) with food (UCS) elicits conditioned salivation (CR); includes Extinction, Spontaneous Recovery & Generalisation."
+    },
+    {
+      "id": 2,
+      "questionHi": "'अधिगम' के अंतर्गत किसका अर्थ \"जीव द्वारा स्वेच्छा से किए व्यवहार का परिणाम (पुनर्बलन बढ़ाता है, दंड घटाता है) — धनात्मक पुनर्बलन (पुरस्कार देना) व ऋणात्मक पुनर्बलन (पीड़ा हटाना)\" है?",
+      "questionEn": "Under 'Learning', which concept means \"Voluntary behaviour shaped by consequences: Positive Reinforcement (add reward) vs Negative Reinforcement (remove aversive stimulus) & Punishment\"?",
+      "optionsHi": [
+        "पुनर्बलन अनुसूचियाँ",
+        "प्रेक्षणात्मक अधिगम (बंडुरा)",
+        "अंतर्दृष्टि व अव्यक्त अधिगम",
+        "क्रियाप्रसूत अनुबंधन (स्किनर)"
+      ],
+      "optionsEn": [
+        "Schedules of Reinforcement",
+        "Observational Learning (Bandura)",
+        "Insight & Latent Learning",
+        "Operant Conditioning (Skinner)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "क्रियाप्रसूत अनुबंधन (स्किनर): जीव द्वारा स्वेच्छा से किए व्यवहार का परिणाम (पुनर्बलन बढ़ाता है, दंड घटाता है) — धनात्मक पुनर्बलन (पुरस्कार देना) व ऋणात्मक पुनर्बलन (पीड़ा हटाना)।",
+      "explanationEn": "Operant Conditioning (Skinner): Voluntary behaviour shaped by consequences: Positive Reinforcement (add reward) vs Negative Reinforcement (remove aversive stimulus) & Punishment."
+    },
+    {
+      "id": 3,
+      "questionHi": "'अधिगम' के अंतर्गत किसका अर्थ \"सतत बनाम आंशिक अनुसूची — परिवर्ती अनुपात (Variable Ratio — जैसे लॉटरी/सेल्स बोनस) विलोपन के प्रति सर्वाधिक प्रतिरोधी होती है\" है?",
+      "questionEn": "Under 'Learning', which concept means \"Continuous vs Partial schedules; Variable Ratio schedule produces highest resistance to extinction\"?",
+      "optionsHi": [
+        "पुनर्बलन अनुसूचियाँ",
+        "प्रेक्षणात्मक अधिगम (बंडुरा)",
+        "अंतर्दृष्टि व अव्यक्त अधिगम",
+        "अधिगम अक्षमता व पठन"
+      ],
+      "optionsEn": [
+        "Schedules of Reinforcement",
+        "Observational Learning (Bandura)",
+        "Insight & Latent Learning",
+        "Learning Disabilities"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "पुनर्बलन अनुसूचियाँ: सतत बनाम आंशिक अनुसूची — परिवर्ती अनुपात (Variable Ratio — जैसे लॉटरी/सेल्स बोनस) विलोपन के प्रति सर्वाधिक प्रतिरोधी होती है।",
+      "explanationEn": "Schedules of Reinforcement: Continuous vs Partial schedules; Variable Ratio schedule produces highest resistance to extinction."
+    },
+    {
+      "id": 4,
+      "questionHi": "'अधिगम' के अंतर्गत किसका अर्थ \"दूसरों (मॉडल) को देखकर अनुकरण से सीखना — 'बोबो डॉल प्रयोग' (अवधान, धारण, पुनरुत्पादन व अभिप्रेरण)\" है?",
+      "questionEn": "Under 'Learning', which concept means \"Learning by watching models (Bobo Doll study on aggression) involving Attention, Retention, Reproduction & Motivation\"?",
+      "optionsHi": [
+        "अंतर्दृष्टि व अव्यक्त अधिगम",
+        "प्रेक्षणात्मक अधिगम (बंडुरा)",
+        "अधिगम अक्षमता व पठन",
+        "शास्त्रीय अनुबंधन (पावलॉव)"
+      ],
+      "optionsEn": [
+        "Insight & Latent Learning",
+        "Observational Learning (Bandura)",
+        "Learning Disabilities",
+        "Classical Conditioning (Pavlov)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "प्रेक्षणात्मक अधिगम (बंडुरा): दूसरों (मॉडल) को देखकर अनुकरण से सीखना — 'बोबो डॉल प्रयोग' (अवधान, धारण, पुनरुत्पादन व अभिप्रेरण)।",
+      "explanationEn": "Observational Learning (Bandura): Learning by watching models (Bobo Doll study on aggression) involving Attention, Retention, Reproduction & Motivation."
+    },
+    {
+      "id": 5,
+      "questionHi": "'अधिगम' के अंतर्गत किसका अर्थ \"कोहलर (सुल्तान चिंपैंजी — अचानक 'आहा!' समाधान); टॉलमैन (चूहे व भूलभुलैया — संज्ञानात्मक मानचित्र बनाकर बिना तुरंत पुरस्कार के गुप्त अधिगम)\" है?",
+      "questionEn": "Under 'Learning', which concept means \"Köhler's Insight ('Aha!' problem solution by Sultan chimp) & Tolman's Latent learning (Cognitive Maps revealed upon reward)\"?",
+      "optionsHi": [
+        "अधिगम अक्षमता व पठन",
+        "शास्त्रीय अनुबंधन (पावलॉव)",
+        "अंतर्दृष्टि व अव्यक्त अधिगम",
+        "क्रियाप्रसूत अनुबंधन (स्किनर)"
+      ],
+      "optionsEn": [
+        "Learning Disabilities",
+        "Classical Conditioning (Pavlov)",
+        "Insight & Latent Learning",
+        "Operant Conditioning (Skinner)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "अंतर्दृष्टि व अव्यक्त अधिगम: कोहलर (सुल्तान चिंपैंजी — अचानक 'आहा!' समाधान); टॉलमैन (चूहे व भूलभुलैया — संज्ञानात्मक मानचित्र बनाकर बिना तुरंत पुरस्कार के गुप्त अधिगम)।",
+      "explanationEn": "Insight & Latent Learning: Köhler's Insight ('Aha!' problem solution by Sultan chimp) & Tolman's Latent learning (Cognitive Maps revealed upon reward)."
+    },
+    {
+      "id": 6,
+      "questionHi": "'अधिगम' के अंतर्गत किसका अर्थ \"सामान्य बुद्धि के बावजूद पढ़ने (Dyslexia), लिखने या गणित में तंत्रिका-जनित कठिनाई; उपचारात्मक शिक्षण से सुधार संभव\" है?",
+      "questionEn": "Under 'Learning', which concept means \"Neurodevelopmental difficulty in reading/writing/maths despite average IQ (e.g. Dyslexia); remediated via specialised coaching\"?",
+      "optionsHi": [
+        "शास्त्रीय अनुबंधन (पावलॉव)",
+        "क्रियाप्रसूत अनुबंधन (स्किनर)",
+        "पुनर्बलन अनुसूचियाँ",
+        "अधिगम अक्षमता व पठन"
+      ],
+      "optionsEn": [
+        "Classical Conditioning (Pavlov)",
+        "Operant Conditioning (Skinner)",
+        "Schedules of Reinforcement",
+        "Learning Disabilities"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "अधिगम अक्षमता व पठन: सामान्य बुद्धि के बावजूद पढ़ने (Dyslexia), लिखने या गणित में तंत्रिका-जनित कठिनाई; उपचारात्मक शिक्षण से सुधार संभव।",
+      "explanationEn": "Learning Disabilities: Neurodevelopmental difficulty in reading/writing/maths despite average IQ (e.g. Dyslexia); remediated via specialised coaching."
+    },
+    {
+      "id": 7,
+      "questionHi": "'शास्त्रीय अनुबंधन (पावलॉव)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Classical Conditioning (Pavlov)'?",
+      "optionsHi": [
+        "तटस्थ घंटी (CS) को भोजन (UCS) के साथ बार-बार जोड़ने पर घंटी से ही लार आना (CR) — S–S अधिगम; विलोपन, स्वतः पुनःप्राप्ति, सामान्यीकरण व विभेदन",
+        "जीव द्वारा स्वेच्छा से किए व्यवहार का परिणाम (पुनर्बलन बढ़ाता है, दंड घटाता है) — धनात्मक पुनर्बलन (पुरस्कार देना) व ऋणात्मक पुनर्बलन (पीड़ा हटाना)",
+        "सतत बनाम आंशिक अनुसूची — परिवर्ती अनुपात (Variable Ratio — जैसे लॉटरी/सेल्स बोनस) विलोपन के प्रति सर्वाधिक प्रतिरोधी होती है",
+        "दूसरों (मॉडल) को देखकर अनुकरण से सीखना — 'बोबो डॉल प्रयोग' (अवधान, धारण, पुनरुत्पादन व अभिप्रेरण)"
+      ],
+      "optionsEn": [
+        "Pairing neutral bell (CS) with food (UCS) elicits conditioned salivation (CR); includes Extinction, Spontaneous Recovery & Generalisation",
+        "Voluntary behaviour shaped by consequences: Positive Reinforcement (add reward) vs Negative Reinforcement (remove aversive stimulus) & Punishment",
+        "Continuous vs Partial schedules; Variable Ratio schedule produces highest resistance to extinction",
+        "Learning by watching models (Bobo Doll study on aggression) involving Attention, Retention, Reproduction & Motivation"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: शास्त्रीय अनुबंधन (पावलॉव) का तात्पर्य तटस्थ घंटी (CS) को भोजन (UCS) के साथ बार-बार जोड़ने पर घंटी से ही लार आना (CR) — S–S अधिगम; विलोपन, स्वतः पुनःप्राप्ति, सामान्यीकरण व विभेदन है।",
+      "explanationEn": "Correct: Classical Conditioning (Pavlov) means Pairing neutral bell (CS) with food (UCS) elicits conditioned salivation (CR); includes Extinction, Spontaneous Recovery & Generalisation."
+    },
+    {
+      "id": 8,
+      "questionHi": "'क्रियाप्रसूत अनुबंधन (स्किनर)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Operant Conditioning (Skinner)'?",
+      "optionsHi": [
+        "सतत बनाम आंशिक अनुसूची — परिवर्ती अनुपात (Variable Ratio — जैसे लॉटरी/सेल्स बोनस) विलोपन के प्रति सर्वाधिक प्रतिरोधी होती है",
+        "जीव द्वारा स्वेच्छा से किए व्यवहार का परिणाम (पुनर्बलन बढ़ाता है, दंड घटाता है) — धनात्मक पुनर्बलन (पुरस्कार देना) व ऋणात्मक पुनर्बलन (पीड़ा हटाना)",
+        "दूसरों (मॉडल) को देखकर अनुकरण से सीखना — 'बोबो डॉल प्रयोग' (अवधान, धारण, पुनरुत्पादन व अभिप्रेरण)",
+        "कोहलर (सुल्तान चिंपैंजी — अचानक 'आहा!' समाधान); टॉलमैन (चूहे व भूलभुलैया — संज्ञानात्मक मानचित्र बनाकर बिना तुरंत पुरस्कार के गुप्त अधिगम)"
+      ],
+      "optionsEn": [
+        "Continuous vs Partial schedules; Variable Ratio schedule produces highest resistance to extinction",
+        "Voluntary behaviour shaped by consequences: Positive Reinforcement (add reward) vs Negative Reinforcement (remove aversive stimulus) & Punishment",
+        "Learning by watching models (Bobo Doll study on aggression) involving Attention, Retention, Reproduction & Motivation",
+        "Köhler's Insight ('Aha!' problem solution by Sultan chimp) & Tolman's Latent learning (Cognitive Maps revealed upon reward)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: क्रियाप्रसूत अनुबंधन (स्किनर) का तात्पर्य जीव द्वारा स्वेच्छा से किए व्यवहार का परिणाम (पुनर्बलन बढ़ाता है, दंड घटाता है) — धनात्मक पुनर्बलन (पुरस्कार देना) व ऋणात्मक पुनर्बलन (पीड़ा हटाना) है।",
+      "explanationEn": "Correct: Operant Conditioning (Skinner) means Voluntary behaviour shaped by consequences: Positive Reinforcement (add reward) vs Negative Reinforcement (remove aversive stimulus) & Punishment."
+    },
+    {
+      "id": 9,
+      "questionHi": "'पुनर्बलन अनुसूचियाँ' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Schedules of Reinforcement'?",
+      "optionsHi": [
+        "दूसरों (मॉडल) को देखकर अनुकरण से सीखना — 'बोबो डॉल प्रयोग' (अवधान, धारण, पुनरुत्पादन व अभिप्रेरण)",
+        "कोहलर (सुल्तान चिंपैंजी — अचानक 'आहा!' समाधान); टॉलमैन (चूहे व भूलभुलैया — संज्ञानात्मक मानचित्र बनाकर बिना तुरंत पुरस्कार के गुप्त अधिगम)",
+        "सतत बनाम आंशिक अनुसूची — परिवर्ती अनुपात (Variable Ratio — जैसे लॉटरी/सेल्स बोनस) विलोपन के प्रति सर्वाधिक प्रतिरोधी होती है",
+        "सामान्य बुद्धि के बावजूद पढ़ने (Dyslexia), लिखने या गणित में तंत्रिका-जनित कठिनाई; उपचारात्मक शिक्षण से सुधार संभव"
+      ],
+      "optionsEn": [
+        "Learning by watching models (Bobo Doll study on aggression) involving Attention, Retention, Reproduction & Motivation",
+        "Köhler's Insight ('Aha!' problem solution by Sultan chimp) & Tolman's Latent learning (Cognitive Maps revealed upon reward)",
+        "Continuous vs Partial schedules; Variable Ratio schedule produces highest resistance to extinction",
+        "Neurodevelopmental difficulty in reading/writing/maths despite average IQ (e.g. Dyslexia); remediated via specialised coaching"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: पुनर्बलन अनुसूचियाँ का तात्पर्य सतत बनाम आंशिक अनुसूची — परिवर्ती अनुपात (Variable Ratio — जैसे लॉटरी/सेल्स बोनस) विलोपन के प्रति सर्वाधिक प्रतिरोधी होती है है।",
+      "explanationEn": "Correct: Schedules of Reinforcement means Continuous vs Partial schedules; Variable Ratio schedule produces highest resistance to extinction."
+    },
+    {
+      "id": 10,
+      "questionHi": "'प्रेक्षणात्मक अधिगम (बंडुरा)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Observational Learning (Bandura)'?",
+      "optionsHi": [
+        "कोहलर (सुल्तान चिंपैंजी — अचानक 'आहा!' समाधान); टॉलमैन (चूहे व भूलभुलैया — संज्ञानात्मक मानचित्र बनाकर बिना तुरंत पुरस्कार के गुप्त अधिगम)",
+        "सामान्य बुद्धि के बावजूद पढ़ने (Dyslexia), लिखने या गणित में तंत्रिका-जनित कठिनाई; उपचारात्मक शिक्षण से सुधार संभव",
+        "तटस्थ घंटी (CS) को भोजन (UCS) के साथ बार-बार जोड़ने पर घंटी से ही लार आना (CR) — S–S अधिगम; विलोपन, स्वतः पुनःप्राप्ति, सामान्यीकरण व विभेदन",
+        "दूसरों (मॉडल) को देखकर अनुकरण से सीखना — 'बोबो डॉल प्रयोग' (अवधान, धारण, पुनरुत्पादन व अभिप्रेरण)"
+      ],
+      "optionsEn": [
+        "Köhler's Insight ('Aha!' problem solution by Sultan chimp) & Tolman's Latent learning (Cognitive Maps revealed upon reward)",
+        "Neurodevelopmental difficulty in reading/writing/maths despite average IQ (e.g. Dyslexia); remediated via specialised coaching",
+        "Pairing neutral bell (CS) with food (UCS) elicits conditioned salivation (CR); includes Extinction, Spontaneous Recovery & Generalisation",
+        "Learning by watching models (Bobo Doll study on aggression) involving Attention, Retention, Reproduction & Motivation"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: प्रेक्षणात्मक अधिगम (बंडुरा) का तात्पर्य दूसरों (मॉडल) को देखकर अनुकरण से सीखना — 'बोबो डॉल प्रयोग' (अवधान, धारण, पुनरुत्पादन व अभिप्रेरण) है।",
+      "explanationEn": "Correct: Observational Learning (Bandura) means Learning by watching models (Bobo Doll study on aggression) involving Attention, Retention, Reproduction & Motivation."
+    },
+    {
+      "id": 11,
+      "questionHi": "'अंतर्दृष्टि व अव्यक्त अधिगम' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Insight & Latent Learning'?",
+      "optionsHi": [
+        "कोहलर (सुल्तान चिंपैंजी — अचानक 'आहा!' समाधान); टॉलमैन (चूहे व भूलभुलैया — संज्ञानात्मक मानचित्र बनाकर बिना तुरंत पुरस्कार के गुप्त अधिगम)",
+        "सामान्य बुद्धि के बावजूद पढ़ने (Dyslexia), लिखने या गणित में तंत्रिका-जनित कठिनाई; उपचारात्मक शिक्षण से सुधार संभव",
+        "तटस्थ घंटी (CS) को भोजन (UCS) के साथ बार-बार जोड़ने पर घंटी से ही लार आना (CR) — S–S अधिगम; विलोपन, स्वतः पुनःप्राप्ति, सामान्यीकरण व विभेदन",
+        "जीव द्वारा स्वेच्छा से किए व्यवहार का परिणाम (पुनर्बलन बढ़ाता है, दंड घटाता है) — धनात्मक पुनर्बलन (पुरस्कार देना) व ऋणात्मक पुनर्बलन (पीड़ा हटाना)"
+      ],
+      "optionsEn": [
+        "Köhler's Insight ('Aha!' problem solution by Sultan chimp) & Tolman's Latent learning (Cognitive Maps revealed upon reward)",
+        "Neurodevelopmental difficulty in reading/writing/maths despite average IQ (e.g. Dyslexia); remediated via specialised coaching",
+        "Pairing neutral bell (CS) with food (UCS) elicits conditioned salivation (CR); includes Extinction, Spontaneous Recovery & Generalisation",
+        "Voluntary behaviour shaped by consequences: Positive Reinforcement (add reward) vs Negative Reinforcement (remove aversive stimulus) & Punishment"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: अंतर्दृष्टि व अव्यक्त अधिगम का तात्पर्य कोहलर (सुल्तान चिंपैंजी — अचानक 'आहा!' समाधान); टॉलमैन (चूहे व भूलभुलैया — संज्ञानात्मक मानचित्र बनाकर बिना तुरंत पुरस्कार के गुप्त अधिगम) है।",
+      "explanationEn": "Correct: Insight & Latent Learning means Köhler's Insight ('Aha!' problem solution by Sultan chimp) & Tolman's Latent learning (Cognitive Maps revealed upon reward)."
+    },
+    {
+      "id": 12,
+      "questionHi": "'अधिगम' की मुख्य सारणी के अनुसार \"इवान पावलॉव (कुत्ता व घंटी) — साहचर्य: CS + UCS बार-बार जोड़ने से CR\" किससे जुड़ा है?",
+      "questionEn": "According to 'Learning' summary, which matches \"Ivan Pavlov (Dog & Bell) — Associating CS with UCS produces CR\"?",
+      "optionsHi": [
+        "क्रियाप्रसूत अनुबंधन",
+        "प्रेक्षणात्मक अधिगम",
+        "शास्त्रीय अनुबंधन",
+        "अंतर्दृष्टि / अव्यक्त"
+      ],
+      "optionsEn": [
+        "Operant Conditioning",
+        "Observational Learning",
+        "Classical Conditioning",
+        "Insight & Latent"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार शास्त्रीय अनुबंधन की विशेषता 'इवान पावलॉव (कुत्ता व घंटी)' (साहचर्य: CS + UCS बार-बार जोड़ने से CR) है।",
+      "explanationEn": "From the table, Classical Conditioning corresponds to 'Ivan Pavlov (Dog & Bell)' (Associating CS with UCS produces CR)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'अधिगम' की मुख्य सारणी के अनुसार \"बी.एफ. स्किनर (स्किनर बॉक्स) — व्यवहार के परिणाम (पुनर्बलन / दंड)\" किससे जुड़ा है?",
+      "questionEn": "According to 'Learning' summary, which matches \"B.F. Skinner (Skinner Box) — Reinforcement & punishment shape voluntary acts\"?",
+      "optionsHi": [
+        "प्रेक्षणात्मक अधिगम",
+        "अंतर्दृष्टि / अव्यक्त",
+        "शास्त्रीय अनुबंधन",
+        "क्रियाप्रसूत अनुबंधन"
+      ],
+      "optionsEn": [
+        "Observational Learning",
+        "Insight & Latent",
+        "Classical Conditioning",
+        "Operant Conditioning"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार क्रियाप्रसूत अनुबंधन की विशेषता 'बी.एफ. स्किनर (स्किनर बॉक्स)' (व्यवहार के परिणाम (पुनर्बलन / दंड)) है।",
+      "explanationEn": "From the table, Operant Conditioning corresponds to 'B.F. Skinner (Skinner Box)' (Reinforcement & punishment shape voluntary acts)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'अधिगम' की मुख्य सारणी के अनुसार \"अल्बर्ट बंडुरा (बोबो डॉल) — मॉडल को देखकर अनुकरण व प्रतिरूपी पुनर्बलन\" किससे जुड़ा है?",
+      "questionEn": "According to 'Learning' summary, which matches \"Albert Bandura (Bobo Doll) — Imitating observed models & vicarious reward\"?",
+      "optionsHi": [
+        "प्रेक्षणात्मक अधिगम",
+        "अंतर्दृष्टि / अव्यक्त",
+        "शास्त्रीय अनुबंधन",
+        "क्रियाप्रसूत अनुबंधन"
+      ],
+      "optionsEn": [
+        "Observational Learning",
+        "Insight & Latent",
+        "Classical Conditioning",
+        "Operant Conditioning"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार प्रेक्षणात्मक अधिगम की विशेषता 'अल्बर्ट बंडुरा (बोबो डॉल)' (मॉडल को देखकर अनुकरण व प्रतिरूपी पुनर्बलन) है।",
+      "explanationEn": "From the table, Observational Learning corresponds to 'Albert Bandura (Bobo Doll)' (Imitating observed models & vicarious reward)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'अधिगम' की मुख्य सारणी के अनुसार \"कोहलर (सुल्तान) / टॉलमैन (चूहे) — समग्र बोध ('आहा!') व संज्ञानात्मक मानचित्र\" किससे जुड़ा है?",
+      "questionEn": "According to 'Learning' summary, which matches \"Köhler (Sultan) / Tolman (Rats) — Sudden cognitive restructuring & mental maps\"?",
+      "optionsHi": [
+        "शास्त्रीय अनुबंधन",
+        "अंतर्दृष्टि / अव्यक्त",
+        "क्रियाप्रसूत अनुबंधन",
+        "प्रेक्षणात्मक अधिगम"
+      ],
+      "optionsEn": [
+        "Classical Conditioning",
+        "Insight & Latent",
+        "Operant Conditioning",
+        "Observational Learning"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार अंतर्दृष्टि / अव्यक्त की विशेषता 'कोहलर (सुल्तान) / टॉलमैन (चूहे)' (समग्र बोध ('आहा!') व संज्ञानात्मक मानचित्र) है।",
+      "explanationEn": "From the table, Insight & Latent corresponds to 'Köhler (Sultan) / Tolman (Rats)' (Sudden cognitive restructuring & mental maps)."
+    }
+  ]
+}

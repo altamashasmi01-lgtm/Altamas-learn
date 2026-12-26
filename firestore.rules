@@ -1,0 +1,261 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Global safety net: default deny everything
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // --- GLOBAL HARDENED HELPERS ---
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isAdmin() {
+      return isSignedIn() && (
+        ('email_verified' in request.auth.token && request.auth.token.email_verified == true &&
+         'email' in request.auth.token && request.auth.token.email == 'altamashasmi01@gmail.com') ||
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid))
+      );
+    }
+
+    function isValidTimestamp(ts) {
+      return ts is timestamp && ts <= request.time;
+    }
+
+    // --- VALIDATION BLUEPRINTS ---
+    function isValidUserProfile(data) {
+      return data.userId is string && data.userId == request.auth.uid &&
+             data.displayName is string && data.displayName.size() >= 1 && data.displayName.size() <= 80 &&
+             data.studentClass is int && (data.studentClass == 11 || data.studentClass == 12) &&
+             (!('studentRoll' in data) || (data.studentRoll is string && data.studentRoll.size() <= 40)) &&
+             (!('lastClass' in data) || (data.lastClass is int && (data.lastClass == 0 || data.lastClass == 11 || data.lastClass == 12))) &&
+             (!('lastSubjectKey' in data) || (data.lastSubjectKey is string && data.lastSubjectKey.size() <= 64)) &&
+             (!('lastAdhyayNumber' in data) || (data.lastAdhyayNumber is int && data.lastAdhyayNumber >= 0 && data.lastAdhyayNumber <= 500)) &&
+             (!('lastTabIndex' in data) || (data.lastTabIndex is int && data.lastTabIndex >= 0 && data.lastTabIndex <= 5)) &&
+             isValidTimestamp(data.createdAt) &&
+             isValidTimestamp(data.updatedAt);
+    }
+
+    function isValidCloudSubject(data) {
+      return data.ownerId is string && data.ownerId.size() >= 1 && data.ownerId.size() <= 128 &&
+             data.subjectKey is string && data.subjectKey.size() >= 1 && data.subjectKey.size() <= 64 &&
+             data.subjectKey.matches('^[a-zA-Z0-9_\\-]+$') &&
+             data.titleHi is string && data.titleHi.size() >= 1 && data.titleHi.size() <= 120 &&
+             data.titleEn is string && data.titleEn.size() >= 1 && data.titleEn.size() <= 120 &&
+             (!('subtitleHi' in data) || (data.subtitleHi is string && data.subtitleHi.size() <= 200)) &&
+             (!('subtitleEn' in data) || (data.subtitleEn is string && data.subtitleEn.size() <= 200)) &&
+             data.classFilter is int && (data.classFilter == 0 || data.classFilter == 11 || data.classFilter == 12) &&
+             data.accentKey is string && data.accentKey.size() >= 1 && data.accentKey.size() <= 24 &&
+             data.published is bool && data.published == true &&
+             isValidTimestamp(data.createdAt) &&
+             isValidTimestamp(data.updatedAt);
+    }
+
+    function isValidCloudChapter(data) {
+      return data.ownerId is string && data.ownerId.size() >= 1 && data.ownerId.size() <= 128 &&
+             data.classNumber is int && (data.classNumber == 11 || data.classNumber == 12) &&
+             data.subjectKey is string && data.subjectKey.size() >= 1 && data.subjectKey.size() <= 64 &&
+             data.subjectKey.matches('^[a-zA-Z0-9_\\-]+$') &&
+             data.adhyayNumber is int && data.adhyayNumber >= 1 && data.adhyayNumber <= 500 &&
+             data.labelHi is string && data.labelHi.size() >= 1 && data.labelHi.size() <= 60 &&
+             data.labelEn is string && data.labelEn.size() >= 1 && data.labelEn.size() <= 60 &&
+             (!('bookHi' in data) || (data.bookHi is string && data.bookHi.size() <= 120)) &&
+             (!('bookEn' in data) || (data.bookEn is string && data.bookEn.size() <= 120)) &&
+             (!('sectionHi' in data) || (data.sectionHi is string && data.sectionHi.size() <= 120)) &&
+             (!('sectionEn' in data) || (data.sectionEn is string && data.sectionEn.size() <= 120)) &&
+             (!('authorHi' in data) || (data.authorHi is string && data.authorHi.size() <= 120)) &&
+             (!('authorEn' in data) || (data.authorEn is string && data.authorEn.size() <= 120)) &&
+             data.titleHi is string && data.titleHi.size() >= 1 && data.titleHi.size() <= 200 &&
+             data.titleEn is string && data.titleEn.size() >= 1 && data.titleEn.size() <= 200 &&
+             (!('subtitleHi' in data) || (data.subtitleHi is string && data.subtitleHi.size() <= 240)) &&
+             (!('subtitleEn' in data) || (data.subtitleEn is string && data.subtitleEn.size() <= 240)) &&
+             (!('summaryHi' in data) || (data.summaryHi is string && data.summaryHi.size() <= 4000)) &&
+             (!('summaryEn' in data) || (data.summaryEn is string && data.summaryEn.size() <= 4000)) &&
+             (!('notes' in data) || (data.notes is list && data.notes.size() <= 20 && (data.notes.size() == 0 || data.notes[0] is map))) &&
+             data.published is bool && data.published == true &&
+             isValidTimestamp(data.createdAt) &&
+             isValidTimestamp(data.updatedAt);
+    }
+
+    function isValidCloudChapterOverlay(data) {
+      return data.ownerId is string && data.ownerId.size() >= 1 && data.ownerId.size() <= 128 &&
+             data.chapterKey is string && data.chapterKey.size() >= 1 && data.chapterKey.size() <= 80 &&
+             data.chapterKey.matches('^[a-zA-Z0-9_\\-]+$') &&
+             data.extraNotes is list && data.extraNotes.size() <= 50 && (data.extraNotes.size() == 0 || data.extraNotes[0] is map) &&
+             data.extraQuestions is list && data.extraQuestions.size() <= 100 && (data.extraQuestions.size() == 0 || data.extraQuestions[0] is map) &&
+             data.extraQuiz is list && data.extraQuiz.size() <= 100 && (data.extraQuiz.size() == 0 || data.extraQuiz[0] is map) &&
+             data.published is bool && data.published == true &&
+             isValidTimestamp(data.createdAt) &&
+             isValidTimestamp(data.updatedAt);
+    }
+
+    function isValidCloudNotice(data) {
+      return data.ownerId is string && data.ownerId.size() >= 1 && data.ownerId.size() <= 128 &&
+             data.titleHi is string && data.titleHi.size() >= 1 && data.titleHi.size() <= 160 &&
+             data.titleEn is string && data.titleEn.size() >= 1 && data.titleEn.size() <= 160 &&
+             data.messageHi is string && data.messageHi.size() >= 1 && data.messageHi.size() <= 1500 &&
+             data.messageEn is string && data.messageEn.size() >= 1 && data.messageEn.size() <= 1500 &&
+             data.classFilter is int && (data.classFilter == 0 || data.classFilter == 11 || data.classFilter == 12) &&
+             data.published is bool && data.published == true &&
+             isValidTimestamp(data.createdAt) &&
+             isValidTimestamp(data.updatedAt);
+    }
+
+    // --- 1. USERS (strict owner-only PII & study progress isolation) ---
+    match /users/{userId} {
+      allow get: if isSignedIn() && isValidId(userId) && request.auth.uid == userId;
+      allow list: if isSignedIn() && request.auth.uid == userId;
+
+      allow create: if isSignedIn() &&
+                       isValidId(userId) &&
+                       request.auth.uid == userId &&
+                       incoming().keys().hasAll(['userId', 'displayName', 'studentClass', 'createdAt', 'updatedAt']) &&
+                       incoming().keys().hasOnly([
+                         'userId', 'displayName', 'studentClass', 'studentRoll',
+                         'lastClass', 'lastSubjectKey', 'lastAdhyayNumber', 'lastTabIndex',
+                         'createdAt', 'updatedAt'
+                       ]) &&
+                       isValidUserProfile(incoming());
+
+      allow update: if isSignedIn() &&
+                       isValidId(userId) &&
+                       request.auth.uid == userId &&
+                       isValidUserProfile(incoming()) &&
+                       incoming().userId == existing().userId &&
+                       incoming().createdAt == existing().createdAt &&
+                       incoming().diff(existing()).affectedKeys().hasOnly([
+                         'displayName', 'studentClass', 'studentRoll',
+                         'lastClass', 'lastSubjectKey', 'lastAdhyayNumber', 'lastTabIndex',
+                         'updatedAt'
+                       ]);
+
+      allow delete: if isSignedIn() && isValidId(userId) && request.auth.uid == userId;
+    }
+
+    // --- 2. ADMINS (read-only self check; client writes blocked) ---
+    match /admins/{adminUid} {
+      allow get: if isSignedIn() && isValidId(adminUid) && request.auth.uid == adminUid;
+      allow list, create, update, delete: if false;
+    }
+
+    // --- 3. SUBJECTS (published readable by signed-in users; writable only by verified Admin) ---
+    match /subjects/{subjectId} {
+      allow get: if isSignedIn() && isValidId(subjectId) && (existing().published == true || isAdmin());
+      allow list: if isSignedIn() && existing().published == true;
+
+      allow create: if isSignedIn() &&
+                       isValidId(subjectId) &&
+                       incoming().ownerId == request.auth.uid &&
+                       incoming().keys().hasAll(['ownerId', 'subjectKey', 'titleHi', 'titleEn', 'classFilter', 'accentKey', 'published', 'createdAt', 'updatedAt']) &&
+                       incoming().keys().hasOnly(['ownerId', 'subjectKey', 'titleHi', 'titleEn', 'subtitleHi', 'subtitleEn', 'classFilter', 'accentKey', 'published', 'createdAt', 'updatedAt']) &&
+                       isValidCloudSubject(incoming()) &&
+                       isAdmin();
+
+      allow update: if isSignedIn() &&
+                       isValidId(subjectId) &&
+                       isValidCloudSubject(incoming()) &&
+                       incoming().ownerId == existing().ownerId &&
+                       incoming().createdAt == existing().createdAt &&
+                       incoming().diff(existing()).affectedKeys().hasOnly(['subjectKey', 'titleHi', 'titleEn', 'subtitleHi', 'subtitleEn', 'classFilter', 'accentKey', 'published', 'updatedAt']) &&
+                       isAdmin();
+
+      allow delete: if isSignedIn() && isValidId(subjectId) && isAdmin();
+    }
+
+    // --- 4. CHAPTERS (published readable by signed-in users; writable only by verified Admin) ---
+    match /chapters/{chapterId} {
+      allow get: if isSignedIn() && isValidId(chapterId) && (existing().published == true || isAdmin());
+      allow list: if isSignedIn() && existing().published == true;
+
+      allow create: if isSignedIn() &&
+                       isValidId(chapterId) &&
+                       incoming().ownerId == request.auth.uid &&
+                       incoming().keys().hasAll(['ownerId', 'classNumber', 'subjectKey', 'adhyayNumber', 'labelHi', 'labelEn', 'titleHi', 'titleEn', 'published', 'createdAt', 'updatedAt']) &&
+                       incoming().keys().hasOnly([
+                         'ownerId', 'classNumber', 'subjectKey', 'adhyayNumber',
+                         'labelHi', 'labelEn', 'bookHi', 'bookEn', 'sectionHi', 'sectionEn',
+                         'authorHi', 'authorEn', 'titleHi', 'titleEn', 'subtitleHi', 'subtitleEn',
+                         'summaryHi', 'summaryEn', 'notes', 'published', 'createdAt', 'updatedAt'
+                       ]) &&
+                       isValidCloudChapter(incoming()) &&
+                       isAdmin();
+
+      allow update: if isSignedIn() &&
+                       isValidId(chapterId) &&
+                       isValidCloudChapter(incoming()) &&
+                       incoming().ownerId == existing().ownerId &&
+                       incoming().createdAt == existing().createdAt &&
+                       incoming().diff(existing()).affectedKeys().hasOnly([
+                         'classNumber', 'subjectKey', 'adhyayNumber',
+                         'labelHi', 'labelEn', 'bookHi', 'bookEn', 'sectionHi', 'sectionEn',
+                         'authorHi', 'authorEn', 'titleHi', 'titleEn', 'subtitleHi', 'subtitleEn',
+                         'summaryHi', 'summaryEn', 'notes', 'published', 'updatedAt'
+                       ]) &&
+                       isAdmin();
+
+      allow delete: if isSignedIn() && isValidId(chapterId) && isAdmin();
+    }
+
+    // --- 5. CHAPTER OVERLAYS (extra notes, Q&A, MCQs on any chapter) ---
+    match /chapter_overlays/{overlayId} {
+      allow get: if isSignedIn() && isValidId(overlayId) && (existing().published == true || isAdmin());
+      allow list: if isSignedIn() && existing().published == true;
+
+      allow create: if isSignedIn() &&
+                       isValidId(overlayId) &&
+                       incoming().ownerId == request.auth.uid &&
+                       incoming().keys().hasAll(['ownerId', 'chapterKey', 'extraNotes', 'extraQuestions', 'extraQuiz', 'published', 'createdAt', 'updatedAt']) &&
+                       incoming().keys().hasOnly(['ownerId', 'chapterKey', 'extraNotes', 'extraQuestions', 'extraQuiz', 'published', 'createdAt', 'updatedAt']) &&
+                       isValidCloudChapterOverlay(incoming()) &&
+                       isAdmin();
+
+      allow update: if isSignedIn() &&
+                       isValidId(overlayId) &&
+                       isValidCloudChapterOverlay(incoming()) &&
+                       incoming().ownerId == existing().ownerId &&
+                       incoming().createdAt == existing().createdAt &&
+                       incoming().diff(existing()).affectedKeys().hasOnly(['chapterKey', 'extraNotes', 'extraQuestions', 'extraQuiz', 'published', 'updatedAt']) &&
+                       isAdmin();
+
+      allow delete: if isSignedIn() && isValidId(overlayId) && isAdmin();
+    }
+
+    // --- 6. NOTICES (announcements published by Admin) ---
+    match /notices/{noticeId} {
+      allow get: if isSignedIn() && isValidId(noticeId) && (existing().published == true || isAdmin());
+      allow list: if isSignedIn() && existing().published == true;
+
+      allow create: if isSignedIn() &&
+                       isValidId(noticeId) &&
+                       incoming().ownerId == request.auth.uid &&
+                       incoming().keys().hasAll(['ownerId', 'titleHi', 'titleEn', 'messageHi', 'messageEn', 'classFilter', 'published', 'createdAt', 'updatedAt']) &&
+                       incoming().keys().hasOnly(['ownerId', 'titleHi', 'titleEn', 'messageHi', 'messageEn', 'classFilter', 'published', 'createdAt', 'updatedAt']) &&
+                       isValidCloudNotice(incoming()) &&
+                       isAdmin();
+
+      allow update: if isSignedIn() &&
+                       isValidId(noticeId) &&
+                       isValidCloudNotice(incoming()) &&
+                       incoming().ownerId == existing().ownerId &&
+                       incoming().createdAt == existing().createdAt &&
+                       incoming().diff(existing()).affectedKeys().hasOnly(['titleHi', 'titleEn', 'messageHi', 'messageEn', 'classFilter', 'published', 'updatedAt']) &&
+                       isAdmin();
+
+      allow delete: if isSignedIn() && isValidId(noticeId) && isAdmin();
+    }
+  }
+}

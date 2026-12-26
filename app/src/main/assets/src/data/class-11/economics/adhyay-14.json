@@ -1,0 +1,596 @@
+{
+  "classNumber": 11,
+  "subjectKey": "economics",
+  "adhyayNumber": 14,
+  "labelHi": "अध्याय 14",
+  "labelEn": "Chapter 14",
+  "bookHi": "व्यष्टि अर्थशास्त्र — एक परिचय",
+  "bookEn": "Introductory Microeconomics",
+  "sectionHi": "प्रायोगिक व प्रोजेक्ट",
+  "sectionEn": "Project & Practical",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "कक्षा 11 अर्थशास्त्र प्रोजेक्ट एवं वाइवा गाइड",
+  "titleEn": "Class 11 Economics Project Work & Viva Guide",
+  "subtitleHi": "उपभोक्ता व्यवहार, बाजार संतुलन, उत्पादन लागत व स्थानीय सर्वेक्षण प्रोजेक्ट",
+  "subtitleEn": "Practical surveys on consumer choice, PPC, market equilibrium & local pricing",
+  "summaryHi": "CBSE कक्षा 11 अर्थशास्त्र में 20 अंकों का प्रोजेक्ट कार्य अनिवार्य है। इसमें सांख्यिकी सर्वेक्षण व व्यष्टि अर्थशास्त्र सिद्धांतों (माँग लोच, लागत, बाजार प्रतिस्पर्धा, MSP) को वास्तविक डेटा से जोड़कर प्रस्तुत किया जाता है।",
+  "summaryEn": "CBSE Class 11 Economics includes a 20-mark Project bridging Statistics and Microeconomics—covering demand elasticity, cost sheets, market structures or local agricultural pricing through structured surveys and viva.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "CBSE प्रोजेक्ट अंक विभाजन (20 अंक)",
+      "termEn": "CBSE 20-Mark Rubric",
+      "meaningHi": "विषय प्रासंगिकता (3), शोध पद्धति व आँकड़े (6), विश्लेषण व प्रस्तुति (6), तथा वाइवा/मौखिकी (5)",
+      "meaningEn": "Relevance of topic (3), Research/Data methodology (6), Analysis & presentation (6), Viva-voce (5)"
+    },
+    {
+      "termHi": "श्रेष्ठ प्रोजेक्ट विषय",
+      "termEn": "Top NCERT/CBSE Topics",
+      "meaningHi": "1. वस्तु की माँग की लोच सर्वेक्षण, 2. स्थानीय बाजार संरचना व प्रतिस्पर्धा, 3. MSP व कृषि उपज, 4. सहकारी व सोलर अर्थव्यवस्था",
+      "meaningEn": "Demand elasticity of household items, Local market competition, MSP & farmer income, Solar/Dairy cooperative economics"
+    },
+    {
+      "termHi": "प्रश्नावली व प्राथमिक आँकड़े",
+      "termEn": "Primary Survey Integration",
+      "meaningHi": "कम से कम 20 उपभोक्ताओं/दुकानदारों से कीमत बदलाव पर खरीदारी प्रतिक्रिया जानकर वास्तविक माँग वक्र व Ed निकालना",
+      "meaningEn": "Collect price-response data from 20 buyers/sellers to construct real demand schedules & compute Ed"
+    },
+    {
+      "termHi": "लागत व लाभ विश्लेषण प्रोजेक्ट",
+      "termEn": "Cost & Revenue Case Study",
+      "meaningHi": "किसी स्थानीय बेकरी/दर्जी/चाय स्टॉल की TFC (किराया), TVC (सामग्री/श्रम) व ब्रेक-ईवन बिंदु की गणना",
+      "meaningEn": "Measure TFC (rent/oven), TVC (flour/milk/wages) and Break-even sales for a local micro-enterprise"
+    },
+    {
+      "termHi": "प्रस्तुतीकरण व आरेख",
+      "termEn": "Charts & Diagrams",
+      "meaningHi": "रंगीन ग्राफ पेपर पर दंड/पाई आरेख, माँग वक्र और स्पष्ट निष्कर्ष बॉक्स जोड़ना",
+      "meaningEn": "Include neat Pie/Bar diagrams, plotted Demand/Cost curves and highlighted executive takeaways"
+    },
+    {
+      "termHi": "वाइवा (Viva) तैयारी",
+      "termEn": "Viva-Voce Readiness",
+      "meaningHi": "प्रोजेक्ट में प्रयुक्त सिद्धांत (जैसे 'आपने इस वस्तु को बेलोचदार क्यों कहा?', 'अवसर लागत क्या है?') के त्वरित उत्तर",
+      "meaningEn": "Prepare crisp answers linking survey findings back to Ed, Opportunity Cost, PPC and Market Equilibrium"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "CBSE कक्षा 11 अर्थशास्त्र में 20 अंकों का प्रोजेक्ट कार्य अनिवार्य है। इसमें सांख्यिकी सर्वेक्षण व व्यष्टि अर्थशास्त्र सिद्धांतों (माँग लोच, लागत, बाजार प्रतिस्पर्धा, MSP) को वास्तविक डेटा से जोड़कर प्रस्तुत किया जाता है।",
+        "पुस्तक संदर्भ: 'व्यष्टि अर्थशास्त्र — एक परिचय' (प्रायोगिक व प्रोजेक्ट) के अंतर्गत 'कक्षा 11 अर्थशास्त्र प्रोजेक्ट एवं वाइवा गाइड' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: CBSE प्रोजेक्ट अंक विभाजन (20 अंक) — विषय प्रासंगिकता (3), शोध पद्धति व आँकड़े (6), विश्लेषण व प्रस्तुति (6), तथा वाइवा/मौखिकी (5)।",
+        "पूरक सिद्धांत: श्रेष्ठ प्रोजेक्ट विषय — 1. वस्तु की माँग की लोच सर्वेक्षण, 2. स्थानीय बाजार संरचना व प्रतिस्पर्धा, 3. MSP व कृषि उपज, 4. सहकारी व सोलर अर्थव्यवस्था।"
+      ],
+      "pointsEn": [
+        "CBSE Class 11 Economics includes a 20-mark Project bridging Statistics and Microeconomics—covering demand elasticity, cost sheets, market structures or local agricultural pricing through structured surveys and viva.",
+        "Textbook context: Within 'Introductory Microeconomics' (Project & Practical), 'Class 11 Economics Project Work & Viva Guide' builds foundational mastery.",
+        "Core concept: CBSE 20-Mark Rubric — Relevance of topic (3), Research/Data methodology (6), Analysis & presentation (6), Viva-voce (5).",
+        "Supporting idea: Top NCERT/CBSE Topics — Demand elasticity of household items, Local market competition, MSP & farmer income, Solar/Dairy cooperative economics."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "प्रोजेक्ट लगभग 3,500–4,000 शब्दों (20–30 पृष्ठों) का हस्तलिखित होना चाहिए जिसमें प्रमाण-पत्र, आभार, अनुक्रमणिका व निष्कर्ष शामिल हों।",
+        "स्थानीय सब्जी या किराना दुकान पर 'कीमत 20% बढ़ने पर ग्राहकों की माँग में क्या परिवर्तन आया?' से वास्तविक Ed निकाला जा सकता है।",
+        "असमान आय वाले 2 परिवार वर्गों (उच्च बनाम निम्न आय) में एक ही वस्तु की माँग लोच तुलना अत्यंत प्रभावशाली प्रोजेक्ट बनता है।",
+        "सहायक सामग्री में समाचार पत्र कतरन, फोटो (सर्वेक्षण के समय) व खाली प्रश्नावली जोड़ें।"
+      ],
+      "pointsEn": [
+        "Standard CBSE file (~20–30 handwritten pages) includes Certificate, Acknowledgement, Index, Analysis, Findings and Bibliography.",
+        "Track how local shoppers adjust milk/fruit/snack purchases when prices rise 20% to measure empirical Ed.",
+        "Comparing elasticity across income groups makes microeconomic theory come alive.",
+        "Include brief photo evidence, price tables and blank questionnaires in the appendix."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "अमूल या स्थानीय डेयरी बूथ का अध्ययन सहकारी अर्थशास्त्र और मूल्य स्थिरता का सुंदर उदाहरण प्रस्तुत करता है।",
+        "सौर पैनल अपनाने वाले घरों का लागत-लाभ विश्लेषण (अधिक प्रारंभिक TFC बनाम शून्य TVC बिजली) आधुनिक विषय है।",
+        "स्थानीय मंडी में MSP और वास्तविक बिक्री मूल्य का अंतर भारत की कृषि अर्थव्यवस्था से सीधा जोड़ता है।",
+        "वाइवा में 'सकारात्मक व आदर्शक कथन' का उदाहरण अपने प्रोजेक्ट डेटा से देना चाहिए।",
+        "सारणी त्वरित बिंदु: विषय व कार्यप्रणाली — 3 + 6 अंक (स्पष्ट उद्देश्य, 20–30 प्रश्नावली सर्वेक्षण); सांख्यिकीय विश्लेषण — 6 अंक (माध्य, प्रतिशत, दंड/पाई व माँग/लागत ग्राफ); मौखिकी (Viva-Voce) — 5 अंक (प्रोजेक्ट से जुड़े व्यष्टि व सांख्यिकी प्रश्न); लोकप्रिय विषय — बेकरी लागत / माँग लोच (TFC-TVC गणना व वास्तविक कीमत-माँग विश्लेषण)।"
+      ],
+      "pointsEn": [
+        "Studying an Amul/Mother Dairy booth illustrates pricing stability and cooperative distribution.",
+        "Rooftop solar cost-benefit (high initial fixed outlay vs near-zero monthly running cost) is an engaging modern case.",
+        "Comparing local mandi prices against statutory MSP connects rural markets to Price Floor theory.",
+        "Use your own project survey to give one Positive and one Normative statement in Viva.",
+        "Quick table highlight: Topic & Data Collection — 3 + 6 Marks (Clear problem & 20–30 primary survey sheets); Analysis & Visuals — 6 Marks (Means, percentages, charts & economic curves); Viva-Voce — 5 Marks (Conceptual clarity linking data to theory); Top Case Ideas — Cost Sheet / Elasticity (Real micro-business TFC/TVC or local Ed survey)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "CBSE प्रोजेक्ट अंक विभाजन (20 अंक) — विषय प्रासंगिकता (3), शोध पद्धति व आँकड़े (6), विश्लेषण व प्रस्तुति (6), तथा वाइवा/मौखिकी (5)।",
+        "श्रेष्ठ प्रोजेक्ट विषय — 1. वस्तु की माँग की लोच सर्वेक्षण, 2. स्थानीय बाजार संरचना व प्रतिस्पर्धा, 3. MSP व कृषि उपज, 4. सहकारी व सोलर अर्थव्यवस्था।",
+        "प्रश्नावली व प्राथमिक आँकड़े — कम से कम 20 उपभोक्ताओं/दुकानदारों से कीमत बदलाव पर खरीदारी प्रतिक्रिया जानकर वास्तविक माँग वक्र व Ed निकालना।",
+        "लागत व लाभ विश्लेषण प्रोजेक्ट — किसी स्थानीय बेकरी/दर्जी/चाय स्टॉल की TFC (किराया), TVC (सामग्री/श्रम) व ब्रेक-ईवन बिंदु की गणना।",
+        "प्रस्तुतीकरण व आरेख — रंगीन ग्राफ पेपर पर दंड/पाई आरेख, माँग वक्र और स्पष्ट निष्कर्ष बॉक्स जोड़ना।",
+        "वाइवा (Viva) तैयारी — प्रोजेक्ट में प्रयुक्त सिद्धांत (जैसे 'आपने इस वस्तु को बेलोचदार क्यों कहा?', 'अवसर लागत क्या है?') के त्वरित उत्तर।"
+      ],
+      "pointsEn": [
+        "CBSE 20-Mark Rubric — Relevance of topic (3), Research/Data methodology (6), Analysis & presentation (6), Viva-voce (5).",
+        "Top NCERT/CBSE Topics — Demand elasticity of household items, Local market competition, MSP & farmer income, Solar/Dairy cooperative economics.",
+        "Primary Survey Integration — Collect price-response data from 20 buyers/sellers to construct real demand schedules & compute Ed.",
+        "Cost & Revenue Case Study — Measure TFC (rent/oven), TVC (flour/milk/wages) and Break-even sales for a local micro-enterprise.",
+        "Charts & Diagrams — Include neat Pie/Bar diagrams, plotted Demand/Cost curves and highlighted executive takeaways.",
+        "Viva-Voce Readiness — Prepare crisp answers linking survey findings back to Ed, Opportunity Cost, PPC and Market Equilibrium."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "फाइल चेकलिस्ट: मुखपृष्ठ, प्रमाण-पत्र, आभार, विषय-सूची, परिचय, आँकड़ा सारणियाँ, 4 ग्राफ, निष्कर्ष व ग्रंथसूची।",
+        "प्रमुख प्रश्न अभ्यास: 'आपके प्रोजेक्ट में अवसर लागत कहाँ दिखती है?' — उत्तर पहले से तैयार रखें।",
+        "गणना जाँच: अपने प्रोजेक्ट की सभी प्रतिशत, औसत व सूचकांक गणनाएँ दो बार जाँच लें।",
+        "वाइवा टिप: किसी दूसरे के डेटा की नकल करने के बजाय अपने इलाके के वास्तविक आँकड़े समझाएँ।"
+      ],
+      "pointsEn": [
+        "File checklist: Cover, Certificate, Acknowledgement, Index, Intro, Methodology, Tables, 4 Charts, Findings, Bibliography.",
+        "Viva drill: Be ready to apply Opportunity Cost, Ed and Equilibrium to your chosen product/service.",
+        "Audit math: Double-check every % share, Mean and Elasticity ratio in your tables.",
+        "Viva tip: Speak authentically about what surprised you during your local interviews."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "कक्षा 11 अर्थशास्त्र प्रोजेक्ट अंक व विषय तालिका",
+      "titleEn": "Class 11 Economics Project Rubric & Topics",
+      "headersHi": [
+        "घटक / विषय",
+        "अंक / विधि",
+        "मुख्य अपेक्षा"
+      ],
+      "headersEn": [
+        "Component / Topic",
+        "Weight / Tool",
+        "Key Expectation"
+      ],
+      "rowsHi": [
+        [
+          "विषय व कार्यप्रणाली",
+          "3 + 6 अंक",
+          "स्पष्ट उद्देश्य, 20–30 प्रश्नावली सर्वेक्षण"
+        ],
+        [
+          "सांख्यिकीय विश्लेषण",
+          "6 अंक",
+          "माध्य, प्रतिशत, दंड/पाई व माँग/लागत ग्राफ"
+        ],
+        [
+          "मौखिकी (Viva-Voce)",
+          "5 अंक",
+          "प्रोजेक्ट से जुड़े व्यष्टि व सांख्यिकी प्रश्न"
+        ],
+        [
+          "लोकप्रिय विषय",
+          "बेकरी लागत / माँग लोच",
+          "TFC-TVC गणना व वास्तविक कीमत-माँग विश्लेषण"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Topic & Data Collection",
+          "3 + 6 Marks",
+          "Clear problem & 20–30 primary survey sheets"
+        ],
+        [
+          "Analysis & Visuals",
+          "6 Marks",
+          "Means, percentages, charts & economic curves"
+        ],
+        [
+          "Viva-Voce",
+          "5 Marks",
+          "Conceptual clarity linking data to theory"
+        ],
+        [
+          "Top Case Ideas",
+          "Cost Sheet / Elasticity",
+          "Real micro-business TFC/TVC or local Ed survey"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'कक्षा 11 अर्थशास्त्र प्रोजेक्ट एवं वाइवा गाइड' अध्याय के संदर्भ में 'CBSE प्रोजेक्ट अंक विभाजन (20 अंक)' को परिभाषित कीजिए।",
+      "questionEn": "Define 'CBSE 20-Mark Rubric' in the context of 'Class 11 Economics Project Work & Viva Guide'.",
+      "answerHi": "CBSE प्रोजेक्ट अंक विभाजन (20 अंक): विषय प्रासंगिकता (3), शोध पद्धति व आँकड़े (6), विश्लेषण व प्रस्तुति (6), तथा वाइवा/मौखिकी (5)।",
+      "answerEn": "CBSE 20-Mark Rubric: Relevance of topic (3), Research/Data methodology (6), Analysis & presentation (6), Viva-voce (5)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'श्रेष्ठ प्रोजेक्ट विषय' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Top NCERT/CBSE Topics'?",
+      "answerHi": "श्रेष्ठ प्रोजेक्ट विषय: 1. वस्तु की माँग की लोच सर्वेक्षण, 2. स्थानीय बाजार संरचना व प्रतिस्पर्धा, 3. MSP व कृषि उपज, 4. सहकारी व सोलर अर्थव्यवस्था।",
+      "answerEn": "Top NCERT/CBSE Topics: Demand elasticity of household items, Local market competition, MSP & farmer income, Solar/Dairy cooperative economics."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'कक्षा 11 अर्थशास्त्र प्रोजेक्ट एवं वाइवा गाइड' में 'प्रश्नावली व प्राथमिक आँकड़े' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Primary Survey Integration' in 'Class 11 Economics Project Work & Viva Guide' in one sentence.",
+      "answerHi": "प्रश्नावली व प्राथमिक आँकड़े का अर्थ कम से कम 20 उपभोक्ताओं/दुकानदारों से कीमत बदलाव पर खरीदारी प्रतिक्रिया जानकर वास्तविक माँग वक्र व Ed निकालना है।",
+      "answerEn": "Primary Survey Integration refers to Collect price-response data from 20 buyers/sellers to construct real demand schedules & compute Ed."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'लागत व लाभ विश्लेषण प्रोजेक्ट' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Cost & Revenue Case Study' used?",
+      "answerHi": "लागत व लाभ विश्लेषण प्रोजेक्ट: किसी स्थानीय बेकरी/दर्जी/चाय स्टॉल की TFC (किराया), TVC (सामग्री/श्रम) व ब्रेक-ईवन बिंदु की गणना।",
+      "answerEn": "Cost & Revenue Case Study: Measure TFC (rent/oven), TVC (flour/milk/wages) and Break-even sales for a local micro-enterprise."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'कक्षा 11 अर्थशास्त्र प्रोजेक्ट एवं वाइवा गाइड' में 'CBSE प्रोजेक्ट अंक विभाजन (20 अंक)' और 'श्रेष्ठ प्रोजेक्ट विषय' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'CBSE 20-Mark Rubric' and 'Top NCERT/CBSE Topics' in 'Class 11 Economics Project Work & Viva Guide'.",
+      "answerHi": "(1) CBSE प्रोजेक्ट अंक विभाजन (20 अंक): विषय प्रासंगिकता (3), शोध पद्धति व आँकड़े (6), विश्लेषण व प्रस्तुति (6), तथा वाइवा/मौखिकी (5)। (2) श्रेष्ठ प्रोजेक्ट विषय: 1. वस्तु की माँग की लोच सर्वेक्षण, 2. स्थानीय बाजार संरचना व प्रतिस्पर्धा, 3. MSP व कृषि उपज, 4. सहकारी व सोलर अर्थव्यवस्था। (3) प्रोजेक्ट लगभग 3,500–4,000 शब्दों (20–30 पृष्ठों) का हस्तलिखित होना चाहिए जिसमें प्रमाण-पत्र, आभार, अनुक्रमणिका व निष्कर्ष शामिल हों।",
+      "answerEn": "(1) CBSE 20-Mark Rubric: Relevance of topic (3), Research/Data methodology (6), Analysis & presentation (6), Viva-voce (5). (2) Top NCERT/CBSE Topics: Demand elasticity of household items, Local market competition, MSP & farmer income, Solar/Dairy cooperative economics. (3) Standard CBSE file (~20–30 handwritten pages) includes Certificate, Acknowledgement, Index, Analysis, Findings and Bibliography."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'प्रश्नावली व प्राथमिक आँकड़े' तथा 'प्रस्तुतीकरण व आरेख' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Primary Survey Integration' and 'Charts & Diagrams'.",
+      "answerHi": "(1) प्रश्नावली व प्राथमिक आँकड़े: कम से कम 20 उपभोक्ताओं/दुकानदारों से कीमत बदलाव पर खरीदारी प्रतिक्रिया जानकर वास्तविक माँग वक्र व Ed निकालना। (2) प्रस्तुतीकरण व आरेख: रंगीन ग्राफ पेपर पर दंड/पाई आरेख, माँग वक्र और स्पष्ट निष्कर्ष बॉक्स जोड़ना। (3) व्यावहारिक पक्ष: अमूल या स्थानीय डेयरी बूथ का अध्ययन सहकारी अर्थशास्त्र और मूल्य स्थिरता का सुंदर उदाहरण प्रस्तुत करता है।",
+      "answerEn": "(1) Primary Survey Integration: Collect price-response data from 20 buyers/sellers to construct real demand schedules & compute Ed. (2) Charts & Diagrams: Include neat Pie/Bar diagrams, plotted Demand/Cost curves and highlighted executive takeaways. (3) Practical relevance: Studying an Amul/Mother Dairy booth illustrates pricing stability and cooperative distribution."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'कक्षा 11 अर्थशास्त्र प्रोजेक्ट एवं वाइवा गाइड' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Class 11 Economics Project Work & Viva Guide' in three points.",
+      "answerHi": "(1) अमूल या स्थानीय डेयरी बूथ का अध्ययन सहकारी अर्थशास्त्र और मूल्य स्थिरता का सुंदर उदाहरण प्रस्तुत करता है। (2) सौर पैनल अपनाने वाले घरों का लागत-लाभ विश्लेषण (अधिक प्रारंभिक TFC बनाम शून्य TVC बिजली) आधुनिक विषय है। (3) स्थानीय मंडी में MSP और वास्तविक बिक्री मूल्य का अंतर भारत की कृषि अर्थव्यवस्था से सीधा जोड़ता है।",
+      "answerEn": "(1) Studying an Amul/Mother Dairy booth illustrates pricing stability and cooperative distribution. (2) Rooftop solar cost-benefit (high initial fixed outlay vs near-zero monthly running cost) is an engaging modern case. (3) Comparing local mandi prices against statutory MSP connects rural markets to Price Floor theory."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'कक्षा 11 अर्थशास्त्र प्रोजेक्ट एवं वाइवा गाइड' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Class 11 Economics Project Work & Viva Guide'.",
+      "answerHi": "(1) फाइल चेकलिस्ट: मुखपृष्ठ, प्रमाण-पत्र, आभार, विषय-सूची, परिचय, आँकड़ा सारणियाँ, 4 ग्राफ, निष्कर्ष व ग्रंथसूची। (2) प्रमुख प्रश्न अभ्यास: 'आपके प्रोजेक्ट में अवसर लागत कहाँ दिखती है?' — उत्तर पहले से तैयार रखें। (3) गणना जाँच: अपने प्रोजेक्ट की सभी प्रतिशत, औसत व सूचकांक गणनाएँ दो बार जाँच लें।",
+      "answerEn": "(1) File checklist: Cover, Certificate, Acknowledgement, Index, Intro, Methodology, Tables, 4 Charts, Findings, Bibliography. (2) Viva drill: Be ready to apply Opportunity Cost, Ed and Equilibrium to your chosen product/service. (3) Audit math: Double-check every % share, Mean and Elasticity ratio in your tables."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'कक्षा 11 अर्थशास्त्र प्रोजेक्ट एवं वाइवा गाइड' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Class 11 Economics Project Work & Viva Guide'.",
+      "answerHi": "CBSE कक्षा 11 अर्थशास्त्र में 20 अंकों का प्रोजेक्ट कार्य अनिवार्य है। इसमें सांख्यिकी सर्वेक्षण व व्यष्टि अर्थशास्त्र सिद्धांतों (माँग लोच, लागत, बाजार प्रतिस्पर्धा, MSP) को वास्तविक डेटा से जोड़कर प्रस्तुत किया जाता है। मुख्य घटक: (1) प्रोजेक्ट लगभग 3,500–4,000 शब्दों (20–30 पृष्ठों) का हस्तलिखित होना चाहिए जिसमें प्रमाण-पत्र, आभार, अनुक्रमणिका व निष्कर्ष शामिल हों। (2) स्थानीय सब्जी या किराना दुकान पर 'कीमत 20% बढ़ने पर ग्राहकों की माँग में क्या परिवर्तन आया?' से वास्तविक Ed निकाला जा सकता है। (3) असमान आय वाले 2 परिवार वर्गों (उच्च बनाम निम्न आय) में एक ही वस्तु की माँग लोच तुलना अत्यंत प्रभावशाली प्रोजेक्ट बनता है। (4) सहायक सामग्री में समाचार पत्र कतरन, फोटो (सर्वेक्षण के समय) व खाली प्रश्नावली जोड़ें। तुलनात्मक सारणी के अनुसार: विषय व कार्यप्रणाली — 3 + 6 अंक (स्पष्ट उद्देश्य, 20–30 प्रश्नावली सर्वेक्षण); सांख्यिकीय विश्लेषण — 6 अंक (माध्य, प्रतिशत, दंड/पाई व माँग/लागत ग्राफ); मौखिकी (Viva-Voce) — 5 अंक (प्रोजेक्ट से जुड़े व्यष्टि व सांख्यिकी प्रश्न); लोकप्रिय विषय — बेकरी लागत / माँग लोच (TFC-TVC गणना व वास्तविक कीमत-माँग विश्लेषण)।",
+      "answerEn": "CBSE Class 11 Economics includes a 20-mark Project bridging Statistics and Microeconomics—covering demand elasticity, cost sheets, market structures or local agricultural pricing through structured surveys and viva. Core components: (1) Standard CBSE file (~20–30 handwritten pages) includes Certificate, Acknowledgement, Index, Analysis, Findings and Bibliography. (2) Track how local shoppers adjust milk/fruit/snack purchases when prices rise 20% to measure empirical Ed. (3) Comparing elasticity across income groups makes microeconomic theory come alive. (4) Include brief photo evidence, price tables and blank questionnaires in the appendix. Key comparison: Topic & Data Collection — 3 + 6 Marks (Clear problem & 20–30 primary survey sheets); Analysis & Visuals — 6 Marks (Means, percentages, charts & economic curves); Viva-Voce — 5 Marks (Conceptual clarity linking data to theory); Top Case Ideas — Cost Sheet / Elasticity (Real micro-business TFC/TVC or local Ed survey)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'कक्षा 11 अर्थशास्त्र प्रोजेक्ट एवं वाइवा गाइड' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Class 11 Economics Project Work & Viva Guide' with examples.",
+      "answerHi": "तुलनात्मक विवरण (कक्षा 11 अर्थशास्त्र प्रोजेक्ट अंक व विषय तालिका): विषय व कार्यप्रणाली — 3 + 6 अंक (स्पष्ट उद्देश्य, 20–30 प्रश्नावली सर्वेक्षण); सांख्यिकीय विश्लेषण — 6 अंक (माध्य, प्रतिशत, दंड/पाई व माँग/लागत ग्राफ); मौखिकी (Viva-Voce) — 5 अंक (प्रोजेक्ट से जुड़े व्यष्टि व सांख्यिकी प्रश्न); लोकप्रिय विषय — बेकरी लागत / माँग लोच (TFC-TVC गणना व वास्तविक कीमत-माँग विश्लेषण)। इसके अतिरिक्त लागत व लाभ विश्लेषण प्रोजेक्ट (किसी स्थानीय बेकरी/दर्जी/चाय स्टॉल की TFC (किराया), TVC (सामग्री/श्रम) व ब्रेक-ईवन बिंदु की गणना) तथा वाइवा (Viva) तैयारी (प्रोजेक्ट में प्रयुक्त सिद्धांत (जैसे 'आपने इस वस्तु को बेलोचदार क्यों कहा?', 'अवसर लागत क्या है?') के त्वरित उत्तर) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Class 11 Economics Project Rubric & Topics): Topic & Data Collection — 3 + 6 Marks (Clear problem & 20–30 primary survey sheets); Analysis & Visuals — 6 Marks (Means, percentages, charts & economic curves); Viva-Voce — 5 Marks (Conceptual clarity linking data to theory); Top Case Ideas — Cost Sheet / Elasticity (Real micro-business TFC/TVC or local Ed survey). Furthermore, Cost & Revenue Case Study (Measure TFC (rent/oven), TVC (flour/milk/wages) and Break-even sales for a local micro-enterprise) and Viva-Voce Readiness (Prepare crisp answers linking survey findings back to Ed, Opportunity Cost, PPC and Market Equilibrium) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'कक्षा 11 अर्थशास्त्र प्रोजेक्ट एवं वाइवा गाइड' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Class 11 Economics Project Work & Viva Guide' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) अमूल या स्थानीय डेयरी बूथ का अध्ययन सहकारी अर्थशास्त्र और मूल्य स्थिरता का सुंदर उदाहरण प्रस्तुत करता है। (2) सौर पैनल अपनाने वाले घरों का लागत-लाभ विश्लेषण (अधिक प्रारंभिक TFC बनाम शून्य TVC बिजली) आधुनिक विषय है। (3) स्थानीय मंडी में MSP और वास्तविक बिक्री मूल्य का अंतर भारत की कृषि अर्थव्यवस्था से सीधा जोड़ता है। (4) प्रस्तुतीकरण व आरेख: रंगीन ग्राफ पेपर पर दंड/पाई आरेख, माँग वक्र और स्पष्ट निष्कर्ष बॉक्स जोड़ना। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Studying an Amul/Mother Dairy booth illustrates pricing stability and cooperative distribution. (2) Rooftop solar cost-benefit (high initial fixed outlay vs near-zero monthly running cost) is an engaging modern case. (3) Comparing local mandi prices against statutory MSP connects rural markets to Price Floor theory. (4) Charts & Diagrams: Include neat Pie/Bar diagrams, plotted Demand/Cost curves and highlighted executive takeaways. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'कक्षा 11 अर्थशास्त्र प्रोजेक्ट एवं वाइवा गाइड' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Class 11 Economics Project Work & Viva Guide'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) फाइल चेकलिस्ट: मुखपृष्ठ, प्रमाण-पत्र, आभार, विषय-सूची, परिचय, आँकड़ा सारणियाँ, 4 ग्राफ, निष्कर्ष व ग्रंथसूची। (2) प्रमुख प्रश्न अभ्यास: 'आपके प्रोजेक्ट में अवसर लागत कहाँ दिखती है?' — उत्तर पहले से तैयार रखें। (3) गणना जाँच: अपने प्रोजेक्ट की सभी प्रतिशत, औसत व सूचकांक गणनाएँ दो बार जाँच लें। (4) वाइवा टिप: किसी दूसरे के डेटा की नकल करने के बजाय अपने इलाके के वास्तविक आँकड़े समझाएँ। मौखिकी हेतु सभी मुख्य शब्द (CBSE प्रोजेक्ट अंक विभाजन (20 अंक), श्रेष्ठ प्रोजेक्ट विषय, प्रश्नावली व प्राथमिक आँकड़े) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) File checklist: Cover, Certificate, Acknowledgement, Index, Intro, Methodology, Tables, 4 Charts, Findings, Bibliography. (2) Viva drill: Be ready to apply Opportunity Cost, Ed and Equilibrium to your chosen product/service. (3) Audit math: Double-check every % share, Mean and Elasticity ratio in your tables. (4) Viva tip: Speak authentically about what surprised you during your local interviews. Keep core terms (CBSE 20-Mark Rubric, Top NCERT/CBSE Topics, Primary Survey Integration) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'कक्षा 11 अर्थशास्त्र प्रोजेक्ट एवं वाइवा गाइड' के अंतर्गत किसका अर्थ \"विषय प्रासंगिकता (3), शोध पद्धति व आँकड़े (6), विश्लेषण व प्रस्तुति (6), तथा वाइवा/मौखिकी (5)\" है?",
+      "questionEn": "Under 'Class 11 Economics Project Work & Viva Guide', which concept means \"Relevance of topic (3), Research/Data methodology (6), Analysis & presentation (6), Viva-voce (5)\"?",
+      "optionsHi": [
+        "श्रेष्ठ प्रोजेक्ट विषय",
+        "प्रश्नावली व प्राथमिक आँकड़े",
+        "CBSE प्रोजेक्ट अंक विभाजन (20 अंक)",
+        "लागत व लाभ विश्लेषण प्रोजेक्ट"
+      ],
+      "optionsEn": [
+        "Top NCERT/CBSE Topics",
+        "Primary Survey Integration",
+        "CBSE 20-Mark Rubric",
+        "Cost & Revenue Case Study"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "CBSE प्रोजेक्ट अंक विभाजन (20 अंक): विषय प्रासंगिकता (3), शोध पद्धति व आँकड़े (6), विश्लेषण व प्रस्तुति (6), तथा वाइवा/मौखिकी (5)।",
+      "explanationEn": "CBSE 20-Mark Rubric: Relevance of topic (3), Research/Data methodology (6), Analysis & presentation (6), Viva-voce (5)."
+    },
+    {
+      "id": 2,
+      "questionHi": "'कक्षा 11 अर्थशास्त्र प्रोजेक्ट एवं वाइवा गाइड' के अंतर्गत किसका अर्थ \"1. वस्तु की माँग की लोच सर्वेक्षण, 2. स्थानीय बाजार संरचना व प्रतिस्पर्धा, 3. MSP व कृषि उपज, 4. सहकारी व सोलर अर्थव्यवस्था\" है?",
+      "questionEn": "Under 'Class 11 Economics Project Work & Viva Guide', which concept means \"Demand elasticity of household items, Local market competition, MSP & farmer income, Solar/Dairy cooperative economics\"?",
+      "optionsHi": [
+        "प्रश्नावली व प्राथमिक आँकड़े",
+        "लागत व लाभ विश्लेषण प्रोजेक्ट",
+        "प्रस्तुतीकरण व आरेख",
+        "श्रेष्ठ प्रोजेक्ट विषय"
+      ],
+      "optionsEn": [
+        "Primary Survey Integration",
+        "Cost & Revenue Case Study",
+        "Charts & Diagrams",
+        "Top NCERT/CBSE Topics"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "श्रेष्ठ प्रोजेक्ट विषय: 1. वस्तु की माँग की लोच सर्वेक्षण, 2. स्थानीय बाजार संरचना व प्रतिस्पर्धा, 3. MSP व कृषि उपज, 4. सहकारी व सोलर अर्थव्यवस्था।",
+      "explanationEn": "Top NCERT/CBSE Topics: Demand elasticity of household items, Local market competition, MSP & farmer income, Solar/Dairy cooperative economics."
+    },
+    {
+      "id": 3,
+      "questionHi": "'कक्षा 11 अर्थशास्त्र प्रोजेक्ट एवं वाइवा गाइड' के अंतर्गत किसका अर्थ \"कम से कम 20 उपभोक्ताओं/दुकानदारों से कीमत बदलाव पर खरीदारी प्रतिक्रिया जानकर वास्तविक माँग वक्र व Ed निकालना\" है?",
+      "questionEn": "Under 'Class 11 Economics Project Work & Viva Guide', which concept means \"Collect price-response data from 20 buyers/sellers to construct real demand schedules & compute Ed\"?",
+      "optionsHi": [
+        "प्रश्नावली व प्राथमिक आँकड़े",
+        "लागत व लाभ विश्लेषण प्रोजेक्ट",
+        "प्रस्तुतीकरण व आरेख",
+        "वाइवा (Viva) तैयारी"
+      ],
+      "optionsEn": [
+        "Primary Survey Integration",
+        "Cost & Revenue Case Study",
+        "Charts & Diagrams",
+        "Viva-Voce Readiness"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "प्रश्नावली व प्राथमिक आँकड़े: कम से कम 20 उपभोक्ताओं/दुकानदारों से कीमत बदलाव पर खरीदारी प्रतिक्रिया जानकर वास्तविक माँग वक्र व Ed निकालना।",
+      "explanationEn": "Primary Survey Integration: Collect price-response data from 20 buyers/sellers to construct real demand schedules & compute Ed."
+    },
+    {
+      "id": 4,
+      "questionHi": "'कक्षा 11 अर्थशास्त्र प्रोजेक्ट एवं वाइवा गाइड' के अंतर्गत किसका अर्थ \"किसी स्थानीय बेकरी/दर्जी/चाय स्टॉल की TFC (किराया), TVC (सामग्री/श्रम) व ब्रेक-ईवन बिंदु की गणना\" है?",
+      "questionEn": "Under 'Class 11 Economics Project Work & Viva Guide', which concept means \"Measure TFC (rent/oven), TVC (flour/milk/wages) and Break-even sales for a local micro-enterprise\"?",
+      "optionsHi": [
+        "प्रस्तुतीकरण व आरेख",
+        "लागत व लाभ विश्लेषण प्रोजेक्ट",
+        "वाइवा (Viva) तैयारी",
+        "CBSE प्रोजेक्ट अंक विभाजन (20 अंक)"
+      ],
+      "optionsEn": [
+        "Charts & Diagrams",
+        "Cost & Revenue Case Study",
+        "Viva-Voce Readiness",
+        "CBSE 20-Mark Rubric"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "लागत व लाभ विश्लेषण प्रोजेक्ट: किसी स्थानीय बेकरी/दर्जी/चाय स्टॉल की TFC (किराया), TVC (सामग्री/श्रम) व ब्रेक-ईवन बिंदु की गणना।",
+      "explanationEn": "Cost & Revenue Case Study: Measure TFC (rent/oven), TVC (flour/milk/wages) and Break-even sales for a local micro-enterprise."
+    },
+    {
+      "id": 5,
+      "questionHi": "'कक्षा 11 अर्थशास्त्र प्रोजेक्ट एवं वाइवा गाइड' के अंतर्गत किसका अर्थ \"रंगीन ग्राफ पेपर पर दंड/पाई आरेख, माँग वक्र और स्पष्ट निष्कर्ष बॉक्स जोड़ना\" है?",
+      "questionEn": "Under 'Class 11 Economics Project Work & Viva Guide', which concept means \"Include neat Pie/Bar diagrams, plotted Demand/Cost curves and highlighted executive takeaways\"?",
+      "optionsHi": [
+        "वाइवा (Viva) तैयारी",
+        "CBSE प्रोजेक्ट अंक विभाजन (20 अंक)",
+        "प्रस्तुतीकरण व आरेख",
+        "श्रेष्ठ प्रोजेक्ट विषय"
+      ],
+      "optionsEn": [
+        "Viva-Voce Readiness",
+        "CBSE 20-Mark Rubric",
+        "Charts & Diagrams",
+        "Top NCERT/CBSE Topics"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "प्रस्तुतीकरण व आरेख: रंगीन ग्राफ पेपर पर दंड/पाई आरेख, माँग वक्र और स्पष्ट निष्कर्ष बॉक्स जोड़ना।",
+      "explanationEn": "Charts & Diagrams: Include neat Pie/Bar diagrams, plotted Demand/Cost curves and highlighted executive takeaways."
+    },
+    {
+      "id": 6,
+      "questionHi": "'कक्षा 11 अर्थशास्त्र प्रोजेक्ट एवं वाइवा गाइड' के अंतर्गत किसका अर्थ \"प्रोजेक्ट में प्रयुक्त सिद्धांत (जैसे 'आपने इस वस्तु को बेलोचदार क्यों कहा?', 'अवसर लागत क्या है?') के त्वरित उत्तर\" है?",
+      "questionEn": "Under 'Class 11 Economics Project Work & Viva Guide', which concept means \"Prepare crisp answers linking survey findings back to Ed, Opportunity Cost, PPC and Market Equilibrium\"?",
+      "optionsHi": [
+        "CBSE प्रोजेक्ट अंक विभाजन (20 अंक)",
+        "श्रेष्ठ प्रोजेक्ट विषय",
+        "प्रश्नावली व प्राथमिक आँकड़े",
+        "वाइवा (Viva) तैयारी"
+      ],
+      "optionsEn": [
+        "CBSE 20-Mark Rubric",
+        "Top NCERT/CBSE Topics",
+        "Primary Survey Integration",
+        "Viva-Voce Readiness"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "वाइवा (Viva) तैयारी: प्रोजेक्ट में प्रयुक्त सिद्धांत (जैसे 'आपने इस वस्तु को बेलोचदार क्यों कहा?', 'अवसर लागत क्या है?') के त्वरित उत्तर।",
+      "explanationEn": "Viva-Voce Readiness: Prepare crisp answers linking survey findings back to Ed, Opportunity Cost, PPC and Market Equilibrium."
+    },
+    {
+      "id": 7,
+      "questionHi": "'CBSE प्रोजेक्ट अंक विभाजन (20 अंक)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'CBSE 20-Mark Rubric'?",
+      "optionsHi": [
+        "विषय प्रासंगिकता (3), शोध पद्धति व आँकड़े (6), विश्लेषण व प्रस्तुति (6), तथा वाइवा/मौखिकी (5)",
+        "1. वस्तु की माँग की लोच सर्वेक्षण, 2. स्थानीय बाजार संरचना व प्रतिस्पर्धा, 3. MSP व कृषि उपज, 4. सहकारी व सोलर अर्थव्यवस्था",
+        "कम से कम 20 उपभोक्ताओं/दुकानदारों से कीमत बदलाव पर खरीदारी प्रतिक्रिया जानकर वास्तविक माँग वक्र व Ed निकालना",
+        "किसी स्थानीय बेकरी/दर्जी/चाय स्टॉल की TFC (किराया), TVC (सामग्री/श्रम) व ब्रेक-ईवन बिंदु की गणना"
+      ],
+      "optionsEn": [
+        "Relevance of topic (3), Research/Data methodology (6), Analysis & presentation (6), Viva-voce (5)",
+        "Demand elasticity of household items, Local market competition, MSP & farmer income, Solar/Dairy cooperative economics",
+        "Collect price-response data from 20 buyers/sellers to construct real demand schedules & compute Ed",
+        "Measure TFC (rent/oven), TVC (flour/milk/wages) and Break-even sales for a local micro-enterprise"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: CBSE प्रोजेक्ट अंक विभाजन (20 अंक) का तात्पर्य विषय प्रासंगिकता (3), शोध पद्धति व आँकड़े (6), विश्लेषण व प्रस्तुति (6), तथा वाइवा/मौखिकी (5) है।",
+      "explanationEn": "Correct: CBSE 20-Mark Rubric means Relevance of topic (3), Research/Data methodology (6), Analysis & presentation (6), Viva-voce (5)."
+    },
+    {
+      "id": 8,
+      "questionHi": "'श्रेष्ठ प्रोजेक्ट विषय' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Top NCERT/CBSE Topics'?",
+      "optionsHi": [
+        "कम से कम 20 उपभोक्ताओं/दुकानदारों से कीमत बदलाव पर खरीदारी प्रतिक्रिया जानकर वास्तविक माँग वक्र व Ed निकालना",
+        "1. वस्तु की माँग की लोच सर्वेक्षण, 2. स्थानीय बाजार संरचना व प्रतिस्पर्धा, 3. MSP व कृषि उपज, 4. सहकारी व सोलर अर्थव्यवस्था",
+        "किसी स्थानीय बेकरी/दर्जी/चाय स्टॉल की TFC (किराया), TVC (सामग्री/श्रम) व ब्रेक-ईवन बिंदु की गणना",
+        "रंगीन ग्राफ पेपर पर दंड/पाई आरेख, माँग वक्र और स्पष्ट निष्कर्ष बॉक्स जोड़ना"
+      ],
+      "optionsEn": [
+        "Collect price-response data from 20 buyers/sellers to construct real demand schedules & compute Ed",
+        "Demand elasticity of household items, Local market competition, MSP & farmer income, Solar/Dairy cooperative economics",
+        "Measure TFC (rent/oven), TVC (flour/milk/wages) and Break-even sales for a local micro-enterprise",
+        "Include neat Pie/Bar diagrams, plotted Demand/Cost curves and highlighted executive takeaways"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: श्रेष्ठ प्रोजेक्ट विषय का तात्पर्य 1. वस्तु की माँग की लोच सर्वेक्षण, 2. स्थानीय बाजार संरचना व प्रतिस्पर्धा, 3. MSP व कृषि उपज, 4. सहकारी व सोलर अर्थव्यवस्था है।",
+      "explanationEn": "Correct: Top NCERT/CBSE Topics means Demand elasticity of household items, Local market competition, MSP & farmer income, Solar/Dairy cooperative economics."
+    },
+    {
+      "id": 9,
+      "questionHi": "'प्रश्नावली व प्राथमिक आँकड़े' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Primary Survey Integration'?",
+      "optionsHi": [
+        "किसी स्थानीय बेकरी/दर्जी/चाय स्टॉल की TFC (किराया), TVC (सामग्री/श्रम) व ब्रेक-ईवन बिंदु की गणना",
+        "रंगीन ग्राफ पेपर पर दंड/पाई आरेख, माँग वक्र और स्पष्ट निष्कर्ष बॉक्स जोड़ना",
+        "कम से कम 20 उपभोक्ताओं/दुकानदारों से कीमत बदलाव पर खरीदारी प्रतिक्रिया जानकर वास्तविक माँग वक्र व Ed निकालना",
+        "प्रोजेक्ट में प्रयुक्त सिद्धांत (जैसे 'आपने इस वस्तु को बेलोचदार क्यों कहा?', 'अवसर लागत क्या है?') के त्वरित उत्तर"
+      ],
+      "optionsEn": [
+        "Measure TFC (rent/oven), TVC (flour/milk/wages) and Break-even sales for a local micro-enterprise",
+        "Include neat Pie/Bar diagrams, plotted Demand/Cost curves and highlighted executive takeaways",
+        "Collect price-response data from 20 buyers/sellers to construct real demand schedules & compute Ed",
+        "Prepare crisp answers linking survey findings back to Ed, Opportunity Cost, PPC and Market Equilibrium"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: प्रश्नावली व प्राथमिक आँकड़े का तात्पर्य कम से कम 20 उपभोक्ताओं/दुकानदारों से कीमत बदलाव पर खरीदारी प्रतिक्रिया जानकर वास्तविक माँग वक्र व Ed निकालना है।",
+      "explanationEn": "Correct: Primary Survey Integration means Collect price-response data from 20 buyers/sellers to construct real demand schedules & compute Ed."
+    },
+    {
+      "id": 10,
+      "questionHi": "'लागत व लाभ विश्लेषण प्रोजेक्ट' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Cost & Revenue Case Study'?",
+      "optionsHi": [
+        "रंगीन ग्राफ पेपर पर दंड/पाई आरेख, माँग वक्र और स्पष्ट निष्कर्ष बॉक्स जोड़ना",
+        "प्रोजेक्ट में प्रयुक्त सिद्धांत (जैसे 'आपने इस वस्तु को बेलोचदार क्यों कहा?', 'अवसर लागत क्या है?') के त्वरित उत्तर",
+        "विषय प्रासंगिकता (3), शोध पद्धति व आँकड़े (6), विश्लेषण व प्रस्तुति (6), तथा वाइवा/मौखिकी (5)",
+        "किसी स्थानीय बेकरी/दर्जी/चाय स्टॉल की TFC (किराया), TVC (सामग्री/श्रम) व ब्रेक-ईवन बिंदु की गणना"
+      ],
+      "optionsEn": [
+        "Include neat Pie/Bar diagrams, plotted Demand/Cost curves and highlighted executive takeaways",
+        "Prepare crisp answers linking survey findings back to Ed, Opportunity Cost, PPC and Market Equilibrium",
+        "Relevance of topic (3), Research/Data methodology (6), Analysis & presentation (6), Viva-voce (5)",
+        "Measure TFC (rent/oven), TVC (flour/milk/wages) and Break-even sales for a local micro-enterprise"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: लागत व लाभ विश्लेषण प्रोजेक्ट का तात्पर्य किसी स्थानीय बेकरी/दर्जी/चाय स्टॉल की TFC (किराया), TVC (सामग्री/श्रम) व ब्रेक-ईवन बिंदु की गणना है।",
+      "explanationEn": "Correct: Cost & Revenue Case Study means Measure TFC (rent/oven), TVC (flour/milk/wages) and Break-even sales for a local micro-enterprise."
+    },
+    {
+      "id": 11,
+      "questionHi": "'प्रस्तुतीकरण व आरेख' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Charts & Diagrams'?",
+      "optionsHi": [
+        "रंगीन ग्राफ पेपर पर दंड/पाई आरेख, माँग वक्र और स्पष्ट निष्कर्ष बॉक्स जोड़ना",
+        "प्रोजेक्ट में प्रयुक्त सिद्धांत (जैसे 'आपने इस वस्तु को बेलोचदार क्यों कहा?', 'अवसर लागत क्या है?') के त्वरित उत्तर",
+        "विषय प्रासंगिकता (3), शोध पद्धति व आँकड़े (6), विश्लेषण व प्रस्तुति (6), तथा वाइवा/मौखिकी (5)",
+        "1. वस्तु की माँग की लोच सर्वेक्षण, 2. स्थानीय बाजार संरचना व प्रतिस्पर्धा, 3. MSP व कृषि उपज, 4. सहकारी व सोलर अर्थव्यवस्था"
+      ],
+      "optionsEn": [
+        "Include neat Pie/Bar diagrams, plotted Demand/Cost curves and highlighted executive takeaways",
+        "Prepare crisp answers linking survey findings back to Ed, Opportunity Cost, PPC and Market Equilibrium",
+        "Relevance of topic (3), Research/Data methodology (6), Analysis & presentation (6), Viva-voce (5)",
+        "Demand elasticity of household items, Local market competition, MSP & farmer income, Solar/Dairy cooperative economics"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: प्रस्तुतीकरण व आरेख का तात्पर्य रंगीन ग्राफ पेपर पर दंड/पाई आरेख, माँग वक्र और स्पष्ट निष्कर्ष बॉक्स जोड़ना है।",
+      "explanationEn": "Correct: Charts & Diagrams means Include neat Pie/Bar diagrams, plotted Demand/Cost curves and highlighted executive takeaways."
+    },
+    {
+      "id": 12,
+      "questionHi": "'कक्षा 11 अर्थशास्त्र प्रोजेक्ट एवं वाइवा गाइड' की मुख्य सारणी के अनुसार \"3 + 6 अंक — स्पष्ट उद्देश्य, 20–30 प्रश्नावली सर्वेक्षण\" किससे जुड़ा है?",
+      "questionEn": "According to 'Class 11 Economics Project Work & Viva Guide' summary, which matches \"3 + 6 Marks — Clear problem & 20–30 primary survey sheets\"?",
+      "optionsHi": [
+        "सांख्यिकीय विश्लेषण",
+        "मौखिकी (Viva-Voce)",
+        "विषय व कार्यप्रणाली",
+        "लोकप्रिय विषय"
+      ],
+      "optionsEn": [
+        "Analysis & Visuals",
+        "Viva-Voce",
+        "Topic & Data Collection",
+        "Top Case Ideas"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार विषय व कार्यप्रणाली की विशेषता '3 + 6 अंक' (स्पष्ट उद्देश्य, 20–30 प्रश्नावली सर्वेक्षण) है।",
+      "explanationEn": "From the table, Topic & Data Collection corresponds to '3 + 6 Marks' (Clear problem & 20–30 primary survey sheets)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'कक्षा 11 अर्थशास्त्र प्रोजेक्ट एवं वाइवा गाइड' की मुख्य सारणी के अनुसार \"6 अंक — माध्य, प्रतिशत, दंड/पाई व माँग/लागत ग्राफ\" किससे जुड़ा है?",
+      "questionEn": "According to 'Class 11 Economics Project Work & Viva Guide' summary, which matches \"6 Marks — Means, percentages, charts & economic curves\"?",
+      "optionsHi": [
+        "मौखिकी (Viva-Voce)",
+        "लोकप्रिय विषय",
+        "विषय व कार्यप्रणाली",
+        "सांख्यिकीय विश्लेषण"
+      ],
+      "optionsEn": [
+        "Viva-Voce",
+        "Top Case Ideas",
+        "Topic & Data Collection",
+        "Analysis & Visuals"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार सांख्यिकीय विश्लेषण की विशेषता '6 अंक' (माध्य, प्रतिशत, दंड/पाई व माँग/लागत ग्राफ) है।",
+      "explanationEn": "From the table, Analysis & Visuals corresponds to '6 Marks' (Means, percentages, charts & economic curves)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'कक्षा 11 अर्थशास्त्र प्रोजेक्ट एवं वाइवा गाइड' की मुख्य सारणी के अनुसार \"5 अंक — प्रोजेक्ट से जुड़े व्यष्टि व सांख्यिकी प्रश्न\" किससे जुड़ा है?",
+      "questionEn": "According to 'Class 11 Economics Project Work & Viva Guide' summary, which matches \"5 Marks — Conceptual clarity linking data to theory\"?",
+      "optionsHi": [
+        "मौखिकी (Viva-Voce)",
+        "लोकप्रिय विषय",
+        "विषय व कार्यप्रणाली",
+        "सांख्यिकीय विश्लेषण"
+      ],
+      "optionsEn": [
+        "Viva-Voce",
+        "Top Case Ideas",
+        "Topic & Data Collection",
+        "Analysis & Visuals"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार मौखिकी (Viva-Voce) की विशेषता '5 अंक' (प्रोजेक्ट से जुड़े व्यष्टि व सांख्यिकी प्रश्न) है।",
+      "explanationEn": "From the table, Viva-Voce corresponds to '5 Marks' (Conceptual clarity linking data to theory)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'कक्षा 11 अर्थशास्त्र प्रोजेक्ट एवं वाइवा गाइड' की मुख्य सारणी के अनुसार \"बेकरी लागत / माँग लोच — TFC-TVC गणना व वास्तविक कीमत-माँग विश्लेषण\" किससे जुड़ा है?",
+      "questionEn": "According to 'Class 11 Economics Project Work & Viva Guide' summary, which matches \"Cost Sheet / Elasticity — Real micro-business TFC/TVC or local Ed survey\"?",
+      "optionsHi": [
+        "विषय व कार्यप्रणाली",
+        "लोकप्रिय विषय",
+        "सांख्यिकीय विश्लेषण",
+        "मौखिकी (Viva-Voce)"
+      ],
+      "optionsEn": [
+        "Topic & Data Collection",
+        "Top Case Ideas",
+        "Analysis & Visuals",
+        "Viva-Voce"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार लोकप्रिय विषय की विशेषता 'बेकरी लागत / माँग लोच' (TFC-TVC गणना व वास्तविक कीमत-माँग विश्लेषण) है।",
+      "explanationEn": "From the table, Top Case Ideas corresponds to 'Cost Sheet / Elasticity' (Real micro-business TFC/TVC or local Ed survey)."
+    }
+  ]
+}

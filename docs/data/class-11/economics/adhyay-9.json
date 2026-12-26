@@ -1,0 +1,596 @@
+{
+  "classNumber": 11,
+  "subjectKey": "economics",
+  "adhyayNumber": 9,
+  "labelHi": "अध्याय 9",
+  "labelEn": "Chapter 9",
+  "bookHi": "व्यष्टि अर्थशास्त्र — एक परिचय",
+  "bookEn": "Introductory Microeconomics",
+  "sectionHi": "अध्याय 1 (व्यष्टि)",
+  "sectionEn": "Micro Ch 1",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "परिचय — अर्थव्यवस्था की केंद्रीय समस्याएँ एवं PPC",
+  "titleEn": "Introduction — Central Problems & Production Possibility Curve",
+  "subtitleHi": "व्यष्टि-समष्टि अंतर, क्या-कैसे-किसके लिए उत्पादन, अवसर लागत व PPC",
+  "subtitleEn": "Micro vs Macro, What-How-For Whom to produce, Opportunity Cost & PPF",
+  "summaryHi": "दुर्लभ संसाधनों और वैकल्पिक उपयोगों के कारण प्रत्येक अर्थव्यवस्था को तीन केंद्रीय समस्याओं—क्या व कितना उत्पादन करें, कैसे उत्पादन करें, तथा किसके लिए उत्पादन करें—का सामना करना पड़ता है।",
+  "summaryEn": "Due to scarce resources with alternative uses, every economy faces three central problems: What to produce, How to produce, and For Whom to produce — illustrated via the Production Possibility Frontier (PPC).",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "व्यष्टि बनाम समष्टि अर्थशास्त्र",
+      "termEn": "Micro vs Macro Economics",
+      "meaningHi": "व्यष्टि (व्यक्तिगत उपभोक्ता, फर्म, एकल बाजार कीमत); समष्टि (राष्ट्रीय आय, मुद्रास्फीति, कुल रोजगार व समग्र अर्थव्यवस्था)",
+      "meaningEn": "Micro studies individual firms/households & single market prices; Macro studies aggregate GDP, inflation & jobs"
+    },
+    {
+      "termHi": "तीन केंद्रीय समस्याएँ",
+      "termEn": "Three Central Problems",
+      "meaningHi": "1. क्या उत्पादन करें (वस्तु चयन व मात्रा), 2. कैसे उत्पादन करें (श्रम-गहन या पूँजी-गहन तकनीक), 3. किसके लिए उत्पादन करें (आय वितरण)",
+      "meaningEn": "1. What to produce, 2. How to produce (labour vs capital-intensive tech), 3. For whom to produce (income share)"
+    },
+    {
+      "termHi": "उत्पादन संभावना वक्र (PPC/PPF)",
+      "termEn": "Production Possibility Curve",
+      "meaningHi": "दिए गए संसाधनों व तकनीक के पूर्ण व कुशल उपयोग से दो वस्तुओं के सभी संभावित उत्पादन संयोगों का वक्र",
+      "meaningEn": "Curve showing maximum combinations of two goods producible with fixed resources and technology"
+    },
+    {
+      "termHi": "अवसर लागत (Opportunity Cost)",
+      "termEn": "Opportunity Cost",
+      "meaningHi": "किसी एक वस्तु की अतिरिक्त मात्रा प्राप्त करने हेतु त्यागे गए अगले सर्वोत्तम विकल्प का मूल्य",
+      "meaningEn": "Value of the next best alternative foregone when choosing one option over another"
+    },
+    {
+      "termHi": "सीमांत अवसर लागत (MOC/MRT)",
+      "termEn": "Marginal Opportunity Cost",
+      "meaningHi": "एक वस्तु की अगली मात्रा बढ़ाने हेतु दूसरी वस्तु के त्याग की दर (ΔY / ΔX) — बढ़ती MOC से PPC मूल बिंदु की ओर नतोदर (Concave) होता है",
+      "meaningEn": "Rate of sacrificing Y to gain one more X (ΔY/ΔX); rising MOC makes PPC concave to the origin"
+    },
+    {
+      "termHi": "सकारात्मक बनाम आदर्शक अर्थशास्त्र",
+      "termEn": "Positive vs Normative Economics",
+      "meaningHi": "सकारात्मक ('क्या है / था' — तथ्य व सत्यापन योग्य); आदर्शक ('क्या होना चाहिए' — मूल्य निर्णय व सलाह)",
+      "meaningEn": "Positive ('what is', fact-checkable); Normative ('what ought to be', value-judgment based)"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "दुर्लभ संसाधनों और वैकल्पिक उपयोगों के कारण प्रत्येक अर्थव्यवस्था को तीन केंद्रीय समस्याओं—क्या व कितना उत्पादन करें, कैसे उत्पादन करें, तथा किसके लिए उत्पादन करें—का सामना करना पड़ता है।",
+        "पुस्तक संदर्भ: 'व्यष्टि अर्थशास्त्र — एक परिचय' (अध्याय 1 (व्यष्टि)) के अंतर्गत 'परिचय — अर्थव्यवस्था की केंद्रीय समस्याएँ एवं PPC' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: व्यष्टि बनाम समष्टि अर्थशास्त्र — व्यष्टि (व्यक्तिगत उपभोक्ता, फर्म, एकल बाजार कीमत); समष्टि (राष्ट्रीय आय, मुद्रास्फीति, कुल रोजगार व समग्र अर्थव्यवस्था)।",
+        "पूरक सिद्धांत: तीन केंद्रीय समस्याएँ — 1. क्या उत्पादन करें (वस्तु चयन व मात्रा), 2. कैसे उत्पादन करें (श्रम-गहन या पूँजी-गहन तकनीक), 3. किसके लिए उत्पादन करें (आय वितरण)।"
+      ],
+      "pointsEn": [
+        "Due to scarce resources with alternative uses, every economy faces three central problems: What to produce, How to produce, and For Whom to produce — illustrated via the Production Possibility Frontier (PPC).",
+        "Textbook context: Within 'Introductory Microeconomics' (Micro Ch 1), 'Introduction — Central Problems & Production Possibility Curve' builds foundational mastery.",
+        "Core concept: Micro vs Macro Economics — Micro studies individual firms/households & single market prices; Macro studies aggregate GDP, inflation & jobs.",
+        "Supporting idea: Three Central Problems — 1. What to produce, 2. How to produce (labour vs capital-intensive tech), 3. For whom to produce (income share)."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "PPC पर कोई बिंदु संसाधनों के पूर्ण व कुशल उपयोग को दर्शाता है; PPC के अंदर कोई बिंदु अकुशलता/बेरोजगारी दिखाता है; और PPC के बाहर अप्राप्य संयोग है।",
+        "संसाधन बढ़ने (विदेशी निवेश, कौशल विकास, नई खदान) या बेहतर तकनीक से PPC दाईं ओर खिसकता है; बाढ़/महामारी से बाईं ओर।",
+        "बाजार अर्थव्यवस्था में समस्याएँ कीमत तंत्र (माँग-पूर्ति) से हल होती हैं; केंद्रीय नियोजित अर्थव्यवस्था में सरकार निर्णय लेती है; भारत में मिश्रित अर्थव्यवस्था है।",
+        "PPC नीचे की ओर ढालू (Downward sloping) होता है क्योंकि संसाधन सीमित हैं — एक वस्तु बढ़ाने हेतु दूसरी घटानी ही पड़ती है।"
+      ],
+      "pointsEn": [
+        "Points ON PPC show full efficiency; INSIDE show underutilisation/unemployment; OUTSIDE are unattainable.",
+        "Resource growth (skills, Make in India investment, tech upgrades) shifts PPC rightward; war/calamity shifts it leftward.",
+        "Market economies solve central problems via prices; Centrally planned via state authority; Mixed combines both (India).",
+        "PPC slopes downward because finite resources force trade-offs between goods."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "'स्वच्छ भारत अभियान' व कौशल भारत जैसे कार्यक्रमों का भारत के PPC पर सकारात्मक प्रभाव पड़ता है (अधिक कार्यकुशलता से वक्र पर या बाहर खिसकाव)।",
+        "बेरोजगारी की समस्या भारत को अपने वास्तविक PPC बिंदु से अंदर (नीचे) संचालित होने पर विवश करती है।",
+        "भारत में श्रम-गहन तकनीक (मनरेगा, वस्त्र) व पूँजी-गहन तकनीक (IT, ऑटोमोबाइल) का संतुलन 'कैसे उत्पादन करें' से जुड़ा है।",
+        "अवसर लागत किसान के खेत में गेहूँ बनाम गन्ना चुनने में स्पष्ट दिखती है।",
+        "सारणी त्वरित बिंदु: वक्र के ऊपर बिंदु — पूर्ण व कुशल उपयोग (पूर्ण रोजगार व सर्वश्रेष्ठ तकनीक); वक्र के अंदर बिंदु — संसाधनों का अल्प-उपयोग (बेरोजगारी, हड़ताल या अकुशलता); वक्र दाईं ओर खिसकाव — उत्पादन क्षमता में वृद्धि (नई तकनीक, FDI निवेश, कौशल प्रशिक्षण); वक्र बाईं ओर खिसकाव — उत्पादन क्षमता में ह्रास (भीषण भूकंप, युद्ध, संसाधन समाप्ति)।"
+      ],
+      "pointsEn": [
+        "Skill India & Clean India improve human efficiency, shifting India toward or outward from its PPC.",
+        "Unemployment leaves an economy operating strictly INSIDE its potential PPC frontier.",
+        "Choosing labour-intensive (handloom/rural works) vs capital-intensive tech illustrates 'How to produce'.",
+        "A farmer sacrificing wheat output to plant sugarcane faces a real opportunity cost.",
+        "Quick table highlight: Point ON PPC — Full & efficient use (Full employment & peak technology); Point INSIDE PPC — Underutilisation (Unemployment, strikes or inefficiency); Rightward Shift — Growth in capacity (Skill training, tech R&D, new FDI); Leftward Shift — Capacity contraction (Natural disaster, war, resource depletion)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "व्यष्टि बनाम समष्टि अर्थशास्त्र — व्यष्टि (व्यक्तिगत उपभोक्ता, फर्म, एकल बाजार कीमत); समष्टि (राष्ट्रीय आय, मुद्रास्फीति, कुल रोजगार व समग्र अर्थव्यवस्था)।",
+        "तीन केंद्रीय समस्याएँ — 1. क्या उत्पादन करें (वस्तु चयन व मात्रा), 2. कैसे उत्पादन करें (श्रम-गहन या पूँजी-गहन तकनीक), 3. किसके लिए उत्पादन करें (आय वितरण)।",
+        "उत्पादन संभावना वक्र (PPC/PPF) — दिए गए संसाधनों व तकनीक के पूर्ण व कुशल उपयोग से दो वस्तुओं के सभी संभावित उत्पादन संयोगों का वक्र।",
+        "अवसर लागत (Opportunity Cost) — किसी एक वस्तु की अतिरिक्त मात्रा प्राप्त करने हेतु त्यागे गए अगले सर्वोत्तम विकल्प का मूल्य।",
+        "सीमांत अवसर लागत (MOC/MRT) — एक वस्तु की अगली मात्रा बढ़ाने हेतु दूसरी वस्तु के त्याग की दर (ΔY / ΔX) — बढ़ती MOC से PPC मूल बिंदु की ओर नतोदर (Concave) होता है।",
+        "सकारात्मक बनाम आदर्शक अर्थशास्त्र — सकारात्मक ('क्या है / था' — तथ्य व सत्यापन योग्य); आदर्शक ('क्या होना चाहिए' — मूल्य निर्णय व सलाह)।"
+      ],
+      "pointsEn": [
+        "Micro vs Macro Economics — Micro studies individual firms/households & single market prices; Macro studies aggregate GDP, inflation & jobs.",
+        "Three Central Problems — 1. What to produce, 2. How to produce (labour vs capital-intensive tech), 3. For whom to produce (income share).",
+        "Production Possibility Curve — Curve showing maximum combinations of two goods producible with fixed resources and technology.",
+        "Opportunity Cost — Value of the next best alternative foregone when choosing one option over another.",
+        "Marginal Opportunity Cost — Rate of sacrificing Y to gain one more X (ΔY/ΔX); rising MOC makes PPC concave to the origin.",
+        "Positive vs Normative Economics — Positive ('what is', fact-checkable); Normative ('what ought to be', value-judgment based)."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "आरेख अभ्यास: PPC वक्र पर कुशल, अकुशल (अंदर), अप्राप्य (बाहर) बिंदु तथा दाएँ/बाएँ खिसकाव दर्शाएँ।",
+        "गणना अभ्यास: X (0,1,2,3,4) और Y (100,90,70,40,0) से MOC (10,20,30,40) निकालकर वक्र की नतोदर आकृति सिद्ध करें।",
+        "अंतर लिखें: सकारात्मक बनाम आदर्शक अर्थशास्त्र व व्यष्टि बनाम समष्टि अर्थशास्त्र।",
+        "परीक्षा टिप: 'PPC मूल बिंदु की ओर नतोदर (Concave) क्यों होता है?' — बढ़ती MOC के कारण (संसाधन सभी वस्तुओं में समान कुशल नहीं)।"
+      ],
+      "pointsEn": [
+        "Diagram drill: Plot PPC showing efficient, inefficient (inside) & unattainable (outside) points plus rightward shift.",
+        "Numerical: Compute MOC from schedule X(0,1,2,3,4) & Y(100,90,70,40,0) proving concave shape.",
+        "Contrast: Positive vs Normative; Micro vs Macro economics.",
+        "Exam tip: Explain why PPC is concave — increasing MOC as resources aren't equally suited to all goods."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "उत्पादन संभावना वक्र (PPC) खिसकाव व बिंदु विश्लेषण",
+      "titleEn": "PPC Points & Shifts Quick Guide",
+      "headersHi": [
+        "स्थिति / परिवर्तन",
+        "PPC पर प्रभाव",
+        "वास्तविक कारण"
+      ],
+      "headersEn": [
+        "Condition / Change",
+        "Effect on PPC",
+        "Real-World Cause"
+      ],
+      "rowsHi": [
+        [
+          "वक्र के ऊपर बिंदु",
+          "पूर्ण व कुशल उपयोग",
+          "पूर्ण रोजगार व सर्वश्रेष्ठ तकनीक"
+        ],
+        [
+          "वक्र के अंदर बिंदु",
+          "संसाधनों का अल्प-उपयोग",
+          "बेरोजगारी, हड़ताल या अकुशलता"
+        ],
+        [
+          "वक्र दाईं ओर खिसकाव",
+          "उत्पादन क्षमता में वृद्धि",
+          "नई तकनीक, FDI निवेश, कौशल प्रशिक्षण"
+        ],
+        [
+          "वक्र बाईं ओर खिसकाव",
+          "उत्पादन क्षमता में ह्रास",
+          "भीषण भूकंप, युद्ध, संसाधन समाप्ति"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Point ON PPC",
+          "Full & efficient use",
+          "Full employment & peak technology"
+        ],
+        [
+          "Point INSIDE PPC",
+          "Underutilisation",
+          "Unemployment, strikes or inefficiency"
+        ],
+        [
+          "Rightward Shift",
+          "Growth in capacity",
+          "Skill training, tech R&D, new FDI"
+        ],
+        [
+          "Leftward Shift",
+          "Capacity contraction",
+          "Natural disaster, war, resource depletion"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'परिचय — अर्थव्यवस्था की केंद्रीय समस्याएँ एवं PPC' अध्याय के संदर्भ में 'व्यष्टि बनाम समष्टि अर्थशास्त्र' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Micro vs Macro Economics' in the context of 'Introduction — Central Problems & Production Possibility Curve'.",
+      "answerHi": "व्यष्टि बनाम समष्टि अर्थशास्त्र: व्यष्टि (व्यक्तिगत उपभोक्ता, फर्म, एकल बाजार कीमत); समष्टि (राष्ट्रीय आय, मुद्रास्फीति, कुल रोजगार व समग्र अर्थव्यवस्था)।",
+      "answerEn": "Micro vs Macro Economics: Micro studies individual firms/households & single market prices; Macro studies aggregate GDP, inflation & jobs."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'तीन केंद्रीय समस्याएँ' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Three Central Problems'?",
+      "answerHi": "तीन केंद्रीय समस्याएँ: 1. क्या उत्पादन करें (वस्तु चयन व मात्रा), 2. कैसे उत्पादन करें (श्रम-गहन या पूँजी-गहन तकनीक), 3. किसके लिए उत्पादन करें (आय वितरण)।",
+      "answerEn": "Three Central Problems: 1. What to produce, 2. How to produce (labour vs capital-intensive tech), 3. For whom to produce (income share)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'परिचय — अर्थव्यवस्था की केंद्रीय समस्याएँ एवं PPC' में 'उत्पादन संभावना वक्र (PPC/PPF)' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Production Possibility Curve' in 'Introduction — Central Problems & Production Possibility Curve' in one sentence.",
+      "answerHi": "उत्पादन संभावना वक्र (PPC/PPF) का अर्थ दिए गए संसाधनों व तकनीक के पूर्ण व कुशल उपयोग से दो वस्तुओं के सभी संभावित उत्पादन संयोगों का वक्र है।",
+      "answerEn": "Production Possibility Curve refers to Curve showing maximum combinations of two goods producible with fixed resources and technology."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'अवसर लागत (Opportunity Cost)' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Opportunity Cost' used?",
+      "answerHi": "अवसर लागत (Opportunity Cost): किसी एक वस्तु की अतिरिक्त मात्रा प्राप्त करने हेतु त्यागे गए अगले सर्वोत्तम विकल्प का मूल्य।",
+      "answerEn": "Opportunity Cost: Value of the next best alternative foregone when choosing one option over another."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'परिचय — अर्थव्यवस्था की केंद्रीय समस्याएँ एवं PPC' में 'व्यष्टि बनाम समष्टि अर्थशास्त्र' और 'तीन केंद्रीय समस्याएँ' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Micro vs Macro Economics' and 'Three Central Problems' in 'Introduction — Central Problems & Production Possibility Curve'.",
+      "answerHi": "(1) व्यष्टि बनाम समष्टि अर्थशास्त्र: व्यष्टि (व्यक्तिगत उपभोक्ता, फर्म, एकल बाजार कीमत); समष्टि (राष्ट्रीय आय, मुद्रास्फीति, कुल रोजगार व समग्र अर्थव्यवस्था)। (2) तीन केंद्रीय समस्याएँ: 1. क्या उत्पादन करें (वस्तु चयन व मात्रा), 2. कैसे उत्पादन करें (श्रम-गहन या पूँजी-गहन तकनीक), 3. किसके लिए उत्पादन करें (आय वितरण)। (3) PPC पर कोई बिंदु संसाधनों के पूर्ण व कुशल उपयोग को दर्शाता है; PPC के अंदर कोई बिंदु अकुशलता/बेरोजगारी दिखाता है; और PPC के बाहर अप्राप्य संयोग है।",
+      "answerEn": "(1) Micro vs Macro Economics: Micro studies individual firms/households & single market prices; Macro studies aggregate GDP, inflation & jobs. (2) Three Central Problems: 1. What to produce, 2. How to produce (labour vs capital-intensive tech), 3. For whom to produce (income share). (3) Points ON PPC show full efficiency; INSIDE show underutilisation/unemployment; OUTSIDE are unattainable."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'उत्पादन संभावना वक्र (PPC/PPF)' तथा 'सीमांत अवसर लागत (MOC/MRT)' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Production Possibility Curve' and 'Marginal Opportunity Cost'.",
+      "answerHi": "(1) उत्पादन संभावना वक्र (PPC/PPF): दिए गए संसाधनों व तकनीक के पूर्ण व कुशल उपयोग से दो वस्तुओं के सभी संभावित उत्पादन संयोगों का वक्र। (2) सीमांत अवसर लागत (MOC/MRT): एक वस्तु की अगली मात्रा बढ़ाने हेतु दूसरी वस्तु के त्याग की दर (ΔY / ΔX) — बढ़ती MOC से PPC मूल बिंदु की ओर नतोदर (Concave) होता है। (3) व्यावहारिक पक्ष: 'स्वच्छ भारत अभियान' व कौशल भारत जैसे कार्यक्रमों का भारत के PPC पर सकारात्मक प्रभाव पड़ता है (अधिक कार्यकुशलता से वक्र पर या बाहर खिसकाव)।",
+      "answerEn": "(1) Production Possibility Curve: Curve showing maximum combinations of two goods producible with fixed resources and technology. (2) Marginal Opportunity Cost: Rate of sacrificing Y to gain one more X (ΔY/ΔX); rising MOC makes PPC concave to the origin. (3) Practical relevance: Skill India & Clean India improve human efficiency, shifting India toward or outward from its PPC."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'परिचय — अर्थव्यवस्था की केंद्रीय समस्याएँ एवं PPC' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Introduction — Central Problems & Production Possibility Curve' in three points.",
+      "answerHi": "(1) 'स्वच्छ भारत अभियान' व कौशल भारत जैसे कार्यक्रमों का भारत के PPC पर सकारात्मक प्रभाव पड़ता है (अधिक कार्यकुशलता से वक्र पर या बाहर खिसकाव)। (2) बेरोजगारी की समस्या भारत को अपने वास्तविक PPC बिंदु से अंदर (नीचे) संचालित होने पर विवश करती है। (3) भारत में श्रम-गहन तकनीक (मनरेगा, वस्त्र) व पूँजी-गहन तकनीक (IT, ऑटोमोबाइल) का संतुलन 'कैसे उत्पादन करें' से जुड़ा है।",
+      "answerEn": "(1) Skill India & Clean India improve human efficiency, shifting India toward or outward from its PPC. (2) Unemployment leaves an economy operating strictly INSIDE its potential PPC frontier. (3) Choosing labour-intensive (handloom/rural works) vs capital-intensive tech illustrates 'How to produce'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'परिचय — अर्थव्यवस्था की केंद्रीय समस्याएँ एवं PPC' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Introduction — Central Problems & Production Possibility Curve'.",
+      "answerHi": "(1) आरेख अभ्यास: PPC वक्र पर कुशल, अकुशल (अंदर), अप्राप्य (बाहर) बिंदु तथा दाएँ/बाएँ खिसकाव दर्शाएँ। (2) गणना अभ्यास: X (0,1,2,3,4) और Y (100,90,70,40,0) से MOC (10,20,30,40) निकालकर वक्र की नतोदर आकृति सिद्ध करें। (3) अंतर लिखें: सकारात्मक बनाम आदर्शक अर्थशास्त्र व व्यष्टि बनाम समष्टि अर्थशास्त्र।",
+      "answerEn": "(1) Diagram drill: Plot PPC showing efficient, inefficient (inside) & unattainable (outside) points plus rightward shift. (2) Numerical: Compute MOC from schedule X(0,1,2,3,4) & Y(100,90,70,40,0) proving concave shape. (3) Contrast: Positive vs Normative; Micro vs Macro economics."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'परिचय — अर्थव्यवस्था की केंद्रीय समस्याएँ एवं PPC' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Introduction — Central Problems & Production Possibility Curve'.",
+      "answerHi": "दुर्लभ संसाधनों और वैकल्पिक उपयोगों के कारण प्रत्येक अर्थव्यवस्था को तीन केंद्रीय समस्याओं—क्या व कितना उत्पादन करें, कैसे उत्पादन करें, तथा किसके लिए उत्पादन करें—का सामना करना पड़ता है। मुख्य घटक: (1) PPC पर कोई बिंदु संसाधनों के पूर्ण व कुशल उपयोग को दर्शाता है; PPC के अंदर कोई बिंदु अकुशलता/बेरोजगारी दिखाता है; और PPC के बाहर अप्राप्य संयोग है। (2) संसाधन बढ़ने (विदेशी निवेश, कौशल विकास, नई खदान) या बेहतर तकनीक से PPC दाईं ओर खिसकता है; बाढ़/महामारी से बाईं ओर। (3) बाजार अर्थव्यवस्था में समस्याएँ कीमत तंत्र (माँग-पूर्ति) से हल होती हैं; केंद्रीय नियोजित अर्थव्यवस्था में सरकार निर्णय लेती है; भारत में मिश्रित अर्थव्यवस्था है। (4) PPC नीचे की ओर ढालू (Downward sloping) होता है क्योंकि संसाधन सीमित हैं — एक वस्तु बढ़ाने हेतु दूसरी घटानी ही पड़ती है। तुलनात्मक सारणी के अनुसार: वक्र के ऊपर बिंदु — पूर्ण व कुशल उपयोग (पूर्ण रोजगार व सर्वश्रेष्ठ तकनीक); वक्र के अंदर बिंदु — संसाधनों का अल्प-उपयोग (बेरोजगारी, हड़ताल या अकुशलता); वक्र दाईं ओर खिसकाव — उत्पादन क्षमता में वृद्धि (नई तकनीक, FDI निवेश, कौशल प्रशिक्षण); वक्र बाईं ओर खिसकाव — उत्पादन क्षमता में ह्रास (भीषण भूकंप, युद्ध, संसाधन समाप्ति)।",
+      "answerEn": "Due to scarce resources with alternative uses, every economy faces three central problems: What to produce, How to produce, and For Whom to produce — illustrated via the Production Possibility Frontier (PPC). Core components: (1) Points ON PPC show full efficiency; INSIDE show underutilisation/unemployment; OUTSIDE are unattainable. (2) Resource growth (skills, Make in India investment, tech upgrades) shifts PPC rightward; war/calamity shifts it leftward. (3) Market economies solve central problems via prices; Centrally planned via state authority; Mixed combines both (India). (4) PPC slopes downward because finite resources force trade-offs between goods. Key comparison: Point ON PPC — Full & efficient use (Full employment & peak technology); Point INSIDE PPC — Underutilisation (Unemployment, strikes or inefficiency); Rightward Shift — Growth in capacity (Skill training, tech R&D, new FDI); Leftward Shift — Capacity contraction (Natural disaster, war, resource depletion)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'परिचय — अर्थव्यवस्था की केंद्रीय समस्याएँ एवं PPC' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Introduction — Central Problems & Production Possibility Curve' with examples.",
+      "answerHi": "तुलनात्मक विवरण (उत्पादन संभावना वक्र (PPC) खिसकाव व बिंदु विश्लेषण): वक्र के ऊपर बिंदु — पूर्ण व कुशल उपयोग (पूर्ण रोजगार व सर्वश्रेष्ठ तकनीक); वक्र के अंदर बिंदु — संसाधनों का अल्प-उपयोग (बेरोजगारी, हड़ताल या अकुशलता); वक्र दाईं ओर खिसकाव — उत्पादन क्षमता में वृद्धि (नई तकनीक, FDI निवेश, कौशल प्रशिक्षण); वक्र बाईं ओर खिसकाव — उत्पादन क्षमता में ह्रास (भीषण भूकंप, युद्ध, संसाधन समाप्ति)। इसके अतिरिक्त अवसर लागत (Opportunity Cost) (किसी एक वस्तु की अतिरिक्त मात्रा प्राप्त करने हेतु त्यागे गए अगले सर्वोत्तम विकल्प का मूल्य) तथा सकारात्मक बनाम आदर्शक अर्थशास्त्र (सकारात्मक ('क्या है / था' — तथ्य व सत्यापन योग्य); आदर्शक ('क्या होना चाहिए' — मूल्य निर्णय व सलाह)) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (PPC Points & Shifts Quick Guide): Point ON PPC — Full & efficient use (Full employment & peak technology); Point INSIDE PPC — Underutilisation (Unemployment, strikes or inefficiency); Rightward Shift — Growth in capacity (Skill training, tech R&D, new FDI); Leftward Shift — Capacity contraction (Natural disaster, war, resource depletion). Furthermore, Opportunity Cost (Value of the next best alternative foregone when choosing one option over another) and Positive vs Normative Economics (Positive ('what is', fact-checkable); Normative ('what ought to be', value-judgment based)) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'परिचय — अर्थव्यवस्था की केंद्रीय समस्याएँ एवं PPC' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Introduction — Central Problems & Production Possibility Curve' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) 'स्वच्छ भारत अभियान' व कौशल भारत जैसे कार्यक्रमों का भारत के PPC पर सकारात्मक प्रभाव पड़ता है (अधिक कार्यकुशलता से वक्र पर या बाहर खिसकाव)। (2) बेरोजगारी की समस्या भारत को अपने वास्तविक PPC बिंदु से अंदर (नीचे) संचालित होने पर विवश करती है। (3) भारत में श्रम-गहन तकनीक (मनरेगा, वस्त्र) व पूँजी-गहन तकनीक (IT, ऑटोमोबाइल) का संतुलन 'कैसे उत्पादन करें' से जुड़ा है। (4) सीमांत अवसर लागत (MOC/MRT): एक वस्तु की अगली मात्रा बढ़ाने हेतु दूसरी वस्तु के त्याग की दर (ΔY / ΔX) — बढ़ती MOC से PPC मूल बिंदु की ओर नतोदर (Concave) होता है। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Skill India & Clean India improve human efficiency, shifting India toward or outward from its PPC. (2) Unemployment leaves an economy operating strictly INSIDE its potential PPC frontier. (3) Choosing labour-intensive (handloom/rural works) vs capital-intensive tech illustrates 'How to produce'. (4) Marginal Opportunity Cost: Rate of sacrificing Y to gain one more X (ΔY/ΔX); rising MOC makes PPC concave to the origin. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'परिचय — अर्थव्यवस्था की केंद्रीय समस्याएँ एवं PPC' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Introduction — Central Problems & Production Possibility Curve'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) आरेख अभ्यास: PPC वक्र पर कुशल, अकुशल (अंदर), अप्राप्य (बाहर) बिंदु तथा दाएँ/बाएँ खिसकाव दर्शाएँ। (2) गणना अभ्यास: X (0,1,2,3,4) और Y (100,90,70,40,0) से MOC (10,20,30,40) निकालकर वक्र की नतोदर आकृति सिद्ध करें। (3) अंतर लिखें: सकारात्मक बनाम आदर्शक अर्थशास्त्र व व्यष्टि बनाम समष्टि अर्थशास्त्र। (4) परीक्षा टिप: 'PPC मूल बिंदु की ओर नतोदर (Concave) क्यों होता है?' — बढ़ती MOC के कारण (संसाधन सभी वस्तुओं में समान कुशल नहीं)। मौखिकी हेतु सभी मुख्य शब्द (व्यष्टि बनाम समष्टि अर्थशास्त्र, तीन केंद्रीय समस्याएँ, उत्पादन संभावना वक्र (PPC/PPF)) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Diagram drill: Plot PPC showing efficient, inefficient (inside) & unattainable (outside) points plus rightward shift. (2) Numerical: Compute MOC from schedule X(0,1,2,3,4) & Y(100,90,70,40,0) proving concave shape. (3) Contrast: Positive vs Normative; Micro vs Macro economics. (4) Exam tip: Explain why PPC is concave — increasing MOC as resources aren't equally suited to all goods. Keep core terms (Micro vs Macro Economics, Three Central Problems, Production Possibility Curve) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'परिचय — अर्थव्यवस्था की केंद्रीय समस्याएँ एवं PPC' के अंतर्गत किसका अर्थ \"व्यष्टि (व्यक्तिगत उपभोक्ता, फर्म, एकल बाजार कीमत); समष्टि (राष्ट्रीय आय, मुद्रास्फीति, कुल रोजगार व समग्र अर्थव्यवस्था)\" है?",
+      "questionEn": "Under 'Introduction — Central Problems & Production Possibility Curve', which concept means \"Micro studies individual firms/households & single market prices; Macro studies aggregate GDP, inflation & jobs\"?",
+      "optionsHi": [
+        "तीन केंद्रीय समस्याएँ",
+        "व्यष्टि बनाम समष्टि अर्थशास्त्र",
+        "उत्पादन संभावना वक्र (PPC/PPF)",
+        "अवसर लागत (Opportunity Cost)"
+      ],
+      "optionsEn": [
+        "Three Central Problems",
+        "Micro vs Macro Economics",
+        "Production Possibility Curve",
+        "Opportunity Cost"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "व्यष्टि बनाम समष्टि अर्थशास्त्र: व्यष्टि (व्यक्तिगत उपभोक्ता, फर्म, एकल बाजार कीमत); समष्टि (राष्ट्रीय आय, मुद्रास्फीति, कुल रोजगार व समग्र अर्थव्यवस्था)।",
+      "explanationEn": "Micro vs Macro Economics: Micro studies individual firms/households & single market prices; Macro studies aggregate GDP, inflation & jobs."
+    },
+    {
+      "id": 2,
+      "questionHi": "'परिचय — अर्थव्यवस्था की केंद्रीय समस्याएँ एवं PPC' के अंतर्गत किसका अर्थ \"1. क्या उत्पादन करें (वस्तु चयन व मात्रा), 2. कैसे उत्पादन करें (श्रम-गहन या पूँजी-गहन तकनीक), 3. किसके लिए उत्पादन करें (आय वितरण)\" है?",
+      "questionEn": "Under 'Introduction — Central Problems & Production Possibility Curve', which concept means \"1. What to produce, 2. How to produce (labour vs capital-intensive tech), 3. For whom to produce (income share)\"?",
+      "optionsHi": [
+        "उत्पादन संभावना वक्र (PPC/PPF)",
+        "अवसर लागत (Opportunity Cost)",
+        "तीन केंद्रीय समस्याएँ",
+        "सीमांत अवसर लागत (MOC/MRT)"
+      ],
+      "optionsEn": [
+        "Production Possibility Curve",
+        "Opportunity Cost",
+        "Three Central Problems",
+        "Marginal Opportunity Cost"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "तीन केंद्रीय समस्याएँ: 1. क्या उत्पादन करें (वस्तु चयन व मात्रा), 2. कैसे उत्पादन करें (श्रम-गहन या पूँजी-गहन तकनीक), 3. किसके लिए उत्पादन करें (आय वितरण)।",
+      "explanationEn": "Three Central Problems: 1. What to produce, 2. How to produce (labour vs capital-intensive tech), 3. For whom to produce (income share)."
+    },
+    {
+      "id": 3,
+      "questionHi": "'परिचय — अर्थव्यवस्था की केंद्रीय समस्याएँ एवं PPC' के अंतर्गत किसका अर्थ \"दिए गए संसाधनों व तकनीक के पूर्ण व कुशल उपयोग से दो वस्तुओं के सभी संभावित उत्पादन संयोगों का वक्र\" है?",
+      "questionEn": "Under 'Introduction — Central Problems & Production Possibility Curve', which concept means \"Curve showing maximum combinations of two goods producible with fixed resources and technology\"?",
+      "optionsHi": [
+        "अवसर लागत (Opportunity Cost)",
+        "सीमांत अवसर लागत (MOC/MRT)",
+        "सकारात्मक बनाम आदर्शक अर्थशास्त्र",
+        "उत्पादन संभावना वक्र (PPC/PPF)"
+      ],
+      "optionsEn": [
+        "Opportunity Cost",
+        "Marginal Opportunity Cost",
+        "Positive vs Normative Economics",
+        "Production Possibility Curve"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "उत्पादन संभावना वक्र (PPC/PPF): दिए गए संसाधनों व तकनीक के पूर्ण व कुशल उपयोग से दो वस्तुओं के सभी संभावित उत्पादन संयोगों का वक्र।",
+      "explanationEn": "Production Possibility Curve: Curve showing maximum combinations of two goods producible with fixed resources and technology."
+    },
+    {
+      "id": 4,
+      "questionHi": "'परिचय — अर्थव्यवस्था की केंद्रीय समस्याएँ एवं PPC' के अंतर्गत किसका अर्थ \"किसी एक वस्तु की अतिरिक्त मात्रा प्राप्त करने हेतु त्यागे गए अगले सर्वोत्तम विकल्प का मूल्य\" है?",
+      "questionEn": "Under 'Introduction — Central Problems & Production Possibility Curve', which concept means \"Value of the next best alternative foregone when choosing one option over another\"?",
+      "optionsHi": [
+        "अवसर लागत (Opportunity Cost)",
+        "सीमांत अवसर लागत (MOC/MRT)",
+        "सकारात्मक बनाम आदर्शक अर्थशास्त्र",
+        "व्यष्टि बनाम समष्टि अर्थशास्त्र"
+      ],
+      "optionsEn": [
+        "Opportunity Cost",
+        "Marginal Opportunity Cost",
+        "Positive vs Normative Economics",
+        "Micro vs Macro Economics"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "अवसर लागत (Opportunity Cost): किसी एक वस्तु की अतिरिक्त मात्रा प्राप्त करने हेतु त्यागे गए अगले सर्वोत्तम विकल्प का मूल्य।",
+      "explanationEn": "Opportunity Cost: Value of the next best alternative foregone when choosing one option over another."
+    },
+    {
+      "id": 5,
+      "questionHi": "'परिचय — अर्थव्यवस्था की केंद्रीय समस्याएँ एवं PPC' के अंतर्गत किसका अर्थ \"एक वस्तु की अगली मात्रा बढ़ाने हेतु दूसरी वस्तु के त्याग की दर (ΔY / ΔX) — बढ़ती MOC से PPC मूल बिंदु की ओर नतोदर (Concave) होता है\" है?",
+      "questionEn": "Under 'Introduction — Central Problems & Production Possibility Curve', which concept means \"Rate of sacrificing Y to gain one more X (ΔY/ΔX); rising MOC makes PPC concave to the origin\"?",
+      "optionsHi": [
+        "सकारात्मक बनाम आदर्शक अर्थशास्त्र",
+        "सीमांत अवसर लागत (MOC/MRT)",
+        "व्यष्टि बनाम समष्टि अर्थशास्त्र",
+        "तीन केंद्रीय समस्याएँ"
+      ],
+      "optionsEn": [
+        "Positive vs Normative Economics",
+        "Marginal Opportunity Cost",
+        "Micro vs Macro Economics",
+        "Three Central Problems"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सीमांत अवसर लागत (MOC/MRT): एक वस्तु की अगली मात्रा बढ़ाने हेतु दूसरी वस्तु के त्याग की दर (ΔY / ΔX) — बढ़ती MOC से PPC मूल बिंदु की ओर नतोदर (Concave) होता है।",
+      "explanationEn": "Marginal Opportunity Cost: Rate of sacrificing Y to gain one more X (ΔY/ΔX); rising MOC makes PPC concave to the origin."
+    },
+    {
+      "id": 6,
+      "questionHi": "'परिचय — अर्थव्यवस्था की केंद्रीय समस्याएँ एवं PPC' के अंतर्गत किसका अर्थ \"सकारात्मक ('क्या है / था' — तथ्य व सत्यापन योग्य); आदर्शक ('क्या होना चाहिए' — मूल्य निर्णय व सलाह)\" है?",
+      "questionEn": "Under 'Introduction — Central Problems & Production Possibility Curve', which concept means \"Positive ('what is', fact-checkable); Normative ('what ought to be', value-judgment based)\"?",
+      "optionsHi": [
+        "व्यष्टि बनाम समष्टि अर्थशास्त्र",
+        "तीन केंद्रीय समस्याएँ",
+        "सकारात्मक बनाम आदर्शक अर्थशास्त्र",
+        "उत्पादन संभावना वक्र (PPC/PPF)"
+      ],
+      "optionsEn": [
+        "Micro vs Macro Economics",
+        "Three Central Problems",
+        "Positive vs Normative Economics",
+        "Production Possibility Curve"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सकारात्मक बनाम आदर्शक अर्थशास्त्र: सकारात्मक ('क्या है / था' — तथ्य व सत्यापन योग्य); आदर्शक ('क्या होना चाहिए' — मूल्य निर्णय व सलाह)।",
+      "explanationEn": "Positive vs Normative Economics: Positive ('what is', fact-checkable); Normative ('what ought to be', value-judgment based)."
+    },
+    {
+      "id": 7,
+      "questionHi": "'व्यष्टि बनाम समष्टि अर्थशास्त्र' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Micro vs Macro Economics'?",
+      "optionsHi": [
+        "1. क्या उत्पादन करें (वस्तु चयन व मात्रा), 2. कैसे उत्पादन करें (श्रम-गहन या पूँजी-गहन तकनीक), 3. किसके लिए उत्पादन करें (आय वितरण)",
+        "दिए गए संसाधनों व तकनीक के पूर्ण व कुशल उपयोग से दो वस्तुओं के सभी संभावित उत्पादन संयोगों का वक्र",
+        "किसी एक वस्तु की अतिरिक्त मात्रा प्राप्त करने हेतु त्यागे गए अगले सर्वोत्तम विकल्प का मूल्य",
+        "व्यष्टि (व्यक्तिगत उपभोक्ता, फर्म, एकल बाजार कीमत); समष्टि (राष्ट्रीय आय, मुद्रास्फीति, कुल रोजगार व समग्र अर्थव्यवस्था)"
+      ],
+      "optionsEn": [
+        "1. What to produce, 2. How to produce (labour vs capital-intensive tech), 3. For whom to produce (income share)",
+        "Curve showing maximum combinations of two goods producible with fixed resources and technology",
+        "Value of the next best alternative foregone when choosing one option over another",
+        "Micro studies individual firms/households & single market prices; Macro studies aggregate GDP, inflation & jobs"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: व्यष्टि बनाम समष्टि अर्थशास्त्र का तात्पर्य व्यष्टि (व्यक्तिगत उपभोक्ता, फर्म, एकल बाजार कीमत); समष्टि (राष्ट्रीय आय, मुद्रास्फीति, कुल रोजगार व समग्र अर्थव्यवस्था) है।",
+      "explanationEn": "Correct: Micro vs Macro Economics means Micro studies individual firms/households & single market prices; Macro studies aggregate GDP, inflation & jobs."
+    },
+    {
+      "id": 8,
+      "questionHi": "'तीन केंद्रीय समस्याएँ' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Three Central Problems'?",
+      "optionsHi": [
+        "1. क्या उत्पादन करें (वस्तु चयन व मात्रा), 2. कैसे उत्पादन करें (श्रम-गहन या पूँजी-गहन तकनीक), 3. किसके लिए उत्पादन करें (आय वितरण)",
+        "दिए गए संसाधनों व तकनीक के पूर्ण व कुशल उपयोग से दो वस्तुओं के सभी संभावित उत्पादन संयोगों का वक्र",
+        "किसी एक वस्तु की अतिरिक्त मात्रा प्राप्त करने हेतु त्यागे गए अगले सर्वोत्तम विकल्प का मूल्य",
+        "एक वस्तु की अगली मात्रा बढ़ाने हेतु दूसरी वस्तु के त्याग की दर (ΔY / ΔX) — बढ़ती MOC से PPC मूल बिंदु की ओर नतोदर (Concave) होता है"
+      ],
+      "optionsEn": [
+        "1. What to produce, 2. How to produce (labour vs capital-intensive tech), 3. For whom to produce (income share)",
+        "Curve showing maximum combinations of two goods producible with fixed resources and technology",
+        "Value of the next best alternative foregone when choosing one option over another",
+        "Rate of sacrificing Y to gain one more X (ΔY/ΔX); rising MOC makes PPC concave to the origin"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: तीन केंद्रीय समस्याएँ का तात्पर्य 1. क्या उत्पादन करें (वस्तु चयन व मात्रा), 2. कैसे उत्पादन करें (श्रम-गहन या पूँजी-गहन तकनीक), 3. किसके लिए उत्पादन करें (आय वितरण) है।",
+      "explanationEn": "Correct: Three Central Problems means 1. What to produce, 2. How to produce (labour vs capital-intensive tech), 3. For whom to produce (income share)."
+    },
+    {
+      "id": 9,
+      "questionHi": "'उत्पादन संभावना वक्र (PPC/PPF)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Production Possibility Curve'?",
+      "optionsHi": [
+        "किसी एक वस्तु की अतिरिक्त मात्रा प्राप्त करने हेतु त्यागे गए अगले सर्वोत्तम विकल्प का मूल्य",
+        "दिए गए संसाधनों व तकनीक के पूर्ण व कुशल उपयोग से दो वस्तुओं के सभी संभावित उत्पादन संयोगों का वक्र",
+        "एक वस्तु की अगली मात्रा बढ़ाने हेतु दूसरी वस्तु के त्याग की दर (ΔY / ΔX) — बढ़ती MOC से PPC मूल बिंदु की ओर नतोदर (Concave) होता है",
+        "सकारात्मक ('क्या है / था' — तथ्य व सत्यापन योग्य); आदर्शक ('क्या होना चाहिए' — मूल्य निर्णय व सलाह)"
+      ],
+      "optionsEn": [
+        "Value of the next best alternative foregone when choosing one option over another",
+        "Curve showing maximum combinations of two goods producible with fixed resources and technology",
+        "Rate of sacrificing Y to gain one more X (ΔY/ΔX); rising MOC makes PPC concave to the origin",
+        "Positive ('what is', fact-checkable); Normative ('what ought to be', value-judgment based)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: उत्पादन संभावना वक्र (PPC/PPF) का तात्पर्य दिए गए संसाधनों व तकनीक के पूर्ण व कुशल उपयोग से दो वस्तुओं के सभी संभावित उत्पादन संयोगों का वक्र है।",
+      "explanationEn": "Correct: Production Possibility Curve means Curve showing maximum combinations of two goods producible with fixed resources and technology."
+    },
+    {
+      "id": 10,
+      "questionHi": "'अवसर लागत (Opportunity Cost)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Opportunity Cost'?",
+      "optionsHi": [
+        "एक वस्तु की अगली मात्रा बढ़ाने हेतु दूसरी वस्तु के त्याग की दर (ΔY / ΔX) — बढ़ती MOC से PPC मूल बिंदु की ओर नतोदर (Concave) होता है",
+        "सकारात्मक ('क्या है / था' — तथ्य व सत्यापन योग्य); आदर्शक ('क्या होना चाहिए' — मूल्य निर्णय व सलाह)",
+        "किसी एक वस्तु की अतिरिक्त मात्रा प्राप्त करने हेतु त्यागे गए अगले सर्वोत्तम विकल्प का मूल्य",
+        "व्यष्टि (व्यक्तिगत उपभोक्ता, फर्म, एकल बाजार कीमत); समष्टि (राष्ट्रीय आय, मुद्रास्फीति, कुल रोजगार व समग्र अर्थव्यवस्था)"
+      ],
+      "optionsEn": [
+        "Rate of sacrificing Y to gain one more X (ΔY/ΔX); rising MOC makes PPC concave to the origin",
+        "Positive ('what is', fact-checkable); Normative ('what ought to be', value-judgment based)",
+        "Value of the next best alternative foregone when choosing one option over another",
+        "Micro studies individual firms/households & single market prices; Macro studies aggregate GDP, inflation & jobs"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: अवसर लागत (Opportunity Cost) का तात्पर्य किसी एक वस्तु की अतिरिक्त मात्रा प्राप्त करने हेतु त्यागे गए अगले सर्वोत्तम विकल्प का मूल्य है।",
+      "explanationEn": "Correct: Opportunity Cost means Value of the next best alternative foregone when choosing one option over another."
+    },
+    {
+      "id": 11,
+      "questionHi": "'सीमांत अवसर लागत (MOC/MRT)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Marginal Opportunity Cost'?",
+      "optionsHi": [
+        "सकारात्मक ('क्या है / था' — तथ्य व सत्यापन योग्य); आदर्शक ('क्या होना चाहिए' — मूल्य निर्णय व सलाह)",
+        "व्यष्टि (व्यक्तिगत उपभोक्ता, फर्म, एकल बाजार कीमत); समष्टि (राष्ट्रीय आय, मुद्रास्फीति, कुल रोजगार व समग्र अर्थव्यवस्था)",
+        "1. क्या उत्पादन करें (वस्तु चयन व मात्रा), 2. कैसे उत्पादन करें (श्रम-गहन या पूँजी-गहन तकनीक), 3. किसके लिए उत्पादन करें (आय वितरण)",
+        "एक वस्तु की अगली मात्रा बढ़ाने हेतु दूसरी वस्तु के त्याग की दर (ΔY / ΔX) — बढ़ती MOC से PPC मूल बिंदु की ओर नतोदर (Concave) होता है"
+      ],
+      "optionsEn": [
+        "Positive ('what is', fact-checkable); Normative ('what ought to be', value-judgment based)",
+        "Micro studies individual firms/households & single market prices; Macro studies aggregate GDP, inflation & jobs",
+        "1. What to produce, 2. How to produce (labour vs capital-intensive tech), 3. For whom to produce (income share)",
+        "Rate of sacrificing Y to gain one more X (ΔY/ΔX); rising MOC makes PPC concave to the origin"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: सीमांत अवसर लागत (MOC/MRT) का तात्पर्य एक वस्तु की अगली मात्रा बढ़ाने हेतु दूसरी वस्तु के त्याग की दर (ΔY / ΔX) — बढ़ती MOC से PPC मूल बिंदु की ओर नतोदर (Concave) होता है है।",
+      "explanationEn": "Correct: Marginal Opportunity Cost means Rate of sacrificing Y to gain one more X (ΔY/ΔX); rising MOC makes PPC concave to the origin."
+    },
+    {
+      "id": 12,
+      "questionHi": "'परिचय — अर्थव्यवस्था की केंद्रीय समस्याएँ एवं PPC' की मुख्य सारणी के अनुसार \"पूर्ण व कुशल उपयोग — पूर्ण रोजगार व सर्वश्रेष्ठ तकनीक\" किससे जुड़ा है?",
+      "questionEn": "According to 'Introduction — Central Problems & Production Possibility Curve' summary, which matches \"Full & efficient use — Full employment & peak technology\"?",
+      "optionsHi": [
+        "वक्र के अंदर बिंदु",
+        "वक्र के ऊपर बिंदु",
+        "वक्र दाईं ओर खिसकाव",
+        "वक्र बाईं ओर खिसकाव"
+      ],
+      "optionsEn": [
+        "Point INSIDE PPC",
+        "Point ON PPC",
+        "Rightward Shift",
+        "Leftward Shift"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार वक्र के ऊपर बिंदु की विशेषता 'पूर्ण व कुशल उपयोग' (पूर्ण रोजगार व सर्वश्रेष्ठ तकनीक) है।",
+      "explanationEn": "From the table, Point ON PPC corresponds to 'Full & efficient use' (Full employment & peak technology)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'परिचय — अर्थव्यवस्था की केंद्रीय समस्याएँ एवं PPC' की मुख्य सारणी के अनुसार \"संसाधनों का अल्प-उपयोग — बेरोजगारी, हड़ताल या अकुशलता\" किससे जुड़ा है?",
+      "questionEn": "According to 'Introduction — Central Problems & Production Possibility Curve' summary, which matches \"Underutilisation — Unemployment, strikes or inefficiency\"?",
+      "optionsHi": [
+        "वक्र दाईं ओर खिसकाव",
+        "वक्र बाईं ओर खिसकाव",
+        "वक्र के अंदर बिंदु",
+        "वक्र के ऊपर बिंदु"
+      ],
+      "optionsEn": [
+        "Rightward Shift",
+        "Leftward Shift",
+        "Point INSIDE PPC",
+        "Point ON PPC"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार वक्र के अंदर बिंदु की विशेषता 'संसाधनों का अल्प-उपयोग' (बेरोजगारी, हड़ताल या अकुशलता) है।",
+      "explanationEn": "From the table, Point INSIDE PPC corresponds to 'Underutilisation' (Unemployment, strikes or inefficiency)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'परिचय — अर्थव्यवस्था की केंद्रीय समस्याएँ एवं PPC' की मुख्य सारणी के अनुसार \"उत्पादन क्षमता में वृद्धि — नई तकनीक, FDI निवेश, कौशल प्रशिक्षण\" किससे जुड़ा है?",
+      "questionEn": "According to 'Introduction — Central Problems & Production Possibility Curve' summary, which matches \"Growth in capacity — Skill training, tech R&D, new FDI\"?",
+      "optionsHi": [
+        "वक्र बाईं ओर खिसकाव",
+        "वक्र के ऊपर बिंदु",
+        "वक्र के अंदर बिंदु",
+        "वक्र दाईं ओर खिसकाव"
+      ],
+      "optionsEn": [
+        "Leftward Shift",
+        "Point ON PPC",
+        "Point INSIDE PPC",
+        "Rightward Shift"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार वक्र दाईं ओर खिसकाव की विशेषता 'उत्पादन क्षमता में वृद्धि' (नई तकनीक, FDI निवेश, कौशल प्रशिक्षण) है।",
+      "explanationEn": "From the table, Rightward Shift corresponds to 'Growth in capacity' (Skill training, tech R&D, new FDI)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'परिचय — अर्थव्यवस्था की केंद्रीय समस्याएँ एवं PPC' की मुख्य सारणी के अनुसार \"उत्पादन क्षमता में ह्रास — भीषण भूकंप, युद्ध, संसाधन समाप्ति\" किससे जुड़ा है?",
+      "questionEn": "According to 'Introduction — Central Problems & Production Possibility Curve' summary, which matches \"Capacity contraction — Natural disaster, war, resource depletion\"?",
+      "optionsHi": [
+        "वक्र बाईं ओर खिसकाव",
+        "वक्र के ऊपर बिंदु",
+        "वक्र के अंदर बिंदु",
+        "वक्र दाईं ओर खिसकाव"
+      ],
+      "optionsEn": [
+        "Leftward Shift",
+        "Point ON PPC",
+        "Point INSIDE PPC",
+        "Rightward Shift"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार वक्र बाईं ओर खिसकाव की विशेषता 'उत्पादन क्षमता में ह्रास' (भीषण भूकंप, युद्ध, संसाधन समाप्ति) है।",
+      "explanationEn": "From the table, Leftward Shift corresponds to 'Capacity contraction' (Natural disaster, war, resource depletion)."
+    }
+  ]
+}

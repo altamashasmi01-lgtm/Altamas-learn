@@ -18,7 +18,7 @@
     { key: 'ocean_slate', labelHi: 'ओशन स्लेट', labelEn: 'Ocean Slate', metaColor: '#0b1926' },
   ];
 
-  const SUBJECTS = [
+  const BUILTIN_SUBJECTS = [
     {
       key: 'history',
       titleHi: 'इतिहास',
@@ -26,6 +26,7 @@
       subtitleHi: 'विश्व एवं भारतीय इतिहास',
       subtitleEn: 'World & Indian History',
       accent: '#f59e0b',
+      classFilter: 0,
     },
     {
       key: 'hindi',
@@ -34,6 +35,7 @@
       subtitleHi: 'अंतरा एवं अंतराल',
       subtitleEn: 'Antra & Antral',
       accent: '#ec4899',
+      classFilter: 0,
     },
     {
       key: 'pe',
@@ -42,6 +44,7 @@
       subtitleHi: 'कोड 048 पाठ्यक्रम',
       subtitleEn: 'Code 048 Syllabus',
       accent: '#14b8a6',
+      classFilter: 0,
     },
     {
       key: 'polsci',
@@ -50,7 +53,66 @@
       subtitleHi: 'संविधान एवं समकालीन राजनीति',
       subtitleEn: 'Constitution & World Politics',
       accent: '#8b5cf6',
+      classFilter: 0,
     },
+    {
+      key: 'sociology',
+      titleHi: 'समाजशास्त्र',
+      titleEn: 'Sociology',
+      subtitleHi: 'समाज, संस्थाएँ एवं परिवर्तन',
+      subtitleEn: 'Society, Institutions & Social Change',
+      accent: '#06b6d4',
+      classFilter: 0,
+    },
+    {
+      key: 'psychology',
+      titleHi: 'मनोविज्ञान',
+      titleEn: 'Psychology',
+      subtitleHi: 'मानव व्यवहार, संज्ञान एवं व्यक्तित्व',
+      subtitleEn: 'Human Behaviour, Cognition & Personality',
+      accent: '#f43f5e',
+      classFilter: 0,
+    },
+    {
+      key: 'geography',
+      titleHi: 'भूगोल',
+      titleEn: 'Geography',
+      subtitleHi: 'भौतिक, मानव एवं भारत का भूगोल',
+      subtitleEn: 'Physical, Human & Indian Geography',
+      accent: '#10b981',
+      classFilter: 0,
+    },
+    {
+      key: 'economics',
+      titleHi: 'अर्थशास्त्र',
+      titleEn: 'Economics',
+      subtitleHi: 'सांख्यिकी, व्यष्टि एवं समष्टि अर्थशास्त्र',
+      subtitleEn: 'Statistics, Micro, Macro & Indian Economy',
+      accent: '#6366f1',
+      classFilter: 0,
+    },
+  ];
+
+  const ACCENT_MAP = {
+    history: '#f59e0b', amber: '#f59e0b',
+    hindi: '#ec4899', pink: '#ec4899',
+    pe: '#14b8a6', teal: '#14b8a6',
+    polsci: '#8b5cf6', violet: '#8b5cf6',
+    sociology: '#06b6d4', cyan: '#06b6d4',
+    psychology: '#f43f5e', rose: '#f43f5e',
+    geography: '#10b981', emerald: '#10b981',
+    economics: '#6366f1', indigo: '#6366f1',
+  };
+
+  const ACCENT_SWATCHES = [
+    ['emerald', 'हरा', 'Emerald'],
+    ['indigo', 'नीला', 'Indigo'],
+    ['cyan', 'आसमानी', 'Cyan'],
+    ['rose', 'गुलाबी लाल', 'Rose'],
+    ['amber', 'सुनहरा', 'Amber'],
+    ['pink', 'मजेंटा', 'Pink'],
+    ['teal', 'टीएल', 'Teal'],
+    ['violet', 'बैंगनी', 'Violet'],
   ];
 
   const ICONS = {
@@ -106,18 +168,37 @@
     return `c${meta.classNumber}_${meta.subjectKey}_${meta.adhyayNumber}`;
   }
 
-  function getSubject(key) {
-    return SUBJECTS.find((s) => s.key === key) || SUBJECTS[0];
-  }
-
   function getCustomStore() {
-    const def = { customChapters: [], chapterOverlays: {}, notices: [] };
+    const def = { customSubjects: [], customChapters: [], chapterOverlays: {}, notices: [] };
     const loaded = loadJsonStorage(STORAGE_KEYS.CUSTOM_STORE, def);
     return {
+      customSubjects: Array.isArray(loaded.customSubjects) ? loaded.customSubjects : [],
       customChapters: Array.isArray(loaded.customChapters) ? loaded.customChapters : [],
       chapterOverlays: loaded.chapterOverlays && typeof loaded.chapterOverlays === 'object' ? loaded.chapterOverlays : {},
       notices: Array.isArray(loaded.notices) ? loaded.notices : [],
     };
+  }
+
+  function getAllSubjects() {
+    const custom = (state?.customStore?.customSubjects || []).map((cs) => ({
+      key: cs.key,
+      titleHi: cs.titleHi,
+      titleEn: cs.titleEn || cs.titleHi,
+      subtitleHi: cs.subtitleHi || 'कस्टम विषय • एडमिन सामग्री',
+      subtitleEn: cs.subtitleEn || cs.subtitleHi || 'Custom Subject • Admin Content',
+      accent: ACCENT_MAP[cs.accentKey] || '#14b8a6',
+      classFilter: cs.classFilter || 0,
+      isCustom: true,
+    }));
+    return [...BUILTIN_SUBJECTS, ...custom];
+  }
+
+  function getSubjectsForClass(classNumber) {
+    return getAllSubjects().filter((s) => !s.classFilter || s.classFilter === classNumber);
+  }
+
+  function getSubject(key) {
+    return getAllSubjects().find((s) => s.key === key) || BUILTIN_SUBJECTS[0];
   }
 
   function saveCustomStore(store) {
@@ -152,13 +233,15 @@
     adminTab: 0,
     adminFeedback: '',
     adminClass: 12,
-    adminSubject: 'hindi',
+    adminSubject: 'geography',
     adminHindiBook: 0,
     adminItemType: 0,
     adminSelectedChapterKey: '',
     adminMarks: 3,
     adminCorrectIdx: 0,
     adminNoticeClass: 0,
+    adminSubjectClassFilter: 0,
+    adminSubjectAccent: 'emerald',
   };
 
   function applyThemeAndLang() {
@@ -323,11 +406,13 @@
     const hi = state.isHindi;
     const cur = state.screenStack[state.screenStack.length - 1];
     switch (cur.type) {
-      case 'subjects':
+      case 'subjects': {
+        const subCount = getSubjectsForClass(cur.classNumber).length;
         return {
           title: hi ? `कक्षा ${cur.classNumber}` : `Class ${cur.classNumber}`,
-          subtitle: hi ? 'विषय सूची (4 विषय)' : 'Subjects (4 Core)',
+          subtitle: hi ? `विषय सूची (${subCount} विषय)` : `Subjects (${subCount} Subjects)`,
         };
+      }
       case 'chapters': {
         const subj = getSubject(cur.subjectKey);
         return {
@@ -534,16 +619,17 @@
       ${[11, 12].map((cls) => {
         const accent = cls === 11 ? 'var(--primary)' : 'var(--secondary)';
         const cnt = cls === 11 ? c11 : c12;
+        const subCount = getSubjectsForClass(cls).length;
         return `
           <div class="glass-card strong clickable" data-open-class="${cls}" style="border-color: color-mix(in srgb, ${accent} 50%, transparent);">
             <div class="card-row" style="padding:20px;">
               <div class="class-badge" style="background: linear-gradient(135deg, ${accent}, color-mix(in srgb, ${accent} 45%, #000));">${cls}</div>
               <div style="flex:1; min-width:0;">
                 <div style="font-size:1.25rem; font-weight:800;">${hi ? `कक्षा ${cls}` : `Class ${cls}`}</div>
-                <div class="small muted">${hi ? 'इतिहास • हिंदी ऐच्छिक • शारीरिक शिक्षा • राजनीति विज्ञान' : 'History • Hindi Elective • Physical Ed • Pol. Science'}</div>
+                <div class="small muted">${hi ? 'इतिहास • राजनीति विज्ञान • भूगोल • अर्थशास्त्र • समाजशास्त्र • मनोविज्ञान' : 'History • Pol. Science • Geography • Economics • Sociology • Psychology'}</div>
                 <div style="display:flex; flex-wrap:wrap; gap:8px; margin-top:8px; align-items:center;">
                   <span class="pill-tag" style="background: color-mix(in srgb, ${accent} 18%, transparent); color:${accent};">${hi ? `${cnt} अध्याय` : `${cnt} Chapters`}</span>
-                  <span class="xs muted">${hi ? 'अंतरा एवं अंतराल' : 'Antra & Antral'}</span>
+                  <span class="xs muted">${hi ? `${subCount} विषय • हिंदी व शारीरिक शिक्षा` : `${subCount} Subjects • Hindi & Physical Ed.`}</span>
                 </div>
               </div>
               <span style="color:${accent};">${ICONS.arrow}</span>
@@ -556,12 +642,12 @@
         <div class="card-pad" style="display:flex; flex-direction:column; gap:10px;">
           <div style="display:flex; align-items:center; gap:8px; font-weight:700;">
             <span style="color:var(--warm);">${ICONS.book}</span>
-            <span>${hi ? 'शामिल 4 विषय (पूर्ण पाठ्यक्रम)' : '4 Focused Subjects (Complete Syllabus)'}</span>
+            <span>${hi ? `शामिल ${getAllSubjects().length} विषय (पूर्ण पाठ्यक्रम)` : `${getAllSubjects().length} Arts Subjects (Complete Syllabus)`}</span>
           </div>
           <p class="small muted" style="margin:0;">
             ${hi
-              ? 'इतिहास • हिंदी ऐच्छिक (अंतरा एवं अंतराल) • शारीरिक शिक्षा (कोड 048) • राजनीति विज्ञान — हर अध्याय में विस्तृत नोट्स, 1/3/5 अंक के 12 महत्वपूर्ण प्रश्न और 15 MCQ क्विज़।'
-              : 'History • Hindi Elective (Antra & Antral) • Physical Education (Code 048) • Political Science — every chapter packed with 5-section notes, 12 exam Q&As (1/3/5 marks) & 15 unique MCQs.'}
+              ? 'इतिहास • हिंदी ऐच्छिक • शारीरिक शिक्षा • राजनीति विज्ञान • भूगोल • अर्थशास्त्र • समाजशास्त्र • मनोविज्ञान — नोट्स, परिभाषाएँ, प्रश्नोत्तर, क्विज़ एवं प्रैक्टिकल।'
+              : 'History • Hindi Elective • Physical Ed • Political Science • Geography • Economics • Sociology • Psychology — detailed notes, definitions, Q&As, MCQs & practicals.'}
           </p>
           <div style="display:flex; flex-wrap:wrap; gap:8px;">
             <span class="pill-tag" style="background: color-mix(in srgb, var(--primary) 16%, transparent); color:var(--primary); border:1px solid color-mix(in srgb, var(--primary) 35%, transparent);">${totalQuiz} MCQ</span>
@@ -583,8 +669,8 @@
             <h2 class="hero-title">${hi ? 'सटीक अध्ययन, आसान पुनरावृत्ति' : 'Focused Study, Effortless Revision'}</h2>
             <p class="hero-stats">
               ${hi
-                ? `4 विषय • ${state.catalog.length} अध्याय • ${totalQ} प्रश्न • ${totalQuiz} MCQ`
-                : `4 Subjects • ${state.catalog.length} Chapters • ${totalQ} Q&A • ${totalQuiz} MCQs`}
+                ? `${getAllSubjects().length} विषय • ${state.catalog.length} अध्याय • ${totalQ} प्रश्न • ${totalQuiz} MCQ`
+                : `${getAllSubjects().length} Subjects • ${state.catalog.length} Chapters • ${totalQ} Q&A • ${totalQuiz} MCQs`}
             </p>
           </div>
         </div>
@@ -610,12 +696,13 @@
 
   function renderSubjectsBody(classNumber) {
     const hi = state.isHindi;
+    const subjects = getSubjectsForClass(classNumber);
     return `
       <div>
         <h2 style="margin:0; font-size:1.25rem;">${hi ? `कक्षा ${classNumber} — विषय चुनें` : `Class ${classNumber} — Choose Subject`}</h2>
-        <p class="small muted" style="margin:2px 0 0;">${hi ? 'सभी 4 मुख्य विषयों की पूर्ण अध्याय सूची' : 'Complete chapter lists for all 4 core subjects'}</p>
+        <p class="small muted" style="margin:2px 0 0;">${hi ? `सभी ${subjects.length} विषयों की पूर्ण अध्याय सूची` : `Complete chapter lists for all ${subjects.length} subjects`}</p>
       </div>
-      ${SUBJECTS.map((subj) => {
+      ${subjects.map((subj) => {
         const chapters = state.catalog.filter((c) => c.classNumber === classNumber && c.subjectKey === subj.key);
         const books = [...new Set(chapters.map((c) => hi ? c.bookHi : c.bookEn))].join(' • ');
         const quizSum = chapters.reduce((a, c) => a + (c.quizCount || 0), 0);
@@ -624,7 +711,10 @@
             <div class="card-row" style="padding:18px;">
               <div class="subject-badge" style="background: linear-gradient(135deg, ${subj.accent}, color-mix(in srgb, ${subj.accent} 45%, #000));">${ICONS.book}</div>
               <div style="flex:1; min-width:0;">
-                <div style="font-size:1.12rem; font-weight:800;">${esc(hi ? subj.titleHi : subj.titleEn)}</div>
+                <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
+                  <span style="font-size:1.12rem; font-weight:800;">${esc(hi ? subj.titleHi : subj.titleEn)}</span>
+                  ${subj.isCustom ? `<span class="pill-tag" style="padding:2px 7px; background: color-mix(in srgb, var(--warm) 20%, transparent); color:var(--warm);">${hi ? 'एडमिन' : 'Admin'}</span>` : ''}
+                </div>
                 <div class="small" style="color:${subj.accent}; font-weight:600;">${esc(hi ? subj.subtitleHi : subj.subtitleEn)}</div>
                 ${books ? `<div class="xs muted" style="margin-top:3px;">${esc(books)}</div>` : ''}
                 <div style="display:flex; gap:8px; margin-top:8px; flex-wrap:wrap;">
@@ -958,6 +1048,10 @@
 
   function renderAdminBody() {
     const hi = state.isHindi;
+    const availableSubjects = getSubjectsForClass(state.adminClass);
+    if (!availableSubjects.some((s) => s.key === state.adminSubject)) {
+      state.adminSubject = availableSubjects[0]?.key || 'history';
+    }
     const matching = state.catalog
       .filter((c) => c.classNumber === state.adminClass && c.subjectKey === state.adminSubject)
       .sort((a, b) => a.adhyayNumber - b.adhyayNumber);
@@ -969,8 +1063,9 @@
     const tabs = [
       { idx: 0, lbl: hi ? 'नया अध्याय' : 'New Chapter' },
       { idx: 1, lbl: hi ? 'अध्याय में जोड़ें' : 'Add Content' },
-      { idx: 2, lbl: hi ? 'सूचना' : 'Notice' },
-      { idx: 3, lbl: hi ? 'प्रबंधन' : 'Manage' },
+      { idx: 2, lbl: hi ? 'नया विषय' : 'New Subject' },
+      { idx: 3, lbl: hi ? 'सूचना' : 'Notice' },
+      { idx: 4, lbl: hi ? 'प्रबंधन' : 'Manage' },
     ];
 
     const classSubjectSelector = `
@@ -982,7 +1077,7 @@
         `).join('')}
       </div>
       <div class="scroll-chips">
-        ${SUBJECTS.map((s) => `
+        ${availableSubjects.map((s) => `
           <button type="button" class="chip-btn ${state.adminSubject === s.key ? 'active' : ''}" data-adm-subj="${s.key}" style="${state.adminSubject === s.key ? `background:${s.accent};` : ''}">
             ${esc(hi ? s.titleHi : s.titleEn)}
           </button>
@@ -993,6 +1088,7 @@
     let tabBody = '';
     if (state.adminTab === 0) {
       const partNum = state.adminClass === 11 ? 1 : 2;
+      const curSubj = getSubject(state.adminSubject);
       tabBody = `
         <form id="form-new-chapter" class="glass-card strong card-pad form-stack">
           <h3 style="margin:0;">${hi ? 'नया अध्याय बनाएँ' : 'Create New Chapter'}</h3>
@@ -1009,7 +1105,12 @@
                 `).join('')}
               </div>
             </div>
-          ` : ''}
+          ` : `
+            <div>
+              <label class="field-label">${hi ? 'पुस्तक का नाम (वैकल्पिक)' : 'Book / Section Name (Optional)'}</label>
+              <input type="text" name="bookName" class="field-input" placeholder="${esc(hi ? curSubj.titleHi : curSubj.titleEn)}" />
+            </div>
+          `}
           <div class="two-col">
             <div>
               <label class="field-label">${hi ? 'अध्याय क्र.' : 'Chapter #'}</label>
@@ -1056,11 +1157,11 @@
           <div>
             <label class="field-label">${hi ? 'अध्याय चुनें' : 'Select Chapter'}</label>
             <select id="adm-chapter-select" class="field-select">
-              ${matching.map((ch) => `
+              ${matching.length ? matching.map((ch) => `
                 <option value="${uniqueKey(ch)}" ${uniqueKey(ch) === state.adminSelectedChapterKey ? 'selected' : ''}>
                   ${esc(hi ? ch.labelHi : ch.labelEn)}: ${esc(hi ? ch.titleHi : ch.titleEn)}
                 </option>
-              `).join('')}
+              `).join('') : `<option value="">${hi ? 'पहले इस विषय में एक अध्याय जोड़ें' : 'Add a chapter to this subject first'}</option>`}
             </select>
           </div>
           <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:8px;">
@@ -1072,7 +1173,7 @@
             <form id="form-add-note" class="form-stack">
               <input type="text" name="heading" class="field-input" placeholder="${hi ? 'नोट्स शीर्षक *' : 'Note Heading *'}" required />
               <textarea name="points" rows="4" class="field-textarea" placeholder="${hi ? 'नोट्स बिंदु (हर लाइन में एक) *' : 'Bullet Points (one per line) *'}" required></textarea>
-              <button type="submit" class="primary-btn">${hi ? 'नोट्स जोड़ें' : 'Add Note Section'}</button>
+              <button type="submit" class="primary-btn" ${matching.length ? '' : 'disabled'}>${hi ? 'नोट्स जोड़ें' : 'Add Note Section'}</button>
             </form>
           ` : state.adminItemType === 1 ? `
             <form id="form-add-question" class="form-stack">
@@ -1083,7 +1184,7 @@
               </div>
               <textarea name="question" rows="2" class="field-textarea" placeholder="${hi ? 'महत्वपूर्ण प्रश्न *' : 'Important Question *'}" required></textarea>
               <textarea name="answer" rows="3" class="field-textarea" placeholder="${hi ? 'उत्तर *' : 'Answer *'}" required></textarea>
-              <button type="submit" class="primary-btn">${hi ? 'प्रश्न जोड़ें' : 'Add Question'}</button>
+              <button type="submit" class="primary-btn" ${matching.length ? '' : 'disabled'}>${hi ? 'प्रश्न जोड़ें' : 'Add Question'}</button>
             </form>
           ` : `
             <form id="form-add-quiz" class="form-stack">
@@ -1099,12 +1200,55 @@
                 `).join('')}
               </div>
               <input type="text" name="explanation" class="field-input" placeholder="${hi ? 'स्पष्टीकरण (वैकल्पिक)' : 'Explanation (Optional)'}" />
-              <button type="submit" class="primary-btn">${hi ? 'MCQ क्विज़ जोड़ें' : 'Add MCQ'}</button>
+              <button type="submit" class="primary-btn" ${matching.length ? '' : 'disabled'}>${hi ? 'MCQ क्विज़ जोड़ें' : 'Add MCQ'}</button>
             </form>
           `}
         </div>
       `;
     } else if (state.adminTab === 2) {
+      tabBody = `
+        <form id="form-new-subject" class="glass-card strong card-pad form-stack">
+          <h3 style="margin:0;">${hi ? 'नया विषय जोड़ें' : 'Add New Subject'}</h3>
+          <p class="small muted" style="margin:0;">
+            ${hi
+              ? 'यहाँ नया विषय बनाने के बाद आप \'नया अध्याय\' टैब से उसमें अध्याय, नोट्स, प्रश्न और क्विज़ जोड़ सकते हैं।'
+              : "After adding a subject here, switch to 'New Chapter' to add chapters, notes, Q&A and MCQs to it."}
+          </p>
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            ${[
+              [0, hi ? 'कक्षा 11 व 12' : 'Class 11 & 12'],
+              [11, hi ? 'कक्षा 11' : 'Class 11'],
+              [12, hi ? 'कक्षा 12' : 'Class 12'],
+            ].map(([cls, lbl]) => `
+              <button type="button" class="chip-btn ${state.adminSubjectClassFilter === cls ? 'active' : ''}" data-adm-subj-cls="${cls}" style="${state.adminSubjectClassFilter === cls ? 'background:var(--primary);' : ''}">${esc(lbl)}</button>
+            `).join('')}
+          </div>
+          <div>
+            <label class="field-label">${hi ? 'विषय का नाम (हिंदी) *' : 'Subject Name (Hindi) *'}</label>
+            <input type="text" name="titleHi" class="field-input" placeholder="${hi ? 'जैसे: गृह विज्ञान / चित्रकला' : 'e.g. Home Science / Fine Arts'}" required />
+          </div>
+          <div>
+            <label class="field-label">${hi ? 'विषय का नाम (English - वैकल्पिक)' : 'Subject Name (English - Optional)'}</label>
+            <input type="text" name="titleEn" class="field-input" placeholder="e.g. Home Science" />
+          </div>
+          <div>
+            <label class="field-label">${hi ? 'संक्षिप्त विवरण / उप-शीर्षक (वैकल्पिक)' : 'Short Subtitle (Optional)'}</label>
+            <input type="text" name="subtitleHi" class="field-input" placeholder="${hi ? 'जैसे: पोषण, परिवार एवं संसाधन प्रबंधन' : 'e.g. Nutrition & Resource Management'}" />
+          </div>
+          <div>
+            <span class="field-label">${hi ? 'विषय का रंग चुनें:' : 'Choose Subject Color:'}</span>
+            <div class="scroll-chips">
+              ${ACCENT_SWATCHES.map(([key, lHi, lEn]) => {
+                const sw = ACCENT_MAP[key];
+                const act = state.adminSubjectAccent === key;
+                return `<button type="button" class="chip-btn ${act ? 'active' : ''}" data-adm-subj-accent="${key}" style="${act ? `background:${sw}; border-color:${sw}; color:#fff;` : `border-color:${sw}; color:${sw};`}">${esc(hi ? lHi : lEn)}</button>`;
+              }).join('')}
+            </div>
+          </div>
+          <button type="submit" class="primary-btn warm-btn">${hi ? 'नया विषय सेव करें' : 'Save New Subject'}</button>
+        </form>
+      `;
+    } else if (state.adminTab === 3) {
       tabBody = `
         <form id="form-add-notice" class="glass-card strong card-pad form-stack">
           <h3 style="margin:0;">${hi ? 'छात्रों के लिए नई सूचना जोड़ें' : 'Publish Study Notice'}</h3>
@@ -1130,13 +1274,27 @@
           <h3 style="margin:0;">${hi ? 'जोड़ी गई सामग्री का सारांश' : 'Added Content Summary'}</h3>
           <p class="small muted" style="margin:0;">
             ${hi
-              ? `नए अध्याय: ${store.customChapters.length} • अपडेटेड अध्याय: ${overlays.length} • सूचनाएँ: ${store.notices.length}`
-              : `New Chapters: ${store.customChapters.length} • Updated Chapters: ${overlays.length} • Notices: ${store.notices.length}`}
+              ? `नए विषय: ${store.customSubjects.length} • नए अध्याय: ${store.customChapters.length} • अपडेटेड अध्याय: ${overlays.length} • सूचनाएँ: ${store.notices.length}`
+              : `New Subjects: ${store.customSubjects.length} • New Chapters: ${store.customChapters.length} • Updated Chapters: ${overlays.length} • Notices: ${store.notices.length}`}
           </p>
           <button type="button" class="outline-btn" id="btn-export-json" style="border-color:var(--primary); color:var(--primary);">
             ${ICONS.download}<span>${hi ? 'कस्टम डेटा डाउनलोड करें (JSON)' : 'Download Custom Backup (JSON)'}</span>
           </button>
         </div>
+
+        ${store.customSubjects.map((cs) => {
+          const sw = ACCENT_MAP[cs.accentKey] || 'var(--primary)';
+          const chCount = state.catalog.filter((c) => c.subjectKey === cs.key).length;
+          return `
+            <div class="glass-card card-row" style="border-color: color-mix(in srgb, ${sw} 50%, transparent);">
+              <div style="flex:1; min-width:0;">
+                <div class="xs" style="color:${sw}; font-weight:700;">${cs.classFilter === 11 ? (hi ? 'कक्षा 11' : 'Class 11') : cs.classFilter === 12 ? (hi ? 'कक्षा 12' : 'Class 12') : (hi ? 'कक्षा 11 व 12' : 'Class 11 & 12')} • ${hi ? `${chCount} अध्याय` : `${chCount} Chapters`}</div>
+                <div style="font-weight:700;">${esc(hi ? cs.titleHi : cs.titleEn)}</div>
+              </div>
+              <button class="icon-btn" data-del-subject="${esc(cs.key)}" style="color:var(--wrong);">${ICONS.trash}</button>
+            </div>
+          `;
+        }).join('')}
 
         ${store.customChapters.map((ch) => {
           const k = uniqueKey(ch);
@@ -1334,6 +1492,7 @@
     const forms = [
       ['form-student-login', handleStudentLogin],
       ['form-admin-login', handleAdminLogin],
+      ['form-new-subject', handleNewSubject],
       ['form-new-chapter', handleNewChapter],
       ['form-add-note', handleAddNote],
       ['form-add-question', handleAddQuestion],
@@ -1383,6 +1542,35 @@
     pushScreen({ type: 'admin' });
   }
 
+  function handleNewSubject(e) {
+    e.preventDefault();
+    const fd = new FormData(e.target);
+    const rawHi = String(fd.get('titleHi') || '').trim();
+    const rawEn = String(fd.get('titleEn') || '').trim();
+    const titleHi = rawHi || rawEn;
+    const titleEn = rawEn || rawHi;
+    if (!titleHi) return;
+    const subtitleHi = String(fd.get('subtitleHi') || '').trim();
+    const slugBase = titleEn.toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_+|_+$/g, '').slice(0, 20) || 'subj';
+    const key = `custom_${slugBase}_${Date.now() % 100000}`;
+    state.customStore.customSubjects.push({
+      key,
+      titleHi,
+      titleEn,
+      subtitleHi,
+      subtitleEn: subtitleHi,
+      classFilter: state.adminSubjectClassFilter,
+      accentKey: state.adminSubjectAccent,
+      createdAtMs: Date.now(),
+    });
+    saveCustomStore(state.customStore);
+    state.adminSubject = key;
+    state.adminFeedback = state.isHindi
+      ? `नया विषय '${titleHi}' जोड़ दिया गया! अब आप इसमें अध्याय जोड़ सकते हैं।`
+      : `Subject '${titleEn}' added! You can now add chapters to it.`;
+    render();
+  }
+
   function handleNewChapter(e) {
     e.preventDefault();
     const fd = new FormData(e.target);
@@ -1390,6 +1578,7 @@
     const titleHi = String(fd.get('titleHi') || '').trim();
     const titleEn = String(fd.get('titleEn') || '').trim() || titleHi;
     const author = String(fd.get('author') || '').trim();
+    const customBook = String(fd.get('bookName') || '').trim();
     const summary = String(fd.get('summary') || '').trim() || titleHi;
     const noteHeading = String(fd.get('noteHeading') || '').trim() || (state.isHindi ? 'मुख्य बिंदु' : 'Key Points');
     const notePoints = String(fd.get('notePoints') || '')
@@ -1399,8 +1588,12 @@
 
     const subj = getSubject(state.adminSubject);
     const partNum = state.adminClass === 11 ? 1 : 2;
-    const bookHi = state.adminSubject === 'hindi' ? (state.adminHindiBook === 0 ? `अंतरा भाग-${partNum}` : `अंतराल भाग-${partNum}`) : subj.titleHi;
-    const bookEn = state.adminSubject === 'hindi' ? (state.adminHindiBook === 0 ? `Antra Part-${partNum}` : `Antral Part-${partNum}`) : subj.titleEn;
+    const bookHi = state.adminSubject === 'hindi'
+      ? (state.adminHindiBook === 0 ? `अंतरा भाग-${partNum}` : `अंतराल भाग-${partNum}`)
+      : (customBook || subj.titleHi);
+    const bookEn = state.adminSubject === 'hindi'
+      ? (state.adminHindiBook === 0 ? `Antra Part-${partNum}` : `Antral Part-${partNum}`)
+      : (customBook || subj.titleEn);
 
     const ch = {
       classNumber: state.adminClass,
@@ -1699,6 +1892,10 @@
     if (admCorrect) { state.adminCorrectIdx = Number(admCorrect.getAttribute('data-adm-correct')); render(); return; }
     const admNoticeCls = t.closest('[data-adm-notice-cls]');
     if (admNoticeCls) { state.adminNoticeClass = Number(admNoticeCls.getAttribute('data-adm-notice-cls')); render(); return; }
+    const admSubjCls = t.closest('[data-adm-subj-cls]');
+    if (admSubjCls) { state.adminSubjectClassFilter = Number(admSubjCls.getAttribute('data-adm-subj-cls')); render(); return; }
+    const admSubjAccent = t.closest('[data-adm-subj-accent]');
+    if (admSubjAccent) { state.adminSubjectAccent = admSubjAccent.getAttribute('data-adm-subj-accent'); render(); return; }
     if (t.closest('#btn-dismiss-feedback')) { state.adminFeedback = ''; render(); return; }
     if (t.closest('#btn-export-json')) {
       const blob = new Blob([JSON.stringify(state.customStore, null, 2)], { type: 'application/json' });
@@ -1706,6 +1903,21 @@
       a.href = URL.createObjectURL(blob);
       a.download = 'altamash-learn-custom-data.json';
       a.click();
+      return;
+    }
+    const delSubj = t.closest('[data-del-subject]');
+    if (delSubj) {
+      const sKey = delSubj.getAttribute('data-del-subject');
+      state.customStore.customSubjects = state.customStore.customSubjects.filter((s) => s.key !== sKey);
+      const removedChKeys = new Set(state.customStore.customChapters.filter((c) => c.subjectKey === sKey).map(uniqueKey));
+      state.customStore.customChapters = state.customStore.customChapters.filter((c) => c.subjectKey !== sKey);
+      for (const rk of removedChKeys) {
+        delete state.customStore.chapterOverlays[rk];
+        chapterCache.delete(rk);
+      }
+      saveCustomStore(state.customStore);
+      rebuildCatalog();
+      render();
       return;
     }
     const delCh = t.closest('[data-del-chapter]');

@@ -1,0 +1,596 @@
+{
+  "classNumber": 11,
+  "subjectKey": "economics",
+  "adhyayNumber": 6,
+  "labelHi": "अध्याय 6",
+  "labelEn": "Chapter 6",
+  "bookHi": "अर्थशास्त्र में सांख्यिकी",
+  "bookEn": "Statistics for Economics",
+  "sectionHi": "अध्याय 6",
+  "sectionEn": "Chapter 6",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "सहसंबंध",
+  "titleEn": "Correlation",
+  "subtitleHi": "प्रकीर्ण आरेख, कार्ल पियर्सन सहसंबंध गुणांक (r) व स्पीयरमैन कोटि सहसंबंध",
+  "subtitleEn": "Scatter diagrams, Karl Pearson's r & Spearman's Rank Correlation",
+  "summaryHi": "दो चरों (जैसे आय व व्यय, या मूल्य व पूर्ति) के बीच संबंध की दिशा और तीव्रता को सहसंबंध कहते हैं। इसे प्रकीर्ण आरेख, कार्ल पियर्सन (r) और स्पीयरमैन कोटि सहसंबंध (r_k) से मापा जाता है।",
+  "summaryEn": "Correlation measures direction and strength of association between two variables (e.g. price and supply). Key tools are Scatter Diagrams, Karl Pearson's r and Spearman's Rank Correlation.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "धनात्मक व ऋणात्मक सहसंबंध",
+      "termEn": "Positive vs Negative Correlation",
+      "meaningHi": "धनात्मक (दोनों चर एक ही दिशा में — आय व बचत); ऋणात्मक (विपरीत दिशा में — कीमत व माँग)",
+      "meaningEn": "Positive (both move together: income & spending); Negative (inverse movement: price & quantity demanded)"
+    },
+    {
+      "termHi": "प्रकीर्ण आरेख (Scatter Diagram)",
+      "termEn": "Scatter Diagram",
+      "meaningHi": "ग्राफ पर (X, Y) बिंदु अंकित कर संबंध का दृश्य अनुमान — सीधी रेखा की ओर ऊपर = +1, नीचे = -1, बिखरे = 0",
+      "meaningEn": "Plots (X, Y) dots to inspect trend visually: tight upward line (+1), downward (-1), random cloud (0)"
+    },
+    {
+      "termHi": "कार्ल पियर्सन गुणांक (r)",
+      "termEn": "Karl Pearson's Coefficient (r)",
+      "meaningHi": "रेखीय सहसंबंध माप: r = Σxy / √(Σx² · Σy²); सदैव -1 <= r <= +1; मूल बिंदु व पैमाने से स्वतंत्र",
+      "meaningEn": "Measures linear correlation r = Σxy / √(Σx² · Σy²); strictly between -1 and +1; invariant to origin & scale"
+    },
+    {
+      "termHi": "स्पीयरमैन कोटि सहसंबंध",
+      "termEn": "Spearman Rank Correlation",
+      "meaningHi": "गुणात्मक गुणों (सौंदर्य, बुद्धिमत्ता, रैंक) हेतु: r_k = 1 - [6 ΣD² / N(N² - 1)]",
+      "meaningEn": "Ranks qualitative traits or scores: r_k = 1 - [6 ΣD² / N(N² - 1)]"
+    },
+    {
+      "termHi": "सहसंबंध बनाम कारण-प्रभाव",
+      "termEn": "Correlation vs Causation",
+      "meaningHi": "उच्च सहसंबंध का अर्थ सदैव 'कारण-परिणाम' नहीं होता (जैसे जूते का आकार व गणित अंक — संयोगी या तीसरे कारक से)",
+      "meaningEn": "High correlation does NOT prove causation; third lurking variables or coincidence may drive both"
+    },
+    {
+      "termHi": "सहसंबंध की डिग्री",
+      "termEn": "Degrees of Correlation",
+      "meaningHi": "±1 पूर्ण; ±0.75 से ±0.99 उच्च; ±0.25 से ±0.75 मध्यम; 0 के निकट निम्न/शून्य सहसंबंध",
+      "meaningEn": "±1 Perfect; 0.75–0.99 High; 0.25–0.75 Moderate; near 0 Low / Uncorrelated"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "दो चरों (जैसे आय व व्यय, या मूल्य व पूर्ति) के बीच संबंध की दिशा और तीव्रता को सहसंबंध कहते हैं। इसे प्रकीर्ण आरेख, कार्ल पियर्सन (r) और स्पीयरमैन कोटि सहसंबंध (r_k) से मापा जाता है।",
+        "पुस्तक संदर्भ: 'अर्थशास्त्र में सांख्यिकी' (अध्याय 6) के अंतर्गत 'सहसंबंध' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: धनात्मक व ऋणात्मक सहसंबंध — धनात्मक (दोनों चर एक ही दिशा में — आय व बचत); ऋणात्मक (विपरीत दिशा में — कीमत व माँग)।",
+        "पूरक सिद्धांत: प्रकीर्ण आरेख (Scatter Diagram) — ग्राफ पर (X, Y) बिंदु अंकित कर संबंध का दृश्य अनुमान — सीधी रेखा की ओर ऊपर = +1, नीचे = -1, बिखरे = 0।"
+      ],
+      "pointsEn": [
+        "Correlation measures direction and strength of association between two variables (e.g. price and supply). Key tools are Scatter Diagrams, Karl Pearson's r and Spearman's Rank Correlation.",
+        "Textbook context: Within 'Statistics for Economics' (Chapter 6), 'Correlation' builds foundational mastery.",
+        "Core concept: Positive vs Negative Correlation — Positive (both move together: income & spending); Negative (inverse movement: price & quantity demanded).",
+        "Supporting idea: Scatter Diagram — Plots (X, Y) dots to inspect trend visually: tight upward line (+1), downward (-1), random cloud (0)."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "कार्ल पियर्सन गुणांक की मुख्य विशेषताएँ: यह मापन की पद्धति से मुक्त शुद्ध संख्या है और केवल रेखीय संबंध मापता है।",
+        "जब कोटियाँ समान (Tied Ranks) हों, तो औसत रैंक देकर प्रत्येक बराबरी के लिए सूत्र में m(m² - 1)/12 जोड़ते हैं।",
+        "वास्तविक माध्य से विचलन (x = X - x̄, y = Y - ȳ) लेने पर सहसंबंध गणना सरल व शुद्ध हो जाती है।",
+        "रैखिक संबंध न होने पर (जैसे U-आकार का वक्र) पियर्सन का r शून्य आ सकता है भले ही मजबूत गैर-रैखिक संबंध हो।"
+      ],
+      "pointsEn": [
+        "Karl Pearson's r is dimensionless (pure number) and unaffected by adding/multiplying constants.",
+        "With tied ranks, assign average ranks and add m(m² - 1)/12 correction inside 6ΣD².",
+        "Deviations from actual means (x = X - x̄, y = Y - ȳ) streamline manual computation cleanly.",
+        "Pearson's r detects only linear trends; strong curved (U-shaped) relationships can show r ≈ 0."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "माँग के नियम में कीमत व मात्रा में ऋणात्मक सहसंबंध तथा विज्ञापन व्यय व बिक्री में धनात्मक सहसंबंध देखा जाता है।",
+        "कृषि अर्थशास्त्र में उर्वरक उपयोग और गेहूँ उपज के बीच उच्च धनात्मक सहसंबंध पाया जाता है।",
+        "दो अलग-अलग वर्षों या परीक्षा परिणामों की रैंकिंग तुलना में स्पीयरमैन विधि अत्यधिक कारगर है।",
+        "सहसंबंध गुणांक आर्थिक पूर्वानुमान और प्रतिगमन (Regression) विश्लेषण का आधार है।",
+        "सारणी त्वरित बिंदु: प्रकीर्ण आरेख — प्रारंभिक दृश्य प्रवृत्ति देखने हेतु (बिंदु ऊपर-दाएँ जाएं -> धनात्मक संबंध); कार्ल पियर्सन (r) — दोनों चर मात्रात्मक व रेखीय हों (r ∈ [-1, +1]; मापन पैमाने से स्वतंत्र); स्पीयरमैन (r_k) — गुणात्मक क्रम या रैंक दिए हों (6ΣD² / N(N²-1) द्वारा त्वरित माप); r = +0.92 — मजबूत सह-चलन (X बढ़ने पर Y में लगभग आनुपातिक वृद्धि)।"
+      ],
+      "pointsEn": [
+        "Demand shows negative correlation between price & quantity; Supply shows positive correlation.",
+        "Fertiliser input and wheat yield exhibit strong positive correlation in farm studies.",
+        "Spearman ranks excel when evaluating judge panels, contest rankings or ordinal survey scores.",
+        "Correlation forms the stepping stone to economic forecasting and regression.",
+        "Quick table highlight: Scatter Diagram — Quick visual inspection (Upward cluster -> positive, downward -> negative); Karl Pearson r — Linear quantitative variables (Bounded [-1, +1]; pure dimensionless number); Spearman r_k — Ordinal ranks / qualitative traits (Uses rank differences D = R₁ - R₂); r = +0.92 — Very high positive link (Strong co-movement (still check causation))."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "धनात्मक व ऋणात्मक सहसंबंध — धनात्मक (दोनों चर एक ही दिशा में — आय व बचत); ऋणात्मक (विपरीत दिशा में — कीमत व माँग)।",
+        "प्रकीर्ण आरेख (Scatter Diagram) — ग्राफ पर (X, Y) बिंदु अंकित कर संबंध का दृश्य अनुमान — सीधी रेखा की ओर ऊपर = +1, नीचे = -1, बिखरे = 0।",
+        "कार्ल पियर्सन गुणांक (r) — रेखीय सहसंबंध माप: r = Σxy / √(Σx² · Σy²); सदैव -1 <= r <= +1; मूल बिंदु व पैमाने से स्वतंत्र।",
+        "स्पीयरमैन कोटि सहसंबंध — गुणात्मक गुणों (सौंदर्य, बुद्धिमत्ता, रैंक) हेतु: r_k = 1 - [6 ΣD² / N(N² - 1)]।",
+        "सहसंबंध बनाम कारण-प्रभाव — उच्च सहसंबंध का अर्थ सदैव 'कारण-परिणाम' नहीं होता (जैसे जूते का आकार व गणित अंक — संयोगी या तीसरे कारक से)।",
+        "सहसंबंध की डिग्री — ±1 पूर्ण; ±0.75 से ±0.99 उच्च; ±0.25 से ±0.75 मध्यम; 0 के निकट निम्न/शून्य सहसंबंध।"
+      ],
+      "pointsEn": [
+        "Positive vs Negative Correlation — Positive (both move together: income & spending); Negative (inverse movement: price & quantity demanded).",
+        "Scatter Diagram — Plots (X, Y) dots to inspect trend visually: tight upward line (+1), downward (-1), random cloud (0).",
+        "Karl Pearson's Coefficient (r) — Measures linear correlation r = Σxy / √(Σx² · Σy²); strictly between -1 and +1; invariant to origin & scale.",
+        "Spearman Rank Correlation — Ranks qualitative traits or scores: r_k = 1 - [6 ΣD² / N(N² - 1)].",
+        "Correlation vs Causation — High correlation does NOT prove causation; third lurking variables or coincidence may drive both.",
+        "Degrees of Correlation — ±1 Perfect; 0.75–0.99 High; 0.25–0.75 Moderate; near 0 Low / Uncorrelated."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "गणना अभ्यास 1: 6 जोड़े (X, Y) मानों के लिए वास्तविक माध्य विधि से कार्ल पियर्सन 'r' निकालें।",
+        "गणना अभ्यास 2: दो निर्णायकों द्वारा 8 प्रतिभागियों को दी गई कोटियों से स्पीयरमैन सहसंबंध ज्ञात करें।",
+        "आरेख कार्य: +1, -1, उच्च धनात्मक, निम्न ऋणात्मक और शून्य सहसंबंध के 5 प्रकीर्ण आरेख बनाएँ।",
+        "परीक्षा टिप: 'r सदैव -1 से +1 के बीच क्यों होता है?' तथा कार्ल पियर्सन के 3 गुण याद रखें।"
+      ],
+      "pointsEn": [
+        "Numerical 1: Compute Karl Pearson's r for 6 pairs of (X, Y) values using actual means.",
+        "Numerical 2: Compute Spearman's Rank Correlation for two judges scoring 8 contestants.",
+        "Sketches: Draw 5 Scatter Diagrams for r=+1, r=-1, high+, low- and r=0.",
+        "Exam tip: Highlight that r is independent of change of origin and scale and lies within [-1, +1]."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "सहसंबंध विधियाँ एवं मान व्याख्या",
+      "titleEn": "Correlation Methods & Interpretation",
+      "headersHi": [
+        "विधि / मान",
+        "प्रयोग स्थिति",
+        "व्याख्या"
+      ],
+      "headersEn": [
+        "Method / Value",
+        "When Used",
+        "Interpretation"
+      ],
+      "rowsHi": [
+        [
+          "प्रकीर्ण आरेख",
+          "प्रारंभिक दृश्य प्रवृत्ति देखने हेतु",
+          "बिंदु ऊपर-दाएँ जाएं -> धनात्मक संबंध"
+        ],
+        [
+          "कार्ल पियर्सन (r)",
+          "दोनों चर मात्रात्मक व रेखीय हों",
+          "r ∈ [-1, +1]; मापन पैमाने से स्वतंत्र"
+        ],
+        [
+          "स्पीयरमैन (r_k)",
+          "गुणात्मक क्रम या रैंक दिए हों",
+          "6ΣD² / N(N²-1) द्वारा त्वरित माप"
+        ],
+        [
+          "r = +0.92",
+          "मजबूत सह-चलन",
+          "X बढ़ने पर Y में लगभग आनुपातिक वृद्धि"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Scatter Diagram",
+          "Quick visual inspection",
+          "Upward cluster -> positive, downward -> negative"
+        ],
+        [
+          "Karl Pearson r",
+          "Linear quantitative variables",
+          "Bounded [-1, +1]; pure dimensionless number"
+        ],
+        [
+          "Spearman r_k",
+          "Ordinal ranks / qualitative traits",
+          "Uses rank differences D = R₁ - R₂"
+        ],
+        [
+          "r = +0.92",
+          "Very high positive link",
+          "Strong co-movement (still check causation)"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'सहसंबंध' अध्याय के संदर्भ में 'धनात्मक व ऋणात्मक सहसंबंध' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Positive vs Negative Correlation' in the context of 'Correlation'.",
+      "answerHi": "धनात्मक व ऋणात्मक सहसंबंध: धनात्मक (दोनों चर एक ही दिशा में — आय व बचत); ऋणात्मक (विपरीत दिशा में — कीमत व माँग)।",
+      "answerEn": "Positive vs Negative Correlation: Positive (both move together: income & spending); Negative (inverse movement: price & quantity demanded)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'प्रकीर्ण आरेख (Scatter Diagram)' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Scatter Diagram'?",
+      "answerHi": "प्रकीर्ण आरेख (Scatter Diagram): ग्राफ पर (X, Y) बिंदु अंकित कर संबंध का दृश्य अनुमान — सीधी रेखा की ओर ऊपर = +1, नीचे = -1, बिखरे = 0।",
+      "answerEn": "Scatter Diagram: Plots (X, Y) dots to inspect trend visually: tight upward line (+1), downward (-1), random cloud (0)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'सहसंबंध' में 'कार्ल पियर्सन गुणांक (r)' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Karl Pearson's Coefficient (r)' in 'Correlation' in one sentence.",
+      "answerHi": "कार्ल पियर्सन गुणांक (r) का अर्थ रेखीय सहसंबंध माप: r = Σxy / √(Σx² · Σy²); सदैव -1 <= r <= +1; मूल बिंदु व पैमाने से स्वतंत्र है।",
+      "answerEn": "Karl Pearson's Coefficient (r) refers to Measures linear correlation r = Σxy / √(Σx² · Σy²); strictly between -1 and +1; invariant to origin & scale."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'स्पीयरमैन कोटि सहसंबंध' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Spearman Rank Correlation' used?",
+      "answerHi": "स्पीयरमैन कोटि सहसंबंध: गुणात्मक गुणों (सौंदर्य, बुद्धिमत्ता, रैंक) हेतु: r_k = 1 - [6 ΣD² / N(N² - 1)]।",
+      "answerEn": "Spearman Rank Correlation: Ranks qualitative traits or scores: r_k = 1 - [6 ΣD² / N(N² - 1)]."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'सहसंबंध' में 'धनात्मक व ऋणात्मक सहसंबंध' और 'प्रकीर्ण आरेख (Scatter Diagram)' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Positive vs Negative Correlation' and 'Scatter Diagram' in 'Correlation'.",
+      "answerHi": "(1) धनात्मक व ऋणात्मक सहसंबंध: धनात्मक (दोनों चर एक ही दिशा में — आय व बचत); ऋणात्मक (विपरीत दिशा में — कीमत व माँग)। (2) प्रकीर्ण आरेख (Scatter Diagram): ग्राफ पर (X, Y) बिंदु अंकित कर संबंध का दृश्य अनुमान — सीधी रेखा की ओर ऊपर = +1, नीचे = -1, बिखरे = 0। (3) कार्ल पियर्सन गुणांक की मुख्य विशेषताएँ: यह मापन की पद्धति से मुक्त शुद्ध संख्या है और केवल रेखीय संबंध मापता है।",
+      "answerEn": "(1) Positive vs Negative Correlation: Positive (both move together: income & spending); Negative (inverse movement: price & quantity demanded). (2) Scatter Diagram: Plots (X, Y) dots to inspect trend visually: tight upward line (+1), downward (-1), random cloud (0). (3) Karl Pearson's r is dimensionless (pure number) and unaffected by adding/multiplying constants."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'कार्ल पियर्सन गुणांक (r)' तथा 'सहसंबंध बनाम कारण-प्रभाव' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Karl Pearson's Coefficient (r)' and 'Correlation vs Causation'.",
+      "answerHi": "(1) कार्ल पियर्सन गुणांक (r): रेखीय सहसंबंध माप: r = Σxy / √(Σx² · Σy²); सदैव -1 <= r <= +1; मूल बिंदु व पैमाने से स्वतंत्र। (2) सहसंबंध बनाम कारण-प्रभाव: उच्च सहसंबंध का अर्थ सदैव 'कारण-परिणाम' नहीं होता (जैसे जूते का आकार व गणित अंक — संयोगी या तीसरे कारक से)। (3) व्यावहारिक पक्ष: माँग के नियम में कीमत व मात्रा में ऋणात्मक सहसंबंध तथा विज्ञापन व्यय व बिक्री में धनात्मक सहसंबंध देखा जाता है।",
+      "answerEn": "(1) Karl Pearson's Coefficient (r): Measures linear correlation r = Σxy / √(Σx² · Σy²); strictly between -1 and +1; invariant to origin & scale. (2) Correlation vs Causation: High correlation does NOT prove causation; third lurking variables or coincidence may drive both. (3) Practical relevance: Demand shows negative correlation between price & quantity; Supply shows positive correlation."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'सहसंबंध' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Correlation' in three points.",
+      "answerHi": "(1) माँग के नियम में कीमत व मात्रा में ऋणात्मक सहसंबंध तथा विज्ञापन व्यय व बिक्री में धनात्मक सहसंबंध देखा जाता है। (2) कृषि अर्थशास्त्र में उर्वरक उपयोग और गेहूँ उपज के बीच उच्च धनात्मक सहसंबंध पाया जाता है। (3) दो अलग-अलग वर्षों या परीक्षा परिणामों की रैंकिंग तुलना में स्पीयरमैन विधि अत्यधिक कारगर है।",
+      "answerEn": "(1) Demand shows negative correlation between price & quantity; Supply shows positive correlation. (2) Fertiliser input and wheat yield exhibit strong positive correlation in farm studies. (3) Spearman ranks excel when evaluating judge panels, contest rankings or ordinal survey scores."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'सहसंबंध' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Correlation'.",
+      "answerHi": "(1) गणना अभ्यास 1: 6 जोड़े (X, Y) मानों के लिए वास्तविक माध्य विधि से कार्ल पियर्सन 'r' निकालें। (2) गणना अभ्यास 2: दो निर्णायकों द्वारा 8 प्रतिभागियों को दी गई कोटियों से स्पीयरमैन सहसंबंध ज्ञात करें। (3) आरेख कार्य: +1, -1, उच्च धनात्मक, निम्न ऋणात्मक और शून्य सहसंबंध के 5 प्रकीर्ण आरेख बनाएँ।",
+      "answerEn": "(1) Numerical 1: Compute Karl Pearson's r for 6 pairs of (X, Y) values using actual means. (2) Numerical 2: Compute Spearman's Rank Correlation for two judges scoring 8 contestants. (3) Sketches: Draw 5 Scatter Diagrams for r=+1, r=-1, high+, low- and r=0."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'सहसंबंध' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Correlation'.",
+      "answerHi": "दो चरों (जैसे आय व व्यय, या मूल्य व पूर्ति) के बीच संबंध की दिशा और तीव्रता को सहसंबंध कहते हैं। इसे प्रकीर्ण आरेख, कार्ल पियर्सन (r) और स्पीयरमैन कोटि सहसंबंध (r_k) से मापा जाता है। मुख्य घटक: (1) कार्ल पियर्सन गुणांक की मुख्य विशेषताएँ: यह मापन की पद्धति से मुक्त शुद्ध संख्या है और केवल रेखीय संबंध मापता है। (2) जब कोटियाँ समान (Tied Ranks) हों, तो औसत रैंक देकर प्रत्येक बराबरी के लिए सूत्र में m(m² - 1)/12 जोड़ते हैं। (3) वास्तविक माध्य से विचलन (x = X - x̄, y = Y - ȳ) लेने पर सहसंबंध गणना सरल व शुद्ध हो जाती है। (4) रैखिक संबंध न होने पर (जैसे U-आकार का वक्र) पियर्सन का r शून्य आ सकता है भले ही मजबूत गैर-रैखिक संबंध हो। तुलनात्मक सारणी के अनुसार: प्रकीर्ण आरेख — प्रारंभिक दृश्य प्रवृत्ति देखने हेतु (बिंदु ऊपर-दाएँ जाएं -> धनात्मक संबंध); कार्ल पियर्सन (r) — दोनों चर मात्रात्मक व रेखीय हों (r ∈ [-1, +1]; मापन पैमाने से स्वतंत्र); स्पीयरमैन (r_k) — गुणात्मक क्रम या रैंक दिए हों (6ΣD² / N(N²-1) द्वारा त्वरित माप); r = +0.92 — मजबूत सह-चलन (X बढ़ने पर Y में लगभग आनुपातिक वृद्धि)।",
+      "answerEn": "Correlation measures direction and strength of association between two variables (e.g. price and supply). Key tools are Scatter Diagrams, Karl Pearson's r and Spearman's Rank Correlation. Core components: (1) Karl Pearson's r is dimensionless (pure number) and unaffected by adding/multiplying constants. (2) With tied ranks, assign average ranks and add m(m² - 1)/12 correction inside 6ΣD². (3) Deviations from actual means (x = X - x̄, y = Y - ȳ) streamline manual computation cleanly. (4) Pearson's r detects only linear trends; strong curved (U-shaped) relationships can show r ≈ 0. Key comparison: Scatter Diagram — Quick visual inspection (Upward cluster -> positive, downward -> negative); Karl Pearson r — Linear quantitative variables (Bounded [-1, +1]; pure dimensionless number); Spearman r_k — Ordinal ranks / qualitative traits (Uses rank differences D = R₁ - R₂); r = +0.92 — Very high positive link (Strong co-movement (still check causation))."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'सहसंबंध' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Correlation' with examples.",
+      "answerHi": "तुलनात्मक विवरण (सहसंबंध विधियाँ एवं मान व्याख्या): प्रकीर्ण आरेख — प्रारंभिक दृश्य प्रवृत्ति देखने हेतु (बिंदु ऊपर-दाएँ जाएं -> धनात्मक संबंध); कार्ल पियर्सन (r) — दोनों चर मात्रात्मक व रेखीय हों (r ∈ [-1, +1]; मापन पैमाने से स्वतंत्र); स्पीयरमैन (r_k) — गुणात्मक क्रम या रैंक दिए हों (6ΣD² / N(N²-1) द्वारा त्वरित माप); r = +0.92 — मजबूत सह-चलन (X बढ़ने पर Y में लगभग आनुपातिक वृद्धि)। इसके अतिरिक्त स्पीयरमैन कोटि सहसंबंध (गुणात्मक गुणों (सौंदर्य, बुद्धिमत्ता, रैंक) हेतु: r_k = 1 - [6 ΣD² / N(N² - 1)]) तथा सहसंबंध की डिग्री (±1 पूर्ण; ±0.75 से ±0.99 उच्च; ±0.25 से ±0.75 मध्यम; 0 के निकट निम्न/शून्य सहसंबंध) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Correlation Methods & Interpretation): Scatter Diagram — Quick visual inspection (Upward cluster -> positive, downward -> negative); Karl Pearson r — Linear quantitative variables (Bounded [-1, +1]; pure dimensionless number); Spearman r_k — Ordinal ranks / qualitative traits (Uses rank differences D = R₁ - R₂); r = +0.92 — Very high positive link (Strong co-movement (still check causation)). Furthermore, Spearman Rank Correlation (Ranks qualitative traits or scores: r_k = 1 - [6 ΣD² / N(N² - 1)]) and Degrees of Correlation (±1 Perfect; 0.75–0.99 High; 0.25–0.75 Moderate; near 0 Low / Uncorrelated) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'सहसंबंध' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Correlation' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) माँग के नियम में कीमत व मात्रा में ऋणात्मक सहसंबंध तथा विज्ञापन व्यय व बिक्री में धनात्मक सहसंबंध देखा जाता है। (2) कृषि अर्थशास्त्र में उर्वरक उपयोग और गेहूँ उपज के बीच उच्च धनात्मक सहसंबंध पाया जाता है। (3) दो अलग-अलग वर्षों या परीक्षा परिणामों की रैंकिंग तुलना में स्पीयरमैन विधि अत्यधिक कारगर है। (4) सहसंबंध बनाम कारण-प्रभाव: उच्च सहसंबंध का अर्थ सदैव 'कारण-परिणाम' नहीं होता (जैसे जूते का आकार व गणित अंक — संयोगी या तीसरे कारक से)। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Demand shows negative correlation between price & quantity; Supply shows positive correlation. (2) Fertiliser input and wheat yield exhibit strong positive correlation in farm studies. (3) Spearman ranks excel when evaluating judge panels, contest rankings or ordinal survey scores. (4) Correlation vs Causation: High correlation does NOT prove causation; third lurking variables or coincidence may drive both. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'सहसंबंध' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Correlation'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) गणना अभ्यास 1: 6 जोड़े (X, Y) मानों के लिए वास्तविक माध्य विधि से कार्ल पियर्सन 'r' निकालें। (2) गणना अभ्यास 2: दो निर्णायकों द्वारा 8 प्रतिभागियों को दी गई कोटियों से स्पीयरमैन सहसंबंध ज्ञात करें। (3) आरेख कार्य: +1, -1, उच्च धनात्मक, निम्न ऋणात्मक और शून्य सहसंबंध के 5 प्रकीर्ण आरेख बनाएँ। (4) परीक्षा टिप: 'r सदैव -1 से +1 के बीच क्यों होता है?' तथा कार्ल पियर्सन के 3 गुण याद रखें। मौखिकी हेतु सभी मुख्य शब्द (धनात्मक व ऋणात्मक सहसंबंध, प्रकीर्ण आरेख (Scatter Diagram), कार्ल पियर्सन गुणांक (r)) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Numerical 1: Compute Karl Pearson's r for 6 pairs of (X, Y) values using actual means. (2) Numerical 2: Compute Spearman's Rank Correlation for two judges scoring 8 contestants. (3) Sketches: Draw 5 Scatter Diagrams for r=+1, r=-1, high+, low- and r=0. (4) Exam tip: Highlight that r is independent of change of origin and scale and lies within [-1, +1]. Keep core terms (Positive vs Negative Correlation, Scatter Diagram, Karl Pearson's Coefficient (r)) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'सहसंबंध' के अंतर्गत किसका अर्थ \"धनात्मक (दोनों चर एक ही दिशा में — आय व बचत); ऋणात्मक (विपरीत दिशा में — कीमत व माँग)\" है?",
+      "questionEn": "Under 'Correlation', which concept means \"Positive (both move together: income & spending); Negative (inverse movement: price & quantity demanded)\"?",
+      "optionsHi": [
+        "प्रकीर्ण आरेख (Scatter Diagram)",
+        "कार्ल पियर्सन गुणांक (r)",
+        "धनात्मक व ऋणात्मक सहसंबंध",
+        "स्पीयरमैन कोटि सहसंबंध"
+      ],
+      "optionsEn": [
+        "Scatter Diagram",
+        "Karl Pearson's Coefficient (r)",
+        "Positive vs Negative Correlation",
+        "Spearman Rank Correlation"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "धनात्मक व ऋणात्मक सहसंबंध: धनात्मक (दोनों चर एक ही दिशा में — आय व बचत); ऋणात्मक (विपरीत दिशा में — कीमत व माँग)।",
+      "explanationEn": "Positive vs Negative Correlation: Positive (both move together: income & spending); Negative (inverse movement: price & quantity demanded)."
+    },
+    {
+      "id": 2,
+      "questionHi": "'सहसंबंध' के अंतर्गत किसका अर्थ \"ग्राफ पर (X, Y) बिंदु अंकित कर संबंध का दृश्य अनुमान — सीधी रेखा की ओर ऊपर = +1, नीचे = -1, बिखरे = 0\" है?",
+      "questionEn": "Under 'Correlation', which concept means \"Plots (X, Y) dots to inspect trend visually: tight upward line (+1), downward (-1), random cloud (0)\"?",
+      "optionsHi": [
+        "कार्ल पियर्सन गुणांक (r)",
+        "स्पीयरमैन कोटि सहसंबंध",
+        "सहसंबंध बनाम कारण-प्रभाव",
+        "प्रकीर्ण आरेख (Scatter Diagram)"
+      ],
+      "optionsEn": [
+        "Karl Pearson's Coefficient (r)",
+        "Spearman Rank Correlation",
+        "Correlation vs Causation",
+        "Scatter Diagram"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "प्रकीर्ण आरेख (Scatter Diagram): ग्राफ पर (X, Y) बिंदु अंकित कर संबंध का दृश्य अनुमान — सीधी रेखा की ओर ऊपर = +1, नीचे = -1, बिखरे = 0।",
+      "explanationEn": "Scatter Diagram: Plots (X, Y) dots to inspect trend visually: tight upward line (+1), downward (-1), random cloud (0)."
+    },
+    {
+      "id": 3,
+      "questionHi": "'सहसंबंध' के अंतर्गत किसका अर्थ \"रेखीय सहसंबंध माप: r = Σxy / √(Σx² · Σy²); सदैव -1 <= r <= +1; मूल बिंदु व पैमाने से स्वतंत्र\" है?",
+      "questionEn": "Under 'Correlation', which concept means \"Measures linear correlation r = Σxy / √(Σx² · Σy²); strictly between -1 and +1; invariant to origin & scale\"?",
+      "optionsHi": [
+        "कार्ल पियर्सन गुणांक (r)",
+        "स्पीयरमैन कोटि सहसंबंध",
+        "सहसंबंध बनाम कारण-प्रभाव",
+        "सहसंबंध की डिग्री"
+      ],
+      "optionsEn": [
+        "Karl Pearson's Coefficient (r)",
+        "Spearman Rank Correlation",
+        "Correlation vs Causation",
+        "Degrees of Correlation"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "कार्ल पियर्सन गुणांक (r): रेखीय सहसंबंध माप: r = Σxy / √(Σx² · Σy²); सदैव -1 <= r <= +1; मूल बिंदु व पैमाने से स्वतंत्र।",
+      "explanationEn": "Karl Pearson's Coefficient (r): Measures linear correlation r = Σxy / √(Σx² · Σy²); strictly between -1 and +1; invariant to origin & scale."
+    },
+    {
+      "id": 4,
+      "questionHi": "'सहसंबंध' के अंतर्गत किसका अर्थ \"गुणात्मक गुणों (सौंदर्य, बुद्धिमत्ता, रैंक) हेतु: r_k = 1 - [6 ΣD² / N(N² - 1)]\" है?",
+      "questionEn": "Under 'Correlation', which concept means \"Ranks qualitative traits or scores: r_k = 1 - [6 ΣD² / N(N² - 1)]\"?",
+      "optionsHi": [
+        "सहसंबंध बनाम कारण-प्रभाव",
+        "स्पीयरमैन कोटि सहसंबंध",
+        "सहसंबंध की डिग्री",
+        "धनात्मक व ऋणात्मक सहसंबंध"
+      ],
+      "optionsEn": [
+        "Correlation vs Causation",
+        "Spearman Rank Correlation",
+        "Degrees of Correlation",
+        "Positive vs Negative Correlation"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "स्पीयरमैन कोटि सहसंबंध: गुणात्मक गुणों (सौंदर्य, बुद्धिमत्ता, रैंक) हेतु: r_k = 1 - [6 ΣD² / N(N² - 1)]।",
+      "explanationEn": "Spearman Rank Correlation: Ranks qualitative traits or scores: r_k = 1 - [6 ΣD² / N(N² - 1)]."
+    },
+    {
+      "id": 5,
+      "questionHi": "'सहसंबंध' के अंतर्गत किसका अर्थ \"उच्च सहसंबंध का अर्थ सदैव 'कारण-परिणाम' नहीं होता (जैसे जूते का आकार व गणित अंक — संयोगी या तीसरे कारक से)\" है?",
+      "questionEn": "Under 'Correlation', which concept means \"High correlation does NOT prove causation; third lurking variables or coincidence may drive both\"?",
+      "optionsHi": [
+        "सहसंबंध की डिग्री",
+        "धनात्मक व ऋणात्मक सहसंबंध",
+        "सहसंबंध बनाम कारण-प्रभाव",
+        "प्रकीर्ण आरेख (Scatter Diagram)"
+      ],
+      "optionsEn": [
+        "Degrees of Correlation",
+        "Positive vs Negative Correlation",
+        "Correlation vs Causation",
+        "Scatter Diagram"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सहसंबंध बनाम कारण-प्रभाव: उच्च सहसंबंध का अर्थ सदैव 'कारण-परिणाम' नहीं होता (जैसे जूते का आकार व गणित अंक — संयोगी या तीसरे कारक से)।",
+      "explanationEn": "Correlation vs Causation: High correlation does NOT prove causation; third lurking variables or coincidence may drive both."
+    },
+    {
+      "id": 6,
+      "questionHi": "'सहसंबंध' के अंतर्गत किसका अर्थ \"±1 पूर्ण; ±0.75 से ±0.99 उच्च; ±0.25 से ±0.75 मध्यम; 0 के निकट निम्न/शून्य सहसंबंध\" है?",
+      "questionEn": "Under 'Correlation', which concept means \"±1 Perfect; 0.75–0.99 High; 0.25–0.75 Moderate; near 0 Low / Uncorrelated\"?",
+      "optionsHi": [
+        "धनात्मक व ऋणात्मक सहसंबंध",
+        "प्रकीर्ण आरेख (Scatter Diagram)",
+        "कार्ल पियर्सन गुणांक (r)",
+        "सहसंबंध की डिग्री"
+      ],
+      "optionsEn": [
+        "Positive vs Negative Correlation",
+        "Scatter Diagram",
+        "Karl Pearson's Coefficient (r)",
+        "Degrees of Correlation"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सहसंबंध की डिग्री: ±1 पूर्ण; ±0.75 से ±0.99 उच्च; ±0.25 से ±0.75 मध्यम; 0 के निकट निम्न/शून्य सहसंबंध।",
+      "explanationEn": "Degrees of Correlation: ±1 Perfect; 0.75–0.99 High; 0.25–0.75 Moderate; near 0 Low / Uncorrelated."
+    },
+    {
+      "id": 7,
+      "questionHi": "'धनात्मक व ऋणात्मक सहसंबंध' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Positive vs Negative Correlation'?",
+      "optionsHi": [
+        "धनात्मक (दोनों चर एक ही दिशा में — आय व बचत); ऋणात्मक (विपरीत दिशा में — कीमत व माँग)",
+        "ग्राफ पर (X, Y) बिंदु अंकित कर संबंध का दृश्य अनुमान — सीधी रेखा की ओर ऊपर = +1, नीचे = -1, बिखरे = 0",
+        "रेखीय सहसंबंध माप: r = Σxy / √(Σx² · Σy²); सदैव -1 <= r <= +1; मूल बिंदु व पैमाने से स्वतंत्र",
+        "गुणात्मक गुणों (सौंदर्य, बुद्धिमत्ता, रैंक) हेतु: r_k = 1 - [6 ΣD² / N(N² - 1)]"
+      ],
+      "optionsEn": [
+        "Positive (both move together: income & spending); Negative (inverse movement: price & quantity demanded)",
+        "Plots (X, Y) dots to inspect trend visually: tight upward line (+1), downward (-1), random cloud (0)",
+        "Measures linear correlation r = Σxy / √(Σx² · Σy²); strictly between -1 and +1; invariant to origin & scale",
+        "Ranks qualitative traits or scores: r_k = 1 - [6 ΣD² / N(N² - 1)]"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: धनात्मक व ऋणात्मक सहसंबंध का तात्पर्य धनात्मक (दोनों चर एक ही दिशा में — आय व बचत); ऋणात्मक (विपरीत दिशा में — कीमत व माँग) है।",
+      "explanationEn": "Correct: Positive vs Negative Correlation means Positive (both move together: income & spending); Negative (inverse movement: price & quantity demanded)."
+    },
+    {
+      "id": 8,
+      "questionHi": "'प्रकीर्ण आरेख (Scatter Diagram)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Scatter Diagram'?",
+      "optionsHi": [
+        "रेखीय सहसंबंध माप: r = Σxy / √(Σx² · Σy²); सदैव -1 <= r <= +1; मूल बिंदु व पैमाने से स्वतंत्र",
+        "ग्राफ पर (X, Y) बिंदु अंकित कर संबंध का दृश्य अनुमान — सीधी रेखा की ओर ऊपर = +1, नीचे = -1, बिखरे = 0",
+        "गुणात्मक गुणों (सौंदर्य, बुद्धिमत्ता, रैंक) हेतु: r_k = 1 - [6 ΣD² / N(N² - 1)]",
+        "उच्च सहसंबंध का अर्थ सदैव 'कारण-परिणाम' नहीं होता (जैसे जूते का आकार व गणित अंक — संयोगी या तीसरे कारक से)"
+      ],
+      "optionsEn": [
+        "Measures linear correlation r = Σxy / √(Σx² · Σy²); strictly between -1 and +1; invariant to origin & scale",
+        "Plots (X, Y) dots to inspect trend visually: tight upward line (+1), downward (-1), random cloud (0)",
+        "Ranks qualitative traits or scores: r_k = 1 - [6 ΣD² / N(N² - 1)]",
+        "High correlation does NOT prove causation; third lurking variables or coincidence may drive both"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: प्रकीर्ण आरेख (Scatter Diagram) का तात्पर्य ग्राफ पर (X, Y) बिंदु अंकित कर संबंध का दृश्य अनुमान — सीधी रेखा की ओर ऊपर = +1, नीचे = -1, बिखरे = 0 है।",
+      "explanationEn": "Correct: Scatter Diagram means Plots (X, Y) dots to inspect trend visually: tight upward line (+1), downward (-1), random cloud (0)."
+    },
+    {
+      "id": 9,
+      "questionHi": "'कार्ल पियर्सन गुणांक (r)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Karl Pearson's Coefficient (r)'?",
+      "optionsHi": [
+        "गुणात्मक गुणों (सौंदर्य, बुद्धिमत्ता, रैंक) हेतु: r_k = 1 - [6 ΣD² / N(N² - 1)]",
+        "उच्च सहसंबंध का अर्थ सदैव 'कारण-परिणाम' नहीं होता (जैसे जूते का आकार व गणित अंक — संयोगी या तीसरे कारक से)",
+        "रेखीय सहसंबंध माप: r = Σxy / √(Σx² · Σy²); सदैव -1 <= r <= +1; मूल बिंदु व पैमाने से स्वतंत्र",
+        "±1 पूर्ण; ±0.75 से ±0.99 उच्च; ±0.25 से ±0.75 मध्यम; 0 के निकट निम्न/शून्य सहसंबंध"
+      ],
+      "optionsEn": [
+        "Ranks qualitative traits or scores: r_k = 1 - [6 ΣD² / N(N² - 1)]",
+        "High correlation does NOT prove causation; third lurking variables or coincidence may drive both",
+        "Measures linear correlation r = Σxy / √(Σx² · Σy²); strictly between -1 and +1; invariant to origin & scale",
+        "±1 Perfect; 0.75–0.99 High; 0.25–0.75 Moderate; near 0 Low / Uncorrelated"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: कार्ल पियर्सन गुणांक (r) का तात्पर्य रेखीय सहसंबंध माप: r = Σxy / √(Σx² · Σy²); सदैव -1 <= r <= +1; मूल बिंदु व पैमाने से स्वतंत्र है।",
+      "explanationEn": "Correct: Karl Pearson's Coefficient (r) means Measures linear correlation r = Σxy / √(Σx² · Σy²); strictly between -1 and +1; invariant to origin & scale."
+    },
+    {
+      "id": 10,
+      "questionHi": "'स्पीयरमैन कोटि सहसंबंध' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Spearman Rank Correlation'?",
+      "optionsHi": [
+        "उच्च सहसंबंध का अर्थ सदैव 'कारण-परिणाम' नहीं होता (जैसे जूते का आकार व गणित अंक — संयोगी या तीसरे कारक से)",
+        "±1 पूर्ण; ±0.75 से ±0.99 उच्च; ±0.25 से ±0.75 मध्यम; 0 के निकट निम्न/शून्य सहसंबंध",
+        "धनात्मक (दोनों चर एक ही दिशा में — आय व बचत); ऋणात्मक (विपरीत दिशा में — कीमत व माँग)",
+        "गुणात्मक गुणों (सौंदर्य, बुद्धिमत्ता, रैंक) हेतु: r_k = 1 - [6 ΣD² / N(N² - 1)]"
+      ],
+      "optionsEn": [
+        "High correlation does NOT prove causation; third lurking variables or coincidence may drive both",
+        "±1 Perfect; 0.75–0.99 High; 0.25–0.75 Moderate; near 0 Low / Uncorrelated",
+        "Positive (both move together: income & spending); Negative (inverse movement: price & quantity demanded)",
+        "Ranks qualitative traits or scores: r_k = 1 - [6 ΣD² / N(N² - 1)]"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: स्पीयरमैन कोटि सहसंबंध का तात्पर्य गुणात्मक गुणों (सौंदर्य, बुद्धिमत्ता, रैंक) हेतु: r_k = 1 - [6 ΣD² / N(N² - 1)] है।",
+      "explanationEn": "Correct: Spearman Rank Correlation means Ranks qualitative traits or scores: r_k = 1 - [6 ΣD² / N(N² - 1)]."
+    },
+    {
+      "id": 11,
+      "questionHi": "'सहसंबंध बनाम कारण-प्रभाव' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Correlation vs Causation'?",
+      "optionsHi": [
+        "उच्च सहसंबंध का अर्थ सदैव 'कारण-परिणाम' नहीं होता (जैसे जूते का आकार व गणित अंक — संयोगी या तीसरे कारक से)",
+        "±1 पूर्ण; ±0.75 से ±0.99 उच्च; ±0.25 से ±0.75 मध्यम; 0 के निकट निम्न/शून्य सहसंबंध",
+        "धनात्मक (दोनों चर एक ही दिशा में — आय व बचत); ऋणात्मक (विपरीत दिशा में — कीमत व माँग)",
+        "ग्राफ पर (X, Y) बिंदु अंकित कर संबंध का दृश्य अनुमान — सीधी रेखा की ओर ऊपर = +1, नीचे = -1, बिखरे = 0"
+      ],
+      "optionsEn": [
+        "High correlation does NOT prove causation; third lurking variables or coincidence may drive both",
+        "±1 Perfect; 0.75–0.99 High; 0.25–0.75 Moderate; near 0 Low / Uncorrelated",
+        "Positive (both move together: income & spending); Negative (inverse movement: price & quantity demanded)",
+        "Plots (X, Y) dots to inspect trend visually: tight upward line (+1), downward (-1), random cloud (0)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: सहसंबंध बनाम कारण-प्रभाव का तात्पर्य उच्च सहसंबंध का अर्थ सदैव 'कारण-परिणाम' नहीं होता (जैसे जूते का आकार व गणित अंक — संयोगी या तीसरे कारक से) है।",
+      "explanationEn": "Correct: Correlation vs Causation means High correlation does NOT prove causation; third lurking variables or coincidence may drive both."
+    },
+    {
+      "id": 12,
+      "questionHi": "'सहसंबंध' की मुख्य सारणी के अनुसार \"प्रारंभिक दृश्य प्रवृत्ति देखने हेतु — बिंदु ऊपर-दाएँ जाएं -> धनात्मक संबंध\" किससे जुड़ा है?",
+      "questionEn": "According to 'Correlation' summary, which matches \"Quick visual inspection — Upward cluster -> positive, downward -> negative\"?",
+      "optionsHi": [
+        "कार्ल पियर्सन (r)",
+        "स्पीयरमैन (r_k)",
+        "प्रकीर्ण आरेख",
+        "r = +0.92"
+      ],
+      "optionsEn": [
+        "Karl Pearson r",
+        "Spearman r_k",
+        "Scatter Diagram",
+        "r = +0.92"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार प्रकीर्ण आरेख की विशेषता 'प्रारंभिक दृश्य प्रवृत्ति देखने हेतु' (बिंदु ऊपर-दाएँ जाएं -> धनात्मक संबंध) है।",
+      "explanationEn": "From the table, Scatter Diagram corresponds to 'Quick visual inspection' (Upward cluster -> positive, downward -> negative)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'सहसंबंध' की मुख्य सारणी के अनुसार \"दोनों चर मात्रात्मक व रेखीय हों — r ∈ [-1, +1]; मापन पैमाने से स्वतंत्र\" किससे जुड़ा है?",
+      "questionEn": "According to 'Correlation' summary, which matches \"Linear quantitative variables — Bounded [-1, +1]; pure dimensionless number\"?",
+      "optionsHi": [
+        "स्पीयरमैन (r_k)",
+        "r = +0.92",
+        "प्रकीर्ण आरेख",
+        "कार्ल पियर्सन (r)"
+      ],
+      "optionsEn": [
+        "Spearman r_k",
+        "r = +0.92",
+        "Scatter Diagram",
+        "Karl Pearson r"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार कार्ल पियर्सन (r) की विशेषता 'दोनों चर मात्रात्मक व रेखीय हों' (r ∈ [-1, +1]; मापन पैमाने से स्वतंत्र) है।",
+      "explanationEn": "From the table, Karl Pearson r corresponds to 'Linear quantitative variables' (Bounded [-1, +1]; pure dimensionless number)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'सहसंबंध' की मुख्य सारणी के अनुसार \"गुणात्मक क्रम या रैंक दिए हों — 6ΣD² / N(N²-1) द्वारा त्वरित माप\" किससे जुड़ा है?",
+      "questionEn": "According to 'Correlation' summary, which matches \"Ordinal ranks / qualitative traits — Uses rank differences D = R₁ - R₂\"?",
+      "optionsHi": [
+        "स्पीयरमैन (r_k)",
+        "r = +0.92",
+        "प्रकीर्ण आरेख",
+        "कार्ल पियर्सन (r)"
+      ],
+      "optionsEn": [
+        "Spearman r_k",
+        "r = +0.92",
+        "Scatter Diagram",
+        "Karl Pearson r"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार स्पीयरमैन (r_k) की विशेषता 'गुणात्मक क्रम या रैंक दिए हों' (6ΣD² / N(N²-1) द्वारा त्वरित माप) है।",
+      "explanationEn": "From the table, Spearman r_k corresponds to 'Ordinal ranks / qualitative traits' (Uses rank differences D = R₁ - R₂)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'सहसंबंध' की मुख्य सारणी के अनुसार \"मजबूत सह-चलन — X बढ़ने पर Y में लगभग आनुपातिक वृद्धि\" किससे जुड़ा है?",
+      "questionEn": "According to 'Correlation' summary, which matches \"Very high positive link — Strong co-movement (still check causation)\"?",
+      "optionsHi": [
+        "प्रकीर्ण आरेख",
+        "r = +0.92",
+        "कार्ल पियर्सन (r)",
+        "स्पीयरमैन (r_k)"
+      ],
+      "optionsEn": [
+        "Scatter Diagram",
+        "r = +0.92",
+        "Karl Pearson r",
+        "Spearman r_k"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार r = +0.92 की विशेषता 'मजबूत सह-चलन' (X बढ़ने पर Y में लगभग आनुपातिक वृद्धि) है।",
+      "explanationEn": "From the table, r = +0.92 corresponds to 'Very high positive link' (Strong co-movement (still check causation))."
+    }
+  ]
+}

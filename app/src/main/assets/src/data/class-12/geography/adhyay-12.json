@@ -1,0 +1,596 @@
+{
+  "classNumber": 12,
+  "subjectKey": "geography",
+  "adhyayNumber": 12,
+  "labelHi": "अध्याय 12",
+  "labelEn": "Chapter 12",
+  "bookHi": "भारत: लोग और अर्थव्यवस्था",
+  "bookEn": "India: People and Economy",
+  "sectionHi": "अध्याय 4 (भारत)",
+  "sectionEn": "India Ch 4",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "जल संसाधन",
+  "titleEn": "Water Resources",
+  "subtitleHi": "भारत के धरातलीय व भौम जल संसाधन, जल संरक्षण, हरियाली व वर्षा जल संचयन",
+  "subtitleEn": "Surface & groundwater resources, watershed conservation, Haryali & rainwater harvesting",
+  "summaryHi": "भारत में विश्व के धरातल का 2.45% क्षेत्रफल व 16% आबादी है, परंतु कुल जल संसाधन मात्र 4% हैं। अतः जलसंभर विकास, वर्षा जल संचयन व जल क्रांति अभियान अत्यंत आवश्यक हैं।",
+  "summaryEn": "India holds 2.45% of global area and ~16% population but only 4% of world water resources. Watershed management, rainwater harvesting and recycling are critical for sustainable water security.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "धरातलीय व भौम जल",
+      "termEn": "Surface & Groundwater",
+      "meaningHi": "नदियों-तालाबों से कुल उपयोग योग्य जल 1,122 घन किमी है (690 धरातलीय + 432 पुनःपूर्ति योग्य भौम जल)",
+      "meaningEn": "Total utilisable water is 1,122 cubic km (690 surface + 432 replenishable groundwater)"
+    },
+    {
+      "termHi": "लैगून व पश्चजल",
+      "termEn": "Lagoons & Backwaters",
+      "meaningHi": "केरल (कयाल), ओडिशा (चिल्का) व प. बंगाल की तटीय झीलें जो मत्स्य व नारियल सिंचाई में उपयोगी हैं",
+      "meaningEn": "Brackish coastal lagoons (Kerala Kayals, Chilika) supporting fisheries and coastal crops"
+    },
+    {
+      "termHi": "भौम जल का अति-दोहन",
+      "termEn": "Groundwater Over-Exploitation",
+      "meaningHi": "पंजाब, हरियाणा, राजस्थान व तमिलनाडु में अत्यधिक पंपिंग से जल स्तर गिरावट व आर्सेनिक/फ्लोराइड प्रदूषण",
+      "meaningEn": "Excess pumping in Punjab, Haryana, Rajasthan & TN lowering water tables and raising arsenic/fluoride"
+    },
+    {
+      "termHi": "जलसंभर प्रबंधन (Watershed)",
+      "termEn": "Watershed Management",
+      "meaningHi": "धरातलीय व भूजल का कुशल संरक्षण — केंद्र की 'हरियाली' परियोजना व आंध्र की 'नीरू-मीरु' व राजस्थान का 'अरवारी पानी संसद'",
+      "meaningEn": "Integrated conservation of runoff & groundwater: Haryali, Neeru-Meeru (AP), Arvari Pani Sansad (Alwar)"
+    },
+    {
+      "termHi": "रालेगण सिद्धि मॉडल",
+      "termEn": "Ralegan Siddhi Success",
+      "meaningHi": "महाराष्ट्र के अहमदनगर में अन्ना हजारे के नेतृत्व में ग्राम-स्तर जल संचयन व वनीकरण से समृद्धि",
+      "meaningEn": "Community-led watershed rejuvenation in Ralegan Siddhi, Maharashtra transforming dry village economy"
+    },
+    {
+      "termHi": "राष्ट्रीय जल नीति (2002/2012)",
+      "termEn": "National Water Policy",
+      "meaningHi": "पेयजल सर्वोच्च प्राथमिकता, जल प्रदूषण नियंत्रण, सामुदायिक भागीदारी व पुनर्चक्रण को बढ़ावा",
+      "meaningEn": "Prioritises safe drinking water, river cleaning, recycling and participatory irrigation"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "भारत में विश्व के धरातल का 2.45% क्षेत्रफल व 16% आबादी है, परंतु कुल जल संसाधन मात्र 4% हैं। अतः जलसंभर विकास, वर्षा जल संचयन व जल क्रांति अभियान अत्यंत आवश्यक हैं।",
+        "पुस्तक संदर्भ: 'भारत: लोग और अर्थव्यवस्था' (अध्याय 4 (भारत)) के अंतर्गत 'जल संसाधन' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: धरातलीय व भौम जल — नदियों-तालाबों से कुल उपयोग योग्य जल 1,122 घन किमी है (690 धरातलीय + 432 पुनःपूर्ति योग्य भौम जल)।",
+        "पूरक सिद्धांत: लैगून व पश्चजल — केरल (कयाल), ओडिशा (चिल्का) व प. बंगाल की तटीय झीलें जो मत्स्य व नारियल सिंचाई में उपयोगी हैं।"
+      ],
+      "pointsEn": [
+        "India holds 2.45% of global area and ~16% population but only 4% of world water resources. Watershed management, rainwater harvesting and recycling are critical for sustainable water security.",
+        "Textbook context: Within 'India: People and Economy' (India Ch 4), 'Water Resources' builds foundational mastery.",
+        "Core concept: Surface & Groundwater — Total utilisable water is 1,122 cubic km (690 surface + 432 replenishable groundwater).",
+        "Supporting idea: Lagoons & Backwaters — Brackish coastal lagoons (Kerala Kayals, Chilika) supporting fisheries and coastal crops."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "भारत में ~89% धरातलीय व 92% भौम जल का उपयोग कृषि (सिंचाई) में होता है।",
+        "गंगा और यमुना (दिल्ली से इटावा तक) देश की सर्वाधिक प्रदूषित नदियों में आती हैं।",
+        "वर्षा जल संचयन (छत संग्रहण, टांका व कुंड राजस्थान में) सस्ती व पारिस्थितिकीय विधि है; तमिलनाडु में प्रत्येक नए भवन में यह अनिवार्य है।",
+        "जल अधिनियम (1974), पर्यावरण संरक्षण अधिनियम (1986) और जल उपकर अधिनियम (1977) कानूनी ढाँचा देते हैं।"
+      ],
+      "pointsEn": [
+        "Agriculture consumes ~89% of surface water and ~92% of groundwater in India.",
+        "Delhi–Etawah stretch of Yamuna and Kanpur/Varanasi Ganga suffer severe urban-industrial pollution.",
+        "Rooftop rainwater harvesting (mandatory in Tamil Nadu; traditional Kund/Tanka in Rajasthan) recharges aquifers.",
+        "Water Prevention & Control of Pollution Act (1974) and Environment Protection Act (1986) regulate effluents."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "नील क्रांति व जल क्रांति अभियान (2015-16) प्रति व्यक्ति जल उपलब्धता बढ़ाने पर केंद्रित है।",
+        "अलवर (राजस्थान) के अरवारी पानी संसद व 'तरुण भारत संघ' ने सूखी नदियों को पुनर्जीवित किया।",
+        "पंजाब-हरियाणा में नहर रिसाव से जल-जमाव और लवणीयता बढ़ रही है।",
+        "उद्योगों में बंद-लूप जल पुनर्चक्रण से ताजे पानी की माँग घटाई जा सकती है।",
+        "सारणी त्वरित बिंदु: हरियाली परियोजना — केंद्र सरकार (ग्राम पंचायतें) (पेयजल, सिंचाई व मत्स्य हेतु जलसंभर विकास); नीरू-मीरु (जल और आप) — आंध्र प्रदेश (चेक डैम व परकोलेशन टैंक निर्माण); अरवारी पानी संसद — अलवर (राजस्थान) (जोहड़ व छोटे बाँधों से सूखी नदियाँ जीवित); रालेगण सिद्धि — अहमदनगर (महाराष्ट्र) (पूर्ण ग्राम जल स्वावलंबन व चराई प्रतिबंध)।"
+      ],
+      "pointsEn": [
+        "Jal Kranti Abhiyan promotes model 'Jal Grams' and groundwater recharge.",
+        "Tarun Bharat Sangh's johads revived dried streams in Alwar, Rajasthan.",
+        "Water-logging and salinity threaten canal-irrigated Punjab-Haryana tracts.",
+        "Industrial closed-loop cooling and treated greywater reuse save urban freshwater.",
+        "Quick table highlight: Haryali Project — Central Govt via Panchayats (Rural drinking, irrigation & afforestation); Neeru-Meeru — Andhra Pradesh (Community check-dams and percolation tanks); Arvari Pani Sansad — Alwar (Rajasthan) (Traditional johads reviving dry rivers); Ralegan Siddhi — Ahmednagar (Maharashtra) (Village self-sufficiency in water & fodder)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "धरातलीय व भौम जल — नदियों-तालाबों से कुल उपयोग योग्य जल 1,122 घन किमी है (690 धरातलीय + 432 पुनःपूर्ति योग्य भौम जल)।",
+        "लैगून व पश्चजल — केरल (कयाल), ओडिशा (चिल्का) व प. बंगाल की तटीय झीलें जो मत्स्य व नारियल सिंचाई में उपयोगी हैं।",
+        "भौम जल का अति-दोहन — पंजाब, हरियाणा, राजस्थान व तमिलनाडु में अत्यधिक पंपिंग से जल स्तर गिरावट व आर्सेनिक/फ्लोराइड प्रदूषण।",
+        "जलसंभर प्रबंधन (Watershed) — धरातलीय व भूजल का कुशल संरक्षण — केंद्र की 'हरियाली' परियोजना व आंध्र की 'नीरू-मीरु' व राजस्थान का 'अरवारी पानी संसद'।",
+        "रालेगण सिद्धि मॉडल — महाराष्ट्र के अहमदनगर में अन्ना हजारे के नेतृत्व में ग्राम-स्तर जल संचयन व वनीकरण से समृद्धि।",
+        "राष्ट्रीय जल नीति (2002/2012) — पेयजल सर्वोच्च प्राथमिकता, जल प्रदूषण नियंत्रण, सामुदायिक भागीदारी व पुनर्चक्रण को बढ़ावा।"
+      ],
+      "pointsEn": [
+        "Surface & Groundwater — Total utilisable water is 1,122 cubic km (690 surface + 432 replenishable groundwater).",
+        "Lagoons & Backwaters — Brackish coastal lagoons (Kerala Kayals, Chilika) supporting fisheries and coastal crops.",
+        "Groundwater Over-Exploitation — Excess pumping in Punjab, Haryana, Rajasthan & TN lowering water tables and raising arsenic/fluoride.",
+        "Watershed Management — Integrated conservation of runoff & groundwater: Haryali, Neeru-Meeru (AP), Arvari Pani Sansad (Alwar).",
+        "Ralegan Siddhi Success — Community-led watershed rejuvenation in Ralegan Siddhi, Maharashtra transforming dry village economy.",
+        "National Water Policy — Prioritises safe drinking water, river cleaning, recycling and participatory irrigation."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "प्रोजेक्ट: अपने विद्यालय/घर के लिए छत वर्षा जल संचयन प्रणाली का आरेख बनाएँ।",
+        "मानचित्र: भारत में सर्वाधिक भूजल दोहन वाले राज्यों (पंजाब, हरियाणा, राजस्थान) को अंकित करें।",
+        "अभ्यास: 'हरियाली', 'नीरू-मीरु' व 'रालेगण सिद्धि' पर संक्षिप्त 3-अंक नोट लिखें।",
+        "परीक्षा टिप: भारत में कुल उपयोगी जल = 1,122 घन किमी (690 सतही + 432 भूजल) आँकड़ा अवश्य लिखें।"
+      ],
+      "pointsEn": [
+        "Project: Sketch a Rooftop Rainwater Harvesting recharge pit diagram for school/home.",
+        "Map work: Highlight groundwater-stressed states (Punjab, Haryana, Rajasthan, Tamil Nadu).",
+        "Drill: Prepare 3-mark notes on Haryali, Neeru-Meeru and Ralegan Siddhi.",
+        "Exam tip: Quote 1,122 cu km (690 surface + 432 groundwater) accurately."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "भारत में जल संरक्षण की प्रमुख पहलें",
+      "titleEn": "Major Water Conservation Initiatives in India",
+      "headersHi": [
+        "परियोजना / विधि",
+        "क्षेत्र / प्रवर्तक",
+        "प्रमुख प्रभाव"
+      ],
+      "headersEn": [
+        "Initiative",
+        "Region / Agency",
+        "Key Outcome"
+      ],
+      "rowsHi": [
+        [
+          "हरियाली परियोजना",
+          "केंद्र सरकार (ग्राम पंचायतें)",
+          "पेयजल, सिंचाई व मत्स्य हेतु जलसंभर विकास"
+        ],
+        [
+          "नीरू-मीरु (जल और आप)",
+          "आंध्र प्रदेश",
+          "चेक डैम व परकोलेशन टैंक निर्माण"
+        ],
+        [
+          "अरवारी पानी संसद",
+          "अलवर (राजस्थान)",
+          "जोहड़ व छोटे बाँधों से सूखी नदियाँ जीवित"
+        ],
+        [
+          "रालेगण सिद्धि",
+          "अहमदनगर (महाराष्ट्र)",
+          "पूर्ण ग्राम जल स्वावलंबन व चराई प्रतिबंध"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Haryali Project",
+          "Central Govt via Panchayats",
+          "Rural drinking, irrigation & afforestation"
+        ],
+        [
+          "Neeru-Meeru",
+          "Andhra Pradesh",
+          "Community check-dams and percolation tanks"
+        ],
+        [
+          "Arvari Pani Sansad",
+          "Alwar (Rajasthan)",
+          "Traditional johads reviving dry rivers"
+        ],
+        [
+          "Ralegan Siddhi",
+          "Ahmednagar (Maharashtra)",
+          "Village self-sufficiency in water & fodder"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'जल संसाधन' अध्याय के संदर्भ में 'धरातलीय व भौम जल' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Surface & Groundwater' in the context of 'Water Resources'.",
+      "answerHi": "धरातलीय व भौम जल: नदियों-तालाबों से कुल उपयोग योग्य जल 1,122 घन किमी है (690 धरातलीय + 432 पुनःपूर्ति योग्य भौम जल)।",
+      "answerEn": "Surface & Groundwater: Total utilisable water is 1,122 cubic km (690 surface + 432 replenishable groundwater)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'लैगून व पश्चजल' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Lagoons & Backwaters'?",
+      "answerHi": "लैगून व पश्चजल: केरल (कयाल), ओडिशा (चिल्का) व प. बंगाल की तटीय झीलें जो मत्स्य व नारियल सिंचाई में उपयोगी हैं।",
+      "answerEn": "Lagoons & Backwaters: Brackish coastal lagoons (Kerala Kayals, Chilika) supporting fisheries and coastal crops."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'जल संसाधन' में 'भौम जल का अति-दोहन' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Groundwater Over-Exploitation' in 'Water Resources' in one sentence.",
+      "answerHi": "भौम जल का अति-दोहन का अर्थ पंजाब, हरियाणा, राजस्थान व तमिलनाडु में अत्यधिक पंपिंग से जल स्तर गिरावट व आर्सेनिक/फ्लोराइड प्रदूषण है।",
+      "answerEn": "Groundwater Over-Exploitation refers to Excess pumping in Punjab, Haryana, Rajasthan & TN lowering water tables and raising arsenic/fluoride."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'जलसंभर प्रबंधन (Watershed)' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Watershed Management' used?",
+      "answerHi": "जलसंभर प्रबंधन (Watershed): धरातलीय व भूजल का कुशल संरक्षण — केंद्र की 'हरियाली' परियोजना व आंध्र की 'नीरू-मीरु' व राजस्थान का 'अरवारी पानी संसद'।",
+      "answerEn": "Watershed Management: Integrated conservation of runoff & groundwater: Haryali, Neeru-Meeru (AP), Arvari Pani Sansad (Alwar)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'जल संसाधन' में 'धरातलीय व भौम जल' और 'लैगून व पश्चजल' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Surface & Groundwater' and 'Lagoons & Backwaters' in 'Water Resources'.",
+      "answerHi": "(1) धरातलीय व भौम जल: नदियों-तालाबों से कुल उपयोग योग्य जल 1,122 घन किमी है (690 धरातलीय + 432 पुनःपूर्ति योग्य भौम जल)। (2) लैगून व पश्चजल: केरल (कयाल), ओडिशा (चिल्का) व प. बंगाल की तटीय झीलें जो मत्स्य व नारियल सिंचाई में उपयोगी हैं। (3) भारत में ~89% धरातलीय व 92% भौम जल का उपयोग कृषि (सिंचाई) में होता है।",
+      "answerEn": "(1) Surface & Groundwater: Total utilisable water is 1,122 cubic km (690 surface + 432 replenishable groundwater). (2) Lagoons & Backwaters: Brackish coastal lagoons (Kerala Kayals, Chilika) supporting fisheries and coastal crops. (3) Agriculture consumes ~89% of surface water and ~92% of groundwater in India."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'भौम जल का अति-दोहन' तथा 'रालेगण सिद्धि मॉडल' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Groundwater Over-Exploitation' and 'Ralegan Siddhi Success'.",
+      "answerHi": "(1) भौम जल का अति-दोहन: पंजाब, हरियाणा, राजस्थान व तमिलनाडु में अत्यधिक पंपिंग से जल स्तर गिरावट व आर्सेनिक/फ्लोराइड प्रदूषण। (2) रालेगण सिद्धि मॉडल: महाराष्ट्र के अहमदनगर में अन्ना हजारे के नेतृत्व में ग्राम-स्तर जल संचयन व वनीकरण से समृद्धि। (3) व्यावहारिक पक्ष: नील क्रांति व जल क्रांति अभियान (2015-16) प्रति व्यक्ति जल उपलब्धता बढ़ाने पर केंद्रित है।",
+      "answerEn": "(1) Groundwater Over-Exploitation: Excess pumping in Punjab, Haryana, Rajasthan & TN lowering water tables and raising arsenic/fluoride. (2) Ralegan Siddhi Success: Community-led watershed rejuvenation in Ralegan Siddhi, Maharashtra transforming dry village economy. (3) Practical relevance: Jal Kranti Abhiyan promotes model 'Jal Grams' and groundwater recharge."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'जल संसाधन' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Water Resources' in three points.",
+      "answerHi": "(1) नील क्रांति व जल क्रांति अभियान (2015-16) प्रति व्यक्ति जल उपलब्धता बढ़ाने पर केंद्रित है। (2) अलवर (राजस्थान) के अरवारी पानी संसद व 'तरुण भारत संघ' ने सूखी नदियों को पुनर्जीवित किया। (3) पंजाब-हरियाणा में नहर रिसाव से जल-जमाव और लवणीयता बढ़ रही है।",
+      "answerEn": "(1) Jal Kranti Abhiyan promotes model 'Jal Grams' and groundwater recharge. (2) Tarun Bharat Sangh's johads revived dried streams in Alwar, Rajasthan. (3) Water-logging and salinity threaten canal-irrigated Punjab-Haryana tracts."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'जल संसाधन' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Water Resources'.",
+      "answerHi": "(1) प्रोजेक्ट: अपने विद्यालय/घर के लिए छत वर्षा जल संचयन प्रणाली का आरेख बनाएँ। (2) मानचित्र: भारत में सर्वाधिक भूजल दोहन वाले राज्यों (पंजाब, हरियाणा, राजस्थान) को अंकित करें। (3) अभ्यास: 'हरियाली', 'नीरू-मीरु' व 'रालेगण सिद्धि' पर संक्षिप्त 3-अंक नोट लिखें।",
+      "answerEn": "(1) Project: Sketch a Rooftop Rainwater Harvesting recharge pit diagram for school/home. (2) Map work: Highlight groundwater-stressed states (Punjab, Haryana, Rajasthan, Tamil Nadu). (3) Drill: Prepare 3-mark notes on Haryali, Neeru-Meeru and Ralegan Siddhi."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'जल संसाधन' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Water Resources'.",
+      "answerHi": "भारत में विश्व के धरातल का 2.45% क्षेत्रफल व 16% आबादी है, परंतु कुल जल संसाधन मात्र 4% हैं। अतः जलसंभर विकास, वर्षा जल संचयन व जल क्रांति अभियान अत्यंत आवश्यक हैं। मुख्य घटक: (1) भारत में ~89% धरातलीय व 92% भौम जल का उपयोग कृषि (सिंचाई) में होता है। (2) गंगा और यमुना (दिल्ली से इटावा तक) देश की सर्वाधिक प्रदूषित नदियों में आती हैं। (3) वर्षा जल संचयन (छत संग्रहण, टांका व कुंड राजस्थान में) सस्ती व पारिस्थितिकीय विधि है; तमिलनाडु में प्रत्येक नए भवन में यह अनिवार्य है। (4) जल अधिनियम (1974), पर्यावरण संरक्षण अधिनियम (1986) और जल उपकर अधिनियम (1977) कानूनी ढाँचा देते हैं। तुलनात्मक सारणी के अनुसार: हरियाली परियोजना — केंद्र सरकार (ग्राम पंचायतें) (पेयजल, सिंचाई व मत्स्य हेतु जलसंभर विकास); नीरू-मीरु (जल और आप) — आंध्र प्रदेश (चेक डैम व परकोलेशन टैंक निर्माण); अरवारी पानी संसद — अलवर (राजस्थान) (जोहड़ व छोटे बाँधों से सूखी नदियाँ जीवित); रालेगण सिद्धि — अहमदनगर (महाराष्ट्र) (पूर्ण ग्राम जल स्वावलंबन व चराई प्रतिबंध)।",
+      "answerEn": "India holds 2.45% of global area and ~16% population but only 4% of world water resources. Watershed management, rainwater harvesting and recycling are critical for sustainable water security. Core components: (1) Agriculture consumes ~89% of surface water and ~92% of groundwater in India. (2) Delhi–Etawah stretch of Yamuna and Kanpur/Varanasi Ganga suffer severe urban-industrial pollution. (3) Rooftop rainwater harvesting (mandatory in Tamil Nadu; traditional Kund/Tanka in Rajasthan) recharges aquifers. (4) Water Prevention & Control of Pollution Act (1974) and Environment Protection Act (1986) regulate effluents. Key comparison: Haryali Project — Central Govt via Panchayats (Rural drinking, irrigation & afforestation); Neeru-Meeru — Andhra Pradesh (Community check-dams and percolation tanks); Arvari Pani Sansad — Alwar (Rajasthan) (Traditional johads reviving dry rivers); Ralegan Siddhi — Ahmednagar (Maharashtra) (Village self-sufficiency in water & fodder)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'जल संसाधन' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Water Resources' with examples.",
+      "answerHi": "तुलनात्मक विवरण (भारत में जल संरक्षण की प्रमुख पहलें): हरियाली परियोजना — केंद्र सरकार (ग्राम पंचायतें) (पेयजल, सिंचाई व मत्स्य हेतु जलसंभर विकास); नीरू-मीरु (जल और आप) — आंध्र प्रदेश (चेक डैम व परकोलेशन टैंक निर्माण); अरवारी पानी संसद — अलवर (राजस्थान) (जोहड़ व छोटे बाँधों से सूखी नदियाँ जीवित); रालेगण सिद्धि — अहमदनगर (महाराष्ट्र) (पूर्ण ग्राम जल स्वावलंबन व चराई प्रतिबंध)। इसके अतिरिक्त जलसंभर प्रबंधन (Watershed) (धरातलीय व भूजल का कुशल संरक्षण — केंद्र की 'हरियाली' परियोजना व आंध्र की 'नीरू-मीरु' व राजस्थान का 'अरवारी पानी संसद') तथा राष्ट्रीय जल नीति (2002/2012) (पेयजल सर्वोच्च प्राथमिकता, जल प्रदूषण नियंत्रण, सामुदायिक भागीदारी व पुनर्चक्रण को बढ़ावा) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Major Water Conservation Initiatives in India): Haryali Project — Central Govt via Panchayats (Rural drinking, irrigation & afforestation); Neeru-Meeru — Andhra Pradesh (Community check-dams and percolation tanks); Arvari Pani Sansad — Alwar (Rajasthan) (Traditional johads reviving dry rivers); Ralegan Siddhi — Ahmednagar (Maharashtra) (Village self-sufficiency in water & fodder). Furthermore, Watershed Management (Integrated conservation of runoff & groundwater: Haryali, Neeru-Meeru (AP), Arvari Pani Sansad (Alwar)) and National Water Policy (Prioritises safe drinking water, river cleaning, recycling and participatory irrigation) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'जल संसाधन' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Water Resources' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) नील क्रांति व जल क्रांति अभियान (2015-16) प्रति व्यक्ति जल उपलब्धता बढ़ाने पर केंद्रित है। (2) अलवर (राजस्थान) के अरवारी पानी संसद व 'तरुण भारत संघ' ने सूखी नदियों को पुनर्जीवित किया। (3) पंजाब-हरियाणा में नहर रिसाव से जल-जमाव और लवणीयता बढ़ रही है। (4) रालेगण सिद्धि मॉडल: महाराष्ट्र के अहमदनगर में अन्ना हजारे के नेतृत्व में ग्राम-स्तर जल संचयन व वनीकरण से समृद्धि। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Jal Kranti Abhiyan promotes model 'Jal Grams' and groundwater recharge. (2) Tarun Bharat Sangh's johads revived dried streams in Alwar, Rajasthan. (3) Water-logging and salinity threaten canal-irrigated Punjab-Haryana tracts. (4) Ralegan Siddhi Success: Community-led watershed rejuvenation in Ralegan Siddhi, Maharashtra transforming dry village economy. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'जल संसाधन' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Water Resources'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) प्रोजेक्ट: अपने विद्यालय/घर के लिए छत वर्षा जल संचयन प्रणाली का आरेख बनाएँ। (2) मानचित्र: भारत में सर्वाधिक भूजल दोहन वाले राज्यों (पंजाब, हरियाणा, राजस्थान) को अंकित करें। (3) अभ्यास: 'हरियाली', 'नीरू-मीरु' व 'रालेगण सिद्धि' पर संक्षिप्त 3-अंक नोट लिखें। (4) परीक्षा टिप: भारत में कुल उपयोगी जल = 1,122 घन किमी (690 सतही + 432 भूजल) आँकड़ा अवश्य लिखें। मौखिकी हेतु सभी मुख्य शब्द (धरातलीय व भौम जल, लैगून व पश्चजल, भौम जल का अति-दोहन) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Project: Sketch a Rooftop Rainwater Harvesting recharge pit diagram for school/home. (2) Map work: Highlight groundwater-stressed states (Punjab, Haryana, Rajasthan, Tamil Nadu). (3) Drill: Prepare 3-mark notes on Haryali, Neeru-Meeru and Ralegan Siddhi. (4) Exam tip: Quote 1,122 cu km (690 surface + 432 groundwater) accurately. Keep core terms (Surface & Groundwater, Lagoons & Backwaters, Groundwater Over-Exploitation) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'जल संसाधन' के अंतर्गत किसका अर्थ \"नदियों-तालाबों से कुल उपयोग योग्य जल 1,122 घन किमी है (690 धरातलीय + 432 पुनःपूर्ति योग्य भौम जल)\" है?",
+      "questionEn": "Under 'Water Resources', which concept means \"Total utilisable water is 1,122 cubic km (690 surface + 432 replenishable groundwater)\"?",
+      "optionsHi": [
+        "धरातलीय व भौम जल",
+        "लैगून व पश्चजल",
+        "भौम जल का अति-दोहन",
+        "जलसंभर प्रबंधन (Watershed)"
+      ],
+      "optionsEn": [
+        "Surface & Groundwater",
+        "Lagoons & Backwaters",
+        "Groundwater Over-Exploitation",
+        "Watershed Management"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "धरातलीय व भौम जल: नदियों-तालाबों से कुल उपयोग योग्य जल 1,122 घन किमी है (690 धरातलीय + 432 पुनःपूर्ति योग्य भौम जल)।",
+      "explanationEn": "Surface & Groundwater: Total utilisable water is 1,122 cubic km (690 surface + 432 replenishable groundwater)."
+    },
+    {
+      "id": 2,
+      "questionHi": "'जल संसाधन' के अंतर्गत किसका अर्थ \"केरल (कयाल), ओडिशा (चिल्का) व प. बंगाल की तटीय झीलें जो मत्स्य व नारियल सिंचाई में उपयोगी हैं\" है?",
+      "questionEn": "Under 'Water Resources', which concept means \"Brackish coastal lagoons (Kerala Kayals, Chilika) supporting fisheries and coastal crops\"?",
+      "optionsHi": [
+        "भौम जल का अति-दोहन",
+        "लैगून व पश्चजल",
+        "जलसंभर प्रबंधन (Watershed)",
+        "रालेगण सिद्धि मॉडल"
+      ],
+      "optionsEn": [
+        "Groundwater Over-Exploitation",
+        "Lagoons & Backwaters",
+        "Watershed Management",
+        "Ralegan Siddhi Success"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "लैगून व पश्चजल: केरल (कयाल), ओडिशा (चिल्का) व प. बंगाल की तटीय झीलें जो मत्स्य व नारियल सिंचाई में उपयोगी हैं।",
+      "explanationEn": "Lagoons & Backwaters: Brackish coastal lagoons (Kerala Kayals, Chilika) supporting fisheries and coastal crops."
+    },
+    {
+      "id": 3,
+      "questionHi": "'जल संसाधन' के अंतर्गत किसका अर्थ \"पंजाब, हरियाणा, राजस्थान व तमिलनाडु में अत्यधिक पंपिंग से जल स्तर गिरावट व आर्सेनिक/फ्लोराइड प्रदूषण\" है?",
+      "questionEn": "Under 'Water Resources', which concept means \"Excess pumping in Punjab, Haryana, Rajasthan & TN lowering water tables and raising arsenic/fluoride\"?",
+      "optionsHi": [
+        "जलसंभर प्रबंधन (Watershed)",
+        "रालेगण सिद्धि मॉडल",
+        "भौम जल का अति-दोहन",
+        "राष्ट्रीय जल नीति (2002/2012)"
+      ],
+      "optionsEn": [
+        "Watershed Management",
+        "Ralegan Siddhi Success",
+        "Groundwater Over-Exploitation",
+        "National Water Policy"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "भौम जल का अति-दोहन: पंजाब, हरियाणा, राजस्थान व तमिलनाडु में अत्यधिक पंपिंग से जल स्तर गिरावट व आर्सेनिक/फ्लोराइड प्रदूषण।",
+      "explanationEn": "Groundwater Over-Exploitation: Excess pumping in Punjab, Haryana, Rajasthan & TN lowering water tables and raising arsenic/fluoride."
+    },
+    {
+      "id": 4,
+      "questionHi": "'जल संसाधन' के अंतर्गत किसका अर्थ \"धरातलीय व भूजल का कुशल संरक्षण — केंद्र की 'हरियाली' परियोजना व आंध्र की 'नीरू-मीरु' व राजस्थान का 'अरवारी पानी संसद'\" है?",
+      "questionEn": "Under 'Water Resources', which concept means \"Integrated conservation of runoff & groundwater: Haryali, Neeru-Meeru (AP), Arvari Pani Sansad (Alwar)\"?",
+      "optionsHi": [
+        "रालेगण सिद्धि मॉडल",
+        "राष्ट्रीय जल नीति (2002/2012)",
+        "धरातलीय व भौम जल",
+        "जलसंभर प्रबंधन (Watershed)"
+      ],
+      "optionsEn": [
+        "Ralegan Siddhi Success",
+        "National Water Policy",
+        "Surface & Groundwater",
+        "Watershed Management"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "जलसंभर प्रबंधन (Watershed): धरातलीय व भूजल का कुशल संरक्षण — केंद्र की 'हरियाली' परियोजना व आंध्र की 'नीरू-मीरु' व राजस्थान का 'अरवारी पानी संसद'।",
+      "explanationEn": "Watershed Management: Integrated conservation of runoff & groundwater: Haryali, Neeru-Meeru (AP), Arvari Pani Sansad (Alwar)."
+    },
+    {
+      "id": 5,
+      "questionHi": "'जल संसाधन' के अंतर्गत किसका अर्थ \"महाराष्ट्र के अहमदनगर में अन्ना हजारे के नेतृत्व में ग्राम-स्तर जल संचयन व वनीकरण से समृद्धि\" है?",
+      "questionEn": "Under 'Water Resources', which concept means \"Community-led watershed rejuvenation in Ralegan Siddhi, Maharashtra transforming dry village economy\"?",
+      "optionsHi": [
+        "रालेगण सिद्धि मॉडल",
+        "राष्ट्रीय जल नीति (2002/2012)",
+        "धरातलीय व भौम जल",
+        "लैगून व पश्चजल"
+      ],
+      "optionsEn": [
+        "Ralegan Siddhi Success",
+        "National Water Policy",
+        "Surface & Groundwater",
+        "Lagoons & Backwaters"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "रालेगण सिद्धि मॉडल: महाराष्ट्र के अहमदनगर में अन्ना हजारे के नेतृत्व में ग्राम-स्तर जल संचयन व वनीकरण से समृद्धि।",
+      "explanationEn": "Ralegan Siddhi Success: Community-led watershed rejuvenation in Ralegan Siddhi, Maharashtra transforming dry village economy."
+    },
+    {
+      "id": 6,
+      "questionHi": "'जल संसाधन' के अंतर्गत किसका अर्थ \"पेयजल सर्वोच्च प्राथमिकता, जल प्रदूषण नियंत्रण, सामुदायिक भागीदारी व पुनर्चक्रण को बढ़ावा\" है?",
+      "questionEn": "Under 'Water Resources', which concept means \"Prioritises safe drinking water, river cleaning, recycling and participatory irrigation\"?",
+      "optionsHi": [
+        "धरातलीय व भौम जल",
+        "राष्ट्रीय जल नीति (2002/2012)",
+        "लैगून व पश्चजल",
+        "भौम जल का अति-दोहन"
+      ],
+      "optionsEn": [
+        "Surface & Groundwater",
+        "National Water Policy",
+        "Lagoons & Backwaters",
+        "Groundwater Over-Exploitation"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "राष्ट्रीय जल नीति (2002/2012): पेयजल सर्वोच्च प्राथमिकता, जल प्रदूषण नियंत्रण, सामुदायिक भागीदारी व पुनर्चक्रण को बढ़ावा।",
+      "explanationEn": "National Water Policy: Prioritises safe drinking water, river cleaning, recycling and participatory irrigation."
+    },
+    {
+      "id": 7,
+      "questionHi": "'धरातलीय व भौम जल' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Surface & Groundwater'?",
+      "optionsHi": [
+        "केरल (कयाल), ओडिशा (चिल्का) व प. बंगाल की तटीय झीलें जो मत्स्य व नारियल सिंचाई में उपयोगी हैं",
+        "पंजाब, हरियाणा, राजस्थान व तमिलनाडु में अत्यधिक पंपिंग से जल स्तर गिरावट व आर्सेनिक/फ्लोराइड प्रदूषण",
+        "नदियों-तालाबों से कुल उपयोग योग्य जल 1,122 घन किमी है (690 धरातलीय + 432 पुनःपूर्ति योग्य भौम जल)",
+        "धरातलीय व भूजल का कुशल संरक्षण — केंद्र की 'हरियाली' परियोजना व आंध्र की 'नीरू-मीरु' व राजस्थान का 'अरवारी पानी संसद'"
+      ],
+      "optionsEn": [
+        "Brackish coastal lagoons (Kerala Kayals, Chilika) supporting fisheries and coastal crops",
+        "Excess pumping in Punjab, Haryana, Rajasthan & TN lowering water tables and raising arsenic/fluoride",
+        "Total utilisable water is 1,122 cubic km (690 surface + 432 replenishable groundwater)",
+        "Integrated conservation of runoff & groundwater: Haryali, Neeru-Meeru (AP), Arvari Pani Sansad (Alwar)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: धरातलीय व भौम जल का तात्पर्य नदियों-तालाबों से कुल उपयोग योग्य जल 1,122 घन किमी है (690 धरातलीय + 432 पुनःपूर्ति योग्य भौम जल) है।",
+      "explanationEn": "Correct: Surface & Groundwater means Total utilisable water is 1,122 cubic km (690 surface + 432 replenishable groundwater)."
+    },
+    {
+      "id": 8,
+      "questionHi": "'लैगून व पश्चजल' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Lagoons & Backwaters'?",
+      "optionsHi": [
+        "पंजाब, हरियाणा, राजस्थान व तमिलनाडु में अत्यधिक पंपिंग से जल स्तर गिरावट व आर्सेनिक/फ्लोराइड प्रदूषण",
+        "धरातलीय व भूजल का कुशल संरक्षण — केंद्र की 'हरियाली' परियोजना व आंध्र की 'नीरू-मीरु' व राजस्थान का 'अरवारी पानी संसद'",
+        "महाराष्ट्र के अहमदनगर में अन्ना हजारे के नेतृत्व में ग्राम-स्तर जल संचयन व वनीकरण से समृद्धि",
+        "केरल (कयाल), ओडिशा (चिल्का) व प. बंगाल की तटीय झीलें जो मत्स्य व नारियल सिंचाई में उपयोगी हैं"
+      ],
+      "optionsEn": [
+        "Excess pumping in Punjab, Haryana, Rajasthan & TN lowering water tables and raising arsenic/fluoride",
+        "Integrated conservation of runoff & groundwater: Haryali, Neeru-Meeru (AP), Arvari Pani Sansad (Alwar)",
+        "Community-led watershed rejuvenation in Ralegan Siddhi, Maharashtra transforming dry village economy",
+        "Brackish coastal lagoons (Kerala Kayals, Chilika) supporting fisheries and coastal crops"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: लैगून व पश्चजल का तात्पर्य केरल (कयाल), ओडिशा (चिल्का) व प. बंगाल की तटीय झीलें जो मत्स्य व नारियल सिंचाई में उपयोगी हैं है।",
+      "explanationEn": "Correct: Lagoons & Backwaters means Brackish coastal lagoons (Kerala Kayals, Chilika) supporting fisheries and coastal crops."
+    },
+    {
+      "id": 9,
+      "questionHi": "'भौम जल का अति-दोहन' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Groundwater Over-Exploitation'?",
+      "optionsHi": [
+        "पंजाब, हरियाणा, राजस्थान व तमिलनाडु में अत्यधिक पंपिंग से जल स्तर गिरावट व आर्सेनिक/फ्लोराइड प्रदूषण",
+        "धरातलीय व भूजल का कुशल संरक्षण — केंद्र की 'हरियाली' परियोजना व आंध्र की 'नीरू-मीरु' व राजस्थान का 'अरवारी पानी संसद'",
+        "महाराष्ट्र के अहमदनगर में अन्ना हजारे के नेतृत्व में ग्राम-स्तर जल संचयन व वनीकरण से समृद्धि",
+        "पेयजल सर्वोच्च प्राथमिकता, जल प्रदूषण नियंत्रण, सामुदायिक भागीदारी व पुनर्चक्रण को बढ़ावा"
+      ],
+      "optionsEn": [
+        "Excess pumping in Punjab, Haryana, Rajasthan & TN lowering water tables and raising arsenic/fluoride",
+        "Integrated conservation of runoff & groundwater: Haryali, Neeru-Meeru (AP), Arvari Pani Sansad (Alwar)",
+        "Community-led watershed rejuvenation in Ralegan Siddhi, Maharashtra transforming dry village economy",
+        "Prioritises safe drinking water, river cleaning, recycling and participatory irrigation"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: भौम जल का अति-दोहन का तात्पर्य पंजाब, हरियाणा, राजस्थान व तमिलनाडु में अत्यधिक पंपिंग से जल स्तर गिरावट व आर्सेनिक/फ्लोराइड प्रदूषण है।",
+      "explanationEn": "Correct: Groundwater Over-Exploitation means Excess pumping in Punjab, Haryana, Rajasthan & TN lowering water tables and raising arsenic/fluoride."
+    },
+    {
+      "id": 10,
+      "questionHi": "'जलसंभर प्रबंधन (Watershed)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Watershed Management'?",
+      "optionsHi": [
+        "महाराष्ट्र के अहमदनगर में अन्ना हजारे के नेतृत्व में ग्राम-स्तर जल संचयन व वनीकरण से समृद्धि",
+        "धरातलीय व भूजल का कुशल संरक्षण — केंद्र की 'हरियाली' परियोजना व आंध्र की 'नीरू-मीरु' व राजस्थान का 'अरवारी पानी संसद'",
+        "पेयजल सर्वोच्च प्राथमिकता, जल प्रदूषण नियंत्रण, सामुदायिक भागीदारी व पुनर्चक्रण को बढ़ावा",
+        "नदियों-तालाबों से कुल उपयोग योग्य जल 1,122 घन किमी है (690 धरातलीय + 432 पुनःपूर्ति योग्य भौम जल)"
+      ],
+      "optionsEn": [
+        "Community-led watershed rejuvenation in Ralegan Siddhi, Maharashtra transforming dry village economy",
+        "Integrated conservation of runoff & groundwater: Haryali, Neeru-Meeru (AP), Arvari Pani Sansad (Alwar)",
+        "Prioritises safe drinking water, river cleaning, recycling and participatory irrigation",
+        "Total utilisable water is 1,122 cubic km (690 surface + 432 replenishable groundwater)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: जलसंभर प्रबंधन (Watershed) का तात्पर्य धरातलीय व भूजल का कुशल संरक्षण — केंद्र की 'हरियाली' परियोजना व आंध्र की 'नीरू-मीरु' व राजस्थान का 'अरवारी पानी संसद' है।",
+      "explanationEn": "Correct: Watershed Management means Integrated conservation of runoff & groundwater: Haryali, Neeru-Meeru (AP), Arvari Pani Sansad (Alwar)."
+    },
+    {
+      "id": 11,
+      "questionHi": "'रालेगण सिद्धि मॉडल' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Ralegan Siddhi Success'?",
+      "optionsHi": [
+        "पेयजल सर्वोच्च प्राथमिकता, जल प्रदूषण नियंत्रण, सामुदायिक भागीदारी व पुनर्चक्रण को बढ़ावा",
+        "नदियों-तालाबों से कुल उपयोग योग्य जल 1,122 घन किमी है (690 धरातलीय + 432 पुनःपूर्ति योग्य भौम जल)",
+        "महाराष्ट्र के अहमदनगर में अन्ना हजारे के नेतृत्व में ग्राम-स्तर जल संचयन व वनीकरण से समृद्धि",
+        "केरल (कयाल), ओडिशा (चिल्का) व प. बंगाल की तटीय झीलें जो मत्स्य व नारियल सिंचाई में उपयोगी हैं"
+      ],
+      "optionsEn": [
+        "Prioritises safe drinking water, river cleaning, recycling and participatory irrigation",
+        "Total utilisable water is 1,122 cubic km (690 surface + 432 replenishable groundwater)",
+        "Community-led watershed rejuvenation in Ralegan Siddhi, Maharashtra transforming dry village economy",
+        "Brackish coastal lagoons (Kerala Kayals, Chilika) supporting fisheries and coastal crops"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: रालेगण सिद्धि मॉडल का तात्पर्य महाराष्ट्र के अहमदनगर में अन्ना हजारे के नेतृत्व में ग्राम-स्तर जल संचयन व वनीकरण से समृद्धि है।",
+      "explanationEn": "Correct: Ralegan Siddhi Success means Community-led watershed rejuvenation in Ralegan Siddhi, Maharashtra transforming dry village economy."
+    },
+    {
+      "id": 12,
+      "questionHi": "'जल संसाधन' की मुख्य सारणी के अनुसार \"केंद्र सरकार (ग्राम पंचायतें) — पेयजल, सिंचाई व मत्स्य हेतु जलसंभर विकास\" किससे जुड़ा है?",
+      "questionEn": "According to 'Water Resources' summary, which matches \"Central Govt via Panchayats — Rural drinking, irrigation & afforestation\"?",
+      "optionsHi": [
+        "हरियाली परियोजना",
+        "नीरू-मीरु (जल और आप)",
+        "अरवारी पानी संसद",
+        "रालेगण सिद्धि"
+      ],
+      "optionsEn": [
+        "Haryali Project",
+        "Neeru-Meeru",
+        "Arvari Pani Sansad",
+        "Ralegan Siddhi"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार हरियाली परियोजना की विशेषता 'केंद्र सरकार (ग्राम पंचायतें)' (पेयजल, सिंचाई व मत्स्य हेतु जलसंभर विकास) है।",
+      "explanationEn": "From the table, Haryali Project corresponds to 'Central Govt via Panchayats' (Rural drinking, irrigation & afforestation)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'जल संसाधन' की मुख्य सारणी के अनुसार \"आंध्र प्रदेश — चेक डैम व परकोलेशन टैंक निर्माण\" किससे जुड़ा है?",
+      "questionEn": "According to 'Water Resources' summary, which matches \"Andhra Pradesh — Community check-dams and percolation tanks\"?",
+      "optionsHi": [
+        "अरवारी पानी संसद",
+        "नीरू-मीरु (जल और आप)",
+        "रालेगण सिद्धि",
+        "हरियाली परियोजना"
+      ],
+      "optionsEn": [
+        "Arvari Pani Sansad",
+        "Neeru-Meeru",
+        "Ralegan Siddhi",
+        "Haryali Project"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार नीरू-मीरु (जल और आप) की विशेषता 'आंध्र प्रदेश' (चेक डैम व परकोलेशन टैंक निर्माण) है।",
+      "explanationEn": "From the table, Neeru-Meeru corresponds to 'Andhra Pradesh' (Community check-dams and percolation tanks)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'जल संसाधन' की मुख्य सारणी के अनुसार \"अलवर (राजस्थान) — जोहड़ व छोटे बाँधों से सूखी नदियाँ जीवित\" किससे जुड़ा है?",
+      "questionEn": "According to 'Water Resources' summary, which matches \"Alwar (Rajasthan) — Traditional johads reviving dry rivers\"?",
+      "optionsHi": [
+        "रालेगण सिद्धि",
+        "हरियाली परियोजना",
+        "अरवारी पानी संसद",
+        "नीरू-मीरु (जल और आप)"
+      ],
+      "optionsEn": [
+        "Ralegan Siddhi",
+        "Haryali Project",
+        "Arvari Pani Sansad",
+        "Neeru-Meeru"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार अरवारी पानी संसद की विशेषता 'अलवर (राजस्थान)' (जोहड़ व छोटे बाँधों से सूखी नदियाँ जीवित) है।",
+      "explanationEn": "From the table, Arvari Pani Sansad corresponds to 'Alwar (Rajasthan)' (Traditional johads reviving dry rivers)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'जल संसाधन' की मुख्य सारणी के अनुसार \"अहमदनगर (महाराष्ट्र) — पूर्ण ग्राम जल स्वावलंबन व चराई प्रतिबंध\" किससे जुड़ा है?",
+      "questionEn": "According to 'Water Resources' summary, which matches \"Ahmednagar (Maharashtra) — Village self-sufficiency in water & fodder\"?",
+      "optionsHi": [
+        "हरियाली परियोजना",
+        "नीरू-मीरु (जल और आप)",
+        "अरवारी पानी संसद",
+        "रालेगण सिद्धि"
+      ],
+      "optionsEn": [
+        "Haryali Project",
+        "Neeru-Meeru",
+        "Arvari Pani Sansad",
+        "Ralegan Siddhi"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार रालेगण सिद्धि की विशेषता 'अहमदनगर (महाराष्ट्र)' (पूर्ण ग्राम जल स्वावलंबन व चराई प्रतिबंध) है।",
+      "explanationEn": "From the table, Ralegan Siddhi corresponds to 'Ahmednagar (Maharashtra)' (Village self-sufficiency in water & fodder)."
+    }
+  ]
+}

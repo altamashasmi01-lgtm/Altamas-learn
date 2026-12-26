@@ -1,0 +1,596 @@
+{
+  "classNumber": 12,
+  "subjectKey": "geography",
+  "adhyayNumber": 15,
+  "labelHi": "अध्याय 15",
+  "labelEn": "Chapter 15",
+  "bookHi": "भारत: लोग और अर्थव्यवस्था",
+  "bookEn": "India: People and Economy",
+  "sectionHi": "अध्याय 7 (भारत)",
+  "sectionEn": "India Ch 7",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "परिवहन तथा संचार",
+  "titleEn": "Transport and Communication",
+  "subtitleHi": "भारत के सड़क, रेल, जलमार्ग, पाइपलाइन व डिजिटल संचार तंत्र",
+  "subtitleEn": "Indian roads, railways, inland waterways, pipelines & satellite communications",
+  "summaryHi": "सड़क, रेल, जल, वायु और पाइपलाइन भारत की जीवन रेखाएँ हैं। स्वर्णिम चतुर्भुज, कोंकण रेल, राष्ट्रीय जलमार्ग 1–5 तथा INSAT/IRS संचार प्रणाली देश के कोने-कोने को जोड़ती हैं।",
+  "summaryEn": "Roads, railways, waterways, airways and pipelines form India's economic lifelines. Golden Quadrilateral, Konkan Railway, National Waterways and ISRO satellites unify the nation.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "सड़क वर्गीकरण (नागपुर योजना)",
+      "termEn": "Road Classification",
+      "meaningHi": "राष्ट्रीय राजमार्ग (NHAI — कुल यातायात का ~40%), राज्य राजमार्ग (SH), जिला सड़कें व ग्रामीण सड़कें (~80% लंबाई, PMGSY)",
+      "meaningEn": "National Highways (NHAI, ~40% traffic), State Highways (SH), District Roads & Rural Roads (~80% length via PMGSY)"
+    },
+    {
+      "termHi": "स्वर्णिम चतुर्भुज व कॉरिडोर",
+      "termEn": "Golden Quadrilateral & Corridors",
+      "meaningHi": "5,846 किमी (दिल्ली-मुंबई-चेन्नई-कोलकाता); उत्तर-दक्षिण (श्रीनगर-कन्याकुमारी) व पूर्व-पश्चिम (सिलचर-पोरबंदर) गलियारे",
+      "meaningEn": "5,846 km linking Delhi–Mumbai–Chennai–Kolkata; N–S (Srinagar–Kanyakumari) & E–W (Silchar–Porbandar) corridors"
+    },
+    {
+      "termHi": "भारतीय रेल गेज प्रकार",
+      "termEn": "Railway Gauges in India",
+      "meaningHi": "बड़ी लाइन/ब्रॉड गेज (1.676 मी — सर्वाधिक), मीटर गेज (1.000 मी) व छोटी लाइन/नैरो गेज (0.762 मी — पर्वतीय रेल)",
+      "meaningEn": "Broad Gauge (1.676 m, dominant), Metre Gauge (1.0 m) & Narrow Gauge (0.762 m, hill heritage lines)"
+    },
+    {
+      "termHi": "कोंकण रेलवे (1998)",
+      "termEn": "Konkan Railway (1998)",
+      "meaningHi": "रोहा (महाराष्ट्र) से मंगलूरु (कर्नाटक) तक 760 किमी अभियांत्रिकी चमत्कार — 146 नदियाँ व 92 सुरंगें",
+      "meaningEn": "760 km engineering marvel from Roha to Mangalore crossing 146 rivers and 92 Western Ghats tunnels"
+    },
+    {
+      "termHi": "राष्ट्रीय जलमार्ग (NW)",
+      "termEn": "National Waterways",
+      "meaningHi": "NW-1 (प्रयागराज-हल्दिया गंगा, 1,620 किमी), NW-2 (सादिया-धुबरी ब्रह्मपुत्र), NW-3 (कोल्लम-कोट्टापुरम केरल)",
+      "meaningEn": "NW-1 (Ganga: Prayagraj–Haldia 1,620 km), NW-2 (Brahmaputra: Sadiya–Dhubri), NW-3 (Kerala West Coast Canal)"
+    },
+    {
+      "termHi": "पाइपलाइन नेटवर्क",
+      "termEn": "Pipeline Network",
+      "meaningHi": "नहरकटिया-बरौनी, सलाया-मथुरा, तथा भारत की सबसे लंबी क्रॉस-कंट्री हजीरा-विजयपुर-जगदीशपुर (HBJ) गैस पाइपलाइन",
+      "meaningEn": "Naharkatiya–Barauni, Salaya–Mathura and cross-country HVJ/HBJ natural gas pipeline"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "सड़क, रेल, जल, वायु और पाइपलाइन भारत की जीवन रेखाएँ हैं। स्वर्णिम चतुर्भुज, कोंकण रेल, राष्ट्रीय जलमार्ग 1–5 तथा INSAT/IRS संचार प्रणाली देश के कोने-कोने को जोड़ती हैं।",
+        "पुस्तक संदर्भ: 'भारत: लोग और अर्थव्यवस्था' (अध्याय 7 (भारत)) के अंतर्गत 'परिवहन तथा संचार' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: सड़क वर्गीकरण (नागपुर योजना) — राष्ट्रीय राजमार्ग (NHAI — कुल यातायात का ~40%), राज्य राजमार्ग (SH), जिला सड़कें व ग्रामीण सड़कें (~80% लंबाई, PMGSY)।",
+        "पूरक सिद्धांत: स्वर्णिम चतुर्भुज व कॉरिडोर — 5,846 किमी (दिल्ली-मुंबई-चेन्नई-कोलकाता); उत्तर-दक्षिण (श्रीनगर-कन्याकुमारी) व पूर्व-पश्चिम (सिलचर-पोरबंदर) गलियारे।"
+      ],
+      "pointsEn": [
+        "Roads, railways, waterways, airways and pipelines form India's economic lifelines. Golden Quadrilateral, Konkan Railway, National Waterways and ISRO satellites unify the nation.",
+        "Textbook context: Within 'India: People and Economy' (India Ch 7), 'Transport and Communication' builds foundational mastery.",
+        "Core concept: Road Classification — National Highways (NHAI, ~40% traffic), State Highways (SH), District Roads & Rural Roads (~80% length via PMGSY).",
+        "Supporting idea: Golden Quadrilateral & Corridors — 5,846 km linking Delhi–Mumbai–Chennai–Kolkata; N–S (Srinagar–Kanyakumari) & E–W (Silchar–Porbandar) corridors."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "सीमा सड़क संगठन (BRO, 1960) सीमावर्ती व हिमालयी दुर्गम सड़कों (जैसे मनाली-लेह विश्व की सबसे ऊँची सड़कों में एक) का निर्माण करता है।",
+        "भारत में पहली रेल 1853 में मुंबई से ठाणे (34 किमी) चली थी; आज भारतीय रेल 17-18 जोनों में बँटी है।",
+        "पवन हंस हेलीकॉप्टर सेवा मुख्यतः पहाड़ी राज्यों और अपतटीय तेल क्षेत्र (ONGC) में सेवा देती है।",
+        "उड़ान (UDAN - उड़े देश का आम नागरिक) क्षेत्रीय हवाई संपर्क योजना है।"
+      ],
+      "pointsEn": [
+        "Border Roads Organisation (BRO, 1960) builds strategic Himalayan highways like Manali–Leh.",
+        "First Indian train ran in 1853 (Mumbai–Thane, 34 km); network now runs predominantly on Broad Gauge.",
+        "Pawan Hans Helicopters serve ONGC offshore platforms and rugged Himalayan states.",
+        "UDAN regional connectivity scheme makes air travel accessible across Tier-2/3 cities."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "शेरशाह सूरी मार्ग (GT Road) अमृतसर से कोलकाता (NH-1 व NH-2) को जोड़ने वाला ऐतिहासिक मार्ग है।",
+        "जनसंचार के 2 वर्ग: वैयक्तिक (पत्र, फोन, ई-मेल) और जनसंचार (रेडियो, टीवी, समाचार पत्र, इंटरनेट व उपग्रह)।",
+        "INSAT बहुउद्देशीय उपग्रह प्रणाली दूरसंचार व मौसम विज्ञान के लिए तथा IRS उपग्रह संसाधन मानचित्रण के लिए कार्य करते हैं।",
+        "भारत में जल परिवहन सबसे सस्ता व पर्यावरण-अनुकूल साधन है पर नदियों के गाद व मौसमी प्रवाह की बाधा रहती है।",
+        "सारणी त्वरित बिंदु: NW-1 (गंगा-भागीरथी) — प्रयागराज से हल्दिया (1,620 किमी (सबसे लंबा प्रमुख जलमार्ग)); NW-2 (ब्रह्मपुत्र) — सादिया से धुबरी (असम) (891 किमी (उत्तर-पूर्व संपर्क)); स्वर्णिम चतुर्भुज — दिल्ली–मुंबई–चेन्नई–कोलकाता (5,846 किमी 4/6 लेन एक्सप्रेस नेटवर्क); कोंकण रेलवे — रोहा (MH) से मंगलूरु (KA) (760 किमी पश्चिमी तट इंजीनियरिंग मार्ग)।"
+      ],
+      "pointsEn": [
+        "Grand Trunk Road (NH-1 & NH-2) historically links Amritsar to Kolkata.",
+        "Communications split into Personal (mail, phone, email) and Mass Media (TV, radio, print, internet).",
+        "INSAT supports telecom & meteorology; IRS tracks natural resources and agriculture.",
+        "Inland waterways offer lowest freight cost and low carbon emissions despite seasonal silting challenges.",
+        "Quick table highlight: NW-1 (Ganga) — Prayagraj to Haldia (1,620 km — India's longest prime waterway); NW-2 (Brahmaputra) — Sadiya to Dhubri (891 km vital NE river corridor); Golden Quadrilateral — Delhi–Mumbai–Chennai–Kolkata (5,846 km superhighway network); Konkan Railway — Roha (MH) to Mangalore (KA) (760 km rugged west-coast rail)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "सड़क वर्गीकरण (नागपुर योजना) — राष्ट्रीय राजमार्ग (NHAI — कुल यातायात का ~40%), राज्य राजमार्ग (SH), जिला सड़कें व ग्रामीण सड़कें (~80% लंबाई, PMGSY)।",
+        "स्वर्णिम चतुर्भुज व कॉरिडोर — 5,846 किमी (दिल्ली-मुंबई-चेन्नई-कोलकाता); उत्तर-दक्षिण (श्रीनगर-कन्याकुमारी) व पूर्व-पश्चिम (सिलचर-पोरबंदर) गलियारे।",
+        "भारतीय रेल गेज प्रकार — बड़ी लाइन/ब्रॉड गेज (1.676 मी — सर्वाधिक), मीटर गेज (1.000 मी) व छोटी लाइन/नैरो गेज (0.762 मी — पर्वतीय रेल)।",
+        "कोंकण रेलवे (1998) — रोहा (महाराष्ट्र) से मंगलूरु (कर्नाटक) तक 760 किमी अभियांत्रिकी चमत्कार — 146 नदियाँ व 92 सुरंगें।",
+        "राष्ट्रीय जलमार्ग (NW) — NW-1 (प्रयागराज-हल्दिया गंगा, 1,620 किमी), NW-2 (सादिया-धुबरी ब्रह्मपुत्र), NW-3 (कोल्लम-कोट्टापुरम केरल)।",
+        "पाइपलाइन नेटवर्क — नहरकटिया-बरौनी, सलाया-मथुरा, तथा भारत की सबसे लंबी क्रॉस-कंट्री हजीरा-विजयपुर-जगदीशपुर (HBJ) गैस पाइपलाइन।"
+      ],
+      "pointsEn": [
+        "Road Classification — National Highways (NHAI, ~40% traffic), State Highways (SH), District Roads & Rural Roads (~80% length via PMGSY).",
+        "Golden Quadrilateral & Corridors — 5,846 km linking Delhi–Mumbai–Chennai–Kolkata; N–S (Srinagar–Kanyakumari) & E–W (Silchar–Porbandar) corridors.",
+        "Railway Gauges in India — Broad Gauge (1.676 m, dominant), Metre Gauge (1.0 m) & Narrow Gauge (0.762 m, hill heritage lines).",
+        "Konkan Railway (1998) — 760 km engineering marvel from Roha to Mangalore crossing 146 rivers and 92 Western Ghats tunnels.",
+        "National Waterways — NW-1 (Ganga: Prayagraj–Haldia 1,620 km), NW-2 (Brahmaputra: Sadiya–Dhubri), NW-3 (Kerala West Coast Canal).",
+        "Pipeline Network — Naharkatiya–Barauni, Salaya–Mathura and cross-country HVJ/HBJ natural gas pipeline."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "मानचित्र अभ्यास: NW-1, NW-2, NW-3, स्वर्णिम चतुर्भुज के 4 महानगर व उत्तर-दक्षिण/पूर्व-पश्चिम कॉरिडोर अंकित करें।",
+        "प्रोजेक्ट: 'कोंकण रेलवे और ग्रामीण सड़कों (PMGSY) ने भारत के पिछड़े क्षेत्रों को कैसे बदला?' — 150 शब्द लिखें।",
+        "तुलना: सड़क बनाम रेल परिवहन तथा वैयक्तिक बनाम जनसंचार के अंतर लिखें।",
+        "परीक्षा टिप: ब्रॉड गेज की सटीक चौड़ाई (1.676 मीटर) और NW-1 के दो छोर (प्रयागराज-हल्दिया) याद रखें।"
+      ],
+      "pointsEn": [
+        "Map work: Mark NW-1, NW-2, NW-3, Golden Quadrilateral vertices and N–S / E–W corridors.",
+        "Project: Note how Konkan Railway and PMGSY transformed regional connectivity.",
+        "Contrast: Roadways vs Railways; Personal vs Mass communication.",
+        "Exam tip: Remember exact Broad Gauge width (1.676 m) and NW-1 endpoints (Prayagraj–Haldia)."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "भारत के प्रमुख राष्ट्रीय जलमार्ग एवं गलियारे",
+      "titleEn": "India's National Waterways & Strategic Corridors",
+      "headersHi": [
+        "मार्ग / परियोजना",
+        "छोर (कहाँ से कहाँ)",
+        "मुख्य विवरण"
+      ],
+      "headersEn": [
+        "Route / Project",
+        "Endpoints",
+        "Key Detail"
+      ],
+      "rowsHi": [
+        [
+          "NW-1 (गंगा-भागीरथी)",
+          "प्रयागराज से हल्दिया",
+          "1,620 किमी (सबसे लंबा प्रमुख जलमार्ग)"
+        ],
+        [
+          "NW-2 (ब्रह्मपुत्र)",
+          "सादिया से धुबरी (असम)",
+          "891 किमी (उत्तर-पूर्व संपर्क)"
+        ],
+        [
+          "स्वर्णिम चतुर्भुज",
+          "दिल्ली–मुंबई–चेन्नई–कोलकाता",
+          "5,846 किमी 4/6 लेन एक्सप्रेस नेटवर्क"
+        ],
+        [
+          "कोंकण रेलवे",
+          "रोहा (MH) से मंगलूरु (KA)",
+          "760 किमी पश्चिमी तट इंजीनियरिंग मार्ग"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "NW-1 (Ganga)",
+          "Prayagraj to Haldia",
+          "1,620 km — India's longest prime waterway"
+        ],
+        [
+          "NW-2 (Brahmaputra)",
+          "Sadiya to Dhubri",
+          "891 km vital NE river corridor"
+        ],
+        [
+          "Golden Quadrilateral",
+          "Delhi–Mumbai–Chennai–Kolkata",
+          "5,846 km superhighway network"
+        ],
+        [
+          "Konkan Railway",
+          "Roha (MH) to Mangalore (KA)",
+          "760 km rugged west-coast rail"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'परिवहन तथा संचार' अध्याय के संदर्भ में 'सड़क वर्गीकरण (नागपुर योजना)' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Road Classification' in the context of 'Transport and Communication'.",
+      "answerHi": "सड़क वर्गीकरण (नागपुर योजना): राष्ट्रीय राजमार्ग (NHAI — कुल यातायात का ~40%), राज्य राजमार्ग (SH), जिला सड़कें व ग्रामीण सड़कें (~80% लंबाई, PMGSY)।",
+      "answerEn": "Road Classification: National Highways (NHAI, ~40% traffic), State Highways (SH), District Roads & Rural Roads (~80% length via PMGSY)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'स्वर्णिम चतुर्भुज व कॉरिडोर' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Golden Quadrilateral & Corridors'?",
+      "answerHi": "स्वर्णिम चतुर्भुज व कॉरिडोर: 5,846 किमी (दिल्ली-मुंबई-चेन्नई-कोलकाता); उत्तर-दक्षिण (श्रीनगर-कन्याकुमारी) व पूर्व-पश्चिम (सिलचर-पोरबंदर) गलियारे।",
+      "answerEn": "Golden Quadrilateral & Corridors: 5,846 km linking Delhi–Mumbai–Chennai–Kolkata; N–S (Srinagar–Kanyakumari) & E–W (Silchar–Porbandar) corridors."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'परिवहन तथा संचार' में 'भारतीय रेल गेज प्रकार' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Railway Gauges in India' in 'Transport and Communication' in one sentence.",
+      "answerHi": "भारतीय रेल गेज प्रकार का अर्थ बड़ी लाइन/ब्रॉड गेज (1.676 मी — सर्वाधिक), मीटर गेज (1.000 मी) व छोटी लाइन/नैरो गेज (0.762 मी — पर्वतीय रेल) है।",
+      "answerEn": "Railway Gauges in India refers to Broad Gauge (1.676 m, dominant), Metre Gauge (1.0 m) & Narrow Gauge (0.762 m, hill heritage lines)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'कोंकण रेलवे (1998)' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Konkan Railway (1998)' used?",
+      "answerHi": "कोंकण रेलवे (1998): रोहा (महाराष्ट्र) से मंगलूरु (कर्नाटक) तक 760 किमी अभियांत्रिकी चमत्कार — 146 नदियाँ व 92 सुरंगें।",
+      "answerEn": "Konkan Railway (1998): 760 km engineering marvel from Roha to Mangalore crossing 146 rivers and 92 Western Ghats tunnels."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'परिवहन तथा संचार' में 'सड़क वर्गीकरण (नागपुर योजना)' और 'स्वर्णिम चतुर्भुज व कॉरिडोर' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Road Classification' and 'Golden Quadrilateral & Corridors' in 'Transport and Communication'.",
+      "answerHi": "(1) सड़क वर्गीकरण (नागपुर योजना): राष्ट्रीय राजमार्ग (NHAI — कुल यातायात का ~40%), राज्य राजमार्ग (SH), जिला सड़कें व ग्रामीण सड़कें (~80% लंबाई, PMGSY)। (2) स्वर्णिम चतुर्भुज व कॉरिडोर: 5,846 किमी (दिल्ली-मुंबई-चेन्नई-कोलकाता); उत्तर-दक्षिण (श्रीनगर-कन्याकुमारी) व पूर्व-पश्चिम (सिलचर-पोरबंदर) गलियारे। (3) सीमा सड़क संगठन (BRO, 1960) सीमावर्ती व हिमालयी दुर्गम सड़कों (जैसे मनाली-लेह विश्व की सबसे ऊँची सड़कों में एक) का निर्माण करता है।",
+      "answerEn": "(1) Road Classification: National Highways (NHAI, ~40% traffic), State Highways (SH), District Roads & Rural Roads (~80% length via PMGSY). (2) Golden Quadrilateral & Corridors: 5,846 km linking Delhi–Mumbai–Chennai–Kolkata; N–S (Srinagar–Kanyakumari) & E–W (Silchar–Porbandar) corridors. (3) Border Roads Organisation (BRO, 1960) builds strategic Himalayan highways like Manali–Leh."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'भारतीय रेल गेज प्रकार' तथा 'राष्ट्रीय जलमार्ग (NW)' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Railway Gauges in India' and 'National Waterways'.",
+      "answerHi": "(1) भारतीय रेल गेज प्रकार: बड़ी लाइन/ब्रॉड गेज (1.676 मी — सर्वाधिक), मीटर गेज (1.000 मी) व छोटी लाइन/नैरो गेज (0.762 मी — पर्वतीय रेल)। (2) राष्ट्रीय जलमार्ग (NW): NW-1 (प्रयागराज-हल्दिया गंगा, 1,620 किमी), NW-2 (सादिया-धुबरी ब्रह्मपुत्र), NW-3 (कोल्लम-कोट्टापुरम केरल)। (3) व्यावहारिक पक्ष: शेरशाह सूरी मार्ग (GT Road) अमृतसर से कोलकाता (NH-1 व NH-2) को जोड़ने वाला ऐतिहासिक मार्ग है।",
+      "answerEn": "(1) Railway Gauges in India: Broad Gauge (1.676 m, dominant), Metre Gauge (1.0 m) & Narrow Gauge (0.762 m, hill heritage lines). (2) National Waterways: NW-1 (Ganga: Prayagraj–Haldia 1,620 km), NW-2 (Brahmaputra: Sadiya–Dhubri), NW-3 (Kerala West Coast Canal). (3) Practical relevance: Grand Trunk Road (NH-1 & NH-2) historically links Amritsar to Kolkata."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'परिवहन तथा संचार' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Transport and Communication' in three points.",
+      "answerHi": "(1) शेरशाह सूरी मार्ग (GT Road) अमृतसर से कोलकाता (NH-1 व NH-2) को जोड़ने वाला ऐतिहासिक मार्ग है। (2) जनसंचार के 2 वर्ग: वैयक्तिक (पत्र, फोन, ई-मेल) और जनसंचार (रेडियो, टीवी, समाचार पत्र, इंटरनेट व उपग्रह)। (3) INSAT बहुउद्देशीय उपग्रह प्रणाली दूरसंचार व मौसम विज्ञान के लिए तथा IRS उपग्रह संसाधन मानचित्रण के लिए कार्य करते हैं।",
+      "answerEn": "(1) Grand Trunk Road (NH-1 & NH-2) historically links Amritsar to Kolkata. (2) Communications split into Personal (mail, phone, email) and Mass Media (TV, radio, print, internet). (3) INSAT supports telecom & meteorology; IRS tracks natural resources and agriculture."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'परिवहन तथा संचार' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Transport and Communication'.",
+      "answerHi": "(1) मानचित्र अभ्यास: NW-1, NW-2, NW-3, स्वर्णिम चतुर्भुज के 4 महानगर व उत्तर-दक्षिण/पूर्व-पश्चिम कॉरिडोर अंकित करें। (2) प्रोजेक्ट: 'कोंकण रेलवे और ग्रामीण सड़कों (PMGSY) ने भारत के पिछड़े क्षेत्रों को कैसे बदला?' — 150 शब्द लिखें। (3) तुलना: सड़क बनाम रेल परिवहन तथा वैयक्तिक बनाम जनसंचार के अंतर लिखें।",
+      "answerEn": "(1) Map work: Mark NW-1, NW-2, NW-3, Golden Quadrilateral vertices and N–S / E–W corridors. (2) Project: Note how Konkan Railway and PMGSY transformed regional connectivity. (3) Contrast: Roadways vs Railways; Personal vs Mass communication."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'परिवहन तथा संचार' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Transport and Communication'.",
+      "answerHi": "सड़क, रेल, जल, वायु और पाइपलाइन भारत की जीवन रेखाएँ हैं। स्वर्णिम चतुर्भुज, कोंकण रेल, राष्ट्रीय जलमार्ग 1–5 तथा INSAT/IRS संचार प्रणाली देश के कोने-कोने को जोड़ती हैं। मुख्य घटक: (1) सीमा सड़क संगठन (BRO, 1960) सीमावर्ती व हिमालयी दुर्गम सड़कों (जैसे मनाली-लेह विश्व की सबसे ऊँची सड़कों में एक) का निर्माण करता है। (2) भारत में पहली रेल 1853 में मुंबई से ठाणे (34 किमी) चली थी; आज भारतीय रेल 17-18 जोनों में बँटी है। (3) पवन हंस हेलीकॉप्टर सेवा मुख्यतः पहाड़ी राज्यों और अपतटीय तेल क्षेत्र (ONGC) में सेवा देती है। (4) उड़ान (UDAN - उड़े देश का आम नागरिक) क्षेत्रीय हवाई संपर्क योजना है। तुलनात्मक सारणी के अनुसार: NW-1 (गंगा-भागीरथी) — प्रयागराज से हल्दिया (1,620 किमी (सबसे लंबा प्रमुख जलमार्ग)); NW-2 (ब्रह्मपुत्र) — सादिया से धुबरी (असम) (891 किमी (उत्तर-पूर्व संपर्क)); स्वर्णिम चतुर्भुज — दिल्ली–मुंबई–चेन्नई–कोलकाता (5,846 किमी 4/6 लेन एक्सप्रेस नेटवर्क); कोंकण रेलवे — रोहा (MH) से मंगलूरु (KA) (760 किमी पश्चिमी तट इंजीनियरिंग मार्ग)।",
+      "answerEn": "Roads, railways, waterways, airways and pipelines form India's economic lifelines. Golden Quadrilateral, Konkan Railway, National Waterways and ISRO satellites unify the nation. Core components: (1) Border Roads Organisation (BRO, 1960) builds strategic Himalayan highways like Manali–Leh. (2) First Indian train ran in 1853 (Mumbai–Thane, 34 km); network now runs predominantly on Broad Gauge. (3) Pawan Hans Helicopters serve ONGC offshore platforms and rugged Himalayan states. (4) UDAN regional connectivity scheme makes air travel accessible across Tier-2/3 cities. Key comparison: NW-1 (Ganga) — Prayagraj to Haldia (1,620 km — India's longest prime waterway); NW-2 (Brahmaputra) — Sadiya to Dhubri (891 km vital NE river corridor); Golden Quadrilateral — Delhi–Mumbai–Chennai–Kolkata (5,846 km superhighway network); Konkan Railway — Roha (MH) to Mangalore (KA) (760 km rugged west-coast rail)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'परिवहन तथा संचार' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Transport and Communication' with examples.",
+      "answerHi": "तुलनात्मक विवरण (भारत के प्रमुख राष्ट्रीय जलमार्ग एवं गलियारे): NW-1 (गंगा-भागीरथी) — प्रयागराज से हल्दिया (1,620 किमी (सबसे लंबा प्रमुख जलमार्ग)); NW-2 (ब्रह्मपुत्र) — सादिया से धुबरी (असम) (891 किमी (उत्तर-पूर्व संपर्क)); स्वर्णिम चतुर्भुज — दिल्ली–मुंबई–चेन्नई–कोलकाता (5,846 किमी 4/6 लेन एक्सप्रेस नेटवर्क); कोंकण रेलवे — रोहा (MH) से मंगलूरु (KA) (760 किमी पश्चिमी तट इंजीनियरिंग मार्ग)। इसके अतिरिक्त कोंकण रेलवे (1998) (रोहा (महाराष्ट्र) से मंगलूरु (कर्नाटक) तक 760 किमी अभियांत्रिकी चमत्कार — 146 नदियाँ व 92 सुरंगें) तथा पाइपलाइन नेटवर्क (नहरकटिया-बरौनी, सलाया-मथुरा, तथा भारत की सबसे लंबी क्रॉस-कंट्री हजीरा-विजयपुर-जगदीशपुर (HBJ) गैस पाइपलाइन) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (India's National Waterways & Strategic Corridors): NW-1 (Ganga) — Prayagraj to Haldia (1,620 km — India's longest prime waterway); NW-2 (Brahmaputra) — Sadiya to Dhubri (891 km vital NE river corridor); Golden Quadrilateral — Delhi–Mumbai–Chennai–Kolkata (5,846 km superhighway network); Konkan Railway — Roha (MH) to Mangalore (KA) (760 km rugged west-coast rail). Furthermore, Konkan Railway (1998) (760 km engineering marvel from Roha to Mangalore crossing 146 rivers and 92 Western Ghats tunnels) and Pipeline Network (Naharkatiya–Barauni, Salaya–Mathura and cross-country HVJ/HBJ natural gas pipeline) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'परिवहन तथा संचार' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Transport and Communication' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) शेरशाह सूरी मार्ग (GT Road) अमृतसर से कोलकाता (NH-1 व NH-2) को जोड़ने वाला ऐतिहासिक मार्ग है। (2) जनसंचार के 2 वर्ग: वैयक्तिक (पत्र, फोन, ई-मेल) और जनसंचार (रेडियो, टीवी, समाचार पत्र, इंटरनेट व उपग्रह)। (3) INSAT बहुउद्देशीय उपग्रह प्रणाली दूरसंचार व मौसम विज्ञान के लिए तथा IRS उपग्रह संसाधन मानचित्रण के लिए कार्य करते हैं। (4) राष्ट्रीय जलमार्ग (NW): NW-1 (प्रयागराज-हल्दिया गंगा, 1,620 किमी), NW-2 (सादिया-धुबरी ब्रह्मपुत्र), NW-3 (कोल्लम-कोट्टापुरम केरल)। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Grand Trunk Road (NH-1 & NH-2) historically links Amritsar to Kolkata. (2) Communications split into Personal (mail, phone, email) and Mass Media (TV, radio, print, internet). (3) INSAT supports telecom & meteorology; IRS tracks natural resources and agriculture. (4) National Waterways: NW-1 (Ganga: Prayagraj–Haldia 1,620 km), NW-2 (Brahmaputra: Sadiya–Dhubri), NW-3 (Kerala West Coast Canal). Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'परिवहन तथा संचार' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Transport and Communication'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) मानचित्र अभ्यास: NW-1, NW-2, NW-3, स्वर्णिम चतुर्भुज के 4 महानगर व उत्तर-दक्षिण/पूर्व-पश्चिम कॉरिडोर अंकित करें। (2) प्रोजेक्ट: 'कोंकण रेलवे और ग्रामीण सड़कों (PMGSY) ने भारत के पिछड़े क्षेत्रों को कैसे बदला?' — 150 शब्द लिखें। (3) तुलना: सड़क बनाम रेल परिवहन तथा वैयक्तिक बनाम जनसंचार के अंतर लिखें। (4) परीक्षा टिप: ब्रॉड गेज की सटीक चौड़ाई (1.676 मीटर) और NW-1 के दो छोर (प्रयागराज-हल्दिया) याद रखें। मौखिकी हेतु सभी मुख्य शब्द (सड़क वर्गीकरण (नागपुर योजना), स्वर्णिम चतुर्भुज व कॉरिडोर, भारतीय रेल गेज प्रकार) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Map work: Mark NW-1, NW-2, NW-3, Golden Quadrilateral vertices and N–S / E–W corridors. (2) Project: Note how Konkan Railway and PMGSY transformed regional connectivity. (3) Contrast: Roadways vs Railways; Personal vs Mass communication. (4) Exam tip: Remember exact Broad Gauge width (1.676 m) and NW-1 endpoints (Prayagraj–Haldia). Keep core terms (Road Classification, Golden Quadrilateral & Corridors, Railway Gauges in India) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'परिवहन तथा संचार' के अंतर्गत किसका अर्थ \"राष्ट्रीय राजमार्ग (NHAI — कुल यातायात का ~40%), राज्य राजमार्ग (SH), जिला सड़कें व ग्रामीण सड़कें (~80% लंबाई, PMGSY)\" है?",
+      "questionEn": "Under 'Transport and Communication', which concept means \"National Highways (NHAI, ~40% traffic), State Highways (SH), District Roads & Rural Roads (~80% length via PMGSY)\"?",
+      "optionsHi": [
+        "स्वर्णिम चतुर्भुज व कॉरिडोर",
+        "भारतीय रेल गेज प्रकार",
+        "कोंकण रेलवे (1998)",
+        "सड़क वर्गीकरण (नागपुर योजना)"
+      ],
+      "optionsEn": [
+        "Golden Quadrilateral & Corridors",
+        "Railway Gauges in India",
+        "Konkan Railway (1998)",
+        "Road Classification"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सड़क वर्गीकरण (नागपुर योजना): राष्ट्रीय राजमार्ग (NHAI — कुल यातायात का ~40%), राज्य राजमार्ग (SH), जिला सड़कें व ग्रामीण सड़कें (~80% लंबाई, PMGSY)।",
+      "explanationEn": "Road Classification: National Highways (NHAI, ~40% traffic), State Highways (SH), District Roads & Rural Roads (~80% length via PMGSY)."
+    },
+    {
+      "id": 2,
+      "questionHi": "'परिवहन तथा संचार' के अंतर्गत किसका अर्थ \"5,846 किमी (दिल्ली-मुंबई-चेन्नई-कोलकाता); उत्तर-दक्षिण (श्रीनगर-कन्याकुमारी) व पूर्व-पश्चिम (सिलचर-पोरबंदर) गलियारे\" है?",
+      "questionEn": "Under 'Transport and Communication', which concept means \"5,846 km linking Delhi–Mumbai–Chennai–Kolkata; N–S (Srinagar–Kanyakumari) & E–W (Silchar–Porbandar) corridors\"?",
+      "optionsHi": [
+        "स्वर्णिम चतुर्भुज व कॉरिडोर",
+        "भारतीय रेल गेज प्रकार",
+        "कोंकण रेलवे (1998)",
+        "राष्ट्रीय जलमार्ग (NW)"
+      ],
+      "optionsEn": [
+        "Golden Quadrilateral & Corridors",
+        "Railway Gauges in India",
+        "Konkan Railway (1998)",
+        "National Waterways"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "स्वर्णिम चतुर्भुज व कॉरिडोर: 5,846 किमी (दिल्ली-मुंबई-चेन्नई-कोलकाता); उत्तर-दक्षिण (श्रीनगर-कन्याकुमारी) व पूर्व-पश्चिम (सिलचर-पोरबंदर) गलियारे।",
+      "explanationEn": "Golden Quadrilateral & Corridors: 5,846 km linking Delhi–Mumbai–Chennai–Kolkata; N–S (Srinagar–Kanyakumari) & E–W (Silchar–Porbandar) corridors."
+    },
+    {
+      "id": 3,
+      "questionHi": "'परिवहन तथा संचार' के अंतर्गत किसका अर्थ \"बड़ी लाइन/ब्रॉड गेज (1.676 मी — सर्वाधिक), मीटर गेज (1.000 मी) व छोटी लाइन/नैरो गेज (0.762 मी — पर्वतीय रेल)\" है?",
+      "questionEn": "Under 'Transport and Communication', which concept means \"Broad Gauge (1.676 m, dominant), Metre Gauge (1.0 m) & Narrow Gauge (0.762 m, hill heritage lines)\"?",
+      "optionsHi": [
+        "कोंकण रेलवे (1998)",
+        "भारतीय रेल गेज प्रकार",
+        "राष्ट्रीय जलमार्ग (NW)",
+        "पाइपलाइन नेटवर्क"
+      ],
+      "optionsEn": [
+        "Konkan Railway (1998)",
+        "Railway Gauges in India",
+        "National Waterways",
+        "Pipeline Network"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "भारतीय रेल गेज प्रकार: बड़ी लाइन/ब्रॉड गेज (1.676 मी — सर्वाधिक), मीटर गेज (1.000 मी) व छोटी लाइन/नैरो गेज (0.762 मी — पर्वतीय रेल)।",
+      "explanationEn": "Railway Gauges in India: Broad Gauge (1.676 m, dominant), Metre Gauge (1.0 m) & Narrow Gauge (0.762 m, hill heritage lines)."
+    },
+    {
+      "id": 4,
+      "questionHi": "'परिवहन तथा संचार' के अंतर्गत किसका अर्थ \"रोहा (महाराष्ट्र) से मंगलूरु (कर्नाटक) तक 760 किमी अभियांत्रिकी चमत्कार — 146 नदियाँ व 92 सुरंगें\" है?",
+      "questionEn": "Under 'Transport and Communication', which concept means \"760 km engineering marvel from Roha to Mangalore crossing 146 rivers and 92 Western Ghats tunnels\"?",
+      "optionsHi": [
+        "राष्ट्रीय जलमार्ग (NW)",
+        "पाइपलाइन नेटवर्क",
+        "कोंकण रेलवे (1998)",
+        "सड़क वर्गीकरण (नागपुर योजना)"
+      ],
+      "optionsEn": [
+        "National Waterways",
+        "Pipeline Network",
+        "Konkan Railway (1998)",
+        "Road Classification"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "कोंकण रेलवे (1998): रोहा (महाराष्ट्र) से मंगलूरु (कर्नाटक) तक 760 किमी अभियांत्रिकी चमत्कार — 146 नदियाँ व 92 सुरंगें।",
+      "explanationEn": "Konkan Railway (1998): 760 km engineering marvel from Roha to Mangalore crossing 146 rivers and 92 Western Ghats tunnels."
+    },
+    {
+      "id": 5,
+      "questionHi": "'परिवहन तथा संचार' के अंतर्गत किसका अर्थ \"NW-1 (प्रयागराज-हल्दिया गंगा, 1,620 किमी), NW-2 (सादिया-धुबरी ब्रह्मपुत्र), NW-3 (कोल्लम-कोट्टापुरम केरल)\" है?",
+      "questionEn": "Under 'Transport and Communication', which concept means \"NW-1 (Ganga: Prayagraj–Haldia 1,620 km), NW-2 (Brahmaputra: Sadiya–Dhubri), NW-3 (Kerala West Coast Canal)\"?",
+      "optionsHi": [
+        "पाइपलाइन नेटवर्क",
+        "सड़क वर्गीकरण (नागपुर योजना)",
+        "स्वर्णिम चतुर्भुज व कॉरिडोर",
+        "राष्ट्रीय जलमार्ग (NW)"
+      ],
+      "optionsEn": [
+        "Pipeline Network",
+        "Road Classification",
+        "Golden Quadrilateral & Corridors",
+        "National Waterways"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "राष्ट्रीय जलमार्ग (NW): NW-1 (प्रयागराज-हल्दिया गंगा, 1,620 किमी), NW-2 (सादिया-धुबरी ब्रह्मपुत्र), NW-3 (कोल्लम-कोट्टापुरम केरल)।",
+      "explanationEn": "National Waterways: NW-1 (Ganga: Prayagraj–Haldia 1,620 km), NW-2 (Brahmaputra: Sadiya–Dhubri), NW-3 (Kerala West Coast Canal)."
+    },
+    {
+      "id": 6,
+      "questionHi": "'परिवहन तथा संचार' के अंतर्गत किसका अर्थ \"नहरकटिया-बरौनी, सलाया-मथुरा, तथा भारत की सबसे लंबी क्रॉस-कंट्री हजीरा-विजयपुर-जगदीशपुर (HBJ) गैस पाइपलाइन\" है?",
+      "questionEn": "Under 'Transport and Communication', which concept means \"Naharkatiya–Barauni, Salaya–Mathura and cross-country HVJ/HBJ natural gas pipeline\"?",
+      "optionsHi": [
+        "पाइपलाइन नेटवर्क",
+        "सड़क वर्गीकरण (नागपुर योजना)",
+        "स्वर्णिम चतुर्भुज व कॉरिडोर",
+        "भारतीय रेल गेज प्रकार"
+      ],
+      "optionsEn": [
+        "Pipeline Network",
+        "Road Classification",
+        "Golden Quadrilateral & Corridors",
+        "Railway Gauges in India"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "पाइपलाइन नेटवर्क: नहरकटिया-बरौनी, सलाया-मथुरा, तथा भारत की सबसे लंबी क्रॉस-कंट्री हजीरा-विजयपुर-जगदीशपुर (HBJ) गैस पाइपलाइन।",
+      "explanationEn": "Pipeline Network: Naharkatiya–Barauni, Salaya–Mathura and cross-country HVJ/HBJ natural gas pipeline."
+    },
+    {
+      "id": 7,
+      "questionHi": "'सड़क वर्गीकरण (नागपुर योजना)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Road Classification'?",
+      "optionsHi": [
+        "5,846 किमी (दिल्ली-मुंबई-चेन्नई-कोलकाता); उत्तर-दक्षिण (श्रीनगर-कन्याकुमारी) व पूर्व-पश्चिम (सिलचर-पोरबंदर) गलियारे",
+        "राष्ट्रीय राजमार्ग (NHAI — कुल यातायात का ~40%), राज्य राजमार्ग (SH), जिला सड़कें व ग्रामीण सड़कें (~80% लंबाई, PMGSY)",
+        "बड़ी लाइन/ब्रॉड गेज (1.676 मी — सर्वाधिक), मीटर गेज (1.000 मी) व छोटी लाइन/नैरो गेज (0.762 मी — पर्वतीय रेल)",
+        "रोहा (महाराष्ट्र) से मंगलूरु (कर्नाटक) तक 760 किमी अभियांत्रिकी चमत्कार — 146 नदियाँ व 92 सुरंगें"
+      ],
+      "optionsEn": [
+        "5,846 km linking Delhi–Mumbai–Chennai–Kolkata; N–S (Srinagar–Kanyakumari) & E–W (Silchar–Porbandar) corridors",
+        "National Highways (NHAI, ~40% traffic), State Highways (SH), District Roads & Rural Roads (~80% length via PMGSY)",
+        "Broad Gauge (1.676 m, dominant), Metre Gauge (1.0 m) & Narrow Gauge (0.762 m, hill heritage lines)",
+        "760 km engineering marvel from Roha to Mangalore crossing 146 rivers and 92 Western Ghats tunnels"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: सड़क वर्गीकरण (नागपुर योजना) का तात्पर्य राष्ट्रीय राजमार्ग (NHAI — कुल यातायात का ~40%), राज्य राजमार्ग (SH), जिला सड़कें व ग्रामीण सड़कें (~80% लंबाई, PMGSY) है।",
+      "explanationEn": "Correct: Road Classification means National Highways (NHAI, ~40% traffic), State Highways (SH), District Roads & Rural Roads (~80% length via PMGSY)."
+    },
+    {
+      "id": 8,
+      "questionHi": "'स्वर्णिम चतुर्भुज व कॉरिडोर' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Golden Quadrilateral & Corridors'?",
+      "optionsHi": [
+        "बड़ी लाइन/ब्रॉड गेज (1.676 मी — सर्वाधिक), मीटर गेज (1.000 मी) व छोटी लाइन/नैरो गेज (0.762 मी — पर्वतीय रेल)",
+        "रोहा (महाराष्ट्र) से मंगलूरु (कर्नाटक) तक 760 किमी अभियांत्रिकी चमत्कार — 146 नदियाँ व 92 सुरंगें",
+        "5,846 किमी (दिल्ली-मुंबई-चेन्नई-कोलकाता); उत्तर-दक्षिण (श्रीनगर-कन्याकुमारी) व पूर्व-पश्चिम (सिलचर-पोरबंदर) गलियारे",
+        "NW-1 (प्रयागराज-हल्दिया गंगा, 1,620 किमी), NW-2 (सादिया-धुबरी ब्रह्मपुत्र), NW-3 (कोल्लम-कोट्टापुरम केरल)"
+      ],
+      "optionsEn": [
+        "Broad Gauge (1.676 m, dominant), Metre Gauge (1.0 m) & Narrow Gauge (0.762 m, hill heritage lines)",
+        "760 km engineering marvel from Roha to Mangalore crossing 146 rivers and 92 Western Ghats tunnels",
+        "5,846 km linking Delhi–Mumbai–Chennai–Kolkata; N–S (Srinagar–Kanyakumari) & E–W (Silchar–Porbandar) corridors",
+        "NW-1 (Ganga: Prayagraj–Haldia 1,620 km), NW-2 (Brahmaputra: Sadiya–Dhubri), NW-3 (Kerala West Coast Canal)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: स्वर्णिम चतुर्भुज व कॉरिडोर का तात्पर्य 5,846 किमी (दिल्ली-मुंबई-चेन्नई-कोलकाता); उत्तर-दक्षिण (श्रीनगर-कन्याकुमारी) व पूर्व-पश्चिम (सिलचर-पोरबंदर) गलियारे है।",
+      "explanationEn": "Correct: Golden Quadrilateral & Corridors means 5,846 km linking Delhi–Mumbai–Chennai–Kolkata; N–S (Srinagar–Kanyakumari) & E–W (Silchar–Porbandar) corridors."
+    },
+    {
+      "id": 9,
+      "questionHi": "'भारतीय रेल गेज प्रकार' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Railway Gauges in India'?",
+      "optionsHi": [
+        "रोहा (महाराष्ट्र) से मंगलूरु (कर्नाटक) तक 760 किमी अभियांत्रिकी चमत्कार — 146 नदियाँ व 92 सुरंगें",
+        "NW-1 (प्रयागराज-हल्दिया गंगा, 1,620 किमी), NW-2 (सादिया-धुबरी ब्रह्मपुत्र), NW-3 (कोल्लम-कोट्टापुरम केरल)",
+        "नहरकटिया-बरौनी, सलाया-मथुरा, तथा भारत की सबसे लंबी क्रॉस-कंट्री हजीरा-विजयपुर-जगदीशपुर (HBJ) गैस पाइपलाइन",
+        "बड़ी लाइन/ब्रॉड गेज (1.676 मी — सर्वाधिक), मीटर गेज (1.000 मी) व छोटी लाइन/नैरो गेज (0.762 मी — पर्वतीय रेल)"
+      ],
+      "optionsEn": [
+        "760 km engineering marvel from Roha to Mangalore crossing 146 rivers and 92 Western Ghats tunnels",
+        "NW-1 (Ganga: Prayagraj–Haldia 1,620 km), NW-2 (Brahmaputra: Sadiya–Dhubri), NW-3 (Kerala West Coast Canal)",
+        "Naharkatiya–Barauni, Salaya–Mathura and cross-country HVJ/HBJ natural gas pipeline",
+        "Broad Gauge (1.676 m, dominant), Metre Gauge (1.0 m) & Narrow Gauge (0.762 m, hill heritage lines)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: भारतीय रेल गेज प्रकार का तात्पर्य बड़ी लाइन/ब्रॉड गेज (1.676 मी — सर्वाधिक), मीटर गेज (1.000 मी) व छोटी लाइन/नैरो गेज (0.762 मी — पर्वतीय रेल) है।",
+      "explanationEn": "Correct: Railway Gauges in India means Broad Gauge (1.676 m, dominant), Metre Gauge (1.0 m) & Narrow Gauge (0.762 m, hill heritage lines)."
+    },
+    {
+      "id": 10,
+      "questionHi": "'कोंकण रेलवे (1998)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Konkan Railway (1998)'?",
+      "optionsHi": [
+        "रोहा (महाराष्ट्र) से मंगलूरु (कर्नाटक) तक 760 किमी अभियांत्रिकी चमत्कार — 146 नदियाँ व 92 सुरंगें",
+        "NW-1 (प्रयागराज-हल्दिया गंगा, 1,620 किमी), NW-2 (सादिया-धुबरी ब्रह्मपुत्र), NW-3 (कोल्लम-कोट्टापुरम केरल)",
+        "नहरकटिया-बरौनी, सलाया-मथुरा, तथा भारत की सबसे लंबी क्रॉस-कंट्री हजीरा-विजयपुर-जगदीशपुर (HBJ) गैस पाइपलाइन",
+        "राष्ट्रीय राजमार्ग (NHAI — कुल यातायात का ~40%), राज्य राजमार्ग (SH), जिला सड़कें व ग्रामीण सड़कें (~80% लंबाई, PMGSY)"
+      ],
+      "optionsEn": [
+        "760 km engineering marvel from Roha to Mangalore crossing 146 rivers and 92 Western Ghats tunnels",
+        "NW-1 (Ganga: Prayagraj–Haldia 1,620 km), NW-2 (Brahmaputra: Sadiya–Dhubri), NW-3 (Kerala West Coast Canal)",
+        "Naharkatiya–Barauni, Salaya–Mathura and cross-country HVJ/HBJ natural gas pipeline",
+        "National Highways (NHAI, ~40% traffic), State Highways (SH), District Roads & Rural Roads (~80% length via PMGSY)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: कोंकण रेलवे (1998) का तात्पर्य रोहा (महाराष्ट्र) से मंगलूरु (कर्नाटक) तक 760 किमी अभियांत्रिकी चमत्कार — 146 नदियाँ व 92 सुरंगें है।",
+      "explanationEn": "Correct: Konkan Railway (1998) means 760 km engineering marvel from Roha to Mangalore crossing 146 rivers and 92 Western Ghats tunnels."
+    },
+    {
+      "id": 11,
+      "questionHi": "'राष्ट्रीय जलमार्ग (NW)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'National Waterways'?",
+      "optionsHi": [
+        "नहरकटिया-बरौनी, सलाया-मथुरा, तथा भारत की सबसे लंबी क्रॉस-कंट्री हजीरा-विजयपुर-जगदीशपुर (HBJ) गैस पाइपलाइन",
+        "NW-1 (प्रयागराज-हल्दिया गंगा, 1,620 किमी), NW-2 (सादिया-धुबरी ब्रह्मपुत्र), NW-3 (कोल्लम-कोट्टापुरम केरल)",
+        "राष्ट्रीय राजमार्ग (NHAI — कुल यातायात का ~40%), राज्य राजमार्ग (SH), जिला सड़कें व ग्रामीण सड़कें (~80% लंबाई, PMGSY)",
+        "5,846 किमी (दिल्ली-मुंबई-चेन्नई-कोलकाता); उत्तर-दक्षिण (श्रीनगर-कन्याकुमारी) व पूर्व-पश्चिम (सिलचर-पोरबंदर) गलियारे"
+      ],
+      "optionsEn": [
+        "Naharkatiya–Barauni, Salaya–Mathura and cross-country HVJ/HBJ natural gas pipeline",
+        "NW-1 (Ganga: Prayagraj–Haldia 1,620 km), NW-2 (Brahmaputra: Sadiya–Dhubri), NW-3 (Kerala West Coast Canal)",
+        "National Highways (NHAI, ~40% traffic), State Highways (SH), District Roads & Rural Roads (~80% length via PMGSY)",
+        "5,846 km linking Delhi–Mumbai–Chennai–Kolkata; N–S (Srinagar–Kanyakumari) & E–W (Silchar–Porbandar) corridors"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: राष्ट्रीय जलमार्ग (NW) का तात्पर्य NW-1 (प्रयागराज-हल्दिया गंगा, 1,620 किमी), NW-2 (सादिया-धुबरी ब्रह्मपुत्र), NW-3 (कोल्लम-कोट्टापुरम केरल) है।",
+      "explanationEn": "Correct: National Waterways means NW-1 (Ganga: Prayagraj–Haldia 1,620 km), NW-2 (Brahmaputra: Sadiya–Dhubri), NW-3 (Kerala West Coast Canal)."
+    },
+    {
+      "id": 12,
+      "questionHi": "'परिवहन तथा संचार' की मुख्य सारणी के अनुसार \"प्रयागराज से हल्दिया — 1,620 किमी (सबसे लंबा प्रमुख जलमार्ग)\" किससे जुड़ा है?",
+      "questionEn": "According to 'Transport and Communication' summary, which matches \"Prayagraj to Haldia — 1,620 km — India's longest prime waterway\"?",
+      "optionsHi": [
+        "NW-2 (ब्रह्मपुत्र)",
+        "स्वर्णिम चतुर्भुज",
+        "कोंकण रेलवे",
+        "NW-1 (गंगा-भागीरथी)"
+      ],
+      "optionsEn": [
+        "NW-2 (Brahmaputra)",
+        "Golden Quadrilateral",
+        "Konkan Railway",
+        "NW-1 (Ganga)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार NW-1 (गंगा-भागीरथी) की विशेषता 'प्रयागराज से हल्दिया' (1,620 किमी (सबसे लंबा प्रमुख जलमार्ग)) है।",
+      "explanationEn": "From the table, NW-1 (Ganga) corresponds to 'Prayagraj to Haldia' (1,620 km — India's longest prime waterway)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'परिवहन तथा संचार' की मुख्य सारणी के अनुसार \"सादिया से धुबरी (असम) — 891 किमी (उत्तर-पूर्व संपर्क)\" किससे जुड़ा है?",
+      "questionEn": "According to 'Transport and Communication' summary, which matches \"Sadiya to Dhubri — 891 km vital NE river corridor\"?",
+      "optionsHi": [
+        "NW-2 (ब्रह्मपुत्र)",
+        "स्वर्णिम चतुर्भुज",
+        "कोंकण रेलवे",
+        "NW-1 (गंगा-भागीरथी)"
+      ],
+      "optionsEn": [
+        "NW-2 (Brahmaputra)",
+        "Golden Quadrilateral",
+        "Konkan Railway",
+        "NW-1 (Ganga)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार NW-2 (ब्रह्मपुत्र) की विशेषता 'सादिया से धुबरी (असम)' (891 किमी (उत्तर-पूर्व संपर्क)) है।",
+      "explanationEn": "From the table, NW-2 (Brahmaputra) corresponds to 'Sadiya to Dhubri' (891 km vital NE river corridor)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'परिवहन तथा संचार' की मुख्य सारणी के अनुसार \"दिल्ली–मुंबई–चेन्नई–कोलकाता — 5,846 किमी 4/6 लेन एक्सप्रेस नेटवर्क\" किससे जुड़ा है?",
+      "questionEn": "According to 'Transport and Communication' summary, which matches \"Delhi–Mumbai–Chennai–Kolkata — 5,846 km superhighway network\"?",
+      "optionsHi": [
+        "कोंकण रेलवे",
+        "स्वर्णिम चतुर्भुज",
+        "NW-1 (गंगा-भागीरथी)",
+        "NW-2 (ब्रह्मपुत्र)"
+      ],
+      "optionsEn": [
+        "Konkan Railway",
+        "Golden Quadrilateral",
+        "NW-1 (Ganga)",
+        "NW-2 (Brahmaputra)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार स्वर्णिम चतुर्भुज की विशेषता 'दिल्ली–मुंबई–चेन्नई–कोलकाता' (5,846 किमी 4/6 लेन एक्सप्रेस नेटवर्क) है।",
+      "explanationEn": "From the table, Golden Quadrilateral corresponds to 'Delhi–Mumbai–Chennai–Kolkata' (5,846 km superhighway network)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'परिवहन तथा संचार' की मुख्य सारणी के अनुसार \"रोहा (MH) से मंगलूरु (KA) — 760 किमी पश्चिमी तट इंजीनियरिंग मार्ग\" किससे जुड़ा है?",
+      "questionEn": "According to 'Transport and Communication' summary, which matches \"Roha (MH) to Mangalore (KA) — 760 km rugged west-coast rail\"?",
+      "optionsHi": [
+        "NW-1 (गंगा-भागीरथी)",
+        "NW-2 (ब्रह्मपुत्र)",
+        "कोंकण रेलवे",
+        "स्वर्णिम चतुर्भुज"
+      ],
+      "optionsEn": [
+        "NW-1 (Ganga)",
+        "NW-2 (Brahmaputra)",
+        "Konkan Railway",
+        "Golden Quadrilateral"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार कोंकण रेलवे की विशेषता 'रोहा (MH) से मंगलूरु (KA)' (760 किमी पश्चिमी तट इंजीनियरिंग मार्ग) है।",
+      "explanationEn": "From the table, Konkan Railway corresponds to 'Roha (MH) to Mangalore (KA)' (760 km rugged west-coast rail)."
+    }
+  ]
+}

@@ -1,0 +1,596 @@
+{
+  "classNumber": 12,
+  "subjectKey": "geography",
+  "adhyayNumber": 3,
+  "labelHi": "अध्याय 3",
+  "labelEn": "Chapter 3",
+  "bookHi": "मानव भूगोल के मूल सिद्धांत",
+  "bookEn": "Fundamentals of Human Geography",
+  "sectionHi": "अध्याय 3",
+  "sectionEn": "Chapter 3",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "मानव विकास",
+  "titleEn": "Human Development",
+  "subtitleHi": "वृद्धि बनाम विकास, 4 स्तंभ, महबूब-उल-हक का HDI व मापन दृष्टिकोण",
+  "subtitleEn": "Growth vs development, 4 pillars, Mahbub ul Haq's HDI & approaches",
+  "summaryHi": "वृद्धि मात्रात्मक व मूल्य-तटस्थ है जबकि विकास गुणात्मक व सकारात्मक परिवर्तन है। डॉ. महबूब-उल-हक व प्रो. अमर्त्य सेन ने 'मानव विकास' (विकल्पों में वृद्धि) की अवधारणा दी।",
+  "summaryEn": "Growth is quantitative and value-neutral; Development is qualitative and value-positive. Dr. Mahbub ul Haq and Prof. Amartya Sen pioneered Human Development focused on enlarging human choices.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "वृद्धि बनाम विकास",
+      "termEn": "Growth vs Development",
+      "meaningHi": "वृद्धि (संख्या में बढ़ोतरी, सकारात्मक या ऋणात्मक हो सकती है) vs विकास (गुणवत्ता में सुधार, सदैव सकारात्मक)",
+      "meaningEn": "Growth is quantitative & value-neutral (positive/negative); Development is qualitative & always positive"
+    },
+    {
+      "termHi": "मानव विकास के 4 स्तंभ",
+      "termEn": "4 Pillars of Human Development",
+      "meaningHi": "समता (Equity), सतत पोषणीयता (Sustainability), उत्पादकता (Productivity), तथा सशक्तिकरण (Empowerment)",
+      "meaningEn": "Equity (equal access), Sustainability (future continuity), Productivity (human capital), Empowerment (freedom to choose)"
+    },
+    {
+      "termHi": "मानव विकास सूचकांक (HDI)",
+      "termEn": "Human Development Index (HDI)",
+      "meaningHi": "UNDP (1990 से) द्वारा 3 आयामों—स्वास्थ्य (जीवन प्रत्याशा), शिक्षा (साक्षरता/स्कूली वर्ष) व संसाधनों तक पहुँच (GNI प्रति व्यक्ति)—पर 0 से 1 स्कोर",
+      "meaningEn": "UNDP index (0–1) measuring Health (life expectancy), Education (schooling years) & Access to resources (PPP GNI)"
+    },
+    {
+      "termHi": "मानव गरीबी सूचकांक (HPI)",
+      "termEn": "Human Poverty Index",
+      "meaningHi": "आर्थिक आय के बजाय मानव विकास में 'कमी/अभाव' (दीर्घायु, ज्ञान व जीवन स्तर से वंचित लोग) मापता है",
+      "meaningEn": "Measures shortfalls in longevity, literacy and decent living standards rather than income alone"
+    },
+    {
+      "termHi": "क्षमता दृष्टिकोण",
+      "termEn": "Capability Approach",
+      "meaningHi": "प्रो. अमर्त्य सेन द्वारा प्रतिपादित — लोगों की स्वतंत्रता व क्षमताओं (स्वास्थ्य, शिक्षा, संसाधन) का निर्माण ही विकास है",
+      "meaningEn": "Prof. Amartya Sen's view: expanding real freedoms and human capabilities drives true development"
+    },
+    {
+      "termHi": "सकल राष्ट्रीय प्रसन्नता (GNH)",
+      "termEn": "Gross National Happiness (GNH)",
+      "meaningHi": "भूटान द्वारा अपनाया गया मानदंड जो भौतिक विकास के साथ पर्यावरण, संस्कृति व मानसिक सुख को महत्व देता है",
+      "meaningEn": "Bhutan's official progress gauge valuing spiritual, ecological and social wellbeing alongside GDP"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "वृद्धि मात्रात्मक व मूल्य-तटस्थ है जबकि विकास गुणात्मक व सकारात्मक परिवर्तन है। डॉ. महबूब-उल-हक व प्रो. अमर्त्य सेन ने 'मानव विकास' (विकल्पों में वृद्धि) की अवधारणा दी।",
+        "पुस्तक संदर्भ: 'मानव भूगोल के मूल सिद्धांत' (अध्याय 3) के अंतर्गत 'मानव विकास' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: वृद्धि बनाम विकास — वृद्धि (संख्या में बढ़ोतरी, सकारात्मक या ऋणात्मक हो सकती है) vs विकास (गुणवत्ता में सुधार, सदैव सकारात्मक)।",
+        "पूरक सिद्धांत: मानव विकास के 4 स्तंभ — समता (Equity), सतत पोषणीयता (Sustainability), उत्पादकता (Productivity), तथा सशक्तिकरण (Empowerment)।"
+      ],
+      "pointsEn": [
+        "Growth is quantitative and value-neutral; Development is qualitative and value-positive. Dr. Mahbub ul Haq and Prof. Amartya Sen pioneered Human Development focused on enlarging human choices.",
+        "Textbook context: Within 'Fundamentals of Human Geography' (Chapter 3), 'Human Development' builds foundational mastery.",
+        "Core concept: Growth vs Development — Growth is quantitative & value-neutral (positive/negative); Development is qualitative & always positive.",
+        "Supporting idea: 4 Pillars of Human Development — Equity (equal access), Sustainability (future continuity), Productivity (human capital), Empowerment (freedom to choose)."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "मानव विकास के 4 दृष्टिकोण: आय दृष्टिकोण (सबसे पुराना), कल्याण दृष्टिकोण (सरकारी व्यय), आधारभूत आवश्यकता दृष्टिकोण (ILO के 6 न्यूनतम तत्व), व क्षमता दृष्टिकोण।",
+        "ILO के 6 आधारभूत तत्व: स्वास्थ्य, शिक्षा, भोजन, जलापूर्ति, स्वच्छता और आवास।",
+        "HDI स्कोर वर्गीकरण: अति उच्च (>0.800, नॉर्वे/स्विट्जरलैंड), उच्च (0.700–0.799), मध्यम (0.550–0.699, भारत), निम्न (<0.550)।",
+        "छोटे देश (जैसे श्रीलंका या त्रिनिदाद) बड़ी अर्थव्यवस्थाओं से बेहतर HDI प्राप्त कर सकते हैं यदि वे शिक्षा-स्वास्थ्य में निवेश करें।"
+      ],
+      "pointsEn": [
+        "Four approaches: Income (oldest), Welfare (state spending), Basic Needs (ILO's 6 essentials), and Capability (Sen).",
+        "ILO's 6 basic needs: Health, Education, Food, Water Supply, Sanitation and Housing.",
+        "HDI tiers: Very High (>0.800), High (0.700–0.799), Medium (0.550–0.699, India), Low (<0.550).",
+        "Countries with modest GDP can outperform richer nations in HDI through prioritised health/education spending."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "भारत मध्यम मानव विकास वर्ग में आता है; केरल उच्च साक्षरता व स्वास्थ्य के कारण भारत में शीर्ष पर रहता है।",
+        "केवल उच्च प्रति व्यक्ति आय मानव विकास की गारंटी नहीं है यदि आय असमानता व सामाजिक भेदभाव बना रहे।",
+        "कम HDI वाले देशों में प्रायः राजनीतिक अस्थिरता, गृहयुद्ध, अकाल या उच्च सैन्य व्यय देखा जाता है।",
+        "महिला सशक्तिकरण व बालिका शिक्षा से समता व उत्पादकता दोनों स्तंभ मजबूत होते हैं।",
+        "सारणी त्वरित बिंदु: आय दृष्टिकोण — प्रति व्यक्ति आय स्तर (मानता है उच्च आय से अधिक स्वतंत्रता मिलती है); कल्याण दृष्टिकोण — सरकारी सामाजिक व्यय (मानव को लाभार्थी मानता है, भागीदार नहीं); आधारभूत आवश्यकता — ILO द्वारा 6 मूल तत्व (स्वास्थ्य, शिक्षा, भोजन, जल, स्वच्छता, आवास); क्षमता दृष्टिकोण — प्रो. अमर्त्य सेन (संसाधनों तक पहुँच हेतु मानव क्षमता निर्माण)।"
+      ],
+      "pointsEn": [
+        "India sits in the Medium HDI bracket, with Kerala consistently leading Indian states via health & literacy.",
+        "High national income alone does not guarantee high HDI if inequality and social exclusion persist.",
+        "Low-HDI nations often face civil unrest, disease burdens, famine or excessive defence spending over social welfare.",
+        "Educating girls and empowering marginalised groups simultaneously boosts equity and productivity.",
+        "Quick table highlight: Income Approach — Level of per capita income (Links higher income directly with freedom); Welfare Approach — State welfare expenditure (Treats humans as passive recipients, not active agents); Basic Needs — ILO's 6 essential needs (Health, education, food, water, sanitation, housing); Capability Approach — Prof. Amartya Sen (Builds real human freedoms and capabilities)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "वृद्धि बनाम विकास — वृद्धि (संख्या में बढ़ोतरी, सकारात्मक या ऋणात्मक हो सकती है) vs विकास (गुणवत्ता में सुधार, सदैव सकारात्मक)।",
+        "मानव विकास के 4 स्तंभ — समता (Equity), सतत पोषणीयता (Sustainability), उत्पादकता (Productivity), तथा सशक्तिकरण (Empowerment)।",
+        "मानव विकास सूचकांक (HDI) — UNDP (1990 से) द्वारा 3 आयामों—स्वास्थ्य (जीवन प्रत्याशा), शिक्षा (साक्षरता/स्कूली वर्ष) व संसाधनों तक पहुँच (GNI प्रति व्यक्ति)—पर 0 से 1 स्कोर।",
+        "मानव गरीबी सूचकांक (HPI) — आर्थिक आय के बजाय मानव विकास में 'कमी/अभाव' (दीर्घायु, ज्ञान व जीवन स्तर से वंचित लोग) मापता है।",
+        "क्षमता दृष्टिकोण — प्रो. अमर्त्य सेन द्वारा प्रतिपादित — लोगों की स्वतंत्रता व क्षमताओं (स्वास्थ्य, शिक्षा, संसाधन) का निर्माण ही विकास है।",
+        "सकल राष्ट्रीय प्रसन्नता (GNH) — भूटान द्वारा अपनाया गया मानदंड जो भौतिक विकास के साथ पर्यावरण, संस्कृति व मानसिक सुख को महत्व देता है।"
+      ],
+      "pointsEn": [
+        "Growth vs Development — Growth is quantitative & value-neutral (positive/negative); Development is qualitative & always positive.",
+        "4 Pillars of Human Development — Equity (equal access), Sustainability (future continuity), Productivity (human capital), Empowerment (freedom to choose).",
+        "Human Development Index (HDI) — UNDP index (0–1) measuring Health (life expectancy), Education (schooling years) & Access to resources (PPP GNI).",
+        "Human Poverty Index — Measures shortfalls in longevity, literacy and decent living standards rather than income alone.",
+        "Capability Approach — Prof. Amartya Sen's view: expanding real freedoms and human capabilities drives true development.",
+        "Gross National Happiness (GNH) — Bhutan's official progress gauge valuing spiritual, ecological and social wellbeing alongside GDP."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "आरेख अभ्यास: मानव विकास के चारों स्तंभों (समता, सततता, उत्पादकता, सशक्तिकरण) का ब्लॉक आरेख बनाएँ।",
+        "प्रोजेक्ट: UNDP की ताजा मानव विकास रिपोर्ट से शीर्ष 5 देशों व भारत की रैंक की तुलना करें।",
+        "अंतर लिखें: मानव विकास सूचकांक (प्राप्तियाँ) बनाम मानव गरीबी सूचकांक (कमी)।",
+        "परीक्षा टिप: अमर्त्य सेन (क्षमता दृष्टिकोण) व महबूब-उल-हक (HDI 1990) के नाम अवश्य लिखें।"
+      ],
+      "pointsEn": [
+        "Diagram practice: Draw a 4-pillar chart explaining Equity, Sustainability, Productivity & Empowerment.",
+        "Project: Tabulate top 5 HDI countries vs India from the latest UNDP Human Development Report.",
+        "Contrast: HDI (measures achievements) vs HPI (measures deprivation/shortfalls).",
+        "Exam tip: Highlight Dr. Mahbub ul Haq (1990 HDI) and Amartya Sen (Capability Approach)."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "मानव विकास के चार प्रमुख दृष्टिकोण",
+      "titleEn": "Four Approaches to Human Development",
+      "headersHi": [
+        "दृष्टिकोण",
+        "प्रमुख आधार",
+        "विशेषता"
+      ],
+      "headersEn": [
+        "Approach",
+        "Core Focus",
+        "Key Insight"
+      ],
+      "rowsHi": [
+        [
+          "आय दृष्टिकोण",
+          "प्रति व्यक्ति आय स्तर",
+          "मानता है उच्च आय से अधिक स्वतंत्रता मिलती है"
+        ],
+        [
+          "कल्याण दृष्टिकोण",
+          "सरकारी सामाजिक व्यय",
+          "मानव को लाभार्थी मानता है, भागीदार नहीं"
+        ],
+        [
+          "आधारभूत आवश्यकता",
+          "ILO द्वारा 6 मूल तत्व",
+          "स्वास्थ्य, शिक्षा, भोजन, जल, स्वच्छता, आवास"
+        ],
+        [
+          "क्षमता दृष्टिकोण",
+          "प्रो. अमर्त्य सेन",
+          "संसाधनों तक पहुँच हेतु मानव क्षमता निर्माण"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Income Approach",
+          "Level of per capita income",
+          "Links higher income directly with freedom"
+        ],
+        [
+          "Welfare Approach",
+          "State welfare expenditure",
+          "Treats humans as passive recipients, not active agents"
+        ],
+        [
+          "Basic Needs",
+          "ILO's 6 essential needs",
+          "Health, education, food, water, sanitation, housing"
+        ],
+        [
+          "Capability Approach",
+          "Prof. Amartya Sen",
+          "Builds real human freedoms and capabilities"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'मानव विकास' अध्याय के संदर्भ में 'वृद्धि बनाम विकास' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Growth vs Development' in the context of 'Human Development'.",
+      "answerHi": "वृद्धि बनाम विकास: वृद्धि (संख्या में बढ़ोतरी, सकारात्मक या ऋणात्मक हो सकती है) vs विकास (गुणवत्ता में सुधार, सदैव सकारात्मक)।",
+      "answerEn": "Growth vs Development: Growth is quantitative & value-neutral (positive/negative); Development is qualitative & always positive."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'मानव विकास के 4 स्तंभ' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by '4 Pillars of Human Development'?",
+      "answerHi": "मानव विकास के 4 स्तंभ: समता (Equity), सतत पोषणीयता (Sustainability), उत्पादकता (Productivity), तथा सशक्तिकरण (Empowerment)।",
+      "answerEn": "4 Pillars of Human Development: Equity (equal access), Sustainability (future continuity), Productivity (human capital), Empowerment (freedom to choose)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'मानव विकास' में 'मानव विकास सूचकांक (HDI)' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Human Development Index (HDI)' in 'Human Development' in one sentence.",
+      "answerHi": "मानव विकास सूचकांक (HDI) का अर्थ UNDP (1990 से) द्वारा 3 आयामों—स्वास्थ्य (जीवन प्रत्याशा), शिक्षा (साक्षरता/स्कूली वर्ष) व संसाधनों तक पहुँच (GNI प्रति व्यक्ति)—पर 0 से 1 स्कोर है।",
+      "answerEn": "Human Development Index (HDI) refers to UNDP index (0–1) measuring Health (life expectancy), Education (schooling years) & Access to resources (PPP GNI)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'मानव गरीबी सूचकांक (HPI)' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Human Poverty Index' used?",
+      "answerHi": "मानव गरीबी सूचकांक (HPI): आर्थिक आय के बजाय मानव विकास में 'कमी/अभाव' (दीर्घायु, ज्ञान व जीवन स्तर से वंचित लोग) मापता है।",
+      "answerEn": "Human Poverty Index: Measures shortfalls in longevity, literacy and decent living standards rather than income alone."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'मानव विकास' में 'वृद्धि बनाम विकास' और 'मानव विकास के 4 स्तंभ' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Growth vs Development' and '4 Pillars of Human Development' in 'Human Development'.",
+      "answerHi": "(1) वृद्धि बनाम विकास: वृद्धि (संख्या में बढ़ोतरी, सकारात्मक या ऋणात्मक हो सकती है) vs विकास (गुणवत्ता में सुधार, सदैव सकारात्मक)। (2) मानव विकास के 4 स्तंभ: समता (Equity), सतत पोषणीयता (Sustainability), उत्पादकता (Productivity), तथा सशक्तिकरण (Empowerment)। (3) मानव विकास के 4 दृष्टिकोण: आय दृष्टिकोण (सबसे पुराना), कल्याण दृष्टिकोण (सरकारी व्यय), आधारभूत आवश्यकता दृष्टिकोण (ILO के 6 न्यूनतम तत्व), व क्षमता दृष्टिकोण।",
+      "answerEn": "(1) Growth vs Development: Growth is quantitative & value-neutral (positive/negative); Development is qualitative & always positive. (2) 4 Pillars of Human Development: Equity (equal access), Sustainability (future continuity), Productivity (human capital), Empowerment (freedom to choose). (3) Four approaches: Income (oldest), Welfare (state spending), Basic Needs (ILO's 6 essentials), and Capability (Sen)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'मानव विकास सूचकांक (HDI)' तथा 'क्षमता दृष्टिकोण' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Human Development Index (HDI)' and 'Capability Approach'.",
+      "answerHi": "(1) मानव विकास सूचकांक (HDI): UNDP (1990 से) द्वारा 3 आयामों—स्वास्थ्य (जीवन प्रत्याशा), शिक्षा (साक्षरता/स्कूली वर्ष) व संसाधनों तक पहुँच (GNI प्रति व्यक्ति)—पर 0 से 1 स्कोर। (2) क्षमता दृष्टिकोण: प्रो. अमर्त्य सेन द्वारा प्रतिपादित — लोगों की स्वतंत्रता व क्षमताओं (स्वास्थ्य, शिक्षा, संसाधन) का निर्माण ही विकास है। (3) व्यावहारिक पक्ष: भारत मध्यम मानव विकास वर्ग में आता है; केरल उच्च साक्षरता व स्वास्थ्य के कारण भारत में शीर्ष पर रहता है।",
+      "answerEn": "(1) Human Development Index (HDI): UNDP index (0–1) measuring Health (life expectancy), Education (schooling years) & Access to resources (PPP GNI). (2) Capability Approach: Prof. Amartya Sen's view: expanding real freedoms and human capabilities drives true development. (3) Practical relevance: India sits in the Medium HDI bracket, with Kerala consistently leading Indian states via health & literacy."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'मानव विकास' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Human Development' in three points.",
+      "answerHi": "(1) भारत मध्यम मानव विकास वर्ग में आता है; केरल उच्च साक्षरता व स्वास्थ्य के कारण भारत में शीर्ष पर रहता है। (2) केवल उच्च प्रति व्यक्ति आय मानव विकास की गारंटी नहीं है यदि आय असमानता व सामाजिक भेदभाव बना रहे। (3) कम HDI वाले देशों में प्रायः राजनीतिक अस्थिरता, गृहयुद्ध, अकाल या उच्च सैन्य व्यय देखा जाता है।",
+      "answerEn": "(1) India sits in the Medium HDI bracket, with Kerala consistently leading Indian states via health & literacy. (2) High national income alone does not guarantee high HDI if inequality and social exclusion persist. (3) Low-HDI nations often face civil unrest, disease burdens, famine or excessive defence spending over social welfare."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'मानव विकास' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Human Development'.",
+      "answerHi": "(1) आरेख अभ्यास: मानव विकास के चारों स्तंभों (समता, सततता, उत्पादकता, सशक्तिकरण) का ब्लॉक आरेख बनाएँ। (2) प्रोजेक्ट: UNDP की ताजा मानव विकास रिपोर्ट से शीर्ष 5 देशों व भारत की रैंक की तुलना करें। (3) अंतर लिखें: मानव विकास सूचकांक (प्राप्तियाँ) बनाम मानव गरीबी सूचकांक (कमी)।",
+      "answerEn": "(1) Diagram practice: Draw a 4-pillar chart explaining Equity, Sustainability, Productivity & Empowerment. (2) Project: Tabulate top 5 HDI countries vs India from the latest UNDP Human Development Report. (3) Contrast: HDI (measures achievements) vs HPI (measures deprivation/shortfalls)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'मानव विकास' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Human Development'.",
+      "answerHi": "वृद्धि मात्रात्मक व मूल्य-तटस्थ है जबकि विकास गुणात्मक व सकारात्मक परिवर्तन है। डॉ. महबूब-उल-हक व प्रो. अमर्त्य सेन ने 'मानव विकास' (विकल्पों में वृद्धि) की अवधारणा दी। मुख्य घटक: (1) मानव विकास के 4 दृष्टिकोण: आय दृष्टिकोण (सबसे पुराना), कल्याण दृष्टिकोण (सरकारी व्यय), आधारभूत आवश्यकता दृष्टिकोण (ILO के 6 न्यूनतम तत्व), व क्षमता दृष्टिकोण। (2) ILO के 6 आधारभूत तत्व: स्वास्थ्य, शिक्षा, भोजन, जलापूर्ति, स्वच्छता और आवास। (3) HDI स्कोर वर्गीकरण: अति उच्च (>0.800, नॉर्वे/स्विट्जरलैंड), उच्च (0.700–0.799), मध्यम (0.550–0.699, भारत), निम्न (<0.550)। (4) छोटे देश (जैसे श्रीलंका या त्रिनिदाद) बड़ी अर्थव्यवस्थाओं से बेहतर HDI प्राप्त कर सकते हैं यदि वे शिक्षा-स्वास्थ्य में निवेश करें। तुलनात्मक सारणी के अनुसार: आय दृष्टिकोण — प्रति व्यक्ति आय स्तर (मानता है उच्च आय से अधिक स्वतंत्रता मिलती है); कल्याण दृष्टिकोण — सरकारी सामाजिक व्यय (मानव को लाभार्थी मानता है, भागीदार नहीं); आधारभूत आवश्यकता — ILO द्वारा 6 मूल तत्व (स्वास्थ्य, शिक्षा, भोजन, जल, स्वच्छता, आवास); क्षमता दृष्टिकोण — प्रो. अमर्त्य सेन (संसाधनों तक पहुँच हेतु मानव क्षमता निर्माण)।",
+      "answerEn": "Growth is quantitative and value-neutral; Development is qualitative and value-positive. Dr. Mahbub ul Haq and Prof. Amartya Sen pioneered Human Development focused on enlarging human choices. Core components: (1) Four approaches: Income (oldest), Welfare (state spending), Basic Needs (ILO's 6 essentials), and Capability (Sen). (2) ILO's 6 basic needs: Health, Education, Food, Water Supply, Sanitation and Housing. (3) HDI tiers: Very High (>0.800), High (0.700–0.799), Medium (0.550–0.699, India), Low (<0.550). (4) Countries with modest GDP can outperform richer nations in HDI through prioritised health/education spending. Key comparison: Income Approach — Level of per capita income (Links higher income directly with freedom); Welfare Approach — State welfare expenditure (Treats humans as passive recipients, not active agents); Basic Needs — ILO's 6 essential needs (Health, education, food, water, sanitation, housing); Capability Approach — Prof. Amartya Sen (Builds real human freedoms and capabilities)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'मानव विकास' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Human Development' with examples.",
+      "answerHi": "तुलनात्मक विवरण (मानव विकास के चार प्रमुख दृष्टिकोण): आय दृष्टिकोण — प्रति व्यक्ति आय स्तर (मानता है उच्च आय से अधिक स्वतंत्रता मिलती है); कल्याण दृष्टिकोण — सरकारी सामाजिक व्यय (मानव को लाभार्थी मानता है, भागीदार नहीं); आधारभूत आवश्यकता — ILO द्वारा 6 मूल तत्व (स्वास्थ्य, शिक्षा, भोजन, जल, स्वच्छता, आवास); क्षमता दृष्टिकोण — प्रो. अमर्त्य सेन (संसाधनों तक पहुँच हेतु मानव क्षमता निर्माण)। इसके अतिरिक्त मानव गरीबी सूचकांक (HPI) (आर्थिक आय के बजाय मानव विकास में 'कमी/अभाव' (दीर्घायु, ज्ञान व जीवन स्तर से वंचित लोग) मापता है) तथा सकल राष्ट्रीय प्रसन्नता (GNH) (भूटान द्वारा अपनाया गया मानदंड जो भौतिक विकास के साथ पर्यावरण, संस्कृति व मानसिक सुख को महत्व देता है) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Four Approaches to Human Development): Income Approach — Level of per capita income (Links higher income directly with freedom); Welfare Approach — State welfare expenditure (Treats humans as passive recipients, not active agents); Basic Needs — ILO's 6 essential needs (Health, education, food, water, sanitation, housing); Capability Approach — Prof. Amartya Sen (Builds real human freedoms and capabilities). Furthermore, Human Poverty Index (Measures shortfalls in longevity, literacy and decent living standards rather than income alone) and Gross National Happiness (GNH) (Bhutan's official progress gauge valuing spiritual, ecological and social wellbeing alongside GDP) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'मानव विकास' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Human Development' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) भारत मध्यम मानव विकास वर्ग में आता है; केरल उच्च साक्षरता व स्वास्थ्य के कारण भारत में शीर्ष पर रहता है। (2) केवल उच्च प्रति व्यक्ति आय मानव विकास की गारंटी नहीं है यदि आय असमानता व सामाजिक भेदभाव बना रहे। (3) कम HDI वाले देशों में प्रायः राजनीतिक अस्थिरता, गृहयुद्ध, अकाल या उच्च सैन्य व्यय देखा जाता है। (4) क्षमता दृष्टिकोण: प्रो. अमर्त्य सेन द्वारा प्रतिपादित — लोगों की स्वतंत्रता व क्षमताओं (स्वास्थ्य, शिक्षा, संसाधन) का निर्माण ही विकास है। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) India sits in the Medium HDI bracket, with Kerala consistently leading Indian states via health & literacy. (2) High national income alone does not guarantee high HDI if inequality and social exclusion persist. (3) Low-HDI nations often face civil unrest, disease burdens, famine or excessive defence spending over social welfare. (4) Capability Approach: Prof. Amartya Sen's view: expanding real freedoms and human capabilities drives true development. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'मानव विकास' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Human Development'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) आरेख अभ्यास: मानव विकास के चारों स्तंभों (समता, सततता, उत्पादकता, सशक्तिकरण) का ब्लॉक आरेख बनाएँ। (2) प्रोजेक्ट: UNDP की ताजा मानव विकास रिपोर्ट से शीर्ष 5 देशों व भारत की रैंक की तुलना करें। (3) अंतर लिखें: मानव विकास सूचकांक (प्राप्तियाँ) बनाम मानव गरीबी सूचकांक (कमी)। (4) परीक्षा टिप: अमर्त्य सेन (क्षमता दृष्टिकोण) व महबूब-उल-हक (HDI 1990) के नाम अवश्य लिखें। मौखिकी हेतु सभी मुख्य शब्द (वृद्धि बनाम विकास, मानव विकास के 4 स्तंभ, मानव विकास सूचकांक (HDI)) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Diagram practice: Draw a 4-pillar chart explaining Equity, Sustainability, Productivity & Empowerment. (2) Project: Tabulate top 5 HDI countries vs India from the latest UNDP Human Development Report. (3) Contrast: HDI (measures achievements) vs HPI (measures deprivation/shortfalls). (4) Exam tip: Highlight Dr. Mahbub ul Haq (1990 HDI) and Amartya Sen (Capability Approach). Keep core terms (Growth vs Development, 4 Pillars of Human Development, Human Development Index (HDI)) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'मानव विकास' के अंतर्गत किसका अर्थ \"वृद्धि (संख्या में बढ़ोतरी, सकारात्मक या ऋणात्मक हो सकती है) vs विकास (गुणवत्ता में सुधार, सदैव सकारात्मक)\" है?",
+      "questionEn": "Under 'Human Development', which concept means \"Growth is quantitative & value-neutral (positive/negative); Development is qualitative & always positive\"?",
+      "optionsHi": [
+        "मानव विकास के 4 स्तंभ",
+        "मानव विकास सूचकांक (HDI)",
+        "मानव गरीबी सूचकांक (HPI)",
+        "वृद्धि बनाम विकास"
+      ],
+      "optionsEn": [
+        "4 Pillars of Human Development",
+        "Human Development Index (HDI)",
+        "Human Poverty Index",
+        "Growth vs Development"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "वृद्धि बनाम विकास: वृद्धि (संख्या में बढ़ोतरी, सकारात्मक या ऋणात्मक हो सकती है) vs विकास (गुणवत्ता में सुधार, सदैव सकारात्मक)।",
+      "explanationEn": "Growth vs Development: Growth is quantitative & value-neutral (positive/negative); Development is qualitative & always positive."
+    },
+    {
+      "id": 2,
+      "questionHi": "'मानव विकास' के अंतर्गत किसका अर्थ \"समता (Equity), सतत पोषणीयता (Sustainability), उत्पादकता (Productivity), तथा सशक्तिकरण (Empowerment)\" है?",
+      "questionEn": "Under 'Human Development', which concept means \"Equity (equal access), Sustainability (future continuity), Productivity (human capital), Empowerment (freedom to choose)\"?",
+      "optionsHi": [
+        "मानव विकास के 4 स्तंभ",
+        "मानव विकास सूचकांक (HDI)",
+        "मानव गरीबी सूचकांक (HPI)",
+        "क्षमता दृष्टिकोण"
+      ],
+      "optionsEn": [
+        "4 Pillars of Human Development",
+        "Human Development Index (HDI)",
+        "Human Poverty Index",
+        "Capability Approach"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "मानव विकास के 4 स्तंभ: समता (Equity), सतत पोषणीयता (Sustainability), उत्पादकता (Productivity), तथा सशक्तिकरण (Empowerment)।",
+      "explanationEn": "4 Pillars of Human Development: Equity (equal access), Sustainability (future continuity), Productivity (human capital), Empowerment (freedom to choose)."
+    },
+    {
+      "id": 3,
+      "questionHi": "'मानव विकास' के अंतर्गत किसका अर्थ \"UNDP (1990 से) द्वारा 3 आयामों—स्वास्थ्य (जीवन प्रत्याशा), शिक्षा (साक्षरता/स्कूली वर्ष) व संसाधनों तक पहुँच (GNI प्रति व्यक्ति)—पर 0 से 1 स्कोर\" है?",
+      "questionEn": "Under 'Human Development', which concept means \"UNDP index (0–1) measuring Health (life expectancy), Education (schooling years) & Access to resources (PPP GNI)\"?",
+      "optionsHi": [
+        "मानव गरीबी सूचकांक (HPI)",
+        "मानव विकास सूचकांक (HDI)",
+        "क्षमता दृष्टिकोण",
+        "सकल राष्ट्रीय प्रसन्नता (GNH)"
+      ],
+      "optionsEn": [
+        "Human Poverty Index",
+        "Human Development Index (HDI)",
+        "Capability Approach",
+        "Gross National Happiness (GNH)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "मानव विकास सूचकांक (HDI): UNDP (1990 से) द्वारा 3 आयामों—स्वास्थ्य (जीवन प्रत्याशा), शिक्षा (साक्षरता/स्कूली वर्ष) व संसाधनों तक पहुँच (GNI प्रति व्यक्ति)—पर 0 से 1 स्कोर।",
+      "explanationEn": "Human Development Index (HDI): UNDP index (0–1) measuring Health (life expectancy), Education (schooling years) & Access to resources (PPP GNI)."
+    },
+    {
+      "id": 4,
+      "questionHi": "'मानव विकास' के अंतर्गत किसका अर्थ \"आर्थिक आय के बजाय मानव विकास में 'कमी/अभाव' (दीर्घायु, ज्ञान व जीवन स्तर से वंचित लोग) मापता है\" है?",
+      "questionEn": "Under 'Human Development', which concept means \"Measures shortfalls in longevity, literacy and decent living standards rather than income alone\"?",
+      "optionsHi": [
+        "क्षमता दृष्टिकोण",
+        "सकल राष्ट्रीय प्रसन्नता (GNH)",
+        "मानव गरीबी सूचकांक (HPI)",
+        "वृद्धि बनाम विकास"
+      ],
+      "optionsEn": [
+        "Capability Approach",
+        "Gross National Happiness (GNH)",
+        "Human Poverty Index",
+        "Growth vs Development"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "मानव गरीबी सूचकांक (HPI): आर्थिक आय के बजाय मानव विकास में 'कमी/अभाव' (दीर्घायु, ज्ञान व जीवन स्तर से वंचित लोग) मापता है।",
+      "explanationEn": "Human Poverty Index: Measures shortfalls in longevity, literacy and decent living standards rather than income alone."
+    },
+    {
+      "id": 5,
+      "questionHi": "'मानव विकास' के अंतर्गत किसका अर्थ \"प्रो. अमर्त्य सेन द्वारा प्रतिपादित — लोगों की स्वतंत्रता व क्षमताओं (स्वास्थ्य, शिक्षा, संसाधन) का निर्माण ही विकास है\" है?",
+      "questionEn": "Under 'Human Development', which concept means \"Prof. Amartya Sen's view: expanding real freedoms and human capabilities drives true development\"?",
+      "optionsHi": [
+        "सकल राष्ट्रीय प्रसन्नता (GNH)",
+        "वृद्धि बनाम विकास",
+        "मानव विकास के 4 स्तंभ",
+        "क्षमता दृष्टिकोण"
+      ],
+      "optionsEn": [
+        "Gross National Happiness (GNH)",
+        "Growth vs Development",
+        "4 Pillars of Human Development",
+        "Capability Approach"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "क्षमता दृष्टिकोण: प्रो. अमर्त्य सेन द्वारा प्रतिपादित — लोगों की स्वतंत्रता व क्षमताओं (स्वास्थ्य, शिक्षा, संसाधन) का निर्माण ही विकास है।",
+      "explanationEn": "Capability Approach: Prof. Amartya Sen's view: expanding real freedoms and human capabilities drives true development."
+    },
+    {
+      "id": 6,
+      "questionHi": "'मानव विकास' के अंतर्गत किसका अर्थ \"भूटान द्वारा अपनाया गया मानदंड जो भौतिक विकास के साथ पर्यावरण, संस्कृति व मानसिक सुख को महत्व देता है\" है?",
+      "questionEn": "Under 'Human Development', which concept means \"Bhutan's official progress gauge valuing spiritual, ecological and social wellbeing alongside GDP\"?",
+      "optionsHi": [
+        "सकल राष्ट्रीय प्रसन्नता (GNH)",
+        "वृद्धि बनाम विकास",
+        "मानव विकास के 4 स्तंभ",
+        "मानव विकास सूचकांक (HDI)"
+      ],
+      "optionsEn": [
+        "Gross National Happiness (GNH)",
+        "Growth vs Development",
+        "4 Pillars of Human Development",
+        "Human Development Index (HDI)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सकल राष्ट्रीय प्रसन्नता (GNH): भूटान द्वारा अपनाया गया मानदंड जो भौतिक विकास के साथ पर्यावरण, संस्कृति व मानसिक सुख को महत्व देता है।",
+      "explanationEn": "Gross National Happiness (GNH): Bhutan's official progress gauge valuing spiritual, ecological and social wellbeing alongside GDP."
+    },
+    {
+      "id": 7,
+      "questionHi": "'वृद्धि बनाम विकास' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Growth vs Development'?",
+      "optionsHi": [
+        "समता (Equity), सतत पोषणीयता (Sustainability), उत्पादकता (Productivity), तथा सशक्तिकरण (Empowerment)",
+        "वृद्धि (संख्या में बढ़ोतरी, सकारात्मक या ऋणात्मक हो सकती है) vs विकास (गुणवत्ता में सुधार, सदैव सकारात्मक)",
+        "UNDP (1990 से) द्वारा 3 आयामों—स्वास्थ्य (जीवन प्रत्याशा), शिक्षा (साक्षरता/स्कूली वर्ष) व संसाधनों तक पहुँच (GNI प्रति व्यक्ति)—पर 0 से 1 स्कोर",
+        "आर्थिक आय के बजाय मानव विकास में 'कमी/अभाव' (दीर्घायु, ज्ञान व जीवन स्तर से वंचित लोग) मापता है"
+      ],
+      "optionsEn": [
+        "Equity (equal access), Sustainability (future continuity), Productivity (human capital), Empowerment (freedom to choose)",
+        "Growth is quantitative & value-neutral (positive/negative); Development is qualitative & always positive",
+        "UNDP index (0–1) measuring Health (life expectancy), Education (schooling years) & Access to resources (PPP GNI)",
+        "Measures shortfalls in longevity, literacy and decent living standards rather than income alone"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: वृद्धि बनाम विकास का तात्पर्य वृद्धि (संख्या में बढ़ोतरी, सकारात्मक या ऋणात्मक हो सकती है) vs विकास (गुणवत्ता में सुधार, सदैव सकारात्मक) है।",
+      "explanationEn": "Correct: Growth vs Development means Growth is quantitative & value-neutral (positive/negative); Development is qualitative & always positive."
+    },
+    {
+      "id": 8,
+      "questionHi": "'मानव विकास के 4 स्तंभ' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes '4 Pillars of Human Development'?",
+      "optionsHi": [
+        "UNDP (1990 से) द्वारा 3 आयामों—स्वास्थ्य (जीवन प्रत्याशा), शिक्षा (साक्षरता/स्कूली वर्ष) व संसाधनों तक पहुँच (GNI प्रति व्यक्ति)—पर 0 से 1 स्कोर",
+        "आर्थिक आय के बजाय मानव विकास में 'कमी/अभाव' (दीर्घायु, ज्ञान व जीवन स्तर से वंचित लोग) मापता है",
+        "समता (Equity), सतत पोषणीयता (Sustainability), उत्पादकता (Productivity), तथा सशक्तिकरण (Empowerment)",
+        "प्रो. अमर्त्य सेन द्वारा प्रतिपादित — लोगों की स्वतंत्रता व क्षमताओं (स्वास्थ्य, शिक्षा, संसाधन) का निर्माण ही विकास है"
+      ],
+      "optionsEn": [
+        "UNDP index (0–1) measuring Health (life expectancy), Education (schooling years) & Access to resources (PPP GNI)",
+        "Measures shortfalls in longevity, literacy and decent living standards rather than income alone",
+        "Equity (equal access), Sustainability (future continuity), Productivity (human capital), Empowerment (freedom to choose)",
+        "Prof. Amartya Sen's view: expanding real freedoms and human capabilities drives true development"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: मानव विकास के 4 स्तंभ का तात्पर्य समता (Equity), सतत पोषणीयता (Sustainability), उत्पादकता (Productivity), तथा सशक्तिकरण (Empowerment) है।",
+      "explanationEn": "Correct: 4 Pillars of Human Development means Equity (equal access), Sustainability (future continuity), Productivity (human capital), Empowerment (freedom to choose)."
+    },
+    {
+      "id": 9,
+      "questionHi": "'मानव विकास सूचकांक (HDI)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Human Development Index (HDI)'?",
+      "optionsHi": [
+        "आर्थिक आय के बजाय मानव विकास में 'कमी/अभाव' (दीर्घायु, ज्ञान व जीवन स्तर से वंचित लोग) मापता है",
+        "प्रो. अमर्त्य सेन द्वारा प्रतिपादित — लोगों की स्वतंत्रता व क्षमताओं (स्वास्थ्य, शिक्षा, संसाधन) का निर्माण ही विकास है",
+        "भूटान द्वारा अपनाया गया मानदंड जो भौतिक विकास के साथ पर्यावरण, संस्कृति व मानसिक सुख को महत्व देता है",
+        "UNDP (1990 से) द्वारा 3 आयामों—स्वास्थ्य (जीवन प्रत्याशा), शिक्षा (साक्षरता/स्कूली वर्ष) व संसाधनों तक पहुँच (GNI प्रति व्यक्ति)—पर 0 से 1 स्कोर"
+      ],
+      "optionsEn": [
+        "Measures shortfalls in longevity, literacy and decent living standards rather than income alone",
+        "Prof. Amartya Sen's view: expanding real freedoms and human capabilities drives true development",
+        "Bhutan's official progress gauge valuing spiritual, ecological and social wellbeing alongside GDP",
+        "UNDP index (0–1) measuring Health (life expectancy), Education (schooling years) & Access to resources (PPP GNI)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: मानव विकास सूचकांक (HDI) का तात्पर्य UNDP (1990 से) द्वारा 3 आयामों—स्वास्थ्य (जीवन प्रत्याशा), शिक्षा (साक्षरता/स्कूली वर्ष) व संसाधनों तक पहुँच (GNI प्रति व्यक्ति)—पर 0 से 1 स्कोर है।",
+      "explanationEn": "Correct: Human Development Index (HDI) means UNDP index (0–1) measuring Health (life expectancy), Education (schooling years) & Access to resources (PPP GNI)."
+    },
+    {
+      "id": 10,
+      "questionHi": "'मानव गरीबी सूचकांक (HPI)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Human Poverty Index'?",
+      "optionsHi": [
+        "आर्थिक आय के बजाय मानव विकास में 'कमी/अभाव' (दीर्घायु, ज्ञान व जीवन स्तर से वंचित लोग) मापता है",
+        "प्रो. अमर्त्य सेन द्वारा प्रतिपादित — लोगों की स्वतंत्रता व क्षमताओं (स्वास्थ्य, शिक्षा, संसाधन) का निर्माण ही विकास है",
+        "भूटान द्वारा अपनाया गया मानदंड जो भौतिक विकास के साथ पर्यावरण, संस्कृति व मानसिक सुख को महत्व देता है",
+        "वृद्धि (संख्या में बढ़ोतरी, सकारात्मक या ऋणात्मक हो सकती है) vs विकास (गुणवत्ता में सुधार, सदैव सकारात्मक)"
+      ],
+      "optionsEn": [
+        "Measures shortfalls in longevity, literacy and decent living standards rather than income alone",
+        "Prof. Amartya Sen's view: expanding real freedoms and human capabilities drives true development",
+        "Bhutan's official progress gauge valuing spiritual, ecological and social wellbeing alongside GDP",
+        "Growth is quantitative & value-neutral (positive/negative); Development is qualitative & always positive"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: मानव गरीबी सूचकांक (HPI) का तात्पर्य आर्थिक आय के बजाय मानव विकास में 'कमी/अभाव' (दीर्घायु, ज्ञान व जीवन स्तर से वंचित लोग) मापता है है।",
+      "explanationEn": "Correct: Human Poverty Index means Measures shortfalls in longevity, literacy and decent living standards rather than income alone."
+    },
+    {
+      "id": 11,
+      "questionHi": "'क्षमता दृष्टिकोण' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Capability Approach'?",
+      "optionsHi": [
+        "भूटान द्वारा अपनाया गया मानदंड जो भौतिक विकास के साथ पर्यावरण, संस्कृति व मानसिक सुख को महत्व देता है",
+        "प्रो. अमर्त्य सेन द्वारा प्रतिपादित — लोगों की स्वतंत्रता व क्षमताओं (स्वास्थ्य, शिक्षा, संसाधन) का निर्माण ही विकास है",
+        "वृद्धि (संख्या में बढ़ोतरी, सकारात्मक या ऋणात्मक हो सकती है) vs विकास (गुणवत्ता में सुधार, सदैव सकारात्मक)",
+        "समता (Equity), सतत पोषणीयता (Sustainability), उत्पादकता (Productivity), तथा सशक्तिकरण (Empowerment)"
+      ],
+      "optionsEn": [
+        "Bhutan's official progress gauge valuing spiritual, ecological and social wellbeing alongside GDP",
+        "Prof. Amartya Sen's view: expanding real freedoms and human capabilities drives true development",
+        "Growth is quantitative & value-neutral (positive/negative); Development is qualitative & always positive",
+        "Equity (equal access), Sustainability (future continuity), Productivity (human capital), Empowerment (freedom to choose)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: क्षमता दृष्टिकोण का तात्पर्य प्रो. अमर्त्य सेन द्वारा प्रतिपादित — लोगों की स्वतंत्रता व क्षमताओं (स्वास्थ्य, शिक्षा, संसाधन) का निर्माण ही विकास है है।",
+      "explanationEn": "Correct: Capability Approach means Prof. Amartya Sen's view: expanding real freedoms and human capabilities drives true development."
+    },
+    {
+      "id": 12,
+      "questionHi": "'मानव विकास' की मुख्य सारणी के अनुसार \"प्रति व्यक्ति आय स्तर — मानता है उच्च आय से अधिक स्वतंत्रता मिलती है\" किससे जुड़ा है?",
+      "questionEn": "According to 'Human Development' summary, which matches \"Level of per capita income — Links higher income directly with freedom\"?",
+      "optionsHi": [
+        "कल्याण दृष्टिकोण",
+        "आधारभूत आवश्यकता",
+        "क्षमता दृष्टिकोण",
+        "आय दृष्टिकोण"
+      ],
+      "optionsEn": [
+        "Welfare Approach",
+        "Basic Needs",
+        "Capability Approach",
+        "Income Approach"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार आय दृष्टिकोण की विशेषता 'प्रति व्यक्ति आय स्तर' (मानता है उच्च आय से अधिक स्वतंत्रता मिलती है) है।",
+      "explanationEn": "From the table, Income Approach corresponds to 'Level of per capita income' (Links higher income directly with freedom)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'मानव विकास' की मुख्य सारणी के अनुसार \"सरकारी सामाजिक व्यय — मानव को लाभार्थी मानता है, भागीदार नहीं\" किससे जुड़ा है?",
+      "questionEn": "According to 'Human Development' summary, which matches \"State welfare expenditure — Treats humans as passive recipients, not active agents\"?",
+      "optionsHi": [
+        "कल्याण दृष्टिकोण",
+        "आधारभूत आवश्यकता",
+        "क्षमता दृष्टिकोण",
+        "आय दृष्टिकोण"
+      ],
+      "optionsEn": [
+        "Welfare Approach",
+        "Basic Needs",
+        "Capability Approach",
+        "Income Approach"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार कल्याण दृष्टिकोण की विशेषता 'सरकारी सामाजिक व्यय' (मानव को लाभार्थी मानता है, भागीदार नहीं) है।",
+      "explanationEn": "From the table, Welfare Approach corresponds to 'State welfare expenditure' (Treats humans as passive recipients, not active agents)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'मानव विकास' की मुख्य सारणी के अनुसार \"ILO द्वारा 6 मूल तत्व — स्वास्थ्य, शिक्षा, भोजन, जल, स्वच्छता, आवास\" किससे जुड़ा है?",
+      "questionEn": "According to 'Human Development' summary, which matches \"ILO's 6 essential needs — Health, education, food, water, sanitation, housing\"?",
+      "optionsHi": [
+        "क्षमता दृष्टिकोण",
+        "आधारभूत आवश्यकता",
+        "आय दृष्टिकोण",
+        "कल्याण दृष्टिकोण"
+      ],
+      "optionsEn": [
+        "Capability Approach",
+        "Basic Needs",
+        "Income Approach",
+        "Welfare Approach"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार आधारभूत आवश्यकता की विशेषता 'ILO द्वारा 6 मूल तत्व' (स्वास्थ्य, शिक्षा, भोजन, जल, स्वच्छता, आवास) है।",
+      "explanationEn": "From the table, Basic Needs corresponds to 'ILO's 6 essential needs' (Health, education, food, water, sanitation, housing)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'मानव विकास' की मुख्य सारणी के अनुसार \"प्रो. अमर्त्य सेन — संसाधनों तक पहुँच हेतु मानव क्षमता निर्माण\" किससे जुड़ा है?",
+      "questionEn": "According to 'Human Development' summary, which matches \"Prof. Amartya Sen — Builds real human freedoms and capabilities\"?",
+      "optionsHi": [
+        "आय दृष्टिकोण",
+        "कल्याण दृष्टिकोण",
+        "क्षमता दृष्टिकोण",
+        "आधारभूत आवश्यकता"
+      ],
+      "optionsEn": [
+        "Income Approach",
+        "Welfare Approach",
+        "Capability Approach",
+        "Basic Needs"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार क्षमता दृष्टिकोण की विशेषता 'प्रो. अमर्त्य सेन' (संसाधनों तक पहुँच हेतु मानव क्षमता निर्माण) है।",
+      "explanationEn": "From the table, Capability Approach corresponds to 'Prof. Amartya Sen' (Builds real human freedoms and capabilities)."
+    }
+  ]
+}

@@ -28,6 +28,8 @@ import androidx.compose.material.icons.rounded.AccountCircle
 import androidx.compose.material.icons.rounded.AdminPanelSettings
 import androidx.compose.material.icons.rounded.Badge
 import androidx.compose.material.icons.rounded.Close
+import androidx.compose.material.icons.rounded.CloudDone
+import androidx.compose.material.icons.rounded.CloudSync
 import androidx.compose.material.icons.rounded.DashboardCustomize
 import androidx.compose.material.icons.rounded.Lock
 import androidx.compose.material.icons.rounded.Person
@@ -36,6 +38,7 @@ import androidx.compose.material.icons.rounded.Visibility
 import androidx.compose.material.icons.rounded.VisibilityOff
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
@@ -65,6 +68,7 @@ import androidx.compose.ui.text.input.VisualTransformation
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.Dialog
 import androidx.compose.ui.window.DialogProperties
+import com.example.data.CloudAuthState
 import com.example.data.UserRole
 import com.example.data.UserSession
 import com.example.ui.components.GlassCard
@@ -73,8 +77,13 @@ import com.example.ui.theme.LocalAdhyayanTokens
 @Composable
 fun LoginDialog(
     userSession: UserSession,
+    cloudAuth: CloudAuthState,
+    isGoogleSigningIn: Boolean,
+    googleAuthError: String?,
     isHindi: Boolean,
     errorMessage: String?,
+    onGoogleSignIn: () -> Unit,
+    onGoogleSignOut: () -> Unit,
     onDismiss: () -> Unit,
     onClearError: () -> Unit,
     onStudentLogin: (name: String, studentClass: Int, studentId: String) -> Unit,
@@ -181,6 +190,108 @@ fun LoginDialog(
                                 contentDescription = if (isHindi) "बंद करें" else "Close",
                                 tint = tokens.textSecondary,
                             )
+                        }
+                    }
+
+                    // Cloud Sync Google Account Section (shared for live updates & Admin publishing)
+                    Surface(
+                        shape = RoundedCornerShape(14.dp),
+                        color = if (cloudAuth.isSignedIn) tokens.correct.copy(alpha = 0.12f) else tokens.secondaryGlow.copy(alpha = 0.12f),
+                        border = BorderStroke(
+                            1.dp,
+                            if (cloudAuth.isSignedIn) tokens.correct.copy(alpha = 0.4f) else tokens.secondaryGlow.copy(alpha = 0.35f)
+                        ),
+                        modifier = Modifier.fillMaxWidth(),
+                    ) {
+                        Column(
+                            modifier = Modifier.padding(12.dp),
+                            verticalArrangement = Arrangement.spacedBy(8.dp),
+                        ) {
+                            Row(
+                                verticalAlignment = Alignment.CenterVertically,
+                                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                            ) {
+                                Icon(
+                                    imageVector = if (cloudAuth.isSignedIn) Icons.Rounded.CloudDone else Icons.Rounded.CloudSync,
+                                    contentDescription = null,
+                                    tint = if (cloudAuth.isSignedIn) tokens.correct else tokens.secondaryGlow,
+                                    modifier = Modifier.size(18.dp),
+                                )
+                                Column(modifier = Modifier.weight(1f)) {
+                                    Text(
+                                        text = when {
+                                            cloudAuth.isVerifiedAdmin && isHindi -> "Google Admin क्लाउड सक्रिय"
+                                            cloudAuth.isVerifiedAdmin -> "Verified Admin Cloud Active"
+                                            cloudAuth.isSignedIn && isHindi -> "Google क्लाउड सिंक सक्रिय"
+                                            cloudAuth.isSignedIn -> "Google Cloud Sync Active"
+                                            isHindi -> "लाइव नोट्स के लिए Google साइन-इन"
+                                            else -> "Google Sign-In for Live Sync"
+                                        },
+                                        style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.Bold),
+                                        color = if (cloudAuth.isSignedIn) tokens.correct else tokens.textPrimary,
+                                    )
+                                    Text(
+                                        text = if (cloudAuth.isSignedIn) {
+                                            cloudAuth.email.ifBlank { cloudAuth.displayName }
+                                        } else {
+                                            if (isHindi) "नए नोट्स व नोटिस डाउनलोड होकर ऑफ़लाइन भी सेव रहते हैं" else "New notes & notices sync and cache offline"
+                                        },
+                                        style = MaterialTheme.typography.labelSmall,
+                                        color = tokens.textSecondary,
+                                    )
+                                }
+                            }
+
+                            if (!googleAuthError.isNullOrBlank()) {
+                                Text(
+                                    text = googleAuthError,
+                                    style = MaterialTheme.typography.labelSmall,
+                                    color = tokens.wrong,
+                                )
+                            }
+
+                            if (cloudAuth.isSignedIn) {
+                                OutlinedButton(
+                                    onClick = onGoogleSignOut,
+                                    border = BorderStroke(1.dp, tokens.glassBorder),
+                                    shape = RoundedCornerShape(10.dp),
+                                    modifier = Modifier
+                                        .fillMaxWidth()
+                                        .height(48.dp)
+                                        .testTag("google_sign_out_button"),
+                                ) {
+                                    Text(
+                                        text = if (isHindi) "Google अकाउंट बदलें / साइन-आउट" else "Switch / Sign out Google",
+                                        style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.SemiBold),
+                                        color = tokens.textPrimary,
+                                    )
+                                }
+                            } else {
+                                Button(
+                                    onClick = onGoogleSignIn,
+                                    enabled = !isGoogleSigningIn,
+                                    colors = ButtonDefaults.buttonColors(containerColor = tokens.secondaryGlow),
+                                    shape = RoundedCornerShape(10.dp),
+                                    modifier = Modifier
+                                        .fillMaxWidth()
+                                        .height(48.dp)
+                                        .testTag("dialog_google_sign_in_button"),
+                                ) {
+                                    if (isGoogleSigningIn) {
+                                        CircularProgressIndicator(
+                                            modifier = Modifier.size(18.dp),
+                                            color = Color.White,
+                                            strokeWidth = 2.dp,
+                                        )
+                                    } else {
+                                        Text(
+                                            text = if (isHindi) "Google से साइन-इन करें" else "Sign in with Google",
+                                            style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),
+                                            color = Color.White,
+                                        )
+                                    }
+                                }
+                            }
                         }
                     }
 

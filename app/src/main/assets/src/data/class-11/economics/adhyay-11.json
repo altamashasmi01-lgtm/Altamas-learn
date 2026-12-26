@@ -1,0 +1,596 @@
+{
+  "classNumber": 11,
+  "subjectKey": "economics",
+  "adhyayNumber": 11,
+  "labelHi": "अध्याय 11",
+  "labelEn": "Chapter 11",
+  "bookHi": "व्यष्टि अर्थशास्त्र — एक परिचय",
+  "bookEn": "Introductory Microeconomics",
+  "sectionHi": "अध्याय 3 (व्यष्टि)",
+  "sectionEn": "Micro Ch 3",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "उत्पादन तथा लागत",
+  "titleEn": "Production and Costs",
+  "subtitleHi": "परिवर्ती अनुपात का नियम (TP, MP, AP) तथा अल्पकालीन लागत वक्र (TC, AC, MC)",
+  "subtitleEn": "Law of Variable Proportions (TP, MP, AP) & Short-Run Costs (TFC, TVC, AC, MC)",
+  "summaryHi": "उत्पादन फलन आगतों व निर्गत का तकनीकी संबंध दर्शाता है। अल्पकाल में परिवर्ती अनुपात का नियम तीन चरणों में कार्य करता है, तथा TFC, TVC, AC, AVC और MC लागत संरचना परिभाषित करते हैं।",
+  "summaryEn": "Production function relates inputs to maximum output. In the short run, the Law of Variable Proportions governs TP, AP and MP across three stages, while TFC, TVC, AC, AVC and MC shape costs.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "अल्पकाल बनाम दीर्घकाल",
+      "termEn": "Short Run vs Long Run",
+      "meaningHi": "अल्पकाल में कम से कम एक आगत स्थिर (जैसे कारखाना) और शेष परिवर्ती (श्रम); दीर्घकाल में सभी आगत परिवर्ती होते हैं",
+      "meaningEn": "Short run has at least one fixed input (capital) and variable labour; Long run has all inputs variable"
+    },
+    {
+      "termHi": "TP, AP और MP संबंध",
+      "termEn": "TP, AP & MP Relations",
+      "meaningHi": "जब MP बढ़ता है TP बढ़ती दर से बढ़ता है; जब MP घटता है (धनात्मक) TP घटती दर से; MP=0 पर TP अधिकतम; MP<0 पर TP गिरता है",
+      "meaningEn": "TP rises at increasing rate when MP rises, at diminishing rate while MP falls >0, peaks at MP=0, falls when MP<0"
+    },
+    {
+      "termHi": "परिवर्ती अनुपात का नियम",
+      "termEn": "Law of Variable Proportions",
+      "meaningHi": "स्थिर कारक के साथ परिवर्ती कारक बढ़ाने पर पहले बढ़ते प्रतिफल (अवस्था 1), फिर घटते प्रतिफल (अवस्था 2 - उत्पादक पसंद), अंततः ऋणात्मक प्रतिफल (अवस्था 3)",
+      "meaningEn": "Adding variable labour to fixed land gives Stage I (increasing MP), Stage II (diminishing >0 MP — rational zone) & Stage III (negative MP)"
+    },
+    {
+      "termHi": "पैमाने के प्रतिफल (दीर्घकाल)",
+      "termEn": "Returns to Scale",
+      "meaningHi": "सभी आगतों को समान अनुपात में बढ़ाने पर उत्पादन में आनुपातिक वृद्धि: बढ़ते, स्थिर व घटते पैमाने के प्रतिफल",
+      "meaningEn": "Long-run output response when all inputs scale identically: Increasing, Constant & Decreasing returns"
+    },
+    {
+      "termHi": "स्थिर बनाम परिवर्ती लागत",
+      "termEn": "Fixed (TFC) vs Variable Cost (TVC)",
+      "meaningHi": "TFC शून्य उत्पादन पर भी स्थिर (किराया, मशीन बीमा — क्षैतिज रेखा); TVC उत्पादन के साथ बढ़ता है (कच्चा माल, दिहाड़ी श्रम — मूल से शुरू)",
+      "meaningEn": "TFC stays positive even at zero output (rent/insurance); TVC starts at 0 and varies with output (raw materials/wages)"
+    },
+    {
+      "termHi": "AC, AVC व MC वक्र संबंध",
+      "termEn": "AC, AVC & MC Relationships",
+      "meaningHi": "MC सदैव U-आकार के AVC व AC दोनों को उनके न्यूनतम बिंदुओं पर नीचे से काटता है; AFC सदैव गिरता आयताकार अतिपरवलय है",
+      "meaningEn": "U-shaped MC intersects both AVC and AC from below at their exact minimum points; AFC is a rectangular hyperbola"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "उत्पादन फलन आगतों व निर्गत का तकनीकी संबंध दर्शाता है। अल्पकाल में परिवर्ती अनुपात का नियम तीन चरणों में कार्य करता है, तथा TFC, TVC, AC, AVC और MC लागत संरचना परिभाषित करते हैं।",
+        "पुस्तक संदर्भ: 'व्यष्टि अर्थशास्त्र — एक परिचय' (अध्याय 3 (व्यष्टि)) के अंतर्गत 'उत्पादन तथा लागत' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: अल्पकाल बनाम दीर्घकाल — अल्पकाल में कम से कम एक आगत स्थिर (जैसे कारखाना) और शेष परिवर्ती (श्रम); दीर्घकाल में सभी आगत परिवर्ती होते हैं।",
+        "पूरक सिद्धांत: TP, AP और MP संबंध — जब MP बढ़ता है TP बढ़ती दर से बढ़ता है; जब MP घटता है (धनात्मक) TP घटती दर से; MP=0 पर TP अधिकतम; MP<0 पर TP गिरता है।"
+      ],
+      "pointsEn": [
+        "Production function relates inputs to maximum output. In the short run, the Law of Variable Proportions governs TP, AP and MP across three stages, while TFC, TVC, AC, AVC and MC shape costs.",
+        "Textbook context: Within 'Introductory Microeconomics' (Micro Ch 3), 'Production and Costs' builds foundational mastery.",
+        "Core concept: Short Run vs Long Run — Short run has at least one fixed input (capital) and variable labour; Long run has all inputs variable.",
+        "Supporting idea: TP, AP & MP Relations — TP rises at increasing rate when MP rises, at diminishing rate while MP falls >0, peaks at MP=0, falls when MP<0."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "औसत उत्पाद (AP = TP / L) और सीमांत उत्पाद (MP = ΔTP / ΔL) का संबंध: जब MP > AP तब AP बढ़ता है; MP = AP पर AP अधिकतम; MP < AP तब AP घटता है।",
+        "AC = AFC + AVC; उत्पादन बढ़ने पर AFC लगातार घटकर शून्य के करीब आता है इसलिए AC और AVC के बीच की दूरी कम होती जाती है पर वे कभी नहीं मिलते।",
+        "TC और TVC दोनों वक्र समानांतर रहते हैं क्योंकि उनके बीच का ऊर्ध्वाधर अंतर सदैव स्थिर लागत (TFC) के बराबर होता है।",
+        "सीमांत लागत केवल परिवर्ती लागत पर निर्भर करती है: MC_n = TVC_n - TVC_(n-1) = TC_n - TC_(n-1)।"
+      ],
+      "pointsEn": [
+        "AP rises when MP > AP, peaks where MP = AP, and falls when MP < AP.",
+        "AC = AFC + AVC; gap narrows steadily as AFC declines, yet AVC never touches AC since TFC > 0.",
+        "TC and TVC curves run vertically parallel, separated everywhere by constant TFC.",
+        "MC depends purely on variable costs: MC = ΔTVC / ΔQ = ΔTC / ΔQ (never includes fixed cost)."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "अल्पकाल में एक विवेकशील उत्पादक सदैव अवस्था-2 (ह्रासमान परंतु धनात्मक प्रतिफल) में ही उत्पादन करता है।",
+        "कारखानों में निश्चित श्रम सीमा के बाद भीड़भाड़ व मशीन अक्षमता के कारण घटते प्रतिफल और बढ़ती MC शुरू हो जाती है।",
+        "अवसर लागत की अवधारणा में निहित लागत (स्वामी की स्वयं की पूँजी/श्रम) व स्पष्ट लागत (मजदूरी/कच्चा माल) दोनों आर्थिक लागत में जुड़ती हैं।",
+        "दीर्घकालीन पैमाने के प्रतिफल में आंतरिक और बाह्य बचतें (Economies of Scale) उत्पादन लागत घटाती हैं।",
+        "सारणी त्वरित बिंदु: TP और MP — MP घटने (पर >0) पर भी TP बढ़ता है (MP = 0 पर TP अधिकतम); AP और MP — MP वक्र AP को अधिकतम पर काटता है (MP > AP => AP बढ़ता है); TFC व AFC — TFC क्षैतिज; AFC निरंतर गिरता वक्र (AFC × Q = TFC (स्थिर)); AC व MC — जब MC < AC, AC घटता है; MC > AC, AC बढ़ता है (MC = AC पर AC न्यूनतम)।"
+      ],
+      "pointsEn": [
+        "Rational producers always operate in Stage II (diminishing positive marginal returns).",
+        "Overcrowding fixed machines/land triggers diminishing returns and the rising arm of MC.",
+        "Economic cost includes both Explicit outlays (wages, materials) and Implicit opportunity costs (own capital/building).",
+        "Specialisation and bulk purchasing create internal Economies of Scale in the long run.",
+        "Quick table highlight: TP & MP — TP rises at falling rate while MP>0 (TP peaks where MP = 0); AP & MP — MP cuts AP at AP's maximum (AP rises while MP > AP); TFC & AFC — TFC horizontal; AFC hyperbola (AFC never hits zero); AC & MC — AC falls if MC<AC; rises if MC>AC (MC cuts AC at AC minimum)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "अल्पकाल बनाम दीर्घकाल — अल्पकाल में कम से कम एक आगत स्थिर (जैसे कारखाना) और शेष परिवर्ती (श्रम); दीर्घकाल में सभी आगत परिवर्ती होते हैं।",
+        "TP, AP और MP संबंध — जब MP बढ़ता है TP बढ़ती दर से बढ़ता है; जब MP घटता है (धनात्मक) TP घटती दर से; MP=0 पर TP अधिकतम; MP<0 पर TP गिरता है।",
+        "परिवर्ती अनुपात का नियम — स्थिर कारक के साथ परिवर्ती कारक बढ़ाने पर पहले बढ़ते प्रतिफल (अवस्था 1), फिर घटते प्रतिफल (अवस्था 2 - उत्पादक पसंद), अंततः ऋणात्मक प्रतिफल (अवस्था 3)।",
+        "पैमाने के प्रतिफल (दीर्घकाल) — सभी आगतों को समान अनुपात में बढ़ाने पर उत्पादन में आनुपातिक वृद्धि: बढ़ते, स्थिर व घटते पैमाने के प्रतिफल।",
+        "स्थिर बनाम परिवर्ती लागत — TFC शून्य उत्पादन पर भी स्थिर (किराया, मशीन बीमा — क्षैतिज रेखा); TVC उत्पादन के साथ बढ़ता है (कच्चा माल, दिहाड़ी श्रम — मूल से शुरू)।",
+        "AC, AVC व MC वक्र संबंध — MC सदैव U-आकार के AVC व AC दोनों को उनके न्यूनतम बिंदुओं पर नीचे से काटता है; AFC सदैव गिरता आयताकार अतिपरवलय है।"
+      ],
+      "pointsEn": [
+        "Short Run vs Long Run — Short run has at least one fixed input (capital) and variable labour; Long run has all inputs variable.",
+        "TP, AP & MP Relations — TP rises at increasing rate when MP rises, at diminishing rate while MP falls >0, peaks at MP=0, falls when MP<0.",
+        "Law of Variable Proportions — Adding variable labour to fixed land gives Stage I (increasing MP), Stage II (diminishing >0 MP — rational zone) & Stage III (negative MP).",
+        "Returns to Scale — Long-run output response when all inputs scale identically: Increasing, Constant & Decreasing returns.",
+        "Fixed (TFC) vs Variable Cost (TVC) — TFC stays positive even at zero output (rent/insurance); TVC starts at 0 and varies with output (raw materials/wages).",
+        "AC, AVC & MC Relationships — U-shaped MC intersects both AVC and AC from below at their exact minimum points; AFC is a rectangular hyperbola."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "आरेख अभ्यास: TP, MP व AP के तीनों चरण तथा AC, AVC, AFC, MC वक्र एक के नीचे एक स्वच्छ बनाएँ।",
+        "गणना तालिका: Q = 0,1,2,3,4,5 के लिए TFC=20 व TVC=(0,18,30,40,56,78) से TC, AFC, AVC, AC, MC निकालें।",
+        "अंतर समझें: परिवर्ती अनुपात का नियम (अल्पकाल) बनाम पैमाने के प्रतिफल (दीर्घकाल)।",
+        "परीक्षा टिप: MC, AC और AVC के न्यूनतम बिंदुओं को नीचे से क्यों काटता है — संख्यात्मक तर्क अवश्य लिखें।"
+      ],
+      "pointsEn": [
+        "Diagram drill: Sketch 3-stage TP/AP/MP curves and U-shaped AC/AVC/MC cost diagram.",
+        "Cost table practice: Given Q=0..5, TFC=20 & TVC, fill TC, AFC, AVC, AC and MC columns cleanly.",
+        "Contrast: Law of Variable Proportions (short run) vs Returns to Scale (long run).",
+        "Exam tip: Explain why MC cuts AC and AVC at their minimums using marginal vs average arithmetic."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "उत्पादन एवं लागत वक्र मुख्य संबंध",
+      "titleEn": "Key Production & Cost Relationships",
+      "headersHi": [
+        "संबंध युग्म",
+        "गणितीय व्यवहार",
+        "मुख्य शर्त"
+      ],
+      "headersEn": [
+        "Curve Pair",
+        "Behaviour",
+        "Key Condition"
+      ],
+      "rowsHi": [
+        [
+          "TP और MP",
+          "MP घटने (पर >0) पर भी TP बढ़ता है",
+          "MP = 0 पर TP अधिकतम"
+        ],
+        [
+          "AP और MP",
+          "MP वक्र AP को अधिकतम पर काटता है",
+          "MP > AP => AP बढ़ता है"
+        ],
+        [
+          "TFC व AFC",
+          "TFC क्षैतिज; AFC निरंतर गिरता वक्र",
+          "AFC × Q = TFC (स्थिर)"
+        ],
+        [
+          "AC व MC",
+          "जब MC < AC, AC घटता है; MC > AC, AC बढ़ता है",
+          "MC = AC पर AC न्यूनतम"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "TP & MP",
+          "TP rises at falling rate while MP>0",
+          "TP peaks where MP = 0"
+        ],
+        [
+          "AP & MP",
+          "MP cuts AP at AP's maximum",
+          "AP rises while MP > AP"
+        ],
+        [
+          "TFC & AFC",
+          "TFC horizontal; AFC hyperbola",
+          "AFC never hits zero"
+        ],
+        [
+          "AC & MC",
+          "AC falls if MC<AC; rises if MC>AC",
+          "MC cuts AC at AC minimum"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'उत्पादन तथा लागत' अध्याय के संदर्भ में 'अल्पकाल बनाम दीर्घकाल' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Short Run vs Long Run' in the context of 'Production and Costs'.",
+      "answerHi": "अल्पकाल बनाम दीर्घकाल: अल्पकाल में कम से कम एक आगत स्थिर (जैसे कारखाना) और शेष परिवर्ती (श्रम); दीर्घकाल में सभी आगत परिवर्ती होते हैं।",
+      "answerEn": "Short Run vs Long Run: Short run has at least one fixed input (capital) and variable labour; Long run has all inputs variable."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'TP, AP और MP संबंध' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'TP, AP & MP Relations'?",
+      "answerHi": "TP, AP और MP संबंध: जब MP बढ़ता है TP बढ़ती दर से बढ़ता है; जब MP घटता है (धनात्मक) TP घटती दर से; MP=0 पर TP अधिकतम; MP<0 पर TP गिरता है।",
+      "answerEn": "TP, AP & MP Relations: TP rises at increasing rate when MP rises, at diminishing rate while MP falls >0, peaks at MP=0, falls when MP<0."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'उत्पादन तथा लागत' में 'परिवर्ती अनुपात का नियम' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Law of Variable Proportions' in 'Production and Costs' in one sentence.",
+      "answerHi": "परिवर्ती अनुपात का नियम का अर्थ स्थिर कारक के साथ परिवर्ती कारक बढ़ाने पर पहले बढ़ते प्रतिफल (अवस्था 1), फिर घटते प्रतिफल (अवस्था 2 - उत्पादक पसंद), अंततः ऋणात्मक प्रतिफल (अवस्था 3) है।",
+      "answerEn": "Law of Variable Proportions refers to Adding variable labour to fixed land gives Stage I (increasing MP), Stage II (diminishing >0 MP — rational zone) & Stage III (negative MP)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'पैमाने के प्रतिफल (दीर्घकाल)' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Returns to Scale' used?",
+      "answerHi": "पैमाने के प्रतिफल (दीर्घकाल): सभी आगतों को समान अनुपात में बढ़ाने पर उत्पादन में आनुपातिक वृद्धि: बढ़ते, स्थिर व घटते पैमाने के प्रतिफल।",
+      "answerEn": "Returns to Scale: Long-run output response when all inputs scale identically: Increasing, Constant & Decreasing returns."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'उत्पादन तथा लागत' में 'अल्पकाल बनाम दीर्घकाल' और 'TP, AP और MP संबंध' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Short Run vs Long Run' and 'TP, AP & MP Relations' in 'Production and Costs'.",
+      "answerHi": "(1) अल्पकाल बनाम दीर्घकाल: अल्पकाल में कम से कम एक आगत स्थिर (जैसे कारखाना) और शेष परिवर्ती (श्रम); दीर्घकाल में सभी आगत परिवर्ती होते हैं। (2) TP, AP और MP संबंध: जब MP बढ़ता है TP बढ़ती दर से बढ़ता है; जब MP घटता है (धनात्मक) TP घटती दर से; MP=0 पर TP अधिकतम; MP<0 पर TP गिरता है। (3) औसत उत्पाद (AP = TP / L) और सीमांत उत्पाद (MP = ΔTP / ΔL) का संबंध: जब MP > AP तब AP बढ़ता है; MP = AP पर AP अधिकतम; MP < AP तब AP घटता है।",
+      "answerEn": "(1) Short Run vs Long Run: Short run has at least one fixed input (capital) and variable labour; Long run has all inputs variable. (2) TP, AP & MP Relations: TP rises at increasing rate when MP rises, at diminishing rate while MP falls >0, peaks at MP=0, falls when MP<0. (3) AP rises when MP > AP, peaks where MP = AP, and falls when MP < AP."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'परिवर्ती अनुपात का नियम' तथा 'स्थिर बनाम परिवर्ती लागत' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Law of Variable Proportions' and 'Fixed (TFC) vs Variable Cost (TVC)'.",
+      "answerHi": "(1) परिवर्ती अनुपात का नियम: स्थिर कारक के साथ परिवर्ती कारक बढ़ाने पर पहले बढ़ते प्रतिफल (अवस्था 1), फिर घटते प्रतिफल (अवस्था 2 - उत्पादक पसंद), अंततः ऋणात्मक प्रतिफल (अवस्था 3)। (2) स्थिर बनाम परिवर्ती लागत: TFC शून्य उत्पादन पर भी स्थिर (किराया, मशीन बीमा — क्षैतिज रेखा); TVC उत्पादन के साथ बढ़ता है (कच्चा माल, दिहाड़ी श्रम — मूल से शुरू)। (3) व्यावहारिक पक्ष: अल्पकाल में एक विवेकशील उत्पादक सदैव अवस्था-2 (ह्रासमान परंतु धनात्मक प्रतिफल) में ही उत्पादन करता है।",
+      "answerEn": "(1) Law of Variable Proportions: Adding variable labour to fixed land gives Stage I (increasing MP), Stage II (diminishing >0 MP — rational zone) & Stage III (negative MP). (2) Fixed (TFC) vs Variable Cost (TVC): TFC stays positive even at zero output (rent/insurance); TVC starts at 0 and varies with output (raw materials/wages). (3) Practical relevance: Rational producers always operate in Stage II (diminishing positive marginal returns)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'उत्पादन तथा लागत' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Production and Costs' in three points.",
+      "answerHi": "(1) अल्पकाल में एक विवेकशील उत्पादक सदैव अवस्था-2 (ह्रासमान परंतु धनात्मक प्रतिफल) में ही उत्पादन करता है। (2) कारखानों में निश्चित श्रम सीमा के बाद भीड़भाड़ व मशीन अक्षमता के कारण घटते प्रतिफल और बढ़ती MC शुरू हो जाती है। (3) अवसर लागत की अवधारणा में निहित लागत (स्वामी की स्वयं की पूँजी/श्रम) व स्पष्ट लागत (मजदूरी/कच्चा माल) दोनों आर्थिक लागत में जुड़ती हैं।",
+      "answerEn": "(1) Rational producers always operate in Stage II (diminishing positive marginal returns). (2) Overcrowding fixed machines/land triggers diminishing returns and the rising arm of MC. (3) Economic cost includes both Explicit outlays (wages, materials) and Implicit opportunity costs (own capital/building)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'उत्पादन तथा लागत' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Production and Costs'.",
+      "answerHi": "(1) आरेख अभ्यास: TP, MP व AP के तीनों चरण तथा AC, AVC, AFC, MC वक्र एक के नीचे एक स्वच्छ बनाएँ। (2) गणना तालिका: Q = 0,1,2,3,4,5 के लिए TFC=20 व TVC=(0,18,30,40,56,78) से TC, AFC, AVC, AC, MC निकालें। (3) अंतर समझें: परिवर्ती अनुपात का नियम (अल्पकाल) बनाम पैमाने के प्रतिफल (दीर्घकाल)।",
+      "answerEn": "(1) Diagram drill: Sketch 3-stage TP/AP/MP curves and U-shaped AC/AVC/MC cost diagram. (2) Cost table practice: Given Q=0..5, TFC=20 & TVC, fill TC, AFC, AVC, AC and MC columns cleanly. (3) Contrast: Law of Variable Proportions (short run) vs Returns to Scale (long run)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'उत्पादन तथा लागत' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Production and Costs'.",
+      "answerHi": "उत्पादन फलन आगतों व निर्गत का तकनीकी संबंध दर्शाता है। अल्पकाल में परिवर्ती अनुपात का नियम तीन चरणों में कार्य करता है, तथा TFC, TVC, AC, AVC और MC लागत संरचना परिभाषित करते हैं। मुख्य घटक: (1) औसत उत्पाद (AP = TP / L) और सीमांत उत्पाद (MP = ΔTP / ΔL) का संबंध: जब MP > AP तब AP बढ़ता है; MP = AP पर AP अधिकतम; MP < AP तब AP घटता है। (2) AC = AFC + AVC; उत्पादन बढ़ने पर AFC लगातार घटकर शून्य के करीब आता है इसलिए AC और AVC के बीच की दूरी कम होती जाती है पर वे कभी नहीं मिलते। (3) TC और TVC दोनों वक्र समानांतर रहते हैं क्योंकि उनके बीच का ऊर्ध्वाधर अंतर सदैव स्थिर लागत (TFC) के बराबर होता है। (4) सीमांत लागत केवल परिवर्ती लागत पर निर्भर करती है: MC_n = TVC_n - TVC_(n-1) = TC_n - TC_(n-1)। तुलनात्मक सारणी के अनुसार: TP और MP — MP घटने (पर >0) पर भी TP बढ़ता है (MP = 0 पर TP अधिकतम); AP और MP — MP वक्र AP को अधिकतम पर काटता है (MP > AP => AP बढ़ता है); TFC व AFC — TFC क्षैतिज; AFC निरंतर गिरता वक्र (AFC × Q = TFC (स्थिर)); AC व MC — जब MC < AC, AC घटता है; MC > AC, AC बढ़ता है (MC = AC पर AC न्यूनतम)।",
+      "answerEn": "Production function relates inputs to maximum output. In the short run, the Law of Variable Proportions governs TP, AP and MP across three stages, while TFC, TVC, AC, AVC and MC shape costs. Core components: (1) AP rises when MP > AP, peaks where MP = AP, and falls when MP < AP. (2) AC = AFC + AVC; gap narrows steadily as AFC declines, yet AVC never touches AC since TFC > 0. (3) TC and TVC curves run vertically parallel, separated everywhere by constant TFC. (4) MC depends purely on variable costs: MC = ΔTVC / ΔQ = ΔTC / ΔQ (never includes fixed cost). Key comparison: TP & MP — TP rises at falling rate while MP>0 (TP peaks where MP = 0); AP & MP — MP cuts AP at AP's maximum (AP rises while MP > AP); TFC & AFC — TFC horizontal; AFC hyperbola (AFC never hits zero); AC & MC — AC falls if MC<AC; rises if MC>AC (MC cuts AC at AC minimum)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'उत्पादन तथा लागत' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Production and Costs' with examples.",
+      "answerHi": "तुलनात्मक विवरण (उत्पादन एवं लागत वक्र मुख्य संबंध): TP और MP — MP घटने (पर >0) पर भी TP बढ़ता है (MP = 0 पर TP अधिकतम); AP और MP — MP वक्र AP को अधिकतम पर काटता है (MP > AP => AP बढ़ता है); TFC व AFC — TFC क्षैतिज; AFC निरंतर गिरता वक्र (AFC × Q = TFC (स्थिर)); AC व MC — जब MC < AC, AC घटता है; MC > AC, AC बढ़ता है (MC = AC पर AC न्यूनतम)। इसके अतिरिक्त पैमाने के प्रतिफल (दीर्घकाल) (सभी आगतों को समान अनुपात में बढ़ाने पर उत्पादन में आनुपातिक वृद्धि: बढ़ते, स्थिर व घटते पैमाने के प्रतिफल) तथा AC, AVC व MC वक्र संबंध (MC सदैव U-आकार के AVC व AC दोनों को उनके न्यूनतम बिंदुओं पर नीचे से काटता है; AFC सदैव गिरता आयताकार अतिपरवलय है) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Key Production & Cost Relationships): TP & MP — TP rises at falling rate while MP>0 (TP peaks where MP = 0); AP & MP — MP cuts AP at AP's maximum (AP rises while MP > AP); TFC & AFC — TFC horizontal; AFC hyperbola (AFC never hits zero); AC & MC — AC falls if MC<AC; rises if MC>AC (MC cuts AC at AC minimum). Furthermore, Returns to Scale (Long-run output response when all inputs scale identically: Increasing, Constant & Decreasing returns) and AC, AVC & MC Relationships (U-shaped MC intersects both AVC and AC from below at their exact minimum points; AFC is a rectangular hyperbola) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'उत्पादन तथा लागत' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Production and Costs' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) अल्पकाल में एक विवेकशील उत्पादक सदैव अवस्था-2 (ह्रासमान परंतु धनात्मक प्रतिफल) में ही उत्पादन करता है। (2) कारखानों में निश्चित श्रम सीमा के बाद भीड़भाड़ व मशीन अक्षमता के कारण घटते प्रतिफल और बढ़ती MC शुरू हो जाती है। (3) अवसर लागत की अवधारणा में निहित लागत (स्वामी की स्वयं की पूँजी/श्रम) व स्पष्ट लागत (मजदूरी/कच्चा माल) दोनों आर्थिक लागत में जुड़ती हैं। (4) स्थिर बनाम परिवर्ती लागत: TFC शून्य उत्पादन पर भी स्थिर (किराया, मशीन बीमा — क्षैतिज रेखा); TVC उत्पादन के साथ बढ़ता है (कच्चा माल, दिहाड़ी श्रम — मूल से शुरू)। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Rational producers always operate in Stage II (diminishing positive marginal returns). (2) Overcrowding fixed machines/land triggers diminishing returns and the rising arm of MC. (3) Economic cost includes both Explicit outlays (wages, materials) and Implicit opportunity costs (own capital/building). (4) Fixed (TFC) vs Variable Cost (TVC): TFC stays positive even at zero output (rent/insurance); TVC starts at 0 and varies with output (raw materials/wages). Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'उत्पादन तथा लागत' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Production and Costs'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) आरेख अभ्यास: TP, MP व AP के तीनों चरण तथा AC, AVC, AFC, MC वक्र एक के नीचे एक स्वच्छ बनाएँ। (2) गणना तालिका: Q = 0,1,2,3,4,5 के लिए TFC=20 व TVC=(0,18,30,40,56,78) से TC, AFC, AVC, AC, MC निकालें। (3) अंतर समझें: परिवर्ती अनुपात का नियम (अल्पकाल) बनाम पैमाने के प्रतिफल (दीर्घकाल)। (4) परीक्षा टिप: MC, AC और AVC के न्यूनतम बिंदुओं को नीचे से क्यों काटता है — संख्यात्मक तर्क अवश्य लिखें। मौखिकी हेतु सभी मुख्य शब्द (अल्पकाल बनाम दीर्घकाल, TP, AP और MP संबंध, परिवर्ती अनुपात का नियम) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Diagram drill: Sketch 3-stage TP/AP/MP curves and U-shaped AC/AVC/MC cost diagram. (2) Cost table practice: Given Q=0..5, TFC=20 & TVC, fill TC, AFC, AVC, AC and MC columns cleanly. (3) Contrast: Law of Variable Proportions (short run) vs Returns to Scale (long run). (4) Exam tip: Explain why MC cuts AC and AVC at their minimums using marginal vs average arithmetic. Keep core terms (Short Run vs Long Run, TP, AP & MP Relations, Law of Variable Proportions) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'उत्पादन तथा लागत' के अंतर्गत किसका अर्थ \"अल्पकाल में कम से कम एक आगत स्थिर (जैसे कारखाना) और शेष परिवर्ती (श्रम); दीर्घकाल में सभी आगत परिवर्ती होते हैं\" है?",
+      "questionEn": "Under 'Production and Costs', which concept means \"Short run has at least one fixed input (capital) and variable labour; Long run has all inputs variable\"?",
+      "optionsHi": [
+        "TP, AP और MP संबंध",
+        "परिवर्ती अनुपात का नियम",
+        "पैमाने के प्रतिफल (दीर्घकाल)",
+        "अल्पकाल बनाम दीर्घकाल"
+      ],
+      "optionsEn": [
+        "TP, AP & MP Relations",
+        "Law of Variable Proportions",
+        "Returns to Scale",
+        "Short Run vs Long Run"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "अल्पकाल बनाम दीर्घकाल: अल्पकाल में कम से कम एक आगत स्थिर (जैसे कारखाना) और शेष परिवर्ती (श्रम); दीर्घकाल में सभी आगत परिवर्ती होते हैं।",
+      "explanationEn": "Short Run vs Long Run: Short run has at least one fixed input (capital) and variable labour; Long run has all inputs variable."
+    },
+    {
+      "id": 2,
+      "questionHi": "'उत्पादन तथा लागत' के अंतर्गत किसका अर्थ \"जब MP बढ़ता है TP बढ़ती दर से बढ़ता है; जब MP घटता है (धनात्मक) TP घटती दर से; MP=0 पर TP अधिकतम; MP<0 पर TP गिरता है\" है?",
+      "questionEn": "Under 'Production and Costs', which concept means \"TP rises at increasing rate when MP rises, at diminishing rate while MP falls >0, peaks at MP=0, falls when MP<0\"?",
+      "optionsHi": [
+        "TP, AP और MP संबंध",
+        "परिवर्ती अनुपात का नियम",
+        "पैमाने के प्रतिफल (दीर्घकाल)",
+        "स्थिर बनाम परिवर्ती लागत"
+      ],
+      "optionsEn": [
+        "TP, AP & MP Relations",
+        "Law of Variable Proportions",
+        "Returns to Scale",
+        "Fixed (TFC) vs Variable Cost (TVC)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "TP, AP और MP संबंध: जब MP बढ़ता है TP बढ़ती दर से बढ़ता है; जब MP घटता है (धनात्मक) TP घटती दर से; MP=0 पर TP अधिकतम; MP<0 पर TP गिरता है।",
+      "explanationEn": "TP, AP & MP Relations: TP rises at increasing rate when MP rises, at diminishing rate while MP falls >0, peaks at MP=0, falls when MP<0."
+    },
+    {
+      "id": 3,
+      "questionHi": "'उत्पादन तथा लागत' के अंतर्गत किसका अर्थ \"स्थिर कारक के साथ परिवर्ती कारक बढ़ाने पर पहले बढ़ते प्रतिफल (अवस्था 1), फिर घटते प्रतिफल (अवस्था 2 - उत्पादक पसंद), अंततः ऋणात्मक प्रतिफल (अवस्था 3)\" है?",
+      "questionEn": "Under 'Production and Costs', which concept means \"Adding variable labour to fixed land gives Stage I (increasing MP), Stage II (diminishing >0 MP — rational zone) & Stage III (negative MP)\"?",
+      "optionsHi": [
+        "पैमाने के प्रतिफल (दीर्घकाल)",
+        "परिवर्ती अनुपात का नियम",
+        "स्थिर बनाम परिवर्ती लागत",
+        "AC, AVC व MC वक्र संबंध"
+      ],
+      "optionsEn": [
+        "Returns to Scale",
+        "Law of Variable Proportions",
+        "Fixed (TFC) vs Variable Cost (TVC)",
+        "AC, AVC & MC Relationships"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "परिवर्ती अनुपात का नियम: स्थिर कारक के साथ परिवर्ती कारक बढ़ाने पर पहले बढ़ते प्रतिफल (अवस्था 1), फिर घटते प्रतिफल (अवस्था 2 - उत्पादक पसंद), अंततः ऋणात्मक प्रतिफल (अवस्था 3)।",
+      "explanationEn": "Law of Variable Proportions: Adding variable labour to fixed land gives Stage I (increasing MP), Stage II (diminishing >0 MP — rational zone) & Stage III (negative MP)."
+    },
+    {
+      "id": 4,
+      "questionHi": "'उत्पादन तथा लागत' के अंतर्गत किसका अर्थ \"सभी आगतों को समान अनुपात में बढ़ाने पर उत्पादन में आनुपातिक वृद्धि: बढ़ते, स्थिर व घटते पैमाने के प्रतिफल\" है?",
+      "questionEn": "Under 'Production and Costs', which concept means \"Long-run output response when all inputs scale identically: Increasing, Constant & Decreasing returns\"?",
+      "optionsHi": [
+        "स्थिर बनाम परिवर्ती लागत",
+        "AC, AVC व MC वक्र संबंध",
+        "पैमाने के प्रतिफल (दीर्घकाल)",
+        "अल्पकाल बनाम दीर्घकाल"
+      ],
+      "optionsEn": [
+        "Fixed (TFC) vs Variable Cost (TVC)",
+        "AC, AVC & MC Relationships",
+        "Returns to Scale",
+        "Short Run vs Long Run"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "पैमाने के प्रतिफल (दीर्घकाल): सभी आगतों को समान अनुपात में बढ़ाने पर उत्पादन में आनुपातिक वृद्धि: बढ़ते, स्थिर व घटते पैमाने के प्रतिफल।",
+      "explanationEn": "Returns to Scale: Long-run output response when all inputs scale identically: Increasing, Constant & Decreasing returns."
+    },
+    {
+      "id": 5,
+      "questionHi": "'उत्पादन तथा लागत' के अंतर्गत किसका अर्थ \"TFC शून्य उत्पादन पर भी स्थिर (किराया, मशीन बीमा — क्षैतिज रेखा); TVC उत्पादन के साथ बढ़ता है (कच्चा माल, दिहाड़ी श्रम — मूल से शुरू)\" है?",
+      "questionEn": "Under 'Production and Costs', which concept means \"TFC stays positive even at zero output (rent/insurance); TVC starts at 0 and varies with output (raw materials/wages)\"?",
+      "optionsHi": [
+        "AC, AVC व MC वक्र संबंध",
+        "अल्पकाल बनाम दीर्घकाल",
+        "TP, AP और MP संबंध",
+        "स्थिर बनाम परिवर्ती लागत"
+      ],
+      "optionsEn": [
+        "AC, AVC & MC Relationships",
+        "Short Run vs Long Run",
+        "TP, AP & MP Relations",
+        "Fixed (TFC) vs Variable Cost (TVC)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "स्थिर बनाम परिवर्ती लागत: TFC शून्य उत्पादन पर भी स्थिर (किराया, मशीन बीमा — क्षैतिज रेखा); TVC उत्पादन के साथ बढ़ता है (कच्चा माल, दिहाड़ी श्रम — मूल से शुरू)।",
+      "explanationEn": "Fixed (TFC) vs Variable Cost (TVC): TFC stays positive even at zero output (rent/insurance); TVC starts at 0 and varies with output (raw materials/wages)."
+    },
+    {
+      "id": 6,
+      "questionHi": "'उत्पादन तथा लागत' के अंतर्गत किसका अर्थ \"MC सदैव U-आकार के AVC व AC दोनों को उनके न्यूनतम बिंदुओं पर नीचे से काटता है; AFC सदैव गिरता आयताकार अतिपरवलय है\" है?",
+      "questionEn": "Under 'Production and Costs', which concept means \"U-shaped MC intersects both AVC and AC from below at their exact minimum points; AFC is a rectangular hyperbola\"?",
+      "optionsHi": [
+        "AC, AVC व MC वक्र संबंध",
+        "अल्पकाल बनाम दीर्घकाल",
+        "TP, AP और MP संबंध",
+        "परिवर्ती अनुपात का नियम"
+      ],
+      "optionsEn": [
+        "AC, AVC & MC Relationships",
+        "Short Run vs Long Run",
+        "TP, AP & MP Relations",
+        "Law of Variable Proportions"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "AC, AVC व MC वक्र संबंध: MC सदैव U-आकार के AVC व AC दोनों को उनके न्यूनतम बिंदुओं पर नीचे से काटता है; AFC सदैव गिरता आयताकार अतिपरवलय है।",
+      "explanationEn": "AC, AVC & MC Relationships: U-shaped MC intersects both AVC and AC from below at their exact minimum points; AFC is a rectangular hyperbola."
+    },
+    {
+      "id": 7,
+      "questionHi": "'अल्पकाल बनाम दीर्घकाल' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Short Run vs Long Run'?",
+      "optionsHi": [
+        "जब MP बढ़ता है TP बढ़ती दर से बढ़ता है; जब MP घटता है (धनात्मक) TP घटती दर से; MP=0 पर TP अधिकतम; MP<0 पर TP गिरता है",
+        "अल्पकाल में कम से कम एक आगत स्थिर (जैसे कारखाना) और शेष परिवर्ती (श्रम); दीर्घकाल में सभी आगत परिवर्ती होते हैं",
+        "स्थिर कारक के साथ परिवर्ती कारक बढ़ाने पर पहले बढ़ते प्रतिफल (अवस्था 1), फिर घटते प्रतिफल (अवस्था 2 - उत्पादक पसंद), अंततः ऋणात्मक प्रतिफल (अवस्था 3)",
+        "सभी आगतों को समान अनुपात में बढ़ाने पर उत्पादन में आनुपातिक वृद्धि: बढ़ते, स्थिर व घटते पैमाने के प्रतिफल"
+      ],
+      "optionsEn": [
+        "TP rises at increasing rate when MP rises, at diminishing rate while MP falls >0, peaks at MP=0, falls when MP<0",
+        "Short run has at least one fixed input (capital) and variable labour; Long run has all inputs variable",
+        "Adding variable labour to fixed land gives Stage I (increasing MP), Stage II (diminishing >0 MP — rational zone) & Stage III (negative MP)",
+        "Long-run output response when all inputs scale identically: Increasing, Constant & Decreasing returns"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: अल्पकाल बनाम दीर्घकाल का तात्पर्य अल्पकाल में कम से कम एक आगत स्थिर (जैसे कारखाना) और शेष परिवर्ती (श्रम); दीर्घकाल में सभी आगत परिवर्ती होते हैं है।",
+      "explanationEn": "Correct: Short Run vs Long Run means Short run has at least one fixed input (capital) and variable labour; Long run has all inputs variable."
+    },
+    {
+      "id": 8,
+      "questionHi": "'TP, AP और MP संबंध' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'TP, AP & MP Relations'?",
+      "optionsHi": [
+        "स्थिर कारक के साथ परिवर्ती कारक बढ़ाने पर पहले बढ़ते प्रतिफल (अवस्था 1), फिर घटते प्रतिफल (अवस्था 2 - उत्पादक पसंद), अंततः ऋणात्मक प्रतिफल (अवस्था 3)",
+        "सभी आगतों को समान अनुपात में बढ़ाने पर उत्पादन में आनुपातिक वृद्धि: बढ़ते, स्थिर व घटते पैमाने के प्रतिफल",
+        "जब MP बढ़ता है TP बढ़ती दर से बढ़ता है; जब MP घटता है (धनात्मक) TP घटती दर से; MP=0 पर TP अधिकतम; MP<0 पर TP गिरता है",
+        "TFC शून्य उत्पादन पर भी स्थिर (किराया, मशीन बीमा — क्षैतिज रेखा); TVC उत्पादन के साथ बढ़ता है (कच्चा माल, दिहाड़ी श्रम — मूल से शुरू)"
+      ],
+      "optionsEn": [
+        "Adding variable labour to fixed land gives Stage I (increasing MP), Stage II (diminishing >0 MP — rational zone) & Stage III (negative MP)",
+        "Long-run output response when all inputs scale identically: Increasing, Constant & Decreasing returns",
+        "TP rises at increasing rate when MP rises, at diminishing rate while MP falls >0, peaks at MP=0, falls when MP<0",
+        "TFC stays positive even at zero output (rent/insurance); TVC starts at 0 and varies with output (raw materials/wages)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: TP, AP और MP संबंध का तात्पर्य जब MP बढ़ता है TP बढ़ती दर से बढ़ता है; जब MP घटता है (धनात्मक) TP घटती दर से; MP=0 पर TP अधिकतम; MP<0 पर TP गिरता है है।",
+      "explanationEn": "Correct: TP, AP & MP Relations means TP rises at increasing rate when MP rises, at diminishing rate while MP falls >0, peaks at MP=0, falls when MP<0."
+    },
+    {
+      "id": 9,
+      "questionHi": "'परिवर्ती अनुपात का नियम' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Law of Variable Proportions'?",
+      "optionsHi": [
+        "सभी आगतों को समान अनुपात में बढ़ाने पर उत्पादन में आनुपातिक वृद्धि: बढ़ते, स्थिर व घटते पैमाने के प्रतिफल",
+        "TFC शून्य उत्पादन पर भी स्थिर (किराया, मशीन बीमा — क्षैतिज रेखा); TVC उत्पादन के साथ बढ़ता है (कच्चा माल, दिहाड़ी श्रम — मूल से शुरू)",
+        "MC सदैव U-आकार के AVC व AC दोनों को उनके न्यूनतम बिंदुओं पर नीचे से काटता है; AFC सदैव गिरता आयताकार अतिपरवलय है",
+        "स्थिर कारक के साथ परिवर्ती कारक बढ़ाने पर पहले बढ़ते प्रतिफल (अवस्था 1), फिर घटते प्रतिफल (अवस्था 2 - उत्पादक पसंद), अंततः ऋणात्मक प्रतिफल (अवस्था 3)"
+      ],
+      "optionsEn": [
+        "Long-run output response when all inputs scale identically: Increasing, Constant & Decreasing returns",
+        "TFC stays positive even at zero output (rent/insurance); TVC starts at 0 and varies with output (raw materials/wages)",
+        "U-shaped MC intersects both AVC and AC from below at their exact minimum points; AFC is a rectangular hyperbola",
+        "Adding variable labour to fixed land gives Stage I (increasing MP), Stage II (diminishing >0 MP — rational zone) & Stage III (negative MP)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: परिवर्ती अनुपात का नियम का तात्पर्य स्थिर कारक के साथ परिवर्ती कारक बढ़ाने पर पहले बढ़ते प्रतिफल (अवस्था 1), फिर घटते प्रतिफल (अवस्था 2 - उत्पादक पसंद), अंततः ऋणात्मक प्रतिफल (अवस्था 3) है।",
+      "explanationEn": "Correct: Law of Variable Proportions means Adding variable labour to fixed land gives Stage I (increasing MP), Stage II (diminishing >0 MP — rational zone) & Stage III (negative MP)."
+    },
+    {
+      "id": 10,
+      "questionHi": "'पैमाने के प्रतिफल (दीर्घकाल)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Returns to Scale'?",
+      "optionsHi": [
+        "सभी आगतों को समान अनुपात में बढ़ाने पर उत्पादन में आनुपातिक वृद्धि: बढ़ते, स्थिर व घटते पैमाने के प्रतिफल",
+        "TFC शून्य उत्पादन पर भी स्थिर (किराया, मशीन बीमा — क्षैतिज रेखा); TVC उत्पादन के साथ बढ़ता है (कच्चा माल, दिहाड़ी श्रम — मूल से शुरू)",
+        "MC सदैव U-आकार के AVC व AC दोनों को उनके न्यूनतम बिंदुओं पर नीचे से काटता है; AFC सदैव गिरता आयताकार अतिपरवलय है",
+        "अल्पकाल में कम से कम एक आगत स्थिर (जैसे कारखाना) और शेष परिवर्ती (श्रम); दीर्घकाल में सभी आगत परिवर्ती होते हैं"
+      ],
+      "optionsEn": [
+        "Long-run output response when all inputs scale identically: Increasing, Constant & Decreasing returns",
+        "TFC stays positive even at zero output (rent/insurance); TVC starts at 0 and varies with output (raw materials/wages)",
+        "U-shaped MC intersects both AVC and AC from below at their exact minimum points; AFC is a rectangular hyperbola",
+        "Short run has at least one fixed input (capital) and variable labour; Long run has all inputs variable"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: पैमाने के प्रतिफल (दीर्घकाल) का तात्पर्य सभी आगतों को समान अनुपात में बढ़ाने पर उत्पादन में आनुपातिक वृद्धि: बढ़ते, स्थिर व घटते पैमाने के प्रतिफल है।",
+      "explanationEn": "Correct: Returns to Scale means Long-run output response when all inputs scale identically: Increasing, Constant & Decreasing returns."
+    },
+    {
+      "id": 11,
+      "questionHi": "'स्थिर बनाम परिवर्ती लागत' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Fixed (TFC) vs Variable Cost (TVC)'?",
+      "optionsHi": [
+        "MC सदैव U-आकार के AVC व AC दोनों को उनके न्यूनतम बिंदुओं पर नीचे से काटता है; AFC सदैव गिरता आयताकार अतिपरवलय है",
+        "TFC शून्य उत्पादन पर भी स्थिर (किराया, मशीन बीमा — क्षैतिज रेखा); TVC उत्पादन के साथ बढ़ता है (कच्चा माल, दिहाड़ी श्रम — मूल से शुरू)",
+        "अल्पकाल में कम से कम एक आगत स्थिर (जैसे कारखाना) और शेष परिवर्ती (श्रम); दीर्घकाल में सभी आगत परिवर्ती होते हैं",
+        "जब MP बढ़ता है TP बढ़ती दर से बढ़ता है; जब MP घटता है (धनात्मक) TP घटती दर से; MP=0 पर TP अधिकतम; MP<0 पर TP गिरता है"
+      ],
+      "optionsEn": [
+        "U-shaped MC intersects both AVC and AC from below at their exact minimum points; AFC is a rectangular hyperbola",
+        "TFC stays positive even at zero output (rent/insurance); TVC starts at 0 and varies with output (raw materials/wages)",
+        "Short run has at least one fixed input (capital) and variable labour; Long run has all inputs variable",
+        "TP rises at increasing rate when MP rises, at diminishing rate while MP falls >0, peaks at MP=0, falls when MP<0"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: स्थिर बनाम परिवर्ती लागत का तात्पर्य TFC शून्य उत्पादन पर भी स्थिर (किराया, मशीन बीमा — क्षैतिज रेखा); TVC उत्पादन के साथ बढ़ता है (कच्चा माल, दिहाड़ी श्रम — मूल से शुरू) है।",
+      "explanationEn": "Correct: Fixed (TFC) vs Variable Cost (TVC) means TFC stays positive even at zero output (rent/insurance); TVC starts at 0 and varies with output (raw materials/wages)."
+    },
+    {
+      "id": 12,
+      "questionHi": "'उत्पादन तथा लागत' की मुख्य सारणी के अनुसार \"MP घटने (पर >0) पर भी TP बढ़ता है — MP = 0 पर TP अधिकतम\" किससे जुड़ा है?",
+      "questionEn": "According to 'Production and Costs' summary, which matches \"TP rises at falling rate while MP>0 — TP peaks where MP = 0\"?",
+      "optionsHi": [
+        "AP और MP",
+        "TFC व AFC",
+        "AC व MC",
+        "TP और MP"
+      ],
+      "optionsEn": [
+        "AP & MP",
+        "TFC & AFC",
+        "AC & MC",
+        "TP & MP"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार TP और MP की विशेषता 'MP घटने (पर >0) पर भी TP बढ़ता है' (MP = 0 पर TP अधिकतम) है।",
+      "explanationEn": "From the table, TP & MP corresponds to 'TP rises at falling rate while MP>0' (TP peaks where MP = 0)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'उत्पादन तथा लागत' की मुख्य सारणी के अनुसार \"MP वक्र AP को अधिकतम पर काटता है — MP > AP => AP बढ़ता है\" किससे जुड़ा है?",
+      "questionEn": "According to 'Production and Costs' summary, which matches \"MP cuts AP at AP's maximum — AP rises while MP > AP\"?",
+      "optionsHi": [
+        "AP और MP",
+        "TFC व AFC",
+        "AC व MC",
+        "TP और MP"
+      ],
+      "optionsEn": [
+        "AP & MP",
+        "TFC & AFC",
+        "AC & MC",
+        "TP & MP"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार AP और MP की विशेषता 'MP वक्र AP को अधिकतम पर काटता है' (MP > AP => AP बढ़ता है) है।",
+      "explanationEn": "From the table, AP & MP corresponds to 'MP cuts AP at AP's maximum' (AP rises while MP > AP)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'उत्पादन तथा लागत' की मुख्य सारणी के अनुसार \"TFC क्षैतिज; AFC निरंतर गिरता वक्र — AFC × Q = TFC (स्थिर)\" किससे जुड़ा है?",
+      "questionEn": "According to 'Production and Costs' summary, which matches \"TFC horizontal; AFC hyperbola — AFC never hits zero\"?",
+      "optionsHi": [
+        "AC व MC",
+        "TFC व AFC",
+        "TP और MP",
+        "AP और MP"
+      ],
+      "optionsEn": [
+        "AC & MC",
+        "TFC & AFC",
+        "TP & MP",
+        "AP & MP"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार TFC व AFC की विशेषता 'TFC क्षैतिज; AFC निरंतर गिरता वक्र' (AFC × Q = TFC (स्थिर)) है।",
+      "explanationEn": "From the table, TFC & AFC corresponds to 'TFC horizontal; AFC hyperbola' (AFC never hits zero)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'उत्पादन तथा लागत' की मुख्य सारणी के अनुसार \"जब MC < AC, AC घटता है; MC > AC, AC बढ़ता है — MC = AC पर AC न्यूनतम\" किससे जुड़ा है?",
+      "questionEn": "According to 'Production and Costs' summary, which matches \"AC falls if MC<AC; rises if MC>AC — MC cuts AC at AC minimum\"?",
+      "optionsHi": [
+        "TP और MP",
+        "AP और MP",
+        "AC व MC",
+        "TFC व AFC"
+      ],
+      "optionsEn": [
+        "TP & MP",
+        "AP & MP",
+        "AC & MC",
+        "TFC & AFC"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार AC व MC की विशेषता 'जब MC < AC, AC घटता है; MC > AC, AC बढ़ता है' (MC = AC पर AC न्यूनतम) है।",
+      "explanationEn": "From the table, AC & MC corresponds to 'AC falls if MC<AC; rises if MC>AC' (MC cuts AC at AC minimum)."
+    }
+  ]
+}

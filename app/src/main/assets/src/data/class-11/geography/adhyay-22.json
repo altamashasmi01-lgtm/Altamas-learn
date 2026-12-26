@@ -1,0 +1,596 @@
+{
+  "classNumber": 11,
+  "subjectKey": "geography",
+  "adhyayNumber": 22,
+  "labelHi": "अध्याय 22",
+  "labelEn": "Chapter 22",
+  "bookHi": "भूगोल में प्रयोगात्मक कार्य (भाग-1)",
+  "bookEn": "Practical Work in Geography (Part-I)",
+  "sectionHi": "प्रायोगिक अध्याय 2",
+  "sectionEn": "Practical 2",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "मानचित्र मापनी",
+  "titleEn": "Map Scale",
+  "subtitleHi": "कथनात्मक, निरूपक भिन्न (R.F.) व आलेखी मापनी निर्माण व रूपांतरण",
+  "subtitleEn": "Statement, Representative Fraction (R.F.) & Graphical Scale conversions",
+  "summaryHi": "मानचित्र मापनी तीन विधियों—कथनात्मक विधि (1 सेमी = 10 किमी), निरूपक भिन्न (R.F., जैसे 1:1,00,000) और आलेखी/रेखीय मापनी—द्वारा व्यक्त की जाती है।",
+  "summaryEn": "Map scale is expressed in three ways: Statement of Scale (1 cm = 10 km), Representative Fraction (R.F., e.g. 1:100,000), and Graphical/Bar Scale.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "निरूपक भिन्न (R.F.)",
+      "termEn": "Representative Fraction (R.F.)",
+      "meaningHi": "मानचित्र दूरी और धरातल दूरी का ऐसा अनुपात जिसमें दोनों मान एक ही माप (सेमी या इंच) में होते हैं — सर्वव्यापी विधि",
+      "meaningEn": "Fraction expressing map distance to ground distance in identical measure — universally readable"
+    },
+    {
+      "termHi": "कथनात्मक मापनी",
+      "termEn": "Statement of Scale",
+      "meaningHi": "शब्दों में मापनी बताना, जैसे '1 सेंटीमीटर बराबर 5 किलोमीटर'; भाषा व माप प्रणाली पर निर्भर",
+      "meaningEn": "Scale stated in words like '1 cm represents 5 km'; depends on language and measurement system"
+    },
+    {
+      "termHi": "आलेखी/रेखीय मापनी",
+      "termEn": "Graphical / Linear Scale",
+      "meaningHi": "मानचित्र पर बनी विभाजित रेखा (प्राथमिक व द्वितीयक भाग) जो फोटो कॉपी या बड़ा-छोटा करने पर भी सही रहती है",
+      "meaningEn": "Divided bar line on map (primary & secondary divisions) remaining accurate even if map is enlarged/reduced"
+    },
+    {
+      "termHi": "मीट्रिक रूपांतरण",
+      "termEn": "Metric Conversion",
+      "meaningHi": "1 किमी = 1,000 मीटर = 1,00,000 सेंटीमीटर (10⁵ सेमी)",
+      "meaningEn": "1 km = 1,000 m = 100,000 cm"
+    },
+    {
+      "termHi": "इंपीरियल रूपांतरण",
+      "termEn": "Imperial Conversion",
+      "meaningHi": "1 मील = 8 फर्लांग = 1,760 गज = 5,280 फीट = 63,360 इंच",
+      "meaningEn": "1 mile = 8 furlongs = 1,760 yards = 63,360 inches"
+    },
+    {
+      "termHi": "प्राथमिक व गौण विभाजन",
+      "termEn": "Primary & Secondary Divisions",
+      "meaningHi": "रेखीय मापनी में '0' के दाएँ प्राथमिक भाग (बड़ी दूरी) और '0' के बाएँ छोटे उप-भाग (गौण भाग) दिखाते हैं",
+      "meaningEn": "Divisions right of '0' show primary steps; subdivision left of '0' gives fine secondary reading"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "मानचित्र मापनी तीन विधियों—कथनात्मक विधि (1 सेमी = 10 किमी), निरूपक भिन्न (R.F., जैसे 1:1,00,000) और आलेखी/रेखीय मापनी—द्वारा व्यक्त की जाती है।",
+        "पुस्तक संदर्भ: 'भूगोल में प्रयोगात्मक कार्य (भाग-1)' (प्रायोगिक अध्याय 2) के अंतर्गत 'मानचित्र मापनी' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: निरूपक भिन्न (R.F.) — मानचित्र दूरी और धरातल दूरी का ऐसा अनुपात जिसमें दोनों मान एक ही माप (सेमी या इंच) में होते हैं — सर्वव्यापी विधि।",
+        "पूरक सिद्धांत: कथनात्मक मापनी — शब्दों में मापनी बताना, जैसे '1 सेंटीमीटर बराबर 5 किलोमीटर'; भाषा व माप प्रणाली पर निर्भर।"
+      ],
+      "pointsEn": [
+        "Map scale is expressed in three ways: Statement of Scale (1 cm = 10 km), Representative Fraction (R.F., e.g. 1:100,000), and Graphical/Bar Scale.",
+        "Textbook context: Within 'Practical Work in Geography (Part-I)' (Practical 2), 'Map Scale' builds foundational mastery.",
+        "Core concept: Representative Fraction (R.F.) — Fraction expressing map distance to ground distance in identical measure — universally readable.",
+        "Supporting idea: Statement of Scale — Scale stated in words like '1 cm represents 5 km'; depends on language and measurement system."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "कथनात्मक से R.F. सूत्र: R.F. = मानचित्र पर दूरी / धरातल की समान माप वाली दूरी।",
+        "उदाहरण: '1 सेमी = 5 किमी' -> 5 किमी = 5 × 1,00,000 = 5,00,000 सेमी -> R.F. = 1 : 5,00,000।",
+        "उदाहरण: R.F. 1:63,360 -> 1 इंच = 63,360 इंच = 1 मील।",
+        "आलेखी मापनी बनाने के लिए सदैव आसान पूर्णांक रेखा (10 से 15 सेमी या 5-6 इंच) चुननी चाहिए।"
+      ],
+      "pointsEn": [
+        "Conversion rule: R.F. = Map distance ÷ Ground distance (in identical measurement).",
+        "Example: '1 cm = 5 km' -> 5 km = 500,000 cm -> R.F. = 1:500,000.",
+        "Example: R.F. 1:63,360 equals '1 inch to 1 mile'.",
+        "For graphical scales, choose convenient bar lengths (10–15 cm or 5–6 inches) yielding round primary intervals."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "मापनी बड़ी होने पर हर (Denominator) छोटा होता है; 1:50,000 की मापनी 1:2,50,000 से 5 गुना बड़ी है।",
+        "फ़ोटोग्राफी या स्कैनिंग में आकार बदलने पर कथनात्मक व R.F. गलत हो जाते हैं, केवल आलेखी मापनी सही रहती है।",
+        "प्रत्येक रेखीय मापनी के नीचे R.F. स्पष्ट लिखना अनिवार्य है।",
+        "द्वितीयक विभाजन बाएँ सिरे से 0 से बाईं ओर घटते हुए (या 0 से बाएँ बढ़ते) पढ़े जाते हैं।",
+        "सारणी त्वरित बिंदु: 1 सेमी = 1 किमी — R.F. 1 : 1,00,000 (1 × 1,00,000 सेमी); 1 सेमी = 250 मी — R.F. 1 : 25,000 (250 × 100 सेमी); R.F. 1 : 5,00,000 — 1 सेमी = 5 किमी (5,00,000 ÷ 1,00,000); 1 इंच = 1 मील — R.F. 1 : 63,360 (1 × 63,360 इंच)।"
+      ],
+      "pointsEn": [
+        "Smaller denominator means larger scale: 1:50,000 is 5× larger than 1:250,000.",
+        "Graphical scale stays true when maps are photocopied/zoomed, unlike Statement or R.F.",
+        "Always label the R.F. beneath a drawn graphical scale.",
+        "Secondary subdivisions sit left of 0 to measure fractional ground distances.",
+        "Quick table highlight: 1 cm = 1 km — R.F. 1 : 100,000 (1 × 100,000 cm); 1 cm = 250 m — R.F. 1 : 25,000 (250 × 100 cm); R.F. 1 : 500,000 — 1 cm = 5 km (500,000 ÷ 100,000); 1 inch = 1 mile — R.F. 1 : 63,360 (1 × 63,360 inches)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "निरूपक भिन्न (R.F.) — मानचित्र दूरी और धरातल दूरी का ऐसा अनुपात जिसमें दोनों मान एक ही माप (सेमी या इंच) में होते हैं — सर्वव्यापी विधि।",
+        "कथनात्मक मापनी — शब्दों में मापनी बताना, जैसे '1 सेंटीमीटर बराबर 5 किलोमीटर'; भाषा व माप प्रणाली पर निर्भर।",
+        "आलेखी/रेखीय मापनी — मानचित्र पर बनी विभाजित रेखा (प्राथमिक व द्वितीयक भाग) जो फोटो कॉपी या बड़ा-छोटा करने पर भी सही रहती है।",
+        "मीट्रिक रूपांतरण — 1 किमी = 1,000 मीटर = 1,00,000 सेंटीमीटर (10⁵ सेमी)।",
+        "इंपीरियल रूपांतरण — 1 मील = 8 फर्लांग = 1,760 गज = 5,280 फीट = 63,360 इंच।",
+        "प्राथमिक व गौण विभाजन — रेखीय मापनी में '0' के दाएँ प्राथमिक भाग (बड़ी दूरी) और '0' के बाएँ छोटे उप-भाग (गौण भाग) दिखाते हैं।"
+      ],
+      "pointsEn": [
+        "Representative Fraction (R.F.) — Fraction expressing map distance to ground distance in identical measure — universally readable.",
+        "Statement of Scale — Scale stated in words like '1 cm represents 5 km'; depends on language and measurement system.",
+        "Graphical / Linear Scale — Divided bar line on map (primary & secondary divisions) remaining accurate even if map is enlarged/reduced.",
+        "Metric Conversion — 1 km = 1,000 m = 100,000 cm.",
+        "Imperial Conversion — 1 mile = 8 furlongs = 1,760 yards = 63,360 inches.",
+        "Primary & Secondary Divisions — Divisions right of '0' show primary steps; subdivision left of '0' gives fine secondary reading."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "प्रायोगिक अभ्यास: R.F. 1:50,000 के लिए किलोमीटर व मीटर पढ़ने वाली 12 सेमी की आलेखी मापनी बनाएँ।",
+        "गणना अभ्यास: '2 सेमी = 1 किमी' और '1 इंच = 4 मील' को R.F. में बदलें (1:50,000 व 1:2,53,440)।",
+        "कागज पर समान दूरी के प्राइमरी हिस्से खींचने हेतु न्यून कोण रेखा विभाजन विधि प्रयोग करें।",
+        "वाइवा टिप: 'किस मापनी पर फोटो कॉपी का असर नहीं होता?' — उत्तर: आलेखी मापनी।"
+      ],
+      "pointsEn": [
+        "Lab exercise: Construct a 12 cm graphical scale for R.F. 1:50,000 reading kilometres and metres.",
+        "Calculation drill: Convert '2 cm = 1 km' (R.F. 1:50,000) and '1 inch = 4 miles' (R.F. 1:253,440).",
+        "Use acute-angle parallel-line geometry to divide bar lengths cleanly.",
+        "Viva tip: Graphical scale remains valid under photographic enlargement/reduction."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "मापनी रूपांतरण सूत्र सारणी",
+      "titleEn": "Map Scale Conversion Quick Reference",
+      "headersHi": [
+        "दी गई मापनी",
+        "रूपांतरित मान",
+        "गणना सूत्र"
+      ],
+      "headersEn": [
+        "Given Scale",
+        "Converted Value",
+        "Formula"
+      ],
+      "rowsHi": [
+        [
+          "1 सेमी = 1 किमी",
+          "R.F. 1 : 1,00,000",
+          "1 × 1,00,000 सेमी"
+        ],
+        [
+          "1 सेमी = 250 मी",
+          "R.F. 1 : 25,000",
+          "250 × 100 सेमी"
+        ],
+        [
+          "R.F. 1 : 5,00,000",
+          "1 सेमी = 5 किमी",
+          "5,00,000 ÷ 1,00,000"
+        ],
+        [
+          "1 इंच = 1 मील",
+          "R.F. 1 : 63,360",
+          "1 × 63,360 इंच"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "1 cm = 1 km",
+          "R.F. 1 : 100,000",
+          "1 × 100,000 cm"
+        ],
+        [
+          "1 cm = 250 m",
+          "R.F. 1 : 25,000",
+          "250 × 100 cm"
+        ],
+        [
+          "R.F. 1 : 500,000",
+          "1 cm = 5 km",
+          "500,000 ÷ 100,000"
+        ],
+        [
+          "1 inch = 1 mile",
+          "R.F. 1 : 63,360",
+          "1 × 63,360 inches"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'मानचित्र मापनी' अध्याय के संदर्भ में 'निरूपक भिन्न (R.F.)' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Representative Fraction (R.F.)' in the context of 'Map Scale'.",
+      "answerHi": "निरूपक भिन्न (R.F.): मानचित्र दूरी और धरातल दूरी का ऐसा अनुपात जिसमें दोनों मान एक ही माप (सेमी या इंच) में होते हैं — सर्वव्यापी विधि।",
+      "answerEn": "Representative Fraction (R.F.): Fraction expressing map distance to ground distance in identical measure — universally readable."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'कथनात्मक मापनी' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Statement of Scale'?",
+      "answerHi": "कथनात्मक मापनी: शब्दों में मापनी बताना, जैसे '1 सेंटीमीटर बराबर 5 किलोमीटर'; भाषा व माप प्रणाली पर निर्भर।",
+      "answerEn": "Statement of Scale: Scale stated in words like '1 cm represents 5 km'; depends on language and measurement system."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'मानचित्र मापनी' में 'आलेखी/रेखीय मापनी' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Graphical / Linear Scale' in 'Map Scale' in one sentence.",
+      "answerHi": "आलेखी/रेखीय मापनी का अर्थ मानचित्र पर बनी विभाजित रेखा (प्राथमिक व द्वितीयक भाग) जो फोटो कॉपी या बड़ा-छोटा करने पर भी सही रहती है है।",
+      "answerEn": "Graphical / Linear Scale refers to Divided bar line on map (primary & secondary divisions) remaining accurate even if map is enlarged/reduced."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'मीट्रिक रूपांतरण' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Metric Conversion' used?",
+      "answerHi": "मीट्रिक रूपांतरण: 1 किमी = 1,000 मीटर = 1,00,000 सेंटीमीटर (10⁵ सेमी)।",
+      "answerEn": "Metric Conversion: 1 km = 1,000 m = 100,000 cm."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'मानचित्र मापनी' में 'निरूपक भिन्न (R.F.)' और 'कथनात्मक मापनी' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Representative Fraction (R.F.)' and 'Statement of Scale' in 'Map Scale'.",
+      "answerHi": "(1) निरूपक भिन्न (R.F.): मानचित्र दूरी और धरातल दूरी का ऐसा अनुपात जिसमें दोनों मान एक ही माप (सेमी या इंच) में होते हैं — सर्वव्यापी विधि। (2) कथनात्मक मापनी: शब्दों में मापनी बताना, जैसे '1 सेंटीमीटर बराबर 5 किलोमीटर'; भाषा व माप प्रणाली पर निर्भर। (3) कथनात्मक से R.F. सूत्र: R.F. = मानचित्र पर दूरी / धरातल की समान माप वाली दूरी।",
+      "answerEn": "(1) Representative Fraction (R.F.): Fraction expressing map distance to ground distance in identical measure — universally readable. (2) Statement of Scale: Scale stated in words like '1 cm represents 5 km'; depends on language and measurement system. (3) Conversion rule: R.F. = Map distance ÷ Ground distance (in identical measurement)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'आलेखी/रेखीय मापनी' तथा 'इंपीरियल रूपांतरण' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Graphical / Linear Scale' and 'Imperial Conversion'.",
+      "answerHi": "(1) आलेखी/रेखीय मापनी: मानचित्र पर बनी विभाजित रेखा (प्राथमिक व द्वितीयक भाग) जो फोटो कॉपी या बड़ा-छोटा करने पर भी सही रहती है। (2) इंपीरियल रूपांतरण: 1 मील = 8 फर्लांग = 1,760 गज = 5,280 फीट = 63,360 इंच। (3) व्यावहारिक पक्ष: मापनी बड़ी होने पर हर (Denominator) छोटा होता है; 1:50,000 की मापनी 1:2,50,000 से 5 गुना बड़ी है।",
+      "answerEn": "(1) Graphical / Linear Scale: Divided bar line on map (primary & secondary divisions) remaining accurate even if map is enlarged/reduced. (2) Imperial Conversion: 1 mile = 8 furlongs = 1,760 yards = 63,360 inches. (3) Practical relevance: Smaller denominator means larger scale: 1:50,000 is 5× larger than 1:250,000."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'मानचित्र मापनी' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Map Scale' in three points.",
+      "answerHi": "(1) मापनी बड़ी होने पर हर (Denominator) छोटा होता है; 1:50,000 की मापनी 1:2,50,000 से 5 गुना बड़ी है। (2) फ़ोटोग्राफी या स्कैनिंग में आकार बदलने पर कथनात्मक व R.F. गलत हो जाते हैं, केवल आलेखी मापनी सही रहती है। (3) प्रत्येक रेखीय मापनी के नीचे R.F. स्पष्ट लिखना अनिवार्य है।",
+      "answerEn": "(1) Smaller denominator means larger scale: 1:50,000 is 5× larger than 1:250,000. (2) Graphical scale stays true when maps are photocopied/zoomed, unlike Statement or R.F. (3) Always label the R.F. beneath a drawn graphical scale."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'मानचित्र मापनी' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Map Scale'.",
+      "answerHi": "(1) प्रायोगिक अभ्यास: R.F. 1:50,000 के लिए किलोमीटर व मीटर पढ़ने वाली 12 सेमी की आलेखी मापनी बनाएँ। (2) गणना अभ्यास: '2 सेमी = 1 किमी' और '1 इंच = 4 मील' को R.F. में बदलें (1:50,000 व 1:2,53,440)। (3) कागज पर समान दूरी के प्राइमरी हिस्से खींचने हेतु न्यून कोण रेखा विभाजन विधि प्रयोग करें।",
+      "answerEn": "(1) Lab exercise: Construct a 12 cm graphical scale for R.F. 1:50,000 reading kilometres and metres. (2) Calculation drill: Convert '2 cm = 1 km' (R.F. 1:50,000) and '1 inch = 4 miles' (R.F. 1:253,440). (3) Use acute-angle parallel-line geometry to divide bar lengths cleanly."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'मानचित्र मापनी' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Map Scale'.",
+      "answerHi": "मानचित्र मापनी तीन विधियों—कथनात्मक विधि (1 सेमी = 10 किमी), निरूपक भिन्न (R.F., जैसे 1:1,00,000) और आलेखी/रेखीय मापनी—द्वारा व्यक्त की जाती है। मुख्य घटक: (1) कथनात्मक से R.F. सूत्र: R.F. = मानचित्र पर दूरी / धरातल की समान माप वाली दूरी। (2) उदाहरण: '1 सेमी = 5 किमी' -> 5 किमी = 5 × 1,00,000 = 5,00,000 सेमी -> R.F. = 1 : 5,00,000। (3) उदाहरण: R.F. 1:63,360 -> 1 इंच = 63,360 इंच = 1 मील। (4) आलेखी मापनी बनाने के लिए सदैव आसान पूर्णांक रेखा (10 से 15 सेमी या 5-6 इंच) चुननी चाहिए। तुलनात्मक सारणी के अनुसार: 1 सेमी = 1 किमी — R.F. 1 : 1,00,000 (1 × 1,00,000 सेमी); 1 सेमी = 250 मी — R.F. 1 : 25,000 (250 × 100 सेमी); R.F. 1 : 5,00,000 — 1 सेमी = 5 किमी (5,00,000 ÷ 1,00,000); 1 इंच = 1 मील — R.F. 1 : 63,360 (1 × 63,360 इंच)।",
+      "answerEn": "Map scale is expressed in three ways: Statement of Scale (1 cm = 10 km), Representative Fraction (R.F., e.g. 1:100,000), and Graphical/Bar Scale. Core components: (1) Conversion rule: R.F. = Map distance ÷ Ground distance (in identical measurement). (2) Example: '1 cm = 5 km' -> 5 km = 500,000 cm -> R.F. = 1:500,000. (3) Example: R.F. 1:63,360 equals '1 inch to 1 mile'. (4) For graphical scales, choose convenient bar lengths (10–15 cm or 5–6 inches) yielding round primary intervals. Key comparison: 1 cm = 1 km — R.F. 1 : 100,000 (1 × 100,000 cm); 1 cm = 250 m — R.F. 1 : 25,000 (250 × 100 cm); R.F. 1 : 500,000 — 1 cm = 5 km (500,000 ÷ 100,000); 1 inch = 1 mile — R.F. 1 : 63,360 (1 × 63,360 inches)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'मानचित्र मापनी' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Map Scale' with examples.",
+      "answerHi": "तुलनात्मक विवरण (मापनी रूपांतरण सूत्र सारणी): 1 सेमी = 1 किमी — R.F. 1 : 1,00,000 (1 × 1,00,000 सेमी); 1 सेमी = 250 मी — R.F. 1 : 25,000 (250 × 100 सेमी); R.F. 1 : 5,00,000 — 1 सेमी = 5 किमी (5,00,000 ÷ 1,00,000); 1 इंच = 1 मील — R.F. 1 : 63,360 (1 × 63,360 इंच)। इसके अतिरिक्त मीट्रिक रूपांतरण (1 किमी = 1,000 मीटर = 1,00,000 सेंटीमीटर (10⁵ सेमी)) तथा प्राथमिक व गौण विभाजन (रेखीय मापनी में '0' के दाएँ प्राथमिक भाग (बड़ी दूरी) और '0' के बाएँ छोटे उप-भाग (गौण भाग) दिखाते हैं) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Map Scale Conversion Quick Reference): 1 cm = 1 km — R.F. 1 : 100,000 (1 × 100,000 cm); 1 cm = 250 m — R.F. 1 : 25,000 (250 × 100 cm); R.F. 1 : 500,000 — 1 cm = 5 km (500,000 ÷ 100,000); 1 inch = 1 mile — R.F. 1 : 63,360 (1 × 63,360 inches). Furthermore, Metric Conversion (1 km = 1,000 m = 100,000 cm) and Primary & Secondary Divisions (Divisions right of '0' show primary steps; subdivision left of '0' gives fine secondary reading) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'मानचित्र मापनी' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Map Scale' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) मापनी बड़ी होने पर हर (Denominator) छोटा होता है; 1:50,000 की मापनी 1:2,50,000 से 5 गुना बड़ी है। (2) फ़ोटोग्राफी या स्कैनिंग में आकार बदलने पर कथनात्मक व R.F. गलत हो जाते हैं, केवल आलेखी मापनी सही रहती है। (3) प्रत्येक रेखीय मापनी के नीचे R.F. स्पष्ट लिखना अनिवार्य है। (4) इंपीरियल रूपांतरण: 1 मील = 8 फर्लांग = 1,760 गज = 5,280 फीट = 63,360 इंच। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Smaller denominator means larger scale: 1:50,000 is 5× larger than 1:250,000. (2) Graphical scale stays true when maps are photocopied/zoomed, unlike Statement or R.F. (3) Always label the R.F. beneath a drawn graphical scale. (4) Imperial Conversion: 1 mile = 8 furlongs = 1,760 yards = 63,360 inches. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'मानचित्र मापनी' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Map Scale'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) प्रायोगिक अभ्यास: R.F. 1:50,000 के लिए किलोमीटर व मीटर पढ़ने वाली 12 सेमी की आलेखी मापनी बनाएँ। (2) गणना अभ्यास: '2 सेमी = 1 किमी' और '1 इंच = 4 मील' को R.F. में बदलें (1:50,000 व 1:2,53,440)। (3) कागज पर समान दूरी के प्राइमरी हिस्से खींचने हेतु न्यून कोण रेखा विभाजन विधि प्रयोग करें। (4) वाइवा टिप: 'किस मापनी पर फोटो कॉपी का असर नहीं होता?' — उत्तर: आलेखी मापनी। मौखिकी हेतु सभी मुख्य शब्द (निरूपक भिन्न (R.F.), कथनात्मक मापनी, आलेखी/रेखीय मापनी) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Lab exercise: Construct a 12 cm graphical scale for R.F. 1:50,000 reading kilometres and metres. (2) Calculation drill: Convert '2 cm = 1 km' (R.F. 1:50,000) and '1 inch = 4 miles' (R.F. 1:253,440). (3) Use acute-angle parallel-line geometry to divide bar lengths cleanly. (4) Viva tip: Graphical scale remains valid under photographic enlargement/reduction. Keep core terms (Representative Fraction (R.F.), Statement of Scale, Graphical / Linear Scale) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'मानचित्र मापनी' के अंतर्गत किसका अर्थ \"मानचित्र दूरी और धरातल दूरी का ऐसा अनुपात जिसमें दोनों मान एक ही माप (सेमी या इंच) में होते हैं — सर्वव्यापी विधि\" है?",
+      "questionEn": "Under 'Map Scale', which concept means \"Fraction expressing map distance to ground distance in identical measure — universally readable\"?",
+      "optionsHi": [
+        "कथनात्मक मापनी",
+        "आलेखी/रेखीय मापनी",
+        "निरूपक भिन्न (R.F.)",
+        "मीट्रिक रूपांतरण"
+      ],
+      "optionsEn": [
+        "Statement of Scale",
+        "Graphical / Linear Scale",
+        "Representative Fraction (R.F.)",
+        "Metric Conversion"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "निरूपक भिन्न (R.F.): मानचित्र दूरी और धरातल दूरी का ऐसा अनुपात जिसमें दोनों मान एक ही माप (सेमी या इंच) में होते हैं — सर्वव्यापी विधि।",
+      "explanationEn": "Representative Fraction (R.F.): Fraction expressing map distance to ground distance in identical measure — universally readable."
+    },
+    {
+      "id": 2,
+      "questionHi": "'मानचित्र मापनी' के अंतर्गत किसका अर्थ \"शब्दों में मापनी बताना, जैसे '1 सेंटीमीटर बराबर 5 किलोमीटर'; भाषा व माप प्रणाली पर निर्भर\" है?",
+      "questionEn": "Under 'Map Scale', which concept means \"Scale stated in words like '1 cm represents 5 km'; depends on language and measurement system\"?",
+      "optionsHi": [
+        "आलेखी/रेखीय मापनी",
+        "मीट्रिक रूपांतरण",
+        "इंपीरियल रूपांतरण",
+        "कथनात्मक मापनी"
+      ],
+      "optionsEn": [
+        "Graphical / Linear Scale",
+        "Metric Conversion",
+        "Imperial Conversion",
+        "Statement of Scale"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "कथनात्मक मापनी: शब्दों में मापनी बताना, जैसे '1 सेंटीमीटर बराबर 5 किलोमीटर'; भाषा व माप प्रणाली पर निर्भर।",
+      "explanationEn": "Statement of Scale: Scale stated in words like '1 cm represents 5 km'; depends on language and measurement system."
+    },
+    {
+      "id": 3,
+      "questionHi": "'मानचित्र मापनी' के अंतर्गत किसका अर्थ \"मानचित्र पर बनी विभाजित रेखा (प्राथमिक व द्वितीयक भाग) जो फोटो कॉपी या बड़ा-छोटा करने पर भी सही रहती है\" है?",
+      "questionEn": "Under 'Map Scale', which concept means \"Divided bar line on map (primary & secondary divisions) remaining accurate even if map is enlarged/reduced\"?",
+      "optionsHi": [
+        "आलेखी/रेखीय मापनी",
+        "मीट्रिक रूपांतरण",
+        "इंपीरियल रूपांतरण",
+        "प्राथमिक व गौण विभाजन"
+      ],
+      "optionsEn": [
+        "Graphical / Linear Scale",
+        "Metric Conversion",
+        "Imperial Conversion",
+        "Primary & Secondary Divisions"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "आलेखी/रेखीय मापनी: मानचित्र पर बनी विभाजित रेखा (प्राथमिक व द्वितीयक भाग) जो फोटो कॉपी या बड़ा-छोटा करने पर भी सही रहती है।",
+      "explanationEn": "Graphical / Linear Scale: Divided bar line on map (primary & secondary divisions) remaining accurate even if map is enlarged/reduced."
+    },
+    {
+      "id": 4,
+      "questionHi": "'मानचित्र मापनी' के अंतर्गत किसका अर्थ \"1 किमी = 1,000 मीटर = 1,00,000 सेंटीमीटर (10⁵ सेमी)\" है?",
+      "questionEn": "Under 'Map Scale', which concept means \"1 km = 1,000 m = 100,000 cm\"?",
+      "optionsHi": [
+        "इंपीरियल रूपांतरण",
+        "मीट्रिक रूपांतरण",
+        "प्राथमिक व गौण विभाजन",
+        "निरूपक भिन्न (R.F.)"
+      ],
+      "optionsEn": [
+        "Imperial Conversion",
+        "Metric Conversion",
+        "Primary & Secondary Divisions",
+        "Representative Fraction (R.F.)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "मीट्रिक रूपांतरण: 1 किमी = 1,000 मीटर = 1,00,000 सेंटीमीटर (10⁵ सेमी)।",
+      "explanationEn": "Metric Conversion: 1 km = 1,000 m = 100,000 cm."
+    },
+    {
+      "id": 5,
+      "questionHi": "'मानचित्र मापनी' के अंतर्गत किसका अर्थ \"1 मील = 8 फर्लांग = 1,760 गज = 5,280 फीट = 63,360 इंच\" है?",
+      "questionEn": "Under 'Map Scale', which concept means \"1 mile = 8 furlongs = 1,760 yards = 63,360 inches\"?",
+      "optionsHi": [
+        "प्राथमिक व गौण विभाजन",
+        "निरूपक भिन्न (R.F.)",
+        "इंपीरियल रूपांतरण",
+        "कथनात्मक मापनी"
+      ],
+      "optionsEn": [
+        "Primary & Secondary Divisions",
+        "Representative Fraction (R.F.)",
+        "Imperial Conversion",
+        "Statement of Scale"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "इंपीरियल रूपांतरण: 1 मील = 8 फर्लांग = 1,760 गज = 5,280 फीट = 63,360 इंच।",
+      "explanationEn": "Imperial Conversion: 1 mile = 8 furlongs = 1,760 yards = 63,360 inches."
+    },
+    {
+      "id": 6,
+      "questionHi": "'मानचित्र मापनी' के अंतर्गत किसका अर्थ \"रेखीय मापनी में '0' के दाएँ प्राथमिक भाग (बड़ी दूरी) और '0' के बाएँ छोटे उप-भाग (गौण भाग) दिखाते हैं\" है?",
+      "questionEn": "Under 'Map Scale', which concept means \"Divisions right of '0' show primary steps; subdivision left of '0' gives fine secondary reading\"?",
+      "optionsHi": [
+        "निरूपक भिन्न (R.F.)",
+        "कथनात्मक मापनी",
+        "आलेखी/रेखीय मापनी",
+        "प्राथमिक व गौण विभाजन"
+      ],
+      "optionsEn": [
+        "Representative Fraction (R.F.)",
+        "Statement of Scale",
+        "Graphical / Linear Scale",
+        "Primary & Secondary Divisions"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "प्राथमिक व गौण विभाजन: रेखीय मापनी में '0' के दाएँ प्राथमिक भाग (बड़ी दूरी) और '0' के बाएँ छोटे उप-भाग (गौण भाग) दिखाते हैं।",
+      "explanationEn": "Primary & Secondary Divisions: Divisions right of '0' show primary steps; subdivision left of '0' gives fine secondary reading."
+    },
+    {
+      "id": 7,
+      "questionHi": "'निरूपक भिन्न (R.F.)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Representative Fraction (R.F.)'?",
+      "optionsHi": [
+        "मानचित्र दूरी और धरातल दूरी का ऐसा अनुपात जिसमें दोनों मान एक ही माप (सेमी या इंच) में होते हैं — सर्वव्यापी विधि",
+        "शब्दों में मापनी बताना, जैसे '1 सेंटीमीटर बराबर 5 किलोमीटर'; भाषा व माप प्रणाली पर निर्भर",
+        "मानचित्र पर बनी विभाजित रेखा (प्राथमिक व द्वितीयक भाग) जो फोटो कॉपी या बड़ा-छोटा करने पर भी सही रहती है",
+        "1 किमी = 1,000 मीटर = 1,00,000 सेंटीमीटर (10⁵ सेमी)"
+      ],
+      "optionsEn": [
+        "Fraction expressing map distance to ground distance in identical measure — universally readable",
+        "Scale stated in words like '1 cm represents 5 km'; depends on language and measurement system",
+        "Divided bar line on map (primary & secondary divisions) remaining accurate even if map is enlarged/reduced",
+        "1 km = 1,000 m = 100,000 cm"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: निरूपक भिन्न (R.F.) का तात्पर्य मानचित्र दूरी और धरातल दूरी का ऐसा अनुपात जिसमें दोनों मान एक ही माप (सेमी या इंच) में होते हैं — सर्वव्यापी विधि है।",
+      "explanationEn": "Correct: Representative Fraction (R.F.) means Fraction expressing map distance to ground distance in identical measure — universally readable."
+    },
+    {
+      "id": 8,
+      "questionHi": "'कथनात्मक मापनी' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Statement of Scale'?",
+      "optionsHi": [
+        "मानचित्र पर बनी विभाजित रेखा (प्राथमिक व द्वितीयक भाग) जो फोटो कॉपी या बड़ा-छोटा करने पर भी सही रहती है",
+        "शब्दों में मापनी बताना, जैसे '1 सेंटीमीटर बराबर 5 किलोमीटर'; भाषा व माप प्रणाली पर निर्भर",
+        "1 किमी = 1,000 मीटर = 1,00,000 सेंटीमीटर (10⁵ सेमी)",
+        "1 मील = 8 फर्लांग = 1,760 गज = 5,280 फीट = 63,360 इंच"
+      ],
+      "optionsEn": [
+        "Divided bar line on map (primary & secondary divisions) remaining accurate even if map is enlarged/reduced",
+        "Scale stated in words like '1 cm represents 5 km'; depends on language and measurement system",
+        "1 km = 1,000 m = 100,000 cm",
+        "1 mile = 8 furlongs = 1,760 yards = 63,360 inches"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: कथनात्मक मापनी का तात्पर्य शब्दों में मापनी बताना, जैसे '1 सेंटीमीटर बराबर 5 किलोमीटर'; भाषा व माप प्रणाली पर निर्भर है।",
+      "explanationEn": "Correct: Statement of Scale means Scale stated in words like '1 cm represents 5 km'; depends on language and measurement system."
+    },
+    {
+      "id": 9,
+      "questionHi": "'आलेखी/रेखीय मापनी' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Graphical / Linear Scale'?",
+      "optionsHi": [
+        "1 किमी = 1,000 मीटर = 1,00,000 सेंटीमीटर (10⁵ सेमी)",
+        "1 मील = 8 फर्लांग = 1,760 गज = 5,280 फीट = 63,360 इंच",
+        "मानचित्र पर बनी विभाजित रेखा (प्राथमिक व द्वितीयक भाग) जो फोटो कॉपी या बड़ा-छोटा करने पर भी सही रहती है",
+        "रेखीय मापनी में '0' के दाएँ प्राथमिक भाग (बड़ी दूरी) और '0' के बाएँ छोटे उप-भाग (गौण भाग) दिखाते हैं"
+      ],
+      "optionsEn": [
+        "1 km = 1,000 m = 100,000 cm",
+        "1 mile = 8 furlongs = 1,760 yards = 63,360 inches",
+        "Divided bar line on map (primary & secondary divisions) remaining accurate even if map is enlarged/reduced",
+        "Divisions right of '0' show primary steps; subdivision left of '0' gives fine secondary reading"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: आलेखी/रेखीय मापनी का तात्पर्य मानचित्र पर बनी विभाजित रेखा (प्राथमिक व द्वितीयक भाग) जो फोटो कॉपी या बड़ा-छोटा करने पर भी सही रहती है है।",
+      "explanationEn": "Correct: Graphical / Linear Scale means Divided bar line on map (primary & secondary divisions) remaining accurate even if map is enlarged/reduced."
+    },
+    {
+      "id": 10,
+      "questionHi": "'मीट्रिक रूपांतरण' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Metric Conversion'?",
+      "optionsHi": [
+        "1 मील = 8 फर्लांग = 1,760 गज = 5,280 फीट = 63,360 इंच",
+        "रेखीय मापनी में '0' के दाएँ प्राथमिक भाग (बड़ी दूरी) और '0' के बाएँ छोटे उप-भाग (गौण भाग) दिखाते हैं",
+        "मानचित्र दूरी और धरातल दूरी का ऐसा अनुपात जिसमें दोनों मान एक ही माप (सेमी या इंच) में होते हैं — सर्वव्यापी विधि",
+        "1 किमी = 1,000 मीटर = 1,00,000 सेंटीमीटर (10⁵ सेमी)"
+      ],
+      "optionsEn": [
+        "1 mile = 8 furlongs = 1,760 yards = 63,360 inches",
+        "Divisions right of '0' show primary steps; subdivision left of '0' gives fine secondary reading",
+        "Fraction expressing map distance to ground distance in identical measure — universally readable",
+        "1 km = 1,000 m = 100,000 cm"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: मीट्रिक रूपांतरण का तात्पर्य 1 किमी = 1,000 मीटर = 1,00,000 सेंटीमीटर (10⁵ सेमी) है।",
+      "explanationEn": "Correct: Metric Conversion means 1 km = 1,000 m = 100,000 cm."
+    },
+    {
+      "id": 11,
+      "questionHi": "'इंपीरियल रूपांतरण' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Imperial Conversion'?",
+      "optionsHi": [
+        "1 मील = 8 फर्लांग = 1,760 गज = 5,280 फीट = 63,360 इंच",
+        "रेखीय मापनी में '0' के दाएँ प्राथमिक भाग (बड़ी दूरी) और '0' के बाएँ छोटे उप-भाग (गौण भाग) दिखाते हैं",
+        "मानचित्र दूरी और धरातल दूरी का ऐसा अनुपात जिसमें दोनों मान एक ही माप (सेमी या इंच) में होते हैं — सर्वव्यापी विधि",
+        "शब्दों में मापनी बताना, जैसे '1 सेंटीमीटर बराबर 5 किलोमीटर'; भाषा व माप प्रणाली पर निर्भर"
+      ],
+      "optionsEn": [
+        "1 mile = 8 furlongs = 1,760 yards = 63,360 inches",
+        "Divisions right of '0' show primary steps; subdivision left of '0' gives fine secondary reading",
+        "Fraction expressing map distance to ground distance in identical measure — universally readable",
+        "Scale stated in words like '1 cm represents 5 km'; depends on language and measurement system"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: इंपीरियल रूपांतरण का तात्पर्य 1 मील = 8 फर्लांग = 1,760 गज = 5,280 फीट = 63,360 इंच है।",
+      "explanationEn": "Correct: Imperial Conversion means 1 mile = 8 furlongs = 1,760 yards = 63,360 inches."
+    },
+    {
+      "id": 12,
+      "questionHi": "'मानचित्र मापनी' की मुख्य सारणी के अनुसार \"R.F. 1 : 1,00,000 — 1 × 1,00,000 सेमी\" किससे जुड़ा है?",
+      "questionEn": "According to 'Map Scale' summary, which matches \"R.F. 1 : 100,000 — 1 × 100,000 cm\"?",
+      "optionsHi": [
+        "1 सेमी = 250 मी",
+        "R.F. 1 : 5,00,000",
+        "1 सेमी = 1 किमी",
+        "1 इंच = 1 मील"
+      ],
+      "optionsEn": [
+        "1 cm = 250 m",
+        "R.F. 1 : 500,000",
+        "1 cm = 1 km",
+        "1 inch = 1 mile"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार 1 सेमी = 1 किमी की विशेषता 'R.F. 1 : 1,00,000' (1 × 1,00,000 सेमी) है।",
+      "explanationEn": "From the table, 1 cm = 1 km corresponds to 'R.F. 1 : 100,000' (1 × 100,000 cm)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'मानचित्र मापनी' की मुख्य सारणी के अनुसार \"R.F. 1 : 25,000 — 250 × 100 सेमी\" किससे जुड़ा है?",
+      "questionEn": "According to 'Map Scale' summary, which matches \"R.F. 1 : 25,000 — 250 × 100 cm\"?",
+      "optionsHi": [
+        "R.F. 1 : 5,00,000",
+        "1 इंच = 1 मील",
+        "1 सेमी = 1 किमी",
+        "1 सेमी = 250 मी"
+      ],
+      "optionsEn": [
+        "R.F. 1 : 500,000",
+        "1 inch = 1 mile",
+        "1 cm = 1 km",
+        "1 cm = 250 m"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार 1 सेमी = 250 मी की विशेषता 'R.F. 1 : 25,000' (250 × 100 सेमी) है।",
+      "explanationEn": "From the table, 1 cm = 250 m corresponds to 'R.F. 1 : 25,000' (250 × 100 cm)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'मानचित्र मापनी' की मुख्य सारणी के अनुसार \"1 सेमी = 5 किमी — 5,00,000 ÷ 1,00,000\" किससे जुड़ा है?",
+      "questionEn": "According to 'Map Scale' summary, which matches \"1 cm = 5 km — 500,000 ÷ 100,000\"?",
+      "optionsHi": [
+        "R.F. 1 : 5,00,000",
+        "1 इंच = 1 मील",
+        "1 सेमी = 1 किमी",
+        "1 सेमी = 250 मी"
+      ],
+      "optionsEn": [
+        "R.F. 1 : 500,000",
+        "1 inch = 1 mile",
+        "1 cm = 1 km",
+        "1 cm = 250 m"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार R.F. 1 : 5,00,000 की विशेषता '1 सेमी = 5 किमी' (5,00,000 ÷ 1,00,000) है।",
+      "explanationEn": "From the table, R.F. 1 : 500,000 corresponds to '1 cm = 5 km' (500,000 ÷ 100,000)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'मानचित्र मापनी' की मुख्य सारणी के अनुसार \"R.F. 1 : 63,360 — 1 × 63,360 इंच\" किससे जुड़ा है?",
+      "questionEn": "According to 'Map Scale' summary, which matches \"R.F. 1 : 63,360 — 1 × 63,360 inches\"?",
+      "optionsHi": [
+        "1 सेमी = 1 किमी",
+        "1 इंच = 1 मील",
+        "1 सेमी = 250 मी",
+        "R.F. 1 : 5,00,000"
+      ],
+      "optionsEn": [
+        "1 cm = 1 km",
+        "1 inch = 1 mile",
+        "1 cm = 250 m",
+        "R.F. 1 : 500,000"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार 1 इंच = 1 मील की विशेषता 'R.F. 1 : 63,360' (1 × 63,360 इंच) है।",
+      "explanationEn": "From the table, 1 inch = 1 mile corresponds to 'R.F. 1 : 63,360' (1 × 63,360 inches)."
+    }
+  ]
+}

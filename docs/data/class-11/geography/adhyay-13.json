@@ -1,0 +1,594 @@
+{
+  "classNumber": 11,
+  "subjectKey": "geography",
+  "adhyayNumber": 13,
+  "labelHi": "अध्याय 13",
+  "labelEn": "Chapter 13",
+  "bookHi": "भौतिक भूगोल के मूल सिद्धांत",
+  "bookEn": "Fundamentals of Physical Geography",
+  "sectionHi": "महासागरीय संचलन",
+  "sectionEn": "Ocean Movements",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "महासागरीय जल संचलन",
+  "titleEn": "Movements of Ocean Water",
+  "subtitleHi": "तरंगें, ज्वार-भाटा (बृहत् व लघु) तथा गर्म व ठंडी महासागरीय धाराएँ",
+  "subtitleEn": "Waves, tides (spring & neap) and warm & cold ocean currents",
+  "summaryHi": "महासागरीय जल सदैव गतिशील रहता है। तरंगें पवन से, ज्वार-भाटा सूर्य-चंद्रमा के गुरुत्वाकर्षण व अपकेंद्रीय बल से, तथा महासागरीय धाराएँ ग्रहीय पवनों, लवणता, तापमान व कोरिऑलिस बल से उत्पन्न होती हैं।",
+  "summaryEn": "Ocean water moves constantly through waves (driven by wind), tides (driven by lunar-solar gravity and centrifugal force), and ocean currents (driven by planetary winds, density, and Coriolis force).",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "तरंग आयाम व तरंगदैर्ध्य",
+      "termEn": "Wave Amplitude & Wavelength",
+      "meaningHi": "दो क्रमिक शिखरों के बीच की क्षैतिज दूरी तरंगदैर्ध्य व मध्य से शिखर की ऊँचाई आयाम है",
+      "meaningEn": "Horizontal distance between successive crests is wavelength; half wave height is amplitude"
+    },
+    {
+      "termHi": "ज्वार-भाटा (Tide)",
+      "termEn": "Tide",
+      "meaningHi": "सूर्य व चंद्रमा के आकर्षण से दिन में एक या दो बार सागरीय जलस्तर का उठना-गिरना",
+      "meaningEn": "Periodic rise and fall of sea level driven by Moon's and Sun's gravitational pull"
+    },
+    {
+      "termHi": "बृहत् ज्वार (Spring Tide)",
+      "termEn": "Spring Tide",
+      "meaningHi": "पूर्णिमा व अमावस्या को सूर्य, पृथ्वी, चंद्रमा के एक सीध (सिजिगी) में आने पर सबसे ऊँचा ज्वार",
+      "meaningEn": "Exceptionally high tide during full/new moon when Sun, Earth, and Moon align"
+    },
+    {
+      "termHi": "लघु ज्वार (Neap Tide)",
+      "termEn": "Neap Tide",
+      "meaningHi": "शुक्ल व कृष्ण सप्तमी/अष्टमी को सूर्य-पृथ्वी-चंद्रमा के समकोण पर आने से धीमा ज्वार",
+      "meaningEn": "Moderate tide at quarter moons when Sun and Moon sit at right angles to Earth"
+    },
+    {
+      "termHi": "गर्म धारा (Warm Current)",
+      "termEn": "Warm Current",
+      "meaningHi": "निम्न अक्षांशों (विषुवत) से उच्च अक्षांशों की ओर जाने वाली धाराएँ (जैसे गल्फ स्ट्रीम, क्यूरोशियो)",
+      "meaningEn": "Currents flowing poleward from tropics (e.g., Gulf Stream, Kuroshio)"
+    },
+    {
+      "termHi": "ठंडी धारा (Cold Current)",
+      "termEn": "Cold Current",
+      "meaningHi": "उच्च अक्षांशों से विषुवत की ओर जाने वाली धाराएँ (जैसे लैब्राडोर, हम्बोल्ट/पेरू, बेंगुएला)",
+      "meaningEn": "Currents flowing equatorward from high latitudes (e.g., Labrador, Peru, Benguela)"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "महासागरीय जल सदैव गतिशील रहता है। तरंगें पवन से, ज्वार-भाटा सूर्य-चंद्रमा के गुरुत्वाकर्षण व अपकेंद्रीय बल से, तथा महासागरीय धाराएँ ग्रहीय पवनों, लवणता, तापमान व कोरिऑलिस बल से उत्पन्न होती हैं।",
+        "पुस्तक संदर्भ: 'भौतिक भूगोल के मूल सिद्धांत' (महासागरीय संचलन) के अंतर्गत 'महासागरीय जल संचलन' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: तरंग आयाम व तरंगदैर्ध्य — दो क्रमिक शिखरों के बीच की क्षैतिज दूरी तरंगदैर्ध्य व मध्य से शिखर की ऊँचाई आयाम है।",
+        "पूरक सिद्धांत: ज्वार-भाटा (Tide) — सूर्य व चंद्रमा के आकर्षण से दिन में एक या दो बार सागरीय जलस्तर का उठना-गिरना।"
+      ],
+      "pointsEn": [
+        "Ocean water moves constantly through waves (driven by wind), tides (driven by lunar-solar gravity and centrifugal force), and ocean currents (driven by planetary winds, density, and Coriolis force).",
+        "Textbook context: Within 'Fundamentals of Physical Geography' (Ocean Movements), 'Movements of Ocean Water' builds foundational mastery.",
+        "Core concept: Wave Amplitude & Wavelength — Horizontal distance between successive crests is wavelength; half wave height is amplitude.",
+        "Supporting idea: Tide — Periodic rise and fall of sea level driven by Moon's and Sun's gravitational pull."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "विश्व का सबसे ऊँचा ज्वार कनाडा की फंडी खाड़ी (15–16 मीटर) में आता है।",
+        "गर्म व ठंडी धाराओं के मिलन स्थल (जैसे गल्फ स्ट्रीम + लैब्राडोर = न्यूफाउंडलैंड; क्यूरोशियो + ओयाशियो = जापान) कोहरे व मत्स्यन हेतु प्रसिद्ध हैं।",
+        "ठंडी धाराएँ महाद्वीपों के पश्चिमी तटों पर तटीय मरुस्थल बनाती हैं (जैसे पेरू धारा → अटाकामा, बेंगुएला → नामीब)।",
+        "ज्वार-भाटा नौसंचालन, बंदरगाहों से गाद सफाई और ज्वारीय ऊर्जा उत्पादन में सहायक है।"
+      ],
+      "pointsEn": [
+        "Bay of Fundy in Canada records the world's highest tidal range (15–16 m).",
+        "Mixing zones of warm and cold currents (Newfoundland, Japan) produce dense fog and prime fishing grounds.",
+        "Cold currents along western coasts foster coastal deserts (Peru → Atacama, Benguela → Namib).",
+        "Tides aid navigation, flush river silt from harbours, and generate tidal power."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "गुजरात की कच्छ व खंभात की खाड़ी में भारत का सर्वाधिक ज्वारीय विस्तार (~8–11 मीटर) मिलता है।",
+        "हिंद महासागर की उत्तरी धाराएँ मानसून पवनों के अनुसार ग्रीष्म (दक्षिणावर्त) व शीत (वामावर्त) में दिशा बदलती हैं।",
+        "कोलकाता (हुगली) और कांडला ज्वारीय बंदरगाह हैं जहाँ उच्च ज्वार पर बड़े जहाज़ प्रवेश करते हैं।",
+        "सारणी त्वरित बिंदु: गल्फ स्ट्रीम — गर्म धारा (उ. अटलांटिक; यूरोप को गर्म रखना); लैब्राडोर धारा — ठंडी धारा (उ. अटलांटिक; मत्स्य बैंक निर्माण); पेरू / हम्बोल्ट — ठंडी धारा (द. प्रशांत; अटाकामा मरुस्थल); अगुलहास धारा — गर्म धारा (द. हिंद महासागर; अफ्रीका पूर्वी तट)।"
+      ],
+      "pointsEn": [
+        "India's highest tidal ranges occur in the Gulf of Khambhat and Gulf of Kachchh (Gujarat).",
+        "North Indian Ocean currents reverse seasonally with summer SW and winter NE monsoon winds.",
+        "Kolkata (Hugli) and Kandla function as tidal ports aided by high-tide surges.",
+        "Quick table highlight: Gulf Stream — Warm (North Atlantic; warms NW Europe); Labrador Current — Cold (North Atlantic; fog & Grand Banks fisheries); Peru / Humboldt — Cold (SE Pacific; creates Atacama Desert); Agulhas Current — Warm (SW Indian Ocean; warms SE Africa)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "तरंग आयाम व तरंगदैर्ध्य — दो क्रमिक शिखरों के बीच की क्षैतिज दूरी तरंगदैर्ध्य व मध्य से शिखर की ऊँचाई आयाम है।",
+        "ज्वार-भाटा (Tide) — सूर्य व चंद्रमा के आकर्षण से दिन में एक या दो बार सागरीय जलस्तर का उठना-गिरना।",
+        "बृहत् ज्वार (Spring Tide) — पूर्णिमा व अमावस्या को सूर्य, पृथ्वी, चंद्रमा के एक सीध (सिजिगी) में आने पर सबसे ऊँचा ज्वार।",
+        "लघु ज्वार (Neap Tide) — शुक्ल व कृष्ण सप्तमी/अष्टमी को सूर्य-पृथ्वी-चंद्रमा के समकोण पर आने से धीमा ज्वार।",
+        "गर्म धारा (Warm Current) — निम्न अक्षांशों (विषुवत) से उच्च अक्षांशों की ओर जाने वाली धाराएँ (जैसे गल्फ स्ट्रीम, क्यूरोशियो)।",
+        "ठंडी धारा (Cold Current) — उच्च अक्षांशों से विषुवत की ओर जाने वाली धाराएँ (जैसे लैब्राडोर, हम्बोल्ट/पेरू, बेंगुएला)।"
+      ],
+      "pointsEn": [
+        "Wave Amplitude & Wavelength — Horizontal distance between successive crests is wavelength; half wave height is amplitude.",
+        "Tide — Periodic rise and fall of sea level driven by Moon's and Sun's gravitational pull.",
+        "Spring Tide — Exceptionally high tide during full/new moon when Sun, Earth, and Moon align.",
+        "Neap Tide — Moderate tide at quarter moons when Sun and Moon sit at right angles to Earth.",
+        "Warm Current — Currents flowing poleward from tropics (e.g., Gulf Stream, Kuroshio).",
+        "Cold Current — Currents flowing equatorward from high latitudes (e.g., Labrador, Peru, Benguela)."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "प्रायोगिक कार्य: विश्व मानचित्र पर प्रमुख गर्म (लाल) व ठंडी (नीले तीर) महासागरीय धाराएँ दर्शाइए।",
+        "प्रोजेक्ट कार्य: बृहत् ज्वार (पूर्णिमा/अमावस्या) और लघु ज्वार (समकोण) की सूर्य-चंद्र-पृथ्वी स्थिति बनाएँ।",
+        "परीक्षा टिप: फंडी खाड़ी (सबसे ऊँचा ज्वार) तथा गर्म-ठंडी धाराओं के मिलन से मत्स्य क्षेत्र बनने का कारण लिखें।",
+        "मौखिकी बिंदु: पेरू धारा किस महासागर में है (प्रशांत) और कौन-सी धारा यूरोप के बंदरगाहों को बर्फमुक्त रखती है (गल्फ स्ट्रीम/उत्तरी अटलांटिक प्रवाह)?"
+      ],
+      "pointsEn": [
+        "Practical activity: Plot major warm (red) and cold (blue) ocean currents on a world outline map.",
+        "Project work: Draw Sun-Earth-Moon alignments for Spring Tides and Neap Tides.",
+        "Exam tip: Explain how warm-cold current confluences sustain plankton and world fisheries.",
+        "Viva point: North Atlantic Drift keeps NW European ports ice-free; Humboldt/Peru flows in SE Pacific."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "प्रमुख महासागरीय धाराएँ",
+      "titleEn": "Major Ocean Currents",
+      "headersHi": [
+        "धारा का नाम",
+        "प्रकृति",
+        "महासागर व प्रभाव"
+      ],
+      "headersEn": [
+        "Current",
+        "Nature",
+        "Ocean & Effect"
+      ],
+      "rowsHi": [
+        [
+          "गल्फ स्ट्रीम",
+          "गर्म धारा",
+          "उ. अटलांटिक; यूरोप को गर्म रखना"
+        ],
+        [
+          "लैब्राडोर धारा",
+          "ठंडी धारा",
+          "उ. अटलांटिक; मत्स्य बैंक निर्माण"
+        ],
+        [
+          "पेरू / हम्बोल्ट",
+          "ठंडी धारा",
+          "द. प्रशांत; अटाकामा मरुस्थल"
+        ],
+        [
+          "अगुलहास धारा",
+          "गर्म धारा",
+          "द. हिंद महासागर; अफ्रीका पूर्वी तट"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Gulf Stream",
+          "Warm",
+          "North Atlantic; warms NW Europe"
+        ],
+        [
+          "Labrador Current",
+          "Cold",
+          "North Atlantic; fog & Grand Banks fisheries"
+        ],
+        [
+          "Peru / Humboldt",
+          "Cold",
+          "SE Pacific; creates Atacama Desert"
+        ],
+        [
+          "Agulhas Current",
+          "Warm",
+          "SW Indian Ocean; warms SE Africa"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'महासागरीय जल संचलन' अध्याय के संदर्भ में 'तरंग आयाम व तरंगदैर्ध्य' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Wave Amplitude & Wavelength' in the context of 'Movements of Ocean Water'.",
+      "answerHi": "तरंग आयाम व तरंगदैर्ध्य: दो क्रमिक शिखरों के बीच की क्षैतिज दूरी तरंगदैर्ध्य व मध्य से शिखर की ऊँचाई आयाम है।",
+      "answerEn": "Wave Amplitude & Wavelength: Horizontal distance between successive crests is wavelength; half wave height is amplitude."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'ज्वार-भाटा (Tide)' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Tide'?",
+      "answerHi": "ज्वार-भाटा (Tide): सूर्य व चंद्रमा के आकर्षण से दिन में एक या दो बार सागरीय जलस्तर का उठना-गिरना।",
+      "answerEn": "Tide: Periodic rise and fall of sea level driven by Moon's and Sun's gravitational pull."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'महासागरीय जल संचलन' में 'बृहत् ज्वार (Spring Tide)' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Spring Tide' in 'Movements of Ocean Water' in one sentence.",
+      "answerHi": "बृहत् ज्वार (Spring Tide) का अर्थ पूर्णिमा व अमावस्या को सूर्य, पृथ्वी, चंद्रमा के एक सीध (सिजिगी) में आने पर सबसे ऊँचा ज्वार है।",
+      "answerEn": "Spring Tide refers to Exceptionally high tide during full/new moon when Sun, Earth, and Moon align."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'लघु ज्वार (Neap Tide)' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Neap Tide' used?",
+      "answerHi": "लघु ज्वार (Neap Tide): शुक्ल व कृष्ण सप्तमी/अष्टमी को सूर्य-पृथ्वी-चंद्रमा के समकोण पर आने से धीमा ज्वार।",
+      "answerEn": "Neap Tide: Moderate tide at quarter moons when Sun and Moon sit at right angles to Earth."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'महासागरीय जल संचलन' में 'तरंग आयाम व तरंगदैर्ध्य' और 'ज्वार-भाटा (Tide)' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Wave Amplitude & Wavelength' and 'Tide' in 'Movements of Ocean Water'.",
+      "answerHi": "(1) तरंग आयाम व तरंगदैर्ध्य: दो क्रमिक शिखरों के बीच की क्षैतिज दूरी तरंगदैर्ध्य व मध्य से शिखर की ऊँचाई आयाम है। (2) ज्वार-भाटा (Tide): सूर्य व चंद्रमा के आकर्षण से दिन में एक या दो बार सागरीय जलस्तर का उठना-गिरना। (3) विश्व का सबसे ऊँचा ज्वार कनाडा की फंडी खाड़ी (15–16 मीटर) में आता है।",
+      "answerEn": "(1) Wave Amplitude & Wavelength: Horizontal distance between successive crests is wavelength; half wave height is amplitude. (2) Tide: Periodic rise and fall of sea level driven by Moon's and Sun's gravitational pull. (3) Bay of Fundy in Canada records the world's highest tidal range (15–16 m)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'बृहत् ज्वार (Spring Tide)' तथा 'गर्म धारा (Warm Current)' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Spring Tide' and 'Warm Current'.",
+      "answerHi": "(1) बृहत् ज्वार (Spring Tide): पूर्णिमा व अमावस्या को सूर्य, पृथ्वी, चंद्रमा के एक सीध (सिजिगी) में आने पर सबसे ऊँचा ज्वार। (2) गर्म धारा (Warm Current): निम्न अक्षांशों (विषुवत) से उच्च अक्षांशों की ओर जाने वाली धाराएँ (जैसे गल्फ स्ट्रीम, क्यूरोशियो)। (3) व्यावहारिक पक्ष: गुजरात की कच्छ व खंभात की खाड़ी में भारत का सर्वाधिक ज्वारीय विस्तार (~8–11 मीटर) मिलता है।",
+      "answerEn": "(1) Spring Tide: Exceptionally high tide during full/new moon when Sun, Earth, and Moon align. (2) Warm Current: Currents flowing poleward from tropics (e.g., Gulf Stream, Kuroshio). (3) Practical relevance: India's highest tidal ranges occur in the Gulf of Khambhat and Gulf of Kachchh (Gujarat)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'महासागरीय जल संचलन' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Movements of Ocean Water' in three points.",
+      "answerHi": "(1) गुजरात की कच्छ व खंभात की खाड़ी में भारत का सर्वाधिक ज्वारीय विस्तार (~8–11 मीटर) मिलता है। (2) हिंद महासागर की उत्तरी धाराएँ मानसून पवनों के अनुसार ग्रीष्म (दक्षिणावर्त) व शीत (वामावर्त) में दिशा बदलती हैं। (3) कोलकाता (हुगली) और कांडला ज्वारीय बंदरगाह हैं जहाँ उच्च ज्वार पर बड़े जहाज़ प्रवेश करते हैं।",
+      "answerEn": "(1) India's highest tidal ranges occur in the Gulf of Khambhat and Gulf of Kachchh (Gujarat). (2) North Indian Ocean currents reverse seasonally with summer SW and winter NE monsoon winds. (3) Kolkata (Hugli) and Kandla function as tidal ports aided by high-tide surges."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'महासागरीय जल संचलन' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Movements of Ocean Water'.",
+      "answerHi": "(1) प्रायोगिक कार्य: विश्व मानचित्र पर प्रमुख गर्म (लाल) व ठंडी (नीले तीर) महासागरीय धाराएँ दर्शाइए। (2) प्रोजेक्ट कार्य: बृहत् ज्वार (पूर्णिमा/अमावस्या) और लघु ज्वार (समकोण) की सूर्य-चंद्र-पृथ्वी स्थिति बनाएँ। (3) परीक्षा टिप: फंडी खाड़ी (सबसे ऊँचा ज्वार) तथा गर्म-ठंडी धाराओं के मिलन से मत्स्य क्षेत्र बनने का कारण लिखें।",
+      "answerEn": "(1) Practical activity: Plot major warm (red) and cold (blue) ocean currents on a world outline map. (2) Project work: Draw Sun-Earth-Moon alignments for Spring Tides and Neap Tides. (3) Exam tip: Explain how warm-cold current confluences sustain plankton and world fisheries."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'महासागरीय जल संचलन' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Movements of Ocean Water'.",
+      "answerHi": "महासागरीय जल सदैव गतिशील रहता है। तरंगें पवन से, ज्वार-भाटा सूर्य-चंद्रमा के गुरुत्वाकर्षण व अपकेंद्रीय बल से, तथा महासागरीय धाराएँ ग्रहीय पवनों, लवणता, तापमान व कोरिऑलिस बल से उत्पन्न होती हैं। मुख्य घटक: (1) विश्व का सबसे ऊँचा ज्वार कनाडा की फंडी खाड़ी (15–16 मीटर) में आता है। (2) गर्म व ठंडी धाराओं के मिलन स्थल (जैसे गल्फ स्ट्रीम + लैब्राडोर = न्यूफाउंडलैंड; क्यूरोशियो + ओयाशियो = जापान) कोहरे व मत्स्यन हेतु प्रसिद्ध हैं। (3) ठंडी धाराएँ महाद्वीपों के पश्चिमी तटों पर तटीय मरुस्थल बनाती हैं (जैसे पेरू धारा → अटाकामा, बेंगुएला → नामीब)। (4) ज्वार-भाटा नौसंचालन, बंदरगाहों से गाद सफाई और ज्वारीय ऊर्जा उत्पादन में सहायक है। तुलनात्मक सारणी के अनुसार: गल्फ स्ट्रीम — गर्म धारा (उ. अटलांटिक; यूरोप को गर्म रखना); लैब्राडोर धारा — ठंडी धारा (उ. अटलांटिक; मत्स्य बैंक निर्माण); पेरू / हम्बोल्ट — ठंडी धारा (द. प्रशांत; अटाकामा मरुस्थल); अगुलहास धारा — गर्म धारा (द. हिंद महासागर; अफ्रीका पूर्वी तट)।",
+      "answerEn": "Ocean water moves constantly through waves (driven by wind), tides (driven by lunar-solar gravity and centrifugal force), and ocean currents (driven by planetary winds, density, and Coriolis force). Core components: (1) Bay of Fundy in Canada records the world's highest tidal range (15–16 m). (2) Mixing zones of warm and cold currents (Newfoundland, Japan) produce dense fog and prime fishing grounds. (3) Cold currents along western coasts foster coastal deserts (Peru → Atacama, Benguela → Namib). (4) Tides aid navigation, flush river silt from harbours, and generate tidal power. Key comparison: Gulf Stream — Warm (North Atlantic; warms NW Europe); Labrador Current — Cold (North Atlantic; fog & Grand Banks fisheries); Peru / Humboldt — Cold (SE Pacific; creates Atacama Desert); Agulhas Current — Warm (SW Indian Ocean; warms SE Africa)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'महासागरीय जल संचलन' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Movements of Ocean Water' with examples.",
+      "answerHi": "तुलनात्मक विवरण (प्रमुख महासागरीय धाराएँ): गल्फ स्ट्रीम — गर्म धारा (उ. अटलांटिक; यूरोप को गर्म रखना); लैब्राडोर धारा — ठंडी धारा (उ. अटलांटिक; मत्स्य बैंक निर्माण); पेरू / हम्बोल्ट — ठंडी धारा (द. प्रशांत; अटाकामा मरुस्थल); अगुलहास धारा — गर्म धारा (द. हिंद महासागर; अफ्रीका पूर्वी तट)। इसके अतिरिक्त लघु ज्वार (Neap Tide) (शुक्ल व कृष्ण सप्तमी/अष्टमी को सूर्य-पृथ्वी-चंद्रमा के समकोण पर आने से धीमा ज्वार) तथा ठंडी धारा (Cold Current) (उच्च अक्षांशों से विषुवत की ओर जाने वाली धाराएँ (जैसे लैब्राडोर, हम्बोल्ट/पेरू, बेंगुएला)) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Major Ocean Currents): Gulf Stream — Warm (North Atlantic; warms NW Europe); Labrador Current — Cold (North Atlantic; fog & Grand Banks fisheries); Peru / Humboldt — Cold (SE Pacific; creates Atacama Desert); Agulhas Current — Warm (SW Indian Ocean; warms SE Africa). Furthermore, Neap Tide (Moderate tide at quarter moons when Sun and Moon sit at right angles to Earth) and Cold Current (Currents flowing equatorward from high latitudes (e.g., Labrador, Peru, Benguela)) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'महासागरीय जल संचलन' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Movements of Ocean Water' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) गुजरात की कच्छ व खंभात की खाड़ी में भारत का सर्वाधिक ज्वारीय विस्तार (~8–11 मीटर) मिलता है। (2) हिंद महासागर की उत्तरी धाराएँ मानसून पवनों के अनुसार ग्रीष्म (दक्षिणावर्त) व शीत (वामावर्त) में दिशा बदलती हैं। (3) कोलकाता (हुगली) और कांडला ज्वारीय बंदरगाह हैं जहाँ उच्च ज्वार पर बड़े जहाज़ प्रवेश करते हैं। (4) गर्म धारा (Warm Current): निम्न अक्षांशों (विषुवत) से उच्च अक्षांशों की ओर जाने वाली धाराएँ (जैसे गल्फ स्ट्रीम, क्यूरोशियो)। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) India's highest tidal ranges occur in the Gulf of Khambhat and Gulf of Kachchh (Gujarat). (2) North Indian Ocean currents reverse seasonally with summer SW and winter NE monsoon winds. (3) Kolkata (Hugli) and Kandla function as tidal ports aided by high-tide surges. (4) Warm Current: Currents flowing poleward from tropics (e.g., Gulf Stream, Kuroshio). Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'महासागरीय जल संचलन' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Movements of Ocean Water'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) प्रायोगिक कार्य: विश्व मानचित्र पर प्रमुख गर्म (लाल) व ठंडी (नीले तीर) महासागरीय धाराएँ दर्शाइए। (2) प्रोजेक्ट कार्य: बृहत् ज्वार (पूर्णिमा/अमावस्या) और लघु ज्वार (समकोण) की सूर्य-चंद्र-पृथ्वी स्थिति बनाएँ। (3) परीक्षा टिप: फंडी खाड़ी (सबसे ऊँचा ज्वार) तथा गर्म-ठंडी धाराओं के मिलन से मत्स्य क्षेत्र बनने का कारण लिखें। (4) मौखिकी बिंदु: पेरू धारा किस महासागर में है (प्रशांत) और कौन-सी धारा यूरोप के बंदरगाहों को बर्फमुक्त रखती है (गल्फ स्ट्रीम/उत्तरी अटलांटिक प्रवाह)? मौखिकी हेतु सभी मुख्य शब्द (तरंग आयाम व तरंगदैर्ध्य, ज्वार-भाटा (Tide), बृहत् ज्वार (Spring Tide)) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Practical activity: Plot major warm (red) and cold (blue) ocean currents on a world outline map. (2) Project work: Draw Sun-Earth-Moon alignments for Spring Tides and Neap Tides. (3) Exam tip: Explain how warm-cold current confluences sustain plankton and world fisheries. (4) Viva point: North Atlantic Drift keeps NW European ports ice-free; Humboldt/Peru flows in SE Pacific. Keep core terms (Wave Amplitude & Wavelength, Tide, Spring Tide) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'महासागरीय जल संचलन' के अंतर्गत किसका अर्थ \"दो क्रमिक शिखरों के बीच की क्षैतिज दूरी तरंगदैर्ध्य व मध्य से शिखर की ऊँचाई आयाम है\" है?",
+      "questionEn": "Under 'Movements of Ocean Water', which concept means \"Horizontal distance between successive crests is wavelength; half wave height is amplitude\"?",
+      "optionsHi": [
+        "ज्वार-भाटा (Tide)",
+        "तरंग आयाम व तरंगदैर्ध्य",
+        "बृहत् ज्वार (Spring Tide)",
+        "लघु ज्वार (Neap Tide)"
+      ],
+      "optionsEn": [
+        "Tide",
+        "Wave Amplitude & Wavelength",
+        "Spring Tide",
+        "Neap Tide"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "तरंग आयाम व तरंगदैर्ध्य: दो क्रमिक शिखरों के बीच की क्षैतिज दूरी तरंगदैर्ध्य व मध्य से शिखर की ऊँचाई आयाम है।",
+      "explanationEn": "Wave Amplitude & Wavelength: Horizontal distance between successive crests is wavelength; half wave height is amplitude."
+    },
+    {
+      "id": 2,
+      "questionHi": "'महासागरीय जल संचलन' के अंतर्गत किसका अर्थ \"सूर्य व चंद्रमा के आकर्षण से दिन में एक या दो बार सागरीय जलस्तर का उठना-गिरना\" है?",
+      "questionEn": "Under 'Movements of Ocean Water', which concept means \"Periodic rise and fall of sea level driven by Moon's and Sun's gravitational pull\"?",
+      "optionsHi": [
+        "बृहत् ज्वार (Spring Tide)",
+        "लघु ज्वार (Neap Tide)",
+        "ज्वार-भाटा (Tide)",
+        "गर्म धारा (Warm Current)"
+      ],
+      "optionsEn": [
+        "Spring Tide",
+        "Neap Tide",
+        "Tide",
+        "Warm Current"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "ज्वार-भाटा (Tide): सूर्य व चंद्रमा के आकर्षण से दिन में एक या दो बार सागरीय जलस्तर का उठना-गिरना।",
+      "explanationEn": "Tide: Periodic rise and fall of sea level driven by Moon's and Sun's gravitational pull."
+    },
+    {
+      "id": 3,
+      "questionHi": "'महासागरीय जल संचलन' के अंतर्गत किसका अर्थ \"पूर्णिमा व अमावस्या को सूर्य, पृथ्वी, चंद्रमा के एक सीध (सिजिगी) में आने पर सबसे ऊँचा ज्वार\" है?",
+      "questionEn": "Under 'Movements of Ocean Water', which concept means \"Exceptionally high tide during full/new moon when Sun, Earth, and Moon align\"?",
+      "optionsHi": [
+        "लघु ज्वार (Neap Tide)",
+        "गर्म धारा (Warm Current)",
+        "ठंडी धारा (Cold Current)",
+        "बृहत् ज्वार (Spring Tide)"
+      ],
+      "optionsEn": [
+        "Neap Tide",
+        "Warm Current",
+        "Cold Current",
+        "Spring Tide"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "बृहत् ज्वार (Spring Tide): पूर्णिमा व अमावस्या को सूर्य, पृथ्वी, चंद्रमा के एक सीध (सिजिगी) में आने पर सबसे ऊँचा ज्वार।",
+      "explanationEn": "Spring Tide: Exceptionally high tide during full/new moon when Sun, Earth, and Moon align."
+    },
+    {
+      "id": 4,
+      "questionHi": "'महासागरीय जल संचलन' के अंतर्गत किसका अर्थ \"शुक्ल व कृष्ण सप्तमी/अष्टमी को सूर्य-पृथ्वी-चंद्रमा के समकोण पर आने से धीमा ज्वार\" है?",
+      "questionEn": "Under 'Movements of Ocean Water', which concept means \"Moderate tide at quarter moons when Sun and Moon sit at right angles to Earth\"?",
+      "optionsHi": [
+        "लघु ज्वार (Neap Tide)",
+        "गर्म धारा (Warm Current)",
+        "ठंडी धारा (Cold Current)",
+        "तरंग आयाम व तरंगदैर्ध्य"
+      ],
+      "optionsEn": [
+        "Neap Tide",
+        "Warm Current",
+        "Cold Current",
+        "Wave Amplitude & Wavelength"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "लघु ज्वार (Neap Tide): शुक्ल व कृष्ण सप्तमी/अष्टमी को सूर्य-पृथ्वी-चंद्रमा के समकोण पर आने से धीमा ज्वार।",
+      "explanationEn": "Neap Tide: Moderate tide at quarter moons when Sun and Moon sit at right angles to Earth."
+    },
+    {
+      "id": 5,
+      "questionHi": "'महासागरीय जल संचलन' के अंतर्गत किसका अर्थ \"निम्न अक्षांशों (विषुवत) से उच्च अक्षांशों की ओर जाने वाली धाराएँ (जैसे गल्फ स्ट्रीम, क्यूरोशियो)\" है?",
+      "questionEn": "Under 'Movements of Ocean Water', which concept means \"Currents flowing poleward from tropics (e.g., Gulf Stream, Kuroshio)\"?",
+      "optionsHi": [
+        "ठंडी धारा (Cold Current)",
+        "गर्म धारा (Warm Current)",
+        "तरंग आयाम व तरंगदैर्ध्य",
+        "ज्वार-भाटा (Tide)"
+      ],
+      "optionsEn": [
+        "Cold Current",
+        "Warm Current",
+        "Wave Amplitude & Wavelength",
+        "Tide"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "गर्म धारा (Warm Current): निम्न अक्षांशों (विषुवत) से उच्च अक्षांशों की ओर जाने वाली धाराएँ (जैसे गल्फ स्ट्रीम, क्यूरोशियो)।",
+      "explanationEn": "Warm Current: Currents flowing poleward from tropics (e.g., Gulf Stream, Kuroshio)."
+    },
+    {
+      "id": 6,
+      "questionHi": "'महासागरीय जल संचलन' के अंतर्गत किसका अर्थ \"उच्च अक्षांशों से विषुवत की ओर जाने वाली धाराएँ (जैसे लैब्राडोर, हम्बोल्ट/पेरू, बेंगुएला)\" है?",
+      "questionEn": "Under 'Movements of Ocean Water', which concept means \"Currents flowing equatorward from high latitudes (e.g., Labrador, Peru, Benguela)\"?",
+      "optionsHi": [
+        "तरंग आयाम व तरंगदैर्ध्य",
+        "ज्वार-भाटा (Tide)",
+        "ठंडी धारा (Cold Current)",
+        "बृहत् ज्वार (Spring Tide)"
+      ],
+      "optionsEn": [
+        "Wave Amplitude & Wavelength",
+        "Tide",
+        "Cold Current",
+        "Spring Tide"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "ठंडी धारा (Cold Current): उच्च अक्षांशों से विषुवत की ओर जाने वाली धाराएँ (जैसे लैब्राडोर, हम्बोल्ट/पेरू, बेंगुएला)।",
+      "explanationEn": "Cold Current: Currents flowing equatorward from high latitudes (e.g., Labrador, Peru, Benguela)."
+    },
+    {
+      "id": 7,
+      "questionHi": "'तरंग आयाम व तरंगदैर्ध्य' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Wave Amplitude & Wavelength'?",
+      "optionsHi": [
+        "सूर्य व चंद्रमा के आकर्षण से दिन में एक या दो बार सागरीय जलस्तर का उठना-गिरना",
+        "पूर्णिमा व अमावस्या को सूर्य, पृथ्वी, चंद्रमा के एक सीध (सिजिगी) में आने पर सबसे ऊँचा ज्वार",
+        "शुक्ल व कृष्ण सप्तमी/अष्टमी को सूर्य-पृथ्वी-चंद्रमा के समकोण पर आने से धीमा ज्वार",
+        "दो क्रमिक शिखरों के बीच की क्षैतिज दूरी तरंगदैर्ध्य व मध्य से शिखर की ऊँचाई आयाम है"
+      ],
+      "optionsEn": [
+        "Periodic rise and fall of sea level driven by Moon's and Sun's gravitational pull",
+        "Exceptionally high tide during full/new moon when Sun, Earth, and Moon align",
+        "Moderate tide at quarter moons when Sun and Moon sit at right angles to Earth",
+        "Horizontal distance between successive crests is wavelength; half wave height is amplitude"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: तरंग आयाम व तरंगदैर्ध्य का तात्पर्य दो क्रमिक शिखरों के बीच की क्षैतिज दूरी तरंगदैर्ध्य व मध्य से शिखर की ऊँचाई आयाम है है।",
+      "explanationEn": "Correct: Wave Amplitude & Wavelength means Horizontal distance between successive crests is wavelength; half wave height is amplitude."
+    },
+    {
+      "id": 8,
+      "questionHi": "'ज्वार-भाटा (Tide)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Tide'?",
+      "optionsHi": [
+        "सूर्य व चंद्रमा के आकर्षण से दिन में एक या दो बार सागरीय जलस्तर का उठना-गिरना",
+        "पूर्णिमा व अमावस्या को सूर्य, पृथ्वी, चंद्रमा के एक सीध (सिजिगी) में आने पर सबसे ऊँचा ज्वार",
+        "शुक्ल व कृष्ण सप्तमी/अष्टमी को सूर्य-पृथ्वी-चंद्रमा के समकोण पर आने से धीमा ज्वार",
+        "निम्न अक्षांशों (विषुवत) से उच्च अक्षांशों की ओर जाने वाली धाराएँ (जैसे गल्फ स्ट्रीम, क्यूरोशियो)"
+      ],
+      "optionsEn": [
+        "Periodic rise and fall of sea level driven by Moon's and Sun's gravitational pull",
+        "Exceptionally high tide during full/new moon when Sun, Earth, and Moon align",
+        "Moderate tide at quarter moons when Sun and Moon sit at right angles to Earth",
+        "Currents flowing poleward from tropics (e.g., Gulf Stream, Kuroshio)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: ज्वार-भाटा (Tide) का तात्पर्य सूर्य व चंद्रमा के आकर्षण से दिन में एक या दो बार सागरीय जलस्तर का उठना-गिरना है।",
+      "explanationEn": "Correct: Tide means Periodic rise and fall of sea level driven by Moon's and Sun's gravitational pull."
+    },
+    {
+      "id": 9,
+      "questionHi": "'बृहत् ज्वार (Spring Tide)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Spring Tide'?",
+      "optionsHi": [
+        "शुक्ल व कृष्ण सप्तमी/अष्टमी को सूर्य-पृथ्वी-चंद्रमा के समकोण पर आने से धीमा ज्वार",
+        "पूर्णिमा व अमावस्या को सूर्य, पृथ्वी, चंद्रमा के एक सीध (सिजिगी) में आने पर सबसे ऊँचा ज्वार",
+        "निम्न अक्षांशों (विषुवत) से उच्च अक्षांशों की ओर जाने वाली धाराएँ (जैसे गल्फ स्ट्रीम, क्यूरोशियो)",
+        "उच्च अक्षांशों से विषुवत की ओर जाने वाली धाराएँ (जैसे लैब्राडोर, हम्बोल्ट/पेरू, बेंगुएला)"
+      ],
+      "optionsEn": [
+        "Moderate tide at quarter moons when Sun and Moon sit at right angles to Earth",
+        "Exceptionally high tide during full/new moon when Sun, Earth, and Moon align",
+        "Currents flowing poleward from tropics (e.g., Gulf Stream, Kuroshio)",
+        "Currents flowing equatorward from high latitudes (e.g., Labrador, Peru, Benguela)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: बृहत् ज्वार (Spring Tide) का तात्पर्य पूर्णिमा व अमावस्या को सूर्य, पृथ्वी, चंद्रमा के एक सीध (सिजिगी) में आने पर सबसे ऊँचा ज्वार है।",
+      "explanationEn": "Correct: Spring Tide means Exceptionally high tide during full/new moon when Sun, Earth, and Moon align."
+    },
+    {
+      "id": 10,
+      "questionHi": "'लघु ज्वार (Neap Tide)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Neap Tide'?",
+      "optionsHi": [
+        "निम्न अक्षांशों (विषुवत) से उच्च अक्षांशों की ओर जाने वाली धाराएँ (जैसे गल्फ स्ट्रीम, क्यूरोशियो)",
+        "उच्च अक्षांशों से विषुवत की ओर जाने वाली धाराएँ (जैसे लैब्राडोर, हम्बोल्ट/पेरू, बेंगुएला)",
+        "शुक्ल व कृष्ण सप्तमी/अष्टमी को सूर्य-पृथ्वी-चंद्रमा के समकोण पर आने से धीमा ज्वार",
+        "दो क्रमिक शिखरों के बीच की क्षैतिज दूरी तरंगदैर्ध्य व मध्य से शिखर की ऊँचाई आयाम है"
+      ],
+      "optionsEn": [
+        "Currents flowing poleward from tropics (e.g., Gulf Stream, Kuroshio)",
+        "Currents flowing equatorward from high latitudes (e.g., Labrador, Peru, Benguela)",
+        "Moderate tide at quarter moons when Sun and Moon sit at right angles to Earth",
+        "Horizontal distance between successive crests is wavelength; half wave height is amplitude"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: लघु ज्वार (Neap Tide) का तात्पर्य शुक्ल व कृष्ण सप्तमी/अष्टमी को सूर्य-पृथ्वी-चंद्रमा के समकोण पर आने से धीमा ज्वार है।",
+      "explanationEn": "Correct: Neap Tide means Moderate tide at quarter moons when Sun and Moon sit at right angles to Earth."
+    },
+    {
+      "id": 11,
+      "questionHi": "'गर्म धारा (Warm Current)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Warm Current'?",
+      "optionsHi": [
+        "उच्च अक्षांशों से विषुवत की ओर जाने वाली धाराएँ (जैसे लैब्राडोर, हम्बोल्ट/पेरू, बेंगुएला)",
+        "दो क्रमिक शिखरों के बीच की क्षैतिज दूरी तरंगदैर्ध्य व मध्य से शिखर की ऊँचाई आयाम है",
+        "सूर्य व चंद्रमा के आकर्षण से दिन में एक या दो बार सागरीय जलस्तर का उठना-गिरना",
+        "निम्न अक्षांशों (विषुवत) से उच्च अक्षांशों की ओर जाने वाली धाराएँ (जैसे गल्फ स्ट्रीम, क्यूरोशियो)"
+      ],
+      "optionsEn": [
+        "Currents flowing equatorward from high latitudes (e.g., Labrador, Peru, Benguela)",
+        "Horizontal distance between successive crests is wavelength; half wave height is amplitude",
+        "Periodic rise and fall of sea level driven by Moon's and Sun's gravitational pull",
+        "Currents flowing poleward from tropics (e.g., Gulf Stream, Kuroshio)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: गर्म धारा (Warm Current) का तात्पर्य निम्न अक्षांशों (विषुवत) से उच्च अक्षांशों की ओर जाने वाली धाराएँ (जैसे गल्फ स्ट्रीम, क्यूरोशियो) है।",
+      "explanationEn": "Correct: Warm Current means Currents flowing poleward from tropics (e.g., Gulf Stream, Kuroshio)."
+    },
+    {
+      "id": 12,
+      "questionHi": "'महासागरीय जल संचलन' की मुख्य सारणी के अनुसार \"गर्म धारा — उ. अटलांटिक; यूरोप को गर्म रखना\" किससे जुड़ा है?",
+      "questionEn": "According to 'Movements of Ocean Water' summary, which matches \"Warm — North Atlantic; warms NW Europe\"?",
+      "optionsHi": [
+        "लैब्राडोर धारा",
+        "गल्फ स्ट्रीम",
+        "पेरू / हम्बोल्ट",
+        "अगुलहास धारा"
+      ],
+      "optionsEn": [
+        "Labrador Current",
+        "Gulf Stream",
+        "Peru / Humboldt",
+        "Agulhas Current"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार गल्फ स्ट्रीम की विशेषता 'गर्म धारा' (उ. अटलांटिक; यूरोप को गर्म रखना) है।",
+      "explanationEn": "From the table, Gulf Stream corresponds to 'Warm' (North Atlantic; warms NW Europe)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'महासागरीय जल संचलन' की मुख्य सारणी के अनुसार \"ठंडी धारा — उ. अटलांटिक; मत्स्य बैंक निर्माण\" किससे जुड़ा है?",
+      "questionEn": "According to 'Movements of Ocean Water' summary, which matches \"Cold — North Atlantic; fog & Grand Banks fisheries\"?",
+      "optionsHi": [
+        "पेरू / हम्बोल्ट",
+        "अगुलहास धारा",
+        "लैब्राडोर धारा",
+        "गल्फ स्ट्रीम"
+      ],
+      "optionsEn": [
+        "Peru / Humboldt",
+        "Agulhas Current",
+        "Labrador Current",
+        "Gulf Stream"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार लैब्राडोर धारा की विशेषता 'ठंडी धारा' (उ. अटलांटिक; मत्स्य बैंक निर्माण) है।",
+      "explanationEn": "From the table, Labrador Current corresponds to 'Cold' (North Atlantic; fog & Grand Banks fisheries)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'महासागरीय जल संचलन' की मुख्य सारणी के अनुसार \"ठंडी धारा — द. प्रशांत; अटाकामा मरुस्थल\" किससे जुड़ा है?",
+      "questionEn": "According to 'Movements of Ocean Water' summary, which matches \"Cold — SE Pacific; creates Atacama Desert\"?",
+      "optionsHi": [
+        "अगुलहास धारा",
+        "गल्फ स्ट्रीम",
+        "लैब्राडोर धारा",
+        "पेरू / हम्बोल्ट"
+      ],
+      "optionsEn": [
+        "Agulhas Current",
+        "Gulf Stream",
+        "Labrador Current",
+        "Peru / Humboldt"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार पेरू / हम्बोल्ट की विशेषता 'ठंडी धारा' (द. प्रशांत; अटाकामा मरुस्थल) है।",
+      "explanationEn": "From the table, Peru / Humboldt corresponds to 'Cold' (SE Pacific; creates Atacama Desert)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'महासागरीय जल संचलन' की मुख्य सारणी के अनुसार \"गर्म धारा — द. हिंद महासागर; अफ्रीका पूर्वी तट\" किससे जुड़ा है?",
+      "questionEn": "According to 'Movements of Ocean Water' summary, which matches \"Warm — SW Indian Ocean; warms SE Africa\"?",
+      "optionsHi": [
+        "अगुलहास धारा",
+        "गल्फ स्ट्रीम",
+        "लैब्राडोर धारा",
+        "पेरू / हम्बोल्ट"
+      ],
+      "optionsEn": [
+        "Agulhas Current",
+        "Gulf Stream",
+        "Labrador Current",
+        "Peru / Humboldt"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार अगुलहास धारा की विशेषता 'गर्म धारा' (द. हिंद महासागर; अफ्रीका पूर्वी तट) है।",
+      "explanationEn": "From the table, Agulhas Current corresponds to 'Warm' (SW Indian Ocean; warms SE Africa)."
+    }
+  ]
+}

@@ -1,0 +1,596 @@
+{
+  "classNumber": 11,
+  "subjectKey": "economics",
+  "adhyayNumber": 12,
+  "labelHi": "अध्याय 12",
+  "labelEn": "Chapter 12",
+  "bookHi": "व्यष्टि अर्थशास्त्र — एक परिचय",
+  "bookEn": "Introductory Microeconomics",
+  "sectionHi": "अध्याय 4 (व्यष्टि)",
+  "sectionEn": "Micro Ch 4",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "पूर्ण प्रतिस्पर्धा की स्थिति में फर्म का सिद्धांत",
+  "titleEn": "The Theory of the Firm under Perfect Competition",
+  "subtitleHi": "आगम (TR, AR, MR), उत्पादक संतुलन (MR=MC), पूर्ति वक्र व पूर्ति लोच",
+  "subtitleEn": "Revenue (TR, AR, MR), Profit Maximisation (MR=MC), Shut-down & Supply Curve",
+  "summaryHi": "पूर्ण प्रतिस्पर्धा में असंख्य क्रेता-विक्रेता व समरूप वस्तु के कारण फर्म 'कीमत स्वीकारक' (Price Taker) होती है। लाभ अधिकतमीकरण हेतु MR = MC तथा बढ़ता हुआ MC आवश्यक शर्तें हैं।",
+  "summaryEn": "Under Perfect Competition, numerous firms sell identical products as Price Takers (P = AR = MR). Profit maximisation requires P = MC along rising MC above the shut-down AVC minimum.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "पूर्ण प्रतिस्पर्धा की विशेषताएँ",
+      "termEn": "Features of Perfect Competition",
+      "meaningHi": "असंख्य क्रेता-विक्रेता, समरूप (Homogeneous) वस्तु, स्वतंत्र प्रवेश-बहिर्गमन, पूर्ण बाजार ज्ञान, परिवहन लागत अनुपस्थित",
+      "meaningEn": "Infinite buyers/sellers, homogeneous product, free entry/exit, perfect knowledge, zero transport cost"
+    },
+    {
+      "termHi": "कीमत स्वीकारक व आगम",
+      "termEn": "Price Taker & Revenues",
+      "meaningHi": "कीमत स्थिर होने से AR = MR = P (X-अक्ष के समानांतर क्षैतिज रेखा) तथा TR मूल बिंदु से ऊपर जाती सीधी रेखा",
+      "meaningEn": "Constant price makes AR = MR = P (horizontal line) and TR a straight upward ray from origin"
+    },
+    {
+      "termHi": "लाभ अधिकतमीकरण शर्तें",
+      "termEn": "Profit Maximisation (MR=MC)",
+      "meaningHi": "1. P = MC (अर्थात् MR = MC), 2. संतुलन बिंदु पर MC वक्र बढ़ता हुआ हो, 3. अल्पकाल में P ≥ AVC (दीर्घकाल में P ≥ AC)",
+      "meaningEn": "1. P = MC, 2. MC must be non-decreasing/rising at equilibrium, 3. Short run P ≥ min AVC (Long run P ≥ min AC)"
+    },
+    {
+      "termHi": "बंद बिंदु (Shut-Down Point)",
+      "termEn": "Shut-Down Point",
+      "meaningHi": "अल्पकाल में जहाँ कीमत न्यूनतम औसत परिवर्ती लागत (P = min AVC) के बराबर हो — इससे नीचे कीमत जाने पर फर्म उत्पादन बंद कर देगी",
+      "meaningEn": "Price at minimum AVC (P = min AVC); below this, revenue fails to cover variable costs so firm halts output"
+    },
+    {
+      "termHi": "ब्रेक-ईवन बिंदु",
+      "termEn": "Break-Even Point",
+      "meaningHi": "जहाँ कुल आगम = कुल लागत (TR = TC) या P = न्यूनतम AC — फर्म केवल सामान्य लाभ अर्जित करती है",
+      "meaningEn": "Where AR = min AC (TR = TC), yielding zero abnormal / normal profit only"
+    },
+    {
+      "termHi": "पूर्ति वक्र व पूर्ति लोच",
+      "termEn": "Supply Curve & Elasticity (Es)",
+      "meaningHi": "अल्पकाल में न्यूनतम AVC से ऊपर का बढ़ता MC वक्र ही फर्म का पूर्ति वक्र है; Es = (ΔQ/ΔP) × (P/Q)",
+      "meaningEn": "Rising segment of SMC above minimum AVC IS the firm's supply curve; Es = (ΔQ/ΔP)×(P/Q)"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "पूर्ण प्रतिस्पर्धा में असंख्य क्रेता-विक्रेता व समरूप वस्तु के कारण फर्म 'कीमत स्वीकारक' (Price Taker) होती है। लाभ अधिकतमीकरण हेतु MR = MC तथा बढ़ता हुआ MC आवश्यक शर्तें हैं।",
+        "पुस्तक संदर्भ: 'व्यष्टि अर्थशास्त्र — एक परिचय' (अध्याय 4 (व्यष्टि)) के अंतर्गत 'पूर्ण प्रतिस्पर्धा की स्थिति में फर्म का सिद्धांत' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: पूर्ण प्रतिस्पर्धा की विशेषताएँ — असंख्य क्रेता-विक्रेता, समरूप (Homogeneous) वस्तु, स्वतंत्र प्रवेश-बहिर्गमन, पूर्ण बाजार ज्ञान, परिवहन लागत अनुपस्थित।",
+        "पूरक सिद्धांत: कीमत स्वीकारक व आगम — कीमत स्थिर होने से AR = MR = P (X-अक्ष के समानांतर क्षैतिज रेखा) तथा TR मूल बिंदु से ऊपर जाती सीधी रेखा।"
+      ],
+      "pointsEn": [
+        "Under Perfect Competition, numerous firms sell identical products as Price Takers (P = AR = MR). Profit maximisation requires P = MC along rising MC above the shut-down AVC minimum.",
+        "Textbook context: Within 'Introductory Microeconomics' (Micro Ch 4), 'The Theory of the Firm under Perfect Competition' builds foundational mastery.",
+        "Core concept: Features of Perfect Competition — Infinite buyers/sellers, homogeneous product, free entry/exit, perfect knowledge, zero transport cost.",
+        "Supporting idea: Price Taker & Revenues — Constant price makes AR = MR = P (horizontal line) and TR a straight upward ray from origin."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "स्वतंत्र प्रवेश व बहिर्गमन (Free Entry & Exit) के कारण दीर्घकाल में पूर्ण प्रतिस्पर्धी फर्म केवल 'सामान्य लाभ' (Normal Profit, P = min LAC) कमाती है।",
+        "यदि किसी बिंदु पर असामान्य लाभ (P > LAC) हो, तो नई फर्में आकर पूर्ति बढ़ाती हैं जिससे कीमत घटकर पुनः min LAC पर आ जाती है।",
+        "पूर्ति के निर्धारक: तकनीकी प्रगति (दाएँ खिसकाव), आगत कीमत वृद्धि (बाएँ खिसकाव), तथा वस्तु कर (GST) बढ़ने पर पूर्ति घटती है।",
+        "पूर्ति की कीमत लोच ज्यामितीय विधि: यदि सीधी पूर्ति रेखा मूल बिंदु (0,0) से गुजरे तो Es = 1; Y-अक्ष से शुरू हो तो Es > 1; X-अक्ष से शुरू हो तो Es < 1।"
+      ],
+      "pointsEn": [
+        "Free entry & exit wipe out abnormal profits/losses in the long run, leaving P = min LAC (Normal Profit).",
+        "Tech upgrades shift supply rightward; higher input costs or excise/GST taxes shift supply leftward.",
+        "Linear supply curve through origin has Es = 1; starting on Y-axis has Es > 1; starting on X-axis has Es < 1.",
+        "Market supply curve equals horizontal summation of individual firms' supply curves."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "अनाज मंडी या ऑनलाइन स्टॉक एक्सचेंज पूर्ण प्रतिस्पर्धा के निकटतम व्यावहारिक उदाहरण हैं जहाँ एकल किसान बाजार मूल्य नहीं बदल सकता।",
+        "लॉकडाउन या मंदी में जब होटल/कारखाने अपनी परिवर्ती लागत (बिजली-वेतन) भी नहीं निकाल पाते, वे शट-डाउन बिंदु पर बंद हो जाते हैं।",
+        "उच्च प्रौद्योगिकी कृषि में सिंचाई-बीज सब्सिडी पूर्ति वक्र को दाईं ओर खिसकाती है।",
+        "दीर्घकाल में फर्म की संख्या स्थिर नहीं बल्कि बदलती रहती है।",
+        "सारणी त्वरित बिंदु: लाभ अधिकतमीकरण — P = MC व MC बढ़ता हो (अधिकतम लाभ / न्यूनतम हानि उत्पादन); शट-डाउन बिंदु — P = न्यूनतम AVC (उत्पादन जारी या बंद करने की सीमा); ब्रेक-ईवन बिंदु — P = न्यूनतम AC (TR = TC) (सामान्य लाभ (कोई अतिरिक्त लाभ/हानि नहीं)); अल्पकालीन पूर्ति वक्र — min AVC से ऊपर बढ़ता MC (हर कीमत पर इष्टतम उत्पादन मात्रा)।"
+      ],
+      "pointsEn": [
+        "Agricultural mandis and stock markets closely approximate price-taking behaviour.",
+        "During demand slumps, factories pause temporarily if revenues dip below variable operating expenses.",
+        "Input subsidies shift agricultural supply rightward while droughts shift it leftward.",
+        "Market supply elasticity rises over longer adjustment horizons.",
+        "Quick table highlight: Profit Maximisation — P = MC with rising MC (Peak profit or minimum loss output); Shut-Down Point — P = min AVC (Minimum price required to operate); Break-Even Point — P = min AC (TR = TC) (Normal profit only); Short-Run Supply — Rising SMC above min AVC (Optimal quantity supplied at each price)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "पूर्ण प्रतिस्पर्धा की विशेषताएँ — असंख्य क्रेता-विक्रेता, समरूप (Homogeneous) वस्तु, स्वतंत्र प्रवेश-बहिर्गमन, पूर्ण बाजार ज्ञान, परिवहन लागत अनुपस्थित।",
+        "कीमत स्वीकारक व आगम — कीमत स्थिर होने से AR = MR = P (X-अक्ष के समानांतर क्षैतिज रेखा) तथा TR मूल बिंदु से ऊपर जाती सीधी रेखा।",
+        "लाभ अधिकतमीकरण शर्तें — 1. P = MC (अर्थात् MR = MC), 2. संतुलन बिंदु पर MC वक्र बढ़ता हुआ हो, 3. अल्पकाल में P ≥ AVC (दीर्घकाल में P ≥ AC)।",
+        "बंद बिंदु (Shut-Down Point) — अल्पकाल में जहाँ कीमत न्यूनतम औसत परिवर्ती लागत (P = min AVC) के बराबर हो — इससे नीचे कीमत जाने पर फर्म उत्पादन बंद कर देगी।",
+        "ब्रेक-ईवन बिंदु — जहाँ कुल आगम = कुल लागत (TR = TC) या P = न्यूनतम AC — फर्म केवल सामान्य लाभ अर्जित करती है।",
+        "पूर्ति वक्र व पूर्ति लोच — अल्पकाल में न्यूनतम AVC से ऊपर का बढ़ता MC वक्र ही फर्म का पूर्ति वक्र है; Es = (ΔQ/ΔP) × (P/Q)।"
+      ],
+      "pointsEn": [
+        "Features of Perfect Competition — Infinite buyers/sellers, homogeneous product, free entry/exit, perfect knowledge, zero transport cost.",
+        "Price Taker & Revenues — Constant price makes AR = MR = P (horizontal line) and TR a straight upward ray from origin.",
+        "Profit Maximisation (MR=MC) — 1. P = MC, 2. MC must be non-decreasing/rising at equilibrium, 3. Short run P ≥ min AVC (Long run P ≥ min AC).",
+        "Shut-Down Point — Price at minimum AVC (P = min AVC); below this, revenue fails to cover variable costs so firm halts output.",
+        "Break-Even Point — Where AR = min AC (TR = TC), yielding zero abnormal / normal profit only.",
+        "Supply Curve & Elasticity (Es) — Rising segment of SMC above minimum AVC IS the firm's supply curve; Es = (ΔQ/ΔP)×(P/Q)."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "आरेख अभ्यास: अल्पकालीन पूर्ति वक्र (न्यूनतम AVC से ऊपर MC भाग) और शट-डाउन व ब्रेक-ईवन बिंदु बनाइए।",
+        "गणना: यदि कीमत P = ₹20 से ₹25 होने पर पूर्ति 100 से 150 हो जाए, तो Es = (50/5)×(20/100) = 2 (लोचदार)।",
+        "संतुलन जाँच: एक सारणी में Q=1..6 के लिए TR व TC दिए होने पर π = TR - TC अधिकतम वाला बिंदु निकालें।",
+        "परीक्षा टिप: 'मूल बिंदु से निकलती पूर्ति रेखा की लोच सदैव 1 क्यों होती है?' — ΔQ/ΔP = Q/P प्रमाण याद करें।"
+      ],
+      "pointsEn": [
+        "Diagram drill: Highlight Shut-down (min AVC) and Break-even (min AC) points on rising SMC.",
+        "Numerical: P rises ₹20->₹25, Qs rises 100->150 => Es = (50/5)×(20/100) = 2.",
+        "Table drill: Maximise Profit = TR - TC and cross-verify MR = MC.",
+        "Exam tip: Show why any straight supply ray through origin always has Es = 1."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "लाभ अधिकतमीकरण एवं फर्म के प्रमुख बिंदु",
+      "titleEn": "Firm Equilibrium & Critical Price Points",
+      "headersHi": [
+        "बिंदु / स्थिति",
+        "शर्त",
+        "आर्थिक परिणाम"
+      ],
+      "headersEn": [
+        "Point / Condition",
+        "Criterion",
+        "Economic Outcome"
+      ],
+      "rowsHi": [
+        [
+          "लाभ अधिकतमीकरण",
+          "P = MC व MC बढ़ता हो",
+          "अधिकतम लाभ / न्यूनतम हानि उत्पादन"
+        ],
+        [
+          "शट-डाउन बिंदु",
+          "P = न्यूनतम AVC",
+          "उत्पादन जारी या बंद करने की सीमा"
+        ],
+        [
+          "ब्रेक-ईवन बिंदु",
+          "P = न्यूनतम AC (TR = TC)",
+          "सामान्य लाभ (कोई अतिरिक्त लाभ/हानि नहीं)"
+        ],
+        [
+          "अल्पकालीन पूर्ति वक्र",
+          "min AVC से ऊपर बढ़ता MC",
+          "हर कीमत पर इष्टतम उत्पादन मात्रा"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Profit Maximisation",
+          "P = MC with rising MC",
+          "Peak profit or minimum loss output"
+        ],
+        [
+          "Shut-Down Point",
+          "P = min AVC",
+          "Minimum price required to operate"
+        ],
+        [
+          "Break-Even Point",
+          "P = min AC (TR = TC)",
+          "Normal profit only"
+        ],
+        [
+          "Short-Run Supply",
+          "Rising SMC above min AVC",
+          "Optimal quantity supplied at each price"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'पूर्ण प्रतिस्पर्धा की स्थिति में फर्म का सिद्धांत' अध्याय के संदर्भ में 'पूर्ण प्रतिस्पर्धा की विशेषताएँ' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Features of Perfect Competition' in the context of 'The Theory of the Firm under Perfect Competition'.",
+      "answerHi": "पूर्ण प्रतिस्पर्धा की विशेषताएँ: असंख्य क्रेता-विक्रेता, समरूप (Homogeneous) वस्तु, स्वतंत्र प्रवेश-बहिर्गमन, पूर्ण बाजार ज्ञान, परिवहन लागत अनुपस्थित।",
+      "answerEn": "Features of Perfect Competition: Infinite buyers/sellers, homogeneous product, free entry/exit, perfect knowledge, zero transport cost."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'कीमत स्वीकारक व आगम' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Price Taker & Revenues'?",
+      "answerHi": "कीमत स्वीकारक व आगम: कीमत स्थिर होने से AR = MR = P (X-अक्ष के समानांतर क्षैतिज रेखा) तथा TR मूल बिंदु से ऊपर जाती सीधी रेखा।",
+      "answerEn": "Price Taker & Revenues: Constant price makes AR = MR = P (horizontal line) and TR a straight upward ray from origin."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'पूर्ण प्रतिस्पर्धा की स्थिति में फर्म का सिद्धांत' में 'लाभ अधिकतमीकरण शर्तें' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Profit Maximisation (MR=MC)' in 'The Theory of the Firm under Perfect Competition' in one sentence.",
+      "answerHi": "लाभ अधिकतमीकरण शर्तें का अर्थ 1. P = MC (अर्थात् MR = MC), 2. संतुलन बिंदु पर MC वक्र बढ़ता हुआ हो, 3. अल्पकाल में P ≥ AVC (दीर्घकाल में P ≥ AC) है।",
+      "answerEn": "Profit Maximisation (MR=MC) refers to 1. P = MC, 2. MC must be non-decreasing/rising at equilibrium, 3. Short run P ≥ min AVC (Long run P ≥ min AC)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'बंद बिंदु (Shut-Down Point)' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Shut-Down Point' used?",
+      "answerHi": "बंद बिंदु (Shut-Down Point): अल्पकाल में जहाँ कीमत न्यूनतम औसत परिवर्ती लागत (P = min AVC) के बराबर हो — इससे नीचे कीमत जाने पर फर्म उत्पादन बंद कर देगी।",
+      "answerEn": "Shut-Down Point: Price at minimum AVC (P = min AVC); below this, revenue fails to cover variable costs so firm halts output."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'पूर्ण प्रतिस्पर्धा की स्थिति में फर्म का सिद्धांत' में 'पूर्ण प्रतिस्पर्धा की विशेषताएँ' और 'कीमत स्वीकारक व आगम' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Features of Perfect Competition' and 'Price Taker & Revenues' in 'The Theory of the Firm under Perfect Competition'.",
+      "answerHi": "(1) पूर्ण प्रतिस्पर्धा की विशेषताएँ: असंख्य क्रेता-विक्रेता, समरूप (Homogeneous) वस्तु, स्वतंत्र प्रवेश-बहिर्गमन, पूर्ण बाजार ज्ञान, परिवहन लागत अनुपस्थित। (2) कीमत स्वीकारक व आगम: कीमत स्थिर होने से AR = MR = P (X-अक्ष के समानांतर क्षैतिज रेखा) तथा TR मूल बिंदु से ऊपर जाती सीधी रेखा। (3) स्वतंत्र प्रवेश व बहिर्गमन (Free Entry & Exit) के कारण दीर्घकाल में पूर्ण प्रतिस्पर्धी फर्म केवल 'सामान्य लाभ' (Normal Profit, P = min LAC) कमाती है।",
+      "answerEn": "(1) Features of Perfect Competition: Infinite buyers/sellers, homogeneous product, free entry/exit, perfect knowledge, zero transport cost. (2) Price Taker & Revenues: Constant price makes AR = MR = P (horizontal line) and TR a straight upward ray from origin. (3) Free entry & exit wipe out abnormal profits/losses in the long run, leaving P = min LAC (Normal Profit)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'लाभ अधिकतमीकरण शर्तें' तथा 'ब्रेक-ईवन बिंदु' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Profit Maximisation (MR=MC)' and 'Break-Even Point'.",
+      "answerHi": "(1) लाभ अधिकतमीकरण शर्तें: 1. P = MC (अर्थात् MR = MC), 2. संतुलन बिंदु पर MC वक्र बढ़ता हुआ हो, 3. अल्पकाल में P ≥ AVC (दीर्घकाल में P ≥ AC)। (2) ब्रेक-ईवन बिंदु: जहाँ कुल आगम = कुल लागत (TR = TC) या P = न्यूनतम AC — फर्म केवल सामान्य लाभ अर्जित करती है। (3) व्यावहारिक पक्ष: अनाज मंडी या ऑनलाइन स्टॉक एक्सचेंज पूर्ण प्रतिस्पर्धा के निकटतम व्यावहारिक उदाहरण हैं जहाँ एकल किसान बाजार मूल्य नहीं बदल सकता।",
+      "answerEn": "(1) Profit Maximisation (MR=MC): 1. P = MC, 2. MC must be non-decreasing/rising at equilibrium, 3. Short run P ≥ min AVC (Long run P ≥ min AC). (2) Break-Even Point: Where AR = min AC (TR = TC), yielding zero abnormal / normal profit only. (3) Practical relevance: Agricultural mandis and stock markets closely approximate price-taking behaviour."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'पूर्ण प्रतिस्पर्धा की स्थिति में फर्म का सिद्धांत' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'The Theory of the Firm under Perfect Competition' in three points.",
+      "answerHi": "(1) अनाज मंडी या ऑनलाइन स्टॉक एक्सचेंज पूर्ण प्रतिस्पर्धा के निकटतम व्यावहारिक उदाहरण हैं जहाँ एकल किसान बाजार मूल्य नहीं बदल सकता। (2) लॉकडाउन या मंदी में जब होटल/कारखाने अपनी परिवर्ती लागत (बिजली-वेतन) भी नहीं निकाल पाते, वे शट-डाउन बिंदु पर बंद हो जाते हैं। (3) उच्च प्रौद्योगिकी कृषि में सिंचाई-बीज सब्सिडी पूर्ति वक्र को दाईं ओर खिसकाती है।",
+      "answerEn": "(1) Agricultural mandis and stock markets closely approximate price-taking behaviour. (2) During demand slumps, factories pause temporarily if revenues dip below variable operating expenses. (3) Input subsidies shift agricultural supply rightward while droughts shift it leftward."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'पूर्ण प्रतिस्पर्धा की स्थिति में फर्म का सिद्धांत' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'The Theory of the Firm under Perfect Competition'.",
+      "answerHi": "(1) आरेख अभ्यास: अल्पकालीन पूर्ति वक्र (न्यूनतम AVC से ऊपर MC भाग) और शट-डाउन व ब्रेक-ईवन बिंदु बनाइए। (2) गणना: यदि कीमत P = ₹20 से ₹25 होने पर पूर्ति 100 से 150 हो जाए, तो Es = (50/5)×(20/100) = 2 (लोचदार)। (3) संतुलन जाँच: एक सारणी में Q=1..6 के लिए TR व TC दिए होने पर π = TR - TC अधिकतम वाला बिंदु निकालें।",
+      "answerEn": "(1) Diagram drill: Highlight Shut-down (min AVC) and Break-even (min AC) points on rising SMC. (2) Numerical: P rises ₹20->₹25, Qs rises 100->150 => Es = (50/5)×(20/100) = 2. (3) Table drill: Maximise Profit = TR - TC and cross-verify MR = MC."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'पूर्ण प्रतिस्पर्धा की स्थिति में फर्म का सिद्धांत' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'The Theory of the Firm under Perfect Competition'.",
+      "answerHi": "पूर्ण प्रतिस्पर्धा में असंख्य क्रेता-विक्रेता व समरूप वस्तु के कारण फर्म 'कीमत स्वीकारक' (Price Taker) होती है। लाभ अधिकतमीकरण हेतु MR = MC तथा बढ़ता हुआ MC आवश्यक शर्तें हैं। मुख्य घटक: (1) स्वतंत्र प्रवेश व बहिर्गमन (Free Entry & Exit) के कारण दीर्घकाल में पूर्ण प्रतिस्पर्धी फर्म केवल 'सामान्य लाभ' (Normal Profit, P = min LAC) कमाती है। (2) यदि किसी बिंदु पर असामान्य लाभ (P > LAC) हो, तो नई फर्में आकर पूर्ति बढ़ाती हैं जिससे कीमत घटकर पुनः min LAC पर आ जाती है। (3) पूर्ति के निर्धारक: तकनीकी प्रगति (दाएँ खिसकाव), आगत कीमत वृद्धि (बाएँ खिसकाव), तथा वस्तु कर (GST) बढ़ने पर पूर्ति घटती है। (4) पूर्ति की कीमत लोच ज्यामितीय विधि: यदि सीधी पूर्ति रेखा मूल बिंदु (0,0) से गुजरे तो Es = 1; Y-अक्ष से शुरू हो तो Es > 1; X-अक्ष से शुरू हो तो Es < 1। तुलनात्मक सारणी के अनुसार: लाभ अधिकतमीकरण — P = MC व MC बढ़ता हो (अधिकतम लाभ / न्यूनतम हानि उत्पादन); शट-डाउन बिंदु — P = न्यूनतम AVC (उत्पादन जारी या बंद करने की सीमा); ब्रेक-ईवन बिंदु — P = न्यूनतम AC (TR = TC) (सामान्य लाभ (कोई अतिरिक्त लाभ/हानि नहीं)); अल्पकालीन पूर्ति वक्र — min AVC से ऊपर बढ़ता MC (हर कीमत पर इष्टतम उत्पादन मात्रा)।",
+      "answerEn": "Under Perfect Competition, numerous firms sell identical products as Price Takers (P = AR = MR). Profit maximisation requires P = MC along rising MC above the shut-down AVC minimum. Core components: (1) Free entry & exit wipe out abnormal profits/losses in the long run, leaving P = min LAC (Normal Profit). (2) Tech upgrades shift supply rightward; higher input costs or excise/GST taxes shift supply leftward. (3) Linear supply curve through origin has Es = 1; starting on Y-axis has Es > 1; starting on X-axis has Es < 1. (4) Market supply curve equals horizontal summation of individual firms' supply curves. Key comparison: Profit Maximisation — P = MC with rising MC (Peak profit or minimum loss output); Shut-Down Point — P = min AVC (Minimum price required to operate); Break-Even Point — P = min AC (TR = TC) (Normal profit only); Short-Run Supply — Rising SMC above min AVC (Optimal quantity supplied at each price)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'पूर्ण प्रतिस्पर्धा की स्थिति में फर्म का सिद्धांत' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'The Theory of the Firm under Perfect Competition' with examples.",
+      "answerHi": "तुलनात्मक विवरण (लाभ अधिकतमीकरण एवं फर्म के प्रमुख बिंदु): लाभ अधिकतमीकरण — P = MC व MC बढ़ता हो (अधिकतम लाभ / न्यूनतम हानि उत्पादन); शट-डाउन बिंदु — P = न्यूनतम AVC (उत्पादन जारी या बंद करने की सीमा); ब्रेक-ईवन बिंदु — P = न्यूनतम AC (TR = TC) (सामान्य लाभ (कोई अतिरिक्त लाभ/हानि नहीं)); अल्पकालीन पूर्ति वक्र — min AVC से ऊपर बढ़ता MC (हर कीमत पर इष्टतम उत्पादन मात्रा)। इसके अतिरिक्त बंद बिंदु (Shut-Down Point) (अल्पकाल में जहाँ कीमत न्यूनतम औसत परिवर्ती लागत (P = min AVC) के बराबर हो — इससे नीचे कीमत जाने पर फर्म उत्पादन बंद कर देगी) तथा पूर्ति वक्र व पूर्ति लोच (अल्पकाल में न्यूनतम AVC से ऊपर का बढ़ता MC वक्र ही फर्म का पूर्ति वक्र है; Es = (ΔQ/ΔP) × (P/Q)) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Firm Equilibrium & Critical Price Points): Profit Maximisation — P = MC with rising MC (Peak profit or minimum loss output); Shut-Down Point — P = min AVC (Minimum price required to operate); Break-Even Point — P = min AC (TR = TC) (Normal profit only); Short-Run Supply — Rising SMC above min AVC (Optimal quantity supplied at each price). Furthermore, Shut-Down Point (Price at minimum AVC (P = min AVC); below this, revenue fails to cover variable costs so firm halts output) and Supply Curve & Elasticity (Es) (Rising segment of SMC above minimum AVC IS the firm's supply curve; Es = (ΔQ/ΔP)×(P/Q)) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'पूर्ण प्रतिस्पर्धा की स्थिति में फर्म का सिद्धांत' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'The Theory of the Firm under Perfect Competition' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) अनाज मंडी या ऑनलाइन स्टॉक एक्सचेंज पूर्ण प्रतिस्पर्धा के निकटतम व्यावहारिक उदाहरण हैं जहाँ एकल किसान बाजार मूल्य नहीं बदल सकता। (2) लॉकडाउन या मंदी में जब होटल/कारखाने अपनी परिवर्ती लागत (बिजली-वेतन) भी नहीं निकाल पाते, वे शट-डाउन बिंदु पर बंद हो जाते हैं। (3) उच्च प्रौद्योगिकी कृषि में सिंचाई-बीज सब्सिडी पूर्ति वक्र को दाईं ओर खिसकाती है। (4) ब्रेक-ईवन बिंदु: जहाँ कुल आगम = कुल लागत (TR = TC) या P = न्यूनतम AC — फर्म केवल सामान्य लाभ अर्जित करती है। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Agricultural mandis and stock markets closely approximate price-taking behaviour. (2) During demand slumps, factories pause temporarily if revenues dip below variable operating expenses. (3) Input subsidies shift agricultural supply rightward while droughts shift it leftward. (4) Break-Even Point: Where AR = min AC (TR = TC), yielding zero abnormal / normal profit only. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'पूर्ण प्रतिस्पर्धा की स्थिति में फर्म का सिद्धांत' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'The Theory of the Firm under Perfect Competition'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) आरेख अभ्यास: अल्पकालीन पूर्ति वक्र (न्यूनतम AVC से ऊपर MC भाग) और शट-डाउन व ब्रेक-ईवन बिंदु बनाइए। (2) गणना: यदि कीमत P = ₹20 से ₹25 होने पर पूर्ति 100 से 150 हो जाए, तो Es = (50/5)×(20/100) = 2 (लोचदार)। (3) संतुलन जाँच: एक सारणी में Q=1..6 के लिए TR व TC दिए होने पर π = TR - TC अधिकतम वाला बिंदु निकालें। (4) परीक्षा टिप: 'मूल बिंदु से निकलती पूर्ति रेखा की लोच सदैव 1 क्यों होती है?' — ΔQ/ΔP = Q/P प्रमाण याद करें। मौखिकी हेतु सभी मुख्य शब्द (पूर्ण प्रतिस्पर्धा की विशेषताएँ, कीमत स्वीकारक व आगम, लाभ अधिकतमीकरण शर्तें) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Diagram drill: Highlight Shut-down (min AVC) and Break-even (min AC) points on rising SMC. (2) Numerical: P rises ₹20->₹25, Qs rises 100->150 => Es = (50/5)×(20/100) = 2. (3) Table drill: Maximise Profit = TR - TC and cross-verify MR = MC. (4) Exam tip: Show why any straight supply ray through origin always has Es = 1. Keep core terms (Features of Perfect Competition, Price Taker & Revenues, Profit Maximisation (MR=MC)) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'पूर्ण प्रतिस्पर्धा की स्थिति में फर्म का सिद्धांत' के अंतर्गत किसका अर्थ \"असंख्य क्रेता-विक्रेता, समरूप (Homogeneous) वस्तु, स्वतंत्र प्रवेश-बहिर्गमन, पूर्ण बाजार ज्ञान, परिवहन लागत अनुपस्थित\" है?",
+      "questionEn": "Under 'The Theory of the Firm under Perfect Competition', which concept means \"Infinite buyers/sellers, homogeneous product, free entry/exit, perfect knowledge, zero transport cost\"?",
+      "optionsHi": [
+        "पूर्ण प्रतिस्पर्धा की विशेषताएँ",
+        "कीमत स्वीकारक व आगम",
+        "लाभ अधिकतमीकरण शर्तें",
+        "बंद बिंदु (Shut-Down Point)"
+      ],
+      "optionsEn": [
+        "Features of Perfect Competition",
+        "Price Taker & Revenues",
+        "Profit Maximisation (MR=MC)",
+        "Shut-Down Point"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "पूर्ण प्रतिस्पर्धा की विशेषताएँ: असंख्य क्रेता-विक्रेता, समरूप (Homogeneous) वस्तु, स्वतंत्र प्रवेश-बहिर्गमन, पूर्ण बाजार ज्ञान, परिवहन लागत अनुपस्थित।",
+      "explanationEn": "Features of Perfect Competition: Infinite buyers/sellers, homogeneous product, free entry/exit, perfect knowledge, zero transport cost."
+    },
+    {
+      "id": 2,
+      "questionHi": "'पूर्ण प्रतिस्पर्धा की स्थिति में फर्म का सिद्धांत' के अंतर्गत किसका अर्थ \"कीमत स्थिर होने से AR = MR = P (X-अक्ष के समानांतर क्षैतिज रेखा) तथा TR मूल बिंदु से ऊपर जाती सीधी रेखा\" है?",
+      "questionEn": "Under 'The Theory of the Firm under Perfect Competition', which concept means \"Constant price makes AR = MR = P (horizontal line) and TR a straight upward ray from origin\"?",
+      "optionsHi": [
+        "लाभ अधिकतमीकरण शर्तें",
+        "कीमत स्वीकारक व आगम",
+        "बंद बिंदु (Shut-Down Point)",
+        "ब्रेक-ईवन बिंदु"
+      ],
+      "optionsEn": [
+        "Profit Maximisation (MR=MC)",
+        "Price Taker & Revenues",
+        "Shut-Down Point",
+        "Break-Even Point"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "कीमत स्वीकारक व आगम: कीमत स्थिर होने से AR = MR = P (X-अक्ष के समानांतर क्षैतिज रेखा) तथा TR मूल बिंदु से ऊपर जाती सीधी रेखा।",
+      "explanationEn": "Price Taker & Revenues: Constant price makes AR = MR = P (horizontal line) and TR a straight upward ray from origin."
+    },
+    {
+      "id": 3,
+      "questionHi": "'पूर्ण प्रतिस्पर्धा की स्थिति में फर्म का सिद्धांत' के अंतर्गत किसका अर्थ \"1. P = MC (अर्थात् MR = MC), 2. संतुलन बिंदु पर MC वक्र बढ़ता हुआ हो, 3. अल्पकाल में P ≥ AVC (दीर्घकाल में P ≥ AC)\" है?",
+      "questionEn": "Under 'The Theory of the Firm under Perfect Competition', which concept means \"1. P = MC, 2. MC must be non-decreasing/rising at equilibrium, 3. Short run P ≥ min AVC (Long run P ≥ min AC)\"?",
+      "optionsHi": [
+        "बंद बिंदु (Shut-Down Point)",
+        "ब्रेक-ईवन बिंदु",
+        "लाभ अधिकतमीकरण शर्तें",
+        "पूर्ति वक्र व पूर्ति लोच"
+      ],
+      "optionsEn": [
+        "Shut-Down Point",
+        "Break-Even Point",
+        "Profit Maximisation (MR=MC)",
+        "Supply Curve & Elasticity (Es)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "लाभ अधिकतमीकरण शर्तें: 1. P = MC (अर्थात् MR = MC), 2. संतुलन बिंदु पर MC वक्र बढ़ता हुआ हो, 3. अल्पकाल में P ≥ AVC (दीर्घकाल में P ≥ AC)।",
+      "explanationEn": "Profit Maximisation (MR=MC): 1. P = MC, 2. MC must be non-decreasing/rising at equilibrium, 3. Short run P ≥ min AVC (Long run P ≥ min AC)."
+    },
+    {
+      "id": 4,
+      "questionHi": "'पूर्ण प्रतिस्पर्धा की स्थिति में फर्म का सिद्धांत' के अंतर्गत किसका अर्थ \"अल्पकाल में जहाँ कीमत न्यूनतम औसत परिवर्ती लागत (P = min AVC) के बराबर हो — इससे नीचे कीमत जाने पर फर्म उत्पादन बंद कर देगी\" है?",
+      "questionEn": "Under 'The Theory of the Firm under Perfect Competition', which concept means \"Price at minimum AVC (P = min AVC); below this, revenue fails to cover variable costs so firm halts output\"?",
+      "optionsHi": [
+        "ब्रेक-ईवन बिंदु",
+        "पूर्ति वक्र व पूर्ति लोच",
+        "पूर्ण प्रतिस्पर्धा की विशेषताएँ",
+        "बंद बिंदु (Shut-Down Point)"
+      ],
+      "optionsEn": [
+        "Break-Even Point",
+        "Supply Curve & Elasticity (Es)",
+        "Features of Perfect Competition",
+        "Shut-Down Point"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "बंद बिंदु (Shut-Down Point): अल्पकाल में जहाँ कीमत न्यूनतम औसत परिवर्ती लागत (P = min AVC) के बराबर हो — इससे नीचे कीमत जाने पर फर्म उत्पादन बंद कर देगी।",
+      "explanationEn": "Shut-Down Point: Price at minimum AVC (P = min AVC); below this, revenue fails to cover variable costs so firm halts output."
+    },
+    {
+      "id": 5,
+      "questionHi": "'पूर्ण प्रतिस्पर्धा की स्थिति में फर्म का सिद्धांत' के अंतर्गत किसका अर्थ \"जहाँ कुल आगम = कुल लागत (TR = TC) या P = न्यूनतम AC — फर्म केवल सामान्य लाभ अर्जित करती है\" है?",
+      "questionEn": "Under 'The Theory of the Firm under Perfect Competition', which concept means \"Where AR = min AC (TR = TC), yielding zero abnormal / normal profit only\"?",
+      "optionsHi": [
+        "ब्रेक-ईवन बिंदु",
+        "पूर्ति वक्र व पूर्ति लोच",
+        "पूर्ण प्रतिस्पर्धा की विशेषताएँ",
+        "कीमत स्वीकारक व आगम"
+      ],
+      "optionsEn": [
+        "Break-Even Point",
+        "Supply Curve & Elasticity (Es)",
+        "Features of Perfect Competition",
+        "Price Taker & Revenues"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "ब्रेक-ईवन बिंदु: जहाँ कुल आगम = कुल लागत (TR = TC) या P = न्यूनतम AC — फर्म केवल सामान्य लाभ अर्जित करती है।",
+      "explanationEn": "Break-Even Point: Where AR = min AC (TR = TC), yielding zero abnormal / normal profit only."
+    },
+    {
+      "id": 6,
+      "questionHi": "'पूर्ण प्रतिस्पर्धा की स्थिति में फर्म का सिद्धांत' के अंतर्गत किसका अर्थ \"अल्पकाल में न्यूनतम AVC से ऊपर का बढ़ता MC वक्र ही फर्म का पूर्ति वक्र है; Es = (ΔQ/ΔP) × (P/Q)\" है?",
+      "questionEn": "Under 'The Theory of the Firm under Perfect Competition', which concept means \"Rising segment of SMC above minimum AVC IS the firm's supply curve; Es = (ΔQ/ΔP)×(P/Q)\"?",
+      "optionsHi": [
+        "पूर्ण प्रतिस्पर्धा की विशेषताएँ",
+        "पूर्ति वक्र व पूर्ति लोच",
+        "कीमत स्वीकारक व आगम",
+        "लाभ अधिकतमीकरण शर्तें"
+      ],
+      "optionsEn": [
+        "Features of Perfect Competition",
+        "Supply Curve & Elasticity (Es)",
+        "Price Taker & Revenues",
+        "Profit Maximisation (MR=MC)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "पूर्ति वक्र व पूर्ति लोच: अल्पकाल में न्यूनतम AVC से ऊपर का बढ़ता MC वक्र ही फर्म का पूर्ति वक्र है; Es = (ΔQ/ΔP) × (P/Q)।",
+      "explanationEn": "Supply Curve & Elasticity (Es): Rising segment of SMC above minimum AVC IS the firm's supply curve; Es = (ΔQ/ΔP)×(P/Q)."
+    },
+    {
+      "id": 7,
+      "questionHi": "'पूर्ण प्रतिस्पर्धा की विशेषताएँ' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Features of Perfect Competition'?",
+      "optionsHi": [
+        "कीमत स्थिर होने से AR = MR = P (X-अक्ष के समानांतर क्षैतिज रेखा) तथा TR मूल बिंदु से ऊपर जाती सीधी रेखा",
+        "1. P = MC (अर्थात् MR = MC), 2. संतुलन बिंदु पर MC वक्र बढ़ता हुआ हो, 3. अल्पकाल में P ≥ AVC (दीर्घकाल में P ≥ AC)",
+        "असंख्य क्रेता-विक्रेता, समरूप (Homogeneous) वस्तु, स्वतंत्र प्रवेश-बहिर्गमन, पूर्ण बाजार ज्ञान, परिवहन लागत अनुपस्थित",
+        "अल्पकाल में जहाँ कीमत न्यूनतम औसत परिवर्ती लागत (P = min AVC) के बराबर हो — इससे नीचे कीमत जाने पर फर्म उत्पादन बंद कर देगी"
+      ],
+      "optionsEn": [
+        "Constant price makes AR = MR = P (horizontal line) and TR a straight upward ray from origin",
+        "1. P = MC, 2. MC must be non-decreasing/rising at equilibrium, 3. Short run P ≥ min AVC (Long run P ≥ min AC)",
+        "Infinite buyers/sellers, homogeneous product, free entry/exit, perfect knowledge, zero transport cost",
+        "Price at minimum AVC (P = min AVC); below this, revenue fails to cover variable costs so firm halts output"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: पूर्ण प्रतिस्पर्धा की विशेषताएँ का तात्पर्य असंख्य क्रेता-विक्रेता, समरूप (Homogeneous) वस्तु, स्वतंत्र प्रवेश-बहिर्गमन, पूर्ण बाजार ज्ञान, परिवहन लागत अनुपस्थित है।",
+      "explanationEn": "Correct: Features of Perfect Competition means Infinite buyers/sellers, homogeneous product, free entry/exit, perfect knowledge, zero transport cost."
+    },
+    {
+      "id": 8,
+      "questionHi": "'कीमत स्वीकारक व आगम' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Price Taker & Revenues'?",
+      "optionsHi": [
+        "1. P = MC (अर्थात् MR = MC), 2. संतुलन बिंदु पर MC वक्र बढ़ता हुआ हो, 3. अल्पकाल में P ≥ AVC (दीर्घकाल में P ≥ AC)",
+        "अल्पकाल में जहाँ कीमत न्यूनतम औसत परिवर्ती लागत (P = min AVC) के बराबर हो — इससे नीचे कीमत जाने पर फर्म उत्पादन बंद कर देगी",
+        "जहाँ कुल आगम = कुल लागत (TR = TC) या P = न्यूनतम AC — फर्म केवल सामान्य लाभ अर्जित करती है",
+        "कीमत स्थिर होने से AR = MR = P (X-अक्ष के समानांतर क्षैतिज रेखा) तथा TR मूल बिंदु से ऊपर जाती सीधी रेखा"
+      ],
+      "optionsEn": [
+        "1. P = MC, 2. MC must be non-decreasing/rising at equilibrium, 3. Short run P ≥ min AVC (Long run P ≥ min AC)",
+        "Price at minimum AVC (P = min AVC); below this, revenue fails to cover variable costs so firm halts output",
+        "Where AR = min AC (TR = TC), yielding zero abnormal / normal profit only",
+        "Constant price makes AR = MR = P (horizontal line) and TR a straight upward ray from origin"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: कीमत स्वीकारक व आगम का तात्पर्य कीमत स्थिर होने से AR = MR = P (X-अक्ष के समानांतर क्षैतिज रेखा) तथा TR मूल बिंदु से ऊपर जाती सीधी रेखा है।",
+      "explanationEn": "Correct: Price Taker & Revenues means Constant price makes AR = MR = P (horizontal line) and TR a straight upward ray from origin."
+    },
+    {
+      "id": 9,
+      "questionHi": "'लाभ अधिकतमीकरण शर्तें' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Profit Maximisation (MR=MC)'?",
+      "optionsHi": [
+        "1. P = MC (अर्थात् MR = MC), 2. संतुलन बिंदु पर MC वक्र बढ़ता हुआ हो, 3. अल्पकाल में P ≥ AVC (दीर्घकाल में P ≥ AC)",
+        "अल्पकाल में जहाँ कीमत न्यूनतम औसत परिवर्ती लागत (P = min AVC) के बराबर हो — इससे नीचे कीमत जाने पर फर्म उत्पादन बंद कर देगी",
+        "जहाँ कुल आगम = कुल लागत (TR = TC) या P = न्यूनतम AC — फर्म केवल सामान्य लाभ अर्जित करती है",
+        "अल्पकाल में न्यूनतम AVC से ऊपर का बढ़ता MC वक्र ही फर्म का पूर्ति वक्र है; Es = (ΔQ/ΔP) × (P/Q)"
+      ],
+      "optionsEn": [
+        "1. P = MC, 2. MC must be non-decreasing/rising at equilibrium, 3. Short run P ≥ min AVC (Long run P ≥ min AC)",
+        "Price at minimum AVC (P = min AVC); below this, revenue fails to cover variable costs so firm halts output",
+        "Where AR = min AC (TR = TC), yielding zero abnormal / normal profit only",
+        "Rising segment of SMC above minimum AVC IS the firm's supply curve; Es = (ΔQ/ΔP)×(P/Q)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: लाभ अधिकतमीकरण शर्तें का तात्पर्य 1. P = MC (अर्थात् MR = MC), 2. संतुलन बिंदु पर MC वक्र बढ़ता हुआ हो, 3. अल्पकाल में P ≥ AVC (दीर्घकाल में P ≥ AC) है।",
+      "explanationEn": "Correct: Profit Maximisation (MR=MC) means 1. P = MC, 2. MC must be non-decreasing/rising at equilibrium, 3. Short run P ≥ min AVC (Long run P ≥ min AC)."
+    },
+    {
+      "id": 10,
+      "questionHi": "'बंद बिंदु (Shut-Down Point)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Shut-Down Point'?",
+      "optionsHi": [
+        "जहाँ कुल आगम = कुल लागत (TR = TC) या P = न्यूनतम AC — फर्म केवल सामान्य लाभ अर्जित करती है",
+        "अल्पकाल में जहाँ कीमत न्यूनतम औसत परिवर्ती लागत (P = min AVC) के बराबर हो — इससे नीचे कीमत जाने पर फर्म उत्पादन बंद कर देगी",
+        "अल्पकाल में न्यूनतम AVC से ऊपर का बढ़ता MC वक्र ही फर्म का पूर्ति वक्र है; Es = (ΔQ/ΔP) × (P/Q)",
+        "असंख्य क्रेता-विक्रेता, समरूप (Homogeneous) वस्तु, स्वतंत्र प्रवेश-बहिर्गमन, पूर्ण बाजार ज्ञान, परिवहन लागत अनुपस्थित"
+      ],
+      "optionsEn": [
+        "Where AR = min AC (TR = TC), yielding zero abnormal / normal profit only",
+        "Price at minimum AVC (P = min AVC); below this, revenue fails to cover variable costs so firm halts output",
+        "Rising segment of SMC above minimum AVC IS the firm's supply curve; Es = (ΔQ/ΔP)×(P/Q)",
+        "Infinite buyers/sellers, homogeneous product, free entry/exit, perfect knowledge, zero transport cost"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: बंद बिंदु (Shut-Down Point) का तात्पर्य अल्पकाल में जहाँ कीमत न्यूनतम औसत परिवर्ती लागत (P = min AVC) के बराबर हो — इससे नीचे कीमत जाने पर फर्म उत्पादन बंद कर देगी है।",
+      "explanationEn": "Correct: Shut-Down Point means Price at minimum AVC (P = min AVC); below this, revenue fails to cover variable costs so firm halts output."
+    },
+    {
+      "id": 11,
+      "questionHi": "'ब्रेक-ईवन बिंदु' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Break-Even Point'?",
+      "optionsHi": [
+        "अल्पकाल में न्यूनतम AVC से ऊपर का बढ़ता MC वक्र ही फर्म का पूर्ति वक्र है; Es = (ΔQ/ΔP) × (P/Q)",
+        "असंख्य क्रेता-विक्रेता, समरूप (Homogeneous) वस्तु, स्वतंत्र प्रवेश-बहिर्गमन, पूर्ण बाजार ज्ञान, परिवहन लागत अनुपस्थित",
+        "जहाँ कुल आगम = कुल लागत (TR = TC) या P = न्यूनतम AC — फर्म केवल सामान्य लाभ अर्जित करती है",
+        "कीमत स्थिर होने से AR = MR = P (X-अक्ष के समानांतर क्षैतिज रेखा) तथा TR मूल बिंदु से ऊपर जाती सीधी रेखा"
+      ],
+      "optionsEn": [
+        "Rising segment of SMC above minimum AVC IS the firm's supply curve; Es = (ΔQ/ΔP)×(P/Q)",
+        "Infinite buyers/sellers, homogeneous product, free entry/exit, perfect knowledge, zero transport cost",
+        "Where AR = min AC (TR = TC), yielding zero abnormal / normal profit only",
+        "Constant price makes AR = MR = P (horizontal line) and TR a straight upward ray from origin"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: ब्रेक-ईवन बिंदु का तात्पर्य जहाँ कुल आगम = कुल लागत (TR = TC) या P = न्यूनतम AC — फर्म केवल सामान्य लाभ अर्जित करती है है।",
+      "explanationEn": "Correct: Break-Even Point means Where AR = min AC (TR = TC), yielding zero abnormal / normal profit only."
+    },
+    {
+      "id": 12,
+      "questionHi": "'पूर्ण प्रतिस्पर्धा की स्थिति में फर्म का सिद्धांत' की मुख्य सारणी के अनुसार \"P = MC व MC बढ़ता हो — अधिकतम लाभ / न्यूनतम हानि उत्पादन\" किससे जुड़ा है?",
+      "questionEn": "According to 'The Theory of the Firm under Perfect Competition' summary, which matches \"P = MC with rising MC — Peak profit or minimum loss output\"?",
+      "optionsHi": [
+        "लाभ अधिकतमीकरण",
+        "शट-डाउन बिंदु",
+        "ब्रेक-ईवन बिंदु",
+        "अल्पकालीन पूर्ति वक्र"
+      ],
+      "optionsEn": [
+        "Profit Maximisation",
+        "Shut-Down Point",
+        "Break-Even Point",
+        "Short-Run Supply"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार लाभ अधिकतमीकरण की विशेषता 'P = MC व MC बढ़ता हो' (अधिकतम लाभ / न्यूनतम हानि उत्पादन) है।",
+      "explanationEn": "From the table, Profit Maximisation corresponds to 'P = MC with rising MC' (Peak profit or minimum loss output)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'पूर्ण प्रतिस्पर्धा की स्थिति में फर्म का सिद्धांत' की मुख्य सारणी के अनुसार \"P = न्यूनतम AVC — उत्पादन जारी या बंद करने की सीमा\" किससे जुड़ा है?",
+      "questionEn": "According to 'The Theory of the Firm under Perfect Competition' summary, which matches \"P = min AVC — Minimum price required to operate\"?",
+      "optionsHi": [
+        "ब्रेक-ईवन बिंदु",
+        "शट-डाउन बिंदु",
+        "अल्पकालीन पूर्ति वक्र",
+        "लाभ अधिकतमीकरण"
+      ],
+      "optionsEn": [
+        "Break-Even Point",
+        "Shut-Down Point",
+        "Short-Run Supply",
+        "Profit Maximisation"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार शट-डाउन बिंदु की विशेषता 'P = न्यूनतम AVC' (उत्पादन जारी या बंद करने की सीमा) है।",
+      "explanationEn": "From the table, Shut-Down Point corresponds to 'P = min AVC' (Minimum price required to operate)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'पूर्ण प्रतिस्पर्धा की स्थिति में फर्म का सिद्धांत' की मुख्य सारणी के अनुसार \"P = न्यूनतम AC (TR = TC) — सामान्य लाभ (कोई अतिरिक्त लाभ/हानि नहीं)\" किससे जुड़ा है?",
+      "questionEn": "According to 'The Theory of the Firm under Perfect Competition' summary, which matches \"P = min AC (TR = TC) — Normal profit only\"?",
+      "optionsHi": [
+        "अल्पकालीन पूर्ति वक्र",
+        "लाभ अधिकतमीकरण",
+        "ब्रेक-ईवन बिंदु",
+        "शट-डाउन बिंदु"
+      ],
+      "optionsEn": [
+        "Short-Run Supply",
+        "Profit Maximisation",
+        "Break-Even Point",
+        "Shut-Down Point"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार ब्रेक-ईवन बिंदु की विशेषता 'P = न्यूनतम AC (TR = TC)' (सामान्य लाभ (कोई अतिरिक्त लाभ/हानि नहीं)) है।",
+      "explanationEn": "From the table, Break-Even Point corresponds to 'P = min AC (TR = TC)' (Normal profit only)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'पूर्ण प्रतिस्पर्धा की स्थिति में फर्म का सिद्धांत' की मुख्य सारणी के अनुसार \"min AVC से ऊपर बढ़ता MC — हर कीमत पर इष्टतम उत्पादन मात्रा\" किससे जुड़ा है?",
+      "questionEn": "According to 'The Theory of the Firm under Perfect Competition' summary, which matches \"Rising SMC above min AVC — Optimal quantity supplied at each price\"?",
+      "optionsHi": [
+        "लाभ अधिकतमीकरण",
+        "शट-डाउन बिंदु",
+        "ब्रेक-ईवन बिंदु",
+        "अल्पकालीन पूर्ति वक्र"
+      ],
+      "optionsEn": [
+        "Profit Maximisation",
+        "Shut-Down Point",
+        "Break-Even Point",
+        "Short-Run Supply"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार अल्पकालीन पूर्ति वक्र की विशेषता 'min AVC से ऊपर बढ़ता MC' (हर कीमत पर इष्टतम उत्पादन मात्रा) है।",
+      "explanationEn": "From the table, Short-Run Supply corresponds to 'Rising SMC above min AVC' (Optimal quantity supplied at each price)."
+    }
+  ]
+}

@@ -1,0 +1,596 @@
+{
+  "classNumber": 11,
+  "subjectKey": "geography",
+  "adhyayNumber": 25,
+  "labelHi": "अध्याय 25",
+  "labelEn": "Chapter 25",
+  "bookHi": "भूगोल में प्रयोगात्मक कार्य (भाग-1)",
+  "bookEn": "Practical Work in Geography (Part-I)",
+  "sectionHi": "प्रायोगिक अध्याय 5",
+  "sectionEn": "Practical 5",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "स्थलाकृतिक मानचित्र एवं उच्चावच निरूपण",
+  "titleEn": "Topographical Maps & Relief",
+  "subtitleHi": "Survey of India शीट क्रमांक, समोच्च रेखाएँ व भू-आकृति पहचान",
+  "subtitleEn": "Survey of India numbering, contour lines & landform cross-sections",
+  "summaryHi": "स्थलाकृतिक मानचित्र (Toposheets) वृहद मापनी के बहुउद्देशीय मानचित्र होते हैं जो समोच्च रेखाओं द्वारा धरातल की ऊँचाई-ढाल तथा प्राकृतिक-सांस्कृतिक लक्षण दिखाते हैं।",
+  "summaryEn": "Topographical maps (toposheets) are detailed large-scale maps depicting terrain relief via contours alongside drainage, vegetation, transport and settlement features.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "समोच्च रेखा (Contour)",
+      "termEn": "Contour Line",
+      "meaningHi": "समुद्र तल से समान ऊँचाई वाले बिंदुओं को मिलाने वाली काल्पनिक भूरी रेखा (जैसे 100 मी, 200 मी)",
+      "meaningEn": "Imaginary brown line connecting points of equal elevation above mean sea level"
+    },
+    {
+      "termHi": "समोच्च अंतराल",
+      "termEn": "Contour Interval (V.I.)",
+      "meaningHi": "दो क्रमिक समोच्च रेखाओं के बीच ऊँचाई का निश्चित अंतराल (जैसे 20 मीटर)",
+      "meaningEn": "Constant vertical elevation difference between two successive contour lines (V.I.)"
+    },
+    {
+      "termHi": "क्षैतिज समतुल्य (H.E.)",
+      "termEn": "Horizontal Equivalent",
+      "meaningHi": "मानचित्र पर दो क्रमिक समोच्च रेखाओं के बीच की क्षैतिज दूरी — पास-पास = तीव्र ढाल, दूर-दूर = मंद ढाल",
+      "meaningEn": "Horizontal map distance between two contours — close spacing = steep slope, wide = gentle"
+    },
+    {
+      "termHi": "शंक्वाकार पहाड़ी व पठार",
+      "termEn": "Conical Hill & Plateau",
+      "meaningHi": "संकेंद्री वृत्त केंद्र में ऊँचाई बढ़ने पर पहाड़ी; केंद्र में बड़ा खाली समतल घेरा पठार दर्शाता है",
+      "meaningEn": "Concentric circles increasing inward show a conical hill; wide flat inner ring indicates a plateau"
+    },
+    {
+      "termHi": "V-आकार की घाटी व जलप्रपात",
+      "termEn": "V-Shaped Valley & Waterfall",
+      "meaningHi": "उच्च मान की ओर मुड़ी 'V' समोच्च रेखाएँ नदी घाटी; कई रेखाओं का एक स्थान पर मिल जाना जलप्रपात/भृगु (Cliff)",
+      "meaningEn": "Contours bending upstream in 'V' show valley; merging contours indicate waterfall or steep cliff"
+    },
+    {
+      "termHi": "प्रोफ़ाइल व अंतर्दर्शनीयता",
+      "termEn": "Cross-Section Profile",
+      "meaningHi": "दी गई रेखा AB के सहारे समोच्च मान पढ़कर पर्वत/घाटी की ऊँचाई का पार्श्व चित्र बनाना",
+      "meaningEn": "Plotting elevation along transect AB to reveal actual slope profile and intervisibility"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "स्थलाकृतिक मानचित्र (Toposheets) वृहद मापनी के बहुउद्देशीय मानचित्र होते हैं जो समोच्च रेखाओं द्वारा धरातल की ऊँचाई-ढाल तथा प्राकृतिक-सांस्कृतिक लक्षण दिखाते हैं।",
+        "पुस्तक संदर्भ: 'भूगोल में प्रयोगात्मक कार्य (भाग-1)' (प्रायोगिक अध्याय 5) के अंतर्गत 'स्थलाकृतिक मानचित्र एवं उच्चावच निरूपण' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: समोच्च रेखा (Contour) — समुद्र तल से समान ऊँचाई वाले बिंदुओं को मिलाने वाली काल्पनिक भूरी रेखा (जैसे 100 मी, 200 मी)।",
+        "पूरक सिद्धांत: समोच्च अंतराल — दो क्रमिक समोच्च रेखाओं के बीच ऊँचाई का निश्चित अंतराल (जैसे 20 मीटर)।"
+      ],
+      "pointsEn": [
+        "Topographical maps (toposheets) are detailed large-scale maps depicting terrain relief via contours alongside drainage, vegetation, transport and settlement features.",
+        "Textbook context: Within 'Practical Work in Geography (Part-I)' (Practical 5), 'Topographical Maps & Relief' builds foundational mastery.",
+        "Core concept: Contour Line — Imaginary brown line connecting points of equal elevation above mean sea level.",
+        "Supporting idea: Contour Interval (V.I.) — Constant vertical elevation difference between two successive contour lines (V.I.)."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "Survey of India की अंतर्राष्ट्रीय श्रेणी (1:10,00,000, जैसे 53) से 1:2,50,000 (जैसे 53G), फिर 1:50,000 (जैसे 53G/12) शीट बनती है।",
+        "स्थलाकृतिक मानचित्र में रंग संकेत: भूरा (समोच्च रेखाएँ), नीला (जल), हरा (वनस्पति), पीला (कृषि भूमि), लाल (सड़कें व पक्की बस्तियाँ)।",
+        "काठी (Saddle/Col) दो पहाड़ियों के बीच का निचला कटाव है जहाँ दोनों ओर ऊँचे समोच्च होते हैं।",
+        "वाटरशेड/कटक (Ridge/Spur) में समोच्च रेखाओं की 'V' आकृति निम्न ऊँचाई की ओर संकेत करती है।"
+      ],
+      "pointsEn": [
+        "SOI numbering moves from 1:1M (e.g. 53) -> 1:250K (53G) -> 1:50,000 (53G/12) sheets.",
+        "Colour scheme: Brown (contours), Blue (water), Green (forest), Yellow (cultivated land), Red (roads/settlements).",
+        "A Saddle/Col appears as a gap between two adjacent peak contour loops.",
+        "Spur/Ridge contours point 'V' toward lower elevations, opposite to river valleys."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "1:50,000 शीट 15' अक्षांश × 15' देशांतर का क्षेत्र कवर करती है; 1:25,000 शीट 7'30\" × 7'30\" कवर करती है।",
+        "स्पॉट हाइट (•342), बेंच मार्क (BM 210) और त्रिकोणमितीय बिंदु (▲512) सटीक ऊँचाई दर्शाते हैं।",
+        "मानचित्र विश्लेषण के मुख्य शीर्षक: 1. परिचय/स्थान, 2. उच्चावच, 3. अपवाह, 4. वनस्पति, 5. परिवहन व बस्तियाँ।",
+        "सोपानी ढाल (Terraced slope) में समोच्च रेखाएँ जोड़ों में पास और फिर दूर होती जाती हैं।",
+        "सारणी त्वरित बिंदु: मंद बनाम तीव्र ढाल — दूर-दूर बनाम अति निकट रेखाएँ (ढाल डिग्री में अंतर); V-आकार की नदी घाटी — उच्च मान की ओर नोकदार 'V' (जलधारा केंद्र से निकलती है); पर्वत स्कंध (Spur) — निम्न मान की ओर निकला 'U/V' (दो घाटियों के बीच उभार); जलप्रपात / भृगु — रेखाओं का एक साथ सट जाना (लगभग ऊर्ध्वाधर ढाल)।"
+      ],
+      "pointsEn": [
+        "1:50,000 sheet spans 15' × 15'; 1:25,000 covers 7'30\" × 7'30\".",
+        "Spot heights (•342), Bench Marks (BM 210) and Triangulated stations (▲512) give exact heights.",
+        "Toposheet interpretation follows 5 headings: Location, Relief, Drainage, Vegetation, Transport & Settlements.",
+        "Stepped/terraced slopes show alternating pairs of close and widely spaced contours.",
+        "Quick table highlight: Gentle vs Steep Slope — Wide vs closely packed contours (Direct spacing cue); V-Shaped River Valley — 'V' points toward higher elevation (Stream runs along apex); Spur / Ridge — 'U/V' bulges toward lower elevation (Highland projection between valleys); Cliff / Waterfall — Multiple contours merge into one line (Near-vertical drop)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "समोच्च रेखा (Contour) — समुद्र तल से समान ऊँचाई वाले बिंदुओं को मिलाने वाली काल्पनिक भूरी रेखा (जैसे 100 मी, 200 मी)।",
+        "समोच्च अंतराल — दो क्रमिक समोच्च रेखाओं के बीच ऊँचाई का निश्चित अंतराल (जैसे 20 मीटर)।",
+        "क्षैतिज समतुल्य (H.E.) — मानचित्र पर दो क्रमिक समोच्च रेखाओं के बीच की क्षैतिज दूरी — पास-पास = तीव्र ढाल, दूर-दूर = मंद ढाल।",
+        "शंक्वाकार पहाड़ी व पठार — संकेंद्री वृत्त केंद्र में ऊँचाई बढ़ने पर पहाड़ी; केंद्र में बड़ा खाली समतल घेरा पठार दर्शाता है।",
+        "V-आकार की घाटी व जलप्रपात — उच्च मान की ओर मुड़ी 'V' समोच्च रेखाएँ नदी घाटी; कई रेखाओं का एक स्थान पर मिल जाना जलप्रपात/भृगु (Cliff)।",
+        "प्रोफ़ाइल व अंतर्दर्शनीयता — दी गई रेखा AB के सहारे समोच्च मान पढ़कर पर्वत/घाटी की ऊँचाई का पार्श्व चित्र बनाना।"
+      ],
+      "pointsEn": [
+        "Contour Line — Imaginary brown line connecting points of equal elevation above mean sea level.",
+        "Contour Interval (V.I.) — Constant vertical elevation difference between two successive contour lines (V.I.).",
+        "Horizontal Equivalent — Horizontal map distance between two contours — close spacing = steep slope, wide = gentle.",
+        "Conical Hill & Plateau — Concentric circles increasing inward show a conical hill; wide flat inner ring indicates a plateau.",
+        "V-Shaped Valley & Waterfall — Contours bending upstream in 'V' show valley; merging contours indicate waterfall or steep cliff.",
+        "Cross-Section Profile — Plotting elevation along transect AB to reveal actual slope profile and intervisibility."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "प्रायोगिक अभ्यास: 500 मी पहाड़ी, V-घाटी व कगार का समोच्च आरेख तथा उसके नीचे अनुप्रस्थ प्रोफ़ाइल बनाएँ।",
+        "शीट वाचन: विद्यालय में उपलब्ध Survey of India (जैसे 45D/7 या 63K/12) शीट से बस्ती पैटर्न (गुच्छित/प्रकीर्ण) पहचानें।",
+        "रंग पहचान: नीला (बारहमासी नदी) बनाम काला (सूखी नदी धारा) का अंतर याद रखें।",
+        "वाइवा टिप: समोच्च रेखा और हैश्यूर/स्पॉट हाइट की तुलना स्पष्ट बताएं।"
+      ],
+      "pointsEn": [
+        "Lab drawing: Sketch contour patterns + vertical cross-sections for conical hill, plateau, V-valley and spur.",
+        "Sheet reading: Identify nucleated vs dispersed settlements and road networks on an SOI 1:50,000 sheet.",
+        "Colour check: Blue indicates perennial streams; Black shows dry/seasonal stream beds.",
+        "Viva tip: Explain why contours remain superior to hachures for exact height calculation."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "समोच्च रेखाओं द्वारा स्थलाकृति पहचान",
+      "titleEn": "Landform Identification via Contour Patterns",
+      "headersHi": [
+        "भू-आकृति",
+        "समोच्च रेखा विन्यास",
+        "ढाल संकेत"
+      ],
+      "headersEn": [
+        "Landform",
+        "Contour Pattern",
+        "Slope Clue"
+      ],
+      "rowsHi": [
+        [
+          "मंद बनाम तीव्र ढाल",
+          "दूर-दूर बनाम अति निकट रेखाएँ",
+          "ढाल डिग्री में अंतर"
+        ],
+        [
+          "V-आकार की नदी घाटी",
+          "उच्च मान की ओर नोकदार 'V'",
+          "जलधारा केंद्र से निकलती है"
+        ],
+        [
+          "पर्वत स्कंध (Spur)",
+          "निम्न मान की ओर निकला 'U/V'",
+          "दो घाटियों के बीच उभार"
+        ],
+        [
+          "जलप्रपात / भृगु",
+          "रेखाओं का एक साथ सट जाना",
+          "लगभग ऊर्ध्वाधर ढाल"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Gentle vs Steep Slope",
+          "Wide vs closely packed contours",
+          "Direct spacing cue"
+        ],
+        [
+          "V-Shaped River Valley",
+          "'V' points toward higher elevation",
+          "Stream runs along apex"
+        ],
+        [
+          "Spur / Ridge",
+          "'U/V' bulges toward lower elevation",
+          "Highland projection between valleys"
+        ],
+        [
+          "Cliff / Waterfall",
+          "Multiple contours merge into one line",
+          "Near-vertical drop"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'स्थलाकृतिक मानचित्र एवं उच्चावच निरूपण' अध्याय के संदर्भ में 'समोच्च रेखा (Contour)' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Contour Line' in the context of 'Topographical Maps & Relief'.",
+      "answerHi": "समोच्च रेखा (Contour): समुद्र तल से समान ऊँचाई वाले बिंदुओं को मिलाने वाली काल्पनिक भूरी रेखा (जैसे 100 मी, 200 मी)।",
+      "answerEn": "Contour Line: Imaginary brown line connecting points of equal elevation above mean sea level."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'समोच्च अंतराल' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Contour Interval (V.I.)'?",
+      "answerHi": "समोच्च अंतराल: दो क्रमिक समोच्च रेखाओं के बीच ऊँचाई का निश्चित अंतराल (जैसे 20 मीटर)।",
+      "answerEn": "Contour Interval (V.I.): Constant vertical elevation difference between two successive contour lines (V.I.)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'स्थलाकृतिक मानचित्र एवं उच्चावच निरूपण' में 'क्षैतिज समतुल्य (H.E.)' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Horizontal Equivalent' in 'Topographical Maps & Relief' in one sentence.",
+      "answerHi": "क्षैतिज समतुल्य (H.E.) का अर्थ मानचित्र पर दो क्रमिक समोच्च रेखाओं के बीच की क्षैतिज दूरी — पास-पास = तीव्र ढाल, दूर-दूर = मंद ढाल है।",
+      "answerEn": "Horizontal Equivalent refers to Horizontal map distance between two contours — close spacing = steep slope, wide = gentle."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'शंक्वाकार पहाड़ी व पठार' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Conical Hill & Plateau' used?",
+      "answerHi": "शंक्वाकार पहाड़ी व पठार: संकेंद्री वृत्त केंद्र में ऊँचाई बढ़ने पर पहाड़ी; केंद्र में बड़ा खाली समतल घेरा पठार दर्शाता है।",
+      "answerEn": "Conical Hill & Plateau: Concentric circles increasing inward show a conical hill; wide flat inner ring indicates a plateau."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'स्थलाकृतिक मानचित्र एवं उच्चावच निरूपण' में 'समोच्च रेखा (Contour)' और 'समोच्च अंतराल' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Contour Line' and 'Contour Interval (V.I.)' in 'Topographical Maps & Relief'.",
+      "answerHi": "(1) समोच्च रेखा (Contour): समुद्र तल से समान ऊँचाई वाले बिंदुओं को मिलाने वाली काल्पनिक भूरी रेखा (जैसे 100 मी, 200 मी)। (2) समोच्च अंतराल: दो क्रमिक समोच्च रेखाओं के बीच ऊँचाई का निश्चित अंतराल (जैसे 20 मीटर)। (3) Survey of India की अंतर्राष्ट्रीय श्रेणी (1:10,00,000, जैसे 53) से 1:2,50,000 (जैसे 53G), फिर 1:50,000 (जैसे 53G/12) शीट बनती है।",
+      "answerEn": "(1) Contour Line: Imaginary brown line connecting points of equal elevation above mean sea level. (2) Contour Interval (V.I.): Constant vertical elevation difference between two successive contour lines (V.I.). (3) SOI numbering moves from 1:1M (e.g. 53) -> 1:250K (53G) -> 1:50,000 (53G/12) sheets."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'क्षैतिज समतुल्य (H.E.)' तथा 'V-आकार की घाटी व जलप्रपात' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Horizontal Equivalent' and 'V-Shaped Valley & Waterfall'.",
+      "answerHi": "(1) क्षैतिज समतुल्य (H.E.): मानचित्र पर दो क्रमिक समोच्च रेखाओं के बीच की क्षैतिज दूरी — पास-पास = तीव्र ढाल, दूर-दूर = मंद ढाल। (2) V-आकार की घाटी व जलप्रपात: उच्च मान की ओर मुड़ी 'V' समोच्च रेखाएँ नदी घाटी; कई रेखाओं का एक स्थान पर मिल जाना जलप्रपात/भृगु (Cliff)। (3) व्यावहारिक पक्ष: 1:50,000 शीट 15' अक्षांश × 15' देशांतर का क्षेत्र कवर करती है; 1:25,000 शीट 7'30\" × 7'30\" कवर करती है।",
+      "answerEn": "(1) Horizontal Equivalent: Horizontal map distance between two contours — close spacing = steep slope, wide = gentle. (2) V-Shaped Valley & Waterfall: Contours bending upstream in 'V' show valley; merging contours indicate waterfall or steep cliff. (3) Practical relevance: 1:50,000 sheet spans 15' × 15'; 1:25,000 covers 7'30\" × 7'30\"."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'स्थलाकृतिक मानचित्र एवं उच्चावच निरूपण' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Topographical Maps & Relief' in three points.",
+      "answerHi": "(1) 1:50,000 शीट 15' अक्षांश × 15' देशांतर का क्षेत्र कवर करती है; 1:25,000 शीट 7'30\" × 7'30\" कवर करती है। (2) स्पॉट हाइट (•342), बेंच मार्क (BM 210) और त्रिकोणमितीय बिंदु (▲512) सटीक ऊँचाई दर्शाते हैं। (3) मानचित्र विश्लेषण के मुख्य शीर्षक: 1. परिचय/स्थान, 2. उच्चावच, 3. अपवाह, 4. वनस्पति, 5. परिवहन व बस्तियाँ।",
+      "answerEn": "(1) 1:50,000 sheet spans 15' × 15'; 1:25,000 covers 7'30\" × 7'30\". (2) Spot heights (•342), Bench Marks (BM 210) and Triangulated stations (▲512) give exact heights. (3) Toposheet interpretation follows 5 headings: Location, Relief, Drainage, Vegetation, Transport & Settlements."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'स्थलाकृतिक मानचित्र एवं उच्चावच निरूपण' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Topographical Maps & Relief'.",
+      "answerHi": "(1) प्रायोगिक अभ्यास: 500 मी पहाड़ी, V-घाटी व कगार का समोच्च आरेख तथा उसके नीचे अनुप्रस्थ प्रोफ़ाइल बनाएँ। (2) शीट वाचन: विद्यालय में उपलब्ध Survey of India (जैसे 45D/7 या 63K/12) शीट से बस्ती पैटर्न (गुच्छित/प्रकीर्ण) पहचानें। (3) रंग पहचान: नीला (बारहमासी नदी) बनाम काला (सूखी नदी धारा) का अंतर याद रखें।",
+      "answerEn": "(1) Lab drawing: Sketch contour patterns + vertical cross-sections for conical hill, plateau, V-valley and spur. (2) Sheet reading: Identify nucleated vs dispersed settlements and road networks on an SOI 1:50,000 sheet. (3) Colour check: Blue indicates perennial streams; Black shows dry/seasonal stream beds."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'स्थलाकृतिक मानचित्र एवं उच्चावच निरूपण' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Topographical Maps & Relief'.",
+      "answerHi": "स्थलाकृतिक मानचित्र (Toposheets) वृहद मापनी के बहुउद्देशीय मानचित्र होते हैं जो समोच्च रेखाओं द्वारा धरातल की ऊँचाई-ढाल तथा प्राकृतिक-सांस्कृतिक लक्षण दिखाते हैं। मुख्य घटक: (1) Survey of India की अंतर्राष्ट्रीय श्रेणी (1:10,00,000, जैसे 53) से 1:2,50,000 (जैसे 53G), फिर 1:50,000 (जैसे 53G/12) शीट बनती है। (2) स्थलाकृतिक मानचित्र में रंग संकेत: भूरा (समोच्च रेखाएँ), नीला (जल), हरा (वनस्पति), पीला (कृषि भूमि), लाल (सड़कें व पक्की बस्तियाँ)। (3) काठी (Saddle/Col) दो पहाड़ियों के बीच का निचला कटाव है जहाँ दोनों ओर ऊँचे समोच्च होते हैं। (4) वाटरशेड/कटक (Ridge/Spur) में समोच्च रेखाओं की 'V' आकृति निम्न ऊँचाई की ओर संकेत करती है। तुलनात्मक सारणी के अनुसार: मंद बनाम तीव्र ढाल — दूर-दूर बनाम अति निकट रेखाएँ (ढाल डिग्री में अंतर); V-आकार की नदी घाटी — उच्च मान की ओर नोकदार 'V' (जलधारा केंद्र से निकलती है); पर्वत स्कंध (Spur) — निम्न मान की ओर निकला 'U/V' (दो घाटियों के बीच उभार); जलप्रपात / भृगु — रेखाओं का एक साथ सट जाना (लगभग ऊर्ध्वाधर ढाल)।",
+      "answerEn": "Topographical maps (toposheets) are detailed large-scale maps depicting terrain relief via contours alongside drainage, vegetation, transport and settlement features. Core components: (1) SOI numbering moves from 1:1M (e.g. 53) -> 1:250K (53G) -> 1:50,000 (53G/12) sheets. (2) Colour scheme: Brown (contours), Blue (water), Green (forest), Yellow (cultivated land), Red (roads/settlements). (3) A Saddle/Col appears as a gap between two adjacent peak contour loops. (4) Spur/Ridge contours point 'V' toward lower elevations, opposite to river valleys. Key comparison: Gentle vs Steep Slope — Wide vs closely packed contours (Direct spacing cue); V-Shaped River Valley — 'V' points toward higher elevation (Stream runs along apex); Spur / Ridge — 'U/V' bulges toward lower elevation (Highland projection between valleys); Cliff / Waterfall — Multiple contours merge into one line (Near-vertical drop)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'स्थलाकृतिक मानचित्र एवं उच्चावच निरूपण' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Topographical Maps & Relief' with examples.",
+      "answerHi": "तुलनात्मक विवरण (समोच्च रेखाओं द्वारा स्थलाकृति पहचान): मंद बनाम तीव्र ढाल — दूर-दूर बनाम अति निकट रेखाएँ (ढाल डिग्री में अंतर); V-आकार की नदी घाटी — उच्च मान की ओर नोकदार 'V' (जलधारा केंद्र से निकलती है); पर्वत स्कंध (Spur) — निम्न मान की ओर निकला 'U/V' (दो घाटियों के बीच उभार); जलप्रपात / भृगु — रेखाओं का एक साथ सट जाना (लगभग ऊर्ध्वाधर ढाल)। इसके अतिरिक्त शंक्वाकार पहाड़ी व पठार (संकेंद्री वृत्त केंद्र में ऊँचाई बढ़ने पर पहाड़ी; केंद्र में बड़ा खाली समतल घेरा पठार दर्शाता है) तथा प्रोफ़ाइल व अंतर्दर्शनीयता (दी गई रेखा AB के सहारे समोच्च मान पढ़कर पर्वत/घाटी की ऊँचाई का पार्श्व चित्र बनाना) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Landform Identification via Contour Patterns): Gentle vs Steep Slope — Wide vs closely packed contours (Direct spacing cue); V-Shaped River Valley — 'V' points toward higher elevation (Stream runs along apex); Spur / Ridge — 'U/V' bulges toward lower elevation (Highland projection between valleys); Cliff / Waterfall — Multiple contours merge into one line (Near-vertical drop). Furthermore, Conical Hill & Plateau (Concentric circles increasing inward show a conical hill; wide flat inner ring indicates a plateau) and Cross-Section Profile (Plotting elevation along transect AB to reveal actual slope profile and intervisibility) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'स्थलाकृतिक मानचित्र एवं उच्चावच निरूपण' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Topographical Maps & Relief' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) 1:50,000 शीट 15' अक्षांश × 15' देशांतर का क्षेत्र कवर करती है; 1:25,000 शीट 7'30\" × 7'30\" कवर करती है। (2) स्पॉट हाइट (•342), बेंच मार्क (BM 210) और त्रिकोणमितीय बिंदु (▲512) सटीक ऊँचाई दर्शाते हैं। (3) मानचित्र विश्लेषण के मुख्य शीर्षक: 1. परिचय/स्थान, 2. उच्चावच, 3. अपवाह, 4. वनस्पति, 5. परिवहन व बस्तियाँ। (4) V-आकार की घाटी व जलप्रपात: उच्च मान की ओर मुड़ी 'V' समोच्च रेखाएँ नदी घाटी; कई रेखाओं का एक स्थान पर मिल जाना जलप्रपात/भृगु (Cliff)। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) 1:50,000 sheet spans 15' × 15'; 1:25,000 covers 7'30\" × 7'30\". (2) Spot heights (•342), Bench Marks (BM 210) and Triangulated stations (▲512) give exact heights. (3) Toposheet interpretation follows 5 headings: Location, Relief, Drainage, Vegetation, Transport & Settlements. (4) V-Shaped Valley & Waterfall: Contours bending upstream in 'V' show valley; merging contours indicate waterfall or steep cliff. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'स्थलाकृतिक मानचित्र एवं उच्चावच निरूपण' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Topographical Maps & Relief'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) प्रायोगिक अभ्यास: 500 मी पहाड़ी, V-घाटी व कगार का समोच्च आरेख तथा उसके नीचे अनुप्रस्थ प्रोफ़ाइल बनाएँ। (2) शीट वाचन: विद्यालय में उपलब्ध Survey of India (जैसे 45D/7 या 63K/12) शीट से बस्ती पैटर्न (गुच्छित/प्रकीर्ण) पहचानें। (3) रंग पहचान: नीला (बारहमासी नदी) बनाम काला (सूखी नदी धारा) का अंतर याद रखें। (4) वाइवा टिप: समोच्च रेखा और हैश्यूर/स्पॉट हाइट की तुलना स्पष्ट बताएं। मौखिकी हेतु सभी मुख्य शब्द (समोच्च रेखा (Contour), समोच्च अंतराल, क्षैतिज समतुल्य (H.E.)) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Lab drawing: Sketch contour patterns + vertical cross-sections for conical hill, plateau, V-valley and spur. (2) Sheet reading: Identify nucleated vs dispersed settlements and road networks on an SOI 1:50,000 sheet. (3) Colour check: Blue indicates perennial streams; Black shows dry/seasonal stream beds. (4) Viva tip: Explain why contours remain superior to hachures for exact height calculation. Keep core terms (Contour Line, Contour Interval (V.I.), Horizontal Equivalent) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'स्थलाकृतिक मानचित्र एवं उच्चावच निरूपण' के अंतर्गत किसका अर्थ \"समुद्र तल से समान ऊँचाई वाले बिंदुओं को मिलाने वाली काल्पनिक भूरी रेखा (जैसे 100 मी, 200 मी)\" है?",
+      "questionEn": "Under 'Topographical Maps & Relief', which concept means \"Imaginary brown line connecting points of equal elevation above mean sea level\"?",
+      "optionsHi": [
+        "समोच्च अंतराल",
+        "समोच्च रेखा (Contour)",
+        "क्षैतिज समतुल्य (H.E.)",
+        "शंक्वाकार पहाड़ी व पठार"
+      ],
+      "optionsEn": [
+        "Contour Interval (V.I.)",
+        "Contour Line",
+        "Horizontal Equivalent",
+        "Conical Hill & Plateau"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "समोच्च रेखा (Contour): समुद्र तल से समान ऊँचाई वाले बिंदुओं को मिलाने वाली काल्पनिक भूरी रेखा (जैसे 100 मी, 200 मी)।",
+      "explanationEn": "Contour Line: Imaginary brown line connecting points of equal elevation above mean sea level."
+    },
+    {
+      "id": 2,
+      "questionHi": "'स्थलाकृतिक मानचित्र एवं उच्चावच निरूपण' के अंतर्गत किसका अर्थ \"दो क्रमिक समोच्च रेखाओं के बीच ऊँचाई का निश्चित अंतराल (जैसे 20 मीटर)\" है?",
+      "questionEn": "Under 'Topographical Maps & Relief', which concept means \"Constant vertical elevation difference between two successive contour lines (V.I.)\"?",
+      "optionsHi": [
+        "क्षैतिज समतुल्य (H.E.)",
+        "शंक्वाकार पहाड़ी व पठार",
+        "समोच्च अंतराल",
+        "V-आकार की घाटी व जलप्रपात"
+      ],
+      "optionsEn": [
+        "Horizontal Equivalent",
+        "Conical Hill & Plateau",
+        "Contour Interval (V.I.)",
+        "V-Shaped Valley & Waterfall"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "समोच्च अंतराल: दो क्रमिक समोच्च रेखाओं के बीच ऊँचाई का निश्चित अंतराल (जैसे 20 मीटर)।",
+      "explanationEn": "Contour Interval (V.I.): Constant vertical elevation difference between two successive contour lines (V.I.)."
+    },
+    {
+      "id": 3,
+      "questionHi": "'स्थलाकृतिक मानचित्र एवं उच्चावच निरूपण' के अंतर्गत किसका अर्थ \"मानचित्र पर दो क्रमिक समोच्च रेखाओं के बीच की क्षैतिज दूरी — पास-पास = तीव्र ढाल, दूर-दूर = मंद ढाल\" है?",
+      "questionEn": "Under 'Topographical Maps & Relief', which concept means \"Horizontal map distance between two contours — close spacing = steep slope, wide = gentle\"?",
+      "optionsHi": [
+        "शंक्वाकार पहाड़ी व पठार",
+        "V-आकार की घाटी व जलप्रपात",
+        "प्रोफ़ाइल व अंतर्दर्शनीयता",
+        "क्षैतिज समतुल्य (H.E.)"
+      ],
+      "optionsEn": [
+        "Conical Hill & Plateau",
+        "V-Shaped Valley & Waterfall",
+        "Cross-Section Profile",
+        "Horizontal Equivalent"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "क्षैतिज समतुल्य (H.E.): मानचित्र पर दो क्रमिक समोच्च रेखाओं के बीच की क्षैतिज दूरी — पास-पास = तीव्र ढाल, दूर-दूर = मंद ढाल।",
+      "explanationEn": "Horizontal Equivalent: Horizontal map distance between two contours — close spacing = steep slope, wide = gentle."
+    },
+    {
+      "id": 4,
+      "questionHi": "'स्थलाकृतिक मानचित्र एवं उच्चावच निरूपण' के अंतर्गत किसका अर्थ \"संकेंद्री वृत्त केंद्र में ऊँचाई बढ़ने पर पहाड़ी; केंद्र में बड़ा खाली समतल घेरा पठार दर्शाता है\" है?",
+      "questionEn": "Under 'Topographical Maps & Relief', which concept means \"Concentric circles increasing inward show a conical hill; wide flat inner ring indicates a plateau\"?",
+      "optionsHi": [
+        "शंक्वाकार पहाड़ी व पठार",
+        "V-आकार की घाटी व जलप्रपात",
+        "प्रोफ़ाइल व अंतर्दर्शनीयता",
+        "समोच्च रेखा (Contour)"
+      ],
+      "optionsEn": [
+        "Conical Hill & Plateau",
+        "V-Shaped Valley & Waterfall",
+        "Cross-Section Profile",
+        "Contour Line"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "शंक्वाकार पहाड़ी व पठार: संकेंद्री वृत्त केंद्र में ऊँचाई बढ़ने पर पहाड़ी; केंद्र में बड़ा खाली समतल घेरा पठार दर्शाता है।",
+      "explanationEn": "Conical Hill & Plateau: Concentric circles increasing inward show a conical hill; wide flat inner ring indicates a plateau."
+    },
+    {
+      "id": 5,
+      "questionHi": "'स्थलाकृतिक मानचित्र एवं उच्चावच निरूपण' के अंतर्गत किसका अर्थ \"उच्च मान की ओर मुड़ी 'V' समोच्च रेखाएँ नदी घाटी; कई रेखाओं का एक स्थान पर मिल जाना जलप्रपात/भृगु (Cliff)\" है?",
+      "questionEn": "Under 'Topographical Maps & Relief', which concept means \"Contours bending upstream in 'V' show valley; merging contours indicate waterfall or steep cliff\"?",
+      "optionsHi": [
+        "प्रोफ़ाइल व अंतर्दर्शनीयता",
+        "V-आकार की घाटी व जलप्रपात",
+        "समोच्च रेखा (Contour)",
+        "समोच्च अंतराल"
+      ],
+      "optionsEn": [
+        "Cross-Section Profile",
+        "V-Shaped Valley & Waterfall",
+        "Contour Line",
+        "Contour Interval (V.I.)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "V-आकार की घाटी व जलप्रपात: उच्च मान की ओर मुड़ी 'V' समोच्च रेखाएँ नदी घाटी; कई रेखाओं का एक स्थान पर मिल जाना जलप्रपात/भृगु (Cliff)।",
+      "explanationEn": "V-Shaped Valley & Waterfall: Contours bending upstream in 'V' show valley; merging contours indicate waterfall or steep cliff."
+    },
+    {
+      "id": 6,
+      "questionHi": "'स्थलाकृतिक मानचित्र एवं उच्चावच निरूपण' के अंतर्गत किसका अर्थ \"दी गई रेखा AB के सहारे समोच्च मान पढ़कर पर्वत/घाटी की ऊँचाई का पार्श्व चित्र बनाना\" है?",
+      "questionEn": "Under 'Topographical Maps & Relief', which concept means \"Plotting elevation along transect AB to reveal actual slope profile and intervisibility\"?",
+      "optionsHi": [
+        "समोच्च रेखा (Contour)",
+        "समोच्च अंतराल",
+        "प्रोफ़ाइल व अंतर्दर्शनीयता",
+        "क्षैतिज समतुल्य (H.E.)"
+      ],
+      "optionsEn": [
+        "Contour Line",
+        "Contour Interval (V.I.)",
+        "Cross-Section Profile",
+        "Horizontal Equivalent"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "प्रोफ़ाइल व अंतर्दर्शनीयता: दी गई रेखा AB के सहारे समोच्च मान पढ़कर पर्वत/घाटी की ऊँचाई का पार्श्व चित्र बनाना।",
+      "explanationEn": "Cross-Section Profile: Plotting elevation along transect AB to reveal actual slope profile and intervisibility."
+    },
+    {
+      "id": 7,
+      "questionHi": "'समोच्च रेखा (Contour)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Contour Line'?",
+      "optionsHi": [
+        "दो क्रमिक समोच्च रेखाओं के बीच ऊँचाई का निश्चित अंतराल (जैसे 20 मीटर)",
+        "मानचित्र पर दो क्रमिक समोच्च रेखाओं के बीच की क्षैतिज दूरी — पास-पास = तीव्र ढाल, दूर-दूर = मंद ढाल",
+        "संकेंद्री वृत्त केंद्र में ऊँचाई बढ़ने पर पहाड़ी; केंद्र में बड़ा खाली समतल घेरा पठार दर्शाता है",
+        "समुद्र तल से समान ऊँचाई वाले बिंदुओं को मिलाने वाली काल्पनिक भूरी रेखा (जैसे 100 मी, 200 मी)"
+      ],
+      "optionsEn": [
+        "Constant vertical elevation difference between two successive contour lines (V.I.)",
+        "Horizontal map distance between two contours — close spacing = steep slope, wide = gentle",
+        "Concentric circles increasing inward show a conical hill; wide flat inner ring indicates a plateau",
+        "Imaginary brown line connecting points of equal elevation above mean sea level"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: समोच्च रेखा (Contour) का तात्पर्य समुद्र तल से समान ऊँचाई वाले बिंदुओं को मिलाने वाली काल्पनिक भूरी रेखा (जैसे 100 मी, 200 मी) है।",
+      "explanationEn": "Correct: Contour Line means Imaginary brown line connecting points of equal elevation above mean sea level."
+    },
+    {
+      "id": 8,
+      "questionHi": "'समोच्च अंतराल' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Contour Interval (V.I.)'?",
+      "optionsHi": [
+        "दो क्रमिक समोच्च रेखाओं के बीच ऊँचाई का निश्चित अंतराल (जैसे 20 मीटर)",
+        "मानचित्र पर दो क्रमिक समोच्च रेखाओं के बीच की क्षैतिज दूरी — पास-पास = तीव्र ढाल, दूर-दूर = मंद ढाल",
+        "संकेंद्री वृत्त केंद्र में ऊँचाई बढ़ने पर पहाड़ी; केंद्र में बड़ा खाली समतल घेरा पठार दर्शाता है",
+        "उच्च मान की ओर मुड़ी 'V' समोच्च रेखाएँ नदी घाटी; कई रेखाओं का एक स्थान पर मिल जाना जलप्रपात/भृगु (Cliff)"
+      ],
+      "optionsEn": [
+        "Constant vertical elevation difference between two successive contour lines (V.I.)",
+        "Horizontal map distance between two contours — close spacing = steep slope, wide = gentle",
+        "Concentric circles increasing inward show a conical hill; wide flat inner ring indicates a plateau",
+        "Contours bending upstream in 'V' show valley; merging contours indicate waterfall or steep cliff"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: समोच्च अंतराल का तात्पर्य दो क्रमिक समोच्च रेखाओं के बीच ऊँचाई का निश्चित अंतराल (जैसे 20 मीटर) है।",
+      "explanationEn": "Correct: Contour Interval (V.I.) means Constant vertical elevation difference between two successive contour lines (V.I.)."
+    },
+    {
+      "id": 9,
+      "questionHi": "'क्षैतिज समतुल्य (H.E.)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Horizontal Equivalent'?",
+      "optionsHi": [
+        "संकेंद्री वृत्त केंद्र में ऊँचाई बढ़ने पर पहाड़ी; केंद्र में बड़ा खाली समतल घेरा पठार दर्शाता है",
+        "मानचित्र पर दो क्रमिक समोच्च रेखाओं के बीच की क्षैतिज दूरी — पास-पास = तीव्र ढाल, दूर-दूर = मंद ढाल",
+        "उच्च मान की ओर मुड़ी 'V' समोच्च रेखाएँ नदी घाटी; कई रेखाओं का एक स्थान पर मिल जाना जलप्रपात/भृगु (Cliff)",
+        "दी गई रेखा AB के सहारे समोच्च मान पढ़कर पर्वत/घाटी की ऊँचाई का पार्श्व चित्र बनाना"
+      ],
+      "optionsEn": [
+        "Concentric circles increasing inward show a conical hill; wide flat inner ring indicates a plateau",
+        "Horizontal map distance between two contours — close spacing = steep slope, wide = gentle",
+        "Contours bending upstream in 'V' show valley; merging contours indicate waterfall or steep cliff",
+        "Plotting elevation along transect AB to reveal actual slope profile and intervisibility"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: क्षैतिज समतुल्य (H.E.) का तात्पर्य मानचित्र पर दो क्रमिक समोच्च रेखाओं के बीच की क्षैतिज दूरी — पास-पास = तीव्र ढाल, दूर-दूर = मंद ढाल है।",
+      "explanationEn": "Correct: Horizontal Equivalent means Horizontal map distance between two contours — close spacing = steep slope, wide = gentle."
+    },
+    {
+      "id": 10,
+      "questionHi": "'शंक्वाकार पहाड़ी व पठार' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Conical Hill & Plateau'?",
+      "optionsHi": [
+        "उच्च मान की ओर मुड़ी 'V' समोच्च रेखाएँ नदी घाटी; कई रेखाओं का एक स्थान पर मिल जाना जलप्रपात/भृगु (Cliff)",
+        "दी गई रेखा AB के सहारे समोच्च मान पढ़कर पर्वत/घाटी की ऊँचाई का पार्श्व चित्र बनाना",
+        "संकेंद्री वृत्त केंद्र में ऊँचाई बढ़ने पर पहाड़ी; केंद्र में बड़ा खाली समतल घेरा पठार दर्शाता है",
+        "समुद्र तल से समान ऊँचाई वाले बिंदुओं को मिलाने वाली काल्पनिक भूरी रेखा (जैसे 100 मी, 200 मी)"
+      ],
+      "optionsEn": [
+        "Contours bending upstream in 'V' show valley; merging contours indicate waterfall or steep cliff",
+        "Plotting elevation along transect AB to reveal actual slope profile and intervisibility",
+        "Concentric circles increasing inward show a conical hill; wide flat inner ring indicates a plateau",
+        "Imaginary brown line connecting points of equal elevation above mean sea level"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: शंक्वाकार पहाड़ी व पठार का तात्पर्य संकेंद्री वृत्त केंद्र में ऊँचाई बढ़ने पर पहाड़ी; केंद्र में बड़ा खाली समतल घेरा पठार दर्शाता है है।",
+      "explanationEn": "Correct: Conical Hill & Plateau means Concentric circles increasing inward show a conical hill; wide flat inner ring indicates a plateau."
+    },
+    {
+      "id": 11,
+      "questionHi": "'V-आकार की घाटी व जलप्रपात' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'V-Shaped Valley & Waterfall'?",
+      "optionsHi": [
+        "दी गई रेखा AB के सहारे समोच्च मान पढ़कर पर्वत/घाटी की ऊँचाई का पार्श्व चित्र बनाना",
+        "समुद्र तल से समान ऊँचाई वाले बिंदुओं को मिलाने वाली काल्पनिक भूरी रेखा (जैसे 100 मी, 200 मी)",
+        "दो क्रमिक समोच्च रेखाओं के बीच ऊँचाई का निश्चित अंतराल (जैसे 20 मीटर)",
+        "उच्च मान की ओर मुड़ी 'V' समोच्च रेखाएँ नदी घाटी; कई रेखाओं का एक स्थान पर मिल जाना जलप्रपात/भृगु (Cliff)"
+      ],
+      "optionsEn": [
+        "Plotting elevation along transect AB to reveal actual slope profile and intervisibility",
+        "Imaginary brown line connecting points of equal elevation above mean sea level",
+        "Constant vertical elevation difference between two successive contour lines (V.I.)",
+        "Contours bending upstream in 'V' show valley; merging contours indicate waterfall or steep cliff"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: V-आकार की घाटी व जलप्रपात का तात्पर्य उच्च मान की ओर मुड़ी 'V' समोच्च रेखाएँ नदी घाटी; कई रेखाओं का एक स्थान पर मिल जाना जलप्रपात/भृगु (Cliff) है।",
+      "explanationEn": "Correct: V-Shaped Valley & Waterfall means Contours bending upstream in 'V' show valley; merging contours indicate waterfall or steep cliff."
+    },
+    {
+      "id": 12,
+      "questionHi": "'स्थलाकृतिक मानचित्र एवं उच्चावच निरूपण' की मुख्य सारणी के अनुसार \"दूर-दूर बनाम अति निकट रेखाएँ — ढाल डिग्री में अंतर\" किससे जुड़ा है?",
+      "questionEn": "According to 'Topographical Maps & Relief' summary, which matches \"Wide vs closely packed contours — Direct spacing cue\"?",
+      "optionsHi": [
+        "V-आकार की नदी घाटी",
+        "मंद बनाम तीव्र ढाल",
+        "पर्वत स्कंध (Spur)",
+        "जलप्रपात / भृगु"
+      ],
+      "optionsEn": [
+        "V-Shaped River Valley",
+        "Gentle vs Steep Slope",
+        "Spur / Ridge",
+        "Cliff / Waterfall"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार मंद बनाम तीव्र ढाल की विशेषता 'दूर-दूर बनाम अति निकट रेखाएँ' (ढाल डिग्री में अंतर) है।",
+      "explanationEn": "From the table, Gentle vs Steep Slope corresponds to 'Wide vs closely packed contours' (Direct spacing cue)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'स्थलाकृतिक मानचित्र एवं उच्चावच निरूपण' की मुख्य सारणी के अनुसार \"उच्च मान की ओर नोकदार 'V' — जलधारा केंद्र से निकलती है\" किससे जुड़ा है?",
+      "questionEn": "According to 'Topographical Maps & Relief' summary, which matches \"'V' points toward higher elevation — Stream runs along apex\"?",
+      "optionsHi": [
+        "पर्वत स्कंध (Spur)",
+        "जलप्रपात / भृगु",
+        "V-आकार की नदी घाटी",
+        "मंद बनाम तीव्र ढाल"
+      ],
+      "optionsEn": [
+        "Spur / Ridge",
+        "Cliff / Waterfall",
+        "V-Shaped River Valley",
+        "Gentle vs Steep Slope"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार V-आकार की नदी घाटी की विशेषता 'उच्च मान की ओर नोकदार 'V'' (जलधारा केंद्र से निकलती है) है।",
+      "explanationEn": "From the table, V-Shaped River Valley corresponds to ''V' points toward higher elevation' (Stream runs along apex)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'स्थलाकृतिक मानचित्र एवं उच्चावच निरूपण' की मुख्य सारणी के अनुसार \"निम्न मान की ओर निकला 'U/V' — दो घाटियों के बीच उभार\" किससे जुड़ा है?",
+      "questionEn": "According to 'Topographical Maps & Relief' summary, which matches \"'U/V' bulges toward lower elevation — Highland projection between valleys\"?",
+      "optionsHi": [
+        "जलप्रपात / भृगु",
+        "मंद बनाम तीव्र ढाल",
+        "V-आकार की नदी घाटी",
+        "पर्वत स्कंध (Spur)"
+      ],
+      "optionsEn": [
+        "Cliff / Waterfall",
+        "Gentle vs Steep Slope",
+        "V-Shaped River Valley",
+        "Spur / Ridge"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार पर्वत स्कंध (Spur) की विशेषता 'निम्न मान की ओर निकला 'U/V'' (दो घाटियों के बीच उभार) है।",
+      "explanationEn": "From the table, Spur / Ridge corresponds to ''U/V' bulges toward lower elevation' (Highland projection between valleys)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'स्थलाकृतिक मानचित्र एवं उच्चावच निरूपण' की मुख्य सारणी के अनुसार \"रेखाओं का एक साथ सट जाना — लगभग ऊर्ध्वाधर ढाल\" किससे जुड़ा है?",
+      "questionEn": "According to 'Topographical Maps & Relief' summary, which matches \"Multiple contours merge into one line — Near-vertical drop\"?",
+      "optionsHi": [
+        "जलप्रपात / भृगु",
+        "मंद बनाम तीव्र ढाल",
+        "V-आकार की नदी घाटी",
+        "पर्वत स्कंध (Spur)"
+      ],
+      "optionsEn": [
+        "Cliff / Waterfall",
+        "Gentle vs Steep Slope",
+        "V-Shaped River Valley",
+        "Spur / Ridge"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार जलप्रपात / भृगु की विशेषता 'रेखाओं का एक साथ सट जाना' (लगभग ऊर्ध्वाधर ढाल) है।",
+      "explanationEn": "From the table, Cliff / Waterfall corresponds to 'Multiple contours merge into one line' (Near-vertical drop)."
+    }
+  ]
+}

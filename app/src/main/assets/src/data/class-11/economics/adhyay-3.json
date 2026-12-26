@@ -1,0 +1,596 @@
+{
+  "classNumber": 11,
+  "subjectKey": "economics",
+  "adhyayNumber": 3,
+  "labelHi": "अध्याय 3",
+  "labelEn": "Chapter 3",
+  "bookHi": "अर्थशास्त्र में सांख्यिकी",
+  "bookEn": "Statistics for Economics",
+  "sectionHi": "अध्याय 3",
+  "sectionEn": "Chapter 3",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "आँकड़ों का संगठन",
+  "titleEn": "Organisation of Data",
+  "subtitleHi": "चर के प्रकार, वर्गीकरण के आधार, बारंबारता सरणी व वर्ग सीमाएँ",
+  "subtitleEn": "Classification of data, discrete vs continuous variables & frequency distributions",
+  "summaryHi": "कच्चे आँकड़ों को व्यवस्थित रूप से समूहों में बाँटना संगठन कहलाता है। स्थानिक, कालानुक्रमिक, गुणात्मक व मात्रात्मक वर्गीकरण तथा खंडित/सतत चर बारंबारता सरणी की नींव हैं।",
+  "summaryEn": "Organising raw data classifies ungrouped figures by geographic, chronological, qualitative or quantitative bases into clear arrays and frequency distributions.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "वर्गीकरण के 4 आधार",
+      "termEn": "4 Bases of Classification",
+      "meaningHi": "कालानुक्रमिक (वर्ष/माह अनुसार), स्थानिक (राज्य/देश अनुसार), गुणात्मक (लिंग/धर्म/साक्षरता) व मात्रात्मक (आय/अंक)",
+      "meaningEn": "Chronological (time), Spatial (location), Qualitative (attributes) and Quantitative (measurable values)"
+    },
+    {
+      "termHi": "विविक्त बनाम सतत चर",
+      "termEn": "Discrete vs Continuous Variable",
+      "meaningHi": "विविक्त/खंडित चर (पूर्णांकों में बदलाव, जैसे बच्चों की संख्या: 1, 2, 3); सतत चर (कोई भी दशमलव मान संभव, जैसे ऊँचाई, वजन)",
+      "meaningEn": "Discrete jumps in whole counts (number of children); Continuous takes any value inside an interval (height, temp)"
+    },
+    {
+      "termHi": "अपवर्जी व समावेशी श्रृंखला",
+      "termEn": "Exclusive vs Inclusive Series",
+      "meaningHi": "अपवर्जी (10–20, 20–30: ऊपरी सीमा अगले वर्ग में); समावेशी (10–19, 20–29: दोनों सीमाएँ शामिल)",
+      "meaningEn": "Exclusive (upper limit shifts to next class: 10–20); Inclusive (both bounds stay inside: 10–19)"
+    },
+    {
+      "termHi": "मध्य मान (Mid-Point)",
+      "termEn": "Class Mid-Point",
+      "meaningHi": "सूत्र: (निम्न वर्ग सीमा + उच्च वर्ग सीमा) / 2 — वर्गीकृत माध्य की गणना में प्रयुक्त",
+      "meaningEn": "Formula: (Lower Limit + Upper Limit) ÷ 2 — represents class centre in calculations"
+    },
+    {
+      "termHi": "खुले सिरे वाले वर्ग",
+      "termEn": "Open-Ended Classes",
+      "meaningHi": "प्रथम वर्ग की निम्न सीमा या अंतिम वर्ग की उच्च सीमा अज्ञात (जैसे '<10' या '70 से अधिक')",
+      "meaningEn": "Classes lacking a lower bound at start ('Below 10') or upper bound at end ('70 & Above')"
+    },
+    {
+      "termHi": "द्विचर बारंबारता वितरण",
+      "termEn": "Bivariate Distribution",
+      "meaningHi": "एक ही समय दो चरों (जैसे परिवार की आय व मासिक व्यय) की एक साथ सारणी",
+      "meaningEn": "Simultaneous cross-classification of two variables (e.g. household income and expenditure)"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "कच्चे आँकड़ों को व्यवस्थित रूप से समूहों में बाँटना संगठन कहलाता है। स्थानिक, कालानुक्रमिक, गुणात्मक व मात्रात्मक वर्गीकरण तथा खंडित/सतत चर बारंबारता सरणी की नींव हैं।",
+        "पुस्तक संदर्भ: 'अर्थशास्त्र में सांख्यिकी' (अध्याय 3) के अंतर्गत 'आँकड़ों का संगठन' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: वर्गीकरण के 4 आधार — कालानुक्रमिक (वर्ष/माह अनुसार), स्थानिक (राज्य/देश अनुसार), गुणात्मक (लिंग/धर्म/साक्षरता) व मात्रात्मक (आय/अंक)।",
+        "पूरक सिद्धांत: विविक्त बनाम सतत चर — विविक्त/खंडित चर (पूर्णांकों में बदलाव, जैसे बच्चों की संख्या: 1, 2, 3); सतत चर (कोई भी दशमलव मान संभव, जैसे ऊँचाई, वजन)।"
+      ],
+      "pointsEn": [
+        "Organising raw data classifies ungrouped figures by geographic, chronological, qualitative or quantitative bases into clear arrays and frequency distributions.",
+        "Textbook context: Within 'Statistics for Economics' (Chapter 3), 'Organisation of Data' builds foundational mastery.",
+        "Core concept: 4 Bases of Classification — Chronological (time), Spatial (location), Qualitative (attributes) and Quantitative (measurable values).",
+        "Supporting idea: Discrete vs Continuous Variable — Discrete jumps in whole counts (number of children); Continuous takes any value inside an interval (height, temp)."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "परिसर (Range) = अधिकतम मान (Largest) - न्यूनतम मान (Smallest)।",
+        "सूचना का क्षय (Loss of Information): आँकड़ों को वर्गों में बाँटने पर व्यक्तिगत मान खो जाते हैं और केवल मध्य-मान से अनुमान लगता है।",
+        "मिलान चिह्न (Tally Bars) 5-5 के बंडल (चार खड़ी व एक तिर्यक रेखा) बनाकर गिनती की त्रुटि रोकते हैं।",
+        "समावेशी वर्गों को अपवर्जी बनाने हेतु समायोजन कारक d = (अगले वर्ग की निम्न सीमा - पिछले की उच्च सीमा) / 2 (सामान्यतः 0.5) घटाते-जोड़ते हैं।"
+      ],
+      "pointsEn": [
+        "Range = Largest observation - Smallest observation.",
+        "Loss of Information occurs when raw individual scores are compressed into grouped class intervals.",
+        "Tally bars group counts in fives to prevent human counting slips.",
+        "Conversion gap adjustment d = (L_next - U_prev) / 2 (usually 0.5) converts Inclusive into Exclusive intervals."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "भारतीय बजट व आर्थिक सर्वेक्षण कालानुक्रमिक (वार्षिक) तथा स्थानिक (राज्यवार) दोनों वर्गीकरणों का प्रयोग करते हैं।",
+        "समान वर्ग-चौड़ाई रखना ग्राफ बनाने व सांख्यिकी विश्लेषण के लिए सर्वोत्तम माना जाता है।",
+        "आयु वितरण या आय वितरण में खुले सिरे वाले वर्ग सामान्यतः रखे जाते हैं।",
+        "असमान वर्ग अंतराल होने पर आवृत्ति घनत्व निकालकर आयतचित्र बनाना चाहिए।",
+        "सारणी त्वरित बिंदु: कालानुक्रमिक श्रेणी — समय (वर्ष, तिमाही, माह) के अनुसार क्रम (2015–2024 भारत की GDP वृद्धि दर); स्थानिक वर्गीकरण — भौगोलिक स्थान/राज्य के अनुसार (राज्यवार चावल उत्पादन सारणी); विविक्त चर — पूर्ण संख्या में गिनने योग्य मान (परिवार के सदस्यों या कमरों की संख्या); सतत चर — किसी सीमा में कोई भी भिन्नात्मक मान (विद्यार्थियों की ऊँचाई, गेहूँ कीमत)।"
+      ],
+      "pointsEn": [
+        "Indian Economic Survey organises figures both chronologically (years) and spatially (states).",
+        "Equal class intervals simplify subsequent mean/median calculations and histograms.",
+        "Open-ended classes handle extreme high-income brackets without sprawling empty classes.",
+        "Unequal class widths require Frequency Density adjustments before plotting histograms.",
+        "Quick table highlight: Chronological — Ordered by time periods (India's annual GDP growth 2015–2024); Spatial — Grouped by geographic region (State-wise rice output table); Discrete Variable — Exact countable whole numbers (Number of cars or family members); Continuous Variable — Any fractional value within range (Student heights, rainfall, monthly wages)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "वर्गीकरण के 4 आधार — कालानुक्रमिक (वर्ष/माह अनुसार), स्थानिक (राज्य/देश अनुसार), गुणात्मक (लिंग/धर्म/साक्षरता) व मात्रात्मक (आय/अंक)।",
+        "विविक्त बनाम सतत चर — विविक्त/खंडित चर (पूर्णांकों में बदलाव, जैसे बच्चों की संख्या: 1, 2, 3); सतत चर (कोई भी दशमलव मान संभव, जैसे ऊँचाई, वजन)।",
+        "अपवर्जी व समावेशी श्रृंखला — अपवर्जी (10–20, 20–30: ऊपरी सीमा अगले वर्ग में); समावेशी (10–19, 20–29: दोनों सीमाएँ शामिल)।",
+        "मध्य मान (Mid-Point) — सूत्र: (निम्न वर्ग सीमा + उच्च वर्ग सीमा) / 2 — वर्गीकृत माध्य की गणना में प्रयुक्त।",
+        "खुले सिरे वाले वर्ग — प्रथम वर्ग की निम्न सीमा या अंतिम वर्ग की उच्च सीमा अज्ञात (जैसे '<10' या '70 से अधिक')।",
+        "द्विचर बारंबारता वितरण — एक ही समय दो चरों (जैसे परिवार की आय व मासिक व्यय) की एक साथ सारणी।"
+      ],
+      "pointsEn": [
+        "4 Bases of Classification — Chronological (time), Spatial (location), Qualitative (attributes) and Quantitative (measurable values).",
+        "Discrete vs Continuous Variable — Discrete jumps in whole counts (number of children); Continuous takes any value inside an interval (height, temp).",
+        "Exclusive vs Inclusive Series — Exclusive (upper limit shifts to next class: 10–20); Inclusive (both bounds stay inside: 10–19).",
+        "Class Mid-Point — Formula: (Lower Limit + Upper Limit) ÷ 2 — represents class centre in calculations.",
+        "Open-Ended Classes — Classes lacking a lower bound at start ('Below 10') or upper bound at end ('70 & Above').",
+        "Bivariate Distribution — Simultaneous cross-classification of two variables (e.g. household income and expenditure)."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "प्रायोगिक अभ्यास: 30 परिवारों की मासिक आय को 5 समान अपवर्जी वर्गों में मिलान चिह्न सहित वर्गीकृत करें।",
+        "अभ्यास: वर्ग '10–19, 20–29, 30–39' को अपवर्जी वर्ग ('9.5–19.5, 19.5–29.5...') में बदलें।",
+        "तुलना: विविक्त चर बनाम सतत चर के 3-3 वास्तविक आर्थिक उदाहरण लिखें।",
+        "परीक्षा टिप: 'सूचना का क्षय' (Loss of Information) क्या है — 1 व 3 अंक में अक्सर पूछा जाता है।"
+      ],
+      "pointsEn": [
+        "Exercise: Tabulate 30 household incomes into 5 equal exclusive classes using tally marks.",
+        "Conversion drill: Transform 10–19, 20–29, 30–39 into continuous exclusive boundaries.",
+        "Examples: Write 3 economic examples each of Discrete and Continuous variables.",
+        "Exam tip: Define 'Loss of Information' in grouped frequency distributions clearly."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "वर्गीकरण के प्रकार व चर भेद",
+      "titleEn": "Types of Classification & Variables",
+      "headersHi": [
+        "प्रकार",
+        "परिभाषा",
+        "उदाहरण"
+      ],
+      "headersEn": [
+        "Type",
+        "Definition",
+        "Example"
+      ],
+      "rowsHi": [
+        [
+          "कालानुक्रमिक श्रेणी",
+          "समय (वर्ष, तिमाही, माह) के अनुसार क्रम",
+          "2015–2024 भारत की GDP वृद्धि दर"
+        ],
+        [
+          "स्थानिक वर्गीकरण",
+          "भौगोलिक स्थान/राज्य के अनुसार",
+          "राज्यवार चावल उत्पादन सारणी"
+        ],
+        [
+          "विविक्त चर",
+          "पूर्ण संख्या में गिनने योग्य मान",
+          "परिवार के सदस्यों या कमरों की संख्या"
+        ],
+        [
+          "सतत चर",
+          "किसी सीमा में कोई भी भिन्नात्मक मान",
+          "विद्यार्थियों की ऊँचाई, गेहूँ कीमत"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Chronological",
+          "Ordered by time periods",
+          "India's annual GDP growth 2015–2024"
+        ],
+        [
+          "Spatial",
+          "Grouped by geographic region",
+          "State-wise rice output table"
+        ],
+        [
+          "Discrete Variable",
+          "Exact countable whole numbers",
+          "Number of cars or family members"
+        ],
+        [
+          "Continuous Variable",
+          "Any fractional value within range",
+          "Student heights, rainfall, monthly wages"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'आँकड़ों का संगठन' अध्याय के संदर्भ में 'वर्गीकरण के 4 आधार' को परिभाषित कीजिए।",
+      "questionEn": "Define '4 Bases of Classification' in the context of 'Organisation of Data'.",
+      "answerHi": "वर्गीकरण के 4 आधार: कालानुक्रमिक (वर्ष/माह अनुसार), स्थानिक (राज्य/देश अनुसार), गुणात्मक (लिंग/धर्म/साक्षरता) व मात्रात्मक (आय/अंक)।",
+      "answerEn": "4 Bases of Classification: Chronological (time), Spatial (location), Qualitative (attributes) and Quantitative (measurable values)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'विविक्त बनाम सतत चर' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Discrete vs Continuous Variable'?",
+      "answerHi": "विविक्त बनाम सतत चर: विविक्त/खंडित चर (पूर्णांकों में बदलाव, जैसे बच्चों की संख्या: 1, 2, 3); सतत चर (कोई भी दशमलव मान संभव, जैसे ऊँचाई, वजन)।",
+      "answerEn": "Discrete vs Continuous Variable: Discrete jumps in whole counts (number of children); Continuous takes any value inside an interval (height, temp)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'आँकड़ों का संगठन' में 'अपवर्जी व समावेशी श्रृंखला' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Exclusive vs Inclusive Series' in 'Organisation of Data' in one sentence.",
+      "answerHi": "अपवर्जी व समावेशी श्रृंखला का अर्थ अपवर्जी (10–20, 20–30: ऊपरी सीमा अगले वर्ग में); समावेशी (10–19, 20–29: दोनों सीमाएँ शामिल) है।",
+      "answerEn": "Exclusive vs Inclusive Series refers to Exclusive (upper limit shifts to next class: 10–20); Inclusive (both bounds stay inside: 10–19)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'मध्य मान (Mid-Point)' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Class Mid-Point' used?",
+      "answerHi": "मध्य मान (Mid-Point): सूत्र: (निम्न वर्ग सीमा + उच्च वर्ग सीमा) / 2 — वर्गीकृत माध्य की गणना में प्रयुक्त।",
+      "answerEn": "Class Mid-Point: Formula: (Lower Limit + Upper Limit) ÷ 2 — represents class centre in calculations."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'आँकड़ों का संगठन' में 'वर्गीकरण के 4 आधार' और 'विविक्त बनाम सतत चर' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between '4 Bases of Classification' and 'Discrete vs Continuous Variable' in 'Organisation of Data'.",
+      "answerHi": "(1) वर्गीकरण के 4 आधार: कालानुक्रमिक (वर्ष/माह अनुसार), स्थानिक (राज्य/देश अनुसार), गुणात्मक (लिंग/धर्म/साक्षरता) व मात्रात्मक (आय/अंक)। (2) विविक्त बनाम सतत चर: विविक्त/खंडित चर (पूर्णांकों में बदलाव, जैसे बच्चों की संख्या: 1, 2, 3); सतत चर (कोई भी दशमलव मान संभव, जैसे ऊँचाई, वजन)। (3) परिसर (Range) = अधिकतम मान (Largest) - न्यूनतम मान (Smallest)।",
+      "answerEn": "(1) 4 Bases of Classification: Chronological (time), Spatial (location), Qualitative (attributes) and Quantitative (measurable values). (2) Discrete vs Continuous Variable: Discrete jumps in whole counts (number of children); Continuous takes any value inside an interval (height, temp). (3) Range = Largest observation - Smallest observation."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'अपवर्जी व समावेशी श्रृंखला' तथा 'खुले सिरे वाले वर्ग' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Exclusive vs Inclusive Series' and 'Open-Ended Classes'.",
+      "answerHi": "(1) अपवर्जी व समावेशी श्रृंखला: अपवर्जी (10–20, 20–30: ऊपरी सीमा अगले वर्ग में); समावेशी (10–19, 20–29: दोनों सीमाएँ शामिल)। (2) खुले सिरे वाले वर्ग: प्रथम वर्ग की निम्न सीमा या अंतिम वर्ग की उच्च सीमा अज्ञात (जैसे '<10' या '70 से अधिक')। (3) व्यावहारिक पक्ष: भारतीय बजट व आर्थिक सर्वेक्षण कालानुक्रमिक (वार्षिक) तथा स्थानिक (राज्यवार) दोनों वर्गीकरणों का प्रयोग करते हैं।",
+      "answerEn": "(1) Exclusive vs Inclusive Series: Exclusive (upper limit shifts to next class: 10–20); Inclusive (both bounds stay inside: 10–19). (2) Open-Ended Classes: Classes lacking a lower bound at start ('Below 10') or upper bound at end ('70 & Above'). (3) Practical relevance: Indian Economic Survey organises figures both chronologically (years) and spatially (states)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'आँकड़ों का संगठन' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Organisation of Data' in three points.",
+      "answerHi": "(1) भारतीय बजट व आर्थिक सर्वेक्षण कालानुक्रमिक (वार्षिक) तथा स्थानिक (राज्यवार) दोनों वर्गीकरणों का प्रयोग करते हैं। (2) समान वर्ग-चौड़ाई रखना ग्राफ बनाने व सांख्यिकी विश्लेषण के लिए सर्वोत्तम माना जाता है। (3) आयु वितरण या आय वितरण में खुले सिरे वाले वर्ग सामान्यतः रखे जाते हैं।",
+      "answerEn": "(1) Indian Economic Survey organises figures both chronologically (years) and spatially (states). (2) Equal class intervals simplify subsequent mean/median calculations and histograms. (3) Open-ended classes handle extreme high-income brackets without sprawling empty classes."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'आँकड़ों का संगठन' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Organisation of Data'.",
+      "answerHi": "(1) प्रायोगिक अभ्यास: 30 परिवारों की मासिक आय को 5 समान अपवर्जी वर्गों में मिलान चिह्न सहित वर्गीकृत करें। (2) अभ्यास: वर्ग '10–19, 20–29, 30–39' को अपवर्जी वर्ग ('9.5–19.5, 19.5–29.5...') में बदलें। (3) तुलना: विविक्त चर बनाम सतत चर के 3-3 वास्तविक आर्थिक उदाहरण लिखें।",
+      "answerEn": "(1) Exercise: Tabulate 30 household incomes into 5 equal exclusive classes using tally marks. (2) Conversion drill: Transform 10–19, 20–29, 30–39 into continuous exclusive boundaries. (3) Examples: Write 3 economic examples each of Discrete and Continuous variables."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'आँकड़ों का संगठन' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Organisation of Data'.",
+      "answerHi": "कच्चे आँकड़ों को व्यवस्थित रूप से समूहों में बाँटना संगठन कहलाता है। स्थानिक, कालानुक्रमिक, गुणात्मक व मात्रात्मक वर्गीकरण तथा खंडित/सतत चर बारंबारता सरणी की नींव हैं। मुख्य घटक: (1) परिसर (Range) = अधिकतम मान (Largest) - न्यूनतम मान (Smallest)। (2) सूचना का क्षय (Loss of Information): आँकड़ों को वर्गों में बाँटने पर व्यक्तिगत मान खो जाते हैं और केवल मध्य-मान से अनुमान लगता है। (3) मिलान चिह्न (Tally Bars) 5-5 के बंडल (चार खड़ी व एक तिर्यक रेखा) बनाकर गिनती की त्रुटि रोकते हैं। (4) समावेशी वर्गों को अपवर्जी बनाने हेतु समायोजन कारक d = (अगले वर्ग की निम्न सीमा - पिछले की उच्च सीमा) / 2 (सामान्यतः 0.5) घटाते-जोड़ते हैं। तुलनात्मक सारणी के अनुसार: कालानुक्रमिक श्रेणी — समय (वर्ष, तिमाही, माह) के अनुसार क्रम (2015–2024 भारत की GDP वृद्धि दर); स्थानिक वर्गीकरण — भौगोलिक स्थान/राज्य के अनुसार (राज्यवार चावल उत्पादन सारणी); विविक्त चर — पूर्ण संख्या में गिनने योग्य मान (परिवार के सदस्यों या कमरों की संख्या); सतत चर — किसी सीमा में कोई भी भिन्नात्मक मान (विद्यार्थियों की ऊँचाई, गेहूँ कीमत)।",
+      "answerEn": "Organising raw data classifies ungrouped figures by geographic, chronological, qualitative or quantitative bases into clear arrays and frequency distributions. Core components: (1) Range = Largest observation - Smallest observation. (2) Loss of Information occurs when raw individual scores are compressed into grouped class intervals. (3) Tally bars group counts in fives to prevent human counting slips. (4) Conversion gap adjustment d = (L_next - U_prev) / 2 (usually 0.5) converts Inclusive into Exclusive intervals. Key comparison: Chronological — Ordered by time periods (India's annual GDP growth 2015–2024); Spatial — Grouped by geographic region (State-wise rice output table); Discrete Variable — Exact countable whole numbers (Number of cars or family members); Continuous Variable — Any fractional value within range (Student heights, rainfall, monthly wages)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'आँकड़ों का संगठन' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Organisation of Data' with examples.",
+      "answerHi": "तुलनात्मक विवरण (वर्गीकरण के प्रकार व चर भेद): कालानुक्रमिक श्रेणी — समय (वर्ष, तिमाही, माह) के अनुसार क्रम (2015–2024 भारत की GDP वृद्धि दर); स्थानिक वर्गीकरण — भौगोलिक स्थान/राज्य के अनुसार (राज्यवार चावल उत्पादन सारणी); विविक्त चर — पूर्ण संख्या में गिनने योग्य मान (परिवार के सदस्यों या कमरों की संख्या); सतत चर — किसी सीमा में कोई भी भिन्नात्मक मान (विद्यार्थियों की ऊँचाई, गेहूँ कीमत)। इसके अतिरिक्त मध्य मान (Mid-Point) (सूत्र: (निम्न वर्ग सीमा + उच्च वर्ग सीमा) / 2 — वर्गीकृत माध्य की गणना में प्रयुक्त) तथा द्विचर बारंबारता वितरण (एक ही समय दो चरों (जैसे परिवार की आय व मासिक व्यय) की एक साथ सारणी) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Types of Classification & Variables): Chronological — Ordered by time periods (India's annual GDP growth 2015–2024); Spatial — Grouped by geographic region (State-wise rice output table); Discrete Variable — Exact countable whole numbers (Number of cars or family members); Continuous Variable — Any fractional value within range (Student heights, rainfall, monthly wages). Furthermore, Class Mid-Point (Formula: (Lower Limit + Upper Limit) ÷ 2 — represents class centre in calculations) and Bivariate Distribution (Simultaneous cross-classification of two variables (e.g. household income and expenditure)) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'आँकड़ों का संगठन' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Organisation of Data' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) भारतीय बजट व आर्थिक सर्वेक्षण कालानुक्रमिक (वार्षिक) तथा स्थानिक (राज्यवार) दोनों वर्गीकरणों का प्रयोग करते हैं। (2) समान वर्ग-चौड़ाई रखना ग्राफ बनाने व सांख्यिकी विश्लेषण के लिए सर्वोत्तम माना जाता है। (3) आयु वितरण या आय वितरण में खुले सिरे वाले वर्ग सामान्यतः रखे जाते हैं। (4) खुले सिरे वाले वर्ग: प्रथम वर्ग की निम्न सीमा या अंतिम वर्ग की उच्च सीमा अज्ञात (जैसे '<10' या '70 से अधिक')। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Indian Economic Survey organises figures both chronologically (years) and spatially (states). (2) Equal class intervals simplify subsequent mean/median calculations and histograms. (3) Open-ended classes handle extreme high-income brackets without sprawling empty classes. (4) Open-Ended Classes: Classes lacking a lower bound at start ('Below 10') or upper bound at end ('70 & Above'). Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'आँकड़ों का संगठन' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Organisation of Data'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) प्रायोगिक अभ्यास: 30 परिवारों की मासिक आय को 5 समान अपवर्जी वर्गों में मिलान चिह्न सहित वर्गीकृत करें। (2) अभ्यास: वर्ग '10–19, 20–29, 30–39' को अपवर्जी वर्ग ('9.5–19.5, 19.5–29.5...') में बदलें। (3) तुलना: विविक्त चर बनाम सतत चर के 3-3 वास्तविक आर्थिक उदाहरण लिखें। (4) परीक्षा टिप: 'सूचना का क्षय' (Loss of Information) क्या है — 1 व 3 अंक में अक्सर पूछा जाता है। मौखिकी हेतु सभी मुख्य शब्द (वर्गीकरण के 4 आधार, विविक्त बनाम सतत चर, अपवर्जी व समावेशी श्रृंखला) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Exercise: Tabulate 30 household incomes into 5 equal exclusive classes using tally marks. (2) Conversion drill: Transform 10–19, 20–29, 30–39 into continuous exclusive boundaries. (3) Examples: Write 3 economic examples each of Discrete and Continuous variables. (4) Exam tip: Define 'Loss of Information' in grouped frequency distributions clearly. Keep core terms (4 Bases of Classification, Discrete vs Continuous Variable, Exclusive vs Inclusive Series) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'आँकड़ों का संगठन' के अंतर्गत किसका अर्थ \"कालानुक्रमिक (वर्ष/माह अनुसार), स्थानिक (राज्य/देश अनुसार), गुणात्मक (लिंग/धर्म/साक्षरता) व मात्रात्मक (आय/अंक)\" है?",
+      "questionEn": "Under 'Organisation of Data', which concept means \"Chronological (time), Spatial (location), Qualitative (attributes) and Quantitative (measurable values)\"?",
+      "optionsHi": [
+        "विविक्त बनाम सतत चर",
+        "अपवर्जी व समावेशी श्रृंखला",
+        "मध्य मान (Mid-Point)",
+        "वर्गीकरण के 4 आधार"
+      ],
+      "optionsEn": [
+        "Discrete vs Continuous Variable",
+        "Exclusive vs Inclusive Series",
+        "Class Mid-Point",
+        "4 Bases of Classification"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "वर्गीकरण के 4 आधार: कालानुक्रमिक (वर्ष/माह अनुसार), स्थानिक (राज्य/देश अनुसार), गुणात्मक (लिंग/धर्म/साक्षरता) व मात्रात्मक (आय/अंक)।",
+      "explanationEn": "4 Bases of Classification: Chronological (time), Spatial (location), Qualitative (attributes) and Quantitative (measurable values)."
+    },
+    {
+      "id": 2,
+      "questionHi": "'आँकड़ों का संगठन' के अंतर्गत किसका अर्थ \"विविक्त/खंडित चर (पूर्णांकों में बदलाव, जैसे बच्चों की संख्या: 1, 2, 3); सतत चर (कोई भी दशमलव मान संभव, जैसे ऊँचाई, वजन)\" है?",
+      "questionEn": "Under 'Organisation of Data', which concept means \"Discrete jumps in whole counts (number of children); Continuous takes any value inside an interval (height, temp)\"?",
+      "optionsHi": [
+        "विविक्त बनाम सतत चर",
+        "अपवर्जी व समावेशी श्रृंखला",
+        "मध्य मान (Mid-Point)",
+        "खुले सिरे वाले वर्ग"
+      ],
+      "optionsEn": [
+        "Discrete vs Continuous Variable",
+        "Exclusive vs Inclusive Series",
+        "Class Mid-Point",
+        "Open-Ended Classes"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "विविक्त बनाम सतत चर: विविक्त/खंडित चर (पूर्णांकों में बदलाव, जैसे बच्चों की संख्या: 1, 2, 3); सतत चर (कोई भी दशमलव मान संभव, जैसे ऊँचाई, वजन)।",
+      "explanationEn": "Discrete vs Continuous Variable: Discrete jumps in whole counts (number of children); Continuous takes any value inside an interval (height, temp)."
+    },
+    {
+      "id": 3,
+      "questionHi": "'आँकड़ों का संगठन' के अंतर्गत किसका अर्थ \"अपवर्जी (10–20, 20–30: ऊपरी सीमा अगले वर्ग में); समावेशी (10–19, 20–29: दोनों सीमाएँ शामिल)\" है?",
+      "questionEn": "Under 'Organisation of Data', which concept means \"Exclusive (upper limit shifts to next class: 10–20); Inclusive (both bounds stay inside: 10–19)\"?",
+      "optionsHi": [
+        "मध्य मान (Mid-Point)",
+        "अपवर्जी व समावेशी श्रृंखला",
+        "खुले सिरे वाले वर्ग",
+        "द्विचर बारंबारता वितरण"
+      ],
+      "optionsEn": [
+        "Class Mid-Point",
+        "Exclusive vs Inclusive Series",
+        "Open-Ended Classes",
+        "Bivariate Distribution"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "अपवर्जी व समावेशी श्रृंखला: अपवर्जी (10–20, 20–30: ऊपरी सीमा अगले वर्ग में); समावेशी (10–19, 20–29: दोनों सीमाएँ शामिल)।",
+      "explanationEn": "Exclusive vs Inclusive Series: Exclusive (upper limit shifts to next class: 10–20); Inclusive (both bounds stay inside: 10–19)."
+    },
+    {
+      "id": 4,
+      "questionHi": "'आँकड़ों का संगठन' के अंतर्गत किसका अर्थ \"सूत्र: (निम्न वर्ग सीमा + उच्च वर्ग सीमा) / 2 — वर्गीकृत माध्य की गणना में प्रयुक्त\" है?",
+      "questionEn": "Under 'Organisation of Data', which concept means \"Formula: (Lower Limit + Upper Limit) ÷ 2 — represents class centre in calculations\"?",
+      "optionsHi": [
+        "खुले सिरे वाले वर्ग",
+        "द्विचर बारंबारता वितरण",
+        "मध्य मान (Mid-Point)",
+        "वर्गीकरण के 4 आधार"
+      ],
+      "optionsEn": [
+        "Open-Ended Classes",
+        "Bivariate Distribution",
+        "Class Mid-Point",
+        "4 Bases of Classification"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "मध्य मान (Mid-Point): सूत्र: (निम्न वर्ग सीमा + उच्च वर्ग सीमा) / 2 — वर्गीकृत माध्य की गणना में प्रयुक्त।",
+      "explanationEn": "Class Mid-Point: Formula: (Lower Limit + Upper Limit) ÷ 2 — represents class centre in calculations."
+    },
+    {
+      "id": 5,
+      "questionHi": "'आँकड़ों का संगठन' के अंतर्गत किसका अर्थ \"प्रथम वर्ग की निम्न सीमा या अंतिम वर्ग की उच्च सीमा अज्ञात (जैसे '<10' या '70 से अधिक')\" है?",
+      "questionEn": "Under 'Organisation of Data', which concept means \"Classes lacking a lower bound at start ('Below 10') or upper bound at end ('70 & Above')\"?",
+      "optionsHi": [
+        "द्विचर बारंबारता वितरण",
+        "वर्गीकरण के 4 आधार",
+        "विविक्त बनाम सतत चर",
+        "खुले सिरे वाले वर्ग"
+      ],
+      "optionsEn": [
+        "Bivariate Distribution",
+        "4 Bases of Classification",
+        "Discrete vs Continuous Variable",
+        "Open-Ended Classes"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "खुले सिरे वाले वर्ग: प्रथम वर्ग की निम्न सीमा या अंतिम वर्ग की उच्च सीमा अज्ञात (जैसे '<10' या '70 से अधिक')।",
+      "explanationEn": "Open-Ended Classes: Classes lacking a lower bound at start ('Below 10') or upper bound at end ('70 & Above')."
+    },
+    {
+      "id": 6,
+      "questionHi": "'आँकड़ों का संगठन' के अंतर्गत किसका अर्थ \"एक ही समय दो चरों (जैसे परिवार की आय व मासिक व्यय) की एक साथ सारणी\" है?",
+      "questionEn": "Under 'Organisation of Data', which concept means \"Simultaneous cross-classification of two variables (e.g. household income and expenditure)\"?",
+      "optionsHi": [
+        "द्विचर बारंबारता वितरण",
+        "वर्गीकरण के 4 आधार",
+        "विविक्त बनाम सतत चर",
+        "अपवर्जी व समावेशी श्रृंखला"
+      ],
+      "optionsEn": [
+        "Bivariate Distribution",
+        "4 Bases of Classification",
+        "Discrete vs Continuous Variable",
+        "Exclusive vs Inclusive Series"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "द्विचर बारंबारता वितरण: एक ही समय दो चरों (जैसे परिवार की आय व मासिक व्यय) की एक साथ सारणी।",
+      "explanationEn": "Bivariate Distribution: Simultaneous cross-classification of two variables (e.g. household income and expenditure)."
+    },
+    {
+      "id": 7,
+      "questionHi": "'वर्गीकरण के 4 आधार' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes '4 Bases of Classification'?",
+      "optionsHi": [
+        "विविक्त/खंडित चर (पूर्णांकों में बदलाव, जैसे बच्चों की संख्या: 1, 2, 3); सतत चर (कोई भी दशमलव मान संभव, जैसे ऊँचाई, वजन)",
+        "कालानुक्रमिक (वर्ष/माह अनुसार), स्थानिक (राज्य/देश अनुसार), गुणात्मक (लिंग/धर्म/साक्षरता) व मात्रात्मक (आय/अंक)",
+        "अपवर्जी (10–20, 20–30: ऊपरी सीमा अगले वर्ग में); समावेशी (10–19, 20–29: दोनों सीमाएँ शामिल)",
+        "सूत्र: (निम्न वर्ग सीमा + उच्च वर्ग सीमा) / 2 — वर्गीकृत माध्य की गणना में प्रयुक्त"
+      ],
+      "optionsEn": [
+        "Discrete jumps in whole counts (number of children); Continuous takes any value inside an interval (height, temp)",
+        "Chronological (time), Spatial (location), Qualitative (attributes) and Quantitative (measurable values)",
+        "Exclusive (upper limit shifts to next class: 10–20); Inclusive (both bounds stay inside: 10–19)",
+        "Formula: (Lower Limit + Upper Limit) ÷ 2 — represents class centre in calculations"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: वर्गीकरण के 4 आधार का तात्पर्य कालानुक्रमिक (वर्ष/माह अनुसार), स्थानिक (राज्य/देश अनुसार), गुणात्मक (लिंग/धर्म/साक्षरता) व मात्रात्मक (आय/अंक) है।",
+      "explanationEn": "Correct: 4 Bases of Classification means Chronological (time), Spatial (location), Qualitative (attributes) and Quantitative (measurable values)."
+    },
+    {
+      "id": 8,
+      "questionHi": "'विविक्त बनाम सतत चर' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Discrete vs Continuous Variable'?",
+      "optionsHi": [
+        "अपवर्जी (10–20, 20–30: ऊपरी सीमा अगले वर्ग में); समावेशी (10–19, 20–29: दोनों सीमाएँ शामिल)",
+        "सूत्र: (निम्न वर्ग सीमा + उच्च वर्ग सीमा) / 2 — वर्गीकृत माध्य की गणना में प्रयुक्त",
+        "विविक्त/खंडित चर (पूर्णांकों में बदलाव, जैसे बच्चों की संख्या: 1, 2, 3); सतत चर (कोई भी दशमलव मान संभव, जैसे ऊँचाई, वजन)",
+        "प्रथम वर्ग की निम्न सीमा या अंतिम वर्ग की उच्च सीमा अज्ञात (जैसे '<10' या '70 से अधिक')"
+      ],
+      "optionsEn": [
+        "Exclusive (upper limit shifts to next class: 10–20); Inclusive (both bounds stay inside: 10–19)",
+        "Formula: (Lower Limit + Upper Limit) ÷ 2 — represents class centre in calculations",
+        "Discrete jumps in whole counts (number of children); Continuous takes any value inside an interval (height, temp)",
+        "Classes lacking a lower bound at start ('Below 10') or upper bound at end ('70 & Above')"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: विविक्त बनाम सतत चर का तात्पर्य विविक्त/खंडित चर (पूर्णांकों में बदलाव, जैसे बच्चों की संख्या: 1, 2, 3); सतत चर (कोई भी दशमलव मान संभव, जैसे ऊँचाई, वजन) है।",
+      "explanationEn": "Correct: Discrete vs Continuous Variable means Discrete jumps in whole counts (number of children); Continuous takes any value inside an interval (height, temp)."
+    },
+    {
+      "id": 9,
+      "questionHi": "'अपवर्जी व समावेशी श्रृंखला' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Exclusive vs Inclusive Series'?",
+      "optionsHi": [
+        "सूत्र: (निम्न वर्ग सीमा + उच्च वर्ग सीमा) / 2 — वर्गीकृत माध्य की गणना में प्रयुक्त",
+        "प्रथम वर्ग की निम्न सीमा या अंतिम वर्ग की उच्च सीमा अज्ञात (जैसे '<10' या '70 से अधिक')",
+        "एक ही समय दो चरों (जैसे परिवार की आय व मासिक व्यय) की एक साथ सारणी",
+        "अपवर्जी (10–20, 20–30: ऊपरी सीमा अगले वर्ग में); समावेशी (10–19, 20–29: दोनों सीमाएँ शामिल)"
+      ],
+      "optionsEn": [
+        "Formula: (Lower Limit + Upper Limit) ÷ 2 — represents class centre in calculations",
+        "Classes lacking a lower bound at start ('Below 10') or upper bound at end ('70 & Above')",
+        "Simultaneous cross-classification of two variables (e.g. household income and expenditure)",
+        "Exclusive (upper limit shifts to next class: 10–20); Inclusive (both bounds stay inside: 10–19)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: अपवर्जी व समावेशी श्रृंखला का तात्पर्य अपवर्जी (10–20, 20–30: ऊपरी सीमा अगले वर्ग में); समावेशी (10–19, 20–29: दोनों सीमाएँ शामिल) है।",
+      "explanationEn": "Correct: Exclusive vs Inclusive Series means Exclusive (upper limit shifts to next class: 10–20); Inclusive (both bounds stay inside: 10–19)."
+    },
+    {
+      "id": 10,
+      "questionHi": "'मध्य मान (Mid-Point)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Class Mid-Point'?",
+      "optionsHi": [
+        "सूत्र: (निम्न वर्ग सीमा + उच्च वर्ग सीमा) / 2 — वर्गीकृत माध्य की गणना में प्रयुक्त",
+        "प्रथम वर्ग की निम्न सीमा या अंतिम वर्ग की उच्च सीमा अज्ञात (जैसे '<10' या '70 से अधिक')",
+        "एक ही समय दो चरों (जैसे परिवार की आय व मासिक व्यय) की एक साथ सारणी",
+        "कालानुक्रमिक (वर्ष/माह अनुसार), स्थानिक (राज्य/देश अनुसार), गुणात्मक (लिंग/धर्म/साक्षरता) व मात्रात्मक (आय/अंक)"
+      ],
+      "optionsEn": [
+        "Formula: (Lower Limit + Upper Limit) ÷ 2 — represents class centre in calculations",
+        "Classes lacking a lower bound at start ('Below 10') or upper bound at end ('70 & Above')",
+        "Simultaneous cross-classification of two variables (e.g. household income and expenditure)",
+        "Chronological (time), Spatial (location), Qualitative (attributes) and Quantitative (measurable values)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: मध्य मान (Mid-Point) का तात्पर्य सूत्र: (निम्न वर्ग सीमा + उच्च वर्ग सीमा) / 2 — वर्गीकृत माध्य की गणना में प्रयुक्त है।",
+      "explanationEn": "Correct: Class Mid-Point means Formula: (Lower Limit + Upper Limit) ÷ 2 — represents class centre in calculations."
+    },
+    {
+      "id": 11,
+      "questionHi": "'खुले सिरे वाले वर्ग' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Open-Ended Classes'?",
+      "optionsHi": [
+        "एक ही समय दो चरों (जैसे परिवार की आय व मासिक व्यय) की एक साथ सारणी",
+        "प्रथम वर्ग की निम्न सीमा या अंतिम वर्ग की उच्च सीमा अज्ञात (जैसे '<10' या '70 से अधिक')",
+        "कालानुक्रमिक (वर्ष/माह अनुसार), स्थानिक (राज्य/देश अनुसार), गुणात्मक (लिंग/धर्म/साक्षरता) व मात्रात्मक (आय/अंक)",
+        "विविक्त/खंडित चर (पूर्णांकों में बदलाव, जैसे बच्चों की संख्या: 1, 2, 3); सतत चर (कोई भी दशमलव मान संभव, जैसे ऊँचाई, वजन)"
+      ],
+      "optionsEn": [
+        "Simultaneous cross-classification of two variables (e.g. household income and expenditure)",
+        "Classes lacking a lower bound at start ('Below 10') or upper bound at end ('70 & Above')",
+        "Chronological (time), Spatial (location), Qualitative (attributes) and Quantitative (measurable values)",
+        "Discrete jumps in whole counts (number of children); Continuous takes any value inside an interval (height, temp)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: खुले सिरे वाले वर्ग का तात्पर्य प्रथम वर्ग की निम्न सीमा या अंतिम वर्ग की उच्च सीमा अज्ञात (जैसे '<10' या '70 से अधिक') है।",
+      "explanationEn": "Correct: Open-Ended Classes means Classes lacking a lower bound at start ('Below 10') or upper bound at end ('70 & Above')."
+    },
+    {
+      "id": 12,
+      "questionHi": "'आँकड़ों का संगठन' की मुख्य सारणी के अनुसार \"समय (वर्ष, तिमाही, माह) के अनुसार क्रम — 2015–2024 भारत की GDP वृद्धि दर\" किससे जुड़ा है?",
+      "questionEn": "According to 'Organisation of Data' summary, which matches \"Ordered by time periods — India's annual GDP growth 2015–2024\"?",
+      "optionsHi": [
+        "स्थानिक वर्गीकरण",
+        "विविक्त चर",
+        "सतत चर",
+        "कालानुक्रमिक श्रेणी"
+      ],
+      "optionsEn": [
+        "Spatial",
+        "Discrete Variable",
+        "Continuous Variable",
+        "Chronological"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार कालानुक्रमिक श्रेणी की विशेषता 'समय (वर्ष, तिमाही, माह) के अनुसार क्रम' (2015–2024 भारत की GDP वृद्धि दर) है।",
+      "explanationEn": "From the table, Chronological corresponds to 'Ordered by time periods' (India's annual GDP growth 2015–2024)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'आँकड़ों का संगठन' की मुख्य सारणी के अनुसार \"भौगोलिक स्थान/राज्य के अनुसार — राज्यवार चावल उत्पादन सारणी\" किससे जुड़ा है?",
+      "questionEn": "According to 'Organisation of Data' summary, which matches \"Grouped by geographic region — State-wise rice output table\"?",
+      "optionsHi": [
+        "स्थानिक वर्गीकरण",
+        "विविक्त चर",
+        "सतत चर",
+        "कालानुक्रमिक श्रेणी"
+      ],
+      "optionsEn": [
+        "Spatial",
+        "Discrete Variable",
+        "Continuous Variable",
+        "Chronological"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार स्थानिक वर्गीकरण की विशेषता 'भौगोलिक स्थान/राज्य के अनुसार' (राज्यवार चावल उत्पादन सारणी) है।",
+      "explanationEn": "From the table, Spatial corresponds to 'Grouped by geographic region' (State-wise rice output table)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'आँकड़ों का संगठन' की मुख्य सारणी के अनुसार \"पूर्ण संख्या में गिनने योग्य मान — परिवार के सदस्यों या कमरों की संख्या\" किससे जुड़ा है?",
+      "questionEn": "According to 'Organisation of Data' summary, which matches \"Exact countable whole numbers — Number of cars or family members\"?",
+      "optionsHi": [
+        "सतत चर",
+        "विविक्त चर",
+        "कालानुक्रमिक श्रेणी",
+        "स्थानिक वर्गीकरण"
+      ],
+      "optionsEn": [
+        "Continuous Variable",
+        "Discrete Variable",
+        "Chronological",
+        "Spatial"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार विविक्त चर की विशेषता 'पूर्ण संख्या में गिनने योग्य मान' (परिवार के सदस्यों या कमरों की संख्या) है।",
+      "explanationEn": "From the table, Discrete Variable corresponds to 'Exact countable whole numbers' (Number of cars or family members)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'आँकड़ों का संगठन' की मुख्य सारणी के अनुसार \"किसी सीमा में कोई भी भिन्नात्मक मान — विद्यार्थियों की ऊँचाई, गेहूँ कीमत\" किससे जुड़ा है?",
+      "questionEn": "According to 'Organisation of Data' summary, which matches \"Any fractional value within range — Student heights, rainfall, monthly wages\"?",
+      "optionsHi": [
+        "कालानुक्रमिक श्रेणी",
+        "स्थानिक वर्गीकरण",
+        "सतत चर",
+        "विविक्त चर"
+      ],
+      "optionsEn": [
+        "Chronological",
+        "Spatial",
+        "Continuous Variable",
+        "Discrete Variable"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार सतत चर की विशेषता 'किसी सीमा में कोई भी भिन्नात्मक मान' (विद्यार्थियों की ऊँचाई, गेहूँ कीमत) है।",
+      "explanationEn": "From the table, Continuous Variable corresponds to 'Any fractional value within range' (Student heights, rainfall, monthly wages)."
+    }
+  ]
+}

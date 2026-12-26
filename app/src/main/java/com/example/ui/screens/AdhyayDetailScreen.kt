@@ -57,7 +57,7 @@ import androidx.compose.ui.unit.dp
 import com.example.data.ChapterContent
 import com.example.data.ChapterMeta
 import com.example.data.DataTable
-import com.example.data.SubjectType
+import com.example.data.SubjectUiModel
 import com.example.ui.components.GlassCard
 import com.example.ui.components.subjectAccentColor
 import com.example.ui.theme.LocalAdhyayanTokens
@@ -65,6 +65,7 @@ import com.example.ui.theme.LocalAdhyayanTokens
 @Composable
 fun AdhyayDetailScreen(
     meta: ChapterMeta,
+    subject: SubjectUiModel,
     content: ChapterContent?,
     isLoading: Boolean,
     selectedTab: Int,
@@ -75,7 +76,6 @@ fun AdhyayDetailScreen(
     modifier: Modifier = Modifier,
 ) {
     val tokens = LocalAdhyayanTokens.current
-    val subject = SubjectType.fromKey(meta.subjectKey)
     val accent = subjectAccentColor(subject)
 
     val quizCount = content?.quiz?.size ?: meta.quizCount
@@ -173,13 +173,15 @@ fun AdhyayDetailScreen(
                     isHindi = isHindi,
                     accent = accent,
                 )
-                else -> QuizTabContent(
-                    quiz = content.quiz,
-                    bestScore = bestQuizScore,
-                    isHindi = isHindi,
-                    accent = accent,
-                    onQuizComplete = onQuizComplete,
-                )
+                else -> androidx.compose.runtime.key(meta.uniqueKey()) {
+                    QuizTabContent(
+                        quiz = content.quiz,
+                        bestScore = bestQuizScore,
+                        isHindi = isHindi,
+                        accent = accent,
+                        onQuizComplete = onQuizComplete,
+                    )
+                }
             }
         }
     }
@@ -501,7 +503,7 @@ private fun QuestionsTabContent(
 ) {
     val tokens = LocalAdhyayanTokens.current
     var markFilter by remember { mutableIntStateOf(0) } // 0 = All, 1, 3, 5
-    val expandedMap = remember { mutableStateMapOf<Int, Boolean>() }
+    val expandedMap = remember { mutableStateMapOf<String, Boolean>() }
 
     val filtered = remember(markFilter, content.importantQuestions) {
         if (markFilter == 0) content.importantQuestions
@@ -549,15 +551,16 @@ private fun QuestionsTabContent(
             }
         }
 
-        itemsIndexed(filtered, key = { i, q -> "${q.marks}_$i" }) { idx, q ->
-            val isExpanded = expandedMap[idx] ?: true
+        itemsIndexed(filtered, key = { i, q -> "${q.marks}_${q.questionHi.hashCode()}_$i" }) { _, q ->
+            val qKey = "${q.marks}_${q.questionHi}"
+            val isExpanded = expandedMap[qKey] ?: true
             val markColor = when (q.marks) {
                 1 -> tokens.primaryGlow
                 3 -> tokens.warmGlow
                 else -> tokens.secondaryGlow
             }
             GlassCard(
-                onClick = { expandedMap[idx] = !isExpanded },
+                onClick = { expandedMap[qKey] = !isExpanded },
                 accentBorder = markColor,
                 modifier = Modifier.fillMaxWidth(),
             ) {

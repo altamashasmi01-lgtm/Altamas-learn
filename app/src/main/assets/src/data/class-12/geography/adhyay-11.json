@@ -1,0 +1,596 @@
+{
+  "classNumber": 12,
+  "subjectKey": "geography",
+  "adhyayNumber": 11,
+  "labelHi": "अध्याय 11",
+  "labelEn": "Chapter 11",
+  "bookHi": "भारत: लोग और अर्थव्यवस्था",
+  "bookEn": "India: People and Economy",
+  "sectionHi": "अध्याय 3 (भारत)",
+  "sectionEn": "India Ch 3",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "भू-संसाधन तथा कृषि",
+  "titleEn": "Land Resources and Agriculture",
+  "subtitleHi": "भूमि उपयोग श्रेणियाँ, साझा संपत्ति संसाधन, 3 फसल ऋतुएँ व हरित क्रांति",
+  "subtitleEn": "Land-use categories, CPRs, cropping seasons & Green Revolution",
+  "summaryHi": "भारत में भूमि उपयोग को 9 श्रेणियों (वन, अकृषि, बंजर, चरागाह, परती, निवल बोया क्षेत्र आदि) में वर्गीकृत किया जाता है। कृषि ऋतुएँ खरीफ, रबी और जायद भारतीय खाद्य सुरक्षा का आधार हैं।",
+  "summaryEn": "Land use in India is recorded across 9 categories (forests, non-agricultural, barren, pastures, fallows, net sown area). Kharif, Rabi and Zaid cropping seasons plus modern inputs sustain food security.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "9 भूमि उपयोग वर्ग",
+      "termEn": "9 Land-Use Categories",
+      "meaningHi": "वन, गैर-कृषि कार्य भूमि, बंजर-व्यर्थ भूमि, स्थायी चरागाह, तरु फसलें, कृषि योग्य व्यर्थ भूमि, वर्तमान परती, पुरातन परती व निवल बोया क्षेत्र",
+      "meaningEn": "Forests, non-agri uses, barren land, pastures, tree crops, culturable wasteland, current/other fallows, Net Sown Area"
+    },
+    {
+      "termHi": "साझा संपत्ति संसाधन (CPR)",
+      "termEn": "Common Property Resources",
+      "meaningHi": "सामुदायिक वन, चरागाह व ग्रामीण तालाब जिन पर पूरे समुदाय का अधिकार होता है — गरीब व महिला आजीविका का सहारा",
+      "meaningEn": "Community pastures, forests and village ponds accessible to all members without private title"
+    },
+    {
+      "termHi": "सस्य गहनता (Cropping Intensity)",
+      "termEn": "Cropping Intensity",
+      "meaningHi": "सूत्र: (सकल बोया क्षेत्र / निवल बोया क्षेत्र) × 100 — बहुफसली खेती से भूमि उत्पादकता बढ़ाना",
+      "meaningEn": "Formula: (Gross Cropped Area ÷ Net Sown Area) × 100 — raising annual harvests per plot"
+    },
+    {
+      "termHi": "तीन फसल ऋतुएँ",
+      "termEn": "Three Cropping Seasons",
+      "meaningHi": "खरीफ (जून-सितंबर: चावल, कपास, मक्का), रबी (अक्टूबर-मार्च: गेहूँ, चना, सरसों), जायद (अप्रैल-जून: तरबूज, खीरा)",
+      "meaningEn": "Kharif (Jun–Sep: rice, cotton, bajra), Rabi (Oct–Mar: wheat, gram, mustard), Zaid (Apr–Jun: melons, fodder)"
+    },
+    {
+      "termHi": "शुष्क व आर्द्र कृषि",
+      "termEn": "Dryland vs Wetland Farming",
+      "meaningHi": "<75 सेमी वर्षा क्षेत्रों में शुष्क कृषि (ज्वार, बाजरा, रागी); >75 सेमी क्षेत्रों में आर्द्र कृषि (चावल, जूट, गन्ना)",
+      "meaningEn": "Dryland (<75 cm rain: millets, pulses, soil moisture conservation); Wetland (rice, jute, sugarcane)"
+    },
+    {
+      "termHi": "हरित क्रांति (1960s)",
+      "termEn": "Green Revolution",
+      "meaningHi": "HYV बीज, रासायनिक उर्वरक, सिंचाई व मशीनीकरण से पंजाब, हरियाणा व प. उ.प्र. में गेहूँ-चावल उत्पादन में अभूतपूर्व उछाल",
+      "meaningEn": "HYV seeds, assured irrigation & fertilisers sparking wheat/rice boom in Punjab, Haryana & W. UP"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "भारत में भूमि उपयोग को 9 श्रेणियों (वन, अकृषि, बंजर, चरागाह, परती, निवल बोया क्षेत्र आदि) में वर्गीकृत किया जाता है। कृषि ऋतुएँ खरीफ, रबी और जायद भारतीय खाद्य सुरक्षा का आधार हैं।",
+        "पुस्तक संदर्भ: 'भारत: लोग और अर्थव्यवस्था' (अध्याय 3 (भारत)) के अंतर्गत 'भू-संसाधन तथा कृषि' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: 9 भूमि उपयोग वर्ग — वन, गैर-कृषि कार्य भूमि, बंजर-व्यर्थ भूमि, स्थायी चरागाह, तरु फसलें, कृषि योग्य व्यर्थ भूमि, वर्तमान परती, पुरातन परती व निवल बोया क्षेत्र।",
+        "पूरक सिद्धांत: साझा संपत्ति संसाधन (CPR) — सामुदायिक वन, चरागाह व ग्रामीण तालाब जिन पर पूरे समुदाय का अधिकार होता है — गरीब व महिला आजीविका का सहारा।"
+      ],
+      "pointsEn": [
+        "Land use in India is recorded across 9 categories (forests, non-agricultural, barren, pastures, fallows, net sown area). Kharif, Rabi and Zaid cropping seasons plus modern inputs sustain food security.",
+        "Textbook context: Within 'India: People and Economy' (India Ch 3), 'Land Resources and Agriculture' builds foundational mastery.",
+        "Core concept: 9 Land-Use Categories — Forests, non-agri uses, barren land, pastures, tree crops, culturable wasteland, current/other fallows, Net Sown Area.",
+        "Supporting idea: Common Property Resources — Community pastures, forests and village ponds accessible to all members without private title."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "गैर-कृषि कार्यों (नगरीकरण, सड़कें, उद्योग) में प्रयुक्त भूमि का हिस्सा अर्थव्यवस्था बदलने के साथ सबसे तेजी से बढ़ा है।",
+        "पश्चिम बंगाल में किसान एक वर्ष में चावल की तीन फसलें—औस, अमन और बोरो—उगाते हैं।",
+        "कपास (काली मिट्टी — महाराष्ट्र, गुजरात), जूट (पश्चिम बंगाल का 'सुनहरा रेशा'), चाय (असम) और कॉफी (कर्नाटक) प्रमुख नकदी/रेशेदार फसलें हैं।",
+        "भारतीय कृषि की प्रमुख समस्याएँ: मानसून पर निर्भरता, छोटे-बिखरे खेत, मृदा क्षरण/लवणता व संस्थागत ऋण की कमी।"
+      ],
+      "pointsEn": [
+        "Land under non-agricultural uses (cities, roads, factories) recorded the fastest growth post-1950.",
+        "West Bengal farmers grow three rice harvests yearly: Aus, Aman and Boro.",
+        "Cotton (Gujarat/Maharashtra), Jute ('Golden Fibre' in WB), Tea (Assam) & Coffee (Karnataka) are prime cash crops.",
+        "Key farm hurdles: erratic monsoons, small fragmented holdings, soil degradation and credit gaps."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "1950–2015 के बीच जनसंख्या दबाव के कारण चरागाहों और परती भूमि में कमी आई जबकि निवल बोए क्षेत्र में सीमित विस्तार के बाद स्थिरता आई।",
+        "दालें प्रोटीन का मुख्य स्रोत हैं तथा वायुमंडलीय नाइट्रोजन स्थिरीकरण से मिट्टी की उर्वरता बढ़ाती हैं।",
+        "गहन सिंचाई व अत्यधिक रसायनों से पंजाब-हरियाणा में भूजल गिरावट और मृदा लवणता की समस्या पैदा हुई है।",
+        "राष्ट्रीय कृषि विकास योजना और 'पर ड्रॉप मोर क्रॉप' सूक्ष्म सिंचाई को प्रोत्साहित कर रही हैं।",
+        "सारणी त्वरित बिंदु: चावल (खरीफ) — >25°C ताप, >100 सेमी वर्षा (प. बंगाल, उत्तर प्रदेश, पंजाब); गेहूँ (रबी) — ठंडी बोवाई, धूपयुक्त कटाई, 50–75 सेमी (उत्तर प्रदेश, मध्य प्रदेश, पंजाब); कपास (रेशेदार) — 210 पाला-रहित दिन, काली मिट्टी (गुजरात, महाराष्ट्र, तेलंगाना); चाय / कॉफी (पेय) — ढालू पहाड़ी मिट्टी, उच्च आर्द्रता (चाय: असम/प.बंगाल; कॉफी: कर्नाटक/केरल)।"
+      ],
+      "pointsEn": [
+        "Pastureland shrank while net sown area plateaued, making cropping intensity gains crucial.",
+        "Leguminous pulses fix atmospheric nitrogen naturally while supplying vital vegetarian protein.",
+        "Over-irrigation and chemical excess in Green Revolution belts caused groundwater depletion and salinity.",
+        "Zero-budget/organic practices and micro-irrigation promote sustainable farm resilience.",
+        "Quick table highlight: Rice (Kharif) — >25°C, >100 cm rain (West Bengal, UP, Punjab); Wheat (Rabi) — Cool growing, warm ripening (UP, MP, Punjab, Haryana); Cotton (Fibre) — 210 frost-free days, Black soil (Gujarat, Maharashtra, Telangana); Tea / Coffee — Well-drained hill slopes (Tea: Assam/WB; Coffee: Karnataka)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "9 भूमि उपयोग वर्ग — वन, गैर-कृषि कार्य भूमि, बंजर-व्यर्थ भूमि, स्थायी चरागाह, तरु फसलें, कृषि योग्य व्यर्थ भूमि, वर्तमान परती, पुरातन परती व निवल बोया क्षेत्र।",
+        "साझा संपत्ति संसाधन (CPR) — सामुदायिक वन, चरागाह व ग्रामीण तालाब जिन पर पूरे समुदाय का अधिकार होता है — गरीब व महिला आजीविका का सहारा।",
+        "सस्य गहनता (Cropping Intensity) — सूत्र: (सकल बोया क्षेत्र / निवल बोया क्षेत्र) × 100 — बहुफसली खेती से भूमि उत्पादकता बढ़ाना।",
+        "तीन फसल ऋतुएँ — खरीफ (जून-सितंबर: चावल, कपास, मक्का), रबी (अक्टूबर-मार्च: गेहूँ, चना, सरसों), जायद (अप्रैल-जून: तरबूज, खीरा)।",
+        "शुष्क व आर्द्र कृषि — <75 सेमी वर्षा क्षेत्रों में शुष्क कृषि (ज्वार, बाजरा, रागी); >75 सेमी क्षेत्रों में आर्द्र कृषि (चावल, जूट, गन्ना)।",
+        "हरित क्रांति (1960s) — HYV बीज, रासायनिक उर्वरक, सिंचाई व मशीनीकरण से पंजाब, हरियाणा व प. उ.प्र. में गेहूँ-चावल उत्पादन में अभूतपूर्व उछाल।"
+      ],
+      "pointsEn": [
+        "9 Land-Use Categories — Forests, non-agri uses, barren land, pastures, tree crops, culturable wasteland, current/other fallows, Net Sown Area.",
+        "Common Property Resources — Community pastures, forests and village ponds accessible to all members without private title.",
+        "Cropping Intensity — Formula: (Gross Cropped Area ÷ Net Sown Area) × 100 — raising annual harvests per plot.",
+        "Three Cropping Seasons — Kharif (Jun–Sep: rice, cotton, bajra), Rabi (Oct–Mar: wheat, gram, mustard), Zaid (Apr–Jun: melons, fodder).",
+        "Dryland vs Wetland Farming — Dryland (<75 cm rain: millets, pulses, soil moisture conservation); Wetland (rice, jute, sugarcane).",
+        "Green Revolution — HYV seeds, assured irrigation & fertilisers sparking wheat/rice boom in Punjab, Haryana & W. UP."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "मानचित्र: भारत में चावल, गेहूँ, कपास, जूट, चाय व कॉफी के प्रमुख उत्पादक राज्य चिह्नित करें।",
+        "गणना अभ्यास: 'सस्य गहनता = (सकल बोया क्षेत्र / निवल बोया क्षेत्र) × 100' का अभ्यास करें।",
+        "प्रोजेक्ट: हरित क्रांति के सकारात्मक प्रभाव और पारिस्थितिक दुष्परिणामों का संतुलित मूल्यांकन लिखें।",
+        "परीक्षा टिप: भूमि उपयोग परिवर्तनों के कारण (अर्थव्यवस्था संरचना व जनसंख्या दबाव) अवश्य लिखें।"
+      ],
+      "pointsEn": [
+        "Map work: Shade leading producer states for Rice, Wheat, Cotton, Jute, Tea and Coffee.",
+        "Calculation: Solve Cropping Intensity numericals cleanly.",
+        "Project: Critically assess Green Revolution's food security gains alongside ecological stress.",
+        "Exam tip: Distinguish between Culturable Wasteland (uncultivated >5 yrs) and Current Fallow (≤1 yr)."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "भारत की प्रमुख फसल ऋतुएँ व अग्रणी राज्य",
+      "titleEn": "Indian Cropping Seasons & Top Producing States",
+      "headersHi": [
+        "फसल / ऋतु",
+        "भौगोलिक दशा",
+        "प्रमुख उत्पादक राज्य"
+      ],
+      "headersEn": [
+        "Crop / Season",
+        "Climatic Need",
+        "Leading States"
+      ],
+      "rowsHi": [
+        [
+          "चावल (खरीफ)",
+          ">25°C ताप, >100 सेमी वर्षा",
+          "प. बंगाल, उत्तर प्रदेश, पंजाब"
+        ],
+        [
+          "गेहूँ (रबी)",
+          "ठंडी बोवाई, धूपयुक्त कटाई, 50–75 सेमी",
+          "उत्तर प्रदेश, मध्य प्रदेश, पंजाब"
+        ],
+        [
+          "कपास (रेशेदार)",
+          "210 पाला-रहित दिन, काली मिट्टी",
+          "गुजरात, महाराष्ट्र, तेलंगाना"
+        ],
+        [
+          "चाय / कॉफी (पेय)",
+          "ढालू पहाड़ी मिट्टी, उच्च आर्द्रता",
+          "चाय: असम/प.बंगाल; कॉफी: कर्नाटक/केरल"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Rice (Kharif)",
+          ">25°C, >100 cm rain",
+          "West Bengal, UP, Punjab"
+        ],
+        [
+          "Wheat (Rabi)",
+          "Cool growing, warm ripening",
+          "UP, MP, Punjab, Haryana"
+        ],
+        [
+          "Cotton (Fibre)",
+          "210 frost-free days, Black soil",
+          "Gujarat, Maharashtra, Telangana"
+        ],
+        [
+          "Tea / Coffee",
+          "Well-drained hill slopes",
+          "Tea: Assam/WB; Coffee: Karnataka"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'भू-संसाधन तथा कृषि' अध्याय के संदर्भ में '9 भूमि उपयोग वर्ग' को परिभाषित कीजिए।",
+      "questionEn": "Define '9 Land-Use Categories' in the context of 'Land Resources and Agriculture'.",
+      "answerHi": "9 भूमि उपयोग वर्ग: वन, गैर-कृषि कार्य भूमि, बंजर-व्यर्थ भूमि, स्थायी चरागाह, तरु फसलें, कृषि योग्य व्यर्थ भूमि, वर्तमान परती, पुरातन परती व निवल बोया क्षेत्र।",
+      "answerEn": "9 Land-Use Categories: Forests, non-agri uses, barren land, pastures, tree crops, culturable wasteland, current/other fallows, Net Sown Area."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'साझा संपत्ति संसाधन (CPR)' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Common Property Resources'?",
+      "answerHi": "साझा संपत्ति संसाधन (CPR): सामुदायिक वन, चरागाह व ग्रामीण तालाब जिन पर पूरे समुदाय का अधिकार होता है — गरीब व महिला आजीविका का सहारा।",
+      "answerEn": "Common Property Resources: Community pastures, forests and village ponds accessible to all members without private title."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'भू-संसाधन तथा कृषि' में 'सस्य गहनता (Cropping Intensity)' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Cropping Intensity' in 'Land Resources and Agriculture' in one sentence.",
+      "answerHi": "सस्य गहनता (Cropping Intensity) का अर्थ सूत्र: (सकल बोया क्षेत्र / निवल बोया क्षेत्र) × 100 — बहुफसली खेती से भूमि उत्पादकता बढ़ाना है।",
+      "answerEn": "Cropping Intensity refers to Formula: (Gross Cropped Area ÷ Net Sown Area) × 100 — raising annual harvests per plot."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'तीन फसल ऋतुएँ' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Three Cropping Seasons' used?",
+      "answerHi": "तीन फसल ऋतुएँ: खरीफ (जून-सितंबर: चावल, कपास, मक्का), रबी (अक्टूबर-मार्च: गेहूँ, चना, सरसों), जायद (अप्रैल-जून: तरबूज, खीरा)।",
+      "answerEn": "Three Cropping Seasons: Kharif (Jun–Sep: rice, cotton, bajra), Rabi (Oct–Mar: wheat, gram, mustard), Zaid (Apr–Jun: melons, fodder)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'भू-संसाधन तथा कृषि' में '9 भूमि उपयोग वर्ग' और 'साझा संपत्ति संसाधन (CPR)' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between '9 Land-Use Categories' and 'Common Property Resources' in 'Land Resources and Agriculture'.",
+      "answerHi": "(1) 9 भूमि उपयोग वर्ग: वन, गैर-कृषि कार्य भूमि, बंजर-व्यर्थ भूमि, स्थायी चरागाह, तरु फसलें, कृषि योग्य व्यर्थ भूमि, वर्तमान परती, पुरातन परती व निवल बोया क्षेत्र। (2) साझा संपत्ति संसाधन (CPR): सामुदायिक वन, चरागाह व ग्रामीण तालाब जिन पर पूरे समुदाय का अधिकार होता है — गरीब व महिला आजीविका का सहारा। (3) गैर-कृषि कार्यों (नगरीकरण, सड़कें, उद्योग) में प्रयुक्त भूमि का हिस्सा अर्थव्यवस्था बदलने के साथ सबसे तेजी से बढ़ा है।",
+      "answerEn": "(1) 9 Land-Use Categories: Forests, non-agri uses, barren land, pastures, tree crops, culturable wasteland, current/other fallows, Net Sown Area. (2) Common Property Resources: Community pastures, forests and village ponds accessible to all members without private title. (3) Land under non-agricultural uses (cities, roads, factories) recorded the fastest growth post-1950."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'सस्य गहनता (Cropping Intensity)' तथा 'शुष्क व आर्द्र कृषि' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Cropping Intensity' and 'Dryland vs Wetland Farming'.",
+      "answerHi": "(1) सस्य गहनता (Cropping Intensity): सूत्र: (सकल बोया क्षेत्र / निवल बोया क्षेत्र) × 100 — बहुफसली खेती से भूमि उत्पादकता बढ़ाना। (2) शुष्क व आर्द्र कृषि: <75 सेमी वर्षा क्षेत्रों में शुष्क कृषि (ज्वार, बाजरा, रागी); >75 सेमी क्षेत्रों में आर्द्र कृषि (चावल, जूट, गन्ना)। (3) व्यावहारिक पक्ष: 1950–2015 के बीच जनसंख्या दबाव के कारण चरागाहों और परती भूमि में कमी आई जबकि निवल बोए क्षेत्र में सीमित विस्तार के बाद स्थिरता आई।",
+      "answerEn": "(1) Cropping Intensity: Formula: (Gross Cropped Area ÷ Net Sown Area) × 100 — raising annual harvests per plot. (2) Dryland vs Wetland Farming: Dryland (<75 cm rain: millets, pulses, soil moisture conservation); Wetland (rice, jute, sugarcane). (3) Practical relevance: Pastureland shrank while net sown area plateaued, making cropping intensity gains crucial."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'भू-संसाधन तथा कृषि' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Land Resources and Agriculture' in three points.",
+      "answerHi": "(1) 1950–2015 के बीच जनसंख्या दबाव के कारण चरागाहों और परती भूमि में कमी आई जबकि निवल बोए क्षेत्र में सीमित विस्तार के बाद स्थिरता आई। (2) दालें प्रोटीन का मुख्य स्रोत हैं तथा वायुमंडलीय नाइट्रोजन स्थिरीकरण से मिट्टी की उर्वरता बढ़ाती हैं। (3) गहन सिंचाई व अत्यधिक रसायनों से पंजाब-हरियाणा में भूजल गिरावट और मृदा लवणता की समस्या पैदा हुई है।",
+      "answerEn": "(1) Pastureland shrank while net sown area plateaued, making cropping intensity gains crucial. (2) Leguminous pulses fix atmospheric nitrogen naturally while supplying vital vegetarian protein. (3) Over-irrigation and chemical excess in Green Revolution belts caused groundwater depletion and salinity."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'भू-संसाधन तथा कृषि' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Land Resources and Agriculture'.",
+      "answerHi": "(1) मानचित्र: भारत में चावल, गेहूँ, कपास, जूट, चाय व कॉफी के प्रमुख उत्पादक राज्य चिह्नित करें। (2) गणना अभ्यास: 'सस्य गहनता = (सकल बोया क्षेत्र / निवल बोया क्षेत्र) × 100' का अभ्यास करें। (3) प्रोजेक्ट: हरित क्रांति के सकारात्मक प्रभाव और पारिस्थितिक दुष्परिणामों का संतुलित मूल्यांकन लिखें।",
+      "answerEn": "(1) Map work: Shade leading producer states for Rice, Wheat, Cotton, Jute, Tea and Coffee. (2) Calculation: Solve Cropping Intensity numericals cleanly. (3) Project: Critically assess Green Revolution's food security gains alongside ecological stress."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'भू-संसाधन तथा कृषि' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Land Resources and Agriculture'.",
+      "answerHi": "भारत में भूमि उपयोग को 9 श्रेणियों (वन, अकृषि, बंजर, चरागाह, परती, निवल बोया क्षेत्र आदि) में वर्गीकृत किया जाता है। कृषि ऋतुएँ खरीफ, रबी और जायद भारतीय खाद्य सुरक्षा का आधार हैं। मुख्य घटक: (1) गैर-कृषि कार्यों (नगरीकरण, सड़कें, उद्योग) में प्रयुक्त भूमि का हिस्सा अर्थव्यवस्था बदलने के साथ सबसे तेजी से बढ़ा है। (2) पश्चिम बंगाल में किसान एक वर्ष में चावल की तीन फसलें—औस, अमन और बोरो—उगाते हैं। (3) कपास (काली मिट्टी — महाराष्ट्र, गुजरात), जूट (पश्चिम बंगाल का 'सुनहरा रेशा'), चाय (असम) और कॉफी (कर्नाटक) प्रमुख नकदी/रेशेदार फसलें हैं। (4) भारतीय कृषि की प्रमुख समस्याएँ: मानसून पर निर्भरता, छोटे-बिखरे खेत, मृदा क्षरण/लवणता व संस्थागत ऋण की कमी। तुलनात्मक सारणी के अनुसार: चावल (खरीफ) — >25°C ताप, >100 सेमी वर्षा (प. बंगाल, उत्तर प्रदेश, पंजाब); गेहूँ (रबी) — ठंडी बोवाई, धूपयुक्त कटाई, 50–75 सेमी (उत्तर प्रदेश, मध्य प्रदेश, पंजाब); कपास (रेशेदार) — 210 पाला-रहित दिन, काली मिट्टी (गुजरात, महाराष्ट्र, तेलंगाना); चाय / कॉफी (पेय) — ढालू पहाड़ी मिट्टी, उच्च आर्द्रता (चाय: असम/प.बंगाल; कॉफी: कर्नाटक/केरल)।",
+      "answerEn": "Land use in India is recorded across 9 categories (forests, non-agricultural, barren, pastures, fallows, net sown area). Kharif, Rabi and Zaid cropping seasons plus modern inputs sustain food security. Core components: (1) Land under non-agricultural uses (cities, roads, factories) recorded the fastest growth post-1950. (2) West Bengal farmers grow three rice harvests yearly: Aus, Aman and Boro. (3) Cotton (Gujarat/Maharashtra), Jute ('Golden Fibre' in WB), Tea (Assam) & Coffee (Karnataka) are prime cash crops. (4) Key farm hurdles: erratic monsoons, small fragmented holdings, soil degradation and credit gaps. Key comparison: Rice (Kharif) — >25°C, >100 cm rain (West Bengal, UP, Punjab); Wheat (Rabi) — Cool growing, warm ripening (UP, MP, Punjab, Haryana); Cotton (Fibre) — 210 frost-free days, Black soil (Gujarat, Maharashtra, Telangana); Tea / Coffee — Well-drained hill slopes (Tea: Assam/WB; Coffee: Karnataka)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'भू-संसाधन तथा कृषि' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Land Resources and Agriculture' with examples.",
+      "answerHi": "तुलनात्मक विवरण (भारत की प्रमुख फसल ऋतुएँ व अग्रणी राज्य): चावल (खरीफ) — >25°C ताप, >100 सेमी वर्षा (प. बंगाल, उत्तर प्रदेश, पंजाब); गेहूँ (रबी) — ठंडी बोवाई, धूपयुक्त कटाई, 50–75 सेमी (उत्तर प्रदेश, मध्य प्रदेश, पंजाब); कपास (रेशेदार) — 210 पाला-रहित दिन, काली मिट्टी (गुजरात, महाराष्ट्र, तेलंगाना); चाय / कॉफी (पेय) — ढालू पहाड़ी मिट्टी, उच्च आर्द्रता (चाय: असम/प.बंगाल; कॉफी: कर्नाटक/केरल)। इसके अतिरिक्त तीन फसल ऋतुएँ (खरीफ (जून-सितंबर: चावल, कपास, मक्का), रबी (अक्टूबर-मार्च: गेहूँ, चना, सरसों), जायद (अप्रैल-जून: तरबूज, खीरा)) तथा हरित क्रांति (1960s) (HYV बीज, रासायनिक उर्वरक, सिंचाई व मशीनीकरण से पंजाब, हरियाणा व प. उ.प्र. में गेहूँ-चावल उत्पादन में अभूतपूर्व उछाल) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Indian Cropping Seasons & Top Producing States): Rice (Kharif) — >25°C, >100 cm rain (West Bengal, UP, Punjab); Wheat (Rabi) — Cool growing, warm ripening (UP, MP, Punjab, Haryana); Cotton (Fibre) — 210 frost-free days, Black soil (Gujarat, Maharashtra, Telangana); Tea / Coffee — Well-drained hill slopes (Tea: Assam/WB; Coffee: Karnataka). Furthermore, Three Cropping Seasons (Kharif (Jun–Sep: rice, cotton, bajra), Rabi (Oct–Mar: wheat, gram, mustard), Zaid (Apr–Jun: melons, fodder)) and Green Revolution (HYV seeds, assured irrigation & fertilisers sparking wheat/rice boom in Punjab, Haryana & W. UP) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'भू-संसाधन तथा कृषि' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Land Resources and Agriculture' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) 1950–2015 के बीच जनसंख्या दबाव के कारण चरागाहों और परती भूमि में कमी आई जबकि निवल बोए क्षेत्र में सीमित विस्तार के बाद स्थिरता आई। (2) दालें प्रोटीन का मुख्य स्रोत हैं तथा वायुमंडलीय नाइट्रोजन स्थिरीकरण से मिट्टी की उर्वरता बढ़ाती हैं। (3) गहन सिंचाई व अत्यधिक रसायनों से पंजाब-हरियाणा में भूजल गिरावट और मृदा लवणता की समस्या पैदा हुई है। (4) शुष्क व आर्द्र कृषि: <75 सेमी वर्षा क्षेत्रों में शुष्क कृषि (ज्वार, बाजरा, रागी); >75 सेमी क्षेत्रों में आर्द्र कृषि (चावल, जूट, गन्ना)। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Pastureland shrank while net sown area plateaued, making cropping intensity gains crucial. (2) Leguminous pulses fix atmospheric nitrogen naturally while supplying vital vegetarian protein. (3) Over-irrigation and chemical excess in Green Revolution belts caused groundwater depletion and salinity. (4) Dryland vs Wetland Farming: Dryland (<75 cm rain: millets, pulses, soil moisture conservation); Wetland (rice, jute, sugarcane). Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'भू-संसाधन तथा कृषि' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Land Resources and Agriculture'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) मानचित्र: भारत में चावल, गेहूँ, कपास, जूट, चाय व कॉफी के प्रमुख उत्पादक राज्य चिह्नित करें। (2) गणना अभ्यास: 'सस्य गहनता = (सकल बोया क्षेत्र / निवल बोया क्षेत्र) × 100' का अभ्यास करें। (3) प्रोजेक्ट: हरित क्रांति के सकारात्मक प्रभाव और पारिस्थितिक दुष्परिणामों का संतुलित मूल्यांकन लिखें। (4) परीक्षा टिप: भूमि उपयोग परिवर्तनों के कारण (अर्थव्यवस्था संरचना व जनसंख्या दबाव) अवश्य लिखें। मौखिकी हेतु सभी मुख्य शब्द (9 भूमि उपयोग वर्ग, साझा संपत्ति संसाधन (CPR), सस्य गहनता (Cropping Intensity)) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Map work: Shade leading producer states for Rice, Wheat, Cotton, Jute, Tea and Coffee. (2) Calculation: Solve Cropping Intensity numericals cleanly. (3) Project: Critically assess Green Revolution's food security gains alongside ecological stress. (4) Exam tip: Distinguish between Culturable Wasteland (uncultivated >5 yrs) and Current Fallow (≤1 yr). Keep core terms (9 Land-Use Categories, Common Property Resources, Cropping Intensity) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'भू-संसाधन तथा कृषि' के अंतर्गत किसका अर्थ \"वन, गैर-कृषि कार्य भूमि, बंजर-व्यर्थ भूमि, स्थायी चरागाह, तरु फसलें, कृषि योग्य व्यर्थ भूमि, वर्तमान परती, पुरातन परती व निवल बोया क्षेत्र\" है?",
+      "questionEn": "Under 'Land Resources and Agriculture', which concept means \"Forests, non-agri uses, barren land, pastures, tree crops, culturable wasteland, current/other fallows, Net Sown Area\"?",
+      "optionsHi": [
+        "साझा संपत्ति संसाधन (CPR)",
+        "सस्य गहनता (Cropping Intensity)",
+        "तीन फसल ऋतुएँ",
+        "9 भूमि उपयोग वर्ग"
+      ],
+      "optionsEn": [
+        "Common Property Resources",
+        "Cropping Intensity",
+        "Three Cropping Seasons",
+        "9 Land-Use Categories"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "9 भूमि उपयोग वर्ग: वन, गैर-कृषि कार्य भूमि, बंजर-व्यर्थ भूमि, स्थायी चरागाह, तरु फसलें, कृषि योग्य व्यर्थ भूमि, वर्तमान परती, पुरातन परती व निवल बोया क्षेत्र।",
+      "explanationEn": "9 Land-Use Categories: Forests, non-agri uses, barren land, pastures, tree crops, culturable wasteland, current/other fallows, Net Sown Area."
+    },
+    {
+      "id": 2,
+      "questionHi": "'भू-संसाधन तथा कृषि' के अंतर्गत किसका अर्थ \"सामुदायिक वन, चरागाह व ग्रामीण तालाब जिन पर पूरे समुदाय का अधिकार होता है — गरीब व महिला आजीविका का सहारा\" है?",
+      "questionEn": "Under 'Land Resources and Agriculture', which concept means \"Community pastures, forests and village ponds accessible to all members without private title\"?",
+      "optionsHi": [
+        "साझा संपत्ति संसाधन (CPR)",
+        "सस्य गहनता (Cropping Intensity)",
+        "तीन फसल ऋतुएँ",
+        "शुष्क व आर्द्र कृषि"
+      ],
+      "optionsEn": [
+        "Common Property Resources",
+        "Cropping Intensity",
+        "Three Cropping Seasons",
+        "Dryland vs Wetland Farming"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "साझा संपत्ति संसाधन (CPR): सामुदायिक वन, चरागाह व ग्रामीण तालाब जिन पर पूरे समुदाय का अधिकार होता है — गरीब व महिला आजीविका का सहारा।",
+      "explanationEn": "Common Property Resources: Community pastures, forests and village ponds accessible to all members without private title."
+    },
+    {
+      "id": 3,
+      "questionHi": "'भू-संसाधन तथा कृषि' के अंतर्गत किसका अर्थ \"सूत्र: (सकल बोया क्षेत्र / निवल बोया क्षेत्र) × 100 — बहुफसली खेती से भूमि उत्पादकता बढ़ाना\" है?",
+      "questionEn": "Under 'Land Resources and Agriculture', which concept means \"Formula: (Gross Cropped Area ÷ Net Sown Area) × 100 — raising annual harvests per plot\"?",
+      "optionsHi": [
+        "तीन फसल ऋतुएँ",
+        "सस्य गहनता (Cropping Intensity)",
+        "शुष्क व आर्द्र कृषि",
+        "हरित क्रांति (1960s)"
+      ],
+      "optionsEn": [
+        "Three Cropping Seasons",
+        "Cropping Intensity",
+        "Dryland vs Wetland Farming",
+        "Green Revolution"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सस्य गहनता (Cropping Intensity): सूत्र: (सकल बोया क्षेत्र / निवल बोया क्षेत्र) × 100 — बहुफसली खेती से भूमि उत्पादकता बढ़ाना।",
+      "explanationEn": "Cropping Intensity: Formula: (Gross Cropped Area ÷ Net Sown Area) × 100 — raising annual harvests per plot."
+    },
+    {
+      "id": 4,
+      "questionHi": "'भू-संसाधन तथा कृषि' के अंतर्गत किसका अर्थ \"खरीफ (जून-सितंबर: चावल, कपास, मक्का), रबी (अक्टूबर-मार्च: गेहूँ, चना, सरसों), जायद (अप्रैल-जून: तरबूज, खीरा)\" है?",
+      "questionEn": "Under 'Land Resources and Agriculture', which concept means \"Kharif (Jun–Sep: rice, cotton, bajra), Rabi (Oct–Mar: wheat, gram, mustard), Zaid (Apr–Jun: melons, fodder)\"?",
+      "optionsHi": [
+        "शुष्क व आर्द्र कृषि",
+        "हरित क्रांति (1960s)",
+        "तीन फसल ऋतुएँ",
+        "9 भूमि उपयोग वर्ग"
+      ],
+      "optionsEn": [
+        "Dryland vs Wetland Farming",
+        "Green Revolution",
+        "Three Cropping Seasons",
+        "9 Land-Use Categories"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "तीन फसल ऋतुएँ: खरीफ (जून-सितंबर: चावल, कपास, मक्का), रबी (अक्टूबर-मार्च: गेहूँ, चना, सरसों), जायद (अप्रैल-जून: तरबूज, खीरा)।",
+      "explanationEn": "Three Cropping Seasons: Kharif (Jun–Sep: rice, cotton, bajra), Rabi (Oct–Mar: wheat, gram, mustard), Zaid (Apr–Jun: melons, fodder)."
+    },
+    {
+      "id": 5,
+      "questionHi": "'भू-संसाधन तथा कृषि' के अंतर्गत किसका अर्थ \"<75 सेमी वर्षा क्षेत्रों में शुष्क कृषि (ज्वार, बाजरा, रागी); >75 सेमी क्षेत्रों में आर्द्र कृषि (चावल, जूट, गन्ना)\" है?",
+      "questionEn": "Under 'Land Resources and Agriculture', which concept means \"Dryland (<75 cm rain: millets, pulses, soil moisture conservation); Wetland (rice, jute, sugarcane)\"?",
+      "optionsHi": [
+        "हरित क्रांति (1960s)",
+        "9 भूमि उपयोग वर्ग",
+        "साझा संपत्ति संसाधन (CPR)",
+        "शुष्क व आर्द्र कृषि"
+      ],
+      "optionsEn": [
+        "Green Revolution",
+        "9 Land-Use Categories",
+        "Common Property Resources",
+        "Dryland vs Wetland Farming"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "शुष्क व आर्द्र कृषि: <75 सेमी वर्षा क्षेत्रों में शुष्क कृषि (ज्वार, बाजरा, रागी); >75 सेमी क्षेत्रों में आर्द्र कृषि (चावल, जूट, गन्ना)।",
+      "explanationEn": "Dryland vs Wetland Farming: Dryland (<75 cm rain: millets, pulses, soil moisture conservation); Wetland (rice, jute, sugarcane)."
+    },
+    {
+      "id": 6,
+      "questionHi": "'भू-संसाधन तथा कृषि' के अंतर्गत किसका अर्थ \"HYV बीज, रासायनिक उर्वरक, सिंचाई व मशीनीकरण से पंजाब, हरियाणा व प. उ.प्र. में गेहूँ-चावल उत्पादन में अभूतपूर्व उछाल\" है?",
+      "questionEn": "Under 'Land Resources and Agriculture', which concept means \"HYV seeds, assured irrigation & fertilisers sparking wheat/rice boom in Punjab, Haryana & W. UP\"?",
+      "optionsHi": [
+        "हरित क्रांति (1960s)",
+        "9 भूमि उपयोग वर्ग",
+        "साझा संपत्ति संसाधन (CPR)",
+        "सस्य गहनता (Cropping Intensity)"
+      ],
+      "optionsEn": [
+        "Green Revolution",
+        "9 Land-Use Categories",
+        "Common Property Resources",
+        "Cropping Intensity"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "हरित क्रांति (1960s): HYV बीज, रासायनिक उर्वरक, सिंचाई व मशीनीकरण से पंजाब, हरियाणा व प. उ.प्र. में गेहूँ-चावल उत्पादन में अभूतपूर्व उछाल।",
+      "explanationEn": "Green Revolution: HYV seeds, assured irrigation & fertilisers sparking wheat/rice boom in Punjab, Haryana & W. UP."
+    },
+    {
+      "id": 7,
+      "questionHi": "'9 भूमि उपयोग वर्ग' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes '9 Land-Use Categories'?",
+      "optionsHi": [
+        "सामुदायिक वन, चरागाह व ग्रामीण तालाब जिन पर पूरे समुदाय का अधिकार होता है — गरीब व महिला आजीविका का सहारा",
+        "वन, गैर-कृषि कार्य भूमि, बंजर-व्यर्थ भूमि, स्थायी चरागाह, तरु फसलें, कृषि योग्य व्यर्थ भूमि, वर्तमान परती, पुरातन परती व निवल बोया क्षेत्र",
+        "सूत्र: (सकल बोया क्षेत्र / निवल बोया क्षेत्र) × 100 — बहुफसली खेती से भूमि उत्पादकता बढ़ाना",
+        "खरीफ (जून-सितंबर: चावल, कपास, मक्का), रबी (अक्टूबर-मार्च: गेहूँ, चना, सरसों), जायद (अप्रैल-जून: तरबूज, खीरा)"
+      ],
+      "optionsEn": [
+        "Community pastures, forests and village ponds accessible to all members without private title",
+        "Forests, non-agri uses, barren land, pastures, tree crops, culturable wasteland, current/other fallows, Net Sown Area",
+        "Formula: (Gross Cropped Area ÷ Net Sown Area) × 100 — raising annual harvests per plot",
+        "Kharif (Jun–Sep: rice, cotton, bajra), Rabi (Oct–Mar: wheat, gram, mustard), Zaid (Apr–Jun: melons, fodder)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: 9 भूमि उपयोग वर्ग का तात्पर्य वन, गैर-कृषि कार्य भूमि, बंजर-व्यर्थ भूमि, स्थायी चरागाह, तरु फसलें, कृषि योग्य व्यर्थ भूमि, वर्तमान परती, पुरातन परती व निवल बोया क्षेत्र है।",
+      "explanationEn": "Correct: 9 Land-Use Categories means Forests, non-agri uses, barren land, pastures, tree crops, culturable wasteland, current/other fallows, Net Sown Area."
+    },
+    {
+      "id": 8,
+      "questionHi": "'साझा संपत्ति संसाधन (CPR)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Common Property Resources'?",
+      "optionsHi": [
+        "सूत्र: (सकल बोया क्षेत्र / निवल बोया क्षेत्र) × 100 — बहुफसली खेती से भूमि उत्पादकता बढ़ाना",
+        "खरीफ (जून-सितंबर: चावल, कपास, मक्का), रबी (अक्टूबर-मार्च: गेहूँ, चना, सरसों), जायद (अप्रैल-जून: तरबूज, खीरा)",
+        "सामुदायिक वन, चरागाह व ग्रामीण तालाब जिन पर पूरे समुदाय का अधिकार होता है — गरीब व महिला आजीविका का सहारा",
+        "<75 सेमी वर्षा क्षेत्रों में शुष्क कृषि (ज्वार, बाजरा, रागी); >75 सेमी क्षेत्रों में आर्द्र कृषि (चावल, जूट, गन्ना)"
+      ],
+      "optionsEn": [
+        "Formula: (Gross Cropped Area ÷ Net Sown Area) × 100 — raising annual harvests per plot",
+        "Kharif (Jun–Sep: rice, cotton, bajra), Rabi (Oct–Mar: wheat, gram, mustard), Zaid (Apr–Jun: melons, fodder)",
+        "Community pastures, forests and village ponds accessible to all members without private title",
+        "Dryland (<75 cm rain: millets, pulses, soil moisture conservation); Wetland (rice, jute, sugarcane)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: साझा संपत्ति संसाधन (CPR) का तात्पर्य सामुदायिक वन, चरागाह व ग्रामीण तालाब जिन पर पूरे समुदाय का अधिकार होता है — गरीब व महिला आजीविका का सहारा है।",
+      "explanationEn": "Correct: Common Property Resources means Community pastures, forests and village ponds accessible to all members without private title."
+    },
+    {
+      "id": 9,
+      "questionHi": "'सस्य गहनता (Cropping Intensity)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Cropping Intensity'?",
+      "optionsHi": [
+        "खरीफ (जून-सितंबर: चावल, कपास, मक्का), रबी (अक्टूबर-मार्च: गेहूँ, चना, सरसों), जायद (अप्रैल-जून: तरबूज, खीरा)",
+        "<75 सेमी वर्षा क्षेत्रों में शुष्क कृषि (ज्वार, बाजरा, रागी); >75 सेमी क्षेत्रों में आर्द्र कृषि (चावल, जूट, गन्ना)",
+        "HYV बीज, रासायनिक उर्वरक, सिंचाई व मशीनीकरण से पंजाब, हरियाणा व प. उ.प्र. में गेहूँ-चावल उत्पादन में अभूतपूर्व उछाल",
+        "सूत्र: (सकल बोया क्षेत्र / निवल बोया क्षेत्र) × 100 — बहुफसली खेती से भूमि उत्पादकता बढ़ाना"
+      ],
+      "optionsEn": [
+        "Kharif (Jun–Sep: rice, cotton, bajra), Rabi (Oct–Mar: wheat, gram, mustard), Zaid (Apr–Jun: melons, fodder)",
+        "Dryland (<75 cm rain: millets, pulses, soil moisture conservation); Wetland (rice, jute, sugarcane)",
+        "HYV seeds, assured irrigation & fertilisers sparking wheat/rice boom in Punjab, Haryana & W. UP",
+        "Formula: (Gross Cropped Area ÷ Net Sown Area) × 100 — raising annual harvests per plot"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: सस्य गहनता (Cropping Intensity) का तात्पर्य सूत्र: (सकल बोया क्षेत्र / निवल बोया क्षेत्र) × 100 — बहुफसली खेती से भूमि उत्पादकता बढ़ाना है।",
+      "explanationEn": "Correct: Cropping Intensity means Formula: (Gross Cropped Area ÷ Net Sown Area) × 100 — raising annual harvests per plot."
+    },
+    {
+      "id": 10,
+      "questionHi": "'तीन फसल ऋतुएँ' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Three Cropping Seasons'?",
+      "optionsHi": [
+        "खरीफ (जून-सितंबर: चावल, कपास, मक्का), रबी (अक्टूबर-मार्च: गेहूँ, चना, सरसों), जायद (अप्रैल-जून: तरबूज, खीरा)",
+        "<75 सेमी वर्षा क्षेत्रों में शुष्क कृषि (ज्वार, बाजरा, रागी); >75 सेमी क्षेत्रों में आर्द्र कृषि (चावल, जूट, गन्ना)",
+        "HYV बीज, रासायनिक उर्वरक, सिंचाई व मशीनीकरण से पंजाब, हरियाणा व प. उ.प्र. में गेहूँ-चावल उत्पादन में अभूतपूर्व उछाल",
+        "वन, गैर-कृषि कार्य भूमि, बंजर-व्यर्थ भूमि, स्थायी चरागाह, तरु फसलें, कृषि योग्य व्यर्थ भूमि, वर्तमान परती, पुरातन परती व निवल बोया क्षेत्र"
+      ],
+      "optionsEn": [
+        "Kharif (Jun–Sep: rice, cotton, bajra), Rabi (Oct–Mar: wheat, gram, mustard), Zaid (Apr–Jun: melons, fodder)",
+        "Dryland (<75 cm rain: millets, pulses, soil moisture conservation); Wetland (rice, jute, sugarcane)",
+        "HYV seeds, assured irrigation & fertilisers sparking wheat/rice boom in Punjab, Haryana & W. UP",
+        "Forests, non-agri uses, barren land, pastures, tree crops, culturable wasteland, current/other fallows, Net Sown Area"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: तीन फसल ऋतुएँ का तात्पर्य खरीफ (जून-सितंबर: चावल, कपास, मक्का), रबी (अक्टूबर-मार्च: गेहूँ, चना, सरसों), जायद (अप्रैल-जून: तरबूज, खीरा) है।",
+      "explanationEn": "Correct: Three Cropping Seasons means Kharif (Jun–Sep: rice, cotton, bajra), Rabi (Oct–Mar: wheat, gram, mustard), Zaid (Apr–Jun: melons, fodder)."
+    },
+    {
+      "id": 11,
+      "questionHi": "'शुष्क व आर्द्र कृषि' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Dryland vs Wetland Farming'?",
+      "optionsHi": [
+        "HYV बीज, रासायनिक उर्वरक, सिंचाई व मशीनीकरण से पंजाब, हरियाणा व प. उ.प्र. में गेहूँ-चावल उत्पादन में अभूतपूर्व उछाल",
+        "<75 सेमी वर्षा क्षेत्रों में शुष्क कृषि (ज्वार, बाजरा, रागी); >75 सेमी क्षेत्रों में आर्द्र कृषि (चावल, जूट, गन्ना)",
+        "वन, गैर-कृषि कार्य भूमि, बंजर-व्यर्थ भूमि, स्थायी चरागाह, तरु फसलें, कृषि योग्य व्यर्थ भूमि, वर्तमान परती, पुरातन परती व निवल बोया क्षेत्र",
+        "सामुदायिक वन, चरागाह व ग्रामीण तालाब जिन पर पूरे समुदाय का अधिकार होता है — गरीब व महिला आजीविका का सहारा"
+      ],
+      "optionsEn": [
+        "HYV seeds, assured irrigation & fertilisers sparking wheat/rice boom in Punjab, Haryana & W. UP",
+        "Dryland (<75 cm rain: millets, pulses, soil moisture conservation); Wetland (rice, jute, sugarcane)",
+        "Forests, non-agri uses, barren land, pastures, tree crops, culturable wasteland, current/other fallows, Net Sown Area",
+        "Community pastures, forests and village ponds accessible to all members without private title"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: शुष्क व आर्द्र कृषि का तात्पर्य <75 सेमी वर्षा क्षेत्रों में शुष्क कृषि (ज्वार, बाजरा, रागी); >75 सेमी क्षेत्रों में आर्द्र कृषि (चावल, जूट, गन्ना) है।",
+      "explanationEn": "Correct: Dryland vs Wetland Farming means Dryland (<75 cm rain: millets, pulses, soil moisture conservation); Wetland (rice, jute, sugarcane)."
+    },
+    {
+      "id": 12,
+      "questionHi": "'भू-संसाधन तथा कृषि' की मुख्य सारणी के अनुसार \">25°C ताप, >100 सेमी वर्षा — प. बंगाल, उत्तर प्रदेश, पंजाब\" किससे जुड़ा है?",
+      "questionEn": "According to 'Land Resources and Agriculture' summary, which matches \">25°C, >100 cm rain — West Bengal, UP, Punjab\"?",
+      "optionsHi": [
+        "गेहूँ (रबी)",
+        "कपास (रेशेदार)",
+        "चाय / कॉफी (पेय)",
+        "चावल (खरीफ)"
+      ],
+      "optionsEn": [
+        "Wheat (Rabi)",
+        "Cotton (Fibre)",
+        "Tea / Coffee",
+        "Rice (Kharif)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार चावल (खरीफ) की विशेषता '>25°C ताप, >100 सेमी वर्षा' (प. बंगाल, उत्तर प्रदेश, पंजाब) है।",
+      "explanationEn": "From the table, Rice (Kharif) corresponds to '>25°C, >100 cm rain' (West Bengal, UP, Punjab)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'भू-संसाधन तथा कृषि' की मुख्य सारणी के अनुसार \"ठंडी बोवाई, धूपयुक्त कटाई, 50–75 सेमी — उत्तर प्रदेश, मध्य प्रदेश, पंजाब\" किससे जुड़ा है?",
+      "questionEn": "According to 'Land Resources and Agriculture' summary, which matches \"Cool growing, warm ripening — UP, MP, Punjab, Haryana\"?",
+      "optionsHi": [
+        "गेहूँ (रबी)",
+        "कपास (रेशेदार)",
+        "चाय / कॉफी (पेय)",
+        "चावल (खरीफ)"
+      ],
+      "optionsEn": [
+        "Wheat (Rabi)",
+        "Cotton (Fibre)",
+        "Tea / Coffee",
+        "Rice (Kharif)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार गेहूँ (रबी) की विशेषता 'ठंडी बोवाई, धूपयुक्त कटाई, 50–75 सेमी' (उत्तर प्रदेश, मध्य प्रदेश, पंजाब) है।",
+      "explanationEn": "From the table, Wheat (Rabi) corresponds to 'Cool growing, warm ripening' (UP, MP, Punjab, Haryana)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'भू-संसाधन तथा कृषि' की मुख्य सारणी के अनुसार \"210 पाला-रहित दिन, काली मिट्टी — गुजरात, महाराष्ट्र, तेलंगाना\" किससे जुड़ा है?",
+      "questionEn": "According to 'Land Resources and Agriculture' summary, which matches \"210 frost-free days, Black soil — Gujarat, Maharashtra, Telangana\"?",
+      "optionsHi": [
+        "चाय / कॉफी (पेय)",
+        "कपास (रेशेदार)",
+        "चावल (खरीफ)",
+        "गेहूँ (रबी)"
+      ],
+      "optionsEn": [
+        "Tea / Coffee",
+        "Cotton (Fibre)",
+        "Rice (Kharif)",
+        "Wheat (Rabi)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार कपास (रेशेदार) की विशेषता '210 पाला-रहित दिन, काली मिट्टी' (गुजरात, महाराष्ट्र, तेलंगाना) है।",
+      "explanationEn": "From the table, Cotton (Fibre) corresponds to '210 frost-free days, Black soil' (Gujarat, Maharashtra, Telangana)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'भू-संसाधन तथा कृषि' की मुख्य सारणी के अनुसार \"ढालू पहाड़ी मिट्टी, उच्च आर्द्रता — चाय: असम/प.बंगाल; कॉफी: कर्नाटक/केरल\" किससे जुड़ा है?",
+      "questionEn": "According to 'Land Resources and Agriculture' summary, which matches \"Well-drained hill slopes — Tea: Assam/WB; Coffee: Karnataka\"?",
+      "optionsHi": [
+        "चावल (खरीफ)",
+        "गेहूँ (रबी)",
+        "चाय / कॉफी (पेय)",
+        "कपास (रेशेदार)"
+      ],
+      "optionsEn": [
+        "Rice (Kharif)",
+        "Wheat (Rabi)",
+        "Tea / Coffee",
+        "Cotton (Fibre)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार चाय / कॉफी (पेय) की विशेषता 'ढालू पहाड़ी मिट्टी, उच्च आर्द्रता' (चाय: असम/प.बंगाल; कॉफी: कर्नाटक/केरल) है।",
+      "explanationEn": "From the table, Tea / Coffee corresponds to 'Well-drained hill slopes' (Tea: Assam/WB; Coffee: Karnataka)."
+    }
+  ]
+}

@@ -1,0 +1,596 @@
+{
+  "classNumber": 12,
+  "subjectKey": "psychology",
+  "adhyayNumber": 4,
+  "labelHi": "अध्याय 4",
+  "labelEn": "Chapter 4",
+  "bookHi": "मनोविज्ञान — कक्षा 12",
+  "bookEn": "Psychology — Class XII",
+  "sectionHi": "अध्याय 4",
+  "sectionEn": "Chapter 4",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "मनोवैज्ञानिक विकार",
+  "titleEn": "Psychological Disorders",
+  "subtitleHi": "4 D मानदंड (विचलन, कष्ट, अक्रिया, खतरा), DSM-5/ICD, चिंता, OCD, अवसाद व सिजोफ्रेनिया",
+  "subtitleEn": "The 4 D's of abnormality, DSM-5/ICD, Anxiety, OCD, PTSD, Mood, Schizophrenia & Neurodevelopmental disorders",
+  "summaryHi": "मनोवैज्ञानिक विकार के 4 सामान्य लक्षण—विचलन (Deviance), कष्ट (Distress), दुष्क्रिया (Dysfunction) व खतरा (Danger)—हैं। DSM-5 और ICD-11 वर्गीकरण के तहत चिंता, OCD, PTSD, अवसाद, द्विध्रुवी विकार व सिजोफ्रेनिया का वैज्ञानिक उपचार किया जाता है।",
+  "summaryEn": "Abnormal behaviour is commonly marked by four 'D's: Deviance, Distress, Dysfunction and Danger. Classified under DSM-5 (APA) and ICD-11 (WHO), key disorders include Anxiety, OCD, PTSD, Depressive/Bipolar, Schizophrenia, Substance and Neurodevelopmental conditions.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "असामान्यता के 4 'D'",
+      "termEn": "4 D's of Abnormality",
+      "meaningHi": "विचलन (सामाजिक मानदंडों से अलग), कष्ट (स्वयं को गंभीर मानसिक पीड़ा), दुष्क्रिया (दैनिक जीवन/पढ़ाई बाधित), खतरा (स्वयं या दूसरों को हानि)",
+      "meaningEn": "Deviance (unusual), Distress (unpleasant to person), Dysfunction (impairs daily tasks) & Danger (risk to self/others)"
+    },
+    {
+      "termHi": "विविध कारण व डायाथेसिस-तनाव",
+      "termEn": "Diathesis-Stress Model",
+      "meaningHi": "जैविक, मनोवैज्ञानिक व सामाजिक-सांस्कृतिक कारक; डायाथेसिस-तनाव मॉडल: जन्मजात जैविक संवेदनशीलता + जीवन का तीव्र तनाव मिलकर विकार उत्पन्न करते हैं",
+      "meaningEn": "Biopsychosocial view; Diathesis-Stress Model combines inherited biological predisposition with environmental stressors"
+    },
+    {
+      "termHi": "चिंता, OCD व PTSD विकार",
+      "termEn": "Anxiety, OCD & Trauma Disorders",
+      "meaningHi": "GAD (अस्पष्ट निरंतर चिंता), पैनिक, फोबिया (विशिष्ट/सामाजिक); OCD (अनचाहे विचार/मनोग्रस्ति + दोहराव व्यवहार/बाध्यता जैसे बार-बार हाथ धोना); PTSD (आघात के बाद फ्लैशबैक/दुःस्वप्न)",
+      "meaningEn": "GAD, Panic & Phobias; OCD (intrusive Obsessions + repetitive Compulsions); PTSD (flashbacks/hyperarousal post-trauma)"
+    },
+    {
+      "termHi": "मनोदशा विकार (Mood Disorders)",
+      "termEn": "Depressive & Bipolar Disorders",
+      "meaningHi": "प्रमुख अवसाद (गहरी उदासी, रुचि हानि, नींद-भूख बदलाव, आत्महत्या जोखिम); द्विध्रुवी/बाइपोलर I (गहरे अवसाद व उन्माद/Mania का बारी-बारी से आना)",
+      "meaningEn": "Major Depressive Disorder (persistent sadness, anhedonia, fatigue) & Bipolar Disorder (alternating Depression and Mania)"
+    },
+    {
+      "termHi": "सिजोफ्रेनिया (Schizophrenia)",
+      "termEn": "Schizophrenia Symptoms",
+      "meaningHi": "धनात्मक लक्षण (विभ्रम/Delusions — जैसे उत्पीड़न भ्रम; मतिभ्रम/Hallucinations — आवाजें सुनना; असंगत वाणी), ऋणात्मक लक्षण (भावनात्मक सपाटता, सामाजिक अलगाव) व मनोगतिक (Catatonia)",
+      "meaningEn": "Positive symptoms (Delusions, auditory Hallucinations, disorganised speech), Negative (flat affect, avolition) & Psychomotor (Catatonia)"
+    },
+    {
+      "termHi": "तंत्रिका-विकासात्मक व मादक विकार",
+      "termEn": "Neurodevelopmental & Addictive",
+      "meaningHi": "ADHD (अवधान कमी व अतिसक्रियता), ऑटिज्म स्पेक्ट्रम (ASD — सामाजिक संवाद कठिनाई व दोहराव व्यवहार), SLD; अल्कोहल/मादक पदार्थ निर्भरता (सहनशीलता व प्रत्याहार)",
+      "meaningEn": "ADHD (inattention/impulsivity), Autism Spectrum (social communication deficits & repetitive routines), SLD & Substance Abuse"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "मनोवैज्ञानिक विकार के 4 सामान्य लक्षण—विचलन (Deviance), कष्ट (Distress), दुष्क्रिया (Dysfunction) व खतरा (Danger)—हैं। DSM-5 और ICD-11 वर्गीकरण के तहत चिंता, OCD, PTSD, अवसाद, द्विध्रुवी विकार व सिजोफ्रेनिया का वैज्ञानिक उपचार किया जाता है।",
+        "पुस्तक संदर्भ: 'मनोविज्ञान — कक्षा 12' (अध्याय 4) के अंतर्गत 'मनोवैज्ञानिक विकार' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: असामान्यता के 4 'D' — विचलन (सामाजिक मानदंडों से अलग), कष्ट (स्वयं को गंभीर मानसिक पीड़ा), दुष्क्रिया (दैनिक जीवन/पढ़ाई बाधित), खतरा (स्वयं या दूसरों को हानि)।",
+        "पूरक सिद्धांत: विविध कारण व डायाथेसिस-तनाव — जैविक, मनोवैज्ञानिक व सामाजिक-सांस्कृतिक कारक; डायाथेसिस-तनाव मॉडल: जन्मजात जैविक संवेदनशीलता + जीवन का तीव्र तनाव मिलकर विकार उत्पन्न करते हैं।"
+      ],
+      "pointsEn": [
+        "Abnormal behaviour is commonly marked by four 'D's: Deviance, Distress, Dysfunction and Danger. Classified under DSM-5 (APA) and ICD-11 (WHO), key disorders include Anxiety, OCD, PTSD, Depressive/Bipolar, Schizophrenia, Substance and Neurodevelopmental conditions.",
+        "Textbook context: Within 'Psychology — Class XII' (Chapter 4), 'Psychological Disorders' builds foundational mastery.",
+        "Core concept: 4 D's of Abnormality — Deviance (unusual), Distress (unpleasant to person), Dysfunction (impairs daily tasks) & Danger (risk to self/others).",
+        "Supporting idea: Diathesis-Stress Model — Biopsychosocial view; Diathesis-Stress Model combines inherited biological predisposition with environmental stressors."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "DSM-5 अमेरिकी मनोरोग संघ (APA) द्वारा व ICD-10/11 विश्व स्वास्थ्य संगठन (WHO) द्वारा प्रकाशित आधिकारिक नैदानिक नियमावली हैं।",
+        "मनोदैहिक व कायारूप (Somatic Symptom & Conversion) विकारों में बिना किसी शारीरिक बीमारी के मानसिक तनाव से अंधापन, पक्षाघात या लगातार दर्द उभरता है।",
+        "विच्छेदी (Dissociative) विकारों में स्मृति लोप (Amnesia), फ्यूग (अचानक घर छोड़ नई पहचान) और बहु-व्यक्तित्व (DID) आते हैं।",
+        "आहार विकार (Anorexia, Bulimia, Binge Eating) तथा आचरण व ODD बच्चों-किशोरों में देखे जाते हैं।"
+      ],
+      "pointsEn": [
+        "DSM-5 (APA) and ICD-11 (WHO) provide standardised diagnostic checklists replacing vague labels.",
+        "Conversion disorders manifest sudden neurological deficits (paralysis/blindness) without physical nerve injury.",
+        "Dissociative disorders disrupt identity/memory integration (Dissociative Amnesia, Fugue, DID).",
+        "Substance Dependence entails Tolerance (needing higher doses) and painful Withdrawal when stopping."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "भारत में मानसिक स्वास्थ्य देखभाल अधिनियम (2017) मानसिक रोगों को अपराध नहीं मानता (आत्महत्या प्रयास का गैर-अपराधीकरण) और सम्मानजनक उपचार की गारंटी देता है।",
+        "टेली-मानस (Tele-MANAS 14416) हेल्पलाइन भारत भर में 24×7 निःशुल्क मानसिक परामर्श उपलब्ध कराती है।",
+        "मनोवैज्ञानिक विकार 'भूत-प्रेत' या 'कमजोर इच्छाशक्ति' नहीं बल्कि मधुमेह या उच्च रक्तचाप की तरह उपचारात्मक स्वास्थ्य स्थितियाँ हैं — कलंक (Stigma) तोड़ना जरूरी है।",
+        "सहायक समुदाय, समय पर परामर्श और परिवार की समझ रोगी की शीघ्र रिकवरी में प्रमुख भूमिका निभाते हैं।",
+        "सारणी त्वरित बिंदु: चिंता व OCD — GAD, फोबिया, पैनिक, OCD (निरंतर भय, घबराहट, अनचाहे विचार व दोहराव क्रियाएँ); मनोदशा (Mood) — प्रमुख अवसाद, बाइपोलर I (गहरी उदासी-निराशा या उन्माद-अवसाद चक्र); सिजोफ्रेनिया — धनात्मक, ऋणात्मक, मनोगतिक (मतिभ्रम, विभ्रम, असंगत वाणी व भावशून्यता); तंत्रिका-विकासात्मक — ADHD, ऑटिज्म (ASD), SLD (ध्यान भटकाव/अतिसक्रियता; संवाद व दोहराव कठिनाई)।"
+      ],
+      "pointsEn": [
+        "India's Mental Healthcare Act (2017) guarantees dignity-centred treatment and decriminalised suicide attempts.",
+        "Tele-MANAS (14416) delivers free round-the-clock multilingual mental health support across India.",
+        "Stigma often delays help-seeking; disorders are treatable medical-psychological conditions, not personal weakness.",
+        "Suicide warning signs (withdrawing, hopeless talk, giving away items) demand immediate empathetic support & professional help.",
+        "Quick table highlight: Anxiety & OCD — GAD, Phobias, Panic, OCD (Excess dread, panic attacks, obsessions & compulsions); Mood Disorders — Major Depression & Bipolar (Prolonged low mood/anhedonia or alternating Mania); Schizophrenia — Positive, Negative, Catatonia (Hallucinations, delusions, disorganised thought & flat affect); Neurodevelopmental — ADHD, Autism Spectrum, SLD (Inattention/hyperactivity; social-communication deficits)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "असामान्यता के 4 'D' — विचलन (सामाजिक मानदंडों से अलग), कष्ट (स्वयं को गंभीर मानसिक पीड़ा), दुष्क्रिया (दैनिक जीवन/पढ़ाई बाधित), खतरा (स्वयं या दूसरों को हानि)।",
+        "विविध कारण व डायाथेसिस-तनाव — जैविक, मनोवैज्ञानिक व सामाजिक-सांस्कृतिक कारक; डायाथेसिस-तनाव मॉडल: जन्मजात जैविक संवेदनशीलता + जीवन का तीव्र तनाव मिलकर विकार उत्पन्न करते हैं।",
+        "चिंता, OCD व PTSD विकार — GAD (अस्पष्ट निरंतर चिंता), पैनिक, फोबिया (विशिष्ट/सामाजिक); OCD (अनचाहे विचार/मनोग्रस्ति + दोहराव व्यवहार/बाध्यता जैसे बार-बार हाथ धोना); PTSD (आघात के बाद फ्लैशबैक/दुःस्वप्न)।",
+        "मनोदशा विकार (Mood Disorders) — प्रमुख अवसाद (गहरी उदासी, रुचि हानि, नींद-भूख बदलाव, आत्महत्या जोखिम); द्विध्रुवी/बाइपोलर I (गहरे अवसाद व उन्माद/Mania का बारी-बारी से आना)।",
+        "सिजोफ्रेनिया (Schizophrenia) — धनात्मक लक्षण (विभ्रम/Delusions — जैसे उत्पीड़न भ्रम; मतिभ्रम/Hallucinations — आवाजें सुनना; असंगत वाणी), ऋणात्मक लक्षण (भावनात्मक सपाटता, सामाजिक अलगाव) व मनोगतिक (Catatonia)।",
+        "तंत्रिका-विकासात्मक व मादक विकार — ADHD (अवधान कमी व अतिसक्रियता), ऑटिज्म स्पेक्ट्रम (ASD — सामाजिक संवाद कठिनाई व दोहराव व्यवहार), SLD; अल्कोहल/मादक पदार्थ निर्भरता (सहनशीलता व प्रत्याहार)।"
+      ],
+      "pointsEn": [
+        "4 D's of Abnormality — Deviance (unusual), Distress (unpleasant to person), Dysfunction (impairs daily tasks) & Danger (risk to self/others).",
+        "Diathesis-Stress Model — Biopsychosocial view; Diathesis-Stress Model combines inherited biological predisposition with environmental stressors.",
+        "Anxiety, OCD & Trauma Disorders — GAD, Panic & Phobias; OCD (intrusive Obsessions + repetitive Compulsions); PTSD (flashbacks/hyperarousal post-trauma).",
+        "Depressive & Bipolar Disorders — Major Depressive Disorder (persistent sadness, anhedonia, fatigue) & Bipolar Disorder (alternating Depression and Mania).",
+        "Schizophrenia Symptoms — Positive symptoms (Delusions, auditory Hallucinations, disorganised speech), Negative (flat affect, avolition) & Psychomotor (Catatonia).",
+        "Neurodevelopmental & Addictive — ADHD (inattention/impulsivity), Autism Spectrum (social communication deficits & repetitive routines), SLD & Substance Abuse."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "तुलना तालिका: सिजोफ्रेनिया के धनात्मक (विभ्रम, मतिभ्रम) बनाम ऋणात्मक (उदासीनता, अलगाव) लक्षण स्पष्ट अलग करें।",
+        "अंतर लिखें: मनोग्रस्ति (Obsession — विचार) बनाम बाध्यता (Compulsion — क्रिया); तथा विभ्रम (Delusion — गलत विश्वास) बनाम मतिभ्रम (Hallucination — बिना उद्दीपक संवेदना)।",
+        "केस अभ्यास: 'डायाथेसिस-तनाव मॉडल' उदाहरण देकर 3-अंक हेतु तैयार करें।",
+        "परीक्षा टिप: DSM-5 (APA) व ICD-10/11 (WHO) तथा असामान्यता के 4 'D' शब्द उत्तर की शुरुआत में जरूर लिखें।"
+      ],
+      "pointsEn": [
+        "Contrast sheet: Schizophrenia Positive vs Negative symptoms; Delusions vs Hallucinations; Obsessions vs Compulsions.",
+        "Diagrams/Models: Explain Diathesis–Stress Model cleanly for 3-mark questions.",
+        "Case drill: Identify symptoms of GAD, OCD, Bipolar and ASD from short clinical vignettes.",
+        "Exam tip: Lead definitions with the 4 D's (Deviance, Distress, Dysfunction, Danger) and DSM-5 / ICD."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "प्रमुख मनोवैज्ञानिक विकार एवं लक्षण तालिका",
+      "titleEn": "Major Psychological Disorders & Hallmark Symptoms",
+      "headersHi": [
+        "विकार वर्ग",
+        "प्रमुख उप-प्रकार",
+        "पहचान लक्षण"
+      ],
+      "headersEn": [
+        "Disorder Group",
+        "Key Conditions",
+        "Hallmark Symptoms"
+      ],
+      "rowsHi": [
+        [
+          "चिंता व OCD",
+          "GAD, फोबिया, पैनिक, OCD",
+          "निरंतर भय, घबराहट, अनचाहे विचार व दोहराव क्रियाएँ"
+        ],
+        [
+          "मनोदशा (Mood)",
+          "प्रमुख अवसाद, बाइपोलर I",
+          "गहरी उदासी-निराशा या उन्माद-अवसाद चक्र"
+        ],
+        [
+          "सिजोफ्रेनिया",
+          "धनात्मक, ऋणात्मक, मनोगतिक",
+          "मतिभ्रम, विभ्रम, असंगत वाणी व भावशून्यता"
+        ],
+        [
+          "तंत्रिका-विकासात्मक",
+          "ADHD, ऑटिज्म (ASD), SLD",
+          "ध्यान भटकाव/अतिसक्रियता; संवाद व दोहराव कठिनाई"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Anxiety & OCD",
+          "GAD, Phobias, Panic, OCD",
+          "Excess dread, panic attacks, obsessions & compulsions"
+        ],
+        [
+          "Mood Disorders",
+          "Major Depression & Bipolar",
+          "Prolonged low mood/anhedonia or alternating Mania"
+        ],
+        [
+          "Schizophrenia",
+          "Positive, Negative, Catatonia",
+          "Hallucinations, delusions, disorganised thought & flat affect"
+        ],
+        [
+          "Neurodevelopmental",
+          "ADHD, Autism Spectrum, SLD",
+          "Inattention/hyperactivity; social-communication deficits"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'मनोवैज्ञानिक विकार' अध्याय के संदर्भ में 'असामान्यता के 4 'D'' को परिभाषित कीजिए।",
+      "questionEn": "Define '4 D's of Abnormality' in the context of 'Psychological Disorders'.",
+      "answerHi": "असामान्यता के 4 'D': विचलन (सामाजिक मानदंडों से अलग), कष्ट (स्वयं को गंभीर मानसिक पीड़ा), दुष्क्रिया (दैनिक जीवन/पढ़ाई बाधित), खतरा (स्वयं या दूसरों को हानि)।",
+      "answerEn": "4 D's of Abnormality: Deviance (unusual), Distress (unpleasant to person), Dysfunction (impairs daily tasks) & Danger (risk to self/others)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'विविध कारण व डायाथेसिस-तनाव' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Diathesis-Stress Model'?",
+      "answerHi": "विविध कारण व डायाथेसिस-तनाव: जैविक, मनोवैज्ञानिक व सामाजिक-सांस्कृतिक कारक; डायाथेसिस-तनाव मॉडल: जन्मजात जैविक संवेदनशीलता + जीवन का तीव्र तनाव मिलकर विकार उत्पन्न करते हैं।",
+      "answerEn": "Diathesis-Stress Model: Biopsychosocial view; Diathesis-Stress Model combines inherited biological predisposition with environmental stressors."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'मनोवैज्ञानिक विकार' में 'चिंता, OCD व PTSD विकार' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Anxiety, OCD & Trauma Disorders' in 'Psychological Disorders' in one sentence.",
+      "answerHi": "चिंता, OCD व PTSD विकार का अर्थ GAD (अस्पष्ट निरंतर चिंता), पैनिक, फोबिया (विशिष्ट/सामाजिक); OCD (अनचाहे विचार/मनोग्रस्ति + दोहराव व्यवहार/बाध्यता जैसे बार-बार हाथ धोना); PTSD (आघात के बाद फ्लैशबैक/दुःस्वप्न) है।",
+      "answerEn": "Anxiety, OCD & Trauma Disorders refers to GAD, Panic & Phobias; OCD (intrusive Obsessions + repetitive Compulsions); PTSD (flashbacks/hyperarousal post-trauma)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'मनोदशा विकार (Mood Disorders)' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Depressive & Bipolar Disorders' used?",
+      "answerHi": "मनोदशा विकार (Mood Disorders): प्रमुख अवसाद (गहरी उदासी, रुचि हानि, नींद-भूख बदलाव, आत्महत्या जोखिम); द्विध्रुवी/बाइपोलर I (गहरे अवसाद व उन्माद/Mania का बारी-बारी से आना)।",
+      "answerEn": "Depressive & Bipolar Disorders: Major Depressive Disorder (persistent sadness, anhedonia, fatigue) & Bipolar Disorder (alternating Depression and Mania)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'मनोवैज्ञानिक विकार' में 'असामान्यता के 4 'D'' और 'विविध कारण व डायाथेसिस-तनाव' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between '4 D's of Abnormality' and 'Diathesis-Stress Model' in 'Psychological Disorders'.",
+      "answerHi": "(1) असामान्यता के 4 'D': विचलन (सामाजिक मानदंडों से अलग), कष्ट (स्वयं को गंभीर मानसिक पीड़ा), दुष्क्रिया (दैनिक जीवन/पढ़ाई बाधित), खतरा (स्वयं या दूसरों को हानि)। (2) विविध कारण व डायाथेसिस-तनाव: जैविक, मनोवैज्ञानिक व सामाजिक-सांस्कृतिक कारक; डायाथेसिस-तनाव मॉडल: जन्मजात जैविक संवेदनशीलता + जीवन का तीव्र तनाव मिलकर विकार उत्पन्न करते हैं। (3) DSM-5 अमेरिकी मनोरोग संघ (APA) द्वारा व ICD-10/11 विश्व स्वास्थ्य संगठन (WHO) द्वारा प्रकाशित आधिकारिक नैदानिक नियमावली हैं।",
+      "answerEn": "(1) 4 D's of Abnormality: Deviance (unusual), Distress (unpleasant to person), Dysfunction (impairs daily tasks) & Danger (risk to self/others). (2) Diathesis-Stress Model: Biopsychosocial view; Diathesis-Stress Model combines inherited biological predisposition with environmental stressors. (3) DSM-5 (APA) and ICD-11 (WHO) provide standardised diagnostic checklists replacing vague labels."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'चिंता, OCD व PTSD विकार' तथा 'सिजोफ्रेनिया (Schizophrenia)' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Anxiety, OCD & Trauma Disorders' and 'Schizophrenia Symptoms'.",
+      "answerHi": "(1) चिंता, OCD व PTSD विकार: GAD (अस्पष्ट निरंतर चिंता), पैनिक, फोबिया (विशिष्ट/सामाजिक); OCD (अनचाहे विचार/मनोग्रस्ति + दोहराव व्यवहार/बाध्यता जैसे बार-बार हाथ धोना); PTSD (आघात के बाद फ्लैशबैक/दुःस्वप्न)। (2) सिजोफ्रेनिया (Schizophrenia): धनात्मक लक्षण (विभ्रम/Delusions — जैसे उत्पीड़न भ्रम; मतिभ्रम/Hallucinations — आवाजें सुनना; असंगत वाणी), ऋणात्मक लक्षण (भावनात्मक सपाटता, सामाजिक अलगाव) व मनोगतिक (Catatonia)। (3) व्यावहारिक पक्ष: भारत में मानसिक स्वास्थ्य देखभाल अधिनियम (2017) मानसिक रोगों को अपराध नहीं मानता (आत्महत्या प्रयास का गैर-अपराधीकरण) और सम्मानजनक उपचार की गारंटी देता है।",
+      "answerEn": "(1) Anxiety, OCD & Trauma Disorders: GAD, Panic & Phobias; OCD (intrusive Obsessions + repetitive Compulsions); PTSD (flashbacks/hyperarousal post-trauma). (2) Schizophrenia Symptoms: Positive symptoms (Delusions, auditory Hallucinations, disorganised speech), Negative (flat affect, avolition) & Psychomotor (Catatonia). (3) Practical relevance: India's Mental Healthcare Act (2017) guarantees dignity-centred treatment and decriminalised suicide attempts."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'मनोवैज्ञानिक विकार' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Psychological Disorders' in three points.",
+      "answerHi": "(1) भारत में मानसिक स्वास्थ्य देखभाल अधिनियम (2017) मानसिक रोगों को अपराध नहीं मानता (आत्महत्या प्रयास का गैर-अपराधीकरण) और सम्मानजनक उपचार की गारंटी देता है। (2) टेली-मानस (Tele-MANAS 14416) हेल्पलाइन भारत भर में 24×7 निःशुल्क मानसिक परामर्श उपलब्ध कराती है। (3) मनोवैज्ञानिक विकार 'भूत-प्रेत' या 'कमजोर इच्छाशक्ति' नहीं बल्कि मधुमेह या उच्च रक्तचाप की तरह उपचारात्मक स्वास्थ्य स्थितियाँ हैं — कलंक (Stigma) तोड़ना जरूरी है।",
+      "answerEn": "(1) India's Mental Healthcare Act (2017) guarantees dignity-centred treatment and decriminalised suicide attempts. (2) Tele-MANAS (14416) delivers free round-the-clock multilingual mental health support across India. (3) Stigma often delays help-seeking; disorders are treatable medical-psychological conditions, not personal weakness."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'मनोवैज्ञानिक विकार' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Psychological Disorders'.",
+      "answerHi": "(1) तुलना तालिका: सिजोफ्रेनिया के धनात्मक (विभ्रम, मतिभ्रम) बनाम ऋणात्मक (उदासीनता, अलगाव) लक्षण स्पष्ट अलग करें। (2) अंतर लिखें: मनोग्रस्ति (Obsession — विचार) बनाम बाध्यता (Compulsion — क्रिया); तथा विभ्रम (Delusion — गलत विश्वास) बनाम मतिभ्रम (Hallucination — बिना उद्दीपक संवेदना)। (3) केस अभ्यास: 'डायाथेसिस-तनाव मॉडल' उदाहरण देकर 3-अंक हेतु तैयार करें।",
+      "answerEn": "(1) Contrast sheet: Schizophrenia Positive vs Negative symptoms; Delusions vs Hallucinations; Obsessions vs Compulsions. (2) Diagrams/Models: Explain Diathesis–Stress Model cleanly for 3-mark questions. (3) Case drill: Identify symptoms of GAD, OCD, Bipolar and ASD from short clinical vignettes."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'मनोवैज्ञानिक विकार' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Psychological Disorders'.",
+      "answerHi": "मनोवैज्ञानिक विकार के 4 सामान्य लक्षण—विचलन (Deviance), कष्ट (Distress), दुष्क्रिया (Dysfunction) व खतरा (Danger)—हैं। DSM-5 और ICD-11 वर्गीकरण के तहत चिंता, OCD, PTSD, अवसाद, द्विध्रुवी विकार व सिजोफ्रेनिया का वैज्ञानिक उपचार किया जाता है। मुख्य घटक: (1) DSM-5 अमेरिकी मनोरोग संघ (APA) द्वारा व ICD-10/11 विश्व स्वास्थ्य संगठन (WHO) द्वारा प्रकाशित आधिकारिक नैदानिक नियमावली हैं। (2) मनोदैहिक व कायारूप (Somatic Symptom & Conversion) विकारों में बिना किसी शारीरिक बीमारी के मानसिक तनाव से अंधापन, पक्षाघात या लगातार दर्द उभरता है। (3) विच्छेदी (Dissociative) विकारों में स्मृति लोप (Amnesia), फ्यूग (अचानक घर छोड़ नई पहचान) और बहु-व्यक्तित्व (DID) आते हैं। (4) आहार विकार (Anorexia, Bulimia, Binge Eating) तथा आचरण व ODD बच्चों-किशोरों में देखे जाते हैं। तुलनात्मक सारणी के अनुसार: चिंता व OCD — GAD, फोबिया, पैनिक, OCD (निरंतर भय, घबराहट, अनचाहे विचार व दोहराव क्रियाएँ); मनोदशा (Mood) — प्रमुख अवसाद, बाइपोलर I (गहरी उदासी-निराशा या उन्माद-अवसाद चक्र); सिजोफ्रेनिया — धनात्मक, ऋणात्मक, मनोगतिक (मतिभ्रम, विभ्रम, असंगत वाणी व भावशून्यता); तंत्रिका-विकासात्मक — ADHD, ऑटिज्म (ASD), SLD (ध्यान भटकाव/अतिसक्रियता; संवाद व दोहराव कठिनाई)।",
+      "answerEn": "Abnormal behaviour is commonly marked by four 'D's: Deviance, Distress, Dysfunction and Danger. Classified under DSM-5 (APA) and ICD-11 (WHO), key disorders include Anxiety, OCD, PTSD, Depressive/Bipolar, Schizophrenia, Substance and Neurodevelopmental conditions. Core components: (1) DSM-5 (APA) and ICD-11 (WHO) provide standardised diagnostic checklists replacing vague labels. (2) Conversion disorders manifest sudden neurological deficits (paralysis/blindness) without physical nerve injury. (3) Dissociative disorders disrupt identity/memory integration (Dissociative Amnesia, Fugue, DID). (4) Substance Dependence entails Tolerance (needing higher doses) and painful Withdrawal when stopping. Key comparison: Anxiety & OCD — GAD, Phobias, Panic, OCD (Excess dread, panic attacks, obsessions & compulsions); Mood Disorders — Major Depression & Bipolar (Prolonged low mood/anhedonia or alternating Mania); Schizophrenia — Positive, Negative, Catatonia (Hallucinations, delusions, disorganised thought & flat affect); Neurodevelopmental — ADHD, Autism Spectrum, SLD (Inattention/hyperactivity; social-communication deficits)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'मनोवैज्ञानिक विकार' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Psychological Disorders' with examples.",
+      "answerHi": "तुलनात्मक विवरण (प्रमुख मनोवैज्ञानिक विकार एवं लक्षण तालिका): चिंता व OCD — GAD, फोबिया, पैनिक, OCD (निरंतर भय, घबराहट, अनचाहे विचार व दोहराव क्रियाएँ); मनोदशा (Mood) — प्रमुख अवसाद, बाइपोलर I (गहरी उदासी-निराशा या उन्माद-अवसाद चक्र); सिजोफ्रेनिया — धनात्मक, ऋणात्मक, मनोगतिक (मतिभ्रम, विभ्रम, असंगत वाणी व भावशून्यता); तंत्रिका-विकासात्मक — ADHD, ऑटिज्म (ASD), SLD (ध्यान भटकाव/अतिसक्रियता; संवाद व दोहराव कठिनाई)। इसके अतिरिक्त मनोदशा विकार (Mood Disorders) (प्रमुख अवसाद (गहरी उदासी, रुचि हानि, नींद-भूख बदलाव, आत्महत्या जोखिम); द्विध्रुवी/बाइपोलर I (गहरे अवसाद व उन्माद/Mania का बारी-बारी से आना)) तथा तंत्रिका-विकासात्मक व मादक विकार (ADHD (अवधान कमी व अतिसक्रियता), ऑटिज्म स्पेक्ट्रम (ASD — सामाजिक संवाद कठिनाई व दोहराव व्यवहार), SLD; अल्कोहल/मादक पदार्थ निर्भरता (सहनशीलता व प्रत्याहार)) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Major Psychological Disorders & Hallmark Symptoms): Anxiety & OCD — GAD, Phobias, Panic, OCD (Excess dread, panic attacks, obsessions & compulsions); Mood Disorders — Major Depression & Bipolar (Prolonged low mood/anhedonia or alternating Mania); Schizophrenia — Positive, Negative, Catatonia (Hallucinations, delusions, disorganised thought & flat affect); Neurodevelopmental — ADHD, Autism Spectrum, SLD (Inattention/hyperactivity; social-communication deficits). Furthermore, Depressive & Bipolar Disorders (Major Depressive Disorder (persistent sadness, anhedonia, fatigue) & Bipolar Disorder (alternating Depression and Mania)) and Neurodevelopmental & Addictive (ADHD (inattention/impulsivity), Autism Spectrum (social communication deficits & repetitive routines), SLD & Substance Abuse) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'मनोवैज्ञानिक विकार' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Psychological Disorders' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) भारत में मानसिक स्वास्थ्य देखभाल अधिनियम (2017) मानसिक रोगों को अपराध नहीं मानता (आत्महत्या प्रयास का गैर-अपराधीकरण) और सम्मानजनक उपचार की गारंटी देता है। (2) टेली-मानस (Tele-MANAS 14416) हेल्पलाइन भारत भर में 24×7 निःशुल्क मानसिक परामर्श उपलब्ध कराती है। (3) मनोवैज्ञानिक विकार 'भूत-प्रेत' या 'कमजोर इच्छाशक्ति' नहीं बल्कि मधुमेह या उच्च रक्तचाप की तरह उपचारात्मक स्वास्थ्य स्थितियाँ हैं — कलंक (Stigma) तोड़ना जरूरी है। (4) सिजोफ्रेनिया (Schizophrenia): धनात्मक लक्षण (विभ्रम/Delusions — जैसे उत्पीड़न भ्रम; मतिभ्रम/Hallucinations — आवाजें सुनना; असंगत वाणी), ऋणात्मक लक्षण (भावनात्मक सपाटता, सामाजिक अलगाव) व मनोगतिक (Catatonia)। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) India's Mental Healthcare Act (2017) guarantees dignity-centred treatment and decriminalised suicide attempts. (2) Tele-MANAS (14416) delivers free round-the-clock multilingual mental health support across India. (3) Stigma often delays help-seeking; disorders are treatable medical-psychological conditions, not personal weakness. (4) Schizophrenia Symptoms: Positive symptoms (Delusions, auditory Hallucinations, disorganised speech), Negative (flat affect, avolition) & Psychomotor (Catatonia). Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'मनोवैज्ञानिक विकार' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Psychological Disorders'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) तुलना तालिका: सिजोफ्रेनिया के धनात्मक (विभ्रम, मतिभ्रम) बनाम ऋणात्मक (उदासीनता, अलगाव) लक्षण स्पष्ट अलग करें। (2) अंतर लिखें: मनोग्रस्ति (Obsession — विचार) बनाम बाध्यता (Compulsion — क्रिया); तथा विभ्रम (Delusion — गलत विश्वास) बनाम मतिभ्रम (Hallucination — बिना उद्दीपक संवेदना)। (3) केस अभ्यास: 'डायाथेसिस-तनाव मॉडल' उदाहरण देकर 3-अंक हेतु तैयार करें। (4) परीक्षा टिप: DSM-5 (APA) व ICD-10/11 (WHO) तथा असामान्यता के 4 'D' शब्द उत्तर की शुरुआत में जरूर लिखें। मौखिकी हेतु सभी मुख्य शब्द (असामान्यता के 4 'D', विविध कारण व डायाथेसिस-तनाव, चिंता, OCD व PTSD विकार) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Contrast sheet: Schizophrenia Positive vs Negative symptoms; Delusions vs Hallucinations; Obsessions vs Compulsions. (2) Diagrams/Models: Explain Diathesis–Stress Model cleanly for 3-mark questions. (3) Case drill: Identify symptoms of GAD, OCD, Bipolar and ASD from short clinical vignettes. (4) Exam tip: Lead definitions with the 4 D's (Deviance, Distress, Dysfunction, Danger) and DSM-5 / ICD. Keep core terms (4 D's of Abnormality, Diathesis-Stress Model, Anxiety, OCD & Trauma Disorders) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'मनोवैज्ञानिक विकार' के अंतर्गत किसका अर्थ \"विचलन (सामाजिक मानदंडों से अलग), कष्ट (स्वयं को गंभीर मानसिक पीड़ा), दुष्क्रिया (दैनिक जीवन/पढ़ाई बाधित), खतरा (स्वयं या दूसरों को हानि)\" है?",
+      "questionEn": "Under 'Psychological Disorders', which concept means \"Deviance (unusual), Distress (unpleasant to person), Dysfunction (impairs daily tasks) & Danger (risk to self/others)\"?",
+      "optionsHi": [
+        "असामान्यता के 4 'D'",
+        "विविध कारण व डायाथेसिस-तनाव",
+        "चिंता, OCD व PTSD विकार",
+        "मनोदशा विकार (Mood Disorders)"
+      ],
+      "optionsEn": [
+        "4 D's of Abnormality",
+        "Diathesis-Stress Model",
+        "Anxiety, OCD & Trauma Disorders",
+        "Depressive & Bipolar Disorders"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "असामान्यता के 4 'D': विचलन (सामाजिक मानदंडों से अलग), कष्ट (स्वयं को गंभीर मानसिक पीड़ा), दुष्क्रिया (दैनिक जीवन/पढ़ाई बाधित), खतरा (स्वयं या दूसरों को हानि)।",
+      "explanationEn": "4 D's of Abnormality: Deviance (unusual), Distress (unpleasant to person), Dysfunction (impairs daily tasks) & Danger (risk to self/others)."
+    },
+    {
+      "id": 2,
+      "questionHi": "'मनोवैज्ञानिक विकार' के अंतर्गत किसका अर्थ \"जैविक, मनोवैज्ञानिक व सामाजिक-सांस्कृतिक कारक; डायाथेसिस-तनाव मॉडल: जन्मजात जैविक संवेदनशीलता + जीवन का तीव्र तनाव मिलकर विकार उत्पन्न करते हैं\" है?",
+      "questionEn": "Under 'Psychological Disorders', which concept means \"Biopsychosocial view; Diathesis-Stress Model combines inherited biological predisposition with environmental stressors\"?",
+      "optionsHi": [
+        "चिंता, OCD व PTSD विकार",
+        "विविध कारण व डायाथेसिस-तनाव",
+        "मनोदशा विकार (Mood Disorders)",
+        "सिजोफ्रेनिया (Schizophrenia)"
+      ],
+      "optionsEn": [
+        "Anxiety, OCD & Trauma Disorders",
+        "Diathesis-Stress Model",
+        "Depressive & Bipolar Disorders",
+        "Schizophrenia Symptoms"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "विविध कारण व डायाथेसिस-तनाव: जैविक, मनोवैज्ञानिक व सामाजिक-सांस्कृतिक कारक; डायाथेसिस-तनाव मॉडल: जन्मजात जैविक संवेदनशीलता + जीवन का तीव्र तनाव मिलकर विकार उत्पन्न करते हैं।",
+      "explanationEn": "Diathesis-Stress Model: Biopsychosocial view; Diathesis-Stress Model combines inherited biological predisposition with environmental stressors."
+    },
+    {
+      "id": 3,
+      "questionHi": "'मनोवैज्ञानिक विकार' के अंतर्गत किसका अर्थ \"GAD (अस्पष्ट निरंतर चिंता), पैनिक, फोबिया (विशिष्ट/सामाजिक); OCD (अनचाहे विचार/मनोग्रस्ति + दोहराव व्यवहार/बाध्यता जैसे बार-बार हाथ धोना); PTSD (आघात के बाद फ्लैशबैक/दुःस्वप्न)\" है?",
+      "questionEn": "Under 'Psychological Disorders', which concept means \"GAD, Panic & Phobias; OCD (intrusive Obsessions + repetitive Compulsions); PTSD (flashbacks/hyperarousal post-trauma)\"?",
+      "optionsHi": [
+        "मनोदशा विकार (Mood Disorders)",
+        "सिजोफ्रेनिया (Schizophrenia)",
+        "चिंता, OCD व PTSD विकार",
+        "तंत्रिका-विकासात्मक व मादक विकार"
+      ],
+      "optionsEn": [
+        "Depressive & Bipolar Disorders",
+        "Schizophrenia Symptoms",
+        "Anxiety, OCD & Trauma Disorders",
+        "Neurodevelopmental & Addictive"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "चिंता, OCD व PTSD विकार: GAD (अस्पष्ट निरंतर चिंता), पैनिक, फोबिया (विशिष्ट/सामाजिक); OCD (अनचाहे विचार/मनोग्रस्ति + दोहराव व्यवहार/बाध्यता जैसे बार-बार हाथ धोना); PTSD (आघात के बाद फ्लैशबैक/दुःस्वप्न)।",
+      "explanationEn": "Anxiety, OCD & Trauma Disorders: GAD, Panic & Phobias; OCD (intrusive Obsessions + repetitive Compulsions); PTSD (flashbacks/hyperarousal post-trauma)."
+    },
+    {
+      "id": 4,
+      "questionHi": "'मनोवैज्ञानिक विकार' के अंतर्गत किसका अर्थ \"प्रमुख अवसाद (गहरी उदासी, रुचि हानि, नींद-भूख बदलाव, आत्महत्या जोखिम); द्विध्रुवी/बाइपोलर I (गहरे अवसाद व उन्माद/Mania का बारी-बारी से आना)\" है?",
+      "questionEn": "Under 'Psychological Disorders', which concept means \"Major Depressive Disorder (persistent sadness, anhedonia, fatigue) & Bipolar Disorder (alternating Depression and Mania)\"?",
+      "optionsHi": [
+        "सिजोफ्रेनिया (Schizophrenia)",
+        "तंत्रिका-विकासात्मक व मादक विकार",
+        "असामान्यता के 4 'D'",
+        "मनोदशा विकार (Mood Disorders)"
+      ],
+      "optionsEn": [
+        "Schizophrenia Symptoms",
+        "Neurodevelopmental & Addictive",
+        "4 D's of Abnormality",
+        "Depressive & Bipolar Disorders"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "मनोदशा विकार (Mood Disorders): प्रमुख अवसाद (गहरी उदासी, रुचि हानि, नींद-भूख बदलाव, आत्महत्या जोखिम); द्विध्रुवी/बाइपोलर I (गहरे अवसाद व उन्माद/Mania का बारी-बारी से आना)।",
+      "explanationEn": "Depressive & Bipolar Disorders: Major Depressive Disorder (persistent sadness, anhedonia, fatigue) & Bipolar Disorder (alternating Depression and Mania)."
+    },
+    {
+      "id": 5,
+      "questionHi": "'मनोवैज्ञानिक विकार' के अंतर्गत किसका अर्थ \"धनात्मक लक्षण (विभ्रम/Delusions — जैसे उत्पीड़न भ्रम; मतिभ्रम/Hallucinations — आवाजें सुनना; असंगत वाणी), ऋणात्मक लक्षण (भावनात्मक सपाटता, सामाजिक अलगाव) व मनोगतिक (Catatonia)\" है?",
+      "questionEn": "Under 'Psychological Disorders', which concept means \"Positive symptoms (Delusions, auditory Hallucinations, disorganised speech), Negative (flat affect, avolition) & Psychomotor (Catatonia)\"?",
+      "optionsHi": [
+        "सिजोफ्रेनिया (Schizophrenia)",
+        "तंत्रिका-विकासात्मक व मादक विकार",
+        "असामान्यता के 4 'D'",
+        "विविध कारण व डायाथेसिस-तनाव"
+      ],
+      "optionsEn": [
+        "Schizophrenia Symptoms",
+        "Neurodevelopmental & Addictive",
+        "4 D's of Abnormality",
+        "Diathesis-Stress Model"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सिजोफ्रेनिया (Schizophrenia): धनात्मक लक्षण (विभ्रम/Delusions — जैसे उत्पीड़न भ्रम; मतिभ्रम/Hallucinations — आवाजें सुनना; असंगत वाणी), ऋणात्मक लक्षण (भावनात्मक सपाटता, सामाजिक अलगाव) व मनोगतिक (Catatonia)।",
+      "explanationEn": "Schizophrenia Symptoms: Positive symptoms (Delusions, auditory Hallucinations, disorganised speech), Negative (flat affect, avolition) & Psychomotor (Catatonia)."
+    },
+    {
+      "id": 6,
+      "questionHi": "'मनोवैज्ञानिक विकार' के अंतर्गत किसका अर्थ \"ADHD (अवधान कमी व अतिसक्रियता), ऑटिज्म स्पेक्ट्रम (ASD — सामाजिक संवाद कठिनाई व दोहराव व्यवहार), SLD; अल्कोहल/मादक पदार्थ निर्भरता (सहनशीलता व प्रत्याहार)\" है?",
+      "questionEn": "Under 'Psychological Disorders', which concept means \"ADHD (inattention/impulsivity), Autism Spectrum (social communication deficits & repetitive routines), SLD & Substance Abuse\"?",
+      "optionsHi": [
+        "असामान्यता के 4 'D'",
+        "तंत्रिका-विकासात्मक व मादक विकार",
+        "विविध कारण व डायाथेसिस-तनाव",
+        "चिंता, OCD व PTSD विकार"
+      ],
+      "optionsEn": [
+        "4 D's of Abnormality",
+        "Neurodevelopmental & Addictive",
+        "Diathesis-Stress Model",
+        "Anxiety, OCD & Trauma Disorders"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "तंत्रिका-विकासात्मक व मादक विकार: ADHD (अवधान कमी व अतिसक्रियता), ऑटिज्म स्पेक्ट्रम (ASD — सामाजिक संवाद कठिनाई व दोहराव व्यवहार), SLD; अल्कोहल/मादक पदार्थ निर्भरता (सहनशीलता व प्रत्याहार)।",
+      "explanationEn": "Neurodevelopmental & Addictive: ADHD (inattention/impulsivity), Autism Spectrum (social communication deficits & repetitive routines), SLD & Substance Abuse."
+    },
+    {
+      "id": 7,
+      "questionHi": "'असामान्यता के 4 'D'' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes '4 D's of Abnormality'?",
+      "optionsHi": [
+        "जैविक, मनोवैज्ञानिक व सामाजिक-सांस्कृतिक कारक; डायाथेसिस-तनाव मॉडल: जन्मजात जैविक संवेदनशीलता + जीवन का तीव्र तनाव मिलकर विकार उत्पन्न करते हैं",
+        "GAD (अस्पष्ट निरंतर चिंता), पैनिक, फोबिया (विशिष्ट/सामाजिक); OCD (अनचाहे विचार/मनोग्रस्ति + दोहराव व्यवहार/बाध्यता जैसे बार-बार हाथ धोना); PTSD (आघात के बाद फ्लैशबैक/दुःस्वप्न)",
+        "विचलन (सामाजिक मानदंडों से अलग), कष्ट (स्वयं को गंभीर मानसिक पीड़ा), दुष्क्रिया (दैनिक जीवन/पढ़ाई बाधित), खतरा (स्वयं या दूसरों को हानि)",
+        "प्रमुख अवसाद (गहरी उदासी, रुचि हानि, नींद-भूख बदलाव, आत्महत्या जोखिम); द्विध्रुवी/बाइपोलर I (गहरे अवसाद व उन्माद/Mania का बारी-बारी से आना)"
+      ],
+      "optionsEn": [
+        "Biopsychosocial view; Diathesis-Stress Model combines inherited biological predisposition with environmental stressors",
+        "GAD, Panic & Phobias; OCD (intrusive Obsessions + repetitive Compulsions); PTSD (flashbacks/hyperarousal post-trauma)",
+        "Deviance (unusual), Distress (unpleasant to person), Dysfunction (impairs daily tasks) & Danger (risk to self/others)",
+        "Major Depressive Disorder (persistent sadness, anhedonia, fatigue) & Bipolar Disorder (alternating Depression and Mania)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: असामान्यता के 4 'D' का तात्पर्य विचलन (सामाजिक मानदंडों से अलग), कष्ट (स्वयं को गंभीर मानसिक पीड़ा), दुष्क्रिया (दैनिक जीवन/पढ़ाई बाधित), खतरा (स्वयं या दूसरों को हानि) है।",
+      "explanationEn": "Correct: 4 D's of Abnormality means Deviance (unusual), Distress (unpleasant to person), Dysfunction (impairs daily tasks) & Danger (risk to self/others)."
+    },
+    {
+      "id": 8,
+      "questionHi": "'विविध कारण व डायाथेसिस-तनाव' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Diathesis-Stress Model'?",
+      "optionsHi": [
+        "GAD (अस्पष्ट निरंतर चिंता), पैनिक, फोबिया (विशिष्ट/सामाजिक); OCD (अनचाहे विचार/मनोग्रस्ति + दोहराव व्यवहार/बाध्यता जैसे बार-बार हाथ धोना); PTSD (आघात के बाद फ्लैशबैक/दुःस्वप्न)",
+        "प्रमुख अवसाद (गहरी उदासी, रुचि हानि, नींद-भूख बदलाव, आत्महत्या जोखिम); द्विध्रुवी/बाइपोलर I (गहरे अवसाद व उन्माद/Mania का बारी-बारी से आना)",
+        "धनात्मक लक्षण (विभ्रम/Delusions — जैसे उत्पीड़न भ्रम; मतिभ्रम/Hallucinations — आवाजें सुनना; असंगत वाणी), ऋणात्मक लक्षण (भावनात्मक सपाटता, सामाजिक अलगाव) व मनोगतिक (Catatonia)",
+        "जैविक, मनोवैज्ञानिक व सामाजिक-सांस्कृतिक कारक; डायाथेसिस-तनाव मॉडल: जन्मजात जैविक संवेदनशीलता + जीवन का तीव्र तनाव मिलकर विकार उत्पन्न करते हैं"
+      ],
+      "optionsEn": [
+        "GAD, Panic & Phobias; OCD (intrusive Obsessions + repetitive Compulsions); PTSD (flashbacks/hyperarousal post-trauma)",
+        "Major Depressive Disorder (persistent sadness, anhedonia, fatigue) & Bipolar Disorder (alternating Depression and Mania)",
+        "Positive symptoms (Delusions, auditory Hallucinations, disorganised speech), Negative (flat affect, avolition) & Psychomotor (Catatonia)",
+        "Biopsychosocial view; Diathesis-Stress Model combines inherited biological predisposition with environmental stressors"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: विविध कारण व डायाथेसिस-तनाव का तात्पर्य जैविक, मनोवैज्ञानिक व सामाजिक-सांस्कृतिक कारक; डायाथेसिस-तनाव मॉडल: जन्मजात जैविक संवेदनशीलता + जीवन का तीव्र तनाव मिलकर विकार उत्पन्न करते हैं है।",
+      "explanationEn": "Correct: Diathesis-Stress Model means Biopsychosocial view; Diathesis-Stress Model combines inherited biological predisposition with environmental stressors."
+    },
+    {
+      "id": 9,
+      "questionHi": "'चिंता, OCD व PTSD विकार' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Anxiety, OCD & Trauma Disorders'?",
+      "optionsHi": [
+        "GAD (अस्पष्ट निरंतर चिंता), पैनिक, फोबिया (विशिष्ट/सामाजिक); OCD (अनचाहे विचार/मनोग्रस्ति + दोहराव व्यवहार/बाध्यता जैसे बार-बार हाथ धोना); PTSD (आघात के बाद फ्लैशबैक/दुःस्वप्न)",
+        "प्रमुख अवसाद (गहरी उदासी, रुचि हानि, नींद-भूख बदलाव, आत्महत्या जोखिम); द्विध्रुवी/बाइपोलर I (गहरे अवसाद व उन्माद/Mania का बारी-बारी से आना)",
+        "धनात्मक लक्षण (विभ्रम/Delusions — जैसे उत्पीड़न भ्रम; मतिभ्रम/Hallucinations — आवाजें सुनना; असंगत वाणी), ऋणात्मक लक्षण (भावनात्मक सपाटता, सामाजिक अलगाव) व मनोगतिक (Catatonia)",
+        "ADHD (अवधान कमी व अतिसक्रियता), ऑटिज्म स्पेक्ट्रम (ASD — सामाजिक संवाद कठिनाई व दोहराव व्यवहार), SLD; अल्कोहल/मादक पदार्थ निर्भरता (सहनशीलता व प्रत्याहार)"
+      ],
+      "optionsEn": [
+        "GAD, Panic & Phobias; OCD (intrusive Obsessions + repetitive Compulsions); PTSD (flashbacks/hyperarousal post-trauma)",
+        "Major Depressive Disorder (persistent sadness, anhedonia, fatigue) & Bipolar Disorder (alternating Depression and Mania)",
+        "Positive symptoms (Delusions, auditory Hallucinations, disorganised speech), Negative (flat affect, avolition) & Psychomotor (Catatonia)",
+        "ADHD (inattention/impulsivity), Autism Spectrum (social communication deficits & repetitive routines), SLD & Substance Abuse"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: चिंता, OCD व PTSD विकार का तात्पर्य GAD (अस्पष्ट निरंतर चिंता), पैनिक, फोबिया (विशिष्ट/सामाजिक); OCD (अनचाहे विचार/मनोग्रस्ति + दोहराव व्यवहार/बाध्यता जैसे बार-बार हाथ धोना); PTSD (आघात के बाद फ्लैशबैक/दुःस्वप्न) है।",
+      "explanationEn": "Correct: Anxiety, OCD & Trauma Disorders means GAD, Panic & Phobias; OCD (intrusive Obsessions + repetitive Compulsions); PTSD (flashbacks/hyperarousal post-trauma)."
+    },
+    {
+      "id": 10,
+      "questionHi": "'मनोदशा विकार (Mood Disorders)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Depressive & Bipolar Disorders'?",
+      "optionsHi": [
+        "धनात्मक लक्षण (विभ्रम/Delusions — जैसे उत्पीड़न भ्रम; मतिभ्रम/Hallucinations — आवाजें सुनना; असंगत वाणी), ऋणात्मक लक्षण (भावनात्मक सपाटता, सामाजिक अलगाव) व मनोगतिक (Catatonia)",
+        "प्रमुख अवसाद (गहरी उदासी, रुचि हानि, नींद-भूख बदलाव, आत्महत्या जोखिम); द्विध्रुवी/बाइपोलर I (गहरे अवसाद व उन्माद/Mania का बारी-बारी से आना)",
+        "ADHD (अवधान कमी व अतिसक्रियता), ऑटिज्म स्पेक्ट्रम (ASD — सामाजिक संवाद कठिनाई व दोहराव व्यवहार), SLD; अल्कोहल/मादक पदार्थ निर्भरता (सहनशीलता व प्रत्याहार)",
+        "विचलन (सामाजिक मानदंडों से अलग), कष्ट (स्वयं को गंभीर मानसिक पीड़ा), दुष्क्रिया (दैनिक जीवन/पढ़ाई बाधित), खतरा (स्वयं या दूसरों को हानि)"
+      ],
+      "optionsEn": [
+        "Positive symptoms (Delusions, auditory Hallucinations, disorganised speech), Negative (flat affect, avolition) & Psychomotor (Catatonia)",
+        "Major Depressive Disorder (persistent sadness, anhedonia, fatigue) & Bipolar Disorder (alternating Depression and Mania)",
+        "ADHD (inattention/impulsivity), Autism Spectrum (social communication deficits & repetitive routines), SLD & Substance Abuse",
+        "Deviance (unusual), Distress (unpleasant to person), Dysfunction (impairs daily tasks) & Danger (risk to self/others)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: मनोदशा विकार (Mood Disorders) का तात्पर्य प्रमुख अवसाद (गहरी उदासी, रुचि हानि, नींद-भूख बदलाव, आत्महत्या जोखिम); द्विध्रुवी/बाइपोलर I (गहरे अवसाद व उन्माद/Mania का बारी-बारी से आना) है।",
+      "explanationEn": "Correct: Depressive & Bipolar Disorders means Major Depressive Disorder (persistent sadness, anhedonia, fatigue) & Bipolar Disorder (alternating Depression and Mania)."
+    },
+    {
+      "id": 11,
+      "questionHi": "'सिजोफ्रेनिया (Schizophrenia)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Schizophrenia Symptoms'?",
+      "optionsHi": [
+        "ADHD (अवधान कमी व अतिसक्रियता), ऑटिज्म स्पेक्ट्रम (ASD — सामाजिक संवाद कठिनाई व दोहराव व्यवहार), SLD; अल्कोहल/मादक पदार्थ निर्भरता (सहनशीलता व प्रत्याहार)",
+        "विचलन (सामाजिक मानदंडों से अलग), कष्ट (स्वयं को गंभीर मानसिक पीड़ा), दुष्क्रिया (दैनिक जीवन/पढ़ाई बाधित), खतरा (स्वयं या दूसरों को हानि)",
+        "धनात्मक लक्षण (विभ्रम/Delusions — जैसे उत्पीड़न भ्रम; मतिभ्रम/Hallucinations — आवाजें सुनना; असंगत वाणी), ऋणात्मक लक्षण (भावनात्मक सपाटता, सामाजिक अलगाव) व मनोगतिक (Catatonia)",
+        "जैविक, मनोवैज्ञानिक व सामाजिक-सांस्कृतिक कारक; डायाथेसिस-तनाव मॉडल: जन्मजात जैविक संवेदनशीलता + जीवन का तीव्र तनाव मिलकर विकार उत्पन्न करते हैं"
+      ],
+      "optionsEn": [
+        "ADHD (inattention/impulsivity), Autism Spectrum (social communication deficits & repetitive routines), SLD & Substance Abuse",
+        "Deviance (unusual), Distress (unpleasant to person), Dysfunction (impairs daily tasks) & Danger (risk to self/others)",
+        "Positive symptoms (Delusions, auditory Hallucinations, disorganised speech), Negative (flat affect, avolition) & Psychomotor (Catatonia)",
+        "Biopsychosocial view; Diathesis-Stress Model combines inherited biological predisposition with environmental stressors"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: सिजोफ्रेनिया (Schizophrenia) का तात्पर्य धनात्मक लक्षण (विभ्रम/Delusions — जैसे उत्पीड़न भ्रम; मतिभ्रम/Hallucinations — आवाजें सुनना; असंगत वाणी), ऋणात्मक लक्षण (भावनात्मक सपाटता, सामाजिक अलगाव) व मनोगतिक (Catatonia) है।",
+      "explanationEn": "Correct: Schizophrenia Symptoms means Positive symptoms (Delusions, auditory Hallucinations, disorganised speech), Negative (flat affect, avolition) & Psychomotor (Catatonia)."
+    },
+    {
+      "id": 12,
+      "questionHi": "'मनोवैज्ञानिक विकार' की मुख्य सारणी के अनुसार \"GAD, फोबिया, पैनिक, OCD — निरंतर भय, घबराहट, अनचाहे विचार व दोहराव क्रियाएँ\" किससे जुड़ा है?",
+      "questionEn": "According to 'Psychological Disorders' summary, which matches \"GAD, Phobias, Panic, OCD — Excess dread, panic attacks, obsessions & compulsions\"?",
+      "optionsHi": [
+        "चिंता व OCD",
+        "मनोदशा (Mood)",
+        "सिजोफ्रेनिया",
+        "तंत्रिका-विकासात्मक"
+      ],
+      "optionsEn": [
+        "Anxiety & OCD",
+        "Mood Disorders",
+        "Schizophrenia",
+        "Neurodevelopmental"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार चिंता व OCD की विशेषता 'GAD, फोबिया, पैनिक, OCD' (निरंतर भय, घबराहट, अनचाहे विचार व दोहराव क्रियाएँ) है।",
+      "explanationEn": "From the table, Anxiety & OCD corresponds to 'GAD, Phobias, Panic, OCD' (Excess dread, panic attacks, obsessions & compulsions)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'मनोवैज्ञानिक विकार' की मुख्य सारणी के अनुसार \"प्रमुख अवसाद, बाइपोलर I — गहरी उदासी-निराशा या उन्माद-अवसाद चक्र\" किससे जुड़ा है?",
+      "questionEn": "According to 'Psychological Disorders' summary, which matches \"Major Depression & Bipolar — Prolonged low mood/anhedonia or alternating Mania\"?",
+      "optionsHi": [
+        "सिजोफ्रेनिया",
+        "मनोदशा (Mood)",
+        "तंत्रिका-विकासात्मक",
+        "चिंता व OCD"
+      ],
+      "optionsEn": [
+        "Schizophrenia",
+        "Mood Disorders",
+        "Neurodevelopmental",
+        "Anxiety & OCD"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार मनोदशा (Mood) की विशेषता 'प्रमुख अवसाद, बाइपोलर I' (गहरी उदासी-निराशा या उन्माद-अवसाद चक्र) है।",
+      "explanationEn": "From the table, Mood Disorders corresponds to 'Major Depression & Bipolar' (Prolonged low mood/anhedonia or alternating Mania)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'मनोवैज्ञानिक विकार' की मुख्य सारणी के अनुसार \"धनात्मक, ऋणात्मक, मनोगतिक — मतिभ्रम, विभ्रम, असंगत वाणी व भावशून्यता\" किससे जुड़ा है?",
+      "questionEn": "According to 'Psychological Disorders' summary, which matches \"Positive, Negative, Catatonia — Hallucinations, delusions, disorganised thought & flat affect\"?",
+      "optionsHi": [
+        "तंत्रिका-विकासात्मक",
+        "चिंता व OCD",
+        "सिजोफ्रेनिया",
+        "मनोदशा (Mood)"
+      ],
+      "optionsEn": [
+        "Neurodevelopmental",
+        "Anxiety & OCD",
+        "Schizophrenia",
+        "Mood Disorders"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार सिजोफ्रेनिया की विशेषता 'धनात्मक, ऋणात्मक, मनोगतिक' (मतिभ्रम, विभ्रम, असंगत वाणी व भावशून्यता) है।",
+      "explanationEn": "From the table, Schizophrenia corresponds to 'Positive, Negative, Catatonia' (Hallucinations, delusions, disorganised thought & flat affect)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'मनोवैज्ञानिक विकार' की मुख्य सारणी के अनुसार \"ADHD, ऑटिज्म (ASD), SLD — ध्यान भटकाव/अतिसक्रियता; संवाद व दोहराव कठिनाई\" किससे जुड़ा है?",
+      "questionEn": "According to 'Psychological Disorders' summary, which matches \"ADHD, Autism Spectrum, SLD — Inattention/hyperactivity; social-communication deficits\"?",
+      "optionsHi": [
+        "चिंता व OCD",
+        "मनोदशा (Mood)",
+        "सिजोफ्रेनिया",
+        "तंत्रिका-विकासात्मक"
+      ],
+      "optionsEn": [
+        "Anxiety & OCD",
+        "Mood Disorders",
+        "Schizophrenia",
+        "Neurodevelopmental"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार तंत्रिका-विकासात्मक की विशेषता 'ADHD, ऑटिज्म (ASD), SLD' (ध्यान भटकाव/अतिसक्रियता; संवाद व दोहराव कठिनाई) है।",
+      "explanationEn": "From the table, Neurodevelopmental corresponds to 'ADHD, Autism Spectrum, SLD' (Inattention/hyperactivity; social-communication deficits)."
+    }
+  ]
+}

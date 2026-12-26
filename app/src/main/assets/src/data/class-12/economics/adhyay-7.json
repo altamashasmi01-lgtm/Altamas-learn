@@ -1,0 +1,596 @@
+{
+  "classNumber": 12,
+  "subjectKey": "economics",
+  "adhyayNumber": 7,
+  "labelHi": "अध्याय 7",
+  "labelEn": "Chapter 7",
+  "bookHi": "भारतीय अर्थव्यवस्था का विकास",
+  "bookEn": "Indian Economic Development",
+  "sectionHi": "अध्याय 1 (विकास)",
+  "sectionEn": "IED Ch 1",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "स्वतंत्रता की पूर्व संध्या पर भारतीय अर्थव्यवस्था",
+  "titleEn": "Indian Economy on the Eve of Independence",
+  "subtitleHi": "औपनिवेशिक शोषण: कृषि गतिहीनता, हस्तशिल्प पतन, विदेशी व्यापार व जनसांख्यिकी",
+  "subtitleEn": "Colonial exploitation: agrarian stagnation, de-industrialisation, trade & 1921 demographic profile",
+  "summaryHi": "ब्रिटिश शासन से पहले भारत मसालों, सूती-रेशमी वस्त्रों व हस्तशिल्प का विश्व-प्रसिद्ध केंद्र था। 200 वर्षों की औपनिवेशिक नीतियों ने भारत को कच्चे माल का निर्यातक व ब्रिटिश निर्मित वस्तुओं का बाजार बनाकर गतिहीन छोड़ दिया।",
+  "summaryEn": "Before British rule, India thrived in agriculture and world-famous textiles. Colonial policies turned India into a raw-material supplier and captive market for British goods, leaving agriculture stagnant and industry weak.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "जमींदारी व कृषि गतिहीनता",
+      "termEn": "Agrarian Stagnation",
+      "meaningHi": "स्थायी बंदोबस्त जैसी भू-राजस्व प्रणालियों (लगान शोषण), सिंचाई अभाव व नकदी फसलों के दबाव (कृषि का वाणिज्यीकरण) से निम्न उत्पादकता",
+      "meaningEn": "Zamindari revenue extraction, zero farm investment, fragmented land and forced cash cropping"
+    },
+    {
+      "termHi": "निरुद्योगीकरण (De-industrialisation)",
+      "termEn": "De-industrialisation",
+      "meaningHi": "ब्रिटेन से सस्ते मशीन-निर्मित माल का मुक्त आयात व भारतीय हस्तशिल्प निर्यात पर भारी शुल्क — करोड़ों कारीगर बेरोजगार होकर कृषि पर बोझ बने",
+      "meaningEn": "Two-fold colonial policy ruined handicrafts: duty-free British imports vs heavy tariffs on Indian textiles"
+    },
+    {
+      "termHi": "सीमित आधुनिक उद्योग",
+      "termEn": "Limited Modern Industry",
+      "meaningHi": "19वीं सदी अंत में कपास-जूट मिलें व 1907 में जमशेदपुर में TISCO; पर भारी/पूँजीगत वस्तु उद्योगों का नितांत अभाव",
+      "meaningEn": "Early cotton (Maharashtra) & jute (Bengal) mills plus TISCO (1907), yet virtually no capital-goods sector"
+    },
+    {
+      "termHi": "विदेशी व्यापार व धन निष्कासन",
+      "termEn": "Foreign Trade & Drain",
+      "meaningHi": "50% से अधिक व्यापार केवल ब्रिटेन के साथ; स्वेज नहर (1869) ने एकाधिकार बढ़ाया; निर्यात अधिशेष का उपयोग ब्रिटिश प्रशासन व युद्ध व्यय में ('धन निष्कासन')",
+      "meaningEn": "Britain held >50% trade share (intensified via 1869 Suez Canal); export surplus drained to fund colonial wars & pensions"
+    },
+    {
+      "termHi": "जनसांख्यिकीय परिदृश्य (1947)",
+      "termEn": "Demographic Profile (1947)",
+      "meaningHi": "1921 'महान विभाजक वर्ष'; 16% से कम साक्षरता (महिला <7%), शिशु मृत्यु दर ~218 प्रति हजार व जीवन प्रत्याशा मात्र 32 वर्ष",
+      "meaningEn": "1921 Great Divide; <16% literacy (<7% female), ~218/1,000 infant mortality, ~32 years life expectancy"
+    },
+    {
+      "termHi": "औपनिवेशिक बुनियादी ढाँचा",
+      "termEn": "Colonial Infrastructure",
+      "meaningHi": "रेलवे (1850/1853), बंदरगाह व टेलीग्राफ भारतीय कल्याण के बजाय ब्रिटिश सेना आवागमन व कच्चा माल बंदरगाह ले जाने हेतु बनाए गए",
+      "meaningEn": "Railways (1850/1853), ports and telegraph served British troop mobility & raw export rather than Indian industrialisation"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "ब्रिटिश शासन से पहले भारत मसालों, सूती-रेशमी वस्त्रों व हस्तशिल्प का विश्व-प्रसिद्ध केंद्र था। 200 वर्षों की औपनिवेशिक नीतियों ने भारत को कच्चे माल का निर्यातक व ब्रिटिश निर्मित वस्तुओं का बाजार बनाकर गतिहीन छोड़ दिया।",
+        "पुस्तक संदर्भ: 'भारतीय अर्थव्यवस्था का विकास' (अध्याय 1 (विकास)) के अंतर्गत 'स्वतंत्रता की पूर्व संध्या पर भारतीय अर्थव्यवस्था' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: जमींदारी व कृषि गतिहीनता — स्थायी बंदोबस्त जैसी भू-राजस्व प्रणालियों (लगान शोषण), सिंचाई अभाव व नकदी फसलों के दबाव (कृषि का वाणिज्यीकरण) से निम्न उत्पादकता।",
+        "पूरक सिद्धांत: निरुद्योगीकरण (De-industrialisation) — ब्रिटेन से सस्ते मशीन-निर्मित माल का मुक्त आयात व भारतीय हस्तशिल्प निर्यात पर भारी शुल्क — करोड़ों कारीगर बेरोजगार होकर कृषि पर बोझ बने।"
+      ],
+      "pointsEn": [
+        "Before British rule, India thrived in agriculture and world-famous textiles. Colonial policies turned India into a raw-material supplier and captive market for British goods, leaving agriculture stagnant and industry weak.",
+        "Textbook context: Within 'Indian Economic Development' (IED Ch 1), 'Indian Economy on the Eve of Independence' builds foundational mastery.",
+        "Core concept: Agrarian Stagnation — Zamindari revenue extraction, zero farm investment, fragmented land and forced cash cropping.",
+        "Supporting idea: De-industrialisation — Two-fold colonial policy ruined handicrafts: duty-free British imports vs heavy tariffs on Indian textiles."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "व्यावसायिक संरचना में ~70–75% कार्यबल कृषि में, केवल ~10% विनिर्माण में व 15–20% सेवा क्षेत्र में संलग्न था।",
+        "दादाभाई नौरोजी, विलियम डिग्बी, फिंडले शिराज व डॉ. वी.के.आर.वी. राव ने औपनिवेशिक राष्ट्रीय आय अनुमान लगाए (राव का अनुमान सर्वाधिक सटीक माना गया)।",
+        "कृषि के वाणिज्यीकरण (नील, कपास, पटसन) से खाद्यान्न के बजाय नकदी फसलें बढ़ीं जिससे भयानक अकाल (जैसे 1943 बंगाल अकाल) आए।",
+        "रेलवे ने लंबी दूरी के बाजार तो जोड़े पर इसके लाभ भारत की ग्रामीण गरीबी कम न कर सके।"
+      ],
+      "pointsEn": [
+        "Workforce shares: ~70–75% in agriculture, only ~10% in manufacturing and 15–20% in services.",
+        "V.K.R.V. Rao's colonial income estimates were deemed most rigorous alongside Dadabhai Naoroji's Drain Theory.",
+        "Commercialisation shifted fertile fields from foodgrains to indigo/cotton without relieving farmer debt.",
+        "Indian partition further disrupted raw-jute (East Pakistan) and irrigated wheat (West Punjab) supplies in 1947."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "स्वतंत्रता समय भारत में साक्षरता, स्वास्थ्य व सिंचाई की भारी कमी ने नियोजित विकास (पंचवर्षीय योजनाओं) को अनिवार्य बनाया।",
+        "ढाका का 'मखमल' (Muslin/Malmal Khas) औपनिवेशिक हस्तशिल्प पतन का ऐतिहासिक प्रतीक था।",
+        "टाटा आयरन एंड स्टील कंपनी (TISCO) की स्थापना 1907 में जमशेदपुर में हुई थी।",
+        "स्वतंत्रता के समय भारत एक अर्ध-सामंती व गतिहीन अर्थव्यवस्था थी।",
+        "सारणी त्वरित बिंदु: कृषि क्षेत्र — ~72% कार्यबल, अति निम्न उत्पादकता (जमींदारी प्रथा, सिंचाई व तकनीक का अभाव); औद्योगिक क्षेत्र — हस्तशिल्प नष्ट, पूँजीगत उद्योग नदारद (दोहरी औपनिवेशिक शुल्क नीति); जनसांख्यिकी — साक्षरता <16%, जीवन प्रत्याशा 32 वर्ष (गरीबी, अकाल व स्वास्थ्य सेवाओं का अभाव); विदेशी व्यापार — >50% ब्रिटेन से, निर्यात अधिशेष निष्कासित (कच्चे माल की लूट व युद्ध-प्रशासन व्यय)।"
+      ],
+      "pointsEn": [
+        "Severe deficits in literacy, healthcare and heavy industry forced independent India toward planned development.",
+        "Bengal's famed Dacca muslin illustrated both pre-colonial mastery and colonial decline.",
+        "TISCO (1907) stood out as India's rare indigenous heavy industrial anchor.",
+        "Low life expectancy (32 years vs ~70 today) highlights colonial neglect of public health.",
+        "Quick table highlight: Agriculture — ~72% workforce, stagnant yields (Zamindari exploitation & zero farm investment); Industry — Ruined handicrafts, scarce capital goods (Discriminatory tariff policies); Demographics — <16% literacy, 32-yr life expectancy (Widespread poverty, famines & epidemics); Foreign Trade — >50% with Britain; drained surplus (Raw material exports & imperial expenditure)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "जमींदारी व कृषि गतिहीनता — स्थायी बंदोबस्त जैसी भू-राजस्व प्रणालियों (लगान शोषण), सिंचाई अभाव व नकदी फसलों के दबाव (कृषि का वाणिज्यीकरण) से निम्न उत्पादकता।",
+        "निरुद्योगीकरण (De-industrialisation) — ब्रिटेन से सस्ते मशीन-निर्मित माल का मुक्त आयात व भारतीय हस्तशिल्प निर्यात पर भारी शुल्क — करोड़ों कारीगर बेरोजगार होकर कृषि पर बोझ बने।",
+        "सीमित आधुनिक उद्योग — 19वीं सदी अंत में कपास-जूट मिलें व 1907 में जमशेदपुर में TISCO; पर भारी/पूँजीगत वस्तु उद्योगों का नितांत अभाव।",
+        "विदेशी व्यापार व धन निष्कासन — 50% से अधिक व्यापार केवल ब्रिटेन के साथ; स्वेज नहर (1869) ने एकाधिकार बढ़ाया; निर्यात अधिशेष का उपयोग ब्रिटिश प्रशासन व युद्ध व्यय में ('धन निष्कासन')।",
+        "जनसांख्यिकीय परिदृश्य (1947) — 1921 'महान विभाजक वर्ष'; 16% से कम साक्षरता (महिला <7%), शिशु मृत्यु दर ~218 प्रति हजार व जीवन प्रत्याशा मात्र 32 वर्ष।",
+        "औपनिवेशिक बुनियादी ढाँचा — रेलवे (1850/1853), बंदरगाह व टेलीग्राफ भारतीय कल्याण के बजाय ब्रिटिश सेना आवागमन व कच्चा माल बंदरगाह ले जाने हेतु बनाए गए।"
+      ],
+      "pointsEn": [
+        "Agrarian Stagnation — Zamindari revenue extraction, zero farm investment, fragmented land and forced cash cropping.",
+        "De-industrialisation — Two-fold colonial policy ruined handicrafts: duty-free British imports vs heavy tariffs on Indian textiles.",
+        "Limited Modern Industry — Early cotton (Maharashtra) & jute (Bengal) mills plus TISCO (1907), yet virtually no capital-goods sector.",
+        "Foreign Trade & Drain — Britain held >50% trade share (intensified via 1869 Suez Canal); export surplus drained to fund colonial wars & pensions.",
+        "Demographic Profile (1947) — 1921 Great Divide; <16% literacy (<7% female), ~218/1,000 infant mortality, ~32 years life expectancy.",
+        "Colonial Infrastructure — Railways (1850/1853), ports and telegraph served British troop mobility & raw export rather than Indian industrialisation."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "आँकड़ा तालिका: 1947 के प्रमुख संकेतक (साक्षरता <16%, IMR 218, जीवन प्रत्याशा 32 वर्ष, कृषि श्रम 72%) 1-अंक MCQ हेतु कंठस्थ करें।",
+        "विश्लेषण प्रश्न: 'भारत के ब्रिटिश रेलवे व बंदरगाह विकास के वास्तविक उद्देश्य क्या थे?' — 4 बिंदु लिखें।",
+        "अभ्यास: 'निर्यात अधिशेष होते हुए भी भारत की अर्थव्यवस्था गरीब क्यों बनी रही?' (धन निष्कासन सिद्धांत)।",
+        "परीक्षा टिप: वी.के.आर.वी. राव, 1921 (महान विभाजक वर्ष), 1869 (स्वेज नहर) व 1907 (TISCO) तिथियाँ जरूर लिखें।"
+      ],
+      "pointsEn": [
+        "Fact drill: Memorise 1947 figures — Literacy <16%, IMR ~218, Life Expectancy 32 yrs, Agri share 70–75%.",
+        "Analysis: Explain why railways served colonial trade and military control rather than Indian industry.",
+        "Question: Why did export surplus fail to enrich India? (Colonial administration & war drain).",
+        "Exam tip: Mention TISCO (1907), Suez Canal (1869), Great Divide (1921) and V.K.R.V. Rao."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "1947 में भारतीय अर्थव्यवस्था के प्रमुख संकेतक",
+      "titleEn": "Indian Economy Snapshot on the Eve of Independence (1947)",
+      "headersHi": [
+        "क्षेत्र",
+        "1947 की स्थिति",
+        "मुख्य कारण"
+      ],
+      "headersEn": [
+        "Sector",
+        "1947 Status",
+        "Root Colonial Cause"
+      ],
+      "rowsHi": [
+        [
+          "कृषि क्षेत्र",
+          "~72% कार्यबल, अति निम्न उत्पादकता",
+          "जमींदारी प्रथा, सिंचाई व तकनीक का अभाव"
+        ],
+        [
+          "औद्योगिक क्षेत्र",
+          "हस्तशिल्प नष्ट, पूँजीगत उद्योग नदारद",
+          "दोहरी औपनिवेशिक शुल्क नीति"
+        ],
+        [
+          "जनसांख्यिकी",
+          "साक्षरता <16%, जीवन प्रत्याशा 32 वर्ष",
+          "गरीबी, अकाल व स्वास्थ्य सेवाओं का अभाव"
+        ],
+        [
+          "विदेशी व्यापार",
+          ">50% ब्रिटेन से, निर्यात अधिशेष निष्कासित",
+          "कच्चे माल की लूट व युद्ध-प्रशासन व्यय"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Agriculture",
+          "~72% workforce, stagnant yields",
+          "Zamindari exploitation & zero farm investment"
+        ],
+        [
+          "Industry",
+          "Ruined handicrafts, scarce capital goods",
+          "Discriminatory tariff policies"
+        ],
+        [
+          "Demographics",
+          "<16% literacy, 32-yr life expectancy",
+          "Widespread poverty, famines & epidemics"
+        ],
+        [
+          "Foreign Trade",
+          ">50% with Britain; drained surplus",
+          "Raw material exports & imperial expenditure"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'स्वतंत्रता की पूर्व संध्या पर भारतीय अर्थव्यवस्था' अध्याय के संदर्भ में 'जमींदारी व कृषि गतिहीनता' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Agrarian Stagnation' in the context of 'Indian Economy on the Eve of Independence'.",
+      "answerHi": "जमींदारी व कृषि गतिहीनता: स्थायी बंदोबस्त जैसी भू-राजस्व प्रणालियों (लगान शोषण), सिंचाई अभाव व नकदी फसलों के दबाव (कृषि का वाणिज्यीकरण) से निम्न उत्पादकता।",
+      "answerEn": "Agrarian Stagnation: Zamindari revenue extraction, zero farm investment, fragmented land and forced cash cropping."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'निरुद्योगीकरण (De-industrialisation)' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'De-industrialisation'?",
+      "answerHi": "निरुद्योगीकरण (De-industrialisation): ब्रिटेन से सस्ते मशीन-निर्मित माल का मुक्त आयात व भारतीय हस्तशिल्प निर्यात पर भारी शुल्क — करोड़ों कारीगर बेरोजगार होकर कृषि पर बोझ बने।",
+      "answerEn": "De-industrialisation: Two-fold colonial policy ruined handicrafts: duty-free British imports vs heavy tariffs on Indian textiles."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'स्वतंत्रता की पूर्व संध्या पर भारतीय अर्थव्यवस्था' में 'सीमित आधुनिक उद्योग' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Limited Modern Industry' in 'Indian Economy on the Eve of Independence' in one sentence.",
+      "answerHi": "सीमित आधुनिक उद्योग का अर्थ 19वीं सदी अंत में कपास-जूट मिलें व 1907 में जमशेदपुर में TISCO; पर भारी/पूँजीगत वस्तु उद्योगों का नितांत अभाव है।",
+      "answerEn": "Limited Modern Industry refers to Early cotton (Maharashtra) & jute (Bengal) mills plus TISCO (1907), yet virtually no capital-goods sector."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'विदेशी व्यापार व धन निष्कासन' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Foreign Trade & Drain' used?",
+      "answerHi": "विदेशी व्यापार व धन निष्कासन: 50% से अधिक व्यापार केवल ब्रिटेन के साथ; स्वेज नहर (1869) ने एकाधिकार बढ़ाया; निर्यात अधिशेष का उपयोग ब्रिटिश प्रशासन व युद्ध व्यय में ('धन निष्कासन')।",
+      "answerEn": "Foreign Trade & Drain: Britain held >50% trade share (intensified via 1869 Suez Canal); export surplus drained to fund colonial wars & pensions."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'स्वतंत्रता की पूर्व संध्या पर भारतीय अर्थव्यवस्था' में 'जमींदारी व कृषि गतिहीनता' और 'निरुद्योगीकरण (De-industrialisation)' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Agrarian Stagnation' and 'De-industrialisation' in 'Indian Economy on the Eve of Independence'.",
+      "answerHi": "(1) जमींदारी व कृषि गतिहीनता: स्थायी बंदोबस्त जैसी भू-राजस्व प्रणालियों (लगान शोषण), सिंचाई अभाव व नकदी फसलों के दबाव (कृषि का वाणिज्यीकरण) से निम्न उत्पादकता। (2) निरुद्योगीकरण (De-industrialisation): ब्रिटेन से सस्ते मशीन-निर्मित माल का मुक्त आयात व भारतीय हस्तशिल्प निर्यात पर भारी शुल्क — करोड़ों कारीगर बेरोजगार होकर कृषि पर बोझ बने। (3) व्यावसायिक संरचना में ~70–75% कार्यबल कृषि में, केवल ~10% विनिर्माण में व 15–20% सेवा क्षेत्र में संलग्न था।",
+      "answerEn": "(1) Agrarian Stagnation: Zamindari revenue extraction, zero farm investment, fragmented land and forced cash cropping. (2) De-industrialisation: Two-fold colonial policy ruined handicrafts: duty-free British imports vs heavy tariffs on Indian textiles. (3) Workforce shares: ~70–75% in agriculture, only ~10% in manufacturing and 15–20% in services."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'सीमित आधुनिक उद्योग' तथा 'जनसांख्यिकीय परिदृश्य (1947)' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Limited Modern Industry' and 'Demographic Profile (1947)'.",
+      "answerHi": "(1) सीमित आधुनिक उद्योग: 19वीं सदी अंत में कपास-जूट मिलें व 1907 में जमशेदपुर में TISCO; पर भारी/पूँजीगत वस्तु उद्योगों का नितांत अभाव। (2) जनसांख्यिकीय परिदृश्य (1947): 1921 'महान विभाजक वर्ष'; 16% से कम साक्षरता (महिला <7%), शिशु मृत्यु दर ~218 प्रति हजार व जीवन प्रत्याशा मात्र 32 वर्ष। (3) व्यावहारिक पक्ष: स्वतंत्रता समय भारत में साक्षरता, स्वास्थ्य व सिंचाई की भारी कमी ने नियोजित विकास (पंचवर्षीय योजनाओं) को अनिवार्य बनाया।",
+      "answerEn": "(1) Limited Modern Industry: Early cotton (Maharashtra) & jute (Bengal) mills plus TISCO (1907), yet virtually no capital-goods sector. (2) Demographic Profile (1947): 1921 Great Divide; <16% literacy (<7% female), ~218/1,000 infant mortality, ~32 years life expectancy. (3) Practical relevance: Severe deficits in literacy, healthcare and heavy industry forced independent India toward planned development."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'स्वतंत्रता की पूर्व संध्या पर भारतीय अर्थव्यवस्था' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Indian Economy on the Eve of Independence' in three points.",
+      "answerHi": "(1) स्वतंत्रता समय भारत में साक्षरता, स्वास्थ्य व सिंचाई की भारी कमी ने नियोजित विकास (पंचवर्षीय योजनाओं) को अनिवार्य बनाया। (2) ढाका का 'मखमल' (Muslin/Malmal Khas) औपनिवेशिक हस्तशिल्प पतन का ऐतिहासिक प्रतीक था। (3) टाटा आयरन एंड स्टील कंपनी (TISCO) की स्थापना 1907 में जमशेदपुर में हुई थी।",
+      "answerEn": "(1) Severe deficits in literacy, healthcare and heavy industry forced independent India toward planned development. (2) Bengal's famed Dacca muslin illustrated both pre-colonial mastery and colonial decline. (3) TISCO (1907) stood out as India's rare indigenous heavy industrial anchor."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'स्वतंत्रता की पूर्व संध्या पर भारतीय अर्थव्यवस्था' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Indian Economy on the Eve of Independence'.",
+      "answerHi": "(1) आँकड़ा तालिका: 1947 के प्रमुख संकेतक (साक्षरता <16%, IMR 218, जीवन प्रत्याशा 32 वर्ष, कृषि श्रम 72%) 1-अंक MCQ हेतु कंठस्थ करें। (2) विश्लेषण प्रश्न: 'भारत के ब्रिटिश रेलवे व बंदरगाह विकास के वास्तविक उद्देश्य क्या थे?' — 4 बिंदु लिखें। (3) अभ्यास: 'निर्यात अधिशेष होते हुए भी भारत की अर्थव्यवस्था गरीब क्यों बनी रही?' (धन निष्कासन सिद्धांत)।",
+      "answerEn": "(1) Fact drill: Memorise 1947 figures — Literacy <16%, IMR ~218, Life Expectancy 32 yrs, Agri share 70–75%. (2) Analysis: Explain why railways served colonial trade and military control rather than Indian industry. (3) Question: Why did export surplus fail to enrich India? (Colonial administration & war drain)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'स्वतंत्रता की पूर्व संध्या पर भारतीय अर्थव्यवस्था' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Indian Economy on the Eve of Independence'.",
+      "answerHi": "ब्रिटिश शासन से पहले भारत मसालों, सूती-रेशमी वस्त्रों व हस्तशिल्प का विश्व-प्रसिद्ध केंद्र था। 200 वर्षों की औपनिवेशिक नीतियों ने भारत को कच्चे माल का निर्यातक व ब्रिटिश निर्मित वस्तुओं का बाजार बनाकर गतिहीन छोड़ दिया। मुख्य घटक: (1) व्यावसायिक संरचना में ~70–75% कार्यबल कृषि में, केवल ~10% विनिर्माण में व 15–20% सेवा क्षेत्र में संलग्न था। (2) दादाभाई नौरोजी, विलियम डिग्बी, फिंडले शिराज व डॉ. वी.के.आर.वी. राव ने औपनिवेशिक राष्ट्रीय आय अनुमान लगाए (राव का अनुमान सर्वाधिक सटीक माना गया)। (3) कृषि के वाणिज्यीकरण (नील, कपास, पटसन) से खाद्यान्न के बजाय नकदी फसलें बढ़ीं जिससे भयानक अकाल (जैसे 1943 बंगाल अकाल) आए। (4) रेलवे ने लंबी दूरी के बाजार तो जोड़े पर इसके लाभ भारत की ग्रामीण गरीबी कम न कर सके। तुलनात्मक सारणी के अनुसार: कृषि क्षेत्र — ~72% कार्यबल, अति निम्न उत्पादकता (जमींदारी प्रथा, सिंचाई व तकनीक का अभाव); औद्योगिक क्षेत्र — हस्तशिल्प नष्ट, पूँजीगत उद्योग नदारद (दोहरी औपनिवेशिक शुल्क नीति); जनसांख्यिकी — साक्षरता <16%, जीवन प्रत्याशा 32 वर्ष (गरीबी, अकाल व स्वास्थ्य सेवाओं का अभाव); विदेशी व्यापार — >50% ब्रिटेन से, निर्यात अधिशेष निष्कासित (कच्चे माल की लूट व युद्ध-प्रशासन व्यय)।",
+      "answerEn": "Before British rule, India thrived in agriculture and world-famous textiles. Colonial policies turned India into a raw-material supplier and captive market for British goods, leaving agriculture stagnant and industry weak. Core components: (1) Workforce shares: ~70–75% in agriculture, only ~10% in manufacturing and 15–20% in services. (2) V.K.R.V. Rao's colonial income estimates were deemed most rigorous alongside Dadabhai Naoroji's Drain Theory. (3) Commercialisation shifted fertile fields from foodgrains to indigo/cotton without relieving farmer debt. (4) Indian partition further disrupted raw-jute (East Pakistan) and irrigated wheat (West Punjab) supplies in 1947. Key comparison: Agriculture — ~72% workforce, stagnant yields (Zamindari exploitation & zero farm investment); Industry — Ruined handicrafts, scarce capital goods (Discriminatory tariff policies); Demographics — <16% literacy, 32-yr life expectancy (Widespread poverty, famines & epidemics); Foreign Trade — >50% with Britain; drained surplus (Raw material exports & imperial expenditure)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'स्वतंत्रता की पूर्व संध्या पर भारतीय अर्थव्यवस्था' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Indian Economy on the Eve of Independence' with examples.",
+      "answerHi": "तुलनात्मक विवरण (1947 में भारतीय अर्थव्यवस्था के प्रमुख संकेतक): कृषि क्षेत्र — ~72% कार्यबल, अति निम्न उत्पादकता (जमींदारी प्रथा, सिंचाई व तकनीक का अभाव); औद्योगिक क्षेत्र — हस्तशिल्प नष्ट, पूँजीगत उद्योग नदारद (दोहरी औपनिवेशिक शुल्क नीति); जनसांख्यिकी — साक्षरता <16%, जीवन प्रत्याशा 32 वर्ष (गरीबी, अकाल व स्वास्थ्य सेवाओं का अभाव); विदेशी व्यापार — >50% ब्रिटेन से, निर्यात अधिशेष निष्कासित (कच्चे माल की लूट व युद्ध-प्रशासन व्यय)। इसके अतिरिक्त विदेशी व्यापार व धन निष्कासन (50% से अधिक व्यापार केवल ब्रिटेन के साथ; स्वेज नहर (1869) ने एकाधिकार बढ़ाया; निर्यात अधिशेष का उपयोग ब्रिटिश प्रशासन व युद्ध व्यय में ('धन निष्कासन')) तथा औपनिवेशिक बुनियादी ढाँचा (रेलवे (1850/1853), बंदरगाह व टेलीग्राफ भारतीय कल्याण के बजाय ब्रिटिश सेना आवागमन व कच्चा माल बंदरगाह ले जाने हेतु बनाए गए) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Indian Economy Snapshot on the Eve of Independence (1947)): Agriculture — ~72% workforce, stagnant yields (Zamindari exploitation & zero farm investment); Industry — Ruined handicrafts, scarce capital goods (Discriminatory tariff policies); Demographics — <16% literacy, 32-yr life expectancy (Widespread poverty, famines & epidemics); Foreign Trade — >50% with Britain; drained surplus (Raw material exports & imperial expenditure). Furthermore, Foreign Trade & Drain (Britain held >50% trade share (intensified via 1869 Suez Canal); export surplus drained to fund colonial wars & pensions) and Colonial Infrastructure (Railways (1850/1853), ports and telegraph served British troop mobility & raw export rather than Indian industrialisation) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'स्वतंत्रता की पूर्व संध्या पर भारतीय अर्थव्यवस्था' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Indian Economy on the Eve of Independence' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) स्वतंत्रता समय भारत में साक्षरता, स्वास्थ्य व सिंचाई की भारी कमी ने नियोजित विकास (पंचवर्षीय योजनाओं) को अनिवार्य बनाया। (2) ढाका का 'मखमल' (Muslin/Malmal Khas) औपनिवेशिक हस्तशिल्प पतन का ऐतिहासिक प्रतीक था। (3) टाटा आयरन एंड स्टील कंपनी (TISCO) की स्थापना 1907 में जमशेदपुर में हुई थी। (4) जनसांख्यिकीय परिदृश्य (1947): 1921 'महान विभाजक वर्ष'; 16% से कम साक्षरता (महिला <7%), शिशु मृत्यु दर ~218 प्रति हजार व जीवन प्रत्याशा मात्र 32 वर्ष। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Severe deficits in literacy, healthcare and heavy industry forced independent India toward planned development. (2) Bengal's famed Dacca muslin illustrated both pre-colonial mastery and colonial decline. (3) TISCO (1907) stood out as India's rare indigenous heavy industrial anchor. (4) Demographic Profile (1947): 1921 Great Divide; <16% literacy (<7% female), ~218/1,000 infant mortality, ~32 years life expectancy. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'स्वतंत्रता की पूर्व संध्या पर भारतीय अर्थव्यवस्था' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Indian Economy on the Eve of Independence'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) आँकड़ा तालिका: 1947 के प्रमुख संकेतक (साक्षरता <16%, IMR 218, जीवन प्रत्याशा 32 वर्ष, कृषि श्रम 72%) 1-अंक MCQ हेतु कंठस्थ करें। (2) विश्लेषण प्रश्न: 'भारत के ब्रिटिश रेलवे व बंदरगाह विकास के वास्तविक उद्देश्य क्या थे?' — 4 बिंदु लिखें। (3) अभ्यास: 'निर्यात अधिशेष होते हुए भी भारत की अर्थव्यवस्था गरीब क्यों बनी रही?' (धन निष्कासन सिद्धांत)। (4) परीक्षा टिप: वी.के.आर.वी. राव, 1921 (महान विभाजक वर्ष), 1869 (स्वेज नहर) व 1907 (TISCO) तिथियाँ जरूर लिखें। मौखिकी हेतु सभी मुख्य शब्द (जमींदारी व कृषि गतिहीनता, निरुद्योगीकरण (De-industrialisation), सीमित आधुनिक उद्योग) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Fact drill: Memorise 1947 figures — Literacy <16%, IMR ~218, Life Expectancy 32 yrs, Agri share 70–75%. (2) Analysis: Explain why railways served colonial trade and military control rather than Indian industry. (3) Question: Why did export surplus fail to enrich India? (Colonial administration & war drain). (4) Exam tip: Mention TISCO (1907), Suez Canal (1869), Great Divide (1921) and V.K.R.V. Rao. Keep core terms (Agrarian Stagnation, De-industrialisation, Limited Modern Industry) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'स्वतंत्रता की पूर्व संध्या पर भारतीय अर्थव्यवस्था' के अंतर्गत किसका अर्थ \"स्थायी बंदोबस्त जैसी भू-राजस्व प्रणालियों (लगान शोषण), सिंचाई अभाव व नकदी फसलों के दबाव (कृषि का वाणिज्यीकरण) से निम्न उत्पादकता\" है?",
+      "questionEn": "Under 'Indian Economy on the Eve of Independence', which concept means \"Zamindari revenue extraction, zero farm investment, fragmented land and forced cash cropping\"?",
+      "optionsHi": [
+        "निरुद्योगीकरण (De-industrialisation)",
+        "सीमित आधुनिक उद्योग",
+        "विदेशी व्यापार व धन निष्कासन",
+        "जमींदारी व कृषि गतिहीनता"
+      ],
+      "optionsEn": [
+        "De-industrialisation",
+        "Limited Modern Industry",
+        "Foreign Trade & Drain",
+        "Agrarian Stagnation"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "जमींदारी व कृषि गतिहीनता: स्थायी बंदोबस्त जैसी भू-राजस्व प्रणालियों (लगान शोषण), सिंचाई अभाव व नकदी फसलों के दबाव (कृषि का वाणिज्यीकरण) से निम्न उत्पादकता।",
+      "explanationEn": "Agrarian Stagnation: Zamindari revenue extraction, zero farm investment, fragmented land and forced cash cropping."
+    },
+    {
+      "id": 2,
+      "questionHi": "'स्वतंत्रता की पूर्व संध्या पर भारतीय अर्थव्यवस्था' के अंतर्गत किसका अर्थ \"ब्रिटेन से सस्ते मशीन-निर्मित माल का मुक्त आयात व भारतीय हस्तशिल्प निर्यात पर भारी शुल्क — करोड़ों कारीगर बेरोजगार होकर कृषि पर बोझ बने\" है?",
+      "questionEn": "Under 'Indian Economy on the Eve of Independence', which concept means \"Two-fold colonial policy ruined handicrafts: duty-free British imports vs heavy tariffs on Indian textiles\"?",
+      "optionsHi": [
+        "निरुद्योगीकरण (De-industrialisation)",
+        "सीमित आधुनिक उद्योग",
+        "विदेशी व्यापार व धन निष्कासन",
+        "जनसांख्यिकीय परिदृश्य (1947)"
+      ],
+      "optionsEn": [
+        "De-industrialisation",
+        "Limited Modern Industry",
+        "Foreign Trade & Drain",
+        "Demographic Profile (1947)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "निरुद्योगीकरण (De-industrialisation): ब्रिटेन से सस्ते मशीन-निर्मित माल का मुक्त आयात व भारतीय हस्तशिल्प निर्यात पर भारी शुल्क — करोड़ों कारीगर बेरोजगार होकर कृषि पर बोझ बने।",
+      "explanationEn": "De-industrialisation: Two-fold colonial policy ruined handicrafts: duty-free British imports vs heavy tariffs on Indian textiles."
+    },
+    {
+      "id": 3,
+      "questionHi": "'स्वतंत्रता की पूर्व संध्या पर भारतीय अर्थव्यवस्था' के अंतर्गत किसका अर्थ \"19वीं सदी अंत में कपास-जूट मिलें व 1907 में जमशेदपुर में TISCO; पर भारी/पूँजीगत वस्तु उद्योगों का नितांत अभाव\" है?",
+      "questionEn": "Under 'Indian Economy on the Eve of Independence', which concept means \"Early cotton (Maharashtra) & jute (Bengal) mills plus TISCO (1907), yet virtually no capital-goods sector\"?",
+      "optionsHi": [
+        "विदेशी व्यापार व धन निष्कासन",
+        "सीमित आधुनिक उद्योग",
+        "जनसांख्यिकीय परिदृश्य (1947)",
+        "औपनिवेशिक बुनियादी ढाँचा"
+      ],
+      "optionsEn": [
+        "Foreign Trade & Drain",
+        "Limited Modern Industry",
+        "Demographic Profile (1947)",
+        "Colonial Infrastructure"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सीमित आधुनिक उद्योग: 19वीं सदी अंत में कपास-जूट मिलें व 1907 में जमशेदपुर में TISCO; पर भारी/पूँजीगत वस्तु उद्योगों का नितांत अभाव।",
+      "explanationEn": "Limited Modern Industry: Early cotton (Maharashtra) & jute (Bengal) mills plus TISCO (1907), yet virtually no capital-goods sector."
+    },
+    {
+      "id": 4,
+      "questionHi": "'स्वतंत्रता की पूर्व संध्या पर भारतीय अर्थव्यवस्था' के अंतर्गत किसका अर्थ \"50% से अधिक व्यापार केवल ब्रिटेन के साथ; स्वेज नहर (1869) ने एकाधिकार बढ़ाया; निर्यात अधिशेष का उपयोग ब्रिटिश प्रशासन व युद्ध व्यय में ('धन निष्कासन')\" है?",
+      "questionEn": "Under 'Indian Economy on the Eve of Independence', which concept means \"Britain held >50% trade share (intensified via 1869 Suez Canal); export surplus drained to fund colonial wars & pensions\"?",
+      "optionsHi": [
+        "जनसांख्यिकीय परिदृश्य (1947)",
+        "औपनिवेशिक बुनियादी ढाँचा",
+        "विदेशी व्यापार व धन निष्कासन",
+        "जमींदारी व कृषि गतिहीनता"
+      ],
+      "optionsEn": [
+        "Demographic Profile (1947)",
+        "Colonial Infrastructure",
+        "Foreign Trade & Drain",
+        "Agrarian Stagnation"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "विदेशी व्यापार व धन निष्कासन: 50% से अधिक व्यापार केवल ब्रिटेन के साथ; स्वेज नहर (1869) ने एकाधिकार बढ़ाया; निर्यात अधिशेष का उपयोग ब्रिटिश प्रशासन व युद्ध व्यय में ('धन निष्कासन')।",
+      "explanationEn": "Foreign Trade & Drain: Britain held >50% trade share (intensified via 1869 Suez Canal); export surplus drained to fund colonial wars & pensions."
+    },
+    {
+      "id": 5,
+      "questionHi": "'स्वतंत्रता की पूर्व संध्या पर भारतीय अर्थव्यवस्था' के अंतर्गत किसका अर्थ \"1921 'महान विभाजक वर्ष'; 16% से कम साक्षरता (महिला <7%), शिशु मृत्यु दर ~218 प्रति हजार व जीवन प्रत्याशा मात्र 32 वर्ष\" है?",
+      "questionEn": "Under 'Indian Economy on the Eve of Independence', which concept means \"1921 Great Divide; <16% literacy (<7% female), ~218/1,000 infant mortality, ~32 years life expectancy\"?",
+      "optionsHi": [
+        "औपनिवेशिक बुनियादी ढाँचा",
+        "जमींदारी व कृषि गतिहीनता",
+        "निरुद्योगीकरण (De-industrialisation)",
+        "जनसांख्यिकीय परिदृश्य (1947)"
+      ],
+      "optionsEn": [
+        "Colonial Infrastructure",
+        "Agrarian Stagnation",
+        "De-industrialisation",
+        "Demographic Profile (1947)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "जनसांख्यिकीय परिदृश्य (1947): 1921 'महान विभाजक वर्ष'; 16% से कम साक्षरता (महिला <7%), शिशु मृत्यु दर ~218 प्रति हजार व जीवन प्रत्याशा मात्र 32 वर्ष।",
+      "explanationEn": "Demographic Profile (1947): 1921 Great Divide; <16% literacy (<7% female), ~218/1,000 infant mortality, ~32 years life expectancy."
+    },
+    {
+      "id": 6,
+      "questionHi": "'स्वतंत्रता की पूर्व संध्या पर भारतीय अर्थव्यवस्था' के अंतर्गत किसका अर्थ \"रेलवे (1850/1853), बंदरगाह व टेलीग्राफ भारतीय कल्याण के बजाय ब्रिटिश सेना आवागमन व कच्चा माल बंदरगाह ले जाने हेतु बनाए गए\" है?",
+      "questionEn": "Under 'Indian Economy on the Eve of Independence', which concept means \"Railways (1850/1853), ports and telegraph served British troop mobility & raw export rather than Indian industrialisation\"?",
+      "optionsHi": [
+        "औपनिवेशिक बुनियादी ढाँचा",
+        "जमींदारी व कृषि गतिहीनता",
+        "निरुद्योगीकरण (De-industrialisation)",
+        "सीमित आधुनिक उद्योग"
+      ],
+      "optionsEn": [
+        "Colonial Infrastructure",
+        "Agrarian Stagnation",
+        "De-industrialisation",
+        "Limited Modern Industry"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "औपनिवेशिक बुनियादी ढाँचा: रेलवे (1850/1853), बंदरगाह व टेलीग्राफ भारतीय कल्याण के बजाय ब्रिटिश सेना आवागमन व कच्चा माल बंदरगाह ले जाने हेतु बनाए गए।",
+      "explanationEn": "Colonial Infrastructure: Railways (1850/1853), ports and telegraph served British troop mobility & raw export rather than Indian industrialisation."
+    },
+    {
+      "id": 7,
+      "questionHi": "'जमींदारी व कृषि गतिहीनता' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Agrarian Stagnation'?",
+      "optionsHi": [
+        "ब्रिटेन से सस्ते मशीन-निर्मित माल का मुक्त आयात व भारतीय हस्तशिल्प निर्यात पर भारी शुल्क — करोड़ों कारीगर बेरोजगार होकर कृषि पर बोझ बने",
+        "स्थायी बंदोबस्त जैसी भू-राजस्व प्रणालियों (लगान शोषण), सिंचाई अभाव व नकदी फसलों के दबाव (कृषि का वाणिज्यीकरण) से निम्न उत्पादकता",
+        "19वीं सदी अंत में कपास-जूट मिलें व 1907 में जमशेदपुर में TISCO; पर भारी/पूँजीगत वस्तु उद्योगों का नितांत अभाव",
+        "50% से अधिक व्यापार केवल ब्रिटेन के साथ; स्वेज नहर (1869) ने एकाधिकार बढ़ाया; निर्यात अधिशेष का उपयोग ब्रिटिश प्रशासन व युद्ध व्यय में ('धन निष्कासन')"
+      ],
+      "optionsEn": [
+        "Two-fold colonial policy ruined handicrafts: duty-free British imports vs heavy tariffs on Indian textiles",
+        "Zamindari revenue extraction, zero farm investment, fragmented land and forced cash cropping",
+        "Early cotton (Maharashtra) & jute (Bengal) mills plus TISCO (1907), yet virtually no capital-goods sector",
+        "Britain held >50% trade share (intensified via 1869 Suez Canal); export surplus drained to fund colonial wars & pensions"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: जमींदारी व कृषि गतिहीनता का तात्पर्य स्थायी बंदोबस्त जैसी भू-राजस्व प्रणालियों (लगान शोषण), सिंचाई अभाव व नकदी फसलों के दबाव (कृषि का वाणिज्यीकरण) से निम्न उत्पादकता है।",
+      "explanationEn": "Correct: Agrarian Stagnation means Zamindari revenue extraction, zero farm investment, fragmented land and forced cash cropping."
+    },
+    {
+      "id": 8,
+      "questionHi": "'निरुद्योगीकरण (De-industrialisation)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'De-industrialisation'?",
+      "optionsHi": [
+        "19वीं सदी अंत में कपास-जूट मिलें व 1907 में जमशेदपुर में TISCO; पर भारी/पूँजीगत वस्तु उद्योगों का नितांत अभाव",
+        "50% से अधिक व्यापार केवल ब्रिटेन के साथ; स्वेज नहर (1869) ने एकाधिकार बढ़ाया; निर्यात अधिशेष का उपयोग ब्रिटिश प्रशासन व युद्ध व्यय में ('धन निष्कासन')",
+        "ब्रिटेन से सस्ते मशीन-निर्मित माल का मुक्त आयात व भारतीय हस्तशिल्प निर्यात पर भारी शुल्क — करोड़ों कारीगर बेरोजगार होकर कृषि पर बोझ बने",
+        "1921 'महान विभाजक वर्ष'; 16% से कम साक्षरता (महिला <7%), शिशु मृत्यु दर ~218 प्रति हजार व जीवन प्रत्याशा मात्र 32 वर्ष"
+      ],
+      "optionsEn": [
+        "Early cotton (Maharashtra) & jute (Bengal) mills plus TISCO (1907), yet virtually no capital-goods sector",
+        "Britain held >50% trade share (intensified via 1869 Suez Canal); export surplus drained to fund colonial wars & pensions",
+        "Two-fold colonial policy ruined handicrafts: duty-free British imports vs heavy tariffs on Indian textiles",
+        "1921 Great Divide; <16% literacy (<7% female), ~218/1,000 infant mortality, ~32 years life expectancy"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: निरुद्योगीकरण (De-industrialisation) का तात्पर्य ब्रिटेन से सस्ते मशीन-निर्मित माल का मुक्त आयात व भारतीय हस्तशिल्प निर्यात पर भारी शुल्क — करोड़ों कारीगर बेरोजगार होकर कृषि पर बोझ बने है।",
+      "explanationEn": "Correct: De-industrialisation means Two-fold colonial policy ruined handicrafts: duty-free British imports vs heavy tariffs on Indian textiles."
+    },
+    {
+      "id": 9,
+      "questionHi": "'सीमित आधुनिक उद्योग' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Limited Modern Industry'?",
+      "optionsHi": [
+        "50% से अधिक व्यापार केवल ब्रिटेन के साथ; स्वेज नहर (1869) ने एकाधिकार बढ़ाया; निर्यात अधिशेष का उपयोग ब्रिटिश प्रशासन व युद्ध व्यय में ('धन निष्कासन')",
+        "1921 'महान विभाजक वर्ष'; 16% से कम साक्षरता (महिला <7%), शिशु मृत्यु दर ~218 प्रति हजार व जीवन प्रत्याशा मात्र 32 वर्ष",
+        "रेलवे (1850/1853), बंदरगाह व टेलीग्राफ भारतीय कल्याण के बजाय ब्रिटिश सेना आवागमन व कच्चा माल बंदरगाह ले जाने हेतु बनाए गए",
+        "19वीं सदी अंत में कपास-जूट मिलें व 1907 में जमशेदपुर में TISCO; पर भारी/पूँजीगत वस्तु उद्योगों का नितांत अभाव"
+      ],
+      "optionsEn": [
+        "Britain held >50% trade share (intensified via 1869 Suez Canal); export surplus drained to fund colonial wars & pensions",
+        "1921 Great Divide; <16% literacy (<7% female), ~218/1,000 infant mortality, ~32 years life expectancy",
+        "Railways (1850/1853), ports and telegraph served British troop mobility & raw export rather than Indian industrialisation",
+        "Early cotton (Maharashtra) & jute (Bengal) mills plus TISCO (1907), yet virtually no capital-goods sector"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: सीमित आधुनिक उद्योग का तात्पर्य 19वीं सदी अंत में कपास-जूट मिलें व 1907 में जमशेदपुर में TISCO; पर भारी/पूँजीगत वस्तु उद्योगों का नितांत अभाव है।",
+      "explanationEn": "Correct: Limited Modern Industry means Early cotton (Maharashtra) & jute (Bengal) mills plus TISCO (1907), yet virtually no capital-goods sector."
+    },
+    {
+      "id": 10,
+      "questionHi": "'विदेशी व्यापार व धन निष्कासन' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Foreign Trade & Drain'?",
+      "optionsHi": [
+        "50% से अधिक व्यापार केवल ब्रिटेन के साथ; स्वेज नहर (1869) ने एकाधिकार बढ़ाया; निर्यात अधिशेष का उपयोग ब्रिटिश प्रशासन व युद्ध व्यय में ('धन निष्कासन')",
+        "1921 'महान विभाजक वर्ष'; 16% से कम साक्षरता (महिला <7%), शिशु मृत्यु दर ~218 प्रति हजार व जीवन प्रत्याशा मात्र 32 वर्ष",
+        "रेलवे (1850/1853), बंदरगाह व टेलीग्राफ भारतीय कल्याण के बजाय ब्रिटिश सेना आवागमन व कच्चा माल बंदरगाह ले जाने हेतु बनाए गए",
+        "स्थायी बंदोबस्त जैसी भू-राजस्व प्रणालियों (लगान शोषण), सिंचाई अभाव व नकदी फसलों के दबाव (कृषि का वाणिज्यीकरण) से निम्न उत्पादकता"
+      ],
+      "optionsEn": [
+        "Britain held >50% trade share (intensified via 1869 Suez Canal); export surplus drained to fund colonial wars & pensions",
+        "1921 Great Divide; <16% literacy (<7% female), ~218/1,000 infant mortality, ~32 years life expectancy",
+        "Railways (1850/1853), ports and telegraph served British troop mobility & raw export rather than Indian industrialisation",
+        "Zamindari revenue extraction, zero farm investment, fragmented land and forced cash cropping"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: विदेशी व्यापार व धन निष्कासन का तात्पर्य 50% से अधिक व्यापार केवल ब्रिटेन के साथ; स्वेज नहर (1869) ने एकाधिकार बढ़ाया; निर्यात अधिशेष का उपयोग ब्रिटिश प्रशासन व युद्ध व्यय में ('धन निष्कासन') है।",
+      "explanationEn": "Correct: Foreign Trade & Drain means Britain held >50% trade share (intensified via 1869 Suez Canal); export surplus drained to fund colonial wars & pensions."
+    },
+    {
+      "id": 11,
+      "questionHi": "'जनसांख्यिकीय परिदृश्य (1947)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Demographic Profile (1947)'?",
+      "optionsHi": [
+        "रेलवे (1850/1853), बंदरगाह व टेलीग्राफ भारतीय कल्याण के बजाय ब्रिटिश सेना आवागमन व कच्चा माल बंदरगाह ले जाने हेतु बनाए गए",
+        "1921 'महान विभाजक वर्ष'; 16% से कम साक्षरता (महिला <7%), शिशु मृत्यु दर ~218 प्रति हजार व जीवन प्रत्याशा मात्र 32 वर्ष",
+        "स्थायी बंदोबस्त जैसी भू-राजस्व प्रणालियों (लगान शोषण), सिंचाई अभाव व नकदी फसलों के दबाव (कृषि का वाणिज्यीकरण) से निम्न उत्पादकता",
+        "ब्रिटेन से सस्ते मशीन-निर्मित माल का मुक्त आयात व भारतीय हस्तशिल्प निर्यात पर भारी शुल्क — करोड़ों कारीगर बेरोजगार होकर कृषि पर बोझ बने"
+      ],
+      "optionsEn": [
+        "Railways (1850/1853), ports and telegraph served British troop mobility & raw export rather than Indian industrialisation",
+        "1921 Great Divide; <16% literacy (<7% female), ~218/1,000 infant mortality, ~32 years life expectancy",
+        "Zamindari revenue extraction, zero farm investment, fragmented land and forced cash cropping",
+        "Two-fold colonial policy ruined handicrafts: duty-free British imports vs heavy tariffs on Indian textiles"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: जनसांख्यिकीय परिदृश्य (1947) का तात्पर्य 1921 'महान विभाजक वर्ष'; 16% से कम साक्षरता (महिला <7%), शिशु मृत्यु दर ~218 प्रति हजार व जीवन प्रत्याशा मात्र 32 वर्ष है।",
+      "explanationEn": "Correct: Demographic Profile (1947) means 1921 Great Divide; <16% literacy (<7% female), ~218/1,000 infant mortality, ~32 years life expectancy."
+    },
+    {
+      "id": 12,
+      "questionHi": "'स्वतंत्रता की पूर्व संध्या पर भारतीय अर्थव्यवस्था' की मुख्य सारणी के अनुसार \"~72% कार्यबल, अति निम्न उत्पादकता — जमींदारी प्रथा, सिंचाई व तकनीक का अभाव\" किससे जुड़ा है?",
+      "questionEn": "According to 'Indian Economy on the Eve of Independence' summary, which matches \"~72% workforce, stagnant yields — Zamindari exploitation & zero farm investment\"?",
+      "optionsHi": [
+        "औद्योगिक क्षेत्र",
+        "जनसांख्यिकी",
+        "विदेशी व्यापार",
+        "कृषि क्षेत्र"
+      ],
+      "optionsEn": [
+        "Industry",
+        "Demographics",
+        "Foreign Trade",
+        "Agriculture"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार कृषि क्षेत्र की विशेषता '~72% कार्यबल, अति निम्न उत्पादकता' (जमींदारी प्रथा, सिंचाई व तकनीक का अभाव) है।",
+      "explanationEn": "From the table, Agriculture corresponds to '~72% workforce, stagnant yields' (Zamindari exploitation & zero farm investment)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'स्वतंत्रता की पूर्व संध्या पर भारतीय अर्थव्यवस्था' की मुख्य सारणी के अनुसार \"हस्तशिल्प नष्ट, पूँजीगत उद्योग नदारद — दोहरी औपनिवेशिक शुल्क नीति\" किससे जुड़ा है?",
+      "questionEn": "According to 'Indian Economy on the Eve of Independence' summary, which matches \"Ruined handicrafts, scarce capital goods — Discriminatory tariff policies\"?",
+      "optionsHi": [
+        "औद्योगिक क्षेत्र",
+        "जनसांख्यिकी",
+        "विदेशी व्यापार",
+        "कृषि क्षेत्र"
+      ],
+      "optionsEn": [
+        "Industry",
+        "Demographics",
+        "Foreign Trade",
+        "Agriculture"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार औद्योगिक क्षेत्र की विशेषता 'हस्तशिल्प नष्ट, पूँजीगत उद्योग नदारद' (दोहरी औपनिवेशिक शुल्क नीति) है।",
+      "explanationEn": "From the table, Industry corresponds to 'Ruined handicrafts, scarce capital goods' (Discriminatory tariff policies)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'स्वतंत्रता की पूर्व संध्या पर भारतीय अर्थव्यवस्था' की मुख्य सारणी के अनुसार \"साक्षरता <16%, जीवन प्रत्याशा 32 वर्ष — गरीबी, अकाल व स्वास्थ्य सेवाओं का अभाव\" किससे जुड़ा है?",
+      "questionEn": "According to 'Indian Economy on the Eve of Independence' summary, which matches \"<16% literacy, 32-yr life expectancy — Widespread poverty, famines & epidemics\"?",
+      "optionsHi": [
+        "विदेशी व्यापार",
+        "जनसांख्यिकी",
+        "कृषि क्षेत्र",
+        "औद्योगिक क्षेत्र"
+      ],
+      "optionsEn": [
+        "Foreign Trade",
+        "Demographics",
+        "Agriculture",
+        "Industry"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार जनसांख्यिकी की विशेषता 'साक्षरता <16%, जीवन प्रत्याशा 32 वर्ष' (गरीबी, अकाल व स्वास्थ्य सेवाओं का अभाव) है।",
+      "explanationEn": "From the table, Demographics corresponds to '<16% literacy, 32-yr life expectancy' (Widespread poverty, famines & epidemics)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'स्वतंत्रता की पूर्व संध्या पर भारतीय अर्थव्यवस्था' की मुख्य सारणी के अनुसार \">50% ब्रिटेन से, निर्यात अधिशेष निष्कासित — कच्चे माल की लूट व युद्ध-प्रशासन व्यय\" किससे जुड़ा है?",
+      "questionEn": "According to 'Indian Economy on the Eve of Independence' summary, which matches \">50% with Britain; drained surplus — Raw material exports & imperial expenditure\"?",
+      "optionsHi": [
+        "कृषि क्षेत्र",
+        "औद्योगिक क्षेत्र",
+        "विदेशी व्यापार",
+        "जनसांख्यिकी"
+      ],
+      "optionsEn": [
+        "Agriculture",
+        "Industry",
+        "Foreign Trade",
+        "Demographics"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार विदेशी व्यापार की विशेषता '>50% ब्रिटेन से, निर्यात अधिशेष निष्कासित' (कच्चे माल की लूट व युद्ध-प्रशासन व्यय) है।",
+      "explanationEn": "From the table, Foreign Trade corresponds to '>50% with Britain; drained surplus' (Raw material exports & imperial expenditure)."
+    }
+  ]
+}

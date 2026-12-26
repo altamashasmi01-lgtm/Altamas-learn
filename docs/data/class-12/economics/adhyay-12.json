@@ -1,0 +1,596 @@
+{
+  "classNumber": 12,
+  "subjectKey": "economics",
+  "adhyayNumber": 12,
+  "labelHi": "अध्याय 12",
+  "labelEn": "Chapter 12",
+  "bookHi": "भारतीय अर्थव्यवस्था का विकास",
+  "bookEn": "Indian Economic Development",
+  "sectionHi": "अध्याय 6 (विकास)",
+  "sectionEn": "IED Ch 6",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "रोजगार — संवृद्धि, अनौपचारिकीकरण एवं अन्य मुद्दे",
+  "titleEn": "Employment — Growth, Informalisation and Other Issues",
+  "subtitleHi": "श्रमिक-जनसंख्या अनुपात, नियमित-दिहाड़ी-स्वनियोजित, रोजगारहीन संवृद्धि व अनौपचारिकीकरण",
+  "subtitleEn": "Worker-population ratio, job categories, jobless growth, casualisation & informalisation",
+  "summaryHi": "रोजगार व्यक्ति को आजीविका व आत्मसम्मान देता है। भारत में स्वनियोजित (~52%), अनियमित दिहाड़ी मजदूर (~25%) व नियमित वेतनभोगी (~23%) तीन वर्ग हैं; 'अनौपचारिकीकरण' व 'रोजगारहीन संवृद्धि' प्रमुख चुनौतियाँ हैं।",
+  "summaryEn": "Employment provides livelihood and dignity. Indian workers span Self-Employed (~52%), Casual Wage Labourers (~25%) and Regular Salaried (~23%), facing major challenges of Jobless Growth, Casualisation and Informalisation.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "श्रमिक-जनसंख्या अनुपात (WPR)",
+      "termEn": "Worker-Population Ratio",
+      "meaningHi": "सूत्र: (कुल श्रमिक / कुल जनसंख्या) × 100 — ग्रामीण क्षेत्रों में गरीबी/शीघ्र कार्य प्रवेश के कारण शहरी से अधिक WPR दिखता है",
+      "meaningEn": "WPR = (Total Workers ÷ Total Population) × 100 — higher in rural areas due to economic necessity"
+    },
+    {
+      "termHi": "रोजगार की 3 श्रेणियाँ",
+      "termEn": "3 Employment Status Groups",
+      "meaningHi": "स्वनियोजित (स्वयं का खेत/दुकान — सर्वाधिक ~52%), नियमित वेतनभोगी (स्थायी वेतन व सामाजिक सुरक्षा ~23%), अनियमित दिहाड़ी मजदूर (~25%)",
+      "meaningEn": "Self-Employed (~52% dominant), Regular Salaried (~23%, concentrated in cities), Casual Wage Labourers (~25%)"
+    },
+    {
+      "termHi": "रोजगारहीन संवृद्धि (Jobless Growth)",
+      "termEn": "Jobless Growth",
+      "meaningHi": "ऐसी स्थिति जहाँ GDP में तो तेजी से वृद्धि हो पर उसके अनुपात में पर्याप्त नए रोजगार सृजित न हों (पूंजी/तकनीक-गहन वृद्धि के कारण)",
+      "meaningEn": "Situation where GDP grows rapidly without proportional expansion in formal job opportunities"
+    },
+    {
+      "termHi": "अनौपचारिकीकरण (Informalisation)",
+      "termEn": "Informalisation of Workforce",
+      "meaningHi": "संगठित/औपचारिक क्षेत्र (≥10 श्रमिक, पेंशन-पीएफ-सुरक्षा) की हिस्सेदारी घटकर 90%+ श्रमिकों का अनौपचारिक क्षेत्र (कोई सामाजिक सुरक्षा नहीं) में जाना",
+      "meaningEn": "Rising workforce share (<10-worker firms) lacking PF, paid leave or job security (~90%+ informal)"
+    },
+    {
+      "termHi": "नियतीकरण (Casualisation)",
+      "termEn": "Casualisation of Workforce",
+      "meaningHi": "स्वनियोजित या स्थायी श्रमिकों का क्रमशः अस्थायी दिहाड़ी मजदूरी की ओर खिसकना (विशेषकर भूमिहीन ग्रामीण श्रमिक)",
+      "meaningEn": "Gradual shift of self-employed/regular workers into irregular casual daily-wage work"
+    },
+    {
+      "termHi": "बेरोजगारी के प्रकार",
+      "termEn": "Types of Unemployment",
+      "meaningHi": "प्रच्छन्न/छिपी बेरोजगारी (कृषि में आवश्यकता से अधिक श्रमिक, MP=0), मौसमी बेरोजगारी (फसल ऑफ-सीजन) व खुली बेरोजगारी",
+      "meaningEn": "Disguised (marginal productivity = 0 on crowded farms), Seasonal (off-harvest slack) & Open unemployment"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "रोजगार व्यक्ति को आजीविका व आत्मसम्मान देता है। भारत में स्वनियोजित (~52%), अनियमित दिहाड़ी मजदूर (~25%) व नियमित वेतनभोगी (~23%) तीन वर्ग हैं; 'अनौपचारिकीकरण' व 'रोजगारहीन संवृद्धि' प्रमुख चुनौतियाँ हैं।",
+        "पुस्तक संदर्भ: 'भारतीय अर्थव्यवस्था का विकास' (अध्याय 6 (विकास)) के अंतर्गत 'रोजगार — संवृद्धि, अनौपचारिकीकरण एवं अन्य मुद्दे' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: श्रमिक-जनसंख्या अनुपात (WPR) — सूत्र: (कुल श्रमिक / कुल जनसंख्या) × 100 — ग्रामीण क्षेत्रों में गरीबी/शीघ्र कार्य प्रवेश के कारण शहरी से अधिक WPR दिखता है।",
+        "पूरक सिद्धांत: रोजगार की 3 श्रेणियाँ — स्वनियोजित (स्वयं का खेत/दुकान — सर्वाधिक ~52%), नियमित वेतनभोगी (स्थायी वेतन व सामाजिक सुरक्षा ~23%), अनियमित दिहाड़ी मजदूर (~25%)।"
+      ],
+      "pointsEn": [
+        "Employment provides livelihood and dignity. Indian workers span Self-Employed (~52%), Casual Wage Labourers (~25%) and Regular Salaried (~23%), facing major challenges of Jobless Growth, Casualisation and Informalisation.",
+        "Textbook context: Within 'Indian Economic Development' (IED Ch 6), 'Employment — Growth, Informalisation and Other Issues' builds foundational mastery.",
+        "Core concept: Worker-Population Ratio — WPR = (Total Workers ÷ Total Population) × 100 — higher in rural areas due to economic necessity.",
+        "Supporting idea: 3 Employment Status Groups — Self-Employed (~52% dominant), Regular Salaried (~23%, concentrated in cities), Casual Wage Labourers (~25%)."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "महिला श्रमिक अनुपात ग्रामीण क्षेत्रों में शहरी क्षेत्रों की अपेक्षा अधिक है क्योंकि परिवार की कम आय महिलाओं को खेत/मजदूरी में काम करने को बाध्य करती है; साथ ही घरेलू अवैतनिक कार्य की गिनती नहीं हो पाती।",
+        "प्राथमिक (कृषि) क्षेत्र में अभी भी ~44–45% श्रमिक हैं जबकि GDP में इसका योगदान ~17–18% है — जो निम्न श्रम उत्पादकता दर्शाता है।",
+        "अंतर्राष्ट्रीय श्रम संगठन (ILO) के प्रयासों से अनौपचारिक क्षेत्र को सामाजिक सुरक्षा (बीमा, पेंशन, मातृत्व लाभ) से जोड़ने की पहल की जा रही है।",
+        "मनरेगा (MGNREGA 2005) ग्रामीण परिवारों को वर्ष में 100 दिन का गारंटीशुदा अकुशल रोजगार प्रदान करता है।"
+      ],
+      "pointsEn": [
+        "Rural female WPR exceeds urban due to household poverty and farm work; unpaid care work goes uncounted.",
+        "Primary sector still holds ~45% of Indian workers yet generates under a fifth of GDP.",
+        "ILO promotes social protection (health insurance, pensions, maternity cover) for informal gig and casual workers.",
+        "MGNREGA (2005) guarantees 100 days of rural wage employment per household annually."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "शहरों में शिक्षित युवाओं में खुली बेरोजगारी और गाँवों में प्रच्छन्न व मौसमी बेरोजगारी प्रमुख समस्याएँ हैं।",
+        "आकस्मिक/अनुबंध (Contract/Gig) श्रमिकों की बढ़ती संख्या औपचारिक कारखानों में भी असुरक्षा बढ़ा रही है।",
+        "लघु एवं मध्यम उद्योगों (MSMEs) और कौशल प्रशिक्षण को बढ़ावा देकर ही रोजगारपरक संवृद्धि संभव है।",
+        "आँकड़ा स्रोत: जनगणना, NSO (PLFS आवधिक श्रम बल सर्वेक्षण) व रोजगार कार्यालय पंजीकरण।",
+        "सारणी त्वरित बिंदु: श्रमिक आकार — ≥10 भाड़े के श्रमिक वाले प्रतिष्ठान (<10 श्रमिक व स्वनियोजित/दिहाड़ी); सामाजिक सुरक्षा — PF, ग्रेच्युटी, पेंशन व सवेतन अवकाश (कोई वैधानिक सुरक्षा या पेंशन नहीं); श्रमिक अधिकार — ट्रेड यूनियन व श्रम कानून संरक्षण (असंगठित, कम व अनिश्चित मजदूरी); भारत में हिस्सा — लगभग 6–10% कुल कार्यबल (लगभग 90%+ कुल कार्यबल)।"
+      ],
+      "pointsEn": [
+        "Educated urban youth face open unemployment while crowded farms hide disguised unemployment.",
+        "Contractualisation within large firms drives informalisation despite rising corporate output.",
+        "MSME credit, rural non-farm hubs and skilling align GDP growth with mass job creation.",
+        "Official job trackers: Census, PLFS (NSO) and Employment Exchanges.",
+        "Quick table highlight: Firm Size — Establishments hiring ≥10 workers (Firms with <10 workers, gig & own-account); Social Security — PF, pension, paid leave & medical (No PF, pension or job tenure protection); Labour Rights — Trade unions & legal safeguards (Weak bargaining power & irregular income); Workforce Share — ~6–10% of total Indian workforce (~90%+ of total Indian workforce)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "श्रमिक-जनसंख्या अनुपात (WPR) — सूत्र: (कुल श्रमिक / कुल जनसंख्या) × 100 — ग्रामीण क्षेत्रों में गरीबी/शीघ्र कार्य प्रवेश के कारण शहरी से अधिक WPR दिखता है।",
+        "रोजगार की 3 श्रेणियाँ — स्वनियोजित (स्वयं का खेत/दुकान — सर्वाधिक ~52%), नियमित वेतनभोगी (स्थायी वेतन व सामाजिक सुरक्षा ~23%), अनियमित दिहाड़ी मजदूर (~25%)।",
+        "रोजगारहीन संवृद्धि (Jobless Growth) — ऐसी स्थिति जहाँ GDP में तो तेजी से वृद्धि हो पर उसके अनुपात में पर्याप्त नए रोजगार सृजित न हों (पूंजी/तकनीक-गहन वृद्धि के कारण)।",
+        "अनौपचारिकीकरण (Informalisation) — संगठित/औपचारिक क्षेत्र (≥10 श्रमिक, पेंशन-पीएफ-सुरक्षा) की हिस्सेदारी घटकर 90%+ श्रमिकों का अनौपचारिक क्षेत्र (कोई सामाजिक सुरक्षा नहीं) में जाना।",
+        "नियतीकरण (Casualisation) — स्वनियोजित या स्थायी श्रमिकों का क्रमशः अस्थायी दिहाड़ी मजदूरी की ओर खिसकना (विशेषकर भूमिहीन ग्रामीण श्रमिक)।",
+        "बेरोजगारी के प्रकार — प्रच्छन्न/छिपी बेरोजगारी (कृषि में आवश्यकता से अधिक श्रमिक, MP=0), मौसमी बेरोजगारी (फसल ऑफ-सीजन) व खुली बेरोजगारी।"
+      ],
+      "pointsEn": [
+        "Worker-Population Ratio — WPR = (Total Workers ÷ Total Population) × 100 — higher in rural areas due to economic necessity.",
+        "3 Employment Status Groups — Self-Employed (~52% dominant), Regular Salaried (~23%, concentrated in cities), Casual Wage Labourers (~25%).",
+        "Jobless Growth — Situation where GDP grows rapidly without proportional expansion in formal job opportunities.",
+        "Informalisation of Workforce — Rising workforce share (<10-worker firms) lacking PF, paid leave or job security (~90%+ informal).",
+        "Casualisation of Workforce — Gradual shift of self-employed/regular workers into irregular casual daily-wage work.",
+        "Types of Unemployment — Disguised (marginal productivity = 0 on crowded farms), Seasonal (off-harvest slack) & Open unemployment."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "तुलना तालिका: औपचारिक क्षेत्र बनाम अनौपचारिक क्षेत्र की 5 विशेषताएँ (श्रमिक संख्या, PF/पेंशन, ट्रेड यूनियन, आय स्थिरता, उदाहरण) लिखें।",
+        "विश्लेषण: 'शहरों की तुलना में ग्रामीण भारत में श्रमिक-जनसंख्या अनुपात (WPR) अधिक क्यों है?' — 3-अंक उत्तर तैयार करें।",
+        "गणना अभ्यास: यदि किसी शहर की जनसंख्या 50,000 व श्रमिक 20,000 हों, तो WPR (= 40%) निकालें।",
+        "परीक्षा टिप: 'प्रच्छन्न बेरोजगारी' और 'रोजगारहीन संवृद्धि' की परिभाषा उदाहरण सहित अवश्य याद रखें।"
+      ],
+      "pointsEn": [
+        "Contrast sheet: Formal Sector (≥10 workers, social security, unions) vs Informal Sector (no PF, irregular pay).",
+        "Analysis: Explain why rural WPR & female WPR exceed urban figures in India.",
+        "Calculation: Compute WPR = (Workers ÷ Population) × 100.",
+        "Exam tip: Distinguish Casualisation (shift toward casual wages) vs Informalisation (loss of social protection)."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "औपचारिक बनाम अनौपचारिक क्षेत्र एवं रोजगार वर्ग",
+      "titleEn": "Formal vs Informal Sector & Employment Status",
+      "headersHi": [
+        "मानदंड / श्रेणी",
+        "औपचारिक (संगठित) क्षेत्र",
+        "अनौपचारिक (असंगठित) क्षेत्र"
+      ],
+      "headersEn": [
+        "Criterion",
+        "Formal Sector",
+        "Informal Sector"
+      ],
+      "rowsHi": [
+        [
+          "श्रमिक आकार",
+          "≥10 भाड़े के श्रमिक वाले प्रतिष्ठान",
+          "<10 श्रमिक व स्वनियोजित/दिहाड़ी"
+        ],
+        [
+          "सामाजिक सुरक्षा",
+          "PF, ग्रेच्युटी, पेंशन व सवेतन अवकाश",
+          "कोई वैधानिक सुरक्षा या पेंशन नहीं"
+        ],
+        [
+          "श्रमिक अधिकार",
+          "ट्रेड यूनियन व श्रम कानून संरक्षण",
+          "असंगठित, कम व अनिश्चित मजदूरी"
+        ],
+        [
+          "भारत में हिस्सा",
+          "लगभग 6–10% कुल कार्यबल",
+          "लगभग 90%+ कुल कार्यबल"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Firm Size",
+          "Establishments hiring ≥10 workers",
+          "Firms with <10 workers, gig & own-account"
+        ],
+        [
+          "Social Security",
+          "PF, pension, paid leave & medical",
+          "No PF, pension or job tenure protection"
+        ],
+        [
+          "Labour Rights",
+          "Trade unions & legal safeguards",
+          "Weak bargaining power & irregular income"
+        ],
+        [
+          "Workforce Share",
+          "~6–10% of total Indian workforce",
+          "~90%+ of total Indian workforce"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'रोजगार — संवृद्धि, अनौपचारिकीकरण एवं अन्य मुद्दे' अध्याय के संदर्भ में 'श्रमिक-जनसंख्या अनुपात (WPR)' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Worker-Population Ratio' in the context of 'Employment — Growth, Informalisation and Other Issues'.",
+      "answerHi": "श्रमिक-जनसंख्या अनुपात (WPR): सूत्र: (कुल श्रमिक / कुल जनसंख्या) × 100 — ग्रामीण क्षेत्रों में गरीबी/शीघ्र कार्य प्रवेश के कारण शहरी से अधिक WPR दिखता है।",
+      "answerEn": "Worker-Population Ratio: WPR = (Total Workers ÷ Total Population) × 100 — higher in rural areas due to economic necessity."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'रोजगार की 3 श्रेणियाँ' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by '3 Employment Status Groups'?",
+      "answerHi": "रोजगार की 3 श्रेणियाँ: स्वनियोजित (स्वयं का खेत/दुकान — सर्वाधिक ~52%), नियमित वेतनभोगी (स्थायी वेतन व सामाजिक सुरक्षा ~23%), अनियमित दिहाड़ी मजदूर (~25%)।",
+      "answerEn": "3 Employment Status Groups: Self-Employed (~52% dominant), Regular Salaried (~23%, concentrated in cities), Casual Wage Labourers (~25%)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'रोजगार — संवृद्धि, अनौपचारिकीकरण एवं अन्य मुद्दे' में 'रोजगारहीन संवृद्धि (Jobless Growth)' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Jobless Growth' in 'Employment — Growth, Informalisation and Other Issues' in one sentence.",
+      "answerHi": "रोजगारहीन संवृद्धि (Jobless Growth) का अर्थ ऐसी स्थिति जहाँ GDP में तो तेजी से वृद्धि हो पर उसके अनुपात में पर्याप्त नए रोजगार सृजित न हों (पूंजी/तकनीक-गहन वृद्धि के कारण) है।",
+      "answerEn": "Jobless Growth refers to Situation where GDP grows rapidly without proportional expansion in formal job opportunities."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'अनौपचारिकीकरण (Informalisation)' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Informalisation of Workforce' used?",
+      "answerHi": "अनौपचारिकीकरण (Informalisation): संगठित/औपचारिक क्षेत्र (≥10 श्रमिक, पेंशन-पीएफ-सुरक्षा) की हिस्सेदारी घटकर 90%+ श्रमिकों का अनौपचारिक क्षेत्र (कोई सामाजिक सुरक्षा नहीं) में जाना।",
+      "answerEn": "Informalisation of Workforce: Rising workforce share (<10-worker firms) lacking PF, paid leave or job security (~90%+ informal)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'रोजगार — संवृद्धि, अनौपचारिकीकरण एवं अन्य मुद्दे' में 'श्रमिक-जनसंख्या अनुपात (WPR)' और 'रोजगार की 3 श्रेणियाँ' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Worker-Population Ratio' and '3 Employment Status Groups' in 'Employment — Growth, Informalisation and Other Issues'.",
+      "answerHi": "(1) श्रमिक-जनसंख्या अनुपात (WPR): सूत्र: (कुल श्रमिक / कुल जनसंख्या) × 100 — ग्रामीण क्षेत्रों में गरीबी/शीघ्र कार्य प्रवेश के कारण शहरी से अधिक WPR दिखता है। (2) रोजगार की 3 श्रेणियाँ: स्वनियोजित (स्वयं का खेत/दुकान — सर्वाधिक ~52%), नियमित वेतनभोगी (स्थायी वेतन व सामाजिक सुरक्षा ~23%), अनियमित दिहाड़ी मजदूर (~25%)। (3) महिला श्रमिक अनुपात ग्रामीण क्षेत्रों में शहरी क्षेत्रों की अपेक्षा अधिक है क्योंकि परिवार की कम आय महिलाओं को खेत/मजदूरी में काम करने को बाध्य करती है; साथ ही घरेलू अवैतनिक कार्य की गिनती नहीं हो पाती।",
+      "answerEn": "(1) Worker-Population Ratio: WPR = (Total Workers ÷ Total Population) × 100 — higher in rural areas due to economic necessity. (2) 3 Employment Status Groups: Self-Employed (~52% dominant), Regular Salaried (~23%, concentrated in cities), Casual Wage Labourers (~25%). (3) Rural female WPR exceeds urban due to household poverty and farm work; unpaid care work goes uncounted."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'रोजगारहीन संवृद्धि (Jobless Growth)' तथा 'नियतीकरण (Casualisation)' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Jobless Growth' and 'Casualisation of Workforce'.",
+      "answerHi": "(1) रोजगारहीन संवृद्धि (Jobless Growth): ऐसी स्थिति जहाँ GDP में तो तेजी से वृद्धि हो पर उसके अनुपात में पर्याप्त नए रोजगार सृजित न हों (पूंजी/तकनीक-गहन वृद्धि के कारण)। (2) नियतीकरण (Casualisation): स्वनियोजित या स्थायी श्रमिकों का क्रमशः अस्थायी दिहाड़ी मजदूरी की ओर खिसकना (विशेषकर भूमिहीन ग्रामीण श्रमिक)। (3) व्यावहारिक पक्ष: शहरों में शिक्षित युवाओं में खुली बेरोजगारी और गाँवों में प्रच्छन्न व मौसमी बेरोजगारी प्रमुख समस्याएँ हैं।",
+      "answerEn": "(1) Jobless Growth: Situation where GDP grows rapidly without proportional expansion in formal job opportunities. (2) Casualisation of Workforce: Gradual shift of self-employed/regular workers into irregular casual daily-wage work. (3) Practical relevance: Educated urban youth face open unemployment while crowded farms hide disguised unemployment."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'रोजगार — संवृद्धि, अनौपचारिकीकरण एवं अन्य मुद्दे' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Employment — Growth, Informalisation and Other Issues' in three points.",
+      "answerHi": "(1) शहरों में शिक्षित युवाओं में खुली बेरोजगारी और गाँवों में प्रच्छन्न व मौसमी बेरोजगारी प्रमुख समस्याएँ हैं। (2) आकस्मिक/अनुबंध (Contract/Gig) श्रमिकों की बढ़ती संख्या औपचारिक कारखानों में भी असुरक्षा बढ़ा रही है। (3) लघु एवं मध्यम उद्योगों (MSMEs) और कौशल प्रशिक्षण को बढ़ावा देकर ही रोजगारपरक संवृद्धि संभव है।",
+      "answerEn": "(1) Educated urban youth face open unemployment while crowded farms hide disguised unemployment. (2) Contractualisation within large firms drives informalisation despite rising corporate output. (3) MSME credit, rural non-farm hubs and skilling align GDP growth with mass job creation."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'रोजगार — संवृद्धि, अनौपचारिकीकरण एवं अन्य मुद्दे' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Employment — Growth, Informalisation and Other Issues'.",
+      "answerHi": "(1) तुलना तालिका: औपचारिक क्षेत्र बनाम अनौपचारिक क्षेत्र की 5 विशेषताएँ (श्रमिक संख्या, PF/पेंशन, ट्रेड यूनियन, आय स्थिरता, उदाहरण) लिखें। (2) विश्लेषण: 'शहरों की तुलना में ग्रामीण भारत में श्रमिक-जनसंख्या अनुपात (WPR) अधिक क्यों है?' — 3-अंक उत्तर तैयार करें। (3) गणना अभ्यास: यदि किसी शहर की जनसंख्या 50,000 व श्रमिक 20,000 हों, तो WPR (= 40%) निकालें।",
+      "answerEn": "(1) Contrast sheet: Formal Sector (≥10 workers, social security, unions) vs Informal Sector (no PF, irregular pay). (2) Analysis: Explain why rural WPR & female WPR exceed urban figures in India. (3) Calculation: Compute WPR = (Workers ÷ Population) × 100."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'रोजगार — संवृद्धि, अनौपचारिकीकरण एवं अन्य मुद्दे' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Employment — Growth, Informalisation and Other Issues'.",
+      "answerHi": "रोजगार व्यक्ति को आजीविका व आत्मसम्मान देता है। भारत में स्वनियोजित (~52%), अनियमित दिहाड़ी मजदूर (~25%) व नियमित वेतनभोगी (~23%) तीन वर्ग हैं; 'अनौपचारिकीकरण' व 'रोजगारहीन संवृद्धि' प्रमुख चुनौतियाँ हैं। मुख्य घटक: (1) महिला श्रमिक अनुपात ग्रामीण क्षेत्रों में शहरी क्षेत्रों की अपेक्षा अधिक है क्योंकि परिवार की कम आय महिलाओं को खेत/मजदूरी में काम करने को बाध्य करती है; साथ ही घरेलू अवैतनिक कार्य की गिनती नहीं हो पाती। (2) प्राथमिक (कृषि) क्षेत्र में अभी भी ~44–45% श्रमिक हैं जबकि GDP में इसका योगदान ~17–18% है — जो निम्न श्रम उत्पादकता दर्शाता है। (3) अंतर्राष्ट्रीय श्रम संगठन (ILO) के प्रयासों से अनौपचारिक क्षेत्र को सामाजिक सुरक्षा (बीमा, पेंशन, मातृत्व लाभ) से जोड़ने की पहल की जा रही है। (4) मनरेगा (MGNREGA 2005) ग्रामीण परिवारों को वर्ष में 100 दिन का गारंटीशुदा अकुशल रोजगार प्रदान करता है। तुलनात्मक सारणी के अनुसार: श्रमिक आकार — ≥10 भाड़े के श्रमिक वाले प्रतिष्ठान (<10 श्रमिक व स्वनियोजित/दिहाड़ी); सामाजिक सुरक्षा — PF, ग्रेच्युटी, पेंशन व सवेतन अवकाश (कोई वैधानिक सुरक्षा या पेंशन नहीं); श्रमिक अधिकार — ट्रेड यूनियन व श्रम कानून संरक्षण (असंगठित, कम व अनिश्चित मजदूरी); भारत में हिस्सा — लगभग 6–10% कुल कार्यबल (लगभग 90%+ कुल कार्यबल)।",
+      "answerEn": "Employment provides livelihood and dignity. Indian workers span Self-Employed (~52%), Casual Wage Labourers (~25%) and Regular Salaried (~23%), facing major challenges of Jobless Growth, Casualisation and Informalisation. Core components: (1) Rural female WPR exceeds urban due to household poverty and farm work; unpaid care work goes uncounted. (2) Primary sector still holds ~45% of Indian workers yet generates under a fifth of GDP. (3) ILO promotes social protection (health insurance, pensions, maternity cover) for informal gig and casual workers. (4) MGNREGA (2005) guarantees 100 days of rural wage employment per household annually. Key comparison: Firm Size — Establishments hiring ≥10 workers (Firms with <10 workers, gig & own-account); Social Security — PF, pension, paid leave & medical (No PF, pension or job tenure protection); Labour Rights — Trade unions & legal safeguards (Weak bargaining power & irregular income); Workforce Share — ~6–10% of total Indian workforce (~90%+ of total Indian workforce)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'रोजगार — संवृद्धि, अनौपचारिकीकरण एवं अन्य मुद्दे' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Employment — Growth, Informalisation and Other Issues' with examples.",
+      "answerHi": "तुलनात्मक विवरण (औपचारिक बनाम अनौपचारिक क्षेत्र एवं रोजगार वर्ग): श्रमिक आकार — ≥10 भाड़े के श्रमिक वाले प्रतिष्ठान (<10 श्रमिक व स्वनियोजित/दिहाड़ी); सामाजिक सुरक्षा — PF, ग्रेच्युटी, पेंशन व सवेतन अवकाश (कोई वैधानिक सुरक्षा या पेंशन नहीं); श्रमिक अधिकार — ट्रेड यूनियन व श्रम कानून संरक्षण (असंगठित, कम व अनिश्चित मजदूरी); भारत में हिस्सा — लगभग 6–10% कुल कार्यबल (लगभग 90%+ कुल कार्यबल)। इसके अतिरिक्त अनौपचारिकीकरण (Informalisation) (संगठित/औपचारिक क्षेत्र (≥10 श्रमिक, पेंशन-पीएफ-सुरक्षा) की हिस्सेदारी घटकर 90%+ श्रमिकों का अनौपचारिक क्षेत्र (कोई सामाजिक सुरक्षा नहीं) में जाना) तथा बेरोजगारी के प्रकार (प्रच्छन्न/छिपी बेरोजगारी (कृषि में आवश्यकता से अधिक श्रमिक, MP=0), मौसमी बेरोजगारी (फसल ऑफ-सीजन) व खुली बेरोजगारी) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Formal vs Informal Sector & Employment Status): Firm Size — Establishments hiring ≥10 workers (Firms with <10 workers, gig & own-account); Social Security — PF, pension, paid leave & medical (No PF, pension or job tenure protection); Labour Rights — Trade unions & legal safeguards (Weak bargaining power & irregular income); Workforce Share — ~6–10% of total Indian workforce (~90%+ of total Indian workforce). Furthermore, Informalisation of Workforce (Rising workforce share (<10-worker firms) lacking PF, paid leave or job security (~90%+ informal)) and Types of Unemployment (Disguised (marginal productivity = 0 on crowded farms), Seasonal (off-harvest slack) & Open unemployment) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'रोजगार — संवृद्धि, अनौपचारिकीकरण एवं अन्य मुद्दे' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Employment — Growth, Informalisation and Other Issues' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) शहरों में शिक्षित युवाओं में खुली बेरोजगारी और गाँवों में प्रच्छन्न व मौसमी बेरोजगारी प्रमुख समस्याएँ हैं। (2) आकस्मिक/अनुबंध (Contract/Gig) श्रमिकों की बढ़ती संख्या औपचारिक कारखानों में भी असुरक्षा बढ़ा रही है। (3) लघु एवं मध्यम उद्योगों (MSMEs) और कौशल प्रशिक्षण को बढ़ावा देकर ही रोजगारपरक संवृद्धि संभव है। (4) नियतीकरण (Casualisation): स्वनियोजित या स्थायी श्रमिकों का क्रमशः अस्थायी दिहाड़ी मजदूरी की ओर खिसकना (विशेषकर भूमिहीन ग्रामीण श्रमिक)। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Educated urban youth face open unemployment while crowded farms hide disguised unemployment. (2) Contractualisation within large firms drives informalisation despite rising corporate output. (3) MSME credit, rural non-farm hubs and skilling align GDP growth with mass job creation. (4) Casualisation of Workforce: Gradual shift of self-employed/regular workers into irregular casual daily-wage work. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'रोजगार — संवृद्धि, अनौपचारिकीकरण एवं अन्य मुद्दे' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Employment — Growth, Informalisation and Other Issues'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) तुलना तालिका: औपचारिक क्षेत्र बनाम अनौपचारिक क्षेत्र की 5 विशेषताएँ (श्रमिक संख्या, PF/पेंशन, ट्रेड यूनियन, आय स्थिरता, उदाहरण) लिखें। (2) विश्लेषण: 'शहरों की तुलना में ग्रामीण भारत में श्रमिक-जनसंख्या अनुपात (WPR) अधिक क्यों है?' — 3-अंक उत्तर तैयार करें। (3) गणना अभ्यास: यदि किसी शहर की जनसंख्या 50,000 व श्रमिक 20,000 हों, तो WPR (= 40%) निकालें। (4) परीक्षा टिप: 'प्रच्छन्न बेरोजगारी' और 'रोजगारहीन संवृद्धि' की परिभाषा उदाहरण सहित अवश्य याद रखें। मौखिकी हेतु सभी मुख्य शब्द (श्रमिक-जनसंख्या अनुपात (WPR), रोजगार की 3 श्रेणियाँ, रोजगारहीन संवृद्धि (Jobless Growth)) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Contrast sheet: Formal Sector (≥10 workers, social security, unions) vs Informal Sector (no PF, irregular pay). (2) Analysis: Explain why rural WPR & female WPR exceed urban figures in India. (3) Calculation: Compute WPR = (Workers ÷ Population) × 100. (4) Exam tip: Distinguish Casualisation (shift toward casual wages) vs Informalisation (loss of social protection). Keep core terms (Worker-Population Ratio, 3 Employment Status Groups, Jobless Growth) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'रोजगार — संवृद्धि, अनौपचारिकीकरण एवं अन्य मुद्दे' के अंतर्गत किसका अर्थ \"सूत्र: (कुल श्रमिक / कुल जनसंख्या) × 100 — ग्रामीण क्षेत्रों में गरीबी/शीघ्र कार्य प्रवेश के कारण शहरी से अधिक WPR दिखता है\" है?",
+      "questionEn": "Under 'Employment — Growth, Informalisation and Other Issues', which concept means \"WPR = (Total Workers ÷ Total Population) × 100 — higher in rural areas due to economic necessity\"?",
+      "optionsHi": [
+        "श्रमिक-जनसंख्या अनुपात (WPR)",
+        "रोजगार की 3 श्रेणियाँ",
+        "रोजगारहीन संवृद्धि (Jobless Growth)",
+        "अनौपचारिकीकरण (Informalisation)"
+      ],
+      "optionsEn": [
+        "Worker-Population Ratio",
+        "3 Employment Status Groups",
+        "Jobless Growth",
+        "Informalisation of Workforce"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "श्रमिक-जनसंख्या अनुपात (WPR): सूत्र: (कुल श्रमिक / कुल जनसंख्या) × 100 — ग्रामीण क्षेत्रों में गरीबी/शीघ्र कार्य प्रवेश के कारण शहरी से अधिक WPR दिखता है।",
+      "explanationEn": "Worker-Population Ratio: WPR = (Total Workers ÷ Total Population) × 100 — higher in rural areas due to economic necessity."
+    },
+    {
+      "id": 2,
+      "questionHi": "'रोजगार — संवृद्धि, अनौपचारिकीकरण एवं अन्य मुद्दे' के अंतर्गत किसका अर्थ \"स्वनियोजित (स्वयं का खेत/दुकान — सर्वाधिक ~52%), नियमित वेतनभोगी (स्थायी वेतन व सामाजिक सुरक्षा ~23%), अनियमित दिहाड़ी मजदूर (~25%)\" है?",
+      "questionEn": "Under 'Employment — Growth, Informalisation and Other Issues', which concept means \"Self-Employed (~52% dominant), Regular Salaried (~23%, concentrated in cities), Casual Wage Labourers (~25%)\"?",
+      "optionsHi": [
+        "रोजगारहीन संवृद्धि (Jobless Growth)",
+        "रोजगार की 3 श्रेणियाँ",
+        "अनौपचारिकीकरण (Informalisation)",
+        "नियतीकरण (Casualisation)"
+      ],
+      "optionsEn": [
+        "Jobless Growth",
+        "3 Employment Status Groups",
+        "Informalisation of Workforce",
+        "Casualisation of Workforce"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "रोजगार की 3 श्रेणियाँ: स्वनियोजित (स्वयं का खेत/दुकान — सर्वाधिक ~52%), नियमित वेतनभोगी (स्थायी वेतन व सामाजिक सुरक्षा ~23%), अनियमित दिहाड़ी मजदूर (~25%)।",
+      "explanationEn": "3 Employment Status Groups: Self-Employed (~52% dominant), Regular Salaried (~23%, concentrated in cities), Casual Wage Labourers (~25%)."
+    },
+    {
+      "id": 3,
+      "questionHi": "'रोजगार — संवृद्धि, अनौपचारिकीकरण एवं अन्य मुद्दे' के अंतर्गत किसका अर्थ \"ऐसी स्थिति जहाँ GDP में तो तेजी से वृद्धि हो पर उसके अनुपात में पर्याप्त नए रोजगार सृजित न हों (पूंजी/तकनीक-गहन वृद्धि के कारण)\" है?",
+      "questionEn": "Under 'Employment — Growth, Informalisation and Other Issues', which concept means \"Situation where GDP grows rapidly without proportional expansion in formal job opportunities\"?",
+      "optionsHi": [
+        "अनौपचारिकीकरण (Informalisation)",
+        "नियतीकरण (Casualisation)",
+        "रोजगारहीन संवृद्धि (Jobless Growth)",
+        "बेरोजगारी के प्रकार"
+      ],
+      "optionsEn": [
+        "Informalisation of Workforce",
+        "Casualisation of Workforce",
+        "Jobless Growth",
+        "Types of Unemployment"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "रोजगारहीन संवृद्धि (Jobless Growth): ऐसी स्थिति जहाँ GDP में तो तेजी से वृद्धि हो पर उसके अनुपात में पर्याप्त नए रोजगार सृजित न हों (पूंजी/तकनीक-गहन वृद्धि के कारण)।",
+      "explanationEn": "Jobless Growth: Situation where GDP grows rapidly without proportional expansion in formal job opportunities."
+    },
+    {
+      "id": 4,
+      "questionHi": "'रोजगार — संवृद्धि, अनौपचारिकीकरण एवं अन्य मुद्दे' के अंतर्गत किसका अर्थ \"संगठित/औपचारिक क्षेत्र (≥10 श्रमिक, पेंशन-पीएफ-सुरक्षा) की हिस्सेदारी घटकर 90%+ श्रमिकों का अनौपचारिक क्षेत्र (कोई सामाजिक सुरक्षा नहीं) में जाना\" है?",
+      "questionEn": "Under 'Employment — Growth, Informalisation and Other Issues', which concept means \"Rising workforce share (<10-worker firms) lacking PF, paid leave or job security (~90%+ informal)\"?",
+      "optionsHi": [
+        "नियतीकरण (Casualisation)",
+        "बेरोजगारी के प्रकार",
+        "श्रमिक-जनसंख्या अनुपात (WPR)",
+        "अनौपचारिकीकरण (Informalisation)"
+      ],
+      "optionsEn": [
+        "Casualisation of Workforce",
+        "Types of Unemployment",
+        "Worker-Population Ratio",
+        "Informalisation of Workforce"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "अनौपचारिकीकरण (Informalisation): संगठित/औपचारिक क्षेत्र (≥10 श्रमिक, पेंशन-पीएफ-सुरक्षा) की हिस्सेदारी घटकर 90%+ श्रमिकों का अनौपचारिक क्षेत्र (कोई सामाजिक सुरक्षा नहीं) में जाना।",
+      "explanationEn": "Informalisation of Workforce: Rising workforce share (<10-worker firms) lacking PF, paid leave or job security (~90%+ informal)."
+    },
+    {
+      "id": 5,
+      "questionHi": "'रोजगार — संवृद्धि, अनौपचारिकीकरण एवं अन्य मुद्दे' के अंतर्गत किसका अर्थ \"स्वनियोजित या स्थायी श्रमिकों का क्रमशः अस्थायी दिहाड़ी मजदूरी की ओर खिसकना (विशेषकर भूमिहीन ग्रामीण श्रमिक)\" है?",
+      "questionEn": "Under 'Employment — Growth, Informalisation and Other Issues', which concept means \"Gradual shift of self-employed/regular workers into irregular casual daily-wage work\"?",
+      "optionsHi": [
+        "नियतीकरण (Casualisation)",
+        "बेरोजगारी के प्रकार",
+        "श्रमिक-जनसंख्या अनुपात (WPR)",
+        "रोजगार की 3 श्रेणियाँ"
+      ],
+      "optionsEn": [
+        "Casualisation of Workforce",
+        "Types of Unemployment",
+        "Worker-Population Ratio",
+        "3 Employment Status Groups"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "नियतीकरण (Casualisation): स्वनियोजित या स्थायी श्रमिकों का क्रमशः अस्थायी दिहाड़ी मजदूरी की ओर खिसकना (विशेषकर भूमिहीन ग्रामीण श्रमिक)।",
+      "explanationEn": "Casualisation of Workforce: Gradual shift of self-employed/regular workers into irregular casual daily-wage work."
+    },
+    {
+      "id": 6,
+      "questionHi": "'रोजगार — संवृद्धि, अनौपचारिकीकरण एवं अन्य मुद्दे' के अंतर्गत किसका अर्थ \"प्रच्छन्न/छिपी बेरोजगारी (कृषि में आवश्यकता से अधिक श्रमिक, MP=0), मौसमी बेरोजगारी (फसल ऑफ-सीजन) व खुली बेरोजगारी\" है?",
+      "questionEn": "Under 'Employment — Growth, Informalisation and Other Issues', which concept means \"Disguised (marginal productivity = 0 on crowded farms), Seasonal (off-harvest slack) & Open unemployment\"?",
+      "optionsHi": [
+        "श्रमिक-जनसंख्या अनुपात (WPR)",
+        "बेरोजगारी के प्रकार",
+        "रोजगार की 3 श्रेणियाँ",
+        "रोजगारहीन संवृद्धि (Jobless Growth)"
+      ],
+      "optionsEn": [
+        "Worker-Population Ratio",
+        "Types of Unemployment",
+        "3 Employment Status Groups",
+        "Jobless Growth"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "बेरोजगारी के प्रकार: प्रच्छन्न/छिपी बेरोजगारी (कृषि में आवश्यकता से अधिक श्रमिक, MP=0), मौसमी बेरोजगारी (फसल ऑफ-सीजन) व खुली बेरोजगारी।",
+      "explanationEn": "Types of Unemployment: Disguised (marginal productivity = 0 on crowded farms), Seasonal (off-harvest slack) & Open unemployment."
+    },
+    {
+      "id": 7,
+      "questionHi": "'श्रमिक-जनसंख्या अनुपात (WPR)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Worker-Population Ratio'?",
+      "optionsHi": [
+        "स्वनियोजित (स्वयं का खेत/दुकान — सर्वाधिक ~52%), नियमित वेतनभोगी (स्थायी वेतन व सामाजिक सुरक्षा ~23%), अनियमित दिहाड़ी मजदूर (~25%)",
+        "ऐसी स्थिति जहाँ GDP में तो तेजी से वृद्धि हो पर उसके अनुपात में पर्याप्त नए रोजगार सृजित न हों (पूंजी/तकनीक-गहन वृद्धि के कारण)",
+        "सूत्र: (कुल श्रमिक / कुल जनसंख्या) × 100 — ग्रामीण क्षेत्रों में गरीबी/शीघ्र कार्य प्रवेश के कारण शहरी से अधिक WPR दिखता है",
+        "संगठित/औपचारिक क्षेत्र (≥10 श्रमिक, पेंशन-पीएफ-सुरक्षा) की हिस्सेदारी घटकर 90%+ श्रमिकों का अनौपचारिक क्षेत्र (कोई सामाजिक सुरक्षा नहीं) में जाना"
+      ],
+      "optionsEn": [
+        "Self-Employed (~52% dominant), Regular Salaried (~23%, concentrated in cities), Casual Wage Labourers (~25%)",
+        "Situation where GDP grows rapidly without proportional expansion in formal job opportunities",
+        "WPR = (Total Workers ÷ Total Population) × 100 — higher in rural areas due to economic necessity",
+        "Rising workforce share (<10-worker firms) lacking PF, paid leave or job security (~90%+ informal)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: श्रमिक-जनसंख्या अनुपात (WPR) का तात्पर्य सूत्र: (कुल श्रमिक / कुल जनसंख्या) × 100 — ग्रामीण क्षेत्रों में गरीबी/शीघ्र कार्य प्रवेश के कारण शहरी से अधिक WPR दिखता है है।",
+      "explanationEn": "Correct: Worker-Population Ratio means WPR = (Total Workers ÷ Total Population) × 100 — higher in rural areas due to economic necessity."
+    },
+    {
+      "id": 8,
+      "questionHi": "'रोजगार की 3 श्रेणियाँ' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes '3 Employment Status Groups'?",
+      "optionsHi": [
+        "ऐसी स्थिति जहाँ GDP में तो तेजी से वृद्धि हो पर उसके अनुपात में पर्याप्त नए रोजगार सृजित न हों (पूंजी/तकनीक-गहन वृद्धि के कारण)",
+        "संगठित/औपचारिक क्षेत्र (≥10 श्रमिक, पेंशन-पीएफ-सुरक्षा) की हिस्सेदारी घटकर 90%+ श्रमिकों का अनौपचारिक क्षेत्र (कोई सामाजिक सुरक्षा नहीं) में जाना",
+        "स्वनियोजित या स्थायी श्रमिकों का क्रमशः अस्थायी दिहाड़ी मजदूरी की ओर खिसकना (विशेषकर भूमिहीन ग्रामीण श्रमिक)",
+        "स्वनियोजित (स्वयं का खेत/दुकान — सर्वाधिक ~52%), नियमित वेतनभोगी (स्थायी वेतन व सामाजिक सुरक्षा ~23%), अनियमित दिहाड़ी मजदूर (~25%)"
+      ],
+      "optionsEn": [
+        "Situation where GDP grows rapidly without proportional expansion in formal job opportunities",
+        "Rising workforce share (<10-worker firms) lacking PF, paid leave or job security (~90%+ informal)",
+        "Gradual shift of self-employed/regular workers into irregular casual daily-wage work",
+        "Self-Employed (~52% dominant), Regular Salaried (~23%, concentrated in cities), Casual Wage Labourers (~25%)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: रोजगार की 3 श्रेणियाँ का तात्पर्य स्वनियोजित (स्वयं का खेत/दुकान — सर्वाधिक ~52%), नियमित वेतनभोगी (स्थायी वेतन व सामाजिक सुरक्षा ~23%), अनियमित दिहाड़ी मजदूर (~25%) है।",
+      "explanationEn": "Correct: 3 Employment Status Groups means Self-Employed (~52% dominant), Regular Salaried (~23%, concentrated in cities), Casual Wage Labourers (~25%)."
+    },
+    {
+      "id": 9,
+      "questionHi": "'रोजगारहीन संवृद्धि (Jobless Growth)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Jobless Growth'?",
+      "optionsHi": [
+        "ऐसी स्थिति जहाँ GDP में तो तेजी से वृद्धि हो पर उसके अनुपात में पर्याप्त नए रोजगार सृजित न हों (पूंजी/तकनीक-गहन वृद्धि के कारण)",
+        "संगठित/औपचारिक क्षेत्र (≥10 श्रमिक, पेंशन-पीएफ-सुरक्षा) की हिस्सेदारी घटकर 90%+ श्रमिकों का अनौपचारिक क्षेत्र (कोई सामाजिक सुरक्षा नहीं) में जाना",
+        "स्वनियोजित या स्थायी श्रमिकों का क्रमशः अस्थायी दिहाड़ी मजदूरी की ओर खिसकना (विशेषकर भूमिहीन ग्रामीण श्रमिक)",
+        "प्रच्छन्न/छिपी बेरोजगारी (कृषि में आवश्यकता से अधिक श्रमिक, MP=0), मौसमी बेरोजगारी (फसल ऑफ-सीजन) व खुली बेरोजगारी"
+      ],
+      "optionsEn": [
+        "Situation where GDP grows rapidly without proportional expansion in formal job opportunities",
+        "Rising workforce share (<10-worker firms) lacking PF, paid leave or job security (~90%+ informal)",
+        "Gradual shift of self-employed/regular workers into irregular casual daily-wage work",
+        "Disguised (marginal productivity = 0 on crowded farms), Seasonal (off-harvest slack) & Open unemployment"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: रोजगारहीन संवृद्धि (Jobless Growth) का तात्पर्य ऐसी स्थिति जहाँ GDP में तो तेजी से वृद्धि हो पर उसके अनुपात में पर्याप्त नए रोजगार सृजित न हों (पूंजी/तकनीक-गहन वृद्धि के कारण) है।",
+      "explanationEn": "Correct: Jobless Growth means Situation where GDP grows rapidly without proportional expansion in formal job opportunities."
+    },
+    {
+      "id": 10,
+      "questionHi": "'अनौपचारिकीकरण (Informalisation)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Informalisation of Workforce'?",
+      "optionsHi": [
+        "स्वनियोजित या स्थायी श्रमिकों का क्रमशः अस्थायी दिहाड़ी मजदूरी की ओर खिसकना (विशेषकर भूमिहीन ग्रामीण श्रमिक)",
+        "संगठित/औपचारिक क्षेत्र (≥10 श्रमिक, पेंशन-पीएफ-सुरक्षा) की हिस्सेदारी घटकर 90%+ श्रमिकों का अनौपचारिक क्षेत्र (कोई सामाजिक सुरक्षा नहीं) में जाना",
+        "प्रच्छन्न/छिपी बेरोजगारी (कृषि में आवश्यकता से अधिक श्रमिक, MP=0), मौसमी बेरोजगारी (फसल ऑफ-सीजन) व खुली बेरोजगारी",
+        "सूत्र: (कुल श्रमिक / कुल जनसंख्या) × 100 — ग्रामीण क्षेत्रों में गरीबी/शीघ्र कार्य प्रवेश के कारण शहरी से अधिक WPR दिखता है"
+      ],
+      "optionsEn": [
+        "Gradual shift of self-employed/regular workers into irregular casual daily-wage work",
+        "Rising workforce share (<10-worker firms) lacking PF, paid leave or job security (~90%+ informal)",
+        "Disguised (marginal productivity = 0 on crowded farms), Seasonal (off-harvest slack) & Open unemployment",
+        "WPR = (Total Workers ÷ Total Population) × 100 — higher in rural areas due to economic necessity"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: अनौपचारिकीकरण (Informalisation) का तात्पर्य संगठित/औपचारिक क्षेत्र (≥10 श्रमिक, पेंशन-पीएफ-सुरक्षा) की हिस्सेदारी घटकर 90%+ श्रमिकों का अनौपचारिक क्षेत्र (कोई सामाजिक सुरक्षा नहीं) में जाना है।",
+      "explanationEn": "Correct: Informalisation of Workforce means Rising workforce share (<10-worker firms) lacking PF, paid leave or job security (~90%+ informal)."
+    },
+    {
+      "id": 11,
+      "questionHi": "'नियतीकरण (Casualisation)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Casualisation of Workforce'?",
+      "optionsHi": [
+        "प्रच्छन्न/छिपी बेरोजगारी (कृषि में आवश्यकता से अधिक श्रमिक, MP=0), मौसमी बेरोजगारी (फसल ऑफ-सीजन) व खुली बेरोजगारी",
+        "सूत्र: (कुल श्रमिक / कुल जनसंख्या) × 100 — ग्रामीण क्षेत्रों में गरीबी/शीघ्र कार्य प्रवेश के कारण शहरी से अधिक WPR दिखता है",
+        "स्वनियोजित या स्थायी श्रमिकों का क्रमशः अस्थायी दिहाड़ी मजदूरी की ओर खिसकना (विशेषकर भूमिहीन ग्रामीण श्रमिक)",
+        "स्वनियोजित (स्वयं का खेत/दुकान — सर्वाधिक ~52%), नियमित वेतनभोगी (स्थायी वेतन व सामाजिक सुरक्षा ~23%), अनियमित दिहाड़ी मजदूर (~25%)"
+      ],
+      "optionsEn": [
+        "Disguised (marginal productivity = 0 on crowded farms), Seasonal (off-harvest slack) & Open unemployment",
+        "WPR = (Total Workers ÷ Total Population) × 100 — higher in rural areas due to economic necessity",
+        "Gradual shift of self-employed/regular workers into irregular casual daily-wage work",
+        "Self-Employed (~52% dominant), Regular Salaried (~23%, concentrated in cities), Casual Wage Labourers (~25%)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: नियतीकरण (Casualisation) का तात्पर्य स्वनियोजित या स्थायी श्रमिकों का क्रमशः अस्थायी दिहाड़ी मजदूरी की ओर खिसकना (विशेषकर भूमिहीन ग्रामीण श्रमिक) है।",
+      "explanationEn": "Correct: Casualisation of Workforce means Gradual shift of self-employed/regular workers into irregular casual daily-wage work."
+    },
+    {
+      "id": 12,
+      "questionHi": "'रोजगार — संवृद्धि, अनौपचारिकीकरण एवं अन्य मुद्दे' की मुख्य सारणी के अनुसार \"≥10 भाड़े के श्रमिक वाले प्रतिष्ठान — <10 श्रमिक व स्वनियोजित/दिहाड़ी\" किससे जुड़ा है?",
+      "questionEn": "According to 'Employment — Growth, Informalisation and Other Issues' summary, which matches \"Establishments hiring ≥10 workers — Firms with <10 workers, gig & own-account\"?",
+      "optionsHi": [
+        "श्रमिक आकार",
+        "सामाजिक सुरक्षा",
+        "श्रमिक अधिकार",
+        "भारत में हिस्सा"
+      ],
+      "optionsEn": [
+        "Firm Size",
+        "Social Security",
+        "Labour Rights",
+        "Workforce Share"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार श्रमिक आकार की विशेषता '≥10 भाड़े के श्रमिक वाले प्रतिष्ठान' (<10 श्रमिक व स्वनियोजित/दिहाड़ी) है।",
+      "explanationEn": "From the table, Firm Size corresponds to 'Establishments hiring ≥10 workers' (Firms with <10 workers, gig & own-account)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'रोजगार — संवृद्धि, अनौपचारिकीकरण एवं अन्य मुद्दे' की मुख्य सारणी के अनुसार \"PF, ग्रेच्युटी, पेंशन व सवेतन अवकाश — कोई वैधानिक सुरक्षा या पेंशन नहीं\" किससे जुड़ा है?",
+      "questionEn": "According to 'Employment — Growth, Informalisation and Other Issues' summary, which matches \"PF, pension, paid leave & medical — No PF, pension or job tenure protection\"?",
+      "optionsHi": [
+        "श्रमिक अधिकार",
+        "सामाजिक सुरक्षा",
+        "भारत में हिस्सा",
+        "श्रमिक आकार"
+      ],
+      "optionsEn": [
+        "Labour Rights",
+        "Social Security",
+        "Workforce Share",
+        "Firm Size"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार सामाजिक सुरक्षा की विशेषता 'PF, ग्रेच्युटी, पेंशन व सवेतन अवकाश' (कोई वैधानिक सुरक्षा या पेंशन नहीं) है।",
+      "explanationEn": "From the table, Social Security corresponds to 'PF, pension, paid leave & medical' (No PF, pension or job tenure protection)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'रोजगार — संवृद्धि, अनौपचारिकीकरण एवं अन्य मुद्दे' की मुख्य सारणी के अनुसार \"ट्रेड यूनियन व श्रम कानून संरक्षण — असंगठित, कम व अनिश्चित मजदूरी\" किससे जुड़ा है?",
+      "questionEn": "According to 'Employment — Growth, Informalisation and Other Issues' summary, which matches \"Trade unions & legal safeguards — Weak bargaining power & irregular income\"?",
+      "optionsHi": [
+        "भारत में हिस्सा",
+        "श्रमिक आकार",
+        "श्रमिक अधिकार",
+        "सामाजिक सुरक्षा"
+      ],
+      "optionsEn": [
+        "Workforce Share",
+        "Firm Size",
+        "Labour Rights",
+        "Social Security"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार श्रमिक अधिकार की विशेषता 'ट्रेड यूनियन व श्रम कानून संरक्षण' (असंगठित, कम व अनिश्चित मजदूरी) है।",
+      "explanationEn": "From the table, Labour Rights corresponds to 'Trade unions & legal safeguards' (Weak bargaining power & irregular income)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'रोजगार — संवृद्धि, अनौपचारिकीकरण एवं अन्य मुद्दे' की मुख्य सारणी के अनुसार \"लगभग 6–10% कुल कार्यबल — लगभग 90%+ कुल कार्यबल\" किससे जुड़ा है?",
+      "questionEn": "According to 'Employment — Growth, Informalisation and Other Issues' summary, which matches \"~6–10% of total Indian workforce — ~90%+ of total Indian workforce\"?",
+      "optionsHi": [
+        "श्रमिक आकार",
+        "सामाजिक सुरक्षा",
+        "श्रमिक अधिकार",
+        "भारत में हिस्सा"
+      ],
+      "optionsEn": [
+        "Firm Size",
+        "Social Security",
+        "Labour Rights",
+        "Workforce Share"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार भारत में हिस्सा की विशेषता 'लगभग 6–10% कुल कार्यबल' (लगभग 90%+ कुल कार्यबल) है।",
+      "explanationEn": "From the table, Workforce Share corresponds to '~6–10% of total Indian workforce' (~90%+ of total Indian workforce)."
+    }
+  ]
+}

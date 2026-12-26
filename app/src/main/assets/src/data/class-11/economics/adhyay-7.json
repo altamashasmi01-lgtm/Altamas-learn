@@ -1,0 +1,596 @@
+{
+  "classNumber": 11,
+  "subjectKey": "economics",
+  "adhyayNumber": 7,
+  "labelHi": "अध्याय 7",
+  "labelEn": "Chapter 7",
+  "bookHi": "अर्थशास्त्र में सांख्यिकी",
+  "bookEn": "Statistics for Economics",
+  "sectionHi": "अध्याय 7",
+  "sectionEn": "Chapter 7",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "सूचकांक",
+  "titleEn": "Index Numbers",
+  "subtitleHi": "लासपेयरे, पाशे, फिशर सूचकांक, CPI, WPI व सेंसेक्स का अर्थशास्त्र",
+  "subtitleEn": "Laspeyres, Paasche & Fisher indices, CPI, WPI & Sensex",
+  "summaryHi": "सूचकांक समय या स्थान के सापेक्ष कीमत, मात्रा या मूल्य के औसत परिवर्तन को मापने वाला सांख्यिकीय यंत्र ('आर्थिक बैरोमीटर') है। CPI, WPI, IIP और सेंसेक्स भारत के प्रमुख सूचकांक हैं।",
+  "summaryEn": "Index numbers are 'economic barometers' measuring average percentage changes in prices, quantities or values over time. Laspeyres, Paasche, CPI, WPI, IIP and Sensex guide economic policy.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "सूचकांक व आधार वर्ष",
+      "termEn": "Index Number & Base Year",
+      "meaningHi": "आधार वर्ष (Base Year = 100) ऐसा सामान्य वर्ष होता है जिसमें बाढ़/युद्ध/मंदी जैसी असामान्य घटना न हुई हो",
+      "meaningEn": "Base year (set to 100) must be a normal stable period free of wars, famines or extreme shocks"
+    },
+    {
+      "termHi": "सरल समूही व औसत सापेक्ष",
+      "termEn": "Simple Aggregative & Price Relative",
+      "meaningHi": "सरल समूही P₀₁ = (Σp₁ / Σp₀) × 100; सरल औसत कीमत सापेक्ष = [Σ(p₁/p₀ × 100)] / N",
+      "meaningEn": "Simple Aggregative P₀₁ = (Σp₁/Σp₀)×100; Simple Average of Relatives uses mean of (p₁/p₀)×100"
+    },
+    {
+      "termHi": "लासपेयरे सूचकांक (Laspeyres)",
+      "termEn": "Laspeyres Price Index",
+      "meaningHi": "आधार वर्ष की मात्रा (q₀) को भार मानता है: P₀₁ = (Σp₁q₀ / Σp₀q₀) × 100 — ऊपर की ओर झुकाव संभव",
+      "meaningEn": "Uses base-year quantities (q₀) as weights: (Σp₁q₀ / Σp₀q₀)×100; tends to slightly overstate inflation"
+    },
+    {
+      "termHi": "पाशे सूचकांक (Paasche)",
+      "termEn": "Paasche Price Index",
+      "meaningHi": "चालू वर्ष की मात्रा (q₁) को भार मानता है: P₀₁ = (Σp₁q₁ / Σp₀q₁) × 100 — हर वर्ष नए भार चाहिए",
+      "meaningEn": "Uses current-year quantities (q₁) as weights: (Σp₁q₁ / Σp₀q₁)×100; captures changing baskets"
+    },
+    {
+      "termHi": "उपभोक्ता मूल्य सूचकांक (CPI)",
+      "termEn": "Consumer Price Index (CPI)",
+      "meaningHi": "सामान्य परिवारों की खुदरा वस्तु-सेवा लागत मापता है — महंगाई भत्ता (DA) व वास्तविक मजदूरी तय करने का आधार",
+      "meaningEn": "Measures retail living cost for households; governs Dearness Allowance (DA) and RBI inflation targeting"
+    },
+    {
+      "termHi": "WPI, IIP व सेंसेक्स",
+      "termEn": "WPI, IIP & Sensex",
+      "meaningHi": "WPI (थोक मूल्य — केवल वस्तुएँ), IIP (औद्योगिक उत्पादन मात्रा), BSE Sensex (30 शीर्ष शेयरों का सूचकांक)",
+      "meaningEn": "WPI tracks wholesale goods; IIP measures factory/mining/power volume; Sensex tracks 30 blue-chip stocks"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "सूचकांक समय या स्थान के सापेक्ष कीमत, मात्रा या मूल्य के औसत परिवर्तन को मापने वाला सांख्यिकीय यंत्र ('आर्थिक बैरोमीटर') है। CPI, WPI, IIP और सेंसेक्स भारत के प्रमुख सूचकांक हैं।",
+        "पुस्तक संदर्भ: 'अर्थशास्त्र में सांख्यिकी' (अध्याय 7) के अंतर्गत 'सूचकांक' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: सूचकांक व आधार वर्ष — आधार वर्ष (Base Year = 100) ऐसा सामान्य वर्ष होता है जिसमें बाढ़/युद्ध/मंदी जैसी असामान्य घटना न हुई हो।",
+        "पूरक सिद्धांत: सरल समूही व औसत सापेक्ष — सरल समूही P₀₁ = (Σp₁ / Σp₀) × 100; सरल औसत कीमत सापेक्ष = [Σ(p₁/p₀ × 100)] / N।"
+      ],
+      "pointsEn": [
+        "Index numbers are 'economic barometers' measuring average percentage changes in prices, quantities or values over time. Laspeyres, Paasche, CPI, WPI, IIP and Sensex guide economic policy.",
+        "Textbook context: Within 'Statistics for Economics' (Chapter 7), 'Index Numbers' builds foundational mastery.",
+        "Core concept: Index Number & Base Year — Base year (set to 100) must be a normal stable period free of wars, famines or extreme shocks.",
+        "Supporting idea: Simple Aggregative & Price Relative — Simple Aggregative P₀₁ = (Σp₁/Σp₀)×100; Simple Average of Relatives uses mean of (p₁/p₀)×100."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "फिशर का आदर्श सूचकांक (Fisher's Ideal Index) = √(Laspeyres × Paasche) — यह समय उत्क्रमणीयता व कारक उत्क्रमणीयता दोनों परीक्षणों को पास करता है।",
+        "CPI (खुदरा) में भोजन, आवास, कपड़े, ईंधन व सेवाएँ (शिक्षा/चिकित्सा) शामिल हैं, जबकि WPI (थोक) में सेवाएँ शामिल नहीं होतीं।",
+        "मुद्रास्फीति दर (%) = [(वर्तमान सूचकांक - पिछला सूचकांक) / पिछला सूचकांक] × 100।",
+        "वास्तविक मजदूरी (Real Wage) = (मौद्रिक मजदूरी / CPI) × 100 — दर्शाती है कि बढ़ी हुई कीमतों के बाद मजदूरी से असल में कितना खरीदा जा सकता है।"
+      ],
+      "pointsEn": [
+        "Fisher's Ideal Index = √(Laspeyres × Paasche), satisfying both Time & Factor Reversal tests.",
+        "CPI includes retail services (healthcare, schooling, rent); WPI covers only wholesale physical goods.",
+        "Inflation Rate = [(Current Index - Previous Index) ÷ Previous Index] × 100.",
+        "Real Wage = (Money Wage ÷ CPI) × 100, revealing actual purchasing power after inflation."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "भारत में RBI मौद्रिक नीति (रेपो रेट) तय करने के लिए अब मुख्यतः CPI (संयुक्त) का उपयोग करता है।",
+        "सरकारी कर्मचारियों व पेंशनरों का महंगाई भत्ता (DA) औद्योगिक श्रमिकों (CPI-IW) के सूचकांक से जुड़ा होता है।",
+        "मानव विकास व गरीबी विश्लेषण में भी मूल्य समायोजन (Deflation) के लिए सूचकांक आवश्यक हैं।",
+        "सूचकांक की सीमाएँ: केवल अनुमानित औसत बताते हैं, गुणवत्ता बदलाव नहीं दिखाते व व्यक्ति-व्यक्ति के उपभोग में अंतर रहता है।",
+        "सारणी त्वरित बिंदु: CPI (उपभोक्ता मूल्य) — खुदरा वस्तु व सेवा लागत (DA निर्धारण, वास्तविक मजदूरी, RBI नीति); WPI (थोक मूल्य) — थोक स्तर पर वस्तु कीमतें (व्यापार व उत्पादक लागत मुद्रास्फीति); IIP (औद्योगिक उत्पादन) — खनन, विनिर्माण व बिजली मात्रा (औद्योगिक मंदी/तेजी मापन); BSE सेंसेक्स — 30 प्रमुख कंपनियों के शेयर मूल्य (शेयर बाजार व निवेशक विश्वास बैरोमीटर)।"
+      ],
+      "pointsEn": [
+        "RBI targets headline CPI inflation when adjusting policy repo rates.",
+        "Dearness Allowance (DA) revisions are indexed directly to CPI-IW.",
+        "Price indices deflate nominal GDP to compute true real GDP growth.",
+        "Limits: Reflect group averages, lag new goods/quality upgrades, and depend heavily on base-year choice.",
+        "Quick table highlight: CPI (Consumer Price) — Retail goods & services basket (DA hikes, Real Wages, RBI inflation target); WPI (Wholesale Price) — Bulk wholesale goods only (Supply-chain & producer price trends); IIP (Industrial Output) — Mining, manufacturing & electricity (Short-term industrial growth gauge); BSE Sensex — 30 top listed companies (Capital market & investor sentiment indicator)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "सूचकांक व आधार वर्ष — आधार वर्ष (Base Year = 100) ऐसा सामान्य वर्ष होता है जिसमें बाढ़/युद्ध/मंदी जैसी असामान्य घटना न हुई हो।",
+        "सरल समूही व औसत सापेक्ष — सरल समूही P₀₁ = (Σp₁ / Σp₀) × 100; सरल औसत कीमत सापेक्ष = [Σ(p₁/p₀ × 100)] / N।",
+        "लासपेयरे सूचकांक (Laspeyres) — आधार वर्ष की मात्रा (q₀) को भार मानता है: P₀₁ = (Σp₁q₀ / Σp₀q₀) × 100 — ऊपर की ओर झुकाव संभव।",
+        "पाशे सूचकांक (Paasche) — चालू वर्ष की मात्रा (q₁) को भार मानता है: P₀₁ = (Σp₁q₁ / Σp₀q₁) × 100 — हर वर्ष नए भार चाहिए।",
+        "उपभोक्ता मूल्य सूचकांक (CPI) — सामान्य परिवारों की खुदरा वस्तु-सेवा लागत मापता है — महंगाई भत्ता (DA) व वास्तविक मजदूरी तय करने का आधार।",
+        "WPI, IIP व सेंसेक्स — WPI (थोक मूल्य — केवल वस्तुएँ), IIP (औद्योगिक उत्पादन मात्रा), BSE Sensex (30 शीर्ष शेयरों का सूचकांक)।"
+      ],
+      "pointsEn": [
+        "Index Number & Base Year — Base year (set to 100) must be a normal stable period free of wars, famines or extreme shocks.",
+        "Simple Aggregative & Price Relative — Simple Aggregative P₀₁ = (Σp₁/Σp₀)×100; Simple Average of Relatives uses mean of (p₁/p₀)×100.",
+        "Laspeyres Price Index — Uses base-year quantities (q₀) as weights: (Σp₁q₀ / Σp₀q₀)×100; tends to slightly overstate inflation.",
+        "Paasche Price Index — Uses current-year quantities (q₁) as weights: (Σp₁q₁ / Σp₀q₁)×100; captures changing baskets.",
+        "Consumer Price Index (CPI) — Measures retail living cost for households; governs Dearness Allowance (DA) and RBI inflation targeting.",
+        "WPI, IIP & Sensex — WPI tracks wholesale goods; IIP measures factory/mining/power volume; Sensex tracks 30 blue-chip stocks."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "गणना अभ्यास: 4 वस्तुओं के (p₀, q₀, p₁, q₁) से लासपेयरे व पाशे दोनों कीमत सूचकांक हल करें।",
+        "तुलना तालिका: CPI बनाम WPI में 4 मुख्य अंतर (खुदरा/थोक, सेवाएँ शामिल?, DA लिंक, सूत्र) लिखें।",
+        "न्यूमेरिकल: 'यदि CPI 120 से 150 हो जाए तो वेतन 12,000 से कितना होना चाहिए ताकि वास्तविक आय समान रहे?' (= ₹15,000)।",
+        "परीक्षा टिप: 'सूचकांक को आर्थिक बैरोमीटर क्यों कहा जाता है?' — 3-अंक में अवश्य तैयार करें।"
+      ],
+      "pointsEn": [
+        "Numerical drill: Compute Laspeyres and Paasche Price Indices for a 4-commodity basket.",
+        "Contrast sheet: CPI vs WPI (retail vs wholesale, services included, policy use).",
+        "Problem check: Real Wage protection when CPI rises from 120 to 150.",
+        "Exam tip: Explain clearly why Index Numbers act as 'Economic Barometers'."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "भारत के प्रमुख आर्थिक सूचकांक",
+      "titleEn": "Key Economic Index Numbers in India",
+      "headersHi": [
+        "सूचकांक",
+        "मापन विषय",
+        "प्रमुख उपयोग"
+      ],
+      "headersEn": [
+        "Index",
+        "Measures",
+        "Policy / Practical Use"
+      ],
+      "rowsHi": [
+        [
+          "CPI (उपभोक्ता मूल्य)",
+          "खुदरा वस्तु व सेवा लागत",
+          "DA निर्धारण, वास्तविक मजदूरी, RBI नीति"
+        ],
+        [
+          "WPI (थोक मूल्य)",
+          "थोक स्तर पर वस्तु कीमतें",
+          "व्यापार व उत्पादक लागत मुद्रास्फीति"
+        ],
+        [
+          "IIP (औद्योगिक उत्पादन)",
+          "खनन, विनिर्माण व बिजली मात्रा",
+          "औद्योगिक मंदी/तेजी मापन"
+        ],
+        [
+          "BSE सेंसेक्स",
+          "30 प्रमुख कंपनियों के शेयर मूल्य",
+          "शेयर बाजार व निवेशक विश्वास बैरोमीटर"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "CPI (Consumer Price)",
+          "Retail goods & services basket",
+          "DA hikes, Real Wages, RBI inflation target"
+        ],
+        [
+          "WPI (Wholesale Price)",
+          "Bulk wholesale goods only",
+          "Supply-chain & producer price trends"
+        ],
+        [
+          "IIP (Industrial Output)",
+          "Mining, manufacturing & electricity",
+          "Short-term industrial growth gauge"
+        ],
+        [
+          "BSE Sensex",
+          "30 top listed companies",
+          "Capital market & investor sentiment indicator"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'सूचकांक' अध्याय के संदर्भ में 'सूचकांक व आधार वर्ष' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Index Number & Base Year' in the context of 'Index Numbers'.",
+      "answerHi": "सूचकांक व आधार वर्ष: आधार वर्ष (Base Year = 100) ऐसा सामान्य वर्ष होता है जिसमें बाढ़/युद्ध/मंदी जैसी असामान्य घटना न हुई हो।",
+      "answerEn": "Index Number & Base Year: Base year (set to 100) must be a normal stable period free of wars, famines or extreme shocks."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'सरल समूही व औसत सापेक्ष' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Simple Aggregative & Price Relative'?",
+      "answerHi": "सरल समूही व औसत सापेक्ष: सरल समूही P₀₁ = (Σp₁ / Σp₀) × 100; सरल औसत कीमत सापेक्ष = [Σ(p₁/p₀ × 100)] / N।",
+      "answerEn": "Simple Aggregative & Price Relative: Simple Aggregative P₀₁ = (Σp₁/Σp₀)×100; Simple Average of Relatives uses mean of (p₁/p₀)×100."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'सूचकांक' में 'लासपेयरे सूचकांक (Laspeyres)' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Laspeyres Price Index' in 'Index Numbers' in one sentence.",
+      "answerHi": "लासपेयरे सूचकांक (Laspeyres) का अर्थ आधार वर्ष की मात्रा (q₀) को भार मानता है: P₀₁ = (Σp₁q₀ / Σp₀q₀) × 100 — ऊपर की ओर झुकाव संभव है।",
+      "answerEn": "Laspeyres Price Index refers to Uses base-year quantities (q₀) as weights: (Σp₁q₀ / Σp₀q₀)×100; tends to slightly overstate inflation."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'पाशे सूचकांक (Paasche)' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Paasche Price Index' used?",
+      "answerHi": "पाशे सूचकांक (Paasche): चालू वर्ष की मात्रा (q₁) को भार मानता है: P₀₁ = (Σp₁q₁ / Σp₀q₁) × 100 — हर वर्ष नए भार चाहिए।",
+      "answerEn": "Paasche Price Index: Uses current-year quantities (q₁) as weights: (Σp₁q₁ / Σp₀q₁)×100; captures changing baskets."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'सूचकांक' में 'सूचकांक व आधार वर्ष' और 'सरल समूही व औसत सापेक्ष' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Index Number & Base Year' and 'Simple Aggregative & Price Relative' in 'Index Numbers'.",
+      "answerHi": "(1) सूचकांक व आधार वर्ष: आधार वर्ष (Base Year = 100) ऐसा सामान्य वर्ष होता है जिसमें बाढ़/युद्ध/मंदी जैसी असामान्य घटना न हुई हो। (2) सरल समूही व औसत सापेक्ष: सरल समूही P₀₁ = (Σp₁ / Σp₀) × 100; सरल औसत कीमत सापेक्ष = [Σ(p₁/p₀ × 100)] / N। (3) फिशर का आदर्श सूचकांक (Fisher's Ideal Index) = √(Laspeyres × Paasche) — यह समय उत्क्रमणीयता व कारक उत्क्रमणीयता दोनों परीक्षणों को पास करता है।",
+      "answerEn": "(1) Index Number & Base Year: Base year (set to 100) must be a normal stable period free of wars, famines or extreme shocks. (2) Simple Aggregative & Price Relative: Simple Aggregative P₀₁ = (Σp₁/Σp₀)×100; Simple Average of Relatives uses mean of (p₁/p₀)×100. (3) Fisher's Ideal Index = √(Laspeyres × Paasche), satisfying both Time & Factor Reversal tests."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'लासपेयरे सूचकांक (Laspeyres)' तथा 'उपभोक्ता मूल्य सूचकांक (CPI)' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Laspeyres Price Index' and 'Consumer Price Index (CPI)'.",
+      "answerHi": "(1) लासपेयरे सूचकांक (Laspeyres): आधार वर्ष की मात्रा (q₀) को भार मानता है: P₀₁ = (Σp₁q₀ / Σp₀q₀) × 100 — ऊपर की ओर झुकाव संभव। (2) उपभोक्ता मूल्य सूचकांक (CPI): सामान्य परिवारों की खुदरा वस्तु-सेवा लागत मापता है — महंगाई भत्ता (DA) व वास्तविक मजदूरी तय करने का आधार। (3) व्यावहारिक पक्ष: भारत में RBI मौद्रिक नीति (रेपो रेट) तय करने के लिए अब मुख्यतः CPI (संयुक्त) का उपयोग करता है।",
+      "answerEn": "(1) Laspeyres Price Index: Uses base-year quantities (q₀) as weights: (Σp₁q₀ / Σp₀q₀)×100; tends to slightly overstate inflation. (2) Consumer Price Index (CPI): Measures retail living cost for households; governs Dearness Allowance (DA) and RBI inflation targeting. (3) Practical relevance: RBI targets headline CPI inflation when adjusting policy repo rates."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'सूचकांक' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Index Numbers' in three points.",
+      "answerHi": "(1) भारत में RBI मौद्रिक नीति (रेपो रेट) तय करने के लिए अब मुख्यतः CPI (संयुक्त) का उपयोग करता है। (2) सरकारी कर्मचारियों व पेंशनरों का महंगाई भत्ता (DA) औद्योगिक श्रमिकों (CPI-IW) के सूचकांक से जुड़ा होता है। (3) मानव विकास व गरीबी विश्लेषण में भी मूल्य समायोजन (Deflation) के लिए सूचकांक आवश्यक हैं।",
+      "answerEn": "(1) RBI targets headline CPI inflation when adjusting policy repo rates. (2) Dearness Allowance (DA) revisions are indexed directly to CPI-IW. (3) Price indices deflate nominal GDP to compute true real GDP growth."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'सूचकांक' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Index Numbers'.",
+      "answerHi": "(1) गणना अभ्यास: 4 वस्तुओं के (p₀, q₀, p₁, q₁) से लासपेयरे व पाशे दोनों कीमत सूचकांक हल करें। (2) तुलना तालिका: CPI बनाम WPI में 4 मुख्य अंतर (खुदरा/थोक, सेवाएँ शामिल?, DA लिंक, सूत्र) लिखें। (3) न्यूमेरिकल: 'यदि CPI 120 से 150 हो जाए तो वेतन 12,000 से कितना होना चाहिए ताकि वास्तविक आय समान रहे?' (= ₹15,000)।",
+      "answerEn": "(1) Numerical drill: Compute Laspeyres and Paasche Price Indices for a 4-commodity basket. (2) Contrast sheet: CPI vs WPI (retail vs wholesale, services included, policy use). (3) Problem check: Real Wage protection when CPI rises from 120 to 150."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'सूचकांक' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Index Numbers'.",
+      "answerHi": "सूचकांक समय या स्थान के सापेक्ष कीमत, मात्रा या मूल्य के औसत परिवर्तन को मापने वाला सांख्यिकीय यंत्र ('आर्थिक बैरोमीटर') है। CPI, WPI, IIP और सेंसेक्स भारत के प्रमुख सूचकांक हैं। मुख्य घटक: (1) फिशर का आदर्श सूचकांक (Fisher's Ideal Index) = √(Laspeyres × Paasche) — यह समय उत्क्रमणीयता व कारक उत्क्रमणीयता दोनों परीक्षणों को पास करता है। (2) CPI (खुदरा) में भोजन, आवास, कपड़े, ईंधन व सेवाएँ (शिक्षा/चिकित्सा) शामिल हैं, जबकि WPI (थोक) में सेवाएँ शामिल नहीं होतीं। (3) मुद्रास्फीति दर (%) = [(वर्तमान सूचकांक - पिछला सूचकांक) / पिछला सूचकांक] × 100। (4) वास्तविक मजदूरी (Real Wage) = (मौद्रिक मजदूरी / CPI) × 100 — दर्शाती है कि बढ़ी हुई कीमतों के बाद मजदूरी से असल में कितना खरीदा जा सकता है। तुलनात्मक सारणी के अनुसार: CPI (उपभोक्ता मूल्य) — खुदरा वस्तु व सेवा लागत (DA निर्धारण, वास्तविक मजदूरी, RBI नीति); WPI (थोक मूल्य) — थोक स्तर पर वस्तु कीमतें (व्यापार व उत्पादक लागत मुद्रास्फीति); IIP (औद्योगिक उत्पादन) — खनन, विनिर्माण व बिजली मात्रा (औद्योगिक मंदी/तेजी मापन); BSE सेंसेक्स — 30 प्रमुख कंपनियों के शेयर मूल्य (शेयर बाजार व निवेशक विश्वास बैरोमीटर)।",
+      "answerEn": "Index numbers are 'economic barometers' measuring average percentage changes in prices, quantities or values over time. Laspeyres, Paasche, CPI, WPI, IIP and Sensex guide economic policy. Core components: (1) Fisher's Ideal Index = √(Laspeyres × Paasche), satisfying both Time & Factor Reversal tests. (2) CPI includes retail services (healthcare, schooling, rent); WPI covers only wholesale physical goods. (3) Inflation Rate = [(Current Index - Previous Index) ÷ Previous Index] × 100. (4) Real Wage = (Money Wage ÷ CPI) × 100, revealing actual purchasing power after inflation. Key comparison: CPI (Consumer Price) — Retail goods & services basket (DA hikes, Real Wages, RBI inflation target); WPI (Wholesale Price) — Bulk wholesale goods only (Supply-chain & producer price trends); IIP (Industrial Output) — Mining, manufacturing & electricity (Short-term industrial growth gauge); BSE Sensex — 30 top listed companies (Capital market & investor sentiment indicator)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'सूचकांक' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Index Numbers' with examples.",
+      "answerHi": "तुलनात्मक विवरण (भारत के प्रमुख आर्थिक सूचकांक): CPI (उपभोक्ता मूल्य) — खुदरा वस्तु व सेवा लागत (DA निर्धारण, वास्तविक मजदूरी, RBI नीति); WPI (थोक मूल्य) — थोक स्तर पर वस्तु कीमतें (व्यापार व उत्पादक लागत मुद्रास्फीति); IIP (औद्योगिक उत्पादन) — खनन, विनिर्माण व बिजली मात्रा (औद्योगिक मंदी/तेजी मापन); BSE सेंसेक्स — 30 प्रमुख कंपनियों के शेयर मूल्य (शेयर बाजार व निवेशक विश्वास बैरोमीटर)। इसके अतिरिक्त पाशे सूचकांक (Paasche) (चालू वर्ष की मात्रा (q₁) को भार मानता है: P₀₁ = (Σp₁q₁ / Σp₀q₁) × 100 — हर वर्ष नए भार चाहिए) तथा WPI, IIP व सेंसेक्स (WPI (थोक मूल्य — केवल वस्तुएँ), IIP (औद्योगिक उत्पादन मात्रा), BSE Sensex (30 शीर्ष शेयरों का सूचकांक)) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Key Economic Index Numbers in India): CPI (Consumer Price) — Retail goods & services basket (DA hikes, Real Wages, RBI inflation target); WPI (Wholesale Price) — Bulk wholesale goods only (Supply-chain & producer price trends); IIP (Industrial Output) — Mining, manufacturing & electricity (Short-term industrial growth gauge); BSE Sensex — 30 top listed companies (Capital market & investor sentiment indicator). Furthermore, Paasche Price Index (Uses current-year quantities (q₁) as weights: (Σp₁q₁ / Σp₀q₁)×100; captures changing baskets) and WPI, IIP & Sensex (WPI tracks wholesale goods; IIP measures factory/mining/power volume; Sensex tracks 30 blue-chip stocks) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'सूचकांक' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Index Numbers' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) भारत में RBI मौद्रिक नीति (रेपो रेट) तय करने के लिए अब मुख्यतः CPI (संयुक्त) का उपयोग करता है। (2) सरकारी कर्मचारियों व पेंशनरों का महंगाई भत्ता (DA) औद्योगिक श्रमिकों (CPI-IW) के सूचकांक से जुड़ा होता है। (3) मानव विकास व गरीबी विश्लेषण में भी मूल्य समायोजन (Deflation) के लिए सूचकांक आवश्यक हैं। (4) उपभोक्ता मूल्य सूचकांक (CPI): सामान्य परिवारों की खुदरा वस्तु-सेवा लागत मापता है — महंगाई भत्ता (DA) व वास्तविक मजदूरी तय करने का आधार। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) RBI targets headline CPI inflation when adjusting policy repo rates. (2) Dearness Allowance (DA) revisions are indexed directly to CPI-IW. (3) Price indices deflate nominal GDP to compute true real GDP growth. (4) Consumer Price Index (CPI): Measures retail living cost for households; governs Dearness Allowance (DA) and RBI inflation targeting. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'सूचकांक' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Index Numbers'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) गणना अभ्यास: 4 वस्तुओं के (p₀, q₀, p₁, q₁) से लासपेयरे व पाशे दोनों कीमत सूचकांक हल करें। (2) तुलना तालिका: CPI बनाम WPI में 4 मुख्य अंतर (खुदरा/थोक, सेवाएँ शामिल?, DA लिंक, सूत्र) लिखें। (3) न्यूमेरिकल: 'यदि CPI 120 से 150 हो जाए तो वेतन 12,000 से कितना होना चाहिए ताकि वास्तविक आय समान रहे?' (= ₹15,000)। (4) परीक्षा टिप: 'सूचकांक को आर्थिक बैरोमीटर क्यों कहा जाता है?' — 3-अंक में अवश्य तैयार करें। मौखिकी हेतु सभी मुख्य शब्द (सूचकांक व आधार वर्ष, सरल समूही व औसत सापेक्ष, लासपेयरे सूचकांक (Laspeyres)) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Numerical drill: Compute Laspeyres and Paasche Price Indices for a 4-commodity basket. (2) Contrast sheet: CPI vs WPI (retail vs wholesale, services included, policy use). (3) Problem check: Real Wage protection when CPI rises from 120 to 150. (4) Exam tip: Explain clearly why Index Numbers act as 'Economic Barometers'. Keep core terms (Index Number & Base Year, Simple Aggregative & Price Relative, Laspeyres Price Index) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'सूचकांक' के अंतर्गत किसका अर्थ \"आधार वर्ष (Base Year = 100) ऐसा सामान्य वर्ष होता है जिसमें बाढ़/युद्ध/मंदी जैसी असामान्य घटना न हुई हो\" है?",
+      "questionEn": "Under 'Index Numbers', which concept means \"Base year (set to 100) must be a normal stable period free of wars, famines or extreme shocks\"?",
+      "optionsHi": [
+        "सरल समूही व औसत सापेक्ष",
+        "लासपेयरे सूचकांक (Laspeyres)",
+        "पाशे सूचकांक (Paasche)",
+        "सूचकांक व आधार वर्ष"
+      ],
+      "optionsEn": [
+        "Simple Aggregative & Price Relative",
+        "Laspeyres Price Index",
+        "Paasche Price Index",
+        "Index Number & Base Year"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सूचकांक व आधार वर्ष: आधार वर्ष (Base Year = 100) ऐसा सामान्य वर्ष होता है जिसमें बाढ़/युद्ध/मंदी जैसी असामान्य घटना न हुई हो।",
+      "explanationEn": "Index Number & Base Year: Base year (set to 100) must be a normal stable period free of wars, famines or extreme shocks."
+    },
+    {
+      "id": 2,
+      "questionHi": "'सूचकांक' के अंतर्गत किसका अर्थ \"सरल समूही P₀₁ = (Σp₁ / Σp₀) × 100; सरल औसत कीमत सापेक्ष = [Σ(p₁/p₀ × 100)] / N\" है?",
+      "questionEn": "Under 'Index Numbers', which concept means \"Simple Aggregative P₀₁ = (Σp₁/Σp₀)×100; Simple Average of Relatives uses mean of (p₁/p₀)×100\"?",
+      "optionsHi": [
+        "सरल समूही व औसत सापेक्ष",
+        "लासपेयरे सूचकांक (Laspeyres)",
+        "पाशे सूचकांक (Paasche)",
+        "उपभोक्ता मूल्य सूचकांक (CPI)"
+      ],
+      "optionsEn": [
+        "Simple Aggregative & Price Relative",
+        "Laspeyres Price Index",
+        "Paasche Price Index",
+        "Consumer Price Index (CPI)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सरल समूही व औसत सापेक्ष: सरल समूही P₀₁ = (Σp₁ / Σp₀) × 100; सरल औसत कीमत सापेक्ष = [Σ(p₁/p₀ × 100)] / N।",
+      "explanationEn": "Simple Aggregative & Price Relative: Simple Aggregative P₀₁ = (Σp₁/Σp₀)×100; Simple Average of Relatives uses mean of (p₁/p₀)×100."
+    },
+    {
+      "id": 3,
+      "questionHi": "'सूचकांक' के अंतर्गत किसका अर्थ \"आधार वर्ष की मात्रा (q₀) को भार मानता है: P₀₁ = (Σp₁q₀ / Σp₀q₀) × 100 — ऊपर की ओर झुकाव संभव\" है?",
+      "questionEn": "Under 'Index Numbers', which concept means \"Uses base-year quantities (q₀) as weights: (Σp₁q₀ / Σp₀q₀)×100; tends to slightly overstate inflation\"?",
+      "optionsHi": [
+        "पाशे सूचकांक (Paasche)",
+        "लासपेयरे सूचकांक (Laspeyres)",
+        "उपभोक्ता मूल्य सूचकांक (CPI)",
+        "WPI, IIP व सेंसेक्स"
+      ],
+      "optionsEn": [
+        "Paasche Price Index",
+        "Laspeyres Price Index",
+        "Consumer Price Index (CPI)",
+        "WPI, IIP & Sensex"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "लासपेयरे सूचकांक (Laspeyres): आधार वर्ष की मात्रा (q₀) को भार मानता है: P₀₁ = (Σp₁q₀ / Σp₀q₀) × 100 — ऊपर की ओर झुकाव संभव।",
+      "explanationEn": "Laspeyres Price Index: Uses base-year quantities (q₀) as weights: (Σp₁q₀ / Σp₀q₀)×100; tends to slightly overstate inflation."
+    },
+    {
+      "id": 4,
+      "questionHi": "'सूचकांक' के अंतर्गत किसका अर्थ \"चालू वर्ष की मात्रा (q₁) को भार मानता है: P₀₁ = (Σp₁q₁ / Σp₀q₁) × 100 — हर वर्ष नए भार चाहिए\" है?",
+      "questionEn": "Under 'Index Numbers', which concept means \"Uses current-year quantities (q₁) as weights: (Σp₁q₁ / Σp₀q₁)×100; captures changing baskets\"?",
+      "optionsHi": [
+        "उपभोक्ता मूल्य सूचकांक (CPI)",
+        "WPI, IIP व सेंसेक्स",
+        "पाशे सूचकांक (Paasche)",
+        "सूचकांक व आधार वर्ष"
+      ],
+      "optionsEn": [
+        "Consumer Price Index (CPI)",
+        "WPI, IIP & Sensex",
+        "Paasche Price Index",
+        "Index Number & Base Year"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "पाशे सूचकांक (Paasche): चालू वर्ष की मात्रा (q₁) को भार मानता है: P₀₁ = (Σp₁q₁ / Σp₀q₁) × 100 — हर वर्ष नए भार चाहिए।",
+      "explanationEn": "Paasche Price Index: Uses current-year quantities (q₁) as weights: (Σp₁q₁ / Σp₀q₁)×100; captures changing baskets."
+    },
+    {
+      "id": 5,
+      "questionHi": "'सूचकांक' के अंतर्गत किसका अर्थ \"सामान्य परिवारों की खुदरा वस्तु-सेवा लागत मापता है — महंगाई भत्ता (DA) व वास्तविक मजदूरी तय करने का आधार\" है?",
+      "questionEn": "Under 'Index Numbers', which concept means \"Measures retail living cost for households; governs Dearness Allowance (DA) and RBI inflation targeting\"?",
+      "optionsHi": [
+        "WPI, IIP व सेंसेक्स",
+        "सूचकांक व आधार वर्ष",
+        "सरल समूही व औसत सापेक्ष",
+        "उपभोक्ता मूल्य सूचकांक (CPI)"
+      ],
+      "optionsEn": [
+        "WPI, IIP & Sensex",
+        "Index Number & Base Year",
+        "Simple Aggregative & Price Relative",
+        "Consumer Price Index (CPI)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "उपभोक्ता मूल्य सूचकांक (CPI): सामान्य परिवारों की खुदरा वस्तु-सेवा लागत मापता है — महंगाई भत्ता (DA) व वास्तविक मजदूरी तय करने का आधार।",
+      "explanationEn": "Consumer Price Index (CPI): Measures retail living cost for households; governs Dearness Allowance (DA) and RBI inflation targeting."
+    },
+    {
+      "id": 6,
+      "questionHi": "'सूचकांक' के अंतर्गत किसका अर्थ \"WPI (थोक मूल्य — केवल वस्तुएँ), IIP (औद्योगिक उत्पादन मात्रा), BSE Sensex (30 शीर्ष शेयरों का सूचकांक)\" है?",
+      "questionEn": "Under 'Index Numbers', which concept means \"WPI tracks wholesale goods; IIP measures factory/mining/power volume; Sensex tracks 30 blue-chip stocks\"?",
+      "optionsHi": [
+        "WPI, IIP व सेंसेक्स",
+        "सूचकांक व आधार वर्ष",
+        "सरल समूही व औसत सापेक्ष",
+        "लासपेयरे सूचकांक (Laspeyres)"
+      ],
+      "optionsEn": [
+        "WPI, IIP & Sensex",
+        "Index Number & Base Year",
+        "Simple Aggregative & Price Relative",
+        "Laspeyres Price Index"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "WPI, IIP व सेंसेक्स: WPI (थोक मूल्य — केवल वस्तुएँ), IIP (औद्योगिक उत्पादन मात्रा), BSE Sensex (30 शीर्ष शेयरों का सूचकांक)।",
+      "explanationEn": "WPI, IIP & Sensex: WPI tracks wholesale goods; IIP measures factory/mining/power volume; Sensex tracks 30 blue-chip stocks."
+    },
+    {
+      "id": 7,
+      "questionHi": "'सूचकांक व आधार वर्ष' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Index Number & Base Year'?",
+      "optionsHi": [
+        "सरल समूही P₀₁ = (Σp₁ / Σp₀) × 100; सरल औसत कीमत सापेक्ष = [Σ(p₁/p₀ × 100)] / N",
+        "आधार वर्ष (Base Year = 100) ऐसा सामान्य वर्ष होता है जिसमें बाढ़/युद्ध/मंदी जैसी असामान्य घटना न हुई हो",
+        "आधार वर्ष की मात्रा (q₀) को भार मानता है: P₀₁ = (Σp₁q₀ / Σp₀q₀) × 100 — ऊपर की ओर झुकाव संभव",
+        "चालू वर्ष की मात्रा (q₁) को भार मानता है: P₀₁ = (Σp₁q₁ / Σp₀q₁) × 100 — हर वर्ष नए भार चाहिए"
+      ],
+      "optionsEn": [
+        "Simple Aggregative P₀₁ = (Σp₁/Σp₀)×100; Simple Average of Relatives uses mean of (p₁/p₀)×100",
+        "Base year (set to 100) must be a normal stable period free of wars, famines or extreme shocks",
+        "Uses base-year quantities (q₀) as weights: (Σp₁q₀ / Σp₀q₀)×100; tends to slightly overstate inflation",
+        "Uses current-year quantities (q₁) as weights: (Σp₁q₁ / Σp₀q₁)×100; captures changing baskets"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: सूचकांक व आधार वर्ष का तात्पर्य आधार वर्ष (Base Year = 100) ऐसा सामान्य वर्ष होता है जिसमें बाढ़/युद्ध/मंदी जैसी असामान्य घटना न हुई हो है।",
+      "explanationEn": "Correct: Index Number & Base Year means Base year (set to 100) must be a normal stable period free of wars, famines or extreme shocks."
+    },
+    {
+      "id": 8,
+      "questionHi": "'सरल समूही व औसत सापेक्ष' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Simple Aggregative & Price Relative'?",
+      "optionsHi": [
+        "आधार वर्ष की मात्रा (q₀) को भार मानता है: P₀₁ = (Σp₁q₀ / Σp₀q₀) × 100 — ऊपर की ओर झुकाव संभव",
+        "चालू वर्ष की मात्रा (q₁) को भार मानता है: P₀₁ = (Σp₁q₁ / Σp₀q₁) × 100 — हर वर्ष नए भार चाहिए",
+        "सरल समूही P₀₁ = (Σp₁ / Σp₀) × 100; सरल औसत कीमत सापेक्ष = [Σ(p₁/p₀ × 100)] / N",
+        "सामान्य परिवारों की खुदरा वस्तु-सेवा लागत मापता है — महंगाई भत्ता (DA) व वास्तविक मजदूरी तय करने का आधार"
+      ],
+      "optionsEn": [
+        "Uses base-year quantities (q₀) as weights: (Σp₁q₀ / Σp₀q₀)×100; tends to slightly overstate inflation",
+        "Uses current-year quantities (q₁) as weights: (Σp₁q₁ / Σp₀q₁)×100; captures changing baskets",
+        "Simple Aggregative P₀₁ = (Σp₁/Σp₀)×100; Simple Average of Relatives uses mean of (p₁/p₀)×100",
+        "Measures retail living cost for households; governs Dearness Allowance (DA) and RBI inflation targeting"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: सरल समूही व औसत सापेक्ष का तात्पर्य सरल समूही P₀₁ = (Σp₁ / Σp₀) × 100; सरल औसत कीमत सापेक्ष = [Σ(p₁/p₀ × 100)] / N है।",
+      "explanationEn": "Correct: Simple Aggregative & Price Relative means Simple Aggregative P₀₁ = (Σp₁/Σp₀)×100; Simple Average of Relatives uses mean of (p₁/p₀)×100."
+    },
+    {
+      "id": 9,
+      "questionHi": "'लासपेयरे सूचकांक (Laspeyres)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Laspeyres Price Index'?",
+      "optionsHi": [
+        "चालू वर्ष की मात्रा (q₁) को भार मानता है: P₀₁ = (Σp₁q₁ / Σp₀q₁) × 100 — हर वर्ष नए भार चाहिए",
+        "सामान्य परिवारों की खुदरा वस्तु-सेवा लागत मापता है — महंगाई भत्ता (DA) व वास्तविक मजदूरी तय करने का आधार",
+        "WPI (थोक मूल्य — केवल वस्तुएँ), IIP (औद्योगिक उत्पादन मात्रा), BSE Sensex (30 शीर्ष शेयरों का सूचकांक)",
+        "आधार वर्ष की मात्रा (q₀) को भार मानता है: P₀₁ = (Σp₁q₀ / Σp₀q₀) × 100 — ऊपर की ओर झुकाव संभव"
+      ],
+      "optionsEn": [
+        "Uses current-year quantities (q₁) as weights: (Σp₁q₁ / Σp₀q₁)×100; captures changing baskets",
+        "Measures retail living cost for households; governs Dearness Allowance (DA) and RBI inflation targeting",
+        "WPI tracks wholesale goods; IIP measures factory/mining/power volume; Sensex tracks 30 blue-chip stocks",
+        "Uses base-year quantities (q₀) as weights: (Σp₁q₀ / Σp₀q₀)×100; tends to slightly overstate inflation"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: लासपेयरे सूचकांक (Laspeyres) का तात्पर्य आधार वर्ष की मात्रा (q₀) को भार मानता है: P₀₁ = (Σp₁q₀ / Σp₀q₀) × 100 — ऊपर की ओर झुकाव संभव है।",
+      "explanationEn": "Correct: Laspeyres Price Index means Uses base-year quantities (q₀) as weights: (Σp₁q₀ / Σp₀q₀)×100; tends to slightly overstate inflation."
+    },
+    {
+      "id": 10,
+      "questionHi": "'पाशे सूचकांक (Paasche)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Paasche Price Index'?",
+      "optionsHi": [
+        "चालू वर्ष की मात्रा (q₁) को भार मानता है: P₀₁ = (Σp₁q₁ / Σp₀q₁) × 100 — हर वर्ष नए भार चाहिए",
+        "सामान्य परिवारों की खुदरा वस्तु-सेवा लागत मापता है — महंगाई भत्ता (DA) व वास्तविक मजदूरी तय करने का आधार",
+        "WPI (थोक मूल्य — केवल वस्तुएँ), IIP (औद्योगिक उत्पादन मात्रा), BSE Sensex (30 शीर्ष शेयरों का सूचकांक)",
+        "आधार वर्ष (Base Year = 100) ऐसा सामान्य वर्ष होता है जिसमें बाढ़/युद्ध/मंदी जैसी असामान्य घटना न हुई हो"
+      ],
+      "optionsEn": [
+        "Uses current-year quantities (q₁) as weights: (Σp₁q₁ / Σp₀q₁)×100; captures changing baskets",
+        "Measures retail living cost for households; governs Dearness Allowance (DA) and RBI inflation targeting",
+        "WPI tracks wholesale goods; IIP measures factory/mining/power volume; Sensex tracks 30 blue-chip stocks",
+        "Base year (set to 100) must be a normal stable period free of wars, famines or extreme shocks"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: पाशे सूचकांक (Paasche) का तात्पर्य चालू वर्ष की मात्रा (q₁) को भार मानता है: P₀₁ = (Σp₁q₁ / Σp₀q₁) × 100 — हर वर्ष नए भार चाहिए है।",
+      "explanationEn": "Correct: Paasche Price Index means Uses current-year quantities (q₁) as weights: (Σp₁q₁ / Σp₀q₁)×100; captures changing baskets."
+    },
+    {
+      "id": 11,
+      "questionHi": "'उपभोक्ता मूल्य सूचकांक (CPI)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Consumer Price Index (CPI)'?",
+      "optionsHi": [
+        "WPI (थोक मूल्य — केवल वस्तुएँ), IIP (औद्योगिक उत्पादन मात्रा), BSE Sensex (30 शीर्ष शेयरों का सूचकांक)",
+        "सामान्य परिवारों की खुदरा वस्तु-सेवा लागत मापता है — महंगाई भत्ता (DA) व वास्तविक मजदूरी तय करने का आधार",
+        "आधार वर्ष (Base Year = 100) ऐसा सामान्य वर्ष होता है जिसमें बाढ़/युद्ध/मंदी जैसी असामान्य घटना न हुई हो",
+        "सरल समूही P₀₁ = (Σp₁ / Σp₀) × 100; सरल औसत कीमत सापेक्ष = [Σ(p₁/p₀ × 100)] / N"
+      ],
+      "optionsEn": [
+        "WPI tracks wholesale goods; IIP measures factory/mining/power volume; Sensex tracks 30 blue-chip stocks",
+        "Measures retail living cost for households; governs Dearness Allowance (DA) and RBI inflation targeting",
+        "Base year (set to 100) must be a normal stable period free of wars, famines or extreme shocks",
+        "Simple Aggregative P₀₁ = (Σp₁/Σp₀)×100; Simple Average of Relatives uses mean of (p₁/p₀)×100"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: उपभोक्ता मूल्य सूचकांक (CPI) का तात्पर्य सामान्य परिवारों की खुदरा वस्तु-सेवा लागत मापता है — महंगाई भत्ता (DA) व वास्तविक मजदूरी तय करने का आधार है।",
+      "explanationEn": "Correct: Consumer Price Index (CPI) means Measures retail living cost for households; governs Dearness Allowance (DA) and RBI inflation targeting."
+    },
+    {
+      "id": 12,
+      "questionHi": "'सूचकांक' की मुख्य सारणी के अनुसार \"खुदरा वस्तु व सेवा लागत — DA निर्धारण, वास्तविक मजदूरी, RBI नीति\" किससे जुड़ा है?",
+      "questionEn": "According to 'Index Numbers' summary, which matches \"Retail goods & services basket — DA hikes, Real Wages, RBI inflation target\"?",
+      "optionsHi": [
+        "WPI (थोक मूल्य)",
+        "IIP (औद्योगिक उत्पादन)",
+        "BSE सेंसेक्स",
+        "CPI (उपभोक्ता मूल्य)"
+      ],
+      "optionsEn": [
+        "WPI (Wholesale Price)",
+        "IIP (Industrial Output)",
+        "BSE Sensex",
+        "CPI (Consumer Price)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार CPI (उपभोक्ता मूल्य) की विशेषता 'खुदरा वस्तु व सेवा लागत' (DA निर्धारण, वास्तविक मजदूरी, RBI नीति) है।",
+      "explanationEn": "From the table, CPI (Consumer Price) corresponds to 'Retail goods & services basket' (DA hikes, Real Wages, RBI inflation target)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'सूचकांक' की मुख्य सारणी के अनुसार \"थोक स्तर पर वस्तु कीमतें — व्यापार व उत्पादक लागत मुद्रास्फीति\" किससे जुड़ा है?",
+      "questionEn": "According to 'Index Numbers' summary, which matches \"Bulk wholesale goods only — Supply-chain & producer price trends\"?",
+      "optionsHi": [
+        "WPI (थोक मूल्य)",
+        "IIP (औद्योगिक उत्पादन)",
+        "BSE सेंसेक्स",
+        "CPI (उपभोक्ता मूल्य)"
+      ],
+      "optionsEn": [
+        "WPI (Wholesale Price)",
+        "IIP (Industrial Output)",
+        "BSE Sensex",
+        "CPI (Consumer Price)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार WPI (थोक मूल्य) की विशेषता 'थोक स्तर पर वस्तु कीमतें' (व्यापार व उत्पादक लागत मुद्रास्फीति) है।",
+      "explanationEn": "From the table, WPI (Wholesale Price) corresponds to 'Bulk wholesale goods only' (Supply-chain & producer price trends)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'सूचकांक' की मुख्य सारणी के अनुसार \"खनन, विनिर्माण व बिजली मात्रा — औद्योगिक मंदी/तेजी मापन\" किससे जुड़ा है?",
+      "questionEn": "According to 'Index Numbers' summary, which matches \"Mining, manufacturing & electricity — Short-term industrial growth gauge\"?",
+      "optionsHi": [
+        "BSE सेंसेक्स",
+        "IIP (औद्योगिक उत्पादन)",
+        "CPI (उपभोक्ता मूल्य)",
+        "WPI (थोक मूल्य)"
+      ],
+      "optionsEn": [
+        "BSE Sensex",
+        "IIP (Industrial Output)",
+        "CPI (Consumer Price)",
+        "WPI (Wholesale Price)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार IIP (औद्योगिक उत्पादन) की विशेषता 'खनन, विनिर्माण व बिजली मात्रा' (औद्योगिक मंदी/तेजी मापन) है।",
+      "explanationEn": "From the table, IIP (Industrial Output) corresponds to 'Mining, manufacturing & electricity' (Short-term industrial growth gauge)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'सूचकांक' की मुख्य सारणी के अनुसार \"30 प्रमुख कंपनियों के शेयर मूल्य — शेयर बाजार व निवेशक विश्वास बैरोमीटर\" किससे जुड़ा है?",
+      "questionEn": "According to 'Index Numbers' summary, which matches \"30 top listed companies — Capital market & investor sentiment indicator\"?",
+      "optionsHi": [
+        "CPI (उपभोक्ता मूल्य)",
+        "WPI (थोक मूल्य)",
+        "BSE सेंसेक्स",
+        "IIP (औद्योगिक उत्पादन)"
+      ],
+      "optionsEn": [
+        "CPI (Consumer Price)",
+        "WPI (Wholesale Price)",
+        "BSE Sensex",
+        "IIP (Industrial Output)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार BSE सेंसेक्स की विशेषता '30 प्रमुख कंपनियों के शेयर मूल्य' (शेयर बाजार व निवेशक विश्वास बैरोमीटर) है।",
+      "explanationEn": "From the table, BSE Sensex corresponds to '30 top listed companies' (Capital market & investor sentiment indicator)."
+    }
+  ]
+}

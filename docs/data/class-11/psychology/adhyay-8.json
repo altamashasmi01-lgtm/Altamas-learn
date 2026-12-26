@@ -1,0 +1,596 @@
+{
+  "classNumber": 11,
+  "subjectKey": "psychology",
+  "adhyayNumber": 8,
+  "labelHi": "अध्याय 8",
+  "labelEn": "Chapter 8",
+  "bookHi": "मनोविज्ञान — कक्षा 11",
+  "bookEn": "Psychology — Class XI",
+  "sectionHi": "अध्याय 8",
+  "sectionEn": "Chapter 8",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "चिंतन",
+  "titleEn": "Thinking",
+  "subtitleHi": "चिंतन उपकरण (प्रतिमा-संकल्पना), समस्या समाधान, निर्णय, सृजनात्मकता (अपसारी चिंतन) व भाषा",
+  "subtitleEn": "Mental imagery & concepts, problem solving, reasoning, creative divergent thinking & language",
+  "summaryHi": "चिंतन सभी संज्ञानात्मक क्रियाओं (समस्या समाधान, तर्क, निर्णय व सृजनात्मकता) का आधार है जो मानसिक प्रतिमाओं और संकल्पनाओं का उपयोग करता है। भाषा और चिंतन (पियाजे बनाम वायगोत्स्की बनाम व्हॉर्फ) परस्पर जुड़े हैं।",
+  "summaryEn": "Thinking manipulates mental representations (images & concepts) for problem solving, reasoning, decision making and creativity (Guilford's Divergent Thinking), intimately linked with human language.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "चिंतन के मूल तत्व",
+      "termEn": "Building Blocks of Thought",
+      "meaningHi": "मानसिक प्रतिमाएँ (Mental Images — मन में चित्र बनाना) और संकल्पनाएँ/संप्रत्यय (Concepts — वस्तुओं/विचारों का वर्गीकरण व स्कीमा)",
+      "meaningEn": "Mental Images (internal visual/auditory representations) and Concepts (mental categories / schemas)"
+    },
+    {
+      "termHi": "प्रोटोटाइप (Prototype)",
+      "termEn": "Prototype Matching",
+      "meaningHi": "किसी श्रेणी का सबसे आदर्श या प्रतिनिधि उदाहरण (जैसे 'पक्षी' कहने पर बाज या गौरैया सोचना, शुतुरमुर्ग नहीं)",
+      "meaningEn": "Best representative member of a category (sparrow before penguin for 'bird')"
+    },
+    {
+      "termHi": "समस्या समाधान व अवरोध",
+      "termEn": "Problem Solving & Obstacles",
+      "meaningHi": "योजना, साधन-साध्य विश्लेषण (Means-End), स्वतःशोध (Heuristics) बनाम एल्गोरिदम; बाधाएँ: मानसिक विन्यास (Mental Set) व कार्यात्मक स्थिरता",
+      "meaningEn": "Algorithm vs Heuristics/Means-End analysis; Obstacles: Mental Set (rigid past habit) & Functional Fixedness"
+    },
+    {
+      "termHi": "तर्कना एवं निर्णय लेना",
+      "termEn": "Reasoning & Decision Making",
+      "meaningHi": "निगमनात्मक तर्क (सामान्य नियम से विशिष्ट निष्कर्ष) व आगमनात्मक तर्क (विशिष्ट उदाहरणों से सामान्य नियम); निर्णय में लाभ-लागत व संभावित मूल्य आकलन",
+      "meaningEn": "Deductive (general rule -> specific conclusion) vs Inductive (specific observations -> general rule)"
+    },
+    {
+      "termHi": "सृजनात्मकता (Creativity)",
+      "termEn": "Creative Thinking (Guilford)",
+      "meaningHi": "अभिसारी चिंतन (Convergent — एक सही उत्तर) बनाम अपसारी चिंतन (Divergent — प्रवाह, लचीलापन, मौलिकता व विस्तारण — अनेक नए समाधान)",
+      "meaningEn": "Guilford: Convergent (single right answer) vs Divergent thinking (Fluency, Flexibility, Originality, Elaboration)"
+    },
+    {
+      "termHi": "विचार और भाषा संबंध",
+      "termEn": "Thought & Language Debate",
+      "meaningHi": "पियाजे (विचार पहले, भाषा उसका अनुसरण करे); वायगोत्स्की (2 वर्ष तक अलग, फिर एक साथ — आंतरिक वाणी); व्हॉर्फ (भाषाई सापेक्षता परिकल्पना)",
+      "meaningEn": "Piaget (thought precedes language), Vygotsky (parallel till age 2 then inner speech merges) & Whorf (linguistic relativity)"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "चिंतन सभी संज्ञानात्मक क्रियाओं (समस्या समाधान, तर्क, निर्णय व सृजनात्मकता) का आधार है जो मानसिक प्रतिमाओं और संकल्पनाओं का उपयोग करता है। भाषा और चिंतन (पियाजे बनाम वायगोत्स्की बनाम व्हॉर्फ) परस्पर जुड़े हैं।",
+        "पुस्तक संदर्भ: 'मनोविज्ञान — कक्षा 11' (अध्याय 8) के अंतर्गत 'चिंतन' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: चिंतन के मूल तत्व — मानसिक प्रतिमाएँ (Mental Images — मन में चित्र बनाना) और संकल्पनाएँ/संप्रत्यय (Concepts — वस्तुओं/विचारों का वर्गीकरण व स्कीमा)।",
+        "पूरक सिद्धांत: प्रोटोटाइप (Prototype) — किसी श्रेणी का सबसे आदर्श या प्रतिनिधि उदाहरण (जैसे 'पक्षी' कहने पर बाज या गौरैया सोचना, शुतुरमुर्ग नहीं)।"
+      ],
+      "pointsEn": [
+        "Thinking manipulates mental representations (images & concepts) for problem solving, reasoning, decision making and creativity (Guilford's Divergent Thinking), intimately linked with human language.",
+        "Textbook context: Within 'Psychology — Class XI' (Chapter 8), 'Thinking' builds foundational mastery.",
+        "Core concept: Building Blocks of Thought — Mental Images (internal visual/auditory representations) and Concepts (mental categories / schemas).",
+        "Supporting idea: Prototype Matching — Best representative member of a category (sparrow before penguin for 'bird')."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "सृजनात्मक चिंतन के 4 चरण (ग्राहम वैलास): तैयारी (Preparation), उद्भवन (Incubation — विश्राम पर अवचेतन कार्य), प्रदीपन/आहा! (Illumination) व सत्यापन (Verification)।",
+        "मानसिक विन्यास (Mental Set) तब बाधा बनता है जब हम पुरानी सफल विधि को नई व सरल समस्या पर आँख मूंदकर दोहराते हैं।",
+        "कार्यात्मक स्थिरता (Functional Fixedness) किसी वस्तु (जैसे खाली बोतल या सिक्के) को केवल उसके पारंपरिक उपयोग तक सीमित मानकर नए उपयोग न सूझने की भूल है।",
+        "मस्तिष्क-उद्वेलन (Brainstorming — एलेक्स ऑस्बोर्न): बिना तुरंत आलोचना किए अधिक-से-अधिक विचार आने देना सृजनात्मकता बढ़ाता है।"
+      ],
+      "pointsEn": [
+        "Graham Wallas's 4 stages of creativity: Preparation -> Incubation -> Illumination ('Aha!') -> Verification.",
+        "Mental Set traps problem solvers in rigid previously successful habits.",
+        "Functional Fixedness blocks seeing novel uses for everyday objects (e.g. using a coin as a screwdriver).",
+        "Osborn's Brainstorming separates idea generation from premature criticism to unlock originality."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "बोर्ड परीक्षा के बहुविकल्पीय प्रश्न 'अभिसारी चिंतन' जाँचते हैं, जबकि निबंध व प्रोजेक्ट डिजाइन 'अपसारी/सृजनात्मक चिंतन' बढ़ाते हैं।",
+        "मातृभाषा व बहुभाषावाद (भारत में सामान्य) बच्चों में संज्ञानात्मक लचीलापन व अपसारी चिंतन को मजबूत करते हैं।",
+        "नॉम चोम्स्की के अनुसार मनुष्य में भाषा अर्जन की जन्मजात क्षमता (Language Acquisition Device - LAD) होती है जबकि स्किनर इसे अनुबंधन व अनुकरण मानते हैं।",
+        "निर्णय लेते समय कई बार उपलब्ध विकल्पों की तुलना में भावना व पूर्वाग्रह तार्किक गणना पर भारी पड़ते हैं।",
+        "सारणी त्वरित बिंदु: अभिसारी बनाम अपसारी — गिलफोर्ड: एक सटीक उत्तर बनाम अनेक मौलिक उत्तर (2+2=4 (अभिसारी) vs प्लास्टिक कचरा समाधान (अपसारी)); समस्या समाधान बाधाएँ — मानसिक विन्यास व कार्यात्मक स्थिरता (पेचकस न होने पर सिक्के का उपयोग न सूझना); निगमनात्मक बनाम आगमनात्मक — सामान्य->विशिष्ट बनाम विशिष्ट->सामान्य (सभी मनुष्य नश्वर -> राम नश्वर (निगमनात्मक)); भाषा-विचार संबंध — पियाजे, वायगोत्स्की, बेंजामिन व्हॉर्फ (बर्फ के अनेक नाम (व्हॉर्फ); आत्म-संवाद (वायगोत्स्की))।"
+      ],
+      "pointsEn": [
+        "MCQs reward Convergent thinking; open-ended design challenges cultivate Divergent originality.",
+        "Multilingual upbringing in India enhances cognitive flexibility and perspective-taking.",
+        "Skinner stressed reinforcement/imitation in language; Chomsky proposed an innate Language Acquisition Device (LAD).",
+        "Creative Indian innovations ('Jugaad' / frugal engineering) overcome functional fixedness creatively.",
+        "Quick table highlight: Convergent vs Divergent — Guilford: single best vs multiple novel ideas (Math MCQ (Convergent) vs eco-packaging ideas (Divergent)); Problem Obstacles — Mental Set & Functional Fixedness (Failing to use a coin when missing a screwdriver); Deductive vs Inductive — Rule->case vs Cases->generalisation (Observing swans to infer pattern (Inductive)); Language & Thought — Piaget, Vygotsky & Whorf (Inner speech guides child tasks (Vygotsky))."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "चिंतन के मूल तत्व — मानसिक प्रतिमाएँ (Mental Images — मन में चित्र बनाना) और संकल्पनाएँ/संप्रत्यय (Concepts — वस्तुओं/विचारों का वर्गीकरण व स्कीमा)।",
+        "प्रोटोटाइप (Prototype) — किसी श्रेणी का सबसे आदर्श या प्रतिनिधि उदाहरण (जैसे 'पक्षी' कहने पर बाज या गौरैया सोचना, शुतुरमुर्ग नहीं)।",
+        "समस्या समाधान व अवरोध — योजना, साधन-साध्य विश्लेषण (Means-End), स्वतःशोध (Heuristics) बनाम एल्गोरिदम; बाधाएँ: मानसिक विन्यास (Mental Set) व कार्यात्मक स्थिरता।",
+        "तर्कना एवं निर्णय लेना — निगमनात्मक तर्क (सामान्य नियम से विशिष्ट निष्कर्ष) व आगमनात्मक तर्क (विशिष्ट उदाहरणों से सामान्य नियम); निर्णय में लाभ-लागत व संभावित मूल्य आकलन।",
+        "सृजनात्मकता (Creativity) — अभिसारी चिंतन (Convergent — एक सही उत्तर) बनाम अपसारी चिंतन (Divergent — प्रवाह, लचीलापन, मौलिकता व विस्तारण — अनेक नए समाधान)।",
+        "विचार और भाषा संबंध — पियाजे (विचार पहले, भाषा उसका अनुसरण करे); वायगोत्स्की (2 वर्ष तक अलग, फिर एक साथ — आंतरिक वाणी); व्हॉर्फ (भाषाई सापेक्षता परिकल्पना)।"
+      ],
+      "pointsEn": [
+        "Building Blocks of Thought — Mental Images (internal visual/auditory representations) and Concepts (mental categories / schemas).",
+        "Prototype Matching — Best representative member of a category (sparrow before penguin for 'bird').",
+        "Problem Solving & Obstacles — Algorithm vs Heuristics/Means-End analysis; Obstacles: Mental Set (rigid past habit) & Functional Fixedness.",
+        "Reasoning & Decision Making — Deductive (general rule -> specific conclusion) vs Inductive (specific observations -> general rule).",
+        "Creative Thinking (Guilford) — Guilford: Convergent (single right answer) vs Divergent thinking (Fluency, Flexibility, Originality, Elaboration).",
+        "Thought & Language Debate — Piaget (thought precedes language), Vygotsky (parallel till age 2 then inner speech merges) & Whorf (linguistic relativity)."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "तुलना तालिका: आगमनात्मक बनाम निगमनात्मक तर्कना, तथा अभिसारी बनाम अपसारी चिंतन के 4 अंतर लिखें।",
+        "अभ्यास: 'मस्तिष्क-उद्वेलन (Brainstorming)' से 'ईंट या पुराने टायर के 10 अनूठे उपयोग' सोचकर प्रवाह व मौलिकता परखें।",
+        "विचारक तुलना: भाषा और विचार के संबंध पर पियाजे, वायगोत्स्की व व्हॉर्फ के मत लिखें।",
+        "परीक्षा टिप: जे.पी. गिलफोर्ड (अपसारी चिंतन के 4 तत्व — प्रवाह, लचीलापन, मौलिकता, विस्तारण) व ग्राहम वैलास के 4 चरण याद रखें।"
+      ],
+      "pointsEn": [
+        "Contrast sheets: Inductive vs Deductive reasoning; Convergent vs Divergent thinking; Piaget vs Vygotsky vs Whorf.",
+        "Creativity drill: List 10 unusual uses for a brick/plastic bottle to test Fluency & Originality.",
+        "Stages: Memorise Wallas's Preparation -> Incubation -> Illumination -> Verification.",
+        "Exam tip: Highlight Mental Set, Functional Fixedness and Guilford's 4 Divergent traits."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "चिंतन प्रकार, बाधाएँ एवं भाषा सिद्धांत",
+      "titleEn": "Thinking Modes, Problem Barriers & Language Theories",
+      "headersHi": [
+        "अवधारणा",
+        "प्रमुख विवरण / प्रवर्तक",
+        "प्रमुख उदाहरण"
+      ],
+      "headersEn": [
+        "Concept",
+        "Details / Theorist",
+        "Concrete Example"
+      ],
+      "rowsHi": [
+        [
+          "अभिसारी बनाम अपसारी",
+          "गिलफोर्ड: एक सटीक उत्तर बनाम अनेक मौलिक उत्तर",
+          "2+2=4 (अभिसारी) vs प्लास्टिक कचरा समाधान (अपसारी)"
+        ],
+        [
+          "समस्या समाधान बाधाएँ",
+          "मानसिक विन्यास व कार्यात्मक स्थिरता",
+          "पेचकस न होने पर सिक्के का उपयोग न सूझना"
+        ],
+        [
+          "निगमनात्मक बनाम आगमनात्मक",
+          "सामान्य->विशिष्ट बनाम विशिष्ट->सामान्य",
+          "सभी मनुष्य नश्वर -> राम नश्वर (निगमनात्मक)"
+        ],
+        [
+          "भाषा-विचार संबंध",
+          "पियाजे, वायगोत्स्की, बेंजामिन व्हॉर्फ",
+          "बर्फ के अनेक नाम (व्हॉर्फ); आत्म-संवाद (वायगोत्स्की)"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Convergent vs Divergent",
+          "Guilford: single best vs multiple novel ideas",
+          "Math MCQ (Convergent) vs eco-packaging ideas (Divergent)"
+        ],
+        [
+          "Problem Obstacles",
+          "Mental Set & Functional Fixedness",
+          "Failing to use a coin when missing a screwdriver"
+        ],
+        [
+          "Deductive vs Inductive",
+          "Rule->case vs Cases->generalisation",
+          "Observing swans to infer pattern (Inductive)"
+        ],
+        [
+          "Language & Thought",
+          "Piaget, Vygotsky & Whorf",
+          "Inner speech guides child tasks (Vygotsky)"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'चिंतन' अध्याय के संदर्भ में 'चिंतन के मूल तत्व' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Building Blocks of Thought' in the context of 'Thinking'.",
+      "answerHi": "चिंतन के मूल तत्व: मानसिक प्रतिमाएँ (Mental Images — मन में चित्र बनाना) और संकल्पनाएँ/संप्रत्यय (Concepts — वस्तुओं/विचारों का वर्गीकरण व स्कीमा)।",
+      "answerEn": "Building Blocks of Thought: Mental Images (internal visual/auditory representations) and Concepts (mental categories / schemas)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'प्रोटोटाइप (Prototype)' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Prototype Matching'?",
+      "answerHi": "प्रोटोटाइप (Prototype): किसी श्रेणी का सबसे आदर्श या प्रतिनिधि उदाहरण (जैसे 'पक्षी' कहने पर बाज या गौरैया सोचना, शुतुरमुर्ग नहीं)।",
+      "answerEn": "Prototype Matching: Best representative member of a category (sparrow before penguin for 'bird')."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'चिंतन' में 'समस्या समाधान व अवरोध' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Problem Solving & Obstacles' in 'Thinking' in one sentence.",
+      "answerHi": "समस्या समाधान व अवरोध का अर्थ योजना, साधन-साध्य विश्लेषण (Means-End), स्वतःशोध (Heuristics) बनाम एल्गोरिदम; बाधाएँ: मानसिक विन्यास (Mental Set) व कार्यात्मक स्थिरता है।",
+      "answerEn": "Problem Solving & Obstacles refers to Algorithm vs Heuristics/Means-End analysis; Obstacles: Mental Set (rigid past habit) & Functional Fixedness."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'तर्कना एवं निर्णय लेना' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Reasoning & Decision Making' used?",
+      "answerHi": "तर्कना एवं निर्णय लेना: निगमनात्मक तर्क (सामान्य नियम से विशिष्ट निष्कर्ष) व आगमनात्मक तर्क (विशिष्ट उदाहरणों से सामान्य नियम); निर्णय में लाभ-लागत व संभावित मूल्य आकलन।",
+      "answerEn": "Reasoning & Decision Making: Deductive (general rule -> specific conclusion) vs Inductive (specific observations -> general rule)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'चिंतन' में 'चिंतन के मूल तत्व' और 'प्रोटोटाइप (Prototype)' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Building Blocks of Thought' and 'Prototype Matching' in 'Thinking'.",
+      "answerHi": "(1) चिंतन के मूल तत्व: मानसिक प्रतिमाएँ (Mental Images — मन में चित्र बनाना) और संकल्पनाएँ/संप्रत्यय (Concepts — वस्तुओं/विचारों का वर्गीकरण व स्कीमा)। (2) प्रोटोटाइप (Prototype): किसी श्रेणी का सबसे आदर्श या प्रतिनिधि उदाहरण (जैसे 'पक्षी' कहने पर बाज या गौरैया सोचना, शुतुरमुर्ग नहीं)। (3) सृजनात्मक चिंतन के 4 चरण (ग्राहम वैलास): तैयारी (Preparation), उद्भवन (Incubation — विश्राम पर अवचेतन कार्य), प्रदीपन/आहा! (Illumination) व सत्यापन (Verification)।",
+      "answerEn": "(1) Building Blocks of Thought: Mental Images (internal visual/auditory representations) and Concepts (mental categories / schemas). (2) Prototype Matching: Best representative member of a category (sparrow before penguin for 'bird'). (3) Graham Wallas's 4 stages of creativity: Preparation -> Incubation -> Illumination ('Aha!') -> Verification."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'समस्या समाधान व अवरोध' तथा 'सृजनात्मकता (Creativity)' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Problem Solving & Obstacles' and 'Creative Thinking (Guilford)'.",
+      "answerHi": "(1) समस्या समाधान व अवरोध: योजना, साधन-साध्य विश्लेषण (Means-End), स्वतःशोध (Heuristics) बनाम एल्गोरिदम; बाधाएँ: मानसिक विन्यास (Mental Set) व कार्यात्मक स्थिरता। (2) सृजनात्मकता (Creativity): अभिसारी चिंतन (Convergent — एक सही उत्तर) बनाम अपसारी चिंतन (Divergent — प्रवाह, लचीलापन, मौलिकता व विस्तारण — अनेक नए समाधान)। (3) व्यावहारिक पक्ष: बोर्ड परीक्षा के बहुविकल्पीय प्रश्न 'अभिसारी चिंतन' जाँचते हैं, जबकि निबंध व प्रोजेक्ट डिजाइन 'अपसारी/सृजनात्मक चिंतन' बढ़ाते हैं।",
+      "answerEn": "(1) Problem Solving & Obstacles: Algorithm vs Heuristics/Means-End analysis; Obstacles: Mental Set (rigid past habit) & Functional Fixedness. (2) Creative Thinking (Guilford): Guilford: Convergent (single right answer) vs Divergent thinking (Fluency, Flexibility, Originality, Elaboration). (3) Practical relevance: MCQs reward Convergent thinking; open-ended design challenges cultivate Divergent originality."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'चिंतन' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Thinking' in three points.",
+      "answerHi": "(1) बोर्ड परीक्षा के बहुविकल्पीय प्रश्न 'अभिसारी चिंतन' जाँचते हैं, जबकि निबंध व प्रोजेक्ट डिजाइन 'अपसारी/सृजनात्मक चिंतन' बढ़ाते हैं। (2) मातृभाषा व बहुभाषावाद (भारत में सामान्य) बच्चों में संज्ञानात्मक लचीलापन व अपसारी चिंतन को मजबूत करते हैं। (3) नॉम चोम्स्की के अनुसार मनुष्य में भाषा अर्जन की जन्मजात क्षमता (Language Acquisition Device - LAD) होती है जबकि स्किनर इसे अनुबंधन व अनुकरण मानते हैं।",
+      "answerEn": "(1) MCQs reward Convergent thinking; open-ended design challenges cultivate Divergent originality. (2) Multilingual upbringing in India enhances cognitive flexibility and perspective-taking. (3) Skinner stressed reinforcement/imitation in language; Chomsky proposed an innate Language Acquisition Device (LAD)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'चिंतन' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Thinking'.",
+      "answerHi": "(1) तुलना तालिका: आगमनात्मक बनाम निगमनात्मक तर्कना, तथा अभिसारी बनाम अपसारी चिंतन के 4 अंतर लिखें। (2) अभ्यास: 'मस्तिष्क-उद्वेलन (Brainstorming)' से 'ईंट या पुराने टायर के 10 अनूठे उपयोग' सोचकर प्रवाह व मौलिकता परखें। (3) विचारक तुलना: भाषा और विचार के संबंध पर पियाजे, वायगोत्स्की व व्हॉर्फ के मत लिखें।",
+      "answerEn": "(1) Contrast sheets: Inductive vs Deductive reasoning; Convergent vs Divergent thinking; Piaget vs Vygotsky vs Whorf. (2) Creativity drill: List 10 unusual uses for a brick/plastic bottle to test Fluency & Originality. (3) Stages: Memorise Wallas's Preparation -> Incubation -> Illumination -> Verification."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'चिंतन' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Thinking'.",
+      "answerHi": "चिंतन सभी संज्ञानात्मक क्रियाओं (समस्या समाधान, तर्क, निर्णय व सृजनात्मकता) का आधार है जो मानसिक प्रतिमाओं और संकल्पनाओं का उपयोग करता है। भाषा और चिंतन (पियाजे बनाम वायगोत्स्की बनाम व्हॉर्फ) परस्पर जुड़े हैं। मुख्य घटक: (1) सृजनात्मक चिंतन के 4 चरण (ग्राहम वैलास): तैयारी (Preparation), उद्भवन (Incubation — विश्राम पर अवचेतन कार्य), प्रदीपन/आहा! (Illumination) व सत्यापन (Verification)। (2) मानसिक विन्यास (Mental Set) तब बाधा बनता है जब हम पुरानी सफल विधि को नई व सरल समस्या पर आँख मूंदकर दोहराते हैं। (3) कार्यात्मक स्थिरता (Functional Fixedness) किसी वस्तु (जैसे खाली बोतल या सिक्के) को केवल उसके पारंपरिक उपयोग तक सीमित मानकर नए उपयोग न सूझने की भूल है। (4) मस्तिष्क-उद्वेलन (Brainstorming — एलेक्स ऑस्बोर्न): बिना तुरंत आलोचना किए अधिक-से-अधिक विचार आने देना सृजनात्मकता बढ़ाता है। तुलनात्मक सारणी के अनुसार: अभिसारी बनाम अपसारी — गिलफोर्ड: एक सटीक उत्तर बनाम अनेक मौलिक उत्तर (2+2=4 (अभिसारी) vs प्लास्टिक कचरा समाधान (अपसारी)); समस्या समाधान बाधाएँ — मानसिक विन्यास व कार्यात्मक स्थिरता (पेचकस न होने पर सिक्के का उपयोग न सूझना); निगमनात्मक बनाम आगमनात्मक — सामान्य->विशिष्ट बनाम विशिष्ट->सामान्य (सभी मनुष्य नश्वर -> राम नश्वर (निगमनात्मक)); भाषा-विचार संबंध — पियाजे, वायगोत्स्की, बेंजामिन व्हॉर्फ (बर्फ के अनेक नाम (व्हॉर्फ); आत्म-संवाद (वायगोत्स्की))।",
+      "answerEn": "Thinking manipulates mental representations (images & concepts) for problem solving, reasoning, decision making and creativity (Guilford's Divergent Thinking), intimately linked with human language. Core components: (1) Graham Wallas's 4 stages of creativity: Preparation -> Incubation -> Illumination ('Aha!') -> Verification. (2) Mental Set traps problem solvers in rigid previously successful habits. (3) Functional Fixedness blocks seeing novel uses for everyday objects (e.g. using a coin as a screwdriver). (4) Osborn's Brainstorming separates idea generation from premature criticism to unlock originality. Key comparison: Convergent vs Divergent — Guilford: single best vs multiple novel ideas (Math MCQ (Convergent) vs eco-packaging ideas (Divergent)); Problem Obstacles — Mental Set & Functional Fixedness (Failing to use a coin when missing a screwdriver); Deductive vs Inductive — Rule->case vs Cases->generalisation (Observing swans to infer pattern (Inductive)); Language & Thought — Piaget, Vygotsky & Whorf (Inner speech guides child tasks (Vygotsky))."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'चिंतन' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Thinking' with examples.",
+      "answerHi": "तुलनात्मक विवरण (चिंतन प्रकार, बाधाएँ एवं भाषा सिद्धांत): अभिसारी बनाम अपसारी — गिलफोर्ड: एक सटीक उत्तर बनाम अनेक मौलिक उत्तर (2+2=4 (अभिसारी) vs प्लास्टिक कचरा समाधान (अपसारी)); समस्या समाधान बाधाएँ — मानसिक विन्यास व कार्यात्मक स्थिरता (पेचकस न होने पर सिक्के का उपयोग न सूझना); निगमनात्मक बनाम आगमनात्मक — सामान्य->विशिष्ट बनाम विशिष्ट->सामान्य (सभी मनुष्य नश्वर -> राम नश्वर (निगमनात्मक)); भाषा-विचार संबंध — पियाजे, वायगोत्स्की, बेंजामिन व्हॉर्फ (बर्फ के अनेक नाम (व्हॉर्फ); आत्म-संवाद (वायगोत्स्की))। इसके अतिरिक्त तर्कना एवं निर्णय लेना (निगमनात्मक तर्क (सामान्य नियम से विशिष्ट निष्कर्ष) व आगमनात्मक तर्क (विशिष्ट उदाहरणों से सामान्य नियम); निर्णय में लाभ-लागत व संभावित मूल्य आकलन) तथा विचार और भाषा संबंध (पियाजे (विचार पहले, भाषा उसका अनुसरण करे); वायगोत्स्की (2 वर्ष तक अलग, फिर एक साथ — आंतरिक वाणी); व्हॉर्फ (भाषाई सापेक्षता परिकल्पना)) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Thinking Modes, Problem Barriers & Language Theories): Convergent vs Divergent — Guilford: single best vs multiple novel ideas (Math MCQ (Convergent) vs eco-packaging ideas (Divergent)); Problem Obstacles — Mental Set & Functional Fixedness (Failing to use a coin when missing a screwdriver); Deductive vs Inductive — Rule->case vs Cases->generalisation (Observing swans to infer pattern (Inductive)); Language & Thought — Piaget, Vygotsky & Whorf (Inner speech guides child tasks (Vygotsky)). Furthermore, Reasoning & Decision Making (Deductive (general rule -> specific conclusion) vs Inductive (specific observations -> general rule)) and Thought & Language Debate (Piaget (thought precedes language), Vygotsky (parallel till age 2 then inner speech merges) & Whorf (linguistic relativity)) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'चिंतन' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Thinking' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) बोर्ड परीक्षा के बहुविकल्पीय प्रश्न 'अभिसारी चिंतन' जाँचते हैं, जबकि निबंध व प्रोजेक्ट डिजाइन 'अपसारी/सृजनात्मक चिंतन' बढ़ाते हैं। (2) मातृभाषा व बहुभाषावाद (भारत में सामान्य) बच्चों में संज्ञानात्मक लचीलापन व अपसारी चिंतन को मजबूत करते हैं। (3) नॉम चोम्स्की के अनुसार मनुष्य में भाषा अर्जन की जन्मजात क्षमता (Language Acquisition Device - LAD) होती है जबकि स्किनर इसे अनुबंधन व अनुकरण मानते हैं। (4) सृजनात्मकता (Creativity): अभिसारी चिंतन (Convergent — एक सही उत्तर) बनाम अपसारी चिंतन (Divergent — प्रवाह, लचीलापन, मौलिकता व विस्तारण — अनेक नए समाधान)। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) MCQs reward Convergent thinking; open-ended design challenges cultivate Divergent originality. (2) Multilingual upbringing in India enhances cognitive flexibility and perspective-taking. (3) Skinner stressed reinforcement/imitation in language; Chomsky proposed an innate Language Acquisition Device (LAD). (4) Creative Thinking (Guilford): Guilford: Convergent (single right answer) vs Divergent thinking (Fluency, Flexibility, Originality, Elaboration). Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'चिंतन' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Thinking'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) तुलना तालिका: आगमनात्मक बनाम निगमनात्मक तर्कना, तथा अभिसारी बनाम अपसारी चिंतन के 4 अंतर लिखें। (2) अभ्यास: 'मस्तिष्क-उद्वेलन (Brainstorming)' से 'ईंट या पुराने टायर के 10 अनूठे उपयोग' सोचकर प्रवाह व मौलिकता परखें। (3) विचारक तुलना: भाषा और विचार के संबंध पर पियाजे, वायगोत्स्की व व्हॉर्फ के मत लिखें। (4) परीक्षा टिप: जे.पी. गिलफोर्ड (अपसारी चिंतन के 4 तत्व — प्रवाह, लचीलापन, मौलिकता, विस्तारण) व ग्राहम वैलास के 4 चरण याद रखें। मौखिकी हेतु सभी मुख्य शब्द (चिंतन के मूल तत्व, प्रोटोटाइप (Prototype), समस्या समाधान व अवरोध) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Contrast sheets: Inductive vs Deductive reasoning; Convergent vs Divergent thinking; Piaget vs Vygotsky vs Whorf. (2) Creativity drill: List 10 unusual uses for a brick/plastic bottle to test Fluency & Originality. (3) Stages: Memorise Wallas's Preparation -> Incubation -> Illumination -> Verification. (4) Exam tip: Highlight Mental Set, Functional Fixedness and Guilford's 4 Divergent traits. Keep core terms (Building Blocks of Thought, Prototype Matching, Problem Solving & Obstacles) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'चिंतन' के अंतर्गत किसका अर्थ \"मानसिक प्रतिमाएँ (Mental Images — मन में चित्र बनाना) और संकल्पनाएँ/संप्रत्यय (Concepts — वस्तुओं/विचारों का वर्गीकरण व स्कीमा)\" है?",
+      "questionEn": "Under 'Thinking', which concept means \"Mental Images (internal visual/auditory representations) and Concepts (mental categories / schemas)\"?",
+      "optionsHi": [
+        "चिंतन के मूल तत्व",
+        "प्रोटोटाइप (Prototype)",
+        "समस्या समाधान व अवरोध",
+        "तर्कना एवं निर्णय लेना"
+      ],
+      "optionsEn": [
+        "Building Blocks of Thought",
+        "Prototype Matching",
+        "Problem Solving & Obstacles",
+        "Reasoning & Decision Making"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "चिंतन के मूल तत्व: मानसिक प्रतिमाएँ (Mental Images — मन में चित्र बनाना) और संकल्पनाएँ/संप्रत्यय (Concepts — वस्तुओं/विचारों का वर्गीकरण व स्कीमा)।",
+      "explanationEn": "Building Blocks of Thought: Mental Images (internal visual/auditory representations) and Concepts (mental categories / schemas)."
+    },
+    {
+      "id": 2,
+      "questionHi": "'चिंतन' के अंतर्गत किसका अर्थ \"किसी श्रेणी का सबसे आदर्श या प्रतिनिधि उदाहरण (जैसे 'पक्षी' कहने पर बाज या गौरैया सोचना, शुतुरमुर्ग नहीं)\" है?",
+      "questionEn": "Under 'Thinking', which concept means \"Best representative member of a category (sparrow before penguin for 'bird')\"?",
+      "optionsHi": [
+        "समस्या समाधान व अवरोध",
+        "प्रोटोटाइप (Prototype)",
+        "तर्कना एवं निर्णय लेना",
+        "सृजनात्मकता (Creativity)"
+      ],
+      "optionsEn": [
+        "Problem Solving & Obstacles",
+        "Prototype Matching",
+        "Reasoning & Decision Making",
+        "Creative Thinking (Guilford)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "प्रोटोटाइप (Prototype): किसी श्रेणी का सबसे आदर्श या प्रतिनिधि उदाहरण (जैसे 'पक्षी' कहने पर बाज या गौरैया सोचना, शुतुरमुर्ग नहीं)।",
+      "explanationEn": "Prototype Matching: Best representative member of a category (sparrow before penguin for 'bird')."
+    },
+    {
+      "id": 3,
+      "questionHi": "'चिंतन' के अंतर्गत किसका अर्थ \"योजना, साधन-साध्य विश्लेषण (Means-End), स्वतःशोध (Heuristics) बनाम एल्गोरिदम; बाधाएँ: मानसिक विन्यास (Mental Set) व कार्यात्मक स्थिरता\" है?",
+      "questionEn": "Under 'Thinking', which concept means \"Algorithm vs Heuristics/Means-End analysis; Obstacles: Mental Set (rigid past habit) & Functional Fixedness\"?",
+      "optionsHi": [
+        "तर्कना एवं निर्णय लेना",
+        "सृजनात्मकता (Creativity)",
+        "समस्या समाधान व अवरोध",
+        "विचार और भाषा संबंध"
+      ],
+      "optionsEn": [
+        "Reasoning & Decision Making",
+        "Creative Thinking (Guilford)",
+        "Problem Solving & Obstacles",
+        "Thought & Language Debate"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "समस्या समाधान व अवरोध: योजना, साधन-साध्य विश्लेषण (Means-End), स्वतःशोध (Heuristics) बनाम एल्गोरिदम; बाधाएँ: मानसिक विन्यास (Mental Set) व कार्यात्मक स्थिरता।",
+      "explanationEn": "Problem Solving & Obstacles: Algorithm vs Heuristics/Means-End analysis; Obstacles: Mental Set (rigid past habit) & Functional Fixedness."
+    },
+    {
+      "id": 4,
+      "questionHi": "'चिंतन' के अंतर्गत किसका अर्थ \"निगमनात्मक तर्क (सामान्य नियम से विशिष्ट निष्कर्ष) व आगमनात्मक तर्क (विशिष्ट उदाहरणों से सामान्य नियम); निर्णय में लाभ-लागत व संभावित मूल्य आकलन\" है?",
+      "questionEn": "Under 'Thinking', which concept means \"Deductive (general rule -> specific conclusion) vs Inductive (specific observations -> general rule)\"?",
+      "optionsHi": [
+        "सृजनात्मकता (Creativity)",
+        "विचार और भाषा संबंध",
+        "चिंतन के मूल तत्व",
+        "तर्कना एवं निर्णय लेना"
+      ],
+      "optionsEn": [
+        "Creative Thinking (Guilford)",
+        "Thought & Language Debate",
+        "Building Blocks of Thought",
+        "Reasoning & Decision Making"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "तर्कना एवं निर्णय लेना: निगमनात्मक तर्क (सामान्य नियम से विशिष्ट निष्कर्ष) व आगमनात्मक तर्क (विशिष्ट उदाहरणों से सामान्य नियम); निर्णय में लाभ-लागत व संभावित मूल्य आकलन।",
+      "explanationEn": "Reasoning & Decision Making: Deductive (general rule -> specific conclusion) vs Inductive (specific observations -> general rule)."
+    },
+    {
+      "id": 5,
+      "questionHi": "'चिंतन' के अंतर्गत किसका अर्थ \"अभिसारी चिंतन (Convergent — एक सही उत्तर) बनाम अपसारी चिंतन (Divergent — प्रवाह, लचीलापन, मौलिकता व विस्तारण — अनेक नए समाधान)\" है?",
+      "questionEn": "Under 'Thinking', which concept means \"Guilford: Convergent (single right answer) vs Divergent thinking (Fluency, Flexibility, Originality, Elaboration)\"?",
+      "optionsHi": [
+        "सृजनात्मकता (Creativity)",
+        "विचार और भाषा संबंध",
+        "चिंतन के मूल तत्व",
+        "प्रोटोटाइप (Prototype)"
+      ],
+      "optionsEn": [
+        "Creative Thinking (Guilford)",
+        "Thought & Language Debate",
+        "Building Blocks of Thought",
+        "Prototype Matching"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सृजनात्मकता (Creativity): अभिसारी चिंतन (Convergent — एक सही उत्तर) बनाम अपसारी चिंतन (Divergent — प्रवाह, लचीलापन, मौलिकता व विस्तारण — अनेक नए समाधान)।",
+      "explanationEn": "Creative Thinking (Guilford): Guilford: Convergent (single right answer) vs Divergent thinking (Fluency, Flexibility, Originality, Elaboration)."
+    },
+    {
+      "id": 6,
+      "questionHi": "'चिंतन' के अंतर्गत किसका अर्थ \"पियाजे (विचार पहले, भाषा उसका अनुसरण करे); वायगोत्स्की (2 वर्ष तक अलग, फिर एक साथ — आंतरिक वाणी); व्हॉर्फ (भाषाई सापेक्षता परिकल्पना)\" है?",
+      "questionEn": "Under 'Thinking', which concept means \"Piaget (thought precedes language), Vygotsky (parallel till age 2 then inner speech merges) & Whorf (linguistic relativity)\"?",
+      "optionsHi": [
+        "चिंतन के मूल तत्व",
+        "विचार और भाषा संबंध",
+        "प्रोटोटाइप (Prototype)",
+        "समस्या समाधान व अवरोध"
+      ],
+      "optionsEn": [
+        "Building Blocks of Thought",
+        "Thought & Language Debate",
+        "Prototype Matching",
+        "Problem Solving & Obstacles"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "विचार और भाषा संबंध: पियाजे (विचार पहले, भाषा उसका अनुसरण करे); वायगोत्स्की (2 वर्ष तक अलग, फिर एक साथ — आंतरिक वाणी); व्हॉर्फ (भाषाई सापेक्षता परिकल्पना)।",
+      "explanationEn": "Thought & Language Debate: Piaget (thought precedes language), Vygotsky (parallel till age 2 then inner speech merges) & Whorf (linguistic relativity)."
+    },
+    {
+      "id": 7,
+      "questionHi": "'चिंतन के मूल तत्व' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Building Blocks of Thought'?",
+      "optionsHi": [
+        "किसी श्रेणी का सबसे आदर्श या प्रतिनिधि उदाहरण (जैसे 'पक्षी' कहने पर बाज या गौरैया सोचना, शुतुरमुर्ग नहीं)",
+        "योजना, साधन-साध्य विश्लेषण (Means-End), स्वतःशोध (Heuristics) बनाम एल्गोरिदम; बाधाएँ: मानसिक विन्यास (Mental Set) व कार्यात्मक स्थिरता",
+        "मानसिक प्रतिमाएँ (Mental Images — मन में चित्र बनाना) और संकल्पनाएँ/संप्रत्यय (Concepts — वस्तुओं/विचारों का वर्गीकरण व स्कीमा)",
+        "निगमनात्मक तर्क (सामान्य नियम से विशिष्ट निष्कर्ष) व आगमनात्मक तर्क (विशिष्ट उदाहरणों से सामान्य नियम); निर्णय में लाभ-लागत व संभावित मूल्य आकलन"
+      ],
+      "optionsEn": [
+        "Best representative member of a category (sparrow before penguin for 'bird')",
+        "Algorithm vs Heuristics/Means-End analysis; Obstacles: Mental Set (rigid past habit) & Functional Fixedness",
+        "Mental Images (internal visual/auditory representations) and Concepts (mental categories / schemas)",
+        "Deductive (general rule -> specific conclusion) vs Inductive (specific observations -> general rule)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: चिंतन के मूल तत्व का तात्पर्य मानसिक प्रतिमाएँ (Mental Images — मन में चित्र बनाना) और संकल्पनाएँ/संप्रत्यय (Concepts — वस्तुओं/विचारों का वर्गीकरण व स्कीमा) है।",
+      "explanationEn": "Correct: Building Blocks of Thought means Mental Images (internal visual/auditory representations) and Concepts (mental categories / schemas)."
+    },
+    {
+      "id": 8,
+      "questionHi": "'प्रोटोटाइप (Prototype)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Prototype Matching'?",
+      "optionsHi": [
+        "योजना, साधन-साध्य विश्लेषण (Means-End), स्वतःशोध (Heuristics) बनाम एल्गोरिदम; बाधाएँ: मानसिक विन्यास (Mental Set) व कार्यात्मक स्थिरता",
+        "निगमनात्मक तर्क (सामान्य नियम से विशिष्ट निष्कर्ष) व आगमनात्मक तर्क (विशिष्ट उदाहरणों से सामान्य नियम); निर्णय में लाभ-लागत व संभावित मूल्य आकलन",
+        "अभिसारी चिंतन (Convergent — एक सही उत्तर) बनाम अपसारी चिंतन (Divergent — प्रवाह, लचीलापन, मौलिकता व विस्तारण — अनेक नए समाधान)",
+        "किसी श्रेणी का सबसे आदर्श या प्रतिनिधि उदाहरण (जैसे 'पक्षी' कहने पर बाज या गौरैया सोचना, शुतुरमुर्ग नहीं)"
+      ],
+      "optionsEn": [
+        "Algorithm vs Heuristics/Means-End analysis; Obstacles: Mental Set (rigid past habit) & Functional Fixedness",
+        "Deductive (general rule -> specific conclusion) vs Inductive (specific observations -> general rule)",
+        "Guilford: Convergent (single right answer) vs Divergent thinking (Fluency, Flexibility, Originality, Elaboration)",
+        "Best representative member of a category (sparrow before penguin for 'bird')"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: प्रोटोटाइप (Prototype) का तात्पर्य किसी श्रेणी का सबसे आदर्श या प्रतिनिधि उदाहरण (जैसे 'पक्षी' कहने पर बाज या गौरैया सोचना, शुतुरमुर्ग नहीं) है।",
+      "explanationEn": "Correct: Prototype Matching means Best representative member of a category (sparrow before penguin for 'bird')."
+    },
+    {
+      "id": 9,
+      "questionHi": "'समस्या समाधान व अवरोध' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Problem Solving & Obstacles'?",
+      "optionsHi": [
+        "योजना, साधन-साध्य विश्लेषण (Means-End), स्वतःशोध (Heuristics) बनाम एल्गोरिदम; बाधाएँ: मानसिक विन्यास (Mental Set) व कार्यात्मक स्थिरता",
+        "निगमनात्मक तर्क (सामान्य नियम से विशिष्ट निष्कर्ष) व आगमनात्मक तर्क (विशिष्ट उदाहरणों से सामान्य नियम); निर्णय में लाभ-लागत व संभावित मूल्य आकलन",
+        "अभिसारी चिंतन (Convergent — एक सही उत्तर) बनाम अपसारी चिंतन (Divergent — प्रवाह, लचीलापन, मौलिकता व विस्तारण — अनेक नए समाधान)",
+        "पियाजे (विचार पहले, भाषा उसका अनुसरण करे); वायगोत्स्की (2 वर्ष तक अलग, फिर एक साथ — आंतरिक वाणी); व्हॉर्फ (भाषाई सापेक्षता परिकल्पना)"
+      ],
+      "optionsEn": [
+        "Algorithm vs Heuristics/Means-End analysis; Obstacles: Mental Set (rigid past habit) & Functional Fixedness",
+        "Deductive (general rule -> specific conclusion) vs Inductive (specific observations -> general rule)",
+        "Guilford: Convergent (single right answer) vs Divergent thinking (Fluency, Flexibility, Originality, Elaboration)",
+        "Piaget (thought precedes language), Vygotsky (parallel till age 2 then inner speech merges) & Whorf (linguistic relativity)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: समस्या समाधान व अवरोध का तात्पर्य योजना, साधन-साध्य विश्लेषण (Means-End), स्वतःशोध (Heuristics) बनाम एल्गोरिदम; बाधाएँ: मानसिक विन्यास (Mental Set) व कार्यात्मक स्थिरता है।",
+      "explanationEn": "Correct: Problem Solving & Obstacles means Algorithm vs Heuristics/Means-End analysis; Obstacles: Mental Set (rigid past habit) & Functional Fixedness."
+    },
+    {
+      "id": 10,
+      "questionHi": "'तर्कना एवं निर्णय लेना' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Reasoning & Decision Making'?",
+      "optionsHi": [
+        "अभिसारी चिंतन (Convergent — एक सही उत्तर) बनाम अपसारी चिंतन (Divergent — प्रवाह, लचीलापन, मौलिकता व विस्तारण — अनेक नए समाधान)",
+        "निगमनात्मक तर्क (सामान्य नियम से विशिष्ट निष्कर्ष) व आगमनात्मक तर्क (विशिष्ट उदाहरणों से सामान्य नियम); निर्णय में लाभ-लागत व संभावित मूल्य आकलन",
+        "पियाजे (विचार पहले, भाषा उसका अनुसरण करे); वायगोत्स्की (2 वर्ष तक अलग, फिर एक साथ — आंतरिक वाणी); व्हॉर्फ (भाषाई सापेक्षता परिकल्पना)",
+        "मानसिक प्रतिमाएँ (Mental Images — मन में चित्र बनाना) और संकल्पनाएँ/संप्रत्यय (Concepts — वस्तुओं/विचारों का वर्गीकरण व स्कीमा)"
+      ],
+      "optionsEn": [
+        "Guilford: Convergent (single right answer) vs Divergent thinking (Fluency, Flexibility, Originality, Elaboration)",
+        "Deductive (general rule -> specific conclusion) vs Inductive (specific observations -> general rule)",
+        "Piaget (thought precedes language), Vygotsky (parallel till age 2 then inner speech merges) & Whorf (linguistic relativity)",
+        "Mental Images (internal visual/auditory representations) and Concepts (mental categories / schemas)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: तर्कना एवं निर्णय लेना का तात्पर्य निगमनात्मक तर्क (सामान्य नियम से विशिष्ट निष्कर्ष) व आगमनात्मक तर्क (विशिष्ट उदाहरणों से सामान्य नियम); निर्णय में लाभ-लागत व संभावित मूल्य आकलन है।",
+      "explanationEn": "Correct: Reasoning & Decision Making means Deductive (general rule -> specific conclusion) vs Inductive (specific observations -> general rule)."
+    },
+    {
+      "id": 11,
+      "questionHi": "'सृजनात्मकता (Creativity)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Creative Thinking (Guilford)'?",
+      "optionsHi": [
+        "पियाजे (विचार पहले, भाषा उसका अनुसरण करे); वायगोत्स्की (2 वर्ष तक अलग, फिर एक साथ — आंतरिक वाणी); व्हॉर्फ (भाषाई सापेक्षता परिकल्पना)",
+        "मानसिक प्रतिमाएँ (Mental Images — मन में चित्र बनाना) और संकल्पनाएँ/संप्रत्यय (Concepts — वस्तुओं/विचारों का वर्गीकरण व स्कीमा)",
+        "अभिसारी चिंतन (Convergent — एक सही उत्तर) बनाम अपसारी चिंतन (Divergent — प्रवाह, लचीलापन, मौलिकता व विस्तारण — अनेक नए समाधान)",
+        "किसी श्रेणी का सबसे आदर्श या प्रतिनिधि उदाहरण (जैसे 'पक्षी' कहने पर बाज या गौरैया सोचना, शुतुरमुर्ग नहीं)"
+      ],
+      "optionsEn": [
+        "Piaget (thought precedes language), Vygotsky (parallel till age 2 then inner speech merges) & Whorf (linguistic relativity)",
+        "Mental Images (internal visual/auditory representations) and Concepts (mental categories / schemas)",
+        "Guilford: Convergent (single right answer) vs Divergent thinking (Fluency, Flexibility, Originality, Elaboration)",
+        "Best representative member of a category (sparrow before penguin for 'bird')"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: सृजनात्मकता (Creativity) का तात्पर्य अभिसारी चिंतन (Convergent — एक सही उत्तर) बनाम अपसारी चिंतन (Divergent — प्रवाह, लचीलापन, मौलिकता व विस्तारण — अनेक नए समाधान) है।",
+      "explanationEn": "Correct: Creative Thinking (Guilford) means Guilford: Convergent (single right answer) vs Divergent thinking (Fluency, Flexibility, Originality, Elaboration)."
+    },
+    {
+      "id": 12,
+      "questionHi": "'चिंतन' की मुख्य सारणी के अनुसार \"गिलफोर्ड: एक सटीक उत्तर बनाम अनेक मौलिक उत्तर — 2+2=4 (अभिसारी) vs प्लास्टिक कचरा समाधान (अपसारी)\" किससे जुड़ा है?",
+      "questionEn": "According to 'Thinking' summary, which matches \"Guilford: single best vs multiple novel ideas — Math MCQ (Convergent) vs eco-packaging ideas (Divergent)\"?",
+      "optionsHi": [
+        "अभिसारी बनाम अपसारी",
+        "समस्या समाधान बाधाएँ",
+        "निगमनात्मक बनाम आगमनात्मक",
+        "भाषा-विचार संबंध"
+      ],
+      "optionsEn": [
+        "Convergent vs Divergent",
+        "Problem Obstacles",
+        "Deductive vs Inductive",
+        "Language & Thought"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार अभिसारी बनाम अपसारी की विशेषता 'गिलफोर्ड: एक सटीक उत्तर बनाम अनेक मौलिक उत्तर' (2+2=4 (अभिसारी) vs प्लास्टिक कचरा समाधान (अपसारी)) है।",
+      "explanationEn": "From the table, Convergent vs Divergent corresponds to 'Guilford: single best vs multiple novel ideas' (Math MCQ (Convergent) vs eco-packaging ideas (Divergent))."
+    },
+    {
+      "id": 13,
+      "questionHi": "'चिंतन' की मुख्य सारणी के अनुसार \"मानसिक विन्यास व कार्यात्मक स्थिरता — पेचकस न होने पर सिक्के का उपयोग न सूझना\" किससे जुड़ा है?",
+      "questionEn": "According to 'Thinking' summary, which matches \"Mental Set & Functional Fixedness — Failing to use a coin when missing a screwdriver\"?",
+      "optionsHi": [
+        "निगमनात्मक बनाम आगमनात्मक",
+        "समस्या समाधान बाधाएँ",
+        "भाषा-विचार संबंध",
+        "अभिसारी बनाम अपसारी"
+      ],
+      "optionsEn": [
+        "Deductive vs Inductive",
+        "Problem Obstacles",
+        "Language & Thought",
+        "Convergent vs Divergent"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार समस्या समाधान बाधाएँ की विशेषता 'मानसिक विन्यास व कार्यात्मक स्थिरता' (पेचकस न होने पर सिक्के का उपयोग न सूझना) है।",
+      "explanationEn": "From the table, Problem Obstacles corresponds to 'Mental Set & Functional Fixedness' (Failing to use a coin when missing a screwdriver)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'चिंतन' की मुख्य सारणी के अनुसार \"सामान्य->विशिष्ट बनाम विशिष्ट->सामान्य — सभी मनुष्य नश्वर -> राम नश्वर (निगमनात्मक)\" किससे जुड़ा है?",
+      "questionEn": "According to 'Thinking' summary, which matches \"Rule->case vs Cases->generalisation — Observing swans to infer pattern (Inductive)\"?",
+      "optionsHi": [
+        "भाषा-विचार संबंध",
+        "अभिसारी बनाम अपसारी",
+        "निगमनात्मक बनाम आगमनात्मक",
+        "समस्या समाधान बाधाएँ"
+      ],
+      "optionsEn": [
+        "Language & Thought",
+        "Convergent vs Divergent",
+        "Deductive vs Inductive",
+        "Problem Obstacles"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार निगमनात्मक बनाम आगमनात्मक की विशेषता 'सामान्य->विशिष्ट बनाम विशिष्ट->सामान्य' (सभी मनुष्य नश्वर -> राम नश्वर (निगमनात्मक)) है।",
+      "explanationEn": "From the table, Deductive vs Inductive corresponds to 'Rule->case vs Cases->generalisation' (Observing swans to infer pattern (Inductive))."
+    },
+    {
+      "id": 15,
+      "questionHi": "'चिंतन' की मुख्य सारणी के अनुसार \"पियाजे, वायगोत्स्की, बेंजामिन व्हॉर्फ — बर्फ के अनेक नाम (व्हॉर्फ); आत्म-संवाद (वायगोत्स्की)\" किससे जुड़ा है?",
+      "questionEn": "According to 'Thinking' summary, which matches \"Piaget, Vygotsky & Whorf — Inner speech guides child tasks (Vygotsky)\"?",
+      "optionsHi": [
+        "अभिसारी बनाम अपसारी",
+        "समस्या समाधान बाधाएँ",
+        "निगमनात्मक बनाम आगमनात्मक",
+        "भाषा-विचार संबंध"
+      ],
+      "optionsEn": [
+        "Convergent vs Divergent",
+        "Problem Obstacles",
+        "Deductive vs Inductive",
+        "Language & Thought"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार भाषा-विचार संबंध की विशेषता 'पियाजे, वायगोत्स्की, बेंजामिन व्हॉर्फ' (बर्फ के अनेक नाम (व्हॉर्फ); आत्म-संवाद (वायगोत्स्की)) है।",
+      "explanationEn": "From the table, Language & Thought corresponds to 'Piaget, Vygotsky & Whorf' (Inner speech guides child tasks (Vygotsky))."
+    }
+  ]
+}

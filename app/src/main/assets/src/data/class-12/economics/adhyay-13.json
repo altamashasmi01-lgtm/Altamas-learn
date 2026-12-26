@@ -1,0 +1,596 @@
+{
+  "classNumber": 12,
+  "subjectKey": "economics",
+  "adhyayNumber": 13,
+  "labelHi": "अध्याय 13",
+  "labelEn": "Chapter 13",
+  "bookHi": "भारतीय अर्थव्यवस्था का विकास",
+  "bookEn": "Indian Economic Development",
+  "sectionHi": "अध्याय 7 (विकास)",
+  "sectionEn": "IED Ch 7",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "पर्यावरण और धारणीय विकास",
+  "titleEn": "Environment and Sustainable Development",
+  "subtitleHi": "पर्यावरण के कार्य, धारण क्षमता, वैश्विक तापन, ओजोन क्षय व धारणीय विकास की रणनीतियाँ",
+  "subtitleEn": "Functions of environment, carrying capacity, global warming, ozone depletion & sustainability strategies",
+  "summaryHi": "पर्यावरण संसाधन आपूर्ति, अपशिष्ट अवशोषण, जीवन संधारण व सौंदर्य सेवाएँ प्रदान करता है। जब संसाधन दोहन पुनर्जनन दर से बढ़ जाए तब संकट पैदा होता है; अतः धारणीय विकास (अक्षय ऊर्जा, LPG, जैव नियंत्रण) अनिवार्य है।",
+  "summaryEn": "The environment supplies resources, assimilates wastes, sustains life and provides aesthetic services. Exceeding carrying capacity causes ecological crises, demanding Sustainable Development strategies.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "पर्यावरण के 4 कार्य",
+      "termEn": "4 Functions of Environment",
+      "meaningHi": "1. संसाधन आपूर्ति (नवीकरणीय/अनवीकरणीय), 2. अपशिष्ट आत्मसात करना, 3. आनुवंशिक/जैव विविधता से जीवन संधारण, 4. सौंदर्यपरक सेवाएँ",
+      "meaningEn": "1. Supplies resources, 2. Assimilates waste, 3. Sustains life/biodiversity, 4. Offers aesthetic scenery"
+    },
+    {
+      "termHi": "धारण व अवशोषण क्षमता",
+      "termEn": "Carrying & Absorptive Capacity",
+      "meaningHi": "धारण क्षमता: निष्कर्षण <= पुनर्जनन दर; अवशोषण क्षमता: अपशिष्ट <= पर्यावरण की पचाने की शक्ति — उल्लंघन पर 'पर्यावरणीय संकट'",
+      "meaningEn": "Carrying capacity: extraction ≤ regeneration; Absorptive capacity: waste ≤ ecological assimilation"
+    },
+    {
+      "termHi": "वैश्विक तापन (Global Warming)",
+      "termEn": "Global Warming",
+      "meaningHi": "CO2, मीथेन आदि ग्रीनहाउस गैसों (जीवाश्म ईंधन व वनोन्मूलन) से पृथ्वी का औसत तापमान बढ़ना — हिमनद पिघलाव व समुद्र स्तर वृद्धि",
+      "meaningEn": "Gradual Earth warming from greenhouse gases (fossil fuels, deforestation) driving glacial melt & sea-level rise"
+    },
+    {
+      "termHi": "ओजोन परत क्षय",
+      "termEn": "Ozone Depletion",
+      "meaningHi": "क्लोरोफ्लोरोकार्बन (CFCs - एसी/फ्रिज) से समताप मंडल की ओजोन (UV रक्षक) में कमी — 1987 मॉन्ट्रियल प्रोटोकॉल से CFC पर रोक",
+      "meaningEn": "Stratospheric ozone thinning from CFCs risking skin cancer/cataracts; halted via 1987 Montreal Protocol"
+    },
+    {
+      "termHi": "भारत में दोहरा पर्यावरणीय दबाव",
+      "termEn": "India's Two-Fold Challenge",
+      "meaningHi": "गरीबी-जनित प्रदूषण (जलावन लकड़ी, वनों की कटाई) + समृद्धि/औद्योगीकरण-जनित प्रदूषण (वाहन, कारखाना कचरा, रसायन)",
+      "meaningEn": "Poverty-induced degradation (fuelwood, overgrazing) PLUS affluence/industrial pollution (vehicles, toxic effluents)"
+    },
+    {
+      "termHi": "धारणीय विकास रणनीतियाँ (7)",
+      "termEn": "Sustainable Development Strategies",
+      "meaningHi": "गैर-पारंपरिक ऊर्जा (सौर/पवन), ग्रामीण LPG/गोबर गैस, शहरों में CNG, लघु जलविद्युत, जैविक खाद, जैव-कीट नियंत्रण व पारंपरिक ज्ञान",
+      "meaningEn": "Solar/wind power, rural LPG/gobar gas, urban CNG buses, mini-hydel, biocompost, biopest control & traditional practices"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "पर्यावरण संसाधन आपूर्ति, अपशिष्ट अवशोषण, जीवन संधारण व सौंदर्य सेवाएँ प्रदान करता है। जब संसाधन दोहन पुनर्जनन दर से बढ़ जाए तब संकट पैदा होता है; अतः धारणीय विकास (अक्षय ऊर्जा, LPG, जैव नियंत्रण) अनिवार्य है।",
+        "पुस्तक संदर्भ: 'भारतीय अर्थव्यवस्था का विकास' (अध्याय 7 (विकास)) के अंतर्गत 'पर्यावरण और धारणीय विकास' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: पर्यावरण के 4 कार्य — 1. संसाधन आपूर्ति (नवीकरणीय/अनवीकरणीय), 2. अपशिष्ट आत्मसात करना, 3. आनुवंशिक/जैव विविधता से जीवन संधारण, 4. सौंदर्यपरक सेवाएँ।",
+        "पूरक सिद्धांत: धारण व अवशोषण क्षमता — धारण क्षमता: निष्कर्षण <= पुनर्जनन दर; अवशोषण क्षमता: अपशिष्ट <= पर्यावरण की पचाने की शक्ति — उल्लंघन पर 'पर्यावरणीय संकट'।"
+      ],
+      "pointsEn": [
+        "The environment supplies resources, assimilates wastes, sustains life and provides aesthetic services. Exceeding carrying capacity causes ecological crises, demanding Sustainable Development strategies.",
+        "Textbook context: Within 'Indian Economic Development' (IED Ch 7), 'Environment and Sustainable Development' builds foundational mastery.",
+        "Core concept: 4 Functions of Environment — 1. Supplies resources, 2. Assimilates waste, 3. Sustains life/biodiversity, 4. Offers aesthetic scenery.",
+        "Supporting idea: Carrying & Absorptive Capacity — Carrying capacity: extraction ≤ regeneration; Absorptive capacity: waste ≤ ecological assimilation."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "अप्पीको आंदोलन (1983 कर्नाटक, पांडुरंग हेगड़े) दक्षिण भारत का चिपको-प्रेरित वन संरक्षण आंदोलन था।",
+        "हरित क्रांति के बाद रासायनिक कीटनाशकों से जल प्रदूषण व कीट प्रतिरोध बढ़ा; इसके स्थान पर नीम-आधारित जैव-कीट नियंत्रण (Biopest Control) सुरक्षित है।",
+        "केंद्रीय प्रदूषण नियंत्रण बोर्ड (CPCB, 1974) भारत में 17 अति-प्रदूषणकारी औद्योगिक श्रेणियों व नदी गुणवत्ता की निगरानी करता है।",
+        "हरमन डेली ने धारणीय विकास हेतु तीन नियम दिए: जनसंख्या स्थिर करना, नवीकरणीय संसाधन का पुनर्जनन सीमा में उपयोग व अनवीकरणीय के विकल्प खोजना।"
+      ],
+      "pointsEn": [
+        "Appiko Movement (1983, Karnataka) mirrored Uttarakhand's Chipko movement to save tropical forests.",
+        "Neem-based biopesticides and beneficial birds/snakes offer safe alternatives to toxic chemical sprays.",
+        "CPCB (1974) monitors air/water quality and regulates 17 high-polluting industrial sectors.",
+        "Herman Daly's sustainability rules: Limit human scale, harvest renewables ≤ regeneration, replace depleting fuels."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "जलावन लकड़ी के स्थान पर उज्ज्वला योजना (LPG) और गोबर गैस से वनों की रक्षा व महिलाओं के स्वास्थ्य (धुएँ से बचाव) में सुधार हुआ है।",
+        "छोटे पहाड़ी झरनों पर 'मिनी-हाइडल' (Mini-Hydel) संयंत्र बड़े बाँधों जैसे विस्थापन के बिना स्थानीय बिजली देते हैं।",
+        "पारंपरिक आयुष व जल संचयन ज्ञान (बावड़ी, जोहड़) आधुनिक पर्यावरण संरक्षण में अत्यंत प्रासंगिक हैं।",
+        "अवसर लागत (पर्यावरण हानि का स्वास्थ्य व आपदा खर्च) अब बहुत ऊँची हो चुकी है, जो पहले छिपी रहती थी।",
+        "सारणी त्वरित बिंदु: ग्रामीण LPG व गोबर गैस — वनोन्मूलन व घरेलू धुआँ रोग (उज्ज्वला योजना, सामुदायिक बायोगैस); CNG / EV व सौर ऊर्जा — शहरी धुंध व कोयला-पेट्रोल निर्भरता (दिल्ली CNG बसें, अंतरराष्ट्रीय सौर गठबंधन); जैव-खाद व जैव-कीट नियंत्रण — मृदा विषैलापन व रसायन प्रदूषण (वर्मीकंपोस्ट, नीम स्प्रे, केंचुआ खेती); मॉन्ट्रियल प्रोटोकॉल (1987) — ओजोन परत क्षय (CFC गैसें) (फ्रिज/एसी में CFC पूर्ण प्रतिबंध)।"
+      ],
+      "pointsEn": [
+        "Rural LPG (Ujjwala) and biogas cut deforestation and indoor smoke-related lung illness.",
+        "Mini-hydel plants on perennial hill streams generate local clean power without large-dam displacement.",
+        "India's traditional medicine and stepwell/johad harvesting preserve biodiversity sustainably.",
+        "Rising asthma healthcare costs and flood relief reflect the steep hidden opportunity cost of neglect.",
+        "Quick table highlight: Rural LPG & Biogas — Deforestation & indoor air illness (Ujjwala LPG & farm biogas plants); CNG / EV & Solar Power — Urban smog & fossil carbon load (CNG transit & National Solar Mission); Biocompost & Biopest — Soil toxicity & pesticide runoff (Vermicompost & neem oil sprays); Montreal Protocol (1987) — Stratospheric ozone hole (Global phase-out of CFC refrigerants)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "पर्यावरण के 4 कार्य — 1. संसाधन आपूर्ति (नवीकरणीय/अनवीकरणीय), 2. अपशिष्ट आत्मसात करना, 3. आनुवंशिक/जैव विविधता से जीवन संधारण, 4. सौंदर्यपरक सेवाएँ।",
+        "धारण व अवशोषण क्षमता — धारण क्षमता: निष्कर्षण <= पुनर्जनन दर; अवशोषण क्षमता: अपशिष्ट <= पर्यावरण की पचाने की शक्ति — उल्लंघन पर 'पर्यावरणीय संकट'।",
+        "वैश्विक तापन (Global Warming) — CO2, मीथेन आदि ग्रीनहाउस गैसों (जीवाश्म ईंधन व वनोन्मूलन) से पृथ्वी का औसत तापमान बढ़ना — हिमनद पिघलाव व समुद्र स्तर वृद्धि।",
+        "ओजोन परत क्षय — क्लोरोफ्लोरोकार्बन (CFCs - एसी/फ्रिज) से समताप मंडल की ओजोन (UV रक्षक) में कमी — 1987 मॉन्ट्रियल प्रोटोकॉल से CFC पर रोक।",
+        "भारत में दोहरा पर्यावरणीय दबाव — गरीबी-जनित प्रदूषण (जलावन लकड़ी, वनों की कटाई) + समृद्धि/औद्योगीकरण-जनित प्रदूषण (वाहन, कारखाना कचरा, रसायन)।",
+        "धारणीय विकास रणनीतियाँ (7) — गैर-पारंपरिक ऊर्जा (सौर/पवन), ग्रामीण LPG/गोबर गैस, शहरों में CNG, लघु जलविद्युत, जैविक खाद, जैव-कीट नियंत्रण व पारंपरिक ज्ञान।"
+      ],
+      "pointsEn": [
+        "4 Functions of Environment — 1. Supplies resources, 2. Assimilates waste, 3. Sustains life/biodiversity, 4. Offers aesthetic scenery.",
+        "Carrying & Absorptive Capacity — Carrying capacity: extraction ≤ regeneration; Absorptive capacity: waste ≤ ecological assimilation.",
+        "Global Warming — Gradual Earth warming from greenhouse gases (fossil fuels, deforestation) driving glacial melt & sea-level rise.",
+        "Ozone Depletion — Stratospheric ozone thinning from CFCs risking skin cancer/cataracts; halted via 1987 Montreal Protocol.",
+        "India's Two-Fold Challenge — Poverty-induced degradation (fuelwood, overgrazing) PLUS affluence/industrial pollution (vehicles, toxic effluents).",
+        "Sustainable Development Strategies — Solar/wind power, rural LPG/gobar gas, urban CNG buses, mini-hydel, biocompost, biopest control & traditional practices."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "विश्लेषण: 'भारत में गरीबी और समृद्धि दोनों पर्यावरण क्षरण के कारण कैसे हैं?' — 4-अंक उत्तर तैयार करें।",
+        "सूची अभ्यास: धारणीय विकास की 6 प्रमुख भारतीय रणनीतियों (LPG, CNG, सौर, मिनी-हाइडल, जैव-खाद, जैव-कीट नियंत्रण) पर एक पैरा याद करें।",
+        "प्रोजेक्ट: मॉन्ट्रियल प्रोटोकॉल (1987, ओजोन) व क्योटो प्रोटोकॉल / पेरिस समझौता (ग्रीनहाउस गैस) की तुलना करें।",
+        "परीक्षा टिप: 'धारण क्षमता' (Carrying Capacity) और 'अवशोषण क्षमता' (Absorptive Capacity) की सटीक परिभाषा लिखें।"
+      ],
+      "pointsEn": [
+        "Analysis: Explain India's 'Two-fold environmental challenge' (poverty vs industrialisation).",
+        "Memorise 6 Sustainable Development strategies (Solar, LPG, CNG, Mini-hydel, Biocompost, Biopest).",
+        "Project: Compare Montreal Protocol (CFCs/Ozone) vs Kyoto/Paris Agreement (GHGs/Warming).",
+        "Exam tip: Define Carrying Capacity & Absorptive Capacity crisply."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "धारणीय विकास रणनीतियाँ एवं वैश्विक समझौते",
+      "titleEn": "Sustainable Strategies & Global Environmental Agreements",
+      "headersHi": [
+        "रणनीति / मुद्दा",
+        "समस्या जो हल होती है",
+        "भारतीय / वैश्विक उदाहरण"
+      ],
+      "headersEn": [
+        "Strategy / Issue",
+        "Problem Addressed",
+        "Example"
+      ],
+      "rowsHi": [
+        [
+          "ग्रामीण LPG व गोबर गैस",
+          "वनोन्मूलन व घरेलू धुआँ रोग",
+          "उज्ज्वला योजना, सामुदायिक बायोगैस"
+        ],
+        [
+          "CNG / EV व सौर ऊर्जा",
+          "शहरी धुंध व कोयला-पेट्रोल निर्भरता",
+          "दिल्ली CNG बसें, अंतरराष्ट्रीय सौर गठबंधन"
+        ],
+        [
+          "जैव-खाद व जैव-कीट नियंत्रण",
+          "मृदा विषैलापन व रसायन प्रदूषण",
+          "वर्मीकंपोस्ट, नीम स्प्रे, केंचुआ खेती"
+        ],
+        [
+          "मॉन्ट्रियल प्रोटोकॉल (1987)",
+          "ओजोन परत क्षय (CFC गैसें)",
+          "फ्रिज/एसी में CFC पूर्ण प्रतिबंध"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Rural LPG & Biogas",
+          "Deforestation & indoor air illness",
+          "Ujjwala LPG & farm biogas plants"
+        ],
+        [
+          "CNG / EV & Solar Power",
+          "Urban smog & fossil carbon load",
+          "CNG transit & National Solar Mission"
+        ],
+        [
+          "Biocompost & Biopest",
+          "Soil toxicity & pesticide runoff",
+          "Vermicompost & neem oil sprays"
+        ],
+        [
+          "Montreal Protocol (1987)",
+          "Stratospheric ozone hole",
+          "Global phase-out of CFC refrigerants"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'पर्यावरण और धारणीय विकास' अध्याय के संदर्भ में 'पर्यावरण के 4 कार्य' को परिभाषित कीजिए।",
+      "questionEn": "Define '4 Functions of Environment' in the context of 'Environment and Sustainable Development'.",
+      "answerHi": "पर्यावरण के 4 कार्य: 1. संसाधन आपूर्ति (नवीकरणीय/अनवीकरणीय), 2. अपशिष्ट आत्मसात करना, 3. आनुवंशिक/जैव विविधता से जीवन संधारण, 4. सौंदर्यपरक सेवाएँ।",
+      "answerEn": "4 Functions of Environment: 1. Supplies resources, 2. Assimilates waste, 3. Sustains life/biodiversity, 4. Offers aesthetic scenery."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'धारण व अवशोषण क्षमता' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Carrying & Absorptive Capacity'?",
+      "answerHi": "धारण व अवशोषण क्षमता: धारण क्षमता: निष्कर्षण <= पुनर्जनन दर; अवशोषण क्षमता: अपशिष्ट <= पर्यावरण की पचाने की शक्ति — उल्लंघन पर 'पर्यावरणीय संकट'।",
+      "answerEn": "Carrying & Absorptive Capacity: Carrying capacity: extraction ≤ regeneration; Absorptive capacity: waste ≤ ecological assimilation."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'पर्यावरण और धारणीय विकास' में 'वैश्विक तापन (Global Warming)' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Global Warming' in 'Environment and Sustainable Development' in one sentence.",
+      "answerHi": "वैश्विक तापन (Global Warming) का अर्थ CO2, मीथेन आदि ग्रीनहाउस गैसों (जीवाश्म ईंधन व वनोन्मूलन) से पृथ्वी का औसत तापमान बढ़ना — हिमनद पिघलाव व समुद्र स्तर वृद्धि है।",
+      "answerEn": "Global Warming refers to Gradual Earth warming from greenhouse gases (fossil fuels, deforestation) driving glacial melt & sea-level rise."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'ओजोन परत क्षय' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Ozone Depletion' used?",
+      "answerHi": "ओजोन परत क्षय: क्लोरोफ्लोरोकार्बन (CFCs - एसी/फ्रिज) से समताप मंडल की ओजोन (UV रक्षक) में कमी — 1987 मॉन्ट्रियल प्रोटोकॉल से CFC पर रोक।",
+      "answerEn": "Ozone Depletion: Stratospheric ozone thinning from CFCs risking skin cancer/cataracts; halted via 1987 Montreal Protocol."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'पर्यावरण और धारणीय विकास' में 'पर्यावरण के 4 कार्य' और 'धारण व अवशोषण क्षमता' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between '4 Functions of Environment' and 'Carrying & Absorptive Capacity' in 'Environment and Sustainable Development'.",
+      "answerHi": "(1) पर्यावरण के 4 कार्य: 1. संसाधन आपूर्ति (नवीकरणीय/अनवीकरणीय), 2. अपशिष्ट आत्मसात करना, 3. आनुवंशिक/जैव विविधता से जीवन संधारण, 4. सौंदर्यपरक सेवाएँ। (2) धारण व अवशोषण क्षमता: धारण क्षमता: निष्कर्षण <= पुनर्जनन दर; अवशोषण क्षमता: अपशिष्ट <= पर्यावरण की पचाने की शक्ति — उल्लंघन पर 'पर्यावरणीय संकट'। (3) अप्पीको आंदोलन (1983 कर्नाटक, पांडुरंग हेगड़े) दक्षिण भारत का चिपको-प्रेरित वन संरक्षण आंदोलन था।",
+      "answerEn": "(1) 4 Functions of Environment: 1. Supplies resources, 2. Assimilates waste, 3. Sustains life/biodiversity, 4. Offers aesthetic scenery. (2) Carrying & Absorptive Capacity: Carrying capacity: extraction ≤ regeneration; Absorptive capacity: waste ≤ ecological assimilation. (3) Appiko Movement (1983, Karnataka) mirrored Uttarakhand's Chipko movement to save tropical forests."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'वैश्विक तापन (Global Warming)' तथा 'भारत में दोहरा पर्यावरणीय दबाव' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Global Warming' and 'India's Two-Fold Challenge'.",
+      "answerHi": "(1) वैश्विक तापन (Global Warming): CO2, मीथेन आदि ग्रीनहाउस गैसों (जीवाश्म ईंधन व वनोन्मूलन) से पृथ्वी का औसत तापमान बढ़ना — हिमनद पिघलाव व समुद्र स्तर वृद्धि। (2) भारत में दोहरा पर्यावरणीय दबाव: गरीबी-जनित प्रदूषण (जलावन लकड़ी, वनों की कटाई) + समृद्धि/औद्योगीकरण-जनित प्रदूषण (वाहन, कारखाना कचरा, रसायन)। (3) व्यावहारिक पक्ष: जलावन लकड़ी के स्थान पर उज्ज्वला योजना (LPG) और गोबर गैस से वनों की रक्षा व महिलाओं के स्वास्थ्य (धुएँ से बचाव) में सुधार हुआ है।",
+      "answerEn": "(1) Global Warming: Gradual Earth warming from greenhouse gases (fossil fuels, deforestation) driving glacial melt & sea-level rise. (2) India's Two-Fold Challenge: Poverty-induced degradation (fuelwood, overgrazing) PLUS affluence/industrial pollution (vehicles, toxic effluents). (3) Practical relevance: Rural LPG (Ujjwala) and biogas cut deforestation and indoor smoke-related lung illness."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'पर्यावरण और धारणीय विकास' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Environment and Sustainable Development' in three points.",
+      "answerHi": "(1) जलावन लकड़ी के स्थान पर उज्ज्वला योजना (LPG) और गोबर गैस से वनों की रक्षा व महिलाओं के स्वास्थ्य (धुएँ से बचाव) में सुधार हुआ है। (2) छोटे पहाड़ी झरनों पर 'मिनी-हाइडल' (Mini-Hydel) संयंत्र बड़े बाँधों जैसे विस्थापन के बिना स्थानीय बिजली देते हैं। (3) पारंपरिक आयुष व जल संचयन ज्ञान (बावड़ी, जोहड़) आधुनिक पर्यावरण संरक्षण में अत्यंत प्रासंगिक हैं।",
+      "answerEn": "(1) Rural LPG (Ujjwala) and biogas cut deforestation and indoor smoke-related lung illness. (2) Mini-hydel plants on perennial hill streams generate local clean power without large-dam displacement. (3) India's traditional medicine and stepwell/johad harvesting preserve biodiversity sustainably."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'पर्यावरण और धारणीय विकास' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Environment and Sustainable Development'.",
+      "answerHi": "(1) विश्लेषण: 'भारत में गरीबी और समृद्धि दोनों पर्यावरण क्षरण के कारण कैसे हैं?' — 4-अंक उत्तर तैयार करें। (2) सूची अभ्यास: धारणीय विकास की 6 प्रमुख भारतीय रणनीतियों (LPG, CNG, सौर, मिनी-हाइडल, जैव-खाद, जैव-कीट नियंत्रण) पर एक पैरा याद करें। (3) प्रोजेक्ट: मॉन्ट्रियल प्रोटोकॉल (1987, ओजोन) व क्योटो प्रोटोकॉल / पेरिस समझौता (ग्रीनहाउस गैस) की तुलना करें।",
+      "answerEn": "(1) Analysis: Explain India's 'Two-fold environmental challenge' (poverty vs industrialisation). (2) Memorise 6 Sustainable Development strategies (Solar, LPG, CNG, Mini-hydel, Biocompost, Biopest). (3) Project: Compare Montreal Protocol (CFCs/Ozone) vs Kyoto/Paris Agreement (GHGs/Warming)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'पर्यावरण और धारणीय विकास' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Environment and Sustainable Development'.",
+      "answerHi": "पर्यावरण संसाधन आपूर्ति, अपशिष्ट अवशोषण, जीवन संधारण व सौंदर्य सेवाएँ प्रदान करता है। जब संसाधन दोहन पुनर्जनन दर से बढ़ जाए तब संकट पैदा होता है; अतः धारणीय विकास (अक्षय ऊर्जा, LPG, जैव नियंत्रण) अनिवार्य है। मुख्य घटक: (1) अप्पीको आंदोलन (1983 कर्नाटक, पांडुरंग हेगड़े) दक्षिण भारत का चिपको-प्रेरित वन संरक्षण आंदोलन था। (2) हरित क्रांति के बाद रासायनिक कीटनाशकों से जल प्रदूषण व कीट प्रतिरोध बढ़ा; इसके स्थान पर नीम-आधारित जैव-कीट नियंत्रण (Biopest Control) सुरक्षित है। (3) केंद्रीय प्रदूषण नियंत्रण बोर्ड (CPCB, 1974) भारत में 17 अति-प्रदूषणकारी औद्योगिक श्रेणियों व नदी गुणवत्ता की निगरानी करता है। (4) हरमन डेली ने धारणीय विकास हेतु तीन नियम दिए: जनसंख्या स्थिर करना, नवीकरणीय संसाधन का पुनर्जनन सीमा में उपयोग व अनवीकरणीय के विकल्प खोजना। तुलनात्मक सारणी के अनुसार: ग्रामीण LPG व गोबर गैस — वनोन्मूलन व घरेलू धुआँ रोग (उज्ज्वला योजना, सामुदायिक बायोगैस); CNG / EV व सौर ऊर्जा — शहरी धुंध व कोयला-पेट्रोल निर्भरता (दिल्ली CNG बसें, अंतरराष्ट्रीय सौर गठबंधन); जैव-खाद व जैव-कीट नियंत्रण — मृदा विषैलापन व रसायन प्रदूषण (वर्मीकंपोस्ट, नीम स्प्रे, केंचुआ खेती); मॉन्ट्रियल प्रोटोकॉल (1987) — ओजोन परत क्षय (CFC गैसें) (फ्रिज/एसी में CFC पूर्ण प्रतिबंध)।",
+      "answerEn": "The environment supplies resources, assimilates wastes, sustains life and provides aesthetic services. Exceeding carrying capacity causes ecological crises, demanding Sustainable Development strategies. Core components: (1) Appiko Movement (1983, Karnataka) mirrored Uttarakhand's Chipko movement to save tropical forests. (2) Neem-based biopesticides and beneficial birds/snakes offer safe alternatives to toxic chemical sprays. (3) CPCB (1974) monitors air/water quality and regulates 17 high-polluting industrial sectors. (4) Herman Daly's sustainability rules: Limit human scale, harvest renewables ≤ regeneration, replace depleting fuels. Key comparison: Rural LPG & Biogas — Deforestation & indoor air illness (Ujjwala LPG & farm biogas plants); CNG / EV & Solar Power — Urban smog & fossil carbon load (CNG transit & National Solar Mission); Biocompost & Biopest — Soil toxicity & pesticide runoff (Vermicompost & neem oil sprays); Montreal Protocol (1987) — Stratospheric ozone hole (Global phase-out of CFC refrigerants)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'पर्यावरण और धारणीय विकास' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Environment and Sustainable Development' with examples.",
+      "answerHi": "तुलनात्मक विवरण (धारणीय विकास रणनीतियाँ एवं वैश्विक समझौते): ग्रामीण LPG व गोबर गैस — वनोन्मूलन व घरेलू धुआँ रोग (उज्ज्वला योजना, सामुदायिक बायोगैस); CNG / EV व सौर ऊर्जा — शहरी धुंध व कोयला-पेट्रोल निर्भरता (दिल्ली CNG बसें, अंतरराष्ट्रीय सौर गठबंधन); जैव-खाद व जैव-कीट नियंत्रण — मृदा विषैलापन व रसायन प्रदूषण (वर्मीकंपोस्ट, नीम स्प्रे, केंचुआ खेती); मॉन्ट्रियल प्रोटोकॉल (1987) — ओजोन परत क्षय (CFC गैसें) (फ्रिज/एसी में CFC पूर्ण प्रतिबंध)। इसके अतिरिक्त ओजोन परत क्षय (क्लोरोफ्लोरोकार्बन (CFCs - एसी/फ्रिज) से समताप मंडल की ओजोन (UV रक्षक) में कमी — 1987 मॉन्ट्रियल प्रोटोकॉल से CFC पर रोक) तथा धारणीय विकास रणनीतियाँ (7) (गैर-पारंपरिक ऊर्जा (सौर/पवन), ग्रामीण LPG/गोबर गैस, शहरों में CNG, लघु जलविद्युत, जैविक खाद, जैव-कीट नियंत्रण व पारंपरिक ज्ञान) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Sustainable Strategies & Global Environmental Agreements): Rural LPG & Biogas — Deforestation & indoor air illness (Ujjwala LPG & farm biogas plants); CNG / EV & Solar Power — Urban smog & fossil carbon load (CNG transit & National Solar Mission); Biocompost & Biopest — Soil toxicity & pesticide runoff (Vermicompost & neem oil sprays); Montreal Protocol (1987) — Stratospheric ozone hole (Global phase-out of CFC refrigerants). Furthermore, Ozone Depletion (Stratospheric ozone thinning from CFCs risking skin cancer/cataracts; halted via 1987 Montreal Protocol) and Sustainable Development Strategies (Solar/wind power, rural LPG/gobar gas, urban CNG buses, mini-hydel, biocompost, biopest control & traditional practices) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'पर्यावरण और धारणीय विकास' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Environment and Sustainable Development' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) जलावन लकड़ी के स्थान पर उज्ज्वला योजना (LPG) और गोबर गैस से वनों की रक्षा व महिलाओं के स्वास्थ्य (धुएँ से बचाव) में सुधार हुआ है। (2) छोटे पहाड़ी झरनों पर 'मिनी-हाइडल' (Mini-Hydel) संयंत्र बड़े बाँधों जैसे विस्थापन के बिना स्थानीय बिजली देते हैं। (3) पारंपरिक आयुष व जल संचयन ज्ञान (बावड़ी, जोहड़) आधुनिक पर्यावरण संरक्षण में अत्यंत प्रासंगिक हैं। (4) भारत में दोहरा पर्यावरणीय दबाव: गरीबी-जनित प्रदूषण (जलावन लकड़ी, वनों की कटाई) + समृद्धि/औद्योगीकरण-जनित प्रदूषण (वाहन, कारखाना कचरा, रसायन)। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Rural LPG (Ujjwala) and biogas cut deforestation and indoor smoke-related lung illness. (2) Mini-hydel plants on perennial hill streams generate local clean power without large-dam displacement. (3) India's traditional medicine and stepwell/johad harvesting preserve biodiversity sustainably. (4) India's Two-Fold Challenge: Poverty-induced degradation (fuelwood, overgrazing) PLUS affluence/industrial pollution (vehicles, toxic effluents). Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'पर्यावरण और धारणीय विकास' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Environment and Sustainable Development'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) विश्लेषण: 'भारत में गरीबी और समृद्धि दोनों पर्यावरण क्षरण के कारण कैसे हैं?' — 4-अंक उत्तर तैयार करें। (2) सूची अभ्यास: धारणीय विकास की 6 प्रमुख भारतीय रणनीतियों (LPG, CNG, सौर, मिनी-हाइडल, जैव-खाद, जैव-कीट नियंत्रण) पर एक पैरा याद करें। (3) प्रोजेक्ट: मॉन्ट्रियल प्रोटोकॉल (1987, ओजोन) व क्योटो प्रोटोकॉल / पेरिस समझौता (ग्रीनहाउस गैस) की तुलना करें। (4) परीक्षा टिप: 'धारण क्षमता' (Carrying Capacity) और 'अवशोषण क्षमता' (Absorptive Capacity) की सटीक परिभाषा लिखें। मौखिकी हेतु सभी मुख्य शब्द (पर्यावरण के 4 कार्य, धारण व अवशोषण क्षमता, वैश्विक तापन (Global Warming)) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Analysis: Explain India's 'Two-fold environmental challenge' (poverty vs industrialisation). (2) Memorise 6 Sustainable Development strategies (Solar, LPG, CNG, Mini-hydel, Biocompost, Biopest). (3) Project: Compare Montreal Protocol (CFCs/Ozone) vs Kyoto/Paris Agreement (GHGs/Warming). (4) Exam tip: Define Carrying Capacity & Absorptive Capacity crisply. Keep core terms (4 Functions of Environment, Carrying & Absorptive Capacity, Global Warming) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'पर्यावरण और धारणीय विकास' के अंतर्गत किसका अर्थ \"1. संसाधन आपूर्ति (नवीकरणीय/अनवीकरणीय), 2. अपशिष्ट आत्मसात करना, 3. आनुवंशिक/जैव विविधता से जीवन संधारण, 4. सौंदर्यपरक सेवाएँ\" है?",
+      "questionEn": "Under 'Environment and Sustainable Development', which concept means \"1. Supplies resources, 2. Assimilates waste, 3. Sustains life/biodiversity, 4. Offers aesthetic scenery\"?",
+      "optionsHi": [
+        "धारण व अवशोषण क्षमता",
+        "पर्यावरण के 4 कार्य",
+        "वैश्विक तापन (Global Warming)",
+        "ओजोन परत क्षय"
+      ],
+      "optionsEn": [
+        "Carrying & Absorptive Capacity",
+        "4 Functions of Environment",
+        "Global Warming",
+        "Ozone Depletion"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "पर्यावरण के 4 कार्य: 1. संसाधन आपूर्ति (नवीकरणीय/अनवीकरणीय), 2. अपशिष्ट आत्मसात करना, 3. आनुवंशिक/जैव विविधता से जीवन संधारण, 4. सौंदर्यपरक सेवाएँ।",
+      "explanationEn": "4 Functions of Environment: 1. Supplies resources, 2. Assimilates waste, 3. Sustains life/biodiversity, 4. Offers aesthetic scenery."
+    },
+    {
+      "id": 2,
+      "questionHi": "'पर्यावरण और धारणीय विकास' के अंतर्गत किसका अर्थ \"धारण क्षमता: निष्कर्षण <= पुनर्जनन दर; अवशोषण क्षमता: अपशिष्ट <= पर्यावरण की पचाने की शक्ति — उल्लंघन पर 'पर्यावरणीय संकट'\" है?",
+      "questionEn": "Under 'Environment and Sustainable Development', which concept means \"Carrying capacity: extraction ≤ regeneration; Absorptive capacity: waste ≤ ecological assimilation\"?",
+      "optionsHi": [
+        "वैश्विक तापन (Global Warming)",
+        "ओजोन परत क्षय",
+        "धारण व अवशोषण क्षमता",
+        "भारत में दोहरा पर्यावरणीय दबाव"
+      ],
+      "optionsEn": [
+        "Global Warming",
+        "Ozone Depletion",
+        "Carrying & Absorptive Capacity",
+        "India's Two-Fold Challenge"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "धारण व अवशोषण क्षमता: धारण क्षमता: निष्कर्षण <= पुनर्जनन दर; अवशोषण क्षमता: अपशिष्ट <= पर्यावरण की पचाने की शक्ति — उल्लंघन पर 'पर्यावरणीय संकट'।",
+      "explanationEn": "Carrying & Absorptive Capacity: Carrying capacity: extraction ≤ regeneration; Absorptive capacity: waste ≤ ecological assimilation."
+    },
+    {
+      "id": 3,
+      "questionHi": "'पर्यावरण और धारणीय विकास' के अंतर्गत किसका अर्थ \"CO2, मीथेन आदि ग्रीनहाउस गैसों (जीवाश्म ईंधन व वनोन्मूलन) से पृथ्वी का औसत तापमान बढ़ना — हिमनद पिघलाव व समुद्र स्तर वृद्धि\" है?",
+      "questionEn": "Under 'Environment and Sustainable Development', which concept means \"Gradual Earth warming from greenhouse gases (fossil fuels, deforestation) driving glacial melt & sea-level rise\"?",
+      "optionsHi": [
+        "ओजोन परत क्षय",
+        "भारत में दोहरा पर्यावरणीय दबाव",
+        "धारणीय विकास रणनीतियाँ (7)",
+        "वैश्विक तापन (Global Warming)"
+      ],
+      "optionsEn": [
+        "Ozone Depletion",
+        "India's Two-Fold Challenge",
+        "Sustainable Development Strategies",
+        "Global Warming"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "वैश्विक तापन (Global Warming): CO2, मीथेन आदि ग्रीनहाउस गैसों (जीवाश्म ईंधन व वनोन्मूलन) से पृथ्वी का औसत तापमान बढ़ना — हिमनद पिघलाव व समुद्र स्तर वृद्धि।",
+      "explanationEn": "Global Warming: Gradual Earth warming from greenhouse gases (fossil fuels, deforestation) driving glacial melt & sea-level rise."
+    },
+    {
+      "id": 4,
+      "questionHi": "'पर्यावरण और धारणीय विकास' के अंतर्गत किसका अर्थ \"क्लोरोफ्लोरोकार्बन (CFCs - एसी/फ्रिज) से समताप मंडल की ओजोन (UV रक्षक) में कमी — 1987 मॉन्ट्रियल प्रोटोकॉल से CFC पर रोक\" है?",
+      "questionEn": "Under 'Environment and Sustainable Development', which concept means \"Stratospheric ozone thinning from CFCs risking skin cancer/cataracts; halted via 1987 Montreal Protocol\"?",
+      "optionsHi": [
+        "ओजोन परत क्षय",
+        "भारत में दोहरा पर्यावरणीय दबाव",
+        "धारणीय विकास रणनीतियाँ (7)",
+        "पर्यावरण के 4 कार्य"
+      ],
+      "optionsEn": [
+        "Ozone Depletion",
+        "India's Two-Fold Challenge",
+        "Sustainable Development Strategies",
+        "4 Functions of Environment"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "ओजोन परत क्षय: क्लोरोफ्लोरोकार्बन (CFCs - एसी/फ्रिज) से समताप मंडल की ओजोन (UV रक्षक) में कमी — 1987 मॉन्ट्रियल प्रोटोकॉल से CFC पर रोक।",
+      "explanationEn": "Ozone Depletion: Stratospheric ozone thinning from CFCs risking skin cancer/cataracts; halted via 1987 Montreal Protocol."
+    },
+    {
+      "id": 5,
+      "questionHi": "'पर्यावरण और धारणीय विकास' के अंतर्गत किसका अर्थ \"गरीबी-जनित प्रदूषण (जलावन लकड़ी, वनों की कटाई) + समृद्धि/औद्योगीकरण-जनित प्रदूषण (वाहन, कारखाना कचरा, रसायन)\" है?",
+      "questionEn": "Under 'Environment and Sustainable Development', which concept means \"Poverty-induced degradation (fuelwood, overgrazing) PLUS affluence/industrial pollution (vehicles, toxic effluents)\"?",
+      "optionsHi": [
+        "धारणीय विकास रणनीतियाँ (7)",
+        "भारत में दोहरा पर्यावरणीय दबाव",
+        "पर्यावरण के 4 कार्य",
+        "धारण व अवशोषण क्षमता"
+      ],
+      "optionsEn": [
+        "Sustainable Development Strategies",
+        "India's Two-Fold Challenge",
+        "4 Functions of Environment",
+        "Carrying & Absorptive Capacity"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "भारत में दोहरा पर्यावरणीय दबाव: गरीबी-जनित प्रदूषण (जलावन लकड़ी, वनों की कटाई) + समृद्धि/औद्योगीकरण-जनित प्रदूषण (वाहन, कारखाना कचरा, रसायन)।",
+      "explanationEn": "India's Two-Fold Challenge: Poverty-induced degradation (fuelwood, overgrazing) PLUS affluence/industrial pollution (vehicles, toxic effluents)."
+    },
+    {
+      "id": 6,
+      "questionHi": "'पर्यावरण और धारणीय विकास' के अंतर्गत किसका अर्थ \"गैर-पारंपरिक ऊर्जा (सौर/पवन), ग्रामीण LPG/गोबर गैस, शहरों में CNG, लघु जलविद्युत, जैविक खाद, जैव-कीट नियंत्रण व पारंपरिक ज्ञान\" है?",
+      "questionEn": "Under 'Environment and Sustainable Development', which concept means \"Solar/wind power, rural LPG/gobar gas, urban CNG buses, mini-hydel, biocompost, biopest control & traditional practices\"?",
+      "optionsHi": [
+        "पर्यावरण के 4 कार्य",
+        "धारण व अवशोषण क्षमता",
+        "धारणीय विकास रणनीतियाँ (7)",
+        "वैश्विक तापन (Global Warming)"
+      ],
+      "optionsEn": [
+        "4 Functions of Environment",
+        "Carrying & Absorptive Capacity",
+        "Sustainable Development Strategies",
+        "Global Warming"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "धारणीय विकास रणनीतियाँ (7): गैर-पारंपरिक ऊर्जा (सौर/पवन), ग्रामीण LPG/गोबर गैस, शहरों में CNG, लघु जलविद्युत, जैविक खाद, जैव-कीट नियंत्रण व पारंपरिक ज्ञान।",
+      "explanationEn": "Sustainable Development Strategies: Solar/wind power, rural LPG/gobar gas, urban CNG buses, mini-hydel, biocompost, biopest control & traditional practices."
+    },
+    {
+      "id": 7,
+      "questionHi": "'पर्यावरण के 4 कार्य' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes '4 Functions of Environment'?",
+      "optionsHi": [
+        "धारण क्षमता: निष्कर्षण <= पुनर्जनन दर; अवशोषण क्षमता: अपशिष्ट <= पर्यावरण की पचाने की शक्ति — उल्लंघन पर 'पर्यावरणीय संकट'",
+        "CO2, मीथेन आदि ग्रीनहाउस गैसों (जीवाश्म ईंधन व वनोन्मूलन) से पृथ्वी का औसत तापमान बढ़ना — हिमनद पिघलाव व समुद्र स्तर वृद्धि",
+        "क्लोरोफ्लोरोकार्बन (CFCs - एसी/फ्रिज) से समताप मंडल की ओजोन (UV रक्षक) में कमी — 1987 मॉन्ट्रियल प्रोटोकॉल से CFC पर रोक",
+        "1. संसाधन आपूर्ति (नवीकरणीय/अनवीकरणीय), 2. अपशिष्ट आत्मसात करना, 3. आनुवंशिक/जैव विविधता से जीवन संधारण, 4. सौंदर्यपरक सेवाएँ"
+      ],
+      "optionsEn": [
+        "Carrying capacity: extraction ≤ regeneration; Absorptive capacity: waste ≤ ecological assimilation",
+        "Gradual Earth warming from greenhouse gases (fossil fuels, deforestation) driving glacial melt & sea-level rise",
+        "Stratospheric ozone thinning from CFCs risking skin cancer/cataracts; halted via 1987 Montreal Protocol",
+        "1. Supplies resources, 2. Assimilates waste, 3. Sustains life/biodiversity, 4. Offers aesthetic scenery"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: पर्यावरण के 4 कार्य का तात्पर्य 1. संसाधन आपूर्ति (नवीकरणीय/अनवीकरणीय), 2. अपशिष्ट आत्मसात करना, 3. आनुवंशिक/जैव विविधता से जीवन संधारण, 4. सौंदर्यपरक सेवाएँ है।",
+      "explanationEn": "Correct: 4 Functions of Environment means 1. Supplies resources, 2. Assimilates waste, 3. Sustains life/biodiversity, 4. Offers aesthetic scenery."
+    },
+    {
+      "id": 8,
+      "questionHi": "'धारण व अवशोषण क्षमता' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Carrying & Absorptive Capacity'?",
+      "optionsHi": [
+        "धारण क्षमता: निष्कर्षण <= पुनर्जनन दर; अवशोषण क्षमता: अपशिष्ट <= पर्यावरण की पचाने की शक्ति — उल्लंघन पर 'पर्यावरणीय संकट'",
+        "CO2, मीथेन आदि ग्रीनहाउस गैसों (जीवाश्म ईंधन व वनोन्मूलन) से पृथ्वी का औसत तापमान बढ़ना — हिमनद पिघलाव व समुद्र स्तर वृद्धि",
+        "क्लोरोफ्लोरोकार्बन (CFCs - एसी/फ्रिज) से समताप मंडल की ओजोन (UV रक्षक) में कमी — 1987 मॉन्ट्रियल प्रोटोकॉल से CFC पर रोक",
+        "गरीबी-जनित प्रदूषण (जलावन लकड़ी, वनों की कटाई) + समृद्धि/औद्योगीकरण-जनित प्रदूषण (वाहन, कारखाना कचरा, रसायन)"
+      ],
+      "optionsEn": [
+        "Carrying capacity: extraction ≤ regeneration; Absorptive capacity: waste ≤ ecological assimilation",
+        "Gradual Earth warming from greenhouse gases (fossil fuels, deforestation) driving glacial melt & sea-level rise",
+        "Stratospheric ozone thinning from CFCs risking skin cancer/cataracts; halted via 1987 Montreal Protocol",
+        "Poverty-induced degradation (fuelwood, overgrazing) PLUS affluence/industrial pollution (vehicles, toxic effluents)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: धारण व अवशोषण क्षमता का तात्पर्य धारण क्षमता: निष्कर्षण <= पुनर्जनन दर; अवशोषण क्षमता: अपशिष्ट <= पर्यावरण की पचाने की शक्ति — उल्लंघन पर 'पर्यावरणीय संकट' है।",
+      "explanationEn": "Correct: Carrying & Absorptive Capacity means Carrying capacity: extraction ≤ regeneration; Absorptive capacity: waste ≤ ecological assimilation."
+    },
+    {
+      "id": 9,
+      "questionHi": "'वैश्विक तापन (Global Warming)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Global Warming'?",
+      "optionsHi": [
+        "क्लोरोफ्लोरोकार्बन (CFCs - एसी/फ्रिज) से समताप मंडल की ओजोन (UV रक्षक) में कमी — 1987 मॉन्ट्रियल प्रोटोकॉल से CFC पर रोक",
+        "CO2, मीथेन आदि ग्रीनहाउस गैसों (जीवाश्म ईंधन व वनोन्मूलन) से पृथ्वी का औसत तापमान बढ़ना — हिमनद पिघलाव व समुद्र स्तर वृद्धि",
+        "गरीबी-जनित प्रदूषण (जलावन लकड़ी, वनों की कटाई) + समृद्धि/औद्योगीकरण-जनित प्रदूषण (वाहन, कारखाना कचरा, रसायन)",
+        "गैर-पारंपरिक ऊर्जा (सौर/पवन), ग्रामीण LPG/गोबर गैस, शहरों में CNG, लघु जलविद्युत, जैविक खाद, जैव-कीट नियंत्रण व पारंपरिक ज्ञान"
+      ],
+      "optionsEn": [
+        "Stratospheric ozone thinning from CFCs risking skin cancer/cataracts; halted via 1987 Montreal Protocol",
+        "Gradual Earth warming from greenhouse gases (fossil fuels, deforestation) driving glacial melt & sea-level rise",
+        "Poverty-induced degradation (fuelwood, overgrazing) PLUS affluence/industrial pollution (vehicles, toxic effluents)",
+        "Solar/wind power, rural LPG/gobar gas, urban CNG buses, mini-hydel, biocompost, biopest control & traditional practices"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: वैश्विक तापन (Global Warming) का तात्पर्य CO2, मीथेन आदि ग्रीनहाउस गैसों (जीवाश्म ईंधन व वनोन्मूलन) से पृथ्वी का औसत तापमान बढ़ना — हिमनद पिघलाव व समुद्र स्तर वृद्धि है।",
+      "explanationEn": "Correct: Global Warming means Gradual Earth warming from greenhouse gases (fossil fuels, deforestation) driving glacial melt & sea-level rise."
+    },
+    {
+      "id": 10,
+      "questionHi": "'ओजोन परत क्षय' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Ozone Depletion'?",
+      "optionsHi": [
+        "गरीबी-जनित प्रदूषण (जलावन लकड़ी, वनों की कटाई) + समृद्धि/औद्योगीकरण-जनित प्रदूषण (वाहन, कारखाना कचरा, रसायन)",
+        "गैर-पारंपरिक ऊर्जा (सौर/पवन), ग्रामीण LPG/गोबर गैस, शहरों में CNG, लघु जलविद्युत, जैविक खाद, जैव-कीट नियंत्रण व पारंपरिक ज्ञान",
+        "क्लोरोफ्लोरोकार्बन (CFCs - एसी/फ्रिज) से समताप मंडल की ओजोन (UV रक्षक) में कमी — 1987 मॉन्ट्रियल प्रोटोकॉल से CFC पर रोक",
+        "1. संसाधन आपूर्ति (नवीकरणीय/अनवीकरणीय), 2. अपशिष्ट आत्मसात करना, 3. आनुवंशिक/जैव विविधता से जीवन संधारण, 4. सौंदर्यपरक सेवाएँ"
+      ],
+      "optionsEn": [
+        "Poverty-induced degradation (fuelwood, overgrazing) PLUS affluence/industrial pollution (vehicles, toxic effluents)",
+        "Solar/wind power, rural LPG/gobar gas, urban CNG buses, mini-hydel, biocompost, biopest control & traditional practices",
+        "Stratospheric ozone thinning from CFCs risking skin cancer/cataracts; halted via 1987 Montreal Protocol",
+        "1. Supplies resources, 2. Assimilates waste, 3. Sustains life/biodiversity, 4. Offers aesthetic scenery"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: ओजोन परत क्षय का तात्पर्य क्लोरोफ्लोरोकार्बन (CFCs - एसी/फ्रिज) से समताप मंडल की ओजोन (UV रक्षक) में कमी — 1987 मॉन्ट्रियल प्रोटोकॉल से CFC पर रोक है।",
+      "explanationEn": "Correct: Ozone Depletion means Stratospheric ozone thinning from CFCs risking skin cancer/cataracts; halted via 1987 Montreal Protocol."
+    },
+    {
+      "id": 11,
+      "questionHi": "'भारत में दोहरा पर्यावरणीय दबाव' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'India's Two-Fold Challenge'?",
+      "optionsHi": [
+        "गैर-पारंपरिक ऊर्जा (सौर/पवन), ग्रामीण LPG/गोबर गैस, शहरों में CNG, लघु जलविद्युत, जैविक खाद, जैव-कीट नियंत्रण व पारंपरिक ज्ञान",
+        "1. संसाधन आपूर्ति (नवीकरणीय/अनवीकरणीय), 2. अपशिष्ट आत्मसात करना, 3. आनुवंशिक/जैव विविधता से जीवन संधारण, 4. सौंदर्यपरक सेवाएँ",
+        "धारण क्षमता: निष्कर्षण <= पुनर्जनन दर; अवशोषण क्षमता: अपशिष्ट <= पर्यावरण की पचाने की शक्ति — उल्लंघन पर 'पर्यावरणीय संकट'",
+        "गरीबी-जनित प्रदूषण (जलावन लकड़ी, वनों की कटाई) + समृद्धि/औद्योगीकरण-जनित प्रदूषण (वाहन, कारखाना कचरा, रसायन)"
+      ],
+      "optionsEn": [
+        "Solar/wind power, rural LPG/gobar gas, urban CNG buses, mini-hydel, biocompost, biopest control & traditional practices",
+        "1. Supplies resources, 2. Assimilates waste, 3. Sustains life/biodiversity, 4. Offers aesthetic scenery",
+        "Carrying capacity: extraction ≤ regeneration; Absorptive capacity: waste ≤ ecological assimilation",
+        "Poverty-induced degradation (fuelwood, overgrazing) PLUS affluence/industrial pollution (vehicles, toxic effluents)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: भारत में दोहरा पर्यावरणीय दबाव का तात्पर्य गरीबी-जनित प्रदूषण (जलावन लकड़ी, वनों की कटाई) + समृद्धि/औद्योगीकरण-जनित प्रदूषण (वाहन, कारखाना कचरा, रसायन) है।",
+      "explanationEn": "Correct: India's Two-Fold Challenge means Poverty-induced degradation (fuelwood, overgrazing) PLUS affluence/industrial pollution (vehicles, toxic effluents)."
+    },
+    {
+      "id": 12,
+      "questionHi": "'पर्यावरण और धारणीय विकास' की मुख्य सारणी के अनुसार \"वनोन्मूलन व घरेलू धुआँ रोग — उज्ज्वला योजना, सामुदायिक बायोगैस\" किससे जुड़ा है?",
+      "questionEn": "According to 'Environment and Sustainable Development' summary, which matches \"Deforestation & indoor air illness — Ujjwala LPG & farm biogas plants\"?",
+      "optionsHi": [
+        "CNG / EV व सौर ऊर्जा",
+        "ग्रामीण LPG व गोबर गैस",
+        "जैव-खाद व जैव-कीट नियंत्रण",
+        "मॉन्ट्रियल प्रोटोकॉल (1987)"
+      ],
+      "optionsEn": [
+        "CNG / EV & Solar Power",
+        "Rural LPG & Biogas",
+        "Biocompost & Biopest",
+        "Montreal Protocol (1987)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार ग्रामीण LPG व गोबर गैस की विशेषता 'वनोन्मूलन व घरेलू धुआँ रोग' (उज्ज्वला योजना, सामुदायिक बायोगैस) है।",
+      "explanationEn": "From the table, Rural LPG & Biogas corresponds to 'Deforestation & indoor air illness' (Ujjwala LPG & farm biogas plants)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'पर्यावरण और धारणीय विकास' की मुख्य सारणी के अनुसार \"शहरी धुंध व कोयला-पेट्रोल निर्भरता — दिल्ली CNG बसें, अंतरराष्ट्रीय सौर गठबंधन\" किससे जुड़ा है?",
+      "questionEn": "According to 'Environment and Sustainable Development' summary, which matches \"Urban smog & fossil carbon load — CNG transit & National Solar Mission\"?",
+      "optionsHi": [
+        "जैव-खाद व जैव-कीट नियंत्रण",
+        "मॉन्ट्रियल प्रोटोकॉल (1987)",
+        "CNG / EV व सौर ऊर्जा",
+        "ग्रामीण LPG व गोबर गैस"
+      ],
+      "optionsEn": [
+        "Biocompost & Biopest",
+        "Montreal Protocol (1987)",
+        "CNG / EV & Solar Power",
+        "Rural LPG & Biogas"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार CNG / EV व सौर ऊर्जा की विशेषता 'शहरी धुंध व कोयला-पेट्रोल निर्भरता' (दिल्ली CNG बसें, अंतरराष्ट्रीय सौर गठबंधन) है।",
+      "explanationEn": "From the table, CNG / EV & Solar Power corresponds to 'Urban smog & fossil carbon load' (CNG transit & National Solar Mission)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'पर्यावरण और धारणीय विकास' की मुख्य सारणी के अनुसार \"मृदा विषैलापन व रसायन प्रदूषण — वर्मीकंपोस्ट, नीम स्प्रे, केंचुआ खेती\" किससे जुड़ा है?",
+      "questionEn": "According to 'Environment and Sustainable Development' summary, which matches \"Soil toxicity & pesticide runoff — Vermicompost & neem oil sprays\"?",
+      "optionsHi": [
+        "मॉन्ट्रियल प्रोटोकॉल (1987)",
+        "ग्रामीण LPG व गोबर गैस",
+        "CNG / EV व सौर ऊर्जा",
+        "जैव-खाद व जैव-कीट नियंत्रण"
+      ],
+      "optionsEn": [
+        "Montreal Protocol (1987)",
+        "Rural LPG & Biogas",
+        "CNG / EV & Solar Power",
+        "Biocompost & Biopest"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार जैव-खाद व जैव-कीट नियंत्रण की विशेषता 'मृदा विषैलापन व रसायन प्रदूषण' (वर्मीकंपोस्ट, नीम स्प्रे, केंचुआ खेती) है।",
+      "explanationEn": "From the table, Biocompost & Biopest corresponds to 'Soil toxicity & pesticide runoff' (Vermicompost & neem oil sprays)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'पर्यावरण और धारणीय विकास' की मुख्य सारणी के अनुसार \"ओजोन परत क्षय (CFC गैसें) — फ्रिज/एसी में CFC पूर्ण प्रतिबंध\" किससे जुड़ा है?",
+      "questionEn": "According to 'Environment and Sustainable Development' summary, which matches \"Stratospheric ozone hole — Global phase-out of CFC refrigerants\"?",
+      "optionsHi": [
+        "मॉन्ट्रियल प्रोटोकॉल (1987)",
+        "ग्रामीण LPG व गोबर गैस",
+        "CNG / EV व सौर ऊर्जा",
+        "जैव-खाद व जैव-कीट नियंत्रण"
+      ],
+      "optionsEn": [
+        "Montreal Protocol (1987)",
+        "Rural LPG & Biogas",
+        "CNG / EV & Solar Power",
+        "Biocompost & Biopest"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार मॉन्ट्रियल प्रोटोकॉल (1987) की विशेषता 'ओजोन परत क्षय (CFC गैसें)' (फ्रिज/एसी में CFC पूर्ण प्रतिबंध) है।",
+      "explanationEn": "From the table, Montreal Protocol (1987) corresponds to 'Stratospheric ozone hole' (Global phase-out of CFC refrigerants)."
+    }
+  ]
+}

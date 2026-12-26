@@ -1,0 +1,596 @@
+{
+  "classNumber": 12,
+  "subjectKey": "psychology",
+  "adhyayNumber": 8,
+  "labelHi": "अध्याय 8",
+  "labelEn": "Chapter 8",
+  "bookHi": "मनोविज्ञान — कक्षा 12",
+  "bookEn": "Psychology — Class XII",
+  "sectionHi": "अध्याय 8 (प्रायोगिक)",
+  "sectionEn": "Practical 8",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "कक्षा 12 मनोविज्ञान प्रायोगिक — केस प्रोफाइल एवं मनोवैज्ञानिक परीक्षण",
+  "titleEn": "Class 12 Psychology Practicals — Case Profile & Psychological Testing",
+  "subtitleHi": "केस प्रोफाइल विधि, 5 मानक परीक्षण (RPM/SPM, SCQ, MPI/16PF, सिन्हा चिंता, समायोजन) व वाइवा",
+  "subtitleEn": "Case Profile format & 5 Board Psychological Tests (RPM, SCQ, MPI/EPQ, Sinha Anxiety, Adjustment/AISS)",
+  "summaryHi": "CBSE कक्षा 12 मनोविज्ञान में 30 अंकों का बाह्य प्रायोगिक परीक्षा होती है जिसमें 1 गहन 'केस प्रोफाइल' (व्यक्तिगत अध्ययन) और 5 मानक मनोवैज्ञानिक परीक्षणों (बुद्धि, आत्म-संप्रत्यय, व्यक्तित्व, चिंता व समायोजन) का प्रशासन, स्कोरिंग व व्याख्या शामिल है।",
+  "summaryEn": "CBSE Class 12 Psychology features a 30-mark External Practical: preparing 1 detailed Case Profile plus administering, scoring and interpreting 5 standardised Psychological Tests (Intelligence, Self-Concept, Personality, Anxiety and Adjustment).",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "CBSE 30-अंक प्रायोगिक विभाजन",
+      "termEn": "CBSE 30-Mark Rubric",
+      "meaningHi": "प्रायोगिक फाइल (5), केस प्रोफाइल (5), वाइवा (5) तथा परीक्षा दिन 2 मानक परीक्षण प्रशासन व रिपोर्ट (15 अंक)",
+      "meaningEn": "Practical File (5), Case Profile (5), Viva-Voce (5) and on-the-spot Administration/Report of 2 Tests (15 marks)"
+    },
+    {
+      "termHi": "केस प्रोफाइल (Case Profile) प्रारूप",
+      "termEn": "Case Profile Format",
+      "meaningHi": "विशिष्ट गुण/प्रतिभा या हल्की समायोजन समस्या वाले व्यक्ति पर: परिचय, जनसांख्यिकीय डेटा, परिवार-स्वास्थ्य-शैक्षिक इतिहास, साक्षात्कार, अवलोकन व 2–3 परीक्षण परिणाम एवं सुझाव",
+      "meaningEn": "Demographic details -> Family/Medical/School history -> Interviews (subject/parents/teachers) -> Behavioural observation -> Test findings -> Recommendations"
+    },
+    {
+      "termHi": "परीक्षण 1: बुद्धि (RPM / SPM)",
+      "termEn": "Test 1: Intelligence (Raven's SPM)",
+      "meaningHi": "जे.सी. रेवेन का संस्कृति-निष्पक्ष गैर-शाब्दिक परीक्षण (60 अमूर्त आकृति पैटर्न: सेट A–E); कच्चे अंक से आयु-आधारित परसेंटाइल रैंक व ग्रेड (I–V) व्याख्या",
+      "meaningEn": "Raven's Standard Progressive Matrices (60 items, Sets A–E); converts raw score into age-based Percentile Rank & Grade (I–V)"
+    },
+    {
+      "termHi": "परीक्षण 2: व्यक्तित्व (MPI / EPQ / 16PF)",
+      "termEn": "Test 2: Personality (MPI / EPQ / 16PF)",
+      "meaningHi": "आइजेंक का मौडस्ले (MPI) या EPQ-R (बहिर्मुखता E, तंत्रिकाताप N व मानोविक्षुब्धता P का मापन) या कैटेल का 16PF स्केल",
+      "meaningEn": "Eysenck's MPI/EPQ (Extraversion, Neuroticism, Lie/Psychoticism) or Cattell's 16PF trait profiling"
+    },
+    {
+      "termHi": "परीक्षण 3 व 4: चिंता व समायोजन",
+      "termEn": "Tests 3 & 4: Anxiety & Adjustment",
+      "meaningHi": "सिन्हा कॉम्प्रिहेंसिव एंग्जायटी टेस्ट (SCAT — 90 हाँ/नहीं प्रश्न) तथा ए.के.पी. सिन्हा व आर.पी. सिंह का 'समायोजन तालिका' (गृह, स्वास्थ्य, सामाजिक, संवेगात्मक, शैक्षिक)",
+      "meaningEn": "Sinha's Comprehensive Anxiety Test (SCAT, 90 items -> Percentile) & Bell/AISS Adjustment Inventory (5 life domains)"
+    },
+    {
+      "termHi": "परीक्षण 5: आत्म-संप्रत्यय (SCQ)",
+      "termEn": "Test 5: Self-Concept (SCQ / Saraswat)",
+      "meaningHi": "राजकुमार सारस्वत का SCQ (शारीरिक, सामाजिक, संवेगात्मक, शैक्षिक, नैतिक व बौद्धिक — 6 आयामों में 48 प्रश्न) या सिसोदिया-चौधरी आत्म-सम्मान मापनी",
+      "meaningEn": "R.K. Saraswat's Self-Concept Questionnaire (48 items across Physical, Social, Temperamental, Educational, Moral & Intellectual dimensions)"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "CBSE कक्षा 12 मनोविज्ञान में 30 अंकों का बाह्य प्रायोगिक परीक्षा होती है जिसमें 1 गहन 'केस प्रोफाइल' (व्यक्तिगत अध्ययन) और 5 मानक मनोवैज्ञानिक परीक्षणों (बुद्धि, आत्म-संप्रत्यय, व्यक्तित्व, चिंता व समायोजन) का प्रशासन, स्कोरिंग व व्याख्या शामिल है।",
+        "पुस्तक संदर्भ: 'मनोविज्ञान — कक्षा 12' (अध्याय 8 (प्रायोगिक)) के अंतर्गत 'कक्षा 12 मनोविज्ञान प्रायोगिक — केस प्रोफाइल एवं मनोवैज्ञानिक परीक्षण' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: CBSE 30-अंक प्रायोगिक विभाजन — प्रायोगिक फाइल (5), केस प्रोफाइल (5), वाइवा (5) तथा परीक्षा दिन 2 मानक परीक्षण प्रशासन व रिपोर्ट (15 अंक)।",
+        "पूरक सिद्धांत: केस प्रोफाइल (Case Profile) प्रारूप — विशिष्ट गुण/प्रतिभा या हल्की समायोजन समस्या वाले व्यक्ति पर: परिचय, जनसांख्यिकीय डेटा, परिवार-स्वास्थ्य-शैक्षिक इतिहास, साक्षात्कार, अवलोकन व 2–3 परीक्षण परिणाम एवं सुझाव।"
+      ],
+      "pointsEn": [
+        "CBSE Class 12 Psychology features a 30-mark External Practical: preparing 1 detailed Case Profile plus administering, scoring and interpreting 5 standardised Psychological Tests (Intelligence, Self-Concept, Personality, Anxiety and Adjustment).",
+        "Textbook context: Within 'Psychology — Class XII' (Practical 8), 'Class 12 Psychology Practicals — Case Profile & Psychological Testing' builds foundational mastery.",
+        "Core concept: CBSE 30-Mark Rubric — Practical File (5), Case Profile (5), Viva-Voce (5) and on-the-spot Administration/Report of 2 Tests (15 marks).",
+        "Supporting idea: Case Profile Format — Demographic details -> Family/Medical/School history -> Interviews (subject/parents/teachers) -> Behavioural observation -> Test findings -> Recommendations."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "परीक्षण प्रशासन के 4 मानक चरण: 1. सामग्री व कमरा तैयारी + सौहार्द (Rapport), 2. स्पष्ट निर्देश पढ़कर सुनाना, 3. समयसीमा में प्रशासन व अंतर्निरीक्षण लेना, 4. मैनुअल कुंजी (Scoring Key) से अंक, परसेंटाइल व व्याख्या निकालना।",
+        "हर परीक्षण में कभी भी 'सामान्य' या 'अच्छा/बुरा' लेबल न लगाएँ — मैनुअल के मानक शब्द (जैसे 'औसत से अधिक बौद्धिक क्षमता' या 'उच्च चिंता स्तर') लिखें।",
+        "केस प्रोफाइल में यदि कोई विद्यार्थी तनाव या कम आत्म-विश्वास दिखाता है, तो नाम गुप्त (जैसे 'केस X') रखकर नैतिक गोपनीयता निभाएँ।",
+        "परीक्षा दिवस पर दो परीक्षण (एक पेंसिल से लिखकर दूसरे प्रतिभागी पर प्रशासित) पूरे करने होते हैं — अतः स्कोरिंग सारणी और मानक पहले से समझकर जाएँ।"
+      ],
+      "pointsEn": [
+        "Standard 4 test steps: Preparation & Rapport -> Verbatim Instructions -> Administration & Introspection -> Manual Scoring & Interpretation.",
+        "Use objective manual norms ('75th percentile — Above Average') instead of judgemental labels.",
+        "Anonymise the Case Profile subject ('Case A') and avoid diagnosing serious disorders casually.",
+        "Practise reading Percentile lookup tables quickly for the 15-mark exam-day test performance."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "वाइवा में परीक्षक प्रायः 'विश्वसनीयता व वैधता', 'मानक (Norms)', 'परसेंटाइल रैंक (Percentile Rank)' व 'संस्कृति-निष्पक्ष परीक्षण' पर सवाल पूछते हैं।",
+        "यदि आपके केस प्रोफाइल के विषय का उच्च चिंता स्कोर (SCAT) आए, तो आप 'परामर्श, समय प्रबंधन व श्वसन व्यायाम' जैसे व्यावहारिक सुझाव दे सकते हैं।",
+        "RPM को 'गैर-शाब्दिक व संस्कृति-निष्पक्ष' इसलिए कहते हैं क्योंकि इसमें शब्द या गणित नहीं बल्कि ज्यामितीय पैटर्न होते हैं।",
+        "प्रत्येक परीक्षण रिपोर्ट में 'विषय का अंतर्निरीक्षण' (Introspection) व 'व्यवहारिक अवलोकन' अवश्य दर्ज करें।",
+        "सारणी त्वरित बिंदु: रेवेन का SPM — जे.सी. रेवेन (60 प्रश्न, सेट A–E) (गैर-शाब्दिक सामान्य बुद्धि; परसेंटाइल व ग्रेड I–V); MPI / EPQ-R — हंस आइजेंक (बहिर्मुखता (E), तंत्रिकाताप (N), मानोविक्षुब्धता (P)); SCAT (चिंता परीक्षण) — ए.के.पी. सिन्हा व एल.एन.के. सिन्हा (90 प्रश्न) (संवेगात्मक चिंता स्तर (अति-निम्न से अति-उच्च)); SCQ व समायोजन (AISS) — आर.के. सारस्वत (48) / सिन्हा-सिंह (60) (6-आयामी आत्म-संप्रत्यय व 3-क्षेत्रीय स्कूल समायोजन)।"
+      ],
+      "pointsEn": [
+        "Examiners routinely quiz on Reliability vs Validity, Norms, Percentile vs Percentage, and Culture-fairness of SPM.",
+        "Pair high SCAT anxiety findings in a Case Profile with constructive coping recommendations (relaxation, routine).",
+        "Raven's SPM minimises cultural/language advantage by testing visual matrix reasoning alone.",
+        "Include Subject's post-test Introspection and Experimenter's Behavioural Observation in every report.",
+        "Quick table highlight: Raven's SPM — J.C. Raven (60 matrices, A–E) (Culture-fair fluid intelligence (Percentile & Grade)); MPI / EPQ-R — Hans Eysenck (Extraversion, Neuroticism, Psychoticism & Lie score); Sinha Anxiety (SCAT) — A.K.P. Sinha & L.N.K. Sinha (90 items) (General anxiety level via age-sex percentile norms); SCQ & Adjustment — R.K. Saraswat / Sinha & Singh (Self-concept across 6 domains & Emotional/Social/Edu adjustment)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "CBSE 30-अंक प्रायोगिक विभाजन — प्रायोगिक फाइल (5), केस प्रोफाइल (5), वाइवा (5) तथा परीक्षा दिन 2 मानक परीक्षण प्रशासन व रिपोर्ट (15 अंक)।",
+        "केस प्रोफाइल (Case Profile) प्रारूप — विशिष्ट गुण/प्रतिभा या हल्की समायोजन समस्या वाले व्यक्ति पर: परिचय, जनसांख्यिकीय डेटा, परिवार-स्वास्थ्य-शैक्षिक इतिहास, साक्षात्कार, अवलोकन व 2–3 परीक्षण परिणाम एवं सुझाव।",
+        "परीक्षण 1: बुद्धि (RPM / SPM) — जे.सी. रेवेन का संस्कृति-निष्पक्ष गैर-शाब्दिक परीक्षण (60 अमूर्त आकृति पैटर्न: सेट A–E); कच्चे अंक से आयु-आधारित परसेंटाइल रैंक व ग्रेड (I–V) व्याख्या।",
+        "परीक्षण 2: व्यक्तित्व (MPI / EPQ / 16PF) — आइजेंक का मौडस्ले (MPI) या EPQ-R (बहिर्मुखता E, तंत्रिकाताप N व मानोविक्षुब्धता P का मापन) या कैटेल का 16PF स्केल।",
+        "परीक्षण 3 व 4: चिंता व समायोजन — सिन्हा कॉम्प्रिहेंसिव एंग्जायटी टेस्ट (SCAT — 90 हाँ/नहीं प्रश्न) तथा ए.के.पी. सिन्हा व आर.पी. सिंह का 'समायोजन तालिका' (गृह, स्वास्थ्य, सामाजिक, संवेगात्मक, शैक्षिक)।",
+        "परीक्षण 5: आत्म-संप्रत्यय (SCQ) — राजकुमार सारस्वत का SCQ (शारीरिक, सामाजिक, संवेगात्मक, शैक्षिक, नैतिक व बौद्धिक — 6 आयामों में 48 प्रश्न) या सिसोदिया-चौधरी आत्म-सम्मान मापनी।"
+      ],
+      "pointsEn": [
+        "CBSE 30-Mark Rubric — Practical File (5), Case Profile (5), Viva-Voce (5) and on-the-spot Administration/Report of 2 Tests (15 marks).",
+        "Case Profile Format — Demographic details -> Family/Medical/School history -> Interviews (subject/parents/teachers) -> Behavioural observation -> Test findings -> Recommendations.",
+        "Test 1: Intelligence (Raven's SPM) — Raven's Standard Progressive Matrices (60 items, Sets A–E); converts raw score into age-based Percentile Rank & Grade (I–V).",
+        "Test 2: Personality (MPI / EPQ / 16PF) — Eysenck's MPI/EPQ (Extraversion, Neuroticism, Lie/Psychoticism) or Cattell's 16PF trait profiling.",
+        "Tests 3 & 4: Anxiety & Adjustment — Sinha's Comprehensive Anxiety Test (SCAT, 90 items -> Percentile) & Bell/AISS Adjustment Inventory (5 life domains).",
+        "Test 5: Self-Concept (SCQ / Saraswat) — R.K. Saraswat's Self-Concept Questionnaire (48 items across Physical, Social, Temperamental, Educational, Moral & Intellectual dimensions)."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "फाइल अभ्यास: सभी 5 परीक्षणों (SPM, MPI/EPQ, SCAT, AISS, SCQ) के उद्देश्य, लेखक व आयाम एक सारांश पृष्ठ पर याद करें।",
+        "प्रश्नावली गणना: SCAT में 'हाँ' उत्तर गिनकर मैनुअल तालिका से चिंता स्तर (अति-उच्च, उच्च, सामान्य, निम्न) निकालने का अभ्यास करें।",
+        "केस प्रोफाइल टिप: केस व्यक्ति के माता-पिता/शिक्षक के संक्षिप्त साक्षात्कार व स्पष्ट संस्तुतियाँ (Recommendations) जरूर जोड़ें।",
+        "वाइवा टिप: 'परसेंटाइल 80 का अर्थ 80% अंक नहीं बल्कि आप 80% संदर्भ समूह से ऊपर हैं' — यह अंतर स्पष्ट बताएं।"
+      ],
+      "pointsEn": [
+        "Master sheet: Memorise author, item count & dimensions for SPM, EPQ/MPI, SCAT, AISS and Saraswat SCQ.",
+        "Scoring drill: Practice converting Raw Scores into Percentiles & Qualitative Grades using norm tables.",
+        "Case tip: Synthesise home/school interview insights with psychological test data cohesively.",
+        "Viva tip: Clarify that 80th Percentile means scoring equal/above 80% of the norm group—NOT 80% marks."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "कक्षा 12 मनोविज्ञान के 5 मानक परीक्षण एवं केस प्रोफाइल",
+      "titleEn": "Class 12 Psychology 5 Standardised Tests & Case Profile",
+      "headersHi": [
+        "परीक्षण / कार्य",
+        "निर्माता / संरचना",
+        "मापन विषय व व्याख्या"
+      ],
+      "headersEn": [
+        "Test / Task",
+        "Author / Structure",
+        "Measures & Interpretation"
+      ],
+      "rowsHi": [
+        [
+          "रेवेन का SPM",
+          "जे.सी. रेवेन (60 प्रश्न, सेट A–E)",
+          "गैर-शाब्दिक सामान्य बुद्धि; परसेंटाइल व ग्रेड I–V"
+        ],
+        [
+          "MPI / EPQ-R",
+          "हंस आइजेंक",
+          "बहिर्मुखता (E), तंत्रिकाताप (N), मानोविक्षुब्धता (P)"
+        ],
+        [
+          "SCAT (चिंता परीक्षण)",
+          "ए.के.पी. सिन्हा व एल.एन.के. सिन्हा (90 प्रश्न)",
+          "संवेगात्मक चिंता स्तर (अति-निम्न से अति-उच्च)"
+        ],
+        [
+          "SCQ व समायोजन (AISS)",
+          "आर.के. सारस्वत (48) / सिन्हा-सिंह (60)",
+          "6-आयामी आत्म-संप्रत्यय व 3-क्षेत्रीय स्कूल समायोजन"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Raven's SPM",
+          "J.C. Raven (60 matrices, A–E)",
+          "Culture-fair fluid intelligence (Percentile & Grade)"
+        ],
+        [
+          "MPI / EPQ-R",
+          "Hans Eysenck",
+          "Extraversion, Neuroticism, Psychoticism & Lie score"
+        ],
+        [
+          "Sinha Anxiety (SCAT)",
+          "A.K.P. Sinha & L.N.K. Sinha (90 items)",
+          "General anxiety level via age-sex percentile norms"
+        ],
+        [
+          "SCQ & Adjustment",
+          "R.K. Saraswat / Sinha & Singh",
+          "Self-concept across 6 domains & Emotional/Social/Edu adjustment"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'कक्षा 12 मनोविज्ञान प्रायोगिक — केस प्रोफाइल एवं मनोवैज्ञानिक परीक्षण' अध्याय के संदर्भ में 'CBSE 30-अंक प्रायोगिक विभाजन' को परिभाषित कीजिए।",
+      "questionEn": "Define 'CBSE 30-Mark Rubric' in the context of 'Class 12 Psychology Practicals — Case Profile & Psychological Testing'.",
+      "answerHi": "CBSE 30-अंक प्रायोगिक विभाजन: प्रायोगिक फाइल (5), केस प्रोफाइल (5), वाइवा (5) तथा परीक्षा दिन 2 मानक परीक्षण प्रशासन व रिपोर्ट (15 अंक)।",
+      "answerEn": "CBSE 30-Mark Rubric: Practical File (5), Case Profile (5), Viva-Voce (5) and on-the-spot Administration/Report of 2 Tests (15 marks)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'केस प्रोफाइल (Case Profile) प्रारूप' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Case Profile Format'?",
+      "answerHi": "केस प्रोफाइल (Case Profile) प्रारूप: विशिष्ट गुण/प्रतिभा या हल्की समायोजन समस्या वाले व्यक्ति पर: परिचय, जनसांख्यिकीय डेटा, परिवार-स्वास्थ्य-शैक्षिक इतिहास, साक्षात्कार, अवलोकन व 2–3 परीक्षण परिणाम एवं सुझाव।",
+      "answerEn": "Case Profile Format: Demographic details -> Family/Medical/School history -> Interviews (subject/parents/teachers) -> Behavioural observation -> Test findings -> Recommendations."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'कक्षा 12 मनोविज्ञान प्रायोगिक — केस प्रोफाइल एवं मनोवैज्ञानिक परीक्षण' में 'परीक्षण 1: बुद्धि (RPM / SPM)' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Test 1: Intelligence (Raven's SPM)' in 'Class 12 Psychology Practicals — Case Profile & Psychological Testing' in one sentence.",
+      "answerHi": "परीक्षण 1: बुद्धि (RPM / SPM) का अर्थ जे.सी. रेवेन का संस्कृति-निष्पक्ष गैर-शाब्दिक परीक्षण (60 अमूर्त आकृति पैटर्न: सेट A–E); कच्चे अंक से आयु-आधारित परसेंटाइल रैंक व ग्रेड (I–V) व्याख्या है।",
+      "answerEn": "Test 1: Intelligence (Raven's SPM) refers to Raven's Standard Progressive Matrices (60 items, Sets A–E); converts raw score into age-based Percentile Rank & Grade (I–V)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'परीक्षण 2: व्यक्तित्व (MPI / EPQ / 16PF)' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Test 2: Personality (MPI / EPQ / 16PF)' used?",
+      "answerHi": "परीक्षण 2: व्यक्तित्व (MPI / EPQ / 16PF): आइजेंक का मौडस्ले (MPI) या EPQ-R (बहिर्मुखता E, तंत्रिकाताप N व मानोविक्षुब्धता P का मापन) या कैटेल का 16PF स्केल।",
+      "answerEn": "Test 2: Personality (MPI / EPQ / 16PF): Eysenck's MPI/EPQ (Extraversion, Neuroticism, Lie/Psychoticism) or Cattell's 16PF trait profiling."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'कक्षा 12 मनोविज्ञान प्रायोगिक — केस प्रोफाइल एवं मनोवैज्ञानिक परीक्षण' में 'CBSE 30-अंक प्रायोगिक विभाजन' और 'केस प्रोफाइल (Case Profile) प्रारूप' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'CBSE 30-Mark Rubric' and 'Case Profile Format' in 'Class 12 Psychology Practicals — Case Profile & Psychological Testing'.",
+      "answerHi": "(1) CBSE 30-अंक प्रायोगिक विभाजन: प्रायोगिक फाइल (5), केस प्रोफाइल (5), वाइवा (5) तथा परीक्षा दिन 2 मानक परीक्षण प्रशासन व रिपोर्ट (15 अंक)। (2) केस प्रोफाइल (Case Profile) प्रारूप: विशिष्ट गुण/प्रतिभा या हल्की समायोजन समस्या वाले व्यक्ति पर: परिचय, जनसांख्यिकीय डेटा, परिवार-स्वास्थ्य-शैक्षिक इतिहास, साक्षात्कार, अवलोकन व 2–3 परीक्षण परिणाम एवं सुझाव। (3) परीक्षण प्रशासन के 4 मानक चरण: 1. सामग्री व कमरा तैयारी + सौहार्द (Rapport), 2. स्पष्ट निर्देश पढ़कर सुनाना, 3. समयसीमा में प्रशासन व अंतर्निरीक्षण लेना, 4. मैनुअल कुंजी (Scoring Key) से अंक, परसेंटाइल व व्याख्या निकालना।",
+      "answerEn": "(1) CBSE 30-Mark Rubric: Practical File (5), Case Profile (5), Viva-Voce (5) and on-the-spot Administration/Report of 2 Tests (15 marks). (2) Case Profile Format: Demographic details -> Family/Medical/School history -> Interviews (subject/parents/teachers) -> Behavioural observation -> Test findings -> Recommendations. (3) Standard 4 test steps: Preparation & Rapport -> Verbatim Instructions -> Administration & Introspection -> Manual Scoring & Interpretation."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'परीक्षण 1: बुद्धि (RPM / SPM)' तथा 'परीक्षण 3 व 4: चिंता व समायोजन' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Test 1: Intelligence (Raven's SPM)' and 'Tests 3 & 4: Anxiety & Adjustment'.",
+      "answerHi": "(1) परीक्षण 1: बुद्धि (RPM / SPM): जे.सी. रेवेन का संस्कृति-निष्पक्ष गैर-शाब्दिक परीक्षण (60 अमूर्त आकृति पैटर्न: सेट A–E); कच्चे अंक से आयु-आधारित परसेंटाइल रैंक व ग्रेड (I–V) व्याख्या। (2) परीक्षण 3 व 4: चिंता व समायोजन: सिन्हा कॉम्प्रिहेंसिव एंग्जायटी टेस्ट (SCAT — 90 हाँ/नहीं प्रश्न) तथा ए.के.पी. सिन्हा व आर.पी. सिंह का 'समायोजन तालिका' (गृह, स्वास्थ्य, सामाजिक, संवेगात्मक, शैक्षिक)। (3) व्यावहारिक पक्ष: वाइवा में परीक्षक प्रायः 'विश्वसनीयता व वैधता', 'मानक (Norms)', 'परसेंटाइल रैंक (Percentile Rank)' व 'संस्कृति-निष्पक्ष परीक्षण' पर सवाल पूछते हैं।",
+      "answerEn": "(1) Test 1: Intelligence (Raven's SPM): Raven's Standard Progressive Matrices (60 items, Sets A–E); converts raw score into age-based Percentile Rank & Grade (I–V). (2) Tests 3 & 4: Anxiety & Adjustment: Sinha's Comprehensive Anxiety Test (SCAT, 90 items -> Percentile) & Bell/AISS Adjustment Inventory (5 life domains). (3) Practical relevance: Examiners routinely quiz on Reliability vs Validity, Norms, Percentile vs Percentage, and Culture-fairness of SPM."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'कक्षा 12 मनोविज्ञान प्रायोगिक — केस प्रोफाइल एवं मनोवैज्ञानिक परीक्षण' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Class 12 Psychology Practicals — Case Profile & Psychological Testing' in three points.",
+      "answerHi": "(1) वाइवा में परीक्षक प्रायः 'विश्वसनीयता व वैधता', 'मानक (Norms)', 'परसेंटाइल रैंक (Percentile Rank)' व 'संस्कृति-निष्पक्ष परीक्षण' पर सवाल पूछते हैं। (2) यदि आपके केस प्रोफाइल के विषय का उच्च चिंता स्कोर (SCAT) आए, तो आप 'परामर्श, समय प्रबंधन व श्वसन व्यायाम' जैसे व्यावहारिक सुझाव दे सकते हैं। (3) RPM को 'गैर-शाब्दिक व संस्कृति-निष्पक्ष' इसलिए कहते हैं क्योंकि इसमें शब्द या गणित नहीं बल्कि ज्यामितीय पैटर्न होते हैं।",
+      "answerEn": "(1) Examiners routinely quiz on Reliability vs Validity, Norms, Percentile vs Percentage, and Culture-fairness of SPM. (2) Pair high SCAT anxiety findings in a Case Profile with constructive coping recommendations (relaxation, routine). (3) Raven's SPM minimises cultural/language advantage by testing visual matrix reasoning alone."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'कक्षा 12 मनोविज्ञान प्रायोगिक — केस प्रोफाइल एवं मनोवैज्ञानिक परीक्षण' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Class 12 Psychology Practicals — Case Profile & Psychological Testing'.",
+      "answerHi": "(1) फाइल अभ्यास: सभी 5 परीक्षणों (SPM, MPI/EPQ, SCAT, AISS, SCQ) के उद्देश्य, लेखक व आयाम एक सारांश पृष्ठ पर याद करें। (2) प्रश्नावली गणना: SCAT में 'हाँ' उत्तर गिनकर मैनुअल तालिका से चिंता स्तर (अति-उच्च, उच्च, सामान्य, निम्न) निकालने का अभ्यास करें। (3) केस प्रोफाइल टिप: केस व्यक्ति के माता-पिता/शिक्षक के संक्षिप्त साक्षात्कार व स्पष्ट संस्तुतियाँ (Recommendations) जरूर जोड़ें।",
+      "answerEn": "(1) Master sheet: Memorise author, item count & dimensions for SPM, EPQ/MPI, SCAT, AISS and Saraswat SCQ. (2) Scoring drill: Practice converting Raw Scores into Percentiles & Qualitative Grades using norm tables. (3) Case tip: Synthesise home/school interview insights with psychological test data cohesively."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'कक्षा 12 मनोविज्ञान प्रायोगिक — केस प्रोफाइल एवं मनोवैज्ञानिक परीक्षण' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Class 12 Psychology Practicals — Case Profile & Psychological Testing'.",
+      "answerHi": "CBSE कक्षा 12 मनोविज्ञान में 30 अंकों का बाह्य प्रायोगिक परीक्षा होती है जिसमें 1 गहन 'केस प्रोफाइल' (व्यक्तिगत अध्ययन) और 5 मानक मनोवैज्ञानिक परीक्षणों (बुद्धि, आत्म-संप्रत्यय, व्यक्तित्व, चिंता व समायोजन) का प्रशासन, स्कोरिंग व व्याख्या शामिल है। मुख्य घटक: (1) परीक्षण प्रशासन के 4 मानक चरण: 1. सामग्री व कमरा तैयारी + सौहार्द (Rapport), 2. स्पष्ट निर्देश पढ़कर सुनाना, 3. समयसीमा में प्रशासन व अंतर्निरीक्षण लेना, 4. मैनुअल कुंजी (Scoring Key) से अंक, परसेंटाइल व व्याख्या निकालना। (2) हर परीक्षण में कभी भी 'सामान्य' या 'अच्छा/बुरा' लेबल न लगाएँ — मैनुअल के मानक शब्द (जैसे 'औसत से अधिक बौद्धिक क्षमता' या 'उच्च चिंता स्तर') लिखें। (3) केस प्रोफाइल में यदि कोई विद्यार्थी तनाव या कम आत्म-विश्वास दिखाता है, तो नाम गुप्त (जैसे 'केस X') रखकर नैतिक गोपनीयता निभाएँ। (4) परीक्षा दिवस पर दो परीक्षण (एक पेंसिल से लिखकर दूसरे प्रतिभागी पर प्रशासित) पूरे करने होते हैं — अतः स्कोरिंग सारणी और मानक पहले से समझकर जाएँ। तुलनात्मक सारणी के अनुसार: रेवेन का SPM — जे.सी. रेवेन (60 प्रश्न, सेट A–E) (गैर-शाब्दिक सामान्य बुद्धि; परसेंटाइल व ग्रेड I–V); MPI / EPQ-R — हंस आइजेंक (बहिर्मुखता (E), तंत्रिकाताप (N), मानोविक्षुब्धता (P)); SCAT (चिंता परीक्षण) — ए.के.पी. सिन्हा व एल.एन.के. सिन्हा (90 प्रश्न) (संवेगात्मक चिंता स्तर (अति-निम्न से अति-उच्च)); SCQ व समायोजन (AISS) — आर.के. सारस्वत (48) / सिन्हा-सिंह (60) (6-आयामी आत्म-संप्रत्यय व 3-क्षेत्रीय स्कूल समायोजन)।",
+      "answerEn": "CBSE Class 12 Psychology features a 30-mark External Practical: preparing 1 detailed Case Profile plus administering, scoring and interpreting 5 standardised Psychological Tests (Intelligence, Self-Concept, Personality, Anxiety and Adjustment). Core components: (1) Standard 4 test steps: Preparation & Rapport -> Verbatim Instructions -> Administration & Introspection -> Manual Scoring & Interpretation. (2) Use objective manual norms ('75th percentile — Above Average') instead of judgemental labels. (3) Anonymise the Case Profile subject ('Case A') and avoid diagnosing serious disorders casually. (4) Practise reading Percentile lookup tables quickly for the 15-mark exam-day test performance. Key comparison: Raven's SPM — J.C. Raven (60 matrices, A–E) (Culture-fair fluid intelligence (Percentile & Grade)); MPI / EPQ-R — Hans Eysenck (Extraversion, Neuroticism, Psychoticism & Lie score); Sinha Anxiety (SCAT) — A.K.P. Sinha & L.N.K. Sinha (90 items) (General anxiety level via age-sex percentile norms); SCQ & Adjustment — R.K. Saraswat / Sinha & Singh (Self-concept across 6 domains & Emotional/Social/Edu adjustment)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'कक्षा 12 मनोविज्ञान प्रायोगिक — केस प्रोफाइल एवं मनोवैज्ञानिक परीक्षण' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Class 12 Psychology Practicals — Case Profile & Psychological Testing' with examples.",
+      "answerHi": "तुलनात्मक विवरण (कक्षा 12 मनोविज्ञान के 5 मानक परीक्षण एवं केस प्रोफाइल): रेवेन का SPM — जे.सी. रेवेन (60 प्रश्न, सेट A–E) (गैर-शाब्दिक सामान्य बुद्धि; परसेंटाइल व ग्रेड I–V); MPI / EPQ-R — हंस आइजेंक (बहिर्मुखता (E), तंत्रिकाताप (N), मानोविक्षुब्धता (P)); SCAT (चिंता परीक्षण) — ए.के.पी. सिन्हा व एल.एन.के. सिन्हा (90 प्रश्न) (संवेगात्मक चिंता स्तर (अति-निम्न से अति-उच्च)); SCQ व समायोजन (AISS) — आर.के. सारस्वत (48) / सिन्हा-सिंह (60) (6-आयामी आत्म-संप्रत्यय व 3-क्षेत्रीय स्कूल समायोजन)। इसके अतिरिक्त परीक्षण 2: व्यक्तित्व (MPI / EPQ / 16PF) (आइजेंक का मौडस्ले (MPI) या EPQ-R (बहिर्मुखता E, तंत्रिकाताप N व मानोविक्षुब्धता P का मापन) या कैटेल का 16PF स्केल) तथा परीक्षण 5: आत्म-संप्रत्यय (SCQ) (राजकुमार सारस्वत का SCQ (शारीरिक, सामाजिक, संवेगात्मक, शैक्षिक, नैतिक व बौद्धिक — 6 आयामों में 48 प्रश्न) या सिसोदिया-चौधरी आत्म-सम्मान मापनी) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Class 12 Psychology 5 Standardised Tests & Case Profile): Raven's SPM — J.C. Raven (60 matrices, A–E) (Culture-fair fluid intelligence (Percentile & Grade)); MPI / EPQ-R — Hans Eysenck (Extraversion, Neuroticism, Psychoticism & Lie score); Sinha Anxiety (SCAT) — A.K.P. Sinha & L.N.K. Sinha (90 items) (General anxiety level via age-sex percentile norms); SCQ & Adjustment — R.K. Saraswat / Sinha & Singh (Self-concept across 6 domains & Emotional/Social/Edu adjustment). Furthermore, Test 2: Personality (MPI / EPQ / 16PF) (Eysenck's MPI/EPQ (Extraversion, Neuroticism, Lie/Psychoticism) or Cattell's 16PF trait profiling) and Test 5: Self-Concept (SCQ / Saraswat) (R.K. Saraswat's Self-Concept Questionnaire (48 items across Physical, Social, Temperamental, Educational, Moral & Intellectual dimensions)) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'कक्षा 12 मनोविज्ञान प्रायोगिक — केस प्रोफाइल एवं मनोवैज्ञानिक परीक्षण' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Class 12 Psychology Practicals — Case Profile & Psychological Testing' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) वाइवा में परीक्षक प्रायः 'विश्वसनीयता व वैधता', 'मानक (Norms)', 'परसेंटाइल रैंक (Percentile Rank)' व 'संस्कृति-निष्पक्ष परीक्षण' पर सवाल पूछते हैं। (2) यदि आपके केस प्रोफाइल के विषय का उच्च चिंता स्कोर (SCAT) आए, तो आप 'परामर्श, समय प्रबंधन व श्वसन व्यायाम' जैसे व्यावहारिक सुझाव दे सकते हैं। (3) RPM को 'गैर-शाब्दिक व संस्कृति-निष्पक्ष' इसलिए कहते हैं क्योंकि इसमें शब्द या गणित नहीं बल्कि ज्यामितीय पैटर्न होते हैं। (4) परीक्षण 3 व 4: चिंता व समायोजन: सिन्हा कॉम्प्रिहेंसिव एंग्जायटी टेस्ट (SCAT — 90 हाँ/नहीं प्रश्न) तथा ए.के.पी. सिन्हा व आर.पी. सिंह का 'समायोजन तालिका' (गृह, स्वास्थ्य, सामाजिक, संवेगात्मक, शैक्षिक)। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Examiners routinely quiz on Reliability vs Validity, Norms, Percentile vs Percentage, and Culture-fairness of SPM. (2) Pair high SCAT anxiety findings in a Case Profile with constructive coping recommendations (relaxation, routine). (3) Raven's SPM minimises cultural/language advantage by testing visual matrix reasoning alone. (4) Tests 3 & 4: Anxiety & Adjustment: Sinha's Comprehensive Anxiety Test (SCAT, 90 items -> Percentile) & Bell/AISS Adjustment Inventory (5 life domains). Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'कक्षा 12 मनोविज्ञान प्रायोगिक — केस प्रोफाइल एवं मनोवैज्ञानिक परीक्षण' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Class 12 Psychology Practicals — Case Profile & Psychological Testing'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) फाइल अभ्यास: सभी 5 परीक्षणों (SPM, MPI/EPQ, SCAT, AISS, SCQ) के उद्देश्य, लेखक व आयाम एक सारांश पृष्ठ पर याद करें। (2) प्रश्नावली गणना: SCAT में 'हाँ' उत्तर गिनकर मैनुअल तालिका से चिंता स्तर (अति-उच्च, उच्च, सामान्य, निम्न) निकालने का अभ्यास करें। (3) केस प्रोफाइल टिप: केस व्यक्ति के माता-पिता/शिक्षक के संक्षिप्त साक्षात्कार व स्पष्ट संस्तुतियाँ (Recommendations) जरूर जोड़ें। (4) वाइवा टिप: 'परसेंटाइल 80 का अर्थ 80% अंक नहीं बल्कि आप 80% संदर्भ समूह से ऊपर हैं' — यह अंतर स्पष्ट बताएं। मौखिकी हेतु सभी मुख्य शब्द (CBSE 30-अंक प्रायोगिक विभाजन, केस प्रोफाइल (Case Profile) प्रारूप, परीक्षण 1: बुद्धि (RPM / SPM)) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Master sheet: Memorise author, item count & dimensions for SPM, EPQ/MPI, SCAT, AISS and Saraswat SCQ. (2) Scoring drill: Practice converting Raw Scores into Percentiles & Qualitative Grades using norm tables. (3) Case tip: Synthesise home/school interview insights with psychological test data cohesively. (4) Viva tip: Clarify that 80th Percentile means scoring equal/above 80% of the norm group—NOT 80% marks. Keep core terms (CBSE 30-Mark Rubric, Case Profile Format, Test 1: Intelligence (Raven's SPM)) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'कक्षा 12 मनोविज्ञान प्रायोगिक — केस प्रोफाइल एवं मनोवैज्ञानिक परीक्षण' के अंतर्गत किसका अर्थ \"प्रायोगिक फाइल (5), केस प्रोफाइल (5), वाइवा (5) तथा परीक्षा दिन 2 मानक परीक्षण प्रशासन व रिपोर्ट (15 अंक)\" है?",
+      "questionEn": "Under 'Class 12 Psychology Practicals — Case Profile & Psychological Testing', which concept means \"Practical File (5), Case Profile (5), Viva-Voce (5) and on-the-spot Administration/Report of 2 Tests (15 marks)\"?",
+      "optionsHi": [
+        "CBSE 30-अंक प्रायोगिक विभाजन",
+        "केस प्रोफाइल (Case Profile) प्रारूप",
+        "परीक्षण 1: बुद्धि (RPM / SPM)",
+        "परीक्षण 2: व्यक्तित्व (MPI / EPQ / 16PF)"
+      ],
+      "optionsEn": [
+        "CBSE 30-Mark Rubric",
+        "Case Profile Format",
+        "Test 1: Intelligence (Raven's SPM)",
+        "Test 2: Personality (MPI / EPQ / 16PF)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "CBSE 30-अंक प्रायोगिक विभाजन: प्रायोगिक फाइल (5), केस प्रोफाइल (5), वाइवा (5) तथा परीक्षा दिन 2 मानक परीक्षण प्रशासन व रिपोर्ट (15 अंक)।",
+      "explanationEn": "CBSE 30-Mark Rubric: Practical File (5), Case Profile (5), Viva-Voce (5) and on-the-spot Administration/Report of 2 Tests (15 marks)."
+    },
+    {
+      "id": 2,
+      "questionHi": "'कक्षा 12 मनोविज्ञान प्रायोगिक — केस प्रोफाइल एवं मनोवैज्ञानिक परीक्षण' के अंतर्गत किसका अर्थ \"विशिष्ट गुण/प्रतिभा या हल्की समायोजन समस्या वाले व्यक्ति पर: परिचय, जनसांख्यिकीय डेटा, परिवार-स्वास्थ्य-शैक्षिक इतिहास, साक्षात्कार, अवलोकन व 2–3 परीक्षण परिणाम एवं सुझाव\" है?",
+      "questionEn": "Under 'Class 12 Psychology Practicals — Case Profile & Psychological Testing', which concept means \"Demographic details -> Family/Medical/School history -> Interviews (subject/parents/teachers) -> Behavioural observation -> Test findings -> Recommendations\"?",
+      "optionsHi": [
+        "परीक्षण 1: बुद्धि (RPM / SPM)",
+        "केस प्रोफाइल (Case Profile) प्रारूप",
+        "परीक्षण 2: व्यक्तित्व (MPI / EPQ / 16PF)",
+        "परीक्षण 3 व 4: चिंता व समायोजन"
+      ],
+      "optionsEn": [
+        "Test 1: Intelligence (Raven's SPM)",
+        "Case Profile Format",
+        "Test 2: Personality (MPI / EPQ / 16PF)",
+        "Tests 3 & 4: Anxiety & Adjustment"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "केस प्रोफाइल (Case Profile) प्रारूप: विशिष्ट गुण/प्रतिभा या हल्की समायोजन समस्या वाले व्यक्ति पर: परिचय, जनसांख्यिकीय डेटा, परिवार-स्वास्थ्य-शैक्षिक इतिहास, साक्षात्कार, अवलोकन व 2–3 परीक्षण परिणाम एवं सुझाव।",
+      "explanationEn": "Case Profile Format: Demographic details -> Family/Medical/School history -> Interviews (subject/parents/teachers) -> Behavioural observation -> Test findings -> Recommendations."
+    },
+    {
+      "id": 3,
+      "questionHi": "'कक्षा 12 मनोविज्ञान प्रायोगिक — केस प्रोफाइल एवं मनोवैज्ञानिक परीक्षण' के अंतर्गत किसका अर्थ \"जे.सी. रेवेन का संस्कृति-निष्पक्ष गैर-शाब्दिक परीक्षण (60 अमूर्त आकृति पैटर्न: सेट A–E); कच्चे अंक से आयु-आधारित परसेंटाइल रैंक व ग्रेड (I–V) व्याख्या\" है?",
+      "questionEn": "Under 'Class 12 Psychology Practicals — Case Profile & Psychological Testing', which concept means \"Raven's Standard Progressive Matrices (60 items, Sets A–E); converts raw score into age-based Percentile Rank & Grade (I–V)\"?",
+      "optionsHi": [
+        "परीक्षण 2: व्यक्तित्व (MPI / EPQ / 16PF)",
+        "परीक्षण 3 व 4: चिंता व समायोजन",
+        "परीक्षण 1: बुद्धि (RPM / SPM)",
+        "परीक्षण 5: आत्म-संप्रत्यय (SCQ)"
+      ],
+      "optionsEn": [
+        "Test 2: Personality (MPI / EPQ / 16PF)",
+        "Tests 3 & 4: Anxiety & Adjustment",
+        "Test 1: Intelligence (Raven's SPM)",
+        "Test 5: Self-Concept (SCQ / Saraswat)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "परीक्षण 1: बुद्धि (RPM / SPM): जे.सी. रेवेन का संस्कृति-निष्पक्ष गैर-शाब्दिक परीक्षण (60 अमूर्त आकृति पैटर्न: सेट A–E); कच्चे अंक से आयु-आधारित परसेंटाइल रैंक व ग्रेड (I–V) व्याख्या।",
+      "explanationEn": "Test 1: Intelligence (Raven's SPM): Raven's Standard Progressive Matrices (60 items, Sets A–E); converts raw score into age-based Percentile Rank & Grade (I–V)."
+    },
+    {
+      "id": 4,
+      "questionHi": "'कक्षा 12 मनोविज्ञान प्रायोगिक — केस प्रोफाइल एवं मनोवैज्ञानिक परीक्षण' के अंतर्गत किसका अर्थ \"आइजेंक का मौडस्ले (MPI) या EPQ-R (बहिर्मुखता E, तंत्रिकाताप N व मानोविक्षुब्धता P का मापन) या कैटेल का 16PF स्केल\" है?",
+      "questionEn": "Under 'Class 12 Psychology Practicals — Case Profile & Psychological Testing', which concept means \"Eysenck's MPI/EPQ (Extraversion, Neuroticism, Lie/Psychoticism) or Cattell's 16PF trait profiling\"?",
+      "optionsHi": [
+        "परीक्षण 3 व 4: चिंता व समायोजन",
+        "परीक्षण 5: आत्म-संप्रत्यय (SCQ)",
+        "CBSE 30-अंक प्रायोगिक विभाजन",
+        "परीक्षण 2: व्यक्तित्व (MPI / EPQ / 16PF)"
+      ],
+      "optionsEn": [
+        "Tests 3 & 4: Anxiety & Adjustment",
+        "Test 5: Self-Concept (SCQ / Saraswat)",
+        "CBSE 30-Mark Rubric",
+        "Test 2: Personality (MPI / EPQ / 16PF)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "परीक्षण 2: व्यक्तित्व (MPI / EPQ / 16PF): आइजेंक का मौडस्ले (MPI) या EPQ-R (बहिर्मुखता E, तंत्रिकाताप N व मानोविक्षुब्धता P का मापन) या कैटेल का 16PF स्केल।",
+      "explanationEn": "Test 2: Personality (MPI / EPQ / 16PF): Eysenck's MPI/EPQ (Extraversion, Neuroticism, Lie/Psychoticism) or Cattell's 16PF trait profiling."
+    },
+    {
+      "id": 5,
+      "questionHi": "'कक्षा 12 मनोविज्ञान प्रायोगिक — केस प्रोफाइल एवं मनोवैज्ञानिक परीक्षण' के अंतर्गत किसका अर्थ \"सिन्हा कॉम्प्रिहेंसिव एंग्जायटी टेस्ट (SCAT — 90 हाँ/नहीं प्रश्न) तथा ए.के.पी. सिन्हा व आर.पी. सिंह का 'समायोजन तालिका' (गृह, स्वास्थ्य, सामाजिक, संवेगात्मक, शैक्षिक)\" है?",
+      "questionEn": "Under 'Class 12 Psychology Practicals — Case Profile & Psychological Testing', which concept means \"Sinha's Comprehensive Anxiety Test (SCAT, 90 items -> Percentile) & Bell/AISS Adjustment Inventory (5 life domains)\"?",
+      "optionsHi": [
+        "परीक्षण 3 व 4: चिंता व समायोजन",
+        "परीक्षण 5: आत्म-संप्रत्यय (SCQ)",
+        "CBSE 30-अंक प्रायोगिक विभाजन",
+        "केस प्रोफाइल (Case Profile) प्रारूप"
+      ],
+      "optionsEn": [
+        "Tests 3 & 4: Anxiety & Adjustment",
+        "Test 5: Self-Concept (SCQ / Saraswat)",
+        "CBSE 30-Mark Rubric",
+        "Case Profile Format"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "परीक्षण 3 व 4: चिंता व समायोजन: सिन्हा कॉम्प्रिहेंसिव एंग्जायटी टेस्ट (SCAT — 90 हाँ/नहीं प्रश्न) तथा ए.के.पी. सिन्हा व आर.पी. सिंह का 'समायोजन तालिका' (गृह, स्वास्थ्य, सामाजिक, संवेगात्मक, शैक्षिक)।",
+      "explanationEn": "Tests 3 & 4: Anxiety & Adjustment: Sinha's Comprehensive Anxiety Test (SCAT, 90 items -> Percentile) & Bell/AISS Adjustment Inventory (5 life domains)."
+    },
+    {
+      "id": 6,
+      "questionHi": "'कक्षा 12 मनोविज्ञान प्रायोगिक — केस प्रोफाइल एवं मनोवैज्ञानिक परीक्षण' के अंतर्गत किसका अर्थ \"राजकुमार सारस्वत का SCQ (शारीरिक, सामाजिक, संवेगात्मक, शैक्षिक, नैतिक व बौद्धिक — 6 आयामों में 48 प्रश्न) या सिसोदिया-चौधरी आत्म-सम्मान मापनी\" है?",
+      "questionEn": "Under 'Class 12 Psychology Practicals — Case Profile & Psychological Testing', which concept means \"R.K. Saraswat's Self-Concept Questionnaire (48 items across Physical, Social, Temperamental, Educational, Moral & Intellectual dimensions)\"?",
+      "optionsHi": [
+        "CBSE 30-अंक प्रायोगिक विभाजन",
+        "परीक्षण 5: आत्म-संप्रत्यय (SCQ)",
+        "केस प्रोफाइल (Case Profile) प्रारूप",
+        "परीक्षण 1: बुद्धि (RPM / SPM)"
+      ],
+      "optionsEn": [
+        "CBSE 30-Mark Rubric",
+        "Test 5: Self-Concept (SCQ / Saraswat)",
+        "Case Profile Format",
+        "Test 1: Intelligence (Raven's SPM)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "परीक्षण 5: आत्म-संप्रत्यय (SCQ): राजकुमार सारस्वत का SCQ (शारीरिक, सामाजिक, संवेगात्मक, शैक्षिक, नैतिक व बौद्धिक — 6 आयामों में 48 प्रश्न) या सिसोदिया-चौधरी आत्म-सम्मान मापनी।",
+      "explanationEn": "Test 5: Self-Concept (SCQ / Saraswat): R.K. Saraswat's Self-Concept Questionnaire (48 items across Physical, Social, Temperamental, Educational, Moral & Intellectual dimensions)."
+    },
+    {
+      "id": 7,
+      "questionHi": "'CBSE 30-अंक प्रायोगिक विभाजन' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'CBSE 30-Mark Rubric'?",
+      "optionsHi": [
+        "विशिष्ट गुण/प्रतिभा या हल्की समायोजन समस्या वाले व्यक्ति पर: परिचय, जनसांख्यिकीय डेटा, परिवार-स्वास्थ्य-शैक्षिक इतिहास, साक्षात्कार, अवलोकन व 2–3 परीक्षण परिणाम एवं सुझाव",
+        "जे.सी. रेवेन का संस्कृति-निष्पक्ष गैर-शाब्दिक परीक्षण (60 अमूर्त आकृति पैटर्न: सेट A–E); कच्चे अंक से आयु-आधारित परसेंटाइल रैंक व ग्रेड (I–V) व्याख्या",
+        "प्रायोगिक फाइल (5), केस प्रोफाइल (5), वाइवा (5) तथा परीक्षा दिन 2 मानक परीक्षण प्रशासन व रिपोर्ट (15 अंक)",
+        "आइजेंक का मौडस्ले (MPI) या EPQ-R (बहिर्मुखता E, तंत्रिकाताप N व मानोविक्षुब्धता P का मापन) या कैटेल का 16PF स्केल"
+      ],
+      "optionsEn": [
+        "Demographic details -> Family/Medical/School history -> Interviews (subject/parents/teachers) -> Behavioural observation -> Test findings -> Recommendations",
+        "Raven's Standard Progressive Matrices (60 items, Sets A–E); converts raw score into age-based Percentile Rank & Grade (I–V)",
+        "Practical File (5), Case Profile (5), Viva-Voce (5) and on-the-spot Administration/Report of 2 Tests (15 marks)",
+        "Eysenck's MPI/EPQ (Extraversion, Neuroticism, Lie/Psychoticism) or Cattell's 16PF trait profiling"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: CBSE 30-अंक प्रायोगिक विभाजन का तात्पर्य प्रायोगिक फाइल (5), केस प्रोफाइल (5), वाइवा (5) तथा परीक्षा दिन 2 मानक परीक्षण प्रशासन व रिपोर्ट (15 अंक) है।",
+      "explanationEn": "Correct: CBSE 30-Mark Rubric means Practical File (5), Case Profile (5), Viva-Voce (5) and on-the-spot Administration/Report of 2 Tests (15 marks)."
+    },
+    {
+      "id": 8,
+      "questionHi": "'केस प्रोफाइल (Case Profile) प्रारूप' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Case Profile Format'?",
+      "optionsHi": [
+        "जे.सी. रेवेन का संस्कृति-निष्पक्ष गैर-शाब्दिक परीक्षण (60 अमूर्त आकृति पैटर्न: सेट A–E); कच्चे अंक से आयु-आधारित परसेंटाइल रैंक व ग्रेड (I–V) व्याख्या",
+        "आइजेंक का मौडस्ले (MPI) या EPQ-R (बहिर्मुखता E, तंत्रिकाताप N व मानोविक्षुब्धता P का मापन) या कैटेल का 16PF स्केल",
+        "सिन्हा कॉम्प्रिहेंसिव एंग्जायटी टेस्ट (SCAT — 90 हाँ/नहीं प्रश्न) तथा ए.के.पी. सिन्हा व आर.पी. सिंह का 'समायोजन तालिका' (गृह, स्वास्थ्य, सामाजिक, संवेगात्मक, शैक्षिक)",
+        "विशिष्ट गुण/प्रतिभा या हल्की समायोजन समस्या वाले व्यक्ति पर: परिचय, जनसांख्यिकीय डेटा, परिवार-स्वास्थ्य-शैक्षिक इतिहास, साक्षात्कार, अवलोकन व 2–3 परीक्षण परिणाम एवं सुझाव"
+      ],
+      "optionsEn": [
+        "Raven's Standard Progressive Matrices (60 items, Sets A–E); converts raw score into age-based Percentile Rank & Grade (I–V)",
+        "Eysenck's MPI/EPQ (Extraversion, Neuroticism, Lie/Psychoticism) or Cattell's 16PF trait profiling",
+        "Sinha's Comprehensive Anxiety Test (SCAT, 90 items -> Percentile) & Bell/AISS Adjustment Inventory (5 life domains)",
+        "Demographic details -> Family/Medical/School history -> Interviews (subject/parents/teachers) -> Behavioural observation -> Test findings -> Recommendations"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: केस प्रोफाइल (Case Profile) प्रारूप का तात्पर्य विशिष्ट गुण/प्रतिभा या हल्की समायोजन समस्या वाले व्यक्ति पर: परिचय, जनसांख्यिकीय डेटा, परिवार-स्वास्थ्य-शैक्षिक इतिहास, साक्षात्कार, अवलोकन व 2–3 परीक्षण परिणाम एवं सुझाव है।",
+      "explanationEn": "Correct: Case Profile Format means Demographic details -> Family/Medical/School history -> Interviews (subject/parents/teachers) -> Behavioural observation -> Test findings -> Recommendations."
+    },
+    {
+      "id": 9,
+      "questionHi": "'परीक्षण 1: बुद्धि (RPM / SPM)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Test 1: Intelligence (Raven's SPM)'?",
+      "optionsHi": [
+        "जे.सी. रेवेन का संस्कृति-निष्पक्ष गैर-शाब्दिक परीक्षण (60 अमूर्त आकृति पैटर्न: सेट A–E); कच्चे अंक से आयु-आधारित परसेंटाइल रैंक व ग्रेड (I–V) व्याख्या",
+        "आइजेंक का मौडस्ले (MPI) या EPQ-R (बहिर्मुखता E, तंत्रिकाताप N व मानोविक्षुब्धता P का मापन) या कैटेल का 16PF स्केल",
+        "सिन्हा कॉम्प्रिहेंसिव एंग्जायटी टेस्ट (SCAT — 90 हाँ/नहीं प्रश्न) तथा ए.के.पी. सिन्हा व आर.पी. सिंह का 'समायोजन तालिका' (गृह, स्वास्थ्य, सामाजिक, संवेगात्मक, शैक्षिक)",
+        "राजकुमार सारस्वत का SCQ (शारीरिक, सामाजिक, संवेगात्मक, शैक्षिक, नैतिक व बौद्धिक — 6 आयामों में 48 प्रश्न) या सिसोदिया-चौधरी आत्म-सम्मान मापनी"
+      ],
+      "optionsEn": [
+        "Raven's Standard Progressive Matrices (60 items, Sets A–E); converts raw score into age-based Percentile Rank & Grade (I–V)",
+        "Eysenck's MPI/EPQ (Extraversion, Neuroticism, Lie/Psychoticism) or Cattell's 16PF trait profiling",
+        "Sinha's Comprehensive Anxiety Test (SCAT, 90 items -> Percentile) & Bell/AISS Adjustment Inventory (5 life domains)",
+        "R.K. Saraswat's Self-Concept Questionnaire (48 items across Physical, Social, Temperamental, Educational, Moral & Intellectual dimensions)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: परीक्षण 1: बुद्धि (RPM / SPM) का तात्पर्य जे.सी. रेवेन का संस्कृति-निष्पक्ष गैर-शाब्दिक परीक्षण (60 अमूर्त आकृति पैटर्न: सेट A–E); कच्चे अंक से आयु-आधारित परसेंटाइल रैंक व ग्रेड (I–V) व्याख्या है।",
+      "explanationEn": "Correct: Test 1: Intelligence (Raven's SPM) means Raven's Standard Progressive Matrices (60 items, Sets A–E); converts raw score into age-based Percentile Rank & Grade (I–V)."
+    },
+    {
+      "id": 10,
+      "questionHi": "'परीक्षण 2: व्यक्तित्व (MPI / EPQ / 16PF)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Test 2: Personality (MPI / EPQ / 16PF)'?",
+      "optionsHi": [
+        "सिन्हा कॉम्प्रिहेंसिव एंग्जायटी टेस्ट (SCAT — 90 हाँ/नहीं प्रश्न) तथा ए.के.पी. सिन्हा व आर.पी. सिंह का 'समायोजन तालिका' (गृह, स्वास्थ्य, सामाजिक, संवेगात्मक, शैक्षिक)",
+        "आइजेंक का मौडस्ले (MPI) या EPQ-R (बहिर्मुखता E, तंत्रिकाताप N व मानोविक्षुब्धता P का मापन) या कैटेल का 16PF स्केल",
+        "राजकुमार सारस्वत का SCQ (शारीरिक, सामाजिक, संवेगात्मक, शैक्षिक, नैतिक व बौद्धिक — 6 आयामों में 48 प्रश्न) या सिसोदिया-चौधरी आत्म-सम्मान मापनी",
+        "प्रायोगिक फाइल (5), केस प्रोफाइल (5), वाइवा (5) तथा परीक्षा दिन 2 मानक परीक्षण प्रशासन व रिपोर्ट (15 अंक)"
+      ],
+      "optionsEn": [
+        "Sinha's Comprehensive Anxiety Test (SCAT, 90 items -> Percentile) & Bell/AISS Adjustment Inventory (5 life domains)",
+        "Eysenck's MPI/EPQ (Extraversion, Neuroticism, Lie/Psychoticism) or Cattell's 16PF trait profiling",
+        "R.K. Saraswat's Self-Concept Questionnaire (48 items across Physical, Social, Temperamental, Educational, Moral & Intellectual dimensions)",
+        "Practical File (5), Case Profile (5), Viva-Voce (5) and on-the-spot Administration/Report of 2 Tests (15 marks)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: परीक्षण 2: व्यक्तित्व (MPI / EPQ / 16PF) का तात्पर्य आइजेंक का मौडस्ले (MPI) या EPQ-R (बहिर्मुखता E, तंत्रिकाताप N व मानोविक्षुब्धता P का मापन) या कैटेल का 16PF स्केल है।",
+      "explanationEn": "Correct: Test 2: Personality (MPI / EPQ / 16PF) means Eysenck's MPI/EPQ (Extraversion, Neuroticism, Lie/Psychoticism) or Cattell's 16PF trait profiling."
+    },
+    {
+      "id": 11,
+      "questionHi": "'परीक्षण 3 व 4: चिंता व समायोजन' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Tests 3 & 4: Anxiety & Adjustment'?",
+      "optionsHi": [
+        "राजकुमार सारस्वत का SCQ (शारीरिक, सामाजिक, संवेगात्मक, शैक्षिक, नैतिक व बौद्धिक — 6 आयामों में 48 प्रश्न) या सिसोदिया-चौधरी आत्म-सम्मान मापनी",
+        "प्रायोगिक फाइल (5), केस प्रोफाइल (5), वाइवा (5) तथा परीक्षा दिन 2 मानक परीक्षण प्रशासन व रिपोर्ट (15 अंक)",
+        "सिन्हा कॉम्प्रिहेंसिव एंग्जायटी टेस्ट (SCAT — 90 हाँ/नहीं प्रश्न) तथा ए.के.पी. सिन्हा व आर.पी. सिंह का 'समायोजन तालिका' (गृह, स्वास्थ्य, सामाजिक, संवेगात्मक, शैक्षिक)",
+        "विशिष्ट गुण/प्रतिभा या हल्की समायोजन समस्या वाले व्यक्ति पर: परिचय, जनसांख्यिकीय डेटा, परिवार-स्वास्थ्य-शैक्षिक इतिहास, साक्षात्कार, अवलोकन व 2–3 परीक्षण परिणाम एवं सुझाव"
+      ],
+      "optionsEn": [
+        "R.K. Saraswat's Self-Concept Questionnaire (48 items across Physical, Social, Temperamental, Educational, Moral & Intellectual dimensions)",
+        "Practical File (5), Case Profile (5), Viva-Voce (5) and on-the-spot Administration/Report of 2 Tests (15 marks)",
+        "Sinha's Comprehensive Anxiety Test (SCAT, 90 items -> Percentile) & Bell/AISS Adjustment Inventory (5 life domains)",
+        "Demographic details -> Family/Medical/School history -> Interviews (subject/parents/teachers) -> Behavioural observation -> Test findings -> Recommendations"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: परीक्षण 3 व 4: चिंता व समायोजन का तात्पर्य सिन्हा कॉम्प्रिहेंसिव एंग्जायटी टेस्ट (SCAT — 90 हाँ/नहीं प्रश्न) तथा ए.के.पी. सिन्हा व आर.पी. सिंह का 'समायोजन तालिका' (गृह, स्वास्थ्य, सामाजिक, संवेगात्मक, शैक्षिक) है।",
+      "explanationEn": "Correct: Tests 3 & 4: Anxiety & Adjustment means Sinha's Comprehensive Anxiety Test (SCAT, 90 items -> Percentile) & Bell/AISS Adjustment Inventory (5 life domains)."
+    },
+    {
+      "id": 12,
+      "questionHi": "'कक्षा 12 मनोविज्ञान प्रायोगिक — केस प्रोफाइल एवं मनोवैज्ञानिक परीक्षण' की मुख्य सारणी के अनुसार \"जे.सी. रेवेन (60 प्रश्न, सेट A–E) — गैर-शाब्दिक सामान्य बुद्धि; परसेंटाइल व ग्रेड I–V\" किससे जुड़ा है?",
+      "questionEn": "According to 'Class 12 Psychology Practicals — Case Profile & Psychological Testing' summary, which matches \"J.C. Raven (60 matrices, A–E) — Culture-fair fluid intelligence (Percentile & Grade)\"?",
+      "optionsHi": [
+        "रेवेन का SPM",
+        "MPI / EPQ-R",
+        "SCAT (चिंता परीक्षण)",
+        "SCQ व समायोजन (AISS)"
+      ],
+      "optionsEn": [
+        "Raven's SPM",
+        "MPI / EPQ-R",
+        "Sinha Anxiety (SCAT)",
+        "SCQ & Adjustment"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार रेवेन का SPM की विशेषता 'जे.सी. रेवेन (60 प्रश्न, सेट A–E)' (गैर-शाब्दिक सामान्य बुद्धि; परसेंटाइल व ग्रेड I–V) है।",
+      "explanationEn": "From the table, Raven's SPM corresponds to 'J.C. Raven (60 matrices, A–E)' (Culture-fair fluid intelligence (Percentile & Grade))."
+    },
+    {
+      "id": 13,
+      "questionHi": "'कक्षा 12 मनोविज्ञान प्रायोगिक — केस प्रोफाइल एवं मनोवैज्ञानिक परीक्षण' की मुख्य सारणी के अनुसार \"हंस आइजेंक — बहिर्मुखता (E), तंत्रिकाताप (N), मानोविक्षुब्धता (P)\" किससे जुड़ा है?",
+      "questionEn": "According to 'Class 12 Psychology Practicals — Case Profile & Psychological Testing' summary, which matches \"Hans Eysenck — Extraversion, Neuroticism, Psychoticism & Lie score\"?",
+      "optionsHi": [
+        "SCAT (चिंता परीक्षण)",
+        "MPI / EPQ-R",
+        "SCQ व समायोजन (AISS)",
+        "रेवेन का SPM"
+      ],
+      "optionsEn": [
+        "Sinha Anxiety (SCAT)",
+        "MPI / EPQ-R",
+        "SCQ & Adjustment",
+        "Raven's SPM"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार MPI / EPQ-R की विशेषता 'हंस आइजेंक' (बहिर्मुखता (E), तंत्रिकाताप (N), मानोविक्षुब्धता (P)) है।",
+      "explanationEn": "From the table, MPI / EPQ-R corresponds to 'Hans Eysenck' (Extraversion, Neuroticism, Psychoticism & Lie score)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'कक्षा 12 मनोविज्ञान प्रायोगिक — केस प्रोफाइल एवं मनोवैज्ञानिक परीक्षण' की मुख्य सारणी के अनुसार \"ए.के.पी. सिन्हा व एल.एन.के. सिन्हा (90 प्रश्न) — संवेगात्मक चिंता स्तर (अति-निम्न से अति-उच्च)\" किससे जुड़ा है?",
+      "questionEn": "According to 'Class 12 Psychology Practicals — Case Profile & Psychological Testing' summary, which matches \"A.K.P. Sinha & L.N.K. Sinha (90 items) — General anxiety level via age-sex percentile norms\"?",
+      "optionsHi": [
+        "SCQ व समायोजन (AISS)",
+        "रेवेन का SPM",
+        "SCAT (चिंता परीक्षण)",
+        "MPI / EPQ-R"
+      ],
+      "optionsEn": [
+        "SCQ & Adjustment",
+        "Raven's SPM",
+        "Sinha Anxiety (SCAT)",
+        "MPI / EPQ-R"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार SCAT (चिंता परीक्षण) की विशेषता 'ए.के.पी. सिन्हा व एल.एन.के. सिन्हा (90 प्रश्न)' (संवेगात्मक चिंता स्तर (अति-निम्न से अति-उच्च)) है।",
+      "explanationEn": "From the table, Sinha Anxiety (SCAT) corresponds to 'A.K.P. Sinha & L.N.K. Sinha (90 items)' (General anxiety level via age-sex percentile norms)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'कक्षा 12 मनोविज्ञान प्रायोगिक — केस प्रोफाइल एवं मनोवैज्ञानिक परीक्षण' की मुख्य सारणी के अनुसार \"आर.के. सारस्वत (48) / सिन्हा-सिंह (60) — 6-आयामी आत्म-संप्रत्यय व 3-क्षेत्रीय स्कूल समायोजन\" किससे जुड़ा है?",
+      "questionEn": "According to 'Class 12 Psychology Practicals — Case Profile & Psychological Testing' summary, which matches \"R.K. Saraswat / Sinha & Singh — Self-concept across 6 domains & Emotional/Social/Edu adjustment\"?",
+      "optionsHi": [
+        "रेवेन का SPM",
+        "MPI / EPQ-R",
+        "SCAT (चिंता परीक्षण)",
+        "SCQ व समायोजन (AISS)"
+      ],
+      "optionsEn": [
+        "Raven's SPM",
+        "MPI / EPQ-R",
+        "Sinha Anxiety (SCAT)",
+        "SCQ & Adjustment"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार SCQ व समायोजन (AISS) की विशेषता 'आर.के. सारस्वत (48) / सिन्हा-सिंह (60)' (6-आयामी आत्म-संप्रत्यय व 3-क्षेत्रीय स्कूल समायोजन) है।",
+      "explanationEn": "From the table, SCQ & Adjustment corresponds to 'R.K. Saraswat / Sinha & Singh' (Self-concept across 6 domains & Emotional/Social/Edu adjustment)."
+    }
+  ]
+}

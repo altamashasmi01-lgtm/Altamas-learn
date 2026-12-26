@@ -1,0 +1,596 @@
+{
+  "classNumber": 12,
+  "subjectKey": "psychology",
+  "adhyayNumber": 3,
+  "labelHi": "अध्याय 3",
+  "labelEn": "Chapter 3",
+  "bookHi": "मनोविज्ञान — कक्षा 12",
+  "bookEn": "Psychology — Class XII",
+  "sectionHi": "अध्याय 3",
+  "sectionEn": "Chapter 3",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "जीवन की चुनौतियों का सामना",
+  "titleEn": "Meeting Life Challenges",
+  "subtitleHi": "तनाव की प्रकृति, सेली का GAS मॉडल, लैजारस मूल्यांकन, सामना रणनीतियाँ व सकारात्मक स्वास्थ्य",
+  "subtitleEn": "Nature of stress, Selye's GAS, Lazarus appraisal, coping styles, stress management & resilience",
+  "summaryHi": "तनाव घटनाओं व मांगों के प्रति हमारी शारीरिक-मानसिक प्रतिक्रिया है जब संसाधन कम प्रतीत हों। हंस सेली के GAS मॉडल, रिचर्ड लैजारस के संज्ञानात्मक मूल्यांकन व समस्या-केंद्रित/संवेग-केंद्रित सामना (Coping) रणनीतियों द्वारा तनाव प्रबंधन किया जाता है।",
+  "summaryEn": "Stress is our pattern of response to threatening demands taxing our resources. Hans Selye's GAS model, Richard Lazarus's Cognitive Appraisal and Coping strategies (Problem-focused vs Emotion-focused) alongside mindfulness & resilience promote positive wellbeing.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "यूस्ट्रेस बनाम डिस्ट्रेस",
+      "termEn": "Eustress vs Distress",
+      "meaningHi": "यूस्ट्रेस (मध्यम लाभकारी तनाव जो परीक्षा/प्रदर्शन ऊर्जा बढ़ाए); डिस्ट्रेस (अत्यधिक हानिकारक तनाव जो शरीर-मन को तोड़ दे)",
+      "meaningEn": "Eustress (optimal motivating arousal for peak exam/sports effort) vs Distress (chronic harmful strain causing wear & tear)"
+    },
+    {
+      "termHi": "लैजारस का संज्ञानात्मक मूल्यांकन",
+      "termEn": "Lazarus Cognitive Appraisal",
+      "meaningHi": "प्राथमिक मूल्यांकन (क्या घटना हानिकारक, खतरा या चुनौती है?) व द्वितीयक मूल्यांकन (मेरे पास इससे निपटने के क्या संसाधन/कौशल हैं?)",
+      "meaningEn": "Primary Appraisal (harm/loss, threat or challenge) + Secondary Appraisal (evaluating personal resources & coping options)"
+    },
+    {
+      "termHi": "हंस सेली का GAS मॉडल",
+      "termEn": "Selye's General Adaptation Syndrome",
+      "meaningHi": "दीर्घकालिक तनाव के 3 चरण: 1. सचेतन प्रतिक्रिया (Alarm — एड्रेनालिन स्राव), 2. प्रतिरोध (Resistance — शरीर का लड़ना), 3. परिश्रांति (Exhaustion — प्रतिरक्षा पतन व रोग)",
+      "meaningEn": "3 physiological stages under prolonged stress: Alarm Reaction -> Resistance -> Exhaustion (immune collapse)"
+    },
+    {
+      "termHi": "तनाव व प्रतिरक्षा तंत्र (PNI)",
+      "termEn": "Psychoneuroimmunology (PNI)",
+      "meaningHi": "मस्तिष्क, अंतःस्रावी व प्रतिरक्षा तंत्र का संबंध — दीर्घकालिक तनाव प्राकृतिक मारक (NK) कोशिकाओं को घटाकर रोग (अल्सर, अस्थमा, उच्च BP) बढ़ाता है",
+      "meaningEn": "Examines links between stress, hormones and immune cells — chronic stress lowers white-blood NK cells & raises illness"
+    },
+    {
+      "termHi": "सामना करने की रणनीतियाँ (Coping)",
+      "termEn": "Coping Strategies (Endler/Lazarus)",
+      "meaningHi": "कार्य-उन्मुख/समस्या-केंद्रित (योजना बनाना, समाधान खोजना), संवेग-उन्मुख (भावना शांत करना, स्वीकृति), व परिहार-उन्मुख (समस्या टालना)",
+      "meaningEn": "Task/Problem-oriented (solving root cause), Emotion-oriented (reframing feelings) & Avoidance-oriented (denial/wishful thinking)"
+    },
+    {
+      "termHi": "सकारात्मक स्वास्थ्य व कठोरता",
+      "termEn": "Hardiness, Stress Inoculation & Life Skills",
+      "meaningHi": "कोबासा के 3 'C' (Commitment, Control, Challenge); तनाव प्रबंधन: विश्राम (Relaxation), ध्यान, जैव-प्रतिपुष्टि (Biofeedback), व्यायाम व सामाजिक समर्थन",
+      "meaningEn": "Kobasa's 3 C's of Hardiness (Commitment, Control, Challenge); Meichenbaum's Stress Inoculation, Meditation, Biofeedback & Social Support"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "तनाव घटनाओं व मांगों के प्रति हमारी शारीरिक-मानसिक प्रतिक्रिया है जब संसाधन कम प्रतीत हों। हंस सेली के GAS मॉडल, रिचर्ड लैजारस के संज्ञानात्मक मूल्यांकन व समस्या-केंद्रित/संवेग-केंद्रित सामना (Coping) रणनीतियों द्वारा तनाव प्रबंधन किया जाता है।",
+        "पुस्तक संदर्भ: 'मनोविज्ञान — कक्षा 12' (अध्याय 3) के अंतर्गत 'जीवन की चुनौतियों का सामना' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: यूस्ट्रेस बनाम डिस्ट्रेस — यूस्ट्रेस (मध्यम लाभकारी तनाव जो परीक्षा/प्रदर्शन ऊर्जा बढ़ाए); डिस्ट्रेस (अत्यधिक हानिकारक तनाव जो शरीर-मन को तोड़ दे)।",
+        "पूरक सिद्धांत: लैजारस का संज्ञानात्मक मूल्यांकन — प्राथमिक मूल्यांकन (क्या घटना हानिकारक, खतरा या चुनौती है?) व द्वितीयक मूल्यांकन (मेरे पास इससे निपटने के क्या संसाधन/कौशल हैं?)।"
+      ],
+      "pointsEn": [
+        "Stress is our pattern of response to threatening demands taxing our resources. Hans Selye's GAS model, Richard Lazarus's Cognitive Appraisal and Coping strategies (Problem-focused vs Emotion-focused) alongside mindfulness & resilience promote positive wellbeing.",
+        "Textbook context: Within 'Psychology — Class XII' (Chapter 3), 'Meeting Life Challenges' builds foundational mastery.",
+        "Core concept: Eustress vs Distress — Eustress (optimal motivating arousal for peak exam/sports effort) vs Distress (chronic harmful strain causing wear & tear).",
+        "Supporting idea: Lazarus Cognitive Appraisal — Primary Appraisal (harm/loss, threat or challenge) + Secondary Appraisal (evaluating personal resources & coping options)."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "तनाव के 3 मुख्य स्रोत: जीवन घटनाएँ (शादी, मृत्यु, नया स्कूल), दैनिक झंझटें (ट्रैफिक, बिजली गुल, घरेलू काम), व अभिघातज घटनाएँ (आग, भूकंप, डकैती)।",
+        "बर्नआउट (Burnout) दीर्घकालिक तनाव के कारण शारीरिक, संवेगात्मक व मानसिक थकावट की चरम अवस्था है।",
+        "प्रभावकारी जीवन कौशल: दृढ़ता (Assertiveness — बिना आक्रामक हुए 'ना' कहना), समय प्रबंधन, तर्कसंगत चिंतन (नकारात्मक स्व-संवाद बदलना), व संबंध सुधार।",
+        "सकारात्मक स्वास्थ्य के कारक: संतुलित आहार, नियमित व्यायाम, सकारात्मक दृष्टिकोण, आशावाद, व मजबूत सामाजिक सहयोग नेटवर्क।"
+      ],
+      "pointsEn": [
+        "Stress sources span Life Events (bereavement, relocation), Daily Hassles (traffic, noisy neighbours) and Traumatic Events.",
+        "Burnout manifests as deep physical, emotional and mental exhaustion from unrelieved chronic stress.",
+        "Life skills include Assertiveness (saying 'no' respectfully), Time Management, Rational Thinking and overcoming unhelpful perfectionism.",
+        "Social Support buffers distress across three forms: Tangible aid, Informational advice and Emotional empathy."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "बोर्ड परीक्षा व JEE/NEET दबाव में 'चुनौती' (Challenge) मानकर द्वितीयक मूल्यांकन करना डिस्ट्रेस को यूस्ट्रेस में बदल सकता है।",
+        "भारत में प्राणायाम, योग निद्रा व विपश्यना ध्यान जैव-प्रतिपुष्टि (Biofeedback) की तरह हृदय गति व कोर्टिसोल घटाते हैं।",
+        "प्रभावी समय-सारणी और छोटे ब्रेक लेकर पढ़ना विद्यार्थियों में परिश्रांति (Exhaustion) रोकता है।",
+        "मित्रों और परिवार से खुलकर बात करना (Emotional Support) कठिन संकटों में लचीलापन (Resilience) बढ़ाता है।",
+        "सारणी त्वरित बिंदु: GAS मॉडल (3 चरण) — हंस सेली (सचेतन, प्रतिरोध, परिश्रांति) (दीर्घ तनाव में शारीरिक अनुकूलन व रोग); संज्ञानात्मक मूल्यांकन — रिचर्ड लैजारस (प्राथमिक-द्वितीयक) (तनाव केवल घटना से नहीं, हमारे आकलन से तय); कठोर व्यक्तित्व (Hardiness) — सुजैन कोबासा (3 C) (प्रतिबद्धता, नियंत्रण व चुनौती भावना); जैव-प्रतिपुष्टि व ध्यान — बायोफीडबैक, श्वसन, CBT (हृदय गति व मांसपेशी तनाव पर स्वैच्छिक नियंत्रण)।"
+      ],
+      "pointsEn": [
+        "Viewing board exams as a manageable Challenge rather than Threat transforms distress into motivating focus.",
+        "Pranayama, meditation and progressive muscle relaxation effectively calm sympathetic stress arousal.",
+        "Breaking huge revision goals into realistic daily blocks prevents student burnout.",
+        "Seeking timely family/counsellor support builds enduring emotional Resilience.",
+        "Quick table highlight: GAS Model — Hans Selye (Alarm, Resistance, Exhaustion) (Explains physical illness after prolonged stress); Cognitive Appraisal — Richard Lazarus (Primary & Secondary) (Perception + resources decide stress intensity); Hardiness (3 C's) — Suzanne Kobasa (Commitment, Control & embracing Challenge); Stress Management — Relaxation, Meditation, Biofeedback, Exercise (Calms sympathetic arousal & restores resilience)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "यूस्ट्रेस बनाम डिस्ट्रेस — यूस्ट्रेस (मध्यम लाभकारी तनाव जो परीक्षा/प्रदर्शन ऊर्जा बढ़ाए); डिस्ट्रेस (अत्यधिक हानिकारक तनाव जो शरीर-मन को तोड़ दे)।",
+        "लैजारस का संज्ञानात्मक मूल्यांकन — प्राथमिक मूल्यांकन (क्या घटना हानिकारक, खतरा या चुनौती है?) व द्वितीयक मूल्यांकन (मेरे पास इससे निपटने के क्या संसाधन/कौशल हैं?)।",
+        "हंस सेली का GAS मॉडल — दीर्घकालिक तनाव के 3 चरण: 1. सचेतन प्रतिक्रिया (Alarm — एड्रेनालिन स्राव), 2. प्रतिरोध (Resistance — शरीर का लड़ना), 3. परिश्रांति (Exhaustion — प्रतिरक्षा पतन व रोग)।",
+        "तनाव व प्रतिरक्षा तंत्र (PNI) — मस्तिष्क, अंतःस्रावी व प्रतिरक्षा तंत्र का संबंध — दीर्घकालिक तनाव प्राकृतिक मारक (NK) कोशिकाओं को घटाकर रोग (अल्सर, अस्थमा, उच्च BP) बढ़ाता है।",
+        "सामना करने की रणनीतियाँ (Coping) — कार्य-उन्मुख/समस्या-केंद्रित (योजना बनाना, समाधान खोजना), संवेग-उन्मुख (भावना शांत करना, स्वीकृति), व परिहार-उन्मुख (समस्या टालना)।",
+        "सकारात्मक स्वास्थ्य व कठोरता — कोबासा के 3 'C' (Commitment, Control, Challenge); तनाव प्रबंधन: विश्राम (Relaxation), ध्यान, जैव-प्रतिपुष्टि (Biofeedback), व्यायाम व सामाजिक समर्थन।"
+      ],
+      "pointsEn": [
+        "Eustress vs Distress — Eustress (optimal motivating arousal for peak exam/sports effort) vs Distress (chronic harmful strain causing wear & tear).",
+        "Lazarus Cognitive Appraisal — Primary Appraisal (harm/loss, threat or challenge) + Secondary Appraisal (evaluating personal resources & coping options).",
+        "Selye's General Adaptation Syndrome — 3 physiological stages under prolonged stress: Alarm Reaction -> Resistance -> Exhaustion (immune collapse).",
+        "Psychoneuroimmunology (PNI) — Examines links between stress, hormones and immune cells — chronic stress lowers white-blood NK cells & raises illness.",
+        "Coping Strategies (Endler/Lazarus) — Task/Problem-oriented (solving root cause), Emotion-oriented (reframing feelings) & Avoidance-oriented (denial/wishful thinking).",
+        "Hardiness, Stress Inoculation & Life Skills — Kobasa's 3 C's of Hardiness (Commitment, Control, Challenge); Meichenbaum's Stress Inoculation, Meditation, Biofeedback & Social Support."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "आरेख अभ्यास: लैजारस का संज्ञानात्मक मूल्यांकन मॉडल व हंस सेली के GAS के तीनों चरण (Alarm, Resistance, Exhaustion) चित्रित करें।",
+        "तुलना तालिका: कार्य-उन्मुख बनाम संवेग-उन्मुख बनाम परिहार-उन्मुख सामना रणनीतियाँ उदाहरण सहित लिखें।",
+        "अभ्यास: सुजैन कोबासा के 'कठोरता' (Hardiness) के 3 C और माइकेनबॉम के तनाव संरोपण (3 चरण) याद करें।",
+        "परीक्षा टिप: 'तनाव प्रतिरक्षा तंत्र को कैसे कमजोर करता है?' (PNI व NK कोशिकाएँ) 4-अंक हेतु जरूर तैयार करें।"
+      ],
+      "pointsEn": [
+        "Diagrams: Sketch Lazarus's Primary/Secondary Appraisal flow and Selye's 3-stage GAS curve.",
+        "Contrast: Task-oriented vs Emotion-oriented vs Avoidance coping with exam examples.",
+        "Key terms: Kobasa's 3 C's of Hardiness & Meichenbaum's 3-phase Stress Inoculation Training.",
+        "Exam tip: Explain Psychoneuroimmunology (PNI) and White Blood NK-cell suppression under chronic stress."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "तनाव मॉडल, प्रतिक्रियाएँ एवं प्रबंधन तकनीकें",
+      "titleEn": "Stress Models, Coping & Stress Management Techniques",
+      "headersHi": [
+        "अवधारणा / तकनीक",
+        "प्रवर्तक / घटक",
+        "कार्यविधि / महत्व"
+      ],
+      "headersEn": [
+        "Concept / Technique",
+        "Theorist / Elements",
+        "Mechanism / Benefit"
+      ],
+      "rowsHi": [
+        [
+          "GAS मॉडल (3 चरण)",
+          "हंस सेली (सचेतन, प्रतिरोध, परिश्रांति)",
+          "दीर्घ तनाव में शारीरिक अनुकूलन व रोग"
+        ],
+        [
+          "संज्ञानात्मक मूल्यांकन",
+          "रिचर्ड लैजारस (प्राथमिक-द्वितीयक)",
+          "तनाव केवल घटना से नहीं, हमारे आकलन से तय"
+        ],
+        [
+          "कठोर व्यक्तित्व (Hardiness)",
+          "सुजैन कोबासा (3 C)",
+          "प्रतिबद्धता, नियंत्रण व चुनौती भावना"
+        ],
+        [
+          "जैव-प्रतिपुष्टि व ध्यान",
+          "बायोफीडबैक, श्वसन, CBT",
+          "हृदय गति व मांसपेशी तनाव पर स्वैच्छिक नियंत्रण"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "GAS Model",
+          "Hans Selye (Alarm, Resistance, Exhaustion)",
+          "Explains physical illness after prolonged stress"
+        ],
+        [
+          "Cognitive Appraisal",
+          "Richard Lazarus (Primary & Secondary)",
+          "Perception + resources decide stress intensity"
+        ],
+        [
+          "Hardiness (3 C's)",
+          "Suzanne Kobasa",
+          "Commitment, Control & embracing Challenge"
+        ],
+        [
+          "Stress Management",
+          "Relaxation, Meditation, Biofeedback, Exercise",
+          "Calms sympathetic arousal & restores resilience"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'जीवन की चुनौतियों का सामना' अध्याय के संदर्भ में 'यूस्ट्रेस बनाम डिस्ट्रेस' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Eustress vs Distress' in the context of 'Meeting Life Challenges'.",
+      "answerHi": "यूस्ट्रेस बनाम डिस्ट्रेस: यूस्ट्रेस (मध्यम लाभकारी तनाव जो परीक्षा/प्रदर्शन ऊर्जा बढ़ाए); डिस्ट्रेस (अत्यधिक हानिकारक तनाव जो शरीर-मन को तोड़ दे)।",
+      "answerEn": "Eustress vs Distress: Eustress (optimal motivating arousal for peak exam/sports effort) vs Distress (chronic harmful strain causing wear & tear)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'लैजारस का संज्ञानात्मक मूल्यांकन' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Lazarus Cognitive Appraisal'?",
+      "answerHi": "लैजारस का संज्ञानात्मक मूल्यांकन: प्राथमिक मूल्यांकन (क्या घटना हानिकारक, खतरा या चुनौती है?) व द्वितीयक मूल्यांकन (मेरे पास इससे निपटने के क्या संसाधन/कौशल हैं?)।",
+      "answerEn": "Lazarus Cognitive Appraisal: Primary Appraisal (harm/loss, threat or challenge) + Secondary Appraisal (evaluating personal resources & coping options)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'जीवन की चुनौतियों का सामना' में 'हंस सेली का GAS मॉडल' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Selye's General Adaptation Syndrome' in 'Meeting Life Challenges' in one sentence.",
+      "answerHi": "हंस सेली का GAS मॉडल का अर्थ दीर्घकालिक तनाव के 3 चरण: 1. सचेतन प्रतिक्रिया (Alarm — एड्रेनालिन स्राव), 2. प्रतिरोध (Resistance — शरीर का लड़ना), 3. परिश्रांति (Exhaustion — प्रतिरक्षा पतन व रोग) है।",
+      "answerEn": "Selye's General Adaptation Syndrome refers to 3 physiological stages under prolonged stress: Alarm Reaction -> Resistance -> Exhaustion (immune collapse)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'तनाव व प्रतिरक्षा तंत्र (PNI)' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Psychoneuroimmunology (PNI)' used?",
+      "answerHi": "तनाव व प्रतिरक्षा तंत्र (PNI): मस्तिष्क, अंतःस्रावी व प्रतिरक्षा तंत्र का संबंध — दीर्घकालिक तनाव प्राकृतिक मारक (NK) कोशिकाओं को घटाकर रोग (अल्सर, अस्थमा, उच्च BP) बढ़ाता है।",
+      "answerEn": "Psychoneuroimmunology (PNI): Examines links between stress, hormones and immune cells — chronic stress lowers white-blood NK cells & raises illness."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'जीवन की चुनौतियों का सामना' में 'यूस्ट्रेस बनाम डिस्ट्रेस' और 'लैजारस का संज्ञानात्मक मूल्यांकन' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Eustress vs Distress' and 'Lazarus Cognitive Appraisal' in 'Meeting Life Challenges'.",
+      "answerHi": "(1) यूस्ट्रेस बनाम डिस्ट्रेस: यूस्ट्रेस (मध्यम लाभकारी तनाव जो परीक्षा/प्रदर्शन ऊर्जा बढ़ाए); डिस्ट्रेस (अत्यधिक हानिकारक तनाव जो शरीर-मन को तोड़ दे)। (2) लैजारस का संज्ञानात्मक मूल्यांकन: प्राथमिक मूल्यांकन (क्या घटना हानिकारक, खतरा या चुनौती है?) व द्वितीयक मूल्यांकन (मेरे पास इससे निपटने के क्या संसाधन/कौशल हैं?)। (3) तनाव के 3 मुख्य स्रोत: जीवन घटनाएँ (शादी, मृत्यु, नया स्कूल), दैनिक झंझटें (ट्रैफिक, बिजली गुल, घरेलू काम), व अभिघातज घटनाएँ (आग, भूकंप, डकैती)।",
+      "answerEn": "(1) Eustress vs Distress: Eustress (optimal motivating arousal for peak exam/sports effort) vs Distress (chronic harmful strain causing wear & tear). (2) Lazarus Cognitive Appraisal: Primary Appraisal (harm/loss, threat or challenge) + Secondary Appraisal (evaluating personal resources & coping options). (3) Stress sources span Life Events (bereavement, relocation), Daily Hassles (traffic, noisy neighbours) and Traumatic Events."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'हंस सेली का GAS मॉडल' तथा 'सामना करने की रणनीतियाँ (Coping)' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Selye's General Adaptation Syndrome' and 'Coping Strategies (Endler/Lazarus)'.",
+      "answerHi": "(1) हंस सेली का GAS मॉडल: दीर्घकालिक तनाव के 3 चरण: 1. सचेतन प्रतिक्रिया (Alarm — एड्रेनालिन स्राव), 2. प्रतिरोध (Resistance — शरीर का लड़ना), 3. परिश्रांति (Exhaustion — प्रतिरक्षा पतन व रोग)। (2) सामना करने की रणनीतियाँ (Coping): कार्य-उन्मुख/समस्या-केंद्रित (योजना बनाना, समाधान खोजना), संवेग-उन्मुख (भावना शांत करना, स्वीकृति), व परिहार-उन्मुख (समस्या टालना)। (3) व्यावहारिक पक्ष: बोर्ड परीक्षा व JEE/NEET दबाव में 'चुनौती' (Challenge) मानकर द्वितीयक मूल्यांकन करना डिस्ट्रेस को यूस्ट्रेस में बदल सकता है।",
+      "answerEn": "(1) Selye's General Adaptation Syndrome: 3 physiological stages under prolonged stress: Alarm Reaction -> Resistance -> Exhaustion (immune collapse). (2) Coping Strategies (Endler/Lazarus): Task/Problem-oriented (solving root cause), Emotion-oriented (reframing feelings) & Avoidance-oriented (denial/wishful thinking). (3) Practical relevance: Viewing board exams as a manageable Challenge rather than Threat transforms distress into motivating focus."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'जीवन की चुनौतियों का सामना' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Meeting Life Challenges' in three points.",
+      "answerHi": "(1) बोर्ड परीक्षा व JEE/NEET दबाव में 'चुनौती' (Challenge) मानकर द्वितीयक मूल्यांकन करना डिस्ट्रेस को यूस्ट्रेस में बदल सकता है। (2) भारत में प्राणायाम, योग निद्रा व विपश्यना ध्यान जैव-प्रतिपुष्टि (Biofeedback) की तरह हृदय गति व कोर्टिसोल घटाते हैं। (3) प्रभावी समय-सारणी और छोटे ब्रेक लेकर पढ़ना विद्यार्थियों में परिश्रांति (Exhaustion) रोकता है।",
+      "answerEn": "(1) Viewing board exams as a manageable Challenge rather than Threat transforms distress into motivating focus. (2) Pranayama, meditation and progressive muscle relaxation effectively calm sympathetic stress arousal. (3) Breaking huge revision goals into realistic daily blocks prevents student burnout."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'जीवन की चुनौतियों का सामना' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Meeting Life Challenges'.",
+      "answerHi": "(1) आरेख अभ्यास: लैजारस का संज्ञानात्मक मूल्यांकन मॉडल व हंस सेली के GAS के तीनों चरण (Alarm, Resistance, Exhaustion) चित्रित करें। (2) तुलना तालिका: कार्य-उन्मुख बनाम संवेग-उन्मुख बनाम परिहार-उन्मुख सामना रणनीतियाँ उदाहरण सहित लिखें। (3) अभ्यास: सुजैन कोबासा के 'कठोरता' (Hardiness) के 3 C और माइकेनबॉम के तनाव संरोपण (3 चरण) याद करें।",
+      "answerEn": "(1) Diagrams: Sketch Lazarus's Primary/Secondary Appraisal flow and Selye's 3-stage GAS curve. (2) Contrast: Task-oriented vs Emotion-oriented vs Avoidance coping with exam examples. (3) Key terms: Kobasa's 3 C's of Hardiness & Meichenbaum's 3-phase Stress Inoculation Training."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'जीवन की चुनौतियों का सामना' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Meeting Life Challenges'.",
+      "answerHi": "तनाव घटनाओं व मांगों के प्रति हमारी शारीरिक-मानसिक प्रतिक्रिया है जब संसाधन कम प्रतीत हों। हंस सेली के GAS मॉडल, रिचर्ड लैजारस के संज्ञानात्मक मूल्यांकन व समस्या-केंद्रित/संवेग-केंद्रित सामना (Coping) रणनीतियों द्वारा तनाव प्रबंधन किया जाता है। मुख्य घटक: (1) तनाव के 3 मुख्य स्रोत: जीवन घटनाएँ (शादी, मृत्यु, नया स्कूल), दैनिक झंझटें (ट्रैफिक, बिजली गुल, घरेलू काम), व अभिघातज घटनाएँ (आग, भूकंप, डकैती)। (2) बर्नआउट (Burnout) दीर्घकालिक तनाव के कारण शारीरिक, संवेगात्मक व मानसिक थकावट की चरम अवस्था है। (3) प्रभावकारी जीवन कौशल: दृढ़ता (Assertiveness — बिना आक्रामक हुए 'ना' कहना), समय प्रबंधन, तर्कसंगत चिंतन (नकारात्मक स्व-संवाद बदलना), व संबंध सुधार। (4) सकारात्मक स्वास्थ्य के कारक: संतुलित आहार, नियमित व्यायाम, सकारात्मक दृष्टिकोण, आशावाद, व मजबूत सामाजिक सहयोग नेटवर्क। तुलनात्मक सारणी के अनुसार: GAS मॉडल (3 चरण) — हंस सेली (सचेतन, प्रतिरोध, परिश्रांति) (दीर्घ तनाव में शारीरिक अनुकूलन व रोग); संज्ञानात्मक मूल्यांकन — रिचर्ड लैजारस (प्राथमिक-द्वितीयक) (तनाव केवल घटना से नहीं, हमारे आकलन से तय); कठोर व्यक्तित्व (Hardiness) — सुजैन कोबासा (3 C) (प्रतिबद्धता, नियंत्रण व चुनौती भावना); जैव-प्रतिपुष्टि व ध्यान — बायोफीडबैक, श्वसन, CBT (हृदय गति व मांसपेशी तनाव पर स्वैच्छिक नियंत्रण)।",
+      "answerEn": "Stress is our pattern of response to threatening demands taxing our resources. Hans Selye's GAS model, Richard Lazarus's Cognitive Appraisal and Coping strategies (Problem-focused vs Emotion-focused) alongside mindfulness & resilience promote positive wellbeing. Core components: (1) Stress sources span Life Events (bereavement, relocation), Daily Hassles (traffic, noisy neighbours) and Traumatic Events. (2) Burnout manifests as deep physical, emotional and mental exhaustion from unrelieved chronic stress. (3) Life skills include Assertiveness (saying 'no' respectfully), Time Management, Rational Thinking and overcoming unhelpful perfectionism. (4) Social Support buffers distress across three forms: Tangible aid, Informational advice and Emotional empathy. Key comparison: GAS Model — Hans Selye (Alarm, Resistance, Exhaustion) (Explains physical illness after prolonged stress); Cognitive Appraisal — Richard Lazarus (Primary & Secondary) (Perception + resources decide stress intensity); Hardiness (3 C's) — Suzanne Kobasa (Commitment, Control & embracing Challenge); Stress Management — Relaxation, Meditation, Biofeedback, Exercise (Calms sympathetic arousal & restores resilience)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'जीवन की चुनौतियों का सामना' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Meeting Life Challenges' with examples.",
+      "answerHi": "तुलनात्मक विवरण (तनाव मॉडल, प्रतिक्रियाएँ एवं प्रबंधन तकनीकें): GAS मॉडल (3 चरण) — हंस सेली (सचेतन, प्रतिरोध, परिश्रांति) (दीर्घ तनाव में शारीरिक अनुकूलन व रोग); संज्ञानात्मक मूल्यांकन — रिचर्ड लैजारस (प्राथमिक-द्वितीयक) (तनाव केवल घटना से नहीं, हमारे आकलन से तय); कठोर व्यक्तित्व (Hardiness) — सुजैन कोबासा (3 C) (प्रतिबद्धता, नियंत्रण व चुनौती भावना); जैव-प्रतिपुष्टि व ध्यान — बायोफीडबैक, श्वसन, CBT (हृदय गति व मांसपेशी तनाव पर स्वैच्छिक नियंत्रण)। इसके अतिरिक्त तनाव व प्रतिरक्षा तंत्र (PNI) (मस्तिष्क, अंतःस्रावी व प्रतिरक्षा तंत्र का संबंध — दीर्घकालिक तनाव प्राकृतिक मारक (NK) कोशिकाओं को घटाकर रोग (अल्सर, अस्थमा, उच्च BP) बढ़ाता है) तथा सकारात्मक स्वास्थ्य व कठोरता (कोबासा के 3 'C' (Commitment, Control, Challenge); तनाव प्रबंधन: विश्राम (Relaxation), ध्यान, जैव-प्रतिपुष्टि (Biofeedback), व्यायाम व सामाजिक समर्थन) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Stress Models, Coping & Stress Management Techniques): GAS Model — Hans Selye (Alarm, Resistance, Exhaustion) (Explains physical illness after prolonged stress); Cognitive Appraisal — Richard Lazarus (Primary & Secondary) (Perception + resources decide stress intensity); Hardiness (3 C's) — Suzanne Kobasa (Commitment, Control & embracing Challenge); Stress Management — Relaxation, Meditation, Biofeedback, Exercise (Calms sympathetic arousal & restores resilience). Furthermore, Psychoneuroimmunology (PNI) (Examines links between stress, hormones and immune cells — chronic stress lowers white-blood NK cells & raises illness) and Hardiness, Stress Inoculation & Life Skills (Kobasa's 3 C's of Hardiness (Commitment, Control, Challenge); Meichenbaum's Stress Inoculation, Meditation, Biofeedback & Social Support) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'जीवन की चुनौतियों का सामना' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Meeting Life Challenges' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) बोर्ड परीक्षा व JEE/NEET दबाव में 'चुनौती' (Challenge) मानकर द्वितीयक मूल्यांकन करना डिस्ट्रेस को यूस्ट्रेस में बदल सकता है। (2) भारत में प्राणायाम, योग निद्रा व विपश्यना ध्यान जैव-प्रतिपुष्टि (Biofeedback) की तरह हृदय गति व कोर्टिसोल घटाते हैं। (3) प्रभावी समय-सारणी और छोटे ब्रेक लेकर पढ़ना विद्यार्थियों में परिश्रांति (Exhaustion) रोकता है। (4) सामना करने की रणनीतियाँ (Coping): कार्य-उन्मुख/समस्या-केंद्रित (योजना बनाना, समाधान खोजना), संवेग-उन्मुख (भावना शांत करना, स्वीकृति), व परिहार-उन्मुख (समस्या टालना)। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Viewing board exams as a manageable Challenge rather than Threat transforms distress into motivating focus. (2) Pranayama, meditation and progressive muscle relaxation effectively calm sympathetic stress arousal. (3) Breaking huge revision goals into realistic daily blocks prevents student burnout. (4) Coping Strategies (Endler/Lazarus): Task/Problem-oriented (solving root cause), Emotion-oriented (reframing feelings) & Avoidance-oriented (denial/wishful thinking). Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'जीवन की चुनौतियों का सामना' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Meeting Life Challenges'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) आरेख अभ्यास: लैजारस का संज्ञानात्मक मूल्यांकन मॉडल व हंस सेली के GAS के तीनों चरण (Alarm, Resistance, Exhaustion) चित्रित करें। (2) तुलना तालिका: कार्य-उन्मुख बनाम संवेग-उन्मुख बनाम परिहार-उन्मुख सामना रणनीतियाँ उदाहरण सहित लिखें। (3) अभ्यास: सुजैन कोबासा के 'कठोरता' (Hardiness) के 3 C और माइकेनबॉम के तनाव संरोपण (3 चरण) याद करें। (4) परीक्षा टिप: 'तनाव प्रतिरक्षा तंत्र को कैसे कमजोर करता है?' (PNI व NK कोशिकाएँ) 4-अंक हेतु जरूर तैयार करें। मौखिकी हेतु सभी मुख्य शब्द (यूस्ट्रेस बनाम डिस्ट्रेस, लैजारस का संज्ञानात्मक मूल्यांकन, हंस सेली का GAS मॉडल) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Diagrams: Sketch Lazarus's Primary/Secondary Appraisal flow and Selye's 3-stage GAS curve. (2) Contrast: Task-oriented vs Emotion-oriented vs Avoidance coping with exam examples. (3) Key terms: Kobasa's 3 C's of Hardiness & Meichenbaum's 3-phase Stress Inoculation Training. (4) Exam tip: Explain Psychoneuroimmunology (PNI) and White Blood NK-cell suppression under chronic stress. Keep core terms (Eustress vs Distress, Lazarus Cognitive Appraisal, Selye's General Adaptation Syndrome) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'जीवन की चुनौतियों का सामना' के अंतर्गत किसका अर्थ \"यूस्ट्रेस (मध्यम लाभकारी तनाव जो परीक्षा/प्रदर्शन ऊर्जा बढ़ाए); डिस्ट्रेस (अत्यधिक हानिकारक तनाव जो शरीर-मन को तोड़ दे)\" है?",
+      "questionEn": "Under 'Meeting Life Challenges', which concept means \"Eustress (optimal motivating arousal for peak exam/sports effort) vs Distress (chronic harmful strain causing wear & tear)\"?",
+      "optionsHi": [
+        "लैजारस का संज्ञानात्मक मूल्यांकन",
+        "हंस सेली का GAS मॉडल",
+        "तनाव व प्रतिरक्षा तंत्र (PNI)",
+        "यूस्ट्रेस बनाम डिस्ट्रेस"
+      ],
+      "optionsEn": [
+        "Lazarus Cognitive Appraisal",
+        "Selye's General Adaptation Syndrome",
+        "Psychoneuroimmunology (PNI)",
+        "Eustress vs Distress"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "यूस्ट्रेस बनाम डिस्ट्रेस: यूस्ट्रेस (मध्यम लाभकारी तनाव जो परीक्षा/प्रदर्शन ऊर्जा बढ़ाए); डिस्ट्रेस (अत्यधिक हानिकारक तनाव जो शरीर-मन को तोड़ दे)।",
+      "explanationEn": "Eustress vs Distress: Eustress (optimal motivating arousal for peak exam/sports effort) vs Distress (chronic harmful strain causing wear & tear)."
+    },
+    {
+      "id": 2,
+      "questionHi": "'जीवन की चुनौतियों का सामना' के अंतर्गत किसका अर्थ \"प्राथमिक मूल्यांकन (क्या घटना हानिकारक, खतरा या चुनौती है?) व द्वितीयक मूल्यांकन (मेरे पास इससे निपटने के क्या संसाधन/कौशल हैं?)\" है?",
+      "questionEn": "Under 'Meeting Life Challenges', which concept means \"Primary Appraisal (harm/loss, threat or challenge) + Secondary Appraisal (evaluating personal resources & coping options)\"?",
+      "optionsHi": [
+        "लैजारस का संज्ञानात्मक मूल्यांकन",
+        "हंस सेली का GAS मॉडल",
+        "तनाव व प्रतिरक्षा तंत्र (PNI)",
+        "सामना करने की रणनीतियाँ (Coping)"
+      ],
+      "optionsEn": [
+        "Lazarus Cognitive Appraisal",
+        "Selye's General Adaptation Syndrome",
+        "Psychoneuroimmunology (PNI)",
+        "Coping Strategies (Endler/Lazarus)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "लैजारस का संज्ञानात्मक मूल्यांकन: प्राथमिक मूल्यांकन (क्या घटना हानिकारक, खतरा या चुनौती है?) व द्वितीयक मूल्यांकन (मेरे पास इससे निपटने के क्या संसाधन/कौशल हैं?)।",
+      "explanationEn": "Lazarus Cognitive Appraisal: Primary Appraisal (harm/loss, threat or challenge) + Secondary Appraisal (evaluating personal resources & coping options)."
+    },
+    {
+      "id": 3,
+      "questionHi": "'जीवन की चुनौतियों का सामना' के अंतर्गत किसका अर्थ \"दीर्घकालिक तनाव के 3 चरण: 1. सचेतन प्रतिक्रिया (Alarm — एड्रेनालिन स्राव), 2. प्रतिरोध (Resistance — शरीर का लड़ना), 3. परिश्रांति (Exhaustion — प्रतिरक्षा पतन व रोग)\" है?",
+      "questionEn": "Under 'Meeting Life Challenges', which concept means \"3 physiological stages under prolonged stress: Alarm Reaction -> Resistance -> Exhaustion (immune collapse)\"?",
+      "optionsHi": [
+        "तनाव व प्रतिरक्षा तंत्र (PNI)",
+        "हंस सेली का GAS मॉडल",
+        "सामना करने की रणनीतियाँ (Coping)",
+        "सकारात्मक स्वास्थ्य व कठोरता"
+      ],
+      "optionsEn": [
+        "Psychoneuroimmunology (PNI)",
+        "Selye's General Adaptation Syndrome",
+        "Coping Strategies (Endler/Lazarus)",
+        "Hardiness, Stress Inoculation & Life Skills"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "हंस सेली का GAS मॉडल: दीर्घकालिक तनाव के 3 चरण: 1. सचेतन प्रतिक्रिया (Alarm — एड्रेनालिन स्राव), 2. प्रतिरोध (Resistance — शरीर का लड़ना), 3. परिश्रांति (Exhaustion — प्रतिरक्षा पतन व रोग)।",
+      "explanationEn": "Selye's General Adaptation Syndrome: 3 physiological stages under prolonged stress: Alarm Reaction -> Resistance -> Exhaustion (immune collapse)."
+    },
+    {
+      "id": 4,
+      "questionHi": "'जीवन की चुनौतियों का सामना' के अंतर्गत किसका अर्थ \"मस्तिष्क, अंतःस्रावी व प्रतिरक्षा तंत्र का संबंध — दीर्घकालिक तनाव प्राकृतिक मारक (NK) कोशिकाओं को घटाकर रोग (अल्सर, अस्थमा, उच्च BP) बढ़ाता है\" है?",
+      "questionEn": "Under 'Meeting Life Challenges', which concept means \"Examines links between stress, hormones and immune cells — chronic stress lowers white-blood NK cells & raises illness\"?",
+      "optionsHi": [
+        "सामना करने की रणनीतियाँ (Coping)",
+        "सकारात्मक स्वास्थ्य व कठोरता",
+        "तनाव व प्रतिरक्षा तंत्र (PNI)",
+        "यूस्ट्रेस बनाम डिस्ट्रेस"
+      ],
+      "optionsEn": [
+        "Coping Strategies (Endler/Lazarus)",
+        "Hardiness, Stress Inoculation & Life Skills",
+        "Psychoneuroimmunology (PNI)",
+        "Eustress vs Distress"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "तनाव व प्रतिरक्षा तंत्र (PNI): मस्तिष्क, अंतःस्रावी व प्रतिरक्षा तंत्र का संबंध — दीर्घकालिक तनाव प्राकृतिक मारक (NK) कोशिकाओं को घटाकर रोग (अल्सर, अस्थमा, उच्च BP) बढ़ाता है।",
+      "explanationEn": "Psychoneuroimmunology (PNI): Examines links between stress, hormones and immune cells — chronic stress lowers white-blood NK cells & raises illness."
+    },
+    {
+      "id": 5,
+      "questionHi": "'जीवन की चुनौतियों का सामना' के अंतर्गत किसका अर्थ \"कार्य-उन्मुख/समस्या-केंद्रित (योजना बनाना, समाधान खोजना), संवेग-उन्मुख (भावना शांत करना, स्वीकृति), व परिहार-उन्मुख (समस्या टालना)\" है?",
+      "questionEn": "Under 'Meeting Life Challenges', which concept means \"Task/Problem-oriented (solving root cause), Emotion-oriented (reframing feelings) & Avoidance-oriented (denial/wishful thinking)\"?",
+      "optionsHi": [
+        "सकारात्मक स्वास्थ्य व कठोरता",
+        "यूस्ट्रेस बनाम डिस्ट्रेस",
+        "लैजारस का संज्ञानात्मक मूल्यांकन",
+        "सामना करने की रणनीतियाँ (Coping)"
+      ],
+      "optionsEn": [
+        "Hardiness, Stress Inoculation & Life Skills",
+        "Eustress vs Distress",
+        "Lazarus Cognitive Appraisal",
+        "Coping Strategies (Endler/Lazarus)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सामना करने की रणनीतियाँ (Coping): कार्य-उन्मुख/समस्या-केंद्रित (योजना बनाना, समाधान खोजना), संवेग-उन्मुख (भावना शांत करना, स्वीकृति), व परिहार-उन्मुख (समस्या टालना)।",
+      "explanationEn": "Coping Strategies (Endler/Lazarus): Task/Problem-oriented (solving root cause), Emotion-oriented (reframing feelings) & Avoidance-oriented (denial/wishful thinking)."
+    },
+    {
+      "id": 6,
+      "questionHi": "'जीवन की चुनौतियों का सामना' के अंतर्गत किसका अर्थ \"कोबासा के 3 'C' (Commitment, Control, Challenge); तनाव प्रबंधन: विश्राम (Relaxation), ध्यान, जैव-प्रतिपुष्टि (Biofeedback), व्यायाम व सामाजिक समर्थन\" है?",
+      "questionEn": "Under 'Meeting Life Challenges', which concept means \"Kobasa's 3 C's of Hardiness (Commitment, Control, Challenge); Meichenbaum's Stress Inoculation, Meditation, Biofeedback & Social Support\"?",
+      "optionsHi": [
+        "सकारात्मक स्वास्थ्य व कठोरता",
+        "यूस्ट्रेस बनाम डिस्ट्रेस",
+        "लैजारस का संज्ञानात्मक मूल्यांकन",
+        "हंस सेली का GAS मॉडल"
+      ],
+      "optionsEn": [
+        "Hardiness, Stress Inoculation & Life Skills",
+        "Eustress vs Distress",
+        "Lazarus Cognitive Appraisal",
+        "Selye's General Adaptation Syndrome"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सकारात्मक स्वास्थ्य व कठोरता: कोबासा के 3 'C' (Commitment, Control, Challenge); तनाव प्रबंधन: विश्राम (Relaxation), ध्यान, जैव-प्रतिपुष्टि (Biofeedback), व्यायाम व सामाजिक समर्थन।",
+      "explanationEn": "Hardiness, Stress Inoculation & Life Skills: Kobasa's 3 C's of Hardiness (Commitment, Control, Challenge); Meichenbaum's Stress Inoculation, Meditation, Biofeedback & Social Support."
+    },
+    {
+      "id": 7,
+      "questionHi": "'यूस्ट्रेस बनाम डिस्ट्रेस' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Eustress vs Distress'?",
+      "optionsHi": [
+        "प्राथमिक मूल्यांकन (क्या घटना हानिकारक, खतरा या चुनौती है?) व द्वितीयक मूल्यांकन (मेरे पास इससे निपटने के क्या संसाधन/कौशल हैं?)",
+        "यूस्ट्रेस (मध्यम लाभकारी तनाव जो परीक्षा/प्रदर्शन ऊर्जा बढ़ाए); डिस्ट्रेस (अत्यधिक हानिकारक तनाव जो शरीर-मन को तोड़ दे)",
+        "दीर्घकालिक तनाव के 3 चरण: 1. सचेतन प्रतिक्रिया (Alarm — एड्रेनालिन स्राव), 2. प्रतिरोध (Resistance — शरीर का लड़ना), 3. परिश्रांति (Exhaustion — प्रतिरक्षा पतन व रोग)",
+        "मस्तिष्क, अंतःस्रावी व प्रतिरक्षा तंत्र का संबंध — दीर्घकालिक तनाव प्राकृतिक मारक (NK) कोशिकाओं को घटाकर रोग (अल्सर, अस्थमा, उच्च BP) बढ़ाता है"
+      ],
+      "optionsEn": [
+        "Primary Appraisal (harm/loss, threat or challenge) + Secondary Appraisal (evaluating personal resources & coping options)",
+        "Eustress (optimal motivating arousal for peak exam/sports effort) vs Distress (chronic harmful strain causing wear & tear)",
+        "3 physiological stages under prolonged stress: Alarm Reaction -> Resistance -> Exhaustion (immune collapse)",
+        "Examines links between stress, hormones and immune cells — chronic stress lowers white-blood NK cells & raises illness"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: यूस्ट्रेस बनाम डिस्ट्रेस का तात्पर्य यूस्ट्रेस (मध्यम लाभकारी तनाव जो परीक्षा/प्रदर्शन ऊर्जा बढ़ाए); डिस्ट्रेस (अत्यधिक हानिकारक तनाव जो शरीर-मन को तोड़ दे) है।",
+      "explanationEn": "Correct: Eustress vs Distress means Eustress (optimal motivating arousal for peak exam/sports effort) vs Distress (chronic harmful strain causing wear & tear)."
+    },
+    {
+      "id": 8,
+      "questionHi": "'लैजारस का संज्ञानात्मक मूल्यांकन' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Lazarus Cognitive Appraisal'?",
+      "optionsHi": [
+        "दीर्घकालिक तनाव के 3 चरण: 1. सचेतन प्रतिक्रिया (Alarm — एड्रेनालिन स्राव), 2. प्रतिरोध (Resistance — शरीर का लड़ना), 3. परिश्रांति (Exhaustion — प्रतिरक्षा पतन व रोग)",
+        "मस्तिष्क, अंतःस्रावी व प्रतिरक्षा तंत्र का संबंध — दीर्घकालिक तनाव प्राकृतिक मारक (NK) कोशिकाओं को घटाकर रोग (अल्सर, अस्थमा, उच्च BP) बढ़ाता है",
+        "प्राथमिक मूल्यांकन (क्या घटना हानिकारक, खतरा या चुनौती है?) व द्वितीयक मूल्यांकन (मेरे पास इससे निपटने के क्या संसाधन/कौशल हैं?)",
+        "कार्य-उन्मुख/समस्या-केंद्रित (योजना बनाना, समाधान खोजना), संवेग-उन्मुख (भावना शांत करना, स्वीकृति), व परिहार-उन्मुख (समस्या टालना)"
+      ],
+      "optionsEn": [
+        "3 physiological stages under prolonged stress: Alarm Reaction -> Resistance -> Exhaustion (immune collapse)",
+        "Examines links between stress, hormones and immune cells — chronic stress lowers white-blood NK cells & raises illness",
+        "Primary Appraisal (harm/loss, threat or challenge) + Secondary Appraisal (evaluating personal resources & coping options)",
+        "Task/Problem-oriented (solving root cause), Emotion-oriented (reframing feelings) & Avoidance-oriented (denial/wishful thinking)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: लैजारस का संज्ञानात्मक मूल्यांकन का तात्पर्य प्राथमिक मूल्यांकन (क्या घटना हानिकारक, खतरा या चुनौती है?) व द्वितीयक मूल्यांकन (मेरे पास इससे निपटने के क्या संसाधन/कौशल हैं?) है।",
+      "explanationEn": "Correct: Lazarus Cognitive Appraisal means Primary Appraisal (harm/loss, threat or challenge) + Secondary Appraisal (evaluating personal resources & coping options)."
+    },
+    {
+      "id": 9,
+      "questionHi": "'हंस सेली का GAS मॉडल' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Selye's General Adaptation Syndrome'?",
+      "optionsHi": [
+        "मस्तिष्क, अंतःस्रावी व प्रतिरक्षा तंत्र का संबंध — दीर्घकालिक तनाव प्राकृतिक मारक (NK) कोशिकाओं को घटाकर रोग (अल्सर, अस्थमा, उच्च BP) बढ़ाता है",
+        "कार्य-उन्मुख/समस्या-केंद्रित (योजना बनाना, समाधान खोजना), संवेग-उन्मुख (भावना शांत करना, स्वीकृति), व परिहार-उन्मुख (समस्या टालना)",
+        "कोबासा के 3 'C' (Commitment, Control, Challenge); तनाव प्रबंधन: विश्राम (Relaxation), ध्यान, जैव-प्रतिपुष्टि (Biofeedback), व्यायाम व सामाजिक समर्थन",
+        "दीर्घकालिक तनाव के 3 चरण: 1. सचेतन प्रतिक्रिया (Alarm — एड्रेनालिन स्राव), 2. प्रतिरोध (Resistance — शरीर का लड़ना), 3. परिश्रांति (Exhaustion — प्रतिरक्षा पतन व रोग)"
+      ],
+      "optionsEn": [
+        "Examines links between stress, hormones and immune cells — chronic stress lowers white-blood NK cells & raises illness",
+        "Task/Problem-oriented (solving root cause), Emotion-oriented (reframing feelings) & Avoidance-oriented (denial/wishful thinking)",
+        "Kobasa's 3 C's of Hardiness (Commitment, Control, Challenge); Meichenbaum's Stress Inoculation, Meditation, Biofeedback & Social Support",
+        "3 physiological stages under prolonged stress: Alarm Reaction -> Resistance -> Exhaustion (immune collapse)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: हंस सेली का GAS मॉडल का तात्पर्य दीर्घकालिक तनाव के 3 चरण: 1. सचेतन प्रतिक्रिया (Alarm — एड्रेनालिन स्राव), 2. प्रतिरोध (Resistance — शरीर का लड़ना), 3. परिश्रांति (Exhaustion — प्रतिरक्षा पतन व रोग) है।",
+      "explanationEn": "Correct: Selye's General Adaptation Syndrome means 3 physiological stages under prolonged stress: Alarm Reaction -> Resistance -> Exhaustion (immune collapse)."
+    },
+    {
+      "id": 10,
+      "questionHi": "'तनाव व प्रतिरक्षा तंत्र (PNI)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Psychoneuroimmunology (PNI)'?",
+      "optionsHi": [
+        "मस्तिष्क, अंतःस्रावी व प्रतिरक्षा तंत्र का संबंध — दीर्घकालिक तनाव प्राकृतिक मारक (NK) कोशिकाओं को घटाकर रोग (अल्सर, अस्थमा, उच्च BP) बढ़ाता है",
+        "कार्य-उन्मुख/समस्या-केंद्रित (योजना बनाना, समाधान खोजना), संवेग-उन्मुख (भावना शांत करना, स्वीकृति), व परिहार-उन्मुख (समस्या टालना)",
+        "कोबासा के 3 'C' (Commitment, Control, Challenge); तनाव प्रबंधन: विश्राम (Relaxation), ध्यान, जैव-प्रतिपुष्टि (Biofeedback), व्यायाम व सामाजिक समर्थन",
+        "यूस्ट्रेस (मध्यम लाभकारी तनाव जो परीक्षा/प्रदर्शन ऊर्जा बढ़ाए); डिस्ट्रेस (अत्यधिक हानिकारक तनाव जो शरीर-मन को तोड़ दे)"
+      ],
+      "optionsEn": [
+        "Examines links between stress, hormones and immune cells — chronic stress lowers white-blood NK cells & raises illness",
+        "Task/Problem-oriented (solving root cause), Emotion-oriented (reframing feelings) & Avoidance-oriented (denial/wishful thinking)",
+        "Kobasa's 3 C's of Hardiness (Commitment, Control, Challenge); Meichenbaum's Stress Inoculation, Meditation, Biofeedback & Social Support",
+        "Eustress (optimal motivating arousal for peak exam/sports effort) vs Distress (chronic harmful strain causing wear & tear)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: तनाव व प्रतिरक्षा तंत्र (PNI) का तात्पर्य मस्तिष्क, अंतःस्रावी व प्रतिरक्षा तंत्र का संबंध — दीर्घकालिक तनाव प्राकृतिक मारक (NK) कोशिकाओं को घटाकर रोग (अल्सर, अस्थमा, उच्च BP) बढ़ाता है है।",
+      "explanationEn": "Correct: Psychoneuroimmunology (PNI) means Examines links between stress, hormones and immune cells — chronic stress lowers white-blood NK cells & raises illness."
+    },
+    {
+      "id": 11,
+      "questionHi": "'सामना करने की रणनीतियाँ (Coping)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Coping Strategies (Endler/Lazarus)'?",
+      "optionsHi": [
+        "कोबासा के 3 'C' (Commitment, Control, Challenge); तनाव प्रबंधन: विश्राम (Relaxation), ध्यान, जैव-प्रतिपुष्टि (Biofeedback), व्यायाम व सामाजिक समर्थन",
+        "कार्य-उन्मुख/समस्या-केंद्रित (योजना बनाना, समाधान खोजना), संवेग-उन्मुख (भावना शांत करना, स्वीकृति), व परिहार-उन्मुख (समस्या टालना)",
+        "यूस्ट्रेस (मध्यम लाभकारी तनाव जो परीक्षा/प्रदर्शन ऊर्जा बढ़ाए); डिस्ट्रेस (अत्यधिक हानिकारक तनाव जो शरीर-मन को तोड़ दे)",
+        "प्राथमिक मूल्यांकन (क्या घटना हानिकारक, खतरा या चुनौती है?) व द्वितीयक मूल्यांकन (मेरे पास इससे निपटने के क्या संसाधन/कौशल हैं?)"
+      ],
+      "optionsEn": [
+        "Kobasa's 3 C's of Hardiness (Commitment, Control, Challenge); Meichenbaum's Stress Inoculation, Meditation, Biofeedback & Social Support",
+        "Task/Problem-oriented (solving root cause), Emotion-oriented (reframing feelings) & Avoidance-oriented (denial/wishful thinking)",
+        "Eustress (optimal motivating arousal for peak exam/sports effort) vs Distress (chronic harmful strain causing wear & tear)",
+        "Primary Appraisal (harm/loss, threat or challenge) + Secondary Appraisal (evaluating personal resources & coping options)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: सामना करने की रणनीतियाँ (Coping) का तात्पर्य कार्य-उन्मुख/समस्या-केंद्रित (योजना बनाना, समाधान खोजना), संवेग-उन्मुख (भावना शांत करना, स्वीकृति), व परिहार-उन्मुख (समस्या टालना) है।",
+      "explanationEn": "Correct: Coping Strategies (Endler/Lazarus) means Task/Problem-oriented (solving root cause), Emotion-oriented (reframing feelings) & Avoidance-oriented (denial/wishful thinking)."
+    },
+    {
+      "id": 12,
+      "questionHi": "'जीवन की चुनौतियों का सामना' की मुख्य सारणी के अनुसार \"हंस सेली (सचेतन, प्रतिरोध, परिश्रांति) — दीर्घ तनाव में शारीरिक अनुकूलन व रोग\" किससे जुड़ा है?",
+      "questionEn": "According to 'Meeting Life Challenges' summary, which matches \"Hans Selye (Alarm, Resistance, Exhaustion) — Explains physical illness after prolonged stress\"?",
+      "optionsHi": [
+        "संज्ञानात्मक मूल्यांकन",
+        "कठोर व्यक्तित्व (Hardiness)",
+        "जैव-प्रतिपुष्टि व ध्यान",
+        "GAS मॉडल (3 चरण)"
+      ],
+      "optionsEn": [
+        "Cognitive Appraisal",
+        "Hardiness (3 C's)",
+        "Stress Management",
+        "GAS Model"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार GAS मॉडल (3 चरण) की विशेषता 'हंस सेली (सचेतन, प्रतिरोध, परिश्रांति)' (दीर्घ तनाव में शारीरिक अनुकूलन व रोग) है।",
+      "explanationEn": "From the table, GAS Model corresponds to 'Hans Selye (Alarm, Resistance, Exhaustion)' (Explains physical illness after prolonged stress)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'जीवन की चुनौतियों का सामना' की मुख्य सारणी के अनुसार \"रिचर्ड लैजारस (प्राथमिक-द्वितीयक) — तनाव केवल घटना से नहीं, हमारे आकलन से तय\" किससे जुड़ा है?",
+      "questionEn": "According to 'Meeting Life Challenges' summary, which matches \"Richard Lazarus (Primary & Secondary) — Perception + resources decide stress intensity\"?",
+      "optionsHi": [
+        "संज्ञानात्मक मूल्यांकन",
+        "कठोर व्यक्तित्व (Hardiness)",
+        "जैव-प्रतिपुष्टि व ध्यान",
+        "GAS मॉडल (3 चरण)"
+      ],
+      "optionsEn": [
+        "Cognitive Appraisal",
+        "Hardiness (3 C's)",
+        "Stress Management",
+        "GAS Model"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार संज्ञानात्मक मूल्यांकन की विशेषता 'रिचर्ड लैजारस (प्राथमिक-द्वितीयक)' (तनाव केवल घटना से नहीं, हमारे आकलन से तय) है।",
+      "explanationEn": "From the table, Cognitive Appraisal corresponds to 'Richard Lazarus (Primary & Secondary)' (Perception + resources decide stress intensity)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'जीवन की चुनौतियों का सामना' की मुख्य सारणी के अनुसार \"सुजैन कोबासा (3 C) — प्रतिबद्धता, नियंत्रण व चुनौती भावना\" किससे जुड़ा है?",
+      "questionEn": "According to 'Meeting Life Challenges' summary, which matches \"Suzanne Kobasa — Commitment, Control & embracing Challenge\"?",
+      "optionsHi": [
+        "जैव-प्रतिपुष्टि व ध्यान",
+        "कठोर व्यक्तित्व (Hardiness)",
+        "GAS मॉडल (3 चरण)",
+        "संज्ञानात्मक मूल्यांकन"
+      ],
+      "optionsEn": [
+        "Stress Management",
+        "Hardiness (3 C's)",
+        "GAS Model",
+        "Cognitive Appraisal"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार कठोर व्यक्तित्व (Hardiness) की विशेषता 'सुजैन कोबासा (3 C)' (प्रतिबद्धता, नियंत्रण व चुनौती भावना) है।",
+      "explanationEn": "From the table, Hardiness (3 C's) corresponds to 'Suzanne Kobasa' (Commitment, Control & embracing Challenge)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'जीवन की चुनौतियों का सामना' की मुख्य सारणी के अनुसार \"बायोफीडबैक, श्वसन, CBT — हृदय गति व मांसपेशी तनाव पर स्वैच्छिक नियंत्रण\" किससे जुड़ा है?",
+      "questionEn": "According to 'Meeting Life Challenges' summary, which matches \"Relaxation, Meditation, Biofeedback, Exercise — Calms sympathetic arousal & restores resilience\"?",
+      "optionsHi": [
+        "GAS मॉडल (3 चरण)",
+        "संज्ञानात्मक मूल्यांकन",
+        "जैव-प्रतिपुष्टि व ध्यान",
+        "कठोर व्यक्तित्व (Hardiness)"
+      ],
+      "optionsEn": [
+        "GAS Model",
+        "Cognitive Appraisal",
+        "Stress Management",
+        "Hardiness (3 C's)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार जैव-प्रतिपुष्टि व ध्यान की विशेषता 'बायोफीडबैक, श्वसन, CBT' (हृदय गति व मांसपेशी तनाव पर स्वैच्छिक नियंत्रण) है।",
+      "explanationEn": "From the table, Stress Management corresponds to 'Relaxation, Meditation, Biofeedback, Exercise' (Calms sympathetic arousal & restores resilience)."
+    }
+  ]
+}

@@ -1,0 +1,596 @@
+{
+  "classNumber": 12,
+  "subjectKey": "geography",
+  "adhyayNumber": 7,
+  "labelHi": "अध्याय 7",
+  "labelEn": "Chapter 7",
+  "bookHi": "मानव भूगोल के मूल सिद्धांत",
+  "bookEn": "Fundamentals of Human Geography",
+  "sectionHi": "अध्याय 7",
+  "sectionEn": "Chapter 7",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "परिवहन एवं संचार",
+  "titleEn": "Transport and Communication",
+  "subtitleHi": "विश्व के प्रमुख सड़क, पार-महाद्वीपीय रेल, समुद्री नहरें व संचार तंत्र",
+  "subtitleEn": "World road networks, trans-continental railways, ocean canals & communications",
+  "summaryHi": "परिवहन लोगों व वस्तुओं को एक स्थान से दूसरे स्थान तक ले जाने की सेवा है। सड़क, रेल (पार-साइबेरियन आदि), समुद्री नहरें (स्वेज व पनामा) और उपग्रह संचार वैश्विक नेटवर्क रचते हैं।",
+  "summaryEn": "Transport links production and consumption across land, water and air. Major trans-continental railways, Suez & Panama canals, pipelines and satellite ICT bind the global economy.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "परिवहन जाल (Transport Network)",
+      "termEn": "Transport Network",
+      "meaningHi": "अनेक स्थानों (योजकों/Nodes) को मार्गों (Links) द्वारा आपस में जोड़ने वाली व्यवस्था",
+      "meaningEn": "System of nodes (towns) connected by links (roads/rails) enabling circulation"
+    },
+    {
+      "termHi": "पार-साइबेरियन रेलमार्ग",
+      "termEn": "Trans-Siberian Railway",
+      "meaningHi": "विश्व का सबसे लंबा (9,332 किमी) दोहरा विद्युतीकृत रेलमार्ग — लेनिनग्राद (सेंट पीटर्सबर्ग) से प्रशांत तट पर व्लादिवोस्तोक तक",
+      "meaningEn": "World's longest (9,332 km) double-tracked electrified railway linking St. Petersburg to Vladivostok"
+    },
+    {
+      "termHi": "पार-कैनेडियन रेलमार्ग",
+      "termEn": "Trans-Canadian Railway",
+      "meaningHi": "7,050 किमी लंबा — पूर्व में हैलीफैक्स से पश्चिम में वैंकूवर तक (कनाडा की आर्थिक धमनी — गेहूँ व लकड़ी निर्यात)",
+      "meaningEn": "7,050 km coast-to-coast rail from Halifax to Vancouver ('economic artery of Canada')"
+    },
+    {
+      "termHi": "स्वेज नहर (1869)",
+      "termEn": "Suez Canal (1869)",
+      "meaningHi": "मिस्र में भूमध्यसागर (पोर्ट सईद) को लाल सागर (पोर्ट स्वेज) से जोड़ने वाली 160 किमी बिना-लॉक नहर — यूरोप-भारत दूरी 7,000 किमी घटी",
+      "meaningEn": "160 km sea-level lockless canal in Egypt linking Mediterranean & Red Sea; saves ~7,000 km to India"
+    },
+    {
+      "termHi": "पनामा नहर",
+      "termEn": "Panama Canal",
+      "meaningHi": "अटलांटिक व प्रशांत महासागर को जोड़ने वाली 72 किमी नहर — 6 लॉक तंत्र (Gatun Lake) युक्त; न्यूयॉर्क-सैन फ्रांसिस्को दूरी ~13,000 किमी घटी",
+      "meaningEn": "72 km 6-lock canal linking Atlantic & Pacific oceans; cuts NY–San Francisco sea route by ~13,000 km"
+    },
+    {
+      "termHi": "पाइपलाइन परिवहन",
+      "termEn": "Pipeline Transport",
+      "meaningHi": "तरल व गैसीय पदार्थों (पेट्रोलियम, प्राकृतिक गैस, जल, स्लरी) का बिना रुकावट व कम लागत वाला परिवहन (जैसे 'बिग इंच' व HBJ)",
+      "meaningEn": "Continuous low-loss movement of oil, natural gas and slurry (e.g. Big Inch USA, HBJ India)"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "परिवहन लोगों व वस्तुओं को एक स्थान से दूसरे स्थान तक ले जाने की सेवा है। सड़क, रेल (पार-साइबेरियन आदि), समुद्री नहरें (स्वेज व पनामा) और उपग्रह संचार वैश्विक नेटवर्क रचते हैं।",
+        "पुस्तक संदर्भ: 'मानव भूगोल के मूल सिद्धांत' (अध्याय 7) के अंतर्गत 'परिवहन एवं संचार' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: परिवहन जाल (Transport Network) — अनेक स्थानों (योजकों/Nodes) को मार्गों (Links) द्वारा आपस में जोड़ने वाली व्यवस्था।",
+        "पूरक सिद्धांत: पार-साइबेरियन रेलमार्ग — विश्व का सबसे लंबा (9,332 किमी) दोहरा विद्युतीकृत रेलमार्ग — लेनिनग्राद (सेंट पीटर्सबर्ग) से प्रशांत तट पर व्लादिवोस्तोक तक।"
+      ],
+      "pointsEn": [
+        "Transport links production and consumption across land, water and air. Major trans-continental railways, Suez & Panama canals, pipelines and satellite ICT bind the global economy.",
+        "Textbook context: Within 'Fundamentals of Human Geography' (Chapter 7), 'Transport and Communication' builds foundational mastery.",
+        "Core concept: Transport Network — System of nodes (towns) connected by links (roads/rails) enabling circulation.",
+        "Supporting idea: Trans-Siberian Railway — World's longest (9,332 km) double-tracked electrified railway linking St. Petersburg to Vladivostok."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "उत्तरी अटलांटिक समुद्री मार्ग विश्व का व्यस्ततम जलमार्ग ('वृहद ट्रंक मार्ग') है जो पश्चिमी यूरोप को उ.पू. USA से जोड़ता है।",
+        "राइन जलमार्ग यूरोप का सबसे अधिक उपयोग होने वाला अंतःस्थलीय जलमार्ग है (बेसल से रॉटरडैम पत्तन तक)।",
+        "वायु परिवहन सबसे तीव्र व महंगा साधन है, जो दुर्गम पर्वतों व त्वरित अंतरराष्ट्रीय यात्रा के लिए अनिवार्य है।",
+        "ऑप्टिकल फाइबर केबल व उपग्रह संचार (इंटरनेट) ने दुनिया को 'वैश्विक ग्राम' (Global Village) बना दिया है।"
+      ],
+      "pointsEn": [
+        "North Atlantic Sea Route ('Big Trunk Route') carries the world's heaviest ocean cargo between W. Europe and NE USA.",
+        "Rhine Waterway is Europe's busiest inland corridor flowing from Basel to Rotterdam port.",
+        "Airways provide fastest connectivity across rugged terrain and intercontinental links.",
+        "Fibre-optic cables and geostationary satellites compressed distance into a 'Global Village'."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "भारत में राष्ट्रीय राजमार्गों (NH), स्वर्णिम चतुर्भुज (दिल्ली-मुंबई-चेन्नई-कोलकाता) और कोकण रेलवे ने संपर्क क्रांति लाई है।",
+        "स्वेज नहर के खुलने से मुंबई और लंदन के बीच समुद्री यात्रा लगभग आधी रह गई।",
+        "भारत में आर्यभट्ट (1975) से लेकर INSAT/GSAT उपग्रहों ने टेली-मेडिसिन, टेली-शिक्षा व मौसम पूर्वानुमान को मजबूत किया है।",
+        "सम-काल रेखा (Isochrone Line) समान समय में पहुँचे जा सकने वाले स्थानों को मिलाने वाली मानचित्र रेखा है।",
+        "सारणी त्वरित बिंदु: देश / स्थिति — मिस्र (भूमध्य–लाल सागर) (पनामा (अटलांटिक–प्रशांत)); लंबाई — लगभग 160 किमी (लगभग 72 किमी); लॉक प्रणाली — कोई लॉक नहीं (समुद्र तल समान) (6 लॉक (ऊँचाई पार करने हेतु)); मुख्य लाभ — यूरोप–एशिया दूरी 7,000 किमी घटी (NY–सैन फ्रांसिस्को दूरी 13,000 किमी घटी)।"
+      ],
+      "pointsEn": [
+        "Golden Quadrilateral & Expressways alongside Konkan Railway revolutionised Indian mobility.",
+        "Suez Canal drastically shortened sea freight times between Mumbai and Western Europe.",
+        "ISRO's INSAT and GSAT series power Indian broadcasting, tele-education and GPS/NavIC.",
+        "Isochrone lines connect places reached within equal travel time from an origin.",
+        "Quick table highlight: Location — Egypt (Mediterranean–Red Sea) (Panama (Atlantic–Pacific)); Length — ~160 km (~72 km); Lock System — None (sea-level canal) (6 locks crossing Gatun Lake); Trade Impact — Cuts Europe–India voyage ~7,000 km (Cuts NY–SF voyage ~13,000 km)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "परिवहन जाल (Transport Network) — अनेक स्थानों (योजकों/Nodes) को मार्गों (Links) द्वारा आपस में जोड़ने वाली व्यवस्था।",
+        "पार-साइबेरियन रेलमार्ग — विश्व का सबसे लंबा (9,332 किमी) दोहरा विद्युतीकृत रेलमार्ग — लेनिनग्राद (सेंट पीटर्सबर्ग) से प्रशांत तट पर व्लादिवोस्तोक तक।",
+        "पार-कैनेडियन रेलमार्ग — 7,050 किमी लंबा — पूर्व में हैलीफैक्स से पश्चिम में वैंकूवर तक (कनाडा की आर्थिक धमनी — गेहूँ व लकड़ी निर्यात)।",
+        "स्वेज नहर (1869) — मिस्र में भूमध्यसागर (पोर्ट सईद) को लाल सागर (पोर्ट स्वेज) से जोड़ने वाली 160 किमी बिना-लॉक नहर — यूरोप-भारत दूरी 7,000 किमी घटी।",
+        "पनामा नहर — अटलांटिक व प्रशांत महासागर को जोड़ने वाली 72 किमी नहर — 6 लॉक तंत्र (Gatun Lake) युक्त; न्यूयॉर्क-सैन फ्रांसिस्को दूरी ~13,000 किमी घटी।",
+        "पाइपलाइन परिवहन — तरल व गैसीय पदार्थों (पेट्रोलियम, प्राकृतिक गैस, जल, स्लरी) का बिना रुकावट व कम लागत वाला परिवहन (जैसे 'बिग इंच' व HBJ)।"
+      ],
+      "pointsEn": [
+        "Transport Network — System of nodes (towns) connected by links (roads/rails) enabling circulation.",
+        "Trans-Siberian Railway — World's longest (9,332 km) double-tracked electrified railway linking St. Petersburg to Vladivostok.",
+        "Trans-Canadian Railway — 7,050 km coast-to-coast rail from Halifax to Vancouver ('economic artery of Canada').",
+        "Suez Canal (1869) — 160 km sea-level lockless canal in Egypt linking Mediterranean & Red Sea; saves ~7,000 km to India.",
+        "Panama Canal — 72 km 6-lock canal linking Atlantic & Pacific oceans; cuts NY–San Francisco sea route by ~13,000 km.",
+        "Pipeline Transport — Continuous low-loss movement of oil, natural gas and slurry (e.g. Big Inch USA, HBJ India)."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "मानचित्र अभ्यास: विश्व मानचित्र पर पार-साइबेरियन, पार-कैनेडियन रेलमार्ग, स्वेज-पनामा नहर और उत्तरी अटलांटिक मार्ग दर्शाएँ।",
+        "तुलना तालिका: स्वेज नहर बनाम पनामा नहर के 5 प्रमुख अंतर (स्थान, लॉक प्रणाली, लंबाई, जुड़े सागर) लिखें।",
+        "प्रोजेक्ट: अंतर्राष्ट्रीय व्यापार में 'कंटेनराइजेशन' और पाइपलाइनों की भूमिका पर संक्षिप्त टिप्पणी लिखें।",
+        "परीक्षा टिप: स्वेज नहर 'समतल' (बिना लॉक) है जबकि पनामा नहर में '6 लॉक' हैं — यह अंतर अक्सर आता है।"
+      ],
+      "pointsEn": [
+        "Map work: Plot Trans-Siberian & Trans-Canadian railways, Suez & Panama canals, Rhine & North Atlantic routes.",
+        "Comparison sheet: Contrast Suez (sea-level, lockless) vs Panama (6-lock system, higher elevation).",
+        "Project: Briefly analyse containerisation and pipeline logistics in modern global trade.",
+        "Exam tip: Remember key endpoints — St. Petersburg–Vladivostok and Halifax–Vancouver."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "स्वेज एवं पनामा नहर तुलना सारणी",
+      "titleEn": "Suez Canal vs Panama Canal Comparison",
+      "headersHi": [
+        "विशेषता",
+        "स्वेज नहर",
+        "पनामा नहर"
+      ],
+      "headersEn": [
+        "Feature",
+        "Suez Canal",
+        "Panama Canal"
+      ],
+      "rowsHi": [
+        [
+          "देश / स्थिति",
+          "मिस्र (भूमध्य–लाल सागर)",
+          "पनामा (अटलांटिक–प्रशांत)"
+        ],
+        [
+          "लंबाई",
+          "लगभग 160 किमी",
+          "लगभग 72 किमी"
+        ],
+        [
+          "लॉक प्रणाली",
+          "कोई लॉक नहीं (समुद्र तल समान)",
+          "6 लॉक (ऊँचाई पार करने हेतु)"
+        ],
+        [
+          "मुख्य लाभ",
+          "यूरोप–एशिया दूरी 7,000 किमी घटी",
+          "NY–सैन फ्रांसिस्को दूरी 13,000 किमी घटी"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Location",
+          "Egypt (Mediterranean–Red Sea)",
+          "Panama (Atlantic–Pacific)"
+        ],
+        [
+          "Length",
+          "~160 km",
+          "~72 km"
+        ],
+        [
+          "Lock System",
+          "None (sea-level canal)",
+          "6 locks crossing Gatun Lake"
+        ],
+        [
+          "Trade Impact",
+          "Cuts Europe–India voyage ~7,000 km",
+          "Cuts NY–SF voyage ~13,000 km"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'परिवहन एवं संचार' अध्याय के संदर्भ में 'परिवहन जाल (Transport Network)' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Transport Network' in the context of 'Transport and Communication'.",
+      "answerHi": "परिवहन जाल (Transport Network): अनेक स्थानों (योजकों/Nodes) को मार्गों (Links) द्वारा आपस में जोड़ने वाली व्यवस्था।",
+      "answerEn": "Transport Network: System of nodes (towns) connected by links (roads/rails) enabling circulation."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'पार-साइबेरियन रेलमार्ग' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Trans-Siberian Railway'?",
+      "answerHi": "पार-साइबेरियन रेलमार्ग: विश्व का सबसे लंबा (9,332 किमी) दोहरा विद्युतीकृत रेलमार्ग — लेनिनग्राद (सेंट पीटर्सबर्ग) से प्रशांत तट पर व्लादिवोस्तोक तक।",
+      "answerEn": "Trans-Siberian Railway: World's longest (9,332 km) double-tracked electrified railway linking St. Petersburg to Vladivostok."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'परिवहन एवं संचार' में 'पार-कैनेडियन रेलमार्ग' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Trans-Canadian Railway' in 'Transport and Communication' in one sentence.",
+      "answerHi": "पार-कैनेडियन रेलमार्ग का अर्थ 7,050 किमी लंबा — पूर्व में हैलीफैक्स से पश्चिम में वैंकूवर तक (कनाडा की आर्थिक धमनी — गेहूँ व लकड़ी निर्यात) है।",
+      "answerEn": "Trans-Canadian Railway refers to 7,050 km coast-to-coast rail from Halifax to Vancouver ('economic artery of Canada')."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'स्वेज नहर (1869)' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Suez Canal (1869)' used?",
+      "answerHi": "स्वेज नहर (1869): मिस्र में भूमध्यसागर (पोर्ट सईद) को लाल सागर (पोर्ट स्वेज) से जोड़ने वाली 160 किमी बिना-लॉक नहर — यूरोप-भारत दूरी 7,000 किमी घटी।",
+      "answerEn": "Suez Canal (1869): 160 km sea-level lockless canal in Egypt linking Mediterranean & Red Sea; saves ~7,000 km to India."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'परिवहन एवं संचार' में 'परिवहन जाल (Transport Network)' और 'पार-साइबेरियन रेलमार्ग' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Transport Network' and 'Trans-Siberian Railway' in 'Transport and Communication'.",
+      "answerHi": "(1) परिवहन जाल (Transport Network): अनेक स्थानों (योजकों/Nodes) को मार्गों (Links) द्वारा आपस में जोड़ने वाली व्यवस्था। (2) पार-साइबेरियन रेलमार्ग: विश्व का सबसे लंबा (9,332 किमी) दोहरा विद्युतीकृत रेलमार्ग — लेनिनग्राद (सेंट पीटर्सबर्ग) से प्रशांत तट पर व्लादिवोस्तोक तक। (3) उत्तरी अटलांटिक समुद्री मार्ग विश्व का व्यस्ततम जलमार्ग ('वृहद ट्रंक मार्ग') है जो पश्चिमी यूरोप को उ.पू. USA से जोड़ता है।",
+      "answerEn": "(1) Transport Network: System of nodes (towns) connected by links (roads/rails) enabling circulation. (2) Trans-Siberian Railway: World's longest (9,332 km) double-tracked electrified railway linking St. Petersburg to Vladivostok. (3) North Atlantic Sea Route ('Big Trunk Route') carries the world's heaviest ocean cargo between W. Europe and NE USA."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'पार-कैनेडियन रेलमार्ग' तथा 'पनामा नहर' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Trans-Canadian Railway' and 'Panama Canal'.",
+      "answerHi": "(1) पार-कैनेडियन रेलमार्ग: 7,050 किमी लंबा — पूर्व में हैलीफैक्स से पश्चिम में वैंकूवर तक (कनाडा की आर्थिक धमनी — गेहूँ व लकड़ी निर्यात)। (2) पनामा नहर: अटलांटिक व प्रशांत महासागर को जोड़ने वाली 72 किमी नहर — 6 लॉक तंत्र (Gatun Lake) युक्त; न्यूयॉर्क-सैन फ्रांसिस्को दूरी ~13,000 किमी घटी। (3) व्यावहारिक पक्ष: भारत में राष्ट्रीय राजमार्गों (NH), स्वर्णिम चतुर्भुज (दिल्ली-मुंबई-चेन्नई-कोलकाता) और कोकण रेलवे ने संपर्क क्रांति लाई है।",
+      "answerEn": "(1) Trans-Canadian Railway: 7,050 km coast-to-coast rail from Halifax to Vancouver ('economic artery of Canada'). (2) Panama Canal: 72 km 6-lock canal linking Atlantic & Pacific oceans; cuts NY–San Francisco sea route by ~13,000 km. (3) Practical relevance: Golden Quadrilateral & Expressways alongside Konkan Railway revolutionised Indian mobility."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'परिवहन एवं संचार' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Transport and Communication' in three points.",
+      "answerHi": "(1) भारत में राष्ट्रीय राजमार्गों (NH), स्वर्णिम चतुर्भुज (दिल्ली-मुंबई-चेन्नई-कोलकाता) और कोकण रेलवे ने संपर्क क्रांति लाई है। (2) स्वेज नहर के खुलने से मुंबई और लंदन के बीच समुद्री यात्रा लगभग आधी रह गई। (3) भारत में आर्यभट्ट (1975) से लेकर INSAT/GSAT उपग्रहों ने टेली-मेडिसिन, टेली-शिक्षा व मौसम पूर्वानुमान को मजबूत किया है।",
+      "answerEn": "(1) Golden Quadrilateral & Expressways alongside Konkan Railway revolutionised Indian mobility. (2) Suez Canal drastically shortened sea freight times between Mumbai and Western Europe. (3) ISRO's INSAT and GSAT series power Indian broadcasting, tele-education and GPS/NavIC."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'परिवहन एवं संचार' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Transport and Communication'.",
+      "answerHi": "(1) मानचित्र अभ्यास: विश्व मानचित्र पर पार-साइबेरियन, पार-कैनेडियन रेलमार्ग, स्वेज-पनामा नहर और उत्तरी अटलांटिक मार्ग दर्शाएँ। (2) तुलना तालिका: स्वेज नहर बनाम पनामा नहर के 5 प्रमुख अंतर (स्थान, लॉक प्रणाली, लंबाई, जुड़े सागर) लिखें। (3) प्रोजेक्ट: अंतर्राष्ट्रीय व्यापार में 'कंटेनराइजेशन' और पाइपलाइनों की भूमिका पर संक्षिप्त टिप्पणी लिखें।",
+      "answerEn": "(1) Map work: Plot Trans-Siberian & Trans-Canadian railways, Suez & Panama canals, Rhine & North Atlantic routes. (2) Comparison sheet: Contrast Suez (sea-level, lockless) vs Panama (6-lock system, higher elevation). (3) Project: Briefly analyse containerisation and pipeline logistics in modern global trade."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'परिवहन एवं संचार' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Transport and Communication'.",
+      "answerHi": "परिवहन लोगों व वस्तुओं को एक स्थान से दूसरे स्थान तक ले जाने की सेवा है। सड़क, रेल (पार-साइबेरियन आदि), समुद्री नहरें (स्वेज व पनामा) और उपग्रह संचार वैश्विक नेटवर्क रचते हैं। मुख्य घटक: (1) उत्तरी अटलांटिक समुद्री मार्ग विश्व का व्यस्ततम जलमार्ग ('वृहद ट्रंक मार्ग') है जो पश्चिमी यूरोप को उ.पू. USA से जोड़ता है। (2) राइन जलमार्ग यूरोप का सबसे अधिक उपयोग होने वाला अंतःस्थलीय जलमार्ग है (बेसल से रॉटरडैम पत्तन तक)। (3) वायु परिवहन सबसे तीव्र व महंगा साधन है, जो दुर्गम पर्वतों व त्वरित अंतरराष्ट्रीय यात्रा के लिए अनिवार्य है। (4) ऑप्टिकल फाइबर केबल व उपग्रह संचार (इंटरनेट) ने दुनिया को 'वैश्विक ग्राम' (Global Village) बना दिया है। तुलनात्मक सारणी के अनुसार: देश / स्थिति — मिस्र (भूमध्य–लाल सागर) (पनामा (अटलांटिक–प्रशांत)); लंबाई — लगभग 160 किमी (लगभग 72 किमी); लॉक प्रणाली — कोई लॉक नहीं (समुद्र तल समान) (6 लॉक (ऊँचाई पार करने हेतु)); मुख्य लाभ — यूरोप–एशिया दूरी 7,000 किमी घटी (NY–सैन फ्रांसिस्को दूरी 13,000 किमी घटी)।",
+      "answerEn": "Transport links production and consumption across land, water and air. Major trans-continental railways, Suez & Panama canals, pipelines and satellite ICT bind the global economy. Core components: (1) North Atlantic Sea Route ('Big Trunk Route') carries the world's heaviest ocean cargo between W. Europe and NE USA. (2) Rhine Waterway is Europe's busiest inland corridor flowing from Basel to Rotterdam port. (3) Airways provide fastest connectivity across rugged terrain and intercontinental links. (4) Fibre-optic cables and geostationary satellites compressed distance into a 'Global Village'. Key comparison: Location — Egypt (Mediterranean–Red Sea) (Panama (Atlantic–Pacific)); Length — ~160 km (~72 km); Lock System — None (sea-level canal) (6 locks crossing Gatun Lake); Trade Impact — Cuts Europe–India voyage ~7,000 km (Cuts NY–SF voyage ~13,000 km)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'परिवहन एवं संचार' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Transport and Communication' with examples.",
+      "answerHi": "तुलनात्मक विवरण (स्वेज एवं पनामा नहर तुलना सारणी): देश / स्थिति — मिस्र (भूमध्य–लाल सागर) (पनामा (अटलांटिक–प्रशांत)); लंबाई — लगभग 160 किमी (लगभग 72 किमी); लॉक प्रणाली — कोई लॉक नहीं (समुद्र तल समान) (6 लॉक (ऊँचाई पार करने हेतु)); मुख्य लाभ — यूरोप–एशिया दूरी 7,000 किमी घटी (NY–सैन फ्रांसिस्को दूरी 13,000 किमी घटी)। इसके अतिरिक्त स्वेज नहर (1869) (मिस्र में भूमध्यसागर (पोर्ट सईद) को लाल सागर (पोर्ट स्वेज) से जोड़ने वाली 160 किमी बिना-लॉक नहर — यूरोप-भारत दूरी 7,000 किमी घटी) तथा पाइपलाइन परिवहन (तरल व गैसीय पदार्थों (पेट्रोलियम, प्राकृतिक गैस, जल, स्लरी) का बिना रुकावट व कम लागत वाला परिवहन (जैसे 'बिग इंच' व HBJ)) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Suez Canal vs Panama Canal Comparison): Location — Egypt (Mediterranean–Red Sea) (Panama (Atlantic–Pacific)); Length — ~160 km (~72 km); Lock System — None (sea-level canal) (6 locks crossing Gatun Lake); Trade Impact — Cuts Europe–India voyage ~7,000 km (Cuts NY–SF voyage ~13,000 km). Furthermore, Suez Canal (1869) (160 km sea-level lockless canal in Egypt linking Mediterranean & Red Sea; saves ~7,000 km to India) and Pipeline Transport (Continuous low-loss movement of oil, natural gas and slurry (e.g. Big Inch USA, HBJ India)) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'परिवहन एवं संचार' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Transport and Communication' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) भारत में राष्ट्रीय राजमार्गों (NH), स्वर्णिम चतुर्भुज (दिल्ली-मुंबई-चेन्नई-कोलकाता) और कोकण रेलवे ने संपर्क क्रांति लाई है। (2) स्वेज नहर के खुलने से मुंबई और लंदन के बीच समुद्री यात्रा लगभग आधी रह गई। (3) भारत में आर्यभट्ट (1975) से लेकर INSAT/GSAT उपग्रहों ने टेली-मेडिसिन, टेली-शिक्षा व मौसम पूर्वानुमान को मजबूत किया है। (4) पनामा नहर: अटलांटिक व प्रशांत महासागर को जोड़ने वाली 72 किमी नहर — 6 लॉक तंत्र (Gatun Lake) युक्त; न्यूयॉर्क-सैन फ्रांसिस्को दूरी ~13,000 किमी घटी। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Golden Quadrilateral & Expressways alongside Konkan Railway revolutionised Indian mobility. (2) Suez Canal drastically shortened sea freight times between Mumbai and Western Europe. (3) ISRO's INSAT and GSAT series power Indian broadcasting, tele-education and GPS/NavIC. (4) Panama Canal: 72 km 6-lock canal linking Atlantic & Pacific oceans; cuts NY–San Francisco sea route by ~13,000 km. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'परिवहन एवं संचार' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Transport and Communication'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) मानचित्र अभ्यास: विश्व मानचित्र पर पार-साइबेरियन, पार-कैनेडियन रेलमार्ग, स्वेज-पनामा नहर और उत्तरी अटलांटिक मार्ग दर्शाएँ। (2) तुलना तालिका: स्वेज नहर बनाम पनामा नहर के 5 प्रमुख अंतर (स्थान, लॉक प्रणाली, लंबाई, जुड़े सागर) लिखें। (3) प्रोजेक्ट: अंतर्राष्ट्रीय व्यापार में 'कंटेनराइजेशन' और पाइपलाइनों की भूमिका पर संक्षिप्त टिप्पणी लिखें। (4) परीक्षा टिप: स्वेज नहर 'समतल' (बिना लॉक) है जबकि पनामा नहर में '6 लॉक' हैं — यह अंतर अक्सर आता है। मौखिकी हेतु सभी मुख्य शब्द (परिवहन जाल (Transport Network), पार-साइबेरियन रेलमार्ग, पार-कैनेडियन रेलमार्ग) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Map work: Plot Trans-Siberian & Trans-Canadian railways, Suez & Panama canals, Rhine & North Atlantic routes. (2) Comparison sheet: Contrast Suez (sea-level, lockless) vs Panama (6-lock system, higher elevation). (3) Project: Briefly analyse containerisation and pipeline logistics in modern global trade. (4) Exam tip: Remember key endpoints — St. Petersburg–Vladivostok and Halifax–Vancouver. Keep core terms (Transport Network, Trans-Siberian Railway, Trans-Canadian Railway) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'परिवहन एवं संचार' के अंतर्गत किसका अर्थ \"अनेक स्थानों (योजकों/Nodes) को मार्गों (Links) द्वारा आपस में जोड़ने वाली व्यवस्था\" है?",
+      "questionEn": "Under 'Transport and Communication', which concept means \"System of nodes (towns) connected by links (roads/rails) enabling circulation\"?",
+      "optionsHi": [
+        "पार-साइबेरियन रेलमार्ग",
+        "पार-कैनेडियन रेलमार्ग",
+        "स्वेज नहर (1869)",
+        "परिवहन जाल (Transport Network)"
+      ],
+      "optionsEn": [
+        "Trans-Siberian Railway",
+        "Trans-Canadian Railway",
+        "Suez Canal (1869)",
+        "Transport Network"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "परिवहन जाल (Transport Network): अनेक स्थानों (योजकों/Nodes) को मार्गों (Links) द्वारा आपस में जोड़ने वाली व्यवस्था।",
+      "explanationEn": "Transport Network: System of nodes (towns) connected by links (roads/rails) enabling circulation."
+    },
+    {
+      "id": 2,
+      "questionHi": "'परिवहन एवं संचार' के अंतर्गत किसका अर्थ \"विश्व का सबसे लंबा (9,332 किमी) दोहरा विद्युतीकृत रेलमार्ग — लेनिनग्राद (सेंट पीटर्सबर्ग) से प्रशांत तट पर व्लादिवोस्तोक तक\" है?",
+      "questionEn": "Under 'Transport and Communication', which concept means \"World's longest (9,332 km) double-tracked electrified railway linking St. Petersburg to Vladivostok\"?",
+      "optionsHi": [
+        "पार-साइबेरियन रेलमार्ग",
+        "पार-कैनेडियन रेलमार्ग",
+        "स्वेज नहर (1869)",
+        "पनामा नहर"
+      ],
+      "optionsEn": [
+        "Trans-Siberian Railway",
+        "Trans-Canadian Railway",
+        "Suez Canal (1869)",
+        "Panama Canal"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "पार-साइबेरियन रेलमार्ग: विश्व का सबसे लंबा (9,332 किमी) दोहरा विद्युतीकृत रेलमार्ग — लेनिनग्राद (सेंट पीटर्सबर्ग) से प्रशांत तट पर व्लादिवोस्तोक तक।",
+      "explanationEn": "Trans-Siberian Railway: World's longest (9,332 km) double-tracked electrified railway linking St. Petersburg to Vladivostok."
+    },
+    {
+      "id": 3,
+      "questionHi": "'परिवहन एवं संचार' के अंतर्गत किसका अर्थ \"7,050 किमी लंबा — पूर्व में हैलीफैक्स से पश्चिम में वैंकूवर तक (कनाडा की आर्थिक धमनी — गेहूँ व लकड़ी निर्यात)\" है?",
+      "questionEn": "Under 'Transport and Communication', which concept means \"7,050 km coast-to-coast rail from Halifax to Vancouver ('economic artery of Canada')\"?",
+      "optionsHi": [
+        "स्वेज नहर (1869)",
+        "पार-कैनेडियन रेलमार्ग",
+        "पनामा नहर",
+        "पाइपलाइन परिवहन"
+      ],
+      "optionsEn": [
+        "Suez Canal (1869)",
+        "Trans-Canadian Railway",
+        "Panama Canal",
+        "Pipeline Transport"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "पार-कैनेडियन रेलमार्ग: 7,050 किमी लंबा — पूर्व में हैलीफैक्स से पश्चिम में वैंकूवर तक (कनाडा की आर्थिक धमनी — गेहूँ व लकड़ी निर्यात)।",
+      "explanationEn": "Trans-Canadian Railway: 7,050 km coast-to-coast rail from Halifax to Vancouver ('economic artery of Canada')."
+    },
+    {
+      "id": 4,
+      "questionHi": "'परिवहन एवं संचार' के अंतर्गत किसका अर्थ \"मिस्र में भूमध्यसागर (पोर्ट सईद) को लाल सागर (पोर्ट स्वेज) से जोड़ने वाली 160 किमी बिना-लॉक नहर — यूरोप-भारत दूरी 7,000 किमी घटी\" है?",
+      "questionEn": "Under 'Transport and Communication', which concept means \"160 km sea-level lockless canal in Egypt linking Mediterranean & Red Sea; saves ~7,000 km to India\"?",
+      "optionsHi": [
+        "पनामा नहर",
+        "पाइपलाइन परिवहन",
+        "स्वेज नहर (1869)",
+        "परिवहन जाल (Transport Network)"
+      ],
+      "optionsEn": [
+        "Panama Canal",
+        "Pipeline Transport",
+        "Suez Canal (1869)",
+        "Transport Network"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "स्वेज नहर (1869): मिस्र में भूमध्यसागर (पोर्ट सईद) को लाल सागर (पोर्ट स्वेज) से जोड़ने वाली 160 किमी बिना-लॉक नहर — यूरोप-भारत दूरी 7,000 किमी घटी।",
+      "explanationEn": "Suez Canal (1869): 160 km sea-level lockless canal in Egypt linking Mediterranean & Red Sea; saves ~7,000 km to India."
+    },
+    {
+      "id": 5,
+      "questionHi": "'परिवहन एवं संचार' के अंतर्गत किसका अर्थ \"अटलांटिक व प्रशांत महासागर को जोड़ने वाली 72 किमी नहर — 6 लॉक तंत्र (Gatun Lake) युक्त; न्यूयॉर्क-सैन फ्रांसिस्को दूरी ~13,000 किमी घटी\" है?",
+      "questionEn": "Under 'Transport and Communication', which concept means \"72 km 6-lock canal linking Atlantic & Pacific oceans; cuts NY–San Francisco sea route by ~13,000 km\"?",
+      "optionsHi": [
+        "पाइपलाइन परिवहन",
+        "परिवहन जाल (Transport Network)",
+        "पार-साइबेरियन रेलमार्ग",
+        "पनामा नहर"
+      ],
+      "optionsEn": [
+        "Pipeline Transport",
+        "Transport Network",
+        "Trans-Siberian Railway",
+        "Panama Canal"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "पनामा नहर: अटलांटिक व प्रशांत महासागर को जोड़ने वाली 72 किमी नहर — 6 लॉक तंत्र (Gatun Lake) युक्त; न्यूयॉर्क-सैन फ्रांसिस्को दूरी ~13,000 किमी घटी।",
+      "explanationEn": "Panama Canal: 72 km 6-lock canal linking Atlantic & Pacific oceans; cuts NY–San Francisco sea route by ~13,000 km."
+    },
+    {
+      "id": 6,
+      "questionHi": "'परिवहन एवं संचार' के अंतर्गत किसका अर्थ \"तरल व गैसीय पदार्थों (पेट्रोलियम, प्राकृतिक गैस, जल, स्लरी) का बिना रुकावट व कम लागत वाला परिवहन (जैसे 'बिग इंच' व HBJ)\" है?",
+      "questionEn": "Under 'Transport and Communication', which concept means \"Continuous low-loss movement of oil, natural gas and slurry (e.g. Big Inch USA, HBJ India)\"?",
+      "optionsHi": [
+        "पाइपलाइन परिवहन",
+        "परिवहन जाल (Transport Network)",
+        "पार-साइबेरियन रेलमार्ग",
+        "पार-कैनेडियन रेलमार्ग"
+      ],
+      "optionsEn": [
+        "Pipeline Transport",
+        "Transport Network",
+        "Trans-Siberian Railway",
+        "Trans-Canadian Railway"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "पाइपलाइन परिवहन: तरल व गैसीय पदार्थों (पेट्रोलियम, प्राकृतिक गैस, जल, स्लरी) का बिना रुकावट व कम लागत वाला परिवहन (जैसे 'बिग इंच' व HBJ)।",
+      "explanationEn": "Pipeline Transport: Continuous low-loss movement of oil, natural gas and slurry (e.g. Big Inch USA, HBJ India)."
+    },
+    {
+      "id": 7,
+      "questionHi": "'परिवहन जाल (Transport Network)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Transport Network'?",
+      "optionsHi": [
+        "विश्व का सबसे लंबा (9,332 किमी) दोहरा विद्युतीकृत रेलमार्ग — लेनिनग्राद (सेंट पीटर्सबर्ग) से प्रशांत तट पर व्लादिवोस्तोक तक",
+        "अनेक स्थानों (योजकों/Nodes) को मार्गों (Links) द्वारा आपस में जोड़ने वाली व्यवस्था",
+        "7,050 किमी लंबा — पूर्व में हैलीफैक्स से पश्चिम में वैंकूवर तक (कनाडा की आर्थिक धमनी — गेहूँ व लकड़ी निर्यात)",
+        "मिस्र में भूमध्यसागर (पोर्ट सईद) को लाल सागर (पोर्ट स्वेज) से जोड़ने वाली 160 किमी बिना-लॉक नहर — यूरोप-भारत दूरी 7,000 किमी घटी"
+      ],
+      "optionsEn": [
+        "World's longest (9,332 km) double-tracked electrified railway linking St. Petersburg to Vladivostok",
+        "System of nodes (towns) connected by links (roads/rails) enabling circulation",
+        "7,050 km coast-to-coast rail from Halifax to Vancouver ('economic artery of Canada')",
+        "160 km sea-level lockless canal in Egypt linking Mediterranean & Red Sea; saves ~7,000 km to India"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: परिवहन जाल (Transport Network) का तात्पर्य अनेक स्थानों (योजकों/Nodes) को मार्गों (Links) द्वारा आपस में जोड़ने वाली व्यवस्था है।",
+      "explanationEn": "Correct: Transport Network means System of nodes (towns) connected by links (roads/rails) enabling circulation."
+    },
+    {
+      "id": 8,
+      "questionHi": "'पार-साइबेरियन रेलमार्ग' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Trans-Siberian Railway'?",
+      "optionsHi": [
+        "7,050 किमी लंबा — पूर्व में हैलीफैक्स से पश्चिम में वैंकूवर तक (कनाडा की आर्थिक धमनी — गेहूँ व लकड़ी निर्यात)",
+        "मिस्र में भूमध्यसागर (पोर्ट सईद) को लाल सागर (पोर्ट स्वेज) से जोड़ने वाली 160 किमी बिना-लॉक नहर — यूरोप-भारत दूरी 7,000 किमी घटी",
+        "विश्व का सबसे लंबा (9,332 किमी) दोहरा विद्युतीकृत रेलमार्ग — लेनिनग्राद (सेंट पीटर्सबर्ग) से प्रशांत तट पर व्लादिवोस्तोक तक",
+        "अटलांटिक व प्रशांत महासागर को जोड़ने वाली 72 किमी नहर — 6 लॉक तंत्र (Gatun Lake) युक्त; न्यूयॉर्क-सैन फ्रांसिस्को दूरी ~13,000 किमी घटी"
+      ],
+      "optionsEn": [
+        "7,050 km coast-to-coast rail from Halifax to Vancouver ('economic artery of Canada')",
+        "160 km sea-level lockless canal in Egypt linking Mediterranean & Red Sea; saves ~7,000 km to India",
+        "World's longest (9,332 km) double-tracked electrified railway linking St. Petersburg to Vladivostok",
+        "72 km 6-lock canal linking Atlantic & Pacific oceans; cuts NY–San Francisco sea route by ~13,000 km"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: पार-साइबेरियन रेलमार्ग का तात्पर्य विश्व का सबसे लंबा (9,332 किमी) दोहरा विद्युतीकृत रेलमार्ग — लेनिनग्राद (सेंट पीटर्सबर्ग) से प्रशांत तट पर व्लादिवोस्तोक तक है।",
+      "explanationEn": "Correct: Trans-Siberian Railway means World's longest (9,332 km) double-tracked electrified railway linking St. Petersburg to Vladivostok."
+    },
+    {
+      "id": 9,
+      "questionHi": "'पार-कैनेडियन रेलमार्ग' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Trans-Canadian Railway'?",
+      "optionsHi": [
+        "मिस्र में भूमध्यसागर (पोर्ट सईद) को लाल सागर (पोर्ट स्वेज) से जोड़ने वाली 160 किमी बिना-लॉक नहर — यूरोप-भारत दूरी 7,000 किमी घटी",
+        "अटलांटिक व प्रशांत महासागर को जोड़ने वाली 72 किमी नहर — 6 लॉक तंत्र (Gatun Lake) युक्त; न्यूयॉर्क-सैन फ्रांसिस्को दूरी ~13,000 किमी घटी",
+        "तरल व गैसीय पदार्थों (पेट्रोलियम, प्राकृतिक गैस, जल, स्लरी) का बिना रुकावट व कम लागत वाला परिवहन (जैसे 'बिग इंच' व HBJ)",
+        "7,050 किमी लंबा — पूर्व में हैलीफैक्स से पश्चिम में वैंकूवर तक (कनाडा की आर्थिक धमनी — गेहूँ व लकड़ी निर्यात)"
+      ],
+      "optionsEn": [
+        "160 km sea-level lockless canal in Egypt linking Mediterranean & Red Sea; saves ~7,000 km to India",
+        "72 km 6-lock canal linking Atlantic & Pacific oceans; cuts NY–San Francisco sea route by ~13,000 km",
+        "Continuous low-loss movement of oil, natural gas and slurry (e.g. Big Inch USA, HBJ India)",
+        "7,050 km coast-to-coast rail from Halifax to Vancouver ('economic artery of Canada')"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: पार-कैनेडियन रेलमार्ग का तात्पर्य 7,050 किमी लंबा — पूर्व में हैलीफैक्स से पश्चिम में वैंकूवर तक (कनाडा की आर्थिक धमनी — गेहूँ व लकड़ी निर्यात) है।",
+      "explanationEn": "Correct: Trans-Canadian Railway means 7,050 km coast-to-coast rail from Halifax to Vancouver ('economic artery of Canada')."
+    },
+    {
+      "id": 10,
+      "questionHi": "'स्वेज नहर (1869)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Suez Canal (1869)'?",
+      "optionsHi": [
+        "मिस्र में भूमध्यसागर (पोर्ट सईद) को लाल सागर (पोर्ट स्वेज) से जोड़ने वाली 160 किमी बिना-लॉक नहर — यूरोप-भारत दूरी 7,000 किमी घटी",
+        "अटलांटिक व प्रशांत महासागर को जोड़ने वाली 72 किमी नहर — 6 लॉक तंत्र (Gatun Lake) युक्त; न्यूयॉर्क-सैन फ्रांसिस्को दूरी ~13,000 किमी घटी",
+        "तरल व गैसीय पदार्थों (पेट्रोलियम, प्राकृतिक गैस, जल, स्लरी) का बिना रुकावट व कम लागत वाला परिवहन (जैसे 'बिग इंच' व HBJ)",
+        "अनेक स्थानों (योजकों/Nodes) को मार्गों (Links) द्वारा आपस में जोड़ने वाली व्यवस्था"
+      ],
+      "optionsEn": [
+        "160 km sea-level lockless canal in Egypt linking Mediterranean & Red Sea; saves ~7,000 km to India",
+        "72 km 6-lock canal linking Atlantic & Pacific oceans; cuts NY–San Francisco sea route by ~13,000 km",
+        "Continuous low-loss movement of oil, natural gas and slurry (e.g. Big Inch USA, HBJ India)",
+        "System of nodes (towns) connected by links (roads/rails) enabling circulation"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: स्वेज नहर (1869) का तात्पर्य मिस्र में भूमध्यसागर (पोर्ट सईद) को लाल सागर (पोर्ट स्वेज) से जोड़ने वाली 160 किमी बिना-लॉक नहर — यूरोप-भारत दूरी 7,000 किमी घटी है।",
+      "explanationEn": "Correct: Suez Canal (1869) means 160 km sea-level lockless canal in Egypt linking Mediterranean & Red Sea; saves ~7,000 km to India."
+    },
+    {
+      "id": 11,
+      "questionHi": "'पनामा नहर' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Panama Canal'?",
+      "optionsHi": [
+        "तरल व गैसीय पदार्थों (पेट्रोलियम, प्राकृतिक गैस, जल, स्लरी) का बिना रुकावट व कम लागत वाला परिवहन (जैसे 'बिग इंच' व HBJ)",
+        "अटलांटिक व प्रशांत महासागर को जोड़ने वाली 72 किमी नहर — 6 लॉक तंत्र (Gatun Lake) युक्त; न्यूयॉर्क-सैन फ्रांसिस्को दूरी ~13,000 किमी घटी",
+        "अनेक स्थानों (योजकों/Nodes) को मार्गों (Links) द्वारा आपस में जोड़ने वाली व्यवस्था",
+        "विश्व का सबसे लंबा (9,332 किमी) दोहरा विद्युतीकृत रेलमार्ग — लेनिनग्राद (सेंट पीटर्सबर्ग) से प्रशांत तट पर व्लादिवोस्तोक तक"
+      ],
+      "optionsEn": [
+        "Continuous low-loss movement of oil, natural gas and slurry (e.g. Big Inch USA, HBJ India)",
+        "72 km 6-lock canal linking Atlantic & Pacific oceans; cuts NY–San Francisco sea route by ~13,000 km",
+        "System of nodes (towns) connected by links (roads/rails) enabling circulation",
+        "World's longest (9,332 km) double-tracked electrified railway linking St. Petersburg to Vladivostok"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: पनामा नहर का तात्पर्य अटलांटिक व प्रशांत महासागर को जोड़ने वाली 72 किमी नहर — 6 लॉक तंत्र (Gatun Lake) युक्त; न्यूयॉर्क-सैन फ्रांसिस्को दूरी ~13,000 किमी घटी है।",
+      "explanationEn": "Correct: Panama Canal means 72 km 6-lock canal linking Atlantic & Pacific oceans; cuts NY–San Francisco sea route by ~13,000 km."
+    },
+    {
+      "id": 12,
+      "questionHi": "'परिवहन एवं संचार' की मुख्य सारणी के अनुसार \"मिस्र (भूमध्य–लाल सागर) — पनामा (अटलांटिक–प्रशांत)\" किससे जुड़ा है?",
+      "questionEn": "According to 'Transport and Communication' summary, which matches \"Egypt (Mediterranean–Red Sea) — Panama (Atlantic–Pacific)\"?",
+      "optionsHi": [
+        "लंबाई",
+        "लॉक प्रणाली",
+        "मुख्य लाभ",
+        "देश / स्थिति"
+      ],
+      "optionsEn": [
+        "Length",
+        "Lock System",
+        "Trade Impact",
+        "Location"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार देश / स्थिति की विशेषता 'मिस्र (भूमध्य–लाल सागर)' (पनामा (अटलांटिक–प्रशांत)) है।",
+      "explanationEn": "From the table, Location corresponds to 'Egypt (Mediterranean–Red Sea)' (Panama (Atlantic–Pacific))."
+    },
+    {
+      "id": 13,
+      "questionHi": "'परिवहन एवं संचार' की मुख्य सारणी के अनुसार \"लगभग 160 किमी — लगभग 72 किमी\" किससे जुड़ा है?",
+      "questionEn": "According to 'Transport and Communication' summary, which matches \"~160 km — ~72 km\"?",
+      "optionsHi": [
+        "लंबाई",
+        "लॉक प्रणाली",
+        "मुख्य लाभ",
+        "देश / स्थिति"
+      ],
+      "optionsEn": [
+        "Length",
+        "Lock System",
+        "Trade Impact",
+        "Location"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार लंबाई की विशेषता 'लगभग 160 किमी' (लगभग 72 किमी) है।",
+      "explanationEn": "From the table, Length corresponds to '~160 km' (~72 km)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'परिवहन एवं संचार' की मुख्य सारणी के अनुसार \"कोई लॉक नहीं (समुद्र तल समान) — 6 लॉक (ऊँचाई पार करने हेतु)\" किससे जुड़ा है?",
+      "questionEn": "According to 'Transport and Communication' summary, which matches \"None (sea-level canal) — 6 locks crossing Gatun Lake\"?",
+      "optionsHi": [
+        "मुख्य लाभ",
+        "लॉक प्रणाली",
+        "देश / स्थिति",
+        "लंबाई"
+      ],
+      "optionsEn": [
+        "Trade Impact",
+        "Lock System",
+        "Location",
+        "Length"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार लॉक प्रणाली की विशेषता 'कोई लॉक नहीं (समुद्र तल समान)' (6 लॉक (ऊँचाई पार करने हेतु)) है।",
+      "explanationEn": "From the table, Lock System corresponds to 'None (sea-level canal)' (6 locks crossing Gatun Lake)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'परिवहन एवं संचार' की मुख्य सारणी के अनुसार \"यूरोप–एशिया दूरी 7,000 किमी घटी — NY–सैन फ्रांसिस्को दूरी 13,000 किमी घटी\" किससे जुड़ा है?",
+      "questionEn": "According to 'Transport and Communication' summary, which matches \"Cuts Europe–India voyage ~7,000 km — Cuts NY–SF voyage ~13,000 km\"?",
+      "optionsHi": [
+        "देश / स्थिति",
+        "लंबाई",
+        "मुख्य लाभ",
+        "लॉक प्रणाली"
+      ],
+      "optionsEn": [
+        "Location",
+        "Length",
+        "Trade Impact",
+        "Lock System"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार मुख्य लाभ की विशेषता 'यूरोप–एशिया दूरी 7,000 किमी घटी' (NY–सैन फ्रांसिस्को दूरी 13,000 किमी घटी) है।",
+      "explanationEn": "From the table, Trade Impact corresponds to 'Cuts Europe–India voyage ~7,000 km' (Cuts NY–SF voyage ~13,000 km)."
+    }
+  ]
+}

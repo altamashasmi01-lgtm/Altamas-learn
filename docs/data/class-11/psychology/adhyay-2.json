@@ -1,0 +1,596 @@
+{
+  "classNumber": 11,
+  "subjectKey": "psychology",
+  "adhyayNumber": 2,
+  "labelHi": "अध्याय 2",
+  "labelEn": "Chapter 2",
+  "bookHi": "मनोविज्ञान — कक्षा 11",
+  "bookEn": "Psychology — Class XI",
+  "sectionHi": "अध्याय 2",
+  "sectionEn": "Chapter 2",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "मनोविज्ञान में जाँच की विधियाँ",
+  "titleEn": "Methods of Enquiry in Psychology",
+  "subtitleHi": "वैज्ञानिक लक्ष्य, प्रेक्षण, प्रयोग (IV-DV), सहसंबंध, सर्वेक्षण, केस अध्ययन व नैतिकता",
+  "subtitleEn": "Goals of enquiry, observation, experiments (IV/DV), correlation, survey, case study & ethics",
+  "summaryHi": "मनोवैज्ञानिक जाँच के 5 लक्ष्य—वर्णन, पूर्वानुमान, व्याख्या, नियंत्रण व अनुप्रयोग—हैं। इसके लिए प्रेक्षण, नियंत्रित प्रयोग (स्वतंत्र व परतंत्र चर), सहसंबंध, सर्वेक्षण, मनोवैज्ञानिक परीक्षण व केस अध्ययन प्रयुक्त होते हैं।",
+  "summaryEn": "Psychological enquiry pursues five goals—Description, Prediction, Explanation, Control and Application—using Observation, Experiments (IV/DV/Control groups), Correlation, Surveys, Standardised Tests and Case Studies under strict ethical rules.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "जाँच के 5 लक्ष्य",
+      "termEn": "5 Goals of Enquiry",
+      "meaningHi": "1. वर्णन (व्यवहार का सटीक ब्यौरा), 2. पूर्वानुमान (भविष्यवाणी), 3. व्याख्या (कारण खोजना), 4. नियंत्रण (व्यवहार सुधार/रोक), 5. अनुप्रयोग (जीवन सुधार)",
+      "meaningEn": "1. Description, 2. Prediction, 3. Explanation (cause–effect), 4. Control (increase/reduce), 5. Application"
+    },
+    {
+      "termHi": "प्रेक्षण विधि (Observation)",
+      "termEn": "Observation Method",
+      "meaningHi": "प्रकृतिवादी (अस्पताल/कक्षा में बिना हस्तक्षेप) बनाम नियंत्रित प्रयोगशाला; सहभागी बनाम असहभागी प्रेक्षण",
+      "meaningEn": "Naturalistic (unobtrusive real-world) vs Controlled lab; Participant (joining group) vs Non-participant"
+    },
+    {
+      "termHi": "प्रयोगात्मक विधि (Experiment)",
+      "termEn": "Experimental Method",
+      "meaningHi": "स्वतंत्र चर (IV - शोधकर्ता बदलता है) का परतंत्र चर (DV - मापा गया प्रभाव) पर कार्य-कारण प्रभाव; बाह्य चरों (Extraneous) का नियंत्रण (यादृच्छिकीकरण, संतुलन)",
+      "meaningEn": "Manipulates Independent Variable (IV) to observe cause-effect change on Dependent Variable (DV), controlling Extraneous factors"
+    },
+    {
+      "termHi": "सहसंबंधात्मक शोध",
+      "termEn": "Correlational Research",
+      "meaningHi": "दो चरों के साथ-साथ बदलने की डिग्री (-1 से +1): धनात्मक, ऋणात्मक या शून्य — पर यह कारण-प्रभाव सिद्ध नहीं करता",
+      "meaningEn": "Measures statistical link (-1.0 to +1.0: positive, negative, zero) without establishing direct causation"
+    },
+    {
+      "termHi": "मनोवैज्ञानिक परीक्षण मानक",
+      "termEn": "Psychological Testing Standards",
+      "meaningHi": "विश्वसनीयता (Reliability — बार-बार समान अंक: टेस्ट-रीटेस्ट/स्प्लिट-हाफ), वैधता (Validity — वही मापे जिसके लिए बना), मानक (Norms — समूह औसत तुलना)",
+      "meaningEn": "Must ensure Reliability (consistent scores), Validity (measures what it claims) and Norms (group benchmarks)"
+    },
+    {
+      "termHi": "नैतिक सिद्धांत (Ethics)",
+      "termEn": "Ethical Guidelines",
+      "meaningHi": "स्वैच्छिक भागीदारी, सूचित सहमति (Informed Consent), विवरण (Debriefing — प्रयोग पश्चात सत्य बताना), परिणाम साझा व गोपनीयता",
+      "meaningEn": "Voluntary participation, Informed Consent, Debriefing (explaining deception post-study), Confidentiality & sharing results"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "मनोवैज्ञानिक जाँच के 5 लक्ष्य—वर्णन, पूर्वानुमान, व्याख्या, नियंत्रण व अनुप्रयोग—हैं। इसके लिए प्रेक्षण, नियंत्रित प्रयोग (स्वतंत्र व परतंत्र चर), सहसंबंध, सर्वेक्षण, मनोवैज्ञानिक परीक्षण व केस अध्ययन प्रयुक्त होते हैं।",
+        "पुस्तक संदर्भ: 'मनोविज्ञान — कक्षा 11' (अध्याय 2) के अंतर्गत 'मनोविज्ञान में जाँच की विधियाँ' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: जाँच के 5 लक्ष्य — 1. वर्णन (व्यवहार का सटीक ब्यौरा), 2. पूर्वानुमान (भविष्यवाणी), 3. व्याख्या (कारण खोजना), 4. नियंत्रण (व्यवहार सुधार/रोक), 5. अनुप्रयोग (जीवन सुधार)।",
+        "पूरक सिद्धांत: प्रेक्षण विधि (Observation) — प्रकृतिवादी (अस्पताल/कक्षा में बिना हस्तक्षेप) बनाम नियंत्रित प्रयोगशाला; सहभागी बनाम असहभागी प्रेक्षण।"
+      ],
+      "pointsEn": [
+        "Psychological enquiry pursues five goals—Description, Prediction, Explanation, Control and Application—using Observation, Experiments (IV/DV/Control groups), Correlation, Surveys, Standardised Tests and Case Studies under strict ethical rules.",
+        "Textbook context: Within 'Psychology — Class XI' (Chapter 2), 'Methods of Enquiry in Psychology' builds foundational mastery.",
+        "Core concept: 5 Goals of Enquiry — 1. Description, 2. Prediction, 3. Explanation (cause–effect), 4. Control (increase/reduce), 5. Application.",
+        "Supporting idea: Observation Method — Naturalistic (unobtrusive real-world) vs Controlled lab; Participant (joining group) vs Non-participant."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "बाह्य चरों को नियंत्रित करने की 4 तकनीकें: विलोपन (Elimination), स्थिर रखना, मिलान (Matching), प्रतिसंतुलन (Counterbalancing) व यादृच्छिक आवंटन।",
+        "लाटाने व डार्ले (1970) के प्रसिद्ध धुआँ-कमरा प्रयोग में स्वतंत्र चर (कमरे में लोगों की संख्या) बढ़ाने पर परतंत्र चर (सहायता रिपोर्ट करने का समय) घट गया ('बायस्टैंडर प्रभाव')।",
+        "केस अध्ययन (Case Study) किसी एक व्यक्ति, परिवार या अनूठी घटना (जैसे फ्रायड या पियाजे के अपने बच्चों का अध्ययन) का गहरा गुणात्मक विश्लेषण है, पर सामान्यीकरण कठिन होता है।",
+        "मात्रात्मक विधि संख्यात्मक अंक (Tests, Likert Scale) लेती है जबकि गुणात्मक विधि भाव व अनुभव (Narrative, Unstructured Interview) पकड़ती है।"
+      ],
+      "pointsEn": [
+        "Control techniques: Elimination, Holding constant, Matching, Counterbalancing & Random Assignment.",
+        "Darley & Latané's famous smoke-filled room experiment manipulated IV (bystander count) to reveal Diffusion of Responsibility.",
+        "Case Studies explore unique individuals/disorders deeply (Piaget, Freud) though results cannot safely generalise broadly.",
+        "Standardised tests divide into Verbal/Non-verbal/Performance, Individual/Group, and Speed vs Power tests."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "क्षेत्रीय (Field) प्रयोग प्राकृतिक स्कूल/कार्यालय में होते हैं जबकि अर्ध-प्रयोग (Quasi-experiment — जैसे भूकंप पीड़ित बनाम सामान्य व्यक्ति) में यादृच्छिक आवंटन संभव नहीं होता।",
+        "सर्वेक्षण में सामाजिक वांछनीयता पूर्वाग्रह (लोग सच्चाई के बजाय अच्छा दिखने वाला उत्तर देते हैं) से बचना जरूरी है।",
+        "भारत में NCERT व निमहांस (NIMHANS) जैसे संस्थान भारतीय मानकों पर बुद्धि व व्यक्तित्व परीक्षण मानकीकृत करते हैं।",
+        "प्रयोग में यदि हल्का छलावा (Deception) जरूरी हो, तो अंत में 'विवरण/डीब्रीफिंग' कर प्रतिभागी को मानसिक तनाव से मुक्त करना अनिवार्य है।",
+        "सारणी त्वरित बिंदु: प्रयोगात्मक विधि — IV में हेरफेर कर DV पर प्रभाव मापना (गुण: कार्य-कारण (Cause-Effect) सिद्ध; सीमा: कृत्रिम प्रयोगशाला); प्रेक्षण विधि — प्राकृतिक या नियंत्रित व्यवहार देखना (गुण: वास्तविक व्यवहार; सीमा: प्रेक्षक पूर्वाग्रह व धीमा); सहसंबंध विधि — दो चरों के बीच r (-1 से +1) निकालना (गुण: भविष्यवाणी सहायक; सीमा: कारण सिद्ध नहीं होता); केस अध्ययन व परीक्षण — गहन व्यक्तिगत विवरण या मानक टेस्ट (गुण: नैदानिक गहराई; सीमा: सामान्यीकरण कठिन)।"
+      ],
+      "pointsEn": [
+        "Field & Quasi-experiments study real trauma or classroom interventions where random assignment is impossible.",
+        "Self-report surveys must guard against social desirability bias.",
+        "Psychological tools imported abroad require Indian cultural Norms before clinical use.",
+        "Confidentiality prohibits publishing participant identities without explicit written permission.",
+        "Quick table highlight: Experimental — Manipulate IV, measure DV, control extraneous vars (Pro: Proves cause–effect; Con: Artificial lab setting); Observation — Record natural or structured behaviour (Pro: Authentic behaviour; Con: Observer bias, slow); Correlational — Compute statistical association (-1 to +1) (Pro: Enables prediction; Con: No causal proof); Case Study & Tests — Deep individual history / reliable valid tests (Pro: Rich clinical insight; Con: Hard to generalise)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "जाँच के 5 लक्ष्य — 1. वर्णन (व्यवहार का सटीक ब्यौरा), 2. पूर्वानुमान (भविष्यवाणी), 3. व्याख्या (कारण खोजना), 4. नियंत्रण (व्यवहार सुधार/रोक), 5. अनुप्रयोग (जीवन सुधार)।",
+        "प्रेक्षण विधि (Observation) — प्रकृतिवादी (अस्पताल/कक्षा में बिना हस्तक्षेप) बनाम नियंत्रित प्रयोगशाला; सहभागी बनाम असहभागी प्रेक्षण।",
+        "प्रयोगात्मक विधि (Experiment) — स्वतंत्र चर (IV - शोधकर्ता बदलता है) का परतंत्र चर (DV - मापा गया प्रभाव) पर कार्य-कारण प्रभाव; बाह्य चरों (Extraneous) का नियंत्रण (यादृच्छिकीकरण, संतुलन)।",
+        "सहसंबंधात्मक शोध — दो चरों के साथ-साथ बदलने की डिग्री (-1 से +1): धनात्मक, ऋणात्मक या शून्य — पर यह कारण-प्रभाव सिद्ध नहीं करता।",
+        "मनोवैज्ञानिक परीक्षण मानक — विश्वसनीयता (Reliability — बार-बार समान अंक: टेस्ट-रीटेस्ट/स्प्लिट-हाफ), वैधता (Validity — वही मापे जिसके लिए बना), मानक (Norms — समूह औसत तुलना)।",
+        "नैतिक सिद्धांत (Ethics) — स्वैच्छिक भागीदारी, सूचित सहमति (Informed Consent), विवरण (Debriefing — प्रयोग पश्चात सत्य बताना), परिणाम साझा व गोपनीयता।"
+      ],
+      "pointsEn": [
+        "5 Goals of Enquiry — 1. Description, 2. Prediction, 3. Explanation (cause–effect), 4. Control (increase/reduce), 5. Application.",
+        "Observation Method — Naturalistic (unobtrusive real-world) vs Controlled lab; Participant (joining group) vs Non-participant.",
+        "Experimental Method — Manipulates Independent Variable (IV) to observe cause-effect change on Dependent Variable (DV), controlling Extraneous factors.",
+        "Correlational Research — Measures statistical link (-1.0 to +1.0: positive, negative, zero) without establishing direct causation.",
+        "Psychological Testing Standards — Must ensure Reliability (consistent scores), Validity (measures what it claims) and Norms (group benchmarks).",
+        "Ethical Guidelines — Voluntary participation, Informed Consent, Debriefing (explaining deception post-study), Confidentiality & sharing results."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "प्रयोग डिज़ाइन अभ्यास: 'संगीत सुनने का याद करने की गति पर प्रभाव' जाँचने हेतु IV, DV, प्रयोगात्मक समूह, नियंत्रण समूह व 2 बाह्य चर लिखें।",
+        "अवधारणा अभ्यास: विश्वसनीयता (Reliability) बनाम वैधता (Validity) का तराजू/थर्मामीटर उदाहरण से अंतर स्पष्ट करें।",
+        "तुलना तालिका: प्रयोगात्मक विधि बनाम सहसंबंध विधि बनाम केस अध्ययन।",
+        "परीक्षा टिप: अनुसंधान की चारों नैतिक शर्तें (स्वैच्छिकता, सूचित सहमति, डीब्रीफिंग, गोपनीयता) 4-अंक में अवश्य तैयार करें।"
+      ],
+      "pointsEn": [
+        "Design drill: Identify IV, DV, Experimental & Control groups for testing music's effect on memorisation.",
+        "Concepts: Contrast Reliability (consistency) vs Validity (accuracy) with simple test examples.",
+        "Compare: Experimental vs Correlational vs Case Study methods.",
+        "Exam tip: Memorise all ethical principles — Voluntary participation, Informed Consent, Debriefing & Confidentiality."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "मनोवैज्ञानिक जाँच की प्रमुख विधियाँ",
+      "titleEn": "Core Psychological Research Methods Compared",
+      "headersHi": [
+        "विधि",
+        "मुख्य प्रक्रिया",
+        "मुख्य गुण व सीमा"
+      ],
+      "headersEn": [
+        "Method",
+        "Procedure",
+        "Strength & Limitation"
+      ],
+      "rowsHi": [
+        [
+          "प्रयोगात्मक विधि",
+          "IV में हेरफेर कर DV पर प्रभाव मापना",
+          "गुण: कार्य-कारण (Cause-Effect) सिद्ध; सीमा: कृत्रिम प्रयोगशाला"
+        ],
+        [
+          "प्रेक्षण विधि",
+          "प्राकृतिक या नियंत्रित व्यवहार देखना",
+          "गुण: वास्तविक व्यवहार; सीमा: प्रेक्षक पूर्वाग्रह व धीमा"
+        ],
+        [
+          "सहसंबंध विधि",
+          "दो चरों के बीच r (-1 से +1) निकालना",
+          "गुण: भविष्यवाणी सहायक; सीमा: कारण सिद्ध नहीं होता"
+        ],
+        [
+          "केस अध्ययन व परीक्षण",
+          "गहन व्यक्तिगत विवरण या मानक टेस्ट",
+          "गुण: नैदानिक गहराई; सीमा: सामान्यीकरण कठिन"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Experimental",
+          "Manipulate IV, measure DV, control extraneous vars",
+          "Pro: Proves cause–effect; Con: Artificial lab setting"
+        ],
+        [
+          "Observation",
+          "Record natural or structured behaviour",
+          "Pro: Authentic behaviour; Con: Observer bias, slow"
+        ],
+        [
+          "Correlational",
+          "Compute statistical association (-1 to +1)",
+          "Pro: Enables prediction; Con: No causal proof"
+        ],
+        [
+          "Case Study & Tests",
+          "Deep individual history / reliable valid tests",
+          "Pro: Rich clinical insight; Con: Hard to generalise"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'मनोविज्ञान में जाँच की विधियाँ' अध्याय के संदर्भ में 'जाँच के 5 लक्ष्य' को परिभाषित कीजिए।",
+      "questionEn": "Define '5 Goals of Enquiry' in the context of 'Methods of Enquiry in Psychology'.",
+      "answerHi": "जाँच के 5 लक्ष्य: 1. वर्णन (व्यवहार का सटीक ब्यौरा), 2. पूर्वानुमान (भविष्यवाणी), 3. व्याख्या (कारण खोजना), 4. नियंत्रण (व्यवहार सुधार/रोक), 5. अनुप्रयोग (जीवन सुधार)।",
+      "answerEn": "5 Goals of Enquiry: 1. Description, 2. Prediction, 3. Explanation (cause–effect), 4. Control (increase/reduce), 5. Application."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'प्रेक्षण विधि (Observation)' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Observation Method'?",
+      "answerHi": "प्रेक्षण विधि (Observation): प्रकृतिवादी (अस्पताल/कक्षा में बिना हस्तक्षेप) बनाम नियंत्रित प्रयोगशाला; सहभागी बनाम असहभागी प्रेक्षण।",
+      "answerEn": "Observation Method: Naturalistic (unobtrusive real-world) vs Controlled lab; Participant (joining group) vs Non-participant."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'मनोविज्ञान में जाँच की विधियाँ' में 'प्रयोगात्मक विधि (Experiment)' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Experimental Method' in 'Methods of Enquiry in Psychology' in one sentence.",
+      "answerHi": "प्रयोगात्मक विधि (Experiment) का अर्थ स्वतंत्र चर (IV - शोधकर्ता बदलता है) का परतंत्र चर (DV - मापा गया प्रभाव) पर कार्य-कारण प्रभाव; बाह्य चरों (Extraneous) का नियंत्रण (यादृच्छिकीकरण, संतुलन) है।",
+      "answerEn": "Experimental Method refers to Manipulates Independent Variable (IV) to observe cause-effect change on Dependent Variable (DV), controlling Extraneous factors."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'सहसंबंधात्मक शोध' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Correlational Research' used?",
+      "answerHi": "सहसंबंधात्मक शोध: दो चरों के साथ-साथ बदलने की डिग्री (-1 से +1): धनात्मक, ऋणात्मक या शून्य — पर यह कारण-प्रभाव सिद्ध नहीं करता।",
+      "answerEn": "Correlational Research: Measures statistical link (-1.0 to +1.0: positive, negative, zero) without establishing direct causation."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'मनोविज्ञान में जाँच की विधियाँ' में 'जाँच के 5 लक्ष्य' और 'प्रेक्षण विधि (Observation)' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between '5 Goals of Enquiry' and 'Observation Method' in 'Methods of Enquiry in Psychology'.",
+      "answerHi": "(1) जाँच के 5 लक्ष्य: 1. वर्णन (व्यवहार का सटीक ब्यौरा), 2. पूर्वानुमान (भविष्यवाणी), 3. व्याख्या (कारण खोजना), 4. नियंत्रण (व्यवहार सुधार/रोक), 5. अनुप्रयोग (जीवन सुधार)। (2) प्रेक्षण विधि (Observation): प्रकृतिवादी (अस्पताल/कक्षा में बिना हस्तक्षेप) बनाम नियंत्रित प्रयोगशाला; सहभागी बनाम असहभागी प्रेक्षण। (3) बाह्य चरों को नियंत्रित करने की 4 तकनीकें: विलोपन (Elimination), स्थिर रखना, मिलान (Matching), प्रतिसंतुलन (Counterbalancing) व यादृच्छिक आवंटन।",
+      "answerEn": "(1) 5 Goals of Enquiry: 1. Description, 2. Prediction, 3. Explanation (cause–effect), 4. Control (increase/reduce), 5. Application. (2) Observation Method: Naturalistic (unobtrusive real-world) vs Controlled lab; Participant (joining group) vs Non-participant. (3) Control techniques: Elimination, Holding constant, Matching, Counterbalancing & Random Assignment."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'प्रयोगात्मक विधि (Experiment)' तथा 'मनोवैज्ञानिक परीक्षण मानक' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Experimental Method' and 'Psychological Testing Standards'.",
+      "answerHi": "(1) प्रयोगात्मक विधि (Experiment): स्वतंत्र चर (IV - शोधकर्ता बदलता है) का परतंत्र चर (DV - मापा गया प्रभाव) पर कार्य-कारण प्रभाव; बाह्य चरों (Extraneous) का नियंत्रण (यादृच्छिकीकरण, संतुलन)। (2) मनोवैज्ञानिक परीक्षण मानक: विश्वसनीयता (Reliability — बार-बार समान अंक: टेस्ट-रीटेस्ट/स्प्लिट-हाफ), वैधता (Validity — वही मापे जिसके लिए बना), मानक (Norms — समूह औसत तुलना)। (3) व्यावहारिक पक्ष: क्षेत्रीय (Field) प्रयोग प्राकृतिक स्कूल/कार्यालय में होते हैं जबकि अर्ध-प्रयोग (Quasi-experiment — जैसे भूकंप पीड़ित बनाम सामान्य व्यक्ति) में यादृच्छिक आवंटन संभव नहीं होता।",
+      "answerEn": "(1) Experimental Method: Manipulates Independent Variable (IV) to observe cause-effect change on Dependent Variable (DV), controlling Extraneous factors. (2) Psychological Testing Standards: Must ensure Reliability (consistent scores), Validity (measures what it claims) and Norms (group benchmarks). (3) Practical relevance: Field & Quasi-experiments study real trauma or classroom interventions where random assignment is impossible."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'मनोविज्ञान में जाँच की विधियाँ' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Methods of Enquiry in Psychology' in three points.",
+      "answerHi": "(1) क्षेत्रीय (Field) प्रयोग प्राकृतिक स्कूल/कार्यालय में होते हैं जबकि अर्ध-प्रयोग (Quasi-experiment — जैसे भूकंप पीड़ित बनाम सामान्य व्यक्ति) में यादृच्छिक आवंटन संभव नहीं होता। (2) सर्वेक्षण में सामाजिक वांछनीयता पूर्वाग्रह (लोग सच्चाई के बजाय अच्छा दिखने वाला उत्तर देते हैं) से बचना जरूरी है। (3) भारत में NCERT व निमहांस (NIMHANS) जैसे संस्थान भारतीय मानकों पर बुद्धि व व्यक्तित्व परीक्षण मानकीकृत करते हैं।",
+      "answerEn": "(1) Field & Quasi-experiments study real trauma or classroom interventions where random assignment is impossible. (2) Self-report surveys must guard against social desirability bias. (3) Psychological tools imported abroad require Indian cultural Norms before clinical use."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'मनोविज्ञान में जाँच की विधियाँ' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Methods of Enquiry in Psychology'.",
+      "answerHi": "(1) प्रयोग डिज़ाइन अभ्यास: 'संगीत सुनने का याद करने की गति पर प्रभाव' जाँचने हेतु IV, DV, प्रयोगात्मक समूह, नियंत्रण समूह व 2 बाह्य चर लिखें। (2) अवधारणा अभ्यास: विश्वसनीयता (Reliability) बनाम वैधता (Validity) का तराजू/थर्मामीटर उदाहरण से अंतर स्पष्ट करें। (3) तुलना तालिका: प्रयोगात्मक विधि बनाम सहसंबंध विधि बनाम केस अध्ययन।",
+      "answerEn": "(1) Design drill: Identify IV, DV, Experimental & Control groups for testing music's effect on memorisation. (2) Concepts: Contrast Reliability (consistency) vs Validity (accuracy) with simple test examples. (3) Compare: Experimental vs Correlational vs Case Study methods."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'मनोविज्ञान में जाँच की विधियाँ' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Methods of Enquiry in Psychology'.",
+      "answerHi": "मनोवैज्ञानिक जाँच के 5 लक्ष्य—वर्णन, पूर्वानुमान, व्याख्या, नियंत्रण व अनुप्रयोग—हैं। इसके लिए प्रेक्षण, नियंत्रित प्रयोग (स्वतंत्र व परतंत्र चर), सहसंबंध, सर्वेक्षण, मनोवैज्ञानिक परीक्षण व केस अध्ययन प्रयुक्त होते हैं। मुख्य घटक: (1) बाह्य चरों को नियंत्रित करने की 4 तकनीकें: विलोपन (Elimination), स्थिर रखना, मिलान (Matching), प्रतिसंतुलन (Counterbalancing) व यादृच्छिक आवंटन। (2) लाटाने व डार्ले (1970) के प्रसिद्ध धुआँ-कमरा प्रयोग में स्वतंत्र चर (कमरे में लोगों की संख्या) बढ़ाने पर परतंत्र चर (सहायता रिपोर्ट करने का समय) घट गया ('बायस्टैंडर प्रभाव')। (3) केस अध्ययन (Case Study) किसी एक व्यक्ति, परिवार या अनूठी घटना (जैसे फ्रायड या पियाजे के अपने बच्चों का अध्ययन) का गहरा गुणात्मक विश्लेषण है, पर सामान्यीकरण कठिन होता है। (4) मात्रात्मक विधि संख्यात्मक अंक (Tests, Likert Scale) लेती है जबकि गुणात्मक विधि भाव व अनुभव (Narrative, Unstructured Interview) पकड़ती है। तुलनात्मक सारणी के अनुसार: प्रयोगात्मक विधि — IV में हेरफेर कर DV पर प्रभाव मापना (गुण: कार्य-कारण (Cause-Effect) सिद्ध; सीमा: कृत्रिम प्रयोगशाला); प्रेक्षण विधि — प्राकृतिक या नियंत्रित व्यवहार देखना (गुण: वास्तविक व्यवहार; सीमा: प्रेक्षक पूर्वाग्रह व धीमा); सहसंबंध विधि — दो चरों के बीच r (-1 से +1) निकालना (गुण: भविष्यवाणी सहायक; सीमा: कारण सिद्ध नहीं होता); केस अध्ययन व परीक्षण — गहन व्यक्तिगत विवरण या मानक टेस्ट (गुण: नैदानिक गहराई; सीमा: सामान्यीकरण कठिन)।",
+      "answerEn": "Psychological enquiry pursues five goals—Description, Prediction, Explanation, Control and Application—using Observation, Experiments (IV/DV/Control groups), Correlation, Surveys, Standardised Tests and Case Studies under strict ethical rules. Core components: (1) Control techniques: Elimination, Holding constant, Matching, Counterbalancing & Random Assignment. (2) Darley & Latané's famous smoke-filled room experiment manipulated IV (bystander count) to reveal Diffusion of Responsibility. (3) Case Studies explore unique individuals/disorders deeply (Piaget, Freud) though results cannot safely generalise broadly. (4) Standardised tests divide into Verbal/Non-verbal/Performance, Individual/Group, and Speed vs Power tests. Key comparison: Experimental — Manipulate IV, measure DV, control extraneous vars (Pro: Proves cause–effect; Con: Artificial lab setting); Observation — Record natural or structured behaviour (Pro: Authentic behaviour; Con: Observer bias, slow); Correlational — Compute statistical association (-1 to +1) (Pro: Enables prediction; Con: No causal proof); Case Study & Tests — Deep individual history / reliable valid tests (Pro: Rich clinical insight; Con: Hard to generalise)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'मनोविज्ञान में जाँच की विधियाँ' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Methods of Enquiry in Psychology' with examples.",
+      "answerHi": "तुलनात्मक विवरण (मनोवैज्ञानिक जाँच की प्रमुख विधियाँ): प्रयोगात्मक विधि — IV में हेरफेर कर DV पर प्रभाव मापना (गुण: कार्य-कारण (Cause-Effect) सिद्ध; सीमा: कृत्रिम प्रयोगशाला); प्रेक्षण विधि — प्राकृतिक या नियंत्रित व्यवहार देखना (गुण: वास्तविक व्यवहार; सीमा: प्रेक्षक पूर्वाग्रह व धीमा); सहसंबंध विधि — दो चरों के बीच r (-1 से +1) निकालना (गुण: भविष्यवाणी सहायक; सीमा: कारण सिद्ध नहीं होता); केस अध्ययन व परीक्षण — गहन व्यक्तिगत विवरण या मानक टेस्ट (गुण: नैदानिक गहराई; सीमा: सामान्यीकरण कठिन)। इसके अतिरिक्त सहसंबंधात्मक शोध (दो चरों के साथ-साथ बदलने की डिग्री (-1 से +1): धनात्मक, ऋणात्मक या शून्य — पर यह कारण-प्रभाव सिद्ध नहीं करता) तथा नैतिक सिद्धांत (Ethics) (स्वैच्छिक भागीदारी, सूचित सहमति (Informed Consent), विवरण (Debriefing — प्रयोग पश्चात सत्य बताना), परिणाम साझा व गोपनीयता) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Core Psychological Research Methods Compared): Experimental — Manipulate IV, measure DV, control extraneous vars (Pro: Proves cause–effect; Con: Artificial lab setting); Observation — Record natural or structured behaviour (Pro: Authentic behaviour; Con: Observer bias, slow); Correlational — Compute statistical association (-1 to +1) (Pro: Enables prediction; Con: No causal proof); Case Study & Tests — Deep individual history / reliable valid tests (Pro: Rich clinical insight; Con: Hard to generalise). Furthermore, Correlational Research (Measures statistical link (-1.0 to +1.0: positive, negative, zero) without establishing direct causation) and Ethical Guidelines (Voluntary participation, Informed Consent, Debriefing (explaining deception post-study), Confidentiality & sharing results) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'मनोविज्ञान में जाँच की विधियाँ' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Methods of Enquiry in Psychology' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) क्षेत्रीय (Field) प्रयोग प्राकृतिक स्कूल/कार्यालय में होते हैं जबकि अर्ध-प्रयोग (Quasi-experiment — जैसे भूकंप पीड़ित बनाम सामान्य व्यक्ति) में यादृच्छिक आवंटन संभव नहीं होता। (2) सर्वेक्षण में सामाजिक वांछनीयता पूर्वाग्रह (लोग सच्चाई के बजाय अच्छा दिखने वाला उत्तर देते हैं) से बचना जरूरी है। (3) भारत में NCERT व निमहांस (NIMHANS) जैसे संस्थान भारतीय मानकों पर बुद्धि व व्यक्तित्व परीक्षण मानकीकृत करते हैं। (4) मनोवैज्ञानिक परीक्षण मानक: विश्वसनीयता (Reliability — बार-बार समान अंक: टेस्ट-रीटेस्ट/स्प्लिट-हाफ), वैधता (Validity — वही मापे जिसके लिए बना), मानक (Norms — समूह औसत तुलना)। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Field & Quasi-experiments study real trauma or classroom interventions where random assignment is impossible. (2) Self-report surveys must guard against social desirability bias. (3) Psychological tools imported abroad require Indian cultural Norms before clinical use. (4) Psychological Testing Standards: Must ensure Reliability (consistent scores), Validity (measures what it claims) and Norms (group benchmarks). Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'मनोविज्ञान में जाँच की विधियाँ' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Methods of Enquiry in Psychology'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) प्रयोग डिज़ाइन अभ्यास: 'संगीत सुनने का याद करने की गति पर प्रभाव' जाँचने हेतु IV, DV, प्रयोगात्मक समूह, नियंत्रण समूह व 2 बाह्य चर लिखें। (2) अवधारणा अभ्यास: विश्वसनीयता (Reliability) बनाम वैधता (Validity) का तराजू/थर्मामीटर उदाहरण से अंतर स्पष्ट करें। (3) तुलना तालिका: प्रयोगात्मक विधि बनाम सहसंबंध विधि बनाम केस अध्ययन। (4) परीक्षा टिप: अनुसंधान की चारों नैतिक शर्तें (स्वैच्छिकता, सूचित सहमति, डीब्रीफिंग, गोपनीयता) 4-अंक में अवश्य तैयार करें। मौखिकी हेतु सभी मुख्य शब्द (जाँच के 5 लक्ष्य, प्रेक्षण विधि (Observation), प्रयोगात्मक विधि (Experiment)) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Design drill: Identify IV, DV, Experimental & Control groups for testing music's effect on memorisation. (2) Concepts: Contrast Reliability (consistency) vs Validity (accuracy) with simple test examples. (3) Compare: Experimental vs Correlational vs Case Study methods. (4) Exam tip: Memorise all ethical principles — Voluntary participation, Informed Consent, Debriefing & Confidentiality. Keep core terms (5 Goals of Enquiry, Observation Method, Experimental Method) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'मनोविज्ञान में जाँच की विधियाँ' के अंतर्गत किसका अर्थ \"1. वर्णन (व्यवहार का सटीक ब्यौरा), 2. पूर्वानुमान (भविष्यवाणी), 3. व्याख्या (कारण खोजना), 4. नियंत्रण (व्यवहार सुधार/रोक), 5. अनुप्रयोग (जीवन सुधार)\" है?",
+      "questionEn": "Under 'Methods of Enquiry in Psychology', which concept means \"1. Description, 2. Prediction, 3. Explanation (cause–effect), 4. Control (increase/reduce), 5. Application\"?",
+      "optionsHi": [
+        "प्रेक्षण विधि (Observation)",
+        "प्रयोगात्मक विधि (Experiment)",
+        "जाँच के 5 लक्ष्य",
+        "सहसंबंधात्मक शोध"
+      ],
+      "optionsEn": [
+        "Observation Method",
+        "Experimental Method",
+        "5 Goals of Enquiry",
+        "Correlational Research"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "जाँच के 5 लक्ष्य: 1. वर्णन (व्यवहार का सटीक ब्यौरा), 2. पूर्वानुमान (भविष्यवाणी), 3. व्याख्या (कारण खोजना), 4. नियंत्रण (व्यवहार सुधार/रोक), 5. अनुप्रयोग (जीवन सुधार)।",
+      "explanationEn": "5 Goals of Enquiry: 1. Description, 2. Prediction, 3. Explanation (cause–effect), 4. Control (increase/reduce), 5. Application."
+    },
+    {
+      "id": 2,
+      "questionHi": "'मनोविज्ञान में जाँच की विधियाँ' के अंतर्गत किसका अर्थ \"प्रकृतिवादी (अस्पताल/कक्षा में बिना हस्तक्षेप) बनाम नियंत्रित प्रयोगशाला; सहभागी बनाम असहभागी प्रेक्षण\" है?",
+      "questionEn": "Under 'Methods of Enquiry in Psychology', which concept means \"Naturalistic (unobtrusive real-world) vs Controlled lab; Participant (joining group) vs Non-participant\"?",
+      "optionsHi": [
+        "प्रयोगात्मक विधि (Experiment)",
+        "सहसंबंधात्मक शोध",
+        "मनोवैज्ञानिक परीक्षण मानक",
+        "प्रेक्षण विधि (Observation)"
+      ],
+      "optionsEn": [
+        "Experimental Method",
+        "Correlational Research",
+        "Psychological Testing Standards",
+        "Observation Method"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "प्रेक्षण विधि (Observation): प्रकृतिवादी (अस्पताल/कक्षा में बिना हस्तक्षेप) बनाम नियंत्रित प्रयोगशाला; सहभागी बनाम असहभागी प्रेक्षण।",
+      "explanationEn": "Observation Method: Naturalistic (unobtrusive real-world) vs Controlled lab; Participant (joining group) vs Non-participant."
+    },
+    {
+      "id": 3,
+      "questionHi": "'मनोविज्ञान में जाँच की विधियाँ' के अंतर्गत किसका अर्थ \"स्वतंत्र चर (IV - शोधकर्ता बदलता है) का परतंत्र चर (DV - मापा गया प्रभाव) पर कार्य-कारण प्रभाव; बाह्य चरों (Extraneous) का नियंत्रण (यादृच्छिकीकरण, संतुलन)\" है?",
+      "questionEn": "Under 'Methods of Enquiry in Psychology', which concept means \"Manipulates Independent Variable (IV) to observe cause-effect change on Dependent Variable (DV), controlling Extraneous factors\"?",
+      "optionsHi": [
+        "प्रयोगात्मक विधि (Experiment)",
+        "सहसंबंधात्मक शोध",
+        "मनोवैज्ञानिक परीक्षण मानक",
+        "नैतिक सिद्धांत (Ethics)"
+      ],
+      "optionsEn": [
+        "Experimental Method",
+        "Correlational Research",
+        "Psychological Testing Standards",
+        "Ethical Guidelines"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "प्रयोगात्मक विधि (Experiment): स्वतंत्र चर (IV - शोधकर्ता बदलता है) का परतंत्र चर (DV - मापा गया प्रभाव) पर कार्य-कारण प्रभाव; बाह्य चरों (Extraneous) का नियंत्रण (यादृच्छिकीकरण, संतुलन)।",
+      "explanationEn": "Experimental Method: Manipulates Independent Variable (IV) to observe cause-effect change on Dependent Variable (DV), controlling Extraneous factors."
+    },
+    {
+      "id": 4,
+      "questionHi": "'मनोविज्ञान में जाँच की विधियाँ' के अंतर्गत किसका अर्थ \"दो चरों के साथ-साथ बदलने की डिग्री (-1 से +1): धनात्मक, ऋणात्मक या शून्य — पर यह कारण-प्रभाव सिद्ध नहीं करता\" है?",
+      "questionEn": "Under 'Methods of Enquiry in Psychology', which concept means \"Measures statistical link (-1.0 to +1.0: positive, negative, zero) without establishing direct causation\"?",
+      "optionsHi": [
+        "मनोवैज्ञानिक परीक्षण मानक",
+        "सहसंबंधात्मक शोध",
+        "नैतिक सिद्धांत (Ethics)",
+        "जाँच के 5 लक्ष्य"
+      ],
+      "optionsEn": [
+        "Psychological Testing Standards",
+        "Correlational Research",
+        "Ethical Guidelines",
+        "5 Goals of Enquiry"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सहसंबंधात्मक शोध: दो चरों के साथ-साथ बदलने की डिग्री (-1 से +1): धनात्मक, ऋणात्मक या शून्य — पर यह कारण-प्रभाव सिद्ध नहीं करता।",
+      "explanationEn": "Correlational Research: Measures statistical link (-1.0 to +1.0: positive, negative, zero) without establishing direct causation."
+    },
+    {
+      "id": 5,
+      "questionHi": "'मनोविज्ञान में जाँच की विधियाँ' के अंतर्गत किसका अर्थ \"विश्वसनीयता (Reliability — बार-बार समान अंक: टेस्ट-रीटेस्ट/स्प्लिट-हाफ), वैधता (Validity — वही मापे जिसके लिए बना), मानक (Norms — समूह औसत तुलना)\" है?",
+      "questionEn": "Under 'Methods of Enquiry in Psychology', which concept means \"Must ensure Reliability (consistent scores), Validity (measures what it claims) and Norms (group benchmarks)\"?",
+      "optionsHi": [
+        "नैतिक सिद्धांत (Ethics)",
+        "जाँच के 5 लक्ष्य",
+        "मनोवैज्ञानिक परीक्षण मानक",
+        "प्रेक्षण विधि (Observation)"
+      ],
+      "optionsEn": [
+        "Ethical Guidelines",
+        "5 Goals of Enquiry",
+        "Psychological Testing Standards",
+        "Observation Method"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "मनोवैज्ञानिक परीक्षण मानक: विश्वसनीयता (Reliability — बार-बार समान अंक: टेस्ट-रीटेस्ट/स्प्लिट-हाफ), वैधता (Validity — वही मापे जिसके लिए बना), मानक (Norms — समूह औसत तुलना)।",
+      "explanationEn": "Psychological Testing Standards: Must ensure Reliability (consistent scores), Validity (measures what it claims) and Norms (group benchmarks)."
+    },
+    {
+      "id": 6,
+      "questionHi": "'मनोविज्ञान में जाँच की विधियाँ' के अंतर्गत किसका अर्थ \"स्वैच्छिक भागीदारी, सूचित सहमति (Informed Consent), विवरण (Debriefing — प्रयोग पश्चात सत्य बताना), परिणाम साझा व गोपनीयता\" है?",
+      "questionEn": "Under 'Methods of Enquiry in Psychology', which concept means \"Voluntary participation, Informed Consent, Debriefing (explaining deception post-study), Confidentiality & sharing results\"?",
+      "optionsHi": [
+        "जाँच के 5 लक्ष्य",
+        "प्रेक्षण विधि (Observation)",
+        "प्रयोगात्मक विधि (Experiment)",
+        "नैतिक सिद्धांत (Ethics)"
+      ],
+      "optionsEn": [
+        "5 Goals of Enquiry",
+        "Observation Method",
+        "Experimental Method",
+        "Ethical Guidelines"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "नैतिक सिद्धांत (Ethics): स्वैच्छिक भागीदारी, सूचित सहमति (Informed Consent), विवरण (Debriefing — प्रयोग पश्चात सत्य बताना), परिणाम साझा व गोपनीयता।",
+      "explanationEn": "Ethical Guidelines: Voluntary participation, Informed Consent, Debriefing (explaining deception post-study), Confidentiality & sharing results."
+    },
+    {
+      "id": 7,
+      "questionHi": "'जाँच के 5 लक्ष्य' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes '5 Goals of Enquiry'?",
+      "optionsHi": [
+        "1. वर्णन (व्यवहार का सटीक ब्यौरा), 2. पूर्वानुमान (भविष्यवाणी), 3. व्याख्या (कारण खोजना), 4. नियंत्रण (व्यवहार सुधार/रोक), 5. अनुप्रयोग (जीवन सुधार)",
+        "प्रकृतिवादी (अस्पताल/कक्षा में बिना हस्तक्षेप) बनाम नियंत्रित प्रयोगशाला; सहभागी बनाम असहभागी प्रेक्षण",
+        "स्वतंत्र चर (IV - शोधकर्ता बदलता है) का परतंत्र चर (DV - मापा गया प्रभाव) पर कार्य-कारण प्रभाव; बाह्य चरों (Extraneous) का नियंत्रण (यादृच्छिकीकरण, संतुलन)",
+        "दो चरों के साथ-साथ बदलने की डिग्री (-1 से +1): धनात्मक, ऋणात्मक या शून्य — पर यह कारण-प्रभाव सिद्ध नहीं करता"
+      ],
+      "optionsEn": [
+        "1. Description, 2. Prediction, 3. Explanation (cause–effect), 4. Control (increase/reduce), 5. Application",
+        "Naturalistic (unobtrusive real-world) vs Controlled lab; Participant (joining group) vs Non-participant",
+        "Manipulates Independent Variable (IV) to observe cause-effect change on Dependent Variable (DV), controlling Extraneous factors",
+        "Measures statistical link (-1.0 to +1.0: positive, negative, zero) without establishing direct causation"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: जाँच के 5 लक्ष्य का तात्पर्य 1. वर्णन (व्यवहार का सटीक ब्यौरा), 2. पूर्वानुमान (भविष्यवाणी), 3. व्याख्या (कारण खोजना), 4. नियंत्रण (व्यवहार सुधार/रोक), 5. अनुप्रयोग (जीवन सुधार) है।",
+      "explanationEn": "Correct: 5 Goals of Enquiry means 1. Description, 2. Prediction, 3. Explanation (cause–effect), 4. Control (increase/reduce), 5. Application."
+    },
+    {
+      "id": 8,
+      "questionHi": "'प्रेक्षण विधि (Observation)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Observation Method'?",
+      "optionsHi": [
+        "स्वतंत्र चर (IV - शोधकर्ता बदलता है) का परतंत्र चर (DV - मापा गया प्रभाव) पर कार्य-कारण प्रभाव; बाह्य चरों (Extraneous) का नियंत्रण (यादृच्छिकीकरण, संतुलन)",
+        "प्रकृतिवादी (अस्पताल/कक्षा में बिना हस्तक्षेप) बनाम नियंत्रित प्रयोगशाला; सहभागी बनाम असहभागी प्रेक्षण",
+        "दो चरों के साथ-साथ बदलने की डिग्री (-1 से +1): धनात्मक, ऋणात्मक या शून्य — पर यह कारण-प्रभाव सिद्ध नहीं करता",
+        "विश्वसनीयता (Reliability — बार-बार समान अंक: टेस्ट-रीटेस्ट/स्प्लिट-हाफ), वैधता (Validity — वही मापे जिसके लिए बना), मानक (Norms — समूह औसत तुलना)"
+      ],
+      "optionsEn": [
+        "Manipulates Independent Variable (IV) to observe cause-effect change on Dependent Variable (DV), controlling Extraneous factors",
+        "Naturalistic (unobtrusive real-world) vs Controlled lab; Participant (joining group) vs Non-participant",
+        "Measures statistical link (-1.0 to +1.0: positive, negative, zero) without establishing direct causation",
+        "Must ensure Reliability (consistent scores), Validity (measures what it claims) and Norms (group benchmarks)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: प्रेक्षण विधि (Observation) का तात्पर्य प्रकृतिवादी (अस्पताल/कक्षा में बिना हस्तक्षेप) बनाम नियंत्रित प्रयोगशाला; सहभागी बनाम असहभागी प्रेक्षण है।",
+      "explanationEn": "Correct: Observation Method means Naturalistic (unobtrusive real-world) vs Controlled lab; Participant (joining group) vs Non-participant."
+    },
+    {
+      "id": 9,
+      "questionHi": "'प्रयोगात्मक विधि (Experiment)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Experimental Method'?",
+      "optionsHi": [
+        "दो चरों के साथ-साथ बदलने की डिग्री (-1 से +1): धनात्मक, ऋणात्मक या शून्य — पर यह कारण-प्रभाव सिद्ध नहीं करता",
+        "विश्वसनीयता (Reliability — बार-बार समान अंक: टेस्ट-रीटेस्ट/स्प्लिट-हाफ), वैधता (Validity — वही मापे जिसके लिए बना), मानक (Norms — समूह औसत तुलना)",
+        "स्वतंत्र चर (IV - शोधकर्ता बदलता है) का परतंत्र चर (DV - मापा गया प्रभाव) पर कार्य-कारण प्रभाव; बाह्य चरों (Extraneous) का नियंत्रण (यादृच्छिकीकरण, संतुलन)",
+        "स्वैच्छिक भागीदारी, सूचित सहमति (Informed Consent), विवरण (Debriefing — प्रयोग पश्चात सत्य बताना), परिणाम साझा व गोपनीयता"
+      ],
+      "optionsEn": [
+        "Measures statistical link (-1.0 to +1.0: positive, negative, zero) without establishing direct causation",
+        "Must ensure Reliability (consistent scores), Validity (measures what it claims) and Norms (group benchmarks)",
+        "Manipulates Independent Variable (IV) to observe cause-effect change on Dependent Variable (DV), controlling Extraneous factors",
+        "Voluntary participation, Informed Consent, Debriefing (explaining deception post-study), Confidentiality & sharing results"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: प्रयोगात्मक विधि (Experiment) का तात्पर्य स्वतंत्र चर (IV - शोधकर्ता बदलता है) का परतंत्र चर (DV - मापा गया प्रभाव) पर कार्य-कारण प्रभाव; बाह्य चरों (Extraneous) का नियंत्रण (यादृच्छिकीकरण, संतुलन) है।",
+      "explanationEn": "Correct: Experimental Method means Manipulates Independent Variable (IV) to observe cause-effect change on Dependent Variable (DV), controlling Extraneous factors."
+    },
+    {
+      "id": 10,
+      "questionHi": "'सहसंबंधात्मक शोध' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Correlational Research'?",
+      "optionsHi": [
+        "विश्वसनीयता (Reliability — बार-बार समान अंक: टेस्ट-रीटेस्ट/स्प्लिट-हाफ), वैधता (Validity — वही मापे जिसके लिए बना), मानक (Norms — समूह औसत तुलना)",
+        "स्वैच्छिक भागीदारी, सूचित सहमति (Informed Consent), विवरण (Debriefing — प्रयोग पश्चात सत्य बताना), परिणाम साझा व गोपनीयता",
+        "1. वर्णन (व्यवहार का सटीक ब्यौरा), 2. पूर्वानुमान (भविष्यवाणी), 3. व्याख्या (कारण खोजना), 4. नियंत्रण (व्यवहार सुधार/रोक), 5. अनुप्रयोग (जीवन सुधार)",
+        "दो चरों के साथ-साथ बदलने की डिग्री (-1 से +1): धनात्मक, ऋणात्मक या शून्य — पर यह कारण-प्रभाव सिद्ध नहीं करता"
+      ],
+      "optionsEn": [
+        "Must ensure Reliability (consistent scores), Validity (measures what it claims) and Norms (group benchmarks)",
+        "Voluntary participation, Informed Consent, Debriefing (explaining deception post-study), Confidentiality & sharing results",
+        "1. Description, 2. Prediction, 3. Explanation (cause–effect), 4. Control (increase/reduce), 5. Application",
+        "Measures statistical link (-1.0 to +1.0: positive, negative, zero) without establishing direct causation"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: सहसंबंधात्मक शोध का तात्पर्य दो चरों के साथ-साथ बदलने की डिग्री (-1 से +1): धनात्मक, ऋणात्मक या शून्य — पर यह कारण-प्रभाव सिद्ध नहीं करता है।",
+      "explanationEn": "Correct: Correlational Research means Measures statistical link (-1.0 to +1.0: positive, negative, zero) without establishing direct causation."
+    },
+    {
+      "id": 11,
+      "questionHi": "'मनोवैज्ञानिक परीक्षण मानक' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Psychological Testing Standards'?",
+      "optionsHi": [
+        "विश्वसनीयता (Reliability — बार-बार समान अंक: टेस्ट-रीटेस्ट/स्प्लिट-हाफ), वैधता (Validity — वही मापे जिसके लिए बना), मानक (Norms — समूह औसत तुलना)",
+        "स्वैच्छिक भागीदारी, सूचित सहमति (Informed Consent), विवरण (Debriefing — प्रयोग पश्चात सत्य बताना), परिणाम साझा व गोपनीयता",
+        "1. वर्णन (व्यवहार का सटीक ब्यौरा), 2. पूर्वानुमान (भविष्यवाणी), 3. व्याख्या (कारण खोजना), 4. नियंत्रण (व्यवहार सुधार/रोक), 5. अनुप्रयोग (जीवन सुधार)",
+        "प्रकृतिवादी (अस्पताल/कक्षा में बिना हस्तक्षेप) बनाम नियंत्रित प्रयोगशाला; सहभागी बनाम असहभागी प्रेक्षण"
+      ],
+      "optionsEn": [
+        "Must ensure Reliability (consistent scores), Validity (measures what it claims) and Norms (group benchmarks)",
+        "Voluntary participation, Informed Consent, Debriefing (explaining deception post-study), Confidentiality & sharing results",
+        "1. Description, 2. Prediction, 3. Explanation (cause–effect), 4. Control (increase/reduce), 5. Application",
+        "Naturalistic (unobtrusive real-world) vs Controlled lab; Participant (joining group) vs Non-participant"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: मनोवैज्ञानिक परीक्षण मानक का तात्पर्य विश्वसनीयता (Reliability — बार-बार समान अंक: टेस्ट-रीटेस्ट/स्प्लिट-हाफ), वैधता (Validity — वही मापे जिसके लिए बना), मानक (Norms — समूह औसत तुलना) है।",
+      "explanationEn": "Correct: Psychological Testing Standards means Must ensure Reliability (consistent scores), Validity (measures what it claims) and Norms (group benchmarks)."
+    },
+    {
+      "id": 12,
+      "questionHi": "'मनोविज्ञान में जाँच की विधियाँ' की मुख्य सारणी के अनुसार \"IV में हेरफेर कर DV पर प्रभाव मापना — गुण: कार्य-कारण (Cause-Effect) सिद्ध; सीमा: कृत्रिम प्रयोगशाला\" किससे जुड़ा है?",
+      "questionEn": "According to 'Methods of Enquiry in Psychology' summary, which matches \"Manipulate IV, measure DV, control extraneous vars — Pro: Proves cause–effect; Con: Artificial lab setting\"?",
+      "optionsHi": [
+        "प्रेक्षण विधि",
+        "सहसंबंध विधि",
+        "प्रयोगात्मक विधि",
+        "केस अध्ययन व परीक्षण"
+      ],
+      "optionsEn": [
+        "Observation",
+        "Correlational",
+        "Experimental",
+        "Case Study & Tests"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार प्रयोगात्मक विधि की विशेषता 'IV में हेरफेर कर DV पर प्रभाव मापना' (गुण: कार्य-कारण (Cause-Effect) सिद्ध; सीमा: कृत्रिम प्रयोगशाला) है।",
+      "explanationEn": "From the table, Experimental corresponds to 'Manipulate IV, measure DV, control extraneous vars' (Pro: Proves cause–effect; Con: Artificial lab setting)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'मनोविज्ञान में जाँच की विधियाँ' की मुख्य सारणी के अनुसार \"प्राकृतिक या नियंत्रित व्यवहार देखना — गुण: वास्तविक व्यवहार; सीमा: प्रेक्षक पूर्वाग्रह व धीमा\" किससे जुड़ा है?",
+      "questionEn": "According to 'Methods of Enquiry in Psychology' summary, which matches \"Record natural or structured behaviour — Pro: Authentic behaviour; Con: Observer bias, slow\"?",
+      "optionsHi": [
+        "सहसंबंध विधि",
+        "केस अध्ययन व परीक्षण",
+        "प्रयोगात्मक विधि",
+        "प्रेक्षण विधि"
+      ],
+      "optionsEn": [
+        "Correlational",
+        "Case Study & Tests",
+        "Experimental",
+        "Observation"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार प्रेक्षण विधि की विशेषता 'प्राकृतिक या नियंत्रित व्यवहार देखना' (गुण: वास्तविक व्यवहार; सीमा: प्रेक्षक पूर्वाग्रह व धीमा) है।",
+      "explanationEn": "From the table, Observation corresponds to 'Record natural or structured behaviour' (Pro: Authentic behaviour; Con: Observer bias, slow)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'मनोविज्ञान में जाँच की विधियाँ' की मुख्य सारणी के अनुसार \"दो चरों के बीच r (-1 से +1) निकालना — गुण: भविष्यवाणी सहायक; सीमा: कारण सिद्ध नहीं होता\" किससे जुड़ा है?",
+      "questionEn": "According to 'Methods of Enquiry in Psychology' summary, which matches \"Compute statistical association (-1 to +1) — Pro: Enables prediction; Con: No causal proof\"?",
+      "optionsHi": [
+        "सहसंबंध विधि",
+        "केस अध्ययन व परीक्षण",
+        "प्रयोगात्मक विधि",
+        "प्रेक्षण विधि"
+      ],
+      "optionsEn": [
+        "Correlational",
+        "Case Study & Tests",
+        "Experimental",
+        "Observation"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार सहसंबंध विधि की विशेषता 'दो चरों के बीच r (-1 से +1) निकालना' (गुण: भविष्यवाणी सहायक; सीमा: कारण सिद्ध नहीं होता) है।",
+      "explanationEn": "From the table, Correlational corresponds to 'Compute statistical association (-1 to +1)' (Pro: Enables prediction; Con: No causal proof)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'मनोविज्ञान में जाँच की विधियाँ' की मुख्य सारणी के अनुसार \"गहन व्यक्तिगत विवरण या मानक टेस्ट — गुण: नैदानिक गहराई; सीमा: सामान्यीकरण कठिन\" किससे जुड़ा है?",
+      "questionEn": "According to 'Methods of Enquiry in Psychology' summary, which matches \"Deep individual history / reliable valid tests — Pro: Rich clinical insight; Con: Hard to generalise\"?",
+      "optionsHi": [
+        "प्रयोगात्मक विधि",
+        "केस अध्ययन व परीक्षण",
+        "प्रेक्षण विधि",
+        "सहसंबंध विधि"
+      ],
+      "optionsEn": [
+        "Experimental",
+        "Case Study & Tests",
+        "Observation",
+        "Correlational"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार केस अध्ययन व परीक्षण की विशेषता 'गहन व्यक्तिगत विवरण या मानक टेस्ट' (गुण: नैदानिक गहराई; सीमा: सामान्यीकरण कठिन) है।",
+      "explanationEn": "From the table, Case Study & Tests corresponds to 'Deep individual history / reliable valid tests' (Pro: Rich clinical insight; Con: Hard to generalise)."
+    }
+  ]
+}

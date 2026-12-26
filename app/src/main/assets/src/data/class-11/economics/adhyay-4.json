@@ -1,0 +1,596 @@
+{
+  "classNumber": 11,
+  "subjectKey": "economics",
+  "adhyayNumber": 4,
+  "labelHi": "अध्याय 4",
+  "labelEn": "Chapter 4",
+  "bookHi": "अर्थशास्त्र में सांख्यिकी",
+  "bookEn": "Statistics for Economics",
+  "sectionHi": "अध्याय 4",
+  "sectionEn": "Chapter 4",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "आँकड़ों का प्रस्तुतीकरण",
+  "titleEn": "Presentation of Data",
+  "subtitleHi": "सारणी के भाग, दंड आरेख, वृत्त (पाई) आरेख, आयतचित्र व तोरण वक्र",
+  "subtitleEn": "Parts of a statistical table, bar/pie diagrams, histograms, polygons & ogives",
+  "summaryHi": "व्यवस्थित आँकड़ों को तीन तरीकों—पाठ्य (Textual), सारणीयन (Tabular) तथा आरेखीय/चित्रमय (Diagrammatic & Graphic)—से प्रस्तुत किया जाता है ताकि जटिल प्रवृत्तियाँ तुरंत स्पष्ट दिखें।",
+  "summaryEn": "Organised data are presented in Textual, Tabular or Diagrammatic/Graphic forms. Well-structured tables, bar/pie diagrams, histograms, frequency polygons and ogives reveal patterns at a glance.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "आदर्श सारणी के 8 भाग",
+      "termEn": "8 Parts of a Table",
+      "meaningHi": "सारणी संख्या, शीर्षक, शीर्ष-टिप्पणी, उप-शीर्षक (Column Caption), अनुशीर्षक (Row Stub), मुख्य कलेवर (Body), पाद-टिप्पणी व स्रोत",
+      "meaningEn": "Table No., Title, Headnote, Column Captions, Row Stubs, Body, Footnote and Source note"
+    },
+    {
+      "termHi": "एक-विमीय दंड आरेख",
+      "termEn": "Bar Diagrams",
+      "meaningHi": "सरल दंड, बहु-दंड (तुलना हेतु) व घटक/उप-विभाजित दंड आरेख (कुल के भीतर हिस्से दिखाने हेतु)",
+      "meaningEn": "Simple, Multiple (comparing two series) & Component/Sub-divided bar diagrams"
+    },
+    {
+      "termHi": "वृत्त (पाई) आरेख",
+      "termEn": "Pie / Circular Diagram",
+      "meaningHi": "360° वृत्त को विभिन्न मदों के प्रतिशत के अनुपात में बाँटना: कोण = (% / 100) × 360°",
+      "meaningEn": "Splits 360° circle proportionally: Sector Angle = (Share ÷ Total) × 360°"
+    },
+    {
+      "termHi": "आयतचित्र (Histogram)",
+      "termEn": "Histogram",
+      "meaningHi": "सतत वर्गों के लिए आपस में सटे हुए आयत जिनकी चौड़ाई वर्ग अंतराल व क्षेत्रफल बारंबारता के समानुपाती होता है; बहुलक निकालने में सहायक",
+      "meaningEn": "Adjacent bars over continuous class intervals whose area equals frequency; locates Mode graphically"
+    },
+    {
+      "termHi": "बारंबारता बहुभुज",
+      "termEn": "Frequency Polygon",
+      "meaningHi": "आयतचित्र के शीर्ष मध्य-बिंदुओं को सीधी रेखा से मिलाने (या सीधे मध्य-बिंदु बनाम बारंबारता आलेखित करने) से प्राप्त बहुभुज",
+      "meaningEn": "Closed polygon connecting mid-point tops of histogram bars (or plotted directly from mid-values)"
+    },
+    {
+      "termHi": "तोरण (Ogive) वक्र",
+      "termEn": "Ogive (Cumulative Curve)",
+      "meaningHi": "'से-कम' (चढ़ता वक्र) और 'से-अधिक' (उतरता वक्र) संचयी आवृत्ति वक्र — इनका प्रतिच्छेद बिंदु X-अक्ष पर 'माध्यिका' देता है",
+      "meaningEn": "Smooth 'Less-than' (rising) & 'More-than' (falling) cumulative curves intersecting at the Median"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "व्यवस्थित आँकड़ों को तीन तरीकों—पाठ्य (Textual), सारणीयन (Tabular) तथा आरेखीय/चित्रमय (Diagrammatic & Graphic)—से प्रस्तुत किया जाता है ताकि जटिल प्रवृत्तियाँ तुरंत स्पष्ट दिखें।",
+        "पुस्तक संदर्भ: 'अर्थशास्त्र में सांख्यिकी' (अध्याय 4) के अंतर्गत 'आँकड़ों का प्रस्तुतीकरण' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: आदर्श सारणी के 8 भाग — सारणी संख्या, शीर्षक, शीर्ष-टिप्पणी, उप-शीर्षक (Column Caption), अनुशीर्षक (Row Stub), मुख्य कलेवर (Body), पाद-टिप्पणी व स्रोत।",
+        "पूरक सिद्धांत: एक-विमीय दंड आरेख — सरल दंड, बहु-दंड (तुलना हेतु) व घटक/उप-विभाजित दंड आरेख (कुल के भीतर हिस्से दिखाने हेतु)।"
+      ],
+      "pointsEn": [
+        "Organised data are presented in Textual, Tabular or Diagrammatic/Graphic forms. Well-structured tables, bar/pie diagrams, histograms, frequency polygons and ogives reveal patterns at a glance.",
+        "Textbook context: Within 'Statistics for Economics' (Chapter 4), 'Presentation of Data' builds foundational mastery.",
+        "Core concept: 8 Parts of a Table — Table No., Title, Headnote, Column Captions, Row Stubs, Body, Footnote and Source note.",
+        "Supporting idea: Bar Diagrams — Simple, Multiple (comparing two series) & Component/Sub-divided bar diagrams."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "आयतचित्र केवल 'सतत व अपवर्जी' वर्गों (Continuous Exclusive) पर बनता है; समावेशी होने पर पहले अपवर्जी बनाना जरूरी है।",
+        "कालिक श्रेणी आरेख (अंकगणितीय रेखा ग्राफ) समय के साथ आय, निर्यात या कीमत उतार-चढ़ाव दर्शाता है।",
+        "आरेख (दंड/पाई) साधारण व्यक्ति को समझाने के लिए होते हैं, जबकि ग्राफ (आयतचित्र/तोरण) सांख्यिकीय विश्लेषण व माध्यिका/बहुलक निकालने में काम आते हैं।",
+        "असमान वर्ग अंतराल होने पर आयत की ऊँचाई के लिए 'आवृत्ति घनत्व = (आवृत्ति / वर्ग चौड़ाई) × न्यूनतम चौड़ाई' लेते हैं।"
+      ],
+      "pointsEn": [
+        "Histograms strictly require continuous exclusive intervals (convert inclusive classes first).",
+        "Time-series line graphs track exports, inflation or GDP across years/quarters.",
+        "Diagrams give visual appeal for lay audiences; Graphs (Histogram, Ogive) compute Mode & Median mathematically.",
+        "With unequal class widths, adjust bar height proportionally using minimum class width."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "सरकारी बजट आवंटन (रक्षा, शिक्षा, स्वास्थ्य, कृषि) दिखाने के लिए पाई चार्ट व घटक दंड आरेख अत्यंत लोकप्रिय हैं।",
+        "दंड आरेख में दो दंडों के बीच रिक्त स्थान होता है जबकि आयतचित्र के आयत सटे होते हैं।",
+        "जालिमा (Kink/False Base Line) का प्रयोग तब करते हैं जब मान शून्य से बहुत दूर बड़े अंकों से शुरू होते हैं।",
+        "दोहरे शीर्ष या गलत पैमाना ग्राफ को भ्रामक बना सकते हैं, अतः Y-अक्ष मापनी स्पष्ट लिखें।",
+        "सारणी त्वरित बिंदु: विमा (Dimension) — एक-विमीय (केवल ऊँचाई महत्वपूर्ण) (द्वि-विमीय (चौड़ाई व ऊँचाई दोनों से क्षेत्रफल)); रिक्त स्थान — स्तंभों के बीच समान अंतर होता है (आयत आपस में बिल्कुल सटे होते हैं); चर का प्रकार — खंडित या गुणात्मक श्रेणियाँ (सतत मात्रात्मक वर्ग अंतराल); सांख्यिकीय उपयोग — दृश्य तुलना हेतु (ग्राफीय बहुलक (Mode) निकालने हेतु)।"
+      ],
+      "pointsEn": [
+        "Union Budget sector shares are routinely visualised via Pie Charts and Component Bar Graphs.",
+        "Bar graphs leave gaps between bars; Histograms touch side-by-side over continuous X boundaries.",
+        "Use a False Base Line (kink) when data values begin far above zero.",
+        "Always state clear axis scales, legend and source under tables and charts.",
+        "Quick table highlight: Dimension — One-dimensional (height matters) (Two-dimensional (area = width × height)); Spacing — Equal gaps between bars (Adjacent bars touch without gaps); Data Type — Discrete or categorical items (Continuous grouped intervals); Analytical Use — Quick visual comparison (Graphically estimates Mode)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "आदर्श सारणी के 8 भाग — सारणी संख्या, शीर्षक, शीर्ष-टिप्पणी, उप-शीर्षक (Column Caption), अनुशीर्षक (Row Stub), मुख्य कलेवर (Body), पाद-टिप्पणी व स्रोत।",
+        "एक-विमीय दंड आरेख — सरल दंड, बहु-दंड (तुलना हेतु) व घटक/उप-विभाजित दंड आरेख (कुल के भीतर हिस्से दिखाने हेतु)।",
+        "वृत्त (पाई) आरेख — 360° वृत्त को विभिन्न मदों के प्रतिशत के अनुपात में बाँटना: कोण = (% / 100) × 360°।",
+        "आयतचित्र (Histogram) — सतत वर्गों के लिए आपस में सटे हुए आयत जिनकी चौड़ाई वर्ग अंतराल व क्षेत्रफल बारंबारता के समानुपाती होता है; बहुलक निकालने में सहायक।",
+        "बारंबारता बहुभुज — आयतचित्र के शीर्ष मध्य-बिंदुओं को सीधी रेखा से मिलाने (या सीधे मध्य-बिंदु बनाम बारंबारता आलेखित करने) से प्राप्त बहुभुज।",
+        "तोरण (Ogive) वक्र — 'से-कम' (चढ़ता वक्र) और 'से-अधिक' (उतरता वक्र) संचयी आवृत्ति वक्र — इनका प्रतिच्छेद बिंदु X-अक्ष पर 'माध्यिका' देता है।"
+      ],
+      "pointsEn": [
+        "8 Parts of a Table — Table No., Title, Headnote, Column Captions, Row Stubs, Body, Footnote and Source note.",
+        "Bar Diagrams — Simple, Multiple (comparing two series) & Component/Sub-divided bar diagrams.",
+        "Pie / Circular Diagram — Splits 360° circle proportionally: Sector Angle = (Share ÷ Total) × 360°.",
+        "Histogram — Adjacent bars over continuous class intervals whose area equals frequency; locates Mode graphically.",
+        "Frequency Polygon — Closed polygon connecting mid-point tops of histogram bars (or plotted directly from mid-values).",
+        "Ogive (Cumulative Curve) — Smooth 'Less-than' (rising) & 'More-than' (falling) cumulative curves intersecting at the Median."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "प्रायोगिक अभ्यास 1: किसी कक्षा के प्राप्तांक से आयतचित्र बनाकर उसकी ऊँची पट्टी के क्रॉस द्वारा बहुलक (Mode) ज्ञात करें।",
+        "प्रायोगिक अभ्यास 2: 'से-कम' व 'से-अधिक' दोनों तोरण (Ogive) खींचकर प्रतिच्छेद बिंदु से माध्यिका ज्ञात करें।",
+        "प्रायोगिक अभ्यास 3: 5 खर्च मदों का घटक दंड आरेख व पाई चार्ट ग्राफ पेपर पर बनाएँ।",
+        "परीक्षा टिप: आयतचित्र बनाम दंड आरेख के 4 अंतर और सारणी के 8 अंग परीक्षा में बार-बार आते हैं।"
+      ],
+      "pointsEn": [
+        "Lab exercise 1: Draw a Histogram and drop diagonal crosses inside tallest bar to find Mode graphically.",
+        "Lab exercise 2: Plot Less-than and More-than Ogives to read Median at their intersection.",
+        "Lab exercise 3: Draw a Component Bar Diagram and Pie Chart for a 5-item household budget.",
+        "Exam tip: Distinguish Histogram vs Bar Diagram clearly (area vs height, touching vs spaced)."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "आयतचित्र बनाम दंड आरेख तुलना",
+      "titleEn": "Histogram vs Bar Diagram Comparison",
+      "headersHi": [
+        "आधार",
+        "दंड आरेख (Bar Diagram)",
+        "आयतचित्र (Histogram)"
+      ],
+      "headersEn": [
+        "Basis",
+        "Bar Diagram",
+        "Histogram"
+      ],
+      "rowsHi": [
+        [
+          "विमा (Dimension)",
+          "एक-विमीय (केवल ऊँचाई महत्वपूर्ण)",
+          "द्वि-विमीय (चौड़ाई व ऊँचाई दोनों से क्षेत्रफल)"
+        ],
+        [
+          "रिक्त स्थान",
+          "स्तंभों के बीच समान अंतर होता है",
+          "आयत आपस में बिल्कुल सटे होते हैं"
+        ],
+        [
+          "चर का प्रकार",
+          "खंडित या गुणात्मक श्रेणियाँ",
+          "सतत मात्रात्मक वर्ग अंतराल"
+        ],
+        [
+          "सांख्यिकीय उपयोग",
+          "दृश्य तुलना हेतु",
+          "ग्राफीय बहुलक (Mode) निकालने हेतु"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Dimension",
+          "One-dimensional (height matters)",
+          "Two-dimensional (area = width × height)"
+        ],
+        [
+          "Spacing",
+          "Equal gaps between bars",
+          "Adjacent bars touch without gaps"
+        ],
+        [
+          "Data Type",
+          "Discrete or categorical items",
+          "Continuous grouped intervals"
+        ],
+        [
+          "Analytical Use",
+          "Quick visual comparison",
+          "Graphically estimates Mode"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'आँकड़ों का प्रस्तुतीकरण' अध्याय के संदर्भ में 'आदर्श सारणी के 8 भाग' को परिभाषित कीजिए।",
+      "questionEn": "Define '8 Parts of a Table' in the context of 'Presentation of Data'.",
+      "answerHi": "आदर्श सारणी के 8 भाग: सारणी संख्या, शीर्षक, शीर्ष-टिप्पणी, उप-शीर्षक (Column Caption), अनुशीर्षक (Row Stub), मुख्य कलेवर (Body), पाद-टिप्पणी व स्रोत।",
+      "answerEn": "8 Parts of a Table: Table No., Title, Headnote, Column Captions, Row Stubs, Body, Footnote and Source note."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'एक-विमीय दंड आरेख' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Bar Diagrams'?",
+      "answerHi": "एक-विमीय दंड आरेख: सरल दंड, बहु-दंड (तुलना हेतु) व घटक/उप-विभाजित दंड आरेख (कुल के भीतर हिस्से दिखाने हेतु)।",
+      "answerEn": "Bar Diagrams: Simple, Multiple (comparing two series) & Component/Sub-divided bar diagrams."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'आँकड़ों का प्रस्तुतीकरण' में 'वृत्त (पाई) आरेख' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Pie / Circular Diagram' in 'Presentation of Data' in one sentence.",
+      "answerHi": "वृत्त (पाई) आरेख का अर्थ 360° वृत्त को विभिन्न मदों के प्रतिशत के अनुपात में बाँटना: कोण = (% / 100) × 360° है।",
+      "answerEn": "Pie / Circular Diagram refers to Splits 360° circle proportionally: Sector Angle = (Share ÷ Total) × 360°."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'आयतचित्र (Histogram)' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Histogram' used?",
+      "answerHi": "आयतचित्र (Histogram): सतत वर्गों के लिए आपस में सटे हुए आयत जिनकी चौड़ाई वर्ग अंतराल व क्षेत्रफल बारंबारता के समानुपाती होता है; बहुलक निकालने में सहायक।",
+      "answerEn": "Histogram: Adjacent bars over continuous class intervals whose area equals frequency; locates Mode graphically."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'आँकड़ों का प्रस्तुतीकरण' में 'आदर्श सारणी के 8 भाग' और 'एक-विमीय दंड आरेख' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between '8 Parts of a Table' and 'Bar Diagrams' in 'Presentation of Data'.",
+      "answerHi": "(1) आदर्श सारणी के 8 भाग: सारणी संख्या, शीर्षक, शीर्ष-टिप्पणी, उप-शीर्षक (Column Caption), अनुशीर्षक (Row Stub), मुख्य कलेवर (Body), पाद-टिप्पणी व स्रोत। (2) एक-विमीय दंड आरेख: सरल दंड, बहु-दंड (तुलना हेतु) व घटक/उप-विभाजित दंड आरेख (कुल के भीतर हिस्से दिखाने हेतु)। (3) आयतचित्र केवल 'सतत व अपवर्जी' वर्गों (Continuous Exclusive) पर बनता है; समावेशी होने पर पहले अपवर्जी बनाना जरूरी है।",
+      "answerEn": "(1) 8 Parts of a Table: Table No., Title, Headnote, Column Captions, Row Stubs, Body, Footnote and Source note. (2) Bar Diagrams: Simple, Multiple (comparing two series) & Component/Sub-divided bar diagrams. (3) Histograms strictly require continuous exclusive intervals (convert inclusive classes first)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'वृत्त (पाई) आरेख' तथा 'बारंबारता बहुभुज' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Pie / Circular Diagram' and 'Frequency Polygon'.",
+      "answerHi": "(1) वृत्त (पाई) आरेख: 360° वृत्त को विभिन्न मदों के प्रतिशत के अनुपात में बाँटना: कोण = (% / 100) × 360°। (2) बारंबारता बहुभुज: आयतचित्र के शीर्ष मध्य-बिंदुओं को सीधी रेखा से मिलाने (या सीधे मध्य-बिंदु बनाम बारंबारता आलेखित करने) से प्राप्त बहुभुज। (3) व्यावहारिक पक्ष: सरकारी बजट आवंटन (रक्षा, शिक्षा, स्वास्थ्य, कृषि) दिखाने के लिए पाई चार्ट व घटक दंड आरेख अत्यंत लोकप्रिय हैं।",
+      "answerEn": "(1) Pie / Circular Diagram: Splits 360° circle proportionally: Sector Angle = (Share ÷ Total) × 360°. (2) Frequency Polygon: Closed polygon connecting mid-point tops of histogram bars (or plotted directly from mid-values). (3) Practical relevance: Union Budget sector shares are routinely visualised via Pie Charts and Component Bar Graphs."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'आँकड़ों का प्रस्तुतीकरण' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Presentation of Data' in three points.",
+      "answerHi": "(1) सरकारी बजट आवंटन (रक्षा, शिक्षा, स्वास्थ्य, कृषि) दिखाने के लिए पाई चार्ट व घटक दंड आरेख अत्यंत लोकप्रिय हैं। (2) दंड आरेख में दो दंडों के बीच रिक्त स्थान होता है जबकि आयतचित्र के आयत सटे होते हैं। (3) जालिमा (Kink/False Base Line) का प्रयोग तब करते हैं जब मान शून्य से बहुत दूर बड़े अंकों से शुरू होते हैं।",
+      "answerEn": "(1) Union Budget sector shares are routinely visualised via Pie Charts and Component Bar Graphs. (2) Bar graphs leave gaps between bars; Histograms touch side-by-side over continuous X boundaries. (3) Use a False Base Line (kink) when data values begin far above zero."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'आँकड़ों का प्रस्तुतीकरण' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Presentation of Data'.",
+      "answerHi": "(1) प्रायोगिक अभ्यास 1: किसी कक्षा के प्राप्तांक से आयतचित्र बनाकर उसकी ऊँची पट्टी के क्रॉस द्वारा बहुलक (Mode) ज्ञात करें। (2) प्रायोगिक अभ्यास 2: 'से-कम' व 'से-अधिक' दोनों तोरण (Ogive) खींचकर प्रतिच्छेद बिंदु से माध्यिका ज्ञात करें। (3) प्रायोगिक अभ्यास 3: 5 खर्च मदों का घटक दंड आरेख व पाई चार्ट ग्राफ पेपर पर बनाएँ।",
+      "answerEn": "(1) Lab exercise 1: Draw a Histogram and drop diagonal crosses inside tallest bar to find Mode graphically. (2) Lab exercise 2: Plot Less-than and More-than Ogives to read Median at their intersection. (3) Lab exercise 3: Draw a Component Bar Diagram and Pie Chart for a 5-item household budget."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'आँकड़ों का प्रस्तुतीकरण' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Presentation of Data'.",
+      "answerHi": "व्यवस्थित आँकड़ों को तीन तरीकों—पाठ्य (Textual), सारणीयन (Tabular) तथा आरेखीय/चित्रमय (Diagrammatic & Graphic)—से प्रस्तुत किया जाता है ताकि जटिल प्रवृत्तियाँ तुरंत स्पष्ट दिखें। मुख्य घटक: (1) आयतचित्र केवल 'सतत व अपवर्जी' वर्गों (Continuous Exclusive) पर बनता है; समावेशी होने पर पहले अपवर्जी बनाना जरूरी है। (2) कालिक श्रेणी आरेख (अंकगणितीय रेखा ग्राफ) समय के साथ आय, निर्यात या कीमत उतार-चढ़ाव दर्शाता है। (3) आरेख (दंड/पाई) साधारण व्यक्ति को समझाने के लिए होते हैं, जबकि ग्राफ (आयतचित्र/तोरण) सांख्यिकीय विश्लेषण व माध्यिका/बहुलक निकालने में काम आते हैं। (4) असमान वर्ग अंतराल होने पर आयत की ऊँचाई के लिए 'आवृत्ति घनत्व = (आवृत्ति / वर्ग चौड़ाई) × न्यूनतम चौड़ाई' लेते हैं। तुलनात्मक सारणी के अनुसार: विमा (Dimension) — एक-विमीय (केवल ऊँचाई महत्वपूर्ण) (द्वि-विमीय (चौड़ाई व ऊँचाई दोनों से क्षेत्रफल)); रिक्त स्थान — स्तंभों के बीच समान अंतर होता है (आयत आपस में बिल्कुल सटे होते हैं); चर का प्रकार — खंडित या गुणात्मक श्रेणियाँ (सतत मात्रात्मक वर्ग अंतराल); सांख्यिकीय उपयोग — दृश्य तुलना हेतु (ग्राफीय बहुलक (Mode) निकालने हेतु)।",
+      "answerEn": "Organised data are presented in Textual, Tabular or Diagrammatic/Graphic forms. Well-structured tables, bar/pie diagrams, histograms, frequency polygons and ogives reveal patterns at a glance. Core components: (1) Histograms strictly require continuous exclusive intervals (convert inclusive classes first). (2) Time-series line graphs track exports, inflation or GDP across years/quarters. (3) Diagrams give visual appeal for lay audiences; Graphs (Histogram, Ogive) compute Mode & Median mathematically. (4) With unequal class widths, adjust bar height proportionally using minimum class width. Key comparison: Dimension — One-dimensional (height matters) (Two-dimensional (area = width × height)); Spacing — Equal gaps between bars (Adjacent bars touch without gaps); Data Type — Discrete or categorical items (Continuous grouped intervals); Analytical Use — Quick visual comparison (Graphically estimates Mode)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'आँकड़ों का प्रस्तुतीकरण' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Presentation of Data' with examples.",
+      "answerHi": "तुलनात्मक विवरण (आयतचित्र बनाम दंड आरेख तुलना): विमा (Dimension) — एक-विमीय (केवल ऊँचाई महत्वपूर्ण) (द्वि-विमीय (चौड़ाई व ऊँचाई दोनों से क्षेत्रफल)); रिक्त स्थान — स्तंभों के बीच समान अंतर होता है (आयत आपस में बिल्कुल सटे होते हैं); चर का प्रकार — खंडित या गुणात्मक श्रेणियाँ (सतत मात्रात्मक वर्ग अंतराल); सांख्यिकीय उपयोग — दृश्य तुलना हेतु (ग्राफीय बहुलक (Mode) निकालने हेतु)। इसके अतिरिक्त आयतचित्र (Histogram) (सतत वर्गों के लिए आपस में सटे हुए आयत जिनकी चौड़ाई वर्ग अंतराल व क्षेत्रफल बारंबारता के समानुपाती होता है; बहुलक निकालने में सहायक) तथा तोरण (Ogive) वक्र ('से-कम' (चढ़ता वक्र) और 'से-अधिक' (उतरता वक्र) संचयी आवृत्ति वक्र — इनका प्रतिच्छेद बिंदु X-अक्ष पर 'माध्यिका' देता है) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Histogram vs Bar Diagram Comparison): Dimension — One-dimensional (height matters) (Two-dimensional (area = width × height)); Spacing — Equal gaps between bars (Adjacent bars touch without gaps); Data Type — Discrete or categorical items (Continuous grouped intervals); Analytical Use — Quick visual comparison (Graphically estimates Mode). Furthermore, Histogram (Adjacent bars over continuous class intervals whose area equals frequency; locates Mode graphically) and Ogive (Cumulative Curve) (Smooth 'Less-than' (rising) & 'More-than' (falling) cumulative curves intersecting at the Median) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'आँकड़ों का प्रस्तुतीकरण' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Presentation of Data' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) सरकारी बजट आवंटन (रक्षा, शिक्षा, स्वास्थ्य, कृषि) दिखाने के लिए पाई चार्ट व घटक दंड आरेख अत्यंत लोकप्रिय हैं। (2) दंड आरेख में दो दंडों के बीच रिक्त स्थान होता है जबकि आयतचित्र के आयत सटे होते हैं। (3) जालिमा (Kink/False Base Line) का प्रयोग तब करते हैं जब मान शून्य से बहुत दूर बड़े अंकों से शुरू होते हैं। (4) बारंबारता बहुभुज: आयतचित्र के शीर्ष मध्य-बिंदुओं को सीधी रेखा से मिलाने (या सीधे मध्य-बिंदु बनाम बारंबारता आलेखित करने) से प्राप्त बहुभुज। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Union Budget sector shares are routinely visualised via Pie Charts and Component Bar Graphs. (2) Bar graphs leave gaps between bars; Histograms touch side-by-side over continuous X boundaries. (3) Use a False Base Line (kink) when data values begin far above zero. (4) Frequency Polygon: Closed polygon connecting mid-point tops of histogram bars (or plotted directly from mid-values). Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'आँकड़ों का प्रस्तुतीकरण' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Presentation of Data'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) प्रायोगिक अभ्यास 1: किसी कक्षा के प्राप्तांक से आयतचित्र बनाकर उसकी ऊँची पट्टी के क्रॉस द्वारा बहुलक (Mode) ज्ञात करें। (2) प्रायोगिक अभ्यास 2: 'से-कम' व 'से-अधिक' दोनों तोरण (Ogive) खींचकर प्रतिच्छेद बिंदु से माध्यिका ज्ञात करें। (3) प्रायोगिक अभ्यास 3: 5 खर्च मदों का घटक दंड आरेख व पाई चार्ट ग्राफ पेपर पर बनाएँ। (4) परीक्षा टिप: आयतचित्र बनाम दंड आरेख के 4 अंतर और सारणी के 8 अंग परीक्षा में बार-बार आते हैं। मौखिकी हेतु सभी मुख्य शब्द (आदर्श सारणी के 8 भाग, एक-विमीय दंड आरेख, वृत्त (पाई) आरेख) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Lab exercise 1: Draw a Histogram and drop diagonal crosses inside tallest bar to find Mode graphically. (2) Lab exercise 2: Plot Less-than and More-than Ogives to read Median at their intersection. (3) Lab exercise 3: Draw a Component Bar Diagram and Pie Chart for a 5-item household budget. (4) Exam tip: Distinguish Histogram vs Bar Diagram clearly (area vs height, touching vs spaced). Keep core terms (8 Parts of a Table, Bar Diagrams, Pie / Circular Diagram) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'आँकड़ों का प्रस्तुतीकरण' के अंतर्गत किसका अर्थ \"सारणी संख्या, शीर्षक, शीर्ष-टिप्पणी, उप-शीर्षक (Column Caption), अनुशीर्षक (Row Stub), मुख्य कलेवर (Body), पाद-टिप्पणी व स्रोत\" है?",
+      "questionEn": "Under 'Presentation of Data', which concept means \"Table No., Title, Headnote, Column Captions, Row Stubs, Body, Footnote and Source note\"?",
+      "optionsHi": [
+        "आदर्श सारणी के 8 भाग",
+        "एक-विमीय दंड आरेख",
+        "वृत्त (पाई) आरेख",
+        "आयतचित्र (Histogram)"
+      ],
+      "optionsEn": [
+        "8 Parts of a Table",
+        "Bar Diagrams",
+        "Pie / Circular Diagram",
+        "Histogram"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "आदर्श सारणी के 8 भाग: सारणी संख्या, शीर्षक, शीर्ष-टिप्पणी, उप-शीर्षक (Column Caption), अनुशीर्षक (Row Stub), मुख्य कलेवर (Body), पाद-टिप्पणी व स्रोत।",
+      "explanationEn": "8 Parts of a Table: Table No., Title, Headnote, Column Captions, Row Stubs, Body, Footnote and Source note."
+    },
+    {
+      "id": 2,
+      "questionHi": "'आँकड़ों का प्रस्तुतीकरण' के अंतर्गत किसका अर्थ \"सरल दंड, बहु-दंड (तुलना हेतु) व घटक/उप-विभाजित दंड आरेख (कुल के भीतर हिस्से दिखाने हेतु)\" है?",
+      "questionEn": "Under 'Presentation of Data', which concept means \"Simple, Multiple (comparing two series) & Component/Sub-divided bar diagrams\"?",
+      "optionsHi": [
+        "वृत्त (पाई) आरेख",
+        "एक-विमीय दंड आरेख",
+        "आयतचित्र (Histogram)",
+        "बारंबारता बहुभुज"
+      ],
+      "optionsEn": [
+        "Pie / Circular Diagram",
+        "Bar Diagrams",
+        "Histogram",
+        "Frequency Polygon"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "एक-विमीय दंड आरेख: सरल दंड, बहु-दंड (तुलना हेतु) व घटक/उप-विभाजित दंड आरेख (कुल के भीतर हिस्से दिखाने हेतु)।",
+      "explanationEn": "Bar Diagrams: Simple, Multiple (comparing two series) & Component/Sub-divided bar diagrams."
+    },
+    {
+      "id": 3,
+      "questionHi": "'आँकड़ों का प्रस्तुतीकरण' के अंतर्गत किसका अर्थ \"360° वृत्त को विभिन्न मदों के प्रतिशत के अनुपात में बाँटना: कोण = (% / 100) × 360°\" है?",
+      "questionEn": "Under 'Presentation of Data', which concept means \"Splits 360° circle proportionally: Sector Angle = (Share ÷ Total) × 360°\"?",
+      "optionsHi": [
+        "आयतचित्र (Histogram)",
+        "बारंबारता बहुभुज",
+        "वृत्त (पाई) आरेख",
+        "तोरण (Ogive) वक्र"
+      ],
+      "optionsEn": [
+        "Histogram",
+        "Frequency Polygon",
+        "Pie / Circular Diagram",
+        "Ogive (Cumulative Curve)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "वृत्त (पाई) आरेख: 360° वृत्त को विभिन्न मदों के प्रतिशत के अनुपात में बाँटना: कोण = (% / 100) × 360°।",
+      "explanationEn": "Pie / Circular Diagram: Splits 360° circle proportionally: Sector Angle = (Share ÷ Total) × 360°."
+    },
+    {
+      "id": 4,
+      "questionHi": "'आँकड़ों का प्रस्तुतीकरण' के अंतर्गत किसका अर्थ \"सतत वर्गों के लिए आपस में सटे हुए आयत जिनकी चौड़ाई वर्ग अंतराल व क्षेत्रफल बारंबारता के समानुपाती होता है; बहुलक निकालने में सहायक\" है?",
+      "questionEn": "Under 'Presentation of Data', which concept means \"Adjacent bars over continuous class intervals whose area equals frequency; locates Mode graphically\"?",
+      "optionsHi": [
+        "बारंबारता बहुभुज",
+        "तोरण (Ogive) वक्र",
+        "आदर्श सारणी के 8 भाग",
+        "आयतचित्र (Histogram)"
+      ],
+      "optionsEn": [
+        "Frequency Polygon",
+        "Ogive (Cumulative Curve)",
+        "8 Parts of a Table",
+        "Histogram"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "आयतचित्र (Histogram): सतत वर्गों के लिए आपस में सटे हुए आयत जिनकी चौड़ाई वर्ग अंतराल व क्षेत्रफल बारंबारता के समानुपाती होता है; बहुलक निकालने में सहायक।",
+      "explanationEn": "Histogram: Adjacent bars over continuous class intervals whose area equals frequency; locates Mode graphically."
+    },
+    {
+      "id": 5,
+      "questionHi": "'आँकड़ों का प्रस्तुतीकरण' के अंतर्गत किसका अर्थ \"आयतचित्र के शीर्ष मध्य-बिंदुओं को सीधी रेखा से मिलाने (या सीधे मध्य-बिंदु बनाम बारंबारता आलेखित करने) से प्राप्त बहुभुज\" है?",
+      "questionEn": "Under 'Presentation of Data', which concept means \"Closed polygon connecting mid-point tops of histogram bars (or plotted directly from mid-values)\"?",
+      "optionsHi": [
+        "बारंबारता बहुभुज",
+        "तोरण (Ogive) वक्र",
+        "आदर्श सारणी के 8 भाग",
+        "एक-विमीय दंड आरेख"
+      ],
+      "optionsEn": [
+        "Frequency Polygon",
+        "Ogive (Cumulative Curve)",
+        "8 Parts of a Table",
+        "Bar Diagrams"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "बारंबारता बहुभुज: आयतचित्र के शीर्ष मध्य-बिंदुओं को सीधी रेखा से मिलाने (या सीधे मध्य-बिंदु बनाम बारंबारता आलेखित करने) से प्राप्त बहुभुज।",
+      "explanationEn": "Frequency Polygon: Closed polygon connecting mid-point tops of histogram bars (or plotted directly from mid-values)."
+    },
+    {
+      "id": 6,
+      "questionHi": "'आँकड़ों का प्रस्तुतीकरण' के अंतर्गत किसका अर्थ \"'से-कम' (चढ़ता वक्र) और 'से-अधिक' (उतरता वक्र) संचयी आवृत्ति वक्र — इनका प्रतिच्छेद बिंदु X-अक्ष पर 'माध्यिका' देता है\" है?",
+      "questionEn": "Under 'Presentation of Data', which concept means \"Smooth 'Less-than' (rising) & 'More-than' (falling) cumulative curves intersecting at the Median\"?",
+      "optionsHi": [
+        "आदर्श सारणी के 8 भाग",
+        "तोरण (Ogive) वक्र",
+        "एक-विमीय दंड आरेख",
+        "वृत्त (पाई) आरेख"
+      ],
+      "optionsEn": [
+        "8 Parts of a Table",
+        "Ogive (Cumulative Curve)",
+        "Bar Diagrams",
+        "Pie / Circular Diagram"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "तोरण (Ogive) वक्र: 'से-कम' (चढ़ता वक्र) और 'से-अधिक' (उतरता वक्र) संचयी आवृत्ति वक्र — इनका प्रतिच्छेद बिंदु X-अक्ष पर 'माध्यिका' देता है।",
+      "explanationEn": "Ogive (Cumulative Curve): Smooth 'Less-than' (rising) & 'More-than' (falling) cumulative curves intersecting at the Median."
+    },
+    {
+      "id": 7,
+      "questionHi": "'आदर्श सारणी के 8 भाग' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes '8 Parts of a Table'?",
+      "optionsHi": [
+        "सरल दंड, बहु-दंड (तुलना हेतु) व घटक/उप-विभाजित दंड आरेख (कुल के भीतर हिस्से दिखाने हेतु)",
+        "360° वृत्त को विभिन्न मदों के प्रतिशत के अनुपात में बाँटना: कोण = (% / 100) × 360°",
+        "सारणी संख्या, शीर्षक, शीर्ष-टिप्पणी, उप-शीर्षक (Column Caption), अनुशीर्षक (Row Stub), मुख्य कलेवर (Body), पाद-टिप्पणी व स्रोत",
+        "सतत वर्गों के लिए आपस में सटे हुए आयत जिनकी चौड़ाई वर्ग अंतराल व क्षेत्रफल बारंबारता के समानुपाती होता है; बहुलक निकालने में सहायक"
+      ],
+      "optionsEn": [
+        "Simple, Multiple (comparing two series) & Component/Sub-divided bar diagrams",
+        "Splits 360° circle proportionally: Sector Angle = (Share ÷ Total) × 360°",
+        "Table No., Title, Headnote, Column Captions, Row Stubs, Body, Footnote and Source note",
+        "Adjacent bars over continuous class intervals whose area equals frequency; locates Mode graphically"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: आदर्श सारणी के 8 भाग का तात्पर्य सारणी संख्या, शीर्षक, शीर्ष-टिप्पणी, उप-शीर्षक (Column Caption), अनुशीर्षक (Row Stub), मुख्य कलेवर (Body), पाद-टिप्पणी व स्रोत है।",
+      "explanationEn": "Correct: 8 Parts of a Table means Table No., Title, Headnote, Column Captions, Row Stubs, Body, Footnote and Source note."
+    },
+    {
+      "id": 8,
+      "questionHi": "'एक-विमीय दंड आरेख' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Bar Diagrams'?",
+      "optionsHi": [
+        "360° वृत्त को विभिन्न मदों के प्रतिशत के अनुपात में बाँटना: कोण = (% / 100) × 360°",
+        "सतत वर्गों के लिए आपस में सटे हुए आयत जिनकी चौड़ाई वर्ग अंतराल व क्षेत्रफल बारंबारता के समानुपाती होता है; बहुलक निकालने में सहायक",
+        "आयतचित्र के शीर्ष मध्य-बिंदुओं को सीधी रेखा से मिलाने (या सीधे मध्य-बिंदु बनाम बारंबारता आलेखित करने) से प्राप्त बहुभुज",
+        "सरल दंड, बहु-दंड (तुलना हेतु) व घटक/उप-विभाजित दंड आरेख (कुल के भीतर हिस्से दिखाने हेतु)"
+      ],
+      "optionsEn": [
+        "Splits 360° circle proportionally: Sector Angle = (Share ÷ Total) × 360°",
+        "Adjacent bars over continuous class intervals whose area equals frequency; locates Mode graphically",
+        "Closed polygon connecting mid-point tops of histogram bars (or plotted directly from mid-values)",
+        "Simple, Multiple (comparing two series) & Component/Sub-divided bar diagrams"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: एक-विमीय दंड आरेख का तात्पर्य सरल दंड, बहु-दंड (तुलना हेतु) व घटक/उप-विभाजित दंड आरेख (कुल के भीतर हिस्से दिखाने हेतु) है।",
+      "explanationEn": "Correct: Bar Diagrams means Simple, Multiple (comparing two series) & Component/Sub-divided bar diagrams."
+    },
+    {
+      "id": 9,
+      "questionHi": "'वृत्त (पाई) आरेख' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Pie / Circular Diagram'?",
+      "optionsHi": [
+        "360° वृत्त को विभिन्न मदों के प्रतिशत के अनुपात में बाँटना: कोण = (% / 100) × 360°",
+        "सतत वर्गों के लिए आपस में सटे हुए आयत जिनकी चौड़ाई वर्ग अंतराल व क्षेत्रफल बारंबारता के समानुपाती होता है; बहुलक निकालने में सहायक",
+        "आयतचित्र के शीर्ष मध्य-बिंदुओं को सीधी रेखा से मिलाने (या सीधे मध्य-बिंदु बनाम बारंबारता आलेखित करने) से प्राप्त बहुभुज",
+        "'से-कम' (चढ़ता वक्र) और 'से-अधिक' (उतरता वक्र) संचयी आवृत्ति वक्र — इनका प्रतिच्छेद बिंदु X-अक्ष पर 'माध्यिका' देता है"
+      ],
+      "optionsEn": [
+        "Splits 360° circle proportionally: Sector Angle = (Share ÷ Total) × 360°",
+        "Adjacent bars over continuous class intervals whose area equals frequency; locates Mode graphically",
+        "Closed polygon connecting mid-point tops of histogram bars (or plotted directly from mid-values)",
+        "Smooth 'Less-than' (rising) & 'More-than' (falling) cumulative curves intersecting at the Median"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: वृत्त (पाई) आरेख का तात्पर्य 360° वृत्त को विभिन्न मदों के प्रतिशत के अनुपात में बाँटना: कोण = (% / 100) × 360° है।",
+      "explanationEn": "Correct: Pie / Circular Diagram means Splits 360° circle proportionally: Sector Angle = (Share ÷ Total) × 360°."
+    },
+    {
+      "id": 10,
+      "questionHi": "'आयतचित्र (Histogram)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Histogram'?",
+      "optionsHi": [
+        "आयतचित्र के शीर्ष मध्य-बिंदुओं को सीधी रेखा से मिलाने (या सीधे मध्य-बिंदु बनाम बारंबारता आलेखित करने) से प्राप्त बहुभुज",
+        "सतत वर्गों के लिए आपस में सटे हुए आयत जिनकी चौड़ाई वर्ग अंतराल व क्षेत्रफल बारंबारता के समानुपाती होता है; बहुलक निकालने में सहायक",
+        "'से-कम' (चढ़ता वक्र) और 'से-अधिक' (उतरता वक्र) संचयी आवृत्ति वक्र — इनका प्रतिच्छेद बिंदु X-अक्ष पर 'माध्यिका' देता है",
+        "सारणी संख्या, शीर्षक, शीर्ष-टिप्पणी, उप-शीर्षक (Column Caption), अनुशीर्षक (Row Stub), मुख्य कलेवर (Body), पाद-टिप्पणी व स्रोत"
+      ],
+      "optionsEn": [
+        "Closed polygon connecting mid-point tops of histogram bars (or plotted directly from mid-values)",
+        "Adjacent bars over continuous class intervals whose area equals frequency; locates Mode graphically",
+        "Smooth 'Less-than' (rising) & 'More-than' (falling) cumulative curves intersecting at the Median",
+        "Table No., Title, Headnote, Column Captions, Row Stubs, Body, Footnote and Source note"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: आयतचित्र (Histogram) का तात्पर्य सतत वर्गों के लिए आपस में सटे हुए आयत जिनकी चौड़ाई वर्ग अंतराल व क्षेत्रफल बारंबारता के समानुपाती होता है; बहुलक निकालने में सहायक है।",
+      "explanationEn": "Correct: Histogram means Adjacent bars over continuous class intervals whose area equals frequency; locates Mode graphically."
+    },
+    {
+      "id": 11,
+      "questionHi": "'बारंबारता बहुभुज' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Frequency Polygon'?",
+      "optionsHi": [
+        "'से-कम' (चढ़ता वक्र) और 'से-अधिक' (उतरता वक्र) संचयी आवृत्ति वक्र — इनका प्रतिच्छेद बिंदु X-अक्ष पर 'माध्यिका' देता है",
+        "सारणी संख्या, शीर्षक, शीर्ष-टिप्पणी, उप-शीर्षक (Column Caption), अनुशीर्षक (Row Stub), मुख्य कलेवर (Body), पाद-टिप्पणी व स्रोत",
+        "आयतचित्र के शीर्ष मध्य-बिंदुओं को सीधी रेखा से मिलाने (या सीधे मध्य-बिंदु बनाम बारंबारता आलेखित करने) से प्राप्त बहुभुज",
+        "सरल दंड, बहु-दंड (तुलना हेतु) व घटक/उप-विभाजित दंड आरेख (कुल के भीतर हिस्से दिखाने हेतु)"
+      ],
+      "optionsEn": [
+        "Smooth 'Less-than' (rising) & 'More-than' (falling) cumulative curves intersecting at the Median",
+        "Table No., Title, Headnote, Column Captions, Row Stubs, Body, Footnote and Source note",
+        "Closed polygon connecting mid-point tops of histogram bars (or plotted directly from mid-values)",
+        "Simple, Multiple (comparing two series) & Component/Sub-divided bar diagrams"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: बारंबारता बहुभुज का तात्पर्य आयतचित्र के शीर्ष मध्य-बिंदुओं को सीधी रेखा से मिलाने (या सीधे मध्य-बिंदु बनाम बारंबारता आलेखित करने) से प्राप्त बहुभुज है।",
+      "explanationEn": "Correct: Frequency Polygon means Closed polygon connecting mid-point tops of histogram bars (or plotted directly from mid-values)."
+    },
+    {
+      "id": 12,
+      "questionHi": "'आँकड़ों का प्रस्तुतीकरण' की मुख्य सारणी के अनुसार \"एक-विमीय (केवल ऊँचाई महत्वपूर्ण) — द्वि-विमीय (चौड़ाई व ऊँचाई दोनों से क्षेत्रफल)\" किससे जुड़ा है?",
+      "questionEn": "According to 'Presentation of Data' summary, which matches \"One-dimensional (height matters) — Two-dimensional (area = width × height)\"?",
+      "optionsHi": [
+        "विमा (Dimension)",
+        "रिक्त स्थान",
+        "चर का प्रकार",
+        "सांख्यिकीय उपयोग"
+      ],
+      "optionsEn": [
+        "Dimension",
+        "Spacing",
+        "Data Type",
+        "Analytical Use"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार विमा (Dimension) की विशेषता 'एक-विमीय (केवल ऊँचाई महत्वपूर्ण)' (द्वि-विमीय (चौड़ाई व ऊँचाई दोनों से क्षेत्रफल)) है।",
+      "explanationEn": "From the table, Dimension corresponds to 'One-dimensional (height matters)' (Two-dimensional (area = width × height))."
+    },
+    {
+      "id": 13,
+      "questionHi": "'आँकड़ों का प्रस्तुतीकरण' की मुख्य सारणी के अनुसार \"स्तंभों के बीच समान अंतर होता है — आयत आपस में बिल्कुल सटे होते हैं\" किससे जुड़ा है?",
+      "questionEn": "According to 'Presentation of Data' summary, which matches \"Equal gaps between bars — Adjacent bars touch without gaps\"?",
+      "optionsHi": [
+        "चर का प्रकार",
+        "रिक्त स्थान",
+        "सांख्यिकीय उपयोग",
+        "विमा (Dimension)"
+      ],
+      "optionsEn": [
+        "Data Type",
+        "Spacing",
+        "Analytical Use",
+        "Dimension"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार रिक्त स्थान की विशेषता 'स्तंभों के बीच समान अंतर होता है' (आयत आपस में बिल्कुल सटे होते हैं) है।",
+      "explanationEn": "From the table, Spacing corresponds to 'Equal gaps between bars' (Adjacent bars touch without gaps)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'आँकड़ों का प्रस्तुतीकरण' की मुख्य सारणी के अनुसार \"खंडित या गुणात्मक श्रेणियाँ — सतत मात्रात्मक वर्ग अंतराल\" किससे जुड़ा है?",
+      "questionEn": "According to 'Presentation of Data' summary, which matches \"Discrete or categorical items — Continuous grouped intervals\"?",
+      "optionsHi": [
+        "सांख्यिकीय उपयोग",
+        "विमा (Dimension)",
+        "चर का प्रकार",
+        "रिक्त स्थान"
+      ],
+      "optionsEn": [
+        "Analytical Use",
+        "Dimension",
+        "Data Type",
+        "Spacing"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार चर का प्रकार की विशेषता 'खंडित या गुणात्मक श्रेणियाँ' (सतत मात्रात्मक वर्ग अंतराल) है।",
+      "explanationEn": "From the table, Data Type corresponds to 'Discrete or categorical items' (Continuous grouped intervals)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'आँकड़ों का प्रस्तुतीकरण' की मुख्य सारणी के अनुसार \"दृश्य तुलना हेतु — ग्राफीय बहुलक (Mode) निकालने हेतु\" किससे जुड़ा है?",
+      "questionEn": "According to 'Presentation of Data' summary, which matches \"Quick visual comparison — Graphically estimates Mode\"?",
+      "optionsHi": [
+        "विमा (Dimension)",
+        "रिक्त स्थान",
+        "चर का प्रकार",
+        "सांख्यिकीय उपयोग"
+      ],
+      "optionsEn": [
+        "Dimension",
+        "Spacing",
+        "Data Type",
+        "Analytical Use"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार सांख्यिकीय उपयोग की विशेषता 'दृश्य तुलना हेतु' (ग्राफीय बहुलक (Mode) निकालने हेतु) है।",
+      "explanationEn": "From the table, Analytical Use corresponds to 'Quick visual comparison' (Graphically estimates Mode)."
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'altamash-learn-v1';
+const CACHE_NAME = 'altamash-learn-v2';
 const CORE_URLS = [
   './',
   './index.html',

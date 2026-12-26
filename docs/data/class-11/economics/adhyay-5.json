@@ -1,0 +1,596 @@
+{
+  "classNumber": 11,
+  "subjectKey": "economics",
+  "adhyayNumber": 5,
+  "labelHi": "अध्याय 5",
+  "labelEn": "Chapter 5",
+  "bookHi": "अर्थशास्त्र में सांख्यिकी",
+  "bookEn": "Statistics for Economics",
+  "sectionHi": "अध्याय 5",
+  "sectionEn": "Chapter 5",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "केंद्रीय प्रवृत्ति की माप",
+  "titleEn": "Measures of Central Tendency",
+  "subtitleHi": "समानांतर माध्य, भारित माध्य, माध्यिका, चतुर्थक (Q1, Q3) व बहुलक",
+  "subtitleEn": "Arithmetic mean, weighted mean, median, quartiles & mode",
+  "summaryHi": "केंद्रीय प्रवृत्ति के माप (औसत) संपूर्ण श्रेणी का प्रतिनिधित्व करने वाला एकल मान देते हैं। अर्थशास्त्र में समानांतर माध्य (Mean), माध्यिका (Median), चतुर्थक और बहुलक (Mode) प्रमुख माप हैं।",
+  "summaryEn": "Measures of central tendency condense an entire distribution into a single representative figure: Arithmetic Mean, Weighted Mean, Median, Quartiles and Mode.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "समानांतर माध्य (Arithmetic Mean)",
+      "termEn": "Arithmetic Mean",
+      "meaningHi": "प्रत्यक्ष (Σfx/N), कल्पित माध्य (A + Σfd/N) व पग-विचलन (A + [Σfd'/N] × c) विधियाँ; माध्य से विचलनों का योग शून्य होता है",
+      "meaningEn": "Direct (Σfx/N), Assumed Mean & Step-Deviation methods; sum of deviations from mean is always zero"
+    },
+    {
+      "termHi": "भारित माध्य (Weighted Mean)",
+      "termEn": "Weighted Mean (x̄w)",
+      "meaningHi": "सूत्र: Σwx / Σw — जब वस्तुओं का सापेक्ष महत्व (Weight) अलग-अलग हो (जैसे मूल्य सूचकांक व GPA)",
+      "meaningEn": "Formula: Σwx / Σw — assigns differing importance weights (used in price indices and GPA)"
+    },
+    {
+      "termHi": "माध्यिका (Median)",
+      "termEn": "Median (M)",
+      "meaningHi": "क्रमबद्ध श्रेणी का ठीक मध्य मान; व्यक्तिगत/खंडित में (N+1)/2 वाँ पद; सतत में l + [(N/2 - cf)/f] × i",
+      "meaningEn": "Middle item of ordered data; unaffected by extreme values; divides distribution 50–50"
+    },
+    {
+      "termHi": "चतुर्थक (Quartiles Q1, Q3)",
+      "termEn": "Quartiles (Q1 & Q3)",
+      "meaningHi": "श्रेणी को 4 बराबर भागों में बाँटते हैं: Q₁ = (N/4) के संगत मान (25%), Q₃ = (3N/4) के संगत मान (75%)",
+      "meaningEn": "Divide sorted series into four quarters: Q₁ marks 25th percentile, Q₂ = Median, Q₃ marks 75th percentile"
+    },
+    {
+      "termHi": "बहुलक (Mode)",
+      "termEn": "Mode (Z)",
+      "meaningHi": "सर्वाधिक आवृत्ति वाला मान; समूहीकरण विधि व सतत सूत्र: l + [(f₁ - f₀)/(2f₁ - f₀ - f₂)] × i",
+      "meaningEn": "Most frequent observation; located via inspection, grouping table or grouped formula"
+    },
+    {
+      "termHi": "अनुभवजन्य संबंध",
+      "termEn": "Empirical Relationship",
+      "meaningHi": "मध्यम विषम वितरण में: बहुलक (Mode) = 3 माध्यिका (Median) - 2 माध्य (Mean)",
+      "meaningEn": "For moderately asymmetrical distributions: Mode = 3 Median - 2 Mean"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "केंद्रीय प्रवृत्ति के माप (औसत) संपूर्ण श्रेणी का प्रतिनिधित्व करने वाला एकल मान देते हैं। अर्थशास्त्र में समानांतर माध्य (Mean), माध्यिका (Median), चतुर्थक और बहुलक (Mode) प्रमुख माप हैं।",
+        "पुस्तक संदर्भ: 'अर्थशास्त्र में सांख्यिकी' (अध्याय 5) के अंतर्गत 'केंद्रीय प्रवृत्ति की माप' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: समानांतर माध्य (Arithmetic Mean) — प्रत्यक्ष (Σfx/N), कल्पित माध्य (A + Σfd/N) व पग-विचलन (A + [Σfd'/N] × c) विधियाँ; माध्य से विचलनों का योग शून्य होता है।",
+        "पूरक सिद्धांत: भारित माध्य (Weighted Mean) — सूत्र: Σwx / Σw — जब वस्तुओं का सापेक्ष महत्व (Weight) अलग-अलग हो (जैसे मूल्य सूचकांक व GPA)।"
+      ],
+      "pointsEn": [
+        "Measures of central tendency condense an entire distribution into a single representative figure: Arithmetic Mean, Weighted Mean, Median, Quartiles and Mode.",
+        "Textbook context: Within 'Statistics for Economics' (Chapter 5), 'Measures of Central Tendency' builds foundational mastery.",
+        "Core concept: Arithmetic Mean — Direct (Σfx/N), Assumed Mean & Step-Deviation methods; sum of deviations from mean is always zero.",
+        "Supporting idea: Weighted Mean (x̄w) — Formula: Σwx / Σw — assigns differing importance weights (used in price indices and GPA)."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "समानांतर माध्य के 2 बीजगणितीय गुण: (1) Σ(X - x̄) = 0 सदैव, तथा (2) Σ(X - x̄)² न्यूनतम होता है।",
+        "संयुक्त माध्य सूत्र: x̄₁₂ = (N₁x̄₁ + N₂x̄₂) / (N₁ + N₂)।",
+        "माध्यिका व चतुर्थक 'स्थितीय औसत' (Positional Averages) हैं — खुले सिरे वाले वर्गों में भी आसानी से निकल आते हैं।",
+        "जूता/कपड़ा आकार या सर्वाधिक लोकप्रिय उत्पाद तय करने में बहुलक सबसे उपयोगी औसत है।"
+      ],
+      "pointsEn": [
+        "Two mathematical properties of Mean: Σ(X - x̄) = 0 always, and Σ(X - x̄)² is minimum.",
+        "Combined Mean: x̄₁₂ = (N₁x̄₁ + N₂x̄₂) ÷ (N₁ + N₂).",
+        "Median and Quartiles are positional averages computable even with open-ended class intervals.",
+        "Mode is ideal for retail sizing (shoes, shirts) and identifying typical consumer choices."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "भारत में प्रति व्यक्ति आय या औसत मानसून वर्षा निकालने में समानांतर माध्य का प्रयोग होता है, पर भारी आय असमानता होने पर माध्यिका वास्तविक चित्र दिखाती है।",
+        "कौशल वेतन या उपभोक्ता मूल्य सूचकांक (CPI) में भारित माध्य आवश्यक होता है।",
+        "माध्य चरम बड़े या छोटे मूल्यों से सर्वाधिक प्रभावित होता है, जबकि बहुलक व माध्यिका अप्रभावित रहते हैं।",
+        "माध्यिका तोरण (Ogive) से व बहुलक आयतचित्र (Histogram) से ग्राफीय रूप में ज्ञात किया जा सकता है।",
+        "सारणी त्वरित बिंदु: समानांतर माध्य — A + (Σfd'/N) × c (सभी मानों पर आधारित; पर चरम मूल्यों से प्रभावित); माध्यिका (M) — l + [(N/2 - cf)/f] × i (मध्य पद; खुले वर्ग व विषम आय में श्रेष्ठ); चतुर्थक (Q₁ / Q₃) — l + [(kN/4 - cf)/f] × i (25% व 75% सीमा निर्धारण (असमानता/IQR)); बहुलक (Z) — l + [(f₁-f₀)/(2f₁-f₀-f₂)]×i (सर्वाधिक आवृत्ति; फैशन, आकार व खुदरा माँग)।"
+      ],
+      "pointsEn": [
+        "Mean serves macro averages (rainfall, GDP per capita), whereas Median portrays skewed incomes honestly.",
+        "Weighted Mean drives cost-of-living indices (CPI) where food and rent carry distinct household weights.",
+        "Mean is pulled by outliers; Median and Mode stay robust against extreme high/low scores.",
+        "Mean cannot be found graphically, unlike Median (Ogives) and Mode (Histogram).",
+        "Quick table highlight: Arithmetic Mean — A + (Σfd'/N) × c (Uses all values; sensitive to extreme outliers); Median (M) — l + [(N/2 - cf)/f] × i (Positional centre; best for skewed income & open classes); Quartiles (Q₁/Q₃) — l + [(kN/4 - cf)/f] × i (Marks 25% & 75% cutoffs); Mode (Z) — l + [(f₁-f₀)/(2f₁-f₀-f₂)]×i (Peak frequency; best for garment sizes & typical demand)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "समानांतर माध्य (Arithmetic Mean) — प्रत्यक्ष (Σfx/N), कल्पित माध्य (A + Σfd/N) व पग-विचलन (A + [Σfd'/N] × c) विधियाँ; माध्य से विचलनों का योग शून्य होता है।",
+        "भारित माध्य (Weighted Mean) — सूत्र: Σwx / Σw — जब वस्तुओं का सापेक्ष महत्व (Weight) अलग-अलग हो (जैसे मूल्य सूचकांक व GPA)।",
+        "माध्यिका (Median) — क्रमबद्ध श्रेणी का ठीक मध्य मान; व्यक्तिगत/खंडित में (N+1)/2 वाँ पद; सतत में l + [(N/2 - cf)/f] × i।",
+        "चतुर्थक (Quartiles Q1, Q3) — श्रेणी को 4 बराबर भागों में बाँटते हैं: Q₁ = (N/4) के संगत मान (25%), Q₃ = (3N/4) के संगत मान (75%)।",
+        "बहुलक (Mode) — सर्वाधिक आवृत्ति वाला मान; समूहीकरण विधि व सतत सूत्र: l + [(f₁ - f₀)/(2f₁ - f₀ - f₂)] × i।",
+        "अनुभवजन्य संबंध — मध्यम विषम वितरण में: बहुलक (Mode) = 3 माध्यिका (Median) - 2 माध्य (Mean)।"
+      ],
+      "pointsEn": [
+        "Arithmetic Mean — Direct (Σfx/N), Assumed Mean & Step-Deviation methods; sum of deviations from mean is always zero.",
+        "Weighted Mean (x̄w) — Formula: Σwx / Σw — assigns differing importance weights (used in price indices and GPA).",
+        "Median (M) — Middle item of ordered data; unaffected by extreme values; divides distribution 50–50.",
+        "Quartiles (Q1 & Q3) — Divide sorted series into four quarters: Q₁ marks 25th percentile, Q₂ = Median, Q₃ marks 75th percentile.",
+        "Mode (Z) — Most frequent observation; located via inspection, grouping table or grouped formula.",
+        "Empirical Relationship — For moderately asymmetrical distributions: Mode = 3 Median - 2 Mean."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "गणना अभ्यास 1: पग-विचलन (Step-Deviation) विधि से सतत श्रेणी का समानांतर माध्य हल करें।",
+        "गणना अभ्यास 2: एक ही सारणी से माध्यिका (M), प्रथम चतुर्थक (Q₁) व तृतीय चतुर्थक (Q₃) निकालें।",
+        "सत्यापन: यदि माध्य = 25 और माध्यिका = 27 हो, तो सूत्र से बहुलक = 3(27) - 2(25) = 31 निकालें।",
+        "परीक्षा टिप: गणितीय माध्य (Mean) व स्थितीय माध्य (Median, Mode) का अंतर व प्रत्येक के 2 गुण-दोष याद रखें।"
+      ],
+      "pointsEn": [
+        "Numerical drill 1: Compute Arithmetic Mean using Step-Deviation method for grouped data.",
+        "Numerical drill 2: Calculate Median, Q₁ and Q₃ from a continuous distribution.",
+        "Verify: Given Mean = 25 and Median = 27, Mode = 3(27) - 2(25) = 31.",
+        "Exam tip: Remember two algebraic properties of Mean and when Median beats Mean."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "माध्य, माध्यिका एवं बहुलक तुलना",
+      "titleEn": "Mean, Median & Mode Quick Comparison",
+      "headersHi": [
+        "औसत",
+        "सतत श्रेणी सूत्र",
+        "मुख्य विशेषता / उपयोग"
+      ],
+      "headersEn": [
+        "Average",
+        "Grouped Formula",
+        "Key Property / Best Use"
+      ],
+      "rowsHi": [
+        [
+          "समानांतर माध्य",
+          "A + (Σfd'/N) × c",
+          "सभी मानों पर आधारित; पर चरम मूल्यों से प्रभावित"
+        ],
+        [
+          "माध्यिका (M)",
+          "l + [(N/2 - cf)/f] × i",
+          "मध्य पद; खुले वर्ग व विषम आय में श्रेष्ठ"
+        ],
+        [
+          "चतुर्थक (Q₁ / Q₃)",
+          "l + [(kN/4 - cf)/f] × i",
+          "25% व 75% सीमा निर्धारण (असमानता/IQR)"
+        ],
+        [
+          "बहुलक (Z)",
+          "l + [(f₁-f₀)/(2f₁-f₀-f₂)]×i",
+          "सर्वाधिक आवृत्ति; फैशन, आकार व खुदरा माँग"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Arithmetic Mean",
+          "A + (Σfd'/N) × c",
+          "Uses all values; sensitive to extreme outliers"
+        ],
+        [
+          "Median (M)",
+          "l + [(N/2 - cf)/f] × i",
+          "Positional centre; best for skewed income & open classes"
+        ],
+        [
+          "Quartiles (Q₁/Q₃)",
+          "l + [(kN/4 - cf)/f] × i",
+          "Marks 25% & 75% cutoffs"
+        ],
+        [
+          "Mode (Z)",
+          "l + [(f₁-f₀)/(2f₁-f₀-f₂)]×i",
+          "Peak frequency; best for garment sizes & typical demand"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'केंद्रीय प्रवृत्ति की माप' अध्याय के संदर्भ में 'समानांतर माध्य (Arithmetic Mean)' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Arithmetic Mean' in the context of 'Measures of Central Tendency'.",
+      "answerHi": "समानांतर माध्य (Arithmetic Mean): प्रत्यक्ष (Σfx/N), कल्पित माध्य (A + Σfd/N) व पग-विचलन (A + [Σfd'/N] × c) विधियाँ; माध्य से विचलनों का योग शून्य होता है।",
+      "answerEn": "Arithmetic Mean: Direct (Σfx/N), Assumed Mean & Step-Deviation methods; sum of deviations from mean is always zero."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'भारित माध्य (Weighted Mean)' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Weighted Mean (x̄w)'?",
+      "answerHi": "भारित माध्य (Weighted Mean): सूत्र: Σwx / Σw — जब वस्तुओं का सापेक्ष महत्व (Weight) अलग-अलग हो (जैसे मूल्य सूचकांक व GPA)।",
+      "answerEn": "Weighted Mean (x̄w): Formula: Σwx / Σw — assigns differing importance weights (used in price indices and GPA)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'केंद्रीय प्रवृत्ति की माप' में 'माध्यिका (Median)' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Median (M)' in 'Measures of Central Tendency' in one sentence.",
+      "answerHi": "माध्यिका (Median) का अर्थ क्रमबद्ध श्रेणी का ठीक मध्य मान; व्यक्तिगत/खंडित में (N+1)/2 वाँ पद; सतत में l + [(N/2 - cf)/f] × i है।",
+      "answerEn": "Median (M) refers to Middle item of ordered data; unaffected by extreme values; divides distribution 50–50."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'चतुर्थक (Quartiles Q1, Q3)' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Quartiles (Q1 & Q3)' used?",
+      "answerHi": "चतुर्थक (Quartiles Q1, Q3): श्रेणी को 4 बराबर भागों में बाँटते हैं: Q₁ = (N/4) के संगत मान (25%), Q₃ = (3N/4) के संगत मान (75%)।",
+      "answerEn": "Quartiles (Q1 & Q3): Divide sorted series into four quarters: Q₁ marks 25th percentile, Q₂ = Median, Q₃ marks 75th percentile."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'केंद्रीय प्रवृत्ति की माप' में 'समानांतर माध्य (Arithmetic Mean)' और 'भारित माध्य (Weighted Mean)' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Arithmetic Mean' and 'Weighted Mean (x̄w)' in 'Measures of Central Tendency'.",
+      "answerHi": "(1) समानांतर माध्य (Arithmetic Mean): प्रत्यक्ष (Σfx/N), कल्पित माध्य (A + Σfd/N) व पग-विचलन (A + [Σfd'/N] × c) विधियाँ; माध्य से विचलनों का योग शून्य होता है। (2) भारित माध्य (Weighted Mean): सूत्र: Σwx / Σw — जब वस्तुओं का सापेक्ष महत्व (Weight) अलग-अलग हो (जैसे मूल्य सूचकांक व GPA)। (3) समानांतर माध्य के 2 बीजगणितीय गुण: (1) Σ(X - x̄) = 0 सदैव, तथा (2) Σ(X - x̄)² न्यूनतम होता है।",
+      "answerEn": "(1) Arithmetic Mean: Direct (Σfx/N), Assumed Mean & Step-Deviation methods; sum of deviations from mean is always zero. (2) Weighted Mean (x̄w): Formula: Σwx / Σw — assigns differing importance weights (used in price indices and GPA). (3) Two mathematical properties of Mean: Σ(X - x̄) = 0 always, and Σ(X - x̄)² is minimum."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'माध्यिका (Median)' तथा 'बहुलक (Mode)' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Median (M)' and 'Mode (Z)'.",
+      "answerHi": "(1) माध्यिका (Median): क्रमबद्ध श्रेणी का ठीक मध्य मान; व्यक्तिगत/खंडित में (N+1)/2 वाँ पद; सतत में l + [(N/2 - cf)/f] × i। (2) बहुलक (Mode): सर्वाधिक आवृत्ति वाला मान; समूहीकरण विधि व सतत सूत्र: l + [(f₁ - f₀)/(2f₁ - f₀ - f₂)] × i। (3) व्यावहारिक पक्ष: भारत में प्रति व्यक्ति आय या औसत मानसून वर्षा निकालने में समानांतर माध्य का प्रयोग होता है, पर भारी आय असमानता होने पर माध्यिका वास्तविक चित्र दिखाती है।",
+      "answerEn": "(1) Median (M): Middle item of ordered data; unaffected by extreme values; divides distribution 50–50. (2) Mode (Z): Most frequent observation; located via inspection, grouping table or grouped formula. (3) Practical relevance: Mean serves macro averages (rainfall, GDP per capita), whereas Median portrays skewed incomes honestly."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'केंद्रीय प्रवृत्ति की माप' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Measures of Central Tendency' in three points.",
+      "answerHi": "(1) भारत में प्रति व्यक्ति आय या औसत मानसून वर्षा निकालने में समानांतर माध्य का प्रयोग होता है, पर भारी आय असमानता होने पर माध्यिका वास्तविक चित्र दिखाती है। (2) कौशल वेतन या उपभोक्ता मूल्य सूचकांक (CPI) में भारित माध्य आवश्यक होता है। (3) माध्य चरम बड़े या छोटे मूल्यों से सर्वाधिक प्रभावित होता है, जबकि बहुलक व माध्यिका अप्रभावित रहते हैं।",
+      "answerEn": "(1) Mean serves macro averages (rainfall, GDP per capita), whereas Median portrays skewed incomes honestly. (2) Weighted Mean drives cost-of-living indices (CPI) where food and rent carry distinct household weights. (3) Mean is pulled by outliers; Median and Mode stay robust against extreme high/low scores."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'केंद्रीय प्रवृत्ति की माप' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Measures of Central Tendency'.",
+      "answerHi": "(1) गणना अभ्यास 1: पग-विचलन (Step-Deviation) विधि से सतत श्रेणी का समानांतर माध्य हल करें। (2) गणना अभ्यास 2: एक ही सारणी से माध्यिका (M), प्रथम चतुर्थक (Q₁) व तृतीय चतुर्थक (Q₃) निकालें। (3) सत्यापन: यदि माध्य = 25 और माध्यिका = 27 हो, तो सूत्र से बहुलक = 3(27) - 2(25) = 31 निकालें।",
+      "answerEn": "(1) Numerical drill 1: Compute Arithmetic Mean using Step-Deviation method for grouped data. (2) Numerical drill 2: Calculate Median, Q₁ and Q₃ from a continuous distribution. (3) Verify: Given Mean = 25 and Median = 27, Mode = 3(27) - 2(25) = 31."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'केंद्रीय प्रवृत्ति की माप' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Measures of Central Tendency'.",
+      "answerHi": "केंद्रीय प्रवृत्ति के माप (औसत) संपूर्ण श्रेणी का प्रतिनिधित्व करने वाला एकल मान देते हैं। अर्थशास्त्र में समानांतर माध्य (Mean), माध्यिका (Median), चतुर्थक और बहुलक (Mode) प्रमुख माप हैं। मुख्य घटक: (1) समानांतर माध्य के 2 बीजगणितीय गुण: (1) Σ(X - x̄) = 0 सदैव, तथा (2) Σ(X - x̄)² न्यूनतम होता है। (2) संयुक्त माध्य सूत्र: x̄₁₂ = (N₁x̄₁ + N₂x̄₂) / (N₁ + N₂)। (3) माध्यिका व चतुर्थक 'स्थितीय औसत' (Positional Averages) हैं — खुले सिरे वाले वर्गों में भी आसानी से निकल आते हैं। (4) जूता/कपड़ा आकार या सर्वाधिक लोकप्रिय उत्पाद तय करने में बहुलक सबसे उपयोगी औसत है। तुलनात्मक सारणी के अनुसार: समानांतर माध्य — A + (Σfd'/N) × c (सभी मानों पर आधारित; पर चरम मूल्यों से प्रभावित); माध्यिका (M) — l + [(N/2 - cf)/f] × i (मध्य पद; खुले वर्ग व विषम आय में श्रेष्ठ); चतुर्थक (Q₁ / Q₃) — l + [(kN/4 - cf)/f] × i (25% व 75% सीमा निर्धारण (असमानता/IQR)); बहुलक (Z) — l + [(f₁-f₀)/(2f₁-f₀-f₂)]×i (सर्वाधिक आवृत्ति; फैशन, आकार व खुदरा माँग)।",
+      "answerEn": "Measures of central tendency condense an entire distribution into a single representative figure: Arithmetic Mean, Weighted Mean, Median, Quartiles and Mode. Core components: (1) Two mathematical properties of Mean: Σ(X - x̄) = 0 always, and Σ(X - x̄)² is minimum. (2) Combined Mean: x̄₁₂ = (N₁x̄₁ + N₂x̄₂) ÷ (N₁ + N₂). (3) Median and Quartiles are positional averages computable even with open-ended class intervals. (4) Mode is ideal for retail sizing (shoes, shirts) and identifying typical consumer choices. Key comparison: Arithmetic Mean — A + (Σfd'/N) × c (Uses all values; sensitive to extreme outliers); Median (M) — l + [(N/2 - cf)/f] × i (Positional centre; best for skewed income & open classes); Quartiles (Q₁/Q₃) — l + [(kN/4 - cf)/f] × i (Marks 25% & 75% cutoffs); Mode (Z) — l + [(f₁-f₀)/(2f₁-f₀-f₂)]×i (Peak frequency; best for garment sizes & typical demand)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'केंद्रीय प्रवृत्ति की माप' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Measures of Central Tendency' with examples.",
+      "answerHi": "तुलनात्मक विवरण (माध्य, माध्यिका एवं बहुलक तुलना): समानांतर माध्य — A + (Σfd'/N) × c (सभी मानों पर आधारित; पर चरम मूल्यों से प्रभावित); माध्यिका (M) — l + [(N/2 - cf)/f] × i (मध्य पद; खुले वर्ग व विषम आय में श्रेष्ठ); चतुर्थक (Q₁ / Q₃) — l + [(kN/4 - cf)/f] × i (25% व 75% सीमा निर्धारण (असमानता/IQR)); बहुलक (Z) — l + [(f₁-f₀)/(2f₁-f₀-f₂)]×i (सर्वाधिक आवृत्ति; फैशन, आकार व खुदरा माँग)। इसके अतिरिक्त चतुर्थक (Quartiles Q1, Q3) (श्रेणी को 4 बराबर भागों में बाँटते हैं: Q₁ = (N/4) के संगत मान (25%), Q₃ = (3N/4) के संगत मान (75%)) तथा अनुभवजन्य संबंध (मध्यम विषम वितरण में: बहुलक (Mode) = 3 माध्यिका (Median) - 2 माध्य (Mean)) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Mean, Median & Mode Quick Comparison): Arithmetic Mean — A + (Σfd'/N) × c (Uses all values; sensitive to extreme outliers); Median (M) — l + [(N/2 - cf)/f] × i (Positional centre; best for skewed income & open classes); Quartiles (Q₁/Q₃) — l + [(kN/4 - cf)/f] × i (Marks 25% & 75% cutoffs); Mode (Z) — l + [(f₁-f₀)/(2f₁-f₀-f₂)]×i (Peak frequency; best for garment sizes & typical demand). Furthermore, Quartiles (Q1 & Q3) (Divide sorted series into four quarters: Q₁ marks 25th percentile, Q₂ = Median, Q₃ marks 75th percentile) and Empirical Relationship (For moderately asymmetrical distributions: Mode = 3 Median - 2 Mean) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'केंद्रीय प्रवृत्ति की माप' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Measures of Central Tendency' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) भारत में प्रति व्यक्ति आय या औसत मानसून वर्षा निकालने में समानांतर माध्य का प्रयोग होता है, पर भारी आय असमानता होने पर माध्यिका वास्तविक चित्र दिखाती है। (2) कौशल वेतन या उपभोक्ता मूल्य सूचकांक (CPI) में भारित माध्य आवश्यक होता है। (3) माध्य चरम बड़े या छोटे मूल्यों से सर्वाधिक प्रभावित होता है, जबकि बहुलक व माध्यिका अप्रभावित रहते हैं। (4) बहुलक (Mode): सर्वाधिक आवृत्ति वाला मान; समूहीकरण विधि व सतत सूत्र: l + [(f₁ - f₀)/(2f₁ - f₀ - f₂)] × i। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Mean serves macro averages (rainfall, GDP per capita), whereas Median portrays skewed incomes honestly. (2) Weighted Mean drives cost-of-living indices (CPI) where food and rent carry distinct household weights. (3) Mean is pulled by outliers; Median and Mode stay robust against extreme high/low scores. (4) Mode (Z): Most frequent observation; located via inspection, grouping table or grouped formula. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'केंद्रीय प्रवृत्ति की माप' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Measures of Central Tendency'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) गणना अभ्यास 1: पग-विचलन (Step-Deviation) विधि से सतत श्रेणी का समानांतर माध्य हल करें। (2) गणना अभ्यास 2: एक ही सारणी से माध्यिका (M), प्रथम चतुर्थक (Q₁) व तृतीय चतुर्थक (Q₃) निकालें। (3) सत्यापन: यदि माध्य = 25 और माध्यिका = 27 हो, तो सूत्र से बहुलक = 3(27) - 2(25) = 31 निकालें। (4) परीक्षा टिप: गणितीय माध्य (Mean) व स्थितीय माध्य (Median, Mode) का अंतर व प्रत्येक के 2 गुण-दोष याद रखें। मौखिकी हेतु सभी मुख्य शब्द (समानांतर माध्य (Arithmetic Mean), भारित माध्य (Weighted Mean), माध्यिका (Median)) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Numerical drill 1: Compute Arithmetic Mean using Step-Deviation method for grouped data. (2) Numerical drill 2: Calculate Median, Q₁ and Q₃ from a continuous distribution. (3) Verify: Given Mean = 25 and Median = 27, Mode = 3(27) - 2(25) = 31. (4) Exam tip: Remember two algebraic properties of Mean and when Median beats Mean. Keep core terms (Arithmetic Mean, Weighted Mean (x̄w), Median (M)) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'केंद्रीय प्रवृत्ति की माप' के अंतर्गत किसका अर्थ \"प्रत्यक्ष (Σfx/N), कल्पित माध्य (A + Σfd/N) व पग-विचलन (A + [Σfd'/N] × c) विधियाँ; माध्य से विचलनों का योग शून्य होता है\" है?",
+      "questionEn": "Under 'Measures of Central Tendency', which concept means \"Direct (Σfx/N), Assumed Mean & Step-Deviation methods; sum of deviations from mean is always zero\"?",
+      "optionsHi": [
+        "भारित माध्य (Weighted Mean)",
+        "समानांतर माध्य (Arithmetic Mean)",
+        "माध्यिका (Median)",
+        "चतुर्थक (Quartiles Q1, Q3)"
+      ],
+      "optionsEn": [
+        "Weighted Mean (x̄w)",
+        "Arithmetic Mean",
+        "Median (M)",
+        "Quartiles (Q1 & Q3)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "समानांतर माध्य (Arithmetic Mean): प्रत्यक्ष (Σfx/N), कल्पित माध्य (A + Σfd/N) व पग-विचलन (A + [Σfd'/N] × c) विधियाँ; माध्य से विचलनों का योग शून्य होता है।",
+      "explanationEn": "Arithmetic Mean: Direct (Σfx/N), Assumed Mean & Step-Deviation methods; sum of deviations from mean is always zero."
+    },
+    {
+      "id": 2,
+      "questionHi": "'केंद्रीय प्रवृत्ति की माप' के अंतर्गत किसका अर्थ \"सूत्र: Σwx / Σw — जब वस्तुओं का सापेक्ष महत्व (Weight) अलग-अलग हो (जैसे मूल्य सूचकांक व GPA)\" है?",
+      "questionEn": "Under 'Measures of Central Tendency', which concept means \"Formula: Σwx / Σw — assigns differing importance weights (used in price indices and GPA)\"?",
+      "optionsHi": [
+        "माध्यिका (Median)",
+        "चतुर्थक (Quartiles Q1, Q3)",
+        "भारित माध्य (Weighted Mean)",
+        "बहुलक (Mode)"
+      ],
+      "optionsEn": [
+        "Median (M)",
+        "Quartiles (Q1 & Q3)",
+        "Weighted Mean (x̄w)",
+        "Mode (Z)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "भारित माध्य (Weighted Mean): सूत्र: Σwx / Σw — जब वस्तुओं का सापेक्ष महत्व (Weight) अलग-अलग हो (जैसे मूल्य सूचकांक व GPA)।",
+      "explanationEn": "Weighted Mean (x̄w): Formula: Σwx / Σw — assigns differing importance weights (used in price indices and GPA)."
+    },
+    {
+      "id": 3,
+      "questionHi": "'केंद्रीय प्रवृत्ति की माप' के अंतर्गत किसका अर्थ \"क्रमबद्ध श्रेणी का ठीक मध्य मान; व्यक्तिगत/खंडित में (N+1)/2 वाँ पद; सतत में l + [(N/2 - cf)/f] × i\" है?",
+      "questionEn": "Under 'Measures of Central Tendency', which concept means \"Middle item of ordered data; unaffected by extreme values; divides distribution 50–50\"?",
+      "optionsHi": [
+        "चतुर्थक (Quartiles Q1, Q3)",
+        "बहुलक (Mode)",
+        "अनुभवजन्य संबंध",
+        "माध्यिका (Median)"
+      ],
+      "optionsEn": [
+        "Quartiles (Q1 & Q3)",
+        "Mode (Z)",
+        "Empirical Relationship",
+        "Median (M)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "माध्यिका (Median): क्रमबद्ध श्रेणी का ठीक मध्य मान; व्यक्तिगत/खंडित में (N+1)/2 वाँ पद; सतत में l + [(N/2 - cf)/f] × i।",
+      "explanationEn": "Median (M): Middle item of ordered data; unaffected by extreme values; divides distribution 50–50."
+    },
+    {
+      "id": 4,
+      "questionHi": "'केंद्रीय प्रवृत्ति की माप' के अंतर्गत किसका अर्थ \"श्रेणी को 4 बराबर भागों में बाँटते हैं: Q₁ = (N/4) के संगत मान (25%), Q₃ = (3N/4) के संगत मान (75%)\" है?",
+      "questionEn": "Under 'Measures of Central Tendency', which concept means \"Divide sorted series into four quarters: Q₁ marks 25th percentile, Q₂ = Median, Q₃ marks 75th percentile\"?",
+      "optionsHi": [
+        "चतुर्थक (Quartiles Q1, Q3)",
+        "बहुलक (Mode)",
+        "अनुभवजन्य संबंध",
+        "समानांतर माध्य (Arithmetic Mean)"
+      ],
+      "optionsEn": [
+        "Quartiles (Q1 & Q3)",
+        "Mode (Z)",
+        "Empirical Relationship",
+        "Arithmetic Mean"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "चतुर्थक (Quartiles Q1, Q3): श्रेणी को 4 बराबर भागों में बाँटते हैं: Q₁ = (N/4) के संगत मान (25%), Q₃ = (3N/4) के संगत मान (75%)।",
+      "explanationEn": "Quartiles (Q1 & Q3): Divide sorted series into four quarters: Q₁ marks 25th percentile, Q₂ = Median, Q₃ marks 75th percentile."
+    },
+    {
+      "id": 5,
+      "questionHi": "'केंद्रीय प्रवृत्ति की माप' के अंतर्गत किसका अर्थ \"सर्वाधिक आवृत्ति वाला मान; समूहीकरण विधि व सतत सूत्र: l + [(f₁ - f₀)/(2f₁ - f₀ - f₂)] × i\" है?",
+      "questionEn": "Under 'Measures of Central Tendency', which concept means \"Most frequent observation; located via inspection, grouping table or grouped formula\"?",
+      "optionsHi": [
+        "अनुभवजन्य संबंध",
+        "बहुलक (Mode)",
+        "समानांतर माध्य (Arithmetic Mean)",
+        "भारित माध्य (Weighted Mean)"
+      ],
+      "optionsEn": [
+        "Empirical Relationship",
+        "Mode (Z)",
+        "Arithmetic Mean",
+        "Weighted Mean (x̄w)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "बहुलक (Mode): सर्वाधिक आवृत्ति वाला मान; समूहीकरण विधि व सतत सूत्र: l + [(f₁ - f₀)/(2f₁ - f₀ - f₂)] × i।",
+      "explanationEn": "Mode (Z): Most frequent observation; located via inspection, grouping table or grouped formula."
+    },
+    {
+      "id": 6,
+      "questionHi": "'केंद्रीय प्रवृत्ति की माप' के अंतर्गत किसका अर्थ \"मध्यम विषम वितरण में: बहुलक (Mode) = 3 माध्यिका (Median) - 2 माध्य (Mean)\" है?",
+      "questionEn": "Under 'Measures of Central Tendency', which concept means \"For moderately asymmetrical distributions: Mode = 3 Median - 2 Mean\"?",
+      "optionsHi": [
+        "समानांतर माध्य (Arithmetic Mean)",
+        "भारित माध्य (Weighted Mean)",
+        "अनुभवजन्य संबंध",
+        "माध्यिका (Median)"
+      ],
+      "optionsEn": [
+        "Arithmetic Mean",
+        "Weighted Mean (x̄w)",
+        "Empirical Relationship",
+        "Median (M)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "अनुभवजन्य संबंध: मध्यम विषम वितरण में: बहुलक (Mode) = 3 माध्यिका (Median) - 2 माध्य (Mean)।",
+      "explanationEn": "Empirical Relationship: For moderately asymmetrical distributions: Mode = 3 Median - 2 Mean."
+    },
+    {
+      "id": 7,
+      "questionHi": "'समानांतर माध्य (Arithmetic Mean)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Arithmetic Mean'?",
+      "optionsHi": [
+        "सूत्र: Σwx / Σw — जब वस्तुओं का सापेक्ष महत्व (Weight) अलग-अलग हो (जैसे मूल्य सूचकांक व GPA)",
+        "क्रमबद्ध श्रेणी का ठीक मध्य मान; व्यक्तिगत/खंडित में (N+1)/2 वाँ पद; सतत में l + [(N/2 - cf)/f] × i",
+        "श्रेणी को 4 बराबर भागों में बाँटते हैं: Q₁ = (N/4) के संगत मान (25%), Q₃ = (3N/4) के संगत मान (75%)",
+        "प्रत्यक्ष (Σfx/N), कल्पित माध्य (A + Σfd/N) व पग-विचलन (A + [Σfd'/N] × c) विधियाँ; माध्य से विचलनों का योग शून्य होता है"
+      ],
+      "optionsEn": [
+        "Formula: Σwx / Σw — assigns differing importance weights (used in price indices and GPA)",
+        "Middle item of ordered data; unaffected by extreme values; divides distribution 50–50",
+        "Divide sorted series into four quarters: Q₁ marks 25th percentile, Q₂ = Median, Q₃ marks 75th percentile",
+        "Direct (Σfx/N), Assumed Mean & Step-Deviation methods; sum of deviations from mean is always zero"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: समानांतर माध्य (Arithmetic Mean) का तात्पर्य प्रत्यक्ष (Σfx/N), कल्पित माध्य (A + Σfd/N) व पग-विचलन (A + [Σfd'/N] × c) विधियाँ; माध्य से विचलनों का योग शून्य होता है है।",
+      "explanationEn": "Correct: Arithmetic Mean means Direct (Σfx/N), Assumed Mean & Step-Deviation methods; sum of deviations from mean is always zero."
+    },
+    {
+      "id": 8,
+      "questionHi": "'भारित माध्य (Weighted Mean)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Weighted Mean (x̄w)'?",
+      "optionsHi": [
+        "सूत्र: Σwx / Σw — जब वस्तुओं का सापेक्ष महत्व (Weight) अलग-अलग हो (जैसे मूल्य सूचकांक व GPA)",
+        "क्रमबद्ध श्रेणी का ठीक मध्य मान; व्यक्तिगत/खंडित में (N+1)/2 वाँ पद; सतत में l + [(N/2 - cf)/f] × i",
+        "श्रेणी को 4 बराबर भागों में बाँटते हैं: Q₁ = (N/4) के संगत मान (25%), Q₃ = (3N/4) के संगत मान (75%)",
+        "सर्वाधिक आवृत्ति वाला मान; समूहीकरण विधि व सतत सूत्र: l + [(f₁ - f₀)/(2f₁ - f₀ - f₂)] × i"
+      ],
+      "optionsEn": [
+        "Formula: Σwx / Σw — assigns differing importance weights (used in price indices and GPA)",
+        "Middle item of ordered data; unaffected by extreme values; divides distribution 50–50",
+        "Divide sorted series into four quarters: Q₁ marks 25th percentile, Q₂ = Median, Q₃ marks 75th percentile",
+        "Most frequent observation; located via inspection, grouping table or grouped formula"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: भारित माध्य (Weighted Mean) का तात्पर्य सूत्र: Σwx / Σw — जब वस्तुओं का सापेक्ष महत्व (Weight) अलग-अलग हो (जैसे मूल्य सूचकांक व GPA) है।",
+      "explanationEn": "Correct: Weighted Mean (x̄w) means Formula: Σwx / Σw — assigns differing importance weights (used in price indices and GPA)."
+    },
+    {
+      "id": 9,
+      "questionHi": "'माध्यिका (Median)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Median (M)'?",
+      "optionsHi": [
+        "श्रेणी को 4 बराबर भागों में बाँटते हैं: Q₁ = (N/4) के संगत मान (25%), Q₃ = (3N/4) के संगत मान (75%)",
+        "क्रमबद्ध श्रेणी का ठीक मध्य मान; व्यक्तिगत/खंडित में (N+1)/2 वाँ पद; सतत में l + [(N/2 - cf)/f] × i",
+        "सर्वाधिक आवृत्ति वाला मान; समूहीकरण विधि व सतत सूत्र: l + [(f₁ - f₀)/(2f₁ - f₀ - f₂)] × i",
+        "मध्यम विषम वितरण में: बहुलक (Mode) = 3 माध्यिका (Median) - 2 माध्य (Mean)"
+      ],
+      "optionsEn": [
+        "Divide sorted series into four quarters: Q₁ marks 25th percentile, Q₂ = Median, Q₃ marks 75th percentile",
+        "Middle item of ordered data; unaffected by extreme values; divides distribution 50–50",
+        "Most frequent observation; located via inspection, grouping table or grouped formula",
+        "For moderately asymmetrical distributions: Mode = 3 Median - 2 Mean"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: माध्यिका (Median) का तात्पर्य क्रमबद्ध श्रेणी का ठीक मध्य मान; व्यक्तिगत/खंडित में (N+1)/2 वाँ पद; सतत में l + [(N/2 - cf)/f] × i है।",
+      "explanationEn": "Correct: Median (M) means Middle item of ordered data; unaffected by extreme values; divides distribution 50–50."
+    },
+    {
+      "id": 10,
+      "questionHi": "'चतुर्थक (Quartiles Q1, Q3)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Quartiles (Q1 & Q3)'?",
+      "optionsHi": [
+        "सर्वाधिक आवृत्ति वाला मान; समूहीकरण विधि व सतत सूत्र: l + [(f₁ - f₀)/(2f₁ - f₀ - f₂)] × i",
+        "मध्यम विषम वितरण में: बहुलक (Mode) = 3 माध्यिका (Median) - 2 माध्य (Mean)",
+        "श्रेणी को 4 बराबर भागों में बाँटते हैं: Q₁ = (N/4) के संगत मान (25%), Q₃ = (3N/4) के संगत मान (75%)",
+        "प्रत्यक्ष (Σfx/N), कल्पित माध्य (A + Σfd/N) व पग-विचलन (A + [Σfd'/N] × c) विधियाँ; माध्य से विचलनों का योग शून्य होता है"
+      ],
+      "optionsEn": [
+        "Most frequent observation; located via inspection, grouping table or grouped formula",
+        "For moderately asymmetrical distributions: Mode = 3 Median - 2 Mean",
+        "Divide sorted series into four quarters: Q₁ marks 25th percentile, Q₂ = Median, Q₃ marks 75th percentile",
+        "Direct (Σfx/N), Assumed Mean & Step-Deviation methods; sum of deviations from mean is always zero"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: चतुर्थक (Quartiles Q1, Q3) का तात्पर्य श्रेणी को 4 बराबर भागों में बाँटते हैं: Q₁ = (N/4) के संगत मान (25%), Q₃ = (3N/4) के संगत मान (75%) है।",
+      "explanationEn": "Correct: Quartiles (Q1 & Q3) means Divide sorted series into four quarters: Q₁ marks 25th percentile, Q₂ = Median, Q₃ marks 75th percentile."
+    },
+    {
+      "id": 11,
+      "questionHi": "'बहुलक (Mode)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Mode (Z)'?",
+      "optionsHi": [
+        "मध्यम विषम वितरण में: बहुलक (Mode) = 3 माध्यिका (Median) - 2 माध्य (Mean)",
+        "प्रत्यक्ष (Σfx/N), कल्पित माध्य (A + Σfd/N) व पग-विचलन (A + [Σfd'/N] × c) विधियाँ; माध्य से विचलनों का योग शून्य होता है",
+        "सूत्र: Σwx / Σw — जब वस्तुओं का सापेक्ष महत्व (Weight) अलग-अलग हो (जैसे मूल्य सूचकांक व GPA)",
+        "सर्वाधिक आवृत्ति वाला मान; समूहीकरण विधि व सतत सूत्र: l + [(f₁ - f₀)/(2f₁ - f₀ - f₂)] × i"
+      ],
+      "optionsEn": [
+        "For moderately asymmetrical distributions: Mode = 3 Median - 2 Mean",
+        "Direct (Σfx/N), Assumed Mean & Step-Deviation methods; sum of deviations from mean is always zero",
+        "Formula: Σwx / Σw — assigns differing importance weights (used in price indices and GPA)",
+        "Most frequent observation; located via inspection, grouping table or grouped formula"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: बहुलक (Mode) का तात्पर्य सर्वाधिक आवृत्ति वाला मान; समूहीकरण विधि व सतत सूत्र: l + [(f₁ - f₀)/(2f₁ - f₀ - f₂)] × i है।",
+      "explanationEn": "Correct: Mode (Z) means Most frequent observation; located via inspection, grouping table or grouped formula."
+    },
+    {
+      "id": 12,
+      "questionHi": "'केंद्रीय प्रवृत्ति की माप' की मुख्य सारणी के अनुसार \"A + (Σfd'/N) × c — सभी मानों पर आधारित; पर चरम मूल्यों से प्रभावित\" किससे जुड़ा है?",
+      "questionEn": "According to 'Measures of Central Tendency' summary, which matches \"A + (Σfd'/N) × c — Uses all values; sensitive to extreme outliers\"?",
+      "optionsHi": [
+        "माध्यिका (M)",
+        "समानांतर माध्य",
+        "चतुर्थक (Q₁ / Q₃)",
+        "बहुलक (Z)"
+      ],
+      "optionsEn": [
+        "Median (M)",
+        "Arithmetic Mean",
+        "Quartiles (Q₁/Q₃)",
+        "Mode (Z)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार समानांतर माध्य की विशेषता 'A + (Σfd'/N) × c' (सभी मानों पर आधारित; पर चरम मूल्यों से प्रभावित) है।",
+      "explanationEn": "From the table, Arithmetic Mean corresponds to 'A + (Σfd'/N) × c' (Uses all values; sensitive to extreme outliers)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'केंद्रीय प्रवृत्ति की माप' की मुख्य सारणी के अनुसार \"l + [(N/2 - cf)/f] × i — मध्य पद; खुले वर्ग व विषम आय में श्रेष्ठ\" किससे जुड़ा है?",
+      "questionEn": "According to 'Measures of Central Tendency' summary, which matches \"l + [(N/2 - cf)/f] × i — Positional centre; best for skewed income & open classes\"?",
+      "optionsHi": [
+        "चतुर्थक (Q₁ / Q₃)",
+        "बहुलक (Z)",
+        "माध्यिका (M)",
+        "समानांतर माध्य"
+      ],
+      "optionsEn": [
+        "Quartiles (Q₁/Q₃)",
+        "Mode (Z)",
+        "Median (M)",
+        "Arithmetic Mean"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार माध्यिका (M) की विशेषता 'l + [(N/2 - cf)/f] × i' (मध्य पद; खुले वर्ग व विषम आय में श्रेष्ठ) है।",
+      "explanationEn": "From the table, Median (M) corresponds to 'l + [(N/2 - cf)/f] × i' (Positional centre; best for skewed income & open classes)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'केंद्रीय प्रवृत्ति की माप' की मुख्य सारणी के अनुसार \"l + [(kN/4 - cf)/f] × i — 25% व 75% सीमा निर्धारण (असमानता/IQR)\" किससे जुड़ा है?",
+      "questionEn": "According to 'Measures of Central Tendency' summary, which matches \"l + [(kN/4 - cf)/f] × i — Marks 25% & 75% cutoffs\"?",
+      "optionsHi": [
+        "बहुलक (Z)",
+        "समानांतर माध्य",
+        "माध्यिका (M)",
+        "चतुर्थक (Q₁ / Q₃)"
+      ],
+      "optionsEn": [
+        "Mode (Z)",
+        "Arithmetic Mean",
+        "Median (M)",
+        "Quartiles (Q₁/Q₃)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार चतुर्थक (Q₁ / Q₃) की विशेषता 'l + [(kN/4 - cf)/f] × i' (25% व 75% सीमा निर्धारण (असमानता/IQR)) है।",
+      "explanationEn": "From the table, Quartiles (Q₁/Q₃) corresponds to 'l + [(kN/4 - cf)/f] × i' (Marks 25% & 75% cutoffs)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'केंद्रीय प्रवृत्ति की माप' की मुख्य सारणी के अनुसार \"l + [(f₁-f₀)/(2f₁-f₀-f₂)]×i — सर्वाधिक आवृत्ति; फैशन, आकार व खुदरा माँग\" किससे जुड़ा है?",
+      "questionEn": "According to 'Measures of Central Tendency' summary, which matches \"l + [(f₁-f₀)/(2f₁-f₀-f₂)]×i — Peak frequency; best for garment sizes & typical demand\"?",
+      "optionsHi": [
+        "बहुलक (Z)",
+        "समानांतर माध्य",
+        "माध्यिका (M)",
+        "चतुर्थक (Q₁ / Q₃)"
+      ],
+      "optionsEn": [
+        "Mode (Z)",
+        "Arithmetic Mean",
+        "Median (M)",
+        "Quartiles (Q₁/Q₃)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार बहुलक (Z) की विशेषता 'l + [(f₁-f₀)/(2f₁-f₀-f₂)]×i' (सर्वाधिक आवृत्ति; फैशन, आकार व खुदरा माँग) है।",
+      "explanationEn": "From the table, Mode (Z) corresponds to 'l + [(f₁-f₀)/(2f₁-f₀-f₂)]×i' (Peak frequency; best for garment sizes & typical demand)."
+    }
+  ]
+}

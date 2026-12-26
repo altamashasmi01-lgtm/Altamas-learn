@@ -77,6 +77,18 @@ jobs:
             echo "KEY_PASSWORD=$KEY_PASS"
           } >> "$GITHUB_ENV"
 
+          FINGERPRINTS="$(keytool -list -v -keystore "$KEYSTORE_FILE" -alias upload -storepass "$STORE_PASS" -keypass "$KEY_PASS" | grep -E 'SHA1:|SHA256:' | sed 's/^[[:space:]]*//')"
+          {
+            echo "## Release APK Signing Fingerprints (for Firebase Console)"
+            echo "Add these under **Firebase Console -> Project Settings -> Your Android App (com.aistudio.adhyayan.kvrpxq) -> Add fingerprint** so Google Sign-In works in the Indus Appstore APK:"
+            echo '```'
+            echo "$FINGERPRINTS"
+            echo '```'
+            if [ -z "$SECRET_KEYSTORE_B64" ]; then
+              echo "> **Note:** Temporary keystore used because \`RELEASE_KEYSTORE_BASE64\` secret is not set. For future store updates without changing SHA-1, save a permanent keystore in GitHub Secrets."
+            fi
+          } >> "$GITHUB_STEP_SUMMARY"
+
       - name: Grant execute permission for gradlew
         run: chmod +x ./gradlew
 

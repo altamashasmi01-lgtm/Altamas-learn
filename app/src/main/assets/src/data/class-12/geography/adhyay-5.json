@@ -1,0 +1,596 @@
+{
+  "classNumber": 12,
+  "subjectKey": "geography",
+  "adhyayNumber": 5,
+  "labelHi": "अध्याय 5",
+  "labelEn": "Chapter 5",
+  "bookHi": "मानव भूगोल के मूल सिद्धांत",
+  "bookEn": "Fundamentals of Human Geography",
+  "sectionHi": "अध्याय 5",
+  "sectionEn": "Chapter 5",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "द्वितीयक क्रियाएँ",
+  "titleEn": "Secondary Activities",
+  "subtitleHi": "विनिर्माण उद्योगों का वर्गीकरण, अवस्थिति कारक व आधुनिक उद्योग",
+  "subtitleEn": "Classification of manufacturing, industrial location factors & modern industries",
+  "summaryHi": "द्वितीयक क्रियाएँ कच्चे माल का प्रसंस्करण कर अधिक मूल्यवान उत्पाद बनाती हैं। विनिर्माण आकार, कच्चा माल, उत्पाद व स्वामित्व के आधार पर वर्गीकृत होता है।",
+  "summaryEn": "Secondary activities add value by transforming raw materials into finished goods. Manufacturing is classified by size, inputs, output type and ownership.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "आधुनिक बड़े पैमाने पर विनिर्माण",
+      "termEn": "Modern Large-Scale Manufacturing",
+      "meaningHi": "कौशल विशिष्टीकरण, यंत्रीकरण, प्रौद्योगिकीय नवाचार, संगठनात्मक ढाँचा व असमान भौगोलिक वितरण",
+      "meaningEn": "Skill specialisation, mechanisation, technological R&D, corporate structure & uneven clustering"
+    },
+    {
+      "termHi": "अवस्थिति के कारक",
+      "termEn": "Location Factors",
+      "meaningHi": "बाजार की निकटता, कच्चा माल, श्रम आपूर्ति, ऊर्जा स्रोत, परिवहन व सरकारी नीतियाँ",
+      "meaningEn": "Proximity to market, raw materials, labour, power supply, transport and state incentives"
+    },
+    {
+      "termHi": "भार-ह्रास उद्योग",
+      "termEn": "Weight-Losing Industries",
+      "meaningHi": "गन्ना-चीनी, लौह-इस्पात और सीमेंट उद्योग जो भारी कच्चे माल के पास स्थापित होते हैं",
+      "meaningEn": "Sugar, iron-steel & cement plants locating near bulky, weight-losing raw materials"
+    },
+    {
+      "termHi": "स्वच्छंद उद्योग (Footloose)",
+      "termEn": "Footloose Industries",
+      "meaningHi": "किसी विशिष्ट कच्चे माल पर निर्भर न रहने वाले हल्के उद्योग (इलेक्ट्रॉनिक्स, घड़ी) जो सड़क/बाजार के पास कहीं भी लग सकते हैं",
+      "meaningEn": "Clean, light component industries (electronics, watches) unattached to raw material sites"
+    },
+    {
+      "termHi": "स्वामित्व के प्रकार",
+      "termEn": "Ownership Classification",
+      "meaningHi": "सार्वजनिक क्षेत्र (सरकारी), निजी क्षेत्र (व्यक्तिगत/कंपनी) व संयुक्त क्षेत्र (सरकार + निजी साझेदारी)",
+      "meaningEn": "Public Sector (state-owned), Private Sector (individual/corporate) and Joint Sector (shared)"
+    },
+    {
+      "termHi": "उच्च प्रौद्योगिकी (High-Tech)",
+      "termEn": "High-Tech Industry",
+      "meaningHi": "प्रौद्योगिकीय ध्रुव (Technopolies — सिलिकॉन वैली), सफेद कॉलर पेशेवर, रोबोटिक्स व स्वच्छ कार्यालय परिसर",
+      "meaningEn": "R&D-driven technopolies (Silicon Valley), white-collar engineers, robotics and campus parks"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "द्वितीयक क्रियाएँ कच्चे माल का प्रसंस्करण कर अधिक मूल्यवान उत्पाद बनाती हैं। विनिर्माण आकार, कच्चा माल, उत्पाद व स्वामित्व के आधार पर वर्गीकृत होता है।",
+        "पुस्तक संदर्भ: 'मानव भूगोल के मूल सिद्धांत' (अध्याय 5) के अंतर्गत 'द्वितीयक क्रियाएँ' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: आधुनिक बड़े पैमाने पर विनिर्माण — कौशल विशिष्टीकरण, यंत्रीकरण, प्रौद्योगिकीय नवाचार, संगठनात्मक ढाँचा व असमान भौगोलिक वितरण।",
+        "पूरक सिद्धांत: अवस्थिति के कारक — बाजार की निकटता, कच्चा माल, श्रम आपूर्ति, ऊर्जा स्रोत, परिवहन व सरकारी नीतियाँ।"
+      ],
+      "pointsEn": [
+        "Secondary activities add value by transforming raw materials into finished goods. Manufacturing is classified by size, inputs, output type and ownership.",
+        "Textbook context: Within 'Fundamentals of Human Geography' (Chapter 5), 'Secondary Activities' builds foundational mastery.",
+        "Core concept: Modern Large-Scale Manufacturing — Skill specialisation, mechanisation, technological R&D, corporate structure & uneven clustering.",
+        "Supporting idea: Location Factors — Proximity to market, raw materials, labour, power supply, transport and state incentives."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "आकार के आधार पर 3 वर्ग: कुटीर उद्योग (परिवार के सदस्य, स्थानीय सामग्री), लघु उद्योग (बिजली चालित छोटी मशीनें) और वृहद उद्योग।",
+        "कच्चे माल के आधार पर 5 वर्ग: कृषि-आधारित (सूती वस्त्र, चीनी), खनिज-आधारित, रसायन-आधारित, वन-आधारित (कागज) व पशु-आधारित (चमड़ा/ऊन)।",
+        "प्रमुख औद्योगिक रूप: आधारभूत उद्योग (लोहा-इस्पात, जिसके उत्पाद अन्य मशीनें बनाने में लगें) और उपभोक्ता उद्योग (ब्रेड, बिस्कुट, साबुन)।",
+        "कृषि-व्यवसाय (Agri-business) बड़े पैमाने की वाणिज्यिक मशीनीकृत खेती व प्रसंस्करण (जैसे टमाटर सॉस, चाय पैकेजिंग) को जोड़ता है।"
+      ],
+      "pointsEn": [
+        "Size classification: Cottage/Household (family artisans), Small-scale (local power/semi-skilled), Large-scale (global markets).",
+        "Raw material types: Agro-based, Mineral-based, Chemical-based, Forest-based and Animal-based.",
+        "Output split: Basic/Key industries (iron-steel supplying machinery) vs Consumer goods (bread, apparel, TVs).",
+        "Agri-business runs mechanised mega-farms linked to industrial food processing."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "भारत में जमशेदपुर (TISCO), भिलाई व राउरकेला भार-ह्रास कच्चे माल (कोयला-लौह अयस्क) के पास स्थित हैं।",
+        "बेंगलुरु को भारत की 'सिलिकॉन वैली' (प्रमुख हाई-टेक टेक्नॉपोलि) कहा जाता है।",
+        "मुद्रा, बिजली व सस्ता श्रमिक मिलने से भारत में कपड़ा व फार्मा उद्योग तीव्र विकसित हुए हैं।",
+        "नीले कॉलर श्रमिक (Blue-Collar) वास्तविक कारखाना उत्पादन से जुड़े होते हैं।",
+        "सारणी त्वरित बिंदु: आकार — कुटीर, लघु व वृहद (बांस टोकरी, चमड़ा कार्य, बोइंग/टाटा स्टील); कच्चा माल — कृषि, खनिज, रसायन, वन (सूती वस्त्र, सीमेंट, पेट्रोरसायन, कागज); उत्पाद प्रयोग — आधारभूत बनाम उपभोक्ता (लौह-इस्पात बनाम साइकिल/साबुन/चाय); स्वामित्व — सार्वजनिक, निजी, संयुक्त (SAIL, रिलायंस/टाटा, अमूल/ऑयल इंडिया)।"
+      ],
+      "pointsEn": [
+        "Jamshedpur, Bhilai and Rourkela steel plants lie close to coal and iron-ore belts.",
+        "Bengaluru functions as India's premier High-Tech Technopolis ('Silicon Valley of India').",
+        "Textile, pharma and IT hardware clusters thrive near skilled urban labour pools.",
+        "Production-floor factory operatives are termed Blue-Collar Workers.",
+        "Quick table highlight: Size — Household, Small, Large (Pottery, local textiles, aerospace/steel); Inputs — Agro, Mineral, Chemical, Forest (Sugar, aluminium, plastics, paper); Output — Basic vs Consumer goods (Iron-steel vs biscuits, soap, footwear); Ownership — Public, Private, Joint (PSU plants, corporate firms, joint ventures)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "आधुनिक बड़े पैमाने पर विनिर्माण — कौशल विशिष्टीकरण, यंत्रीकरण, प्रौद्योगिकीय नवाचार, संगठनात्मक ढाँचा व असमान भौगोलिक वितरण।",
+        "अवस्थिति के कारक — बाजार की निकटता, कच्चा माल, श्रम आपूर्ति, ऊर्जा स्रोत, परिवहन व सरकारी नीतियाँ।",
+        "भार-ह्रास उद्योग — गन्ना-चीनी, लौह-इस्पात और सीमेंट उद्योग जो भारी कच्चे माल के पास स्थापित होते हैं।",
+        "स्वच्छंद उद्योग (Footloose) — किसी विशिष्ट कच्चे माल पर निर्भर न रहने वाले हल्के उद्योग (इलेक्ट्रॉनिक्स, घड़ी) जो सड़क/बाजार के पास कहीं भी लग सकते हैं।",
+        "स्वामित्व के प्रकार — सार्वजनिक क्षेत्र (सरकारी), निजी क्षेत्र (व्यक्तिगत/कंपनी) व संयुक्त क्षेत्र (सरकार + निजी साझेदारी)।",
+        "उच्च प्रौद्योगिकी (High-Tech) — प्रौद्योगिकीय ध्रुव (Technopolies — सिलिकॉन वैली), सफेद कॉलर पेशेवर, रोबोटिक्स व स्वच्छ कार्यालय परिसर।"
+      ],
+      "pointsEn": [
+        "Modern Large-Scale Manufacturing — Skill specialisation, mechanisation, technological R&D, corporate structure & uneven clustering.",
+        "Location Factors — Proximity to market, raw materials, labour, power supply, transport and state incentives.",
+        "Weight-Losing Industries — Sugar, iron-steel & cement plants locating near bulky, weight-losing raw materials.",
+        "Footloose Industries — Clean, light component industries (electronics, watches) unattached to raw material sites.",
+        "Ownership Classification — Public Sector (state-owned), Private Sector (individual/corporate) and Joint Sector (shared).",
+        "High-Tech Industry — R&D-driven technopolies (Silicon Valley), white-collar engineers, robotics and campus parks."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "तुलना तालिका: कुटीर बनाम लघु उद्योग तथा आधारभूत बनाम उपभोक्ता उद्योग के अंतर स्पष्ट लिखें।",
+        "प्रोजेक्ट: अपने राज्य के किसी एक कृषि-आधारित और एक खनिज-आधारित उद्योग का स्थान-कारक विश्लेषण करें।",
+        "अभ्यास: 'स्वच्छंद उद्योग' की 4 प्रमुख विशेषताएँ 3-अंक प्रश्न हेतु याद करें।",
+        "परीक्षा टिप: उद्योगों की अवस्थिति के 6 कारकों को शीर्षक सहित लिखना पूर्ण अंक दिलाता है।"
+      ],
+      "pointsEn": [
+        "Comparison chart: Differentiate Cottage vs Small-Scale and Basic vs Consumer industries.",
+        "Project: Analyse why one agro-based and one mineral-based industry chose their location in your state.",
+        "Drill: Memorise 4 features of Footloose industries for 3-mark questions.",
+        "Exam tip: Write industrial location factors under bold headings (Raw material, Power, Market, Labour, Transport, Policy)."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "उद्योगों का वर्गीकरण एवं प्रमुख उदाहरण",
+      "titleEn": "Classification of Manufacturing Industries",
+      "headersHi": [
+        "वर्गीकरण आधार",
+        "प्रमुख उप-प्रकार",
+        "प्रमुख उदाहरण"
+      ],
+      "headersEn": [
+        "Basis",
+        "Sub-Categories",
+        "Key Examples"
+      ],
+      "rowsHi": [
+        [
+          "आकार",
+          "कुटीर, लघु व वृहद",
+          "बांस टोकरी, चमड़ा कार्य, बोइंग/टाटा स्टील"
+        ],
+        [
+          "कच्चा माल",
+          "कृषि, खनिज, रसायन, वन",
+          "सूती वस्त्र, सीमेंट, पेट्रोरसायन, कागज"
+        ],
+        [
+          "उत्पाद प्रयोग",
+          "आधारभूत बनाम उपभोक्ता",
+          "लौह-इस्पात बनाम साइकिल/साबुन/चाय"
+        ],
+        [
+          "स्वामित्व",
+          "सार्वजनिक, निजी, संयुक्त",
+          "SAIL, रिलायंस/टाटा, अमूल/ऑयल इंडिया"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Size",
+          "Household, Small, Large",
+          "Pottery, local textiles, aerospace/steel"
+        ],
+        [
+          "Inputs",
+          "Agro, Mineral, Chemical, Forest",
+          "Sugar, aluminium, plastics, paper"
+        ],
+        [
+          "Output",
+          "Basic vs Consumer goods",
+          "Iron-steel vs biscuits, soap, footwear"
+        ],
+        [
+          "Ownership",
+          "Public, Private, Joint",
+          "PSU plants, corporate firms, joint ventures"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'द्वितीयक क्रियाएँ' अध्याय के संदर्भ में 'आधुनिक बड़े पैमाने पर विनिर्माण' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Modern Large-Scale Manufacturing' in the context of 'Secondary Activities'.",
+      "answerHi": "आधुनिक बड़े पैमाने पर विनिर्माण: कौशल विशिष्टीकरण, यंत्रीकरण, प्रौद्योगिकीय नवाचार, संगठनात्मक ढाँचा व असमान भौगोलिक वितरण।",
+      "answerEn": "Modern Large-Scale Manufacturing: Skill specialisation, mechanisation, technological R&D, corporate structure & uneven clustering."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'अवस्थिति के कारक' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Location Factors'?",
+      "answerHi": "अवस्थिति के कारक: बाजार की निकटता, कच्चा माल, श्रम आपूर्ति, ऊर्जा स्रोत, परिवहन व सरकारी नीतियाँ।",
+      "answerEn": "Location Factors: Proximity to market, raw materials, labour, power supply, transport and state incentives."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'द्वितीयक क्रियाएँ' में 'भार-ह्रास उद्योग' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Weight-Losing Industries' in 'Secondary Activities' in one sentence.",
+      "answerHi": "भार-ह्रास उद्योग का अर्थ गन्ना-चीनी, लौह-इस्पात और सीमेंट उद्योग जो भारी कच्चे माल के पास स्थापित होते हैं है।",
+      "answerEn": "Weight-Losing Industries refers to Sugar, iron-steel & cement plants locating near bulky, weight-losing raw materials."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'स्वच्छंद उद्योग (Footloose)' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Footloose Industries' used?",
+      "answerHi": "स्वच्छंद उद्योग (Footloose): किसी विशिष्ट कच्चे माल पर निर्भर न रहने वाले हल्के उद्योग (इलेक्ट्रॉनिक्स, घड़ी) जो सड़क/बाजार के पास कहीं भी लग सकते हैं।",
+      "answerEn": "Footloose Industries: Clean, light component industries (electronics, watches) unattached to raw material sites."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'द्वितीयक क्रियाएँ' में 'आधुनिक बड़े पैमाने पर विनिर्माण' और 'अवस्थिति के कारक' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Modern Large-Scale Manufacturing' and 'Location Factors' in 'Secondary Activities'.",
+      "answerHi": "(1) आधुनिक बड़े पैमाने पर विनिर्माण: कौशल विशिष्टीकरण, यंत्रीकरण, प्रौद्योगिकीय नवाचार, संगठनात्मक ढाँचा व असमान भौगोलिक वितरण। (2) अवस्थिति के कारक: बाजार की निकटता, कच्चा माल, श्रम आपूर्ति, ऊर्जा स्रोत, परिवहन व सरकारी नीतियाँ। (3) आकार के आधार पर 3 वर्ग: कुटीर उद्योग (परिवार के सदस्य, स्थानीय सामग्री), लघु उद्योग (बिजली चालित छोटी मशीनें) और वृहद उद्योग।",
+      "answerEn": "(1) Modern Large-Scale Manufacturing: Skill specialisation, mechanisation, technological R&D, corporate structure & uneven clustering. (2) Location Factors: Proximity to market, raw materials, labour, power supply, transport and state incentives. (3) Size classification: Cottage/Household (family artisans), Small-scale (local power/semi-skilled), Large-scale (global markets)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'भार-ह्रास उद्योग' तथा 'स्वामित्व के प्रकार' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Weight-Losing Industries' and 'Ownership Classification'.",
+      "answerHi": "(1) भार-ह्रास उद्योग: गन्ना-चीनी, लौह-इस्पात और सीमेंट उद्योग जो भारी कच्चे माल के पास स्थापित होते हैं। (2) स्वामित्व के प्रकार: सार्वजनिक क्षेत्र (सरकारी), निजी क्षेत्र (व्यक्तिगत/कंपनी) व संयुक्त क्षेत्र (सरकार + निजी साझेदारी)। (3) व्यावहारिक पक्ष: भारत में जमशेदपुर (TISCO), भिलाई व राउरकेला भार-ह्रास कच्चे माल (कोयला-लौह अयस्क) के पास स्थित हैं।",
+      "answerEn": "(1) Weight-Losing Industries: Sugar, iron-steel & cement plants locating near bulky, weight-losing raw materials. (2) Ownership Classification: Public Sector (state-owned), Private Sector (individual/corporate) and Joint Sector (shared). (3) Practical relevance: Jamshedpur, Bhilai and Rourkela steel plants lie close to coal and iron-ore belts."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'द्वितीयक क्रियाएँ' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Secondary Activities' in three points.",
+      "answerHi": "(1) भारत में जमशेदपुर (TISCO), भिलाई व राउरकेला भार-ह्रास कच्चे माल (कोयला-लौह अयस्क) के पास स्थित हैं। (2) बेंगलुरु को भारत की 'सिलिकॉन वैली' (प्रमुख हाई-टेक टेक्नॉपोलि) कहा जाता है। (3) मुद्रा, बिजली व सस्ता श्रमिक मिलने से भारत में कपड़ा व फार्मा उद्योग तीव्र विकसित हुए हैं।",
+      "answerEn": "(1) Jamshedpur, Bhilai and Rourkela steel plants lie close to coal and iron-ore belts. (2) Bengaluru functions as India's premier High-Tech Technopolis ('Silicon Valley of India'). (3) Textile, pharma and IT hardware clusters thrive near skilled urban labour pools."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'द्वितीयक क्रियाएँ' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Secondary Activities'.",
+      "answerHi": "(1) तुलना तालिका: कुटीर बनाम लघु उद्योग तथा आधारभूत बनाम उपभोक्ता उद्योग के अंतर स्पष्ट लिखें। (2) प्रोजेक्ट: अपने राज्य के किसी एक कृषि-आधारित और एक खनिज-आधारित उद्योग का स्थान-कारक विश्लेषण करें। (3) अभ्यास: 'स्वच्छंद उद्योग' की 4 प्रमुख विशेषताएँ 3-अंक प्रश्न हेतु याद करें।",
+      "answerEn": "(1) Comparison chart: Differentiate Cottage vs Small-Scale and Basic vs Consumer industries. (2) Project: Analyse why one agro-based and one mineral-based industry chose their location in your state. (3) Drill: Memorise 4 features of Footloose industries for 3-mark questions."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'द्वितीयक क्रियाएँ' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Secondary Activities'.",
+      "answerHi": "द्वितीयक क्रियाएँ कच्चे माल का प्रसंस्करण कर अधिक मूल्यवान उत्पाद बनाती हैं। विनिर्माण आकार, कच्चा माल, उत्पाद व स्वामित्व के आधार पर वर्गीकृत होता है। मुख्य घटक: (1) आकार के आधार पर 3 वर्ग: कुटीर उद्योग (परिवार के सदस्य, स्थानीय सामग्री), लघु उद्योग (बिजली चालित छोटी मशीनें) और वृहद उद्योग। (2) कच्चे माल के आधार पर 5 वर्ग: कृषि-आधारित (सूती वस्त्र, चीनी), खनिज-आधारित, रसायन-आधारित, वन-आधारित (कागज) व पशु-आधारित (चमड़ा/ऊन)। (3) प्रमुख औद्योगिक रूप: आधारभूत उद्योग (लोहा-इस्पात, जिसके उत्पाद अन्य मशीनें बनाने में लगें) और उपभोक्ता उद्योग (ब्रेड, बिस्कुट, साबुन)। (4) कृषि-व्यवसाय (Agri-business) बड़े पैमाने की वाणिज्यिक मशीनीकृत खेती व प्रसंस्करण (जैसे टमाटर सॉस, चाय पैकेजिंग) को जोड़ता है। तुलनात्मक सारणी के अनुसार: आकार — कुटीर, लघु व वृहद (बांस टोकरी, चमड़ा कार्य, बोइंग/टाटा स्टील); कच्चा माल — कृषि, खनिज, रसायन, वन (सूती वस्त्र, सीमेंट, पेट्रोरसायन, कागज); उत्पाद प्रयोग — आधारभूत बनाम उपभोक्ता (लौह-इस्पात बनाम साइकिल/साबुन/चाय); स्वामित्व — सार्वजनिक, निजी, संयुक्त (SAIL, रिलायंस/टाटा, अमूल/ऑयल इंडिया)।",
+      "answerEn": "Secondary activities add value by transforming raw materials into finished goods. Manufacturing is classified by size, inputs, output type and ownership. Core components: (1) Size classification: Cottage/Household (family artisans), Small-scale (local power/semi-skilled), Large-scale (global markets). (2) Raw material types: Agro-based, Mineral-based, Chemical-based, Forest-based and Animal-based. (3) Output split: Basic/Key industries (iron-steel supplying machinery) vs Consumer goods (bread, apparel, TVs). (4) Agri-business runs mechanised mega-farms linked to industrial food processing. Key comparison: Size — Household, Small, Large (Pottery, local textiles, aerospace/steel); Inputs — Agro, Mineral, Chemical, Forest (Sugar, aluminium, plastics, paper); Output — Basic vs Consumer goods (Iron-steel vs biscuits, soap, footwear); Ownership — Public, Private, Joint (PSU plants, corporate firms, joint ventures)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'द्वितीयक क्रियाएँ' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Secondary Activities' with examples.",
+      "answerHi": "तुलनात्मक विवरण (उद्योगों का वर्गीकरण एवं प्रमुख उदाहरण): आकार — कुटीर, लघु व वृहद (बांस टोकरी, चमड़ा कार्य, बोइंग/टाटा स्टील); कच्चा माल — कृषि, खनिज, रसायन, वन (सूती वस्त्र, सीमेंट, पेट्रोरसायन, कागज); उत्पाद प्रयोग — आधारभूत बनाम उपभोक्ता (लौह-इस्पात बनाम साइकिल/साबुन/चाय); स्वामित्व — सार्वजनिक, निजी, संयुक्त (SAIL, रिलायंस/टाटा, अमूल/ऑयल इंडिया)। इसके अतिरिक्त स्वच्छंद उद्योग (Footloose) (किसी विशिष्ट कच्चे माल पर निर्भर न रहने वाले हल्के उद्योग (इलेक्ट्रॉनिक्स, घड़ी) जो सड़क/बाजार के पास कहीं भी लग सकते हैं) तथा उच्च प्रौद्योगिकी (High-Tech) (प्रौद्योगिकीय ध्रुव (Technopolies — सिलिकॉन वैली), सफेद कॉलर पेशेवर, रोबोटिक्स व स्वच्छ कार्यालय परिसर) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Classification of Manufacturing Industries): Size — Household, Small, Large (Pottery, local textiles, aerospace/steel); Inputs — Agro, Mineral, Chemical, Forest (Sugar, aluminium, plastics, paper); Output — Basic vs Consumer goods (Iron-steel vs biscuits, soap, footwear); Ownership — Public, Private, Joint (PSU plants, corporate firms, joint ventures). Furthermore, Footloose Industries (Clean, light component industries (electronics, watches) unattached to raw material sites) and High-Tech Industry (R&D-driven technopolies (Silicon Valley), white-collar engineers, robotics and campus parks) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'द्वितीयक क्रियाएँ' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Secondary Activities' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) भारत में जमशेदपुर (TISCO), भिलाई व राउरकेला भार-ह्रास कच्चे माल (कोयला-लौह अयस्क) के पास स्थित हैं। (2) बेंगलुरु को भारत की 'सिलिकॉन वैली' (प्रमुख हाई-टेक टेक्नॉपोलि) कहा जाता है। (3) मुद्रा, बिजली व सस्ता श्रमिक मिलने से भारत में कपड़ा व फार्मा उद्योग तीव्र विकसित हुए हैं। (4) स्वामित्व के प्रकार: सार्वजनिक क्षेत्र (सरकारी), निजी क्षेत्र (व्यक्तिगत/कंपनी) व संयुक्त क्षेत्र (सरकार + निजी साझेदारी)। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Jamshedpur, Bhilai and Rourkela steel plants lie close to coal and iron-ore belts. (2) Bengaluru functions as India's premier High-Tech Technopolis ('Silicon Valley of India'). (3) Textile, pharma and IT hardware clusters thrive near skilled urban labour pools. (4) Ownership Classification: Public Sector (state-owned), Private Sector (individual/corporate) and Joint Sector (shared). Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'द्वितीयक क्रियाएँ' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Secondary Activities'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) तुलना तालिका: कुटीर बनाम लघु उद्योग तथा आधारभूत बनाम उपभोक्ता उद्योग के अंतर स्पष्ट लिखें। (2) प्रोजेक्ट: अपने राज्य के किसी एक कृषि-आधारित और एक खनिज-आधारित उद्योग का स्थान-कारक विश्लेषण करें। (3) अभ्यास: 'स्वच्छंद उद्योग' की 4 प्रमुख विशेषताएँ 3-अंक प्रश्न हेतु याद करें। (4) परीक्षा टिप: उद्योगों की अवस्थिति के 6 कारकों को शीर्षक सहित लिखना पूर्ण अंक दिलाता है। मौखिकी हेतु सभी मुख्य शब्द (आधुनिक बड़े पैमाने पर विनिर्माण, अवस्थिति के कारक, भार-ह्रास उद्योग) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Comparison chart: Differentiate Cottage vs Small-Scale and Basic vs Consumer industries. (2) Project: Analyse why one agro-based and one mineral-based industry chose their location in your state. (3) Drill: Memorise 4 features of Footloose industries for 3-mark questions. (4) Exam tip: Write industrial location factors under bold headings (Raw material, Power, Market, Labour, Transport, Policy). Keep core terms (Modern Large-Scale Manufacturing, Location Factors, Weight-Losing Industries) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'द्वितीयक क्रियाएँ' के अंतर्गत किसका अर्थ \"कौशल विशिष्टीकरण, यंत्रीकरण, प्रौद्योगिकीय नवाचार, संगठनात्मक ढाँचा व असमान भौगोलिक वितरण\" है?",
+      "questionEn": "Under 'Secondary Activities', which concept means \"Skill specialisation, mechanisation, technological R&D, corporate structure & uneven clustering\"?",
+      "optionsHi": [
+        "अवस्थिति के कारक",
+        "आधुनिक बड़े पैमाने पर विनिर्माण",
+        "भार-ह्रास उद्योग",
+        "स्वच्छंद उद्योग (Footloose)"
+      ],
+      "optionsEn": [
+        "Location Factors",
+        "Modern Large-Scale Manufacturing",
+        "Weight-Losing Industries",
+        "Footloose Industries"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "आधुनिक बड़े पैमाने पर विनिर्माण: कौशल विशिष्टीकरण, यंत्रीकरण, प्रौद्योगिकीय नवाचार, संगठनात्मक ढाँचा व असमान भौगोलिक वितरण।",
+      "explanationEn": "Modern Large-Scale Manufacturing: Skill specialisation, mechanisation, technological R&D, corporate structure & uneven clustering."
+    },
+    {
+      "id": 2,
+      "questionHi": "'द्वितीयक क्रियाएँ' के अंतर्गत किसका अर्थ \"बाजार की निकटता, कच्चा माल, श्रम आपूर्ति, ऊर्जा स्रोत, परिवहन व सरकारी नीतियाँ\" है?",
+      "questionEn": "Under 'Secondary Activities', which concept means \"Proximity to market, raw materials, labour, power supply, transport and state incentives\"?",
+      "optionsHi": [
+        "भार-ह्रास उद्योग",
+        "स्वच्छंद उद्योग (Footloose)",
+        "अवस्थिति के कारक",
+        "स्वामित्व के प्रकार"
+      ],
+      "optionsEn": [
+        "Weight-Losing Industries",
+        "Footloose Industries",
+        "Location Factors",
+        "Ownership Classification"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "अवस्थिति के कारक: बाजार की निकटता, कच्चा माल, श्रम आपूर्ति, ऊर्जा स्रोत, परिवहन व सरकारी नीतियाँ।",
+      "explanationEn": "Location Factors: Proximity to market, raw materials, labour, power supply, transport and state incentives."
+    },
+    {
+      "id": 3,
+      "questionHi": "'द्वितीयक क्रियाएँ' के अंतर्गत किसका अर्थ \"गन्ना-चीनी, लौह-इस्पात और सीमेंट उद्योग जो भारी कच्चे माल के पास स्थापित होते हैं\" है?",
+      "questionEn": "Under 'Secondary Activities', which concept means \"Sugar, iron-steel & cement plants locating near bulky, weight-losing raw materials\"?",
+      "optionsHi": [
+        "स्वच्छंद उद्योग (Footloose)",
+        "स्वामित्व के प्रकार",
+        "उच्च प्रौद्योगिकी (High-Tech)",
+        "भार-ह्रास उद्योग"
+      ],
+      "optionsEn": [
+        "Footloose Industries",
+        "Ownership Classification",
+        "High-Tech Industry",
+        "Weight-Losing Industries"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "भार-ह्रास उद्योग: गन्ना-चीनी, लौह-इस्पात और सीमेंट उद्योग जो भारी कच्चे माल के पास स्थापित होते हैं।",
+      "explanationEn": "Weight-Losing Industries: Sugar, iron-steel & cement plants locating near bulky, weight-losing raw materials."
+    },
+    {
+      "id": 4,
+      "questionHi": "'द्वितीयक क्रियाएँ' के अंतर्गत किसका अर्थ \"किसी विशिष्ट कच्चे माल पर निर्भर न रहने वाले हल्के उद्योग (इलेक्ट्रॉनिक्स, घड़ी) जो सड़क/बाजार के पास कहीं भी लग सकते हैं\" है?",
+      "questionEn": "Under 'Secondary Activities', which concept means \"Clean, light component industries (electronics, watches) unattached to raw material sites\"?",
+      "optionsHi": [
+        "स्वच्छंद उद्योग (Footloose)",
+        "स्वामित्व के प्रकार",
+        "उच्च प्रौद्योगिकी (High-Tech)",
+        "आधुनिक बड़े पैमाने पर विनिर्माण"
+      ],
+      "optionsEn": [
+        "Footloose Industries",
+        "Ownership Classification",
+        "High-Tech Industry",
+        "Modern Large-Scale Manufacturing"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "स्वच्छंद उद्योग (Footloose): किसी विशिष्ट कच्चे माल पर निर्भर न रहने वाले हल्के उद्योग (इलेक्ट्रॉनिक्स, घड़ी) जो सड़क/बाजार के पास कहीं भी लग सकते हैं।",
+      "explanationEn": "Footloose Industries: Clean, light component industries (electronics, watches) unattached to raw material sites."
+    },
+    {
+      "id": 5,
+      "questionHi": "'द्वितीयक क्रियाएँ' के अंतर्गत किसका अर्थ \"सार्वजनिक क्षेत्र (सरकारी), निजी क्षेत्र (व्यक्तिगत/कंपनी) व संयुक्त क्षेत्र (सरकार + निजी साझेदारी)\" है?",
+      "questionEn": "Under 'Secondary Activities', which concept means \"Public Sector (state-owned), Private Sector (individual/corporate) and Joint Sector (shared)\"?",
+      "optionsHi": [
+        "उच्च प्रौद्योगिकी (High-Tech)",
+        "स्वामित्व के प्रकार",
+        "आधुनिक बड़े पैमाने पर विनिर्माण",
+        "अवस्थिति के कारक"
+      ],
+      "optionsEn": [
+        "High-Tech Industry",
+        "Ownership Classification",
+        "Modern Large-Scale Manufacturing",
+        "Location Factors"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "स्वामित्व के प्रकार: सार्वजनिक क्षेत्र (सरकारी), निजी क्षेत्र (व्यक्तिगत/कंपनी) व संयुक्त क्षेत्र (सरकार + निजी साझेदारी)।",
+      "explanationEn": "Ownership Classification: Public Sector (state-owned), Private Sector (individual/corporate) and Joint Sector (shared)."
+    },
+    {
+      "id": 6,
+      "questionHi": "'द्वितीयक क्रियाएँ' के अंतर्गत किसका अर्थ \"प्रौद्योगिकीय ध्रुव (Technopolies — सिलिकॉन वैली), सफेद कॉलर पेशेवर, रोबोटिक्स व स्वच्छ कार्यालय परिसर\" है?",
+      "questionEn": "Under 'Secondary Activities', which concept means \"R&D-driven technopolies (Silicon Valley), white-collar engineers, robotics and campus parks\"?",
+      "optionsHi": [
+        "आधुनिक बड़े पैमाने पर विनिर्माण",
+        "अवस्थिति के कारक",
+        "उच्च प्रौद्योगिकी (High-Tech)",
+        "भार-ह्रास उद्योग"
+      ],
+      "optionsEn": [
+        "Modern Large-Scale Manufacturing",
+        "Location Factors",
+        "High-Tech Industry",
+        "Weight-Losing Industries"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "उच्च प्रौद्योगिकी (High-Tech): प्रौद्योगिकीय ध्रुव (Technopolies — सिलिकॉन वैली), सफेद कॉलर पेशेवर, रोबोटिक्स व स्वच्छ कार्यालय परिसर।",
+      "explanationEn": "High-Tech Industry: R&D-driven technopolies (Silicon Valley), white-collar engineers, robotics and campus parks."
+    },
+    {
+      "id": 7,
+      "questionHi": "'आधुनिक बड़े पैमाने पर विनिर्माण' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Modern Large-Scale Manufacturing'?",
+      "optionsHi": [
+        "बाजार की निकटता, कच्चा माल, श्रम आपूर्ति, ऊर्जा स्रोत, परिवहन व सरकारी नीतियाँ",
+        "गन्ना-चीनी, लौह-इस्पात और सीमेंट उद्योग जो भारी कच्चे माल के पास स्थापित होते हैं",
+        "किसी विशिष्ट कच्चे माल पर निर्भर न रहने वाले हल्के उद्योग (इलेक्ट्रॉनिक्स, घड़ी) जो सड़क/बाजार के पास कहीं भी लग सकते हैं",
+        "कौशल विशिष्टीकरण, यंत्रीकरण, प्रौद्योगिकीय नवाचार, संगठनात्मक ढाँचा व असमान भौगोलिक वितरण"
+      ],
+      "optionsEn": [
+        "Proximity to market, raw materials, labour, power supply, transport and state incentives",
+        "Sugar, iron-steel & cement plants locating near bulky, weight-losing raw materials",
+        "Clean, light component industries (electronics, watches) unattached to raw material sites",
+        "Skill specialisation, mechanisation, technological R&D, corporate structure & uneven clustering"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: आधुनिक बड़े पैमाने पर विनिर्माण का तात्पर्य कौशल विशिष्टीकरण, यंत्रीकरण, प्रौद्योगिकीय नवाचार, संगठनात्मक ढाँचा व असमान भौगोलिक वितरण है।",
+      "explanationEn": "Correct: Modern Large-Scale Manufacturing means Skill specialisation, mechanisation, technological R&D, corporate structure & uneven clustering."
+    },
+    {
+      "id": 8,
+      "questionHi": "'अवस्थिति के कारक' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Location Factors'?",
+      "optionsHi": [
+        "बाजार की निकटता, कच्चा माल, श्रम आपूर्ति, ऊर्जा स्रोत, परिवहन व सरकारी नीतियाँ",
+        "गन्ना-चीनी, लौह-इस्पात और सीमेंट उद्योग जो भारी कच्चे माल के पास स्थापित होते हैं",
+        "किसी विशिष्ट कच्चे माल पर निर्भर न रहने वाले हल्के उद्योग (इलेक्ट्रॉनिक्स, घड़ी) जो सड़क/बाजार के पास कहीं भी लग सकते हैं",
+        "सार्वजनिक क्षेत्र (सरकारी), निजी क्षेत्र (व्यक्तिगत/कंपनी) व संयुक्त क्षेत्र (सरकार + निजी साझेदारी)"
+      ],
+      "optionsEn": [
+        "Proximity to market, raw materials, labour, power supply, transport and state incentives",
+        "Sugar, iron-steel & cement plants locating near bulky, weight-losing raw materials",
+        "Clean, light component industries (electronics, watches) unattached to raw material sites",
+        "Public Sector (state-owned), Private Sector (individual/corporate) and Joint Sector (shared)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: अवस्थिति के कारक का तात्पर्य बाजार की निकटता, कच्चा माल, श्रम आपूर्ति, ऊर्जा स्रोत, परिवहन व सरकारी नीतियाँ है।",
+      "explanationEn": "Correct: Location Factors means Proximity to market, raw materials, labour, power supply, transport and state incentives."
+    },
+    {
+      "id": 9,
+      "questionHi": "'भार-ह्रास उद्योग' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Weight-Losing Industries'?",
+      "optionsHi": [
+        "किसी विशिष्ट कच्चे माल पर निर्भर न रहने वाले हल्के उद्योग (इलेक्ट्रॉनिक्स, घड़ी) जो सड़क/बाजार के पास कहीं भी लग सकते हैं",
+        "गन्ना-चीनी, लौह-इस्पात और सीमेंट उद्योग जो भारी कच्चे माल के पास स्थापित होते हैं",
+        "सार्वजनिक क्षेत्र (सरकारी), निजी क्षेत्र (व्यक्तिगत/कंपनी) व संयुक्त क्षेत्र (सरकार + निजी साझेदारी)",
+        "प्रौद्योगिकीय ध्रुव (Technopolies — सिलिकॉन वैली), सफेद कॉलर पेशेवर, रोबोटिक्स व स्वच्छ कार्यालय परिसर"
+      ],
+      "optionsEn": [
+        "Clean, light component industries (electronics, watches) unattached to raw material sites",
+        "Sugar, iron-steel & cement plants locating near bulky, weight-losing raw materials",
+        "Public Sector (state-owned), Private Sector (individual/corporate) and Joint Sector (shared)",
+        "R&D-driven technopolies (Silicon Valley), white-collar engineers, robotics and campus parks"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: भार-ह्रास उद्योग का तात्पर्य गन्ना-चीनी, लौह-इस्पात और सीमेंट उद्योग जो भारी कच्चे माल के पास स्थापित होते हैं है।",
+      "explanationEn": "Correct: Weight-Losing Industries means Sugar, iron-steel & cement plants locating near bulky, weight-losing raw materials."
+    },
+    {
+      "id": 10,
+      "questionHi": "'स्वच्छंद उद्योग (Footloose)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Footloose Industries'?",
+      "optionsHi": [
+        "सार्वजनिक क्षेत्र (सरकारी), निजी क्षेत्र (व्यक्तिगत/कंपनी) व संयुक्त क्षेत्र (सरकार + निजी साझेदारी)",
+        "प्रौद्योगिकीय ध्रुव (Technopolies — सिलिकॉन वैली), सफेद कॉलर पेशेवर, रोबोटिक्स व स्वच्छ कार्यालय परिसर",
+        "किसी विशिष्ट कच्चे माल पर निर्भर न रहने वाले हल्के उद्योग (इलेक्ट्रॉनिक्स, घड़ी) जो सड़क/बाजार के पास कहीं भी लग सकते हैं",
+        "कौशल विशिष्टीकरण, यंत्रीकरण, प्रौद्योगिकीय नवाचार, संगठनात्मक ढाँचा व असमान भौगोलिक वितरण"
+      ],
+      "optionsEn": [
+        "Public Sector (state-owned), Private Sector (individual/corporate) and Joint Sector (shared)",
+        "R&D-driven technopolies (Silicon Valley), white-collar engineers, robotics and campus parks",
+        "Clean, light component industries (electronics, watches) unattached to raw material sites",
+        "Skill specialisation, mechanisation, technological R&D, corporate structure & uneven clustering"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: स्वच्छंद उद्योग (Footloose) का तात्पर्य किसी विशिष्ट कच्चे माल पर निर्भर न रहने वाले हल्के उद्योग (इलेक्ट्रॉनिक्स, घड़ी) जो सड़क/बाजार के पास कहीं भी लग सकते हैं है।",
+      "explanationEn": "Correct: Footloose Industries means Clean, light component industries (electronics, watches) unattached to raw material sites."
+    },
+    {
+      "id": 11,
+      "questionHi": "'स्वामित्व के प्रकार' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Ownership Classification'?",
+      "optionsHi": [
+        "प्रौद्योगिकीय ध्रुव (Technopolies — सिलिकॉन वैली), सफेद कॉलर पेशेवर, रोबोटिक्स व स्वच्छ कार्यालय परिसर",
+        "कौशल विशिष्टीकरण, यंत्रीकरण, प्रौद्योगिकीय नवाचार, संगठनात्मक ढाँचा व असमान भौगोलिक वितरण",
+        "बाजार की निकटता, कच्चा माल, श्रम आपूर्ति, ऊर्जा स्रोत, परिवहन व सरकारी नीतियाँ",
+        "सार्वजनिक क्षेत्र (सरकारी), निजी क्षेत्र (व्यक्तिगत/कंपनी) व संयुक्त क्षेत्र (सरकार + निजी साझेदारी)"
+      ],
+      "optionsEn": [
+        "R&D-driven technopolies (Silicon Valley), white-collar engineers, robotics and campus parks",
+        "Skill specialisation, mechanisation, technological R&D, corporate structure & uneven clustering",
+        "Proximity to market, raw materials, labour, power supply, transport and state incentives",
+        "Public Sector (state-owned), Private Sector (individual/corporate) and Joint Sector (shared)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: स्वामित्व के प्रकार का तात्पर्य सार्वजनिक क्षेत्र (सरकारी), निजी क्षेत्र (व्यक्तिगत/कंपनी) व संयुक्त क्षेत्र (सरकार + निजी साझेदारी) है।",
+      "explanationEn": "Correct: Ownership Classification means Public Sector (state-owned), Private Sector (individual/corporate) and Joint Sector (shared)."
+    },
+    {
+      "id": 12,
+      "questionHi": "'द्वितीयक क्रियाएँ' की मुख्य सारणी के अनुसार \"कुटीर, लघु व वृहद — बांस टोकरी, चमड़ा कार्य, बोइंग/टाटा स्टील\" किससे जुड़ा है?",
+      "questionEn": "According to 'Secondary Activities' summary, which matches \"Household, Small, Large — Pottery, local textiles, aerospace/steel\"?",
+      "optionsHi": [
+        "कच्चा माल",
+        "आकार",
+        "उत्पाद प्रयोग",
+        "स्वामित्व"
+      ],
+      "optionsEn": [
+        "Inputs",
+        "Size",
+        "Output",
+        "Ownership"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार आकार की विशेषता 'कुटीर, लघु व वृहद' (बांस टोकरी, चमड़ा कार्य, बोइंग/टाटा स्टील) है।",
+      "explanationEn": "From the table, Size corresponds to 'Household, Small, Large' (Pottery, local textiles, aerospace/steel)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'द्वितीयक क्रियाएँ' की मुख्य सारणी के अनुसार \"कृषि, खनिज, रसायन, वन — सूती वस्त्र, सीमेंट, पेट्रोरसायन, कागज\" किससे जुड़ा है?",
+      "questionEn": "According to 'Secondary Activities' summary, which matches \"Agro, Mineral, Chemical, Forest — Sugar, aluminium, plastics, paper\"?",
+      "optionsHi": [
+        "उत्पाद प्रयोग",
+        "स्वामित्व",
+        "कच्चा माल",
+        "आकार"
+      ],
+      "optionsEn": [
+        "Output",
+        "Ownership",
+        "Inputs",
+        "Size"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार कच्चा माल की विशेषता 'कृषि, खनिज, रसायन, वन' (सूती वस्त्र, सीमेंट, पेट्रोरसायन, कागज) है।",
+      "explanationEn": "From the table, Inputs corresponds to 'Agro, Mineral, Chemical, Forest' (Sugar, aluminium, plastics, paper)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'द्वितीयक क्रियाएँ' की मुख्य सारणी के अनुसार \"आधारभूत बनाम उपभोक्ता — लौह-इस्पात बनाम साइकिल/साबुन/चाय\" किससे जुड़ा है?",
+      "questionEn": "According to 'Secondary Activities' summary, which matches \"Basic vs Consumer goods — Iron-steel vs biscuits, soap, footwear\"?",
+      "optionsHi": [
+        "स्वामित्व",
+        "आकार",
+        "कच्चा माल",
+        "उत्पाद प्रयोग"
+      ],
+      "optionsEn": [
+        "Ownership",
+        "Size",
+        "Inputs",
+        "Output"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार उत्पाद प्रयोग की विशेषता 'आधारभूत बनाम उपभोक्ता' (लौह-इस्पात बनाम साइकिल/साबुन/चाय) है।",
+      "explanationEn": "From the table, Output corresponds to 'Basic vs Consumer goods' (Iron-steel vs biscuits, soap, footwear)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'द्वितीयक क्रियाएँ' की मुख्य सारणी के अनुसार \"सार्वजनिक, निजी, संयुक्त — SAIL, रिलायंस/टाटा, अमूल/ऑयल इंडिया\" किससे जुड़ा है?",
+      "questionEn": "According to 'Secondary Activities' summary, which matches \"Public, Private, Joint — PSU plants, corporate firms, joint ventures\"?",
+      "optionsHi": [
+        "स्वामित्व",
+        "आकार",
+        "कच्चा माल",
+        "उत्पाद प्रयोग"
+      ],
+      "optionsEn": [
+        "Ownership",
+        "Size",
+        "Inputs",
+        "Output"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार स्वामित्व की विशेषता 'सार्वजनिक, निजी, संयुक्त' (SAIL, रिलायंस/टाटा, अमूल/ऑयल इंडिया) है।",
+      "explanationEn": "From the table, Ownership corresponds to 'Public, Private, Joint' (PSU plants, corporate firms, joint ventures)."
+    }
+  ]
+}

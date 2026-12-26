@@ -1,0 +1,139 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Authenticated user profile and study progress synced per account.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Firebase Auth UID of the owner." },
+        "displayName": { "type": "string", "description": "User display name (1..80 chars)." },
+        "studentClass": { "type": "integer", "description": "Selected class: 11 or 12." },
+        "studentRoll": { "type": "string", "description": "Optional roll number or identifier (0..40 chars)." },
+        "lastClass": { "type": "integer", "description": "Last opened class number (0, 11, or 12)." },
+        "lastSubjectKey": { "type": "string", "description": "Last opened subject key (0..64 chars)." },
+        "lastAdhyayNumber": { "type": "integer", "description": "Last opened chapter number (0..500)." },
+        "lastTabIndex": { "type": "integer", "description": "Last opened chapter tab index (0..5)." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server timestamp written via FieldValue.serverTimestamp()." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server timestamp written via FieldValue.serverTimestamp()." }
+      },
+      "required": ["userId", "displayName", "studentClass", "createdAt", "updatedAt"]
+    },
+    "AdminRegistry": {
+      "title": "AdminRegistry",
+      "description": "Read-only admin authorization document.",
+      "type": "object",
+      "properties": {
+        "enabled": { "type": "boolean" }
+      },
+      "required": ["enabled"]
+    },
+    "CloudSubject": {
+      "title": "CloudSubject",
+      "description": "Custom subject published by Admin for all students.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "description": "UID of the Admin who created it." },
+        "subjectKey": { "type": "string", "description": "Unique subject key slug." },
+        "titleHi": { "type": "string" },
+        "titleEn": { "type": "string" },
+        "subtitleHi": { "type": "string" },
+        "subtitleEn": { "type": "string" },
+        "classFilter": { "type": "integer", "description": "0=Both, 11=Class 11, 12=Class 12." },
+        "accentKey": { "type": "string" },
+        "published": { "type": "boolean", "description": "Must be true for student sync queries." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server timestamp written via FieldValue.serverTimestamp()." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server timestamp written via FieldValue.serverTimestamp()." }
+      },
+      "required": ["ownerId", "subjectKey", "titleHi", "titleEn", "classFilter", "accentKey", "published", "createdAt", "updatedAt"]
+    },
+    "CloudChapter": {
+      "title": "CloudChapter",
+      "description": "Custom chapter published by Admin for all students.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string" },
+        "classNumber": { "type": "integer", "description": "11 or 12." },
+        "subjectKey": { "type": "string" },
+        "adhyayNumber": { "type": "integer" },
+        "labelHi": { "type": "string" },
+        "labelEn": { "type": "string" },
+        "bookHi": { "type": "string" },
+        "bookEn": { "type": "string" },
+        "sectionHi": { "type": "string" },
+        "sectionEn": { "type": "string" },
+        "authorHi": { "type": "string" },
+        "authorEn": { "type": "string" },
+        "titleHi": { "type": "string" },
+        "titleEn": { "type": "string" },
+        "subtitleHi": { "type": "string" },
+        "subtitleEn": { "type": "string" },
+        "summaryHi": { "type": "string" },
+        "summaryEn": { "type": "string" },
+        "notes": { "type": "array", "description": "Bounded list of note section maps (max 20)." },
+        "published": { "type": "boolean", "description": "Must be true for student sync queries." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server timestamp written via FieldValue.serverTimestamp()." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server timestamp written via FieldValue.serverTimestamp()." }
+      },
+      "required": ["ownerId", "classNumber", "subjectKey", "adhyayNumber", "labelHi", "labelEn", "titleHi", "titleEn", "published", "createdAt", "updatedAt"]
+    },
+    "CloudChapterOverlay": {
+      "title": "CloudChapterOverlay",
+      "description": "Additional notes, exam questions, and MCQs layered onto any chapter.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string" },
+        "chapterKey": { "type": "string" },
+        "extraNotes": { "type": "array", "description": "Bounded list of note section maps (max 50)." },
+        "extraQuestions": { "type": "array", "description": "Bounded list of exam question maps (max 100)." },
+        "extraQuiz": { "type": "array", "description": "Bounded list of quiz question maps (max 100)." },
+        "published": { "type": "boolean", "description": "Must be true for student sync queries." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server timestamp written via FieldValue.serverTimestamp()." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server timestamp written via FieldValue.serverTimestamp()." }
+      },
+      "required": ["ownerId", "chapterKey", "extraNotes", "extraQuestions", "extraQuiz", "published", "createdAt", "updatedAt"]
+    },
+    "CloudNotice": {
+      "title": "CloudNotice",
+      "description": "Announcement published by Admin for students.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string" },
+        "titleHi": { "type": "string" },
+        "titleEn": { "type": "string" },
+        "messageHi": { "type": "string" },
+        "messageEn": { "type": "string" },
+        "classFilter": { "type": "integer", "description": "0=All, 11=Class 11, 12=Class 12." },
+        "published": { "type": "boolean", "description": "Must be true for student sync queries." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server timestamp written via FieldValue.serverTimestamp()." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server timestamp written via FieldValue.serverTimestamp()." }
+      },
+      "required": ["ownerId", "titleHi", "titleEn", "messageHi", "messageEn", "classFilter", "published", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Owner-only user profile and study progress."
+    },
+    "/admins/{adminUid}": {
+      "schema": { "$ref": "#/entities/AdminRegistry" },
+      "description": "Read-only admin authorization docs."
+    },
+    "/subjects/{subjectId}": {
+      "schema": { "$ref": "#/entities/CloudSubject" },
+      "description": "Admin-published custom subjects synced to all signed-in users."
+    },
+    "/chapters/{chapterId}": {
+      "schema": { "$ref": "#/entities/CloudChapter" },
+      "description": "Admin-published custom chapters synced to all signed-in users."
+    },
+    "/chapter_overlays/{overlayId}": {
+      "schema": { "$ref": "#/entities/CloudChapterOverlay" },
+      "description": "Admin-published notes, Q&A, and MCQ overlays synced to all signed-in users."
+    },
+    "/notices/{noticeId}": {
+      "schema": { "$ref": "#/entities/CloudNotice" },
+      "description": "Admin-published announcements synced to all signed-in users."
+    }
+  }
+}

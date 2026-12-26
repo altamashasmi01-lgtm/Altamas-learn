@@ -1,0 +1,596 @@
+{
+  "classNumber": 12,
+  "subjectKey": "sociology",
+  "adhyayNumber": 11,
+  "labelHi": "अध्याय 11",
+  "labelEn": "Chapter 11",
+  "bookHi": "भारत में सामाजिक परिवर्तन एवं विकास",
+  "bookEn": "Social Change and Development in India",
+  "sectionHi": "अध्याय 4 (परिवर्तन)",
+  "sectionEn": "Change Ch 4",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "ग्रामीण समाज में विकास एवं परिवर्तन",
+  "titleEn": "Change and Development in Rural Society",
+  "subtitleHi": "कृषि संरचना (प्रभु जाति, हलपति-जेता), भूमि सुधार, हरित क्रांति व अनुबंध कृषि (किसान संकट)",
+  "subtitleEn": "Agrarian class-caste matrix, land reforms, Green Revolution, contract farming & agrarian distress",
+  "summaryHi": "ग्रामीण भारत की सामाजिक संरचना भूमि स्वामित्व व जाति से गहराई से जुड़ी है। स्वतंत्रता के बाद भूमि सुधारों व हरित क्रांति ने कृषि को व्यावसायिक बनाया, लेकिन छोटे किसानों का कर्ज व प्रवास ('फुटलूज लेबर') गंभीर मुद्दे बने रहे।",
+  "summaryEn": "Rural India's social structure intertwines caste and land ownership. Post-1947 land reforms and the Green Revolution commercialised farming via medium/dominant castes, yet also fuelled regional inequality, seasonal 'footloose labour' and farmer debt.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "कृषि संरचना व जाति-वर्ग संबंध",
+      "termEn": "Agrarian Class–Caste Matrix",
+      "meaningHi": "उच्च/मध्य जातियाँ सामान्यतः बड़े-मध्यम भूमि स्वामी (प्रभु जाति); दलित व जनजातियाँ अधिकांशतः भूमिहीन कृषि श्रमिक — जैसे गुजरात में 'हलपति' व कर्नाटक में 'जीता' बंधुआ प्रथा",
+      "meaningEn": "Upper/dominant castes own major land while Dalits remain largely landless labourers (e.g. Halpati in Gujarat, Jeeta in Karnataka)"
+    },
+    {
+      "termHi": "बेगार व बंधुआ श्रम",
+      "termEn": "Begar & Bonded Labour",
+      "meaningHi": "जमींदारों को बिना वेतन या कर्ज के बदले पीढ़ी-दर-पीढ़ी मुफ्त श्रम ('बेगार'); 1976 में बंधुआ श्रम प्रणाली उन्मूलन अधिनियम से कानूनी अंत",
+      "meaningEn": "Unpaid forced labour (Begar) or debt bondage abolished legally via Bonded Labour Abolition Act (1976)"
+    },
+    {
+      "termHi": "भूमि सुधार (3 मुख्य कानून)",
+      "termEn": "Three Land Reform Laws",
+      "meaningHi": "1. जमींदारी उन्मूलन (सबसे सफल — किसान सीधे राज्य से जुड़े), 2. काश्तकारी सुधार (किराया सीमा व सुरक्षा), 3. भूमि सीमाबंदी (Land Ceiling — 'बेनामी हस्तांतरण' से विफल रहा)",
+      "meaningEn": "1. Zamindari abolition (most effective), 2. Tenancy regulation, 3. Land Ceiling (often evaded via Benami transfers)"
+    },
+    {
+      "termHi": "हरित क्रांति के सामाजिक प्रभाव",
+      "termEn": "Social Impact of Green Revolution",
+      "meaningHi": "प्रथम चरण (1960–70): धनी किसान लाभान्वित, काश्तकार बेदखल (किरायेदारी महंगी), मशीनीकरण से बेरोजगारी, क्षेत्रीय अंतर (पंजाब बनाम बिहार); द्वितीय चरण (शुष्क क्षेत्र): बाजार निर्भरता व कर्ज बढ़ा",
+      "meaningEn": "Phase I enriched large landowners & displaced tenants; Phase II integrated dry zones into volatile cash markets"
+    },
+    {
+      "termHi": "प्रवासी व 'फुटलूज लेबर'",
+      "termEn": "Circulation of Footloose Labour",
+      "meaningHi": "कृषि के व्यावसायीकरण व नकदी भुगतान से परंपरागत जजमानी टूटी; काम की तलाश में लाखों ग्रामीण श्रमिक ('फुटलूज लेबर' — जान ब्रेमन) गुजरात/पंजाब भट्ठों व खेतों में प्रवास करते हैं",
+      "meaningEn": "Jan Breman's 'Footloose Labour': loss of patronage pushed landless migrants seasonally to brick kilns & rich farm belts"
+    },
+    {
+      "termHi": "वैश्वीकरण, अनुबंध कृषि व किसान आत्महत्या",
+      "termEn": "Contract Farming & Agrarian Distress",
+      "meaningHi": "बहुराष्ट्रीय कंपनियाँ (पेप्सिको आदि) तय गुणवत्ता के बीज देकर फसल खरीदती हैं (पारंपरिक ज्ञान लोप व एकल फसल जोखिम); नकदी फसलों (कपास) की लागत-मूल्य मार से कर्ज व किसान आत्महत्याएँ",
+      "meaningEn": "Contract farming (e.g. Punjab potato/tomato) ties smallholders to corporate MNC inputs; rising debt & volatile prices triggered suicides"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "ग्रामीण भारत की सामाजिक संरचना भूमि स्वामित्व व जाति से गहराई से जुड़ी है। स्वतंत्रता के बाद भूमि सुधारों व हरित क्रांति ने कृषि को व्यावसायिक बनाया, लेकिन छोटे किसानों का कर्ज व प्रवास ('फुटलूज लेबर') गंभीर मुद्दे बने रहे।",
+        "पुस्तक संदर्भ: 'भारत में सामाजिक परिवर्तन एवं विकास' (अध्याय 4 (परिवर्तन)) के अंतर्गत 'ग्रामीण समाज में विकास एवं परिवर्तन' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: कृषि संरचना व जाति-वर्ग संबंध — उच्च/मध्य जातियाँ सामान्यतः बड़े-मध्यम भूमि स्वामी (प्रभु जाति); दलित व जनजातियाँ अधिकांशतः भूमिहीन कृषि श्रमिक — जैसे गुजरात में 'हलपति' व कर्नाटक में 'जीता' बंधुआ प्रथा।",
+        "पूरक सिद्धांत: बेगार व बंधुआ श्रम — जमींदारों को बिना वेतन या कर्ज के बदले पीढ़ी-दर-पीढ़ी मुफ्त श्रम ('बेगार'); 1976 में बंधुआ श्रम प्रणाली उन्मूलन अधिनियम से कानूनी अंत।"
+      ],
+      "pointsEn": [
+        "Rural India's social structure intertwines caste and land ownership. Post-1947 land reforms and the Green Revolution commercialised farming via medium/dominant castes, yet also fuelled regional inequality, seasonal 'footloose labour' and farmer debt.",
+        "Textbook context: Within 'Social Change and Development in India' (Change Ch 4), 'Change and Development in Rural Society' builds foundational mastery.",
+        "Core concept: Agrarian Class–Caste Matrix — Upper/dominant castes own major land while Dalits remain largely landless labourers (e.g. Halpati in Gujarat, Jeeta in Karnataka).",
+        "Supporting idea: Begar & Bonded Labour — Unpaid forced labour (Begar) or debt bondage abolished legally via Bonded Labour Abolition Act (1976)."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "भारतीय त्योहारों—पोंगल, बैसाखी, बिहू, उगादि और ओणम—का गहरा संबंध कृषि फसल चक्र और ग्रामीण सामाजिक जीवन से है।",
+        "'जजमानी प्रणाली' (गैर-बाजार पारंपरिक वस्तु-सेवा विनिमय) अब नकद मजदूरी और प्रवासी श्रम द्वारा प्रतिस्थापित हो चुकी है।",
+        "कृषि के 'नारीकरण' (Feminisation of Agricultural Labour) से तात्पर्य पुरुषों के शहर पलायन के बाद महिलाओं द्वारा खेत मजदूर का काम सँभालने से है — पर उन्हें कम मजदूरी मिलती है।",
+        "जान ब्रेमन के अनुसार प्रवासी मजदूर न गाँव में टिक पाते हैं और न शहर में स्थायी हो पाते हैं (कठोर अस्थायी स्थितियाँ)।"
+      ],
+      "pointsEn": [
+        "Indian harvest festivals (Baisakhi, Pongal, Bihu, Ugadi) reflect deep cultural ties to agrarian cycles.",
+        "Traditional Jajmani patron-client exchange gave way to cash daily wages and seasonal migration.",
+        "Feminisation of farm labour occurred as men migrated to cities, leaving women underpaid in rural fields.",
+        "Farmer suicides hit cash-crop cultivators (cotton in Vidarbha/Andhra) trapped by private high-interest credit and crop failures."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "एम.एन. श्रीनिवास की 'प्रभु जाति' (पंजाब में जाट, गुजरात में पाटीदार, महाराष्ट्र में मराठा, आंध्र में कम्मा-रेड्डी) हरित क्रांति व पंचायती राजनीति से और मजबूत हुई।",
+        "सरकारी कृषि विस्तार सेवाओं की कमी के कारण कई छोटे किसान महंगे निजी डीलरों से नकली बीज/कीटनाशक उधार लेने को मजबूर होते हैं।",
+        "फसल बीमा (PMFBY), सस्ता बैंक ऋण व MSP खरीद किसान संकट घटाने के प्रमुख उपाय हैं।",
+        "प्रमुख फसल विविधीकरण व किसान उत्पादक संगठनों (FPOs) से छोटे किसानों की सौदेबाजी क्षमता बढ़ रही है।",
+        "सारणी त्वरित बिंदु: भूमि सुधार — जमींदारी अंत सफल; सीमाबंदी बेनामी से कमजोर (मध्यम किसान जातियों का प्रभु जाति के रूप में उदय); हरित क्रांति (2 चरण) — HYV व मशीनीकरण; नकदी फसल विस्तार (उत्पादन बढ़ा; काश्तकार बेदखल व क्षेत्रीय अंतर बढ़ा); प्रवासी श्रम — जजमानी अंत; 'फुटलूज लेबर' (जान ब्रेमन) (सस्ते अस्थायी प्रवासी श्रमिक व सुरक्षा अभाव); अनुबंध कृषि व संकट — निजी बीज/रसायन लागत, MNC खरीद, भारी कर्ज (नकदी फसल जोखिम व ग्रामीण किसान संकट)।"
+      ],
+      "pointsEn": [
+        "Dominant peasant castes (Jats, Patels, Marathas, Reddys) consolidated economic and political power post-Green Revolution.",
+        "Replacing public agro-advisories with private seed/pesticide agents deepened smallholder debt traps.",
+        "Institutional bank credit, fair crop insurance and FPO collectives protect small cultivators.",
+        "Sustainable non-pesticide farming reduces both input costs and ecological stress.",
+        "Quick table highlight: Land Reforms — Zamindari ended; Ceiling dodged via Benami (Empowered medium dominant peasant castes); Green Revolution — HYV tech & mechanisation (Food surplus alongside tenant eviction & regional gap); Migrant Labour — Cash wages replacing Jajmani; Footloose labour (Seasonal rural–urban hardship & women's farm load); Contract Farming — MNC input dependence & price volatility (Loss of local seed knowledge & farm indebtedness)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "कृषि संरचना व जाति-वर्ग संबंध — उच्च/मध्य जातियाँ सामान्यतः बड़े-मध्यम भूमि स्वामी (प्रभु जाति); दलित व जनजातियाँ अधिकांशतः भूमिहीन कृषि श्रमिक — जैसे गुजरात में 'हलपति' व कर्नाटक में 'जीता' बंधुआ प्रथा।",
+        "बेगार व बंधुआ श्रम — जमींदारों को बिना वेतन या कर्ज के बदले पीढ़ी-दर-पीढ़ी मुफ्त श्रम ('बेगार'); 1976 में बंधुआ श्रम प्रणाली उन्मूलन अधिनियम से कानूनी अंत।",
+        "भूमि सुधार (3 मुख्य कानून) — 1. जमींदारी उन्मूलन (सबसे सफल — किसान सीधे राज्य से जुड़े), 2. काश्तकारी सुधार (किराया सीमा व सुरक्षा), 3. भूमि सीमाबंदी (Land Ceiling — 'बेनामी हस्तांतरण' से विफल रहा)।",
+        "हरित क्रांति के सामाजिक प्रभाव — प्रथम चरण (1960–70): धनी किसान लाभान्वित, काश्तकार बेदखल (किरायेदारी महंगी), मशीनीकरण से बेरोजगारी, क्षेत्रीय अंतर (पंजाब बनाम बिहार); द्वितीय चरण (शुष्क क्षेत्र): बाजार निर्भरता व कर्ज बढ़ा।",
+        "प्रवासी व 'फुटलूज लेबर' — कृषि के व्यावसायीकरण व नकदी भुगतान से परंपरागत जजमानी टूटी; काम की तलाश में लाखों ग्रामीण श्रमिक ('फुटलूज लेबर' — जान ब्रेमन) गुजरात/पंजाब भट्ठों व खेतों में प्रवास करते हैं।",
+        "वैश्वीकरण, अनुबंध कृषि व किसान आत्महत्या — बहुराष्ट्रीय कंपनियाँ (पेप्सिको आदि) तय गुणवत्ता के बीज देकर फसल खरीदती हैं (पारंपरिक ज्ञान लोप व एकल फसल जोखिम); नकदी फसलों (कपास) की लागत-मूल्य मार से कर्ज व किसान आत्महत्याएँ।"
+      ],
+      "pointsEn": [
+        "Agrarian Class–Caste Matrix — Upper/dominant castes own major land while Dalits remain largely landless labourers (e.g. Halpati in Gujarat, Jeeta in Karnataka).",
+        "Begar & Bonded Labour — Unpaid forced labour (Begar) or debt bondage abolished legally via Bonded Labour Abolition Act (1976).",
+        "Three Land Reform Laws — 1. Zamindari abolition (most effective), 2. Tenancy regulation, 3. Land Ceiling (often evaded via Benami transfers).",
+        "Social Impact of Green Revolution — Phase I enriched large landowners & displaced tenants; Phase II integrated dry zones into volatile cash markets.",
+        "Circulation of Footloose Labour — Jan Breman's 'Footloose Labour': loss of patronage pushed landless migrants seasonally to brick kilns & rich farm belts.",
+        "Contract Farming & Agrarian Distress — Contract farming (e.g. Punjab potato/tomato) ties smallholders to corporate MNC inputs; rising debt & volatile prices triggered suicides."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "विश्लेषण: 'भूमि सीमाबंदी (Land Ceiling) कानून जमींदारी उन्मूलन जितना सफल क्यों नहीं हो सका?' — बेनामी हस्तांतरण सहित लिखें।",
+        "अवधारणा अभ्यास: जान ब्रेमन का 'फुटलूज लेबर' व 'कृषि श्रम का नारीकरण' 3-अंक में स्पष्ट लिखें।",
+        "आलोचनात्मक टिप्पणी: 'अनुबंध कृषि (Contract Farming) के 3 लाभ और 3 जोखिम लिखें'।",
+        "परीक्षा टिप: हरित क्रांति के प्रथम व द्वितीय चरण के सामाजिक परिणाम (काश्तकार बेदखली, क्षेत्रीय अंतर, ऋण) अलग-अलग लिखें।"
+      ],
+      "pointsEn": [
+        "Analysis: Why did Land Ceiling laws lag behind Zamindari Abolition? (Benami exemptions & loopholes).",
+        "Concept check: Explain Jan Breman's 'Footloose Labour' and 'Feminisation of Agricultural Labour'.",
+        "Balanced note: 3 advantages & 3 risks of corporate Contract Farming for Indian peasants.",
+        "Exam tip: Distinguish Green Revolution Phase I (canal belts) vs Phase II (dry commercial cash-crop belts)."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "ग्रामीण सामाजिक परिवर्तन के प्रमुख पहलू",
+      "titleEn": "Key Dimensions of Rural Social Change in India",
+      "headersHi": [
+        "प्रमुख विषय",
+        "मुख्य तथ्य / अवधारणा",
+        "सामाजिक परिणाम"
+      ],
+      "headersEn": [
+        "Theme",
+        "Core Fact / Concept",
+        "Social Consequence"
+      ],
+      "rowsHi": [
+        [
+          "भूमि सुधार",
+          "जमींदारी अंत सफल; सीमाबंदी बेनामी से कमजोर",
+          "मध्यम किसान जातियों का प्रभु जाति के रूप में उदय"
+        ],
+        [
+          "हरित क्रांति (2 चरण)",
+          "HYV व मशीनीकरण; नकदी फसल विस्तार",
+          "उत्पादन बढ़ा; काश्तकार बेदखल व क्षेत्रीय अंतर बढ़ा"
+        ],
+        [
+          "प्रवासी श्रम",
+          "जजमानी अंत; 'फुटलूज लेबर' (जान ब्रेमन)",
+          "सस्ते अस्थायी प्रवासी श्रमिक व सुरक्षा अभाव"
+        ],
+        [
+          "अनुबंध कृषि व संकट",
+          "निजी बीज/रसायन लागत, MNC खरीद, भारी कर्ज",
+          "नकदी फसल जोखिम व ग्रामीण किसान संकट"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Land Reforms",
+          "Zamindari ended; Ceiling dodged via Benami",
+          "Empowered medium dominant peasant castes"
+        ],
+        [
+          "Green Revolution",
+          "HYV tech & mechanisation",
+          "Food surplus alongside tenant eviction & regional gap"
+        ],
+        [
+          "Migrant Labour",
+          "Cash wages replacing Jajmani; Footloose labour",
+          "Seasonal rural–urban hardship & women's farm load"
+        ],
+        [
+          "Contract Farming",
+          "MNC input dependence & price volatility",
+          "Loss of local seed knowledge & farm indebtedness"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'ग्रामीण समाज में विकास एवं परिवर्तन' अध्याय के संदर्भ में 'कृषि संरचना व जाति-वर्ग संबंध' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Agrarian Class–Caste Matrix' in the context of 'Change and Development in Rural Society'.",
+      "answerHi": "कृषि संरचना व जाति-वर्ग संबंध: उच्च/मध्य जातियाँ सामान्यतः बड़े-मध्यम भूमि स्वामी (प्रभु जाति); दलित व जनजातियाँ अधिकांशतः भूमिहीन कृषि श्रमिक — जैसे गुजरात में 'हलपति' व कर्नाटक में 'जीता' बंधुआ प्रथा।",
+      "answerEn": "Agrarian Class–Caste Matrix: Upper/dominant castes own major land while Dalits remain largely landless labourers (e.g. Halpati in Gujarat, Jeeta in Karnataka)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'बेगार व बंधुआ श्रम' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Begar & Bonded Labour'?",
+      "answerHi": "बेगार व बंधुआ श्रम: जमींदारों को बिना वेतन या कर्ज के बदले पीढ़ी-दर-पीढ़ी मुफ्त श्रम ('बेगार'); 1976 में बंधुआ श्रम प्रणाली उन्मूलन अधिनियम से कानूनी अंत।",
+      "answerEn": "Begar & Bonded Labour: Unpaid forced labour (Begar) or debt bondage abolished legally via Bonded Labour Abolition Act (1976)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'ग्रामीण समाज में विकास एवं परिवर्तन' में 'भूमि सुधार (3 मुख्य कानून)' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Three Land Reform Laws' in 'Change and Development in Rural Society' in one sentence.",
+      "answerHi": "भूमि सुधार (3 मुख्य कानून) का अर्थ 1. जमींदारी उन्मूलन (सबसे सफल — किसान सीधे राज्य से जुड़े), 2. काश्तकारी सुधार (किराया सीमा व सुरक्षा), 3. भूमि सीमाबंदी (Land Ceiling — 'बेनामी हस्तांतरण' से विफल रहा) है।",
+      "answerEn": "Three Land Reform Laws refers to 1. Zamindari abolition (most effective), 2. Tenancy regulation, 3. Land Ceiling (often evaded via Benami transfers)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'हरित क्रांति के सामाजिक प्रभाव' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Social Impact of Green Revolution' used?",
+      "answerHi": "हरित क्रांति के सामाजिक प्रभाव: प्रथम चरण (1960–70): धनी किसान लाभान्वित, काश्तकार बेदखल (किरायेदारी महंगी), मशीनीकरण से बेरोजगारी, क्षेत्रीय अंतर (पंजाब बनाम बिहार); द्वितीय चरण (शुष्क क्षेत्र): बाजार निर्भरता व कर्ज बढ़ा।",
+      "answerEn": "Social Impact of Green Revolution: Phase I enriched large landowners & displaced tenants; Phase II integrated dry zones into volatile cash markets."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'ग्रामीण समाज में विकास एवं परिवर्तन' में 'कृषि संरचना व जाति-वर्ग संबंध' और 'बेगार व बंधुआ श्रम' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Agrarian Class–Caste Matrix' and 'Begar & Bonded Labour' in 'Change and Development in Rural Society'.",
+      "answerHi": "(1) कृषि संरचना व जाति-वर्ग संबंध: उच्च/मध्य जातियाँ सामान्यतः बड़े-मध्यम भूमि स्वामी (प्रभु जाति); दलित व जनजातियाँ अधिकांशतः भूमिहीन कृषि श्रमिक — जैसे गुजरात में 'हलपति' व कर्नाटक में 'जीता' बंधुआ प्रथा। (2) बेगार व बंधुआ श्रम: जमींदारों को बिना वेतन या कर्ज के बदले पीढ़ी-दर-पीढ़ी मुफ्त श्रम ('बेगार'); 1976 में बंधुआ श्रम प्रणाली उन्मूलन अधिनियम से कानूनी अंत। (3) भारतीय त्योहारों—पोंगल, बैसाखी, बिहू, उगादि और ओणम—का गहरा संबंध कृषि फसल चक्र और ग्रामीण सामाजिक जीवन से है।",
+      "answerEn": "(1) Agrarian Class–Caste Matrix: Upper/dominant castes own major land while Dalits remain largely landless labourers (e.g. Halpati in Gujarat, Jeeta in Karnataka). (2) Begar & Bonded Labour: Unpaid forced labour (Begar) or debt bondage abolished legally via Bonded Labour Abolition Act (1976). (3) Indian harvest festivals (Baisakhi, Pongal, Bihu, Ugadi) reflect deep cultural ties to agrarian cycles."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'भूमि सुधार (3 मुख्य कानून)' तथा 'प्रवासी व 'फुटलूज लेबर'' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Three Land Reform Laws' and 'Circulation of Footloose Labour'.",
+      "answerHi": "(1) भूमि सुधार (3 मुख्य कानून): 1. जमींदारी उन्मूलन (सबसे सफल — किसान सीधे राज्य से जुड़े), 2. काश्तकारी सुधार (किराया सीमा व सुरक्षा), 3. भूमि सीमाबंदी (Land Ceiling — 'बेनामी हस्तांतरण' से विफल रहा)। (2) प्रवासी व 'फुटलूज लेबर': कृषि के व्यावसायीकरण व नकदी भुगतान से परंपरागत जजमानी टूटी; काम की तलाश में लाखों ग्रामीण श्रमिक ('फुटलूज लेबर' — जान ब्रेमन) गुजरात/पंजाब भट्ठों व खेतों में प्रवास करते हैं। (3) व्यावहारिक पक्ष: एम.एन. श्रीनिवास की 'प्रभु जाति' (पंजाब में जाट, गुजरात में पाटीदार, महाराष्ट्र में मराठा, आंध्र में कम्मा-रेड्डी) हरित क्रांति व पंचायती राजनीति से और मजबूत हुई।",
+      "answerEn": "(1) Three Land Reform Laws: 1. Zamindari abolition (most effective), 2. Tenancy regulation, 3. Land Ceiling (often evaded via Benami transfers). (2) Circulation of Footloose Labour: Jan Breman's 'Footloose Labour': loss of patronage pushed landless migrants seasonally to brick kilns & rich farm belts. (3) Practical relevance: Dominant peasant castes (Jats, Patels, Marathas, Reddys) consolidated economic and political power post-Green Revolution."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'ग्रामीण समाज में विकास एवं परिवर्तन' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Change and Development in Rural Society' in three points.",
+      "answerHi": "(1) एम.एन. श्रीनिवास की 'प्रभु जाति' (पंजाब में जाट, गुजरात में पाटीदार, महाराष्ट्र में मराठा, आंध्र में कम्मा-रेड्डी) हरित क्रांति व पंचायती राजनीति से और मजबूत हुई। (2) सरकारी कृषि विस्तार सेवाओं की कमी के कारण कई छोटे किसान महंगे निजी डीलरों से नकली बीज/कीटनाशक उधार लेने को मजबूर होते हैं। (3) फसल बीमा (PMFBY), सस्ता बैंक ऋण व MSP खरीद किसान संकट घटाने के प्रमुख उपाय हैं।",
+      "answerEn": "(1) Dominant peasant castes (Jats, Patels, Marathas, Reddys) consolidated economic and political power post-Green Revolution. (2) Replacing public agro-advisories with private seed/pesticide agents deepened smallholder debt traps. (3) Institutional bank credit, fair crop insurance and FPO collectives protect small cultivators."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'ग्रामीण समाज में विकास एवं परिवर्तन' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Change and Development in Rural Society'.",
+      "answerHi": "(1) विश्लेषण: 'भूमि सीमाबंदी (Land Ceiling) कानून जमींदारी उन्मूलन जितना सफल क्यों नहीं हो सका?' — बेनामी हस्तांतरण सहित लिखें। (2) अवधारणा अभ्यास: जान ब्रेमन का 'फुटलूज लेबर' व 'कृषि श्रम का नारीकरण' 3-अंक में स्पष्ट लिखें। (3) आलोचनात्मक टिप्पणी: 'अनुबंध कृषि (Contract Farming) के 3 लाभ और 3 जोखिम लिखें'।",
+      "answerEn": "(1) Analysis: Why did Land Ceiling laws lag behind Zamindari Abolition? (Benami exemptions & loopholes). (2) Concept check: Explain Jan Breman's 'Footloose Labour' and 'Feminisation of Agricultural Labour'. (3) Balanced note: 3 advantages & 3 risks of corporate Contract Farming for Indian peasants."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'ग्रामीण समाज में विकास एवं परिवर्तन' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Change and Development in Rural Society'.",
+      "answerHi": "ग्रामीण भारत की सामाजिक संरचना भूमि स्वामित्व व जाति से गहराई से जुड़ी है। स्वतंत्रता के बाद भूमि सुधारों व हरित क्रांति ने कृषि को व्यावसायिक बनाया, लेकिन छोटे किसानों का कर्ज व प्रवास ('फुटलूज लेबर') गंभीर मुद्दे बने रहे। मुख्य घटक: (1) भारतीय त्योहारों—पोंगल, बैसाखी, बिहू, उगादि और ओणम—का गहरा संबंध कृषि फसल चक्र और ग्रामीण सामाजिक जीवन से है। (2) 'जजमानी प्रणाली' (गैर-बाजार पारंपरिक वस्तु-सेवा विनिमय) अब नकद मजदूरी और प्रवासी श्रम द्वारा प्रतिस्थापित हो चुकी है। (3) कृषि के 'नारीकरण' (Feminisation of Agricultural Labour) से तात्पर्य पुरुषों के शहर पलायन के बाद महिलाओं द्वारा खेत मजदूर का काम सँभालने से है — पर उन्हें कम मजदूरी मिलती है। (4) जान ब्रेमन के अनुसार प्रवासी मजदूर न गाँव में टिक पाते हैं और न शहर में स्थायी हो पाते हैं (कठोर अस्थायी स्थितियाँ)। तुलनात्मक सारणी के अनुसार: भूमि सुधार — जमींदारी अंत सफल; सीमाबंदी बेनामी से कमजोर (मध्यम किसान जातियों का प्रभु जाति के रूप में उदय); हरित क्रांति (2 चरण) — HYV व मशीनीकरण; नकदी फसल विस्तार (उत्पादन बढ़ा; काश्तकार बेदखल व क्षेत्रीय अंतर बढ़ा); प्रवासी श्रम — जजमानी अंत; 'फुटलूज लेबर' (जान ब्रेमन) (सस्ते अस्थायी प्रवासी श्रमिक व सुरक्षा अभाव); अनुबंध कृषि व संकट — निजी बीज/रसायन लागत, MNC खरीद, भारी कर्ज (नकदी फसल जोखिम व ग्रामीण किसान संकट)।",
+      "answerEn": "Rural India's social structure intertwines caste and land ownership. Post-1947 land reforms and the Green Revolution commercialised farming via medium/dominant castes, yet also fuelled regional inequality, seasonal 'footloose labour' and farmer debt. Core components: (1) Indian harvest festivals (Baisakhi, Pongal, Bihu, Ugadi) reflect deep cultural ties to agrarian cycles. (2) Traditional Jajmani patron-client exchange gave way to cash daily wages and seasonal migration. (3) Feminisation of farm labour occurred as men migrated to cities, leaving women underpaid in rural fields. (4) Farmer suicides hit cash-crop cultivators (cotton in Vidarbha/Andhra) trapped by private high-interest credit and crop failures. Key comparison: Land Reforms — Zamindari ended; Ceiling dodged via Benami (Empowered medium dominant peasant castes); Green Revolution — HYV tech & mechanisation (Food surplus alongside tenant eviction & regional gap); Migrant Labour — Cash wages replacing Jajmani; Footloose labour (Seasonal rural–urban hardship & women's farm load); Contract Farming — MNC input dependence & price volatility (Loss of local seed knowledge & farm indebtedness)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'ग्रामीण समाज में विकास एवं परिवर्तन' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Change and Development in Rural Society' with examples.",
+      "answerHi": "तुलनात्मक विवरण (ग्रामीण सामाजिक परिवर्तन के प्रमुख पहलू): भूमि सुधार — जमींदारी अंत सफल; सीमाबंदी बेनामी से कमजोर (मध्यम किसान जातियों का प्रभु जाति के रूप में उदय); हरित क्रांति (2 चरण) — HYV व मशीनीकरण; नकदी फसल विस्तार (उत्पादन बढ़ा; काश्तकार बेदखल व क्षेत्रीय अंतर बढ़ा); प्रवासी श्रम — जजमानी अंत; 'फुटलूज लेबर' (जान ब्रेमन) (सस्ते अस्थायी प्रवासी श्रमिक व सुरक्षा अभाव); अनुबंध कृषि व संकट — निजी बीज/रसायन लागत, MNC खरीद, भारी कर्ज (नकदी फसल जोखिम व ग्रामीण किसान संकट)। इसके अतिरिक्त हरित क्रांति के सामाजिक प्रभाव (प्रथम चरण (1960–70): धनी किसान लाभान्वित, काश्तकार बेदखल (किरायेदारी महंगी), मशीनीकरण से बेरोजगारी, क्षेत्रीय अंतर (पंजाब बनाम बिहार); द्वितीय चरण (शुष्क क्षेत्र): बाजार निर्भरता व कर्ज बढ़ा) तथा वैश्वीकरण, अनुबंध कृषि व किसान आत्महत्या (बहुराष्ट्रीय कंपनियाँ (पेप्सिको आदि) तय गुणवत्ता के बीज देकर फसल खरीदती हैं (पारंपरिक ज्ञान लोप व एकल फसल जोखिम); नकदी फसलों (कपास) की लागत-मूल्य मार से कर्ज व किसान आत्महत्याएँ) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Key Dimensions of Rural Social Change in India): Land Reforms — Zamindari ended; Ceiling dodged via Benami (Empowered medium dominant peasant castes); Green Revolution — HYV tech & mechanisation (Food surplus alongside tenant eviction & regional gap); Migrant Labour — Cash wages replacing Jajmani; Footloose labour (Seasonal rural–urban hardship & women's farm load); Contract Farming — MNC input dependence & price volatility (Loss of local seed knowledge & farm indebtedness). Furthermore, Social Impact of Green Revolution (Phase I enriched large landowners & displaced tenants; Phase II integrated dry zones into volatile cash markets) and Contract Farming & Agrarian Distress (Contract farming (e.g. Punjab potato/tomato) ties smallholders to corporate MNC inputs; rising debt & volatile prices triggered suicides) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'ग्रामीण समाज में विकास एवं परिवर्तन' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Change and Development in Rural Society' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) एम.एन. श्रीनिवास की 'प्रभु जाति' (पंजाब में जाट, गुजरात में पाटीदार, महाराष्ट्र में मराठा, आंध्र में कम्मा-रेड्डी) हरित क्रांति व पंचायती राजनीति से और मजबूत हुई। (2) सरकारी कृषि विस्तार सेवाओं की कमी के कारण कई छोटे किसान महंगे निजी डीलरों से नकली बीज/कीटनाशक उधार लेने को मजबूर होते हैं। (3) फसल बीमा (PMFBY), सस्ता बैंक ऋण व MSP खरीद किसान संकट घटाने के प्रमुख उपाय हैं। (4) प्रवासी व 'फुटलूज लेबर': कृषि के व्यावसायीकरण व नकदी भुगतान से परंपरागत जजमानी टूटी; काम की तलाश में लाखों ग्रामीण श्रमिक ('फुटलूज लेबर' — जान ब्रेमन) गुजरात/पंजाब भट्ठों व खेतों में प्रवास करते हैं। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Dominant peasant castes (Jats, Patels, Marathas, Reddys) consolidated economic and political power post-Green Revolution. (2) Replacing public agro-advisories with private seed/pesticide agents deepened smallholder debt traps. (3) Institutional bank credit, fair crop insurance and FPO collectives protect small cultivators. (4) Circulation of Footloose Labour: Jan Breman's 'Footloose Labour': loss of patronage pushed landless migrants seasonally to brick kilns & rich farm belts. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'ग्रामीण समाज में विकास एवं परिवर्तन' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Change and Development in Rural Society'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) विश्लेषण: 'भूमि सीमाबंदी (Land Ceiling) कानून जमींदारी उन्मूलन जितना सफल क्यों नहीं हो सका?' — बेनामी हस्तांतरण सहित लिखें। (2) अवधारणा अभ्यास: जान ब्रेमन का 'फुटलूज लेबर' व 'कृषि श्रम का नारीकरण' 3-अंक में स्पष्ट लिखें। (3) आलोचनात्मक टिप्पणी: 'अनुबंध कृषि (Contract Farming) के 3 लाभ और 3 जोखिम लिखें'। (4) परीक्षा टिप: हरित क्रांति के प्रथम व द्वितीय चरण के सामाजिक परिणाम (काश्तकार बेदखली, क्षेत्रीय अंतर, ऋण) अलग-अलग लिखें। मौखिकी हेतु सभी मुख्य शब्द (कृषि संरचना व जाति-वर्ग संबंध, बेगार व बंधुआ श्रम, भूमि सुधार (3 मुख्य कानून)) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Analysis: Why did Land Ceiling laws lag behind Zamindari Abolition? (Benami exemptions & loopholes). (2) Concept check: Explain Jan Breman's 'Footloose Labour' and 'Feminisation of Agricultural Labour'. (3) Balanced note: 3 advantages & 3 risks of corporate Contract Farming for Indian peasants. (4) Exam tip: Distinguish Green Revolution Phase I (canal belts) vs Phase II (dry commercial cash-crop belts). Keep core terms (Agrarian Class–Caste Matrix, Begar & Bonded Labour, Three Land Reform Laws) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'ग्रामीण समाज में विकास एवं परिवर्तन' के अंतर्गत किसका अर्थ \"उच्च/मध्य जातियाँ सामान्यतः बड़े-मध्यम भूमि स्वामी (प्रभु जाति); दलित व जनजातियाँ अधिकांशतः भूमिहीन कृषि श्रमिक — जैसे गुजरात में 'हलपति' व कर्नाटक में 'जीता' बंधुआ प्रथा\" है?",
+      "questionEn": "Under 'Change and Development in Rural Society', which concept means \"Upper/dominant castes own major land while Dalits remain largely landless labourers (e.g. Halpati in Gujarat, Jeeta in Karnataka)\"?",
+      "optionsHi": [
+        "बेगार व बंधुआ श्रम",
+        "भूमि सुधार (3 मुख्य कानून)",
+        "हरित क्रांति के सामाजिक प्रभाव",
+        "कृषि संरचना व जाति-वर्ग संबंध"
+      ],
+      "optionsEn": [
+        "Begar & Bonded Labour",
+        "Three Land Reform Laws",
+        "Social Impact of Green Revolution",
+        "Agrarian Class–Caste Matrix"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "कृषि संरचना व जाति-वर्ग संबंध: उच्च/मध्य जातियाँ सामान्यतः बड़े-मध्यम भूमि स्वामी (प्रभु जाति); दलित व जनजातियाँ अधिकांशतः भूमिहीन कृषि श्रमिक — जैसे गुजरात में 'हलपति' व कर्नाटक में 'जीता' बंधुआ प्रथा।",
+      "explanationEn": "Agrarian Class–Caste Matrix: Upper/dominant castes own major land while Dalits remain largely landless labourers (e.g. Halpati in Gujarat, Jeeta in Karnataka)."
+    },
+    {
+      "id": 2,
+      "questionHi": "'ग्रामीण समाज में विकास एवं परिवर्तन' के अंतर्गत किसका अर्थ \"जमींदारों को बिना वेतन या कर्ज के बदले पीढ़ी-दर-पीढ़ी मुफ्त श्रम ('बेगार'); 1976 में बंधुआ श्रम प्रणाली उन्मूलन अधिनियम से कानूनी अंत\" है?",
+      "questionEn": "Under 'Change and Development in Rural Society', which concept means \"Unpaid forced labour (Begar) or debt bondage abolished legally via Bonded Labour Abolition Act (1976)\"?",
+      "optionsHi": [
+        "बेगार व बंधुआ श्रम",
+        "भूमि सुधार (3 मुख्य कानून)",
+        "हरित क्रांति के सामाजिक प्रभाव",
+        "प्रवासी व 'फुटलूज लेबर'"
+      ],
+      "optionsEn": [
+        "Begar & Bonded Labour",
+        "Three Land Reform Laws",
+        "Social Impact of Green Revolution",
+        "Circulation of Footloose Labour"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "बेगार व बंधुआ श्रम: जमींदारों को बिना वेतन या कर्ज के बदले पीढ़ी-दर-पीढ़ी मुफ्त श्रम ('बेगार'); 1976 में बंधुआ श्रम प्रणाली उन्मूलन अधिनियम से कानूनी अंत।",
+      "explanationEn": "Begar & Bonded Labour: Unpaid forced labour (Begar) or debt bondage abolished legally via Bonded Labour Abolition Act (1976)."
+    },
+    {
+      "id": 3,
+      "questionHi": "'ग्रामीण समाज में विकास एवं परिवर्तन' के अंतर्गत किसका अर्थ \"1. जमींदारी उन्मूलन (सबसे सफल — किसान सीधे राज्य से जुड़े), 2. काश्तकारी सुधार (किराया सीमा व सुरक्षा), 3. भूमि सीमाबंदी (Land Ceiling — 'बेनामी हस्तांतरण' से विफल रहा)\" है?",
+      "questionEn": "Under 'Change and Development in Rural Society', which concept means \"1. Zamindari abolition (most effective), 2. Tenancy regulation, 3. Land Ceiling (often evaded via Benami transfers)\"?",
+      "optionsHi": [
+        "हरित क्रांति के सामाजिक प्रभाव",
+        "भूमि सुधार (3 मुख्य कानून)",
+        "प्रवासी व 'फुटलूज लेबर'",
+        "वैश्वीकरण, अनुबंध कृषि व किसान आत्महत्या"
+      ],
+      "optionsEn": [
+        "Social Impact of Green Revolution",
+        "Three Land Reform Laws",
+        "Circulation of Footloose Labour",
+        "Contract Farming & Agrarian Distress"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "भूमि सुधार (3 मुख्य कानून): 1. जमींदारी उन्मूलन (सबसे सफल — किसान सीधे राज्य से जुड़े), 2. काश्तकारी सुधार (किराया सीमा व सुरक्षा), 3. भूमि सीमाबंदी (Land Ceiling — 'बेनामी हस्तांतरण' से विफल रहा)।",
+      "explanationEn": "Three Land Reform Laws: 1. Zamindari abolition (most effective), 2. Tenancy regulation, 3. Land Ceiling (often evaded via Benami transfers)."
+    },
+    {
+      "id": 4,
+      "questionHi": "'ग्रामीण समाज में विकास एवं परिवर्तन' के अंतर्गत किसका अर्थ \"प्रथम चरण (1960–70): धनी किसान लाभान्वित, काश्तकार बेदखल (किरायेदारी महंगी), मशीनीकरण से बेरोजगारी, क्षेत्रीय अंतर (पंजाब बनाम बिहार); द्वितीय चरण (शुष्क क्षेत्र): बाजार निर्भरता व कर्ज बढ़ा\" है?",
+      "questionEn": "Under 'Change and Development in Rural Society', which concept means \"Phase I enriched large landowners & displaced tenants; Phase II integrated dry zones into volatile cash markets\"?",
+      "optionsHi": [
+        "प्रवासी व 'फुटलूज लेबर'",
+        "वैश्वीकरण, अनुबंध कृषि व किसान आत्महत्या",
+        "हरित क्रांति के सामाजिक प्रभाव",
+        "कृषि संरचना व जाति-वर्ग संबंध"
+      ],
+      "optionsEn": [
+        "Circulation of Footloose Labour",
+        "Contract Farming & Agrarian Distress",
+        "Social Impact of Green Revolution",
+        "Agrarian Class–Caste Matrix"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "हरित क्रांति के सामाजिक प्रभाव: प्रथम चरण (1960–70): धनी किसान लाभान्वित, काश्तकार बेदखल (किरायेदारी महंगी), मशीनीकरण से बेरोजगारी, क्षेत्रीय अंतर (पंजाब बनाम बिहार); द्वितीय चरण (शुष्क क्षेत्र): बाजार निर्भरता व कर्ज बढ़ा।",
+      "explanationEn": "Social Impact of Green Revolution: Phase I enriched large landowners & displaced tenants; Phase II integrated dry zones into volatile cash markets."
+    },
+    {
+      "id": 5,
+      "questionHi": "'ग्रामीण समाज में विकास एवं परिवर्तन' के अंतर्गत किसका अर्थ \"कृषि के व्यावसायीकरण व नकदी भुगतान से परंपरागत जजमानी टूटी; काम की तलाश में लाखों ग्रामीण श्रमिक ('फुटलूज लेबर' — जान ब्रेमन) गुजरात/पंजाब भट्ठों व खेतों में प्रवास करते हैं\" है?",
+      "questionEn": "Under 'Change and Development in Rural Society', which concept means \"Jan Breman's 'Footloose Labour': loss of patronage pushed landless migrants seasonally to brick kilns & rich farm belts\"?",
+      "optionsHi": [
+        "वैश्वीकरण, अनुबंध कृषि व किसान आत्महत्या",
+        "कृषि संरचना व जाति-वर्ग संबंध",
+        "बेगार व बंधुआ श्रम",
+        "प्रवासी व 'फुटलूज लेबर'"
+      ],
+      "optionsEn": [
+        "Contract Farming & Agrarian Distress",
+        "Agrarian Class–Caste Matrix",
+        "Begar & Bonded Labour",
+        "Circulation of Footloose Labour"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "प्रवासी व 'फुटलूज लेबर': कृषि के व्यावसायीकरण व नकदी भुगतान से परंपरागत जजमानी टूटी; काम की तलाश में लाखों ग्रामीण श्रमिक ('फुटलूज लेबर' — जान ब्रेमन) गुजरात/पंजाब भट्ठों व खेतों में प्रवास करते हैं।",
+      "explanationEn": "Circulation of Footloose Labour: Jan Breman's 'Footloose Labour': loss of patronage pushed landless migrants seasonally to brick kilns & rich farm belts."
+    },
+    {
+      "id": 6,
+      "questionHi": "'ग्रामीण समाज में विकास एवं परिवर्तन' के अंतर्गत किसका अर्थ \"बहुराष्ट्रीय कंपनियाँ (पेप्सिको आदि) तय गुणवत्ता के बीज देकर फसल खरीदती हैं (पारंपरिक ज्ञान लोप व एकल फसल जोखिम); नकदी फसलों (कपास) की लागत-मूल्य मार से कर्ज व किसान आत्महत्याएँ\" है?",
+      "questionEn": "Under 'Change and Development in Rural Society', which concept means \"Contract farming (e.g. Punjab potato/tomato) ties smallholders to corporate MNC inputs; rising debt & volatile prices triggered suicides\"?",
+      "optionsHi": [
+        "वैश्वीकरण, अनुबंध कृषि व किसान आत्महत्या",
+        "कृषि संरचना व जाति-वर्ग संबंध",
+        "बेगार व बंधुआ श्रम",
+        "भूमि सुधार (3 मुख्य कानून)"
+      ],
+      "optionsEn": [
+        "Contract Farming & Agrarian Distress",
+        "Agrarian Class–Caste Matrix",
+        "Begar & Bonded Labour",
+        "Three Land Reform Laws"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "वैश्वीकरण, अनुबंध कृषि व किसान आत्महत्या: बहुराष्ट्रीय कंपनियाँ (पेप्सिको आदि) तय गुणवत्ता के बीज देकर फसल खरीदती हैं (पारंपरिक ज्ञान लोप व एकल फसल जोखिम); नकदी फसलों (कपास) की लागत-मूल्य मार से कर्ज व किसान आत्महत्याएँ।",
+      "explanationEn": "Contract Farming & Agrarian Distress: Contract farming (e.g. Punjab potato/tomato) ties smallholders to corporate MNC inputs; rising debt & volatile prices triggered suicides."
+    },
+    {
+      "id": 7,
+      "questionHi": "'कृषि संरचना व जाति-वर्ग संबंध' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Agrarian Class–Caste Matrix'?",
+      "optionsHi": [
+        "जमींदारों को बिना वेतन या कर्ज के बदले पीढ़ी-दर-पीढ़ी मुफ्त श्रम ('बेगार'); 1976 में बंधुआ श्रम प्रणाली उन्मूलन अधिनियम से कानूनी अंत",
+        "उच्च/मध्य जातियाँ सामान्यतः बड़े-मध्यम भूमि स्वामी (प्रभु जाति); दलित व जनजातियाँ अधिकांशतः भूमिहीन कृषि श्रमिक — जैसे गुजरात में 'हलपति' व कर्नाटक में 'जीता' बंधुआ प्रथा",
+        "1. जमींदारी उन्मूलन (सबसे सफल — किसान सीधे राज्य से जुड़े), 2. काश्तकारी सुधार (किराया सीमा व सुरक्षा), 3. भूमि सीमाबंदी (Land Ceiling — 'बेनामी हस्तांतरण' से विफल रहा)",
+        "प्रथम चरण (1960–70): धनी किसान लाभान्वित, काश्तकार बेदखल (किरायेदारी महंगी), मशीनीकरण से बेरोजगारी, क्षेत्रीय अंतर (पंजाब बनाम बिहार); द्वितीय चरण (शुष्क क्षेत्र): बाजार निर्भरता व कर्ज बढ़ा"
+      ],
+      "optionsEn": [
+        "Unpaid forced labour (Begar) or debt bondage abolished legally via Bonded Labour Abolition Act (1976)",
+        "Upper/dominant castes own major land while Dalits remain largely landless labourers (e.g. Halpati in Gujarat, Jeeta in Karnataka)",
+        "1. Zamindari abolition (most effective), 2. Tenancy regulation, 3. Land Ceiling (often evaded via Benami transfers)",
+        "Phase I enriched large landowners & displaced tenants; Phase II integrated dry zones into volatile cash markets"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: कृषि संरचना व जाति-वर्ग संबंध का तात्पर्य उच्च/मध्य जातियाँ सामान्यतः बड़े-मध्यम भूमि स्वामी (प्रभु जाति); दलित व जनजातियाँ अधिकांशतः भूमिहीन कृषि श्रमिक — जैसे गुजरात में 'हलपति' व कर्नाटक में 'जीता' बंधुआ प्रथा है।",
+      "explanationEn": "Correct: Agrarian Class–Caste Matrix means Upper/dominant castes own major land while Dalits remain largely landless labourers (e.g. Halpati in Gujarat, Jeeta in Karnataka)."
+    },
+    {
+      "id": 8,
+      "questionHi": "'बेगार व बंधुआ श्रम' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Begar & Bonded Labour'?",
+      "optionsHi": [
+        "1. जमींदारी उन्मूलन (सबसे सफल — किसान सीधे राज्य से जुड़े), 2. काश्तकारी सुधार (किराया सीमा व सुरक्षा), 3. भूमि सीमाबंदी (Land Ceiling — 'बेनामी हस्तांतरण' से विफल रहा)",
+        "प्रथम चरण (1960–70): धनी किसान लाभान्वित, काश्तकार बेदखल (किरायेदारी महंगी), मशीनीकरण से बेरोजगारी, क्षेत्रीय अंतर (पंजाब बनाम बिहार); द्वितीय चरण (शुष्क क्षेत्र): बाजार निर्भरता व कर्ज बढ़ा",
+        "जमींदारों को बिना वेतन या कर्ज के बदले पीढ़ी-दर-पीढ़ी मुफ्त श्रम ('बेगार'); 1976 में बंधुआ श्रम प्रणाली उन्मूलन अधिनियम से कानूनी अंत",
+        "कृषि के व्यावसायीकरण व नकदी भुगतान से परंपरागत जजमानी टूटी; काम की तलाश में लाखों ग्रामीण श्रमिक ('फुटलूज लेबर' — जान ब्रेमन) गुजरात/पंजाब भट्ठों व खेतों में प्रवास करते हैं"
+      ],
+      "optionsEn": [
+        "1. Zamindari abolition (most effective), 2. Tenancy regulation, 3. Land Ceiling (often evaded via Benami transfers)",
+        "Phase I enriched large landowners & displaced tenants; Phase II integrated dry zones into volatile cash markets",
+        "Unpaid forced labour (Begar) or debt bondage abolished legally via Bonded Labour Abolition Act (1976)",
+        "Jan Breman's 'Footloose Labour': loss of patronage pushed landless migrants seasonally to brick kilns & rich farm belts"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: बेगार व बंधुआ श्रम का तात्पर्य जमींदारों को बिना वेतन या कर्ज के बदले पीढ़ी-दर-पीढ़ी मुफ्त श्रम ('बेगार'); 1976 में बंधुआ श्रम प्रणाली उन्मूलन अधिनियम से कानूनी अंत है।",
+      "explanationEn": "Correct: Begar & Bonded Labour means Unpaid forced labour (Begar) or debt bondage abolished legally via Bonded Labour Abolition Act (1976)."
+    },
+    {
+      "id": 9,
+      "questionHi": "'भूमि सुधार (3 मुख्य कानून)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Three Land Reform Laws'?",
+      "optionsHi": [
+        "प्रथम चरण (1960–70): धनी किसान लाभान्वित, काश्तकार बेदखल (किरायेदारी महंगी), मशीनीकरण से बेरोजगारी, क्षेत्रीय अंतर (पंजाब बनाम बिहार); द्वितीय चरण (शुष्क क्षेत्र): बाजार निर्भरता व कर्ज बढ़ा",
+        "कृषि के व्यावसायीकरण व नकदी भुगतान से परंपरागत जजमानी टूटी; काम की तलाश में लाखों ग्रामीण श्रमिक ('फुटलूज लेबर' — जान ब्रेमन) गुजरात/पंजाब भट्ठों व खेतों में प्रवास करते हैं",
+        "बहुराष्ट्रीय कंपनियाँ (पेप्सिको आदि) तय गुणवत्ता के बीज देकर फसल खरीदती हैं (पारंपरिक ज्ञान लोप व एकल फसल जोखिम); नकदी फसलों (कपास) की लागत-मूल्य मार से कर्ज व किसान आत्महत्याएँ",
+        "1. जमींदारी उन्मूलन (सबसे सफल — किसान सीधे राज्य से जुड़े), 2. काश्तकारी सुधार (किराया सीमा व सुरक्षा), 3. भूमि सीमाबंदी (Land Ceiling — 'बेनामी हस्तांतरण' से विफल रहा)"
+      ],
+      "optionsEn": [
+        "Phase I enriched large landowners & displaced tenants; Phase II integrated dry zones into volatile cash markets",
+        "Jan Breman's 'Footloose Labour': loss of patronage pushed landless migrants seasonally to brick kilns & rich farm belts",
+        "Contract farming (e.g. Punjab potato/tomato) ties smallholders to corporate MNC inputs; rising debt & volatile prices triggered suicides",
+        "1. Zamindari abolition (most effective), 2. Tenancy regulation, 3. Land Ceiling (often evaded via Benami transfers)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: भूमि सुधार (3 मुख्य कानून) का तात्पर्य 1. जमींदारी उन्मूलन (सबसे सफल — किसान सीधे राज्य से जुड़े), 2. काश्तकारी सुधार (किराया सीमा व सुरक्षा), 3. भूमि सीमाबंदी (Land Ceiling — 'बेनामी हस्तांतरण' से विफल रहा) है।",
+      "explanationEn": "Correct: Three Land Reform Laws means 1. Zamindari abolition (most effective), 2. Tenancy regulation, 3. Land Ceiling (often evaded via Benami transfers)."
+    },
+    {
+      "id": 10,
+      "questionHi": "'हरित क्रांति के सामाजिक प्रभाव' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Social Impact of Green Revolution'?",
+      "optionsHi": [
+        "प्रथम चरण (1960–70): धनी किसान लाभान्वित, काश्तकार बेदखल (किरायेदारी महंगी), मशीनीकरण से बेरोजगारी, क्षेत्रीय अंतर (पंजाब बनाम बिहार); द्वितीय चरण (शुष्क क्षेत्र): बाजार निर्भरता व कर्ज बढ़ा",
+        "कृषि के व्यावसायीकरण व नकदी भुगतान से परंपरागत जजमानी टूटी; काम की तलाश में लाखों ग्रामीण श्रमिक ('फुटलूज लेबर' — जान ब्रेमन) गुजरात/पंजाब भट्ठों व खेतों में प्रवास करते हैं",
+        "बहुराष्ट्रीय कंपनियाँ (पेप्सिको आदि) तय गुणवत्ता के बीज देकर फसल खरीदती हैं (पारंपरिक ज्ञान लोप व एकल फसल जोखिम); नकदी फसलों (कपास) की लागत-मूल्य मार से कर्ज व किसान आत्महत्याएँ",
+        "उच्च/मध्य जातियाँ सामान्यतः बड़े-मध्यम भूमि स्वामी (प्रभु जाति); दलित व जनजातियाँ अधिकांशतः भूमिहीन कृषि श्रमिक — जैसे गुजरात में 'हलपति' व कर्नाटक में 'जीता' बंधुआ प्रथा"
+      ],
+      "optionsEn": [
+        "Phase I enriched large landowners & displaced tenants; Phase II integrated dry zones into volatile cash markets",
+        "Jan Breman's 'Footloose Labour': loss of patronage pushed landless migrants seasonally to brick kilns & rich farm belts",
+        "Contract farming (e.g. Punjab potato/tomato) ties smallholders to corporate MNC inputs; rising debt & volatile prices triggered suicides",
+        "Upper/dominant castes own major land while Dalits remain largely landless labourers (e.g. Halpati in Gujarat, Jeeta in Karnataka)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: हरित क्रांति के सामाजिक प्रभाव का तात्पर्य प्रथम चरण (1960–70): धनी किसान लाभान्वित, काश्तकार बेदखल (किरायेदारी महंगी), मशीनीकरण से बेरोजगारी, क्षेत्रीय अंतर (पंजाब बनाम बिहार); द्वितीय चरण (शुष्क क्षेत्र): बाजार निर्भरता व कर्ज बढ़ा है।",
+      "explanationEn": "Correct: Social Impact of Green Revolution means Phase I enriched large landowners & displaced tenants; Phase II integrated dry zones into volatile cash markets."
+    },
+    {
+      "id": 11,
+      "questionHi": "'प्रवासी व 'फुटलूज लेबर'' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Circulation of Footloose Labour'?",
+      "optionsHi": [
+        "बहुराष्ट्रीय कंपनियाँ (पेप्सिको आदि) तय गुणवत्ता के बीज देकर फसल खरीदती हैं (पारंपरिक ज्ञान लोप व एकल फसल जोखिम); नकदी फसलों (कपास) की लागत-मूल्य मार से कर्ज व किसान आत्महत्याएँ",
+        "कृषि के व्यावसायीकरण व नकदी भुगतान से परंपरागत जजमानी टूटी; काम की तलाश में लाखों ग्रामीण श्रमिक ('फुटलूज लेबर' — जान ब्रेमन) गुजरात/पंजाब भट्ठों व खेतों में प्रवास करते हैं",
+        "उच्च/मध्य जातियाँ सामान्यतः बड़े-मध्यम भूमि स्वामी (प्रभु जाति); दलित व जनजातियाँ अधिकांशतः भूमिहीन कृषि श्रमिक — जैसे गुजरात में 'हलपति' व कर्नाटक में 'जीता' बंधुआ प्रथा",
+        "जमींदारों को बिना वेतन या कर्ज के बदले पीढ़ी-दर-पीढ़ी मुफ्त श्रम ('बेगार'); 1976 में बंधुआ श्रम प्रणाली उन्मूलन अधिनियम से कानूनी अंत"
+      ],
+      "optionsEn": [
+        "Contract farming (e.g. Punjab potato/tomato) ties smallholders to corporate MNC inputs; rising debt & volatile prices triggered suicides",
+        "Jan Breman's 'Footloose Labour': loss of patronage pushed landless migrants seasonally to brick kilns & rich farm belts",
+        "Upper/dominant castes own major land while Dalits remain largely landless labourers (e.g. Halpati in Gujarat, Jeeta in Karnataka)",
+        "Unpaid forced labour (Begar) or debt bondage abolished legally via Bonded Labour Abolition Act (1976)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: प्रवासी व 'फुटलूज लेबर' का तात्पर्य कृषि के व्यावसायीकरण व नकदी भुगतान से परंपरागत जजमानी टूटी; काम की तलाश में लाखों ग्रामीण श्रमिक ('फुटलूज लेबर' — जान ब्रेमन) गुजरात/पंजाब भट्ठों व खेतों में प्रवास करते हैं है।",
+      "explanationEn": "Correct: Circulation of Footloose Labour means Jan Breman's 'Footloose Labour': loss of patronage pushed landless migrants seasonally to brick kilns & rich farm belts."
+    },
+    {
+      "id": 12,
+      "questionHi": "'ग्रामीण समाज में विकास एवं परिवर्तन' की मुख्य सारणी के अनुसार \"जमींदारी अंत सफल; सीमाबंदी बेनामी से कमजोर — मध्यम किसान जातियों का प्रभु जाति के रूप में उदय\" किससे जुड़ा है?",
+      "questionEn": "According to 'Change and Development in Rural Society' summary, which matches \"Zamindari ended; Ceiling dodged via Benami — Empowered medium dominant peasant castes\"?",
+      "optionsHi": [
+        "हरित क्रांति (2 चरण)",
+        "प्रवासी श्रम",
+        "अनुबंध कृषि व संकट",
+        "भूमि सुधार"
+      ],
+      "optionsEn": [
+        "Green Revolution",
+        "Migrant Labour",
+        "Contract Farming",
+        "Land Reforms"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार भूमि सुधार की विशेषता 'जमींदारी अंत सफल; सीमाबंदी बेनामी से कमजोर' (मध्यम किसान जातियों का प्रभु जाति के रूप में उदय) है।",
+      "explanationEn": "From the table, Land Reforms corresponds to 'Zamindari ended; Ceiling dodged via Benami' (Empowered medium dominant peasant castes)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'ग्रामीण समाज में विकास एवं परिवर्तन' की मुख्य सारणी के अनुसार \"HYV व मशीनीकरण; नकदी फसल विस्तार — उत्पादन बढ़ा; काश्तकार बेदखल व क्षेत्रीय अंतर बढ़ा\" किससे जुड़ा है?",
+      "questionEn": "According to 'Change and Development in Rural Society' summary, which matches \"HYV tech & mechanisation — Food surplus alongside tenant eviction & regional gap\"?",
+      "optionsHi": [
+        "हरित क्रांति (2 चरण)",
+        "प्रवासी श्रम",
+        "अनुबंध कृषि व संकट",
+        "भूमि सुधार"
+      ],
+      "optionsEn": [
+        "Green Revolution",
+        "Migrant Labour",
+        "Contract Farming",
+        "Land Reforms"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार हरित क्रांति (2 चरण) की विशेषता 'HYV व मशीनीकरण; नकदी फसल विस्तार' (उत्पादन बढ़ा; काश्तकार बेदखल व क्षेत्रीय अंतर बढ़ा) है।",
+      "explanationEn": "From the table, Green Revolution corresponds to 'HYV tech & mechanisation' (Food surplus alongside tenant eviction & regional gap)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'ग्रामीण समाज में विकास एवं परिवर्तन' की मुख्य सारणी के अनुसार \"जजमानी अंत; 'फुटलूज लेबर' (जान ब्रेमन) — सस्ते अस्थायी प्रवासी श्रमिक व सुरक्षा अभाव\" किससे जुड़ा है?",
+      "questionEn": "According to 'Change and Development in Rural Society' summary, which matches \"Cash wages replacing Jajmani; Footloose labour — Seasonal rural–urban hardship & women's farm load\"?",
+      "optionsHi": [
+        "अनुबंध कृषि व संकट",
+        "प्रवासी श्रम",
+        "भूमि सुधार",
+        "हरित क्रांति (2 चरण)"
+      ],
+      "optionsEn": [
+        "Contract Farming",
+        "Migrant Labour",
+        "Land Reforms",
+        "Green Revolution"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार प्रवासी श्रम की विशेषता 'जजमानी अंत; 'फुटलूज लेबर' (जान ब्रेमन)' (सस्ते अस्थायी प्रवासी श्रमिक व सुरक्षा अभाव) है।",
+      "explanationEn": "From the table, Migrant Labour corresponds to 'Cash wages replacing Jajmani; Footloose labour' (Seasonal rural–urban hardship & women's farm load)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'ग्रामीण समाज में विकास एवं परिवर्तन' की मुख्य सारणी के अनुसार \"निजी बीज/रसायन लागत, MNC खरीद, भारी कर्ज — नकदी फसल जोखिम व ग्रामीण किसान संकट\" किससे जुड़ा है?",
+      "questionEn": "According to 'Change and Development in Rural Society' summary, which matches \"MNC input dependence & price volatility — Loss of local seed knowledge & farm indebtedness\"?",
+      "optionsHi": [
+        "भूमि सुधार",
+        "हरित क्रांति (2 चरण)",
+        "अनुबंध कृषि व संकट",
+        "प्रवासी श्रम"
+      ],
+      "optionsEn": [
+        "Land Reforms",
+        "Green Revolution",
+        "Contract Farming",
+        "Migrant Labour"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार अनुबंध कृषि व संकट की विशेषता 'निजी बीज/रसायन लागत, MNC खरीद, भारी कर्ज' (नकदी फसल जोखिम व ग्रामीण किसान संकट) है।",
+      "explanationEn": "From the table, Contract Farming corresponds to 'MNC input dependence & price volatility' (Loss of local seed knowledge & farm indebtedness)."
+    }
+  ]
+}

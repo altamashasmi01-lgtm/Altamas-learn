@@ -1,0 +1,594 @@
+{
+  "classNumber": 11,
+  "subjectKey": "geography",
+  "adhyayNumber": 1,
+  "labelHi": "अध्याय 1",
+  "labelEn": "Chapter 1",
+  "bookHi": "भौतिक भूगोल के मूल सिद्धांत",
+  "bookEn": "Fundamentals of Physical Geography",
+  "sectionHi": "विषय परिचय",
+  "sectionEn": "Discipline Overview",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "भूगोल एक विषय के रूप में",
+  "titleEn": "Geography as a Discipline",
+  "subtitleHi": "भूगोल का स्वरूप, शाखाएँ और स्थानिक विश्लेषण",
+  "subtitleEn": "Nature, branches and spatial analysis in geography",
+  "summaryHi": "भूगोल पृथ्वी के धरातल, मानव और पर्यावरण के अंतर्संबंधों का स्थानिक व कालिक अध्ययन करने वाला समाकलित विज्ञान है। इरैटोस्थनीज़ ने 'Geography' शब्द दिया तथा भूगोल 'क्या, कहाँ और क्यों' का उत्तर खोजता है।",
+  "summaryEn": "Geography is an integrating discipline studying Earth's surface, human-environment relations across space and time. Coined by Eratosthenes, it answers 'what, where and why'.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "भूगोल (Geography)",
+      "termEn": "Geography",
+      "meaningHi": "यूनानी शब्द 'Geo' (पृथ्वी) व 'Graphos' (वर्णन) से बना क्षेत्रीय विज्ञान",
+      "meaningEn": "Science of Earth's surface from Greek 'Geo' (earth) and 'Graphos' (description)"
+    },
+    {
+      "termHi": "क्रमबद्ध भूगोल",
+      "termEn": "Systematic Geography",
+      "meaningHi": "अलेक्ज़ेंडर वॉन हम्बोल्ट द्वारा प्रवर्तित विषय-आधारित अध्ययन पद्धति",
+      "meaningEn": "Topic-wise global study approach pioneered by Alexander von Humboldt"
+    },
+    {
+      "termHi": "प्रादेशिक भूगोल",
+      "termEn": "Regional Geography",
+      "meaningHi": "कार्ल रिटर द्वारा विकसित प्रदेश-आधारित समग्र अध्ययन दृष्टिकोण",
+      "meaningEn": "Region-wise holistic study approach developed by Carl Ritter"
+    },
+    {
+      "termHi": "स्थानिक विश्लेषण",
+      "termEn": "Spatial Analysis",
+      "meaningHi": "पृथ्वी पर विभिन्न घटनाओं के वितरण और कारणों का वैज्ञानिक अध्ययन",
+      "meaningEn": "Scientific study of spatial distribution and causal patterns on Earth"
+    },
+    {
+      "termHi": "भू-आकृति विज्ञान",
+      "termEn": "Geomorphology",
+      "meaningHi": "पृथ्वी के स्थलरूपों, उनकी उत्पत्ति और विकास का अध्ययन",
+      "meaningEn": "Study of landforms, their origin, and evolution"
+    },
+    {
+      "termHi": "जलवायु विज्ञान",
+      "termEn": "Climatology",
+      "meaningHi": "वायुमंडल की संरचना, मौसम व दीर्घकालिक जलवायु दशाओं का अध्ययन",
+      "meaningEn": "Study of atmospheric structure, weather, and long-term climate"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "भूगोल पृथ्वी के धरातल, मानव और पर्यावरण के अंतर्संबंधों का स्थानिक व कालिक अध्ययन करने वाला समाकलित विज्ञान है। इरैटोस्थनीज़ ने 'Geography' शब्द दिया तथा भूगोल 'क्या, कहाँ और क्यों' का उत्तर खोजता है।",
+        "पुस्तक संदर्भ: 'भौतिक भूगोल के मूल सिद्धांत' (विषय परिचय) के अंतर्गत 'भूगोल एक विषय के रूप में' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: भूगोल (Geography) — यूनानी शब्द 'Geo' (पृथ्वी) व 'Graphos' (वर्णन) से बना क्षेत्रीय विज्ञान।",
+        "पूरक सिद्धांत: क्रमबद्ध भूगोल — अलेक्ज़ेंडर वॉन हम्बोल्ट द्वारा प्रवर्तित विषय-आधारित अध्ययन पद्धति।"
+      ],
+      "pointsEn": [
+        "Geography is an integrating discipline studying Earth's surface, human-environment relations across space and time. Coined by Eratosthenes, it answers 'what, where and why'.",
+        "Textbook context: Within 'Fundamentals of Physical Geography' (Discipline Overview), 'Geography as a Discipline' builds foundational mastery.",
+        "Core concept: Geography — Science of Earth's surface from Greek 'Geo' (earth) and 'Graphos' (description).",
+        "Supporting idea: Systematic Geography — Topic-wise global study approach pioneered by Alexander von Humboldt."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "भौतिक भूगोल की शाखाएँ: भू-आकृति विज्ञान, जलवायु विज्ञान, जल विज्ञान तथा मृदा भूगोल।",
+        "मानव भूगोल की शाखाएँ: सामाजिक/सांस्कृतिक, जनसंख्या एवं बस्ती, आर्थिक व राजनीतिक भूगोल।",
+        "जैव-भूगोल: पादप भूगोल, प्राणी भूगोल तथा पारिस्थितिकी भौतिक व मानव भूगोल का संगम है।",
+        "भूगोल की तकनीकें: मानचित्रकला, सुदूर संवेदन (RS) और भौगोलिक सूचना तंत्र (GIS)।"
+      ],
+      "pointsEn": [
+        "Branches of physical geography: geomorphology, climatology, hydrology, and soil geography.",
+        "Branches of human geography: social/cultural, population & settlement, economic, and political geography.",
+        "Biogeography bridges physical and human geography through plant, animal, and ecological studies.",
+        "Modern geographical tools: cartography, Remote Sensing (RS), and Geographic Information Systems (GIS)."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "भारत जैसे विविधतापूर्ण देश में मानसून, हिमालय, मैदान और पठार के प्रभाव को समझने में भूगोल आवश्यक है।",
+        "आपदा प्रबंधन, स्मार्ट सिटी नियोजन और कृषि-जलवायु क्षेत्र निर्धारण में GIS का व्यापक प्रयोग होता है।",
+        "भूगोल प्राकृतिक विज्ञानों और सामाजिक विज्ञानों के बीच सेतु का कार्य करता है।",
+        "सारणी त्वरित बिंदु: क्रमबद्ध भूगोल — अलेक्ज़ेंडर वॉन हम्बोल्ट (विश्व स्तर पर एक तथ्य का अध्ययन); प्रादेशिक भूगोल — कार्ल रिटर (किसी प्रदेश के सभी पक्षों का अध्ययन); भौतिक भूगोल — प्राकृतिक विज्ञान (स्थलमंडल, वायुमंडल, जलमंडल); मानव भूगोल — सामाजिक विज्ञान (मानव बस्ती, अर्थव्यवस्था, संस्कृति)।"
+      ],
+      "pointsEn": [
+        "In a diverse country like India, geography explains monsoons, Himalayas, plains, and plateaus.",
+        "GIS supports disaster management, smart city planning, and agro-climatic zoning in India.",
+        "Geography acts as a bridge between natural sciences and social sciences.",
+        "Quick table highlight: Systematic Geography — Alexander von Humboldt (Single phenomenon studied globally); Regional Geography — Carl Ritter (All attributes of one region); Physical Geography — Natural Sciences (Lithosphere, atmosphere, hydrosphere); Human Geography — Social Sciences (Settlements, economy, culture)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "भूगोल (Geography) — यूनानी शब्द 'Geo' (पृथ्वी) व 'Graphos' (वर्णन) से बना क्षेत्रीय विज्ञान।",
+        "क्रमबद्ध भूगोल — अलेक्ज़ेंडर वॉन हम्बोल्ट द्वारा प्रवर्तित विषय-आधारित अध्ययन पद्धति।",
+        "प्रादेशिक भूगोल — कार्ल रिटर द्वारा विकसित प्रदेश-आधारित समग्र अध्ययन दृष्टिकोण।",
+        "स्थानिक विश्लेषण — पृथ्वी पर विभिन्न घटनाओं के वितरण और कारणों का वैज्ञानिक अध्ययन।",
+        "भू-आकृति विज्ञान — पृथ्वी के स्थलरूपों, उनकी उत्पत्ति और विकास का अध्ययन।",
+        "जलवायु विज्ञान — वायुमंडल की संरचना, मौसम व दीर्घकालिक जलवायु दशाओं का अध्ययन।"
+      ],
+      "pointsEn": [
+        "Geography — Science of Earth's surface from Greek 'Geo' (earth) and 'Graphos' (description).",
+        "Systematic Geography — Topic-wise global study approach pioneered by Alexander von Humboldt.",
+        "Regional Geography — Region-wise holistic study approach developed by Carl Ritter.",
+        "Spatial Analysis — Scientific study of spatial distribution and causal patterns on Earth.",
+        "Geomorphology — Study of landforms, their origin, and evolution.",
+        "Climatology — Study of atmospheric structure, weather, and long-term climate."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "प्रायोगिक अभ्यास: अपने जिले के भूमि उपयोग, नदी व सड़क नेटवर्क का स्केच मानचित्र तैयार करें।",
+        "प्रोजेक्ट कार्य: भौतिक व मानव भूगोल की शाखाओं का एक स्पष्ट फ्लो-चार्ट फ़ाइल में बनाएँ।",
+        "परीक्षा टिप: क्रमबद्ध (हम्बोल्ट) बनाम प्रादेशिक (रिटर) भूगोल का अंतर सारणी में अवश्य लिखें।",
+        "मौखिकी बिंदु: 'Geography' शब्द किसने दिया (इरैटोस्थनीज़) और GIS का पूरा नाम याद रखें।"
+      ],
+      "pointsEn": [
+        "Practical activity: Sketch your district's land-use, drainage, and road network map.",
+        "Project work: Prepare a neat flowchart distinguishing branches of physical and human geography.",
+        "Exam tip: Present Systematic (Humboldt) vs Regional (Ritter) geography in a comparison table.",
+        "Viva point: Remember Eratosthenes coined 'Geography' and know full forms of GIS and GPS."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "भूगोल की प्रमुख शाखाएँ",
+      "titleEn": "Major Branches of Geography",
+      "headersHi": [
+        "शाखा",
+        "प्रवर्तक / क्षेत्र",
+        "अध्ययन विषय"
+      ],
+      "headersEn": [
+        "Branch",
+        "Pioneer / Focus",
+        "Core Study"
+      ],
+      "rowsHi": [
+        [
+          "क्रमबद्ध भूगोल",
+          "अलेक्ज़ेंडर वॉन हम्बोल्ट",
+          "विश्व स्तर पर एक तथ्य का अध्ययन"
+        ],
+        [
+          "प्रादेशिक भूगोल",
+          "कार्ल रिटर",
+          "किसी प्रदेश के सभी पक्षों का अध्ययन"
+        ],
+        [
+          "भौतिक भूगोल",
+          "प्राकृतिक विज्ञान",
+          "स्थलमंडल, वायुमंडल, जलमंडल"
+        ],
+        [
+          "मानव भूगोल",
+          "सामाजिक विज्ञान",
+          "मानव बस्ती, अर्थव्यवस्था, संस्कृति"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Systematic Geography",
+          "Alexander von Humboldt",
+          "Single phenomenon studied globally"
+        ],
+        [
+          "Regional Geography",
+          "Carl Ritter",
+          "All attributes of one region"
+        ],
+        [
+          "Physical Geography",
+          "Natural Sciences",
+          "Lithosphere, atmosphere, hydrosphere"
+        ],
+        [
+          "Human Geography",
+          "Social Sciences",
+          "Settlements, economy, culture"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'भूगोल एक विषय के रूप में' अध्याय के संदर्भ में 'भूगोल (Geography)' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Geography' in the context of 'Geography as a Discipline'.",
+      "answerHi": "भूगोल (Geography): यूनानी शब्द 'Geo' (पृथ्वी) व 'Graphos' (वर्णन) से बना क्षेत्रीय विज्ञान।",
+      "answerEn": "Geography: Science of Earth's surface from Greek 'Geo' (earth) and 'Graphos' (description)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'क्रमबद्ध भूगोल' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Systematic Geography'?",
+      "answerHi": "क्रमबद्ध भूगोल: अलेक्ज़ेंडर वॉन हम्बोल्ट द्वारा प्रवर्तित विषय-आधारित अध्ययन पद्धति।",
+      "answerEn": "Systematic Geography: Topic-wise global study approach pioneered by Alexander von Humboldt."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'भूगोल एक विषय के रूप में' में 'प्रादेशिक भूगोल' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Regional Geography' in 'Geography as a Discipline' in one sentence.",
+      "answerHi": "प्रादेशिक भूगोल का अर्थ कार्ल रिटर द्वारा विकसित प्रदेश-आधारित समग्र अध्ययन दृष्टिकोण है।",
+      "answerEn": "Regional Geography refers to Region-wise holistic study approach developed by Carl Ritter."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'स्थानिक विश्लेषण' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Spatial Analysis' used?",
+      "answerHi": "स्थानिक विश्लेषण: पृथ्वी पर विभिन्न घटनाओं के वितरण और कारणों का वैज्ञानिक अध्ययन।",
+      "answerEn": "Spatial Analysis: Scientific study of spatial distribution and causal patterns on Earth."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'भूगोल एक विषय के रूप में' में 'भूगोल (Geography)' और 'क्रमबद्ध भूगोल' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Geography' and 'Systematic Geography' in 'Geography as a Discipline'.",
+      "answerHi": "(1) भूगोल (Geography): यूनानी शब्द 'Geo' (पृथ्वी) व 'Graphos' (वर्णन) से बना क्षेत्रीय विज्ञान। (2) क्रमबद्ध भूगोल: अलेक्ज़ेंडर वॉन हम्बोल्ट द्वारा प्रवर्तित विषय-आधारित अध्ययन पद्धति। (3) भौतिक भूगोल की शाखाएँ: भू-आकृति विज्ञान, जलवायु विज्ञान, जल विज्ञान तथा मृदा भूगोल।",
+      "answerEn": "(1) Geography: Science of Earth's surface from Greek 'Geo' (earth) and 'Graphos' (description). (2) Systematic Geography: Topic-wise global study approach pioneered by Alexander von Humboldt. (3) Branches of physical geography: geomorphology, climatology, hydrology, and soil geography."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'प्रादेशिक भूगोल' तथा 'भू-आकृति विज्ञान' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Regional Geography' and 'Geomorphology'.",
+      "answerHi": "(1) प्रादेशिक भूगोल: कार्ल रिटर द्वारा विकसित प्रदेश-आधारित समग्र अध्ययन दृष्टिकोण। (2) भू-आकृति विज्ञान: पृथ्वी के स्थलरूपों, उनकी उत्पत्ति और विकास का अध्ययन। (3) व्यावहारिक पक्ष: भारत जैसे विविधतापूर्ण देश में मानसून, हिमालय, मैदान और पठार के प्रभाव को समझने में भूगोल आवश्यक है।",
+      "answerEn": "(1) Regional Geography: Region-wise holistic study approach developed by Carl Ritter. (2) Geomorphology: Study of landforms, their origin, and evolution. (3) Practical relevance: In a diverse country like India, geography explains monsoons, Himalayas, plains, and plateaus."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'भूगोल एक विषय के रूप में' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Geography as a Discipline' in three points.",
+      "answerHi": "(1) भारत जैसे विविधतापूर्ण देश में मानसून, हिमालय, मैदान और पठार के प्रभाव को समझने में भूगोल आवश्यक है। (2) आपदा प्रबंधन, स्मार्ट सिटी नियोजन और कृषि-जलवायु क्षेत्र निर्धारण में GIS का व्यापक प्रयोग होता है। (3) भूगोल प्राकृतिक विज्ञानों और सामाजिक विज्ञानों के बीच सेतु का कार्य करता है।",
+      "answerEn": "(1) In a diverse country like India, geography explains monsoons, Himalayas, plains, and plateaus. (2) GIS supports disaster management, smart city planning, and agro-climatic zoning in India. (3) Geography acts as a bridge between natural sciences and social sciences."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'भूगोल एक विषय के रूप में' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Geography as a Discipline'.",
+      "answerHi": "(1) प्रायोगिक अभ्यास: अपने जिले के भूमि उपयोग, नदी व सड़क नेटवर्क का स्केच मानचित्र तैयार करें। (2) प्रोजेक्ट कार्य: भौतिक व मानव भूगोल की शाखाओं का एक स्पष्ट फ्लो-चार्ट फ़ाइल में बनाएँ। (3) परीक्षा टिप: क्रमबद्ध (हम्बोल्ट) बनाम प्रादेशिक (रिटर) भूगोल का अंतर सारणी में अवश्य लिखें।",
+      "answerEn": "(1) Practical activity: Sketch your district's land-use, drainage, and road network map. (2) Project work: Prepare a neat flowchart distinguishing branches of physical and human geography. (3) Exam tip: Present Systematic (Humboldt) vs Regional (Ritter) geography in a comparison table."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'भूगोल एक विषय के रूप में' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Geography as a Discipline'.",
+      "answerHi": "भूगोल पृथ्वी के धरातल, मानव और पर्यावरण के अंतर्संबंधों का स्थानिक व कालिक अध्ययन करने वाला समाकलित विज्ञान है। इरैटोस्थनीज़ ने 'Geography' शब्द दिया तथा भूगोल 'क्या, कहाँ और क्यों' का उत्तर खोजता है। मुख्य घटक: (1) भौतिक भूगोल की शाखाएँ: भू-आकृति विज्ञान, जलवायु विज्ञान, जल विज्ञान तथा मृदा भूगोल। (2) मानव भूगोल की शाखाएँ: सामाजिक/सांस्कृतिक, जनसंख्या एवं बस्ती, आर्थिक व राजनीतिक भूगोल। (3) जैव-भूगोल: पादप भूगोल, प्राणी भूगोल तथा पारिस्थितिकी भौतिक व मानव भूगोल का संगम है। (4) भूगोल की तकनीकें: मानचित्रकला, सुदूर संवेदन (RS) और भौगोलिक सूचना तंत्र (GIS)। तुलनात्मक सारणी के अनुसार: क्रमबद्ध भूगोल — अलेक्ज़ेंडर वॉन हम्बोल्ट (विश्व स्तर पर एक तथ्य का अध्ययन); प्रादेशिक भूगोल — कार्ल रिटर (किसी प्रदेश के सभी पक्षों का अध्ययन); भौतिक भूगोल — प्राकृतिक विज्ञान (स्थलमंडल, वायुमंडल, जलमंडल); मानव भूगोल — सामाजिक विज्ञान (मानव बस्ती, अर्थव्यवस्था, संस्कृति)।",
+      "answerEn": "Geography is an integrating discipline studying Earth's surface, human-environment relations across space and time. Coined by Eratosthenes, it answers 'what, where and why'. Core components: (1) Branches of physical geography: geomorphology, climatology, hydrology, and soil geography. (2) Branches of human geography: social/cultural, population & settlement, economic, and political geography. (3) Biogeography bridges physical and human geography through plant, animal, and ecological studies. (4) Modern geographical tools: cartography, Remote Sensing (RS), and Geographic Information Systems (GIS). Key comparison: Systematic Geography — Alexander von Humboldt (Single phenomenon studied globally); Regional Geography — Carl Ritter (All attributes of one region); Physical Geography — Natural Sciences (Lithosphere, atmosphere, hydrosphere); Human Geography — Social Sciences (Settlements, economy, culture)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'भूगोल एक विषय के रूप में' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Geography as a Discipline' with examples.",
+      "answerHi": "तुलनात्मक विवरण (भूगोल की प्रमुख शाखाएँ): क्रमबद्ध भूगोल — अलेक्ज़ेंडर वॉन हम्बोल्ट (विश्व स्तर पर एक तथ्य का अध्ययन); प्रादेशिक भूगोल — कार्ल रिटर (किसी प्रदेश के सभी पक्षों का अध्ययन); भौतिक भूगोल — प्राकृतिक विज्ञान (स्थलमंडल, वायुमंडल, जलमंडल); मानव भूगोल — सामाजिक विज्ञान (मानव बस्ती, अर्थव्यवस्था, संस्कृति)। इसके अतिरिक्त स्थानिक विश्लेषण (पृथ्वी पर विभिन्न घटनाओं के वितरण और कारणों का वैज्ञानिक अध्ययन) तथा जलवायु विज्ञान (वायुमंडल की संरचना, मौसम व दीर्घकालिक जलवायु दशाओं का अध्ययन) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Major Branches of Geography): Systematic Geography — Alexander von Humboldt (Single phenomenon studied globally); Regional Geography — Carl Ritter (All attributes of one region); Physical Geography — Natural Sciences (Lithosphere, atmosphere, hydrosphere); Human Geography — Social Sciences (Settlements, economy, culture). Furthermore, Spatial Analysis (Scientific study of spatial distribution and causal patterns on Earth) and Climatology (Study of atmospheric structure, weather, and long-term climate) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'भूगोल एक विषय के रूप में' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Geography as a Discipline' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) भारत जैसे विविधतापूर्ण देश में मानसून, हिमालय, मैदान और पठार के प्रभाव को समझने में भूगोल आवश्यक है। (2) आपदा प्रबंधन, स्मार्ट सिटी नियोजन और कृषि-जलवायु क्षेत्र निर्धारण में GIS का व्यापक प्रयोग होता है। (3) भूगोल प्राकृतिक विज्ञानों और सामाजिक विज्ञानों के बीच सेतु का कार्य करता है। (4) भू-आकृति विज्ञान: पृथ्वी के स्थलरूपों, उनकी उत्पत्ति और विकास का अध्ययन। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) In a diverse country like India, geography explains monsoons, Himalayas, plains, and plateaus. (2) GIS supports disaster management, smart city planning, and agro-climatic zoning in India. (3) Geography acts as a bridge between natural sciences and social sciences. (4) Geomorphology: Study of landforms, their origin, and evolution. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'भूगोल एक विषय के रूप में' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Geography as a Discipline'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) प्रायोगिक अभ्यास: अपने जिले के भूमि उपयोग, नदी व सड़क नेटवर्क का स्केच मानचित्र तैयार करें। (2) प्रोजेक्ट कार्य: भौतिक व मानव भूगोल की शाखाओं का एक स्पष्ट फ्लो-चार्ट फ़ाइल में बनाएँ। (3) परीक्षा टिप: क्रमबद्ध (हम्बोल्ट) बनाम प्रादेशिक (रिटर) भूगोल का अंतर सारणी में अवश्य लिखें। (4) मौखिकी बिंदु: 'Geography' शब्द किसने दिया (इरैटोस्थनीज़) और GIS का पूरा नाम याद रखें। मौखिकी हेतु सभी मुख्य शब्द (भूगोल (Geography), क्रमबद्ध भूगोल, प्रादेशिक भूगोल) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Practical activity: Sketch your district's land-use, drainage, and road network map. (2) Project work: Prepare a neat flowchart distinguishing branches of physical and human geography. (3) Exam tip: Present Systematic (Humboldt) vs Regional (Ritter) geography in a comparison table. (4) Viva point: Remember Eratosthenes coined 'Geography' and know full forms of GIS and GPS. Keep core terms (Geography, Systematic Geography, Regional Geography) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'भूगोल एक विषय के रूप में' के अंतर्गत किसका अर्थ \"यूनानी शब्द 'Geo' (पृथ्वी) व 'Graphos' (वर्णन) से बना क्षेत्रीय विज्ञान\" है?",
+      "questionEn": "Under 'Geography as a Discipline', which concept means \"Science of Earth's surface from Greek 'Geo' (earth) and 'Graphos' (description)\"?",
+      "optionsHi": [
+        "क्रमबद्ध भूगोल",
+        "भूगोल (Geography)",
+        "प्रादेशिक भूगोल",
+        "स्थानिक विश्लेषण"
+      ],
+      "optionsEn": [
+        "Systematic Geography",
+        "Geography",
+        "Regional Geography",
+        "Spatial Analysis"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "भूगोल (Geography): यूनानी शब्द 'Geo' (पृथ्वी) व 'Graphos' (वर्णन) से बना क्षेत्रीय विज्ञान।",
+      "explanationEn": "Geography: Science of Earth's surface from Greek 'Geo' (earth) and 'Graphos' (description)."
+    },
+    {
+      "id": 2,
+      "questionHi": "'भूगोल एक विषय के रूप में' के अंतर्गत किसका अर्थ \"अलेक्ज़ेंडर वॉन हम्बोल्ट द्वारा प्रवर्तित विषय-आधारित अध्ययन पद्धति\" है?",
+      "questionEn": "Under 'Geography as a Discipline', which concept means \"Topic-wise global study approach pioneered by Alexander von Humboldt\"?",
+      "optionsHi": [
+        "प्रादेशिक भूगोल",
+        "स्थानिक विश्लेषण",
+        "क्रमबद्ध भूगोल",
+        "भू-आकृति विज्ञान"
+      ],
+      "optionsEn": [
+        "Regional Geography",
+        "Spatial Analysis",
+        "Systematic Geography",
+        "Geomorphology"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "क्रमबद्ध भूगोल: अलेक्ज़ेंडर वॉन हम्बोल्ट द्वारा प्रवर्तित विषय-आधारित अध्ययन पद्धति।",
+      "explanationEn": "Systematic Geography: Topic-wise global study approach pioneered by Alexander von Humboldt."
+    },
+    {
+      "id": 3,
+      "questionHi": "'भूगोल एक विषय के रूप में' के अंतर्गत किसका अर्थ \"कार्ल रिटर द्वारा विकसित प्रदेश-आधारित समग्र अध्ययन दृष्टिकोण\" है?",
+      "questionEn": "Under 'Geography as a Discipline', which concept means \"Region-wise holistic study approach developed by Carl Ritter\"?",
+      "optionsHi": [
+        "स्थानिक विश्लेषण",
+        "भू-आकृति विज्ञान",
+        "जलवायु विज्ञान",
+        "प्रादेशिक भूगोल"
+      ],
+      "optionsEn": [
+        "Spatial Analysis",
+        "Geomorphology",
+        "Climatology",
+        "Regional Geography"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "प्रादेशिक भूगोल: कार्ल रिटर द्वारा विकसित प्रदेश-आधारित समग्र अध्ययन दृष्टिकोण।",
+      "explanationEn": "Regional Geography: Region-wise holistic study approach developed by Carl Ritter."
+    },
+    {
+      "id": 4,
+      "questionHi": "'भूगोल एक विषय के रूप में' के अंतर्गत किसका अर्थ \"पृथ्वी पर विभिन्न घटनाओं के वितरण और कारणों का वैज्ञानिक अध्ययन\" है?",
+      "questionEn": "Under 'Geography as a Discipline', which concept means \"Scientific study of spatial distribution and causal patterns on Earth\"?",
+      "optionsHi": [
+        "स्थानिक विश्लेषण",
+        "भू-आकृति विज्ञान",
+        "जलवायु विज्ञान",
+        "भूगोल (Geography)"
+      ],
+      "optionsEn": [
+        "Spatial Analysis",
+        "Geomorphology",
+        "Climatology",
+        "Geography"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "स्थानिक विश्लेषण: पृथ्वी पर विभिन्न घटनाओं के वितरण और कारणों का वैज्ञानिक अध्ययन।",
+      "explanationEn": "Spatial Analysis: Scientific study of spatial distribution and causal patterns on Earth."
+    },
+    {
+      "id": 5,
+      "questionHi": "'भूगोल एक विषय के रूप में' के अंतर्गत किसका अर्थ \"पृथ्वी के स्थलरूपों, उनकी उत्पत्ति और विकास का अध्ययन\" है?",
+      "questionEn": "Under 'Geography as a Discipline', which concept means \"Study of landforms, their origin, and evolution\"?",
+      "optionsHi": [
+        "जलवायु विज्ञान",
+        "भू-आकृति विज्ञान",
+        "भूगोल (Geography)",
+        "क्रमबद्ध भूगोल"
+      ],
+      "optionsEn": [
+        "Climatology",
+        "Geomorphology",
+        "Geography",
+        "Systematic Geography"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "भू-आकृति विज्ञान: पृथ्वी के स्थलरूपों, उनकी उत्पत्ति और विकास का अध्ययन।",
+      "explanationEn": "Geomorphology: Study of landforms, their origin, and evolution."
+    },
+    {
+      "id": 6,
+      "questionHi": "'भूगोल एक विषय के रूप में' के अंतर्गत किसका अर्थ \"वायुमंडल की संरचना, मौसम व दीर्घकालिक जलवायु दशाओं का अध्ययन\" है?",
+      "questionEn": "Under 'Geography as a Discipline', which concept means \"Study of atmospheric structure, weather, and long-term climate\"?",
+      "optionsHi": [
+        "भूगोल (Geography)",
+        "क्रमबद्ध भूगोल",
+        "जलवायु विज्ञान",
+        "प्रादेशिक भूगोल"
+      ],
+      "optionsEn": [
+        "Geography",
+        "Systematic Geography",
+        "Climatology",
+        "Regional Geography"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "जलवायु विज्ञान: वायुमंडल की संरचना, मौसम व दीर्घकालिक जलवायु दशाओं का अध्ययन।",
+      "explanationEn": "Climatology: Study of atmospheric structure, weather, and long-term climate."
+    },
+    {
+      "id": 7,
+      "questionHi": "'भूगोल (Geography)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Geography'?",
+      "optionsHi": [
+        "अलेक्ज़ेंडर वॉन हम्बोल्ट द्वारा प्रवर्तित विषय-आधारित अध्ययन पद्धति",
+        "कार्ल रिटर द्वारा विकसित प्रदेश-आधारित समग्र अध्ययन दृष्टिकोण",
+        "पृथ्वी पर विभिन्न घटनाओं के वितरण और कारणों का वैज्ञानिक अध्ययन",
+        "यूनानी शब्द 'Geo' (पृथ्वी) व 'Graphos' (वर्णन) से बना क्षेत्रीय विज्ञान"
+      ],
+      "optionsEn": [
+        "Topic-wise global study approach pioneered by Alexander von Humboldt",
+        "Region-wise holistic study approach developed by Carl Ritter",
+        "Scientific study of spatial distribution and causal patterns on Earth",
+        "Science of Earth's surface from Greek 'Geo' (earth) and 'Graphos' (description)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: भूगोल (Geography) का तात्पर्य यूनानी शब्द 'Geo' (पृथ्वी) व 'Graphos' (वर्णन) से बना क्षेत्रीय विज्ञान है।",
+      "explanationEn": "Correct: Geography means Science of Earth's surface from Greek 'Geo' (earth) and 'Graphos' (description)."
+    },
+    {
+      "id": 8,
+      "questionHi": "'क्रमबद्ध भूगोल' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Systematic Geography'?",
+      "optionsHi": [
+        "अलेक्ज़ेंडर वॉन हम्बोल्ट द्वारा प्रवर्तित विषय-आधारित अध्ययन पद्धति",
+        "कार्ल रिटर द्वारा विकसित प्रदेश-आधारित समग्र अध्ययन दृष्टिकोण",
+        "पृथ्वी पर विभिन्न घटनाओं के वितरण और कारणों का वैज्ञानिक अध्ययन",
+        "पृथ्वी के स्थलरूपों, उनकी उत्पत्ति और विकास का अध्ययन"
+      ],
+      "optionsEn": [
+        "Topic-wise global study approach pioneered by Alexander von Humboldt",
+        "Region-wise holistic study approach developed by Carl Ritter",
+        "Scientific study of spatial distribution and causal patterns on Earth",
+        "Study of landforms, their origin, and evolution"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: क्रमबद्ध भूगोल का तात्पर्य अलेक्ज़ेंडर वॉन हम्बोल्ट द्वारा प्रवर्तित विषय-आधारित अध्ययन पद्धति है।",
+      "explanationEn": "Correct: Systematic Geography means Topic-wise global study approach pioneered by Alexander von Humboldt."
+    },
+    {
+      "id": 9,
+      "questionHi": "'प्रादेशिक भूगोल' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Regional Geography'?",
+      "optionsHi": [
+        "पृथ्वी पर विभिन्न घटनाओं के वितरण और कारणों का वैज्ञानिक अध्ययन",
+        "कार्ल रिटर द्वारा विकसित प्रदेश-आधारित समग्र अध्ययन दृष्टिकोण",
+        "पृथ्वी के स्थलरूपों, उनकी उत्पत्ति और विकास का अध्ययन",
+        "वायुमंडल की संरचना, मौसम व दीर्घकालिक जलवायु दशाओं का अध्ययन"
+      ],
+      "optionsEn": [
+        "Scientific study of spatial distribution and causal patterns on Earth",
+        "Region-wise holistic study approach developed by Carl Ritter",
+        "Study of landforms, their origin, and evolution",
+        "Study of atmospheric structure, weather, and long-term climate"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: प्रादेशिक भूगोल का तात्पर्य कार्ल रिटर द्वारा विकसित प्रदेश-आधारित समग्र अध्ययन दृष्टिकोण है।",
+      "explanationEn": "Correct: Regional Geography means Region-wise holistic study approach developed by Carl Ritter."
+    },
+    {
+      "id": 10,
+      "questionHi": "'स्थानिक विश्लेषण' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Spatial Analysis'?",
+      "optionsHi": [
+        "पृथ्वी के स्थलरूपों, उनकी उत्पत्ति और विकास का अध्ययन",
+        "वायुमंडल की संरचना, मौसम व दीर्घकालिक जलवायु दशाओं का अध्ययन",
+        "पृथ्वी पर विभिन्न घटनाओं के वितरण और कारणों का वैज्ञानिक अध्ययन",
+        "यूनानी शब्द 'Geo' (पृथ्वी) व 'Graphos' (वर्णन) से बना क्षेत्रीय विज्ञान"
+      ],
+      "optionsEn": [
+        "Study of landforms, their origin, and evolution",
+        "Study of atmospheric structure, weather, and long-term climate",
+        "Scientific study of spatial distribution and causal patterns on Earth",
+        "Science of Earth's surface from Greek 'Geo' (earth) and 'Graphos' (description)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: स्थानिक विश्लेषण का तात्पर्य पृथ्वी पर विभिन्न घटनाओं के वितरण और कारणों का वैज्ञानिक अध्ययन है।",
+      "explanationEn": "Correct: Spatial Analysis means Scientific study of spatial distribution and causal patterns on Earth."
+    },
+    {
+      "id": 11,
+      "questionHi": "'भू-आकृति विज्ञान' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Geomorphology'?",
+      "optionsHi": [
+        "वायुमंडल की संरचना, मौसम व दीर्घकालिक जलवायु दशाओं का अध्ययन",
+        "यूनानी शब्द 'Geo' (पृथ्वी) व 'Graphos' (वर्णन) से बना क्षेत्रीय विज्ञान",
+        "अलेक्ज़ेंडर वॉन हम्बोल्ट द्वारा प्रवर्तित विषय-आधारित अध्ययन पद्धति",
+        "पृथ्वी के स्थलरूपों, उनकी उत्पत्ति और विकास का अध्ययन"
+      ],
+      "optionsEn": [
+        "Study of atmospheric structure, weather, and long-term climate",
+        "Science of Earth's surface from Greek 'Geo' (earth) and 'Graphos' (description)",
+        "Topic-wise global study approach pioneered by Alexander von Humboldt",
+        "Study of landforms, their origin, and evolution"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: भू-आकृति विज्ञान का तात्पर्य पृथ्वी के स्थलरूपों, उनकी उत्पत्ति और विकास का अध्ययन है।",
+      "explanationEn": "Correct: Geomorphology means Study of landforms, their origin, and evolution."
+    },
+    {
+      "id": 12,
+      "questionHi": "'भूगोल एक विषय के रूप में' की मुख्य सारणी के अनुसार \"अलेक्ज़ेंडर वॉन हम्बोल्ट — विश्व स्तर पर एक तथ्य का अध्ययन\" किससे जुड़ा है?",
+      "questionEn": "According to 'Geography as a Discipline' summary, which matches \"Alexander von Humboldt — Single phenomenon studied globally\"?",
+      "optionsHi": [
+        "प्रादेशिक भूगोल",
+        "क्रमबद्ध भूगोल",
+        "भौतिक भूगोल",
+        "मानव भूगोल"
+      ],
+      "optionsEn": [
+        "Regional Geography",
+        "Systematic Geography",
+        "Physical Geography",
+        "Human Geography"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार क्रमबद्ध भूगोल की विशेषता 'अलेक्ज़ेंडर वॉन हम्बोल्ट' (विश्व स्तर पर एक तथ्य का अध्ययन) है।",
+      "explanationEn": "From the table, Systematic Geography corresponds to 'Alexander von Humboldt' (Single phenomenon studied globally)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'भूगोल एक विषय के रूप में' की मुख्य सारणी के अनुसार \"कार्ल रिटर — किसी प्रदेश के सभी पक्षों का अध्ययन\" किससे जुड़ा है?",
+      "questionEn": "According to 'Geography as a Discipline' summary, which matches \"Carl Ritter — All attributes of one region\"?",
+      "optionsHi": [
+        "भौतिक भूगोल",
+        "मानव भूगोल",
+        "प्रादेशिक भूगोल",
+        "क्रमबद्ध भूगोल"
+      ],
+      "optionsEn": [
+        "Physical Geography",
+        "Human Geography",
+        "Regional Geography",
+        "Systematic Geography"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार प्रादेशिक भूगोल की विशेषता 'कार्ल रिटर' (किसी प्रदेश के सभी पक्षों का अध्ययन) है।",
+      "explanationEn": "From the table, Regional Geography corresponds to 'Carl Ritter' (All attributes of one region)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'भूगोल एक विषय के रूप में' की मुख्य सारणी के अनुसार \"प्राकृतिक विज्ञान — स्थलमंडल, वायुमंडल, जलमंडल\" किससे जुड़ा है?",
+      "questionEn": "According to 'Geography as a Discipline' summary, which matches \"Natural Sciences — Lithosphere, atmosphere, hydrosphere\"?",
+      "optionsHi": [
+        "मानव भूगोल",
+        "क्रमबद्ध भूगोल",
+        "प्रादेशिक भूगोल",
+        "भौतिक भूगोल"
+      ],
+      "optionsEn": [
+        "Human Geography",
+        "Systematic Geography",
+        "Regional Geography",
+        "Physical Geography"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार भौतिक भूगोल की विशेषता 'प्राकृतिक विज्ञान' (स्थलमंडल, वायुमंडल, जलमंडल) है।",
+      "explanationEn": "From the table, Physical Geography corresponds to 'Natural Sciences' (Lithosphere, atmosphere, hydrosphere)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'भूगोल एक विषय के रूप में' की मुख्य सारणी के अनुसार \"सामाजिक विज्ञान — मानव बस्ती, अर्थव्यवस्था, संस्कृति\" किससे जुड़ा है?",
+      "questionEn": "According to 'Geography as a Discipline' summary, which matches \"Social Sciences — Settlements, economy, culture\"?",
+      "optionsHi": [
+        "मानव भूगोल",
+        "क्रमबद्ध भूगोल",
+        "प्रादेशिक भूगोल",
+        "भौतिक भूगोल"
+      ],
+      "optionsEn": [
+        "Human Geography",
+        "Systematic Geography",
+        "Regional Geography",
+        "Physical Geography"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार मानव भूगोल की विशेषता 'सामाजिक विज्ञान' (मानव बस्ती, अर्थव्यवस्था, संस्कृति) है।",
+      "explanationEn": "From the table, Human Geography corresponds to 'Social Sciences' (Settlements, economy, culture)."
+    }
+  ]
+}

@@ -1,0 +1,596 @@
+{
+  "classNumber": 12,
+  "subjectKey": "geography",
+  "adhyayNumber": 4,
+  "labelHi": "अध्याय 4",
+  "labelEn": "Chapter 4",
+  "bookHi": "मानव भूगोल के मूल सिद्धांत",
+  "bookEn": "Fundamentals of Human Geography",
+  "sectionHi": "अध्याय 4",
+  "sectionEn": "Chapter 4",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "प्राथमिक क्रियाएँ",
+  "titleEn": "Primary Activities",
+  "subtitleHi": "आखेट-संग्रहण, पशुचारण, निर्वाह-रोपण-विस्तृत कृषि व खनन",
+  "subtitleEn": "Hunting-gathering, pastoralism, subsistence-plantation-commercial farming & mining",
+  "summaryHi": "प्राथमिक क्रियाएँ सीधे पर्यावरण से संसाधन (भूमि, जल, वनस्पति, खनिज) प्राप्त करती हैं। इसमें आखेट-भोजन संग्रहण, पशुचारण, कृषि और खनन आते हैं; इनके श्रमिक 'लाल कॉलर श्रमिक' कहलाते हैं।",
+  "summaryEn": "Primary activities directly utilise Earth's natural resources (hunting-gathering, herding, agriculture, mining). Workers engaged here are termed 'Red-Collar Workers'.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "चलवासी पशुचारण",
+      "termEn": "Nomadic Herding",
+      "meaningHi": "चारा व जल की खोज में ऋतु-प्रवास (Transhumance) करने वाला प्राचीन जीवन निर्वाह पशुपालन (सहारा, मध्य एशिया, टुंड्रा)",
+      "meaningEn": "Primitive subsistence herding with seasonal transhumance across Sahara, Central Asia, Tundra"
+    },
+    {
+      "termHi": "वाणिज्यिक पशुधन पालन",
+      "termEn": "Commercial Livestock Rearing",
+      "meaningHi": "स्थायी विशाल फार्मों (Ranches) में वैज्ञानिक पद्धति से एक ही नस्ल के पशुओं का मांस, ऊन व खाल हेतु पालन (न्यूजीलैंड, USA)",
+      "meaningEn": "Capital-intensive ranching of specialised single livestock breeds for meat/wool/hides (NZ, USA, Argentina)"
+    },
+    {
+      "termHi": "स्थानांतरित कृषि",
+      "termEn": "Shifting Cultivation",
+      "meaningHi": "जंगल काटकर-जलाकर (Slash & Burn) कुछ वर्षों की खेती: भारत में 'झूमिंग', मध्य अमेरिका में 'मिल्पा', इंडोनेशिया में 'लादांग'",
+      "meaningEn": "Slash-and-burn farming: Jhuming (NE India), Milpa (Central America), Ladang (Indonesia)"
+    },
+    {
+      "termHi": "रोपण कृषि (Plantation)",
+      "termEn": "Plantation Agriculture",
+      "meaningHi": "औपनिवेशिक काल में शुरू बड़े बागान, भारी पूँजी, एकल नकदी फसल (चाय, कॉफी, रबर, गन्ना, कोको) व सस्ता श्रम",
+      "meaningEn": "Colonial-era large estates with heavy capital, single cash crop (tea, coffee, rubber, cocoa) & export links"
+    },
+    {
+      "termHi": "विस्तृत वाणिज्यिक अनाज कृषि",
+      "termEn": "Extensive Commercial Grain Farming",
+      "meaningHi": "मध्य अक्षांशीय घास मैदानों (प्रेयरी, स्टेपी, पंपास, डाउंस) में विशाल खेत, पूर्ण मशीनीकरण, प्रति एकड़ कम पर प्रति व्यक्ति उच्च उत्पादन (गेहूँ)",
+      "meaningEn": "Mechanised mega-farms on mid-latitude grasslands (Prairies, Steppes, Pampas) yielding high output per worker"
+    },
+    {
+      "termHi": "ट्रक कृषि व सहकारी कृषि",
+      "termEn": "Truck & Cooperative Farming",
+      "meaningHi": "नगरीय बाजारों हेतु रात्रि में ट्रक से ताजी सब्जियाँ भेजना (ट्रक कृषि); डेनमार्क में किसान समितियों द्वारा सफल सहकारी कृषि",
+      "meaningEn": "Truck farming supplies overnight fresh vegetables to cities; Cooperative farming thrives in Denmark"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "प्राथमिक क्रियाएँ सीधे पर्यावरण से संसाधन (भूमि, जल, वनस्पति, खनिज) प्राप्त करती हैं। इसमें आखेट-भोजन संग्रहण, पशुचारण, कृषि और खनन आते हैं; इनके श्रमिक 'लाल कॉलर श्रमिक' कहलाते हैं।",
+        "पुस्तक संदर्भ: 'मानव भूगोल के मूल सिद्धांत' (अध्याय 4) के अंतर्गत 'प्राथमिक क्रियाएँ' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: चलवासी पशुचारण — चारा व जल की खोज में ऋतु-प्रवास (Transhumance) करने वाला प्राचीन जीवन निर्वाह पशुपालन (सहारा, मध्य एशिया, टुंड्रा)।",
+        "पूरक सिद्धांत: वाणिज्यिक पशुधन पालन — स्थायी विशाल फार्मों (Ranches) में वैज्ञानिक पद्धति से एक ही नस्ल के पशुओं का मांस, ऊन व खाल हेतु पालन (न्यूजीलैंड, USA)।"
+      ],
+      "pointsEn": [
+        "Primary activities directly utilise Earth's natural resources (hunting-gathering, herding, agriculture, mining). Workers engaged here are termed 'Red-Collar Workers'.",
+        "Textbook context: Within 'Fundamentals of Human Geography' (Chapter 4), 'Primary Activities' builds foundational mastery.",
+        "Core concept: Nomadic Herding — Primitive subsistence herding with seasonal transhumance across Sahara, Central Asia, Tundra.",
+        "Supporting idea: Commercial Livestock Rearing — Capital-intensive ranching of specialised single livestock breeds for meat/wool/hides (NZ, USA, Argentina)."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "गहन निर्वाह कृषि दो प्रकार की है: चावल प्रधान (एशिया के मानसूनी प्रदेश) और चावल रहित (गेहूँ, सोयाबीन, जौ)।",
+        "भूमध्यसागरीय कृषि खट्टे रसीले फलों (अंगूर, जैतून, अंजीर) व विश्व प्रसिद्ध वाइन उद्योग के लिए जानी जाती है।",
+        "सामूहिक कृषि (कोलखोज - पूर्व सोवियत संघ) में उत्पादन के साधनों पर पूरे समाज का सामूहिक स्वामित्व होता था।",
+        "खनन की दो विधियाँ: धरातलीय/विवृत खनन (सस्ता व सुरक्षित) और भूमिगत/कूपकी खनन (खर्चीला व जोखिमपूर्ण)।"
+      ],
+      "pointsEn": [
+        "Intensive subsistence agriculture has Wet Paddy-dominated and Non-paddy (wheat/soybean) subtypes.",
+        "Mediterranean agriculture specialises in viticulture (grapes for wine), olives and citrus fruits.",
+        "Collective farming (Kolkhoz in former USSR) pooled all farm assets under state-guided targets.",
+        "Mining uses Open-cast/Surface mining (low cost/safe) and Underground/Shaft mining (deep, risky, costly)."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "उत्तर-पूर्वी भारत में झूम खेती, असम-दार्जिलिंग में चाय बागान व केरल में रबर रोपण कृषि के प्रमुख उदाहरण हैं।",
+        "भारत में अमूल (आनंद, गुजरात) डेयरी क्षेत्र में सहकारी आंदोलन की विश्वविख्यात सफलता है।",
+        "हिमालय के गुज्जर, बकरवाल, गद्दी व भूटिया समुदाय ग्रीष्म-शीत ऋतु प्रवास (Transhumance) करते हैं।",
+        "खनन पर आर्थिक (माँग, तकनीक, परिवहन) और भौतिक (अयस्क की गुणवत्ता व गहराई) कारकों का प्रभाव पड़ता है।",
+        "सारणी त्वरित बिंदु: स्थानांतरित कृषि — अमेजन, कांगो, उ.पू. भारत (मक्का, कसावा, धान (झूम/मिल्पा)); रोपण कृषि — ब्राजील, मलेशिया, असम-केरल (कॉफी (फजेंडा), रबर, चाय, गन्ना); विस्तृत वाणिज्यिक अनाज — यूरेशियन स्टेपी, यूएस प्रेयरी, पंपास (गेहूँ (पूर्ण मशीनीकरण)); भूमध्यसागरीय कृषि — दक्षिणी यूरोप, कैलिफोर्निया (अंगूर (वाइन), जैतून, संतरा)।"
+      ],
+      "pointsEn": [
+        "NE India's Jhum, Assam/Darjeeling tea estates and Kerala rubber plantations represent primary systems.",
+        "Amul (Anand, Gujarat) showcases India's world-renowned cooperative dairy success.",
+        "Gujjars, Bakarwals, Gaddis and Bhotiyas practice seasonal transhumance across Himalayan pastures.",
+        "Mining profitability hinges on ore grade, depth, technology, transport cost and market demand.",
+        "Quick table highlight: Shifting Cultivation — Amazon, Congo, NE India (Slash-and-burn; local names Jhum/Milpa); Plantation Agriculture — Brazil, Malaysia, Assam/Kerala (Estate coffee (Fazendas), tea, rubber); Extensive Grain Farming — Steppes, Prairies, Pampas, Downs (Mechanised wheat; high yield per person); Mediterranean Farming — Southern Europe, California, Chile (Viticulture (grapes/wine), olives, citrus)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "चलवासी पशुचारण — चारा व जल की खोज में ऋतु-प्रवास (Transhumance) करने वाला प्राचीन जीवन निर्वाह पशुपालन (सहारा, मध्य एशिया, टुंड्रा)।",
+        "वाणिज्यिक पशुधन पालन — स्थायी विशाल फार्मों (Ranches) में वैज्ञानिक पद्धति से एक ही नस्ल के पशुओं का मांस, ऊन व खाल हेतु पालन (न्यूजीलैंड, USA)।",
+        "स्थानांतरित कृषि — जंगल काटकर-जलाकर (Slash & Burn) कुछ वर्षों की खेती: भारत में 'झूमिंग', मध्य अमेरिका में 'मिल्पा', इंडोनेशिया में 'लादांग'।",
+        "रोपण कृषि (Plantation) — औपनिवेशिक काल में शुरू बड़े बागान, भारी पूँजी, एकल नकदी फसल (चाय, कॉफी, रबर, गन्ना, कोको) व सस्ता श्रम।",
+        "विस्तृत वाणिज्यिक अनाज कृषि — मध्य अक्षांशीय घास मैदानों (प्रेयरी, स्टेपी, पंपास, डाउंस) में विशाल खेत, पूर्ण मशीनीकरण, प्रति एकड़ कम पर प्रति व्यक्ति उच्च उत्पादन (गेहूँ)।",
+        "ट्रक कृषि व सहकारी कृषि — नगरीय बाजारों हेतु रात्रि में ट्रक से ताजी सब्जियाँ भेजना (ट्रक कृषि); डेनमार्क में किसान समितियों द्वारा सफल सहकारी कृषि।"
+      ],
+      "pointsEn": [
+        "Nomadic Herding — Primitive subsistence herding with seasonal transhumance across Sahara, Central Asia, Tundra.",
+        "Commercial Livestock Rearing — Capital-intensive ranching of specialised single livestock breeds for meat/wool/hides (NZ, USA, Argentina).",
+        "Shifting Cultivation — Slash-and-burn farming: Jhuming (NE India), Milpa (Central America), Ladang (Indonesia).",
+        "Plantation Agriculture — Colonial-era large estates with heavy capital, single cash crop (tea, coffee, rubber, cocoa) & export links.",
+        "Extensive Commercial Grain Farming — Mechanised mega-farms on mid-latitude grasslands (Prairies, Steppes, Pampas) yielding high output per worker.",
+        "Truck & Cooperative Farming — Truck farming supplies overnight fresh vegetables to cities; Cooperative farming thrives in Denmark."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "मानचित्र अभ्यास: विश्व मानचित्र पर चलवासी पशुचारण क्षेत्र, प्रेयरी-पंपास (विस्तृत गेहूँ) व भूमध्यसागरीय क्षेत्र भरें।",
+        "तुलना तालिका: चलवासी पशुचारण बनाम वाणिज्यिक पशुपालन तथा रोपण बनाम गहन कृषि याद करें।",
+        "प्रोजेक्ट: भारत के अलग-अलग राज्यों में स्थानांतरित कृषि के स्थानीय नाम (झूम, पोंडू, बेवर) संकलित करें।",
+        "परीक्षा टिप: कोल्ड चेन और 'लाल कॉलर श्रमिक' शब्दावली का प्रयोग उत्तर को प्रभावशाली बनाता है।"
+      ],
+      "pointsEn": [
+        "Map work: Shade Nomadic Herding belts, Steppes/Prairies commercial wheat zones & Mediterranean regions.",
+        "Comparison sheet: Contrast Nomadic Herding vs Commercial Ranching and Plantation vs Subsistence farming.",
+        "Project: Compile regional names of shifting cultivation (Jhum, Milpa, Ladang, Roca).",
+        "Exam tip: Explicitly use terms like Red-Collar Workers, Transhumance, Viticulture and Kolkhoz."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "विश्व की प्रमुख कृषि प्रणालियाँ",
+      "titleEn": "Major World Agricultural Systems",
+      "headersHi": [
+        "कृषि प्रणाली",
+        "प्रमुख क्षेत्र",
+        "मुख्य फसल / विशेषता"
+      ],
+      "headersEn": [
+        "Farming System",
+        "Major Regions",
+        "Key Crop / Trait"
+      ],
+      "rowsHi": [
+        [
+          "स्थानांतरित कृषि",
+          "अमेजन, कांगो, उ.पू. भारत",
+          "मक्का, कसावा, धान (झूम/मिल्पा)"
+        ],
+        [
+          "रोपण कृषि",
+          "ब्राजील, मलेशिया, असम-केरल",
+          "कॉफी (फजेंडा), रबर, चाय, गन्ना"
+        ],
+        [
+          "विस्तृत वाणिज्यिक अनाज",
+          "यूरेशियन स्टेपी, यूएस प्रेयरी, पंपास",
+          "गेहूँ (पूर्ण मशीनीकरण)"
+        ],
+        [
+          "भूमध्यसागरीय कृषि",
+          "दक्षिणी यूरोप, कैलिफोर्निया",
+          "अंगूर (वाइन), जैतून, संतरा"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Shifting Cultivation",
+          "Amazon, Congo, NE India",
+          "Slash-and-burn; local names Jhum/Milpa"
+        ],
+        [
+          "Plantation Agriculture",
+          "Brazil, Malaysia, Assam/Kerala",
+          "Estate coffee (Fazendas), tea, rubber"
+        ],
+        [
+          "Extensive Grain Farming",
+          "Steppes, Prairies, Pampas, Downs",
+          "Mechanised wheat; high yield per person"
+        ],
+        [
+          "Mediterranean Farming",
+          "Southern Europe, California, Chile",
+          "Viticulture (grapes/wine), olives, citrus"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'प्राथमिक क्रियाएँ' अध्याय के संदर्भ में 'चलवासी पशुचारण' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Nomadic Herding' in the context of 'Primary Activities'.",
+      "answerHi": "चलवासी पशुचारण: चारा व जल की खोज में ऋतु-प्रवास (Transhumance) करने वाला प्राचीन जीवन निर्वाह पशुपालन (सहारा, मध्य एशिया, टुंड्रा)।",
+      "answerEn": "Nomadic Herding: Primitive subsistence herding with seasonal transhumance across Sahara, Central Asia, Tundra."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'वाणिज्यिक पशुधन पालन' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Commercial Livestock Rearing'?",
+      "answerHi": "वाणिज्यिक पशुधन पालन: स्थायी विशाल फार्मों (Ranches) में वैज्ञानिक पद्धति से एक ही नस्ल के पशुओं का मांस, ऊन व खाल हेतु पालन (न्यूजीलैंड, USA)।",
+      "answerEn": "Commercial Livestock Rearing: Capital-intensive ranching of specialised single livestock breeds for meat/wool/hides (NZ, USA, Argentina)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'प्राथमिक क्रियाएँ' में 'स्थानांतरित कृषि' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Shifting Cultivation' in 'Primary Activities' in one sentence.",
+      "answerHi": "स्थानांतरित कृषि का अर्थ जंगल काटकर-जलाकर (Slash & Burn) कुछ वर्षों की खेती: भारत में 'झूमिंग', मध्य अमेरिका में 'मिल्पा', इंडोनेशिया में 'लादांग' है।",
+      "answerEn": "Shifting Cultivation refers to Slash-and-burn farming: Jhuming (NE India), Milpa (Central America), Ladang (Indonesia)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'रोपण कृषि (Plantation)' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Plantation Agriculture' used?",
+      "answerHi": "रोपण कृषि (Plantation): औपनिवेशिक काल में शुरू बड़े बागान, भारी पूँजी, एकल नकदी फसल (चाय, कॉफी, रबर, गन्ना, कोको) व सस्ता श्रम।",
+      "answerEn": "Plantation Agriculture: Colonial-era large estates with heavy capital, single cash crop (tea, coffee, rubber, cocoa) & export links."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'प्राथमिक क्रियाएँ' में 'चलवासी पशुचारण' और 'वाणिज्यिक पशुधन पालन' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Nomadic Herding' and 'Commercial Livestock Rearing' in 'Primary Activities'.",
+      "answerHi": "(1) चलवासी पशुचारण: चारा व जल की खोज में ऋतु-प्रवास (Transhumance) करने वाला प्राचीन जीवन निर्वाह पशुपालन (सहारा, मध्य एशिया, टुंड्रा)। (2) वाणिज्यिक पशुधन पालन: स्थायी विशाल फार्मों (Ranches) में वैज्ञानिक पद्धति से एक ही नस्ल के पशुओं का मांस, ऊन व खाल हेतु पालन (न्यूजीलैंड, USA)। (3) गहन निर्वाह कृषि दो प्रकार की है: चावल प्रधान (एशिया के मानसूनी प्रदेश) और चावल रहित (गेहूँ, सोयाबीन, जौ)।",
+      "answerEn": "(1) Nomadic Herding: Primitive subsistence herding with seasonal transhumance across Sahara, Central Asia, Tundra. (2) Commercial Livestock Rearing: Capital-intensive ranching of specialised single livestock breeds for meat/wool/hides (NZ, USA, Argentina). (3) Intensive subsistence agriculture has Wet Paddy-dominated and Non-paddy (wheat/soybean) subtypes."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'स्थानांतरित कृषि' तथा 'विस्तृत वाणिज्यिक अनाज कृषि' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Shifting Cultivation' and 'Extensive Commercial Grain Farming'.",
+      "answerHi": "(1) स्थानांतरित कृषि: जंगल काटकर-जलाकर (Slash & Burn) कुछ वर्षों की खेती: भारत में 'झूमिंग', मध्य अमेरिका में 'मिल्पा', इंडोनेशिया में 'लादांग'। (2) विस्तृत वाणिज्यिक अनाज कृषि: मध्य अक्षांशीय घास मैदानों (प्रेयरी, स्टेपी, पंपास, डाउंस) में विशाल खेत, पूर्ण मशीनीकरण, प्रति एकड़ कम पर प्रति व्यक्ति उच्च उत्पादन (गेहूँ)। (3) व्यावहारिक पक्ष: उत्तर-पूर्वी भारत में झूम खेती, असम-दार्जिलिंग में चाय बागान व केरल में रबर रोपण कृषि के प्रमुख उदाहरण हैं।",
+      "answerEn": "(1) Shifting Cultivation: Slash-and-burn farming: Jhuming (NE India), Milpa (Central America), Ladang (Indonesia). (2) Extensive Commercial Grain Farming: Mechanised mega-farms on mid-latitude grasslands (Prairies, Steppes, Pampas) yielding high output per worker. (3) Practical relevance: NE India's Jhum, Assam/Darjeeling tea estates and Kerala rubber plantations represent primary systems."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'प्राथमिक क्रियाएँ' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Primary Activities' in three points.",
+      "answerHi": "(1) उत्तर-पूर्वी भारत में झूम खेती, असम-दार्जिलिंग में चाय बागान व केरल में रबर रोपण कृषि के प्रमुख उदाहरण हैं। (2) भारत में अमूल (आनंद, गुजरात) डेयरी क्षेत्र में सहकारी आंदोलन की विश्वविख्यात सफलता है। (3) हिमालय के गुज्जर, बकरवाल, गद्दी व भूटिया समुदाय ग्रीष्म-शीत ऋतु प्रवास (Transhumance) करते हैं।",
+      "answerEn": "(1) NE India's Jhum, Assam/Darjeeling tea estates and Kerala rubber plantations represent primary systems. (2) Amul (Anand, Gujarat) showcases India's world-renowned cooperative dairy success. (3) Gujjars, Bakarwals, Gaddis and Bhotiyas practice seasonal transhumance across Himalayan pastures."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'प्राथमिक क्रियाएँ' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Primary Activities'.",
+      "answerHi": "(1) मानचित्र अभ्यास: विश्व मानचित्र पर चलवासी पशुचारण क्षेत्र, प्रेयरी-पंपास (विस्तृत गेहूँ) व भूमध्यसागरीय क्षेत्र भरें। (2) तुलना तालिका: चलवासी पशुचारण बनाम वाणिज्यिक पशुपालन तथा रोपण बनाम गहन कृषि याद करें। (3) प्रोजेक्ट: भारत के अलग-अलग राज्यों में स्थानांतरित कृषि के स्थानीय नाम (झूम, पोंडू, बेवर) संकलित करें।",
+      "answerEn": "(1) Map work: Shade Nomadic Herding belts, Steppes/Prairies commercial wheat zones & Mediterranean regions. (2) Comparison sheet: Contrast Nomadic Herding vs Commercial Ranching and Plantation vs Subsistence farming. (3) Project: Compile regional names of shifting cultivation (Jhum, Milpa, Ladang, Roca)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'प्राथमिक क्रियाएँ' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Primary Activities'.",
+      "answerHi": "प्राथमिक क्रियाएँ सीधे पर्यावरण से संसाधन (भूमि, जल, वनस्पति, खनिज) प्राप्त करती हैं। इसमें आखेट-भोजन संग्रहण, पशुचारण, कृषि और खनन आते हैं; इनके श्रमिक 'लाल कॉलर श्रमिक' कहलाते हैं। मुख्य घटक: (1) गहन निर्वाह कृषि दो प्रकार की है: चावल प्रधान (एशिया के मानसूनी प्रदेश) और चावल रहित (गेहूँ, सोयाबीन, जौ)। (2) भूमध्यसागरीय कृषि खट्टे रसीले फलों (अंगूर, जैतून, अंजीर) व विश्व प्रसिद्ध वाइन उद्योग के लिए जानी जाती है। (3) सामूहिक कृषि (कोलखोज - पूर्व सोवियत संघ) में उत्पादन के साधनों पर पूरे समाज का सामूहिक स्वामित्व होता था। (4) खनन की दो विधियाँ: धरातलीय/विवृत खनन (सस्ता व सुरक्षित) और भूमिगत/कूपकी खनन (खर्चीला व जोखिमपूर्ण)। तुलनात्मक सारणी के अनुसार: स्थानांतरित कृषि — अमेजन, कांगो, उ.पू. भारत (मक्का, कसावा, धान (झूम/मिल्पा)); रोपण कृषि — ब्राजील, मलेशिया, असम-केरल (कॉफी (फजेंडा), रबर, चाय, गन्ना); विस्तृत वाणिज्यिक अनाज — यूरेशियन स्टेपी, यूएस प्रेयरी, पंपास (गेहूँ (पूर्ण मशीनीकरण)); भूमध्यसागरीय कृषि — दक्षिणी यूरोप, कैलिफोर्निया (अंगूर (वाइन), जैतून, संतरा)।",
+      "answerEn": "Primary activities directly utilise Earth's natural resources (hunting-gathering, herding, agriculture, mining). Workers engaged here are termed 'Red-Collar Workers'. Core components: (1) Intensive subsistence agriculture has Wet Paddy-dominated and Non-paddy (wheat/soybean) subtypes. (2) Mediterranean agriculture specialises in viticulture (grapes for wine), olives and citrus fruits. (3) Collective farming (Kolkhoz in former USSR) pooled all farm assets under state-guided targets. (4) Mining uses Open-cast/Surface mining (low cost/safe) and Underground/Shaft mining (deep, risky, costly). Key comparison: Shifting Cultivation — Amazon, Congo, NE India (Slash-and-burn; local names Jhum/Milpa); Plantation Agriculture — Brazil, Malaysia, Assam/Kerala (Estate coffee (Fazendas), tea, rubber); Extensive Grain Farming — Steppes, Prairies, Pampas, Downs (Mechanised wheat; high yield per person); Mediterranean Farming — Southern Europe, California, Chile (Viticulture (grapes/wine), olives, citrus)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'प्राथमिक क्रियाएँ' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Primary Activities' with examples.",
+      "answerHi": "तुलनात्मक विवरण (विश्व की प्रमुख कृषि प्रणालियाँ): स्थानांतरित कृषि — अमेजन, कांगो, उ.पू. भारत (मक्का, कसावा, धान (झूम/मिल्पा)); रोपण कृषि — ब्राजील, मलेशिया, असम-केरल (कॉफी (फजेंडा), रबर, चाय, गन्ना); विस्तृत वाणिज्यिक अनाज — यूरेशियन स्टेपी, यूएस प्रेयरी, पंपास (गेहूँ (पूर्ण मशीनीकरण)); भूमध्यसागरीय कृषि — दक्षिणी यूरोप, कैलिफोर्निया (अंगूर (वाइन), जैतून, संतरा)। इसके अतिरिक्त रोपण कृषि (Plantation) (औपनिवेशिक काल में शुरू बड़े बागान, भारी पूँजी, एकल नकदी फसल (चाय, कॉफी, रबर, गन्ना, कोको) व सस्ता श्रम) तथा ट्रक कृषि व सहकारी कृषि (नगरीय बाजारों हेतु रात्रि में ट्रक से ताजी सब्जियाँ भेजना (ट्रक कृषि); डेनमार्क में किसान समितियों द्वारा सफल सहकारी कृषि) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Major World Agricultural Systems): Shifting Cultivation — Amazon, Congo, NE India (Slash-and-burn; local names Jhum/Milpa); Plantation Agriculture — Brazil, Malaysia, Assam/Kerala (Estate coffee (Fazendas), tea, rubber); Extensive Grain Farming — Steppes, Prairies, Pampas, Downs (Mechanised wheat; high yield per person); Mediterranean Farming — Southern Europe, California, Chile (Viticulture (grapes/wine), olives, citrus). Furthermore, Plantation Agriculture (Colonial-era large estates with heavy capital, single cash crop (tea, coffee, rubber, cocoa) & export links) and Truck & Cooperative Farming (Truck farming supplies overnight fresh vegetables to cities; Cooperative farming thrives in Denmark) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'प्राथमिक क्रियाएँ' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Primary Activities' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) उत्तर-पूर्वी भारत में झूम खेती, असम-दार्जिलिंग में चाय बागान व केरल में रबर रोपण कृषि के प्रमुख उदाहरण हैं। (2) भारत में अमूल (आनंद, गुजरात) डेयरी क्षेत्र में सहकारी आंदोलन की विश्वविख्यात सफलता है। (3) हिमालय के गुज्जर, बकरवाल, गद्दी व भूटिया समुदाय ग्रीष्म-शीत ऋतु प्रवास (Transhumance) करते हैं। (4) विस्तृत वाणिज्यिक अनाज कृषि: मध्य अक्षांशीय घास मैदानों (प्रेयरी, स्टेपी, पंपास, डाउंस) में विशाल खेत, पूर्ण मशीनीकरण, प्रति एकड़ कम पर प्रति व्यक्ति उच्च उत्पादन (गेहूँ)। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) NE India's Jhum, Assam/Darjeeling tea estates and Kerala rubber plantations represent primary systems. (2) Amul (Anand, Gujarat) showcases India's world-renowned cooperative dairy success. (3) Gujjars, Bakarwals, Gaddis and Bhotiyas practice seasonal transhumance across Himalayan pastures. (4) Extensive Commercial Grain Farming: Mechanised mega-farms on mid-latitude grasslands (Prairies, Steppes, Pampas) yielding high output per worker. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'प्राथमिक क्रियाएँ' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Primary Activities'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) मानचित्र अभ्यास: विश्व मानचित्र पर चलवासी पशुचारण क्षेत्र, प्रेयरी-पंपास (विस्तृत गेहूँ) व भूमध्यसागरीय क्षेत्र भरें। (2) तुलना तालिका: चलवासी पशुचारण बनाम वाणिज्यिक पशुपालन तथा रोपण बनाम गहन कृषि याद करें। (3) प्रोजेक्ट: भारत के अलग-अलग राज्यों में स्थानांतरित कृषि के स्थानीय नाम (झूम, पोंडू, बेवर) संकलित करें। (4) परीक्षा टिप: कोल्ड चेन और 'लाल कॉलर श्रमिक' शब्दावली का प्रयोग उत्तर को प्रभावशाली बनाता है। मौखिकी हेतु सभी मुख्य शब्द (चलवासी पशुचारण, वाणिज्यिक पशुधन पालन, स्थानांतरित कृषि) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Map work: Shade Nomadic Herding belts, Steppes/Prairies commercial wheat zones & Mediterranean regions. (2) Comparison sheet: Contrast Nomadic Herding vs Commercial Ranching and Plantation vs Subsistence farming. (3) Project: Compile regional names of shifting cultivation (Jhum, Milpa, Ladang, Roca). (4) Exam tip: Explicitly use terms like Red-Collar Workers, Transhumance, Viticulture and Kolkhoz. Keep core terms (Nomadic Herding, Commercial Livestock Rearing, Shifting Cultivation) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'प्राथमिक क्रियाएँ' के अंतर्गत किसका अर्थ \"चारा व जल की खोज में ऋतु-प्रवास (Transhumance) करने वाला प्राचीन जीवन निर्वाह पशुपालन (सहारा, मध्य एशिया, टुंड्रा)\" है?",
+      "questionEn": "Under 'Primary Activities', which concept means \"Primitive subsistence herding with seasonal transhumance across Sahara, Central Asia, Tundra\"?",
+      "optionsHi": [
+        "चलवासी पशुचारण",
+        "वाणिज्यिक पशुधन पालन",
+        "स्थानांतरित कृषि",
+        "रोपण कृषि (Plantation)"
+      ],
+      "optionsEn": [
+        "Nomadic Herding",
+        "Commercial Livestock Rearing",
+        "Shifting Cultivation",
+        "Plantation Agriculture"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "चलवासी पशुचारण: चारा व जल की खोज में ऋतु-प्रवास (Transhumance) करने वाला प्राचीन जीवन निर्वाह पशुपालन (सहारा, मध्य एशिया, टुंड्रा)।",
+      "explanationEn": "Nomadic Herding: Primitive subsistence herding with seasonal transhumance across Sahara, Central Asia, Tundra."
+    },
+    {
+      "id": 2,
+      "questionHi": "'प्राथमिक क्रियाएँ' के अंतर्गत किसका अर्थ \"स्थायी विशाल फार्मों (Ranches) में वैज्ञानिक पद्धति से एक ही नस्ल के पशुओं का मांस, ऊन व खाल हेतु पालन (न्यूजीलैंड, USA)\" है?",
+      "questionEn": "Under 'Primary Activities', which concept means \"Capital-intensive ranching of specialised single livestock breeds for meat/wool/hides (NZ, USA, Argentina)\"?",
+      "optionsHi": [
+        "स्थानांतरित कृषि",
+        "वाणिज्यिक पशुधन पालन",
+        "रोपण कृषि (Plantation)",
+        "विस्तृत वाणिज्यिक अनाज कृषि"
+      ],
+      "optionsEn": [
+        "Shifting Cultivation",
+        "Commercial Livestock Rearing",
+        "Plantation Agriculture",
+        "Extensive Commercial Grain Farming"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "वाणिज्यिक पशुधन पालन: स्थायी विशाल फार्मों (Ranches) में वैज्ञानिक पद्धति से एक ही नस्ल के पशुओं का मांस, ऊन व खाल हेतु पालन (न्यूजीलैंड, USA)।",
+      "explanationEn": "Commercial Livestock Rearing: Capital-intensive ranching of specialised single livestock breeds for meat/wool/hides (NZ, USA, Argentina)."
+    },
+    {
+      "id": 3,
+      "questionHi": "'प्राथमिक क्रियाएँ' के अंतर्गत किसका अर्थ \"जंगल काटकर-जलाकर (Slash & Burn) कुछ वर्षों की खेती: भारत में 'झूमिंग', मध्य अमेरिका में 'मिल्पा', इंडोनेशिया में 'लादांग'\" है?",
+      "questionEn": "Under 'Primary Activities', which concept means \"Slash-and-burn farming: Jhuming (NE India), Milpa (Central America), Ladang (Indonesia)\"?",
+      "optionsHi": [
+        "रोपण कृषि (Plantation)",
+        "विस्तृत वाणिज्यिक अनाज कृषि",
+        "स्थानांतरित कृषि",
+        "ट्रक कृषि व सहकारी कृषि"
+      ],
+      "optionsEn": [
+        "Plantation Agriculture",
+        "Extensive Commercial Grain Farming",
+        "Shifting Cultivation",
+        "Truck & Cooperative Farming"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "स्थानांतरित कृषि: जंगल काटकर-जलाकर (Slash & Burn) कुछ वर्षों की खेती: भारत में 'झूमिंग', मध्य अमेरिका में 'मिल्पा', इंडोनेशिया में 'लादांग'।",
+      "explanationEn": "Shifting Cultivation: Slash-and-burn farming: Jhuming (NE India), Milpa (Central America), Ladang (Indonesia)."
+    },
+    {
+      "id": 4,
+      "questionHi": "'प्राथमिक क्रियाएँ' के अंतर्गत किसका अर्थ \"औपनिवेशिक काल में शुरू बड़े बागान, भारी पूँजी, एकल नकदी फसल (चाय, कॉफी, रबर, गन्ना, कोको) व सस्ता श्रम\" है?",
+      "questionEn": "Under 'Primary Activities', which concept means \"Colonial-era large estates with heavy capital, single cash crop (tea, coffee, rubber, cocoa) & export links\"?",
+      "optionsHi": [
+        "विस्तृत वाणिज्यिक अनाज कृषि",
+        "ट्रक कृषि व सहकारी कृषि",
+        "चलवासी पशुचारण",
+        "रोपण कृषि (Plantation)"
+      ],
+      "optionsEn": [
+        "Extensive Commercial Grain Farming",
+        "Truck & Cooperative Farming",
+        "Nomadic Herding",
+        "Plantation Agriculture"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "रोपण कृषि (Plantation): औपनिवेशिक काल में शुरू बड़े बागान, भारी पूँजी, एकल नकदी फसल (चाय, कॉफी, रबर, गन्ना, कोको) व सस्ता श्रम।",
+      "explanationEn": "Plantation Agriculture: Colonial-era large estates with heavy capital, single cash crop (tea, coffee, rubber, cocoa) & export links."
+    },
+    {
+      "id": 5,
+      "questionHi": "'प्राथमिक क्रियाएँ' के अंतर्गत किसका अर्थ \"मध्य अक्षांशीय घास मैदानों (प्रेयरी, स्टेपी, पंपास, डाउंस) में विशाल खेत, पूर्ण मशीनीकरण, प्रति एकड़ कम पर प्रति व्यक्ति उच्च उत्पादन (गेहूँ)\" है?",
+      "questionEn": "Under 'Primary Activities', which concept means \"Mechanised mega-farms on mid-latitude grasslands (Prairies, Steppes, Pampas) yielding high output per worker\"?",
+      "optionsHi": [
+        "विस्तृत वाणिज्यिक अनाज कृषि",
+        "ट्रक कृषि व सहकारी कृषि",
+        "चलवासी पशुचारण",
+        "वाणिज्यिक पशुधन पालन"
+      ],
+      "optionsEn": [
+        "Extensive Commercial Grain Farming",
+        "Truck & Cooperative Farming",
+        "Nomadic Herding",
+        "Commercial Livestock Rearing"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "विस्तृत वाणिज्यिक अनाज कृषि: मध्य अक्षांशीय घास मैदानों (प्रेयरी, स्टेपी, पंपास, डाउंस) में विशाल खेत, पूर्ण मशीनीकरण, प्रति एकड़ कम पर प्रति व्यक्ति उच्च उत्पादन (गेहूँ)।",
+      "explanationEn": "Extensive Commercial Grain Farming: Mechanised mega-farms on mid-latitude grasslands (Prairies, Steppes, Pampas) yielding high output per worker."
+    },
+    {
+      "id": 6,
+      "questionHi": "'प्राथमिक क्रियाएँ' के अंतर्गत किसका अर्थ \"नगरीय बाजारों हेतु रात्रि में ट्रक से ताजी सब्जियाँ भेजना (ट्रक कृषि); डेनमार्क में किसान समितियों द्वारा सफल सहकारी कृषि\" है?",
+      "questionEn": "Under 'Primary Activities', which concept means \"Truck farming supplies overnight fresh vegetables to cities; Cooperative farming thrives in Denmark\"?",
+      "optionsHi": [
+        "चलवासी पशुचारण",
+        "ट्रक कृषि व सहकारी कृषि",
+        "वाणिज्यिक पशुधन पालन",
+        "स्थानांतरित कृषि"
+      ],
+      "optionsEn": [
+        "Nomadic Herding",
+        "Truck & Cooperative Farming",
+        "Commercial Livestock Rearing",
+        "Shifting Cultivation"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "ट्रक कृषि व सहकारी कृषि: नगरीय बाजारों हेतु रात्रि में ट्रक से ताजी सब्जियाँ भेजना (ट्रक कृषि); डेनमार्क में किसान समितियों द्वारा सफल सहकारी कृषि।",
+      "explanationEn": "Truck & Cooperative Farming: Truck farming supplies overnight fresh vegetables to cities; Cooperative farming thrives in Denmark."
+    },
+    {
+      "id": 7,
+      "questionHi": "'चलवासी पशुचारण' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Nomadic Herding'?",
+      "optionsHi": [
+        "स्थायी विशाल फार्मों (Ranches) में वैज्ञानिक पद्धति से एक ही नस्ल के पशुओं का मांस, ऊन व खाल हेतु पालन (न्यूजीलैंड, USA)",
+        "जंगल काटकर-जलाकर (Slash & Burn) कुछ वर्षों की खेती: भारत में 'झूमिंग', मध्य अमेरिका में 'मिल्पा', इंडोनेशिया में 'लादांग'",
+        "चारा व जल की खोज में ऋतु-प्रवास (Transhumance) करने वाला प्राचीन जीवन निर्वाह पशुपालन (सहारा, मध्य एशिया, टुंड्रा)",
+        "औपनिवेशिक काल में शुरू बड़े बागान, भारी पूँजी, एकल नकदी फसल (चाय, कॉफी, रबर, गन्ना, कोको) व सस्ता श्रम"
+      ],
+      "optionsEn": [
+        "Capital-intensive ranching of specialised single livestock breeds for meat/wool/hides (NZ, USA, Argentina)",
+        "Slash-and-burn farming: Jhuming (NE India), Milpa (Central America), Ladang (Indonesia)",
+        "Primitive subsistence herding with seasonal transhumance across Sahara, Central Asia, Tundra",
+        "Colonial-era large estates with heavy capital, single cash crop (tea, coffee, rubber, cocoa) & export links"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: चलवासी पशुचारण का तात्पर्य चारा व जल की खोज में ऋतु-प्रवास (Transhumance) करने वाला प्राचीन जीवन निर्वाह पशुपालन (सहारा, मध्य एशिया, टुंड्रा) है।",
+      "explanationEn": "Correct: Nomadic Herding means Primitive subsistence herding with seasonal transhumance across Sahara, Central Asia, Tundra."
+    },
+    {
+      "id": 8,
+      "questionHi": "'वाणिज्यिक पशुधन पालन' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Commercial Livestock Rearing'?",
+      "optionsHi": [
+        "जंगल काटकर-जलाकर (Slash & Burn) कुछ वर्षों की खेती: भारत में 'झूमिंग', मध्य अमेरिका में 'मिल्पा', इंडोनेशिया में 'लादांग'",
+        "औपनिवेशिक काल में शुरू बड़े बागान, भारी पूँजी, एकल नकदी फसल (चाय, कॉफी, रबर, गन्ना, कोको) व सस्ता श्रम",
+        "मध्य अक्षांशीय घास मैदानों (प्रेयरी, स्टेपी, पंपास, डाउंस) में विशाल खेत, पूर्ण मशीनीकरण, प्रति एकड़ कम पर प्रति व्यक्ति उच्च उत्पादन (गेहूँ)",
+        "स्थायी विशाल फार्मों (Ranches) में वैज्ञानिक पद्धति से एक ही नस्ल के पशुओं का मांस, ऊन व खाल हेतु पालन (न्यूजीलैंड, USA)"
+      ],
+      "optionsEn": [
+        "Slash-and-burn farming: Jhuming (NE India), Milpa (Central America), Ladang (Indonesia)",
+        "Colonial-era large estates with heavy capital, single cash crop (tea, coffee, rubber, cocoa) & export links",
+        "Mechanised mega-farms on mid-latitude grasslands (Prairies, Steppes, Pampas) yielding high output per worker",
+        "Capital-intensive ranching of specialised single livestock breeds for meat/wool/hides (NZ, USA, Argentina)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: वाणिज्यिक पशुधन पालन का तात्पर्य स्थायी विशाल फार्मों (Ranches) में वैज्ञानिक पद्धति से एक ही नस्ल के पशुओं का मांस, ऊन व खाल हेतु पालन (न्यूजीलैंड, USA) है।",
+      "explanationEn": "Correct: Commercial Livestock Rearing means Capital-intensive ranching of specialised single livestock breeds for meat/wool/hides (NZ, USA, Argentina)."
+    },
+    {
+      "id": 9,
+      "questionHi": "'स्थानांतरित कृषि' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Shifting Cultivation'?",
+      "optionsHi": [
+        "जंगल काटकर-जलाकर (Slash & Burn) कुछ वर्षों की खेती: भारत में 'झूमिंग', मध्य अमेरिका में 'मिल्पा', इंडोनेशिया में 'लादांग'",
+        "औपनिवेशिक काल में शुरू बड़े बागान, भारी पूँजी, एकल नकदी फसल (चाय, कॉफी, रबर, गन्ना, कोको) व सस्ता श्रम",
+        "मध्य अक्षांशीय घास मैदानों (प्रेयरी, स्टेपी, पंपास, डाउंस) में विशाल खेत, पूर्ण मशीनीकरण, प्रति एकड़ कम पर प्रति व्यक्ति उच्च उत्पादन (गेहूँ)",
+        "नगरीय बाजारों हेतु रात्रि में ट्रक से ताजी सब्जियाँ भेजना (ट्रक कृषि); डेनमार्क में किसान समितियों द्वारा सफल सहकारी कृषि"
+      ],
+      "optionsEn": [
+        "Slash-and-burn farming: Jhuming (NE India), Milpa (Central America), Ladang (Indonesia)",
+        "Colonial-era large estates with heavy capital, single cash crop (tea, coffee, rubber, cocoa) & export links",
+        "Mechanised mega-farms on mid-latitude grasslands (Prairies, Steppes, Pampas) yielding high output per worker",
+        "Truck farming supplies overnight fresh vegetables to cities; Cooperative farming thrives in Denmark"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: स्थानांतरित कृषि का तात्पर्य जंगल काटकर-जलाकर (Slash & Burn) कुछ वर्षों की खेती: भारत में 'झूमिंग', मध्य अमेरिका में 'मिल्पा', इंडोनेशिया में 'लादांग' है।",
+      "explanationEn": "Correct: Shifting Cultivation means Slash-and-burn farming: Jhuming (NE India), Milpa (Central America), Ladang (Indonesia)."
+    },
+    {
+      "id": 10,
+      "questionHi": "'रोपण कृषि (Plantation)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Plantation Agriculture'?",
+      "optionsHi": [
+        "मध्य अक्षांशीय घास मैदानों (प्रेयरी, स्टेपी, पंपास, डाउंस) में विशाल खेत, पूर्ण मशीनीकरण, प्रति एकड़ कम पर प्रति व्यक्ति उच्च उत्पादन (गेहूँ)",
+        "औपनिवेशिक काल में शुरू बड़े बागान, भारी पूँजी, एकल नकदी फसल (चाय, कॉफी, रबर, गन्ना, कोको) व सस्ता श्रम",
+        "नगरीय बाजारों हेतु रात्रि में ट्रक से ताजी सब्जियाँ भेजना (ट्रक कृषि); डेनमार्क में किसान समितियों द्वारा सफल सहकारी कृषि",
+        "चारा व जल की खोज में ऋतु-प्रवास (Transhumance) करने वाला प्राचीन जीवन निर्वाह पशुपालन (सहारा, मध्य एशिया, टुंड्रा)"
+      ],
+      "optionsEn": [
+        "Mechanised mega-farms on mid-latitude grasslands (Prairies, Steppes, Pampas) yielding high output per worker",
+        "Colonial-era large estates with heavy capital, single cash crop (tea, coffee, rubber, cocoa) & export links",
+        "Truck farming supplies overnight fresh vegetables to cities; Cooperative farming thrives in Denmark",
+        "Primitive subsistence herding with seasonal transhumance across Sahara, Central Asia, Tundra"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: रोपण कृषि (Plantation) का तात्पर्य औपनिवेशिक काल में शुरू बड़े बागान, भारी पूँजी, एकल नकदी फसल (चाय, कॉफी, रबर, गन्ना, कोको) व सस्ता श्रम है।",
+      "explanationEn": "Correct: Plantation Agriculture means Colonial-era large estates with heavy capital, single cash crop (tea, coffee, rubber, cocoa) & export links."
+    },
+    {
+      "id": 11,
+      "questionHi": "'विस्तृत वाणिज्यिक अनाज कृषि' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Extensive Commercial Grain Farming'?",
+      "optionsHi": [
+        "नगरीय बाजारों हेतु रात्रि में ट्रक से ताजी सब्जियाँ भेजना (ट्रक कृषि); डेनमार्क में किसान समितियों द्वारा सफल सहकारी कृषि",
+        "चारा व जल की खोज में ऋतु-प्रवास (Transhumance) करने वाला प्राचीन जीवन निर्वाह पशुपालन (सहारा, मध्य एशिया, टुंड्रा)",
+        "मध्य अक्षांशीय घास मैदानों (प्रेयरी, स्टेपी, पंपास, डाउंस) में विशाल खेत, पूर्ण मशीनीकरण, प्रति एकड़ कम पर प्रति व्यक्ति उच्च उत्पादन (गेहूँ)",
+        "स्थायी विशाल फार्मों (Ranches) में वैज्ञानिक पद्धति से एक ही नस्ल के पशुओं का मांस, ऊन व खाल हेतु पालन (न्यूजीलैंड, USA)"
+      ],
+      "optionsEn": [
+        "Truck farming supplies overnight fresh vegetables to cities; Cooperative farming thrives in Denmark",
+        "Primitive subsistence herding with seasonal transhumance across Sahara, Central Asia, Tundra",
+        "Mechanised mega-farms on mid-latitude grasslands (Prairies, Steppes, Pampas) yielding high output per worker",
+        "Capital-intensive ranching of specialised single livestock breeds for meat/wool/hides (NZ, USA, Argentina)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: विस्तृत वाणिज्यिक अनाज कृषि का तात्पर्य मध्य अक्षांशीय घास मैदानों (प्रेयरी, स्टेपी, पंपास, डाउंस) में विशाल खेत, पूर्ण मशीनीकरण, प्रति एकड़ कम पर प्रति व्यक्ति उच्च उत्पादन (गेहूँ) है।",
+      "explanationEn": "Correct: Extensive Commercial Grain Farming means Mechanised mega-farms on mid-latitude grasslands (Prairies, Steppes, Pampas) yielding high output per worker."
+    },
+    {
+      "id": 12,
+      "questionHi": "'प्राथमिक क्रियाएँ' की मुख्य सारणी के अनुसार \"अमेजन, कांगो, उ.पू. भारत — मक्का, कसावा, धान (झूम/मिल्पा)\" किससे जुड़ा है?",
+      "questionEn": "According to 'Primary Activities' summary, which matches \"Amazon, Congo, NE India — Slash-and-burn; local names Jhum/Milpa\"?",
+      "optionsHi": [
+        "स्थानांतरित कृषि",
+        "रोपण कृषि",
+        "विस्तृत वाणिज्यिक अनाज",
+        "भूमध्यसागरीय कृषि"
+      ],
+      "optionsEn": [
+        "Shifting Cultivation",
+        "Plantation Agriculture",
+        "Extensive Grain Farming",
+        "Mediterranean Farming"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार स्थानांतरित कृषि की विशेषता 'अमेजन, कांगो, उ.पू. भारत' (मक्का, कसावा, धान (झूम/मिल्पा)) है।",
+      "explanationEn": "From the table, Shifting Cultivation corresponds to 'Amazon, Congo, NE India' (Slash-and-burn; local names Jhum/Milpa)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'प्राथमिक क्रियाएँ' की मुख्य सारणी के अनुसार \"ब्राजील, मलेशिया, असम-केरल — कॉफी (फजेंडा), रबर, चाय, गन्ना\" किससे जुड़ा है?",
+      "questionEn": "According to 'Primary Activities' summary, which matches \"Brazil, Malaysia, Assam/Kerala — Estate coffee (Fazendas), tea, rubber\"?",
+      "optionsHi": [
+        "विस्तृत वाणिज्यिक अनाज",
+        "रोपण कृषि",
+        "भूमध्यसागरीय कृषि",
+        "स्थानांतरित कृषि"
+      ],
+      "optionsEn": [
+        "Extensive Grain Farming",
+        "Plantation Agriculture",
+        "Mediterranean Farming",
+        "Shifting Cultivation"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार रोपण कृषि की विशेषता 'ब्राजील, मलेशिया, असम-केरल' (कॉफी (फजेंडा), रबर, चाय, गन्ना) है।",
+      "explanationEn": "From the table, Plantation Agriculture corresponds to 'Brazil, Malaysia, Assam/Kerala' (Estate coffee (Fazendas), tea, rubber)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'प्राथमिक क्रियाएँ' की मुख्य सारणी के अनुसार \"यूरेशियन स्टेपी, यूएस प्रेयरी, पंपास — गेहूँ (पूर्ण मशीनीकरण)\" किससे जुड़ा है?",
+      "questionEn": "According to 'Primary Activities' summary, which matches \"Steppes, Prairies, Pampas, Downs — Mechanised wheat; high yield per person\"?",
+      "optionsHi": [
+        "भूमध्यसागरीय कृषि",
+        "स्थानांतरित कृषि",
+        "विस्तृत वाणिज्यिक अनाज",
+        "रोपण कृषि"
+      ],
+      "optionsEn": [
+        "Mediterranean Farming",
+        "Shifting Cultivation",
+        "Extensive Grain Farming",
+        "Plantation Agriculture"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार विस्तृत वाणिज्यिक अनाज की विशेषता 'यूरेशियन स्टेपी, यूएस प्रेयरी, पंपास' (गेहूँ (पूर्ण मशीनीकरण)) है।",
+      "explanationEn": "From the table, Extensive Grain Farming corresponds to 'Steppes, Prairies, Pampas, Downs' (Mechanised wheat; high yield per person)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'प्राथमिक क्रियाएँ' की मुख्य सारणी के अनुसार \"दक्षिणी यूरोप, कैलिफोर्निया — अंगूर (वाइन), जैतून, संतरा\" किससे जुड़ा है?",
+      "questionEn": "According to 'Primary Activities' summary, which matches \"Southern Europe, California, Chile — Viticulture (grapes/wine), olives, citrus\"?",
+      "optionsHi": [
+        "स्थानांतरित कृषि",
+        "रोपण कृषि",
+        "विस्तृत वाणिज्यिक अनाज",
+        "भूमध्यसागरीय कृषि"
+      ],
+      "optionsEn": [
+        "Shifting Cultivation",
+        "Plantation Agriculture",
+        "Extensive Grain Farming",
+        "Mediterranean Farming"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार भूमध्यसागरीय कृषि की विशेषता 'दक्षिणी यूरोप, कैलिफोर्निया' (अंगूर (वाइन), जैतून, संतरा) है।",
+      "explanationEn": "From the table, Mediterranean Farming corresponds to 'Southern Europe, California, Chile' (Viticulture (grapes/wine), olives, citrus)."
+    }
+  ]
+}

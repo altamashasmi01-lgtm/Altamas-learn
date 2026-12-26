@@ -1,0 +1,596 @@
+{
+  "classNumber": 11,
+  "subjectKey": "psychology",
+  "adhyayNumber": 7,
+  "labelHi": "अध्याय 7",
+  "labelEn": "Chapter 7",
+  "bookHi": "मनोविज्ञान — कक्षा 11",
+  "bookEn": "Psychology — Class XI",
+  "sectionHi": "अध्याय 7",
+  "sectionEn": "Chapter 7",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "मानव स्मृति",
+  "titleEn": "Human Memory",
+  "subtitleHi": "कूटसंकेतन-भंडारण-पुनर्प्राप्ति, एटकिंसन-शिफ्रिन मॉडल, स्मृति स्तर, विस्मरण व स्मरणीय तकनीकें",
+  "subtitleEn": "Encoding-Storage-Retrieval, Atkinson-Schiffrin model, LTM types, Forgetting & Mnemonics",
+  "summaryHi": "स्मृति सूचना के कूटसंकेतन (Encoding), भंडारण (Storage) और पुनर्प्राप्ति (Retrieval) की प्रक्रिया है। एटकिंसन-शिफ्रिन मॉडल इसे संवेदी, अल्पकालीन व दीर्घकालीन स्मृति में बाँटता है; विस्मरण व स्मृति सुधार तकनीकें अध्ययन में अमूल्य हैं।",
+  "summaryEn": "Memory comprises Encoding, Storage and Retrieval across Sensory, Short-Term (Working) and Long-Term stores (Atkinson-Schiffrin model), complemented by Levels of Processing, theories of forgetting and proven mnemonics.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "स्मृति की 3 अवस्थाएँ",
+      "termEn": "3 Memory Stages",
+      "meaningHi": "कूटसंकेतन (संवेदी सूचना को तंत्रिका कोड बनाना), भंडारण (समय तक सँजोए रखना), पुनर्प्राप्ति (आवश्यकता पर चेतन मन में वापस लाना)",
+      "meaningEn": "Encoding (registering neural codes), Storage (retaining over time) & Retrieval (bringing back to consciousness)"
+    },
+    {
+      "termHi": "एटकिंसन-शिफ्रिन मॉडल (1968)",
+      "termEn": "Atkinson-Schiffrin Stage Model",
+      "meaningHi": "तीन भंडार: संवेदी (<1 सेकंड), अल्पकालीन/STM (15–30 सेकंड, क्षमता 7±2 खंड — चंकिंग से बढ़ती है), दीर्घकालीन/LTM (स्थायी व असीमित, विस्तारणात्मक अभ्यास द्वारा)",
+      "meaningEn": "Three stores: Sensory (<1 sec), Short-Term (<30 sec, 7±2 chunks via Chunking) & Long-Term (vast capacity via Elaborative Rehearsal)"
+    },
+    {
+      "termHi": "प्रक्रमण स्तर (Levels of Processing)",
+      "termEn": "Levels of Processing (Craik & Lockhart)",
+      "meaningHi": "सतही/भौतिक -> ध्वन्यात्मक -> गहन/अर्थगत प्रक्रमण (अर्थ जोड़कर सीखने से स्मृति सबसे स्थायी बनती है)",
+      "meaningEn": "Shallow structural -> Intermediate phonetic -> Deep semantic processing (meaning-rich learning lasts longest)"
+    },
+    {
+      "termHi": "दीर्घकालीन स्मृति के प्रकार",
+      "termEn": "Types of Long-Term Memory",
+      "meaningHi": "घोषणात्मक/स्पष्ट (प्रासंगिक — जीवन घटनाएँ; अर्थगत — सामान्य ज्ञान व सूत्र) तथा प्रक्रियात्मक/अंतर्निहित (साइकिल चलाना, टाइपिंग)",
+      "meaningEn": "Declarative (Episodic autobiographical events + Semantic facts/concepts) vs Procedural (motor skills like cycling)"
+    },
+    {
+      "termHi": "विस्मरण के कारण (Forgetting)",
+      "termEn": "Causes of Forgetting",
+      "meaningHi": "एबिंगहॉस स्मृति क्षय वक्र (शुरू में तेज गिरावट), बाधा सिद्धांत — अग्रलक्षी (पुराना नए को रोके) व पश्चलक्षी (नया पुराने को रोके), पुनर्प्राप्ति संकेत अभाव",
+      "meaningEn": "Ebbinghaus decay curve, Interference (Proactive: old blocks new; Retroactive: new blocks old) & Retrieval cue failure"
+    },
+    {
+      "termHi": "स्मृति सुधार तकनीकें (Mnemonics)",
+      "termEn": "Enhancing Memory (Mnemonics)",
+      "meaningHi": "लोकी (स्थान) विधि, प्रथम अक्षर (VIBGYOR/Acronyms), कीवर्ड विधि (विदेशी शब्द), PQRST विधि तथा सार्थक संगठन (Chunking)",
+      "meaningEn": "Method of Loci, Keyword method, Chunking, First-letter acronyms (VIBGYOR) & Thomas/Robinson PQRST study method"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "स्मृति सूचना के कूटसंकेतन (Encoding), भंडारण (Storage) और पुनर्प्राप्ति (Retrieval) की प्रक्रिया है। एटकिंसन-शिफ्रिन मॉडल इसे संवेदी, अल्पकालीन व दीर्घकालीन स्मृति में बाँटता है; विस्मरण व स्मृति सुधार तकनीकें अध्ययन में अमूल्य हैं।",
+        "पुस्तक संदर्भ: 'मनोविज्ञान — कक्षा 11' (अध्याय 7) के अंतर्गत 'मानव स्मृति' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: स्मृति की 3 अवस्थाएँ — कूटसंकेतन (संवेदी सूचना को तंत्रिका कोड बनाना), भंडारण (समय तक सँजोए रखना), पुनर्प्राप्ति (आवश्यकता पर चेतन मन में वापस लाना)।",
+        "पूरक सिद्धांत: एटकिंसन-शिफ्रिन मॉडल (1968) — तीन भंडार: संवेदी (<1 सेकंड), अल्पकालीन/STM (15–30 सेकंड, क्षमता 7±2 खंड — चंकिंग से बढ़ती है), दीर्घकालीन/LTM (स्थायी व असीमित, विस्तारणात्मक अभ्यास द्वारा)।"
+      ],
+      "pointsEn": [
+        "Memory comprises Encoding, Storage and Retrieval across Sensory, Short-Term (Working) and Long-Term stores (Atkinson-Schiffrin model), complemented by Levels of Processing, theories of forgetting and proven mnemonics.",
+        "Textbook context: Within 'Psychology — Class XI' (Chapter 7), 'Human Memory' builds foundational mastery.",
+        "Core concept: 3 Memory Stages — Encoding (registering neural codes), Storage (retaining over time) & Retrieval (bringing back to consciousness).",
+        "Supporting idea: Atkinson-Schiffrin Stage Model — Three stores: Sensory (<1 sec), Short-Term (<30 sec, 7±2 chunks via Chunking) & Long-Term (vast capacity via Elaborative Rehearsal)."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "बैडली का कार्यकारी स्मृति (Working Memory) मॉडल अल्पकालीन स्मृति को सक्रिय बहु-घटक प्रणाली मानता है: ध्वन्यात्मक लूप, दृश्य-स्थानिक स्केचपैड व केंद्रीय कार्यपालक।",
+        "फ्लैशबल्ब स्मृतियाँ (Flashbulb Memories) किसी अत्यंत चौंकाने वाली या भावुक घटना (जैसे विश्वकप जीत या आपदा) की तस्वीर जैसी स्पष्ट यादें होती हैं।",
+        "फ्रेडरिक बार्टलेट के अनुसार स्मृति 'रचनात्मक प्रक्रिया' (Constructive) है — हम पहले से बने स्कीमा (Schema) के अनुसार यादें फिर से बुनते हैं जिससे कभी-कभी विकृति भी आ जाती है।",
+        "दीर्घकालीन स्मृति में बनाए रखने हेतु 'यांत्रिक रटन' (Maintenance Rehearsal) से कहीं अधिक श्रेष्ठ 'विस्तारणात्मक अभ्यास' (Elaborative Rehearsal — अर्थ व संबंध जोड़ना) है।"
+      ],
+      "pointsEn": [
+        "Baddeley's Working Memory expands STM into Phonological Loop, Visuospatial Sketchpad and Central Executive.",
+        "Flashbulb memories capture vivid snapshots of shocking emotional events.",
+        "Bartlett proved remembering is reconstructive—guided by pre-existing Schemas rather than passive video playback.",
+        "Elaborative rehearsal links new concepts to existing knowledge for durable LTM storage."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "परीक्षा के लिए 'PQRST' (Preview, Question, Read, Self-recitation, Test) और रटने के बजाय माइंड-मैप/अर्थगत प्रक्रमण अपनाना सर्वोत्तम है।",
+        "एबिंगहॉस का विस्मरण वक्र दिखाता है कि पढ़ने के पहले घंटे में ही सबसे ज्यादा भूलते हैं — अतः 24 घंटे के भीतर 10 मिनट का पुनरावलोकन बहुत कारगर है।",
+        "मोबाइल नंबर (जैसे 981-102-3456) तीन छोटे हिस्सों में बाँटना 'चंकिंग' (Chunking) का रोजमर्रा का उपयोग है।",
+        "दो एक जैसे विषय (जैसे अंग्रेजी और हिंदी व्याकरण) लगातार पढ़ने पर 'अवरोध/बाधा' अधिक होती है; बीच में विश्राम या अलग विषय लें।",
+        "सारणी त्वरित बिंदु: संवेदी व STM — 1 सेकंड से 30 सेकंड; 7±2 खंड क्षमता (10-अंक फोन नंबर को 3 चंक में बाँटना); प्रक्रमण स्तर — भौतिक -> ध्वनि -> गहन अर्थगत (परिभाषा को अपने जीवन से जोड़कर समझना); बाधा सिद्धांत — अग्रलक्षी (पुराना बाधक) व पश्चलक्षी (नया बाधक) (नया पासवर्ड सीखने के बाद पुराना भूलना (पश्चलक्षी)); स्मरणीय तकनीकें — लोकी, कीवर्ड, प्रथम-अक्षर, PQRST (इंद्रधनुष रंगों के लिए VIBGYOR या लोकी मार्ग)।"
+      ],
+      "pointsEn": [
+        "PQRST reading strategy and spaced self-testing beat cramming due to Ebbinghaus's steep early decay curve.",
+        "Breaking a 10-digit phone number into 3 meaningful blocks demonstrates Miller's Chunking.",
+        "Alternating dissimilar study subjects minimises Retroactive and Proactive interference.",
+        "Mnemonic pegs and visual stories accelerate vocabulary and historical date recall.",
+        "Quick table highlight: Sensory & STM — <1 sec to 30 sec; capacity 7 ± 2 chunks (Grouping phone digits into 3–4 chunks); Levels of Processing — Structural -> Phonetic -> Semantic depth (Connecting concepts to personal examples); Interference — Proactive (old blocks new) / Retroactive (new blocks old) (New PIN erasing memory of old PIN (Retroactive)); Mnemonics & PQRST — Loci, Keyword, Acronyms & self-testing (VIBGYOR colours & spaced PQRST revision)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "स्मृति की 3 अवस्थाएँ — कूटसंकेतन (संवेदी सूचना को तंत्रिका कोड बनाना), भंडारण (समय तक सँजोए रखना), पुनर्प्राप्ति (आवश्यकता पर चेतन मन में वापस लाना)।",
+        "एटकिंसन-शिफ्रिन मॉडल (1968) — तीन भंडार: संवेदी (<1 सेकंड), अल्पकालीन/STM (15–30 सेकंड, क्षमता 7±2 खंड — चंकिंग से बढ़ती है), दीर्घकालीन/LTM (स्थायी व असीमित, विस्तारणात्मक अभ्यास द्वारा)।",
+        "प्रक्रमण स्तर (Levels of Processing) — सतही/भौतिक -> ध्वन्यात्मक -> गहन/अर्थगत प्रक्रमण (अर्थ जोड़कर सीखने से स्मृति सबसे स्थायी बनती है)।",
+        "दीर्घकालीन स्मृति के प्रकार — घोषणात्मक/स्पष्ट (प्रासंगिक — जीवन घटनाएँ; अर्थगत — सामान्य ज्ञान व सूत्र) तथा प्रक्रियात्मक/अंतर्निहित (साइकिल चलाना, टाइपिंग)।",
+        "विस्मरण के कारण (Forgetting) — एबिंगहॉस स्मृति क्षय वक्र (शुरू में तेज गिरावट), बाधा सिद्धांत — अग्रलक्षी (पुराना नए को रोके) व पश्चलक्षी (नया पुराने को रोके), पुनर्प्राप्ति संकेत अभाव।",
+        "स्मृति सुधार तकनीकें (Mnemonics) — लोकी (स्थान) विधि, प्रथम अक्षर (VIBGYOR/Acronyms), कीवर्ड विधि (विदेशी शब्द), PQRST विधि तथा सार्थक संगठन (Chunking)।"
+      ],
+      "pointsEn": [
+        "3 Memory Stages — Encoding (registering neural codes), Storage (retaining over time) & Retrieval (bringing back to consciousness).",
+        "Atkinson-Schiffrin Stage Model — Three stores: Sensory (<1 sec), Short-Term (<30 sec, 7±2 chunks via Chunking) & Long-Term (vast capacity via Elaborative Rehearsal).",
+        "Levels of Processing (Craik & Lockhart) — Shallow structural -> Intermediate phonetic -> Deep semantic processing (meaning-rich learning lasts longest).",
+        "Types of Long-Term Memory — Declarative (Episodic autobiographical events + Semantic facts/concepts) vs Procedural (motor skills like cycling).",
+        "Causes of Forgetting — Ebbinghaus decay curve, Interference (Proactive: old blocks new; Retroactive: new blocks old) & Retrieval cue failure.",
+        "Enhancing Memory (Mnemonics) — Method of Loci, Keyword method, Chunking, First-letter acronyms (VIBGYOR) & Thomas/Robinson PQRST study method."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "आरेख अभ्यास: एटकिंसन-शिफ्रिन सूचना-प्रक्रमण मॉडल व हर्मन एबिंगहॉस विस्मरण वक्र ग्राफ बनाएँ।",
+        "तुलना: प्रासंगिक (Episodic) बनाम अर्थगत (Semantic) स्मृति, तथा अग्रलक्षी बनाम पश्चलक्षी बाधा।",
+        "प्रायोगिक अभ्यास: 'चंकिंग व PQRST विधि' से इस अध्याय के 6 प्रमुख शब्दों की स्मृति पक्की करें।",
+        "परीक्षा टिप: क्रेक व लॉकहार्ट का 'प्रक्रमण स्तर मॉडल' व 'विस्तारणात्मक अभ्यास' 4-अंक प्रश्न में जरूर लिखें।"
+      ],
+      "pointsEn": [
+        "Diagrams: Sketch Atkinson-Schiffrin Stage Model (with Control Processes) and Ebbinghaus Forgetting Curve.",
+        "Contrast: Episodic vs Semantic LTM; Proactive vs Retroactive Interference; Maintenance vs Elaborative Rehearsal.",
+        "Practice: Apply PQRST and Method of Loci to recall this chapter's 6 core definitions.",
+        "Exam tip: Reference Baddeley's Working Memory and Bartlett's Schema-based reconstructive memory."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "मानव स्मृति मॉडल, विस्मरण एवं सुधार तकनीकें",
+      "titleEn": "Human Memory Models, Forgetting & Enhancement Tools",
+      "headersHi": [
+        "वर्ग",
+        "प्रमुख विवरण",
+        "प्रायोगिक / अध्ययन उदाहरण"
+      ],
+      "headersEn": [
+        "Category",
+        "Core Mechanism",
+        "Study / Real Example"
+      ],
+      "rowsHi": [
+        [
+          "संवेदी व STM",
+          "1 सेकंड से 30 सेकंड; 7±2 खंड क्षमता",
+          "10-अंक फोन नंबर को 3 चंक में बाँटना"
+        ],
+        [
+          "प्रक्रमण स्तर",
+          "भौतिक -> ध्वनि -> गहन अर्थगत",
+          "परिभाषा को अपने जीवन से जोड़कर समझना"
+        ],
+        [
+          "बाधा सिद्धांत",
+          "अग्रलक्षी (पुराना बाधक) व पश्चलक्षी (नया बाधक)",
+          "नया पासवर्ड सीखने के बाद पुराना भूलना (पश्चलक्षी)"
+        ],
+        [
+          "स्मरणीय तकनीकें",
+          "लोकी, कीवर्ड, प्रथम-अक्षर, PQRST",
+          "इंद्रधनुष रंगों के लिए VIBGYOR या लोकी मार्ग"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Sensory & STM",
+          "<1 sec to 30 sec; capacity 7 ± 2 chunks",
+          "Grouping phone digits into 3–4 chunks"
+        ],
+        [
+          "Levels of Processing",
+          "Structural -> Phonetic -> Semantic depth",
+          "Connecting concepts to personal examples"
+        ],
+        [
+          "Interference",
+          "Proactive (old blocks new) / Retroactive (new blocks old)",
+          "New PIN erasing memory of old PIN (Retroactive)"
+        ],
+        [
+          "Mnemonics & PQRST",
+          "Loci, Keyword, Acronyms & self-testing",
+          "VIBGYOR colours & spaced PQRST revision"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'मानव स्मृति' अध्याय के संदर्भ में 'स्मृति की 3 अवस्थाएँ' को परिभाषित कीजिए।",
+      "questionEn": "Define '3 Memory Stages' in the context of 'Human Memory'.",
+      "answerHi": "स्मृति की 3 अवस्थाएँ: कूटसंकेतन (संवेदी सूचना को तंत्रिका कोड बनाना), भंडारण (समय तक सँजोए रखना), पुनर्प्राप्ति (आवश्यकता पर चेतन मन में वापस लाना)।",
+      "answerEn": "3 Memory Stages: Encoding (registering neural codes), Storage (retaining over time) & Retrieval (bringing back to consciousness)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'एटकिंसन-शिफ्रिन मॉडल (1968)' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Atkinson-Schiffrin Stage Model'?",
+      "answerHi": "एटकिंसन-शिफ्रिन मॉडल (1968): तीन भंडार: संवेदी (<1 सेकंड), अल्पकालीन/STM (15–30 सेकंड, क्षमता 7±2 खंड — चंकिंग से बढ़ती है), दीर्घकालीन/LTM (स्थायी व असीमित, विस्तारणात्मक अभ्यास द्वारा)।",
+      "answerEn": "Atkinson-Schiffrin Stage Model: Three stores: Sensory (<1 sec), Short-Term (<30 sec, 7±2 chunks via Chunking) & Long-Term (vast capacity via Elaborative Rehearsal)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'मानव स्मृति' में 'प्रक्रमण स्तर (Levels of Processing)' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Levels of Processing (Craik & Lockhart)' in 'Human Memory' in one sentence.",
+      "answerHi": "प्रक्रमण स्तर (Levels of Processing) का अर्थ सतही/भौतिक -> ध्वन्यात्मक -> गहन/अर्थगत प्रक्रमण (अर्थ जोड़कर सीखने से स्मृति सबसे स्थायी बनती है) है।",
+      "answerEn": "Levels of Processing (Craik & Lockhart) refers to Shallow structural -> Intermediate phonetic -> Deep semantic processing (meaning-rich learning lasts longest)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'दीर्घकालीन स्मृति के प्रकार' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Types of Long-Term Memory' used?",
+      "answerHi": "दीर्घकालीन स्मृति के प्रकार: घोषणात्मक/स्पष्ट (प्रासंगिक — जीवन घटनाएँ; अर्थगत — सामान्य ज्ञान व सूत्र) तथा प्रक्रियात्मक/अंतर्निहित (साइकिल चलाना, टाइपिंग)।",
+      "answerEn": "Types of Long-Term Memory: Declarative (Episodic autobiographical events + Semantic facts/concepts) vs Procedural (motor skills like cycling)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'मानव स्मृति' में 'स्मृति की 3 अवस्थाएँ' और 'एटकिंसन-शिफ्रिन मॉडल (1968)' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between '3 Memory Stages' and 'Atkinson-Schiffrin Stage Model' in 'Human Memory'.",
+      "answerHi": "(1) स्मृति की 3 अवस्थाएँ: कूटसंकेतन (संवेदी सूचना को तंत्रिका कोड बनाना), भंडारण (समय तक सँजोए रखना), पुनर्प्राप्ति (आवश्यकता पर चेतन मन में वापस लाना)। (2) एटकिंसन-शिफ्रिन मॉडल (1968): तीन भंडार: संवेदी (<1 सेकंड), अल्पकालीन/STM (15–30 सेकंड, क्षमता 7±2 खंड — चंकिंग से बढ़ती है), दीर्घकालीन/LTM (स्थायी व असीमित, विस्तारणात्मक अभ्यास द्वारा)। (3) बैडली का कार्यकारी स्मृति (Working Memory) मॉडल अल्पकालीन स्मृति को सक्रिय बहु-घटक प्रणाली मानता है: ध्वन्यात्मक लूप, दृश्य-स्थानिक स्केचपैड व केंद्रीय कार्यपालक।",
+      "answerEn": "(1) 3 Memory Stages: Encoding (registering neural codes), Storage (retaining over time) & Retrieval (bringing back to consciousness). (2) Atkinson-Schiffrin Stage Model: Three stores: Sensory (<1 sec), Short-Term (<30 sec, 7±2 chunks via Chunking) & Long-Term (vast capacity via Elaborative Rehearsal). (3) Baddeley's Working Memory expands STM into Phonological Loop, Visuospatial Sketchpad and Central Executive."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'प्रक्रमण स्तर (Levels of Processing)' तथा 'विस्मरण के कारण (Forgetting)' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Levels of Processing (Craik & Lockhart)' and 'Causes of Forgetting'.",
+      "answerHi": "(1) प्रक्रमण स्तर (Levels of Processing): सतही/भौतिक -> ध्वन्यात्मक -> गहन/अर्थगत प्रक्रमण (अर्थ जोड़कर सीखने से स्मृति सबसे स्थायी बनती है)। (2) विस्मरण के कारण (Forgetting): एबिंगहॉस स्मृति क्षय वक्र (शुरू में तेज गिरावट), बाधा सिद्धांत — अग्रलक्षी (पुराना नए को रोके) व पश्चलक्षी (नया पुराने को रोके), पुनर्प्राप्ति संकेत अभाव। (3) व्यावहारिक पक्ष: परीक्षा के लिए 'PQRST' (Preview, Question, Read, Self-recitation, Test) और रटने के बजाय माइंड-मैप/अर्थगत प्रक्रमण अपनाना सर्वोत्तम है।",
+      "answerEn": "(1) Levels of Processing (Craik & Lockhart): Shallow structural -> Intermediate phonetic -> Deep semantic processing (meaning-rich learning lasts longest). (2) Causes of Forgetting: Ebbinghaus decay curve, Interference (Proactive: old blocks new; Retroactive: new blocks old) & Retrieval cue failure. (3) Practical relevance: PQRST reading strategy and spaced self-testing beat cramming due to Ebbinghaus's steep early decay curve."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'मानव स्मृति' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Human Memory' in three points.",
+      "answerHi": "(1) परीक्षा के लिए 'PQRST' (Preview, Question, Read, Self-recitation, Test) और रटने के बजाय माइंड-मैप/अर्थगत प्रक्रमण अपनाना सर्वोत्तम है। (2) एबिंगहॉस का विस्मरण वक्र दिखाता है कि पढ़ने के पहले घंटे में ही सबसे ज्यादा भूलते हैं — अतः 24 घंटे के भीतर 10 मिनट का पुनरावलोकन बहुत कारगर है। (3) मोबाइल नंबर (जैसे 981-102-3456) तीन छोटे हिस्सों में बाँटना 'चंकिंग' (Chunking) का रोजमर्रा का उपयोग है।",
+      "answerEn": "(1) PQRST reading strategy and spaced self-testing beat cramming due to Ebbinghaus's steep early decay curve. (2) Breaking a 10-digit phone number into 3 meaningful blocks demonstrates Miller's Chunking. (3) Alternating dissimilar study subjects minimises Retroactive and Proactive interference."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'मानव स्मृति' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Human Memory'.",
+      "answerHi": "(1) आरेख अभ्यास: एटकिंसन-शिफ्रिन सूचना-प्रक्रमण मॉडल व हर्मन एबिंगहॉस विस्मरण वक्र ग्राफ बनाएँ। (2) तुलना: प्रासंगिक (Episodic) बनाम अर्थगत (Semantic) स्मृति, तथा अग्रलक्षी बनाम पश्चलक्षी बाधा। (3) प्रायोगिक अभ्यास: 'चंकिंग व PQRST विधि' से इस अध्याय के 6 प्रमुख शब्दों की स्मृति पक्की करें।",
+      "answerEn": "(1) Diagrams: Sketch Atkinson-Schiffrin Stage Model (with Control Processes) and Ebbinghaus Forgetting Curve. (2) Contrast: Episodic vs Semantic LTM; Proactive vs Retroactive Interference; Maintenance vs Elaborative Rehearsal. (3) Practice: Apply PQRST and Method of Loci to recall this chapter's 6 core definitions."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'मानव स्मृति' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Human Memory'.",
+      "answerHi": "स्मृति सूचना के कूटसंकेतन (Encoding), भंडारण (Storage) और पुनर्प्राप्ति (Retrieval) की प्रक्रिया है। एटकिंसन-शिफ्रिन मॉडल इसे संवेदी, अल्पकालीन व दीर्घकालीन स्मृति में बाँटता है; विस्मरण व स्मृति सुधार तकनीकें अध्ययन में अमूल्य हैं। मुख्य घटक: (1) बैडली का कार्यकारी स्मृति (Working Memory) मॉडल अल्पकालीन स्मृति को सक्रिय बहु-घटक प्रणाली मानता है: ध्वन्यात्मक लूप, दृश्य-स्थानिक स्केचपैड व केंद्रीय कार्यपालक। (2) फ्लैशबल्ब स्मृतियाँ (Flashbulb Memories) किसी अत्यंत चौंकाने वाली या भावुक घटना (जैसे विश्वकप जीत या आपदा) की तस्वीर जैसी स्पष्ट यादें होती हैं। (3) फ्रेडरिक बार्टलेट के अनुसार स्मृति 'रचनात्मक प्रक्रिया' (Constructive) है — हम पहले से बने स्कीमा (Schema) के अनुसार यादें फिर से बुनते हैं जिससे कभी-कभी विकृति भी आ जाती है। (4) दीर्घकालीन स्मृति में बनाए रखने हेतु 'यांत्रिक रटन' (Maintenance Rehearsal) से कहीं अधिक श्रेष्ठ 'विस्तारणात्मक अभ्यास' (Elaborative Rehearsal — अर्थ व संबंध जोड़ना) है। तुलनात्मक सारणी के अनुसार: संवेदी व STM — 1 सेकंड से 30 सेकंड; 7±2 खंड क्षमता (10-अंक फोन नंबर को 3 चंक में बाँटना); प्रक्रमण स्तर — भौतिक -> ध्वनि -> गहन अर्थगत (परिभाषा को अपने जीवन से जोड़कर समझना); बाधा सिद्धांत — अग्रलक्षी (पुराना बाधक) व पश्चलक्षी (नया बाधक) (नया पासवर्ड सीखने के बाद पुराना भूलना (पश्चलक्षी)); स्मरणीय तकनीकें — लोकी, कीवर्ड, प्रथम-अक्षर, PQRST (इंद्रधनुष रंगों के लिए VIBGYOR या लोकी मार्ग)।",
+      "answerEn": "Memory comprises Encoding, Storage and Retrieval across Sensory, Short-Term (Working) and Long-Term stores (Atkinson-Schiffrin model), complemented by Levels of Processing, theories of forgetting and proven mnemonics. Core components: (1) Baddeley's Working Memory expands STM into Phonological Loop, Visuospatial Sketchpad and Central Executive. (2) Flashbulb memories capture vivid snapshots of shocking emotional events. (3) Bartlett proved remembering is reconstructive—guided by pre-existing Schemas rather than passive video playback. (4) Elaborative rehearsal links new concepts to existing knowledge for durable LTM storage. Key comparison: Sensory & STM — <1 sec to 30 sec; capacity 7 ± 2 chunks (Grouping phone digits into 3–4 chunks); Levels of Processing — Structural -> Phonetic -> Semantic depth (Connecting concepts to personal examples); Interference — Proactive (old blocks new) / Retroactive (new blocks old) (New PIN erasing memory of old PIN (Retroactive)); Mnemonics & PQRST — Loci, Keyword, Acronyms & self-testing (VIBGYOR colours & spaced PQRST revision)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'मानव स्मृति' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Human Memory' with examples.",
+      "answerHi": "तुलनात्मक विवरण (मानव स्मृति मॉडल, विस्मरण एवं सुधार तकनीकें): संवेदी व STM — 1 सेकंड से 30 सेकंड; 7±2 खंड क्षमता (10-अंक फोन नंबर को 3 चंक में बाँटना); प्रक्रमण स्तर — भौतिक -> ध्वनि -> गहन अर्थगत (परिभाषा को अपने जीवन से जोड़कर समझना); बाधा सिद्धांत — अग्रलक्षी (पुराना बाधक) व पश्चलक्षी (नया बाधक) (नया पासवर्ड सीखने के बाद पुराना भूलना (पश्चलक्षी)); स्मरणीय तकनीकें — लोकी, कीवर्ड, प्रथम-अक्षर, PQRST (इंद्रधनुष रंगों के लिए VIBGYOR या लोकी मार्ग)। इसके अतिरिक्त दीर्घकालीन स्मृति के प्रकार (घोषणात्मक/स्पष्ट (प्रासंगिक — जीवन घटनाएँ; अर्थगत — सामान्य ज्ञान व सूत्र) तथा प्रक्रियात्मक/अंतर्निहित (साइकिल चलाना, टाइपिंग)) तथा स्मृति सुधार तकनीकें (Mnemonics) (लोकी (स्थान) विधि, प्रथम अक्षर (VIBGYOR/Acronyms), कीवर्ड विधि (विदेशी शब्द), PQRST विधि तथा सार्थक संगठन (Chunking)) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Human Memory Models, Forgetting & Enhancement Tools): Sensory & STM — <1 sec to 30 sec; capacity 7 ± 2 chunks (Grouping phone digits into 3–4 chunks); Levels of Processing — Structural -> Phonetic -> Semantic depth (Connecting concepts to personal examples); Interference — Proactive (old blocks new) / Retroactive (new blocks old) (New PIN erasing memory of old PIN (Retroactive)); Mnemonics & PQRST — Loci, Keyword, Acronyms & self-testing (VIBGYOR colours & spaced PQRST revision). Furthermore, Types of Long-Term Memory (Declarative (Episodic autobiographical events + Semantic facts/concepts) vs Procedural (motor skills like cycling)) and Enhancing Memory (Mnemonics) (Method of Loci, Keyword method, Chunking, First-letter acronyms (VIBGYOR) & Thomas/Robinson PQRST study method) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'मानव स्मृति' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Human Memory' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) परीक्षा के लिए 'PQRST' (Preview, Question, Read, Self-recitation, Test) और रटने के बजाय माइंड-मैप/अर्थगत प्रक्रमण अपनाना सर्वोत्तम है। (2) एबिंगहॉस का विस्मरण वक्र दिखाता है कि पढ़ने के पहले घंटे में ही सबसे ज्यादा भूलते हैं — अतः 24 घंटे के भीतर 10 मिनट का पुनरावलोकन बहुत कारगर है। (3) मोबाइल नंबर (जैसे 981-102-3456) तीन छोटे हिस्सों में बाँटना 'चंकिंग' (Chunking) का रोजमर्रा का उपयोग है। (4) विस्मरण के कारण (Forgetting): एबिंगहॉस स्मृति क्षय वक्र (शुरू में तेज गिरावट), बाधा सिद्धांत — अग्रलक्षी (पुराना नए को रोके) व पश्चलक्षी (नया पुराने को रोके), पुनर्प्राप्ति संकेत अभाव। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) PQRST reading strategy and spaced self-testing beat cramming due to Ebbinghaus's steep early decay curve. (2) Breaking a 10-digit phone number into 3 meaningful blocks demonstrates Miller's Chunking. (3) Alternating dissimilar study subjects minimises Retroactive and Proactive interference. (4) Causes of Forgetting: Ebbinghaus decay curve, Interference (Proactive: old blocks new; Retroactive: new blocks old) & Retrieval cue failure. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'मानव स्मृति' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Human Memory'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) आरेख अभ्यास: एटकिंसन-शिफ्रिन सूचना-प्रक्रमण मॉडल व हर्मन एबिंगहॉस विस्मरण वक्र ग्राफ बनाएँ। (2) तुलना: प्रासंगिक (Episodic) बनाम अर्थगत (Semantic) स्मृति, तथा अग्रलक्षी बनाम पश्चलक्षी बाधा। (3) प्रायोगिक अभ्यास: 'चंकिंग व PQRST विधि' से इस अध्याय के 6 प्रमुख शब्दों की स्मृति पक्की करें। (4) परीक्षा टिप: क्रेक व लॉकहार्ट का 'प्रक्रमण स्तर मॉडल' व 'विस्तारणात्मक अभ्यास' 4-अंक प्रश्न में जरूर लिखें। मौखिकी हेतु सभी मुख्य शब्द (स्मृति की 3 अवस्थाएँ, एटकिंसन-शिफ्रिन मॉडल (1968), प्रक्रमण स्तर (Levels of Processing)) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Diagrams: Sketch Atkinson-Schiffrin Stage Model (with Control Processes) and Ebbinghaus Forgetting Curve. (2) Contrast: Episodic vs Semantic LTM; Proactive vs Retroactive Interference; Maintenance vs Elaborative Rehearsal. (3) Practice: Apply PQRST and Method of Loci to recall this chapter's 6 core definitions. (4) Exam tip: Reference Baddeley's Working Memory and Bartlett's Schema-based reconstructive memory. Keep core terms (3 Memory Stages, Atkinson-Schiffrin Stage Model, Levels of Processing (Craik & Lockhart)) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'मानव स्मृति' के अंतर्गत किसका अर्थ \"कूटसंकेतन (संवेदी सूचना को तंत्रिका कोड बनाना), भंडारण (समय तक सँजोए रखना), पुनर्प्राप्ति (आवश्यकता पर चेतन मन में वापस लाना)\" है?",
+      "questionEn": "Under 'Human Memory', which concept means \"Encoding (registering neural codes), Storage (retaining over time) & Retrieval (bringing back to consciousness)\"?",
+      "optionsHi": [
+        "एटकिंसन-शिफ्रिन मॉडल (1968)",
+        "प्रक्रमण स्तर (Levels of Processing)",
+        "दीर्घकालीन स्मृति के प्रकार",
+        "स्मृति की 3 अवस्थाएँ"
+      ],
+      "optionsEn": [
+        "Atkinson-Schiffrin Stage Model",
+        "Levels of Processing (Craik & Lockhart)",
+        "Types of Long-Term Memory",
+        "3 Memory Stages"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "स्मृति की 3 अवस्थाएँ: कूटसंकेतन (संवेदी सूचना को तंत्रिका कोड बनाना), भंडारण (समय तक सँजोए रखना), पुनर्प्राप्ति (आवश्यकता पर चेतन मन में वापस लाना)।",
+      "explanationEn": "3 Memory Stages: Encoding (registering neural codes), Storage (retaining over time) & Retrieval (bringing back to consciousness)."
+    },
+    {
+      "id": 2,
+      "questionHi": "'मानव स्मृति' के अंतर्गत किसका अर्थ \"तीन भंडार: संवेदी (<1 सेकंड), अल्पकालीन/STM (15–30 सेकंड, क्षमता 7±2 खंड — चंकिंग से बढ़ती है), दीर्घकालीन/LTM (स्थायी व असीमित, विस्तारणात्मक अभ्यास द्वारा)\" है?",
+      "questionEn": "Under 'Human Memory', which concept means \"Three stores: Sensory (<1 sec), Short-Term (<30 sec, 7±2 chunks via Chunking) & Long-Term (vast capacity via Elaborative Rehearsal)\"?",
+      "optionsHi": [
+        "एटकिंसन-शिफ्रिन मॉडल (1968)",
+        "प्रक्रमण स्तर (Levels of Processing)",
+        "दीर्घकालीन स्मृति के प्रकार",
+        "विस्मरण के कारण (Forgetting)"
+      ],
+      "optionsEn": [
+        "Atkinson-Schiffrin Stage Model",
+        "Levels of Processing (Craik & Lockhart)",
+        "Types of Long-Term Memory",
+        "Causes of Forgetting"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "एटकिंसन-शिफ्रिन मॉडल (1968): तीन भंडार: संवेदी (<1 सेकंड), अल्पकालीन/STM (15–30 सेकंड, क्षमता 7±2 खंड — चंकिंग से बढ़ती है), दीर्घकालीन/LTM (स्थायी व असीमित, विस्तारणात्मक अभ्यास द्वारा)।",
+      "explanationEn": "Atkinson-Schiffrin Stage Model: Three stores: Sensory (<1 sec), Short-Term (<30 sec, 7±2 chunks via Chunking) & Long-Term (vast capacity via Elaborative Rehearsal)."
+    },
+    {
+      "id": 3,
+      "questionHi": "'मानव स्मृति' के अंतर्गत किसका अर्थ \"सतही/भौतिक -> ध्वन्यात्मक -> गहन/अर्थगत प्रक्रमण (अर्थ जोड़कर सीखने से स्मृति सबसे स्थायी बनती है)\" है?",
+      "questionEn": "Under 'Human Memory', which concept means \"Shallow structural -> Intermediate phonetic -> Deep semantic processing (meaning-rich learning lasts longest)\"?",
+      "optionsHi": [
+        "दीर्घकालीन स्मृति के प्रकार",
+        "प्रक्रमण स्तर (Levels of Processing)",
+        "विस्मरण के कारण (Forgetting)",
+        "स्मृति सुधार तकनीकें (Mnemonics)"
+      ],
+      "optionsEn": [
+        "Types of Long-Term Memory",
+        "Levels of Processing (Craik & Lockhart)",
+        "Causes of Forgetting",
+        "Enhancing Memory (Mnemonics)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "प्रक्रमण स्तर (Levels of Processing): सतही/भौतिक -> ध्वन्यात्मक -> गहन/अर्थगत प्रक्रमण (अर्थ जोड़कर सीखने से स्मृति सबसे स्थायी बनती है)।",
+      "explanationEn": "Levels of Processing (Craik & Lockhart): Shallow structural -> Intermediate phonetic -> Deep semantic processing (meaning-rich learning lasts longest)."
+    },
+    {
+      "id": 4,
+      "questionHi": "'मानव स्मृति' के अंतर्गत किसका अर्थ \"घोषणात्मक/स्पष्ट (प्रासंगिक — जीवन घटनाएँ; अर्थगत — सामान्य ज्ञान व सूत्र) तथा प्रक्रियात्मक/अंतर्निहित (साइकिल चलाना, टाइपिंग)\" है?",
+      "questionEn": "Under 'Human Memory', which concept means \"Declarative (Episodic autobiographical events + Semantic facts/concepts) vs Procedural (motor skills like cycling)\"?",
+      "optionsHi": [
+        "विस्मरण के कारण (Forgetting)",
+        "स्मृति सुधार तकनीकें (Mnemonics)",
+        "दीर्घकालीन स्मृति के प्रकार",
+        "स्मृति की 3 अवस्थाएँ"
+      ],
+      "optionsEn": [
+        "Causes of Forgetting",
+        "Enhancing Memory (Mnemonics)",
+        "Types of Long-Term Memory",
+        "3 Memory Stages"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "दीर्घकालीन स्मृति के प्रकार: घोषणात्मक/स्पष्ट (प्रासंगिक — जीवन घटनाएँ; अर्थगत — सामान्य ज्ञान व सूत्र) तथा प्रक्रियात्मक/अंतर्निहित (साइकिल चलाना, टाइपिंग)।",
+      "explanationEn": "Types of Long-Term Memory: Declarative (Episodic autobiographical events + Semantic facts/concepts) vs Procedural (motor skills like cycling)."
+    },
+    {
+      "id": 5,
+      "questionHi": "'मानव स्मृति' के अंतर्गत किसका अर्थ \"एबिंगहॉस स्मृति क्षय वक्र (शुरू में तेज गिरावट), बाधा सिद्धांत — अग्रलक्षी (पुराना नए को रोके) व पश्चलक्षी (नया पुराने को रोके), पुनर्प्राप्ति संकेत अभाव\" है?",
+      "questionEn": "Under 'Human Memory', which concept means \"Ebbinghaus decay curve, Interference (Proactive: old blocks new; Retroactive: new blocks old) & Retrieval cue failure\"?",
+      "optionsHi": [
+        "स्मृति सुधार तकनीकें (Mnemonics)",
+        "स्मृति की 3 अवस्थाएँ",
+        "एटकिंसन-शिफ्रिन मॉडल (1968)",
+        "विस्मरण के कारण (Forgetting)"
+      ],
+      "optionsEn": [
+        "Enhancing Memory (Mnemonics)",
+        "3 Memory Stages",
+        "Atkinson-Schiffrin Stage Model",
+        "Causes of Forgetting"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "विस्मरण के कारण (Forgetting): एबिंगहॉस स्मृति क्षय वक्र (शुरू में तेज गिरावट), बाधा सिद्धांत — अग्रलक्षी (पुराना नए को रोके) व पश्चलक्षी (नया पुराने को रोके), पुनर्प्राप्ति संकेत अभाव।",
+      "explanationEn": "Causes of Forgetting: Ebbinghaus decay curve, Interference (Proactive: old blocks new; Retroactive: new blocks old) & Retrieval cue failure."
+    },
+    {
+      "id": 6,
+      "questionHi": "'मानव स्मृति' के अंतर्गत किसका अर्थ \"लोकी (स्थान) विधि, प्रथम अक्षर (VIBGYOR/Acronyms), कीवर्ड विधि (विदेशी शब्द), PQRST विधि तथा सार्थक संगठन (Chunking)\" है?",
+      "questionEn": "Under 'Human Memory', which concept means \"Method of Loci, Keyword method, Chunking, First-letter acronyms (VIBGYOR) & Thomas/Robinson PQRST study method\"?",
+      "optionsHi": [
+        "स्मृति सुधार तकनीकें (Mnemonics)",
+        "स्मृति की 3 अवस्थाएँ",
+        "एटकिंसन-शिफ्रिन मॉडल (1968)",
+        "प्रक्रमण स्तर (Levels of Processing)"
+      ],
+      "optionsEn": [
+        "Enhancing Memory (Mnemonics)",
+        "3 Memory Stages",
+        "Atkinson-Schiffrin Stage Model",
+        "Levels of Processing (Craik & Lockhart)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "स्मृति सुधार तकनीकें (Mnemonics): लोकी (स्थान) विधि, प्रथम अक्षर (VIBGYOR/Acronyms), कीवर्ड विधि (विदेशी शब्द), PQRST विधि तथा सार्थक संगठन (Chunking)।",
+      "explanationEn": "Enhancing Memory (Mnemonics): Method of Loci, Keyword method, Chunking, First-letter acronyms (VIBGYOR) & Thomas/Robinson PQRST study method."
+    },
+    {
+      "id": 7,
+      "questionHi": "'स्मृति की 3 अवस्थाएँ' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes '3 Memory Stages'?",
+      "optionsHi": [
+        "तीन भंडार: संवेदी (<1 सेकंड), अल्पकालीन/STM (15–30 सेकंड, क्षमता 7±2 खंड — चंकिंग से बढ़ती है), दीर्घकालीन/LTM (स्थायी व असीमित, विस्तारणात्मक अभ्यास द्वारा)",
+        "कूटसंकेतन (संवेदी सूचना को तंत्रिका कोड बनाना), भंडारण (समय तक सँजोए रखना), पुनर्प्राप्ति (आवश्यकता पर चेतन मन में वापस लाना)",
+        "सतही/भौतिक -> ध्वन्यात्मक -> गहन/अर्थगत प्रक्रमण (अर्थ जोड़कर सीखने से स्मृति सबसे स्थायी बनती है)",
+        "घोषणात्मक/स्पष्ट (प्रासंगिक — जीवन घटनाएँ; अर्थगत — सामान्य ज्ञान व सूत्र) तथा प्रक्रियात्मक/अंतर्निहित (साइकिल चलाना, टाइपिंग)"
+      ],
+      "optionsEn": [
+        "Three stores: Sensory (<1 sec), Short-Term (<30 sec, 7±2 chunks via Chunking) & Long-Term (vast capacity via Elaborative Rehearsal)",
+        "Encoding (registering neural codes), Storage (retaining over time) & Retrieval (bringing back to consciousness)",
+        "Shallow structural -> Intermediate phonetic -> Deep semantic processing (meaning-rich learning lasts longest)",
+        "Declarative (Episodic autobiographical events + Semantic facts/concepts) vs Procedural (motor skills like cycling)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: स्मृति की 3 अवस्थाएँ का तात्पर्य कूटसंकेतन (संवेदी सूचना को तंत्रिका कोड बनाना), भंडारण (समय तक सँजोए रखना), पुनर्प्राप्ति (आवश्यकता पर चेतन मन में वापस लाना) है।",
+      "explanationEn": "Correct: 3 Memory Stages means Encoding (registering neural codes), Storage (retaining over time) & Retrieval (bringing back to consciousness)."
+    },
+    {
+      "id": 8,
+      "questionHi": "'एटकिंसन-शिफ्रिन मॉडल (1968)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Atkinson-Schiffrin Stage Model'?",
+      "optionsHi": [
+        "सतही/भौतिक -> ध्वन्यात्मक -> गहन/अर्थगत प्रक्रमण (अर्थ जोड़कर सीखने से स्मृति सबसे स्थायी बनती है)",
+        "घोषणात्मक/स्पष्ट (प्रासंगिक — जीवन घटनाएँ; अर्थगत — सामान्य ज्ञान व सूत्र) तथा प्रक्रियात्मक/अंतर्निहित (साइकिल चलाना, टाइपिंग)",
+        "तीन भंडार: संवेदी (<1 सेकंड), अल्पकालीन/STM (15–30 सेकंड, क्षमता 7±2 खंड — चंकिंग से बढ़ती है), दीर्घकालीन/LTM (स्थायी व असीमित, विस्तारणात्मक अभ्यास द्वारा)",
+        "एबिंगहॉस स्मृति क्षय वक्र (शुरू में तेज गिरावट), बाधा सिद्धांत — अग्रलक्षी (पुराना नए को रोके) व पश्चलक्षी (नया पुराने को रोके), पुनर्प्राप्ति संकेत अभाव"
+      ],
+      "optionsEn": [
+        "Shallow structural -> Intermediate phonetic -> Deep semantic processing (meaning-rich learning lasts longest)",
+        "Declarative (Episodic autobiographical events + Semantic facts/concepts) vs Procedural (motor skills like cycling)",
+        "Three stores: Sensory (<1 sec), Short-Term (<30 sec, 7±2 chunks via Chunking) & Long-Term (vast capacity via Elaborative Rehearsal)",
+        "Ebbinghaus decay curve, Interference (Proactive: old blocks new; Retroactive: new blocks old) & Retrieval cue failure"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: एटकिंसन-शिफ्रिन मॉडल (1968) का तात्पर्य तीन भंडार: संवेदी (<1 सेकंड), अल्पकालीन/STM (15–30 सेकंड, क्षमता 7±2 खंड — चंकिंग से बढ़ती है), दीर्घकालीन/LTM (स्थायी व असीमित, विस्तारणात्मक अभ्यास द्वारा) है।",
+      "explanationEn": "Correct: Atkinson-Schiffrin Stage Model means Three stores: Sensory (<1 sec), Short-Term (<30 sec, 7±2 chunks via Chunking) & Long-Term (vast capacity via Elaborative Rehearsal)."
+    },
+    {
+      "id": 9,
+      "questionHi": "'प्रक्रमण स्तर (Levels of Processing)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Levels of Processing (Craik & Lockhart)'?",
+      "optionsHi": [
+        "घोषणात्मक/स्पष्ट (प्रासंगिक — जीवन घटनाएँ; अर्थगत — सामान्य ज्ञान व सूत्र) तथा प्रक्रियात्मक/अंतर्निहित (साइकिल चलाना, टाइपिंग)",
+        "एबिंगहॉस स्मृति क्षय वक्र (शुरू में तेज गिरावट), बाधा सिद्धांत — अग्रलक्षी (पुराना नए को रोके) व पश्चलक्षी (नया पुराने को रोके), पुनर्प्राप्ति संकेत अभाव",
+        "लोकी (स्थान) विधि, प्रथम अक्षर (VIBGYOR/Acronyms), कीवर्ड विधि (विदेशी शब्द), PQRST विधि तथा सार्थक संगठन (Chunking)",
+        "सतही/भौतिक -> ध्वन्यात्मक -> गहन/अर्थगत प्रक्रमण (अर्थ जोड़कर सीखने से स्मृति सबसे स्थायी बनती है)"
+      ],
+      "optionsEn": [
+        "Declarative (Episodic autobiographical events + Semantic facts/concepts) vs Procedural (motor skills like cycling)",
+        "Ebbinghaus decay curve, Interference (Proactive: old blocks new; Retroactive: new blocks old) & Retrieval cue failure",
+        "Method of Loci, Keyword method, Chunking, First-letter acronyms (VIBGYOR) & Thomas/Robinson PQRST study method",
+        "Shallow structural -> Intermediate phonetic -> Deep semantic processing (meaning-rich learning lasts longest)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: प्रक्रमण स्तर (Levels of Processing) का तात्पर्य सतही/भौतिक -> ध्वन्यात्मक -> गहन/अर्थगत प्रक्रमण (अर्थ जोड़कर सीखने से स्मृति सबसे स्थायी बनती है) है।",
+      "explanationEn": "Correct: Levels of Processing (Craik & Lockhart) means Shallow structural -> Intermediate phonetic -> Deep semantic processing (meaning-rich learning lasts longest)."
+    },
+    {
+      "id": 10,
+      "questionHi": "'दीर्घकालीन स्मृति के प्रकार' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Types of Long-Term Memory'?",
+      "optionsHi": [
+        "घोषणात्मक/स्पष्ट (प्रासंगिक — जीवन घटनाएँ; अर्थगत — सामान्य ज्ञान व सूत्र) तथा प्रक्रियात्मक/अंतर्निहित (साइकिल चलाना, टाइपिंग)",
+        "एबिंगहॉस स्मृति क्षय वक्र (शुरू में तेज गिरावट), बाधा सिद्धांत — अग्रलक्षी (पुराना नए को रोके) व पश्चलक्षी (नया पुराने को रोके), पुनर्प्राप्ति संकेत अभाव",
+        "लोकी (स्थान) विधि, प्रथम अक्षर (VIBGYOR/Acronyms), कीवर्ड विधि (विदेशी शब्द), PQRST विधि तथा सार्थक संगठन (Chunking)",
+        "कूटसंकेतन (संवेदी सूचना को तंत्रिका कोड बनाना), भंडारण (समय तक सँजोए रखना), पुनर्प्राप्ति (आवश्यकता पर चेतन मन में वापस लाना)"
+      ],
+      "optionsEn": [
+        "Declarative (Episodic autobiographical events + Semantic facts/concepts) vs Procedural (motor skills like cycling)",
+        "Ebbinghaus decay curve, Interference (Proactive: old blocks new; Retroactive: new blocks old) & Retrieval cue failure",
+        "Method of Loci, Keyword method, Chunking, First-letter acronyms (VIBGYOR) & Thomas/Robinson PQRST study method",
+        "Encoding (registering neural codes), Storage (retaining over time) & Retrieval (bringing back to consciousness)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: दीर्घकालीन स्मृति के प्रकार का तात्पर्य घोषणात्मक/स्पष्ट (प्रासंगिक — जीवन घटनाएँ; अर्थगत — सामान्य ज्ञान व सूत्र) तथा प्रक्रियात्मक/अंतर्निहित (साइकिल चलाना, टाइपिंग) है।",
+      "explanationEn": "Correct: Types of Long-Term Memory means Declarative (Episodic autobiographical events + Semantic facts/concepts) vs Procedural (motor skills like cycling)."
+    },
+    {
+      "id": 11,
+      "questionHi": "'विस्मरण के कारण (Forgetting)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Causes of Forgetting'?",
+      "optionsHi": [
+        "लोकी (स्थान) विधि, प्रथम अक्षर (VIBGYOR/Acronyms), कीवर्ड विधि (विदेशी शब्द), PQRST विधि तथा सार्थक संगठन (Chunking)",
+        "एबिंगहॉस स्मृति क्षय वक्र (शुरू में तेज गिरावट), बाधा सिद्धांत — अग्रलक्षी (पुराना नए को रोके) व पश्चलक्षी (नया पुराने को रोके), पुनर्प्राप्ति संकेत अभाव",
+        "कूटसंकेतन (संवेदी सूचना को तंत्रिका कोड बनाना), भंडारण (समय तक सँजोए रखना), पुनर्प्राप्ति (आवश्यकता पर चेतन मन में वापस लाना)",
+        "तीन भंडार: संवेदी (<1 सेकंड), अल्पकालीन/STM (15–30 सेकंड, क्षमता 7±2 खंड — चंकिंग से बढ़ती है), दीर्घकालीन/LTM (स्थायी व असीमित, विस्तारणात्मक अभ्यास द्वारा)"
+      ],
+      "optionsEn": [
+        "Method of Loci, Keyword method, Chunking, First-letter acronyms (VIBGYOR) & Thomas/Robinson PQRST study method",
+        "Ebbinghaus decay curve, Interference (Proactive: old blocks new; Retroactive: new blocks old) & Retrieval cue failure",
+        "Encoding (registering neural codes), Storage (retaining over time) & Retrieval (bringing back to consciousness)",
+        "Three stores: Sensory (<1 sec), Short-Term (<30 sec, 7±2 chunks via Chunking) & Long-Term (vast capacity via Elaborative Rehearsal)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: विस्मरण के कारण (Forgetting) का तात्पर्य एबिंगहॉस स्मृति क्षय वक्र (शुरू में तेज गिरावट), बाधा सिद्धांत — अग्रलक्षी (पुराना नए को रोके) व पश्चलक्षी (नया पुराने को रोके), पुनर्प्राप्ति संकेत अभाव है।",
+      "explanationEn": "Correct: Causes of Forgetting means Ebbinghaus decay curve, Interference (Proactive: old blocks new; Retroactive: new blocks old) & Retrieval cue failure."
+    },
+    {
+      "id": 12,
+      "questionHi": "'मानव स्मृति' की मुख्य सारणी के अनुसार \"1 सेकंड से 30 सेकंड; 7±2 खंड क्षमता — 10-अंक फोन नंबर को 3 चंक में बाँटना\" किससे जुड़ा है?",
+      "questionEn": "According to 'Human Memory' summary, which matches \"<1 sec to 30 sec; capacity 7 ± 2 chunks — Grouping phone digits into 3–4 chunks\"?",
+      "optionsHi": [
+        "प्रक्रमण स्तर",
+        "बाधा सिद्धांत",
+        "स्मरणीय तकनीकें",
+        "संवेदी व STM"
+      ],
+      "optionsEn": [
+        "Levels of Processing",
+        "Interference",
+        "Mnemonics & PQRST",
+        "Sensory & STM"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार संवेदी व STM की विशेषता '1 सेकंड से 30 सेकंड; 7±2 खंड क्षमता' (10-अंक फोन नंबर को 3 चंक में बाँटना) है।",
+      "explanationEn": "From the table, Sensory & STM corresponds to '<1 sec to 30 sec; capacity 7 ± 2 chunks' (Grouping phone digits into 3–4 chunks)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'मानव स्मृति' की मुख्य सारणी के अनुसार \"भौतिक -> ध्वनि -> गहन अर्थगत — परिभाषा को अपने जीवन से जोड़कर समझना\" किससे जुड़ा है?",
+      "questionEn": "According to 'Human Memory' summary, which matches \"Structural -> Phonetic -> Semantic depth — Connecting concepts to personal examples\"?",
+      "optionsHi": [
+        "प्रक्रमण स्तर",
+        "बाधा सिद्धांत",
+        "स्मरणीय तकनीकें",
+        "संवेदी व STM"
+      ],
+      "optionsEn": [
+        "Levels of Processing",
+        "Interference",
+        "Mnemonics & PQRST",
+        "Sensory & STM"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार प्रक्रमण स्तर की विशेषता 'भौतिक -> ध्वनि -> गहन अर्थगत' (परिभाषा को अपने जीवन से जोड़कर समझना) है।",
+      "explanationEn": "From the table, Levels of Processing corresponds to 'Structural -> Phonetic -> Semantic depth' (Connecting concepts to personal examples)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'मानव स्मृति' की मुख्य सारणी के अनुसार \"अग्रलक्षी (पुराना बाधक) व पश्चलक्षी (नया बाधक) — नया पासवर्ड सीखने के बाद पुराना भूलना (पश्चलक्षी)\" किससे जुड़ा है?",
+      "questionEn": "According to 'Human Memory' summary, which matches \"Proactive (old blocks new) / Retroactive (new blocks old) — New PIN erasing memory of old PIN (Retroactive)\"?",
+      "optionsHi": [
+        "स्मरणीय तकनीकें",
+        "बाधा सिद्धांत",
+        "संवेदी व STM",
+        "प्रक्रमण स्तर"
+      ],
+      "optionsEn": [
+        "Mnemonics & PQRST",
+        "Interference",
+        "Sensory & STM",
+        "Levels of Processing"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार बाधा सिद्धांत की विशेषता 'अग्रलक्षी (पुराना बाधक) व पश्चलक्षी (नया बाधक)' (नया पासवर्ड सीखने के बाद पुराना भूलना (पश्चलक्षी)) है।",
+      "explanationEn": "From the table, Interference corresponds to 'Proactive (old blocks new) / Retroactive (new blocks old)' (New PIN erasing memory of old PIN (Retroactive))."
+    },
+    {
+      "id": 15,
+      "questionHi": "'मानव स्मृति' की मुख्य सारणी के अनुसार \"लोकी, कीवर्ड, प्रथम-अक्षर, PQRST — इंद्रधनुष रंगों के लिए VIBGYOR या लोकी मार्ग\" किससे जुड़ा है?",
+      "questionEn": "According to 'Human Memory' summary, which matches \"Loci, Keyword, Acronyms & self-testing — VIBGYOR colours & spaced PQRST revision\"?",
+      "optionsHi": [
+        "संवेदी व STM",
+        "प्रक्रमण स्तर",
+        "स्मरणीय तकनीकें",
+        "बाधा सिद्धांत"
+      ],
+      "optionsEn": [
+        "Sensory & STM",
+        "Levels of Processing",
+        "Mnemonics & PQRST",
+        "Interference"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार स्मरणीय तकनीकें की विशेषता 'लोकी, कीवर्ड, प्रथम-अक्षर, PQRST' (इंद्रधनुष रंगों के लिए VIBGYOR या लोकी मार्ग) है।",
+      "explanationEn": "From the table, Mnemonics & PQRST corresponds to 'Loci, Keyword, Acronyms & self-testing' (VIBGYOR colours & spaced PQRST revision)."
+    }
+  ]
+}

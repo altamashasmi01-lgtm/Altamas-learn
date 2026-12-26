@@ -1,0 +1,596 @@
+{
+  "classNumber": 12,
+  "subjectKey": "geography",
+  "adhyayNumber": 13,
+  "labelHi": "अध्याय 13",
+  "labelEn": "Chapter 13",
+  "bookHi": "भारत: लोग और अर्थव्यवस्था",
+  "bookEn": "India: People and Economy",
+  "sectionHi": "अध्याय 5 (भारत)",
+  "sectionEn": "India Ch 5",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "खनिज तथा ऊर्जा संसाधन",
+  "titleEn": "Mineral and Energy Resources",
+  "subtitleHi": "धात्विक-अधात्विक खनिज पट्टियाँ, कोयला-पेट्रोलियम व गैर-पारंपरिक ऊर्जा",
+  "subtitleEn": "Metallic/non-metallic mineral belts, coal-oil & non-conventional energy in India",
+  "summaryHi": "भारत के अधिकांश खनिज प्रायद्वीपीय पठार की पुरानी रवेदार चट्टानों (तीन प्रमुख खनिज पट्टियाँ) में संकेंद्रित हैं। सतत विकास हेतु सौर, पवन व जैव-ऊर्जा जैसे गैर-पारंपरिक स्रोतों पर जोर बढ़ रहा है।",
+  "summaryEn": "India's minerals cluster mainly across three Peninsular belts. Alongside conventional coal and petroleum, India is rapidly scaling renewable solar, wind, tidal and bio-energy.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "तीन प्रमुख खनिज पट्टियाँ",
+      "termEn": "3 Major Mineral Belts",
+      "meaningHi": "1. उत्तर-पूर्वी पठारी पट्टी (छोटा नागपुर-ओडिशा — 'भारत का रूर'), 2. दक्षिण-पश्चिम पट्टी (कर्नाटक-गोवा), 3. उत्तर-पश्चिम पट्टी (अरावली-गुजरात)",
+      "meaningEn": "1. North-Eastern Plateau (Chotanagpur–Odisha, 'Ruhr of India'), 2. South-Western (Karnataka–Goa), 3. North-Western (Aravali–Gujarat)"
+    },
+    {
+      "termHi": "लौह अयस्क व मैंगनीज",
+      "termEn": "Iron Ore & Manganese",
+      "meaningHi": "हेमेटाइट व मैग्नेटाइट के विशाल भंडार (ओडिशा-झारखंड, बैलाडिला छ.ग., बेल्लारी कर्नाटक); मैंगनीज स्टील निर्माण में प्रयुक्त (ओडिशा शीर्ष)",
+      "meaningEn": "Haematite & magnetite ores (Odisha, Bailadila Chhattisgarh, Bellary Karnataka); Manganese vital for smelting"
+    },
+    {
+      "termHi": "अलौह खनिज (बॉक्साइट/तांबा)",
+      "termEn": "Non-Ferrous Minerals",
+      "meaningHi": "बॉक्साइट एल्युमिनियम का अयस्क (ओडिशा सर्वाधिक — कालाहांडी, संबलपुर); तांबा (खेतड़ी राजस्थान, सिंहभूम, बालाघाट)",
+      "meaningEn": "Bauxite for aluminium (Odisha top producer); Copper in Jhunjhunu/Khetri, Singhbhum and Balaghat"
+    },
+    {
+      "termHi": "कोयला व पेट्रोलियम",
+      "termEn": "Coal & Petroleum",
+      "meaningHi": "गोंडवाना कोयला (झरिया, रानीगंज, बोकारो, तलचर); पेट्रोलियम (डिगबोई, नहरकटिया, अंकलेश्वर, मुंबई हाई अपतटीय)",
+      "meaningEn": "Gondwana coal (Jharia, Raniganj, Talcher); Petroleum (Digboi, Ankleshwar, Mumbai High offshore)"
+    },
+    {
+      "termHi": "नाभिकीय ऊर्जा",
+      "termEn": "Nuclear Energy",
+      "meaningHi": "यूरेनियम (जादूगुडा झारखंड) व थोरियम (केरल की मोनाजाइट रेत); तारापुर, रावतभाटा, कलपक्कम, नरोरा, कैगा, कुडनकुलम",
+      "meaningEn": "Uranium (Jaduguda) & Thorium (Kerala monazite); reactors at Tarapur, Rawatbhata, Kalpakkam, Kudankulam"
+    },
+    {
+      "termHi": "गैर-पारंपरिक ऊर्जा",
+      "termEn": "Non-Conventional Energy",
+      "meaningHi": "सौर (थार/गुजरात, विश्व का सस्ता विकल्प), पवन (तमिलनाडु/गुजरात), भूतापीय (मनीकरण हि.प्र.), जैव ऊर्जा (ओखला)",
+      "meaningEn": "Solar, Wind (TN/Gujarat), Geothermal (Manikaran HP, Puga Ladakh), Tidal and Biogas — clean & inexhaustible"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "भारत के अधिकांश खनिज प्रायद्वीपीय पठार की पुरानी रवेदार चट्टानों (तीन प्रमुख खनिज पट्टियाँ) में संकेंद्रित हैं। सतत विकास हेतु सौर, पवन व जैव-ऊर्जा जैसे गैर-पारंपरिक स्रोतों पर जोर बढ़ रहा है।",
+        "पुस्तक संदर्भ: 'भारत: लोग और अर्थव्यवस्था' (अध्याय 5 (भारत)) के अंतर्गत 'खनिज तथा ऊर्जा संसाधन' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: तीन प्रमुख खनिज पट्टियाँ — 1. उत्तर-पूर्वी पठारी पट्टी (छोटा नागपुर-ओडिशा — 'भारत का रूर'), 2. दक्षिण-पश्चिम पट्टी (कर्नाटक-गोवा), 3. उत्तर-पश्चिम पट्टी (अरावली-गुजरात)।",
+        "पूरक सिद्धांत: लौह अयस्क व मैंगनीज — हेमेटाइट व मैग्नेटाइट के विशाल भंडार (ओडिशा-झारखंड, बैलाडिला छ.ग., बेल्लारी कर्नाटक); मैंगनीज स्टील निर्माण में प्रयुक्त (ओडिशा शीर्ष)।"
+      ],
+      "pointsEn": [
+        "India's minerals cluster mainly across three Peninsular belts. Alongside conventional coal and petroleum, India is rapidly scaling renewable solar, wind, tidal and bio-energy.",
+        "Textbook context: Within 'India: People and Economy' (India Ch 5), 'Mineral and Energy Resources' builds foundational mastery.",
+        "Core concept: 3 Major Mineral Belts — 1. North-Eastern Plateau (Chotanagpur–Odisha, 'Ruhr of India'), 2. South-Western (Karnataka–Goa), 3. North-Western (Aravali–Gujarat).",
+        "Supporting idea: Iron Ore & Manganese — Haematite & magnetite ores (Odisha, Bailadila Chhattisgarh, Bellary Karnataka); Manganese vital for smelting."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "अभ्रक (Mica) एक अधात्विक खनिज है जिसका उपयोग विद्युत व इलेक्ट्रॉनिक्स उद्योग में होता है (झारखंड कोडरमा, आंध्र नेल्लोर, राजस्थान)।",
+        "ऊर्जा के पारंपरिक स्रोत (कोयला, पेट्रोलियम, प्राकृतिक गैस) समाप्य और प्रदूषणकारी हैं।",
+        "HBJ (हजीरा-विजयपुर-जगदीशपुर) प्राकृतिक गैस पाइपलाइन उर्वरक व बिजली संयंत्रों को जोड़ती है।",
+        "खनिज संरक्षण के उपाय: पुनर्चक्रण (Scrap धातु उपयोग), विकल्प खोजना व निर्यात पर नियंत्रण।"
+      ],
+      "pointsEn": [
+        "Mica is a vital electrical insulator found in Koderma (Jharkhand), Nellore (AP) and Rajasthan.",
+        "Conventional fossil fuels are exhaustible and drive greenhouse emissions.",
+        "HBJ gas pipeline supplies natural gas from Gujarat across MP to UP fertiliser and power plants.",
+        "Mineral conservation relies on recycling scrap metals, substitution and efficient extraction."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "कोयला भारत की व्यावसायिक ऊर्जा का प्रमुख आधार है (80% भंडार दामोदर-सोन-महानदी-गोदावरी घाटियों में बिटुमिनस गोंडवाना कोयला)।",
+        "असम का डिगबोई भारत का सबसे प्राचीन तेल क्षेत्र है; मुंबई हाई (1973-76) सबसे बड़ा अपतटीय क्षेत्र है।",
+        "गुजरात के कच्छ और कंबात की खाड़ी तथा पश्चिम बंगाल के सुंदरवन में ज्वारीय (Tidal) ऊर्जा की विशाल क्षमता है।",
+        "भारत अंतर्राष्ट्रीय सौर गठबंधन (ISA) के माध्यम से सौर क्रांति का नेतृत्व कर रहा है।",
+        "सारणी त्वरित बिंदु: लौह अयस्क — मयूरभंज, बैलाडिला, बेल्लारी (ओडिशा, छत्तीसगढ़, कर्नाटक); कोयला — झरिया, रानीगंज, सिंगरौली, नेवेली (झारखंड, प.बंगाल, म.प्र., तमिलनाडु); पेट्रोलियम — डिगबोई, अंकलेश्वर, मुंबई हाई (असम, गुजरात, अपतटीय महाराष्ट्र); परमाणु ऊर्जा — तारापुर, रावतभाटा, कलपक्कम, नरोरा (महाराष्ट्र, राजस्थान, तमिलनाडु, उ.प्र.)।"
+      ],
+      "pointsEn": [
+        "Nearly 80% of Indian coal is non-coking Gondwana bituminous coal in Damodar, Son & Mahanadi valleys.",
+        "Digboi (Assam) is India's oldest oilfield; Mumbai High is the largest offshore producer.",
+        "Gulf of Khambhat, Kutch and Sundarbans hold high tidal energy potential.",
+        "India co-founded the International Solar Alliance (ISA) to accelerate global solar adoption.",
+        "Quick table highlight: Iron Ore — Mayurbhanj, Bailadila, Bellary (Odisha, Chhattisgarh, Karnataka); Coal — Jharia, Raniganj, Singrauli, Neyveli (Jharkhand, WB, MP, Tamil Nadu); Petroleum — Digboi, Ankleshwar, Mumbai High (Assam, Gujarat, Offshore Maharashtra); Nuclear Power — Tarapur, Rawatbhata, Kalpakkam, Narora (Maharashtra, Rajasthan, TN, UP)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "तीन प्रमुख खनिज पट्टियाँ — 1. उत्तर-पूर्वी पठारी पट्टी (छोटा नागपुर-ओडिशा — 'भारत का रूर'), 2. दक्षिण-पश्चिम पट्टी (कर्नाटक-गोवा), 3. उत्तर-पश्चिम पट्टी (अरावली-गुजरात)।",
+        "लौह अयस्क व मैंगनीज — हेमेटाइट व मैग्नेटाइट के विशाल भंडार (ओडिशा-झारखंड, बैलाडिला छ.ग., बेल्लारी कर्नाटक); मैंगनीज स्टील निर्माण में प्रयुक्त (ओडिशा शीर्ष)।",
+        "अलौह खनिज (बॉक्साइट/तांबा) — बॉक्साइट एल्युमिनियम का अयस्क (ओडिशा सर्वाधिक — कालाहांडी, संबलपुर); तांबा (खेतड़ी राजस्थान, सिंहभूम, बालाघाट)।",
+        "कोयला व पेट्रोलियम — गोंडवाना कोयला (झरिया, रानीगंज, बोकारो, तलचर); पेट्रोलियम (डिगबोई, नहरकटिया, अंकलेश्वर, मुंबई हाई अपतटीय)।",
+        "नाभिकीय ऊर्जा — यूरेनियम (जादूगुडा झारखंड) व थोरियम (केरल की मोनाजाइट रेत); तारापुर, रावतभाटा, कलपक्कम, नरोरा, कैगा, कुडनकुलम।",
+        "गैर-पारंपरिक ऊर्जा — सौर (थार/गुजरात, विश्व का सस्ता विकल्प), पवन (तमिलनाडु/गुजरात), भूतापीय (मनीकरण हि.प्र.), जैव ऊर्जा (ओखला)।"
+      ],
+      "pointsEn": [
+        "3 Major Mineral Belts — 1. North-Eastern Plateau (Chotanagpur–Odisha, 'Ruhr of India'), 2. South-Western (Karnataka–Goa), 3. North-Western (Aravali–Gujarat).",
+        "Iron Ore & Manganese — Haematite & magnetite ores (Odisha, Bailadila Chhattisgarh, Bellary Karnataka); Manganese vital for smelting.",
+        "Non-Ferrous Minerals — Bauxite for aluminium (Odisha top producer); Copper in Jhunjhunu/Khetri, Singhbhum and Balaghat.",
+        "Coal & Petroleum — Gondwana coal (Jharia, Raniganj, Talcher); Petroleum (Digboi, Ankleshwar, Mumbai High offshore).",
+        "Nuclear Energy — Uranium (Jaduguda) & Thorium (Kerala monazite); reactors at Tarapur, Rawatbhata, Kalpakkam, Kudankulam.",
+        "Non-Conventional Energy — Solar, Wind (TN/Gujarat), Geothermal (Manikaran HP, Puga Ladakh), Tidal and Biogas — clean & inexhaustible."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "मानचित्र अभ्यास: मयूरभंज, बैलाडिला, खेतड़ी, झरिया, रानीगंज, डिगबोई, मुंबई हाई, तारापुर व कलपक्कम भरें।",
+        "तुलना: पारंपरिक बनाम गैर-पारंपरिक ऊर्जा स्रोतों के 5 अंतर लिखें।",
+        "प्रोजेक्ट: भारत के सौर और पवन ऊर्जा पार्कों की प्रगति पर 1 पृष्ठ नोट लिखें।",
+        "परीक्षा टिप: थोरियम (केरल मोनाजाइट) व भारत के 6 परमाणु ऊर्जा केंद्रों के राज्य याद रखें।"
+      ],
+      "pointsEn": [
+        "Map work: Plot Mayurbhanj, Bailadila, Khetri, Jharia, Raniganj, Digboi, Mumbai High, Tarapur & Kalpakkam.",
+        "Contrast: Conventional vs Non-conventional energy sources (5 points).",
+        "Project: Note India's rapid growth in solar parks (Bhadla/Pavagada) and wind corridors.",
+        "Exam tip: Memorise all 6 nuclear power plants with their host states."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "भारत के प्रमुख खनिज एवं ऊर्जा केंद्र",
+      "titleEn": "Major Mineral & Energy Centres in India",
+      "headersHi": [
+        "संसाधन",
+        "प्रमुख स्थान",
+        "राज्य"
+      ],
+      "headersEn": [
+        "Resource",
+        "Key Centres",
+        "State"
+      ],
+      "rowsHi": [
+        [
+          "लौह अयस्क",
+          "मयूरभंज, बैलाडिला, बेल्लारी",
+          "ओडिशा, छत्तीसगढ़, कर्नाटक"
+        ],
+        [
+          "कोयला",
+          "झरिया, रानीगंज, सिंगरौली, नेवेली",
+          "झारखंड, प.बंगाल, म.प्र., तमिलनाडु"
+        ],
+        [
+          "पेट्रोलियम",
+          "डिगबोई, अंकलेश्वर, मुंबई हाई",
+          "असम, गुजरात, अपतटीय महाराष्ट्र"
+        ],
+        [
+          "परमाणु ऊर्जा",
+          "तारापुर, रावतभाटा, कलपक्कम, नरोरा",
+          "महाराष्ट्र, राजस्थान, तमिलनाडु, उ.प्र."
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Iron Ore",
+          "Mayurbhanj, Bailadila, Bellary",
+          "Odisha, Chhattisgarh, Karnataka"
+        ],
+        [
+          "Coal",
+          "Jharia, Raniganj, Singrauli, Neyveli",
+          "Jharkhand, WB, MP, Tamil Nadu"
+        ],
+        [
+          "Petroleum",
+          "Digboi, Ankleshwar, Mumbai High",
+          "Assam, Gujarat, Offshore Maharashtra"
+        ],
+        [
+          "Nuclear Power",
+          "Tarapur, Rawatbhata, Kalpakkam, Narora",
+          "Maharashtra, Rajasthan, TN, UP"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'खनिज तथा ऊर्जा संसाधन' अध्याय के संदर्भ में 'तीन प्रमुख खनिज पट्टियाँ' को परिभाषित कीजिए।",
+      "questionEn": "Define '3 Major Mineral Belts' in the context of 'Mineral and Energy Resources'.",
+      "answerHi": "तीन प्रमुख खनिज पट्टियाँ: 1. उत्तर-पूर्वी पठारी पट्टी (छोटा नागपुर-ओडिशा — 'भारत का रूर'), 2. दक्षिण-पश्चिम पट्टी (कर्नाटक-गोवा), 3. उत्तर-पश्चिम पट्टी (अरावली-गुजरात)।",
+      "answerEn": "3 Major Mineral Belts: 1. North-Eastern Plateau (Chotanagpur–Odisha, 'Ruhr of India'), 2. South-Western (Karnataka–Goa), 3. North-Western (Aravali–Gujarat)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'लौह अयस्क व मैंगनीज' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Iron Ore & Manganese'?",
+      "answerHi": "लौह अयस्क व मैंगनीज: हेमेटाइट व मैग्नेटाइट के विशाल भंडार (ओडिशा-झारखंड, बैलाडिला छ.ग., बेल्लारी कर्नाटक); मैंगनीज स्टील निर्माण में प्रयुक्त (ओडिशा शीर्ष)।",
+      "answerEn": "Iron Ore & Manganese: Haematite & magnetite ores (Odisha, Bailadila Chhattisgarh, Bellary Karnataka); Manganese vital for smelting."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'खनिज तथा ऊर्जा संसाधन' में 'अलौह खनिज (बॉक्साइट/तांबा)' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Non-Ferrous Minerals' in 'Mineral and Energy Resources' in one sentence.",
+      "answerHi": "अलौह खनिज (बॉक्साइट/तांबा) का अर्थ बॉक्साइट एल्युमिनियम का अयस्क (ओडिशा सर्वाधिक — कालाहांडी, संबलपुर); तांबा (खेतड़ी राजस्थान, सिंहभूम, बालाघाट) है।",
+      "answerEn": "Non-Ferrous Minerals refers to Bauxite for aluminium (Odisha top producer); Copper in Jhunjhunu/Khetri, Singhbhum and Balaghat."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'कोयला व पेट्रोलियम' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Coal & Petroleum' used?",
+      "answerHi": "कोयला व पेट्रोलियम: गोंडवाना कोयला (झरिया, रानीगंज, बोकारो, तलचर); पेट्रोलियम (डिगबोई, नहरकटिया, अंकलेश्वर, मुंबई हाई अपतटीय)।",
+      "answerEn": "Coal & Petroleum: Gondwana coal (Jharia, Raniganj, Talcher); Petroleum (Digboi, Ankleshwar, Mumbai High offshore)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'खनिज तथा ऊर्जा संसाधन' में 'तीन प्रमुख खनिज पट्टियाँ' और 'लौह अयस्क व मैंगनीज' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between '3 Major Mineral Belts' and 'Iron Ore & Manganese' in 'Mineral and Energy Resources'.",
+      "answerHi": "(1) तीन प्रमुख खनिज पट्टियाँ: 1. उत्तर-पूर्वी पठारी पट्टी (छोटा नागपुर-ओडिशा — 'भारत का रूर'), 2. दक्षिण-पश्चिम पट्टी (कर्नाटक-गोवा), 3. उत्तर-पश्चिम पट्टी (अरावली-गुजरात)। (2) लौह अयस्क व मैंगनीज: हेमेटाइट व मैग्नेटाइट के विशाल भंडार (ओडिशा-झारखंड, बैलाडिला छ.ग., बेल्लारी कर्नाटक); मैंगनीज स्टील निर्माण में प्रयुक्त (ओडिशा शीर्ष)। (3) अभ्रक (Mica) एक अधात्विक खनिज है जिसका उपयोग विद्युत व इलेक्ट्रॉनिक्स उद्योग में होता है (झारखंड कोडरमा, आंध्र नेल्लोर, राजस्थान)।",
+      "answerEn": "(1) 3 Major Mineral Belts: 1. North-Eastern Plateau (Chotanagpur–Odisha, 'Ruhr of India'), 2. South-Western (Karnataka–Goa), 3. North-Western (Aravali–Gujarat). (2) Iron Ore & Manganese: Haematite & magnetite ores (Odisha, Bailadila Chhattisgarh, Bellary Karnataka); Manganese vital for smelting. (3) Mica is a vital electrical insulator found in Koderma (Jharkhand), Nellore (AP) and Rajasthan."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'अलौह खनिज (बॉक्साइट/तांबा)' तथा 'नाभिकीय ऊर्जा' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Non-Ferrous Minerals' and 'Nuclear Energy'.",
+      "answerHi": "(1) अलौह खनिज (बॉक्साइट/तांबा): बॉक्साइट एल्युमिनियम का अयस्क (ओडिशा सर्वाधिक — कालाहांडी, संबलपुर); तांबा (खेतड़ी राजस्थान, सिंहभूम, बालाघाट)। (2) नाभिकीय ऊर्जा: यूरेनियम (जादूगुडा झारखंड) व थोरियम (केरल की मोनाजाइट रेत); तारापुर, रावतभाटा, कलपक्कम, नरोरा, कैगा, कुडनकुलम। (3) व्यावहारिक पक्ष: कोयला भारत की व्यावसायिक ऊर्जा का प्रमुख आधार है (80% भंडार दामोदर-सोन-महानदी-गोदावरी घाटियों में बिटुमिनस गोंडवाना कोयला)।",
+      "answerEn": "(1) Non-Ferrous Minerals: Bauxite for aluminium (Odisha top producer); Copper in Jhunjhunu/Khetri, Singhbhum and Balaghat. (2) Nuclear Energy: Uranium (Jaduguda) & Thorium (Kerala monazite); reactors at Tarapur, Rawatbhata, Kalpakkam, Kudankulam. (3) Practical relevance: Nearly 80% of Indian coal is non-coking Gondwana bituminous coal in Damodar, Son & Mahanadi valleys."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'खनिज तथा ऊर्जा संसाधन' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Mineral and Energy Resources' in three points.",
+      "answerHi": "(1) कोयला भारत की व्यावसायिक ऊर्जा का प्रमुख आधार है (80% भंडार दामोदर-सोन-महानदी-गोदावरी घाटियों में बिटुमिनस गोंडवाना कोयला)। (2) असम का डिगबोई भारत का सबसे प्राचीन तेल क्षेत्र है; मुंबई हाई (1973-76) सबसे बड़ा अपतटीय क्षेत्र है। (3) गुजरात के कच्छ और कंबात की खाड़ी तथा पश्चिम बंगाल के सुंदरवन में ज्वारीय (Tidal) ऊर्जा की विशाल क्षमता है।",
+      "answerEn": "(1) Nearly 80% of Indian coal is non-coking Gondwana bituminous coal in Damodar, Son & Mahanadi valleys. (2) Digboi (Assam) is India's oldest oilfield; Mumbai High is the largest offshore producer. (3) Gulf of Khambhat, Kutch and Sundarbans hold high tidal energy potential."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'खनिज तथा ऊर्जा संसाधन' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Mineral and Energy Resources'.",
+      "answerHi": "(1) मानचित्र अभ्यास: मयूरभंज, बैलाडिला, खेतड़ी, झरिया, रानीगंज, डिगबोई, मुंबई हाई, तारापुर व कलपक्कम भरें। (2) तुलना: पारंपरिक बनाम गैर-पारंपरिक ऊर्जा स्रोतों के 5 अंतर लिखें। (3) प्रोजेक्ट: भारत के सौर और पवन ऊर्जा पार्कों की प्रगति पर 1 पृष्ठ नोट लिखें।",
+      "answerEn": "(1) Map work: Plot Mayurbhanj, Bailadila, Khetri, Jharia, Raniganj, Digboi, Mumbai High, Tarapur & Kalpakkam. (2) Contrast: Conventional vs Non-conventional energy sources (5 points). (3) Project: Note India's rapid growth in solar parks (Bhadla/Pavagada) and wind corridors."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'खनिज तथा ऊर्जा संसाधन' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Mineral and Energy Resources'.",
+      "answerHi": "भारत के अधिकांश खनिज प्रायद्वीपीय पठार की पुरानी रवेदार चट्टानों (तीन प्रमुख खनिज पट्टियाँ) में संकेंद्रित हैं। सतत विकास हेतु सौर, पवन व जैव-ऊर्जा जैसे गैर-पारंपरिक स्रोतों पर जोर बढ़ रहा है। मुख्य घटक: (1) अभ्रक (Mica) एक अधात्विक खनिज है जिसका उपयोग विद्युत व इलेक्ट्रॉनिक्स उद्योग में होता है (झारखंड कोडरमा, आंध्र नेल्लोर, राजस्थान)। (2) ऊर्जा के पारंपरिक स्रोत (कोयला, पेट्रोलियम, प्राकृतिक गैस) समाप्य और प्रदूषणकारी हैं। (3) HBJ (हजीरा-विजयपुर-जगदीशपुर) प्राकृतिक गैस पाइपलाइन उर्वरक व बिजली संयंत्रों को जोड़ती है। (4) खनिज संरक्षण के उपाय: पुनर्चक्रण (Scrap धातु उपयोग), विकल्प खोजना व निर्यात पर नियंत्रण। तुलनात्मक सारणी के अनुसार: लौह अयस्क — मयूरभंज, बैलाडिला, बेल्लारी (ओडिशा, छत्तीसगढ़, कर्नाटक); कोयला — झरिया, रानीगंज, सिंगरौली, नेवेली (झारखंड, प.बंगाल, म.प्र., तमिलनाडु); पेट्रोलियम — डिगबोई, अंकलेश्वर, मुंबई हाई (असम, गुजरात, अपतटीय महाराष्ट्र); परमाणु ऊर्जा — तारापुर, रावतभाटा, कलपक्कम, नरोरा (महाराष्ट्र, राजस्थान, तमिलनाडु, उ.प्र.)।",
+      "answerEn": "India's minerals cluster mainly across three Peninsular belts. Alongside conventional coal and petroleum, India is rapidly scaling renewable solar, wind, tidal and bio-energy. Core components: (1) Mica is a vital electrical insulator found in Koderma (Jharkhand), Nellore (AP) and Rajasthan. (2) Conventional fossil fuels are exhaustible and drive greenhouse emissions. (3) HBJ gas pipeline supplies natural gas from Gujarat across MP to UP fertiliser and power plants. (4) Mineral conservation relies on recycling scrap metals, substitution and efficient extraction. Key comparison: Iron Ore — Mayurbhanj, Bailadila, Bellary (Odisha, Chhattisgarh, Karnataka); Coal — Jharia, Raniganj, Singrauli, Neyveli (Jharkhand, WB, MP, Tamil Nadu); Petroleum — Digboi, Ankleshwar, Mumbai High (Assam, Gujarat, Offshore Maharashtra); Nuclear Power — Tarapur, Rawatbhata, Kalpakkam, Narora (Maharashtra, Rajasthan, TN, UP)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'खनिज तथा ऊर्जा संसाधन' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Mineral and Energy Resources' with examples.",
+      "answerHi": "तुलनात्मक विवरण (भारत के प्रमुख खनिज एवं ऊर्जा केंद्र): लौह अयस्क — मयूरभंज, बैलाडिला, बेल्लारी (ओडिशा, छत्तीसगढ़, कर्नाटक); कोयला — झरिया, रानीगंज, सिंगरौली, नेवेली (झारखंड, प.बंगाल, म.प्र., तमिलनाडु); पेट्रोलियम — डिगबोई, अंकलेश्वर, मुंबई हाई (असम, गुजरात, अपतटीय महाराष्ट्र); परमाणु ऊर्जा — तारापुर, रावतभाटा, कलपक्कम, नरोरा (महाराष्ट्र, राजस्थान, तमिलनाडु, उ.प्र.)। इसके अतिरिक्त कोयला व पेट्रोलियम (गोंडवाना कोयला (झरिया, रानीगंज, बोकारो, तलचर); पेट्रोलियम (डिगबोई, नहरकटिया, अंकलेश्वर, मुंबई हाई अपतटीय)) तथा गैर-पारंपरिक ऊर्जा (सौर (थार/गुजरात, विश्व का सस्ता विकल्प), पवन (तमिलनाडु/गुजरात), भूतापीय (मनीकरण हि.प्र.), जैव ऊर्जा (ओखला)) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Major Mineral & Energy Centres in India): Iron Ore — Mayurbhanj, Bailadila, Bellary (Odisha, Chhattisgarh, Karnataka); Coal — Jharia, Raniganj, Singrauli, Neyveli (Jharkhand, WB, MP, Tamil Nadu); Petroleum — Digboi, Ankleshwar, Mumbai High (Assam, Gujarat, Offshore Maharashtra); Nuclear Power — Tarapur, Rawatbhata, Kalpakkam, Narora (Maharashtra, Rajasthan, TN, UP). Furthermore, Coal & Petroleum (Gondwana coal (Jharia, Raniganj, Talcher); Petroleum (Digboi, Ankleshwar, Mumbai High offshore)) and Non-Conventional Energy (Solar, Wind (TN/Gujarat), Geothermal (Manikaran HP, Puga Ladakh), Tidal and Biogas — clean & inexhaustible) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'खनिज तथा ऊर्जा संसाधन' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Mineral and Energy Resources' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) कोयला भारत की व्यावसायिक ऊर्जा का प्रमुख आधार है (80% भंडार दामोदर-सोन-महानदी-गोदावरी घाटियों में बिटुमिनस गोंडवाना कोयला)। (2) असम का डिगबोई भारत का सबसे प्राचीन तेल क्षेत्र है; मुंबई हाई (1973-76) सबसे बड़ा अपतटीय क्षेत्र है। (3) गुजरात के कच्छ और कंबात की खाड़ी तथा पश्चिम बंगाल के सुंदरवन में ज्वारीय (Tidal) ऊर्जा की विशाल क्षमता है। (4) नाभिकीय ऊर्जा: यूरेनियम (जादूगुडा झारखंड) व थोरियम (केरल की मोनाजाइट रेत); तारापुर, रावतभाटा, कलपक्कम, नरोरा, कैगा, कुडनकुलम। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Nearly 80% of Indian coal is non-coking Gondwana bituminous coal in Damodar, Son & Mahanadi valleys. (2) Digboi (Assam) is India's oldest oilfield; Mumbai High is the largest offshore producer. (3) Gulf of Khambhat, Kutch and Sundarbans hold high tidal energy potential. (4) Nuclear Energy: Uranium (Jaduguda) & Thorium (Kerala monazite); reactors at Tarapur, Rawatbhata, Kalpakkam, Kudankulam. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'खनिज तथा ऊर्जा संसाधन' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Mineral and Energy Resources'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) मानचित्र अभ्यास: मयूरभंज, बैलाडिला, खेतड़ी, झरिया, रानीगंज, डिगबोई, मुंबई हाई, तारापुर व कलपक्कम भरें। (2) तुलना: पारंपरिक बनाम गैर-पारंपरिक ऊर्जा स्रोतों के 5 अंतर लिखें। (3) प्रोजेक्ट: भारत के सौर और पवन ऊर्जा पार्कों की प्रगति पर 1 पृष्ठ नोट लिखें। (4) परीक्षा टिप: थोरियम (केरल मोनाजाइट) व भारत के 6 परमाणु ऊर्जा केंद्रों के राज्य याद रखें। मौखिकी हेतु सभी मुख्य शब्द (तीन प्रमुख खनिज पट्टियाँ, लौह अयस्क व मैंगनीज, अलौह खनिज (बॉक्साइट/तांबा)) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Map work: Plot Mayurbhanj, Bailadila, Khetri, Jharia, Raniganj, Digboi, Mumbai High, Tarapur & Kalpakkam. (2) Contrast: Conventional vs Non-conventional energy sources (5 points). (3) Project: Note India's rapid growth in solar parks (Bhadla/Pavagada) and wind corridors. (4) Exam tip: Memorise all 6 nuclear power plants with their host states. Keep core terms (3 Major Mineral Belts, Iron Ore & Manganese, Non-Ferrous Minerals) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'खनिज तथा ऊर्जा संसाधन' के अंतर्गत किसका अर्थ \"1. उत्तर-पूर्वी पठारी पट्टी (छोटा नागपुर-ओडिशा — 'भारत का रूर'), 2. दक्षिण-पश्चिम पट्टी (कर्नाटक-गोवा), 3. उत्तर-पश्चिम पट्टी (अरावली-गुजरात)\" है?",
+      "questionEn": "Under 'Mineral and Energy Resources', which concept means \"1. North-Eastern Plateau (Chotanagpur–Odisha, 'Ruhr of India'), 2. South-Western (Karnataka–Goa), 3. North-Western (Aravali–Gujarat)\"?",
+      "optionsHi": [
+        "लौह अयस्क व मैंगनीज",
+        "तीन प्रमुख खनिज पट्टियाँ",
+        "अलौह खनिज (बॉक्साइट/तांबा)",
+        "कोयला व पेट्रोलियम"
+      ],
+      "optionsEn": [
+        "Iron Ore & Manganese",
+        "3 Major Mineral Belts",
+        "Non-Ferrous Minerals",
+        "Coal & Petroleum"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "तीन प्रमुख खनिज पट्टियाँ: 1. उत्तर-पूर्वी पठारी पट्टी (छोटा नागपुर-ओडिशा — 'भारत का रूर'), 2. दक्षिण-पश्चिम पट्टी (कर्नाटक-गोवा), 3. उत्तर-पश्चिम पट्टी (अरावली-गुजरात)।",
+      "explanationEn": "3 Major Mineral Belts: 1. North-Eastern Plateau (Chotanagpur–Odisha, 'Ruhr of India'), 2. South-Western (Karnataka–Goa), 3. North-Western (Aravali–Gujarat)."
+    },
+    {
+      "id": 2,
+      "questionHi": "'खनिज तथा ऊर्जा संसाधन' के अंतर्गत किसका अर्थ \"हेमेटाइट व मैग्नेटाइट के विशाल भंडार (ओडिशा-झारखंड, बैलाडिला छ.ग., बेल्लारी कर्नाटक); मैंगनीज स्टील निर्माण में प्रयुक्त (ओडिशा शीर्ष)\" है?",
+      "questionEn": "Under 'Mineral and Energy Resources', which concept means \"Haematite & magnetite ores (Odisha, Bailadila Chhattisgarh, Bellary Karnataka); Manganese vital for smelting\"?",
+      "optionsHi": [
+        "अलौह खनिज (बॉक्साइट/तांबा)",
+        "कोयला व पेट्रोलियम",
+        "लौह अयस्क व मैंगनीज",
+        "नाभिकीय ऊर्जा"
+      ],
+      "optionsEn": [
+        "Non-Ferrous Minerals",
+        "Coal & Petroleum",
+        "Iron Ore & Manganese",
+        "Nuclear Energy"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "लौह अयस्क व मैंगनीज: हेमेटाइट व मैग्नेटाइट के विशाल भंडार (ओडिशा-झारखंड, बैलाडिला छ.ग., बेल्लारी कर्नाटक); मैंगनीज स्टील निर्माण में प्रयुक्त (ओडिशा शीर्ष)।",
+      "explanationEn": "Iron Ore & Manganese: Haematite & magnetite ores (Odisha, Bailadila Chhattisgarh, Bellary Karnataka); Manganese vital for smelting."
+    },
+    {
+      "id": 3,
+      "questionHi": "'खनिज तथा ऊर्जा संसाधन' के अंतर्गत किसका अर्थ \"बॉक्साइट एल्युमिनियम का अयस्क (ओडिशा सर्वाधिक — कालाहांडी, संबलपुर); तांबा (खेतड़ी राजस्थान, सिंहभूम, बालाघाट)\" है?",
+      "questionEn": "Under 'Mineral and Energy Resources', which concept means \"Bauxite for aluminium (Odisha top producer); Copper in Jhunjhunu/Khetri, Singhbhum and Balaghat\"?",
+      "optionsHi": [
+        "कोयला व पेट्रोलियम",
+        "नाभिकीय ऊर्जा",
+        "गैर-पारंपरिक ऊर्जा",
+        "अलौह खनिज (बॉक्साइट/तांबा)"
+      ],
+      "optionsEn": [
+        "Coal & Petroleum",
+        "Nuclear Energy",
+        "Non-Conventional Energy",
+        "Non-Ferrous Minerals"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "अलौह खनिज (बॉक्साइट/तांबा): बॉक्साइट एल्युमिनियम का अयस्क (ओडिशा सर्वाधिक — कालाहांडी, संबलपुर); तांबा (खेतड़ी राजस्थान, सिंहभूम, बालाघाट)।",
+      "explanationEn": "Non-Ferrous Minerals: Bauxite for aluminium (Odisha top producer); Copper in Jhunjhunu/Khetri, Singhbhum and Balaghat."
+    },
+    {
+      "id": 4,
+      "questionHi": "'खनिज तथा ऊर्जा संसाधन' के अंतर्गत किसका अर्थ \"गोंडवाना कोयला (झरिया, रानीगंज, बोकारो, तलचर); पेट्रोलियम (डिगबोई, नहरकटिया, अंकलेश्वर, मुंबई हाई अपतटीय)\" है?",
+      "questionEn": "Under 'Mineral and Energy Resources', which concept means \"Gondwana coal (Jharia, Raniganj, Talcher); Petroleum (Digboi, Ankleshwar, Mumbai High offshore)\"?",
+      "optionsHi": [
+        "कोयला व पेट्रोलियम",
+        "नाभिकीय ऊर्जा",
+        "गैर-पारंपरिक ऊर्जा",
+        "तीन प्रमुख खनिज पट्टियाँ"
+      ],
+      "optionsEn": [
+        "Coal & Petroleum",
+        "Nuclear Energy",
+        "Non-Conventional Energy",
+        "3 Major Mineral Belts"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "कोयला व पेट्रोलियम: गोंडवाना कोयला (झरिया, रानीगंज, बोकारो, तलचर); पेट्रोलियम (डिगबोई, नहरकटिया, अंकलेश्वर, मुंबई हाई अपतटीय)।",
+      "explanationEn": "Coal & Petroleum: Gondwana coal (Jharia, Raniganj, Talcher); Petroleum (Digboi, Ankleshwar, Mumbai High offshore)."
+    },
+    {
+      "id": 5,
+      "questionHi": "'खनिज तथा ऊर्जा संसाधन' के अंतर्गत किसका अर्थ \"यूरेनियम (जादूगुडा झारखंड) व थोरियम (केरल की मोनाजाइट रेत); तारापुर, रावतभाटा, कलपक्कम, नरोरा, कैगा, कुडनकुलम\" है?",
+      "questionEn": "Under 'Mineral and Energy Resources', which concept means \"Uranium (Jaduguda) & Thorium (Kerala monazite); reactors at Tarapur, Rawatbhata, Kalpakkam, Kudankulam\"?",
+      "optionsHi": [
+        "गैर-पारंपरिक ऊर्जा",
+        "नाभिकीय ऊर्जा",
+        "तीन प्रमुख खनिज पट्टियाँ",
+        "लौह अयस्क व मैंगनीज"
+      ],
+      "optionsEn": [
+        "Non-Conventional Energy",
+        "Nuclear Energy",
+        "3 Major Mineral Belts",
+        "Iron Ore & Manganese"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "नाभिकीय ऊर्जा: यूरेनियम (जादूगुडा झारखंड) व थोरियम (केरल की मोनाजाइट रेत); तारापुर, रावतभाटा, कलपक्कम, नरोरा, कैगा, कुडनकुलम।",
+      "explanationEn": "Nuclear Energy: Uranium (Jaduguda) & Thorium (Kerala monazite); reactors at Tarapur, Rawatbhata, Kalpakkam, Kudankulam."
+    },
+    {
+      "id": 6,
+      "questionHi": "'खनिज तथा ऊर्जा संसाधन' के अंतर्गत किसका अर्थ \"सौर (थार/गुजरात, विश्व का सस्ता विकल्प), पवन (तमिलनाडु/गुजरात), भूतापीय (मनीकरण हि.प्र.), जैव ऊर्जा (ओखला)\" है?",
+      "questionEn": "Under 'Mineral and Energy Resources', which concept means \"Solar, Wind (TN/Gujarat), Geothermal (Manikaran HP, Puga Ladakh), Tidal and Biogas — clean & inexhaustible\"?",
+      "optionsHi": [
+        "तीन प्रमुख खनिज पट्टियाँ",
+        "लौह अयस्क व मैंगनीज",
+        "गैर-पारंपरिक ऊर्जा",
+        "अलौह खनिज (बॉक्साइट/तांबा)"
+      ],
+      "optionsEn": [
+        "3 Major Mineral Belts",
+        "Iron Ore & Manganese",
+        "Non-Conventional Energy",
+        "Non-Ferrous Minerals"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "गैर-पारंपरिक ऊर्जा: सौर (थार/गुजरात, विश्व का सस्ता विकल्प), पवन (तमिलनाडु/गुजरात), भूतापीय (मनीकरण हि.प्र.), जैव ऊर्जा (ओखला)।",
+      "explanationEn": "Non-Conventional Energy: Solar, Wind (TN/Gujarat), Geothermal (Manikaran HP, Puga Ladakh), Tidal and Biogas — clean & inexhaustible."
+    },
+    {
+      "id": 7,
+      "questionHi": "'तीन प्रमुख खनिज पट्टियाँ' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes '3 Major Mineral Belts'?",
+      "optionsHi": [
+        "हेमेटाइट व मैग्नेटाइट के विशाल भंडार (ओडिशा-झारखंड, बैलाडिला छ.ग., बेल्लारी कर्नाटक); मैंगनीज स्टील निर्माण में प्रयुक्त (ओडिशा शीर्ष)",
+        "बॉक्साइट एल्युमिनियम का अयस्क (ओडिशा सर्वाधिक — कालाहांडी, संबलपुर); तांबा (खेतड़ी राजस्थान, सिंहभूम, बालाघाट)",
+        "गोंडवाना कोयला (झरिया, रानीगंज, बोकारो, तलचर); पेट्रोलियम (डिगबोई, नहरकटिया, अंकलेश्वर, मुंबई हाई अपतटीय)",
+        "1. उत्तर-पूर्वी पठारी पट्टी (छोटा नागपुर-ओडिशा — 'भारत का रूर'), 2. दक्षिण-पश्चिम पट्टी (कर्नाटक-गोवा), 3. उत्तर-पश्चिम पट्टी (अरावली-गुजरात)"
+      ],
+      "optionsEn": [
+        "Haematite & magnetite ores (Odisha, Bailadila Chhattisgarh, Bellary Karnataka); Manganese vital for smelting",
+        "Bauxite for aluminium (Odisha top producer); Copper in Jhunjhunu/Khetri, Singhbhum and Balaghat",
+        "Gondwana coal (Jharia, Raniganj, Talcher); Petroleum (Digboi, Ankleshwar, Mumbai High offshore)",
+        "1. North-Eastern Plateau (Chotanagpur–Odisha, 'Ruhr of India'), 2. South-Western (Karnataka–Goa), 3. North-Western (Aravali–Gujarat)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: तीन प्रमुख खनिज पट्टियाँ का तात्पर्य 1. उत्तर-पूर्वी पठारी पट्टी (छोटा नागपुर-ओडिशा — 'भारत का रूर'), 2. दक्षिण-पश्चिम पट्टी (कर्नाटक-गोवा), 3. उत्तर-पश्चिम पट्टी (अरावली-गुजरात) है।",
+      "explanationEn": "Correct: 3 Major Mineral Belts means 1. North-Eastern Plateau (Chotanagpur–Odisha, 'Ruhr of India'), 2. South-Western (Karnataka–Goa), 3. North-Western (Aravali–Gujarat)."
+    },
+    {
+      "id": 8,
+      "questionHi": "'लौह अयस्क व मैंगनीज' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Iron Ore & Manganese'?",
+      "optionsHi": [
+        "हेमेटाइट व मैग्नेटाइट के विशाल भंडार (ओडिशा-झारखंड, बैलाडिला छ.ग., बेल्लारी कर्नाटक); मैंगनीज स्टील निर्माण में प्रयुक्त (ओडिशा शीर्ष)",
+        "बॉक्साइट एल्युमिनियम का अयस्क (ओडिशा सर्वाधिक — कालाहांडी, संबलपुर); तांबा (खेतड़ी राजस्थान, सिंहभूम, बालाघाट)",
+        "गोंडवाना कोयला (झरिया, रानीगंज, बोकारो, तलचर); पेट्रोलियम (डिगबोई, नहरकटिया, अंकलेश्वर, मुंबई हाई अपतटीय)",
+        "यूरेनियम (जादूगुडा झारखंड) व थोरियम (केरल की मोनाजाइट रेत); तारापुर, रावतभाटा, कलपक्कम, नरोरा, कैगा, कुडनकुलम"
+      ],
+      "optionsEn": [
+        "Haematite & magnetite ores (Odisha, Bailadila Chhattisgarh, Bellary Karnataka); Manganese vital for smelting",
+        "Bauxite for aluminium (Odisha top producer); Copper in Jhunjhunu/Khetri, Singhbhum and Balaghat",
+        "Gondwana coal (Jharia, Raniganj, Talcher); Petroleum (Digboi, Ankleshwar, Mumbai High offshore)",
+        "Uranium (Jaduguda) & Thorium (Kerala monazite); reactors at Tarapur, Rawatbhata, Kalpakkam, Kudankulam"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: लौह अयस्क व मैंगनीज का तात्पर्य हेमेटाइट व मैग्नेटाइट के विशाल भंडार (ओडिशा-झारखंड, बैलाडिला छ.ग., बेल्लारी कर्नाटक); मैंगनीज स्टील निर्माण में प्रयुक्त (ओडिशा शीर्ष) है।",
+      "explanationEn": "Correct: Iron Ore & Manganese means Haematite & magnetite ores (Odisha, Bailadila Chhattisgarh, Bellary Karnataka); Manganese vital for smelting."
+    },
+    {
+      "id": 9,
+      "questionHi": "'अलौह खनिज (बॉक्साइट/तांबा)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Non-Ferrous Minerals'?",
+      "optionsHi": [
+        "गोंडवाना कोयला (झरिया, रानीगंज, बोकारो, तलचर); पेट्रोलियम (डिगबोई, नहरकटिया, अंकलेश्वर, मुंबई हाई अपतटीय)",
+        "बॉक्साइट एल्युमिनियम का अयस्क (ओडिशा सर्वाधिक — कालाहांडी, संबलपुर); तांबा (खेतड़ी राजस्थान, सिंहभूम, बालाघाट)",
+        "यूरेनियम (जादूगुडा झारखंड) व थोरियम (केरल की मोनाजाइट रेत); तारापुर, रावतभाटा, कलपक्कम, नरोरा, कैगा, कुडनकुलम",
+        "सौर (थार/गुजरात, विश्व का सस्ता विकल्प), पवन (तमिलनाडु/गुजरात), भूतापीय (मनीकरण हि.प्र.), जैव ऊर्जा (ओखला)"
+      ],
+      "optionsEn": [
+        "Gondwana coal (Jharia, Raniganj, Talcher); Petroleum (Digboi, Ankleshwar, Mumbai High offshore)",
+        "Bauxite for aluminium (Odisha top producer); Copper in Jhunjhunu/Khetri, Singhbhum and Balaghat",
+        "Uranium (Jaduguda) & Thorium (Kerala monazite); reactors at Tarapur, Rawatbhata, Kalpakkam, Kudankulam",
+        "Solar, Wind (TN/Gujarat), Geothermal (Manikaran HP, Puga Ladakh), Tidal and Biogas — clean & inexhaustible"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: अलौह खनिज (बॉक्साइट/तांबा) का तात्पर्य बॉक्साइट एल्युमिनियम का अयस्क (ओडिशा सर्वाधिक — कालाहांडी, संबलपुर); तांबा (खेतड़ी राजस्थान, सिंहभूम, बालाघाट) है।",
+      "explanationEn": "Correct: Non-Ferrous Minerals means Bauxite for aluminium (Odisha top producer); Copper in Jhunjhunu/Khetri, Singhbhum and Balaghat."
+    },
+    {
+      "id": 10,
+      "questionHi": "'कोयला व पेट्रोलियम' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Coal & Petroleum'?",
+      "optionsHi": [
+        "यूरेनियम (जादूगुडा झारखंड) व थोरियम (केरल की मोनाजाइट रेत); तारापुर, रावतभाटा, कलपक्कम, नरोरा, कैगा, कुडनकुलम",
+        "सौर (थार/गुजरात, विश्व का सस्ता विकल्प), पवन (तमिलनाडु/गुजरात), भूतापीय (मनीकरण हि.प्र.), जैव ऊर्जा (ओखला)",
+        "गोंडवाना कोयला (झरिया, रानीगंज, बोकारो, तलचर); पेट्रोलियम (डिगबोई, नहरकटिया, अंकलेश्वर, मुंबई हाई अपतटीय)",
+        "1. उत्तर-पूर्वी पठारी पट्टी (छोटा नागपुर-ओडिशा — 'भारत का रूर'), 2. दक्षिण-पश्चिम पट्टी (कर्नाटक-गोवा), 3. उत्तर-पश्चिम पट्टी (अरावली-गुजरात)"
+      ],
+      "optionsEn": [
+        "Uranium (Jaduguda) & Thorium (Kerala monazite); reactors at Tarapur, Rawatbhata, Kalpakkam, Kudankulam",
+        "Solar, Wind (TN/Gujarat), Geothermal (Manikaran HP, Puga Ladakh), Tidal and Biogas — clean & inexhaustible",
+        "Gondwana coal (Jharia, Raniganj, Talcher); Petroleum (Digboi, Ankleshwar, Mumbai High offshore)",
+        "1. North-Eastern Plateau (Chotanagpur–Odisha, 'Ruhr of India'), 2. South-Western (Karnataka–Goa), 3. North-Western (Aravali–Gujarat)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: कोयला व पेट्रोलियम का तात्पर्य गोंडवाना कोयला (झरिया, रानीगंज, बोकारो, तलचर); पेट्रोलियम (डिगबोई, नहरकटिया, अंकलेश्वर, मुंबई हाई अपतटीय) है।",
+      "explanationEn": "Correct: Coal & Petroleum means Gondwana coal (Jharia, Raniganj, Talcher); Petroleum (Digboi, Ankleshwar, Mumbai High offshore)."
+    },
+    {
+      "id": 11,
+      "questionHi": "'नाभिकीय ऊर्जा' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Nuclear Energy'?",
+      "optionsHi": [
+        "सौर (थार/गुजरात, विश्व का सस्ता विकल्प), पवन (तमिलनाडु/गुजरात), भूतापीय (मनीकरण हि.प्र.), जैव ऊर्जा (ओखला)",
+        "1. उत्तर-पूर्वी पठारी पट्टी (छोटा नागपुर-ओडिशा — 'भारत का रूर'), 2. दक्षिण-पश्चिम पट्टी (कर्नाटक-गोवा), 3. उत्तर-पश्चिम पट्टी (अरावली-गुजरात)",
+        "हेमेटाइट व मैग्नेटाइट के विशाल भंडार (ओडिशा-झारखंड, बैलाडिला छ.ग., बेल्लारी कर्नाटक); मैंगनीज स्टील निर्माण में प्रयुक्त (ओडिशा शीर्ष)",
+        "यूरेनियम (जादूगुडा झारखंड) व थोरियम (केरल की मोनाजाइट रेत); तारापुर, रावतभाटा, कलपक्कम, नरोरा, कैगा, कुडनकुलम"
+      ],
+      "optionsEn": [
+        "Solar, Wind (TN/Gujarat), Geothermal (Manikaran HP, Puga Ladakh), Tidal and Biogas — clean & inexhaustible",
+        "1. North-Eastern Plateau (Chotanagpur–Odisha, 'Ruhr of India'), 2. South-Western (Karnataka–Goa), 3. North-Western (Aravali–Gujarat)",
+        "Haematite & magnetite ores (Odisha, Bailadila Chhattisgarh, Bellary Karnataka); Manganese vital for smelting",
+        "Uranium (Jaduguda) & Thorium (Kerala monazite); reactors at Tarapur, Rawatbhata, Kalpakkam, Kudankulam"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: नाभिकीय ऊर्जा का तात्पर्य यूरेनियम (जादूगुडा झारखंड) व थोरियम (केरल की मोनाजाइट रेत); तारापुर, रावतभाटा, कलपक्कम, नरोरा, कैगा, कुडनकुलम है।",
+      "explanationEn": "Correct: Nuclear Energy means Uranium (Jaduguda) & Thorium (Kerala monazite); reactors at Tarapur, Rawatbhata, Kalpakkam, Kudankulam."
+    },
+    {
+      "id": 12,
+      "questionHi": "'खनिज तथा ऊर्जा संसाधन' की मुख्य सारणी के अनुसार \"मयूरभंज, बैलाडिला, बेल्लारी — ओडिशा, छत्तीसगढ़, कर्नाटक\" किससे जुड़ा है?",
+      "questionEn": "According to 'Mineral and Energy Resources' summary, which matches \"Mayurbhanj, Bailadila, Bellary — Odisha, Chhattisgarh, Karnataka\"?",
+      "optionsHi": [
+        "कोयला",
+        "लौह अयस्क",
+        "पेट्रोलियम",
+        "परमाणु ऊर्जा"
+      ],
+      "optionsEn": [
+        "Coal",
+        "Iron Ore",
+        "Petroleum",
+        "Nuclear Power"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार लौह अयस्क की विशेषता 'मयूरभंज, बैलाडिला, बेल्लारी' (ओडिशा, छत्तीसगढ़, कर्नाटक) है।",
+      "explanationEn": "From the table, Iron Ore corresponds to 'Mayurbhanj, Bailadila, Bellary' (Odisha, Chhattisgarh, Karnataka)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'खनिज तथा ऊर्जा संसाधन' की मुख्य सारणी के अनुसार \"झरिया, रानीगंज, सिंगरौली, नेवेली — झारखंड, प.बंगाल, म.प्र., तमिलनाडु\" किससे जुड़ा है?",
+      "questionEn": "According to 'Mineral and Energy Resources' summary, which matches \"Jharia, Raniganj, Singrauli, Neyveli — Jharkhand, WB, MP, Tamil Nadu\"?",
+      "optionsHi": [
+        "पेट्रोलियम",
+        "परमाणु ऊर्जा",
+        "कोयला",
+        "लौह अयस्क"
+      ],
+      "optionsEn": [
+        "Petroleum",
+        "Nuclear Power",
+        "Coal",
+        "Iron Ore"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार कोयला की विशेषता 'झरिया, रानीगंज, सिंगरौली, नेवेली' (झारखंड, प.बंगाल, म.प्र., तमिलनाडु) है।",
+      "explanationEn": "From the table, Coal corresponds to 'Jharia, Raniganj, Singrauli, Neyveli' (Jharkhand, WB, MP, Tamil Nadu)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'खनिज तथा ऊर्जा संसाधन' की मुख्य सारणी के अनुसार \"डिगबोई, अंकलेश्वर, मुंबई हाई — असम, गुजरात, अपतटीय महाराष्ट्र\" किससे जुड़ा है?",
+      "questionEn": "According to 'Mineral and Energy Resources' summary, which matches \"Digboi, Ankleshwar, Mumbai High — Assam, Gujarat, Offshore Maharashtra\"?",
+      "optionsHi": [
+        "परमाणु ऊर्जा",
+        "लौह अयस्क",
+        "कोयला",
+        "पेट्रोलियम"
+      ],
+      "optionsEn": [
+        "Nuclear Power",
+        "Iron Ore",
+        "Coal",
+        "Petroleum"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार पेट्रोलियम की विशेषता 'डिगबोई, अंकलेश्वर, मुंबई हाई' (असम, गुजरात, अपतटीय महाराष्ट्र) है।",
+      "explanationEn": "From the table, Petroleum corresponds to 'Digboi, Ankleshwar, Mumbai High' (Assam, Gujarat, Offshore Maharashtra)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'खनिज तथा ऊर्जा संसाधन' की मुख्य सारणी के अनुसार \"तारापुर, रावतभाटा, कलपक्कम, नरोरा — महाराष्ट्र, राजस्थान, तमिलनाडु, उ.प्र.\" किससे जुड़ा है?",
+      "questionEn": "According to 'Mineral and Energy Resources' summary, which matches \"Tarapur, Rawatbhata, Kalpakkam, Narora — Maharashtra, Rajasthan, TN, UP\"?",
+      "optionsHi": [
+        "परमाणु ऊर्जा",
+        "लौह अयस्क",
+        "कोयला",
+        "पेट्रोलियम"
+      ],
+      "optionsEn": [
+        "Nuclear Power",
+        "Iron Ore",
+        "Coal",
+        "Petroleum"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार परमाणु ऊर्जा की विशेषता 'तारापुर, रावतभाटा, कलपक्कम, नरोरा' (महाराष्ट्र, राजस्थान, तमिलनाडु, उ.प्र.) है।",
+      "explanationEn": "From the table, Nuclear Power corresponds to 'Tarapur, Rawatbhata, Kalpakkam, Narora' (Maharashtra, Rajasthan, TN, UP)."
+    }
+  ]
+}

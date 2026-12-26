@@ -1,0 +1,596 @@
+{
+  "classNumber": 11,
+  "subjectKey": "economics",
+  "adhyayNumber": 1,
+  "labelHi": "अध्याय 1",
+  "labelEn": "Chapter 1",
+  "bookHi": "अर्थशास्त्र में सांख्यिकी",
+  "bookEn": "Statistics for Economics",
+  "sectionHi": "अध्याय 1",
+  "sectionEn": "Chapter 1",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "अर्थशास्त्र में सांख्यिकी — परिचय",
+  "titleEn": "Statistics for Economics — Introduction",
+  "subtitleHi": "आर्थिक क्रियाएँ (उपभोग, उत्पादन, वितरण), दुर्लभता व सांख्यिकी का महत्व",
+  "subtitleEn": "Economic activities, scarcity, choice & role of statistics in economics",
+  "summaryHi": "अर्थशास्त्र सीमित संसाधनों के बीच असीमित आवश्यकताओं की पूर्ति का अध्ययन है। उपभोग, उत्पादन और वितरण तीन प्रमुख आर्थिक क्रियाएँ हैं, तथा सांख्यिकी संख्यात्मक तथ्यों द्वारा नीति-निर्माण का आधार बनती है।",
+  "summaryEn": "Economics studies how individuals and societies allocate scarce resources across unlimited wants. Consumption, production and distribution form core economic activities guided by statistical analysis.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "दुर्लभता (Scarcity)",
+      "termEn": "Scarcity",
+      "meaningHi": "उपलब्ध संसाधनों की तुलना में मानवीय आवश्यकताओं का अधिक होना — सभी आर्थिक समस्याओं की जड़",
+      "meaningEn": "Limitation of supply relative to unlimited human wants — root of every economic problem"
+    },
+    {
+      "termHi": "उपभोक्ता व उत्पादक",
+      "termEn": "Consumer & Producer",
+      "meaningHi": "उपभोक्ता वह जो संतुष्टि हेतु वस्तु खरीदे; उत्पादक वह जो लाभ हेतु वस्तु/सेवा निर्मित करे",
+      "meaningEn": "Consumer buys goods/services for satisfaction; Producer manufactures/sells for income and profit"
+    },
+    {
+      "termHi": "आर्थिक क्रियाएँ",
+      "termEn": "Three Economic Activities",
+      "meaningHi": "उपभोग (उपयोगिता प्राप्त करना), उत्पादन (वस्तु-सेवा सृजन), वितरण (मजदूरी, किराया, ब्याज, लाभ का बँटवारा)",
+      "meaningEn": "Consumption (satisfying wants), Production (creating goods/services), Distribution (factor income sharing)"
+    },
+    {
+      "termHi": "मात्रात्मक व गुणात्मक आँकड़े",
+      "termEn": "Quantitative vs Qualitative",
+      "meaningHi": "मात्रात्मक आँकड़े संख्याओं (आय, मूल्य, आयु) में मापे जाते हैं; गुणात्मक गुण (लिंग, ईमानदारी, साक्षरता) बताते हैं",
+      "meaningEn": "Quantitative data express numerical magnitudes (price, weight); Qualitative describe attributes (gender, skill)"
+    },
+    {
+      "termHi": "सांख्यिकी (एकवचन व बहुवचन)",
+      "termEn": "Statistics (Singular & Plural)",
+      "meaningHi": "बहुवचन में व्यवस्थित संख्यात्मक तथ्य; एकवचन में आँकड़ों के संग्रह, प्रस्तुति, विश्लेषण व निर्वचन की विधियाँ",
+      "meaningEn": "Plural: systematic numerical facts; Singular: scientific methods to collect, present, analyse and interpret data"
+    },
+    {
+      "termHi": "सांख्यिकी के कार्य",
+      "termEn": "Functions of Statistics",
+      "meaningHi": "जटिल तथ्यों को सरल बनाना, तुलना योग्य बनाना, आर्थिक नीति निर्माण, पूर्वानुमान व सिद्धांतों का परीक्षण",
+      "meaningEn": "Simplifies data, enables comparison, supports policy formulation, aids forecasting & verifies theories"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "अर्थशास्त्र सीमित संसाधनों के बीच असीमित आवश्यकताओं की पूर्ति का अध्ययन है। उपभोग, उत्पादन और वितरण तीन प्रमुख आर्थिक क्रियाएँ हैं, तथा सांख्यिकी संख्यात्मक तथ्यों द्वारा नीति-निर्माण का आधार बनती है।",
+        "पुस्तक संदर्भ: 'अर्थशास्त्र में सांख्यिकी' (अध्याय 1) के अंतर्गत 'अर्थशास्त्र में सांख्यिकी — परिचय' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: दुर्लभता (Scarcity) — उपलब्ध संसाधनों की तुलना में मानवीय आवश्यकताओं का अधिक होना — सभी आर्थिक समस्याओं की जड़।",
+        "पूरक सिद्धांत: उपभोक्ता व उत्पादक — उपभोक्ता वह जो संतुष्टि हेतु वस्तु खरीदे; उत्पादक वह जो लाभ हेतु वस्तु/सेवा निर्मित करे।"
+      ],
+      "pointsEn": [
+        "Economics studies how individuals and societies allocate scarce resources across unlimited wants. Consumption, production and distribution form core economic activities guided by statistical analysis.",
+        "Textbook context: Within 'Statistics for Economics' (Chapter 1), 'Statistics for Economics — Introduction' builds foundational mastery.",
+        "Core concept: Scarcity — Limitation of supply relative to unlimited human wants — root of every economic problem.",
+        "Supporting idea: Consumer & Producer — Consumer buys goods/services for satisfaction; Producer manufactures/sells for income and profit."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "एल्फ्रेड मार्शल के अनुसार अर्थशास्त्र जीवन के सामान्य व्यवसाय में मानव जाति का अध्ययन है, जबकि लायोनेल रॉबिन्स ने इसे 'दुर्लभ संसाधनों व वैकल्पिक प्रयोगों' का विज्ञान कहा।",
+        "केवल एक अकेली संख्या सांख्यिकी नहीं है; सांख्यिकी सदैव 'तथ्यों का समूह' होती है और तुलनात्मक होती है।",
+        "सांख्यिकी की सीमाएँ: यह गुणात्मक पहलुओं (ईमानदारी, सौंदर्य) का अध्ययन नहीं करती, केवल औसत पर सत्य होती है व इसका दुरुपयोग संभव है।",
+        "सरकारी बजट, मुद्रास्फीति (CPI/WPI), बेरोजगारी व GDP वृद्धि मापने में सांख्यिकी अपरिहार्य है।"
+      ],
+      "pointsEn": [
+        "Marshall defined economics as study of mankind in ordinary business of life; Robbins emphasised scarce means with alternative uses.",
+        "Single isolated figures are not statistics; statistics must be an aggregate of comparable facts.",
+        "Limitations: Ignores qualitative traits, holds true only on average, and can be misused without context.",
+        "Statistics underpins national budgets, CPI inflation tracking, poverty estimation and GDP growth."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "भारत में NSO, भारतीय रिज़र्व बैंक (RBI) और नीति आयोग सांख्यिकीय आँकड़ों से ब्याज दर व कल्याण योजनाएँ तय करते हैं।",
+        "अकाल, बाढ़ या फसल कीमत गिरावट के समय सांख्यिकीय आँकड़े राहत राशि तय करने में सहायता करते हैं।",
+        "माँग का नियम (कीमत बढ़ने पर माँग घटती है) सांख्यिकीय अवलोकनों से ही सिद्ध होता है।",
+        "सांख्यिकी अर्थशास्त्र को कोरी कल्पना के बजाय प्रमाण-आधारित विज्ञान बनाती है।",
+        "सारणी त्वरित बिंदु: उपभोग — आवश्यकता संतुष्टि हेतु वस्तु प्रयोग (घरेलू व्यय सर्वेक्षण व CPI मापन); उत्पादन — आगतों से उपयोगी वस्तु निर्माण (औद्योगिक उत्पादन सूचकांक (IIP)); वितरण — मजदूरी, ब्याज, लगान व लाभ विभाजन (आय असमानता व प्रति व्यक्ति आय); नीति निर्माण — सरकारी कर व कल्याण बजट (राजकोषीय घाटा व गरीबी रेखा आँकड़े)।"
+      ],
+      "pointsEn": [
+        "NSO, RBI and NITI Aayog rely on statistical indicators to set repo rates and social schemes.",
+        "During floods or crop price crashes, quantitative estimates determine fair compensation.",
+        "Economic laws like the Law of Demand are empirically validated via market statistics.",
+        "Statistics turns abstract economic reasoning into measurable, policy-ready evidence.",
+        "Quick table highlight: Consumption — Using goods to satisfy wants (Household consumer spending & CPI baskets); Production — Converting inputs into outputs (Index of Industrial Production (IIP)); Distribution — Sharing wages, rent, interest, profit (Income inequality & per capita income); Policy Making — Government budget & subsidies (Fiscal deficit & employment rates)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "दुर्लभता (Scarcity) — उपलब्ध संसाधनों की तुलना में मानवीय आवश्यकताओं का अधिक होना — सभी आर्थिक समस्याओं की जड़।",
+        "उपभोक्ता व उत्पादक — उपभोक्ता वह जो संतुष्टि हेतु वस्तु खरीदे; उत्पादक वह जो लाभ हेतु वस्तु/सेवा निर्मित करे।",
+        "आर्थिक क्रियाएँ — उपभोग (उपयोगिता प्राप्त करना), उत्पादन (वस्तु-सेवा सृजन), वितरण (मजदूरी, किराया, ब्याज, लाभ का बँटवारा)।",
+        "मात्रात्मक व गुणात्मक आँकड़े — मात्रात्मक आँकड़े संख्याओं (आय, मूल्य, आयु) में मापे जाते हैं; गुणात्मक गुण (लिंग, ईमानदारी, साक्षरता) बताते हैं।",
+        "सांख्यिकी (एकवचन व बहुवचन) — बहुवचन में व्यवस्थित संख्यात्मक तथ्य; एकवचन में आँकड़ों के संग्रह, प्रस्तुति, विश्लेषण व निर्वचन की विधियाँ।",
+        "सांख्यिकी के कार्य — जटिल तथ्यों को सरल बनाना, तुलना योग्य बनाना, आर्थिक नीति निर्माण, पूर्वानुमान व सिद्धांतों का परीक्षण।"
+      ],
+      "pointsEn": [
+        "Scarcity — Limitation of supply relative to unlimited human wants — root of every economic problem.",
+        "Consumer & Producer — Consumer buys goods/services for satisfaction; Producer manufactures/sells for income and profit.",
+        "Three Economic Activities — Consumption (satisfying wants), Production (creating goods/services), Distribution (factor income sharing).",
+        "Quantitative vs Qualitative — Quantitative data express numerical magnitudes (price, weight); Qualitative describe attributes (gender, skill).",
+        "Statistics (Singular & Plural) — Plural: systematic numerical facts; Singular: scientific methods to collect, present, analyse and interpret data.",
+        "Functions of Statistics — Simplifies data, enables comparison, supports policy formulation, aids forecasting & verifies theories."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "अभ्यास: 'सांख्यिकी आर्थिक समस्याओं को हल करने में कैसे सहायक है?' — 5 बिंदु लिखें।",
+        "तुलना: एकवचन बनाम बहुवचन रूप में सांख्यिकी की परिभाषा व अंतर स्पष्ट करें।",
+        "प्रोजेक्ट: समाचार पत्र से भारत की GDP व मुद्रास्फीति के 3 सांख्यिकीय आँकड़े काटकर विश्लेषण लिखें।",
+        "परीक्षा टिप: सांख्यिकी की 3 प्रमुख सीमाएँ (दुरुपयोग, गुणात्मक उपेक्षा, औसत सत्यता) अवश्य याद रखें।"
+      ],
+      "pointsEn": [
+        "Exercise: Write 5 concrete ways statistics solves economic problems.",
+        "Contrast: Statistics in Singular sense (methods) vs Plural sense (numerical aggregates).",
+        "Project: Clip 3 recent GDP or inflation figures from newspapers and explain their policy meaning.",
+        "Exam tip: Remember 3 limitations — ignores qualitative facts, true only on average, prone to misuse."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "आर्थिक क्रियाएँ व सांख्यिकी भूमिका सारणी",
+      "titleEn": "Economic Activities & Role of Statistics",
+      "headersHi": [
+        "प्रमुख अवधारणा",
+        "अर्थ",
+        "सांख्यिकी का उपयोग"
+      ],
+      "headersEn": [
+        "Concept",
+        "Meaning",
+        "Statistical Role"
+      ],
+      "rowsHi": [
+        [
+          "उपभोग",
+          "आवश्यकता संतुष्टि हेतु वस्तु प्रयोग",
+          "घरेलू व्यय सर्वेक्षण व CPI मापन"
+        ],
+        [
+          "उत्पादन",
+          "आगतों से उपयोगी वस्तु निर्माण",
+          "औद्योगिक उत्पादन सूचकांक (IIP)"
+        ],
+        [
+          "वितरण",
+          "मजदूरी, ब्याज, लगान व लाभ विभाजन",
+          "आय असमानता व प्रति व्यक्ति आय"
+        ],
+        [
+          "नीति निर्माण",
+          "सरकारी कर व कल्याण बजट",
+          "राजकोषीय घाटा व गरीबी रेखा आँकड़े"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Consumption",
+          "Using goods to satisfy wants",
+          "Household consumer spending & CPI baskets"
+        ],
+        [
+          "Production",
+          "Converting inputs into outputs",
+          "Index of Industrial Production (IIP)"
+        ],
+        [
+          "Distribution",
+          "Sharing wages, rent, interest, profit",
+          "Income inequality & per capita income"
+        ],
+        [
+          "Policy Making",
+          "Government budget & subsidies",
+          "Fiscal deficit & employment rates"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'अर्थशास्त्र में सांख्यिकी — परिचय' अध्याय के संदर्भ में 'दुर्लभता (Scarcity)' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Scarcity' in the context of 'Statistics for Economics — Introduction'.",
+      "answerHi": "दुर्लभता (Scarcity): उपलब्ध संसाधनों की तुलना में मानवीय आवश्यकताओं का अधिक होना — सभी आर्थिक समस्याओं की जड़।",
+      "answerEn": "Scarcity: Limitation of supply relative to unlimited human wants — root of every economic problem."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'उपभोक्ता व उत्पादक' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Consumer & Producer'?",
+      "answerHi": "उपभोक्ता व उत्पादक: उपभोक्ता वह जो संतुष्टि हेतु वस्तु खरीदे; उत्पादक वह जो लाभ हेतु वस्तु/सेवा निर्मित करे।",
+      "answerEn": "Consumer & Producer: Consumer buys goods/services for satisfaction; Producer manufactures/sells for income and profit."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'अर्थशास्त्र में सांख्यिकी — परिचय' में 'आर्थिक क्रियाएँ' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Three Economic Activities' in 'Statistics for Economics — Introduction' in one sentence.",
+      "answerHi": "आर्थिक क्रियाएँ का अर्थ उपभोग (उपयोगिता प्राप्त करना), उत्पादन (वस्तु-सेवा सृजन), वितरण (मजदूरी, किराया, ब्याज, लाभ का बँटवारा) है।",
+      "answerEn": "Three Economic Activities refers to Consumption (satisfying wants), Production (creating goods/services), Distribution (factor income sharing)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'मात्रात्मक व गुणात्मक आँकड़े' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Quantitative vs Qualitative' used?",
+      "answerHi": "मात्रात्मक व गुणात्मक आँकड़े: मात्रात्मक आँकड़े संख्याओं (आय, मूल्य, आयु) में मापे जाते हैं; गुणात्मक गुण (लिंग, ईमानदारी, साक्षरता) बताते हैं।",
+      "answerEn": "Quantitative vs Qualitative: Quantitative data express numerical magnitudes (price, weight); Qualitative describe attributes (gender, skill)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'अर्थशास्त्र में सांख्यिकी — परिचय' में 'दुर्लभता (Scarcity)' और 'उपभोक्ता व उत्पादक' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Scarcity' and 'Consumer & Producer' in 'Statistics for Economics — Introduction'.",
+      "answerHi": "(1) दुर्लभता (Scarcity): उपलब्ध संसाधनों की तुलना में मानवीय आवश्यकताओं का अधिक होना — सभी आर्थिक समस्याओं की जड़। (2) उपभोक्ता व उत्पादक: उपभोक्ता वह जो संतुष्टि हेतु वस्तु खरीदे; उत्पादक वह जो लाभ हेतु वस्तु/सेवा निर्मित करे। (3) एल्फ्रेड मार्शल के अनुसार अर्थशास्त्र जीवन के सामान्य व्यवसाय में मानव जाति का अध्ययन है, जबकि लायोनेल रॉबिन्स ने इसे 'दुर्लभ संसाधनों व वैकल्पिक प्रयोगों' का विज्ञान कहा।",
+      "answerEn": "(1) Scarcity: Limitation of supply relative to unlimited human wants — root of every economic problem. (2) Consumer & Producer: Consumer buys goods/services for satisfaction; Producer manufactures/sells for income and profit. (3) Marshall defined economics as study of mankind in ordinary business of life; Robbins emphasised scarce means with alternative uses."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'आर्थिक क्रियाएँ' तथा 'सांख्यिकी (एकवचन व बहुवचन)' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Three Economic Activities' and 'Statistics (Singular & Plural)'.",
+      "answerHi": "(1) आर्थिक क्रियाएँ: उपभोग (उपयोगिता प्राप्त करना), उत्पादन (वस्तु-सेवा सृजन), वितरण (मजदूरी, किराया, ब्याज, लाभ का बँटवारा)। (2) सांख्यिकी (एकवचन व बहुवचन): बहुवचन में व्यवस्थित संख्यात्मक तथ्य; एकवचन में आँकड़ों के संग्रह, प्रस्तुति, विश्लेषण व निर्वचन की विधियाँ। (3) व्यावहारिक पक्ष: भारत में NSO, भारतीय रिज़र्व बैंक (RBI) और नीति आयोग सांख्यिकीय आँकड़ों से ब्याज दर व कल्याण योजनाएँ तय करते हैं।",
+      "answerEn": "(1) Three Economic Activities: Consumption (satisfying wants), Production (creating goods/services), Distribution (factor income sharing). (2) Statistics (Singular & Plural): Plural: systematic numerical facts; Singular: scientific methods to collect, present, analyse and interpret data. (3) Practical relevance: NSO, RBI and NITI Aayog rely on statistical indicators to set repo rates and social schemes."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'अर्थशास्त्र में सांख्यिकी — परिचय' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Statistics for Economics — Introduction' in three points.",
+      "answerHi": "(1) भारत में NSO, भारतीय रिज़र्व बैंक (RBI) और नीति आयोग सांख्यिकीय आँकड़ों से ब्याज दर व कल्याण योजनाएँ तय करते हैं। (2) अकाल, बाढ़ या फसल कीमत गिरावट के समय सांख्यिकीय आँकड़े राहत राशि तय करने में सहायता करते हैं। (3) माँग का नियम (कीमत बढ़ने पर माँग घटती है) सांख्यिकीय अवलोकनों से ही सिद्ध होता है।",
+      "answerEn": "(1) NSO, RBI and NITI Aayog rely on statistical indicators to set repo rates and social schemes. (2) During floods or crop price crashes, quantitative estimates determine fair compensation. (3) Economic laws like the Law of Demand are empirically validated via market statistics."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'अर्थशास्त्र में सांख्यिकी — परिचय' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Statistics for Economics — Introduction'.",
+      "answerHi": "(1) अभ्यास: 'सांख्यिकी आर्थिक समस्याओं को हल करने में कैसे सहायक है?' — 5 बिंदु लिखें। (2) तुलना: एकवचन बनाम बहुवचन रूप में सांख्यिकी की परिभाषा व अंतर स्पष्ट करें। (3) प्रोजेक्ट: समाचार पत्र से भारत की GDP व मुद्रास्फीति के 3 सांख्यिकीय आँकड़े काटकर विश्लेषण लिखें।",
+      "answerEn": "(1) Exercise: Write 5 concrete ways statistics solves economic problems. (2) Contrast: Statistics in Singular sense (methods) vs Plural sense (numerical aggregates). (3) Project: Clip 3 recent GDP or inflation figures from newspapers and explain their policy meaning."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'अर्थशास्त्र में सांख्यिकी — परिचय' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Statistics for Economics — Introduction'.",
+      "answerHi": "अर्थशास्त्र सीमित संसाधनों के बीच असीमित आवश्यकताओं की पूर्ति का अध्ययन है। उपभोग, उत्पादन और वितरण तीन प्रमुख आर्थिक क्रियाएँ हैं, तथा सांख्यिकी संख्यात्मक तथ्यों द्वारा नीति-निर्माण का आधार बनती है। मुख्य घटक: (1) एल्फ्रेड मार्शल के अनुसार अर्थशास्त्र जीवन के सामान्य व्यवसाय में मानव जाति का अध्ययन है, जबकि लायोनेल रॉबिन्स ने इसे 'दुर्लभ संसाधनों व वैकल्पिक प्रयोगों' का विज्ञान कहा। (2) केवल एक अकेली संख्या सांख्यिकी नहीं है; सांख्यिकी सदैव 'तथ्यों का समूह' होती है और तुलनात्मक होती है। (3) सांख्यिकी की सीमाएँ: यह गुणात्मक पहलुओं (ईमानदारी, सौंदर्य) का अध्ययन नहीं करती, केवल औसत पर सत्य होती है व इसका दुरुपयोग संभव है। (4) सरकारी बजट, मुद्रास्फीति (CPI/WPI), बेरोजगारी व GDP वृद्धि मापने में सांख्यिकी अपरिहार्य है। तुलनात्मक सारणी के अनुसार: उपभोग — आवश्यकता संतुष्टि हेतु वस्तु प्रयोग (घरेलू व्यय सर्वेक्षण व CPI मापन); उत्पादन — आगतों से उपयोगी वस्तु निर्माण (औद्योगिक उत्पादन सूचकांक (IIP)); वितरण — मजदूरी, ब्याज, लगान व लाभ विभाजन (आय असमानता व प्रति व्यक्ति आय); नीति निर्माण — सरकारी कर व कल्याण बजट (राजकोषीय घाटा व गरीबी रेखा आँकड़े)।",
+      "answerEn": "Economics studies how individuals and societies allocate scarce resources across unlimited wants. Consumption, production and distribution form core economic activities guided by statistical analysis. Core components: (1) Marshall defined economics as study of mankind in ordinary business of life; Robbins emphasised scarce means with alternative uses. (2) Single isolated figures are not statistics; statistics must be an aggregate of comparable facts. (3) Limitations: Ignores qualitative traits, holds true only on average, and can be misused without context. (4) Statistics underpins national budgets, CPI inflation tracking, poverty estimation and GDP growth. Key comparison: Consumption — Using goods to satisfy wants (Household consumer spending & CPI baskets); Production — Converting inputs into outputs (Index of Industrial Production (IIP)); Distribution — Sharing wages, rent, interest, profit (Income inequality & per capita income); Policy Making — Government budget & subsidies (Fiscal deficit & employment rates)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'अर्थशास्त्र में सांख्यिकी — परिचय' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Statistics for Economics — Introduction' with examples.",
+      "answerHi": "तुलनात्मक विवरण (आर्थिक क्रियाएँ व सांख्यिकी भूमिका सारणी): उपभोग — आवश्यकता संतुष्टि हेतु वस्तु प्रयोग (घरेलू व्यय सर्वेक्षण व CPI मापन); उत्पादन — आगतों से उपयोगी वस्तु निर्माण (औद्योगिक उत्पादन सूचकांक (IIP)); वितरण — मजदूरी, ब्याज, लगान व लाभ विभाजन (आय असमानता व प्रति व्यक्ति आय); नीति निर्माण — सरकारी कर व कल्याण बजट (राजकोषीय घाटा व गरीबी रेखा आँकड़े)। इसके अतिरिक्त मात्रात्मक व गुणात्मक आँकड़े (मात्रात्मक आँकड़े संख्याओं (आय, मूल्य, आयु) में मापे जाते हैं; गुणात्मक गुण (लिंग, ईमानदारी, साक्षरता) बताते हैं) तथा सांख्यिकी के कार्य (जटिल तथ्यों को सरल बनाना, तुलना योग्य बनाना, आर्थिक नीति निर्माण, पूर्वानुमान व सिद्धांतों का परीक्षण) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Economic Activities & Role of Statistics): Consumption — Using goods to satisfy wants (Household consumer spending & CPI baskets); Production — Converting inputs into outputs (Index of Industrial Production (IIP)); Distribution — Sharing wages, rent, interest, profit (Income inequality & per capita income); Policy Making — Government budget & subsidies (Fiscal deficit & employment rates). Furthermore, Quantitative vs Qualitative (Quantitative data express numerical magnitudes (price, weight); Qualitative describe attributes (gender, skill)) and Functions of Statistics (Simplifies data, enables comparison, supports policy formulation, aids forecasting & verifies theories) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'अर्थशास्त्र में सांख्यिकी — परिचय' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Statistics for Economics — Introduction' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) भारत में NSO, भारतीय रिज़र्व बैंक (RBI) और नीति आयोग सांख्यिकीय आँकड़ों से ब्याज दर व कल्याण योजनाएँ तय करते हैं। (2) अकाल, बाढ़ या फसल कीमत गिरावट के समय सांख्यिकीय आँकड़े राहत राशि तय करने में सहायता करते हैं। (3) माँग का नियम (कीमत बढ़ने पर माँग घटती है) सांख्यिकीय अवलोकनों से ही सिद्ध होता है। (4) सांख्यिकी (एकवचन व बहुवचन): बहुवचन में व्यवस्थित संख्यात्मक तथ्य; एकवचन में आँकड़ों के संग्रह, प्रस्तुति, विश्लेषण व निर्वचन की विधियाँ। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) NSO, RBI and NITI Aayog rely on statistical indicators to set repo rates and social schemes. (2) During floods or crop price crashes, quantitative estimates determine fair compensation. (3) Economic laws like the Law of Demand are empirically validated via market statistics. (4) Statistics (Singular & Plural): Plural: systematic numerical facts; Singular: scientific methods to collect, present, analyse and interpret data. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'अर्थशास्त्र में सांख्यिकी — परिचय' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Statistics for Economics — Introduction'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) अभ्यास: 'सांख्यिकी आर्थिक समस्याओं को हल करने में कैसे सहायक है?' — 5 बिंदु लिखें। (2) तुलना: एकवचन बनाम बहुवचन रूप में सांख्यिकी की परिभाषा व अंतर स्पष्ट करें। (3) प्रोजेक्ट: समाचार पत्र से भारत की GDP व मुद्रास्फीति के 3 सांख्यिकीय आँकड़े काटकर विश्लेषण लिखें। (4) परीक्षा टिप: सांख्यिकी की 3 प्रमुख सीमाएँ (दुरुपयोग, गुणात्मक उपेक्षा, औसत सत्यता) अवश्य याद रखें। मौखिकी हेतु सभी मुख्य शब्द (दुर्लभता (Scarcity), उपभोक्ता व उत्पादक, आर्थिक क्रियाएँ) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Exercise: Write 5 concrete ways statistics solves economic problems. (2) Contrast: Statistics in Singular sense (methods) vs Plural sense (numerical aggregates). (3) Project: Clip 3 recent GDP or inflation figures from newspapers and explain their policy meaning. (4) Exam tip: Remember 3 limitations — ignores qualitative facts, true only on average, prone to misuse. Keep core terms (Scarcity, Consumer & Producer, Three Economic Activities) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'अर्थशास्त्र में सांख्यिकी — परिचय' के अंतर्गत किसका अर्थ \"उपलब्ध संसाधनों की तुलना में मानवीय आवश्यकताओं का अधिक होना — सभी आर्थिक समस्याओं की जड़\" है?",
+      "questionEn": "Under 'Statistics for Economics — Introduction', which concept means \"Limitation of supply relative to unlimited human wants — root of every economic problem\"?",
+      "optionsHi": [
+        "उपभोक्ता व उत्पादक",
+        "दुर्लभता (Scarcity)",
+        "आर्थिक क्रियाएँ",
+        "मात्रात्मक व गुणात्मक आँकड़े"
+      ],
+      "optionsEn": [
+        "Consumer & Producer",
+        "Scarcity",
+        "Three Economic Activities",
+        "Quantitative vs Qualitative"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "दुर्लभता (Scarcity): उपलब्ध संसाधनों की तुलना में मानवीय आवश्यकताओं का अधिक होना — सभी आर्थिक समस्याओं की जड़।",
+      "explanationEn": "Scarcity: Limitation of supply relative to unlimited human wants — root of every economic problem."
+    },
+    {
+      "id": 2,
+      "questionHi": "'अर्थशास्त्र में सांख्यिकी — परिचय' के अंतर्गत किसका अर्थ \"उपभोक्ता वह जो संतुष्टि हेतु वस्तु खरीदे; उत्पादक वह जो लाभ हेतु वस्तु/सेवा निर्मित करे\" है?",
+      "questionEn": "Under 'Statistics for Economics — Introduction', which concept means \"Consumer buys goods/services for satisfaction; Producer manufactures/sells for income and profit\"?",
+      "optionsHi": [
+        "आर्थिक क्रियाएँ",
+        "मात्रात्मक व गुणात्मक आँकड़े",
+        "उपभोक्ता व उत्पादक",
+        "सांख्यिकी (एकवचन व बहुवचन)"
+      ],
+      "optionsEn": [
+        "Three Economic Activities",
+        "Quantitative vs Qualitative",
+        "Consumer & Producer",
+        "Statistics (Singular & Plural)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "उपभोक्ता व उत्पादक: उपभोक्ता वह जो संतुष्टि हेतु वस्तु खरीदे; उत्पादक वह जो लाभ हेतु वस्तु/सेवा निर्मित करे।",
+      "explanationEn": "Consumer & Producer: Consumer buys goods/services for satisfaction; Producer manufactures/sells for income and profit."
+    },
+    {
+      "id": 3,
+      "questionHi": "'अर्थशास्त्र में सांख्यिकी — परिचय' के अंतर्गत किसका अर्थ \"उपभोग (उपयोगिता प्राप्त करना), उत्पादन (वस्तु-सेवा सृजन), वितरण (मजदूरी, किराया, ब्याज, लाभ का बँटवारा)\" है?",
+      "questionEn": "Under 'Statistics for Economics — Introduction', which concept means \"Consumption (satisfying wants), Production (creating goods/services), Distribution (factor income sharing)\"?",
+      "optionsHi": [
+        "मात्रात्मक व गुणात्मक आँकड़े",
+        "सांख्यिकी (एकवचन व बहुवचन)",
+        "सांख्यिकी के कार्य",
+        "आर्थिक क्रियाएँ"
+      ],
+      "optionsEn": [
+        "Quantitative vs Qualitative",
+        "Statistics (Singular & Plural)",
+        "Functions of Statistics",
+        "Three Economic Activities"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "आर्थिक क्रियाएँ: उपभोग (उपयोगिता प्राप्त करना), उत्पादन (वस्तु-सेवा सृजन), वितरण (मजदूरी, किराया, ब्याज, लाभ का बँटवारा)।",
+      "explanationEn": "Three Economic Activities: Consumption (satisfying wants), Production (creating goods/services), Distribution (factor income sharing)."
+    },
+    {
+      "id": 4,
+      "questionHi": "'अर्थशास्त्र में सांख्यिकी — परिचय' के अंतर्गत किसका अर्थ \"मात्रात्मक आँकड़े संख्याओं (आय, मूल्य, आयु) में मापे जाते हैं; गुणात्मक गुण (लिंग, ईमानदारी, साक्षरता) बताते हैं\" है?",
+      "questionEn": "Under 'Statistics for Economics — Introduction', which concept means \"Quantitative data express numerical magnitudes (price, weight); Qualitative describe attributes (gender, skill)\"?",
+      "optionsHi": [
+        "मात्रात्मक व गुणात्मक आँकड़े",
+        "सांख्यिकी (एकवचन व बहुवचन)",
+        "सांख्यिकी के कार्य",
+        "दुर्लभता (Scarcity)"
+      ],
+      "optionsEn": [
+        "Quantitative vs Qualitative",
+        "Statistics (Singular & Plural)",
+        "Functions of Statistics",
+        "Scarcity"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "मात्रात्मक व गुणात्मक आँकड़े: मात्रात्मक आँकड़े संख्याओं (आय, मूल्य, आयु) में मापे जाते हैं; गुणात्मक गुण (लिंग, ईमानदारी, साक्षरता) बताते हैं।",
+      "explanationEn": "Quantitative vs Qualitative: Quantitative data express numerical magnitudes (price, weight); Qualitative describe attributes (gender, skill)."
+    },
+    {
+      "id": 5,
+      "questionHi": "'अर्थशास्त्र में सांख्यिकी — परिचय' के अंतर्गत किसका अर्थ \"बहुवचन में व्यवस्थित संख्यात्मक तथ्य; एकवचन में आँकड़ों के संग्रह, प्रस्तुति, विश्लेषण व निर्वचन की विधियाँ\" है?",
+      "questionEn": "Under 'Statistics for Economics — Introduction', which concept means \"Plural: systematic numerical facts; Singular: scientific methods to collect, present, analyse and interpret data\"?",
+      "optionsHi": [
+        "सांख्यिकी के कार्य",
+        "सांख्यिकी (एकवचन व बहुवचन)",
+        "दुर्लभता (Scarcity)",
+        "उपभोक्ता व उत्पादक"
+      ],
+      "optionsEn": [
+        "Functions of Statistics",
+        "Statistics (Singular & Plural)",
+        "Scarcity",
+        "Consumer & Producer"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सांख्यिकी (एकवचन व बहुवचन): बहुवचन में व्यवस्थित संख्यात्मक तथ्य; एकवचन में आँकड़ों के संग्रह, प्रस्तुति, विश्लेषण व निर्वचन की विधियाँ।",
+      "explanationEn": "Statistics (Singular & Plural): Plural: systematic numerical facts; Singular: scientific methods to collect, present, analyse and interpret data."
+    },
+    {
+      "id": 6,
+      "questionHi": "'अर्थशास्त्र में सांख्यिकी — परिचय' के अंतर्गत किसका अर्थ \"जटिल तथ्यों को सरल बनाना, तुलना योग्य बनाना, आर्थिक नीति निर्माण, पूर्वानुमान व सिद्धांतों का परीक्षण\" है?",
+      "questionEn": "Under 'Statistics for Economics — Introduction', which concept means \"Simplifies data, enables comparison, supports policy formulation, aids forecasting & verifies theories\"?",
+      "optionsHi": [
+        "दुर्लभता (Scarcity)",
+        "उपभोक्ता व उत्पादक",
+        "सांख्यिकी के कार्य",
+        "आर्थिक क्रियाएँ"
+      ],
+      "optionsEn": [
+        "Scarcity",
+        "Consumer & Producer",
+        "Functions of Statistics",
+        "Three Economic Activities"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सांख्यिकी के कार्य: जटिल तथ्यों को सरल बनाना, तुलना योग्य बनाना, आर्थिक नीति निर्माण, पूर्वानुमान व सिद्धांतों का परीक्षण।",
+      "explanationEn": "Functions of Statistics: Simplifies data, enables comparison, supports policy formulation, aids forecasting & verifies theories."
+    },
+    {
+      "id": 7,
+      "questionHi": "'दुर्लभता (Scarcity)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Scarcity'?",
+      "optionsHi": [
+        "उपभोक्ता वह जो संतुष्टि हेतु वस्तु खरीदे; उत्पादक वह जो लाभ हेतु वस्तु/सेवा निर्मित करे",
+        "उपभोग (उपयोगिता प्राप्त करना), उत्पादन (वस्तु-सेवा सृजन), वितरण (मजदूरी, किराया, ब्याज, लाभ का बँटवारा)",
+        "मात्रात्मक आँकड़े संख्याओं (आय, मूल्य, आयु) में मापे जाते हैं; गुणात्मक गुण (लिंग, ईमानदारी, साक्षरता) बताते हैं",
+        "उपलब्ध संसाधनों की तुलना में मानवीय आवश्यकताओं का अधिक होना — सभी आर्थिक समस्याओं की जड़"
+      ],
+      "optionsEn": [
+        "Consumer buys goods/services for satisfaction; Producer manufactures/sells for income and profit",
+        "Consumption (satisfying wants), Production (creating goods/services), Distribution (factor income sharing)",
+        "Quantitative data express numerical magnitudes (price, weight); Qualitative describe attributes (gender, skill)",
+        "Limitation of supply relative to unlimited human wants — root of every economic problem"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: दुर्लभता (Scarcity) का तात्पर्य उपलब्ध संसाधनों की तुलना में मानवीय आवश्यकताओं का अधिक होना — सभी आर्थिक समस्याओं की जड़ है।",
+      "explanationEn": "Correct: Scarcity means Limitation of supply relative to unlimited human wants — root of every economic problem."
+    },
+    {
+      "id": 8,
+      "questionHi": "'उपभोक्ता व उत्पादक' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Consumer & Producer'?",
+      "optionsHi": [
+        "उपभोक्ता वह जो संतुष्टि हेतु वस्तु खरीदे; उत्पादक वह जो लाभ हेतु वस्तु/सेवा निर्मित करे",
+        "उपभोग (उपयोगिता प्राप्त करना), उत्पादन (वस्तु-सेवा सृजन), वितरण (मजदूरी, किराया, ब्याज, लाभ का बँटवारा)",
+        "मात्रात्मक आँकड़े संख्याओं (आय, मूल्य, आयु) में मापे जाते हैं; गुणात्मक गुण (लिंग, ईमानदारी, साक्षरता) बताते हैं",
+        "बहुवचन में व्यवस्थित संख्यात्मक तथ्य; एकवचन में आँकड़ों के संग्रह, प्रस्तुति, विश्लेषण व निर्वचन की विधियाँ"
+      ],
+      "optionsEn": [
+        "Consumer buys goods/services for satisfaction; Producer manufactures/sells for income and profit",
+        "Consumption (satisfying wants), Production (creating goods/services), Distribution (factor income sharing)",
+        "Quantitative data express numerical magnitudes (price, weight); Qualitative describe attributes (gender, skill)",
+        "Plural: systematic numerical facts; Singular: scientific methods to collect, present, analyse and interpret data"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: उपभोक्ता व उत्पादक का तात्पर्य उपभोक्ता वह जो संतुष्टि हेतु वस्तु खरीदे; उत्पादक वह जो लाभ हेतु वस्तु/सेवा निर्मित करे है।",
+      "explanationEn": "Correct: Consumer & Producer means Consumer buys goods/services for satisfaction; Producer manufactures/sells for income and profit."
+    },
+    {
+      "id": 9,
+      "questionHi": "'आर्थिक क्रियाएँ' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Three Economic Activities'?",
+      "optionsHi": [
+        "मात्रात्मक आँकड़े संख्याओं (आय, मूल्य, आयु) में मापे जाते हैं; गुणात्मक गुण (लिंग, ईमानदारी, साक्षरता) बताते हैं",
+        "उपभोग (उपयोगिता प्राप्त करना), उत्पादन (वस्तु-सेवा सृजन), वितरण (मजदूरी, किराया, ब्याज, लाभ का बँटवारा)",
+        "बहुवचन में व्यवस्थित संख्यात्मक तथ्य; एकवचन में आँकड़ों के संग्रह, प्रस्तुति, विश्लेषण व निर्वचन की विधियाँ",
+        "जटिल तथ्यों को सरल बनाना, तुलना योग्य बनाना, आर्थिक नीति निर्माण, पूर्वानुमान व सिद्धांतों का परीक्षण"
+      ],
+      "optionsEn": [
+        "Quantitative data express numerical magnitudes (price, weight); Qualitative describe attributes (gender, skill)",
+        "Consumption (satisfying wants), Production (creating goods/services), Distribution (factor income sharing)",
+        "Plural: systematic numerical facts; Singular: scientific methods to collect, present, analyse and interpret data",
+        "Simplifies data, enables comparison, supports policy formulation, aids forecasting & verifies theories"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: आर्थिक क्रियाएँ का तात्पर्य उपभोग (उपयोगिता प्राप्त करना), उत्पादन (वस्तु-सेवा सृजन), वितरण (मजदूरी, किराया, ब्याज, लाभ का बँटवारा) है।",
+      "explanationEn": "Correct: Three Economic Activities means Consumption (satisfying wants), Production (creating goods/services), Distribution (factor income sharing)."
+    },
+    {
+      "id": 10,
+      "questionHi": "'मात्रात्मक व गुणात्मक आँकड़े' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Quantitative vs Qualitative'?",
+      "optionsHi": [
+        "बहुवचन में व्यवस्थित संख्यात्मक तथ्य; एकवचन में आँकड़ों के संग्रह, प्रस्तुति, विश्लेषण व निर्वचन की विधियाँ",
+        "जटिल तथ्यों को सरल बनाना, तुलना योग्य बनाना, आर्थिक नीति निर्माण, पूर्वानुमान व सिद्धांतों का परीक्षण",
+        "मात्रात्मक आँकड़े संख्याओं (आय, मूल्य, आयु) में मापे जाते हैं; गुणात्मक गुण (लिंग, ईमानदारी, साक्षरता) बताते हैं",
+        "उपलब्ध संसाधनों की तुलना में मानवीय आवश्यकताओं का अधिक होना — सभी आर्थिक समस्याओं की जड़"
+      ],
+      "optionsEn": [
+        "Plural: systematic numerical facts; Singular: scientific methods to collect, present, analyse and interpret data",
+        "Simplifies data, enables comparison, supports policy formulation, aids forecasting & verifies theories",
+        "Quantitative data express numerical magnitudes (price, weight); Qualitative describe attributes (gender, skill)",
+        "Limitation of supply relative to unlimited human wants — root of every economic problem"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: मात्रात्मक व गुणात्मक आँकड़े का तात्पर्य मात्रात्मक आँकड़े संख्याओं (आय, मूल्य, आयु) में मापे जाते हैं; गुणात्मक गुण (लिंग, ईमानदारी, साक्षरता) बताते हैं है।",
+      "explanationEn": "Correct: Quantitative vs Qualitative means Quantitative data express numerical magnitudes (price, weight); Qualitative describe attributes (gender, skill)."
+    },
+    {
+      "id": 11,
+      "questionHi": "'सांख्यिकी (एकवचन व बहुवचन)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Statistics (Singular & Plural)'?",
+      "optionsHi": [
+        "जटिल तथ्यों को सरल बनाना, तुलना योग्य बनाना, आर्थिक नीति निर्माण, पूर्वानुमान व सिद्धांतों का परीक्षण",
+        "उपलब्ध संसाधनों की तुलना में मानवीय आवश्यकताओं का अधिक होना — सभी आर्थिक समस्याओं की जड़",
+        "उपभोक्ता वह जो संतुष्टि हेतु वस्तु खरीदे; उत्पादक वह जो लाभ हेतु वस्तु/सेवा निर्मित करे",
+        "बहुवचन में व्यवस्थित संख्यात्मक तथ्य; एकवचन में आँकड़ों के संग्रह, प्रस्तुति, विश्लेषण व निर्वचन की विधियाँ"
+      ],
+      "optionsEn": [
+        "Simplifies data, enables comparison, supports policy formulation, aids forecasting & verifies theories",
+        "Limitation of supply relative to unlimited human wants — root of every economic problem",
+        "Consumer buys goods/services for satisfaction; Producer manufactures/sells for income and profit",
+        "Plural: systematic numerical facts; Singular: scientific methods to collect, present, analyse and interpret data"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: सांख्यिकी (एकवचन व बहुवचन) का तात्पर्य बहुवचन में व्यवस्थित संख्यात्मक तथ्य; एकवचन में आँकड़ों के संग्रह, प्रस्तुति, विश्लेषण व निर्वचन की विधियाँ है।",
+      "explanationEn": "Correct: Statistics (Singular & Plural) means Plural: systematic numerical facts; Singular: scientific methods to collect, present, analyse and interpret data."
+    },
+    {
+      "id": 12,
+      "questionHi": "'अर्थशास्त्र में सांख्यिकी — परिचय' की मुख्य सारणी के अनुसार \"आवश्यकता संतुष्टि हेतु वस्तु प्रयोग — घरेलू व्यय सर्वेक्षण व CPI मापन\" किससे जुड़ा है?",
+      "questionEn": "According to 'Statistics for Economics — Introduction' summary, which matches \"Using goods to satisfy wants — Household consumer spending & CPI baskets\"?",
+      "optionsHi": [
+        "उत्पादन",
+        "उपभोग",
+        "वितरण",
+        "नीति निर्माण"
+      ],
+      "optionsEn": [
+        "Production",
+        "Consumption",
+        "Distribution",
+        "Policy Making"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार उपभोग की विशेषता 'आवश्यकता संतुष्टि हेतु वस्तु प्रयोग' (घरेलू व्यय सर्वेक्षण व CPI मापन) है।",
+      "explanationEn": "From the table, Consumption corresponds to 'Using goods to satisfy wants' (Household consumer spending & CPI baskets)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'अर्थशास्त्र में सांख्यिकी — परिचय' की मुख्य सारणी के अनुसार \"आगतों से उपयोगी वस्तु निर्माण — औद्योगिक उत्पादन सूचकांक (IIP)\" किससे जुड़ा है?",
+      "questionEn": "According to 'Statistics for Economics — Introduction' summary, which matches \"Converting inputs into outputs — Index of Industrial Production (IIP)\"?",
+      "optionsHi": [
+        "वितरण",
+        "नीति निर्माण",
+        "उत्पादन",
+        "उपभोग"
+      ],
+      "optionsEn": [
+        "Distribution",
+        "Policy Making",
+        "Production",
+        "Consumption"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार उत्पादन की विशेषता 'आगतों से उपयोगी वस्तु निर्माण' (औद्योगिक उत्पादन सूचकांक (IIP)) है।",
+      "explanationEn": "From the table, Production corresponds to 'Converting inputs into outputs' (Index of Industrial Production (IIP))."
+    },
+    {
+      "id": 14,
+      "questionHi": "'अर्थशास्त्र में सांख्यिकी — परिचय' की मुख्य सारणी के अनुसार \"मजदूरी, ब्याज, लगान व लाभ विभाजन — आय असमानता व प्रति व्यक्ति आय\" किससे जुड़ा है?",
+      "questionEn": "According to 'Statistics for Economics — Introduction' summary, which matches \"Sharing wages, rent, interest, profit — Income inequality & per capita income\"?",
+      "optionsHi": [
+        "नीति निर्माण",
+        "उपभोग",
+        "उत्पादन",
+        "वितरण"
+      ],
+      "optionsEn": [
+        "Policy Making",
+        "Consumption",
+        "Production",
+        "Distribution"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार वितरण की विशेषता 'मजदूरी, ब्याज, लगान व लाभ विभाजन' (आय असमानता व प्रति व्यक्ति आय) है।",
+      "explanationEn": "From the table, Distribution corresponds to 'Sharing wages, rent, interest, profit' (Income inequality & per capita income)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'अर्थशास्त्र में सांख्यिकी — परिचय' की मुख्य सारणी के अनुसार \"सरकारी कर व कल्याण बजट — राजकोषीय घाटा व गरीबी रेखा आँकड़े\" किससे जुड़ा है?",
+      "questionEn": "According to 'Statistics for Economics — Introduction' summary, which matches \"Government budget & subsidies — Fiscal deficit & employment rates\"?",
+      "optionsHi": [
+        "नीति निर्माण",
+        "उपभोग",
+        "उत्पादन",
+        "वितरण"
+      ],
+      "optionsEn": [
+        "Policy Making",
+        "Consumption",
+        "Production",
+        "Distribution"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार नीति निर्माण की विशेषता 'सरकारी कर व कल्याण बजट' (राजकोषीय घाटा व गरीबी रेखा आँकड़े) है।",
+      "explanationEn": "From the table, Policy Making corresponds to 'Government budget & subsidies' (Fiscal deficit & employment rates)."
+    }
+  ]
+}

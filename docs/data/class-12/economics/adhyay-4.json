@@ -1,0 +1,596 @@
+{
+  "classNumber": 12,
+  "subjectKey": "economics",
+  "adhyayNumber": 4,
+  "labelHi": "अध्याय 4",
+  "labelEn": "Chapter 4",
+  "bookHi": "समष्टि अर्थशास्त्र — एक परिचय",
+  "bookEn": "Introductory Macroeconomics",
+  "sectionHi": "अध्याय 4",
+  "sectionEn": "Chapter 4",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "आय और रोजगार का निर्धारण",
+  "titleEn": "Determination of Income and Employment",
+  "subtitleHi": "समग्र माँग-पूर्ति (AD-AS), उपभोग-बचत फलन (MPC/MPS), निवेश गुणक व अधिमाँग/न्यूनमाँग",
+  "subtitleEn": "AD-AS equilibrium, Consumption/Saving functions, Investment Multiplier & Inflationary/Deflationary gaps",
+  "summaryHi": "कीन्स के अनुसार अल्पकाल में आय व रोजगार का संतुलन वहाँ होता है जहाँ समग्र माँग (AD = C + I) समग्र पूर्ति (AS = Y) के बराबर हो या नियोजित बचत (S) नियोजित निवेश (I) के बराबर हो।",
+  "summaryEn": "Under Keynesian macroeconomics, short-run equilibrium income and employment occur where Aggregate Demand (AD = C + I) equals Aggregate Supply (AS = Y), or ex-ante Saving equals Investment.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "समग्र माँग (AD) व पूर्ति (AS)",
+      "termEn": "AD & AS Components",
+      "meaningHi": "AD = C + I + G + (X - M) [दो क्षेत्रों में C + I]; AS = C + S = राष्ट्रीय आय Y (45° रेखा)",
+      "meaningEn": "AD = C + I (2-sector); AS = C + S = National Income Y shown as a 45° reference ray"
+    },
+    {
+      "termHi": "उपभोग प्रवृत्ति (APC व MPC)",
+      "termEn": "Consumption Propensity (APC, MPC)",
+      "meaningHi": "APC = C / Y (कुल उपभोग/आय); MPC = ΔC / ΔY (0 < MPC < 1; उपभोग फलन C = C̄ + bY का ढाल)",
+      "meaningEn": "APC = C/Y; MPC = ΔC/ΔY (slope of C = C̄ + bY, strictly between 0 and 1)"
+    },
+    {
+      "termHi": "बचत प्रवृत्ति (APS व MPS)",
+      "termEn": "Saving Propensity (APS, MPS)",
+      "meaningHi": "APS = S / Y; MPS = ΔS / ΔY; सर्वसमिकाएँ: APC + APS = 1 तथा MPC + MPS = 1",
+      "meaningEn": "APS = S/Y; MPS = ΔS/ΔY; Identities: APC + APS = 1 and MPC + MPS = 1"
+    },
+    {
+      "termHi": "निवेश गुणक (K)",
+      "termEn": "Investment Multiplier (K)",
+      "meaningHi": "सूत्र: K = ΔY / ΔI = 1 / (1 - MPC) = 1 / MPS — MPC जितना अधिक, गुणक उतना ही बड़ा",
+      "meaningEn": "Formula: K = ΔY/ΔI = 1/(1-MPC) = 1/MPS — higher MPC amplifies income expansion"
+    },
+    {
+      "termHi": "अधिमाँग (स्फीतिक अंतराल)",
+      "termEn": "Excess Demand (Inflationary Gap)",
+      "meaningHi": "पूर्ण रोजगार स्तर पर AD > AS — परिणाम: कीमत स्तर बढ़ना (मुद्रास्फीति), पर वास्तविक उत्पादन नहीं बढ़ सकता",
+      "meaningEn": "At full employment, AD exceeds AS by Inflationary Gap -> triggers inflation without output gain"
+    },
+    {
+      "termHi": "न्यून माँग (अवस्फीतिक अंतराल)",
+      "termEn": "Deficient Demand (Deflationary Gap)",
+      "meaningHi": "पूर्ण रोजगार स्तर पर AD < AS — परिणाम: माल जमा, बेरोजगारी व मंदी; राजकोषीय व मौद्रिक नीति से ठीक किया जाता है",
+      "meaningEn": "At full employment, AD falls short of AS by Deflationary Gap -> involuntary unemployment & falling prices"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "कीन्स के अनुसार अल्पकाल में आय व रोजगार का संतुलन वहाँ होता है जहाँ समग्र माँग (AD = C + I) समग्र पूर्ति (AS = Y) के बराबर हो या नियोजित बचत (S) नियोजित निवेश (I) के बराबर हो।",
+        "पुस्तक संदर्भ: 'समष्टि अर्थशास्त्र — एक परिचय' (अध्याय 4) के अंतर्गत 'आय और रोजगार का निर्धारण' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: समग्र माँग (AD) व पूर्ति (AS) — AD = C + I + G + (X - M) [दो क्षेत्रों में C + I]; AS = C + S = राष्ट्रीय आय Y (45° रेखा)।",
+        "पूरक सिद्धांत: उपभोग प्रवृत्ति (APC व MPC) — APC = C / Y (कुल उपभोग/आय); MPC = ΔC / ΔY (0 < MPC < 1; उपभोग फलन C = C̄ + bY का ढाल)।"
+      ],
+      "pointsEn": [
+        "Under Keynesian macroeconomics, short-run equilibrium income and employment occur where Aggregate Demand (AD = C + I) equals Aggregate Supply (AS = Y), or ex-ante Saving equals Investment.",
+        "Textbook context: Within 'Introductory Macroeconomics' (Chapter 4), 'Determination of Income and Employment' builds foundational mastery.",
+        "Core concept: AD & AS Components — AD = C + I (2-sector); AS = C + S = National Income Y shown as a 45° reference ray.",
+        "Supporting idea: Consumption Propensity (APC, MPC) — APC = C/Y; MPC = ΔC/ΔY (slope of C = C̄ + bY, strictly between 0 and 1)."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "जब उपभोग आय से अधिक हो (C > Y), तब बचत ऋणात्मक (Dissaving) और APS < 0 होता है; ब्रेक-ईवन बिंदु (C = Y) पर S = 0 होता है।",
+        "स्वायत उपभोग (C̄) शून्य आय पर भी न्यूनतम उपभोग है; इसी कारण उपभोग वक्र Y-अक्ष पर धनात्मक अंतःखंड से शुरू होता है।",
+        "अनैच्छिक बेरोजगारी तब होती है जब व्यक्ति प्रचलित मजदूरी पर काम करने को तैयार व योग्य हो पर काम न मिले।",
+        "गुणक कार्यविधि: एक व्यक्ति का व्यय दूसरे व्यक्ति की आय बनता है, जिससे आरंभिक निवेश ΔI कई गुना राष्ट्रीय आय ΔY में बदलता है।"
+      ],
+      "pointsEn": [
+        "Below break-even income (Y < C), saving is negative (APS < 0); at break-even (C = Y), S = 0 and APC = 1.",
+        "Autonomous consumption (C̄ > 0) keeps consumption positive even at zero income.",
+        "Involuntary unemployment exists when able workers willing to work at prevailing wages find no jobs.",
+        "Multiplier mechanism works because one person's spending becomes another person's income."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "स्फीतिक अंतराल (अधिमाँग) रोकने हेतु सरकार सरकारी व्यय घटाती है व कर बढ़ाती है (राजकोषीय नीति), और RBI रेपो व CRR बढ़ाता है।",
+        "अवस्फीतिक अंतराल (न्यून माँग / मंदी) दूर करने हेतु सरकार सड़क-रेल आदि पर व्यय बढ़ाती है व कर घटाती है, तथा RBI ब्याज दर कम करता है।",
+        "कम आय वाले परिवारों की MPC अधिक (~0.8–0.9) होती है, अतः उन्हें दी गई आय सहायता गुणक को सर्वाधिक गति देती है।",
+        "प्रत्याशित (Ex-ante नियोजित) S = I संतुलन देता है, जबकि यथार्थ (Ex-post) S और I लेखांकन में सदैव बराबर होते हैं।",
+        "सारणी त्वरित बिंदु: MPC = 0.8 (MPS = 0.2) — K = 1 / 0.2 = 5 गुना आय वृद्धि (उच्च MPC से मंदी उबरने में तेजी); MPC = 0.5 (MPS = 0.5) — K = 1 / 0.5 = 2 गुना आय वृद्धि (बचत अधिक होने पर गुणक छोटा); अधिमाँग (स्फीतिक अंतराल) — AD > AS (पूर्ण रोजगार पर) (सरकारी व्यय घटाओ, कर व रेपो दर बढ़ाओ); न्यून माँग (अवस्फीतिक अंतराल) — AD < AS (बेरोजगारी व मंदी) (सार्वजनिक व्यय बढ़ाओ, कर व रेपो दर घटाओ)।"
+      ],
+      "pointsEn": [
+        "To fix Inflationary Gap: Cut govt spending & raise taxes (Fiscal); Hike Repo/CRR & sell OMO bonds (Monetary).",
+        "To fix Deflationary Gap: Raise public infrastructure spending & cut taxes; Cut Repo/CRR & buy OMO bonds.",
+        "Lower-income households hold high MPC, amplifying multiplier gains from targeted welfare spending.",
+        "Equilibrium occurs only when Ex-ante (planned) Saving equals Ex-ante Investment.",
+        "Quick table highlight: MPC = 0.8 (MPS = 0.2) — K = 1 ÷ 0.2 = 5 (Strong spending propagation); MPC = 0.5 (MPS = 0.5) — K = 1 ÷ 0.5 = 2 (Higher leakages dampen multiplier); Excess Demand Gap — AD > AS at full employment (Cut G, raise taxes; Hike Repo/CRR, OMO sale); Deficient Demand Gap — AD < AS (recession) (Boost G, cut taxes; Cut Repo/CRR, OMO buy)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "समग्र माँग (AD) व पूर्ति (AS) — AD = C + I + G + (X - M) [दो क्षेत्रों में C + I]; AS = C + S = राष्ट्रीय आय Y (45° रेखा)।",
+        "उपभोग प्रवृत्ति (APC व MPC) — APC = C / Y (कुल उपभोग/आय); MPC = ΔC / ΔY (0 < MPC < 1; उपभोग फलन C = C̄ + bY का ढाल)।",
+        "बचत प्रवृत्ति (APS व MPS) — APS = S / Y; MPS = ΔS / ΔY; सर्वसमिकाएँ: APC + APS = 1 तथा MPC + MPS = 1।",
+        "निवेश गुणक (K) — सूत्र: K = ΔY / ΔI = 1 / (1 - MPC) = 1 / MPS — MPC जितना अधिक, गुणक उतना ही बड़ा।",
+        "अधिमाँग (स्फीतिक अंतराल) — पूर्ण रोजगार स्तर पर AD > AS — परिणाम: कीमत स्तर बढ़ना (मुद्रास्फीति), पर वास्तविक उत्पादन नहीं बढ़ सकता।",
+        "न्यून माँग (अवस्फीतिक अंतराल) — पूर्ण रोजगार स्तर पर AD < AS — परिणाम: माल जमा, बेरोजगारी व मंदी; राजकोषीय व मौद्रिक नीति से ठीक किया जाता है।"
+      ],
+      "pointsEn": [
+        "AD & AS Components — AD = C + I (2-sector); AS = C + S = National Income Y shown as a 45° reference ray.",
+        "Consumption Propensity (APC, MPC) — APC = C/Y; MPC = ΔC/ΔY (slope of C = C̄ + bY, strictly between 0 and 1).",
+        "Saving Propensity (APS, MPS) — APS = S/Y; MPS = ΔS/ΔY; Identities: APC + APS = 1 and MPC + MPS = 1.",
+        "Investment Multiplier (K) — Formula: K = ΔY/ΔI = 1/(1-MPC) = 1/MPS — higher MPC amplifies income expansion.",
+        "Excess Demand (Inflationary Gap) — At full employment, AD exceeds AS by Inflationary Gap -> triggers inflation without output gain.",
+        "Deficient Demand (Deflationary Gap) — At full employment, AD falls short of AS by Deflationary Gap -> involuntary unemployment & falling prices."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "आरेख अभ्यास: (1) AD=AS और S=I दोनों दृष्टिकोणों से आय संतुलन, (2) स्फीतिक व अवस्फीतिक अंतराल ग्राफ बनाएँ।",
+        "गणना अभ्यास 1: यदि MPC = 0.8 और ΔI = ₹500 करोड़ हो, तो K = 5 व ΔY = ₹2,500 करोड़ निकालें।",
+        "गणना अभ्यास 2: उपभोग फलन C = 100 + 0.75Y तथा I = 400 से संतुलन आय Y* = 2,000 निकालें।",
+        "परीक्षा टिप: गुणक प्रक्रिया को 4-5 चरणों की तालिका (ΔI -> ΔY -> ΔC -> ΔS) द्वारा समझाना पूरे 6 अंक दिलाता है।"
+      ],
+      "pointsEn": [
+        "Diagrams: Draw AD=AS & S=I equilibrium together, plus Inflationary Gap and Deflationary Gap curves.",
+        "Numerical 1: MPC = 0.8, ΔI = ₹500 Cr => K = 1/(1-0.8) = 5 => ΔY = ₹2,500 Cr.",
+        "Numerical 2: Solve Y = C + I given C = 100 + 0.75Y and I = 400 => Y* = ₹2,000 Cr.",
+        "Exam tip: Write a 4-round Multiplier table showing ΔI -> ΔY -> ΔC -> ΔS."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "गुणक (K), MPC व असंतुलन सुधार तालिका",
+      "titleEn": "Multiplier, MPC & Macroeconomic Gap Corrections",
+      "headersHi": [
+        "स्थिति / मान",
+        "गणना / प्रभाव",
+        "सरकारी एवं RBI नीति"
+      ],
+      "headersEn": [
+        "Scenario / Value",
+        "Formula / Impact",
+        "Fiscal & Monetary Fix"
+      ],
+      "rowsHi": [
+        [
+          "MPC = 0.8 (MPS = 0.2)",
+          "K = 1 / 0.2 = 5 गुना आय वृद्धि",
+          "उच्च MPC से मंदी उबरने में तेजी"
+        ],
+        [
+          "MPC = 0.5 (MPS = 0.5)",
+          "K = 1 / 0.5 = 2 गुना आय वृद्धि",
+          "बचत अधिक होने पर गुणक छोटा"
+        ],
+        [
+          "अधिमाँग (स्फीतिक अंतराल)",
+          "AD > AS (पूर्ण रोजगार पर)",
+          "सरकारी व्यय घटाओ, कर व रेपो दर बढ़ाओ"
+        ],
+        [
+          "न्यून माँग (अवस्फीतिक अंतराल)",
+          "AD < AS (बेरोजगारी व मंदी)",
+          "सार्वजनिक व्यय बढ़ाओ, कर व रेपो दर घटाओ"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "MPC = 0.8 (MPS = 0.2)",
+          "K = 1 ÷ 0.2 = 5",
+          "Strong spending propagation"
+        ],
+        [
+          "MPC = 0.5 (MPS = 0.5)",
+          "K = 1 ÷ 0.5 = 2",
+          "Higher leakages dampen multiplier"
+        ],
+        [
+          "Excess Demand Gap",
+          "AD > AS at full employment",
+          "Cut G, raise taxes; Hike Repo/CRR, OMO sale"
+        ],
+        [
+          "Deficient Demand Gap",
+          "AD < AS (recession)",
+          "Boost G, cut taxes; Cut Repo/CRR, OMO buy"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'आय और रोजगार का निर्धारण' अध्याय के संदर्भ में 'समग्र माँग (AD) व पूर्ति (AS)' को परिभाषित कीजिए।",
+      "questionEn": "Define 'AD & AS Components' in the context of 'Determination of Income and Employment'.",
+      "answerHi": "समग्र माँग (AD) व पूर्ति (AS): AD = C + I + G + (X - M) [दो क्षेत्रों में C + I]; AS = C + S = राष्ट्रीय आय Y (45° रेखा)।",
+      "answerEn": "AD & AS Components: AD = C + I (2-sector); AS = C + S = National Income Y shown as a 45° reference ray."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'उपभोग प्रवृत्ति (APC व MPC)' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Consumption Propensity (APC, MPC)'?",
+      "answerHi": "उपभोग प्रवृत्ति (APC व MPC): APC = C / Y (कुल उपभोग/आय); MPC = ΔC / ΔY (0 < MPC < 1; उपभोग फलन C = C̄ + bY का ढाल)।",
+      "answerEn": "Consumption Propensity (APC, MPC): APC = C/Y; MPC = ΔC/ΔY (slope of C = C̄ + bY, strictly between 0 and 1)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'आय और रोजगार का निर्धारण' में 'बचत प्रवृत्ति (APS व MPS)' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Saving Propensity (APS, MPS)' in 'Determination of Income and Employment' in one sentence.",
+      "answerHi": "बचत प्रवृत्ति (APS व MPS) का अर्थ APS = S / Y; MPS = ΔS / ΔY; सर्वसमिकाएँ: APC + APS = 1 तथा MPC + MPS = 1 है।",
+      "answerEn": "Saving Propensity (APS, MPS) refers to APS = S/Y; MPS = ΔS/ΔY; Identities: APC + APS = 1 and MPC + MPS = 1."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'निवेश गुणक (K)' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Investment Multiplier (K)' used?",
+      "answerHi": "निवेश गुणक (K): सूत्र: K = ΔY / ΔI = 1 / (1 - MPC) = 1 / MPS — MPC जितना अधिक, गुणक उतना ही बड़ा।",
+      "answerEn": "Investment Multiplier (K): Formula: K = ΔY/ΔI = 1/(1-MPC) = 1/MPS — higher MPC amplifies income expansion."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'आय और रोजगार का निर्धारण' में 'समग्र माँग (AD) व पूर्ति (AS)' और 'उपभोग प्रवृत्ति (APC व MPC)' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'AD & AS Components' and 'Consumption Propensity (APC, MPC)' in 'Determination of Income and Employment'.",
+      "answerHi": "(1) समग्र माँग (AD) व पूर्ति (AS): AD = C + I + G + (X - M) [दो क्षेत्रों में C + I]; AS = C + S = राष्ट्रीय आय Y (45° रेखा)। (2) उपभोग प्रवृत्ति (APC व MPC): APC = C / Y (कुल उपभोग/आय); MPC = ΔC / ΔY (0 < MPC < 1; उपभोग फलन C = C̄ + bY का ढाल)। (3) जब उपभोग आय से अधिक हो (C > Y), तब बचत ऋणात्मक (Dissaving) और APS < 0 होता है; ब्रेक-ईवन बिंदु (C = Y) पर S = 0 होता है।",
+      "answerEn": "(1) AD & AS Components: AD = C + I (2-sector); AS = C + S = National Income Y shown as a 45° reference ray. (2) Consumption Propensity (APC, MPC): APC = C/Y; MPC = ΔC/ΔY (slope of C = C̄ + bY, strictly between 0 and 1). (3) Below break-even income (Y < C), saving is negative (APS < 0); at break-even (C = Y), S = 0 and APC = 1."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'बचत प्रवृत्ति (APS व MPS)' तथा 'अधिमाँग (स्फीतिक अंतराल)' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Saving Propensity (APS, MPS)' and 'Excess Demand (Inflationary Gap)'.",
+      "answerHi": "(1) बचत प्रवृत्ति (APS व MPS): APS = S / Y; MPS = ΔS / ΔY; सर्वसमिकाएँ: APC + APS = 1 तथा MPC + MPS = 1। (2) अधिमाँग (स्फीतिक अंतराल): पूर्ण रोजगार स्तर पर AD > AS — परिणाम: कीमत स्तर बढ़ना (मुद्रास्फीति), पर वास्तविक उत्पादन नहीं बढ़ सकता। (3) व्यावहारिक पक्ष: स्फीतिक अंतराल (अधिमाँग) रोकने हेतु सरकार सरकारी व्यय घटाती है व कर बढ़ाती है (राजकोषीय नीति), और RBI रेपो व CRR बढ़ाता है।",
+      "answerEn": "(1) Saving Propensity (APS, MPS): APS = S/Y; MPS = ΔS/ΔY; Identities: APC + APS = 1 and MPC + MPS = 1. (2) Excess Demand (Inflationary Gap): At full employment, AD exceeds AS by Inflationary Gap -> triggers inflation without output gain. (3) Practical relevance: To fix Inflationary Gap: Cut govt spending & raise taxes (Fiscal); Hike Repo/CRR & sell OMO bonds (Monetary)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'आय और रोजगार का निर्धारण' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Determination of Income and Employment' in three points.",
+      "answerHi": "(1) स्फीतिक अंतराल (अधिमाँग) रोकने हेतु सरकार सरकारी व्यय घटाती है व कर बढ़ाती है (राजकोषीय नीति), और RBI रेपो व CRR बढ़ाता है। (2) अवस्फीतिक अंतराल (न्यून माँग / मंदी) दूर करने हेतु सरकार सड़क-रेल आदि पर व्यय बढ़ाती है व कर घटाती है, तथा RBI ब्याज दर कम करता है। (3) कम आय वाले परिवारों की MPC अधिक (~0.8–0.9) होती है, अतः उन्हें दी गई आय सहायता गुणक को सर्वाधिक गति देती है।",
+      "answerEn": "(1) To fix Inflationary Gap: Cut govt spending & raise taxes (Fiscal); Hike Repo/CRR & sell OMO bonds (Monetary). (2) To fix Deflationary Gap: Raise public infrastructure spending & cut taxes; Cut Repo/CRR & buy OMO bonds. (3) Lower-income households hold high MPC, amplifying multiplier gains from targeted welfare spending."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'आय और रोजगार का निर्धारण' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Determination of Income and Employment'.",
+      "answerHi": "(1) आरेख अभ्यास: (1) AD=AS और S=I दोनों दृष्टिकोणों से आय संतुलन, (2) स्फीतिक व अवस्फीतिक अंतराल ग्राफ बनाएँ। (2) गणना अभ्यास 1: यदि MPC = 0.8 और ΔI = ₹500 करोड़ हो, तो K = 5 व ΔY = ₹2,500 करोड़ निकालें। (3) गणना अभ्यास 2: उपभोग फलन C = 100 + 0.75Y तथा I = 400 से संतुलन आय Y* = 2,000 निकालें।",
+      "answerEn": "(1) Diagrams: Draw AD=AS & S=I equilibrium together, plus Inflationary Gap and Deflationary Gap curves. (2) Numerical 1: MPC = 0.8, ΔI = ₹500 Cr => K = 1/(1-0.8) = 5 => ΔY = ₹2,500 Cr. (3) Numerical 2: Solve Y = C + I given C = 100 + 0.75Y and I = 400 => Y* = ₹2,000 Cr."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'आय और रोजगार का निर्धारण' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Determination of Income and Employment'.",
+      "answerHi": "कीन्स के अनुसार अल्पकाल में आय व रोजगार का संतुलन वहाँ होता है जहाँ समग्र माँग (AD = C + I) समग्र पूर्ति (AS = Y) के बराबर हो या नियोजित बचत (S) नियोजित निवेश (I) के बराबर हो। मुख्य घटक: (1) जब उपभोग आय से अधिक हो (C > Y), तब बचत ऋणात्मक (Dissaving) और APS < 0 होता है; ब्रेक-ईवन बिंदु (C = Y) पर S = 0 होता है। (2) स्वायत उपभोग (C̄) शून्य आय पर भी न्यूनतम उपभोग है; इसी कारण उपभोग वक्र Y-अक्ष पर धनात्मक अंतःखंड से शुरू होता है। (3) अनैच्छिक बेरोजगारी तब होती है जब व्यक्ति प्रचलित मजदूरी पर काम करने को तैयार व योग्य हो पर काम न मिले। (4) गुणक कार्यविधि: एक व्यक्ति का व्यय दूसरे व्यक्ति की आय बनता है, जिससे आरंभिक निवेश ΔI कई गुना राष्ट्रीय आय ΔY में बदलता है। तुलनात्मक सारणी के अनुसार: MPC = 0.8 (MPS = 0.2) — K = 1 / 0.2 = 5 गुना आय वृद्धि (उच्च MPC से मंदी उबरने में तेजी); MPC = 0.5 (MPS = 0.5) — K = 1 / 0.5 = 2 गुना आय वृद्धि (बचत अधिक होने पर गुणक छोटा); अधिमाँग (स्फीतिक अंतराल) — AD > AS (पूर्ण रोजगार पर) (सरकारी व्यय घटाओ, कर व रेपो दर बढ़ाओ); न्यून माँग (अवस्फीतिक अंतराल) — AD < AS (बेरोजगारी व मंदी) (सार्वजनिक व्यय बढ़ाओ, कर व रेपो दर घटाओ)।",
+      "answerEn": "Under Keynesian macroeconomics, short-run equilibrium income and employment occur where Aggregate Demand (AD = C + I) equals Aggregate Supply (AS = Y), or ex-ante Saving equals Investment. Core components: (1) Below break-even income (Y < C), saving is negative (APS < 0); at break-even (C = Y), S = 0 and APC = 1. (2) Autonomous consumption (C̄ > 0) keeps consumption positive even at zero income. (3) Involuntary unemployment exists when able workers willing to work at prevailing wages find no jobs. (4) Multiplier mechanism works because one person's spending becomes another person's income. Key comparison: MPC = 0.8 (MPS = 0.2) — K = 1 ÷ 0.2 = 5 (Strong spending propagation); MPC = 0.5 (MPS = 0.5) — K = 1 ÷ 0.5 = 2 (Higher leakages dampen multiplier); Excess Demand Gap — AD > AS at full employment (Cut G, raise taxes; Hike Repo/CRR, OMO sale); Deficient Demand Gap — AD < AS (recession) (Boost G, cut taxes; Cut Repo/CRR, OMO buy)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'आय और रोजगार का निर्धारण' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Determination of Income and Employment' with examples.",
+      "answerHi": "तुलनात्मक विवरण (गुणक (K), MPC व असंतुलन सुधार तालिका): MPC = 0.8 (MPS = 0.2) — K = 1 / 0.2 = 5 गुना आय वृद्धि (उच्च MPC से मंदी उबरने में तेजी); MPC = 0.5 (MPS = 0.5) — K = 1 / 0.5 = 2 गुना आय वृद्धि (बचत अधिक होने पर गुणक छोटा); अधिमाँग (स्फीतिक अंतराल) — AD > AS (पूर्ण रोजगार पर) (सरकारी व्यय घटाओ, कर व रेपो दर बढ़ाओ); न्यून माँग (अवस्फीतिक अंतराल) — AD < AS (बेरोजगारी व मंदी) (सार्वजनिक व्यय बढ़ाओ, कर व रेपो दर घटाओ)। इसके अतिरिक्त निवेश गुणक (K) (सूत्र: K = ΔY / ΔI = 1 / (1 - MPC) = 1 / MPS — MPC जितना अधिक, गुणक उतना ही बड़ा) तथा न्यून माँग (अवस्फीतिक अंतराल) (पूर्ण रोजगार स्तर पर AD < AS — परिणाम: माल जमा, बेरोजगारी व मंदी; राजकोषीय व मौद्रिक नीति से ठीक किया जाता है) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Multiplier, MPC & Macroeconomic Gap Corrections): MPC = 0.8 (MPS = 0.2) — K = 1 ÷ 0.2 = 5 (Strong spending propagation); MPC = 0.5 (MPS = 0.5) — K = 1 ÷ 0.5 = 2 (Higher leakages dampen multiplier); Excess Demand Gap — AD > AS at full employment (Cut G, raise taxes; Hike Repo/CRR, OMO sale); Deficient Demand Gap — AD < AS (recession) (Boost G, cut taxes; Cut Repo/CRR, OMO buy). Furthermore, Investment Multiplier (K) (Formula: K = ΔY/ΔI = 1/(1-MPC) = 1/MPS — higher MPC amplifies income expansion) and Deficient Demand (Deflationary Gap) (At full employment, AD falls short of AS by Deflationary Gap -> involuntary unemployment & falling prices) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'आय और रोजगार का निर्धारण' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Determination of Income and Employment' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) स्फीतिक अंतराल (अधिमाँग) रोकने हेतु सरकार सरकारी व्यय घटाती है व कर बढ़ाती है (राजकोषीय नीति), और RBI रेपो व CRR बढ़ाता है। (2) अवस्फीतिक अंतराल (न्यून माँग / मंदी) दूर करने हेतु सरकार सड़क-रेल आदि पर व्यय बढ़ाती है व कर घटाती है, तथा RBI ब्याज दर कम करता है। (3) कम आय वाले परिवारों की MPC अधिक (~0.8–0.9) होती है, अतः उन्हें दी गई आय सहायता गुणक को सर्वाधिक गति देती है। (4) अधिमाँग (स्फीतिक अंतराल): पूर्ण रोजगार स्तर पर AD > AS — परिणाम: कीमत स्तर बढ़ना (मुद्रास्फीति), पर वास्तविक उत्पादन नहीं बढ़ सकता। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) To fix Inflationary Gap: Cut govt spending & raise taxes (Fiscal); Hike Repo/CRR & sell OMO bonds (Monetary). (2) To fix Deflationary Gap: Raise public infrastructure spending & cut taxes; Cut Repo/CRR & buy OMO bonds. (3) Lower-income households hold high MPC, amplifying multiplier gains from targeted welfare spending. (4) Excess Demand (Inflationary Gap): At full employment, AD exceeds AS by Inflationary Gap -> triggers inflation without output gain. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'आय और रोजगार का निर्धारण' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Determination of Income and Employment'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) आरेख अभ्यास: (1) AD=AS और S=I दोनों दृष्टिकोणों से आय संतुलन, (2) स्फीतिक व अवस्फीतिक अंतराल ग्राफ बनाएँ। (2) गणना अभ्यास 1: यदि MPC = 0.8 और ΔI = ₹500 करोड़ हो, तो K = 5 व ΔY = ₹2,500 करोड़ निकालें। (3) गणना अभ्यास 2: उपभोग फलन C = 100 + 0.75Y तथा I = 400 से संतुलन आय Y* = 2,000 निकालें। (4) परीक्षा टिप: गुणक प्रक्रिया को 4-5 चरणों की तालिका (ΔI -> ΔY -> ΔC -> ΔS) द्वारा समझाना पूरे 6 अंक दिलाता है। मौखिकी हेतु सभी मुख्य शब्द (समग्र माँग (AD) व पूर्ति (AS), उपभोग प्रवृत्ति (APC व MPC), बचत प्रवृत्ति (APS व MPS)) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Diagrams: Draw AD=AS & S=I equilibrium together, plus Inflationary Gap and Deflationary Gap curves. (2) Numerical 1: MPC = 0.8, ΔI = ₹500 Cr => K = 1/(1-0.8) = 5 => ΔY = ₹2,500 Cr. (3) Numerical 2: Solve Y = C + I given C = 100 + 0.75Y and I = 400 => Y* = ₹2,000 Cr. (4) Exam tip: Write a 4-round Multiplier table showing ΔI -> ΔY -> ΔC -> ΔS. Keep core terms (AD & AS Components, Consumption Propensity (APC, MPC), Saving Propensity (APS, MPS)) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'आय और रोजगार का निर्धारण' के अंतर्गत किसका अर्थ \"AD = C + I + G + (X - M) [दो क्षेत्रों में C + I]; AS = C + S = राष्ट्रीय आय Y (45° रेखा)\" है?",
+      "questionEn": "Under 'Determination of Income and Employment', which concept means \"AD = C + I (2-sector); AS = C + S = National Income Y shown as a 45° reference ray\"?",
+      "optionsHi": [
+        "समग्र माँग (AD) व पूर्ति (AS)",
+        "उपभोग प्रवृत्ति (APC व MPC)",
+        "बचत प्रवृत्ति (APS व MPS)",
+        "निवेश गुणक (K)"
+      ],
+      "optionsEn": [
+        "AD & AS Components",
+        "Consumption Propensity (APC, MPC)",
+        "Saving Propensity (APS, MPS)",
+        "Investment Multiplier (K)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "समग्र माँग (AD) व पूर्ति (AS): AD = C + I + G + (X - M) [दो क्षेत्रों में C + I]; AS = C + S = राष्ट्रीय आय Y (45° रेखा)।",
+      "explanationEn": "AD & AS Components: AD = C + I (2-sector); AS = C + S = National Income Y shown as a 45° reference ray."
+    },
+    {
+      "id": 2,
+      "questionHi": "'आय और रोजगार का निर्धारण' के अंतर्गत किसका अर्थ \"APC = C / Y (कुल उपभोग/आय); MPC = ΔC / ΔY (0 < MPC < 1; उपभोग फलन C = C̄ + bY का ढाल)\" है?",
+      "questionEn": "Under 'Determination of Income and Employment', which concept means \"APC = C/Y; MPC = ΔC/ΔY (slope of C = C̄ + bY, strictly between 0 and 1)\"?",
+      "optionsHi": [
+        "बचत प्रवृत्ति (APS व MPS)",
+        "उपभोग प्रवृत्ति (APC व MPC)",
+        "निवेश गुणक (K)",
+        "अधिमाँग (स्फीतिक अंतराल)"
+      ],
+      "optionsEn": [
+        "Saving Propensity (APS, MPS)",
+        "Consumption Propensity (APC, MPC)",
+        "Investment Multiplier (K)",
+        "Excess Demand (Inflationary Gap)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "उपभोग प्रवृत्ति (APC व MPC): APC = C / Y (कुल उपभोग/आय); MPC = ΔC / ΔY (0 < MPC < 1; उपभोग फलन C = C̄ + bY का ढाल)।",
+      "explanationEn": "Consumption Propensity (APC, MPC): APC = C/Y; MPC = ΔC/ΔY (slope of C = C̄ + bY, strictly between 0 and 1)."
+    },
+    {
+      "id": 3,
+      "questionHi": "'आय और रोजगार का निर्धारण' के अंतर्गत किसका अर्थ \"APS = S / Y; MPS = ΔS / ΔY; सर्वसमिकाएँ: APC + APS = 1 तथा MPC + MPS = 1\" है?",
+      "questionEn": "Under 'Determination of Income and Employment', which concept means \"APS = S/Y; MPS = ΔS/ΔY; Identities: APC + APS = 1 and MPC + MPS = 1\"?",
+      "optionsHi": [
+        "निवेश गुणक (K)",
+        "अधिमाँग (स्फीतिक अंतराल)",
+        "बचत प्रवृत्ति (APS व MPS)",
+        "न्यून माँग (अवस्फीतिक अंतराल)"
+      ],
+      "optionsEn": [
+        "Investment Multiplier (K)",
+        "Excess Demand (Inflationary Gap)",
+        "Saving Propensity (APS, MPS)",
+        "Deficient Demand (Deflationary Gap)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "बचत प्रवृत्ति (APS व MPS): APS = S / Y; MPS = ΔS / ΔY; सर्वसमिकाएँ: APC + APS = 1 तथा MPC + MPS = 1।",
+      "explanationEn": "Saving Propensity (APS, MPS): APS = S/Y; MPS = ΔS/ΔY; Identities: APC + APS = 1 and MPC + MPS = 1."
+    },
+    {
+      "id": 4,
+      "questionHi": "'आय और रोजगार का निर्धारण' के अंतर्गत किसका अर्थ \"सूत्र: K = ΔY / ΔI = 1 / (1 - MPC) = 1 / MPS — MPC जितना अधिक, गुणक उतना ही बड़ा\" है?",
+      "questionEn": "Under 'Determination of Income and Employment', which concept means \"Formula: K = ΔY/ΔI = 1/(1-MPC) = 1/MPS — higher MPC amplifies income expansion\"?",
+      "optionsHi": [
+        "अधिमाँग (स्फीतिक अंतराल)",
+        "न्यून माँग (अवस्फीतिक अंतराल)",
+        "समग्र माँग (AD) व पूर्ति (AS)",
+        "निवेश गुणक (K)"
+      ],
+      "optionsEn": [
+        "Excess Demand (Inflationary Gap)",
+        "Deficient Demand (Deflationary Gap)",
+        "AD & AS Components",
+        "Investment Multiplier (K)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "निवेश गुणक (K): सूत्र: K = ΔY / ΔI = 1 / (1 - MPC) = 1 / MPS — MPC जितना अधिक, गुणक उतना ही बड़ा।",
+      "explanationEn": "Investment Multiplier (K): Formula: K = ΔY/ΔI = 1/(1-MPC) = 1/MPS — higher MPC amplifies income expansion."
+    },
+    {
+      "id": 5,
+      "questionHi": "'आय और रोजगार का निर्धारण' के अंतर्गत किसका अर्थ \"पूर्ण रोजगार स्तर पर AD > AS — परिणाम: कीमत स्तर बढ़ना (मुद्रास्फीति), पर वास्तविक उत्पादन नहीं बढ़ सकता\" है?",
+      "questionEn": "Under 'Determination of Income and Employment', which concept means \"At full employment, AD exceeds AS by Inflationary Gap -> triggers inflation without output gain\"?",
+      "optionsHi": [
+        "अधिमाँग (स्फीतिक अंतराल)",
+        "न्यून माँग (अवस्फीतिक अंतराल)",
+        "समग्र माँग (AD) व पूर्ति (AS)",
+        "उपभोग प्रवृत्ति (APC व MPC)"
+      ],
+      "optionsEn": [
+        "Excess Demand (Inflationary Gap)",
+        "Deficient Demand (Deflationary Gap)",
+        "AD & AS Components",
+        "Consumption Propensity (APC, MPC)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "अधिमाँग (स्फीतिक अंतराल): पूर्ण रोजगार स्तर पर AD > AS — परिणाम: कीमत स्तर बढ़ना (मुद्रास्फीति), पर वास्तविक उत्पादन नहीं बढ़ सकता।",
+      "explanationEn": "Excess Demand (Inflationary Gap): At full employment, AD exceeds AS by Inflationary Gap -> triggers inflation without output gain."
+    },
+    {
+      "id": 6,
+      "questionHi": "'आय और रोजगार का निर्धारण' के अंतर्गत किसका अर्थ \"पूर्ण रोजगार स्तर पर AD < AS — परिणाम: माल जमा, बेरोजगारी व मंदी; राजकोषीय व मौद्रिक नीति से ठीक किया जाता है\" है?",
+      "questionEn": "Under 'Determination of Income and Employment', which concept means \"At full employment, AD falls short of AS by Deflationary Gap -> involuntary unemployment & falling prices\"?",
+      "optionsHi": [
+        "समग्र माँग (AD) व पूर्ति (AS)",
+        "न्यून माँग (अवस्फीतिक अंतराल)",
+        "उपभोग प्रवृत्ति (APC व MPC)",
+        "बचत प्रवृत्ति (APS व MPS)"
+      ],
+      "optionsEn": [
+        "AD & AS Components",
+        "Deficient Demand (Deflationary Gap)",
+        "Consumption Propensity (APC, MPC)",
+        "Saving Propensity (APS, MPS)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "न्यून माँग (अवस्फीतिक अंतराल): पूर्ण रोजगार स्तर पर AD < AS — परिणाम: माल जमा, बेरोजगारी व मंदी; राजकोषीय व मौद्रिक नीति से ठीक किया जाता है।",
+      "explanationEn": "Deficient Demand (Deflationary Gap): At full employment, AD falls short of AS by Deflationary Gap -> involuntary unemployment & falling prices."
+    },
+    {
+      "id": 7,
+      "questionHi": "'समग्र माँग (AD) व पूर्ति (AS)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'AD & AS Components'?",
+      "optionsHi": [
+        "APC = C / Y (कुल उपभोग/आय); MPC = ΔC / ΔY (0 < MPC < 1; उपभोग फलन C = C̄ + bY का ढाल)",
+        "APS = S / Y; MPS = ΔS / ΔY; सर्वसमिकाएँ: APC + APS = 1 तथा MPC + MPS = 1",
+        "AD = C + I + G + (X - M) [दो क्षेत्रों में C + I]; AS = C + S = राष्ट्रीय आय Y (45° रेखा)",
+        "सूत्र: K = ΔY / ΔI = 1 / (1 - MPC) = 1 / MPS — MPC जितना अधिक, गुणक उतना ही बड़ा"
+      ],
+      "optionsEn": [
+        "APC = C/Y; MPC = ΔC/ΔY (slope of C = C̄ + bY, strictly between 0 and 1)",
+        "APS = S/Y; MPS = ΔS/ΔY; Identities: APC + APS = 1 and MPC + MPS = 1",
+        "AD = C + I (2-sector); AS = C + S = National Income Y shown as a 45° reference ray",
+        "Formula: K = ΔY/ΔI = 1/(1-MPC) = 1/MPS — higher MPC amplifies income expansion"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: समग्र माँग (AD) व पूर्ति (AS) का तात्पर्य AD = C + I + G + (X - M) [दो क्षेत्रों में C + I]; AS = C + S = राष्ट्रीय आय Y (45° रेखा) है।",
+      "explanationEn": "Correct: AD & AS Components means AD = C + I (2-sector); AS = C + S = National Income Y shown as a 45° reference ray."
+    },
+    {
+      "id": 8,
+      "questionHi": "'उपभोग प्रवृत्ति (APC व MPC)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Consumption Propensity (APC, MPC)'?",
+      "optionsHi": [
+        "APS = S / Y; MPS = ΔS / ΔY; सर्वसमिकाएँ: APC + APS = 1 तथा MPC + MPS = 1",
+        "सूत्र: K = ΔY / ΔI = 1 / (1 - MPC) = 1 / MPS — MPC जितना अधिक, गुणक उतना ही बड़ा",
+        "पूर्ण रोजगार स्तर पर AD > AS — परिणाम: कीमत स्तर बढ़ना (मुद्रास्फीति), पर वास्तविक उत्पादन नहीं बढ़ सकता",
+        "APC = C / Y (कुल उपभोग/आय); MPC = ΔC / ΔY (0 < MPC < 1; उपभोग फलन C = C̄ + bY का ढाल)"
+      ],
+      "optionsEn": [
+        "APS = S/Y; MPS = ΔS/ΔY; Identities: APC + APS = 1 and MPC + MPS = 1",
+        "Formula: K = ΔY/ΔI = 1/(1-MPC) = 1/MPS — higher MPC amplifies income expansion",
+        "At full employment, AD exceeds AS by Inflationary Gap -> triggers inflation without output gain",
+        "APC = C/Y; MPC = ΔC/ΔY (slope of C = C̄ + bY, strictly between 0 and 1)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: उपभोग प्रवृत्ति (APC व MPC) का तात्पर्य APC = C / Y (कुल उपभोग/आय); MPC = ΔC / ΔY (0 < MPC < 1; उपभोग फलन C = C̄ + bY का ढाल) है।",
+      "explanationEn": "Correct: Consumption Propensity (APC, MPC) means APC = C/Y; MPC = ΔC/ΔY (slope of C = C̄ + bY, strictly between 0 and 1)."
+    },
+    {
+      "id": 9,
+      "questionHi": "'बचत प्रवृत्ति (APS व MPS)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Saving Propensity (APS, MPS)'?",
+      "optionsHi": [
+        "APS = S / Y; MPS = ΔS / ΔY; सर्वसमिकाएँ: APC + APS = 1 तथा MPC + MPS = 1",
+        "सूत्र: K = ΔY / ΔI = 1 / (1 - MPC) = 1 / MPS — MPC जितना अधिक, गुणक उतना ही बड़ा",
+        "पूर्ण रोजगार स्तर पर AD > AS — परिणाम: कीमत स्तर बढ़ना (मुद्रास्फीति), पर वास्तविक उत्पादन नहीं बढ़ सकता",
+        "पूर्ण रोजगार स्तर पर AD < AS — परिणाम: माल जमा, बेरोजगारी व मंदी; राजकोषीय व मौद्रिक नीति से ठीक किया जाता है"
+      ],
+      "optionsEn": [
+        "APS = S/Y; MPS = ΔS/ΔY; Identities: APC + APS = 1 and MPC + MPS = 1",
+        "Formula: K = ΔY/ΔI = 1/(1-MPC) = 1/MPS — higher MPC amplifies income expansion",
+        "At full employment, AD exceeds AS by Inflationary Gap -> triggers inflation without output gain",
+        "At full employment, AD falls short of AS by Deflationary Gap -> involuntary unemployment & falling prices"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: बचत प्रवृत्ति (APS व MPS) का तात्पर्य APS = S / Y; MPS = ΔS / ΔY; सर्वसमिकाएँ: APC + APS = 1 तथा MPC + MPS = 1 है।",
+      "explanationEn": "Correct: Saving Propensity (APS, MPS) means APS = S/Y; MPS = ΔS/ΔY; Identities: APC + APS = 1 and MPC + MPS = 1."
+    },
+    {
+      "id": 10,
+      "questionHi": "'निवेश गुणक (K)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Investment Multiplier (K)'?",
+      "optionsHi": [
+        "पूर्ण रोजगार स्तर पर AD > AS — परिणाम: कीमत स्तर बढ़ना (मुद्रास्फीति), पर वास्तविक उत्पादन नहीं बढ़ सकता",
+        "सूत्र: K = ΔY / ΔI = 1 / (1 - MPC) = 1 / MPS — MPC जितना अधिक, गुणक उतना ही बड़ा",
+        "पूर्ण रोजगार स्तर पर AD < AS — परिणाम: माल जमा, बेरोजगारी व मंदी; राजकोषीय व मौद्रिक नीति से ठीक किया जाता है",
+        "AD = C + I + G + (X - M) [दो क्षेत्रों में C + I]; AS = C + S = राष्ट्रीय आय Y (45° रेखा)"
+      ],
+      "optionsEn": [
+        "At full employment, AD exceeds AS by Inflationary Gap -> triggers inflation without output gain",
+        "Formula: K = ΔY/ΔI = 1/(1-MPC) = 1/MPS — higher MPC amplifies income expansion",
+        "At full employment, AD falls short of AS by Deflationary Gap -> involuntary unemployment & falling prices",
+        "AD = C + I (2-sector); AS = C + S = National Income Y shown as a 45° reference ray"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: निवेश गुणक (K) का तात्पर्य सूत्र: K = ΔY / ΔI = 1 / (1 - MPC) = 1 / MPS — MPC जितना अधिक, गुणक उतना ही बड़ा है।",
+      "explanationEn": "Correct: Investment Multiplier (K) means Formula: K = ΔY/ΔI = 1/(1-MPC) = 1/MPS — higher MPC amplifies income expansion."
+    },
+    {
+      "id": 11,
+      "questionHi": "'अधिमाँग (स्फीतिक अंतराल)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Excess Demand (Inflationary Gap)'?",
+      "optionsHi": [
+        "पूर्ण रोजगार स्तर पर AD < AS — परिणाम: माल जमा, बेरोजगारी व मंदी; राजकोषीय व मौद्रिक नीति से ठीक किया जाता है",
+        "AD = C + I + G + (X - M) [दो क्षेत्रों में C + I]; AS = C + S = राष्ट्रीय आय Y (45° रेखा)",
+        "पूर्ण रोजगार स्तर पर AD > AS — परिणाम: कीमत स्तर बढ़ना (मुद्रास्फीति), पर वास्तविक उत्पादन नहीं बढ़ सकता",
+        "APC = C / Y (कुल उपभोग/आय); MPC = ΔC / ΔY (0 < MPC < 1; उपभोग फलन C = C̄ + bY का ढाल)"
+      ],
+      "optionsEn": [
+        "At full employment, AD falls short of AS by Deflationary Gap -> involuntary unemployment & falling prices",
+        "AD = C + I (2-sector); AS = C + S = National Income Y shown as a 45° reference ray",
+        "At full employment, AD exceeds AS by Inflationary Gap -> triggers inflation without output gain",
+        "APC = C/Y; MPC = ΔC/ΔY (slope of C = C̄ + bY, strictly between 0 and 1)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: अधिमाँग (स्फीतिक अंतराल) का तात्पर्य पूर्ण रोजगार स्तर पर AD > AS — परिणाम: कीमत स्तर बढ़ना (मुद्रास्फीति), पर वास्तविक उत्पादन नहीं बढ़ सकता है।",
+      "explanationEn": "Correct: Excess Demand (Inflationary Gap) means At full employment, AD exceeds AS by Inflationary Gap -> triggers inflation without output gain."
+    },
+    {
+      "id": 12,
+      "questionHi": "'आय और रोजगार का निर्धारण' की मुख्य सारणी के अनुसार \"K = 1 / 0.2 = 5 गुना आय वृद्धि — उच्च MPC से मंदी उबरने में तेजी\" किससे जुड़ा है?",
+      "questionEn": "According to 'Determination of Income and Employment' summary, which matches \"K = 1 ÷ 0.2 = 5 — Strong spending propagation\"?",
+      "optionsHi": [
+        "MPC = 0.8 (MPS = 0.2)",
+        "MPC = 0.5 (MPS = 0.5)",
+        "अधिमाँग (स्फीतिक अंतराल)",
+        "न्यून माँग (अवस्फीतिक अंतराल)"
+      ],
+      "optionsEn": [
+        "MPC = 0.8 (MPS = 0.2)",
+        "MPC = 0.5 (MPS = 0.5)",
+        "Excess Demand Gap",
+        "Deficient Demand Gap"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार MPC = 0.8 (MPS = 0.2) की विशेषता 'K = 1 / 0.2 = 5 गुना आय वृद्धि' (उच्च MPC से मंदी उबरने में तेजी) है।",
+      "explanationEn": "From the table, MPC = 0.8 (MPS = 0.2) corresponds to 'K = 1 ÷ 0.2 = 5' (Strong spending propagation)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'आय और रोजगार का निर्धारण' की मुख्य सारणी के अनुसार \"K = 1 / 0.5 = 2 गुना आय वृद्धि — बचत अधिक होने पर गुणक छोटा\" किससे जुड़ा है?",
+      "questionEn": "According to 'Determination of Income and Employment' summary, which matches \"K = 1 ÷ 0.5 = 2 — Higher leakages dampen multiplier\"?",
+      "optionsHi": [
+        "अधिमाँग (स्फीतिक अंतराल)",
+        "MPC = 0.5 (MPS = 0.5)",
+        "न्यून माँग (अवस्फीतिक अंतराल)",
+        "MPC = 0.8 (MPS = 0.2)"
+      ],
+      "optionsEn": [
+        "Excess Demand Gap",
+        "MPC = 0.5 (MPS = 0.5)",
+        "Deficient Demand Gap",
+        "MPC = 0.8 (MPS = 0.2)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार MPC = 0.5 (MPS = 0.5) की विशेषता 'K = 1 / 0.5 = 2 गुना आय वृद्धि' (बचत अधिक होने पर गुणक छोटा) है।",
+      "explanationEn": "From the table, MPC = 0.5 (MPS = 0.5) corresponds to 'K = 1 ÷ 0.5 = 2' (Higher leakages dampen multiplier)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'आय और रोजगार का निर्धारण' की मुख्य सारणी के अनुसार \"AD > AS (पूर्ण रोजगार पर) — सरकारी व्यय घटाओ, कर व रेपो दर बढ़ाओ\" किससे जुड़ा है?",
+      "questionEn": "According to 'Determination of Income and Employment' summary, which matches \"AD > AS at full employment — Cut G, raise taxes; Hike Repo/CRR, OMO sale\"?",
+      "optionsHi": [
+        "न्यून माँग (अवस्फीतिक अंतराल)",
+        "MPC = 0.8 (MPS = 0.2)",
+        "अधिमाँग (स्फीतिक अंतराल)",
+        "MPC = 0.5 (MPS = 0.5)"
+      ],
+      "optionsEn": [
+        "Deficient Demand Gap",
+        "MPC = 0.8 (MPS = 0.2)",
+        "Excess Demand Gap",
+        "MPC = 0.5 (MPS = 0.5)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार अधिमाँग (स्फीतिक अंतराल) की विशेषता 'AD > AS (पूर्ण रोजगार पर)' (सरकारी व्यय घटाओ, कर व रेपो दर बढ़ाओ) है।",
+      "explanationEn": "From the table, Excess Demand Gap corresponds to 'AD > AS at full employment' (Cut G, raise taxes; Hike Repo/CRR, OMO sale)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'आय और रोजगार का निर्धारण' की मुख्य सारणी के अनुसार \"AD < AS (बेरोजगारी व मंदी) — सार्वजनिक व्यय बढ़ाओ, कर व रेपो दर घटाओ\" किससे जुड़ा है?",
+      "questionEn": "According to 'Determination of Income and Employment' summary, which matches \"AD < AS (recession) — Boost G, cut taxes; Cut Repo/CRR, OMO buy\"?",
+      "optionsHi": [
+        "MPC = 0.8 (MPS = 0.2)",
+        "MPC = 0.5 (MPS = 0.5)",
+        "अधिमाँग (स्फीतिक अंतराल)",
+        "न्यून माँग (अवस्फीतिक अंतराल)"
+      ],
+      "optionsEn": [
+        "MPC = 0.8 (MPS = 0.2)",
+        "MPC = 0.5 (MPS = 0.5)",
+        "Excess Demand Gap",
+        "Deficient Demand Gap"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार न्यून माँग (अवस्फीतिक अंतराल) की विशेषता 'AD < AS (बेरोजगारी व मंदी)' (सार्वजनिक व्यय बढ़ाओ, कर व रेपो दर घटाओ) है।",
+      "explanationEn": "From the table, Deficient Demand Gap corresponds to 'AD < AS (recession)' (Boost G, cut taxes; Cut Repo/CRR, OMO buy)."
+    }
+  ]
+}

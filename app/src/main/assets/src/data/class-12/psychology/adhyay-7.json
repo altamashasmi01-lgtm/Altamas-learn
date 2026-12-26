@@ -1,0 +1,596 @@
+{
+  "classNumber": 12,
+  "subjectKey": "psychology",
+  "adhyayNumber": 7,
+  "labelHi": "अध्याय 7",
+  "labelEn": "Chapter 7",
+  "bookHi": "मनोविज्ञान — कक्षा 12",
+  "bookEn": "Psychology — Class XII",
+  "sectionHi": "अध्याय 7",
+  "sectionEn": "Chapter 7",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "सामाजिक प्रभाव एवं समूह प्रक्रम",
+  "titleEn": "Social Influence and Group Processes",
+  "subtitleHi": "समूह निर्माण (टकमैन की 5 अवस्थाएँ), अनुरूपता (आश), अनुपालन, आज्ञाकारिता (मिलग्राम), सामाजिक आलस्य व संघर्ष समाधान",
+  "subtitleEn": "Group formation (Tuckman), Conformity (Asch), Compliance, Obedience (Milgram), Social Loafing & Conflict Resolution",
+  "summaryHi": "मनुष्य सामाजिक प्राणी है जो समूहों (प्राथमिक/द्वितीयक, औपचारिक/अनौपचारिक, अंतः/बाह्य समूह) में रहता है। अनुरूपता (आश), अनुपालन व आज्ञाकारिता (मिलग्राम) सामाजिक प्रभाव के तीन रूप हैं; सामाजिक आलस्य व समूह ध्रुवीकरण समूह कार्य को प्रभावित करते हैं।",
+  "summaryEn": "Humans belong to primary/secondary and formal/informal groups forming across Tuckman's five stages. Social influence operates via Conformity (Asch), Compliance and Obedience (Milgram), while Social Loafing, Groupthink and Polarisation require wise conflict resolution.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "समूह बनाम भीड़ व दल",
+      "termEn": "Group vs Crowd & Team",
+      "meaningHi": "समूह (संगठित, परस्पर निर्भर व साझा लक्ष्य); दल/टीम (पूरक कौशल व व्यक्तिगत+सामूहिक जवाबदेही); भीड़ (अस्थायी, असंगठित जमाव)",
+      "meaningEn": "Group (interdependent roles & norms), Team (complementary skills & mutual accountability), Crowd (unstructured aggregate)"
+    },
+    {
+      "termHi": "टकमैन की 5 समूह अवस्थाएँ",
+      "termEn": "Tuckman's 5 Group Stages",
+      "meaningHi": "1. निर्माण (Forming), 2. झंझावात (Storming — भूमिका संघर्ष), 3. मानकीकरण (Norming — नियम सहमति), 4. निष्पादन (Performing — लक्ष्य सिद्धि), 5. स्थगन (Adjourning)",
+      "meaningEn": "1. Forming -> 2. Storming (role conflict) -> 3. Norming (cohesion) -> 4. Performing -> 5. Adjourning"
+    },
+    {
+      "termHi": "सामाजिक आलस्य (Social Loafing)",
+      "termEn": "Social Loafing (Latané)",
+      "meaningHi": "समूह में काम करने पर व्यक्ति अकेले की तुलना में कम प्रयास करता है क्योंकि व्यक्तिगत योगदान अदृश्य रहता है (रस्साकशी प्रयोग)",
+      "meaningEn": "Individuals exert less effort in pooled group tasks (Latané cheering/tug-of-war) due to diffused accountability"
+    },
+    {
+      "termHi": "अनुरूपता, अनुपालन व आज्ञाकारिता",
+      "termEn": "Conformity, Compliance & Obedience",
+      "meaningHi": "अनुरूपता (समूह मानदंड पालन — शेरिफ/आश रेखा प्रयोग); अनुपालन (प्रत्यक्ष निवेदन मानना: Foot-in-the-Door, Door-in-the-Face); आज्ञाकारिता (अधिकारी का आदेश — स्टेनली मिलग्राम शॉक प्रयोग)",
+      "meaningEn": "Conformity (Asch line study), Compliance (Foot-in-the-door / Door-in-the-face) & Obedience (Milgram 65% shock study)"
+    },
+    {
+      "termHi": "समूह ध्रुवीकरण (Polarisation)",
+      "termEn": "Group Polarisation",
+      "meaningHi": "समूह चर्चा के बाद प्रारंभिक मत (समर्थन या विरोध) और अधिक चरम (Extreme) हो जाता है — 'समान विचार वालों की गूँज' व बैंडवैगन प्रभाव",
+      "meaningEn": "Group discussion amplifies initial leanings toward an extreme pole via persuasive arguments & social comparison"
+    },
+    {
+      "termHi": "अंतर-समूह संघर्ष समाधान",
+      "termEn": "Intergroup Conflict Resolution",
+      "meaningHi": "सर्वोच्च लक्ष्य (Superordinate Goals — शेरिफ का रॉबर्स केव प्रयोग), संचार, संपर्क, वार्ता व संरचनात्मक बदलाव",
+      "meaningEn": "Sherif's Superordinate Goals (common survival crisis uniting rivals), open communication, mutual contact & fair negotiation"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "मनुष्य सामाजिक प्राणी है जो समूहों (प्राथमिक/द्वितीयक, औपचारिक/अनौपचारिक, अंतः/बाह्य समूह) में रहता है। अनुरूपता (आश), अनुपालन व आज्ञाकारिता (मिलग्राम) सामाजिक प्रभाव के तीन रूप हैं; सामाजिक आलस्य व समूह ध्रुवीकरण समूह कार्य को प्रभावित करते हैं।",
+        "पुस्तक संदर्भ: 'मनोविज्ञान — कक्षा 12' (अध्याय 7) के अंतर्गत 'सामाजिक प्रभाव एवं समूह प्रक्रम' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: समूह बनाम भीड़ व दल — समूह (संगठित, परस्पर निर्भर व साझा लक्ष्य); दल/टीम (पूरक कौशल व व्यक्तिगत+सामूहिक जवाबदेही); भीड़ (अस्थायी, असंगठित जमाव)।",
+        "पूरक सिद्धांत: टकमैन की 5 समूह अवस्थाएँ — 1. निर्माण (Forming), 2. झंझावात (Storming — भूमिका संघर्ष), 3. मानकीकरण (Norming — नियम सहमति), 4. निष्पादन (Performing — लक्ष्य सिद्धि), 5. स्थगन (Adjourning)।"
+      ],
+      "pointsEn": [
+        "Humans belong to primary/secondary and formal/informal groups forming across Tuckman's five stages. Social influence operates via Conformity (Asch), Compliance and Obedience (Milgram), while Social Loafing, Groupthink and Polarisation require wise conflict resolution.",
+        "Textbook context: Within 'Psychology — Class XII' (Chapter 7), 'Social Influence and Group Processes' builds foundational mastery.",
+        "Core concept: Group vs Crowd & Team — Group (interdependent roles & norms), Team (complementary skills & mutual accountability), Crowd (unstructured aggregate).",
+        "Supporting idea: Tuckman's 5 Group Stages — 1. Forming -> 2. Storming (role conflict) -> 3. Norming (cohesion) -> 4. Performing -> 5. Adjourning."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "अनुरूपता के दो प्रभाव: सूचनात्मक प्रभाव (अन्य सही जानते हैं, इसलिए मानना — शेरिफ ऑटोकाइनेटिक प्रयोग) व मानकीय प्रभाव (समूह से बहिष्कृत न होने के लिए मानना — सोलोमन आश का लंबाई-रेखा प्रयोग)।",
+        "अनुपालन तकनीकें: 'फुट-इन-द-डोर' (छोटी माँग मनवाकर फिर बड़ी माँग रखना), 'डेडलाइन तकनीक' (अंतिम तिथि का दबाव) व 'डोर-इन-द-फेस' (बड़ी अस्वीकृत माँग के बाद छोटी वास्तविक माँग रखना)।",
+        "समूह आलस्य घटाने के उपाय: प्रत्येक सदस्य का कार्य स्पष्ट पहचानना, कार्य को महत्वपूर्ण बनाना, व समूह समेकता (Cohesiveness) बढ़ाना।",
+        "समूह सोच (Groupthink — इरविंग जेनिस): अति-समेकित समूह में असहमति दबाकर गलत व आत्मघाती निर्णय ले लेना।"
+      ],
+      "pointsEn": [
+        "Normative conformity seeks group acceptance (Asch's line experiment); Informational conformity adopts others' cues under ambiguity (Sherif).",
+        "Compliance tactics: Foot-in-the-door (small yes -> big yes), Deadline (limited-time offer) & Door-in-the-face (big no -> small yes).",
+        "Combat Social Loafing by tracking individual contributions, clarifying task importance and strengthening group pride.",
+        "Superordinate goals (mutual cooperation saving both groups in Sherif's camp study) dismantle deep group hostility."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "सोशल मीडिया के ट्रेंड, फैशन व परीक्षा में सहपाठी दबाव (Peer Pressure) 'मानकीय अनुरूपता' के जीवंत उदाहरण हैं।",
+        "शॉपिंग मॉल में 'केवल आज के लिए 50% छूट!' 'डेडलाइन अनुपालन तकनीक' का उपयोग करता है।",
+        "स्कूल प्रोजेक्ट में केवल 1-2 छात्रों पर पूरा काम छोड़ देना 'सामाजिक आलस्य' है, जिसे व्यक्तिगत अंक विभाजन से रोका जाता है।",
+        "प्राकृतिक आपदा (बाढ़/भूकंप) के समय पड़ोस के प्रतिद्वंद्वी समूह भी 'सर्वोच्च लक्ष्य' (जीवित रहना/राहत) के लिए एक हो जाते हैं।",
+        "सारणी त्वरित बिंदु: रेखा लंबाई अनुरूपता — सोलोमन आश (Asch) (~67% ने कम से कम 1 बार गलत बहुमत का साथ दिया); अधिकारी आज्ञाकारिता — स्टेनली मिलग्राम (65% प्रतिभागियों ने आदेश पर अधिकतम 450V शॉक दिए); सामाजिक आलस्य — बिब लाटाने (ताली/रस्साकशी) (समूह आकार बढ़ने पर प्रति व्यक्ति प्रयास घटा); सर्वोच्च लक्ष्य समाधान — मुजफ्फर शेरिफ (रॉबर्स केव) (साझे संकट लक्ष्य ने दो विरोधी समूहों को मित्र बनाया)।"
+      ],
+      "pointsEn": [
+        "Campus fashion and viral trends reflect Normative Conformity and peer pressure.",
+        "'Sale ends tonight!' triggers Deadline compliance urgency.",
+        "Assigning individual module marks eliminates Social Loafing in student group projects.",
+        "Flood/disaster relief routinely turns rival neighbourhood factions into cooperative teams via Superordinate Goals.",
+        "Quick table highlight: Line Conformity — Solomon Asch (Peer pressure made participants endorse blatantly wrong answers); Authority Obedience — Stanley Milgram (65% delivered up to 450V under polite scientific authority); Social Loafing — Bibb Latané (Pooled invisibility lowered individual exertion in larger groups); Superordinate Goals — Muzafer Sherif (Robbers Cave) (Shared urgent problems dissolved fierce intergroup hostility)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "समूह बनाम भीड़ व दल — समूह (संगठित, परस्पर निर्भर व साझा लक्ष्य); दल/टीम (पूरक कौशल व व्यक्तिगत+सामूहिक जवाबदेही); भीड़ (अस्थायी, असंगठित जमाव)।",
+        "टकमैन की 5 समूह अवस्थाएँ — 1. निर्माण (Forming), 2. झंझावात (Storming — भूमिका संघर्ष), 3. मानकीकरण (Norming — नियम सहमति), 4. निष्पादन (Performing — लक्ष्य सिद्धि), 5. स्थगन (Adjourning)।",
+        "सामाजिक आलस्य (Social Loafing) — समूह में काम करने पर व्यक्ति अकेले की तुलना में कम प्रयास करता है क्योंकि व्यक्तिगत योगदान अदृश्य रहता है (रस्साकशी प्रयोग)।",
+        "अनुरूपता, अनुपालन व आज्ञाकारिता — अनुरूपता (समूह मानदंड पालन — शेरिफ/आश रेखा प्रयोग); अनुपालन (प्रत्यक्ष निवेदन मानना: Foot-in-the-Door, Door-in-the-Face); आज्ञाकारिता (अधिकारी का आदेश — स्टेनली मिलग्राम शॉक प्रयोग)।",
+        "समूह ध्रुवीकरण (Polarisation) — समूह चर्चा के बाद प्रारंभिक मत (समर्थन या विरोध) और अधिक चरम (Extreme) हो जाता है — 'समान विचार वालों की गूँज' व बैंडवैगन प्रभाव।",
+        "अंतर-समूह संघर्ष समाधान — सर्वोच्च लक्ष्य (Superordinate Goals — शेरिफ का रॉबर्स केव प्रयोग), संचार, संपर्क, वार्ता व संरचनात्मक बदलाव।"
+      ],
+      "pointsEn": [
+        "Group vs Crowd & Team — Group (interdependent roles & norms), Team (complementary skills & mutual accountability), Crowd (unstructured aggregate).",
+        "Tuckman's 5 Group Stages — 1. Forming -> 2. Storming (role conflict) -> 3. Norming (cohesion) -> 4. Performing -> 5. Adjourning.",
+        "Social Loafing (Latané) — Individuals exert less effort in pooled group tasks (Latané cheering/tug-of-war) due to diffused accountability.",
+        "Conformity, Compliance & Obedience — Conformity (Asch line study), Compliance (Foot-in-the-door / Door-in-the-face) & Obedience (Milgram 65% shock study).",
+        "Group Polarisation — Group discussion amplifies initial leanings toward an extreme pole via persuasive arguments & social comparison.",
+        "Intergroup Conflict Resolution — Sherif's Superordinate Goals (common survival crisis uniting rivals), open communication, mutual contact & fair negotiation."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "अवधारणा अभ्यास: टकमैन की समूह निर्माण की पाँचों अवस्थाएँ क्रम से लिखकर स्कूल क्लब का उदाहरण दें।",
+        "तुलना तालिका: अनुरूपता (आश), अनुपालन (3 तकनीकें) व आज्ञाकारिता (मिलग्राम) के बीच अंतर लिखें।",
+        "प्रयोग सार: मुजफ्फर शेरिफ का 'रॉबर्स केव प्रयोग' (सर्वोच्च लक्ष्य) व स्टेनली मिलग्राम प्रयोग (65% अनुपालन क्यों?) लिखें।",
+        "परीक्षा टिप: 'सामाजिक आलस्य क्या है व इसे घटाने के 4 उपाय' 4-अंक बोर्ड प्रश्न हेतु पक्का तैयार करें।"
+      ],
+      "pointsEn": [
+        "Stage drill: Trace Tuckman's 5 stages on a school annual-day committee.",
+        "Contrast: Conformity (Asch) vs Compliance (Foot/Door/Deadline) vs Obedience (Milgram).",
+        "Experiments: Summarise Robbers Cave (Sherif) & Milgram shock findings cleanly.",
+        "Exam tip: List 4 concrete ways to prevent Social Loafing in collaborative groups."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "सामाजिक प्रभाव एवं समूह व्यवहार तालिका",
+      "titleEn": "Social Influence & Group Dynamics Summary",
+      "headersHi": [
+        "प्रक्रिया / प्रयोग",
+        "प्रमुख मनोवैज्ञानिक",
+        "मुख्य निष्कर्ष"
+      ],
+      "headersEn": [
+        "Phenomenon / Study",
+        "Psychologist",
+        "Key Finding"
+      ],
+      "rowsHi": [
+        [
+          "रेखा लंबाई अनुरूपता",
+          "सोलोमन आश (Asch)",
+          "~67% ने कम से कम 1 बार गलत बहुमत का साथ दिया"
+        ],
+        [
+          "अधिकारी आज्ञाकारिता",
+          "स्टेनली मिलग्राम",
+          "65% प्रतिभागियों ने आदेश पर अधिकतम 450V शॉक दिए"
+        ],
+        [
+          "सामाजिक आलस्य",
+          "बिब लाटाने (ताली/रस्साकशी)",
+          "समूह आकार बढ़ने पर प्रति व्यक्ति प्रयास घटा"
+        ],
+        [
+          "सर्वोच्च लक्ष्य समाधान",
+          "मुजफ्फर शेरिफ (रॉबर्स केव)",
+          "साझे संकट लक्ष्य ने दो विरोधी समूहों को मित्र बनाया"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Line Conformity",
+          "Solomon Asch",
+          "Peer pressure made participants endorse blatantly wrong answers"
+        ],
+        [
+          "Authority Obedience",
+          "Stanley Milgram",
+          "65% delivered up to 450V under polite scientific authority"
+        ],
+        [
+          "Social Loafing",
+          "Bibb Latané",
+          "Pooled invisibility lowered individual exertion in larger groups"
+        ],
+        [
+          "Superordinate Goals",
+          "Muzafer Sherif (Robbers Cave)",
+          "Shared urgent problems dissolved fierce intergroup hostility"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'सामाजिक प्रभाव एवं समूह प्रक्रम' अध्याय के संदर्भ में 'समूह बनाम भीड़ व दल' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Group vs Crowd & Team' in the context of 'Social Influence and Group Processes'.",
+      "answerHi": "समूह बनाम भीड़ व दल: समूह (संगठित, परस्पर निर्भर व साझा लक्ष्य); दल/टीम (पूरक कौशल व व्यक्तिगत+सामूहिक जवाबदेही); भीड़ (अस्थायी, असंगठित जमाव)।",
+      "answerEn": "Group vs Crowd & Team: Group (interdependent roles & norms), Team (complementary skills & mutual accountability), Crowd (unstructured aggregate)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'टकमैन की 5 समूह अवस्थाएँ' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Tuckman's 5 Group Stages'?",
+      "answerHi": "टकमैन की 5 समूह अवस्थाएँ: 1. निर्माण (Forming), 2. झंझावात (Storming — भूमिका संघर्ष), 3. मानकीकरण (Norming — नियम सहमति), 4. निष्पादन (Performing — लक्ष्य सिद्धि), 5. स्थगन (Adjourning)।",
+      "answerEn": "Tuckman's 5 Group Stages: 1. Forming -> 2. Storming (role conflict) -> 3. Norming (cohesion) -> 4. Performing -> 5. Adjourning."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'सामाजिक प्रभाव एवं समूह प्रक्रम' में 'सामाजिक आलस्य (Social Loafing)' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Social Loafing (Latané)' in 'Social Influence and Group Processes' in one sentence.",
+      "answerHi": "सामाजिक आलस्य (Social Loafing) का अर्थ समूह में काम करने पर व्यक्ति अकेले की तुलना में कम प्रयास करता है क्योंकि व्यक्तिगत योगदान अदृश्य रहता है (रस्साकशी प्रयोग) है।",
+      "answerEn": "Social Loafing (Latané) refers to Individuals exert less effort in pooled group tasks (Latané cheering/tug-of-war) due to diffused accountability."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'अनुरूपता, अनुपालन व आज्ञाकारिता' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Conformity, Compliance & Obedience' used?",
+      "answerHi": "अनुरूपता, अनुपालन व आज्ञाकारिता: अनुरूपता (समूह मानदंड पालन — शेरिफ/आश रेखा प्रयोग); अनुपालन (प्रत्यक्ष निवेदन मानना: Foot-in-the-Door, Door-in-the-Face); आज्ञाकारिता (अधिकारी का आदेश — स्टेनली मिलग्राम शॉक प्रयोग)।",
+      "answerEn": "Conformity, Compliance & Obedience: Conformity (Asch line study), Compliance (Foot-in-the-door / Door-in-the-face) & Obedience (Milgram 65% shock study)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'सामाजिक प्रभाव एवं समूह प्रक्रम' में 'समूह बनाम भीड़ व दल' और 'टकमैन की 5 समूह अवस्थाएँ' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Group vs Crowd & Team' and 'Tuckman's 5 Group Stages' in 'Social Influence and Group Processes'.",
+      "answerHi": "(1) समूह बनाम भीड़ व दल: समूह (संगठित, परस्पर निर्भर व साझा लक्ष्य); दल/टीम (पूरक कौशल व व्यक्तिगत+सामूहिक जवाबदेही); भीड़ (अस्थायी, असंगठित जमाव)। (2) टकमैन की 5 समूह अवस्थाएँ: 1. निर्माण (Forming), 2. झंझावात (Storming — भूमिका संघर्ष), 3. मानकीकरण (Norming — नियम सहमति), 4. निष्पादन (Performing — लक्ष्य सिद्धि), 5. स्थगन (Adjourning)। (3) अनुरूपता के दो प्रभाव: सूचनात्मक प्रभाव (अन्य सही जानते हैं, इसलिए मानना — शेरिफ ऑटोकाइनेटिक प्रयोग) व मानकीय प्रभाव (समूह से बहिष्कृत न होने के लिए मानना — सोलोमन आश का लंबाई-रेखा प्रयोग)।",
+      "answerEn": "(1) Group vs Crowd & Team: Group (interdependent roles & norms), Team (complementary skills & mutual accountability), Crowd (unstructured aggregate). (2) Tuckman's 5 Group Stages: 1. Forming -> 2. Storming (role conflict) -> 3. Norming (cohesion) -> 4. Performing -> 5. Adjourning. (3) Normative conformity seeks group acceptance (Asch's line experiment); Informational conformity adopts others' cues under ambiguity (Sherif)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'सामाजिक आलस्य (Social Loafing)' तथा 'समूह ध्रुवीकरण (Polarisation)' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Social Loafing (Latané)' and 'Group Polarisation'.",
+      "answerHi": "(1) सामाजिक आलस्य (Social Loafing): समूह में काम करने पर व्यक्ति अकेले की तुलना में कम प्रयास करता है क्योंकि व्यक्तिगत योगदान अदृश्य रहता है (रस्साकशी प्रयोग)। (2) समूह ध्रुवीकरण (Polarisation): समूह चर्चा के बाद प्रारंभिक मत (समर्थन या विरोध) और अधिक चरम (Extreme) हो जाता है — 'समान विचार वालों की गूँज' व बैंडवैगन प्रभाव। (3) व्यावहारिक पक्ष: सोशल मीडिया के ट्रेंड, फैशन व परीक्षा में सहपाठी दबाव (Peer Pressure) 'मानकीय अनुरूपता' के जीवंत उदाहरण हैं।",
+      "answerEn": "(1) Social Loafing (Latané): Individuals exert less effort in pooled group tasks (Latané cheering/tug-of-war) due to diffused accountability. (2) Group Polarisation: Group discussion amplifies initial leanings toward an extreme pole via persuasive arguments & social comparison. (3) Practical relevance: Campus fashion and viral trends reflect Normative Conformity and peer pressure."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'सामाजिक प्रभाव एवं समूह प्रक्रम' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Social Influence and Group Processes' in three points.",
+      "answerHi": "(1) सोशल मीडिया के ट्रेंड, फैशन व परीक्षा में सहपाठी दबाव (Peer Pressure) 'मानकीय अनुरूपता' के जीवंत उदाहरण हैं। (2) शॉपिंग मॉल में 'केवल आज के लिए 50% छूट!' 'डेडलाइन अनुपालन तकनीक' का उपयोग करता है। (3) स्कूल प्रोजेक्ट में केवल 1-2 छात्रों पर पूरा काम छोड़ देना 'सामाजिक आलस्य' है, जिसे व्यक्तिगत अंक विभाजन से रोका जाता है।",
+      "answerEn": "(1) Campus fashion and viral trends reflect Normative Conformity and peer pressure. (2) 'Sale ends tonight!' triggers Deadline compliance urgency. (3) Assigning individual module marks eliminates Social Loafing in student group projects."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'सामाजिक प्रभाव एवं समूह प्रक्रम' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Social Influence and Group Processes'.",
+      "answerHi": "(1) अवधारणा अभ्यास: टकमैन की समूह निर्माण की पाँचों अवस्थाएँ क्रम से लिखकर स्कूल क्लब का उदाहरण दें। (2) तुलना तालिका: अनुरूपता (आश), अनुपालन (3 तकनीकें) व आज्ञाकारिता (मिलग्राम) के बीच अंतर लिखें। (3) प्रयोग सार: मुजफ्फर शेरिफ का 'रॉबर्स केव प्रयोग' (सर्वोच्च लक्ष्य) व स्टेनली मिलग्राम प्रयोग (65% अनुपालन क्यों?) लिखें।",
+      "answerEn": "(1) Stage drill: Trace Tuckman's 5 stages on a school annual-day committee. (2) Contrast: Conformity (Asch) vs Compliance (Foot/Door/Deadline) vs Obedience (Milgram). (3) Experiments: Summarise Robbers Cave (Sherif) & Milgram shock findings cleanly."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'सामाजिक प्रभाव एवं समूह प्रक्रम' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Social Influence and Group Processes'.",
+      "answerHi": "मनुष्य सामाजिक प्राणी है जो समूहों (प्राथमिक/द्वितीयक, औपचारिक/अनौपचारिक, अंतः/बाह्य समूह) में रहता है। अनुरूपता (आश), अनुपालन व आज्ञाकारिता (मिलग्राम) सामाजिक प्रभाव के तीन रूप हैं; सामाजिक आलस्य व समूह ध्रुवीकरण समूह कार्य को प्रभावित करते हैं। मुख्य घटक: (1) अनुरूपता के दो प्रभाव: सूचनात्मक प्रभाव (अन्य सही जानते हैं, इसलिए मानना — शेरिफ ऑटोकाइनेटिक प्रयोग) व मानकीय प्रभाव (समूह से बहिष्कृत न होने के लिए मानना — सोलोमन आश का लंबाई-रेखा प्रयोग)। (2) अनुपालन तकनीकें: 'फुट-इन-द-डोर' (छोटी माँग मनवाकर फिर बड़ी माँग रखना), 'डेडलाइन तकनीक' (अंतिम तिथि का दबाव) व 'डोर-इन-द-फेस' (बड़ी अस्वीकृत माँग के बाद छोटी वास्तविक माँग रखना)। (3) समूह आलस्य घटाने के उपाय: प्रत्येक सदस्य का कार्य स्पष्ट पहचानना, कार्य को महत्वपूर्ण बनाना, व समूह समेकता (Cohesiveness) बढ़ाना। (4) समूह सोच (Groupthink — इरविंग जेनिस): अति-समेकित समूह में असहमति दबाकर गलत व आत्मघाती निर्णय ले लेना। तुलनात्मक सारणी के अनुसार: रेखा लंबाई अनुरूपता — सोलोमन आश (Asch) (~67% ने कम से कम 1 बार गलत बहुमत का साथ दिया); अधिकारी आज्ञाकारिता — स्टेनली मिलग्राम (65% प्रतिभागियों ने आदेश पर अधिकतम 450V शॉक दिए); सामाजिक आलस्य — बिब लाटाने (ताली/रस्साकशी) (समूह आकार बढ़ने पर प्रति व्यक्ति प्रयास घटा); सर्वोच्च लक्ष्य समाधान — मुजफ्फर शेरिफ (रॉबर्स केव) (साझे संकट लक्ष्य ने दो विरोधी समूहों को मित्र बनाया)।",
+      "answerEn": "Humans belong to primary/secondary and formal/informal groups forming across Tuckman's five stages. Social influence operates via Conformity (Asch), Compliance and Obedience (Milgram), while Social Loafing, Groupthink and Polarisation require wise conflict resolution. Core components: (1) Normative conformity seeks group acceptance (Asch's line experiment); Informational conformity adopts others' cues under ambiguity (Sherif). (2) Compliance tactics: Foot-in-the-door (small yes -> big yes), Deadline (limited-time offer) & Door-in-the-face (big no -> small yes). (3) Combat Social Loafing by tracking individual contributions, clarifying task importance and strengthening group pride. (4) Superordinate goals (mutual cooperation saving both groups in Sherif's camp study) dismantle deep group hostility. Key comparison: Line Conformity — Solomon Asch (Peer pressure made participants endorse blatantly wrong answers); Authority Obedience — Stanley Milgram (65% delivered up to 450V under polite scientific authority); Social Loafing — Bibb Latané (Pooled invisibility lowered individual exertion in larger groups); Superordinate Goals — Muzafer Sherif (Robbers Cave) (Shared urgent problems dissolved fierce intergroup hostility)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'सामाजिक प्रभाव एवं समूह प्रक्रम' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Social Influence and Group Processes' with examples.",
+      "answerHi": "तुलनात्मक विवरण (सामाजिक प्रभाव एवं समूह व्यवहार तालिका): रेखा लंबाई अनुरूपता — सोलोमन आश (Asch) (~67% ने कम से कम 1 बार गलत बहुमत का साथ दिया); अधिकारी आज्ञाकारिता — स्टेनली मिलग्राम (65% प्रतिभागियों ने आदेश पर अधिकतम 450V शॉक दिए); सामाजिक आलस्य — बिब लाटाने (ताली/रस्साकशी) (समूह आकार बढ़ने पर प्रति व्यक्ति प्रयास घटा); सर्वोच्च लक्ष्य समाधान — मुजफ्फर शेरिफ (रॉबर्स केव) (साझे संकट लक्ष्य ने दो विरोधी समूहों को मित्र बनाया)। इसके अतिरिक्त अनुरूपता, अनुपालन व आज्ञाकारिता (अनुरूपता (समूह मानदंड पालन — शेरिफ/आश रेखा प्रयोग); अनुपालन (प्रत्यक्ष निवेदन मानना: Foot-in-the-Door, Door-in-the-Face); आज्ञाकारिता (अधिकारी का आदेश — स्टेनली मिलग्राम शॉक प्रयोग)) तथा अंतर-समूह संघर्ष समाधान (सर्वोच्च लक्ष्य (Superordinate Goals — शेरिफ का रॉबर्स केव प्रयोग), संचार, संपर्क, वार्ता व संरचनात्मक बदलाव) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Social Influence & Group Dynamics Summary): Line Conformity — Solomon Asch (Peer pressure made participants endorse blatantly wrong answers); Authority Obedience — Stanley Milgram (65% delivered up to 450V under polite scientific authority); Social Loafing — Bibb Latané (Pooled invisibility lowered individual exertion in larger groups); Superordinate Goals — Muzafer Sherif (Robbers Cave) (Shared urgent problems dissolved fierce intergroup hostility). Furthermore, Conformity, Compliance & Obedience (Conformity (Asch line study), Compliance (Foot-in-the-door / Door-in-the-face) & Obedience (Milgram 65% shock study)) and Intergroup Conflict Resolution (Sherif's Superordinate Goals (common survival crisis uniting rivals), open communication, mutual contact & fair negotiation) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'सामाजिक प्रभाव एवं समूह प्रक्रम' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Social Influence and Group Processes' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) सोशल मीडिया के ट्रेंड, फैशन व परीक्षा में सहपाठी दबाव (Peer Pressure) 'मानकीय अनुरूपता' के जीवंत उदाहरण हैं। (2) शॉपिंग मॉल में 'केवल आज के लिए 50% छूट!' 'डेडलाइन अनुपालन तकनीक' का उपयोग करता है। (3) स्कूल प्रोजेक्ट में केवल 1-2 छात्रों पर पूरा काम छोड़ देना 'सामाजिक आलस्य' है, जिसे व्यक्तिगत अंक विभाजन से रोका जाता है। (4) समूह ध्रुवीकरण (Polarisation): समूह चर्चा के बाद प्रारंभिक मत (समर्थन या विरोध) और अधिक चरम (Extreme) हो जाता है — 'समान विचार वालों की गूँज' व बैंडवैगन प्रभाव। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Campus fashion and viral trends reflect Normative Conformity and peer pressure. (2) 'Sale ends tonight!' triggers Deadline compliance urgency. (3) Assigning individual module marks eliminates Social Loafing in student group projects. (4) Group Polarisation: Group discussion amplifies initial leanings toward an extreme pole via persuasive arguments & social comparison. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'सामाजिक प्रभाव एवं समूह प्रक्रम' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Social Influence and Group Processes'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) अवधारणा अभ्यास: टकमैन की समूह निर्माण की पाँचों अवस्थाएँ क्रम से लिखकर स्कूल क्लब का उदाहरण दें। (2) तुलना तालिका: अनुरूपता (आश), अनुपालन (3 तकनीकें) व आज्ञाकारिता (मिलग्राम) के बीच अंतर लिखें। (3) प्रयोग सार: मुजफ्फर शेरिफ का 'रॉबर्स केव प्रयोग' (सर्वोच्च लक्ष्य) व स्टेनली मिलग्राम प्रयोग (65% अनुपालन क्यों?) लिखें। (4) परीक्षा टिप: 'सामाजिक आलस्य क्या है व इसे घटाने के 4 उपाय' 4-अंक बोर्ड प्रश्न हेतु पक्का तैयार करें। मौखिकी हेतु सभी मुख्य शब्द (समूह बनाम भीड़ व दल, टकमैन की 5 समूह अवस्थाएँ, सामाजिक आलस्य (Social Loafing)) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Stage drill: Trace Tuckman's 5 stages on a school annual-day committee. (2) Contrast: Conformity (Asch) vs Compliance (Foot/Door/Deadline) vs Obedience (Milgram). (3) Experiments: Summarise Robbers Cave (Sherif) & Milgram shock findings cleanly. (4) Exam tip: List 4 concrete ways to prevent Social Loafing in collaborative groups. Keep core terms (Group vs Crowd & Team, Tuckman's 5 Group Stages, Social Loafing (Latané)) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'सामाजिक प्रभाव एवं समूह प्रक्रम' के अंतर्गत किसका अर्थ \"समूह (संगठित, परस्पर निर्भर व साझा लक्ष्य); दल/टीम (पूरक कौशल व व्यक्तिगत+सामूहिक जवाबदेही); भीड़ (अस्थायी, असंगठित जमाव)\" है?",
+      "questionEn": "Under 'Social Influence and Group Processes', which concept means \"Group (interdependent roles & norms), Team (complementary skills & mutual accountability), Crowd (unstructured aggregate)\"?",
+      "optionsHi": [
+        "टकमैन की 5 समूह अवस्थाएँ",
+        "सामाजिक आलस्य (Social Loafing)",
+        "अनुरूपता, अनुपालन व आज्ञाकारिता",
+        "समूह बनाम भीड़ व दल"
+      ],
+      "optionsEn": [
+        "Tuckman's 5 Group Stages",
+        "Social Loafing (Latané)",
+        "Conformity, Compliance & Obedience",
+        "Group vs Crowd & Team"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "समूह बनाम भीड़ व दल: समूह (संगठित, परस्पर निर्भर व साझा लक्ष्य); दल/टीम (पूरक कौशल व व्यक्तिगत+सामूहिक जवाबदेही); भीड़ (अस्थायी, असंगठित जमाव)।",
+      "explanationEn": "Group vs Crowd & Team: Group (interdependent roles & norms), Team (complementary skills & mutual accountability), Crowd (unstructured aggregate)."
+    },
+    {
+      "id": 2,
+      "questionHi": "'सामाजिक प्रभाव एवं समूह प्रक्रम' के अंतर्गत किसका अर्थ \"1. निर्माण (Forming), 2. झंझावात (Storming — भूमिका संघर्ष), 3. मानकीकरण (Norming — नियम सहमति), 4. निष्पादन (Performing — लक्ष्य सिद्धि), 5. स्थगन (Adjourning)\" है?",
+      "questionEn": "Under 'Social Influence and Group Processes', which concept means \"1. Forming -> 2. Storming (role conflict) -> 3. Norming (cohesion) -> 4. Performing -> 5. Adjourning\"?",
+      "optionsHi": [
+        "टकमैन की 5 समूह अवस्थाएँ",
+        "सामाजिक आलस्य (Social Loafing)",
+        "अनुरूपता, अनुपालन व आज्ञाकारिता",
+        "समूह ध्रुवीकरण (Polarisation)"
+      ],
+      "optionsEn": [
+        "Tuckman's 5 Group Stages",
+        "Social Loafing (Latané)",
+        "Conformity, Compliance & Obedience",
+        "Group Polarisation"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "टकमैन की 5 समूह अवस्थाएँ: 1. निर्माण (Forming), 2. झंझावात (Storming — भूमिका संघर्ष), 3. मानकीकरण (Norming — नियम सहमति), 4. निष्पादन (Performing — लक्ष्य सिद्धि), 5. स्थगन (Adjourning)।",
+      "explanationEn": "Tuckman's 5 Group Stages: 1. Forming -> 2. Storming (role conflict) -> 3. Norming (cohesion) -> 4. Performing -> 5. Adjourning."
+    },
+    {
+      "id": 3,
+      "questionHi": "'सामाजिक प्रभाव एवं समूह प्रक्रम' के अंतर्गत किसका अर्थ \"समूह में काम करने पर व्यक्ति अकेले की तुलना में कम प्रयास करता है क्योंकि व्यक्तिगत योगदान अदृश्य रहता है (रस्साकशी प्रयोग)\" है?",
+      "questionEn": "Under 'Social Influence and Group Processes', which concept means \"Individuals exert less effort in pooled group tasks (Latané cheering/tug-of-war) due to diffused accountability\"?",
+      "optionsHi": [
+        "अनुरूपता, अनुपालन व आज्ञाकारिता",
+        "सामाजिक आलस्य (Social Loafing)",
+        "समूह ध्रुवीकरण (Polarisation)",
+        "अंतर-समूह संघर्ष समाधान"
+      ],
+      "optionsEn": [
+        "Conformity, Compliance & Obedience",
+        "Social Loafing (Latané)",
+        "Group Polarisation",
+        "Intergroup Conflict Resolution"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सामाजिक आलस्य (Social Loafing): समूह में काम करने पर व्यक्ति अकेले की तुलना में कम प्रयास करता है क्योंकि व्यक्तिगत योगदान अदृश्य रहता है (रस्साकशी प्रयोग)।",
+      "explanationEn": "Social Loafing (Latané): Individuals exert less effort in pooled group tasks (Latané cheering/tug-of-war) due to diffused accountability."
+    },
+    {
+      "id": 4,
+      "questionHi": "'सामाजिक प्रभाव एवं समूह प्रक्रम' के अंतर्गत किसका अर्थ \"अनुरूपता (समूह मानदंड पालन — शेरिफ/आश रेखा प्रयोग); अनुपालन (प्रत्यक्ष निवेदन मानना: Foot-in-the-Door, Door-in-the-Face); आज्ञाकारिता (अधिकारी का आदेश — स्टेनली मिलग्राम शॉक प्रयोग)\" है?",
+      "questionEn": "Under 'Social Influence and Group Processes', which concept means \"Conformity (Asch line study), Compliance (Foot-in-the-door / Door-in-the-face) & Obedience (Milgram 65% shock study)\"?",
+      "optionsHi": [
+        "समूह ध्रुवीकरण (Polarisation)",
+        "अंतर-समूह संघर्ष समाधान",
+        "अनुरूपता, अनुपालन व आज्ञाकारिता",
+        "समूह बनाम भीड़ व दल"
+      ],
+      "optionsEn": [
+        "Group Polarisation",
+        "Intergroup Conflict Resolution",
+        "Conformity, Compliance & Obedience",
+        "Group vs Crowd & Team"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "अनुरूपता, अनुपालन व आज्ञाकारिता: अनुरूपता (समूह मानदंड पालन — शेरिफ/आश रेखा प्रयोग); अनुपालन (प्रत्यक्ष निवेदन मानना: Foot-in-the-Door, Door-in-the-Face); आज्ञाकारिता (अधिकारी का आदेश — स्टेनली मिलग्राम शॉक प्रयोग)।",
+      "explanationEn": "Conformity, Compliance & Obedience: Conformity (Asch line study), Compliance (Foot-in-the-door / Door-in-the-face) & Obedience (Milgram 65% shock study)."
+    },
+    {
+      "id": 5,
+      "questionHi": "'सामाजिक प्रभाव एवं समूह प्रक्रम' के अंतर्गत किसका अर्थ \"समूह चर्चा के बाद प्रारंभिक मत (समर्थन या विरोध) और अधिक चरम (Extreme) हो जाता है — 'समान विचार वालों की गूँज' व बैंडवैगन प्रभाव\" है?",
+      "questionEn": "Under 'Social Influence and Group Processes', which concept means \"Group discussion amplifies initial leanings toward an extreme pole via persuasive arguments & social comparison\"?",
+      "optionsHi": [
+        "अंतर-समूह संघर्ष समाधान",
+        "समूह बनाम भीड़ व दल",
+        "टकमैन की 5 समूह अवस्थाएँ",
+        "समूह ध्रुवीकरण (Polarisation)"
+      ],
+      "optionsEn": [
+        "Intergroup Conflict Resolution",
+        "Group vs Crowd & Team",
+        "Tuckman's 5 Group Stages",
+        "Group Polarisation"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "समूह ध्रुवीकरण (Polarisation): समूह चर्चा के बाद प्रारंभिक मत (समर्थन या विरोध) और अधिक चरम (Extreme) हो जाता है — 'समान विचार वालों की गूँज' व बैंडवैगन प्रभाव।",
+      "explanationEn": "Group Polarisation: Group discussion amplifies initial leanings toward an extreme pole via persuasive arguments & social comparison."
+    },
+    {
+      "id": 6,
+      "questionHi": "'सामाजिक प्रभाव एवं समूह प्रक्रम' के अंतर्गत किसका अर्थ \"सर्वोच्च लक्ष्य (Superordinate Goals — शेरिफ का रॉबर्स केव प्रयोग), संचार, संपर्क, वार्ता व संरचनात्मक बदलाव\" है?",
+      "questionEn": "Under 'Social Influence and Group Processes', which concept means \"Sherif's Superordinate Goals (common survival crisis uniting rivals), open communication, mutual contact & fair negotiation\"?",
+      "optionsHi": [
+        "अंतर-समूह संघर्ष समाधान",
+        "समूह बनाम भीड़ व दल",
+        "टकमैन की 5 समूह अवस्थाएँ",
+        "सामाजिक आलस्य (Social Loafing)"
+      ],
+      "optionsEn": [
+        "Intergroup Conflict Resolution",
+        "Group vs Crowd & Team",
+        "Tuckman's 5 Group Stages",
+        "Social Loafing (Latané)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "अंतर-समूह संघर्ष समाधान: सर्वोच्च लक्ष्य (Superordinate Goals — शेरिफ का रॉबर्स केव प्रयोग), संचार, संपर्क, वार्ता व संरचनात्मक बदलाव।",
+      "explanationEn": "Intergroup Conflict Resolution: Sherif's Superordinate Goals (common survival crisis uniting rivals), open communication, mutual contact & fair negotiation."
+    },
+    {
+      "id": 7,
+      "questionHi": "'समूह बनाम भीड़ व दल' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Group vs Crowd & Team'?",
+      "optionsHi": [
+        "1. निर्माण (Forming), 2. झंझावात (Storming — भूमिका संघर्ष), 3. मानकीकरण (Norming — नियम सहमति), 4. निष्पादन (Performing — लक्ष्य सिद्धि), 5. स्थगन (Adjourning)",
+        "समूह (संगठित, परस्पर निर्भर व साझा लक्ष्य); दल/टीम (पूरक कौशल व व्यक्तिगत+सामूहिक जवाबदेही); भीड़ (अस्थायी, असंगठित जमाव)",
+        "समूह में काम करने पर व्यक्ति अकेले की तुलना में कम प्रयास करता है क्योंकि व्यक्तिगत योगदान अदृश्य रहता है (रस्साकशी प्रयोग)",
+        "अनुरूपता (समूह मानदंड पालन — शेरिफ/आश रेखा प्रयोग); अनुपालन (प्रत्यक्ष निवेदन मानना: Foot-in-the-Door, Door-in-the-Face); आज्ञाकारिता (अधिकारी का आदेश — स्टेनली मिलग्राम शॉक प्रयोग)"
+      ],
+      "optionsEn": [
+        "1. Forming -> 2. Storming (role conflict) -> 3. Norming (cohesion) -> 4. Performing -> 5. Adjourning",
+        "Group (interdependent roles & norms), Team (complementary skills & mutual accountability), Crowd (unstructured aggregate)",
+        "Individuals exert less effort in pooled group tasks (Latané cheering/tug-of-war) due to diffused accountability",
+        "Conformity (Asch line study), Compliance (Foot-in-the-door / Door-in-the-face) & Obedience (Milgram 65% shock study)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: समूह बनाम भीड़ व दल का तात्पर्य समूह (संगठित, परस्पर निर्भर व साझा लक्ष्य); दल/टीम (पूरक कौशल व व्यक्तिगत+सामूहिक जवाबदेही); भीड़ (अस्थायी, असंगठित जमाव) है।",
+      "explanationEn": "Correct: Group vs Crowd & Team means Group (interdependent roles & norms), Team (complementary skills & mutual accountability), Crowd (unstructured aggregate)."
+    },
+    {
+      "id": 8,
+      "questionHi": "'टकमैन की 5 समूह अवस्थाएँ' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Tuckman's 5 Group Stages'?",
+      "optionsHi": [
+        "समूह में काम करने पर व्यक्ति अकेले की तुलना में कम प्रयास करता है क्योंकि व्यक्तिगत योगदान अदृश्य रहता है (रस्साकशी प्रयोग)",
+        "अनुरूपता (समूह मानदंड पालन — शेरिफ/आश रेखा प्रयोग); अनुपालन (प्रत्यक्ष निवेदन मानना: Foot-in-the-Door, Door-in-the-Face); आज्ञाकारिता (अधिकारी का आदेश — स्टेनली मिलग्राम शॉक प्रयोग)",
+        "1. निर्माण (Forming), 2. झंझावात (Storming — भूमिका संघर्ष), 3. मानकीकरण (Norming — नियम सहमति), 4. निष्पादन (Performing — लक्ष्य सिद्धि), 5. स्थगन (Adjourning)",
+        "समूह चर्चा के बाद प्रारंभिक मत (समर्थन या विरोध) और अधिक चरम (Extreme) हो जाता है — 'समान विचार वालों की गूँज' व बैंडवैगन प्रभाव"
+      ],
+      "optionsEn": [
+        "Individuals exert less effort in pooled group tasks (Latané cheering/tug-of-war) due to diffused accountability",
+        "Conformity (Asch line study), Compliance (Foot-in-the-door / Door-in-the-face) & Obedience (Milgram 65% shock study)",
+        "1. Forming -> 2. Storming (role conflict) -> 3. Norming (cohesion) -> 4. Performing -> 5. Adjourning",
+        "Group discussion amplifies initial leanings toward an extreme pole via persuasive arguments & social comparison"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: टकमैन की 5 समूह अवस्थाएँ का तात्पर्य 1. निर्माण (Forming), 2. झंझावात (Storming — भूमिका संघर्ष), 3. मानकीकरण (Norming — नियम सहमति), 4. निष्पादन (Performing — लक्ष्य सिद्धि), 5. स्थगन (Adjourning) है।",
+      "explanationEn": "Correct: Tuckman's 5 Group Stages means 1. Forming -> 2. Storming (role conflict) -> 3. Norming (cohesion) -> 4. Performing -> 5. Adjourning."
+    },
+    {
+      "id": 9,
+      "questionHi": "'सामाजिक आलस्य (Social Loafing)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Social Loafing (Latané)'?",
+      "optionsHi": [
+        "अनुरूपता (समूह मानदंड पालन — शेरिफ/आश रेखा प्रयोग); अनुपालन (प्रत्यक्ष निवेदन मानना: Foot-in-the-Door, Door-in-the-Face); आज्ञाकारिता (अधिकारी का आदेश — स्टेनली मिलग्राम शॉक प्रयोग)",
+        "समूह चर्चा के बाद प्रारंभिक मत (समर्थन या विरोध) और अधिक चरम (Extreme) हो जाता है — 'समान विचार वालों की गूँज' व बैंडवैगन प्रभाव",
+        "सर्वोच्च लक्ष्य (Superordinate Goals — शेरिफ का रॉबर्स केव प्रयोग), संचार, संपर्क, वार्ता व संरचनात्मक बदलाव",
+        "समूह में काम करने पर व्यक्ति अकेले की तुलना में कम प्रयास करता है क्योंकि व्यक्तिगत योगदान अदृश्य रहता है (रस्साकशी प्रयोग)"
+      ],
+      "optionsEn": [
+        "Conformity (Asch line study), Compliance (Foot-in-the-door / Door-in-the-face) & Obedience (Milgram 65% shock study)",
+        "Group discussion amplifies initial leanings toward an extreme pole via persuasive arguments & social comparison",
+        "Sherif's Superordinate Goals (common survival crisis uniting rivals), open communication, mutual contact & fair negotiation",
+        "Individuals exert less effort in pooled group tasks (Latané cheering/tug-of-war) due to diffused accountability"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: सामाजिक आलस्य (Social Loafing) का तात्पर्य समूह में काम करने पर व्यक्ति अकेले की तुलना में कम प्रयास करता है क्योंकि व्यक्तिगत योगदान अदृश्य रहता है (रस्साकशी प्रयोग) है।",
+      "explanationEn": "Correct: Social Loafing (Latané) means Individuals exert less effort in pooled group tasks (Latané cheering/tug-of-war) due to diffused accountability."
+    },
+    {
+      "id": 10,
+      "questionHi": "'अनुरूपता, अनुपालन व आज्ञाकारिता' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Conformity, Compliance & Obedience'?",
+      "optionsHi": [
+        "अनुरूपता (समूह मानदंड पालन — शेरिफ/आश रेखा प्रयोग); अनुपालन (प्रत्यक्ष निवेदन मानना: Foot-in-the-Door, Door-in-the-Face); आज्ञाकारिता (अधिकारी का आदेश — स्टेनली मिलग्राम शॉक प्रयोग)",
+        "समूह चर्चा के बाद प्रारंभिक मत (समर्थन या विरोध) और अधिक चरम (Extreme) हो जाता है — 'समान विचार वालों की गूँज' व बैंडवैगन प्रभाव",
+        "सर्वोच्च लक्ष्य (Superordinate Goals — शेरिफ का रॉबर्स केव प्रयोग), संचार, संपर्क, वार्ता व संरचनात्मक बदलाव",
+        "समूह (संगठित, परस्पर निर्भर व साझा लक्ष्य); दल/टीम (पूरक कौशल व व्यक्तिगत+सामूहिक जवाबदेही); भीड़ (अस्थायी, असंगठित जमाव)"
+      ],
+      "optionsEn": [
+        "Conformity (Asch line study), Compliance (Foot-in-the-door / Door-in-the-face) & Obedience (Milgram 65% shock study)",
+        "Group discussion amplifies initial leanings toward an extreme pole via persuasive arguments & social comparison",
+        "Sherif's Superordinate Goals (common survival crisis uniting rivals), open communication, mutual contact & fair negotiation",
+        "Group (interdependent roles & norms), Team (complementary skills & mutual accountability), Crowd (unstructured aggregate)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: अनुरूपता, अनुपालन व आज्ञाकारिता का तात्पर्य अनुरूपता (समूह मानदंड पालन — शेरिफ/आश रेखा प्रयोग); अनुपालन (प्रत्यक्ष निवेदन मानना: Foot-in-the-Door, Door-in-the-Face); आज्ञाकारिता (अधिकारी का आदेश — स्टेनली मिलग्राम शॉक प्रयोग) है।",
+      "explanationEn": "Correct: Conformity, Compliance & Obedience means Conformity (Asch line study), Compliance (Foot-in-the-door / Door-in-the-face) & Obedience (Milgram 65% shock study)."
+    },
+    {
+      "id": 11,
+      "questionHi": "'समूह ध्रुवीकरण (Polarisation)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Group Polarisation'?",
+      "optionsHi": [
+        "सर्वोच्च लक्ष्य (Superordinate Goals — शेरिफ का रॉबर्स केव प्रयोग), संचार, संपर्क, वार्ता व संरचनात्मक बदलाव",
+        "समूह चर्चा के बाद प्रारंभिक मत (समर्थन या विरोध) और अधिक चरम (Extreme) हो जाता है — 'समान विचार वालों की गूँज' व बैंडवैगन प्रभाव",
+        "समूह (संगठित, परस्पर निर्भर व साझा लक्ष्य); दल/टीम (पूरक कौशल व व्यक्तिगत+सामूहिक जवाबदेही); भीड़ (अस्थायी, असंगठित जमाव)",
+        "1. निर्माण (Forming), 2. झंझावात (Storming — भूमिका संघर्ष), 3. मानकीकरण (Norming — नियम सहमति), 4. निष्पादन (Performing — लक्ष्य सिद्धि), 5. स्थगन (Adjourning)"
+      ],
+      "optionsEn": [
+        "Sherif's Superordinate Goals (common survival crisis uniting rivals), open communication, mutual contact & fair negotiation",
+        "Group discussion amplifies initial leanings toward an extreme pole via persuasive arguments & social comparison",
+        "Group (interdependent roles & norms), Team (complementary skills & mutual accountability), Crowd (unstructured aggregate)",
+        "1. Forming -> 2. Storming (role conflict) -> 3. Norming (cohesion) -> 4. Performing -> 5. Adjourning"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: समूह ध्रुवीकरण (Polarisation) का तात्पर्य समूह चर्चा के बाद प्रारंभिक मत (समर्थन या विरोध) और अधिक चरम (Extreme) हो जाता है — 'समान विचार वालों की गूँज' व बैंडवैगन प्रभाव है।",
+      "explanationEn": "Correct: Group Polarisation means Group discussion amplifies initial leanings toward an extreme pole via persuasive arguments & social comparison."
+    },
+    {
+      "id": 12,
+      "questionHi": "'सामाजिक प्रभाव एवं समूह प्रक्रम' की मुख्य सारणी के अनुसार \"सोलोमन आश (Asch) — ~67% ने कम से कम 1 बार गलत बहुमत का साथ दिया\" किससे जुड़ा है?",
+      "questionEn": "According to 'Social Influence and Group Processes' summary, which matches \"Solomon Asch — Peer pressure made participants endorse blatantly wrong answers\"?",
+      "optionsHi": [
+        "अधिकारी आज्ञाकारिता",
+        "सामाजिक आलस्य",
+        "सर्वोच्च लक्ष्य समाधान",
+        "रेखा लंबाई अनुरूपता"
+      ],
+      "optionsEn": [
+        "Authority Obedience",
+        "Social Loafing",
+        "Superordinate Goals",
+        "Line Conformity"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार रेखा लंबाई अनुरूपता की विशेषता 'सोलोमन आश (Asch)' (~67% ने कम से कम 1 बार गलत बहुमत का साथ दिया) है।",
+      "explanationEn": "From the table, Line Conformity corresponds to 'Solomon Asch' (Peer pressure made participants endorse blatantly wrong answers)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'सामाजिक प्रभाव एवं समूह प्रक्रम' की मुख्य सारणी के अनुसार \"स्टेनली मिलग्राम — 65% प्रतिभागियों ने आदेश पर अधिकतम 450V शॉक दिए\" किससे जुड़ा है?",
+      "questionEn": "According to 'Social Influence and Group Processes' summary, which matches \"Stanley Milgram — 65% delivered up to 450V under polite scientific authority\"?",
+      "optionsHi": [
+        "अधिकारी आज्ञाकारिता",
+        "सामाजिक आलस्य",
+        "सर्वोच्च लक्ष्य समाधान",
+        "रेखा लंबाई अनुरूपता"
+      ],
+      "optionsEn": [
+        "Authority Obedience",
+        "Social Loafing",
+        "Superordinate Goals",
+        "Line Conformity"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार अधिकारी आज्ञाकारिता की विशेषता 'स्टेनली मिलग्राम' (65% प्रतिभागियों ने आदेश पर अधिकतम 450V शॉक दिए) है।",
+      "explanationEn": "From the table, Authority Obedience corresponds to 'Stanley Milgram' (65% delivered up to 450V under polite scientific authority)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'सामाजिक प्रभाव एवं समूह प्रक्रम' की मुख्य सारणी के अनुसार \"बिब लाटाने (ताली/रस्साकशी) — समूह आकार बढ़ने पर प्रति व्यक्ति प्रयास घटा\" किससे जुड़ा है?",
+      "questionEn": "According to 'Social Influence and Group Processes' summary, which matches \"Bibb Latané — Pooled invisibility lowered individual exertion in larger groups\"?",
+      "optionsHi": [
+        "सर्वोच्च लक्ष्य समाधान",
+        "सामाजिक आलस्य",
+        "रेखा लंबाई अनुरूपता",
+        "अधिकारी आज्ञाकारिता"
+      ],
+      "optionsEn": [
+        "Superordinate Goals",
+        "Social Loafing",
+        "Line Conformity",
+        "Authority Obedience"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार सामाजिक आलस्य की विशेषता 'बिब लाटाने (ताली/रस्साकशी)' (समूह आकार बढ़ने पर प्रति व्यक्ति प्रयास घटा) है।",
+      "explanationEn": "From the table, Social Loafing corresponds to 'Bibb Latané' (Pooled invisibility lowered individual exertion in larger groups)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'सामाजिक प्रभाव एवं समूह प्रक्रम' की मुख्य सारणी के अनुसार \"मुजफ्फर शेरिफ (रॉबर्स केव) — साझे संकट लक्ष्य ने दो विरोधी समूहों को मित्र बनाया\" किससे जुड़ा है?",
+      "questionEn": "According to 'Social Influence and Group Processes' summary, which matches \"Muzafer Sherif (Robbers Cave) — Shared urgent problems dissolved fierce intergroup hostility\"?",
+      "optionsHi": [
+        "रेखा लंबाई अनुरूपता",
+        "अधिकारी आज्ञाकारिता",
+        "सर्वोच्च लक्ष्य समाधान",
+        "सामाजिक आलस्य"
+      ],
+      "optionsEn": [
+        "Line Conformity",
+        "Authority Obedience",
+        "Superordinate Goals",
+        "Social Loafing"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार सर्वोच्च लक्ष्य समाधान की विशेषता 'मुजफ्फर शेरिफ (रॉबर्स केव)' (साझे संकट लक्ष्य ने दो विरोधी समूहों को मित्र बनाया) है।",
+      "explanationEn": "From the table, Superordinate Goals corresponds to 'Muzafer Sherif (Robbers Cave)' (Shared urgent problems dissolved fierce intergroup hostility)."
+    }
+  ]
+}

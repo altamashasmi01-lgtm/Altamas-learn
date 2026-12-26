@@ -1,0 +1,594 @@
+{
+  "classNumber": 11,
+  "subjectKey": "geography",
+  "adhyayNumber": 9,
+  "labelHi": "अध्याय 9",
+  "labelEn": "Chapter 9",
+  "bookHi": "भौतिक भूगोल के मूल सिद्धांत",
+  "bookEn": "Fundamentals of Physical Geography",
+  "sectionHi": "वायुमंडलीय परिसंचरण",
+  "sectionEn": "Wind Systems",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "वायुमंडलीय परिसंचरण तथा मौसम प्रणालियाँ",
+  "titleEn": "Atmospheric Circulation and Weather Systems",
+  "subtitleHi": "वायुदाब पेटियाँ, ग्रहीय पवनें, जेट स्ट्रीम और चक्रवात",
+  "subtitleEn": "Pressure belts, planetary winds, jet streams and cyclones",
+  "summaryHi": "पृथ्वी पर असमान तापन से वायुदाब प्रवणता उत्पन्न होती है जिससे पवनें उच्च दाब से निम्न दाब की ओर चलती हैं। कोरिऑलिस बल पवनों को उत्तरी गोलार्ध में दाईं ओर तथा दक्षिणी गोलार्ध में बाईं ओर विक्षेपित करता है।",
+  "summaryEn": "Unequal heating creates pressure gradients driving winds from high to low pressure. The Coriolis force deflects winds right in the Northern Hemisphere and left in the Southern Hemisphere.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "समदाब रेखा (Isobar)",
+      "termEn": "Isobar",
+      "meaningHi": "समुद्र तल पर समान वायुमंडलीय दाब वाले स्थानों को मिलाने वाली रेखा",
+      "meaningEn": "Line joining places of equal atmospheric pressure reduced to sea level"
+    },
+    {
+      "termHi": "कोरिऑलिस बल",
+      "termEn": "Coriolis Force",
+      "meaningHi": "पृथ्वी के घूर्णन से उत्पन्न आभासी बल जो पवनों की दिशा मोड़ता है (विषुवत पर शून्य)",
+      "meaningEn": "Apparent deflective force due to Earth's rotation (zero at equator, max at poles)"
+    },
+    {
+      "termHi": "व्यापारिक व पछुआ पवनें",
+      "termEn": "Trade & Westerly Winds",
+      "meaningHi": "उपोष्ण उच्च दाब से विषुवत (व्यापारिक) व उपध्रुवीय निम्न दाब (पछुआ) की ओर चलने वाली ग्रहीय पवनें",
+      "meaningEn": "Permanent winds blowing from subtropical highs toward equatorial low and subpolar lows"
+    },
+    {
+      "termHi": "ITCZ",
+      "termEn": "ITCZ",
+      "meaningHi": "अंतःउष्णकटिबंधीय अभिसरण क्षेत्र जहाँ उत्तरी-दक्षिणी व्यापारिक पवनें मिलती हैं",
+      "meaningEn": "Inter-Tropical Convergence Zone where NE and SE trade winds converge"
+    },
+    {
+      "termHi": "वाताग्र (Front)",
+      "termEn": "Front",
+      "meaningHi": "दो भिन्न तापमान व आर्द्रता वाली वायु राशियों के मिलने की सीमा सतह",
+      "meaningEn": "Boundary zone separating two air masses of contrasting temperature and humidity"
+    },
+    {
+      "termHi": "उष्णकटिबंधीय चक्रवात",
+      "termEn": "Tropical Cyclone",
+      "meaningHi": "गर्म महासागर (>27°C) पर उत्पन्न तीव्र निम्न दाब वाला विनाशकारी चक्रवाती तूफान",
+      "meaningEn": "Violent low-pressure storm over warm seas (>27°C) with a calm central eye"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "पृथ्वी पर असमान तापन से वायुदाब प्रवणता उत्पन्न होती है जिससे पवनें उच्च दाब से निम्न दाब की ओर चलती हैं। कोरिऑलिस बल पवनों को उत्तरी गोलार्ध में दाईं ओर तथा दक्षिणी गोलार्ध में बाईं ओर विक्षेपित करता है।",
+        "पुस्तक संदर्भ: 'भौतिक भूगोल के मूल सिद्धांत' (वायुमंडलीय परिसंचरण) के अंतर्गत 'वायुमंडलीय परिसंचरण तथा मौसम प्रणालियाँ' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: समदाब रेखा (Isobar) — समुद्र तल पर समान वायुमंडलीय दाब वाले स्थानों को मिलाने वाली रेखा।",
+        "पूरक सिद्धांत: कोरिऑलिस बल — पृथ्वी के घूर्णन से उत्पन्न आभासी बल जो पवनों की दिशा मोड़ता है (विषुवत पर शून्य)।"
+      ],
+      "pointsEn": [
+        "Unequal heating creates pressure gradients driving winds from high to low pressure. The Coriolis force deflects winds right in the Northern Hemisphere and left in the Southern Hemisphere.",
+        "Textbook context: Within 'Fundamentals of Physical Geography' (Wind Systems), 'Atmospheric Circulation and Weather Systems' builds foundational mastery.",
+        "Core concept: Isobar — Line joining places of equal atmospheric pressure reduced to sea level.",
+        "Supporting idea: Coriolis Force — Apparent deflective force due to Earth's rotation (zero at equator, max at poles)."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "विश्व की प्रमुख वायुदाब पेटियाँ: विषुवतीय निम्न दाब, उपोष्ण उच्च दाब (30°), उपध्रुवीय निम्न दाब (60°), ध्रुवीय उच्च दाब।",
+        "त्रिकोषिकीय परिसंचरण: हैडली सेल (उष्णकटिबंध), फेरल सेल (मध्य अक्षांश) और ध्रुवीय सेल।",
+        "स्थानीय व सामयिक पवनें: स्थलीय-समुद्री समीर, पर्वत-घाटी समीर, मानसून, लू, चिनूक, फॉन।",
+        "उष्णकटिबंधीय चक्रवातों के क्षेत्रीय नाम: हिंद महासागर (साइक्लोन), अटलांटिक (हरिकेन), प्रशांत (टाइफून), ऑस्ट्रेलिया (विली-विली)।"
+      ],
+      "pointsEn": [
+        "Global pressure belts: Equatorial Low, Subtropical Highs (30°), Subpolar Lows (60°), Polar Highs.",
+        "Tri-cellular circulation: Hadley Cell (tropics), Ferrel Cell (mid-latitudes), and Polar Cell.",
+        "Local/periodic winds: land-sea breezes, mountain-valley breezes, monsoon, Loo, Chinook, Foehn.",
+        "Tropical cyclone regional names: Cyclones (Indian Ocean), Hurricanes (Atlantic), Typhoons (W. Pacific), Willy-willies (Australia)."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "भारत में गर्मियों में ITCZ के उत्तर (गंगा मैदान) की ओर खिसकने से दक्षिण-पश्चिम मानसून आकर्षित होता है।",
+        "बंगाल की खाड़ी और अरब सागर में अप्रैल–मई व अक्टूबर–नवंबर में चक्रवात ओडिशा, आंध्र व गुजरात तट को प्रभावित करते हैं।",
+        "तटीय शहरों (चेन्नई, कोच्चि) में दिन में समुद्री समीर व रात में स्थलीय समीर मौसम को सुहावना रखती है।",
+        "सारणी त्वरित बिंदु: व्यापारिक पवनें — 30° से 0° अक्षांश (उपोष्ण उच्च से विषुवतीय निम्न दाब); पछुआ पवनें — 30° से 60° अक्षांश (दक्षिणी गोलार्ध में गरजती चालीसा); स्थलीय-समुद्री समीर — तटीय क्षेत्र (दैनिक तापीय अंतर से उत्पन्न); चक्रवात / टाइफून / हरिकेन — गर्म महासागर (>27°C) (उत्तरी गोलार्ध में वामावर्त घूर्णन)।"
+      ],
+      "pointsEn": [
+        "Summer northward shift of ITCZ over the Ganga plain pulls SW Monsoon winds into India.",
+        "Bay of Bengal and Arabian Sea cyclones frequently impact Odisha, Andhra, and Gujarat coasts.",
+        "Sea breezes by day and land breezes by night moderate temperatures in coastal cities like Chennai.",
+        "Quick table highlight: Trade Winds — 30° to 0° latitude (Blow toward Equatorial Low); Westerlies — 30° to 60° latitude (Roaring Forties in Southern Hemisphere); Land-Sea Breeze — Coastal zones (Driven by diurnal land-sea heating contrast); Cyclone / Typhoon / Hurricane — Warm oceans (>27°C) (Anti-clockwise spin in Northern Hemisphere)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "समदाब रेखा (Isobar) — समुद्र तल पर समान वायुमंडलीय दाब वाले स्थानों को मिलाने वाली रेखा।",
+        "कोरिऑलिस बल — पृथ्वी के घूर्णन से उत्पन्न आभासी बल जो पवनों की दिशा मोड़ता है (विषुवत पर शून्य)।",
+        "व्यापारिक व पछुआ पवनें — उपोष्ण उच्च दाब से विषुवत (व्यापारिक) व उपध्रुवीय निम्न दाब (पछुआ) की ओर चलने वाली ग्रहीय पवनें।",
+        "ITCZ — अंतःउष्णकटिबंधीय अभिसरण क्षेत्र जहाँ उत्तरी-दक्षिणी व्यापारिक पवनें मिलती हैं।",
+        "वाताग्र (Front) — दो भिन्न तापमान व आर्द्रता वाली वायु राशियों के मिलने की सीमा सतह।",
+        "उष्णकटिबंधीय चक्रवात — गर्म महासागर (>27°C) पर उत्पन्न तीव्र निम्न दाब वाला विनाशकारी चक्रवाती तूफान।"
+      ],
+      "pointsEn": [
+        "Isobar — Line joining places of equal atmospheric pressure reduced to sea level.",
+        "Coriolis Force — Apparent deflective force due to Earth's rotation (zero at equator, max at poles).",
+        "Trade & Westerly Winds — Permanent winds blowing from subtropical highs toward equatorial low and subpolar lows.",
+        "ITCZ — Inter-Tropical Convergence Zone where NE and SE trade winds converge.",
+        "Front — Boundary zone separating two air masses of contrasting temperature and humidity.",
+        "Tropical Cyclone — Violent low-pressure storm over warm seas (>27°C) with a calm central eye."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "प्रायोगिक कार्य: पृथ्वी की 7 वायुदाब पेटियों और ग्रहीय पवनों (कोरिऑलिस दिशा सहित) का गोलाकार आरेख बनाएँ।",
+        "प्रोजेक्ट कार्य: बहिर्उष्णकटिबंधीय बनाम उष्णकटिबंधीय चक्रवातों के 4 प्रमुख अंतर तालिका में लिखें।",
+        "परीक्षा टिप: समुद्र समीर (दिन, समुद्र से स्थल) और स्थल समीर (रात, स्थल से समुद्र) का चित्र अवश्य बनाएँ।",
+        "मौखिकी बिंदु: औसत समुद्र तल वायुदाब (1013.25 mb) और वायुदाब मापी (बैरोमीटर) का नाम बताइए।"
+      ],
+      "pointsEn": [
+        "Practical activity: Draw a global globe diagram showing 7 pressure belts and planetary wind directions.",
+        "Project work: Prepare a comparative chart of Tropical vs Extra-Tropical (Temperate) cyclones.",
+        "Exam tip: Include neat sketches of Sea Breeze (daytime) and Land Breeze (nighttime) in exams.",
+        "Viva point: Mean sea-level pressure is 1013.25 hPa/mb measured by a Barometer."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "ग्रहीय पवनें एवं चक्रवात नाम",
+      "titleEn": "Planetary Winds & Cyclone Names",
+      "headersHi": [
+        "तत्व",
+        "क्षेत्र / दिशा",
+        "विशेषता"
+      ],
+      "headersEn": [
+        "Element",
+        "Region / Direction",
+        "Key Feature"
+      ],
+      "rowsHi": [
+        [
+          "व्यापारिक पवनें",
+          "30° से 0° अक्षांश",
+          "उपोष्ण उच्च से विषुवतीय निम्न दाब"
+        ],
+        [
+          "पछुआ पवनें",
+          "30° से 60° अक्षांश",
+          "दक्षिणी गोलार्ध में गरजती चालीसा"
+        ],
+        [
+          "स्थलीय-समुद्री समीर",
+          "तटीय क्षेत्र",
+          "दैनिक तापीय अंतर से उत्पन्न"
+        ],
+        [
+          "चक्रवात / टाइफून / हरिकेन",
+          "गर्म महासागर (>27°C)",
+          "उत्तरी गोलार्ध में वामावर्त घूर्णन"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Trade Winds",
+          "30° to 0° latitude",
+          "Blow toward Equatorial Low"
+        ],
+        [
+          "Westerlies",
+          "30° to 60° latitude",
+          "Roaring Forties in Southern Hemisphere"
+        ],
+        [
+          "Land-Sea Breeze",
+          "Coastal zones",
+          "Driven by diurnal land-sea heating contrast"
+        ],
+        [
+          "Cyclone / Typhoon / Hurricane",
+          "Warm oceans (>27°C)",
+          "Anti-clockwise spin in Northern Hemisphere"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'वायुमंडलीय परिसंचरण तथा मौसम प्रणालियाँ' अध्याय के संदर्भ में 'समदाब रेखा (Isobar)' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Isobar' in the context of 'Atmospheric Circulation and Weather Systems'.",
+      "answerHi": "समदाब रेखा (Isobar): समुद्र तल पर समान वायुमंडलीय दाब वाले स्थानों को मिलाने वाली रेखा।",
+      "answerEn": "Isobar: Line joining places of equal atmospheric pressure reduced to sea level."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'कोरिऑलिस बल' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Coriolis Force'?",
+      "answerHi": "कोरिऑलिस बल: पृथ्वी के घूर्णन से उत्पन्न आभासी बल जो पवनों की दिशा मोड़ता है (विषुवत पर शून्य)।",
+      "answerEn": "Coriolis Force: Apparent deflective force due to Earth's rotation (zero at equator, max at poles)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'वायुमंडलीय परिसंचरण तथा मौसम प्रणालियाँ' में 'व्यापारिक व पछुआ पवनें' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Trade & Westerly Winds' in 'Atmospheric Circulation and Weather Systems' in one sentence.",
+      "answerHi": "व्यापारिक व पछुआ पवनें का अर्थ उपोष्ण उच्च दाब से विषुवत (व्यापारिक) व उपध्रुवीय निम्न दाब (पछुआ) की ओर चलने वाली ग्रहीय पवनें है।",
+      "answerEn": "Trade & Westerly Winds refers to Permanent winds blowing from subtropical highs toward equatorial low and subpolar lows."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'ITCZ' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'ITCZ' used?",
+      "answerHi": "ITCZ: अंतःउष्णकटिबंधीय अभिसरण क्षेत्र जहाँ उत्तरी-दक्षिणी व्यापारिक पवनें मिलती हैं।",
+      "answerEn": "ITCZ: Inter-Tropical Convergence Zone where NE and SE trade winds converge."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'वायुमंडलीय परिसंचरण तथा मौसम प्रणालियाँ' में 'समदाब रेखा (Isobar)' और 'कोरिऑलिस बल' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Isobar' and 'Coriolis Force' in 'Atmospheric Circulation and Weather Systems'.",
+      "answerHi": "(1) समदाब रेखा (Isobar): समुद्र तल पर समान वायुमंडलीय दाब वाले स्थानों को मिलाने वाली रेखा। (2) कोरिऑलिस बल: पृथ्वी के घूर्णन से उत्पन्न आभासी बल जो पवनों की दिशा मोड़ता है (विषुवत पर शून्य)। (3) विश्व की प्रमुख वायुदाब पेटियाँ: विषुवतीय निम्न दाब, उपोष्ण उच्च दाब (30°), उपध्रुवीय निम्न दाब (60°), ध्रुवीय उच्च दाब।",
+      "answerEn": "(1) Isobar: Line joining places of equal atmospheric pressure reduced to sea level. (2) Coriolis Force: Apparent deflective force due to Earth's rotation (zero at equator, max at poles). (3) Global pressure belts: Equatorial Low, Subtropical Highs (30°), Subpolar Lows (60°), Polar Highs."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'व्यापारिक व पछुआ पवनें' तथा 'वाताग्र (Front)' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Trade & Westerly Winds' and 'Front'.",
+      "answerHi": "(1) व्यापारिक व पछुआ पवनें: उपोष्ण उच्च दाब से विषुवत (व्यापारिक) व उपध्रुवीय निम्न दाब (पछुआ) की ओर चलने वाली ग्रहीय पवनें। (2) वाताग्र (Front): दो भिन्न तापमान व आर्द्रता वाली वायु राशियों के मिलने की सीमा सतह। (3) व्यावहारिक पक्ष: भारत में गर्मियों में ITCZ के उत्तर (गंगा मैदान) की ओर खिसकने से दक्षिण-पश्चिम मानसून आकर्षित होता है।",
+      "answerEn": "(1) Trade & Westerly Winds: Permanent winds blowing from subtropical highs toward equatorial low and subpolar lows. (2) Front: Boundary zone separating two air masses of contrasting temperature and humidity. (3) Practical relevance: Summer northward shift of ITCZ over the Ganga plain pulls SW Monsoon winds into India."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'वायुमंडलीय परिसंचरण तथा मौसम प्रणालियाँ' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Atmospheric Circulation and Weather Systems' in three points.",
+      "answerHi": "(1) भारत में गर्मियों में ITCZ के उत्तर (गंगा मैदान) की ओर खिसकने से दक्षिण-पश्चिम मानसून आकर्षित होता है। (2) बंगाल की खाड़ी और अरब सागर में अप्रैल–मई व अक्टूबर–नवंबर में चक्रवात ओडिशा, आंध्र व गुजरात तट को प्रभावित करते हैं। (3) तटीय शहरों (चेन्नई, कोच्चि) में दिन में समुद्री समीर व रात में स्थलीय समीर मौसम को सुहावना रखती है।",
+      "answerEn": "(1) Summer northward shift of ITCZ over the Ganga plain pulls SW Monsoon winds into India. (2) Bay of Bengal and Arabian Sea cyclones frequently impact Odisha, Andhra, and Gujarat coasts. (3) Sea breezes by day and land breezes by night moderate temperatures in coastal cities like Chennai."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'वायुमंडलीय परिसंचरण तथा मौसम प्रणालियाँ' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Atmospheric Circulation and Weather Systems'.",
+      "answerHi": "(1) प्रायोगिक कार्य: पृथ्वी की 7 वायुदाब पेटियों और ग्रहीय पवनों (कोरिऑलिस दिशा सहित) का गोलाकार आरेख बनाएँ। (2) प्रोजेक्ट कार्य: बहिर्उष्णकटिबंधीय बनाम उष्णकटिबंधीय चक्रवातों के 4 प्रमुख अंतर तालिका में लिखें। (3) परीक्षा टिप: समुद्र समीर (दिन, समुद्र से स्थल) और स्थल समीर (रात, स्थल से समुद्र) का चित्र अवश्य बनाएँ।",
+      "answerEn": "(1) Practical activity: Draw a global globe diagram showing 7 pressure belts and planetary wind directions. (2) Project work: Prepare a comparative chart of Tropical vs Extra-Tropical (Temperate) cyclones. (3) Exam tip: Include neat sketches of Sea Breeze (daytime) and Land Breeze (nighttime) in exams."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'वायुमंडलीय परिसंचरण तथा मौसम प्रणालियाँ' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Atmospheric Circulation and Weather Systems'.",
+      "answerHi": "पृथ्वी पर असमान तापन से वायुदाब प्रवणता उत्पन्न होती है जिससे पवनें उच्च दाब से निम्न दाब की ओर चलती हैं। कोरिऑलिस बल पवनों को उत्तरी गोलार्ध में दाईं ओर तथा दक्षिणी गोलार्ध में बाईं ओर विक्षेपित करता है। मुख्य घटक: (1) विश्व की प्रमुख वायुदाब पेटियाँ: विषुवतीय निम्न दाब, उपोष्ण उच्च दाब (30°), उपध्रुवीय निम्न दाब (60°), ध्रुवीय उच्च दाब। (2) त्रिकोषिकीय परिसंचरण: हैडली सेल (उष्णकटिबंध), फेरल सेल (मध्य अक्षांश) और ध्रुवीय सेल। (3) स्थानीय व सामयिक पवनें: स्थलीय-समुद्री समीर, पर्वत-घाटी समीर, मानसून, लू, चिनूक, फॉन। (4) उष्णकटिबंधीय चक्रवातों के क्षेत्रीय नाम: हिंद महासागर (साइक्लोन), अटलांटिक (हरिकेन), प्रशांत (टाइफून), ऑस्ट्रेलिया (विली-विली)। तुलनात्मक सारणी के अनुसार: व्यापारिक पवनें — 30° से 0° अक्षांश (उपोष्ण उच्च से विषुवतीय निम्न दाब); पछुआ पवनें — 30° से 60° अक्षांश (दक्षिणी गोलार्ध में गरजती चालीसा); स्थलीय-समुद्री समीर — तटीय क्षेत्र (दैनिक तापीय अंतर से उत्पन्न); चक्रवात / टाइफून / हरिकेन — गर्म महासागर (>27°C) (उत्तरी गोलार्ध में वामावर्त घूर्णन)।",
+      "answerEn": "Unequal heating creates pressure gradients driving winds from high to low pressure. The Coriolis force deflects winds right in the Northern Hemisphere and left in the Southern Hemisphere. Core components: (1) Global pressure belts: Equatorial Low, Subtropical Highs (30°), Subpolar Lows (60°), Polar Highs. (2) Tri-cellular circulation: Hadley Cell (tropics), Ferrel Cell (mid-latitudes), and Polar Cell. (3) Local/periodic winds: land-sea breezes, mountain-valley breezes, monsoon, Loo, Chinook, Foehn. (4) Tropical cyclone regional names: Cyclones (Indian Ocean), Hurricanes (Atlantic), Typhoons (W. Pacific), Willy-willies (Australia). Key comparison: Trade Winds — 30° to 0° latitude (Blow toward Equatorial Low); Westerlies — 30° to 60° latitude (Roaring Forties in Southern Hemisphere); Land-Sea Breeze — Coastal zones (Driven by diurnal land-sea heating contrast); Cyclone / Typhoon / Hurricane — Warm oceans (>27°C) (Anti-clockwise spin in Northern Hemisphere)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'वायुमंडलीय परिसंचरण तथा मौसम प्रणालियाँ' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Atmospheric Circulation and Weather Systems' with examples.",
+      "answerHi": "तुलनात्मक विवरण (ग्रहीय पवनें एवं चक्रवात नाम): व्यापारिक पवनें — 30° से 0° अक्षांश (उपोष्ण उच्च से विषुवतीय निम्न दाब); पछुआ पवनें — 30° से 60° अक्षांश (दक्षिणी गोलार्ध में गरजती चालीसा); स्थलीय-समुद्री समीर — तटीय क्षेत्र (दैनिक तापीय अंतर से उत्पन्न); चक्रवात / टाइफून / हरिकेन — गर्म महासागर (>27°C) (उत्तरी गोलार्ध में वामावर्त घूर्णन)। इसके अतिरिक्त ITCZ (अंतःउष्णकटिबंधीय अभिसरण क्षेत्र जहाँ उत्तरी-दक्षिणी व्यापारिक पवनें मिलती हैं) तथा उष्णकटिबंधीय चक्रवात (गर्म महासागर (>27°C) पर उत्पन्न तीव्र निम्न दाब वाला विनाशकारी चक्रवाती तूफान) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Planetary Winds & Cyclone Names): Trade Winds — 30° to 0° latitude (Blow toward Equatorial Low); Westerlies — 30° to 60° latitude (Roaring Forties in Southern Hemisphere); Land-Sea Breeze — Coastal zones (Driven by diurnal land-sea heating contrast); Cyclone / Typhoon / Hurricane — Warm oceans (>27°C) (Anti-clockwise spin in Northern Hemisphere). Furthermore, ITCZ (Inter-Tropical Convergence Zone where NE and SE trade winds converge) and Tropical Cyclone (Violent low-pressure storm over warm seas (>27°C) with a calm central eye) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'वायुमंडलीय परिसंचरण तथा मौसम प्रणालियाँ' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Atmospheric Circulation and Weather Systems' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) भारत में गर्मियों में ITCZ के उत्तर (गंगा मैदान) की ओर खिसकने से दक्षिण-पश्चिम मानसून आकर्षित होता है। (2) बंगाल की खाड़ी और अरब सागर में अप्रैल–मई व अक्टूबर–नवंबर में चक्रवात ओडिशा, आंध्र व गुजरात तट को प्रभावित करते हैं। (3) तटीय शहरों (चेन्नई, कोच्चि) में दिन में समुद्री समीर व रात में स्थलीय समीर मौसम को सुहावना रखती है। (4) वाताग्र (Front): दो भिन्न तापमान व आर्द्रता वाली वायु राशियों के मिलने की सीमा सतह। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Summer northward shift of ITCZ over the Ganga plain pulls SW Monsoon winds into India. (2) Bay of Bengal and Arabian Sea cyclones frequently impact Odisha, Andhra, and Gujarat coasts. (3) Sea breezes by day and land breezes by night moderate temperatures in coastal cities like Chennai. (4) Front: Boundary zone separating two air masses of contrasting temperature and humidity. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'वायुमंडलीय परिसंचरण तथा मौसम प्रणालियाँ' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Atmospheric Circulation and Weather Systems'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) प्रायोगिक कार्य: पृथ्वी की 7 वायुदाब पेटियों और ग्रहीय पवनों (कोरिऑलिस दिशा सहित) का गोलाकार आरेख बनाएँ। (2) प्रोजेक्ट कार्य: बहिर्उष्णकटिबंधीय बनाम उष्णकटिबंधीय चक्रवातों के 4 प्रमुख अंतर तालिका में लिखें। (3) परीक्षा टिप: समुद्र समीर (दिन, समुद्र से स्थल) और स्थल समीर (रात, स्थल से समुद्र) का चित्र अवश्य बनाएँ। (4) मौखिकी बिंदु: औसत समुद्र तल वायुदाब (1013.25 mb) और वायुदाब मापी (बैरोमीटर) का नाम बताइए। मौखिकी हेतु सभी मुख्य शब्द (समदाब रेखा (Isobar), कोरिऑलिस बल, व्यापारिक व पछुआ पवनें) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Practical activity: Draw a global globe diagram showing 7 pressure belts and planetary wind directions. (2) Project work: Prepare a comparative chart of Tropical vs Extra-Tropical (Temperate) cyclones. (3) Exam tip: Include neat sketches of Sea Breeze (daytime) and Land Breeze (nighttime) in exams. (4) Viva point: Mean sea-level pressure is 1013.25 hPa/mb measured by a Barometer. Keep core terms (Isobar, Coriolis Force, Trade & Westerly Winds) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'वायुमंडलीय परिसंचरण तथा मौसम प्रणालियाँ' के अंतर्गत किसका अर्थ \"समुद्र तल पर समान वायुमंडलीय दाब वाले स्थानों को मिलाने वाली रेखा\" है?",
+      "questionEn": "Under 'Atmospheric Circulation and Weather Systems', which concept means \"Line joining places of equal atmospheric pressure reduced to sea level\"?",
+      "optionsHi": [
+        "कोरिऑलिस बल",
+        "समदाब रेखा (Isobar)",
+        "व्यापारिक व पछुआ पवनें",
+        "ITCZ"
+      ],
+      "optionsEn": [
+        "Coriolis Force",
+        "Isobar",
+        "Trade & Westerly Winds",
+        "ITCZ"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "समदाब रेखा (Isobar): समुद्र तल पर समान वायुमंडलीय दाब वाले स्थानों को मिलाने वाली रेखा।",
+      "explanationEn": "Isobar: Line joining places of equal atmospheric pressure reduced to sea level."
+    },
+    {
+      "id": 2,
+      "questionHi": "'वायुमंडलीय परिसंचरण तथा मौसम प्रणालियाँ' के अंतर्गत किसका अर्थ \"पृथ्वी के घूर्णन से उत्पन्न आभासी बल जो पवनों की दिशा मोड़ता है (विषुवत पर शून्य)\" है?",
+      "questionEn": "Under 'Atmospheric Circulation and Weather Systems', which concept means \"Apparent deflective force due to Earth's rotation (zero at equator, max at poles)\"?",
+      "optionsHi": [
+        "व्यापारिक व पछुआ पवनें",
+        "ITCZ",
+        "कोरिऑलिस बल",
+        "वाताग्र (Front)"
+      ],
+      "optionsEn": [
+        "Trade & Westerly Winds",
+        "ITCZ",
+        "Coriolis Force",
+        "Front"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "कोरिऑलिस बल: पृथ्वी के घूर्णन से उत्पन्न आभासी बल जो पवनों की दिशा मोड़ता है (विषुवत पर शून्य)।",
+      "explanationEn": "Coriolis Force: Apparent deflective force due to Earth's rotation (zero at equator, max at poles)."
+    },
+    {
+      "id": 3,
+      "questionHi": "'वायुमंडलीय परिसंचरण तथा मौसम प्रणालियाँ' के अंतर्गत किसका अर्थ \"उपोष्ण उच्च दाब से विषुवत (व्यापारिक) व उपध्रुवीय निम्न दाब (पछुआ) की ओर चलने वाली ग्रहीय पवनें\" है?",
+      "questionEn": "Under 'Atmospheric Circulation and Weather Systems', which concept means \"Permanent winds blowing from subtropical highs toward equatorial low and subpolar lows\"?",
+      "optionsHi": [
+        "ITCZ",
+        "वाताग्र (Front)",
+        "उष्णकटिबंधीय चक्रवात",
+        "व्यापारिक व पछुआ पवनें"
+      ],
+      "optionsEn": [
+        "ITCZ",
+        "Front",
+        "Tropical Cyclone",
+        "Trade & Westerly Winds"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "व्यापारिक व पछुआ पवनें: उपोष्ण उच्च दाब से विषुवत (व्यापारिक) व उपध्रुवीय निम्न दाब (पछुआ) की ओर चलने वाली ग्रहीय पवनें।",
+      "explanationEn": "Trade & Westerly Winds: Permanent winds blowing from subtropical highs toward equatorial low and subpolar lows."
+    },
+    {
+      "id": 4,
+      "questionHi": "'वायुमंडलीय परिसंचरण तथा मौसम प्रणालियाँ' के अंतर्गत किसका अर्थ \"अंतःउष्णकटिबंधीय अभिसरण क्षेत्र जहाँ उत्तरी-दक्षिणी व्यापारिक पवनें मिलती हैं\" है?",
+      "questionEn": "Under 'Atmospheric Circulation and Weather Systems', which concept means \"Inter-Tropical Convergence Zone where NE and SE trade winds converge\"?",
+      "optionsHi": [
+        "ITCZ",
+        "वाताग्र (Front)",
+        "उष्णकटिबंधीय चक्रवात",
+        "समदाब रेखा (Isobar)"
+      ],
+      "optionsEn": [
+        "ITCZ",
+        "Front",
+        "Tropical Cyclone",
+        "Isobar"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "ITCZ: अंतःउष्णकटिबंधीय अभिसरण क्षेत्र जहाँ उत्तरी-दक्षिणी व्यापारिक पवनें मिलती हैं।",
+      "explanationEn": "ITCZ: Inter-Tropical Convergence Zone where NE and SE trade winds converge."
+    },
+    {
+      "id": 5,
+      "questionHi": "'वायुमंडलीय परिसंचरण तथा मौसम प्रणालियाँ' के अंतर्गत किसका अर्थ \"दो भिन्न तापमान व आर्द्रता वाली वायु राशियों के मिलने की सीमा सतह\" है?",
+      "questionEn": "Under 'Atmospheric Circulation and Weather Systems', which concept means \"Boundary zone separating two air masses of contrasting temperature and humidity\"?",
+      "optionsHi": [
+        "उष्णकटिबंधीय चक्रवात",
+        "वाताग्र (Front)",
+        "समदाब रेखा (Isobar)",
+        "कोरिऑलिस बल"
+      ],
+      "optionsEn": [
+        "Tropical Cyclone",
+        "Front",
+        "Isobar",
+        "Coriolis Force"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "वाताग्र (Front): दो भिन्न तापमान व आर्द्रता वाली वायु राशियों के मिलने की सीमा सतह।",
+      "explanationEn": "Front: Boundary zone separating two air masses of contrasting temperature and humidity."
+    },
+    {
+      "id": 6,
+      "questionHi": "'वायुमंडलीय परिसंचरण तथा मौसम प्रणालियाँ' के अंतर्गत किसका अर्थ \"गर्म महासागर (>27°C) पर उत्पन्न तीव्र निम्न दाब वाला विनाशकारी चक्रवाती तूफान\" है?",
+      "questionEn": "Under 'Atmospheric Circulation and Weather Systems', which concept means \"Violent low-pressure storm over warm seas (>27°C) with a calm central eye\"?",
+      "optionsHi": [
+        "समदाब रेखा (Isobar)",
+        "कोरिऑलिस बल",
+        "उष्णकटिबंधीय चक्रवात",
+        "व्यापारिक व पछुआ पवनें"
+      ],
+      "optionsEn": [
+        "Isobar",
+        "Coriolis Force",
+        "Tropical Cyclone",
+        "Trade & Westerly Winds"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "उष्णकटिबंधीय चक्रवात: गर्म महासागर (>27°C) पर उत्पन्न तीव्र निम्न दाब वाला विनाशकारी चक्रवाती तूफान।",
+      "explanationEn": "Tropical Cyclone: Violent low-pressure storm over warm seas (>27°C) with a calm central eye."
+    },
+    {
+      "id": 7,
+      "questionHi": "'समदाब रेखा (Isobar)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Isobar'?",
+      "optionsHi": [
+        "पृथ्वी के घूर्णन से उत्पन्न आभासी बल जो पवनों की दिशा मोड़ता है (विषुवत पर शून्य)",
+        "उपोष्ण उच्च दाब से विषुवत (व्यापारिक) व उपध्रुवीय निम्न दाब (पछुआ) की ओर चलने वाली ग्रहीय पवनें",
+        "अंतःउष्णकटिबंधीय अभिसरण क्षेत्र जहाँ उत्तरी-दक्षिणी व्यापारिक पवनें मिलती हैं",
+        "समुद्र तल पर समान वायुमंडलीय दाब वाले स्थानों को मिलाने वाली रेखा"
+      ],
+      "optionsEn": [
+        "Apparent deflective force due to Earth's rotation (zero at equator, max at poles)",
+        "Permanent winds blowing from subtropical highs toward equatorial low and subpolar lows",
+        "Inter-Tropical Convergence Zone where NE and SE trade winds converge",
+        "Line joining places of equal atmospheric pressure reduced to sea level"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: समदाब रेखा (Isobar) का तात्पर्य समुद्र तल पर समान वायुमंडलीय दाब वाले स्थानों को मिलाने वाली रेखा है।",
+      "explanationEn": "Correct: Isobar means Line joining places of equal atmospheric pressure reduced to sea level."
+    },
+    {
+      "id": 8,
+      "questionHi": "'कोरिऑलिस बल' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Coriolis Force'?",
+      "optionsHi": [
+        "पृथ्वी के घूर्णन से उत्पन्न आभासी बल जो पवनों की दिशा मोड़ता है (विषुवत पर शून्य)",
+        "उपोष्ण उच्च दाब से विषुवत (व्यापारिक) व उपध्रुवीय निम्न दाब (पछुआ) की ओर चलने वाली ग्रहीय पवनें",
+        "अंतःउष्णकटिबंधीय अभिसरण क्षेत्र जहाँ उत्तरी-दक्षिणी व्यापारिक पवनें मिलती हैं",
+        "दो भिन्न तापमान व आर्द्रता वाली वायु राशियों के मिलने की सीमा सतह"
+      ],
+      "optionsEn": [
+        "Apparent deflective force due to Earth's rotation (zero at equator, max at poles)",
+        "Permanent winds blowing from subtropical highs toward equatorial low and subpolar lows",
+        "Inter-Tropical Convergence Zone where NE and SE trade winds converge",
+        "Boundary zone separating two air masses of contrasting temperature and humidity"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: कोरिऑलिस बल का तात्पर्य पृथ्वी के घूर्णन से उत्पन्न आभासी बल जो पवनों की दिशा मोड़ता है (विषुवत पर शून्य) है।",
+      "explanationEn": "Correct: Coriolis Force means Apparent deflective force due to Earth's rotation (zero at equator, max at poles)."
+    },
+    {
+      "id": 9,
+      "questionHi": "'व्यापारिक व पछुआ पवनें' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Trade & Westerly Winds'?",
+      "optionsHi": [
+        "अंतःउष्णकटिबंधीय अभिसरण क्षेत्र जहाँ उत्तरी-दक्षिणी व्यापारिक पवनें मिलती हैं",
+        "उपोष्ण उच्च दाब से विषुवत (व्यापारिक) व उपध्रुवीय निम्न दाब (पछुआ) की ओर चलने वाली ग्रहीय पवनें",
+        "दो भिन्न तापमान व आर्द्रता वाली वायु राशियों के मिलने की सीमा सतह",
+        "गर्म महासागर (>27°C) पर उत्पन्न तीव्र निम्न दाब वाला विनाशकारी चक्रवाती तूफान"
+      ],
+      "optionsEn": [
+        "Inter-Tropical Convergence Zone where NE and SE trade winds converge",
+        "Permanent winds blowing from subtropical highs toward equatorial low and subpolar lows",
+        "Boundary zone separating two air masses of contrasting temperature and humidity",
+        "Violent low-pressure storm over warm seas (>27°C) with a calm central eye"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: व्यापारिक व पछुआ पवनें का तात्पर्य उपोष्ण उच्च दाब से विषुवत (व्यापारिक) व उपध्रुवीय निम्न दाब (पछुआ) की ओर चलने वाली ग्रहीय पवनें है।",
+      "explanationEn": "Correct: Trade & Westerly Winds means Permanent winds blowing from subtropical highs toward equatorial low and subpolar lows."
+    },
+    {
+      "id": 10,
+      "questionHi": "'ITCZ' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'ITCZ'?",
+      "optionsHi": [
+        "दो भिन्न तापमान व आर्द्रता वाली वायु राशियों के मिलने की सीमा सतह",
+        "गर्म महासागर (>27°C) पर उत्पन्न तीव्र निम्न दाब वाला विनाशकारी चक्रवाती तूफान",
+        "अंतःउष्णकटिबंधीय अभिसरण क्षेत्र जहाँ उत्तरी-दक्षिणी व्यापारिक पवनें मिलती हैं",
+        "समुद्र तल पर समान वायुमंडलीय दाब वाले स्थानों को मिलाने वाली रेखा"
+      ],
+      "optionsEn": [
+        "Boundary zone separating two air masses of contrasting temperature and humidity",
+        "Violent low-pressure storm over warm seas (>27°C) with a calm central eye",
+        "Inter-Tropical Convergence Zone where NE and SE trade winds converge",
+        "Line joining places of equal atmospheric pressure reduced to sea level"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: ITCZ का तात्पर्य अंतःउष्णकटिबंधीय अभिसरण क्षेत्र जहाँ उत्तरी-दक्षिणी व्यापारिक पवनें मिलती हैं है।",
+      "explanationEn": "Correct: ITCZ means Inter-Tropical Convergence Zone where NE and SE trade winds converge."
+    },
+    {
+      "id": 11,
+      "questionHi": "'वाताग्र (Front)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Front'?",
+      "optionsHi": [
+        "गर्म महासागर (>27°C) पर उत्पन्न तीव्र निम्न दाब वाला विनाशकारी चक्रवाती तूफान",
+        "समुद्र तल पर समान वायुमंडलीय दाब वाले स्थानों को मिलाने वाली रेखा",
+        "पृथ्वी के घूर्णन से उत्पन्न आभासी बल जो पवनों की दिशा मोड़ता है (विषुवत पर शून्य)",
+        "दो भिन्न तापमान व आर्द्रता वाली वायु राशियों के मिलने की सीमा सतह"
+      ],
+      "optionsEn": [
+        "Violent low-pressure storm over warm seas (>27°C) with a calm central eye",
+        "Line joining places of equal atmospheric pressure reduced to sea level",
+        "Apparent deflective force due to Earth's rotation (zero at equator, max at poles)",
+        "Boundary zone separating two air masses of contrasting temperature and humidity"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: वाताग्र (Front) का तात्पर्य दो भिन्न तापमान व आर्द्रता वाली वायु राशियों के मिलने की सीमा सतह है।",
+      "explanationEn": "Correct: Front means Boundary zone separating two air masses of contrasting temperature and humidity."
+    },
+    {
+      "id": 12,
+      "questionHi": "'वायुमंडलीय परिसंचरण तथा मौसम प्रणालियाँ' की मुख्य सारणी के अनुसार \"30° से 0° अक्षांश — उपोष्ण उच्च से विषुवतीय निम्न दाब\" किससे जुड़ा है?",
+      "questionEn": "According to 'Atmospheric Circulation and Weather Systems' summary, which matches \"30° to 0° latitude — Blow toward Equatorial Low\"?",
+      "optionsHi": [
+        "पछुआ पवनें",
+        "व्यापारिक पवनें",
+        "स्थलीय-समुद्री समीर",
+        "चक्रवात / टाइफून / हरिकेन"
+      ],
+      "optionsEn": [
+        "Westerlies",
+        "Trade Winds",
+        "Land-Sea Breeze",
+        "Cyclone / Typhoon / Hurricane"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार व्यापारिक पवनें की विशेषता '30° से 0° अक्षांश' (उपोष्ण उच्च से विषुवतीय निम्न दाब) है।",
+      "explanationEn": "From the table, Trade Winds corresponds to '30° to 0° latitude' (Blow toward Equatorial Low)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'वायुमंडलीय परिसंचरण तथा मौसम प्रणालियाँ' की मुख्य सारणी के अनुसार \"30° से 60° अक्षांश — दक्षिणी गोलार्ध में गरजती चालीसा\" किससे जुड़ा है?",
+      "questionEn": "According to 'Atmospheric Circulation and Weather Systems' summary, which matches \"30° to 60° latitude — Roaring Forties in Southern Hemisphere\"?",
+      "optionsHi": [
+        "स्थलीय-समुद्री समीर",
+        "चक्रवात / टाइफून / हरिकेन",
+        "पछुआ पवनें",
+        "व्यापारिक पवनें"
+      ],
+      "optionsEn": [
+        "Land-Sea Breeze",
+        "Cyclone / Typhoon / Hurricane",
+        "Westerlies",
+        "Trade Winds"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार पछुआ पवनें की विशेषता '30° से 60° अक्षांश' (दक्षिणी गोलार्ध में गरजती चालीसा) है।",
+      "explanationEn": "From the table, Westerlies corresponds to '30° to 60° latitude' (Roaring Forties in Southern Hemisphere)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'वायुमंडलीय परिसंचरण तथा मौसम प्रणालियाँ' की मुख्य सारणी के अनुसार \"तटीय क्षेत्र — दैनिक तापीय अंतर से उत्पन्न\" किससे जुड़ा है?",
+      "questionEn": "According to 'Atmospheric Circulation and Weather Systems' summary, which matches \"Coastal zones — Driven by diurnal land-sea heating contrast\"?",
+      "optionsHi": [
+        "चक्रवात / टाइफून / हरिकेन",
+        "व्यापारिक पवनें",
+        "पछुआ पवनें",
+        "स्थलीय-समुद्री समीर"
+      ],
+      "optionsEn": [
+        "Cyclone / Typhoon / Hurricane",
+        "Trade Winds",
+        "Westerlies",
+        "Land-Sea Breeze"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार स्थलीय-समुद्री समीर की विशेषता 'तटीय क्षेत्र' (दैनिक तापीय अंतर से उत्पन्न) है।",
+      "explanationEn": "From the table, Land-Sea Breeze corresponds to 'Coastal zones' (Driven by diurnal land-sea heating contrast)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'वायुमंडलीय परिसंचरण तथा मौसम प्रणालियाँ' की मुख्य सारणी के अनुसार \"गर्म महासागर (>27°C) — उत्तरी गोलार्ध में वामावर्त घूर्णन\" किससे जुड़ा है?",
+      "questionEn": "According to 'Atmospheric Circulation and Weather Systems' summary, which matches \"Warm oceans (>27°C) — Anti-clockwise spin in Northern Hemisphere\"?",
+      "optionsHi": [
+        "चक्रवात / टाइफून / हरिकेन",
+        "व्यापारिक पवनें",
+        "पछुआ पवनें",
+        "स्थलीय-समुद्री समीर"
+      ],
+      "optionsEn": [
+        "Cyclone / Typhoon / Hurricane",
+        "Trade Winds",
+        "Westerlies",
+        "Land-Sea Breeze"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार चक्रवात / टाइफून / हरिकेन की विशेषता 'गर्म महासागर (>27°C)' (उत्तरी गोलार्ध में वामावर्त घूर्णन) है।",
+      "explanationEn": "From the table, Cyclone / Typhoon / Hurricane corresponds to 'Warm oceans (>27°C)' (Anti-clockwise spin in Northern Hemisphere)."
+    }
+  ]
+}

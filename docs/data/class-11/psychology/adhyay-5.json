@@ -1,0 +1,596 @@
+{
+  "classNumber": 11,
+  "subjectKey": "psychology",
+  "adhyayNumber": 5,
+  "labelHi": "अध्याय 5",
+  "labelEn": "Chapter 5",
+  "bookHi": "मनोविज्ञान — कक्षा 11",
+  "bookEn": "Psychology — Class XI",
+  "sectionHi": "अध्याय 5",
+  "sectionEn": "Chapter 5",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "संवेदी, अवधानिक एवं प्रात्यक्षिक प्रक्रियाएँ",
+  "titleEn": "Sensory, Attentional and Perceptual Processes",
+  "subtitleHi": "निरपेक्ष-विभेदक दहलीज, दृष्टि-श्रवण अंग, चयनात्मक-सतत अवधान व गेस्टाल्ट प्रत्यक्षण नियम",
+  "subtitleEn": "Thresholds (AL/DL), eye/ear senses, selective/sustained attention & Gestalt perception principles",
+  "summaryHi": "हमारी ज्ञानेंद्रियाँ बाहरी उद्दीपकों (दृष्टि, श्रवण, गंध, स्वाद, स्पर्श) को ग्रहण करती हैं (संवेदन), चयनित उद्दीपकों पर ध्यान केंद्रित करती हैं (अवधान), तथा मस्तिष्क उन्हें सार्थक रूप में संगठित करता है (प्रत्यक्षण)।",
+  "summaryEn": "Sensation detects physical energy via receptors (vision, hearing, kinesthetic/vestibular), Attention filters selected stimuli (Selective vs Sustained), and Perception organises raw input meaningfully via Gestalt principles and depth cues.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "निरपेक्ष व विभेदक दहलीज",
+      "termEn": "Absolute (AL) & Difference (DL) Thresholds",
+      "meaningHi": "निरपेक्ष दहलीज (संवेदना उत्पन्न करने हेतु न्यूनतम उद्दीपक मान); विभेदक दहलीज/JND (दो उद्दीपकों में अंतर महसूस करने हेतु न्यूनतम बदलाव)",
+      "meaningEn": "AL is minimum stimulus strength detected 50% of the time; DL/JND is smallest detectable difference between two stimuli"
+    },
+    {
+      "termHi": "चयनात्मक व सतत अवधान",
+      "termEn": "Selective vs Sustained Attention",
+      "meaningHi": "चयनात्मक (अन्य उद्दीपक अनदेखे कर कुछ को चुनना — फ़िल्टर/ब्राडबेंट व क्षीणता/ट्राइसमैन सिद्धांत); सतत/सतर्कता (लंबे समय तक ध्यान टिकाना — जैसे रडार ऑपरेटर)",
+      "meaningEn": "Selective filters competing inputs (Broadbent, Treisman); Sustained/Vigilance maintains focus over long periods"
+    },
+    {
+      "termHi": "अवधान के निर्धारक",
+      "termEn": "Determinants of Attention",
+      "meaningHi": "बाह्य कारक (आकार, तीव्रता, गति, नवीनता, विषमता) व आंतरिक कारक (अभिप्रेरण, आवश्यकता, रुचि व मनोदशा)",
+      "meaningEn": "External (size, intensity, motion, novelty, contrast) & Internal (hunger/motives, interest, mental set)"
+    },
+    {
+      "termHi": "प्रत्यक्षण प्रक्रमण व गेस्टाल्ट",
+      "termEn": "Bottom-Up / Top-Down & Gestalt",
+      "meaningHi": "नीचे-से-ऊपर (विशेषताओं से संपूर्ण) बनाम ऊपर-से-नीचे (पूर्व ज्ञान से); गेस्टाल्ट ('संपूर्ण अपने भागों के योग से भिन्न है' — आकृति-पृष्ठभूमि व समूहन नियम)",
+      "meaningEn": "Bottom-up (features -> whole) vs Top-down (expectations -> perception); Gestalt figure–ground & grouping laws"
+    },
+    {
+      "termHi": "गेस्टाल्ट समूहन नियम",
+      "termEn": "Gestalt Principles of Organisation",
+      "meaningHi": "निकटता (Proximity), समानता (Similarity), निरंतरता (Continuity), लघुता (Smallness), सममिति (Symmetry), परिवेष्टन व पूर्ति (Closure)",
+      "meaningEn": "Proximity, Similarity, Good Continuation, Smallness, Symmetry, Surroundedness & Closure"
+    },
+    {
+      "termHi": "गहराई व भ्रम प्रत्यक्षण",
+      "termEn": "Depth Cues & Illusions",
+      "meaningHi": "एकनेत्रीय संकेत (रेखीय परिप्रेक्ष्य, अंतराच्छादन, वायुमंडलीय, सापेक्ष आकार) व द्विनेत्रीय संकेत (रेटिनल असमानता); भ्रम (मुलर-लायर, पोंजो)",
+      "meaningEn": "Monocular cues (interposition, linear perspective, shading) vs Binocular cues (retinal disparity, convergence); Illusions (Müller-Lyer)"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "हमारी ज्ञानेंद्रियाँ बाहरी उद्दीपकों (दृष्टि, श्रवण, गंध, स्वाद, स्पर्श) को ग्रहण करती हैं (संवेदन), चयनित उद्दीपकों पर ध्यान केंद्रित करती हैं (अवधान), तथा मस्तिष्क उन्हें सार्थक रूप में संगठित करता है (प्रत्यक्षण)।",
+        "पुस्तक संदर्भ: 'मनोविज्ञान — कक्षा 11' (अध्याय 5) के अंतर्गत 'संवेदी, अवधानिक एवं प्रात्यक्षिक प्रक्रियाएँ' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: निरपेक्ष व विभेदक दहलीज — निरपेक्ष दहलीज (संवेदना उत्पन्न करने हेतु न्यूनतम उद्दीपक मान); विभेदक दहलीज/JND (दो उद्दीपकों में अंतर महसूस करने हेतु न्यूनतम बदलाव)।",
+        "पूरक सिद्धांत: चयनात्मक व सतत अवधान — चयनात्मक (अन्य उद्दीपक अनदेखे कर कुछ को चुनना — फ़िल्टर/ब्राडबेंट व क्षीणता/ट्राइसमैन सिद्धांत); सतत/सतर्कता (लंबे समय तक ध्यान टिकाना — जैसे रडार ऑपरेटर)।"
+      ],
+      "pointsEn": [
+        "Sensation detects physical energy via receptors (vision, hearing, kinesthetic/vestibular), Attention filters selected stimuli (Selective vs Sustained), and Perception organises raw input meaningfully via Gestalt principles and depth cues.",
+        "Textbook context: Within 'Psychology — Class XI' (Chapter 5), 'Sensory, Attentional and Perceptual Processes' builds foundational mastery.",
+        "Core concept: Absolute (AL) & Difference (DL) Thresholds — AL is minimum stimulus strength detected 50% of the time; DL/JND is smallest detectable difference between two stimuli.",
+        "Supporting idea: Selective vs Sustained Attention — Selective filters competing inputs (Broadbent, Treisman); Sustained/Vigilance maintains focus over long periods."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "आँख के शलाका (Rods — मंद रोशनी/रात्रि दृष्टि, श्वेत-श्याम) और शंकु (Cones — तेज रोशनी व रंग दृष्टि: लाल, हरा, नीला) प्रमुख प्रकाश-ग्राही हैं।",
+        "आठ इंद्रियाँ: पांच बाह्य (दृष्टि, श्रवण, घ्राण, स्वाद, त्वचीय) + दो आंतरिक — गतिसंवेदी (Kinesthetic - पेशीय स्थिति) और प्रघाण (Vestibular - संतुलन)।",
+        "विभाजित अवधान (Divided Attention — वाहन चलाते समय बात करना) स्वचालित अभ्यास (Automaticity) से ही कुछ सीमा तक संभव होता है अन्यथा दुर्घटना जोखिम बढ़ता है।",
+        "प्रात्यक्षिक स्थैर्य (Perceptual Constancy): आकार, आकृति और चमक स्थिर दिखते हैं भले ही रेटिना पर छवि दूरी/कोण से बदल जाए (जैसे दरवाजा खुलने पर भी आयताकार दिखना)।"
+      ],
+      "pointsEn": [
+        "Rods handle dim night vision (achromatic); Cones enable sharp daylight colour vision.",
+        "Beyond the 5 external senses, Kinesthetic (joint/muscle position) and Vestibular (inner-ear balance) guide movement.",
+        "Divided attention requires automaticity; texting while driving dangerously overloads limited attention.",
+        "Perceptual Constancy (size, shape, brightness) keeps familiar objects stable despite shifting retinal images."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "विज्ञापन कंपनियाँ बड़े फोंट, चमकीले रंग, गति व विरोधाभास जैसे 'बाह्य अवधान कारकों' से उपभोक्ता ध्यान खींचती हैं।",
+        "मुलर-लायर भ्रम में देखा गया कि बंद कमरों में पले शहरी लोग ग्रामीण/शिकारी समाजों से अधिक कोणीय भ्रम दर्शाते हैं ('बढ़ईकृत विश्व परिकल्पना')।",
+        "भूखे व्यक्ति को रेस्टोरेंट शब्द अधिक तेजी से दिखते हैं — यह अभिप्रेरण (आंतरिक कारक) का प्रत्यक्षण पर प्रभाव है।",
+        "चित्रकार कैनवास की सपाट 2D सतह पर 3D गहराई दिखाने हेतु एकनेत्रीय चित्रकीय संकेतों (रेखीय परिप्रेक्ष्य, छाया, अतिव्यापन) का प्रयोग करते हैं।",
+        "सारणी त्वरित बिंदु: दहलीज (Threshold) — निरपेक्ष (AL) व विभेदक (DL/JND) (चाय में मीठा चखने हेतु न्यूनतम चीनी (AL)); अवधान चयन — बाह्य (चमक, गति) व आंतरिक (रुचि, भूख) (भीड़ में अपना नाम सुनते ही ध्यान जाना (कॉकटेेल प्रभाव)); गेस्टाल्ट संगठन — आकृति-पृष्ठभूमि, निकटता, पूर्ति (बिंदुओं के अधूरे वृत्त को पूरा वृत्त पढ़ लेना); गहराई संकेत — एकनेत्रीय (परिप्रेक्ष्य) व द्विनेत्रीय (असमानता) (रेल की पटरियाँ दूर जाकर मिलती हुई दिखना)।"
+      ],
+      "pointsEn": [
+        "Billboards exploit external attention drivers—contrast, motion, brightness and novelty.",
+        "Cross-cultural studies of the Müller-Lyer illusion show how built environments shape visual susceptibility.",
+        "Painters simulate 3D depth on flat canvases using Monocular pictorial cues (overlap, horizon perspective).",
+        "ADHD involves chronic difficulty sustaining selective attention and controlling impulsivity.",
+        "Quick table highlight: Thresholds — Absolute (AL) & Difference (DL/JND) (Minimum light/sugar detected 50% of time); Attention Filters — Broadbent Filter & Treisman Attenuation (Hearing your name across a noisy room); Gestalt Laws — Figure–Ground, Closure, Proximity (Brain fills missing gaps in broken logo letters); Depth Cues — Monocular pictorial vs Binocular disparity (Train tracks appearing to converge at horizon)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "निरपेक्ष व विभेदक दहलीज — निरपेक्ष दहलीज (संवेदना उत्पन्न करने हेतु न्यूनतम उद्दीपक मान); विभेदक दहलीज/JND (दो उद्दीपकों में अंतर महसूस करने हेतु न्यूनतम बदलाव)।",
+        "चयनात्मक व सतत अवधान — चयनात्मक (अन्य उद्दीपक अनदेखे कर कुछ को चुनना — फ़िल्टर/ब्राडबेंट व क्षीणता/ट्राइसमैन सिद्धांत); सतत/सतर्कता (लंबे समय तक ध्यान टिकाना — जैसे रडार ऑपरेटर)।",
+        "अवधान के निर्धारक — बाह्य कारक (आकार, तीव्रता, गति, नवीनता, विषमता) व आंतरिक कारक (अभिप्रेरण, आवश्यकता, रुचि व मनोदशा)।",
+        "प्रत्यक्षण प्रक्रमण व गेस्टाल्ट — नीचे-से-ऊपर (विशेषताओं से संपूर्ण) बनाम ऊपर-से-नीचे (पूर्व ज्ञान से); गेस्टाल्ट ('संपूर्ण अपने भागों के योग से भिन्न है' — आकृति-पृष्ठभूमि व समूहन नियम)।",
+        "गेस्टाल्ट समूहन नियम — निकटता (Proximity), समानता (Similarity), निरंतरता (Continuity), लघुता (Smallness), सममिति (Symmetry), परिवेष्टन व पूर्ति (Closure)।",
+        "गहराई व भ्रम प्रत्यक्षण — एकनेत्रीय संकेत (रेखीय परिप्रेक्ष्य, अंतराच्छादन, वायुमंडलीय, सापेक्ष आकार) व द्विनेत्रीय संकेत (रेटिनल असमानता); भ्रम (मुलर-लायर, पोंजो)।"
+      ],
+      "pointsEn": [
+        "Absolute (AL) & Difference (DL) Thresholds — AL is minimum stimulus strength detected 50% of the time; DL/JND is smallest detectable difference between two stimuli.",
+        "Selective vs Sustained Attention — Selective filters competing inputs (Broadbent, Treisman); Sustained/Vigilance maintains focus over long periods.",
+        "Determinants of Attention — External (size, intensity, motion, novelty, contrast) & Internal (hunger/motives, interest, mental set).",
+        "Bottom-Up / Top-Down & Gestalt — Bottom-up (features -> whole) vs Top-down (expectations -> perception); Gestalt figure–ground & grouping laws.",
+        "Gestalt Principles of Organisation — Proximity, Similarity, Good Continuation, Smallness, Symmetry, Surroundedness & Closure.",
+        "Depth Cues & Illusions — Monocular cues (interposition, linear perspective, shading) vs Binocular cues (retinal disparity, convergence); Illusions (Müller-Lyer)."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "आरेख अभ्यास: मुलर-लायर भ्रम (अंदर बनाम बाहर मुड़े तीर) व गेस्टाल्ट के 4 समूहन नियमों (निकटता, समानता, निरंतरता, पूर्ति) के छोटे चित्र बनाएँ।",
+        "तुलना तालिका: शलाका (Rods) बनाम शंकु (Cones), तथा एकनेत्रीय बनाम द्विनेत्रीय गहराई संकेत।",
+        "अवधारणा अभ्यास: ब्रॉडबेंट का फ़िल्टर सिद्धांत बनाम ट्राइसमैन का क्षीणता (Attenuation) सिद्धांत 3-अंक हेतु लिखें।",
+        "परीक्षा टिप: 'अवधान विस्तार' (Attention Span = मिलर का 7 ± 2 जादुई अंक) व 'आकृति-पृष्ठभूमि संबंध' अवश्य याद करें।"
+      ],
+      "pointsEn": [
+        "Diagrams: Sketch Müller-Lyer illusion and 4 Gestalt Grouping icons (Proximity, Similarity, Closure, Continuity).",
+        "Contrast sheet: Rods vs Cones; Monocular vs Binocular depth cues; Selective vs Sustained attention.",
+        "Theory note: Broadbent's Filter Theory vs Treisman's Attenuation Theory.",
+        "Exam tip: Remember George Miller's Span of Attention ('Magic Number 7 ± 2') and Perceptual Constancy."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "संवेदन, अवधान और प्रत्यक्षण प्रमुख अवधारणाएँ",
+      "titleEn": "Key Concepts in Sensation, Attention & Perception",
+      "headersHi": [
+        "प्रक्रिया",
+        "मुख्य सिद्धांत / कारक",
+        "उदाहरण / सूत्र"
+      ],
+      "headersEn": [
+        "Process",
+        "Principle / Factor",
+        "Example"
+      ],
+      "rowsHi": [
+        [
+          "दहलीज (Threshold)",
+          "निरपेक्ष (AL) व विभेदक (DL/JND)",
+          "चाय में मीठा चखने हेतु न्यूनतम चीनी (AL)"
+        ],
+        [
+          "अवधान चयन",
+          "बाह्य (चमक, गति) व आंतरिक (रुचि, भूख)",
+          "भीड़ में अपना नाम सुनते ही ध्यान जाना (कॉकटेेल प्रभाव)"
+        ],
+        [
+          "गेस्टाल्ट संगठन",
+          "आकृति-पृष्ठभूमि, निकटता, पूर्ति",
+          "बिंदुओं के अधूरे वृत्त को पूरा वृत्त पढ़ लेना"
+        ],
+        [
+          "गहराई संकेत",
+          "एकनेत्रीय (परिप्रेक्ष्य) व द्विनेत्रीय (असमानता)",
+          "रेल की पटरियाँ दूर जाकर मिलती हुई दिखना"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Thresholds",
+          "Absolute (AL) & Difference (DL/JND)",
+          "Minimum light/sugar detected 50% of time"
+        ],
+        [
+          "Attention Filters",
+          "Broadbent Filter & Treisman Attenuation",
+          "Hearing your name across a noisy room"
+        ],
+        [
+          "Gestalt Laws",
+          "Figure–Ground, Closure, Proximity",
+          "Brain fills missing gaps in broken logo letters"
+        ],
+        [
+          "Depth Cues",
+          "Monocular pictorial vs Binocular disparity",
+          "Train tracks appearing to converge at horizon"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'संवेदी, अवधानिक एवं प्रात्यक्षिक प्रक्रियाएँ' अध्याय के संदर्भ में 'निरपेक्ष व विभेदक दहलीज' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Absolute (AL) & Difference (DL) Thresholds' in the context of 'Sensory, Attentional and Perceptual Processes'.",
+      "answerHi": "निरपेक्ष व विभेदक दहलीज: निरपेक्ष दहलीज (संवेदना उत्पन्न करने हेतु न्यूनतम उद्दीपक मान); विभेदक दहलीज/JND (दो उद्दीपकों में अंतर महसूस करने हेतु न्यूनतम बदलाव)।",
+      "answerEn": "Absolute (AL) & Difference (DL) Thresholds: AL is minimum stimulus strength detected 50% of the time; DL/JND is smallest detectable difference between two stimuli."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'चयनात्मक व सतत अवधान' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Selective vs Sustained Attention'?",
+      "answerHi": "चयनात्मक व सतत अवधान: चयनात्मक (अन्य उद्दीपक अनदेखे कर कुछ को चुनना — फ़िल्टर/ब्राडबेंट व क्षीणता/ट्राइसमैन सिद्धांत); सतत/सतर्कता (लंबे समय तक ध्यान टिकाना — जैसे रडार ऑपरेटर)।",
+      "answerEn": "Selective vs Sustained Attention: Selective filters competing inputs (Broadbent, Treisman); Sustained/Vigilance maintains focus over long periods."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'संवेदी, अवधानिक एवं प्रात्यक्षिक प्रक्रियाएँ' में 'अवधान के निर्धारक' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Determinants of Attention' in 'Sensory, Attentional and Perceptual Processes' in one sentence.",
+      "answerHi": "अवधान के निर्धारक का अर्थ बाह्य कारक (आकार, तीव्रता, गति, नवीनता, विषमता) व आंतरिक कारक (अभिप्रेरण, आवश्यकता, रुचि व मनोदशा) है।",
+      "answerEn": "Determinants of Attention refers to External (size, intensity, motion, novelty, contrast) & Internal (hunger/motives, interest, mental set)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'प्रत्यक्षण प्रक्रमण व गेस्टाल्ट' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Bottom-Up / Top-Down & Gestalt' used?",
+      "answerHi": "प्रत्यक्षण प्रक्रमण व गेस्टाल्ट: नीचे-से-ऊपर (विशेषताओं से संपूर्ण) बनाम ऊपर-से-नीचे (पूर्व ज्ञान से); गेस्टाल्ट ('संपूर्ण अपने भागों के योग से भिन्न है' — आकृति-पृष्ठभूमि व समूहन नियम)।",
+      "answerEn": "Bottom-Up / Top-Down & Gestalt: Bottom-up (features -> whole) vs Top-down (expectations -> perception); Gestalt figure–ground & grouping laws."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'संवेदी, अवधानिक एवं प्रात्यक्षिक प्रक्रियाएँ' में 'निरपेक्ष व विभेदक दहलीज' और 'चयनात्मक व सतत अवधान' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Absolute (AL) & Difference (DL) Thresholds' and 'Selective vs Sustained Attention' in 'Sensory, Attentional and Perceptual Processes'.",
+      "answerHi": "(1) निरपेक्ष व विभेदक दहलीज: निरपेक्ष दहलीज (संवेदना उत्पन्न करने हेतु न्यूनतम उद्दीपक मान); विभेदक दहलीज/JND (दो उद्दीपकों में अंतर महसूस करने हेतु न्यूनतम बदलाव)। (2) चयनात्मक व सतत अवधान: चयनात्मक (अन्य उद्दीपक अनदेखे कर कुछ को चुनना — फ़िल्टर/ब्राडबेंट व क्षीणता/ट्राइसमैन सिद्धांत); सतत/सतर्कता (लंबे समय तक ध्यान टिकाना — जैसे रडार ऑपरेटर)। (3) आँख के शलाका (Rods — मंद रोशनी/रात्रि दृष्टि, श्वेत-श्याम) और शंकु (Cones — तेज रोशनी व रंग दृष्टि: लाल, हरा, नीला) प्रमुख प्रकाश-ग्राही हैं।",
+      "answerEn": "(1) Absolute (AL) & Difference (DL) Thresholds: AL is minimum stimulus strength detected 50% of the time; DL/JND is smallest detectable difference between two stimuli. (2) Selective vs Sustained Attention: Selective filters competing inputs (Broadbent, Treisman); Sustained/Vigilance maintains focus over long periods. (3) Rods handle dim night vision (achromatic); Cones enable sharp daylight colour vision."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'अवधान के निर्धारक' तथा 'गेस्टाल्ट समूहन नियम' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Determinants of Attention' and 'Gestalt Principles of Organisation'.",
+      "answerHi": "(1) अवधान के निर्धारक: बाह्य कारक (आकार, तीव्रता, गति, नवीनता, विषमता) व आंतरिक कारक (अभिप्रेरण, आवश्यकता, रुचि व मनोदशा)। (2) गेस्टाल्ट समूहन नियम: निकटता (Proximity), समानता (Similarity), निरंतरता (Continuity), लघुता (Smallness), सममिति (Symmetry), परिवेष्टन व पूर्ति (Closure)। (3) व्यावहारिक पक्ष: विज्ञापन कंपनियाँ बड़े फोंट, चमकीले रंग, गति व विरोधाभास जैसे 'बाह्य अवधान कारकों' से उपभोक्ता ध्यान खींचती हैं।",
+      "answerEn": "(1) Determinants of Attention: External (size, intensity, motion, novelty, contrast) & Internal (hunger/motives, interest, mental set). (2) Gestalt Principles of Organisation: Proximity, Similarity, Good Continuation, Smallness, Symmetry, Surroundedness & Closure. (3) Practical relevance: Billboards exploit external attention drivers—contrast, motion, brightness and novelty."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'संवेदी, अवधानिक एवं प्रात्यक्षिक प्रक्रियाएँ' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Sensory, Attentional and Perceptual Processes' in three points.",
+      "answerHi": "(1) विज्ञापन कंपनियाँ बड़े फोंट, चमकीले रंग, गति व विरोधाभास जैसे 'बाह्य अवधान कारकों' से उपभोक्ता ध्यान खींचती हैं। (2) मुलर-लायर भ्रम में देखा गया कि बंद कमरों में पले शहरी लोग ग्रामीण/शिकारी समाजों से अधिक कोणीय भ्रम दर्शाते हैं ('बढ़ईकृत विश्व परिकल्पना')। (3) भूखे व्यक्ति को रेस्टोरेंट शब्द अधिक तेजी से दिखते हैं — यह अभिप्रेरण (आंतरिक कारक) का प्रत्यक्षण पर प्रभाव है।",
+      "answerEn": "(1) Billboards exploit external attention drivers—contrast, motion, brightness and novelty. (2) Cross-cultural studies of the Müller-Lyer illusion show how built environments shape visual susceptibility. (3) Painters simulate 3D depth on flat canvases using Monocular pictorial cues (overlap, horizon perspective)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'संवेदी, अवधानिक एवं प्रात्यक्षिक प्रक्रियाएँ' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Sensory, Attentional and Perceptual Processes'.",
+      "answerHi": "(1) आरेख अभ्यास: मुलर-लायर भ्रम (अंदर बनाम बाहर मुड़े तीर) व गेस्टाल्ट के 4 समूहन नियमों (निकटता, समानता, निरंतरता, पूर्ति) के छोटे चित्र बनाएँ। (2) तुलना तालिका: शलाका (Rods) बनाम शंकु (Cones), तथा एकनेत्रीय बनाम द्विनेत्रीय गहराई संकेत। (3) अवधारणा अभ्यास: ब्रॉडबेंट का फ़िल्टर सिद्धांत बनाम ट्राइसमैन का क्षीणता (Attenuation) सिद्धांत 3-अंक हेतु लिखें।",
+      "answerEn": "(1) Diagrams: Sketch Müller-Lyer illusion and 4 Gestalt Grouping icons (Proximity, Similarity, Closure, Continuity). (2) Contrast sheet: Rods vs Cones; Monocular vs Binocular depth cues; Selective vs Sustained attention. (3) Theory note: Broadbent's Filter Theory vs Treisman's Attenuation Theory."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'संवेदी, अवधानिक एवं प्रात्यक्षिक प्रक्रियाएँ' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Sensory, Attentional and Perceptual Processes'.",
+      "answerHi": "हमारी ज्ञानेंद्रियाँ बाहरी उद्दीपकों (दृष्टि, श्रवण, गंध, स्वाद, स्पर्श) को ग्रहण करती हैं (संवेदन), चयनित उद्दीपकों पर ध्यान केंद्रित करती हैं (अवधान), तथा मस्तिष्क उन्हें सार्थक रूप में संगठित करता है (प्रत्यक्षण)। मुख्य घटक: (1) आँख के शलाका (Rods — मंद रोशनी/रात्रि दृष्टि, श्वेत-श्याम) और शंकु (Cones — तेज रोशनी व रंग दृष्टि: लाल, हरा, नीला) प्रमुख प्रकाश-ग्राही हैं। (2) आठ इंद्रियाँ: पांच बाह्य (दृष्टि, श्रवण, घ्राण, स्वाद, त्वचीय) + दो आंतरिक — गतिसंवेदी (Kinesthetic - पेशीय स्थिति) और प्रघाण (Vestibular - संतुलन)। (3) विभाजित अवधान (Divided Attention — वाहन चलाते समय बात करना) स्वचालित अभ्यास (Automaticity) से ही कुछ सीमा तक संभव होता है अन्यथा दुर्घटना जोखिम बढ़ता है। (4) प्रात्यक्षिक स्थैर्य (Perceptual Constancy): आकार, आकृति और चमक स्थिर दिखते हैं भले ही रेटिना पर छवि दूरी/कोण से बदल जाए (जैसे दरवाजा खुलने पर भी आयताकार दिखना)। तुलनात्मक सारणी के अनुसार: दहलीज (Threshold) — निरपेक्ष (AL) व विभेदक (DL/JND) (चाय में मीठा चखने हेतु न्यूनतम चीनी (AL)); अवधान चयन — बाह्य (चमक, गति) व आंतरिक (रुचि, भूख) (भीड़ में अपना नाम सुनते ही ध्यान जाना (कॉकटेेल प्रभाव)); गेस्टाल्ट संगठन — आकृति-पृष्ठभूमि, निकटता, पूर्ति (बिंदुओं के अधूरे वृत्त को पूरा वृत्त पढ़ लेना); गहराई संकेत — एकनेत्रीय (परिप्रेक्ष्य) व द्विनेत्रीय (असमानता) (रेल की पटरियाँ दूर जाकर मिलती हुई दिखना)।",
+      "answerEn": "Sensation detects physical energy via receptors (vision, hearing, kinesthetic/vestibular), Attention filters selected stimuli (Selective vs Sustained), and Perception organises raw input meaningfully via Gestalt principles and depth cues. Core components: (1) Rods handle dim night vision (achromatic); Cones enable sharp daylight colour vision. (2) Beyond the 5 external senses, Kinesthetic (joint/muscle position) and Vestibular (inner-ear balance) guide movement. (3) Divided attention requires automaticity; texting while driving dangerously overloads limited attention. (4) Perceptual Constancy (size, shape, brightness) keeps familiar objects stable despite shifting retinal images. Key comparison: Thresholds — Absolute (AL) & Difference (DL/JND) (Minimum light/sugar detected 50% of time); Attention Filters — Broadbent Filter & Treisman Attenuation (Hearing your name across a noisy room); Gestalt Laws — Figure–Ground, Closure, Proximity (Brain fills missing gaps in broken logo letters); Depth Cues — Monocular pictorial vs Binocular disparity (Train tracks appearing to converge at horizon)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'संवेदी, अवधानिक एवं प्रात्यक्षिक प्रक्रियाएँ' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Sensory, Attentional and Perceptual Processes' with examples.",
+      "answerHi": "तुलनात्मक विवरण (संवेदन, अवधान और प्रत्यक्षण प्रमुख अवधारणाएँ): दहलीज (Threshold) — निरपेक्ष (AL) व विभेदक (DL/JND) (चाय में मीठा चखने हेतु न्यूनतम चीनी (AL)); अवधान चयन — बाह्य (चमक, गति) व आंतरिक (रुचि, भूख) (भीड़ में अपना नाम सुनते ही ध्यान जाना (कॉकटेेल प्रभाव)); गेस्टाल्ट संगठन — आकृति-पृष्ठभूमि, निकटता, पूर्ति (बिंदुओं के अधूरे वृत्त को पूरा वृत्त पढ़ लेना); गहराई संकेत — एकनेत्रीय (परिप्रेक्ष्य) व द्विनेत्रीय (असमानता) (रेल की पटरियाँ दूर जाकर मिलती हुई दिखना)। इसके अतिरिक्त प्रत्यक्षण प्रक्रमण व गेस्टाल्ट (नीचे-से-ऊपर (विशेषताओं से संपूर्ण) बनाम ऊपर-से-नीचे (पूर्व ज्ञान से); गेस्टाल्ट ('संपूर्ण अपने भागों के योग से भिन्न है' — आकृति-पृष्ठभूमि व समूहन नियम)) तथा गहराई व भ्रम प्रत्यक्षण (एकनेत्रीय संकेत (रेखीय परिप्रेक्ष्य, अंतराच्छादन, वायुमंडलीय, सापेक्ष आकार) व द्विनेत्रीय संकेत (रेटिनल असमानता); भ्रम (मुलर-लायर, पोंजो)) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Key Concepts in Sensation, Attention & Perception): Thresholds — Absolute (AL) & Difference (DL/JND) (Minimum light/sugar detected 50% of time); Attention Filters — Broadbent Filter & Treisman Attenuation (Hearing your name across a noisy room); Gestalt Laws — Figure–Ground, Closure, Proximity (Brain fills missing gaps in broken logo letters); Depth Cues — Monocular pictorial vs Binocular disparity (Train tracks appearing to converge at horizon). Furthermore, Bottom-Up / Top-Down & Gestalt (Bottom-up (features -> whole) vs Top-down (expectations -> perception); Gestalt figure–ground & grouping laws) and Depth Cues & Illusions (Monocular cues (interposition, linear perspective, shading) vs Binocular cues (retinal disparity, convergence); Illusions (Müller-Lyer)) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'संवेदी, अवधानिक एवं प्रात्यक्षिक प्रक्रियाएँ' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Sensory, Attentional and Perceptual Processes' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) विज्ञापन कंपनियाँ बड़े फोंट, चमकीले रंग, गति व विरोधाभास जैसे 'बाह्य अवधान कारकों' से उपभोक्ता ध्यान खींचती हैं। (2) मुलर-लायर भ्रम में देखा गया कि बंद कमरों में पले शहरी लोग ग्रामीण/शिकारी समाजों से अधिक कोणीय भ्रम दर्शाते हैं ('बढ़ईकृत विश्व परिकल्पना')। (3) भूखे व्यक्ति को रेस्टोरेंट शब्द अधिक तेजी से दिखते हैं — यह अभिप्रेरण (आंतरिक कारक) का प्रत्यक्षण पर प्रभाव है। (4) गेस्टाल्ट समूहन नियम: निकटता (Proximity), समानता (Similarity), निरंतरता (Continuity), लघुता (Smallness), सममिति (Symmetry), परिवेष्टन व पूर्ति (Closure)। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Billboards exploit external attention drivers—contrast, motion, brightness and novelty. (2) Cross-cultural studies of the Müller-Lyer illusion show how built environments shape visual susceptibility. (3) Painters simulate 3D depth on flat canvases using Monocular pictorial cues (overlap, horizon perspective). (4) Gestalt Principles of Organisation: Proximity, Similarity, Good Continuation, Smallness, Symmetry, Surroundedness & Closure. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'संवेदी, अवधानिक एवं प्रात्यक्षिक प्रक्रियाएँ' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Sensory, Attentional and Perceptual Processes'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) आरेख अभ्यास: मुलर-लायर भ्रम (अंदर बनाम बाहर मुड़े तीर) व गेस्टाल्ट के 4 समूहन नियमों (निकटता, समानता, निरंतरता, पूर्ति) के छोटे चित्र बनाएँ। (2) तुलना तालिका: शलाका (Rods) बनाम शंकु (Cones), तथा एकनेत्रीय बनाम द्विनेत्रीय गहराई संकेत। (3) अवधारणा अभ्यास: ब्रॉडबेंट का फ़िल्टर सिद्धांत बनाम ट्राइसमैन का क्षीणता (Attenuation) सिद्धांत 3-अंक हेतु लिखें। (4) परीक्षा टिप: 'अवधान विस्तार' (Attention Span = मिलर का 7 ± 2 जादुई अंक) व 'आकृति-पृष्ठभूमि संबंध' अवश्य याद करें। मौखिकी हेतु सभी मुख्य शब्द (निरपेक्ष व विभेदक दहलीज, चयनात्मक व सतत अवधान, अवधान के निर्धारक) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Diagrams: Sketch Müller-Lyer illusion and 4 Gestalt Grouping icons (Proximity, Similarity, Closure, Continuity). (2) Contrast sheet: Rods vs Cones; Monocular vs Binocular depth cues; Selective vs Sustained attention. (3) Theory note: Broadbent's Filter Theory vs Treisman's Attenuation Theory. (4) Exam tip: Remember George Miller's Span of Attention ('Magic Number 7 ± 2') and Perceptual Constancy. Keep core terms (Absolute (AL) & Difference (DL) Thresholds, Selective vs Sustained Attention, Determinants of Attention) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'संवेदी, अवधानिक एवं प्रात्यक्षिक प्रक्रियाएँ' के अंतर्गत किसका अर्थ \"निरपेक्ष दहलीज (संवेदना उत्पन्न करने हेतु न्यूनतम उद्दीपक मान); विभेदक दहलीज/JND (दो उद्दीपकों में अंतर महसूस करने हेतु न्यूनतम बदलाव)\" है?",
+      "questionEn": "Under 'Sensory, Attentional and Perceptual Processes', which concept means \"AL is minimum stimulus strength detected 50% of the time; DL/JND is smallest detectable difference between two stimuli\"?",
+      "optionsHi": [
+        "चयनात्मक व सतत अवधान",
+        "निरपेक्ष व विभेदक दहलीज",
+        "अवधान के निर्धारक",
+        "प्रत्यक्षण प्रक्रमण व गेस्टाल्ट"
+      ],
+      "optionsEn": [
+        "Selective vs Sustained Attention",
+        "Absolute (AL) & Difference (DL) Thresholds",
+        "Determinants of Attention",
+        "Bottom-Up / Top-Down & Gestalt"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "निरपेक्ष व विभेदक दहलीज: निरपेक्ष दहलीज (संवेदना उत्पन्न करने हेतु न्यूनतम उद्दीपक मान); विभेदक दहलीज/JND (दो उद्दीपकों में अंतर महसूस करने हेतु न्यूनतम बदलाव)।",
+      "explanationEn": "Absolute (AL) & Difference (DL) Thresholds: AL is minimum stimulus strength detected 50% of the time; DL/JND is smallest detectable difference between two stimuli."
+    },
+    {
+      "id": 2,
+      "questionHi": "'संवेदी, अवधानिक एवं प्रात्यक्षिक प्रक्रियाएँ' के अंतर्गत किसका अर्थ \"चयनात्मक (अन्य उद्दीपक अनदेखे कर कुछ को चुनना — फ़िल्टर/ब्राडबेंट व क्षीणता/ट्राइसमैन सिद्धांत); सतत/सतर्कता (लंबे समय तक ध्यान टिकाना — जैसे रडार ऑपरेटर)\" है?",
+      "questionEn": "Under 'Sensory, Attentional and Perceptual Processes', which concept means \"Selective filters competing inputs (Broadbent, Treisman); Sustained/Vigilance maintains focus over long periods\"?",
+      "optionsHi": [
+        "अवधान के निर्धारक",
+        "प्रत्यक्षण प्रक्रमण व गेस्टाल्ट",
+        "चयनात्मक व सतत अवधान",
+        "गेस्टाल्ट समूहन नियम"
+      ],
+      "optionsEn": [
+        "Determinants of Attention",
+        "Bottom-Up / Top-Down & Gestalt",
+        "Selective vs Sustained Attention",
+        "Gestalt Principles of Organisation"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "चयनात्मक व सतत अवधान: चयनात्मक (अन्य उद्दीपक अनदेखे कर कुछ को चुनना — फ़िल्टर/ब्राडबेंट व क्षीणता/ट्राइसमैन सिद्धांत); सतत/सतर्कता (लंबे समय तक ध्यान टिकाना — जैसे रडार ऑपरेटर)।",
+      "explanationEn": "Selective vs Sustained Attention: Selective filters competing inputs (Broadbent, Treisman); Sustained/Vigilance maintains focus over long periods."
+    },
+    {
+      "id": 3,
+      "questionHi": "'संवेदी, अवधानिक एवं प्रात्यक्षिक प्रक्रियाएँ' के अंतर्गत किसका अर्थ \"बाह्य कारक (आकार, तीव्रता, गति, नवीनता, विषमता) व आंतरिक कारक (अभिप्रेरण, आवश्यकता, रुचि व मनोदशा)\" है?",
+      "questionEn": "Under 'Sensory, Attentional and Perceptual Processes', which concept means \"External (size, intensity, motion, novelty, contrast) & Internal (hunger/motives, interest, mental set)\"?",
+      "optionsHi": [
+        "प्रत्यक्षण प्रक्रमण व गेस्टाल्ट",
+        "गेस्टाल्ट समूहन नियम",
+        "गहराई व भ्रम प्रत्यक्षण",
+        "अवधान के निर्धारक"
+      ],
+      "optionsEn": [
+        "Bottom-Up / Top-Down & Gestalt",
+        "Gestalt Principles of Organisation",
+        "Depth Cues & Illusions",
+        "Determinants of Attention"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "अवधान के निर्धारक: बाह्य कारक (आकार, तीव्रता, गति, नवीनता, विषमता) व आंतरिक कारक (अभिप्रेरण, आवश्यकता, रुचि व मनोदशा)।",
+      "explanationEn": "Determinants of Attention: External (size, intensity, motion, novelty, contrast) & Internal (hunger/motives, interest, mental set)."
+    },
+    {
+      "id": 4,
+      "questionHi": "'संवेदी, अवधानिक एवं प्रात्यक्षिक प्रक्रियाएँ' के अंतर्गत किसका अर्थ \"नीचे-से-ऊपर (विशेषताओं से संपूर्ण) बनाम ऊपर-से-नीचे (पूर्व ज्ञान से); गेस्टाल्ट ('संपूर्ण अपने भागों के योग से भिन्न है' — आकृति-पृष्ठभूमि व समूहन नियम)\" है?",
+      "questionEn": "Under 'Sensory, Attentional and Perceptual Processes', which concept means \"Bottom-up (features -> whole) vs Top-down (expectations -> perception); Gestalt figure–ground & grouping laws\"?",
+      "optionsHi": [
+        "प्रत्यक्षण प्रक्रमण व गेस्टाल्ट",
+        "गेस्टाल्ट समूहन नियम",
+        "गहराई व भ्रम प्रत्यक्षण",
+        "निरपेक्ष व विभेदक दहलीज"
+      ],
+      "optionsEn": [
+        "Bottom-Up / Top-Down & Gestalt",
+        "Gestalt Principles of Organisation",
+        "Depth Cues & Illusions",
+        "Absolute (AL) & Difference (DL) Thresholds"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "प्रत्यक्षण प्रक्रमण व गेस्टाल्ट: नीचे-से-ऊपर (विशेषताओं से संपूर्ण) बनाम ऊपर-से-नीचे (पूर्व ज्ञान से); गेस्टाल्ट ('संपूर्ण अपने भागों के योग से भिन्न है' — आकृति-पृष्ठभूमि व समूहन नियम)।",
+      "explanationEn": "Bottom-Up / Top-Down & Gestalt: Bottom-up (features -> whole) vs Top-down (expectations -> perception); Gestalt figure–ground & grouping laws."
+    },
+    {
+      "id": 5,
+      "questionHi": "'संवेदी, अवधानिक एवं प्रात्यक्षिक प्रक्रियाएँ' के अंतर्गत किसका अर्थ \"निकटता (Proximity), समानता (Similarity), निरंतरता (Continuity), लघुता (Smallness), सममिति (Symmetry), परिवेष्टन व पूर्ति (Closure)\" है?",
+      "questionEn": "Under 'Sensory, Attentional and Perceptual Processes', which concept means \"Proximity, Similarity, Good Continuation, Smallness, Symmetry, Surroundedness & Closure\"?",
+      "optionsHi": [
+        "गहराई व भ्रम प्रत्यक्षण",
+        "गेस्टाल्ट समूहन नियम",
+        "निरपेक्ष व विभेदक दहलीज",
+        "चयनात्मक व सतत अवधान"
+      ],
+      "optionsEn": [
+        "Depth Cues & Illusions",
+        "Gestalt Principles of Organisation",
+        "Absolute (AL) & Difference (DL) Thresholds",
+        "Selective vs Sustained Attention"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "गेस्टाल्ट समूहन नियम: निकटता (Proximity), समानता (Similarity), निरंतरता (Continuity), लघुता (Smallness), सममिति (Symmetry), परिवेष्टन व पूर्ति (Closure)।",
+      "explanationEn": "Gestalt Principles of Organisation: Proximity, Similarity, Good Continuation, Smallness, Symmetry, Surroundedness & Closure."
+    },
+    {
+      "id": 6,
+      "questionHi": "'संवेदी, अवधानिक एवं प्रात्यक्षिक प्रक्रियाएँ' के अंतर्गत किसका अर्थ \"एकनेत्रीय संकेत (रेखीय परिप्रेक्ष्य, अंतराच्छादन, वायुमंडलीय, सापेक्ष आकार) व द्विनेत्रीय संकेत (रेटिनल असमानता); भ्रम (मुलर-लायर, पोंजो)\" है?",
+      "questionEn": "Under 'Sensory, Attentional and Perceptual Processes', which concept means \"Monocular cues (interposition, linear perspective, shading) vs Binocular cues (retinal disparity, convergence); Illusions (Müller-Lyer)\"?",
+      "optionsHi": [
+        "निरपेक्ष व विभेदक दहलीज",
+        "चयनात्मक व सतत अवधान",
+        "गहराई व भ्रम प्रत्यक्षण",
+        "अवधान के निर्धारक"
+      ],
+      "optionsEn": [
+        "Absolute (AL) & Difference (DL) Thresholds",
+        "Selective vs Sustained Attention",
+        "Depth Cues & Illusions",
+        "Determinants of Attention"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "गहराई व भ्रम प्रत्यक्षण: एकनेत्रीय संकेत (रेखीय परिप्रेक्ष्य, अंतराच्छादन, वायुमंडलीय, सापेक्ष आकार) व द्विनेत्रीय संकेत (रेटिनल असमानता); भ्रम (मुलर-लायर, पोंजो)।",
+      "explanationEn": "Depth Cues & Illusions: Monocular cues (interposition, linear perspective, shading) vs Binocular cues (retinal disparity, convergence); Illusions (Müller-Lyer)."
+    },
+    {
+      "id": 7,
+      "questionHi": "'निरपेक्ष व विभेदक दहलीज' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Absolute (AL) & Difference (DL) Thresholds'?",
+      "optionsHi": [
+        "चयनात्मक (अन्य उद्दीपक अनदेखे कर कुछ को चुनना — फ़िल्टर/ब्राडबेंट व क्षीणता/ट्राइसमैन सिद्धांत); सतत/सतर्कता (लंबे समय तक ध्यान टिकाना — जैसे रडार ऑपरेटर)",
+        "बाह्य कारक (आकार, तीव्रता, गति, नवीनता, विषमता) व आंतरिक कारक (अभिप्रेरण, आवश्यकता, रुचि व मनोदशा)",
+        "नीचे-से-ऊपर (विशेषताओं से संपूर्ण) बनाम ऊपर-से-नीचे (पूर्व ज्ञान से); गेस्टाल्ट ('संपूर्ण अपने भागों के योग से भिन्न है' — आकृति-पृष्ठभूमि व समूहन नियम)",
+        "निरपेक्ष दहलीज (संवेदना उत्पन्न करने हेतु न्यूनतम उद्दीपक मान); विभेदक दहलीज/JND (दो उद्दीपकों में अंतर महसूस करने हेतु न्यूनतम बदलाव)"
+      ],
+      "optionsEn": [
+        "Selective filters competing inputs (Broadbent, Treisman); Sustained/Vigilance maintains focus over long periods",
+        "External (size, intensity, motion, novelty, contrast) & Internal (hunger/motives, interest, mental set)",
+        "Bottom-up (features -> whole) vs Top-down (expectations -> perception); Gestalt figure–ground & grouping laws",
+        "AL is minimum stimulus strength detected 50% of the time; DL/JND is smallest detectable difference between two stimuli"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: निरपेक्ष व विभेदक दहलीज का तात्पर्य निरपेक्ष दहलीज (संवेदना उत्पन्न करने हेतु न्यूनतम उद्दीपक मान); विभेदक दहलीज/JND (दो उद्दीपकों में अंतर महसूस करने हेतु न्यूनतम बदलाव) है।",
+      "explanationEn": "Correct: Absolute (AL) & Difference (DL) Thresholds means AL is minimum stimulus strength detected 50% of the time; DL/JND is smallest detectable difference between two stimuli."
+    },
+    {
+      "id": 8,
+      "questionHi": "'चयनात्मक व सतत अवधान' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Selective vs Sustained Attention'?",
+      "optionsHi": [
+        "चयनात्मक (अन्य उद्दीपक अनदेखे कर कुछ को चुनना — फ़िल्टर/ब्राडबेंट व क्षीणता/ट्राइसमैन सिद्धांत); सतत/सतर्कता (लंबे समय तक ध्यान टिकाना — जैसे रडार ऑपरेटर)",
+        "बाह्य कारक (आकार, तीव्रता, गति, नवीनता, विषमता) व आंतरिक कारक (अभिप्रेरण, आवश्यकता, रुचि व मनोदशा)",
+        "नीचे-से-ऊपर (विशेषताओं से संपूर्ण) बनाम ऊपर-से-नीचे (पूर्व ज्ञान से); गेस्टाल्ट ('संपूर्ण अपने भागों के योग से भिन्न है' — आकृति-पृष्ठभूमि व समूहन नियम)",
+        "निकटता (Proximity), समानता (Similarity), निरंतरता (Continuity), लघुता (Smallness), सममिति (Symmetry), परिवेष्टन व पूर्ति (Closure)"
+      ],
+      "optionsEn": [
+        "Selective filters competing inputs (Broadbent, Treisman); Sustained/Vigilance maintains focus over long periods",
+        "External (size, intensity, motion, novelty, contrast) & Internal (hunger/motives, interest, mental set)",
+        "Bottom-up (features -> whole) vs Top-down (expectations -> perception); Gestalt figure–ground & grouping laws",
+        "Proximity, Similarity, Good Continuation, Smallness, Symmetry, Surroundedness & Closure"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: चयनात्मक व सतत अवधान का तात्पर्य चयनात्मक (अन्य उद्दीपक अनदेखे कर कुछ को चुनना — फ़िल्टर/ब्राडबेंट व क्षीणता/ट्राइसमैन सिद्धांत); सतत/सतर्कता (लंबे समय तक ध्यान टिकाना — जैसे रडार ऑपरेटर) है।",
+      "explanationEn": "Correct: Selective vs Sustained Attention means Selective filters competing inputs (Broadbent, Treisman); Sustained/Vigilance maintains focus over long periods."
+    },
+    {
+      "id": 9,
+      "questionHi": "'अवधान के निर्धारक' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Determinants of Attention'?",
+      "optionsHi": [
+        "नीचे-से-ऊपर (विशेषताओं से संपूर्ण) बनाम ऊपर-से-नीचे (पूर्व ज्ञान से); गेस्टाल्ट ('संपूर्ण अपने भागों के योग से भिन्न है' — आकृति-पृष्ठभूमि व समूहन नियम)",
+        "बाह्य कारक (आकार, तीव्रता, गति, नवीनता, विषमता) व आंतरिक कारक (अभिप्रेरण, आवश्यकता, रुचि व मनोदशा)",
+        "निकटता (Proximity), समानता (Similarity), निरंतरता (Continuity), लघुता (Smallness), सममिति (Symmetry), परिवेष्टन व पूर्ति (Closure)",
+        "एकनेत्रीय संकेत (रेखीय परिप्रेक्ष्य, अंतराच्छादन, वायुमंडलीय, सापेक्ष आकार) व द्विनेत्रीय संकेत (रेटिनल असमानता); भ्रम (मुलर-लायर, पोंजो)"
+      ],
+      "optionsEn": [
+        "Bottom-up (features -> whole) vs Top-down (expectations -> perception); Gestalt figure–ground & grouping laws",
+        "External (size, intensity, motion, novelty, contrast) & Internal (hunger/motives, interest, mental set)",
+        "Proximity, Similarity, Good Continuation, Smallness, Symmetry, Surroundedness & Closure",
+        "Monocular cues (interposition, linear perspective, shading) vs Binocular cues (retinal disparity, convergence); Illusions (Müller-Lyer)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: अवधान के निर्धारक का तात्पर्य बाह्य कारक (आकार, तीव्रता, गति, नवीनता, विषमता) व आंतरिक कारक (अभिप्रेरण, आवश्यकता, रुचि व मनोदशा) है।",
+      "explanationEn": "Correct: Determinants of Attention means External (size, intensity, motion, novelty, contrast) & Internal (hunger/motives, interest, mental set)."
+    },
+    {
+      "id": 10,
+      "questionHi": "'प्रत्यक्षण प्रक्रमण व गेस्टाल्ट' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Bottom-Up / Top-Down & Gestalt'?",
+      "optionsHi": [
+        "निकटता (Proximity), समानता (Similarity), निरंतरता (Continuity), लघुता (Smallness), सममिति (Symmetry), परिवेष्टन व पूर्ति (Closure)",
+        "एकनेत्रीय संकेत (रेखीय परिप्रेक्ष्य, अंतराच्छादन, वायुमंडलीय, सापेक्ष आकार) व द्विनेत्रीय संकेत (रेटिनल असमानता); भ्रम (मुलर-लायर, पोंजो)",
+        "नीचे-से-ऊपर (विशेषताओं से संपूर्ण) बनाम ऊपर-से-नीचे (पूर्व ज्ञान से); गेस्टाल्ट ('संपूर्ण अपने भागों के योग से भिन्न है' — आकृति-पृष्ठभूमि व समूहन नियम)",
+        "निरपेक्ष दहलीज (संवेदना उत्पन्न करने हेतु न्यूनतम उद्दीपक मान); विभेदक दहलीज/JND (दो उद्दीपकों में अंतर महसूस करने हेतु न्यूनतम बदलाव)"
+      ],
+      "optionsEn": [
+        "Proximity, Similarity, Good Continuation, Smallness, Symmetry, Surroundedness & Closure",
+        "Monocular cues (interposition, linear perspective, shading) vs Binocular cues (retinal disparity, convergence); Illusions (Müller-Lyer)",
+        "Bottom-up (features -> whole) vs Top-down (expectations -> perception); Gestalt figure–ground & grouping laws",
+        "AL is minimum stimulus strength detected 50% of the time; DL/JND is smallest detectable difference between two stimuli"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: प्रत्यक्षण प्रक्रमण व गेस्टाल्ट का तात्पर्य नीचे-से-ऊपर (विशेषताओं से संपूर्ण) बनाम ऊपर-से-नीचे (पूर्व ज्ञान से); गेस्टाल्ट ('संपूर्ण अपने भागों के योग से भिन्न है' — आकृति-पृष्ठभूमि व समूहन नियम) है।",
+      "explanationEn": "Correct: Bottom-Up / Top-Down & Gestalt means Bottom-up (features -> whole) vs Top-down (expectations -> perception); Gestalt figure–ground & grouping laws."
+    },
+    {
+      "id": 11,
+      "questionHi": "'गेस्टाल्ट समूहन नियम' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Gestalt Principles of Organisation'?",
+      "optionsHi": [
+        "एकनेत्रीय संकेत (रेखीय परिप्रेक्ष्य, अंतराच्छादन, वायुमंडलीय, सापेक्ष आकार) व द्विनेत्रीय संकेत (रेटिनल असमानता); भ्रम (मुलर-लायर, पोंजो)",
+        "निरपेक्ष दहलीज (संवेदना उत्पन्न करने हेतु न्यूनतम उद्दीपक मान); विभेदक दहलीज/JND (दो उद्दीपकों में अंतर महसूस करने हेतु न्यूनतम बदलाव)",
+        "चयनात्मक (अन्य उद्दीपक अनदेखे कर कुछ को चुनना — फ़िल्टर/ब्राडबेंट व क्षीणता/ट्राइसमैन सिद्धांत); सतत/सतर्कता (लंबे समय तक ध्यान टिकाना — जैसे रडार ऑपरेटर)",
+        "निकटता (Proximity), समानता (Similarity), निरंतरता (Continuity), लघुता (Smallness), सममिति (Symmetry), परिवेष्टन व पूर्ति (Closure)"
+      ],
+      "optionsEn": [
+        "Monocular cues (interposition, linear perspective, shading) vs Binocular cues (retinal disparity, convergence); Illusions (Müller-Lyer)",
+        "AL is minimum stimulus strength detected 50% of the time; DL/JND is smallest detectable difference between two stimuli",
+        "Selective filters competing inputs (Broadbent, Treisman); Sustained/Vigilance maintains focus over long periods",
+        "Proximity, Similarity, Good Continuation, Smallness, Symmetry, Surroundedness & Closure"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: गेस्टाल्ट समूहन नियम का तात्पर्य निकटता (Proximity), समानता (Similarity), निरंतरता (Continuity), लघुता (Smallness), सममिति (Symmetry), परिवेष्टन व पूर्ति (Closure) है।",
+      "explanationEn": "Correct: Gestalt Principles of Organisation means Proximity, Similarity, Good Continuation, Smallness, Symmetry, Surroundedness & Closure."
+    },
+    {
+      "id": 12,
+      "questionHi": "'संवेदी, अवधानिक एवं प्रात्यक्षिक प्रक्रियाएँ' की मुख्य सारणी के अनुसार \"निरपेक्ष (AL) व विभेदक (DL/JND) — चाय में मीठा चखने हेतु न्यूनतम चीनी (AL)\" किससे जुड़ा है?",
+      "questionEn": "According to 'Sensory, Attentional and Perceptual Processes' summary, which matches \"Absolute (AL) & Difference (DL/JND) — Minimum light/sugar detected 50% of time\"?",
+      "optionsHi": [
+        "अवधान चयन",
+        "दहलीज (Threshold)",
+        "गेस्टाल्ट संगठन",
+        "गहराई संकेत"
+      ],
+      "optionsEn": [
+        "Attention Filters",
+        "Thresholds",
+        "Gestalt Laws",
+        "Depth Cues"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार दहलीज (Threshold) की विशेषता 'निरपेक्ष (AL) व विभेदक (DL/JND)' (चाय में मीठा चखने हेतु न्यूनतम चीनी (AL)) है।",
+      "explanationEn": "From the table, Thresholds corresponds to 'Absolute (AL) & Difference (DL/JND)' (Minimum light/sugar detected 50% of time)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'संवेदी, अवधानिक एवं प्रात्यक्षिक प्रक्रियाएँ' की मुख्य सारणी के अनुसार \"बाह्य (चमक, गति) व आंतरिक (रुचि, भूख) — भीड़ में अपना नाम सुनते ही ध्यान जाना (कॉकटेेल प्रभाव)\" किससे जुड़ा है?",
+      "questionEn": "According to 'Sensory, Attentional and Perceptual Processes' summary, which matches \"Broadbent Filter & Treisman Attenuation — Hearing your name across a noisy room\"?",
+      "optionsHi": [
+        "गेस्टाल्ट संगठन",
+        "गहराई संकेत",
+        "अवधान चयन",
+        "दहलीज (Threshold)"
+      ],
+      "optionsEn": [
+        "Gestalt Laws",
+        "Depth Cues",
+        "Attention Filters",
+        "Thresholds"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार अवधान चयन की विशेषता 'बाह्य (चमक, गति) व आंतरिक (रुचि, भूख)' (भीड़ में अपना नाम सुनते ही ध्यान जाना (कॉकटेेल प्रभाव)) है।",
+      "explanationEn": "From the table, Attention Filters corresponds to 'Broadbent Filter & Treisman Attenuation' (Hearing your name across a noisy room)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'संवेदी, अवधानिक एवं प्रात्यक्षिक प्रक्रियाएँ' की मुख्य सारणी के अनुसार \"आकृति-पृष्ठभूमि, निकटता, पूर्ति — बिंदुओं के अधूरे वृत्त को पूरा वृत्त पढ़ लेना\" किससे जुड़ा है?",
+      "questionEn": "According to 'Sensory, Attentional and Perceptual Processes' summary, which matches \"Figure–Ground, Closure, Proximity — Brain fills missing gaps in broken logo letters\"?",
+      "optionsHi": [
+        "गहराई संकेत",
+        "दहलीज (Threshold)",
+        "अवधान चयन",
+        "गेस्टाल्ट संगठन"
+      ],
+      "optionsEn": [
+        "Depth Cues",
+        "Thresholds",
+        "Attention Filters",
+        "Gestalt Laws"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार गेस्टाल्ट संगठन की विशेषता 'आकृति-पृष्ठभूमि, निकटता, पूर्ति' (बिंदुओं के अधूरे वृत्त को पूरा वृत्त पढ़ लेना) है।",
+      "explanationEn": "From the table, Gestalt Laws corresponds to 'Figure–Ground, Closure, Proximity' (Brain fills missing gaps in broken logo letters)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'संवेदी, अवधानिक एवं प्रात्यक्षिक प्रक्रियाएँ' की मुख्य सारणी के अनुसार \"एकनेत्रीय (परिप्रेक्ष्य) व द्विनेत्रीय (असमानता) — रेल की पटरियाँ दूर जाकर मिलती हुई दिखना\" किससे जुड़ा है?",
+      "questionEn": "According to 'Sensory, Attentional and Perceptual Processes' summary, which matches \"Monocular pictorial vs Binocular disparity — Train tracks appearing to converge at horizon\"?",
+      "optionsHi": [
+        "गहराई संकेत",
+        "दहलीज (Threshold)",
+        "अवधान चयन",
+        "गेस्टाल्ट संगठन"
+      ],
+      "optionsEn": [
+        "Depth Cues",
+        "Thresholds",
+        "Attention Filters",
+        "Gestalt Laws"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार गहराई संकेत की विशेषता 'एकनेत्रीय (परिप्रेक्ष्य) व द्विनेत्रीय (असमानता)' (रेल की पटरियाँ दूर जाकर मिलती हुई दिखना) है।",
+      "explanationEn": "From the table, Depth Cues corresponds to 'Monocular pictorial vs Binocular disparity' (Train tracks appearing to converge at horizon)."
+    }
+  ]
+}

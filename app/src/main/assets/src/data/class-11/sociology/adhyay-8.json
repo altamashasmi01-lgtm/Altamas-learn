@@ -1,0 +1,596 @@
+{
+  "classNumber": 11,
+  "subjectKey": "sociology",
+  "adhyayNumber": 8,
+  "labelHi": "अध्याय 8",
+  "labelEn": "Chapter 8",
+  "bookHi": "समाज का बोध",
+  "bookEn": "Understanding Society",
+  "sectionHi": "अध्याय 3 (बोध)",
+  "sectionEn": "Understanding Ch 3",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "पर्यावरण और समाज",
+  "titleEn": "Environment and Society",
+  "subtitleHi": "प्रकृति-समाज पारस्परिक क्रिया, पारिस्थितिकीय संकट, संसाधन संघर्ष व सतत विकास",
+  "subtitleEn": "Nature–society reciprocity, ecological crises, resource conflicts & environmental justice",
+  "summaryHi": "पर्यावरण और समाज एक-दूसरे को निरंतर आकार देते हैं। मानवीय हस्तक्षेप (औद्योगीकरण, वनोन्मूलन, अति-उपभोग) से उत्पन्न ग्लोबल वार्मिंग, जल प्रदूषण और जैव विविधता ह्रास वास्तव में सामाजिक असमानता व विकास मॉडल के संकट हैं।",
+  "summaryEn": "Environment and society mutually shape each other. Ecological crises—resource depletion, pollution, global warming and habitat loss—are fundamentally social issues tied to inequality and development models.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "पारिस्थितिकी बनाम सामाजिक पारिस्थितिकी",
+      "termEn": "Ecology & Social Ecology",
+      "meaningHi": "पारिस्थितिकी (जीव-पर्यावरण जटिल जाल); सामाजिक पारिस्थितिकी बताती है कि संसाधनों का दोहन समाज की शक्ति व वर्ग-संपत्ति संरचना से तय होता है",
+      "meaningEn": "Ecology studies organism-environment webs; Social Ecology reveals how class, power and property shape nature use"
+    },
+    {
+      "termHi": "प्रकृति पर मानव प्रभाव के 3 कारण",
+      "termEn": "Drivers of Ecological Crisis",
+      "meaningHi": "संसाधन क्षरण (जल, कोयला, वन समाप्ति), प्रदूषण (वायु, जल, ध्वनि, प्लास्टिक) तथा मानव-निर्मित आपदाएँ (जैसे भोपाल गैस त्रासदी 1984)",
+      "meaningEn": "Resource depletion, toxic air/water/soil pollution & man-made industrial disasters (e.g. 1984 Bhopal Gas Tragedy)"
+    },
+    {
+      "termHi": "प्रमुख पर्यावरणीय समस्याएँ",
+      "termEn": "Key Environmental Crises",
+      "meaningHi": "वैश्विक तापन (ग्रीनहाउस गैस), आनुवंशिक रूप से संशोधित जीव (GMOs) बहस, जल-वायु-ध्वनि प्रदूषण व जैव विविधता ह्रास",
+      "meaningEn": "Global warming (GHG emissions), GMO risk debate, urban air/water/noise pollution & biodiversity loss"
+    },
+    {
+      "termHi": "पर्यावरण असमानता (Environmental Justice)",
+      "termEn": "Environmental Injustice",
+      "meaningHi": "प्रदूषण व जलवायु आपदाओं का सबसे बुरा असर गरीबों, आदिवासियों व महिलाओं पर पड़ता है जबकि संसाधन का बड़ा भाग अमीर उपभोग करते हैं",
+      "meaningEn": "Rich nations/elites consume disproportionately while poor farmers, tribals and slum dwellers bear worst pollution impacts"
+    },
+    {
+      "termHi": "संसाधन व विकास संघर्ष",
+      "termEn": "Development vs Displacement",
+      "meaningHi": "बड़े बाँध, खदान व औद्योगिक पार्कों से वनवासियों का विस्थापन — नर्मदा बचाओ आंदोलन व चिपको आंदोलन जन प्रतिरोध के उदाहरण",
+      "meaningEn": "Large dams, mines & mega-projects often displace Adivasis, sparking Chipko and Narmada Bachao Andolan"
+    },
+    {
+      "termHi": "सतत विकास (Sustainable Development)",
+      "termEn": "Sustainable Development",
+      "meaningHi": "पारिस्थितिकी सीमाओं का सम्मान करते हुए न्यायपूर्ण विकास — हरित तकनीक, सामुदायिक वन प्रबंधन व उपभोग संयम",
+      "meaningEn": "Equitable development respecting ecological regeneration limits via clean tech, community rights & mindful consumption"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "पर्यावरण और समाज एक-दूसरे को निरंतर आकार देते हैं। मानवीय हस्तक्षेप (औद्योगीकरण, वनोन्मूलन, अति-उपभोग) से उत्पन्न ग्लोबल वार्मिंग, जल प्रदूषण और जैव विविधता ह्रास वास्तव में सामाजिक असमानता व विकास मॉडल के संकट हैं।",
+        "पुस्तक संदर्भ: 'समाज का बोध' (अध्याय 3 (बोध)) के अंतर्गत 'पर्यावरण और समाज' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: पारिस्थितिकी बनाम सामाजिक पारिस्थितिकी — पारिस्थितिकी (जीव-पर्यावरण जटिल जाल); सामाजिक पारिस्थितिकी बताती है कि संसाधनों का दोहन समाज की शक्ति व वर्ग-संपत्ति संरचना से तय होता है।",
+        "पूरक सिद्धांत: प्रकृति पर मानव प्रभाव के 3 कारण — संसाधन क्षरण (जल, कोयला, वन समाप्ति), प्रदूषण (वायु, जल, ध्वनि, प्लास्टिक) तथा मानव-निर्मित आपदाएँ (जैसे भोपाल गैस त्रासदी 1984)।"
+      ],
+      "pointsEn": [
+        "Environment and society mutually shape each other. Ecological crises—resource depletion, pollution, global warming and habitat loss—are fundamentally social issues tied to inequality and development models.",
+        "Textbook context: Within 'Understanding Society' (Understanding Ch 3), 'Environment and Society' builds foundational mastery.",
+        "Core concept: Ecology & Social Ecology — Ecology studies organism-environment webs; Social Ecology reveals how class, power and property shape nature use.",
+        "Supporting idea: Drivers of Ecological Crisis — Resource depletion, toxic air/water/soil pollution & man-made industrial disasters (e.g. 1984 Bhopal Gas Tragedy)."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "पारिस्थितिक संकट के दो बड़े उदाहरण: 1984 की भोपाल गैस त्रासदी (यूनियन कार्बाइड MIC रिसाव) और 1986 की चेरनोबिल परमाणु दुर्घटना।",
+        "सामान्य बोध की भूल कि 'प्रकृति केवल वस्तु है जिसका दोहन किया जाए' (Anthropocentrism), औद्योगिक पूँजीवाद द्वारा फैलाई गई।",
+        "जैव-विविधता विनाश से औषधीय पौधे, परागणकर्ता कीट और पारंपरिक बीज किस्में हमेशा के लिए लुप्त हो रही हैं।",
+        "वन अधिकार अधिनियम (2006) ने पारंपरिक वन निवासियों के आजीविका और वन संरक्षण अधिकारों को कानूनी मान्यता दी।"
+      ],
+      "pointsEn": [
+        "Industrial mega-accidents like Bhopal (1984) and Chernobyl (1986) exposed lax corporate safety oversight.",
+        "Anthropocentrism treats nature purely as raw commodity for endless accumulation.",
+        "Monoculture farming and deforestation erode traditional seed diversity and pollinator habitats.",
+        "Forest Rights Act (2006) recognises traditional forest dwellers' stewardship and livelihood stakes."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "भारत में महिलाएं व गरीब ग्रामीण पानी, चारा व ईंधन एकत्र करते हैं — इसलिए सूखा या वन कटाई सबसे पहले उन्हीं का श्रम बढ़ाती है।",
+        "सरकारी व कॉर्पोरेट खनन क्षेत्रों (ओडिशा, छत्तीसगढ़, झारखंड) में पर्यावरण प्रभाव आकलन (EIA) व ग्राम सभा सहमति पर गहन समाजशास्त्रीय बहस होती है।",
+        "नदियों की सफाई व प्लास्टिक प्रतिबंध तभी सफल होते हैं जब वैकल्पिक रोजगार व नागरिक व्यवहार भी साथ बदलें।",
+        "चिपको आंदोलन (उत्तराखंड) ने दिखाया कि ग्रामीण महिलाएं पारिस्थितिकी की सबसे सजग रक्षक हैं।",
+        "सारणी त्वरित बिंदु: औद्योगिक प्रदूषण / त्रासदी — सस्ती लागत हेतु सुरक्षा मानकों की अनदेखी (भोपाल गैस त्रासदी (1984), नदी रसायन); वनोन्मूलन व विस्थापन — बड़े बाँध व खनन; आदिवासी बेदखली (चिपको आंदोलन, नर्मदा बचाओ आंदोलन); उपभोग असमानता — अमीर कम नुकसान झेलते हैं, गरीब सीधा दंश (मलिन बस्तियों में गर्मी/बाढ़ व जहरीला जल); धारणीय विकल्प — सामुदायिक स्वामित्व व अक्षय ऊर्जा (वन अधिकार कानून 2006, सौर ऊर्जा)।"
+      ],
+      "pointsEn": [
+        "Because rural Indian women gather firewood, fodder and water, deforestation hits their daily burden hardest.",
+        "Mining in Jharkhand/Odisha sparks debates over Gram Sabha consent, EIA transparency and Adivasi livelihoods.",
+        "Plastic bans and river clean-ups succeed only alongside affordable alternatives and civic compliance.",
+        "Chipko proved local village communities protect forests more sustainably than distant commercial contractors.",
+        "Quick table highlight: Industrial Hazards — Cost-cutting over worker/civic safety (1984 Bhopal Gas Tragedy, river effluents); Deforestation & Displacement — Mega-dams/mines uprooting Adivasis (Chipko, Narmada Bachao Andolan); Environmental Injustice — Unequal carbon footprint vs vulnerability (Heatwaves & unsafe water hitting urban poor); Sustainable Alternatives — Community governance & clean energy (Forest Rights Act 2006, solar co-ops)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "पारिस्थितिकी बनाम सामाजिक पारिस्थितिकी — पारिस्थितिकी (जीव-पर्यावरण जटिल जाल); सामाजिक पारिस्थितिकी बताती है कि संसाधनों का दोहन समाज की शक्ति व वर्ग-संपत्ति संरचना से तय होता है।",
+        "प्रकृति पर मानव प्रभाव के 3 कारण — संसाधन क्षरण (जल, कोयला, वन समाप्ति), प्रदूषण (वायु, जल, ध्वनि, प्लास्टिक) तथा मानव-निर्मित आपदाएँ (जैसे भोपाल गैस त्रासदी 1984)।",
+        "प्रमुख पर्यावरणीय समस्याएँ — वैश्विक तापन (ग्रीनहाउस गैस), आनुवंशिक रूप से संशोधित जीव (GMOs) बहस, जल-वायु-ध्वनि प्रदूषण व जैव विविधता ह्रास।",
+        "पर्यावरण असमानता (Environmental Justice) — प्रदूषण व जलवायु आपदाओं का सबसे बुरा असर गरीबों, आदिवासियों व महिलाओं पर पड़ता है जबकि संसाधन का बड़ा भाग अमीर उपभोग करते हैं।",
+        "संसाधन व विकास संघर्ष — बड़े बाँध, खदान व औद्योगिक पार्कों से वनवासियों का विस्थापन — नर्मदा बचाओ आंदोलन व चिपको आंदोलन जन प्रतिरोध के उदाहरण।",
+        "सतत विकास (Sustainable Development) — पारिस्थितिकी सीमाओं का सम्मान करते हुए न्यायपूर्ण विकास — हरित तकनीक, सामुदायिक वन प्रबंधन व उपभोग संयम।"
+      ],
+      "pointsEn": [
+        "Ecology & Social Ecology — Ecology studies organism-environment webs; Social Ecology reveals how class, power and property shape nature use.",
+        "Drivers of Ecological Crisis — Resource depletion, toxic air/water/soil pollution & man-made industrial disasters (e.g. 1984 Bhopal Gas Tragedy).",
+        "Key Environmental Crises — Global warming (GHG emissions), GMO risk debate, urban air/water/noise pollution & biodiversity loss.",
+        "Environmental Injustice — Rich nations/elites consume disproportionately while poor farmers, tribals and slum dwellers bear worst pollution impacts.",
+        "Development vs Displacement — Large dams, mines & mega-projects often displace Adivasis, sparking Chipko and Narmada Bachao Andolan.",
+        "Sustainable Development — Equitable development respecting ecological regeneration limits via clean tech, community rights & mindful consumption."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "विश्लेषण: 'पर्यावरणीय समस्याएँ वास्तव में सामाजिक समस्याएँ क्यों हैं?' — समाजशास्त्रीय तर्क सहित 5 बिंदु लिखें।",
+        "केस अध्ययन: भोपाल गैस त्रासदी (1984) या चिपको आंदोलन के सामाजिक-पारिस्थितिक सबक लिखें।",
+        "प्रोजेक्ट: अपने क्षेत्र में जल-स्रोत प्रदूषण व गरीब बस्तियों पर उसके असमान प्रभाव पर संक्षिप्त टिप्पणी लिखें।",
+        "परीक्षा टिप: 'जोखिम समाज' (Risk Society), 'सामाजिक पारिस्थितिकी' व 'विस्थापन बनाम विकास' शब्दावली शामिल करें।"
+      ],
+      "pointsEn": [
+        "Analysis: Give 5 sociological reasons why ecological crises are fundamentally social crises.",
+        "Case note: Summarise social-justice lessons from 1984 Bhopal Gas Tragedy and Chipko Movement.",
+        "Project: Observe how air/water pollution affects low-income vs affluent localities differently.",
+        "Exam tip: Explicitly link Risk Society, resource inequality and development-induced displacement."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "पर्यावरण एवं समाज के प्रमुख मुद्दे व संघर्ष",
+      "titleEn": "Environment & Society — Key Crises and Movements",
+      "headersHi": [
+        "पर्यावरणीय मुद्दा",
+        "सामाजिक कारण / प्रभाव",
+        "उदाहरण / आंदोलन"
+      ],
+      "headersEn": [
+        "Issue",
+        "Social Cause & Impact",
+        "Example / Movement"
+      ],
+      "rowsHi": [
+        [
+          "औद्योगिक प्रदूषण / त्रासदी",
+          "सस्ती लागत हेतु सुरक्षा मानकों की अनदेखी",
+          "भोपाल गैस त्रासदी (1984), नदी रसायन"
+        ],
+        [
+          "वनोन्मूलन व विस्थापन",
+          "बड़े बाँध व खनन; आदिवासी बेदखली",
+          "चिपको आंदोलन, नर्मदा बचाओ आंदोलन"
+        ],
+        [
+          "उपभोग असमानता",
+          "अमीर कम नुकसान झेलते हैं, गरीब सीधा दंश",
+          "मलिन बस्तियों में गर्मी/बाढ़ व जहरीला जल"
+        ],
+        [
+          "धारणीय विकल्प",
+          "सामुदायिक स्वामित्व व अक्षय ऊर्जा",
+          "वन अधिकार कानून 2006, सौर ऊर्जा"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Industrial Hazards",
+          "Cost-cutting over worker/civic safety",
+          "1984 Bhopal Gas Tragedy, river effluents"
+        ],
+        [
+          "Deforestation & Displacement",
+          "Mega-dams/mines uprooting Adivasis",
+          "Chipko, Narmada Bachao Andolan"
+        ],
+        [
+          "Environmental Injustice",
+          "Unequal carbon footprint vs vulnerability",
+          "Heatwaves & unsafe water hitting urban poor"
+        ],
+        [
+          "Sustainable Alternatives",
+          "Community governance & clean energy",
+          "Forest Rights Act 2006, solar co-ops"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'पर्यावरण और समाज' अध्याय के संदर्भ में 'पारिस्थितिकी बनाम सामाजिक पारिस्थितिकी' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Ecology & Social Ecology' in the context of 'Environment and Society'.",
+      "answerHi": "पारिस्थितिकी बनाम सामाजिक पारिस्थितिकी: पारिस्थितिकी (जीव-पर्यावरण जटिल जाल); सामाजिक पारिस्थितिकी बताती है कि संसाधनों का दोहन समाज की शक्ति व वर्ग-संपत्ति संरचना से तय होता है।",
+      "answerEn": "Ecology & Social Ecology: Ecology studies organism-environment webs; Social Ecology reveals how class, power and property shape nature use."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'प्रकृति पर मानव प्रभाव के 3 कारण' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Drivers of Ecological Crisis'?",
+      "answerHi": "प्रकृति पर मानव प्रभाव के 3 कारण: संसाधन क्षरण (जल, कोयला, वन समाप्ति), प्रदूषण (वायु, जल, ध्वनि, प्लास्टिक) तथा मानव-निर्मित आपदाएँ (जैसे भोपाल गैस त्रासदी 1984)।",
+      "answerEn": "Drivers of Ecological Crisis: Resource depletion, toxic air/water/soil pollution & man-made industrial disasters (e.g. 1984 Bhopal Gas Tragedy)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'पर्यावरण और समाज' में 'प्रमुख पर्यावरणीय समस्याएँ' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Key Environmental Crises' in 'Environment and Society' in one sentence.",
+      "answerHi": "प्रमुख पर्यावरणीय समस्याएँ का अर्थ वैश्विक तापन (ग्रीनहाउस गैस), आनुवंशिक रूप से संशोधित जीव (GMOs) बहस, जल-वायु-ध्वनि प्रदूषण व जैव विविधता ह्रास है।",
+      "answerEn": "Key Environmental Crises refers to Global warming (GHG emissions), GMO risk debate, urban air/water/noise pollution & biodiversity loss."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'पर्यावरण असमानता (Environmental Justice)' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Environmental Injustice' used?",
+      "answerHi": "पर्यावरण असमानता (Environmental Justice): प्रदूषण व जलवायु आपदाओं का सबसे बुरा असर गरीबों, आदिवासियों व महिलाओं पर पड़ता है जबकि संसाधन का बड़ा भाग अमीर उपभोग करते हैं।",
+      "answerEn": "Environmental Injustice: Rich nations/elites consume disproportionately while poor farmers, tribals and slum dwellers bear worst pollution impacts."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'पर्यावरण और समाज' में 'पारिस्थितिकी बनाम सामाजिक पारिस्थितिकी' और 'प्रकृति पर मानव प्रभाव के 3 कारण' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Ecology & Social Ecology' and 'Drivers of Ecological Crisis' in 'Environment and Society'.",
+      "answerHi": "(1) पारिस्थितिकी बनाम सामाजिक पारिस्थितिकी: पारिस्थितिकी (जीव-पर्यावरण जटिल जाल); सामाजिक पारिस्थितिकी बताती है कि संसाधनों का दोहन समाज की शक्ति व वर्ग-संपत्ति संरचना से तय होता है। (2) प्रकृति पर मानव प्रभाव के 3 कारण: संसाधन क्षरण (जल, कोयला, वन समाप्ति), प्रदूषण (वायु, जल, ध्वनि, प्लास्टिक) तथा मानव-निर्मित आपदाएँ (जैसे भोपाल गैस त्रासदी 1984)। (3) पारिस्थितिक संकट के दो बड़े उदाहरण: 1984 की भोपाल गैस त्रासदी (यूनियन कार्बाइड MIC रिसाव) और 1986 की चेरनोबिल परमाणु दुर्घटना।",
+      "answerEn": "(1) Ecology & Social Ecology: Ecology studies organism-environment webs; Social Ecology reveals how class, power and property shape nature use. (2) Drivers of Ecological Crisis: Resource depletion, toxic air/water/soil pollution & man-made industrial disasters (e.g. 1984 Bhopal Gas Tragedy). (3) Industrial mega-accidents like Bhopal (1984) and Chernobyl (1986) exposed lax corporate safety oversight."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'प्रमुख पर्यावरणीय समस्याएँ' तथा 'संसाधन व विकास संघर्ष' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Key Environmental Crises' and 'Development vs Displacement'.",
+      "answerHi": "(1) प्रमुख पर्यावरणीय समस्याएँ: वैश्विक तापन (ग्रीनहाउस गैस), आनुवंशिक रूप से संशोधित जीव (GMOs) बहस, जल-वायु-ध्वनि प्रदूषण व जैव विविधता ह्रास। (2) संसाधन व विकास संघर्ष: बड़े बाँध, खदान व औद्योगिक पार्कों से वनवासियों का विस्थापन — नर्मदा बचाओ आंदोलन व चिपको आंदोलन जन प्रतिरोध के उदाहरण। (3) व्यावहारिक पक्ष: भारत में महिलाएं व गरीब ग्रामीण पानी, चारा व ईंधन एकत्र करते हैं — इसलिए सूखा या वन कटाई सबसे पहले उन्हीं का श्रम बढ़ाती है।",
+      "answerEn": "(1) Key Environmental Crises: Global warming (GHG emissions), GMO risk debate, urban air/water/noise pollution & biodiversity loss. (2) Development vs Displacement: Large dams, mines & mega-projects often displace Adivasis, sparking Chipko and Narmada Bachao Andolan. (3) Practical relevance: Because rural Indian women gather firewood, fodder and water, deforestation hits their daily burden hardest."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'पर्यावरण और समाज' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Environment and Society' in three points.",
+      "answerHi": "(1) भारत में महिलाएं व गरीब ग्रामीण पानी, चारा व ईंधन एकत्र करते हैं — इसलिए सूखा या वन कटाई सबसे पहले उन्हीं का श्रम बढ़ाती है। (2) सरकारी व कॉर्पोरेट खनन क्षेत्रों (ओडिशा, छत्तीसगढ़, झारखंड) में पर्यावरण प्रभाव आकलन (EIA) व ग्राम सभा सहमति पर गहन समाजशास्त्रीय बहस होती है। (3) नदियों की सफाई व प्लास्टिक प्रतिबंध तभी सफल होते हैं जब वैकल्पिक रोजगार व नागरिक व्यवहार भी साथ बदलें।",
+      "answerEn": "(1) Because rural Indian women gather firewood, fodder and water, deforestation hits their daily burden hardest. (2) Mining in Jharkhand/Odisha sparks debates over Gram Sabha consent, EIA transparency and Adivasi livelihoods. (3) Plastic bans and river clean-ups succeed only alongside affordable alternatives and civic compliance."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'पर्यावरण और समाज' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Environment and Society'.",
+      "answerHi": "(1) विश्लेषण: 'पर्यावरणीय समस्याएँ वास्तव में सामाजिक समस्याएँ क्यों हैं?' — समाजशास्त्रीय तर्क सहित 5 बिंदु लिखें। (2) केस अध्ययन: भोपाल गैस त्रासदी (1984) या चिपको आंदोलन के सामाजिक-पारिस्थितिक सबक लिखें। (3) प्रोजेक्ट: अपने क्षेत्र में जल-स्रोत प्रदूषण व गरीब बस्तियों पर उसके असमान प्रभाव पर संक्षिप्त टिप्पणी लिखें।",
+      "answerEn": "(1) Analysis: Give 5 sociological reasons why ecological crises are fundamentally social crises. (2) Case note: Summarise social-justice lessons from 1984 Bhopal Gas Tragedy and Chipko Movement. (3) Project: Observe how air/water pollution affects low-income vs affluent localities differently."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'पर्यावरण और समाज' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Environment and Society'.",
+      "answerHi": "पर्यावरण और समाज एक-दूसरे को निरंतर आकार देते हैं। मानवीय हस्तक्षेप (औद्योगीकरण, वनोन्मूलन, अति-उपभोग) से उत्पन्न ग्लोबल वार्मिंग, जल प्रदूषण और जैव विविधता ह्रास वास्तव में सामाजिक असमानता व विकास मॉडल के संकट हैं। मुख्य घटक: (1) पारिस्थितिक संकट के दो बड़े उदाहरण: 1984 की भोपाल गैस त्रासदी (यूनियन कार्बाइड MIC रिसाव) और 1986 की चेरनोबिल परमाणु दुर्घटना। (2) सामान्य बोध की भूल कि 'प्रकृति केवल वस्तु है जिसका दोहन किया जाए' (Anthropocentrism), औद्योगिक पूँजीवाद द्वारा फैलाई गई। (3) जैव-विविधता विनाश से औषधीय पौधे, परागणकर्ता कीट और पारंपरिक बीज किस्में हमेशा के लिए लुप्त हो रही हैं। (4) वन अधिकार अधिनियम (2006) ने पारंपरिक वन निवासियों के आजीविका और वन संरक्षण अधिकारों को कानूनी मान्यता दी। तुलनात्मक सारणी के अनुसार: औद्योगिक प्रदूषण / त्रासदी — सस्ती लागत हेतु सुरक्षा मानकों की अनदेखी (भोपाल गैस त्रासदी (1984), नदी रसायन); वनोन्मूलन व विस्थापन — बड़े बाँध व खनन; आदिवासी बेदखली (चिपको आंदोलन, नर्मदा बचाओ आंदोलन); उपभोग असमानता — अमीर कम नुकसान झेलते हैं, गरीब सीधा दंश (मलिन बस्तियों में गर्मी/बाढ़ व जहरीला जल); धारणीय विकल्प — सामुदायिक स्वामित्व व अक्षय ऊर्जा (वन अधिकार कानून 2006, सौर ऊर्जा)।",
+      "answerEn": "Environment and society mutually shape each other. Ecological crises—resource depletion, pollution, global warming and habitat loss—are fundamentally social issues tied to inequality and development models. Core components: (1) Industrial mega-accidents like Bhopal (1984) and Chernobyl (1986) exposed lax corporate safety oversight. (2) Anthropocentrism treats nature purely as raw commodity for endless accumulation. (3) Monoculture farming and deforestation erode traditional seed diversity and pollinator habitats. (4) Forest Rights Act (2006) recognises traditional forest dwellers' stewardship and livelihood stakes. Key comparison: Industrial Hazards — Cost-cutting over worker/civic safety (1984 Bhopal Gas Tragedy, river effluents); Deforestation & Displacement — Mega-dams/mines uprooting Adivasis (Chipko, Narmada Bachao Andolan); Environmental Injustice — Unequal carbon footprint vs vulnerability (Heatwaves & unsafe water hitting urban poor); Sustainable Alternatives — Community governance & clean energy (Forest Rights Act 2006, solar co-ops)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'पर्यावरण और समाज' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Environment and Society' with examples.",
+      "answerHi": "तुलनात्मक विवरण (पर्यावरण एवं समाज के प्रमुख मुद्दे व संघर्ष): औद्योगिक प्रदूषण / त्रासदी — सस्ती लागत हेतु सुरक्षा मानकों की अनदेखी (भोपाल गैस त्रासदी (1984), नदी रसायन); वनोन्मूलन व विस्थापन — बड़े बाँध व खनन; आदिवासी बेदखली (चिपको आंदोलन, नर्मदा बचाओ आंदोलन); उपभोग असमानता — अमीर कम नुकसान झेलते हैं, गरीब सीधा दंश (मलिन बस्तियों में गर्मी/बाढ़ व जहरीला जल); धारणीय विकल्प — सामुदायिक स्वामित्व व अक्षय ऊर्जा (वन अधिकार कानून 2006, सौर ऊर्जा)। इसके अतिरिक्त पर्यावरण असमानता (Environmental Justice) (प्रदूषण व जलवायु आपदाओं का सबसे बुरा असर गरीबों, आदिवासियों व महिलाओं पर पड़ता है जबकि संसाधन का बड़ा भाग अमीर उपभोग करते हैं) तथा सतत विकास (Sustainable Development) (पारिस्थितिकी सीमाओं का सम्मान करते हुए न्यायपूर्ण विकास — हरित तकनीक, सामुदायिक वन प्रबंधन व उपभोग संयम) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Environment & Society — Key Crises and Movements): Industrial Hazards — Cost-cutting over worker/civic safety (1984 Bhopal Gas Tragedy, river effluents); Deforestation & Displacement — Mega-dams/mines uprooting Adivasis (Chipko, Narmada Bachao Andolan); Environmental Injustice — Unequal carbon footprint vs vulnerability (Heatwaves & unsafe water hitting urban poor); Sustainable Alternatives — Community governance & clean energy (Forest Rights Act 2006, solar co-ops). Furthermore, Environmental Injustice (Rich nations/elites consume disproportionately while poor farmers, tribals and slum dwellers bear worst pollution impacts) and Sustainable Development (Equitable development respecting ecological regeneration limits via clean tech, community rights & mindful consumption) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'पर्यावरण और समाज' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Environment and Society' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) भारत में महिलाएं व गरीब ग्रामीण पानी, चारा व ईंधन एकत्र करते हैं — इसलिए सूखा या वन कटाई सबसे पहले उन्हीं का श्रम बढ़ाती है। (2) सरकारी व कॉर्पोरेट खनन क्षेत्रों (ओडिशा, छत्तीसगढ़, झारखंड) में पर्यावरण प्रभाव आकलन (EIA) व ग्राम सभा सहमति पर गहन समाजशास्त्रीय बहस होती है। (3) नदियों की सफाई व प्लास्टिक प्रतिबंध तभी सफल होते हैं जब वैकल्पिक रोजगार व नागरिक व्यवहार भी साथ बदलें। (4) संसाधन व विकास संघर्ष: बड़े बाँध, खदान व औद्योगिक पार्कों से वनवासियों का विस्थापन — नर्मदा बचाओ आंदोलन व चिपको आंदोलन जन प्रतिरोध के उदाहरण। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Because rural Indian women gather firewood, fodder and water, deforestation hits their daily burden hardest. (2) Mining in Jharkhand/Odisha sparks debates over Gram Sabha consent, EIA transparency and Adivasi livelihoods. (3) Plastic bans and river clean-ups succeed only alongside affordable alternatives and civic compliance. (4) Development vs Displacement: Large dams, mines & mega-projects often displace Adivasis, sparking Chipko and Narmada Bachao Andolan. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'पर्यावरण और समाज' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Environment and Society'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) विश्लेषण: 'पर्यावरणीय समस्याएँ वास्तव में सामाजिक समस्याएँ क्यों हैं?' — समाजशास्त्रीय तर्क सहित 5 बिंदु लिखें। (2) केस अध्ययन: भोपाल गैस त्रासदी (1984) या चिपको आंदोलन के सामाजिक-पारिस्थितिक सबक लिखें। (3) प्रोजेक्ट: अपने क्षेत्र में जल-स्रोत प्रदूषण व गरीब बस्तियों पर उसके असमान प्रभाव पर संक्षिप्त टिप्पणी लिखें। (4) परीक्षा टिप: 'जोखिम समाज' (Risk Society), 'सामाजिक पारिस्थितिकी' व 'विस्थापन बनाम विकास' शब्दावली शामिल करें। मौखिकी हेतु सभी मुख्य शब्द (पारिस्थितिकी बनाम सामाजिक पारिस्थितिकी, प्रकृति पर मानव प्रभाव के 3 कारण, प्रमुख पर्यावरणीय समस्याएँ) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Analysis: Give 5 sociological reasons why ecological crises are fundamentally social crises. (2) Case note: Summarise social-justice lessons from 1984 Bhopal Gas Tragedy and Chipko Movement. (3) Project: Observe how air/water pollution affects low-income vs affluent localities differently. (4) Exam tip: Explicitly link Risk Society, resource inequality and development-induced displacement. Keep core terms (Ecology & Social Ecology, Drivers of Ecological Crisis, Key Environmental Crises) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'पर्यावरण और समाज' के अंतर्गत किसका अर्थ \"पारिस्थितिकी (जीव-पर्यावरण जटिल जाल); सामाजिक पारिस्थितिकी बताती है कि संसाधनों का दोहन समाज की शक्ति व वर्ग-संपत्ति संरचना से तय होता है\" है?",
+      "questionEn": "Under 'Environment and Society', which concept means \"Ecology studies organism-environment webs; Social Ecology reveals how class, power and property shape nature use\"?",
+      "optionsHi": [
+        "पारिस्थितिकी बनाम सामाजिक पारिस्थितिकी",
+        "प्रकृति पर मानव प्रभाव के 3 कारण",
+        "प्रमुख पर्यावरणीय समस्याएँ",
+        "पर्यावरण असमानता (Environmental Justice)"
+      ],
+      "optionsEn": [
+        "Ecology & Social Ecology",
+        "Drivers of Ecological Crisis",
+        "Key Environmental Crises",
+        "Environmental Injustice"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "पारिस्थितिकी बनाम सामाजिक पारिस्थितिकी: पारिस्थितिकी (जीव-पर्यावरण जटिल जाल); सामाजिक पारिस्थितिकी बताती है कि संसाधनों का दोहन समाज की शक्ति व वर्ग-संपत्ति संरचना से तय होता है।",
+      "explanationEn": "Ecology & Social Ecology: Ecology studies organism-environment webs; Social Ecology reveals how class, power and property shape nature use."
+    },
+    {
+      "id": 2,
+      "questionHi": "'पर्यावरण और समाज' के अंतर्गत किसका अर्थ \"संसाधन क्षरण (जल, कोयला, वन समाप्ति), प्रदूषण (वायु, जल, ध्वनि, प्लास्टिक) तथा मानव-निर्मित आपदाएँ (जैसे भोपाल गैस त्रासदी 1984)\" है?",
+      "questionEn": "Under 'Environment and Society', which concept means \"Resource depletion, toxic air/water/soil pollution & man-made industrial disasters (e.g. 1984 Bhopal Gas Tragedy)\"?",
+      "optionsHi": [
+        "प्रमुख पर्यावरणीय समस्याएँ",
+        "प्रकृति पर मानव प्रभाव के 3 कारण",
+        "पर्यावरण असमानता (Environmental Justice)",
+        "संसाधन व विकास संघर्ष"
+      ],
+      "optionsEn": [
+        "Key Environmental Crises",
+        "Drivers of Ecological Crisis",
+        "Environmental Injustice",
+        "Development vs Displacement"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "प्रकृति पर मानव प्रभाव के 3 कारण: संसाधन क्षरण (जल, कोयला, वन समाप्ति), प्रदूषण (वायु, जल, ध्वनि, प्लास्टिक) तथा मानव-निर्मित आपदाएँ (जैसे भोपाल गैस त्रासदी 1984)।",
+      "explanationEn": "Drivers of Ecological Crisis: Resource depletion, toxic air/water/soil pollution & man-made industrial disasters (e.g. 1984 Bhopal Gas Tragedy)."
+    },
+    {
+      "id": 3,
+      "questionHi": "'पर्यावरण और समाज' के अंतर्गत किसका अर्थ \"वैश्विक तापन (ग्रीनहाउस गैस), आनुवंशिक रूप से संशोधित जीव (GMOs) बहस, जल-वायु-ध्वनि प्रदूषण व जैव विविधता ह्रास\" है?",
+      "questionEn": "Under 'Environment and Society', which concept means \"Global warming (GHG emissions), GMO risk debate, urban air/water/noise pollution & biodiversity loss\"?",
+      "optionsHi": [
+        "पर्यावरण असमानता (Environmental Justice)",
+        "संसाधन व विकास संघर्ष",
+        "प्रमुख पर्यावरणीय समस्याएँ",
+        "सतत विकास (Sustainable Development)"
+      ],
+      "optionsEn": [
+        "Environmental Injustice",
+        "Development vs Displacement",
+        "Key Environmental Crises",
+        "Sustainable Development"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "प्रमुख पर्यावरणीय समस्याएँ: वैश्विक तापन (ग्रीनहाउस गैस), आनुवंशिक रूप से संशोधित जीव (GMOs) बहस, जल-वायु-ध्वनि प्रदूषण व जैव विविधता ह्रास।",
+      "explanationEn": "Key Environmental Crises: Global warming (GHG emissions), GMO risk debate, urban air/water/noise pollution & biodiversity loss."
+    },
+    {
+      "id": 4,
+      "questionHi": "'पर्यावरण और समाज' के अंतर्गत किसका अर्थ \"प्रदूषण व जलवायु आपदाओं का सबसे बुरा असर गरीबों, आदिवासियों व महिलाओं पर पड़ता है जबकि संसाधन का बड़ा भाग अमीर उपभोग करते हैं\" है?",
+      "questionEn": "Under 'Environment and Society', which concept means \"Rich nations/elites consume disproportionately while poor farmers, tribals and slum dwellers bear worst pollution impacts\"?",
+      "optionsHi": [
+        "संसाधन व विकास संघर्ष",
+        "सतत विकास (Sustainable Development)",
+        "पारिस्थितिकी बनाम सामाजिक पारिस्थितिकी",
+        "पर्यावरण असमानता (Environmental Justice)"
+      ],
+      "optionsEn": [
+        "Development vs Displacement",
+        "Sustainable Development",
+        "Ecology & Social Ecology",
+        "Environmental Injustice"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "पर्यावरण असमानता (Environmental Justice): प्रदूषण व जलवायु आपदाओं का सबसे बुरा असर गरीबों, आदिवासियों व महिलाओं पर पड़ता है जबकि संसाधन का बड़ा भाग अमीर उपभोग करते हैं।",
+      "explanationEn": "Environmental Injustice: Rich nations/elites consume disproportionately while poor farmers, tribals and slum dwellers bear worst pollution impacts."
+    },
+    {
+      "id": 5,
+      "questionHi": "'पर्यावरण और समाज' के अंतर्गत किसका अर्थ \"बड़े बाँध, खदान व औद्योगिक पार्कों से वनवासियों का विस्थापन — नर्मदा बचाओ आंदोलन व चिपको आंदोलन जन प्रतिरोध के उदाहरण\" है?",
+      "questionEn": "Under 'Environment and Society', which concept means \"Large dams, mines & mega-projects often displace Adivasis, sparking Chipko and Narmada Bachao Andolan\"?",
+      "optionsHi": [
+        "संसाधन व विकास संघर्ष",
+        "सतत विकास (Sustainable Development)",
+        "पारिस्थितिकी बनाम सामाजिक पारिस्थितिकी",
+        "प्रकृति पर मानव प्रभाव के 3 कारण"
+      ],
+      "optionsEn": [
+        "Development vs Displacement",
+        "Sustainable Development",
+        "Ecology & Social Ecology",
+        "Drivers of Ecological Crisis"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "संसाधन व विकास संघर्ष: बड़े बाँध, खदान व औद्योगिक पार्कों से वनवासियों का विस्थापन — नर्मदा बचाओ आंदोलन व चिपको आंदोलन जन प्रतिरोध के उदाहरण।",
+      "explanationEn": "Development vs Displacement: Large dams, mines & mega-projects often displace Adivasis, sparking Chipko and Narmada Bachao Andolan."
+    },
+    {
+      "id": 6,
+      "questionHi": "'पर्यावरण और समाज' के अंतर्गत किसका अर्थ \"पारिस्थितिकी सीमाओं का सम्मान करते हुए न्यायपूर्ण विकास — हरित तकनीक, सामुदायिक वन प्रबंधन व उपभोग संयम\" है?",
+      "questionEn": "Under 'Environment and Society', which concept means \"Equitable development respecting ecological regeneration limits via clean tech, community rights & mindful consumption\"?",
+      "optionsHi": [
+        "पारिस्थितिकी बनाम सामाजिक पारिस्थितिकी",
+        "सतत विकास (Sustainable Development)",
+        "प्रकृति पर मानव प्रभाव के 3 कारण",
+        "प्रमुख पर्यावरणीय समस्याएँ"
+      ],
+      "optionsEn": [
+        "Ecology & Social Ecology",
+        "Sustainable Development",
+        "Drivers of Ecological Crisis",
+        "Key Environmental Crises"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सतत विकास (Sustainable Development): पारिस्थितिकी सीमाओं का सम्मान करते हुए न्यायपूर्ण विकास — हरित तकनीक, सामुदायिक वन प्रबंधन व उपभोग संयम।",
+      "explanationEn": "Sustainable Development: Equitable development respecting ecological regeneration limits via clean tech, community rights & mindful consumption."
+    },
+    {
+      "id": 7,
+      "questionHi": "'पारिस्थितिकी बनाम सामाजिक पारिस्थितिकी' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Ecology & Social Ecology'?",
+      "optionsHi": [
+        "संसाधन क्षरण (जल, कोयला, वन समाप्ति), प्रदूषण (वायु, जल, ध्वनि, प्लास्टिक) तथा मानव-निर्मित आपदाएँ (जैसे भोपाल गैस त्रासदी 1984)",
+        "वैश्विक तापन (ग्रीनहाउस गैस), आनुवंशिक रूप से संशोधित जीव (GMOs) बहस, जल-वायु-ध्वनि प्रदूषण व जैव विविधता ह्रास",
+        "पारिस्थितिकी (जीव-पर्यावरण जटिल जाल); सामाजिक पारिस्थितिकी बताती है कि संसाधनों का दोहन समाज की शक्ति व वर्ग-संपत्ति संरचना से तय होता है",
+        "प्रदूषण व जलवायु आपदाओं का सबसे बुरा असर गरीबों, आदिवासियों व महिलाओं पर पड़ता है जबकि संसाधन का बड़ा भाग अमीर उपभोग करते हैं"
+      ],
+      "optionsEn": [
+        "Resource depletion, toxic air/water/soil pollution & man-made industrial disasters (e.g. 1984 Bhopal Gas Tragedy)",
+        "Global warming (GHG emissions), GMO risk debate, urban air/water/noise pollution & biodiversity loss",
+        "Ecology studies organism-environment webs; Social Ecology reveals how class, power and property shape nature use",
+        "Rich nations/elites consume disproportionately while poor farmers, tribals and slum dwellers bear worst pollution impacts"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: पारिस्थितिकी बनाम सामाजिक पारिस्थितिकी का तात्पर्य पारिस्थितिकी (जीव-पर्यावरण जटिल जाल); सामाजिक पारिस्थितिकी बताती है कि संसाधनों का दोहन समाज की शक्ति व वर्ग-संपत्ति संरचना से तय होता है है।",
+      "explanationEn": "Correct: Ecology & Social Ecology means Ecology studies organism-environment webs; Social Ecology reveals how class, power and property shape nature use."
+    },
+    {
+      "id": 8,
+      "questionHi": "'प्रकृति पर मानव प्रभाव के 3 कारण' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Drivers of Ecological Crisis'?",
+      "optionsHi": [
+        "वैश्विक तापन (ग्रीनहाउस गैस), आनुवंशिक रूप से संशोधित जीव (GMOs) बहस, जल-वायु-ध्वनि प्रदूषण व जैव विविधता ह्रास",
+        "प्रदूषण व जलवायु आपदाओं का सबसे बुरा असर गरीबों, आदिवासियों व महिलाओं पर पड़ता है जबकि संसाधन का बड़ा भाग अमीर उपभोग करते हैं",
+        "बड़े बाँध, खदान व औद्योगिक पार्कों से वनवासियों का विस्थापन — नर्मदा बचाओ आंदोलन व चिपको आंदोलन जन प्रतिरोध के उदाहरण",
+        "संसाधन क्षरण (जल, कोयला, वन समाप्ति), प्रदूषण (वायु, जल, ध्वनि, प्लास्टिक) तथा मानव-निर्मित आपदाएँ (जैसे भोपाल गैस त्रासदी 1984)"
+      ],
+      "optionsEn": [
+        "Global warming (GHG emissions), GMO risk debate, urban air/water/noise pollution & biodiversity loss",
+        "Rich nations/elites consume disproportionately while poor farmers, tribals and slum dwellers bear worst pollution impacts",
+        "Large dams, mines & mega-projects often displace Adivasis, sparking Chipko and Narmada Bachao Andolan",
+        "Resource depletion, toxic air/water/soil pollution & man-made industrial disasters (e.g. 1984 Bhopal Gas Tragedy)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: प्रकृति पर मानव प्रभाव के 3 कारण का तात्पर्य संसाधन क्षरण (जल, कोयला, वन समाप्ति), प्रदूषण (वायु, जल, ध्वनि, प्लास्टिक) तथा मानव-निर्मित आपदाएँ (जैसे भोपाल गैस त्रासदी 1984) है।",
+      "explanationEn": "Correct: Drivers of Ecological Crisis means Resource depletion, toxic air/water/soil pollution & man-made industrial disasters (e.g. 1984 Bhopal Gas Tragedy)."
+    },
+    {
+      "id": 9,
+      "questionHi": "'प्रमुख पर्यावरणीय समस्याएँ' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Key Environmental Crises'?",
+      "optionsHi": [
+        "वैश्विक तापन (ग्रीनहाउस गैस), आनुवंशिक रूप से संशोधित जीव (GMOs) बहस, जल-वायु-ध्वनि प्रदूषण व जैव विविधता ह्रास",
+        "प्रदूषण व जलवायु आपदाओं का सबसे बुरा असर गरीबों, आदिवासियों व महिलाओं पर पड़ता है जबकि संसाधन का बड़ा भाग अमीर उपभोग करते हैं",
+        "बड़े बाँध, खदान व औद्योगिक पार्कों से वनवासियों का विस्थापन — नर्मदा बचाओ आंदोलन व चिपको आंदोलन जन प्रतिरोध के उदाहरण",
+        "पारिस्थितिकी सीमाओं का सम्मान करते हुए न्यायपूर्ण विकास — हरित तकनीक, सामुदायिक वन प्रबंधन व उपभोग संयम"
+      ],
+      "optionsEn": [
+        "Global warming (GHG emissions), GMO risk debate, urban air/water/noise pollution & biodiversity loss",
+        "Rich nations/elites consume disproportionately while poor farmers, tribals and slum dwellers bear worst pollution impacts",
+        "Large dams, mines & mega-projects often displace Adivasis, sparking Chipko and Narmada Bachao Andolan",
+        "Equitable development respecting ecological regeneration limits via clean tech, community rights & mindful consumption"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: प्रमुख पर्यावरणीय समस्याएँ का तात्पर्य वैश्विक तापन (ग्रीनहाउस गैस), आनुवंशिक रूप से संशोधित जीव (GMOs) बहस, जल-वायु-ध्वनि प्रदूषण व जैव विविधता ह्रास है।",
+      "explanationEn": "Correct: Key Environmental Crises means Global warming (GHG emissions), GMO risk debate, urban air/water/noise pollution & biodiversity loss."
+    },
+    {
+      "id": 10,
+      "questionHi": "'पर्यावरण असमानता (Environmental Justice)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Environmental Injustice'?",
+      "optionsHi": [
+        "बड़े बाँध, खदान व औद्योगिक पार्कों से वनवासियों का विस्थापन — नर्मदा बचाओ आंदोलन व चिपको आंदोलन जन प्रतिरोध के उदाहरण",
+        "प्रदूषण व जलवायु आपदाओं का सबसे बुरा असर गरीबों, आदिवासियों व महिलाओं पर पड़ता है जबकि संसाधन का बड़ा भाग अमीर उपभोग करते हैं",
+        "पारिस्थितिकी सीमाओं का सम्मान करते हुए न्यायपूर्ण विकास — हरित तकनीक, सामुदायिक वन प्रबंधन व उपभोग संयम",
+        "पारिस्थितिकी (जीव-पर्यावरण जटिल जाल); सामाजिक पारिस्थितिकी बताती है कि संसाधनों का दोहन समाज की शक्ति व वर्ग-संपत्ति संरचना से तय होता है"
+      ],
+      "optionsEn": [
+        "Large dams, mines & mega-projects often displace Adivasis, sparking Chipko and Narmada Bachao Andolan",
+        "Rich nations/elites consume disproportionately while poor farmers, tribals and slum dwellers bear worst pollution impacts",
+        "Equitable development respecting ecological regeneration limits via clean tech, community rights & mindful consumption",
+        "Ecology studies organism-environment webs; Social Ecology reveals how class, power and property shape nature use"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: पर्यावरण असमानता (Environmental Justice) का तात्पर्य प्रदूषण व जलवायु आपदाओं का सबसे बुरा असर गरीबों, आदिवासियों व महिलाओं पर पड़ता है जबकि संसाधन का बड़ा भाग अमीर उपभोग करते हैं है।",
+      "explanationEn": "Correct: Environmental Injustice means Rich nations/elites consume disproportionately while poor farmers, tribals and slum dwellers bear worst pollution impacts."
+    },
+    {
+      "id": 11,
+      "questionHi": "'संसाधन व विकास संघर्ष' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Development vs Displacement'?",
+      "optionsHi": [
+        "पारिस्थितिकी सीमाओं का सम्मान करते हुए न्यायपूर्ण विकास — हरित तकनीक, सामुदायिक वन प्रबंधन व उपभोग संयम",
+        "पारिस्थितिकी (जीव-पर्यावरण जटिल जाल); सामाजिक पारिस्थितिकी बताती है कि संसाधनों का दोहन समाज की शक्ति व वर्ग-संपत्ति संरचना से तय होता है",
+        "बड़े बाँध, खदान व औद्योगिक पार्कों से वनवासियों का विस्थापन — नर्मदा बचाओ आंदोलन व चिपको आंदोलन जन प्रतिरोध के उदाहरण",
+        "संसाधन क्षरण (जल, कोयला, वन समाप्ति), प्रदूषण (वायु, जल, ध्वनि, प्लास्टिक) तथा मानव-निर्मित आपदाएँ (जैसे भोपाल गैस त्रासदी 1984)"
+      ],
+      "optionsEn": [
+        "Equitable development respecting ecological regeneration limits via clean tech, community rights & mindful consumption",
+        "Ecology studies organism-environment webs; Social Ecology reveals how class, power and property shape nature use",
+        "Large dams, mines & mega-projects often displace Adivasis, sparking Chipko and Narmada Bachao Andolan",
+        "Resource depletion, toxic air/water/soil pollution & man-made industrial disasters (e.g. 1984 Bhopal Gas Tragedy)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: संसाधन व विकास संघर्ष का तात्पर्य बड़े बाँध, खदान व औद्योगिक पार्कों से वनवासियों का विस्थापन — नर्मदा बचाओ आंदोलन व चिपको आंदोलन जन प्रतिरोध के उदाहरण है।",
+      "explanationEn": "Correct: Development vs Displacement means Large dams, mines & mega-projects often displace Adivasis, sparking Chipko and Narmada Bachao Andolan."
+    },
+    {
+      "id": 12,
+      "questionHi": "'पर्यावरण और समाज' की मुख्य सारणी के अनुसार \"सस्ती लागत हेतु सुरक्षा मानकों की अनदेखी — भोपाल गैस त्रासदी (1984), नदी रसायन\" किससे जुड़ा है?",
+      "questionEn": "According to 'Environment and Society' summary, which matches \"Cost-cutting over worker/civic safety — 1984 Bhopal Gas Tragedy, river effluents\"?",
+      "optionsHi": [
+        "औद्योगिक प्रदूषण / त्रासदी",
+        "वनोन्मूलन व विस्थापन",
+        "उपभोग असमानता",
+        "धारणीय विकल्प"
+      ],
+      "optionsEn": [
+        "Industrial Hazards",
+        "Deforestation & Displacement",
+        "Environmental Injustice",
+        "Sustainable Alternatives"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार औद्योगिक प्रदूषण / त्रासदी की विशेषता 'सस्ती लागत हेतु सुरक्षा मानकों की अनदेखी' (भोपाल गैस त्रासदी (1984), नदी रसायन) है।",
+      "explanationEn": "From the table, Industrial Hazards corresponds to 'Cost-cutting over worker/civic safety' (1984 Bhopal Gas Tragedy, river effluents)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'पर्यावरण और समाज' की मुख्य सारणी के अनुसार \"बड़े बाँध व खनन; आदिवासी बेदखली — चिपको आंदोलन, नर्मदा बचाओ आंदोलन\" किससे जुड़ा है?",
+      "questionEn": "According to 'Environment and Society' summary, which matches \"Mega-dams/mines uprooting Adivasis — Chipko, Narmada Bachao Andolan\"?",
+      "optionsHi": [
+        "उपभोग असमानता",
+        "वनोन्मूलन व विस्थापन",
+        "धारणीय विकल्प",
+        "औद्योगिक प्रदूषण / त्रासदी"
+      ],
+      "optionsEn": [
+        "Environmental Injustice",
+        "Deforestation & Displacement",
+        "Sustainable Alternatives",
+        "Industrial Hazards"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार वनोन्मूलन व विस्थापन की विशेषता 'बड़े बाँध व खनन; आदिवासी बेदखली' (चिपको आंदोलन, नर्मदा बचाओ आंदोलन) है।",
+      "explanationEn": "From the table, Deforestation & Displacement corresponds to 'Mega-dams/mines uprooting Adivasis' (Chipko, Narmada Bachao Andolan)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'पर्यावरण और समाज' की मुख्य सारणी के अनुसार \"अमीर कम नुकसान झेलते हैं, गरीब सीधा दंश — मलिन बस्तियों में गर्मी/बाढ़ व जहरीला जल\" किससे जुड़ा है?",
+      "questionEn": "According to 'Environment and Society' summary, which matches \"Unequal carbon footprint vs vulnerability — Heatwaves & unsafe water hitting urban poor\"?",
+      "optionsHi": [
+        "धारणीय विकल्प",
+        "औद्योगिक प्रदूषण / त्रासदी",
+        "उपभोग असमानता",
+        "वनोन्मूलन व विस्थापन"
+      ],
+      "optionsEn": [
+        "Sustainable Alternatives",
+        "Industrial Hazards",
+        "Environmental Injustice",
+        "Deforestation & Displacement"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार उपभोग असमानता की विशेषता 'अमीर कम नुकसान झेलते हैं, गरीब सीधा दंश' (मलिन बस्तियों में गर्मी/बाढ़ व जहरीला जल) है।",
+      "explanationEn": "From the table, Environmental Injustice corresponds to 'Unequal carbon footprint vs vulnerability' (Heatwaves & unsafe water hitting urban poor)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'पर्यावरण और समाज' की मुख्य सारणी के अनुसार \"सामुदायिक स्वामित्व व अक्षय ऊर्जा — वन अधिकार कानून 2006, सौर ऊर्जा\" किससे जुड़ा है?",
+      "questionEn": "According to 'Environment and Society' summary, which matches \"Community governance & clean energy — Forest Rights Act 2006, solar co-ops\"?",
+      "optionsHi": [
+        "औद्योगिक प्रदूषण / त्रासदी",
+        "वनोन्मूलन व विस्थापन",
+        "उपभोग असमानता",
+        "धारणीय विकल्प"
+      ],
+      "optionsEn": [
+        "Industrial Hazards",
+        "Deforestation & Displacement",
+        "Environmental Injustice",
+        "Sustainable Alternatives"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार धारणीय विकल्प की विशेषता 'सामुदायिक स्वामित्व व अक्षय ऊर्जा' (वन अधिकार कानून 2006, सौर ऊर्जा) है।",
+      "explanationEn": "From the table, Sustainable Alternatives corresponds to 'Community governance & clean energy' (Forest Rights Act 2006, solar co-ops)."
+    }
+  ]
+}

@@ -1,0 +1,596 @@
+{
+  "classNumber": 12,
+  "subjectKey": "geography",
+  "adhyayNumber": 8,
+  "labelHi": "अध्याय 8",
+  "labelEn": "Chapter 8",
+  "bookHi": "मानव भूगोल के मूल सिद्धांत",
+  "bookEn": "Fundamentals of Human Geography",
+  "sectionHi": "अध्याय 8",
+  "sectionEn": "Chapter 8",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "अंतर्राष्ट्रीय व्यापार",
+  "titleEn": "International Trade",
+  "subtitleHi": "व्यापार के आधार, व्यापार संतुलन, WTO व समुद्री पत्तनों का वर्गीकरण",
+  "subtitleEn": "Bases of trade, balance of trade, WTO & classification of sea ports",
+  "summaryHi": "अंतर्राष्ट्रीय व्यापार विभिन्न देशों के बीच वस्तुओं व सेवाओं का स्वैच्छिक विनिमय है। यह राष्ट्रीय संसाधनों के असमान वितरण, जनसंख्या व परिवहन पर निर्भर करता है; WTO इसके नियम तय करता है।",
+  "summaryEn": "International trade is voluntary exchange of goods and services across borders driven by uneven resource endowments, cultural diversity and transport, regulated by the WTO.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "अंतर्राष्ट्रीय व्यापार के आधार",
+      "termEn": "Bases of International Trade",
+      "meaningHi": "राष्ट्रीय संसाधनों में भिन्नता, जनसंख्या कारक (आकार व संस्कृति), आर्थिक विकास स्तर, विदेशी निवेश व परिवहन",
+      "meaningEn": "Differences in natural resources, population diversity, economic development stage, foreign investment & transport"
+    },
+    {
+      "termHi": "व्यापार संतुलन (BOT)",
+      "termEn": "Balance of Trade (BOT)",
+      "meaningHi": "आयात व निर्यात मूल्य का अंतर: निर्यात > आयात = धनात्मक/अनुकूल; आयात > निर्यात = ऋणात्मक/प्रतिकूल",
+      "meaningEn": "Export minus import value: Surplus (favourable) if Exports > Imports; Deficit (unfavourable) if Imports > Exports"
+    },
+    {
+      "termHi": "द्विपक्षीय व बहुपक्षीय व्यापार",
+      "termEn": "Bilateral vs Multilateral Trade",
+      "meaningHi": "द्विपक्षीय (दो देशों के बीच समझौता); बहुपक्षीय (कई व्यापारिक साझेदार देशों के बीच — MFN दर्जा)",
+      "meaningEn": "Bilateral (between two nations); Multilateral (open trade rules among many nations / MFN)"
+    },
+    {
+      "termHi": "मुक्त व्यापार व डंपिंग",
+      "termEn": "Free Trade & Dumping",
+      "meaningHi": "व्यापार अवरोध (शुल्क/टैरिफ) हटाना मुक्त व्यापार है; लागत से कम कीमत पर दूसरे देश में माल बेचना 'डंपिंग' कहलाता है",
+      "meaningEn": "Free trade removes tariff barriers; Dumping sells goods abroad below cost to capture markets"
+    },
+    {
+      "termHi": "विश्व व्यापार संगठन (WTO)",
+      "termEn": "World Trade Organisation (WTO)",
+      "meaningHi": "1948 के GATT के स्थान पर 1 जनवरी 1995 को स्थापित (मुख्यालय जिनेवा) — वैश्विक व्यापार नियम व विवाद निपटारा",
+      "meaningEn": "Replaced GATT (1948) on 1 Jan 1995 (HQ Geneva) to frame global trade rules and settle disputes"
+    },
+    {
+      "termHi": "आंत्रेपो (Entrepôt) पत्तन",
+      "termEn": "Entrepôt Ports",
+      "meaningHi": "ऐसे संग्रहण केंद्र जहाँ विभिन्न देशों से माल लाकर दूसरे देशों को पुनः निर्यात किया जाता है (सिंगापुर, रॉटरडैम, कोपेनहेगन)",
+      "meaningEn": "Collection ports receiving cargo for re-export elsewhere (Singapore, Rotterdam, Copenhagen)"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "अंतर्राष्ट्रीय व्यापार विभिन्न देशों के बीच वस्तुओं व सेवाओं का स्वैच्छिक विनिमय है। यह राष्ट्रीय संसाधनों के असमान वितरण, जनसंख्या व परिवहन पर निर्भर करता है; WTO इसके नियम तय करता है।",
+        "पुस्तक संदर्भ: 'मानव भूगोल के मूल सिद्धांत' (अध्याय 8) के अंतर्गत 'अंतर्राष्ट्रीय व्यापार' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: अंतर्राष्ट्रीय व्यापार के आधार — राष्ट्रीय संसाधनों में भिन्नता, जनसंख्या कारक (आकार व संस्कृति), आर्थिक विकास स्तर, विदेशी निवेश व परिवहन।",
+        "पूरक सिद्धांत: व्यापार संतुलन (BOT) — आयात व निर्यात मूल्य का अंतर: निर्यात > आयात = धनात्मक/अनुकूल; आयात > निर्यात = ऋणात्मक/प्रतिकूल।"
+      ],
+      "pointsEn": [
+        "International trade is voluntary exchange of goods and services across borders driven by uneven resource endowments, cultural diversity and transport, regulated by the WTO.",
+        "Textbook context: Within 'Fundamentals of Human Geography' (Chapter 8), 'International Trade' builds foundational mastery.",
+        "Core concept: Bases of International Trade — Differences in natural resources, population diversity, economic development stage, foreign investment & transport.",
+        "Supporting idea: Balance of Trade (BOT) — Export minus import value: Surplus (favourable) if Exports > Imports; Deficit (unfavourable) if Imports > Exports."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "प्राचीन रेशम मार्ग (Silk Route) रोम व चीन के बीच 6,000 किमी लंबा व्यापारिक संपर्क था (रोमन ऊन, चीनी रेशम व भारतीय मसाले)।",
+        "प्रादेशिक व्यापार समूह (Regional Trade Blocs): EU, ASEAN, OPEC, SAFTA, CIS व NAFTA सदस्य देशों के बीच शुल्क घटाते हैं।",
+        "नौभार (Cargo) आधार पर पत्तन: औद्योगिक पत्तन (थोक अयस्क/अनाज), वाणिज्यिक पत्तन (निर्मित वस्तु व यात्री) और विस्तृत पत्तन।",
+        "विशिष्ट कार्य के आधार पर पत्तन: तेल पत्तन (मरकाइबो, अबादान), मार्ग विश्राम पत्तन (अदन, होनोलूलु, सिंगापुर), पैकेट स्टेशन (डोवर-कैले) और नौसेना पत्तन (कोच्चि)।"
+      ],
+      "pointsEn": [
+        "Ancient Silk Route linked Rome and China over 6,000 km exchanging silk, wool and Indian spices.",
+        "Regional Trade Blocs (ASEAN, EU, OPEC, SAFTA) foster intra-regional tariff cuts.",
+        "Cargo ports divide into Industrial (bulk grain/ore), Commercial (finished goods/passengers) and Comprehensive ports.",
+        "Specialised ports include Oil ports (Abadan, Maracaibo), Ports of Call (Aden, Honolulu), Packet Stations (Dover–Calais) & Naval ports (Kochi)."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "भारत का मुख्य निर्यात रत्न-आभूषण, इंजीनियरिंग सामान, रसायन, फार्मा व सॉफ्टवेयर है; प्रमुख आयात कच्चा तेल व इलेक्ट्रॉनिक्स है।",
+        "प्रमुख भारतीय पत्तन (मुंबई, कांडला, चेन्नई, कोच्चि, विशाखापपत्तनम) भारत के समुद्री व्यापार की रीढ़ हैं।",
+        "WTO की आलोचना भी होती है कि विकसित देश कृषि सब्सिडी जारी रखकर विकासशील देशों को समान अवसर नहीं देते।",
+        "अत्यधिक आयात असंतुलन विदेशी मुद्रा भंडार को घटाता है।",
+        "सारणी त्वरित बिंदु: आंत्रेपो पत्तन — पुनर्निर्यात हेतु संग्रहण केंद्र (सिंगापुर, रॉटरडैम, कोपेनहेगन); मार्ग पत्तन (Ports of Call) — ईंधन, जल व भोजन भराई विश्राम (अदन, होनोलूलु, सिंगापुर); पैकेट स्टेशन (फेरी) — छोटी जलीय दूरी पर यात्री-डाक परिवहन (डोवर (UK) व कैले (फ्रांस)); नौसेना पत्तन — सामरिक युद्धपोत अड्डे व मरम्मत (कोच्चि, कारवार (भारत))।"
+      ],
+      "pointsEn": [
+        "India exports pharmaceuticals, gems, engineering goods & IT services while importing crude oil & electronics.",
+        "Major Indian ports (Mumbai, Kandla, Chennai, Visakhapatnam, Kochi) drive maritime trade.",
+        "WTO critics note rich nations often retain farm subsidies hurting developing-world farmers.",
+        "Persistent trade deficits deplete a nation's foreign exchange reserves.",
+        "Quick table highlight: Entrepôt Port — Cargo hub for re-export (Singapore, Rotterdam, Copenhagen); Port of Call — Refuelling, water & food stopover (Aden, Honolulu, Singapore); Packet Station — Short-sea mail & passenger ferry (Dover (UK) – Calais (France)); Naval Port — Warship base & defence dockyard (Kochi, Karwar (India))."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "अंतर्राष्ट्रीय व्यापार के आधार — राष्ट्रीय संसाधनों में भिन्नता, जनसंख्या कारक (आकार व संस्कृति), आर्थिक विकास स्तर, विदेशी निवेश व परिवहन।",
+        "व्यापार संतुलन (BOT) — आयात व निर्यात मूल्य का अंतर: निर्यात > आयात = धनात्मक/अनुकूल; आयात > निर्यात = ऋणात्मक/प्रतिकूल।",
+        "द्विपक्षीय व बहुपक्षीय व्यापार — द्विपक्षीय (दो देशों के बीच समझौता); बहुपक्षीय (कई व्यापारिक साझेदार देशों के बीच — MFN दर्जा)।",
+        "मुक्त व्यापार व डंपिंग — व्यापार अवरोध (शुल्क/टैरिफ) हटाना मुक्त व्यापार है; लागत से कम कीमत पर दूसरे देश में माल बेचना 'डंपिंग' कहलाता है।",
+        "विश्व व्यापार संगठन (WTO) — 1948 के GATT के स्थान पर 1 जनवरी 1995 को स्थापित (मुख्यालय जिनेवा) — वैश्विक व्यापार नियम व विवाद निपटारा।",
+        "आंत्रेपो (Entrepôt) पत्तन — ऐसे संग्रहण केंद्र जहाँ विभिन्न देशों से माल लाकर दूसरे देशों को पुनः निर्यात किया जाता है (सिंगापुर, रॉटरडैम, कोपेनहेगन)।"
+      ],
+      "pointsEn": [
+        "Bases of International Trade — Differences in natural resources, population diversity, economic development stage, foreign investment & transport.",
+        "Balance of Trade (BOT) — Export minus import value: Surplus (favourable) if Exports > Imports; Deficit (unfavourable) if Imports > Exports.",
+        "Bilateral vs Multilateral Trade — Bilateral (between two nations); Multilateral (open trade rules among many nations / MFN).",
+        "Free Trade & Dumping — Free trade removes tariff barriers; Dumping sells goods abroad below cost to capture markets.",
+        "World Trade Organisation (WTO) — Replaced GATT (1948) on 1 Jan 1995 (HQ Geneva) to frame global trade rules and settle disputes.",
+        "Entrepôt Ports — Collection ports receiving cargo for re-export elsewhere (Singapore, Rotterdam, Copenhagen)."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "तुलना: धनात्मक बनाम ऋणात्मक व्यापार संतुलन तथा औद्योगिक बनाम वाणिज्यिक पत्तन का अंतर लिखें।",
+        "उदाहरण चार्ट: आंत्रेपो (सिंगापुर), मार्ग (अदन), पैकेट स्टेशन (डोवर-कैले) व तेल पत्तन (अबादान) की सूची याद करें।",
+        "प्रोजेक्ट: 'व्यापार से पर्यावरणीय हानि व विकासशील देशों को चुनौतियाँ' पर संक्षिप्त नोट तैयार करें।",
+        "परीक्षा टिप: GATT (1948) से WTO (1995) का रूपांतरण व क्षेत्रीय व्यापार समूहों के मुख्यालय अवश्य याद रखें।"
+      ],
+      "pointsEn": [
+        "Differentiate: Favourable vs Unfavourable BOT; Industrial vs Commercial ports.",
+        "Example table: Memorise Entrepôt (Singapore), Port of Call (Aden), Packet Station (Dover), Naval (Kochi).",
+        "Project: Note environmental costs of unchecked global trade (resource depletion, waste dumping).",
+        "Exam tip: Highlight GATT (1948) -> WTO (1 Jan 1995, Geneva) transition accurately."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "पत्तनों का वर्गीकरण व प्रमुख विश्व उदाहरण",
+      "titleEn": "Classification of Ports & Global Examples",
+      "headersHi": [
+        "पत्तन वर्ग",
+        "विशेष कार्य",
+        "प्रमुख उदाहरण"
+      ],
+      "headersEn": [
+        "Port Category",
+        "Specialised Role",
+        "Key Examples"
+      ],
+      "rowsHi": [
+        [
+          "आंत्रेपो पत्तन",
+          "पुनर्निर्यात हेतु संग्रहण केंद्र",
+          "सिंगापुर, रॉटरडैम, कोपेनहेगन"
+        ],
+        [
+          "मार्ग पत्तन (Ports of Call)",
+          "ईंधन, जल व भोजन भराई विश्राम",
+          "अदन, होनोलूलु, सिंगापुर"
+        ],
+        [
+          "पैकेट स्टेशन (फेरी)",
+          "छोटी जलीय दूरी पर यात्री-डाक परिवहन",
+          "डोवर (UK) व कैले (फ्रांस)"
+        ],
+        [
+          "नौसेना पत्तन",
+          "सामरिक युद्धपोत अड्डे व मरम्मत",
+          "कोच्चि, कारवार (भारत)"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Entrepôt Port",
+          "Cargo hub for re-export",
+          "Singapore, Rotterdam, Copenhagen"
+        ],
+        [
+          "Port of Call",
+          "Refuelling, water & food stopover",
+          "Aden, Honolulu, Singapore"
+        ],
+        [
+          "Packet Station",
+          "Short-sea mail & passenger ferry",
+          "Dover (UK) – Calais (France)"
+        ],
+        [
+          "Naval Port",
+          "Warship base & defence dockyard",
+          "Kochi, Karwar (India)"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'अंतर्राष्ट्रीय व्यापार' अध्याय के संदर्भ में 'अंतर्राष्ट्रीय व्यापार के आधार' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Bases of International Trade' in the context of 'International Trade'.",
+      "answerHi": "अंतर्राष्ट्रीय व्यापार के आधार: राष्ट्रीय संसाधनों में भिन्नता, जनसंख्या कारक (आकार व संस्कृति), आर्थिक विकास स्तर, विदेशी निवेश व परिवहन।",
+      "answerEn": "Bases of International Trade: Differences in natural resources, population diversity, economic development stage, foreign investment & transport."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'व्यापार संतुलन (BOT)' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Balance of Trade (BOT)'?",
+      "answerHi": "व्यापार संतुलन (BOT): आयात व निर्यात मूल्य का अंतर: निर्यात > आयात = धनात्मक/अनुकूल; आयात > निर्यात = ऋणात्मक/प्रतिकूल।",
+      "answerEn": "Balance of Trade (BOT): Export minus import value: Surplus (favourable) if Exports > Imports; Deficit (unfavourable) if Imports > Exports."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'अंतर्राष्ट्रीय व्यापार' में 'द्विपक्षीय व बहुपक्षीय व्यापार' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Bilateral vs Multilateral Trade' in 'International Trade' in one sentence.",
+      "answerHi": "द्विपक्षीय व बहुपक्षीय व्यापार का अर्थ द्विपक्षीय (दो देशों के बीच समझौता); बहुपक्षीय (कई व्यापारिक साझेदार देशों के बीच — MFN दर्जा) है।",
+      "answerEn": "Bilateral vs Multilateral Trade refers to Bilateral (between two nations); Multilateral (open trade rules among many nations / MFN)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'मुक्त व्यापार व डंपिंग' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Free Trade & Dumping' used?",
+      "answerHi": "मुक्त व्यापार व डंपिंग: व्यापार अवरोध (शुल्क/टैरिफ) हटाना मुक्त व्यापार है; लागत से कम कीमत पर दूसरे देश में माल बेचना 'डंपिंग' कहलाता है।",
+      "answerEn": "Free Trade & Dumping: Free trade removes tariff barriers; Dumping sells goods abroad below cost to capture markets."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'अंतर्राष्ट्रीय व्यापार' में 'अंतर्राष्ट्रीय व्यापार के आधार' और 'व्यापार संतुलन (BOT)' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Bases of International Trade' and 'Balance of Trade (BOT)' in 'International Trade'.",
+      "answerHi": "(1) अंतर्राष्ट्रीय व्यापार के आधार: राष्ट्रीय संसाधनों में भिन्नता, जनसंख्या कारक (आकार व संस्कृति), आर्थिक विकास स्तर, विदेशी निवेश व परिवहन। (2) व्यापार संतुलन (BOT): आयात व निर्यात मूल्य का अंतर: निर्यात > आयात = धनात्मक/अनुकूल; आयात > निर्यात = ऋणात्मक/प्रतिकूल। (3) प्राचीन रेशम मार्ग (Silk Route) रोम व चीन के बीच 6,000 किमी लंबा व्यापारिक संपर्क था (रोमन ऊन, चीनी रेशम व भारतीय मसाले)।",
+      "answerEn": "(1) Bases of International Trade: Differences in natural resources, population diversity, economic development stage, foreign investment & transport. (2) Balance of Trade (BOT): Export minus import value: Surplus (favourable) if Exports > Imports; Deficit (unfavourable) if Imports > Exports. (3) Ancient Silk Route linked Rome and China over 6,000 km exchanging silk, wool and Indian spices."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'द्विपक्षीय व बहुपक्षीय व्यापार' तथा 'विश्व व्यापार संगठन (WTO)' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Bilateral vs Multilateral Trade' and 'World Trade Organisation (WTO)'.",
+      "answerHi": "(1) द्विपक्षीय व बहुपक्षीय व्यापार: द्विपक्षीय (दो देशों के बीच समझौता); बहुपक्षीय (कई व्यापारिक साझेदार देशों के बीच — MFN दर्जा)। (2) विश्व व्यापार संगठन (WTO): 1948 के GATT के स्थान पर 1 जनवरी 1995 को स्थापित (मुख्यालय जिनेवा) — वैश्विक व्यापार नियम व विवाद निपटारा। (3) व्यावहारिक पक्ष: भारत का मुख्य निर्यात रत्न-आभूषण, इंजीनियरिंग सामान, रसायन, फार्मा व सॉफ्टवेयर है; प्रमुख आयात कच्चा तेल व इलेक्ट्रॉनिक्स है।",
+      "answerEn": "(1) Bilateral vs Multilateral Trade: Bilateral (between two nations); Multilateral (open trade rules among many nations / MFN). (2) World Trade Organisation (WTO): Replaced GATT (1948) on 1 Jan 1995 (HQ Geneva) to frame global trade rules and settle disputes. (3) Practical relevance: India exports pharmaceuticals, gems, engineering goods & IT services while importing crude oil & electronics."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'अंतर्राष्ट्रीय व्यापार' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'International Trade' in three points.",
+      "answerHi": "(1) भारत का मुख्य निर्यात रत्न-आभूषण, इंजीनियरिंग सामान, रसायन, फार्मा व सॉफ्टवेयर है; प्रमुख आयात कच्चा तेल व इलेक्ट्रॉनिक्स है। (2) प्रमुख भारतीय पत्तन (मुंबई, कांडला, चेन्नई, कोच्चि, विशाखापपत्तनम) भारत के समुद्री व्यापार की रीढ़ हैं। (3) WTO की आलोचना भी होती है कि विकसित देश कृषि सब्सिडी जारी रखकर विकासशील देशों को समान अवसर नहीं देते।",
+      "answerEn": "(1) India exports pharmaceuticals, gems, engineering goods & IT services while importing crude oil & electronics. (2) Major Indian ports (Mumbai, Kandla, Chennai, Visakhapatnam, Kochi) drive maritime trade. (3) WTO critics note rich nations often retain farm subsidies hurting developing-world farmers."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'अंतर्राष्ट्रीय व्यापार' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'International Trade'.",
+      "answerHi": "(1) तुलना: धनात्मक बनाम ऋणात्मक व्यापार संतुलन तथा औद्योगिक बनाम वाणिज्यिक पत्तन का अंतर लिखें। (2) उदाहरण चार्ट: आंत्रेपो (सिंगापुर), मार्ग (अदन), पैकेट स्टेशन (डोवर-कैले) व तेल पत्तन (अबादान) की सूची याद करें। (3) प्रोजेक्ट: 'व्यापार से पर्यावरणीय हानि व विकासशील देशों को चुनौतियाँ' पर संक्षिप्त नोट तैयार करें।",
+      "answerEn": "(1) Differentiate: Favourable vs Unfavourable BOT; Industrial vs Commercial ports. (2) Example table: Memorise Entrepôt (Singapore), Port of Call (Aden), Packet Station (Dover), Naval (Kochi). (3) Project: Note environmental costs of unchecked global trade (resource depletion, waste dumping)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'अंतर्राष्ट्रीय व्यापार' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'International Trade'.",
+      "answerHi": "अंतर्राष्ट्रीय व्यापार विभिन्न देशों के बीच वस्तुओं व सेवाओं का स्वैच्छिक विनिमय है। यह राष्ट्रीय संसाधनों के असमान वितरण, जनसंख्या व परिवहन पर निर्भर करता है; WTO इसके नियम तय करता है। मुख्य घटक: (1) प्राचीन रेशम मार्ग (Silk Route) रोम व चीन के बीच 6,000 किमी लंबा व्यापारिक संपर्क था (रोमन ऊन, चीनी रेशम व भारतीय मसाले)। (2) प्रादेशिक व्यापार समूह (Regional Trade Blocs): EU, ASEAN, OPEC, SAFTA, CIS व NAFTA सदस्य देशों के बीच शुल्क घटाते हैं। (3) नौभार (Cargo) आधार पर पत्तन: औद्योगिक पत्तन (थोक अयस्क/अनाज), वाणिज्यिक पत्तन (निर्मित वस्तु व यात्री) और विस्तृत पत्तन। (4) विशिष्ट कार्य के आधार पर पत्तन: तेल पत्तन (मरकाइबो, अबादान), मार्ग विश्राम पत्तन (अदन, होनोलूलु, सिंगापुर), पैकेट स्टेशन (डोवर-कैले) और नौसेना पत्तन (कोच्चि)। तुलनात्मक सारणी के अनुसार: आंत्रेपो पत्तन — पुनर्निर्यात हेतु संग्रहण केंद्र (सिंगापुर, रॉटरडैम, कोपेनहेगन); मार्ग पत्तन (Ports of Call) — ईंधन, जल व भोजन भराई विश्राम (अदन, होनोलूलु, सिंगापुर); पैकेट स्टेशन (फेरी) — छोटी जलीय दूरी पर यात्री-डाक परिवहन (डोवर (UK) व कैले (फ्रांस)); नौसेना पत्तन — सामरिक युद्धपोत अड्डे व मरम्मत (कोच्चि, कारवार (भारत))।",
+      "answerEn": "International trade is voluntary exchange of goods and services across borders driven by uneven resource endowments, cultural diversity and transport, regulated by the WTO. Core components: (1) Ancient Silk Route linked Rome and China over 6,000 km exchanging silk, wool and Indian spices. (2) Regional Trade Blocs (ASEAN, EU, OPEC, SAFTA) foster intra-regional tariff cuts. (3) Cargo ports divide into Industrial (bulk grain/ore), Commercial (finished goods/passengers) and Comprehensive ports. (4) Specialised ports include Oil ports (Abadan, Maracaibo), Ports of Call (Aden, Honolulu), Packet Stations (Dover–Calais) & Naval ports (Kochi). Key comparison: Entrepôt Port — Cargo hub for re-export (Singapore, Rotterdam, Copenhagen); Port of Call — Refuelling, water & food stopover (Aden, Honolulu, Singapore); Packet Station — Short-sea mail & passenger ferry (Dover (UK) – Calais (France)); Naval Port — Warship base & defence dockyard (Kochi, Karwar (India))."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'अंतर्राष्ट्रीय व्यापार' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'International Trade' with examples.",
+      "answerHi": "तुलनात्मक विवरण (पत्तनों का वर्गीकरण व प्रमुख विश्व उदाहरण): आंत्रेपो पत्तन — पुनर्निर्यात हेतु संग्रहण केंद्र (सिंगापुर, रॉटरडैम, कोपेनहेगन); मार्ग पत्तन (Ports of Call) — ईंधन, जल व भोजन भराई विश्राम (अदन, होनोलूलु, सिंगापुर); पैकेट स्टेशन (फेरी) — छोटी जलीय दूरी पर यात्री-डाक परिवहन (डोवर (UK) व कैले (फ्रांस)); नौसेना पत्तन — सामरिक युद्धपोत अड्डे व मरम्मत (कोच्चि, कारवार (भारत))। इसके अतिरिक्त मुक्त व्यापार व डंपिंग (व्यापार अवरोध (शुल्क/टैरिफ) हटाना मुक्त व्यापार है; लागत से कम कीमत पर दूसरे देश में माल बेचना 'डंपिंग' कहलाता है) तथा आंत्रेपो (Entrepôt) पत्तन (ऐसे संग्रहण केंद्र जहाँ विभिन्न देशों से माल लाकर दूसरे देशों को पुनः निर्यात किया जाता है (सिंगापुर, रॉटरडैम, कोपेनहेगन)) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Classification of Ports & Global Examples): Entrepôt Port — Cargo hub for re-export (Singapore, Rotterdam, Copenhagen); Port of Call — Refuelling, water & food stopover (Aden, Honolulu, Singapore); Packet Station — Short-sea mail & passenger ferry (Dover (UK) – Calais (France)); Naval Port — Warship base & defence dockyard (Kochi, Karwar (India)). Furthermore, Free Trade & Dumping (Free trade removes tariff barriers; Dumping sells goods abroad below cost to capture markets) and Entrepôt Ports (Collection ports receiving cargo for re-export elsewhere (Singapore, Rotterdam, Copenhagen)) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'अंतर्राष्ट्रीय व्यापार' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'International Trade' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) भारत का मुख्य निर्यात रत्न-आभूषण, इंजीनियरिंग सामान, रसायन, फार्मा व सॉफ्टवेयर है; प्रमुख आयात कच्चा तेल व इलेक्ट्रॉनिक्स है। (2) प्रमुख भारतीय पत्तन (मुंबई, कांडला, चेन्नई, कोच्चि, विशाखापपत्तनम) भारत के समुद्री व्यापार की रीढ़ हैं। (3) WTO की आलोचना भी होती है कि विकसित देश कृषि सब्सिडी जारी रखकर विकासशील देशों को समान अवसर नहीं देते। (4) विश्व व्यापार संगठन (WTO): 1948 के GATT के स्थान पर 1 जनवरी 1995 को स्थापित (मुख्यालय जिनेवा) — वैश्विक व्यापार नियम व विवाद निपटारा। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) India exports pharmaceuticals, gems, engineering goods & IT services while importing crude oil & electronics. (2) Major Indian ports (Mumbai, Kandla, Chennai, Visakhapatnam, Kochi) drive maritime trade. (3) WTO critics note rich nations often retain farm subsidies hurting developing-world farmers. (4) World Trade Organisation (WTO): Replaced GATT (1948) on 1 Jan 1995 (HQ Geneva) to frame global trade rules and settle disputes. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'अंतर्राष्ट्रीय व्यापार' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'International Trade'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) तुलना: धनात्मक बनाम ऋणात्मक व्यापार संतुलन तथा औद्योगिक बनाम वाणिज्यिक पत्तन का अंतर लिखें। (2) उदाहरण चार्ट: आंत्रेपो (सिंगापुर), मार्ग (अदन), पैकेट स्टेशन (डोवर-कैले) व तेल पत्तन (अबादान) की सूची याद करें। (3) प्रोजेक्ट: 'व्यापार से पर्यावरणीय हानि व विकासशील देशों को चुनौतियाँ' पर संक्षिप्त नोट तैयार करें। (4) परीक्षा टिप: GATT (1948) से WTO (1995) का रूपांतरण व क्षेत्रीय व्यापार समूहों के मुख्यालय अवश्य याद रखें। मौखिकी हेतु सभी मुख्य शब्द (अंतर्राष्ट्रीय व्यापार के आधार, व्यापार संतुलन (BOT), द्विपक्षीय व बहुपक्षीय व्यापार) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Differentiate: Favourable vs Unfavourable BOT; Industrial vs Commercial ports. (2) Example table: Memorise Entrepôt (Singapore), Port of Call (Aden), Packet Station (Dover), Naval (Kochi). (3) Project: Note environmental costs of unchecked global trade (resource depletion, waste dumping). (4) Exam tip: Highlight GATT (1948) -> WTO (1 Jan 1995, Geneva) transition accurately. Keep core terms (Bases of International Trade, Balance of Trade (BOT), Bilateral vs Multilateral Trade) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'अंतर्राष्ट्रीय व्यापार' के अंतर्गत किसका अर्थ \"राष्ट्रीय संसाधनों में भिन्नता, जनसंख्या कारक (आकार व संस्कृति), आर्थिक विकास स्तर, विदेशी निवेश व परिवहन\" है?",
+      "questionEn": "Under 'International Trade', which concept means \"Differences in natural resources, population diversity, economic development stage, foreign investment & transport\"?",
+      "optionsHi": [
+        "अंतर्राष्ट्रीय व्यापार के आधार",
+        "व्यापार संतुलन (BOT)",
+        "द्विपक्षीय व बहुपक्षीय व्यापार",
+        "मुक्त व्यापार व डंपिंग"
+      ],
+      "optionsEn": [
+        "Bases of International Trade",
+        "Balance of Trade (BOT)",
+        "Bilateral vs Multilateral Trade",
+        "Free Trade & Dumping"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "अंतर्राष्ट्रीय व्यापार के आधार: राष्ट्रीय संसाधनों में भिन्नता, जनसंख्या कारक (आकार व संस्कृति), आर्थिक विकास स्तर, विदेशी निवेश व परिवहन।",
+      "explanationEn": "Bases of International Trade: Differences in natural resources, population diversity, economic development stage, foreign investment & transport."
+    },
+    {
+      "id": 2,
+      "questionHi": "'अंतर्राष्ट्रीय व्यापार' के अंतर्गत किसका अर्थ \"आयात व निर्यात मूल्य का अंतर: निर्यात > आयात = धनात्मक/अनुकूल; आयात > निर्यात = ऋणात्मक/प्रतिकूल\" है?",
+      "questionEn": "Under 'International Trade', which concept means \"Export minus import value: Surplus (favourable) if Exports > Imports; Deficit (unfavourable) if Imports > Exports\"?",
+      "optionsHi": [
+        "द्विपक्षीय व बहुपक्षीय व्यापार",
+        "व्यापार संतुलन (BOT)",
+        "मुक्त व्यापार व डंपिंग",
+        "विश्व व्यापार संगठन (WTO)"
+      ],
+      "optionsEn": [
+        "Bilateral vs Multilateral Trade",
+        "Balance of Trade (BOT)",
+        "Free Trade & Dumping",
+        "World Trade Organisation (WTO)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "व्यापार संतुलन (BOT): आयात व निर्यात मूल्य का अंतर: निर्यात > आयात = धनात्मक/अनुकूल; आयात > निर्यात = ऋणात्मक/प्रतिकूल।",
+      "explanationEn": "Balance of Trade (BOT): Export minus import value: Surplus (favourable) if Exports > Imports; Deficit (unfavourable) if Imports > Exports."
+    },
+    {
+      "id": 3,
+      "questionHi": "'अंतर्राष्ट्रीय व्यापार' के अंतर्गत किसका अर्थ \"द्विपक्षीय (दो देशों के बीच समझौता); बहुपक्षीय (कई व्यापारिक साझेदार देशों के बीच — MFN दर्जा)\" है?",
+      "questionEn": "Under 'International Trade', which concept means \"Bilateral (between two nations); Multilateral (open trade rules among many nations / MFN)\"?",
+      "optionsHi": [
+        "मुक्त व्यापार व डंपिंग",
+        "विश्व व्यापार संगठन (WTO)",
+        "द्विपक्षीय व बहुपक्षीय व्यापार",
+        "आंत्रेपो (Entrepôt) पत्तन"
+      ],
+      "optionsEn": [
+        "Free Trade & Dumping",
+        "World Trade Organisation (WTO)",
+        "Bilateral vs Multilateral Trade",
+        "Entrepôt Ports"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "द्विपक्षीय व बहुपक्षीय व्यापार: द्विपक्षीय (दो देशों के बीच समझौता); बहुपक्षीय (कई व्यापारिक साझेदार देशों के बीच — MFN दर्जा)।",
+      "explanationEn": "Bilateral vs Multilateral Trade: Bilateral (between two nations); Multilateral (open trade rules among many nations / MFN)."
+    },
+    {
+      "id": 4,
+      "questionHi": "'अंतर्राष्ट्रीय व्यापार' के अंतर्गत किसका अर्थ \"व्यापार अवरोध (शुल्क/टैरिफ) हटाना मुक्त व्यापार है; लागत से कम कीमत पर दूसरे देश में माल बेचना 'डंपिंग' कहलाता है\" है?",
+      "questionEn": "Under 'International Trade', which concept means \"Free trade removes tariff barriers; Dumping sells goods abroad below cost to capture markets\"?",
+      "optionsHi": [
+        "विश्व व्यापार संगठन (WTO)",
+        "आंत्रेपो (Entrepôt) पत्तन",
+        "अंतर्राष्ट्रीय व्यापार के आधार",
+        "मुक्त व्यापार व डंपिंग"
+      ],
+      "optionsEn": [
+        "World Trade Organisation (WTO)",
+        "Entrepôt Ports",
+        "Bases of International Trade",
+        "Free Trade & Dumping"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "मुक्त व्यापार व डंपिंग: व्यापार अवरोध (शुल्क/टैरिफ) हटाना मुक्त व्यापार है; लागत से कम कीमत पर दूसरे देश में माल बेचना 'डंपिंग' कहलाता है।",
+      "explanationEn": "Free Trade & Dumping: Free trade removes tariff barriers; Dumping sells goods abroad below cost to capture markets."
+    },
+    {
+      "id": 5,
+      "questionHi": "'अंतर्राष्ट्रीय व्यापार' के अंतर्गत किसका अर्थ \"1948 के GATT के स्थान पर 1 जनवरी 1995 को स्थापित (मुख्यालय जिनेवा) — वैश्विक व्यापार नियम व विवाद निपटारा\" है?",
+      "questionEn": "Under 'International Trade', which concept means \"Replaced GATT (1948) on 1 Jan 1995 (HQ Geneva) to frame global trade rules and settle disputes\"?",
+      "optionsHi": [
+        "विश्व व्यापार संगठन (WTO)",
+        "आंत्रेपो (Entrepôt) पत्तन",
+        "अंतर्राष्ट्रीय व्यापार के आधार",
+        "व्यापार संतुलन (BOT)"
+      ],
+      "optionsEn": [
+        "World Trade Organisation (WTO)",
+        "Entrepôt Ports",
+        "Bases of International Trade",
+        "Balance of Trade (BOT)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "विश्व व्यापार संगठन (WTO): 1948 के GATT के स्थान पर 1 जनवरी 1995 को स्थापित (मुख्यालय जिनेवा) — वैश्विक व्यापार नियम व विवाद निपटारा।",
+      "explanationEn": "World Trade Organisation (WTO): Replaced GATT (1948) on 1 Jan 1995 (HQ Geneva) to frame global trade rules and settle disputes."
+    },
+    {
+      "id": 6,
+      "questionHi": "'अंतर्राष्ट्रीय व्यापार' के अंतर्गत किसका अर्थ \"ऐसे संग्रहण केंद्र जहाँ विभिन्न देशों से माल लाकर दूसरे देशों को पुनः निर्यात किया जाता है (सिंगापुर, रॉटरडैम, कोपेनहेगन)\" है?",
+      "questionEn": "Under 'International Trade', which concept means \"Collection ports receiving cargo for re-export elsewhere (Singapore, Rotterdam, Copenhagen)\"?",
+      "optionsHi": [
+        "अंतर्राष्ट्रीय व्यापार के आधार",
+        "आंत्रेपो (Entrepôt) पत्तन",
+        "व्यापार संतुलन (BOT)",
+        "द्विपक्षीय व बहुपक्षीय व्यापार"
+      ],
+      "optionsEn": [
+        "Bases of International Trade",
+        "Entrepôt Ports",
+        "Balance of Trade (BOT)",
+        "Bilateral vs Multilateral Trade"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "आंत्रेपो (Entrepôt) पत्तन: ऐसे संग्रहण केंद्र जहाँ विभिन्न देशों से माल लाकर दूसरे देशों को पुनः निर्यात किया जाता है (सिंगापुर, रॉटरडैम, कोपेनहेगन)।",
+      "explanationEn": "Entrepôt Ports: Collection ports receiving cargo for re-export elsewhere (Singapore, Rotterdam, Copenhagen)."
+    },
+    {
+      "id": 7,
+      "questionHi": "'अंतर्राष्ट्रीय व्यापार के आधार' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Bases of International Trade'?",
+      "optionsHi": [
+        "आयात व निर्यात मूल्य का अंतर: निर्यात > आयात = धनात्मक/अनुकूल; आयात > निर्यात = ऋणात्मक/प्रतिकूल",
+        "द्विपक्षीय (दो देशों के बीच समझौता); बहुपक्षीय (कई व्यापारिक साझेदार देशों के बीच — MFN दर्जा)",
+        "राष्ट्रीय संसाधनों में भिन्नता, जनसंख्या कारक (आकार व संस्कृति), आर्थिक विकास स्तर, विदेशी निवेश व परिवहन",
+        "व्यापार अवरोध (शुल्क/टैरिफ) हटाना मुक्त व्यापार है; लागत से कम कीमत पर दूसरे देश में माल बेचना 'डंपिंग' कहलाता है"
+      ],
+      "optionsEn": [
+        "Export minus import value: Surplus (favourable) if Exports > Imports; Deficit (unfavourable) if Imports > Exports",
+        "Bilateral (between two nations); Multilateral (open trade rules among many nations / MFN)",
+        "Differences in natural resources, population diversity, economic development stage, foreign investment & transport",
+        "Free trade removes tariff barriers; Dumping sells goods abroad below cost to capture markets"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: अंतर्राष्ट्रीय व्यापार के आधार का तात्पर्य राष्ट्रीय संसाधनों में भिन्नता, जनसंख्या कारक (आकार व संस्कृति), आर्थिक विकास स्तर, विदेशी निवेश व परिवहन है।",
+      "explanationEn": "Correct: Bases of International Trade means Differences in natural resources, population diversity, economic development stage, foreign investment & transport."
+    },
+    {
+      "id": 8,
+      "questionHi": "'व्यापार संतुलन (BOT)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Balance of Trade (BOT)'?",
+      "optionsHi": [
+        "द्विपक्षीय (दो देशों के बीच समझौता); बहुपक्षीय (कई व्यापारिक साझेदार देशों के बीच — MFN दर्जा)",
+        "व्यापार अवरोध (शुल्क/टैरिफ) हटाना मुक्त व्यापार है; लागत से कम कीमत पर दूसरे देश में माल बेचना 'डंपिंग' कहलाता है",
+        "1948 के GATT के स्थान पर 1 जनवरी 1995 को स्थापित (मुख्यालय जिनेवा) — वैश्विक व्यापार नियम व विवाद निपटारा",
+        "आयात व निर्यात मूल्य का अंतर: निर्यात > आयात = धनात्मक/अनुकूल; आयात > निर्यात = ऋणात्मक/प्रतिकूल"
+      ],
+      "optionsEn": [
+        "Bilateral (between two nations); Multilateral (open trade rules among many nations / MFN)",
+        "Free trade removes tariff barriers; Dumping sells goods abroad below cost to capture markets",
+        "Replaced GATT (1948) on 1 Jan 1995 (HQ Geneva) to frame global trade rules and settle disputes",
+        "Export minus import value: Surplus (favourable) if Exports > Imports; Deficit (unfavourable) if Imports > Exports"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: व्यापार संतुलन (BOT) का तात्पर्य आयात व निर्यात मूल्य का अंतर: निर्यात > आयात = धनात्मक/अनुकूल; आयात > निर्यात = ऋणात्मक/प्रतिकूल है।",
+      "explanationEn": "Correct: Balance of Trade (BOT) means Export minus import value: Surplus (favourable) if Exports > Imports; Deficit (unfavourable) if Imports > Exports."
+    },
+    {
+      "id": 9,
+      "questionHi": "'द्विपक्षीय व बहुपक्षीय व्यापार' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Bilateral vs Multilateral Trade'?",
+      "optionsHi": [
+        "द्विपक्षीय (दो देशों के बीच समझौता); बहुपक्षीय (कई व्यापारिक साझेदार देशों के बीच — MFN दर्जा)",
+        "व्यापार अवरोध (शुल्क/टैरिफ) हटाना मुक्त व्यापार है; लागत से कम कीमत पर दूसरे देश में माल बेचना 'डंपिंग' कहलाता है",
+        "1948 के GATT के स्थान पर 1 जनवरी 1995 को स्थापित (मुख्यालय जिनेवा) — वैश्विक व्यापार नियम व विवाद निपटारा",
+        "ऐसे संग्रहण केंद्र जहाँ विभिन्न देशों से माल लाकर दूसरे देशों को पुनः निर्यात किया जाता है (सिंगापुर, रॉटरडैम, कोपेनहेगन)"
+      ],
+      "optionsEn": [
+        "Bilateral (between two nations); Multilateral (open trade rules among many nations / MFN)",
+        "Free trade removes tariff barriers; Dumping sells goods abroad below cost to capture markets",
+        "Replaced GATT (1948) on 1 Jan 1995 (HQ Geneva) to frame global trade rules and settle disputes",
+        "Collection ports receiving cargo for re-export elsewhere (Singapore, Rotterdam, Copenhagen)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: द्विपक्षीय व बहुपक्षीय व्यापार का तात्पर्य द्विपक्षीय (दो देशों के बीच समझौता); बहुपक्षीय (कई व्यापारिक साझेदार देशों के बीच — MFN दर्जा) है।",
+      "explanationEn": "Correct: Bilateral vs Multilateral Trade means Bilateral (between two nations); Multilateral (open trade rules among many nations / MFN)."
+    },
+    {
+      "id": 10,
+      "questionHi": "'मुक्त व्यापार व डंपिंग' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Free Trade & Dumping'?",
+      "optionsHi": [
+        "1948 के GATT के स्थान पर 1 जनवरी 1995 को स्थापित (मुख्यालय जिनेवा) — वैश्विक व्यापार नियम व विवाद निपटारा",
+        "व्यापार अवरोध (शुल्क/टैरिफ) हटाना मुक्त व्यापार है; लागत से कम कीमत पर दूसरे देश में माल बेचना 'डंपिंग' कहलाता है",
+        "ऐसे संग्रहण केंद्र जहाँ विभिन्न देशों से माल लाकर दूसरे देशों को पुनः निर्यात किया जाता है (सिंगापुर, रॉटरडैम, कोपेनहेगन)",
+        "राष्ट्रीय संसाधनों में भिन्नता, जनसंख्या कारक (आकार व संस्कृति), आर्थिक विकास स्तर, विदेशी निवेश व परिवहन"
+      ],
+      "optionsEn": [
+        "Replaced GATT (1948) on 1 Jan 1995 (HQ Geneva) to frame global trade rules and settle disputes",
+        "Free trade removes tariff barriers; Dumping sells goods abroad below cost to capture markets",
+        "Collection ports receiving cargo for re-export elsewhere (Singapore, Rotterdam, Copenhagen)",
+        "Differences in natural resources, population diversity, economic development stage, foreign investment & transport"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: मुक्त व्यापार व डंपिंग का तात्पर्य व्यापार अवरोध (शुल्क/टैरिफ) हटाना मुक्त व्यापार है; लागत से कम कीमत पर दूसरे देश में माल बेचना 'डंपिंग' कहलाता है है।",
+      "explanationEn": "Correct: Free Trade & Dumping means Free trade removes tariff barriers; Dumping sells goods abroad below cost to capture markets."
+    },
+    {
+      "id": 11,
+      "questionHi": "'विश्व व्यापार संगठन (WTO)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'World Trade Organisation (WTO)'?",
+      "optionsHi": [
+        "ऐसे संग्रहण केंद्र जहाँ विभिन्न देशों से माल लाकर दूसरे देशों को पुनः निर्यात किया जाता है (सिंगापुर, रॉटरडैम, कोपेनहेगन)",
+        "राष्ट्रीय संसाधनों में भिन्नता, जनसंख्या कारक (आकार व संस्कृति), आर्थिक विकास स्तर, विदेशी निवेश व परिवहन",
+        "1948 के GATT के स्थान पर 1 जनवरी 1995 को स्थापित (मुख्यालय जिनेवा) — वैश्विक व्यापार नियम व विवाद निपटारा",
+        "आयात व निर्यात मूल्य का अंतर: निर्यात > आयात = धनात्मक/अनुकूल; आयात > निर्यात = ऋणात्मक/प्रतिकूल"
+      ],
+      "optionsEn": [
+        "Collection ports receiving cargo for re-export elsewhere (Singapore, Rotterdam, Copenhagen)",
+        "Differences in natural resources, population diversity, economic development stage, foreign investment & transport",
+        "Replaced GATT (1948) on 1 Jan 1995 (HQ Geneva) to frame global trade rules and settle disputes",
+        "Export minus import value: Surplus (favourable) if Exports > Imports; Deficit (unfavourable) if Imports > Exports"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: विश्व व्यापार संगठन (WTO) का तात्पर्य 1948 के GATT के स्थान पर 1 जनवरी 1995 को स्थापित (मुख्यालय जिनेवा) — वैश्विक व्यापार नियम व विवाद निपटारा है।",
+      "explanationEn": "Correct: World Trade Organisation (WTO) means Replaced GATT (1948) on 1 Jan 1995 (HQ Geneva) to frame global trade rules and settle disputes."
+    },
+    {
+      "id": 12,
+      "questionHi": "'अंतर्राष्ट्रीय व्यापार' की मुख्य सारणी के अनुसार \"पुनर्निर्यात हेतु संग्रहण केंद्र — सिंगापुर, रॉटरडैम, कोपेनहेगन\" किससे जुड़ा है?",
+      "questionEn": "According to 'International Trade' summary, which matches \"Cargo hub for re-export — Singapore, Rotterdam, Copenhagen\"?",
+      "optionsHi": [
+        "आंत्रेपो पत्तन",
+        "मार्ग पत्तन (Ports of Call)",
+        "पैकेट स्टेशन (फेरी)",
+        "नौसेना पत्तन"
+      ],
+      "optionsEn": [
+        "Entrepôt Port",
+        "Port of Call",
+        "Packet Station",
+        "Naval Port"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार आंत्रेपो पत्तन की विशेषता 'पुनर्निर्यात हेतु संग्रहण केंद्र' (सिंगापुर, रॉटरडैम, कोपेनहेगन) है।",
+      "explanationEn": "From the table, Entrepôt Port corresponds to 'Cargo hub for re-export' (Singapore, Rotterdam, Copenhagen)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'अंतर्राष्ट्रीय व्यापार' की मुख्य सारणी के अनुसार \"ईंधन, जल व भोजन भराई विश्राम — अदन, होनोलूलु, सिंगापुर\" किससे जुड़ा है?",
+      "questionEn": "According to 'International Trade' summary, which matches \"Refuelling, water & food stopover — Aden, Honolulu, Singapore\"?",
+      "optionsHi": [
+        "पैकेट स्टेशन (फेरी)",
+        "मार्ग पत्तन (Ports of Call)",
+        "नौसेना पत्तन",
+        "आंत्रेपो पत्तन"
+      ],
+      "optionsEn": [
+        "Packet Station",
+        "Port of Call",
+        "Naval Port",
+        "Entrepôt Port"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार मार्ग पत्तन (Ports of Call) की विशेषता 'ईंधन, जल व भोजन भराई विश्राम' (अदन, होनोलूलु, सिंगापुर) है।",
+      "explanationEn": "From the table, Port of Call corresponds to 'Refuelling, water & food stopover' (Aden, Honolulu, Singapore)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'अंतर्राष्ट्रीय व्यापार' की मुख्य सारणी के अनुसार \"छोटी जलीय दूरी पर यात्री-डाक परिवहन — डोवर (UK) व कैले (फ्रांस)\" किससे जुड़ा है?",
+      "questionEn": "According to 'International Trade' summary, which matches \"Short-sea mail & passenger ferry — Dover (UK) – Calais (France)\"?",
+      "optionsHi": [
+        "नौसेना पत्तन",
+        "आंत्रेपो पत्तन",
+        "पैकेट स्टेशन (फेरी)",
+        "मार्ग पत्तन (Ports of Call)"
+      ],
+      "optionsEn": [
+        "Naval Port",
+        "Entrepôt Port",
+        "Packet Station",
+        "Port of Call"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार पैकेट स्टेशन (फेरी) की विशेषता 'छोटी जलीय दूरी पर यात्री-डाक परिवहन' (डोवर (UK) व कैले (फ्रांस)) है।",
+      "explanationEn": "From the table, Packet Station corresponds to 'Short-sea mail & passenger ferry' (Dover (UK) – Calais (France))."
+    },
+    {
+      "id": 15,
+      "questionHi": "'अंतर्राष्ट्रीय व्यापार' की मुख्य सारणी के अनुसार \"सामरिक युद्धपोत अड्डे व मरम्मत — कोच्चि, कारवार (भारत)\" किससे जुड़ा है?",
+      "questionEn": "According to 'International Trade' summary, which matches \"Warship base & defence dockyard — Kochi, Karwar (India)\"?",
+      "optionsHi": [
+        "आंत्रेपो पत्तन",
+        "मार्ग पत्तन (Ports of Call)",
+        "पैकेट स्टेशन (फेरी)",
+        "नौसेना पत्तन"
+      ],
+      "optionsEn": [
+        "Entrepôt Port",
+        "Port of Call",
+        "Packet Station",
+        "Naval Port"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार नौसेना पत्तन की विशेषता 'सामरिक युद्धपोत अड्डे व मरम्मत' (कोच्चि, कारवार (भारत)) है।",
+      "explanationEn": "From the table, Naval Port corresponds to 'Warship base & defence dockyard' (Kochi, Karwar (India))."
+    }
+  ]
+}

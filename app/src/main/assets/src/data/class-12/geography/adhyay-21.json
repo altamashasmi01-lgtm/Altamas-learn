@@ -1,0 +1,596 @@
+{
+  "classNumber": 12,
+  "subjectKey": "geography",
+  "adhyayNumber": 21,
+  "labelHi": "अध्याय 21",
+  "labelEn": "Chapter 21",
+  "bookHi": "भूगोल में प्रयोगात्मक कार्य (भाग-2)",
+  "bookEn": "Practical Work in Geography (Part-II)",
+  "sectionHi": "प्रायोगिक अध्याय 4",
+  "sectionEn": "Practical 4",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "स्थानिक सूचना प्रौद्योगिकी (GIS) एवं क्षेत्रीय सर्वेक्षण",
+  "titleEn": "Spatial Information Technology (GIS) & Field Survey",
+  "subtitleHi": "GIS घटक, रास्टर-वेक्टर डेटा, बफर/ओवरले विश्लेषण व क्षेत्रीय अध्ययन प्रोजेक्ट",
+  "subtitleEn": "GIS components, raster vs vector data, buffer/overlay analysis & field project",
+  "summaryHi": "भौगोलिक सूचना तंत्र (GIS) स्थानिक (स्थान आधारित) व गुण (Attribute) आँकड़ों को कंप्यूटर पर संग्रहित, विश्लेषित व प्रदर्शित करने की प्रणाली है। इसमें रास्टर व वेक्टर डेटा, GPS व क्षेत्रीय प्रोजेक्ट रिपोर्ट शामिल हैं।",
+  "summaryEn": "Geographic Information System (GIS) captures, stores, analyses and displays spatial and attribute data on computers. Alongside Raster/Vector formats, GPS and spatial overlays, Class 12 concludes with an independent Field Survey project.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "GIS के 5 घटक",
+      "termEn": "5 Components of GIS",
+      "meaningHi": "हार्डवेयर (PC/स्कैनर), सॉफ्टवेयर (QGIS/ArcGIS), आँकड़े (स्थानिक + गुण), मानव संसाधन (विशेषज्ञ) व कार्यविधियाँ",
+      "meaningEn": "Hardware, Software (QGIS/ArcGIS), Data (Spatial + Attribute), People (trained analysts) & Procedures"
+    },
+    {
+      "termHi": "स्थानिक बनाम गुण डेटा",
+      "termEn": "Spatial vs Attribute Data",
+      "meaningHi": "स्थानिक डेटा (कहाँ है — बिंदु, रेखा, बहुभुज निर्देशांक); गुण डेटा (क्या है — नाम, जनसंख्या, वर्षा सारणी)",
+      "meaningEn": "Spatial ('where' — point, line, polygon geometry); Attribute ('what' — tabular properties like pop/soil)"
+    },
+    {
+      "termHi": "रास्टर बनाम वेक्टर मॉडल",
+      "termEn": "Raster vs Vector Models",
+      "meaningHi": "रास्टर (ग्रिड पिक्सेल कोशिकाएँ — उपग्रह चित्र, ऊँचाई, ढाल हेतु उत्तम); वेक्टर (X,Y बिंदु, रेखा, बहुभुज — सड़क, सीमा, पार्सल हेतु सटीक)",
+      "meaningEn": "Raster (pixel cells — continuous terrain/satellite imagery); Vector (points/lines/polygons — crisp roads, plots)"
+    },
+    {
+      "termHi": "बफर व ओवरले विश्लेषण",
+      "termEn": "Buffer & Overlay Analysis",
+      "meaningHi": "बफर (नदी/सड़क/फैक्ट्री से निश्चित दूरी जोन बनाना); ओवरले (मिट्टी + ढाल + वर्षा परतों को जोड़कर उपयुक्त भूमि खोजना)",
+      "meaningEn": "Buffer creates distance corridors (e.g. 500 m around highway); Overlay stacks multiple thematic layers"
+    },
+    {
+      "termHi": "GPS / NavIC प्रणाली",
+      "termEn": "GPS & India's NavIC",
+      "meaningHi": "उपग्रहों से वास्तविक समय अक्षांश-देशांतर-ऊँचाई ज्ञात करना; भारत का क्षेत्रीय नेविगेशन उपग्रह तंत्र NavIC (IRNSS)",
+      "meaningEn": "Satellite positioning determining real-time lat-long-altitude; India operates indigenous NavIC"
+    },
+    {
+      "termHi": "क्षेत्रीय सर्वेक्षण प्रोजेक्ट",
+      "termEn": "Field Survey Project Steps",
+      "meaningHi": "समस्या चयन -> परिकल्पना/प्रश्नावली निर्माण -> क्षेत्र सर्वेक्षण/साक्षात्कार -> सारणी-मानचित्र/ग्राफ -> निष्कर्ष व सुझाव",
+      "meaningEn": "Topic selection -> Questionnaire design -> Field collection -> Tabulation/Maps/Charts -> Findings & Report"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "भौगोलिक सूचना तंत्र (GIS) स्थानिक (स्थान आधारित) व गुण (Attribute) आँकड़ों को कंप्यूटर पर संग्रहित, विश्लेषित व प्रदर्शित करने की प्रणाली है। इसमें रास्टर व वेक्टर डेटा, GPS व क्षेत्रीय प्रोजेक्ट रिपोर्ट शामिल हैं।",
+        "पुस्तक संदर्भ: 'भूगोल में प्रयोगात्मक कार्य (भाग-2)' (प्रायोगिक अध्याय 4) के अंतर्गत 'स्थानिक सूचना प्रौद्योगिकी (GIS) एवं क्षेत्रीय सर्वेक्षण' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: GIS के 5 घटक — हार्डवेयर (PC/स्कैनर), सॉफ्टवेयर (QGIS/ArcGIS), आँकड़े (स्थानिक + गुण), मानव संसाधन (विशेषज्ञ) व कार्यविधियाँ।",
+        "पूरक सिद्धांत: स्थानिक बनाम गुण डेटा — स्थानिक डेटा (कहाँ है — बिंदु, रेखा, बहुभुज निर्देशांक); गुण डेटा (क्या है — नाम, जनसंख्या, वर्षा सारणी)।"
+      ],
+      "pointsEn": [
+        "Geographic Information System (GIS) captures, stores, analyses and displays spatial and attribute data on computers. Alongside Raster/Vector formats, GPS and spatial overlays, Class 12 concludes with an independent Field Survey project.",
+        "Textbook context: Within 'Practical Work in Geography (Part-II)' (Practical 4), 'Spatial Information Technology (GIS) & Field Survey' builds foundational mastery.",
+        "Core concept: 5 Components of GIS — Hardware, Software (QGIS/ArcGIS), Data (Spatial + Attribute), People (trained analysts) & Procedures.",
+        "Supporting idea: Spatial vs Attribute Data — Spatial ('where' — point, line, polygon geometry); Attribute ('what' — tabular properties like pop/soil)."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "मैनुअल कार्टोग्राफी की तुलना में GIS में त्रुटि सुधार, लेयर जोड़ना, त्वरित मापनी परिवर्तन व स्थानिक क्वेरी अत्यंत तेज है।",
+        "डिजिटाइजेशन स्कैन किए गए कागज मानचित्र को कंप्यूटर में वेक्टर बिंदु-रेखा-बहुभुज रूप में बदलने की प्रक्रिया है।",
+        "बफर विश्लेषण उदाहरण: नदी से 100 मीटर बाढ़ जोखिम क्षेत्र या स्कूल से 200 मीटर शोर-मुक्त क्षेत्र तय करना।",
+        "GIS का उपयोग स्मार्ट सिटी, बाढ़-सूखा प्रबंधन, वन कटाई निगरानी, फसल बीमा व मार्ग नियोजन (गूगल मैप्स आदि) में होता है।"
+      ],
+      "pointsEn": [
+        "Compared to manual drafting, GIS enables instant re-scaling, multi-layer queries and dynamic updates.",
+        "Digitisation converts scanned paper maps into editable digital vector features.",
+        "Buffer analysis identifies impact zones such as 500 m around rivers or industrial stacks.",
+        "GIS powers disaster relief, precision agriculture, urban zoning and navigation apps."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "वेक्टर मॉडल कम स्टोरेज लेता है और स्पष्ट नेटवर्क बनाता है, जबकि रास्टर उपग्रह पिक्सेल गणित व सतत विश्लेषण के लिए श्रेष्ठ है।",
+        "QGIS एक लोकप्रिय निःशुल्क एवं ओपन-सोर्स GIS सॉफ्टवेयर है जिसका उपयोग विद्यार्थी व शोधकर्ता करते हैं।",
+        "क्षेत्रीय अध्ययन प्रोजेक्ट में कम-से-कम 15–20 घरों या दुकानों/किसानों के नमूने लेकर तालिका व पाई/दंड आरेख बनाना चाहिए।",
+        "प्रोजेक्ट विषय उदाहरण: जल संरक्षण, ठोस कचरा प्रबंधन, बाजार सर्वेक्षण या भूमि उपयोग परिवर्तन।",
+        "सारणी त्वरित बिंदु: वेक्टर डेटा — बिंदु, रेखा व बहुभुज आकृतियाँ (कुआँ (बिंदु), सड़क (रेखा), झील (बहुभुज)); रास्टर डेटा — समान आकार पिक्सेल/ग्रिड मैट्रिक्स (उपग्रह इमेज, डिजिटल ऊँचाई (DEM)); ओवरले व बफर — बहु-परत संयोग व दूरी पट्टी (राजमार्ग से 500 मी प्रदूषण बफर जोन); प्रोजेक्ट रिपोर्ट — परिकल्पना -> सर्वे -> ग्राफ -> सुझाव (स्थानीय बाजार या जल संकट क्षेत्रीय अध्ययन)।"
+      ],
+      "pointsEn": [
+        "Vector files stay compact with crisp topology; Raster handles continuous satellite imagery and DEM slopes.",
+        "QGIS is a widely used free open-source GIS software suite for schools and planners.",
+        "Class 12 Field Survey typically samples 15–25 households/farms and presents charts, maps and recommendations.",
+        "Popular topics: Waste management, Groundwater scarcity, Rural land-use change or Local market study.",
+        "Quick table highlight: Vector Data — Point, line & polygon geometry (Well (point), road (line), district (polygon)); Raster Data — Uniform pixel/cell grid matrix (Satellite FCC image, elevation DEM); Overlay & Buffer — Layer stacking & proximity zones (500 m river buffer + soil suitability overlay); Field Survey Report — Design -> Survey -> Charts -> Findings (Local drinking water or waste survey report)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "GIS के 5 घटक — हार्डवेयर (PC/स्कैनर), सॉफ्टवेयर (QGIS/ArcGIS), आँकड़े (स्थानिक + गुण), मानव संसाधन (विशेषज्ञ) व कार्यविधियाँ।",
+        "स्थानिक बनाम गुण डेटा — स्थानिक डेटा (कहाँ है — बिंदु, रेखा, बहुभुज निर्देशांक); गुण डेटा (क्या है — नाम, जनसंख्या, वर्षा सारणी)।",
+        "रास्टर बनाम वेक्टर मॉडल — रास्टर (ग्रिड पिक्सेल कोशिकाएँ — उपग्रह चित्र, ऊँचाई, ढाल हेतु उत्तम); वेक्टर (X,Y बिंदु, रेखा, बहुभुज — सड़क, सीमा, पार्सल हेतु सटीक)।",
+        "बफर व ओवरले विश्लेषण — बफर (नदी/सड़क/फैक्ट्री से निश्चित दूरी जोन बनाना); ओवरले (मिट्टी + ढाल + वर्षा परतों को जोड़कर उपयुक्त भूमि खोजना)।",
+        "GPS / NavIC प्रणाली — उपग्रहों से वास्तविक समय अक्षांश-देशांतर-ऊँचाई ज्ञात करना; भारत का क्षेत्रीय नेविगेशन उपग्रह तंत्र NavIC (IRNSS)।",
+        "क्षेत्रीय सर्वेक्षण प्रोजेक्ट — समस्या चयन -> परिकल्पना/प्रश्नावली निर्माण -> क्षेत्र सर्वेक्षण/साक्षात्कार -> सारणी-मानचित्र/ग्राफ -> निष्कर्ष व सुझाव।"
+      ],
+      "pointsEn": [
+        "5 Components of GIS — Hardware, Software (QGIS/ArcGIS), Data (Spatial + Attribute), People (trained analysts) & Procedures.",
+        "Spatial vs Attribute Data — Spatial ('where' — point, line, polygon geometry); Attribute ('what' — tabular properties like pop/soil).",
+        "Raster vs Vector Models — Raster (pixel cells — continuous terrain/satellite imagery); Vector (points/lines/polygons — crisp roads, plots).",
+        "Buffer & Overlay Analysis — Buffer creates distance corridors (e.g. 500 m around highway); Overlay stacks multiple thematic layers.",
+        "GPS & India's NavIC — Satellite positioning determining real-time lat-long-altitude; India operates indigenous NavIC.",
+        "Field Survey Project Steps — Topic selection -> Questionnaire design -> Field collection -> Tabulation/Maps/Charts -> Findings & Report."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "प्रायोगिक अभ्यास: रास्टर (पिक्सेल ग्रिड) और वेक्टर (बिंदु-रेखा-बहुभुज) डेटा संरचना के दो स्वच्छ चित्र पुस्तिका में बनाएँ।",
+        "ओवरले अभ्यास: तीन पारदर्शी शीट पर (1) सड़क, (2) मृदा, (3) जनसंख्या परतें दिखाकर ओवरले अवधारणा स्पष्ट करें।",
+        "प्रोजेक्ट फाइल: 'अपने मोहल्ले/गाँव में पेयजल व अपशिष्ट प्रबंधन सर्वेक्षण' पर प्रश्नावली सहित 5-पृष्ठ प्रोजेक्ट तैयार करें।",
+        "वाइवा टिप: 'रास्टर और वेक्टर में मुख्य अंतर बताइए' व अपने प्रोजेक्ट का निष्कर्ष आत्मविश्वास से सुनाएँ।"
+      ],
+      "pointsEn": [
+        "Lab diagram: Illustrate Raster grid cells alongside Vector point, line and polygon layers.",
+        "Overlay sketch: Show stacking Roads + Soil + Land-Use layers to locate a suitable factory/hospital site.",
+        "Project file: Prepare a complete Field Survey report with questionnaire, tally tables, pie/bar charts and suggestions.",
+        "Viva tip: Contrast Raster vs Vector clearly and summarise your field survey findings confidently."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "GIS डेटा मॉडल एवं क्षेत्रीय अध्ययन चरण",
+      "titleEn": "GIS Data Models & Field Project Workflow",
+      "headersHi": [
+        "तत्व / चरण",
+        "विवरण",
+        "उदाहरण"
+      ],
+      "headersEn": [
+        "Concept / Step",
+        "Description",
+        "Example"
+      ],
+      "rowsHi": [
+        [
+          "वेक्टर डेटा",
+          "बिंदु, रेखा व बहुभुज आकृतियाँ",
+          "कुआँ (बिंदु), सड़क (रेखा), झील (बहुभुज)"
+        ],
+        [
+          "रास्टर डेटा",
+          "समान आकार पिक्सेल/ग्रिड मैट्रिक्स",
+          "उपग्रह इमेज, डिजिटल ऊँचाई (DEM)"
+        ],
+        [
+          "ओवरले व बफर",
+          "बहु-परत संयोग व दूरी पट्टी",
+          "राजमार्ग से 500 मी प्रदूषण बफर जोन"
+        ],
+        [
+          "प्रोजेक्ट रिपोर्ट",
+          "परिकल्पना -> सर्वे -> ग्राफ -> सुझाव",
+          "स्थानीय बाजार या जल संकट क्षेत्रीय अध्ययन"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Vector Data",
+          "Point, line & polygon geometry",
+          "Well (point), road (line), district (polygon)"
+        ],
+        [
+          "Raster Data",
+          "Uniform pixel/cell grid matrix",
+          "Satellite FCC image, elevation DEM"
+        ],
+        [
+          "Overlay & Buffer",
+          "Layer stacking & proximity zones",
+          "500 m river buffer + soil suitability overlay"
+        ],
+        [
+          "Field Survey Report",
+          "Design -> Survey -> Charts -> Findings",
+          "Local drinking water or waste survey report"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'स्थानिक सूचना प्रौद्योगिकी (GIS) एवं क्षेत्रीय सर्वेक्षण' अध्याय के संदर्भ में 'GIS के 5 घटक' को परिभाषित कीजिए।",
+      "questionEn": "Define '5 Components of GIS' in the context of 'Spatial Information Technology (GIS) & Field Survey'.",
+      "answerHi": "GIS के 5 घटक: हार्डवेयर (PC/स्कैनर), सॉफ्टवेयर (QGIS/ArcGIS), आँकड़े (स्थानिक + गुण), मानव संसाधन (विशेषज्ञ) व कार्यविधियाँ।",
+      "answerEn": "5 Components of GIS: Hardware, Software (QGIS/ArcGIS), Data (Spatial + Attribute), People (trained analysts) & Procedures."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'स्थानिक बनाम गुण डेटा' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Spatial vs Attribute Data'?",
+      "answerHi": "स्थानिक बनाम गुण डेटा: स्थानिक डेटा (कहाँ है — बिंदु, रेखा, बहुभुज निर्देशांक); गुण डेटा (क्या है — नाम, जनसंख्या, वर्षा सारणी)।",
+      "answerEn": "Spatial vs Attribute Data: Spatial ('where' — point, line, polygon geometry); Attribute ('what' — tabular properties like pop/soil)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'स्थानिक सूचना प्रौद्योगिकी (GIS) एवं क्षेत्रीय सर्वेक्षण' में 'रास्टर बनाम वेक्टर मॉडल' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Raster vs Vector Models' in 'Spatial Information Technology (GIS) & Field Survey' in one sentence.",
+      "answerHi": "रास्टर बनाम वेक्टर मॉडल का अर्थ रास्टर (ग्रिड पिक्सेल कोशिकाएँ — उपग्रह चित्र, ऊँचाई, ढाल हेतु उत्तम); वेक्टर (X,Y बिंदु, रेखा, बहुभुज — सड़क, सीमा, पार्सल हेतु सटीक) है।",
+      "answerEn": "Raster vs Vector Models refers to Raster (pixel cells — continuous terrain/satellite imagery); Vector (points/lines/polygons — crisp roads, plots)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'बफर व ओवरले विश्लेषण' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Buffer & Overlay Analysis' used?",
+      "answerHi": "बफर व ओवरले विश्लेषण: बफर (नदी/सड़क/फैक्ट्री से निश्चित दूरी जोन बनाना); ओवरले (मिट्टी + ढाल + वर्षा परतों को जोड़कर उपयुक्त भूमि खोजना)।",
+      "answerEn": "Buffer & Overlay Analysis: Buffer creates distance corridors (e.g. 500 m around highway); Overlay stacks multiple thematic layers."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'स्थानिक सूचना प्रौद्योगिकी (GIS) एवं क्षेत्रीय सर्वेक्षण' में 'GIS के 5 घटक' और 'स्थानिक बनाम गुण डेटा' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between '5 Components of GIS' and 'Spatial vs Attribute Data' in 'Spatial Information Technology (GIS) & Field Survey'.",
+      "answerHi": "(1) GIS के 5 घटक: हार्डवेयर (PC/स्कैनर), सॉफ्टवेयर (QGIS/ArcGIS), आँकड़े (स्थानिक + गुण), मानव संसाधन (विशेषज्ञ) व कार्यविधियाँ। (2) स्थानिक बनाम गुण डेटा: स्थानिक डेटा (कहाँ है — बिंदु, रेखा, बहुभुज निर्देशांक); गुण डेटा (क्या है — नाम, जनसंख्या, वर्षा सारणी)। (3) मैनुअल कार्टोग्राफी की तुलना में GIS में त्रुटि सुधार, लेयर जोड़ना, त्वरित मापनी परिवर्तन व स्थानिक क्वेरी अत्यंत तेज है।",
+      "answerEn": "(1) 5 Components of GIS: Hardware, Software (QGIS/ArcGIS), Data (Spatial + Attribute), People (trained analysts) & Procedures. (2) Spatial vs Attribute Data: Spatial ('where' — point, line, polygon geometry); Attribute ('what' — tabular properties like pop/soil). (3) Compared to manual drafting, GIS enables instant re-scaling, multi-layer queries and dynamic updates."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'रास्टर बनाम वेक्टर मॉडल' तथा 'GPS / NavIC प्रणाली' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Raster vs Vector Models' and 'GPS & India's NavIC'.",
+      "answerHi": "(1) रास्टर बनाम वेक्टर मॉडल: रास्टर (ग्रिड पिक्सेल कोशिकाएँ — उपग्रह चित्र, ऊँचाई, ढाल हेतु उत्तम); वेक्टर (X,Y बिंदु, रेखा, बहुभुज — सड़क, सीमा, पार्सल हेतु सटीक)। (2) GPS / NavIC प्रणाली: उपग्रहों से वास्तविक समय अक्षांश-देशांतर-ऊँचाई ज्ञात करना; भारत का क्षेत्रीय नेविगेशन उपग्रह तंत्र NavIC (IRNSS)। (3) व्यावहारिक पक्ष: वेक्टर मॉडल कम स्टोरेज लेता है और स्पष्ट नेटवर्क बनाता है, जबकि रास्टर उपग्रह पिक्सेल गणित व सतत विश्लेषण के लिए श्रेष्ठ है।",
+      "answerEn": "(1) Raster vs Vector Models: Raster (pixel cells — continuous terrain/satellite imagery); Vector (points/lines/polygons — crisp roads, plots). (2) GPS & India's NavIC: Satellite positioning determining real-time lat-long-altitude; India operates indigenous NavIC. (3) Practical relevance: Vector files stay compact with crisp topology; Raster handles continuous satellite imagery and DEM slopes."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'स्थानिक सूचना प्रौद्योगिकी (GIS) एवं क्षेत्रीय सर्वेक्षण' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Spatial Information Technology (GIS) & Field Survey' in three points.",
+      "answerHi": "(1) वेक्टर मॉडल कम स्टोरेज लेता है और स्पष्ट नेटवर्क बनाता है, जबकि रास्टर उपग्रह पिक्सेल गणित व सतत विश्लेषण के लिए श्रेष्ठ है। (2) QGIS एक लोकप्रिय निःशुल्क एवं ओपन-सोर्स GIS सॉफ्टवेयर है जिसका उपयोग विद्यार्थी व शोधकर्ता करते हैं। (3) क्षेत्रीय अध्ययन प्रोजेक्ट में कम-से-कम 15–20 घरों या दुकानों/किसानों के नमूने लेकर तालिका व पाई/दंड आरेख बनाना चाहिए।",
+      "answerEn": "(1) Vector files stay compact with crisp topology; Raster handles continuous satellite imagery and DEM slopes. (2) QGIS is a widely used free open-source GIS software suite for schools and planners. (3) Class 12 Field Survey typically samples 15–25 households/farms and presents charts, maps and recommendations."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'स्थानिक सूचना प्रौद्योगिकी (GIS) एवं क्षेत्रीय सर्वेक्षण' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Spatial Information Technology (GIS) & Field Survey'.",
+      "answerHi": "(1) प्रायोगिक अभ्यास: रास्टर (पिक्सेल ग्रिड) और वेक्टर (बिंदु-रेखा-बहुभुज) डेटा संरचना के दो स्वच्छ चित्र पुस्तिका में बनाएँ। (2) ओवरले अभ्यास: तीन पारदर्शी शीट पर (1) सड़क, (2) मृदा, (3) जनसंख्या परतें दिखाकर ओवरले अवधारणा स्पष्ट करें। (3) प्रोजेक्ट फाइल: 'अपने मोहल्ले/गाँव में पेयजल व अपशिष्ट प्रबंधन सर्वेक्षण' पर प्रश्नावली सहित 5-पृष्ठ प्रोजेक्ट तैयार करें।",
+      "answerEn": "(1) Lab diagram: Illustrate Raster grid cells alongside Vector point, line and polygon layers. (2) Overlay sketch: Show stacking Roads + Soil + Land-Use layers to locate a suitable factory/hospital site. (3) Project file: Prepare a complete Field Survey report with questionnaire, tally tables, pie/bar charts and suggestions."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'स्थानिक सूचना प्रौद्योगिकी (GIS) एवं क्षेत्रीय सर्वेक्षण' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Spatial Information Technology (GIS) & Field Survey'.",
+      "answerHi": "भौगोलिक सूचना तंत्र (GIS) स्थानिक (स्थान आधारित) व गुण (Attribute) आँकड़ों को कंप्यूटर पर संग्रहित, विश्लेषित व प्रदर्शित करने की प्रणाली है। इसमें रास्टर व वेक्टर डेटा, GPS व क्षेत्रीय प्रोजेक्ट रिपोर्ट शामिल हैं। मुख्य घटक: (1) मैनुअल कार्टोग्राफी की तुलना में GIS में त्रुटि सुधार, लेयर जोड़ना, त्वरित मापनी परिवर्तन व स्थानिक क्वेरी अत्यंत तेज है। (2) डिजिटाइजेशन स्कैन किए गए कागज मानचित्र को कंप्यूटर में वेक्टर बिंदु-रेखा-बहुभुज रूप में बदलने की प्रक्रिया है। (3) बफर विश्लेषण उदाहरण: नदी से 100 मीटर बाढ़ जोखिम क्षेत्र या स्कूल से 200 मीटर शोर-मुक्त क्षेत्र तय करना। (4) GIS का उपयोग स्मार्ट सिटी, बाढ़-सूखा प्रबंधन, वन कटाई निगरानी, फसल बीमा व मार्ग नियोजन (गूगल मैप्स आदि) में होता है। तुलनात्मक सारणी के अनुसार: वेक्टर डेटा — बिंदु, रेखा व बहुभुज आकृतियाँ (कुआँ (बिंदु), सड़क (रेखा), झील (बहुभुज)); रास्टर डेटा — समान आकार पिक्सेल/ग्रिड मैट्रिक्स (उपग्रह इमेज, डिजिटल ऊँचाई (DEM)); ओवरले व बफर — बहु-परत संयोग व दूरी पट्टी (राजमार्ग से 500 मी प्रदूषण बफर जोन); प्रोजेक्ट रिपोर्ट — परिकल्पना -> सर्वे -> ग्राफ -> सुझाव (स्थानीय बाजार या जल संकट क्षेत्रीय अध्ययन)।",
+      "answerEn": "Geographic Information System (GIS) captures, stores, analyses and displays spatial and attribute data on computers. Alongside Raster/Vector formats, GPS and spatial overlays, Class 12 concludes with an independent Field Survey project. Core components: (1) Compared to manual drafting, GIS enables instant re-scaling, multi-layer queries and dynamic updates. (2) Digitisation converts scanned paper maps into editable digital vector features. (3) Buffer analysis identifies impact zones such as 500 m around rivers or industrial stacks. (4) GIS powers disaster relief, precision agriculture, urban zoning and navigation apps. Key comparison: Vector Data — Point, line & polygon geometry (Well (point), road (line), district (polygon)); Raster Data — Uniform pixel/cell grid matrix (Satellite FCC image, elevation DEM); Overlay & Buffer — Layer stacking & proximity zones (500 m river buffer + soil suitability overlay); Field Survey Report — Design -> Survey -> Charts -> Findings (Local drinking water or waste survey report)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'स्थानिक सूचना प्रौद्योगिकी (GIS) एवं क्षेत्रीय सर्वेक्षण' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Spatial Information Technology (GIS) & Field Survey' with examples.",
+      "answerHi": "तुलनात्मक विवरण (GIS डेटा मॉडल एवं क्षेत्रीय अध्ययन चरण): वेक्टर डेटा — बिंदु, रेखा व बहुभुज आकृतियाँ (कुआँ (बिंदु), सड़क (रेखा), झील (बहुभुज)); रास्टर डेटा — समान आकार पिक्सेल/ग्रिड मैट्रिक्स (उपग्रह इमेज, डिजिटल ऊँचाई (DEM)); ओवरले व बफर — बहु-परत संयोग व दूरी पट्टी (राजमार्ग से 500 मी प्रदूषण बफर जोन); प्रोजेक्ट रिपोर्ट — परिकल्पना -> सर्वे -> ग्राफ -> सुझाव (स्थानीय बाजार या जल संकट क्षेत्रीय अध्ययन)। इसके अतिरिक्त बफर व ओवरले विश्लेषण (बफर (नदी/सड़क/फैक्ट्री से निश्चित दूरी जोन बनाना); ओवरले (मिट्टी + ढाल + वर्षा परतों को जोड़कर उपयुक्त भूमि खोजना)) तथा क्षेत्रीय सर्वेक्षण प्रोजेक्ट (समस्या चयन -> परिकल्पना/प्रश्नावली निर्माण -> क्षेत्र सर्वेक्षण/साक्षात्कार -> सारणी-मानचित्र/ग्राफ -> निष्कर्ष व सुझाव) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (GIS Data Models & Field Project Workflow): Vector Data — Point, line & polygon geometry (Well (point), road (line), district (polygon)); Raster Data — Uniform pixel/cell grid matrix (Satellite FCC image, elevation DEM); Overlay & Buffer — Layer stacking & proximity zones (500 m river buffer + soil suitability overlay); Field Survey Report — Design -> Survey -> Charts -> Findings (Local drinking water or waste survey report). Furthermore, Buffer & Overlay Analysis (Buffer creates distance corridors (e.g. 500 m around highway); Overlay stacks multiple thematic layers) and Field Survey Project Steps (Topic selection -> Questionnaire design -> Field collection -> Tabulation/Maps/Charts -> Findings & Report) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'स्थानिक सूचना प्रौद्योगिकी (GIS) एवं क्षेत्रीय सर्वेक्षण' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Spatial Information Technology (GIS) & Field Survey' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) वेक्टर मॉडल कम स्टोरेज लेता है और स्पष्ट नेटवर्क बनाता है, जबकि रास्टर उपग्रह पिक्सेल गणित व सतत विश्लेषण के लिए श्रेष्ठ है। (2) QGIS एक लोकप्रिय निःशुल्क एवं ओपन-सोर्स GIS सॉफ्टवेयर है जिसका उपयोग विद्यार्थी व शोधकर्ता करते हैं। (3) क्षेत्रीय अध्ययन प्रोजेक्ट में कम-से-कम 15–20 घरों या दुकानों/किसानों के नमूने लेकर तालिका व पाई/दंड आरेख बनाना चाहिए। (4) GPS / NavIC प्रणाली: उपग्रहों से वास्तविक समय अक्षांश-देशांतर-ऊँचाई ज्ञात करना; भारत का क्षेत्रीय नेविगेशन उपग्रह तंत्र NavIC (IRNSS)। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Vector files stay compact with crisp topology; Raster handles continuous satellite imagery and DEM slopes. (2) QGIS is a widely used free open-source GIS software suite for schools and planners. (3) Class 12 Field Survey typically samples 15–25 households/farms and presents charts, maps and recommendations. (4) GPS & India's NavIC: Satellite positioning determining real-time lat-long-altitude; India operates indigenous NavIC. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'स्थानिक सूचना प्रौद्योगिकी (GIS) एवं क्षेत्रीय सर्वेक्षण' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Spatial Information Technology (GIS) & Field Survey'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) प्रायोगिक अभ्यास: रास्टर (पिक्सेल ग्रिड) और वेक्टर (बिंदु-रेखा-बहुभुज) डेटा संरचना के दो स्वच्छ चित्र पुस्तिका में बनाएँ। (2) ओवरले अभ्यास: तीन पारदर्शी शीट पर (1) सड़क, (2) मृदा, (3) जनसंख्या परतें दिखाकर ओवरले अवधारणा स्पष्ट करें। (3) प्रोजेक्ट फाइल: 'अपने मोहल्ले/गाँव में पेयजल व अपशिष्ट प्रबंधन सर्वेक्षण' पर प्रश्नावली सहित 5-पृष्ठ प्रोजेक्ट तैयार करें। (4) वाइवा टिप: 'रास्टर और वेक्टर में मुख्य अंतर बताइए' व अपने प्रोजेक्ट का निष्कर्ष आत्मविश्वास से सुनाएँ। मौखिकी हेतु सभी मुख्य शब्द (GIS के 5 घटक, स्थानिक बनाम गुण डेटा, रास्टर बनाम वेक्टर मॉडल) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Lab diagram: Illustrate Raster grid cells alongside Vector point, line and polygon layers. (2) Overlay sketch: Show stacking Roads + Soil + Land-Use layers to locate a suitable factory/hospital site. (3) Project file: Prepare a complete Field Survey report with questionnaire, tally tables, pie/bar charts and suggestions. (4) Viva tip: Contrast Raster vs Vector clearly and summarise your field survey findings confidently. Keep core terms (5 Components of GIS, Spatial vs Attribute Data, Raster vs Vector Models) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'स्थानिक सूचना प्रौद्योगिकी (GIS) एवं क्षेत्रीय सर्वेक्षण' के अंतर्गत किसका अर्थ \"हार्डवेयर (PC/स्कैनर), सॉफ्टवेयर (QGIS/ArcGIS), आँकड़े (स्थानिक + गुण), मानव संसाधन (विशेषज्ञ) व कार्यविधियाँ\" है?",
+      "questionEn": "Under 'Spatial Information Technology (GIS) & Field Survey', which concept means \"Hardware, Software (QGIS/ArcGIS), Data (Spatial + Attribute), People (trained analysts) & Procedures\"?",
+      "optionsHi": [
+        "स्थानिक बनाम गुण डेटा",
+        "GIS के 5 घटक",
+        "रास्टर बनाम वेक्टर मॉडल",
+        "बफर व ओवरले विश्लेषण"
+      ],
+      "optionsEn": [
+        "Spatial vs Attribute Data",
+        "5 Components of GIS",
+        "Raster vs Vector Models",
+        "Buffer & Overlay Analysis"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "GIS के 5 घटक: हार्डवेयर (PC/स्कैनर), सॉफ्टवेयर (QGIS/ArcGIS), आँकड़े (स्थानिक + गुण), मानव संसाधन (विशेषज्ञ) व कार्यविधियाँ।",
+      "explanationEn": "5 Components of GIS: Hardware, Software (QGIS/ArcGIS), Data (Spatial + Attribute), People (trained analysts) & Procedures."
+    },
+    {
+      "id": 2,
+      "questionHi": "'स्थानिक सूचना प्रौद्योगिकी (GIS) एवं क्षेत्रीय सर्वेक्षण' के अंतर्गत किसका अर्थ \"स्थानिक डेटा (कहाँ है — बिंदु, रेखा, बहुभुज निर्देशांक); गुण डेटा (क्या है — नाम, जनसंख्या, वर्षा सारणी)\" है?",
+      "questionEn": "Under 'Spatial Information Technology (GIS) & Field Survey', which concept means \"Spatial ('where' — point, line, polygon geometry); Attribute ('what' — tabular properties like pop/soil)\"?",
+      "optionsHi": [
+        "रास्टर बनाम वेक्टर मॉडल",
+        "बफर व ओवरले विश्लेषण",
+        "स्थानिक बनाम गुण डेटा",
+        "GPS / NavIC प्रणाली"
+      ],
+      "optionsEn": [
+        "Raster vs Vector Models",
+        "Buffer & Overlay Analysis",
+        "Spatial vs Attribute Data",
+        "GPS & India's NavIC"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "स्थानिक बनाम गुण डेटा: स्थानिक डेटा (कहाँ है — बिंदु, रेखा, बहुभुज निर्देशांक); गुण डेटा (क्या है — नाम, जनसंख्या, वर्षा सारणी)।",
+      "explanationEn": "Spatial vs Attribute Data: Spatial ('where' — point, line, polygon geometry); Attribute ('what' — tabular properties like pop/soil)."
+    },
+    {
+      "id": 3,
+      "questionHi": "'स्थानिक सूचना प्रौद्योगिकी (GIS) एवं क्षेत्रीय सर्वेक्षण' के अंतर्गत किसका अर्थ \"रास्टर (ग्रिड पिक्सेल कोशिकाएँ — उपग्रह चित्र, ऊँचाई, ढाल हेतु उत्तम); वेक्टर (X,Y बिंदु, रेखा, बहुभुज — सड़क, सीमा, पार्सल हेतु सटीक)\" है?",
+      "questionEn": "Under 'Spatial Information Technology (GIS) & Field Survey', which concept means \"Raster (pixel cells — continuous terrain/satellite imagery); Vector (points/lines/polygons — crisp roads, plots)\"?",
+      "optionsHi": [
+        "बफर व ओवरले विश्लेषण",
+        "GPS / NavIC प्रणाली",
+        "क्षेत्रीय सर्वेक्षण प्रोजेक्ट",
+        "रास्टर बनाम वेक्टर मॉडल"
+      ],
+      "optionsEn": [
+        "Buffer & Overlay Analysis",
+        "GPS & India's NavIC",
+        "Field Survey Project Steps",
+        "Raster vs Vector Models"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "रास्टर बनाम वेक्टर मॉडल: रास्टर (ग्रिड पिक्सेल कोशिकाएँ — उपग्रह चित्र, ऊँचाई, ढाल हेतु उत्तम); वेक्टर (X,Y बिंदु, रेखा, बहुभुज — सड़क, सीमा, पार्सल हेतु सटीक)।",
+      "explanationEn": "Raster vs Vector Models: Raster (pixel cells — continuous terrain/satellite imagery); Vector (points/lines/polygons — crisp roads, plots)."
+    },
+    {
+      "id": 4,
+      "questionHi": "'स्थानिक सूचना प्रौद्योगिकी (GIS) एवं क्षेत्रीय सर्वेक्षण' के अंतर्गत किसका अर्थ \"बफर (नदी/सड़क/फैक्ट्री से निश्चित दूरी जोन बनाना); ओवरले (मिट्टी + ढाल + वर्षा परतों को जोड़कर उपयुक्त भूमि खोजना)\" है?",
+      "questionEn": "Under 'Spatial Information Technology (GIS) & Field Survey', which concept means \"Buffer creates distance corridors (e.g. 500 m around highway); Overlay stacks multiple thematic layers\"?",
+      "optionsHi": [
+        "बफर व ओवरले विश्लेषण",
+        "GPS / NavIC प्रणाली",
+        "क्षेत्रीय सर्वेक्षण प्रोजेक्ट",
+        "GIS के 5 घटक"
+      ],
+      "optionsEn": [
+        "Buffer & Overlay Analysis",
+        "GPS & India's NavIC",
+        "Field Survey Project Steps",
+        "5 Components of GIS"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "बफर व ओवरले विश्लेषण: बफर (नदी/सड़क/फैक्ट्री से निश्चित दूरी जोन बनाना); ओवरले (मिट्टी + ढाल + वर्षा परतों को जोड़कर उपयुक्त भूमि खोजना)।",
+      "explanationEn": "Buffer & Overlay Analysis: Buffer creates distance corridors (e.g. 500 m around highway); Overlay stacks multiple thematic layers."
+    },
+    {
+      "id": 5,
+      "questionHi": "'स्थानिक सूचना प्रौद्योगिकी (GIS) एवं क्षेत्रीय सर्वेक्षण' के अंतर्गत किसका अर्थ \"उपग्रहों से वास्तविक समय अक्षांश-देशांतर-ऊँचाई ज्ञात करना; भारत का क्षेत्रीय नेविगेशन उपग्रह तंत्र NavIC (IRNSS)\" है?",
+      "questionEn": "Under 'Spatial Information Technology (GIS) & Field Survey', which concept means \"Satellite positioning determining real-time lat-long-altitude; India operates indigenous NavIC\"?",
+      "optionsHi": [
+        "क्षेत्रीय सर्वेक्षण प्रोजेक्ट",
+        "GPS / NavIC प्रणाली",
+        "GIS के 5 घटक",
+        "स्थानिक बनाम गुण डेटा"
+      ],
+      "optionsEn": [
+        "Field Survey Project Steps",
+        "GPS & India's NavIC",
+        "5 Components of GIS",
+        "Spatial vs Attribute Data"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "GPS / NavIC प्रणाली: उपग्रहों से वास्तविक समय अक्षांश-देशांतर-ऊँचाई ज्ञात करना; भारत का क्षेत्रीय नेविगेशन उपग्रह तंत्र NavIC (IRNSS)।",
+      "explanationEn": "GPS & India's NavIC: Satellite positioning determining real-time lat-long-altitude; India operates indigenous NavIC."
+    },
+    {
+      "id": 6,
+      "questionHi": "'स्थानिक सूचना प्रौद्योगिकी (GIS) एवं क्षेत्रीय सर्वेक्षण' के अंतर्गत किसका अर्थ \"समस्या चयन -> परिकल्पना/प्रश्नावली निर्माण -> क्षेत्र सर्वेक्षण/साक्षात्कार -> सारणी-मानचित्र/ग्राफ -> निष्कर्ष व सुझाव\" है?",
+      "questionEn": "Under 'Spatial Information Technology (GIS) & Field Survey', which concept means \"Topic selection -> Questionnaire design -> Field collection -> Tabulation/Maps/Charts -> Findings & Report\"?",
+      "optionsHi": [
+        "GIS के 5 घटक",
+        "स्थानिक बनाम गुण डेटा",
+        "क्षेत्रीय सर्वेक्षण प्रोजेक्ट",
+        "रास्टर बनाम वेक्टर मॉडल"
+      ],
+      "optionsEn": [
+        "5 Components of GIS",
+        "Spatial vs Attribute Data",
+        "Field Survey Project Steps",
+        "Raster vs Vector Models"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "क्षेत्रीय सर्वेक्षण प्रोजेक्ट: समस्या चयन -> परिकल्पना/प्रश्नावली निर्माण -> क्षेत्र सर्वेक्षण/साक्षात्कार -> सारणी-मानचित्र/ग्राफ -> निष्कर्ष व सुझाव।",
+      "explanationEn": "Field Survey Project Steps: Topic selection -> Questionnaire design -> Field collection -> Tabulation/Maps/Charts -> Findings & Report."
+    },
+    {
+      "id": 7,
+      "questionHi": "'GIS के 5 घटक' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes '5 Components of GIS'?",
+      "optionsHi": [
+        "स्थानिक डेटा (कहाँ है — बिंदु, रेखा, बहुभुज निर्देशांक); गुण डेटा (क्या है — नाम, जनसंख्या, वर्षा सारणी)",
+        "रास्टर (ग्रिड पिक्सेल कोशिकाएँ — उपग्रह चित्र, ऊँचाई, ढाल हेतु उत्तम); वेक्टर (X,Y बिंदु, रेखा, बहुभुज — सड़क, सीमा, पार्सल हेतु सटीक)",
+        "बफर (नदी/सड़क/फैक्ट्री से निश्चित दूरी जोन बनाना); ओवरले (मिट्टी + ढाल + वर्षा परतों को जोड़कर उपयुक्त भूमि खोजना)",
+        "हार्डवेयर (PC/स्कैनर), सॉफ्टवेयर (QGIS/ArcGIS), आँकड़े (स्थानिक + गुण), मानव संसाधन (विशेषज्ञ) व कार्यविधियाँ"
+      ],
+      "optionsEn": [
+        "Spatial ('where' — point, line, polygon geometry); Attribute ('what' — tabular properties like pop/soil)",
+        "Raster (pixel cells — continuous terrain/satellite imagery); Vector (points/lines/polygons — crisp roads, plots)",
+        "Buffer creates distance corridors (e.g. 500 m around highway); Overlay stacks multiple thematic layers",
+        "Hardware, Software (QGIS/ArcGIS), Data (Spatial + Attribute), People (trained analysts) & Procedures"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: GIS के 5 घटक का तात्पर्य हार्डवेयर (PC/स्कैनर), सॉफ्टवेयर (QGIS/ArcGIS), आँकड़े (स्थानिक + गुण), मानव संसाधन (विशेषज्ञ) व कार्यविधियाँ है।",
+      "explanationEn": "Correct: 5 Components of GIS means Hardware, Software (QGIS/ArcGIS), Data (Spatial + Attribute), People (trained analysts) & Procedures."
+    },
+    {
+      "id": 8,
+      "questionHi": "'स्थानिक बनाम गुण डेटा' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Spatial vs Attribute Data'?",
+      "optionsHi": [
+        "स्थानिक डेटा (कहाँ है — बिंदु, रेखा, बहुभुज निर्देशांक); गुण डेटा (क्या है — नाम, जनसंख्या, वर्षा सारणी)",
+        "रास्टर (ग्रिड पिक्सेल कोशिकाएँ — उपग्रह चित्र, ऊँचाई, ढाल हेतु उत्तम); वेक्टर (X,Y बिंदु, रेखा, बहुभुज — सड़क, सीमा, पार्सल हेतु सटीक)",
+        "बफर (नदी/सड़क/फैक्ट्री से निश्चित दूरी जोन बनाना); ओवरले (मिट्टी + ढाल + वर्षा परतों को जोड़कर उपयुक्त भूमि खोजना)",
+        "उपग्रहों से वास्तविक समय अक्षांश-देशांतर-ऊँचाई ज्ञात करना; भारत का क्षेत्रीय नेविगेशन उपग्रह तंत्र NavIC (IRNSS)"
+      ],
+      "optionsEn": [
+        "Spatial ('where' — point, line, polygon geometry); Attribute ('what' — tabular properties like pop/soil)",
+        "Raster (pixel cells — continuous terrain/satellite imagery); Vector (points/lines/polygons — crisp roads, plots)",
+        "Buffer creates distance corridors (e.g. 500 m around highway); Overlay stacks multiple thematic layers",
+        "Satellite positioning determining real-time lat-long-altitude; India operates indigenous NavIC"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: स्थानिक बनाम गुण डेटा का तात्पर्य स्थानिक डेटा (कहाँ है — बिंदु, रेखा, बहुभुज निर्देशांक); गुण डेटा (क्या है — नाम, जनसंख्या, वर्षा सारणी) है।",
+      "explanationEn": "Correct: Spatial vs Attribute Data means Spatial ('where' — point, line, polygon geometry); Attribute ('what' — tabular properties like pop/soil)."
+    },
+    {
+      "id": 9,
+      "questionHi": "'रास्टर बनाम वेक्टर मॉडल' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Raster vs Vector Models'?",
+      "optionsHi": [
+        "बफर (नदी/सड़क/फैक्ट्री से निश्चित दूरी जोन बनाना); ओवरले (मिट्टी + ढाल + वर्षा परतों को जोड़कर उपयुक्त भूमि खोजना)",
+        "रास्टर (ग्रिड पिक्सेल कोशिकाएँ — उपग्रह चित्र, ऊँचाई, ढाल हेतु उत्तम); वेक्टर (X,Y बिंदु, रेखा, बहुभुज — सड़क, सीमा, पार्सल हेतु सटीक)",
+        "उपग्रहों से वास्तविक समय अक्षांश-देशांतर-ऊँचाई ज्ञात करना; भारत का क्षेत्रीय नेविगेशन उपग्रह तंत्र NavIC (IRNSS)",
+        "समस्या चयन -> परिकल्पना/प्रश्नावली निर्माण -> क्षेत्र सर्वेक्षण/साक्षात्कार -> सारणी-मानचित्र/ग्राफ -> निष्कर्ष व सुझाव"
+      ],
+      "optionsEn": [
+        "Buffer creates distance corridors (e.g. 500 m around highway); Overlay stacks multiple thematic layers",
+        "Raster (pixel cells — continuous terrain/satellite imagery); Vector (points/lines/polygons — crisp roads, plots)",
+        "Satellite positioning determining real-time lat-long-altitude; India operates indigenous NavIC",
+        "Topic selection -> Questionnaire design -> Field collection -> Tabulation/Maps/Charts -> Findings & Report"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: रास्टर बनाम वेक्टर मॉडल का तात्पर्य रास्टर (ग्रिड पिक्सेल कोशिकाएँ — उपग्रह चित्र, ऊँचाई, ढाल हेतु उत्तम); वेक्टर (X,Y बिंदु, रेखा, बहुभुज — सड़क, सीमा, पार्सल हेतु सटीक) है।",
+      "explanationEn": "Correct: Raster vs Vector Models means Raster (pixel cells — continuous terrain/satellite imagery); Vector (points/lines/polygons — crisp roads, plots)."
+    },
+    {
+      "id": 10,
+      "questionHi": "'बफर व ओवरले विश्लेषण' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Buffer & Overlay Analysis'?",
+      "optionsHi": [
+        "उपग्रहों से वास्तविक समय अक्षांश-देशांतर-ऊँचाई ज्ञात करना; भारत का क्षेत्रीय नेविगेशन उपग्रह तंत्र NavIC (IRNSS)",
+        "समस्या चयन -> परिकल्पना/प्रश्नावली निर्माण -> क्षेत्र सर्वेक्षण/साक्षात्कार -> सारणी-मानचित्र/ग्राफ -> निष्कर्ष व सुझाव",
+        "बफर (नदी/सड़क/फैक्ट्री से निश्चित दूरी जोन बनाना); ओवरले (मिट्टी + ढाल + वर्षा परतों को जोड़कर उपयुक्त भूमि खोजना)",
+        "हार्डवेयर (PC/स्कैनर), सॉफ्टवेयर (QGIS/ArcGIS), आँकड़े (स्थानिक + गुण), मानव संसाधन (विशेषज्ञ) व कार्यविधियाँ"
+      ],
+      "optionsEn": [
+        "Satellite positioning determining real-time lat-long-altitude; India operates indigenous NavIC",
+        "Topic selection -> Questionnaire design -> Field collection -> Tabulation/Maps/Charts -> Findings & Report",
+        "Buffer creates distance corridors (e.g. 500 m around highway); Overlay stacks multiple thematic layers",
+        "Hardware, Software (QGIS/ArcGIS), Data (Spatial + Attribute), People (trained analysts) & Procedures"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: बफर व ओवरले विश्लेषण का तात्पर्य बफर (नदी/सड़क/फैक्ट्री से निश्चित दूरी जोन बनाना); ओवरले (मिट्टी + ढाल + वर्षा परतों को जोड़कर उपयुक्त भूमि खोजना) है।",
+      "explanationEn": "Correct: Buffer & Overlay Analysis means Buffer creates distance corridors (e.g. 500 m around highway); Overlay stacks multiple thematic layers."
+    },
+    {
+      "id": 11,
+      "questionHi": "'GPS / NavIC प्रणाली' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'GPS & India's NavIC'?",
+      "optionsHi": [
+        "समस्या चयन -> परिकल्पना/प्रश्नावली निर्माण -> क्षेत्र सर्वेक्षण/साक्षात्कार -> सारणी-मानचित्र/ग्राफ -> निष्कर्ष व सुझाव",
+        "हार्डवेयर (PC/स्कैनर), सॉफ्टवेयर (QGIS/ArcGIS), आँकड़े (स्थानिक + गुण), मानव संसाधन (विशेषज्ञ) व कार्यविधियाँ",
+        "स्थानिक डेटा (कहाँ है — बिंदु, रेखा, बहुभुज निर्देशांक); गुण डेटा (क्या है — नाम, जनसंख्या, वर्षा सारणी)",
+        "उपग्रहों से वास्तविक समय अक्षांश-देशांतर-ऊँचाई ज्ञात करना; भारत का क्षेत्रीय नेविगेशन उपग्रह तंत्र NavIC (IRNSS)"
+      ],
+      "optionsEn": [
+        "Topic selection -> Questionnaire design -> Field collection -> Tabulation/Maps/Charts -> Findings & Report",
+        "Hardware, Software (QGIS/ArcGIS), Data (Spatial + Attribute), People (trained analysts) & Procedures",
+        "Spatial ('where' — point, line, polygon geometry); Attribute ('what' — tabular properties like pop/soil)",
+        "Satellite positioning determining real-time lat-long-altitude; India operates indigenous NavIC"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: GPS / NavIC प्रणाली का तात्पर्य उपग्रहों से वास्तविक समय अक्षांश-देशांतर-ऊँचाई ज्ञात करना; भारत का क्षेत्रीय नेविगेशन उपग्रह तंत्र NavIC (IRNSS) है।",
+      "explanationEn": "Correct: GPS & India's NavIC means Satellite positioning determining real-time lat-long-altitude; India operates indigenous NavIC."
+    },
+    {
+      "id": 12,
+      "questionHi": "'स्थानिक सूचना प्रौद्योगिकी (GIS) एवं क्षेत्रीय सर्वेक्षण' की मुख्य सारणी के अनुसार \"बिंदु, रेखा व बहुभुज आकृतियाँ — कुआँ (बिंदु), सड़क (रेखा), झील (बहुभुज)\" किससे जुड़ा है?",
+      "questionEn": "According to 'Spatial Information Technology (GIS) & Field Survey' summary, which matches \"Point, line & polygon geometry — Well (point), road (line), district (polygon)\"?",
+      "optionsHi": [
+        "रास्टर डेटा",
+        "वेक्टर डेटा",
+        "ओवरले व बफर",
+        "प्रोजेक्ट रिपोर्ट"
+      ],
+      "optionsEn": [
+        "Raster Data",
+        "Vector Data",
+        "Overlay & Buffer",
+        "Field Survey Report"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार वेक्टर डेटा की विशेषता 'बिंदु, रेखा व बहुभुज आकृतियाँ' (कुआँ (बिंदु), सड़क (रेखा), झील (बहुभुज)) है।",
+      "explanationEn": "From the table, Vector Data corresponds to 'Point, line & polygon geometry' (Well (point), road (line), district (polygon))."
+    },
+    {
+      "id": 13,
+      "questionHi": "'स्थानिक सूचना प्रौद्योगिकी (GIS) एवं क्षेत्रीय सर्वेक्षण' की मुख्य सारणी के अनुसार \"समान आकार पिक्सेल/ग्रिड मैट्रिक्स — उपग्रह इमेज, डिजिटल ऊँचाई (DEM)\" किससे जुड़ा है?",
+      "questionEn": "According to 'Spatial Information Technology (GIS) & Field Survey' summary, which matches \"Uniform pixel/cell grid matrix — Satellite FCC image, elevation DEM\"?",
+      "optionsHi": [
+        "ओवरले व बफर",
+        "प्रोजेक्ट रिपोर्ट",
+        "रास्टर डेटा",
+        "वेक्टर डेटा"
+      ],
+      "optionsEn": [
+        "Overlay & Buffer",
+        "Field Survey Report",
+        "Raster Data",
+        "Vector Data"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार रास्टर डेटा की विशेषता 'समान आकार पिक्सेल/ग्रिड मैट्रिक्स' (उपग्रह इमेज, डिजिटल ऊँचाई (DEM)) है।",
+      "explanationEn": "From the table, Raster Data corresponds to 'Uniform pixel/cell grid matrix' (Satellite FCC image, elevation DEM)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'स्थानिक सूचना प्रौद्योगिकी (GIS) एवं क्षेत्रीय सर्वेक्षण' की मुख्य सारणी के अनुसार \"बहु-परत संयोग व दूरी पट्टी — राजमार्ग से 500 मी प्रदूषण बफर जोन\" किससे जुड़ा है?",
+      "questionEn": "According to 'Spatial Information Technology (GIS) & Field Survey' summary, which matches \"Layer stacking & proximity zones — 500 m river buffer + soil suitability overlay\"?",
+      "optionsHi": [
+        "प्रोजेक्ट रिपोर्ट",
+        "वेक्टर डेटा",
+        "रास्टर डेटा",
+        "ओवरले व बफर"
+      ],
+      "optionsEn": [
+        "Field Survey Report",
+        "Vector Data",
+        "Raster Data",
+        "Overlay & Buffer"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार ओवरले व बफर की विशेषता 'बहु-परत संयोग व दूरी पट्टी' (राजमार्ग से 500 मी प्रदूषण बफर जोन) है।",
+      "explanationEn": "From the table, Overlay & Buffer corresponds to 'Layer stacking & proximity zones' (500 m river buffer + soil suitability overlay)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'स्थानिक सूचना प्रौद्योगिकी (GIS) एवं क्षेत्रीय सर्वेक्षण' की मुख्य सारणी के अनुसार \"परिकल्पना -> सर्वे -> ग्राफ -> सुझाव — स्थानीय बाजार या जल संकट क्षेत्रीय अध्ययन\" किससे जुड़ा है?",
+      "questionEn": "According to 'Spatial Information Technology (GIS) & Field Survey' summary, which matches \"Design -> Survey -> Charts -> Findings — Local drinking water or waste survey report\"?",
+      "optionsHi": [
+        "प्रोजेक्ट रिपोर्ट",
+        "वेक्टर डेटा",
+        "रास्टर डेटा",
+        "ओवरले व बफर"
+      ],
+      "optionsEn": [
+        "Field Survey Report",
+        "Vector Data",
+        "Raster Data",
+        "Overlay & Buffer"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार प्रोजेक्ट रिपोर्ट की विशेषता 'परिकल्पना -> सर्वे -> ग्राफ -> सुझाव' (स्थानीय बाजार या जल संकट क्षेत्रीय अध्ययन) है।",
+      "explanationEn": "From the table, Field Survey Report corresponds to 'Design -> Survey -> Charts -> Findings' (Local drinking water or waste survey report)."
+    }
+  ]
+}

@@ -1,0 +1,596 @@
+{
+  "classNumber": 12,
+  "subjectKey": "economics",
+  "adhyayNumber": 10,
+  "labelHi": "अध्याय 10",
+  "labelEn": "Chapter 10",
+  "bookHi": "भारतीय अर्थव्यवस्था का विकास",
+  "bookEn": "Indian Economic Development",
+  "sectionHi": "अध्याय 4 (विकास)",
+  "sectionEn": "IED Ch 4",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "भारत में मानव पूँजी निर्माण",
+  "titleEn": "Human Capital Formation in India",
+  "subtitleHi": "भौतिक बनाम मानव पूँजी, 5 स्रोत, शिक्षा-स्वास्थ्य व्यय व नियामक संस्थाएँ",
+  "subtitleEn": "Physical vs Human capital, 5 sources, education/health spending & regulators",
+  "summaryHi": "मनुष्यों के कौशल, शिक्षा, स्वास्थ्य व अनुभव के भंडार में समय के साथ वृद्धि ही मानव पूँजी निर्माण है। शिक्षा, स्वास्थ्य, कार्य-स्थल प्रशिक्षण, प्रवास व सूचना निवेश इसे गति देते हैं।",
+  "summaryEn": "Human Capital Formation builds a nation's stock of skilled, healthy and educated people over time through investments in schooling, healthcare, on-the-job training, migration and information.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "मानव पूँजी के 5 स्रोत",
+      "termEn": "5 Sources of Human Capital",
+      "meaningHi": "1. शिक्षा पर व्यय, 2. स्वास्थ्य पर व्यय (निवारक/उपचारात्मक/सामाजिक चिकित्सा), 3. कार्य-स्थल प्रशिक्षण, 4. प्रवास पर व्यय, 5. सूचना पर व्यय",
+      "meaningEn": "1. Education, 2. Health (preventive, curative & social medicine), 3. On-the-job training, 4. Migration, 5. Information"
+    },
+    {
+      "termHi": "भौतिक बनाम मानव पूँजी",
+      "termEn": "Physical vs Human Capital",
+      "meaningHi": "भौतिक (मूर्त, स्वामी से अलग व बेचा जा सकता है, भौतिक घिसावट); मानव (अमूर्त, व्यक्ति में निहित, बेची नहीं जा सकती केवल सेवाएँ किराए पर, वृद्धावस्था घिसावट शिक्षा से कम)",
+      "meaningEn": "Physical is tangible & separable from owner; Human is intangible, inseparable from person & lifts social externalities"
+    },
+    {
+      "termHi": "मानव पूँजी बनाम मानव विकास",
+      "termEn": "Human Capital vs Human Development",
+      "meaningHi": "मानव पूँजी शिक्षा-स्वास्थ्य को 'उत्पादकता बढ़ाने का साधन' मानती है; मानव विकास शिक्षा-स्वास्थ्य को 'स्वयं साध्य (कल्याण)' मानता है",
+      "meaningEn": "Human Capital views education/health as MEANS to higher productivity; Human Development treats them as ENDS in themselves"
+    },
+    {
+      "termHi": "शिक्षा नियामक संस्थाएँ",
+      "termEn": "Education & Health Regulators",
+      "meaningHi": "NCERT (स्कूल पाठ्यक्रम), UGC (विश्वविद्यालय अनुदान/मानक), AICTE (तकनीकी शिक्षा), तथा ICMR (चिकित्सा अनुसंधान)",
+      "meaningEn": "NCERT (school curriculum), UGC (higher education), AICTE (technical/engineering), and ICMR (medical research)"
+    },
+    {
+      "termHi": "शिक्षा व्यय मानक (कोठारी/NEP)",
+      "termEn": "Education Spending Benchmark",
+      "meaningHi": "शिक्षा आयोग (1964-66) व राष्ट्रीय शिक्षा नीति ने GDP का कम से कम 6% शिक्षा पर व्यय सुझाया (वर्तमान में ~3–4% के आसपास)",
+      "meaningEn": "Kothari Commission & NEP 2020 recommend 6% of GDP on education vs ~3–4% historical public spending"
+    },
+    {
+      "termHi": "प्रमुख चुनौतियाँ",
+      "termEn": "Major Challenges in India",
+      "meaningHi": "बढ़ती जनसंख्या का दबाव, ब्रेन ड्रेन (प्रतिभा पलायन), अपर्याप्त कार्य-प्रशिक्षण, उच्च शिक्षा की गुणवत्ता व लिंग/ग्रामीण-शहरी अंतर",
+      "meaningEn": "Rapid population growth, Brain Drain, weak vocational links, underfunded R&D & rural-urban/gender gaps"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "मनुष्यों के कौशल, शिक्षा, स्वास्थ्य व अनुभव के भंडार में समय के साथ वृद्धि ही मानव पूँजी निर्माण है। शिक्षा, स्वास्थ्य, कार्य-स्थल प्रशिक्षण, प्रवास व सूचना निवेश इसे गति देते हैं।",
+        "पुस्तक संदर्भ: 'भारतीय अर्थव्यवस्था का विकास' (अध्याय 4 (विकास)) के अंतर्गत 'भारत में मानव पूँजी निर्माण' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: मानव पूँजी के 5 स्रोत — 1. शिक्षा पर व्यय, 2. स्वास्थ्य पर व्यय (निवारक/उपचारात्मक/सामाजिक चिकित्सा), 3. कार्य-स्थल प्रशिक्षण, 4. प्रवास पर व्यय, 5. सूचना पर व्यय।",
+        "पूरक सिद्धांत: भौतिक बनाम मानव पूँजी — भौतिक (मूर्त, स्वामी से अलग व बेचा जा सकता है, भौतिक घिसावट); मानव (अमूर्त, व्यक्ति में निहित, बेची नहीं जा सकती केवल सेवाएँ किराए पर, वृद्धावस्था घिसावट शिक्षा से कम)।"
+      ],
+      "pointsEn": [
+        "Human Capital Formation builds a nation's stock of skilled, healthy and educated people over time through investments in schooling, healthcare, on-the-job training, migration and information.",
+        "Textbook context: Within 'Indian Economic Development' (IED Ch 4), 'Human Capital Formation in India' builds foundational mastery.",
+        "Core concept: 5 Sources of Human Capital — 1. Education, 2. Health (preventive, curative & social medicine), 3. On-the-job training, 4. Migration, 5. Information.",
+        "Supporting idea: Physical vs Human Capital — Physical is tangible & separable from owner; Human is intangible, inseparable from person & lifts social externalities."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "मानव पूँजी 'निजी लाभ' के साथ-साथ 'सामाजिक बाह्य लाभ' भी देती है — एक शिक्षित/स्वस्थ नागरिक पूरे समाज में उत्पादकता व नागरिक जागरूकता बढ़ाता है।",
+        "तपस मजूमदार समिति (1998) ने 6–14 वर्ष के सभी बच्चों को स्कूल लाने हेतु निवेश का अनुमान लगाया, जिसके बाद 2009 में 'शिक्षा का अधिकार (RTE)' अधिनियम आया।",
+        "भारत में साक्षरता सुधार (1951 में 18% से 2011 में 74%) के बावजूद करोड़ों वयस्क अभी भी बुनियादी व डिजिटल कौशल से वंचित हैं।",
+        "कार्य-स्थल प्रशिक्षण (Apprenticeship) उत्पादन को तुरंत बढ़ाता है क्योंकि प्रशिक्षण लागत से अधिक लाभ मिलता है।"
+      ],
+      "pointsEn": [
+        "Educated, vaccinated individuals create positive social spillovers benefiting the whole community.",
+        "Tapas Majumdar Committee (1998) paved the way for the Right to Education (RTE Act 2009) for ages 6–14.",
+        "Despite rising adult literacy, gender gaps and regional quality disparities require urgent focus.",
+        "On-the-job training rapidly lifts labour productivity far beyond training expenditure."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "भारत में IT, अंतरिक्ष व फार्मा सफलता दिखाती है कि उच्च मानव पूँजी 'ज्ञान अर्थव्यवस्था' (Knowledge Economy) बनाती है।",
+        "प्राथमिक शिक्षा पर सरकारी बजट का बड़ा हिस्सा खर्च होता है पर प्रति छात्र व्यय उच्च शिक्षा (IIT/IIM) में अधिक होता है।",
+        "राष्ट्रीय कौशल विकास निगम (NSDC) व 'स्किल इंडिया' भारत के युवा जनसांख्यिकीय लाभांश को रोजगारपरक बना रहे हैं।",
+        "बेटी बचाओ-बेटी पढ़ाओ महिला शिक्षा व श्रम भागीदारी बढ़ाने हेतु महत्वपूर्ण है।",
+        "सारणी त्वरित बिंदु: मूर्तता व स्वामित्व — मूर्त; स्वामी से अलग कर बेची जा सकती है (अमूर्त; व्यक्ति में निहित, केवल सेवाएँ बिकती हैं); प्रवास गतिशीलता — परिवहन व कर बाधाओं से सीमित (राष्ट्रीय सीमाओं में स्वतंत्र पर वीजा से सीमित); मूल्यह्रास कारण — निरंतर उपयोग व तकनीकी बदलाव (वृद्धावस्था — पर शिक्षा/स्वास्थ्य से घटता है); लाभ प्रकृति — मुख्यतः निजी लाभ (निजी + व्यापक सामाजिक बाह्य लाभ)।"
+      ],
+      "pointsEn": [
+        "India's IT and space engineering successes prove human capital unlocks a Knowledge Economy.",
+        "Per-student public spending rises sharply in tertiary institutions, requiring balanced school quality.",
+        "Skill India & NSDC bridge academic degrees with industry-ready vocational capabilities.",
+        "Expanding female education lowers fertility, boosts child nutrition and raises household income.",
+        "Quick table highlight: Tangibility — Tangible & separable from owner (Intangible & inseparable from person); Mobility — Moves easily across markets (Restricted across borders & culture); Depreciation — Wear/tear & obsolescence (Ageing (offset by continuous learning)); Benefits — Primarily private returns (Both private & huge social spillovers)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "मानव पूँजी के 5 स्रोत — 1. शिक्षा पर व्यय, 2. स्वास्थ्य पर व्यय (निवारक/उपचारात्मक/सामाजिक चिकित्सा), 3. कार्य-स्थल प्रशिक्षण, 4. प्रवास पर व्यय, 5. सूचना पर व्यय।",
+        "भौतिक बनाम मानव पूँजी — भौतिक (मूर्त, स्वामी से अलग व बेचा जा सकता है, भौतिक घिसावट); मानव (अमूर्त, व्यक्ति में निहित, बेची नहीं जा सकती केवल सेवाएँ किराए पर, वृद्धावस्था घिसावट शिक्षा से कम)।",
+        "मानव पूँजी बनाम मानव विकास — मानव पूँजी शिक्षा-स्वास्थ्य को 'उत्पादकता बढ़ाने का साधन' मानती है; मानव विकास शिक्षा-स्वास्थ्य को 'स्वयं साध्य (कल्याण)' मानता है।",
+        "शिक्षा नियामक संस्थाएँ — NCERT (स्कूल पाठ्यक्रम), UGC (विश्वविद्यालय अनुदान/मानक), AICTE (तकनीकी शिक्षा), तथा ICMR (चिकित्सा अनुसंधान)।",
+        "शिक्षा व्यय मानक (कोठारी/NEP) — शिक्षा आयोग (1964-66) व राष्ट्रीय शिक्षा नीति ने GDP का कम से कम 6% शिक्षा पर व्यय सुझाया (वर्तमान में ~3–4% के आसपास)।",
+        "प्रमुख चुनौतियाँ — बढ़ती जनसंख्या का दबाव, ब्रेन ड्रेन (प्रतिभा पलायन), अपर्याप्त कार्य-प्रशिक्षण, उच्च शिक्षा की गुणवत्ता व लिंग/ग्रामीण-शहरी अंतर।"
+      ],
+      "pointsEn": [
+        "5 Sources of Human Capital — 1. Education, 2. Health (preventive, curative & social medicine), 3. On-the-job training, 4. Migration, 5. Information.",
+        "Physical vs Human Capital — Physical is tangible & separable from owner; Human is intangible, inseparable from person & lifts social externalities.",
+        "Human Capital vs Human Development — Human Capital views education/health as MEANS to higher productivity; Human Development treats them as ENDS in themselves.",
+        "Education & Health Regulators — NCERT (school curriculum), UGC (higher education), AICTE (technical/engineering), and ICMR (medical research).",
+        "Education Spending Benchmark — Kothari Commission & NEP 2020 recommend 6% of GDP on education vs ~3–4% historical public spending.",
+        "Major Challenges in India — Rapid population growth, Brain Drain, weak vocational links, underfunded R&D & rural-urban/gender gaps."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "तुलना तालिका: भौतिक पूँजी बनाम मानव पूँजी तथा मानव पूँजी बनाम मानव विकास के 4 स्पष्ट अंतर लिखें।",
+        "विश्लेषण: 'प्रवास व सूचना मानव पूँजी निर्माण के स्रोत कैसे हैं?' — 3-अंक प्रश्न तैयार करें।",
+        "प्रोजेक्ट: सरकारी शिक्षा व स्वास्थ्य हस्तक्षेप की आवश्यकता (दीर्घकालिक प्रभाव, सूचना अभाव, एकाधिकार रोक) लिखें।",
+        "परीक्षा टिप: NCERT, UGC, AICTE व ICMR के पूरे नाम व भूमिकाएँ 1-अंक MCQ हेतु जरूर याद करें।"
+      ],
+      "pointsEn": [
+        "Contrast sheets: Physical vs Human Capital; Human Capital vs Human Development.",
+        "Short note: Explain why Migration & Information qualify as Human Capital investments.",
+        "Analysis: Why must the state regulate & fund education/health rather than leaving them solely to private markets?",
+        "Exam tip: Remember full roles of NCERT, UGC, AICTE and ICMR plus Tapas Majumdar Committee (1998)."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "भौतिक पूँजी बनाम मानव पूँजी एवं मानव पूँजी बनाम मानव विकास",
+      "titleEn": "Physical vs Human Capital & Human Development",
+      "headersHi": [
+        "तुलना आधार",
+        "भौतिक पूँजी",
+        "मानव पूँजी"
+      ],
+      "headersEn": [
+        "Dimension",
+        "Physical Capital",
+        "Human Capital"
+      ],
+      "rowsHi": [
+        [
+          "मूर्तता व स्वामित्व",
+          "मूर्त; स्वामी से अलग कर बेची जा सकती है",
+          "अमूर्त; व्यक्ति में निहित, केवल सेवाएँ बिकती हैं"
+        ],
+        [
+          "प्रवास गतिशीलता",
+          "परिवहन व कर बाधाओं से सीमित",
+          "राष्ट्रीय सीमाओं में स्वतंत्र पर वीजा से सीमित"
+        ],
+        [
+          "मूल्यह्रास कारण",
+          "निरंतर उपयोग व तकनीकी बदलाव",
+          "वृद्धावस्था — पर शिक्षा/स्वास्थ्य से घटता है"
+        ],
+        [
+          "लाभ प्रकृति",
+          "मुख्यतः निजी लाभ",
+          "निजी + व्यापक सामाजिक बाह्य लाभ"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Tangibility",
+          "Tangible & separable from owner",
+          "Intangible & inseparable from person"
+        ],
+        [
+          "Mobility",
+          "Moves easily across markets",
+          "Restricted across borders & culture"
+        ],
+        [
+          "Depreciation",
+          "Wear/tear & obsolescence",
+          "Ageing (offset by continuous learning)"
+        ],
+        [
+          "Benefits",
+          "Primarily private returns",
+          "Both private & huge social spillovers"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'भारत में मानव पूँजी निर्माण' अध्याय के संदर्भ में 'मानव पूँजी के 5 स्रोत' को परिभाषित कीजिए।",
+      "questionEn": "Define '5 Sources of Human Capital' in the context of 'Human Capital Formation in India'.",
+      "answerHi": "मानव पूँजी के 5 स्रोत: 1. शिक्षा पर व्यय, 2. स्वास्थ्य पर व्यय (निवारक/उपचारात्मक/सामाजिक चिकित्सा), 3. कार्य-स्थल प्रशिक्षण, 4. प्रवास पर व्यय, 5. सूचना पर व्यय।",
+      "answerEn": "5 Sources of Human Capital: 1. Education, 2. Health (preventive, curative & social medicine), 3. On-the-job training, 4. Migration, 5. Information."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'भौतिक बनाम मानव पूँजी' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Physical vs Human Capital'?",
+      "answerHi": "भौतिक बनाम मानव पूँजी: भौतिक (मूर्त, स्वामी से अलग व बेचा जा सकता है, भौतिक घिसावट); मानव (अमूर्त, व्यक्ति में निहित, बेची नहीं जा सकती केवल सेवाएँ किराए पर, वृद्धावस्था घिसावट शिक्षा से कम)।",
+      "answerEn": "Physical vs Human Capital: Physical is tangible & separable from owner; Human is intangible, inseparable from person & lifts social externalities."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'भारत में मानव पूँजी निर्माण' में 'मानव पूँजी बनाम मानव विकास' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Human Capital vs Human Development' in 'Human Capital Formation in India' in one sentence.",
+      "answerHi": "मानव पूँजी बनाम मानव विकास का अर्थ मानव पूँजी शिक्षा-स्वास्थ्य को 'उत्पादकता बढ़ाने का साधन' मानती है; मानव विकास शिक्षा-स्वास्थ्य को 'स्वयं साध्य (कल्याण)' मानता है है।",
+      "answerEn": "Human Capital vs Human Development refers to Human Capital views education/health as MEANS to higher productivity; Human Development treats them as ENDS in themselves."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'शिक्षा नियामक संस्थाएँ' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Education & Health Regulators' used?",
+      "answerHi": "शिक्षा नियामक संस्थाएँ: NCERT (स्कूल पाठ्यक्रम), UGC (विश्वविद्यालय अनुदान/मानक), AICTE (तकनीकी शिक्षा), तथा ICMR (चिकित्सा अनुसंधान)।",
+      "answerEn": "Education & Health Regulators: NCERT (school curriculum), UGC (higher education), AICTE (technical/engineering), and ICMR (medical research)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'भारत में मानव पूँजी निर्माण' में 'मानव पूँजी के 5 स्रोत' और 'भौतिक बनाम मानव पूँजी' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between '5 Sources of Human Capital' and 'Physical vs Human Capital' in 'Human Capital Formation in India'.",
+      "answerHi": "(1) मानव पूँजी के 5 स्रोत: 1. शिक्षा पर व्यय, 2. स्वास्थ्य पर व्यय (निवारक/उपचारात्मक/सामाजिक चिकित्सा), 3. कार्य-स्थल प्रशिक्षण, 4. प्रवास पर व्यय, 5. सूचना पर व्यय। (2) भौतिक बनाम मानव पूँजी: भौतिक (मूर्त, स्वामी से अलग व बेचा जा सकता है, भौतिक घिसावट); मानव (अमूर्त, व्यक्ति में निहित, बेची नहीं जा सकती केवल सेवाएँ किराए पर, वृद्धावस्था घिसावट शिक्षा से कम)। (3) मानव पूँजी 'निजी लाभ' के साथ-साथ 'सामाजिक बाह्य लाभ' भी देती है — एक शिक्षित/स्वस्थ नागरिक पूरे समाज में उत्पादकता व नागरिक जागरूकता बढ़ाता है।",
+      "answerEn": "(1) 5 Sources of Human Capital: 1. Education, 2. Health (preventive, curative & social medicine), 3. On-the-job training, 4. Migration, 5. Information. (2) Physical vs Human Capital: Physical is tangible & separable from owner; Human is intangible, inseparable from person & lifts social externalities. (3) Educated, vaccinated individuals create positive social spillovers benefiting the whole community."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'मानव पूँजी बनाम मानव विकास' तथा 'शिक्षा व्यय मानक (कोठारी/NEP)' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Human Capital vs Human Development' and 'Education Spending Benchmark'.",
+      "answerHi": "(1) मानव पूँजी बनाम मानव विकास: मानव पूँजी शिक्षा-स्वास्थ्य को 'उत्पादकता बढ़ाने का साधन' मानती है; मानव विकास शिक्षा-स्वास्थ्य को 'स्वयं साध्य (कल्याण)' मानता है। (2) शिक्षा व्यय मानक (कोठारी/NEP): शिक्षा आयोग (1964-66) व राष्ट्रीय शिक्षा नीति ने GDP का कम से कम 6% शिक्षा पर व्यय सुझाया (वर्तमान में ~3–4% के आसपास)। (3) व्यावहारिक पक्ष: भारत में IT, अंतरिक्ष व फार्मा सफलता दिखाती है कि उच्च मानव पूँजी 'ज्ञान अर्थव्यवस्था' (Knowledge Economy) बनाती है।",
+      "answerEn": "(1) Human Capital vs Human Development: Human Capital views education/health as MEANS to higher productivity; Human Development treats them as ENDS in themselves. (2) Education Spending Benchmark: Kothari Commission & NEP 2020 recommend 6% of GDP on education vs ~3–4% historical public spending. (3) Practical relevance: India's IT and space engineering successes prove human capital unlocks a Knowledge Economy."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'भारत में मानव पूँजी निर्माण' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Human Capital Formation in India' in three points.",
+      "answerHi": "(1) भारत में IT, अंतरिक्ष व फार्मा सफलता दिखाती है कि उच्च मानव पूँजी 'ज्ञान अर्थव्यवस्था' (Knowledge Economy) बनाती है। (2) प्राथमिक शिक्षा पर सरकारी बजट का बड़ा हिस्सा खर्च होता है पर प्रति छात्र व्यय उच्च शिक्षा (IIT/IIM) में अधिक होता है। (3) राष्ट्रीय कौशल विकास निगम (NSDC) व 'स्किल इंडिया' भारत के युवा जनसांख्यिकीय लाभांश को रोजगारपरक बना रहे हैं।",
+      "answerEn": "(1) India's IT and space engineering successes prove human capital unlocks a Knowledge Economy. (2) Per-student public spending rises sharply in tertiary institutions, requiring balanced school quality. (3) Skill India & NSDC bridge academic degrees with industry-ready vocational capabilities."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'भारत में मानव पूँजी निर्माण' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Human Capital Formation in India'.",
+      "answerHi": "(1) तुलना तालिका: भौतिक पूँजी बनाम मानव पूँजी तथा मानव पूँजी बनाम मानव विकास के 4 स्पष्ट अंतर लिखें। (2) विश्लेषण: 'प्रवास व सूचना मानव पूँजी निर्माण के स्रोत कैसे हैं?' — 3-अंक प्रश्न तैयार करें। (3) प्रोजेक्ट: सरकारी शिक्षा व स्वास्थ्य हस्तक्षेप की आवश्यकता (दीर्घकालिक प्रभाव, सूचना अभाव, एकाधिकार रोक) लिखें।",
+      "answerEn": "(1) Contrast sheets: Physical vs Human Capital; Human Capital vs Human Development. (2) Short note: Explain why Migration & Information qualify as Human Capital investments. (3) Analysis: Why must the state regulate & fund education/health rather than leaving them solely to private markets?"
+    },
+    {
+      "marks": 5,
+      "questionHi": "'भारत में मानव पूँजी निर्माण' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Human Capital Formation in India'.",
+      "answerHi": "मनुष्यों के कौशल, शिक्षा, स्वास्थ्य व अनुभव के भंडार में समय के साथ वृद्धि ही मानव पूँजी निर्माण है। शिक्षा, स्वास्थ्य, कार्य-स्थल प्रशिक्षण, प्रवास व सूचना निवेश इसे गति देते हैं। मुख्य घटक: (1) मानव पूँजी 'निजी लाभ' के साथ-साथ 'सामाजिक बाह्य लाभ' भी देती है — एक शिक्षित/स्वस्थ नागरिक पूरे समाज में उत्पादकता व नागरिक जागरूकता बढ़ाता है। (2) तपस मजूमदार समिति (1998) ने 6–14 वर्ष के सभी बच्चों को स्कूल लाने हेतु निवेश का अनुमान लगाया, जिसके बाद 2009 में 'शिक्षा का अधिकार (RTE)' अधिनियम आया। (3) भारत में साक्षरता सुधार (1951 में 18% से 2011 में 74%) के बावजूद करोड़ों वयस्क अभी भी बुनियादी व डिजिटल कौशल से वंचित हैं। (4) कार्य-स्थल प्रशिक्षण (Apprenticeship) उत्पादन को तुरंत बढ़ाता है क्योंकि प्रशिक्षण लागत से अधिक लाभ मिलता है। तुलनात्मक सारणी के अनुसार: मूर्तता व स्वामित्व — मूर्त; स्वामी से अलग कर बेची जा सकती है (अमूर्त; व्यक्ति में निहित, केवल सेवाएँ बिकती हैं); प्रवास गतिशीलता — परिवहन व कर बाधाओं से सीमित (राष्ट्रीय सीमाओं में स्वतंत्र पर वीजा से सीमित); मूल्यह्रास कारण — निरंतर उपयोग व तकनीकी बदलाव (वृद्धावस्था — पर शिक्षा/स्वास्थ्य से घटता है); लाभ प्रकृति — मुख्यतः निजी लाभ (निजी + व्यापक सामाजिक बाह्य लाभ)।",
+      "answerEn": "Human Capital Formation builds a nation's stock of skilled, healthy and educated people over time through investments in schooling, healthcare, on-the-job training, migration and information. Core components: (1) Educated, vaccinated individuals create positive social spillovers benefiting the whole community. (2) Tapas Majumdar Committee (1998) paved the way for the Right to Education (RTE Act 2009) for ages 6–14. (3) Despite rising adult literacy, gender gaps and regional quality disparities require urgent focus. (4) On-the-job training rapidly lifts labour productivity far beyond training expenditure. Key comparison: Tangibility — Tangible & separable from owner (Intangible & inseparable from person); Mobility — Moves easily across markets (Restricted across borders & culture); Depreciation — Wear/tear & obsolescence (Ageing (offset by continuous learning)); Benefits — Primarily private returns (Both private & huge social spillovers)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'भारत में मानव पूँजी निर्माण' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Human Capital Formation in India' with examples.",
+      "answerHi": "तुलनात्मक विवरण (भौतिक पूँजी बनाम मानव पूँजी एवं मानव पूँजी बनाम मानव विकास): मूर्तता व स्वामित्व — मूर्त; स्वामी से अलग कर बेची जा सकती है (अमूर्त; व्यक्ति में निहित, केवल सेवाएँ बिकती हैं); प्रवास गतिशीलता — परिवहन व कर बाधाओं से सीमित (राष्ट्रीय सीमाओं में स्वतंत्र पर वीजा से सीमित); मूल्यह्रास कारण — निरंतर उपयोग व तकनीकी बदलाव (वृद्धावस्था — पर शिक्षा/स्वास्थ्य से घटता है); लाभ प्रकृति — मुख्यतः निजी लाभ (निजी + व्यापक सामाजिक बाह्य लाभ)। इसके अतिरिक्त शिक्षा नियामक संस्थाएँ (NCERT (स्कूल पाठ्यक्रम), UGC (विश्वविद्यालय अनुदान/मानक), AICTE (तकनीकी शिक्षा), तथा ICMR (चिकित्सा अनुसंधान)) तथा प्रमुख चुनौतियाँ (बढ़ती जनसंख्या का दबाव, ब्रेन ड्रेन (प्रतिभा पलायन), अपर्याप्त कार्य-प्रशिक्षण, उच्च शिक्षा की गुणवत्ता व लिंग/ग्रामीण-शहरी अंतर) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Physical vs Human Capital & Human Development): Tangibility — Tangible & separable from owner (Intangible & inseparable from person); Mobility — Moves easily across markets (Restricted across borders & culture); Depreciation — Wear/tear & obsolescence (Ageing (offset by continuous learning)); Benefits — Primarily private returns (Both private & huge social spillovers). Furthermore, Education & Health Regulators (NCERT (school curriculum), UGC (higher education), AICTE (technical/engineering), and ICMR (medical research)) and Major Challenges in India (Rapid population growth, Brain Drain, weak vocational links, underfunded R&D & rural-urban/gender gaps) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'भारत में मानव पूँजी निर्माण' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Human Capital Formation in India' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) भारत में IT, अंतरिक्ष व फार्मा सफलता दिखाती है कि उच्च मानव पूँजी 'ज्ञान अर्थव्यवस्था' (Knowledge Economy) बनाती है। (2) प्राथमिक शिक्षा पर सरकारी बजट का बड़ा हिस्सा खर्च होता है पर प्रति छात्र व्यय उच्च शिक्षा (IIT/IIM) में अधिक होता है। (3) राष्ट्रीय कौशल विकास निगम (NSDC) व 'स्किल इंडिया' भारत के युवा जनसांख्यिकीय लाभांश को रोजगारपरक बना रहे हैं। (4) शिक्षा व्यय मानक (कोठारी/NEP): शिक्षा आयोग (1964-66) व राष्ट्रीय शिक्षा नीति ने GDP का कम से कम 6% शिक्षा पर व्यय सुझाया (वर्तमान में ~3–4% के आसपास)। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) India's IT and space engineering successes prove human capital unlocks a Knowledge Economy. (2) Per-student public spending rises sharply in tertiary institutions, requiring balanced school quality. (3) Skill India & NSDC bridge academic degrees with industry-ready vocational capabilities. (4) Education Spending Benchmark: Kothari Commission & NEP 2020 recommend 6% of GDP on education vs ~3–4% historical public spending. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'भारत में मानव पूँजी निर्माण' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Human Capital Formation in India'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) तुलना तालिका: भौतिक पूँजी बनाम मानव पूँजी तथा मानव पूँजी बनाम मानव विकास के 4 स्पष्ट अंतर लिखें। (2) विश्लेषण: 'प्रवास व सूचना मानव पूँजी निर्माण के स्रोत कैसे हैं?' — 3-अंक प्रश्न तैयार करें। (3) प्रोजेक्ट: सरकारी शिक्षा व स्वास्थ्य हस्तक्षेप की आवश्यकता (दीर्घकालिक प्रभाव, सूचना अभाव, एकाधिकार रोक) लिखें। (4) परीक्षा टिप: NCERT, UGC, AICTE व ICMR के पूरे नाम व भूमिकाएँ 1-अंक MCQ हेतु जरूर याद करें। मौखिकी हेतु सभी मुख्य शब्द (मानव पूँजी के 5 स्रोत, भौतिक बनाम मानव पूँजी, मानव पूँजी बनाम मानव विकास) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Contrast sheets: Physical vs Human Capital; Human Capital vs Human Development. (2) Short note: Explain why Migration & Information qualify as Human Capital investments. (3) Analysis: Why must the state regulate & fund education/health rather than leaving them solely to private markets? (4) Exam tip: Remember full roles of NCERT, UGC, AICTE and ICMR plus Tapas Majumdar Committee (1998). Keep core terms (5 Sources of Human Capital, Physical vs Human Capital, Human Capital vs Human Development) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'भारत में मानव पूँजी निर्माण' के अंतर्गत किसका अर्थ \"1. शिक्षा पर व्यय, 2. स्वास्थ्य पर व्यय (निवारक/उपचारात्मक/सामाजिक चिकित्सा), 3. कार्य-स्थल प्रशिक्षण, 4. प्रवास पर व्यय, 5. सूचना पर व्यय\" है?",
+      "questionEn": "Under 'Human Capital Formation in India', which concept means \"1. Education, 2. Health (preventive, curative & social medicine), 3. On-the-job training, 4. Migration, 5. Information\"?",
+      "optionsHi": [
+        "भौतिक बनाम मानव पूँजी",
+        "मानव पूँजी बनाम मानव विकास",
+        "मानव पूँजी के 5 स्रोत",
+        "शिक्षा नियामक संस्थाएँ"
+      ],
+      "optionsEn": [
+        "Physical vs Human Capital",
+        "Human Capital vs Human Development",
+        "5 Sources of Human Capital",
+        "Education & Health Regulators"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "मानव पूँजी के 5 स्रोत: 1. शिक्षा पर व्यय, 2. स्वास्थ्य पर व्यय (निवारक/उपचारात्मक/सामाजिक चिकित्सा), 3. कार्य-स्थल प्रशिक्षण, 4. प्रवास पर व्यय, 5. सूचना पर व्यय।",
+      "explanationEn": "5 Sources of Human Capital: 1. Education, 2. Health (preventive, curative & social medicine), 3. On-the-job training, 4. Migration, 5. Information."
+    },
+    {
+      "id": 2,
+      "questionHi": "'भारत में मानव पूँजी निर्माण' के अंतर्गत किसका अर्थ \"भौतिक (मूर्त, स्वामी से अलग व बेचा जा सकता है, भौतिक घिसावट); मानव (अमूर्त, व्यक्ति में निहित, बेची नहीं जा सकती केवल सेवाएँ किराए पर, वृद्धावस्था घिसावट शिक्षा से कम)\" है?",
+      "questionEn": "Under 'Human Capital Formation in India', which concept means \"Physical is tangible & separable from owner; Human is intangible, inseparable from person & lifts social externalities\"?",
+      "optionsHi": [
+        "मानव पूँजी बनाम मानव विकास",
+        "शिक्षा नियामक संस्थाएँ",
+        "शिक्षा व्यय मानक (कोठारी/NEP)",
+        "भौतिक बनाम मानव पूँजी"
+      ],
+      "optionsEn": [
+        "Human Capital vs Human Development",
+        "Education & Health Regulators",
+        "Education Spending Benchmark",
+        "Physical vs Human Capital"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "भौतिक बनाम मानव पूँजी: भौतिक (मूर्त, स्वामी से अलग व बेचा जा सकता है, भौतिक घिसावट); मानव (अमूर्त, व्यक्ति में निहित, बेची नहीं जा सकती केवल सेवाएँ किराए पर, वृद्धावस्था घिसावट शिक्षा से कम)।",
+      "explanationEn": "Physical vs Human Capital: Physical is tangible & separable from owner; Human is intangible, inseparable from person & lifts social externalities."
+    },
+    {
+      "id": 3,
+      "questionHi": "'भारत में मानव पूँजी निर्माण' के अंतर्गत किसका अर्थ \"मानव पूँजी शिक्षा-स्वास्थ्य को 'उत्पादकता बढ़ाने का साधन' मानती है; मानव विकास शिक्षा-स्वास्थ्य को 'स्वयं साध्य (कल्याण)' मानता है\" है?",
+      "questionEn": "Under 'Human Capital Formation in India', which concept means \"Human Capital views education/health as MEANS to higher productivity; Human Development treats them as ENDS in themselves\"?",
+      "optionsHi": [
+        "मानव पूँजी बनाम मानव विकास",
+        "शिक्षा नियामक संस्थाएँ",
+        "शिक्षा व्यय मानक (कोठारी/NEP)",
+        "प्रमुख चुनौतियाँ"
+      ],
+      "optionsEn": [
+        "Human Capital vs Human Development",
+        "Education & Health Regulators",
+        "Education Spending Benchmark",
+        "Major Challenges in India"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "मानव पूँजी बनाम मानव विकास: मानव पूँजी शिक्षा-स्वास्थ्य को 'उत्पादकता बढ़ाने का साधन' मानती है; मानव विकास शिक्षा-स्वास्थ्य को 'स्वयं साध्य (कल्याण)' मानता है।",
+      "explanationEn": "Human Capital vs Human Development: Human Capital views education/health as MEANS to higher productivity; Human Development treats them as ENDS in themselves."
+    },
+    {
+      "id": 4,
+      "questionHi": "'भारत में मानव पूँजी निर्माण' के अंतर्गत किसका अर्थ \"NCERT (स्कूल पाठ्यक्रम), UGC (विश्वविद्यालय अनुदान/मानक), AICTE (तकनीकी शिक्षा), तथा ICMR (चिकित्सा अनुसंधान)\" है?",
+      "questionEn": "Under 'Human Capital Formation in India', which concept means \"NCERT (school curriculum), UGC (higher education), AICTE (technical/engineering), and ICMR (medical research)\"?",
+      "optionsHi": [
+        "शिक्षा व्यय मानक (कोठारी/NEP)",
+        "शिक्षा नियामक संस्थाएँ",
+        "प्रमुख चुनौतियाँ",
+        "मानव पूँजी के 5 स्रोत"
+      ],
+      "optionsEn": [
+        "Education Spending Benchmark",
+        "Education & Health Regulators",
+        "Major Challenges in India",
+        "5 Sources of Human Capital"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "शिक्षा नियामक संस्थाएँ: NCERT (स्कूल पाठ्यक्रम), UGC (विश्वविद्यालय अनुदान/मानक), AICTE (तकनीकी शिक्षा), तथा ICMR (चिकित्सा अनुसंधान)।",
+      "explanationEn": "Education & Health Regulators: NCERT (school curriculum), UGC (higher education), AICTE (technical/engineering), and ICMR (medical research)."
+    },
+    {
+      "id": 5,
+      "questionHi": "'भारत में मानव पूँजी निर्माण' के अंतर्गत किसका अर्थ \"शिक्षा आयोग (1964-66) व राष्ट्रीय शिक्षा नीति ने GDP का कम से कम 6% शिक्षा पर व्यय सुझाया (वर्तमान में ~3–4% के आसपास)\" है?",
+      "questionEn": "Under 'Human Capital Formation in India', which concept means \"Kothari Commission & NEP 2020 recommend 6% of GDP on education vs ~3–4% historical public spending\"?",
+      "optionsHi": [
+        "प्रमुख चुनौतियाँ",
+        "मानव पूँजी के 5 स्रोत",
+        "शिक्षा व्यय मानक (कोठारी/NEP)",
+        "भौतिक बनाम मानव पूँजी"
+      ],
+      "optionsEn": [
+        "Major Challenges in India",
+        "5 Sources of Human Capital",
+        "Education Spending Benchmark",
+        "Physical vs Human Capital"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "शिक्षा व्यय मानक (कोठारी/NEP): शिक्षा आयोग (1964-66) व राष्ट्रीय शिक्षा नीति ने GDP का कम से कम 6% शिक्षा पर व्यय सुझाया (वर्तमान में ~3–4% के आसपास)।",
+      "explanationEn": "Education Spending Benchmark: Kothari Commission & NEP 2020 recommend 6% of GDP on education vs ~3–4% historical public spending."
+    },
+    {
+      "id": 6,
+      "questionHi": "'भारत में मानव पूँजी निर्माण' के अंतर्गत किसका अर्थ \"बढ़ती जनसंख्या का दबाव, ब्रेन ड्रेन (प्रतिभा पलायन), अपर्याप्त कार्य-प्रशिक्षण, उच्च शिक्षा की गुणवत्ता व लिंग/ग्रामीण-शहरी अंतर\" है?",
+      "questionEn": "Under 'Human Capital Formation in India', which concept means \"Rapid population growth, Brain Drain, weak vocational links, underfunded R&D & rural-urban/gender gaps\"?",
+      "optionsHi": [
+        "मानव पूँजी के 5 स्रोत",
+        "भौतिक बनाम मानव पूँजी",
+        "मानव पूँजी बनाम मानव विकास",
+        "प्रमुख चुनौतियाँ"
+      ],
+      "optionsEn": [
+        "5 Sources of Human Capital",
+        "Physical vs Human Capital",
+        "Human Capital vs Human Development",
+        "Major Challenges in India"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "प्रमुख चुनौतियाँ: बढ़ती जनसंख्या का दबाव, ब्रेन ड्रेन (प्रतिभा पलायन), अपर्याप्त कार्य-प्रशिक्षण, उच्च शिक्षा की गुणवत्ता व लिंग/ग्रामीण-शहरी अंतर।",
+      "explanationEn": "Major Challenges in India: Rapid population growth, Brain Drain, weak vocational links, underfunded R&D & rural-urban/gender gaps."
+    },
+    {
+      "id": 7,
+      "questionHi": "'मानव पूँजी के 5 स्रोत' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes '5 Sources of Human Capital'?",
+      "optionsHi": [
+        "1. शिक्षा पर व्यय, 2. स्वास्थ्य पर व्यय (निवारक/उपचारात्मक/सामाजिक चिकित्सा), 3. कार्य-स्थल प्रशिक्षण, 4. प्रवास पर व्यय, 5. सूचना पर व्यय",
+        "भौतिक (मूर्त, स्वामी से अलग व बेचा जा सकता है, भौतिक घिसावट); मानव (अमूर्त, व्यक्ति में निहित, बेची नहीं जा सकती केवल सेवाएँ किराए पर, वृद्धावस्था घिसावट शिक्षा से कम)",
+        "मानव पूँजी शिक्षा-स्वास्थ्य को 'उत्पादकता बढ़ाने का साधन' मानती है; मानव विकास शिक्षा-स्वास्थ्य को 'स्वयं साध्य (कल्याण)' मानता है",
+        "NCERT (स्कूल पाठ्यक्रम), UGC (विश्वविद्यालय अनुदान/मानक), AICTE (तकनीकी शिक्षा), तथा ICMR (चिकित्सा अनुसंधान)"
+      ],
+      "optionsEn": [
+        "1. Education, 2. Health (preventive, curative & social medicine), 3. On-the-job training, 4. Migration, 5. Information",
+        "Physical is tangible & separable from owner; Human is intangible, inseparable from person & lifts social externalities",
+        "Human Capital views education/health as MEANS to higher productivity; Human Development treats them as ENDS in themselves",
+        "NCERT (school curriculum), UGC (higher education), AICTE (technical/engineering), and ICMR (medical research)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: मानव पूँजी के 5 स्रोत का तात्पर्य 1. शिक्षा पर व्यय, 2. स्वास्थ्य पर व्यय (निवारक/उपचारात्मक/सामाजिक चिकित्सा), 3. कार्य-स्थल प्रशिक्षण, 4. प्रवास पर व्यय, 5. सूचना पर व्यय है।",
+      "explanationEn": "Correct: 5 Sources of Human Capital means 1. Education, 2. Health (preventive, curative & social medicine), 3. On-the-job training, 4. Migration, 5. Information."
+    },
+    {
+      "id": 8,
+      "questionHi": "'भौतिक बनाम मानव पूँजी' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Physical vs Human Capital'?",
+      "optionsHi": [
+        "मानव पूँजी शिक्षा-स्वास्थ्य को 'उत्पादकता बढ़ाने का साधन' मानती है; मानव विकास शिक्षा-स्वास्थ्य को 'स्वयं साध्य (कल्याण)' मानता है",
+        "भौतिक (मूर्त, स्वामी से अलग व बेचा जा सकता है, भौतिक घिसावट); मानव (अमूर्त, व्यक्ति में निहित, बेची नहीं जा सकती केवल सेवाएँ किराए पर, वृद्धावस्था घिसावट शिक्षा से कम)",
+        "NCERT (स्कूल पाठ्यक्रम), UGC (विश्वविद्यालय अनुदान/मानक), AICTE (तकनीकी शिक्षा), तथा ICMR (चिकित्सा अनुसंधान)",
+        "शिक्षा आयोग (1964-66) व राष्ट्रीय शिक्षा नीति ने GDP का कम से कम 6% शिक्षा पर व्यय सुझाया (वर्तमान में ~3–4% के आसपास)"
+      ],
+      "optionsEn": [
+        "Human Capital views education/health as MEANS to higher productivity; Human Development treats them as ENDS in themselves",
+        "Physical is tangible & separable from owner; Human is intangible, inseparable from person & lifts social externalities",
+        "NCERT (school curriculum), UGC (higher education), AICTE (technical/engineering), and ICMR (medical research)",
+        "Kothari Commission & NEP 2020 recommend 6% of GDP on education vs ~3–4% historical public spending"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: भौतिक बनाम मानव पूँजी का तात्पर्य भौतिक (मूर्त, स्वामी से अलग व बेचा जा सकता है, भौतिक घिसावट); मानव (अमूर्त, व्यक्ति में निहित, बेची नहीं जा सकती केवल सेवाएँ किराए पर, वृद्धावस्था घिसावट शिक्षा से कम) है।",
+      "explanationEn": "Correct: Physical vs Human Capital means Physical is tangible & separable from owner; Human is intangible, inseparable from person & lifts social externalities."
+    },
+    {
+      "id": 9,
+      "questionHi": "'मानव पूँजी बनाम मानव विकास' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Human Capital vs Human Development'?",
+      "optionsHi": [
+        "NCERT (स्कूल पाठ्यक्रम), UGC (विश्वविद्यालय अनुदान/मानक), AICTE (तकनीकी शिक्षा), तथा ICMR (चिकित्सा अनुसंधान)",
+        "शिक्षा आयोग (1964-66) व राष्ट्रीय शिक्षा नीति ने GDP का कम से कम 6% शिक्षा पर व्यय सुझाया (वर्तमान में ~3–4% के आसपास)",
+        "मानव पूँजी शिक्षा-स्वास्थ्य को 'उत्पादकता बढ़ाने का साधन' मानती है; मानव विकास शिक्षा-स्वास्थ्य को 'स्वयं साध्य (कल्याण)' मानता है",
+        "बढ़ती जनसंख्या का दबाव, ब्रेन ड्रेन (प्रतिभा पलायन), अपर्याप्त कार्य-प्रशिक्षण, उच्च शिक्षा की गुणवत्ता व लिंग/ग्रामीण-शहरी अंतर"
+      ],
+      "optionsEn": [
+        "NCERT (school curriculum), UGC (higher education), AICTE (technical/engineering), and ICMR (medical research)",
+        "Kothari Commission & NEP 2020 recommend 6% of GDP on education vs ~3–4% historical public spending",
+        "Human Capital views education/health as MEANS to higher productivity; Human Development treats them as ENDS in themselves",
+        "Rapid population growth, Brain Drain, weak vocational links, underfunded R&D & rural-urban/gender gaps"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: मानव पूँजी बनाम मानव विकास का तात्पर्य मानव पूँजी शिक्षा-स्वास्थ्य को 'उत्पादकता बढ़ाने का साधन' मानती है; मानव विकास शिक्षा-स्वास्थ्य को 'स्वयं साध्य (कल्याण)' मानता है है।",
+      "explanationEn": "Correct: Human Capital vs Human Development means Human Capital views education/health as MEANS to higher productivity; Human Development treats them as ENDS in themselves."
+    },
+    {
+      "id": 10,
+      "questionHi": "'शिक्षा नियामक संस्थाएँ' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Education & Health Regulators'?",
+      "optionsHi": [
+        "शिक्षा आयोग (1964-66) व राष्ट्रीय शिक्षा नीति ने GDP का कम से कम 6% शिक्षा पर व्यय सुझाया (वर्तमान में ~3–4% के आसपास)",
+        "बढ़ती जनसंख्या का दबाव, ब्रेन ड्रेन (प्रतिभा पलायन), अपर्याप्त कार्य-प्रशिक्षण, उच्च शिक्षा की गुणवत्ता व लिंग/ग्रामीण-शहरी अंतर",
+        "1. शिक्षा पर व्यय, 2. स्वास्थ्य पर व्यय (निवारक/उपचारात्मक/सामाजिक चिकित्सा), 3. कार्य-स्थल प्रशिक्षण, 4. प्रवास पर व्यय, 5. सूचना पर व्यय",
+        "NCERT (स्कूल पाठ्यक्रम), UGC (विश्वविद्यालय अनुदान/मानक), AICTE (तकनीकी शिक्षा), तथा ICMR (चिकित्सा अनुसंधान)"
+      ],
+      "optionsEn": [
+        "Kothari Commission & NEP 2020 recommend 6% of GDP on education vs ~3–4% historical public spending",
+        "Rapid population growth, Brain Drain, weak vocational links, underfunded R&D & rural-urban/gender gaps",
+        "1. Education, 2. Health (preventive, curative & social medicine), 3. On-the-job training, 4. Migration, 5. Information",
+        "NCERT (school curriculum), UGC (higher education), AICTE (technical/engineering), and ICMR (medical research)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: शिक्षा नियामक संस्थाएँ का तात्पर्य NCERT (स्कूल पाठ्यक्रम), UGC (विश्वविद्यालय अनुदान/मानक), AICTE (तकनीकी शिक्षा), तथा ICMR (चिकित्सा अनुसंधान) है।",
+      "explanationEn": "Correct: Education & Health Regulators means NCERT (school curriculum), UGC (higher education), AICTE (technical/engineering), and ICMR (medical research)."
+    },
+    {
+      "id": 11,
+      "questionHi": "'शिक्षा व्यय मानक (कोठारी/NEP)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Education Spending Benchmark'?",
+      "optionsHi": [
+        "शिक्षा आयोग (1964-66) व राष्ट्रीय शिक्षा नीति ने GDP का कम से कम 6% शिक्षा पर व्यय सुझाया (वर्तमान में ~3–4% के आसपास)",
+        "बढ़ती जनसंख्या का दबाव, ब्रेन ड्रेन (प्रतिभा पलायन), अपर्याप्त कार्य-प्रशिक्षण, उच्च शिक्षा की गुणवत्ता व लिंग/ग्रामीण-शहरी अंतर",
+        "1. शिक्षा पर व्यय, 2. स्वास्थ्य पर व्यय (निवारक/उपचारात्मक/सामाजिक चिकित्सा), 3. कार्य-स्थल प्रशिक्षण, 4. प्रवास पर व्यय, 5. सूचना पर व्यय",
+        "भौतिक (मूर्त, स्वामी से अलग व बेचा जा सकता है, भौतिक घिसावट); मानव (अमूर्त, व्यक्ति में निहित, बेची नहीं जा सकती केवल सेवाएँ किराए पर, वृद्धावस्था घिसावट शिक्षा से कम)"
+      ],
+      "optionsEn": [
+        "Kothari Commission & NEP 2020 recommend 6% of GDP on education vs ~3–4% historical public spending",
+        "Rapid population growth, Brain Drain, weak vocational links, underfunded R&D & rural-urban/gender gaps",
+        "1. Education, 2. Health (preventive, curative & social medicine), 3. On-the-job training, 4. Migration, 5. Information",
+        "Physical is tangible & separable from owner; Human is intangible, inseparable from person & lifts social externalities"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: शिक्षा व्यय मानक (कोठारी/NEP) का तात्पर्य शिक्षा आयोग (1964-66) व राष्ट्रीय शिक्षा नीति ने GDP का कम से कम 6% शिक्षा पर व्यय सुझाया (वर्तमान में ~3–4% के आसपास) है।",
+      "explanationEn": "Correct: Education Spending Benchmark means Kothari Commission & NEP 2020 recommend 6% of GDP on education vs ~3–4% historical public spending."
+    },
+    {
+      "id": 12,
+      "questionHi": "'भारत में मानव पूँजी निर्माण' की मुख्य सारणी के अनुसार \"मूर्त; स्वामी से अलग कर बेची जा सकती है — अमूर्त; व्यक्ति में निहित, केवल सेवाएँ बिकती हैं\" किससे जुड़ा है?",
+      "questionEn": "According to 'Human Capital Formation in India' summary, which matches \"Tangible & separable from owner — Intangible & inseparable from person\"?",
+      "optionsHi": [
+        "प्रवास गतिशीलता",
+        "मूल्यह्रास कारण",
+        "मूर्तता व स्वामित्व",
+        "लाभ प्रकृति"
+      ],
+      "optionsEn": [
+        "Mobility",
+        "Depreciation",
+        "Tangibility",
+        "Benefits"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार मूर्तता व स्वामित्व की विशेषता 'मूर्त; स्वामी से अलग कर बेची जा सकती है' (अमूर्त; व्यक्ति में निहित, केवल सेवाएँ बिकती हैं) है।",
+      "explanationEn": "From the table, Tangibility corresponds to 'Tangible & separable from owner' (Intangible & inseparable from person)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'भारत में मानव पूँजी निर्माण' की मुख्य सारणी के अनुसार \"परिवहन व कर बाधाओं से सीमित — राष्ट्रीय सीमाओं में स्वतंत्र पर वीजा से सीमित\" किससे जुड़ा है?",
+      "questionEn": "According to 'Human Capital Formation in India' summary, which matches \"Moves easily across markets — Restricted across borders & culture\"?",
+      "optionsHi": [
+        "मूल्यह्रास कारण",
+        "लाभ प्रकृति",
+        "मूर्तता व स्वामित्व",
+        "प्रवास गतिशीलता"
+      ],
+      "optionsEn": [
+        "Depreciation",
+        "Benefits",
+        "Tangibility",
+        "Mobility"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार प्रवास गतिशीलता की विशेषता 'परिवहन व कर बाधाओं से सीमित' (राष्ट्रीय सीमाओं में स्वतंत्र पर वीजा से सीमित) है।",
+      "explanationEn": "From the table, Mobility corresponds to 'Moves easily across markets' (Restricted across borders & culture)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'भारत में मानव पूँजी निर्माण' की मुख्य सारणी के अनुसार \"निरंतर उपयोग व तकनीकी बदलाव — वृद्धावस्था — पर शिक्षा/स्वास्थ्य से घटता है\" किससे जुड़ा है?",
+      "questionEn": "According to 'Human Capital Formation in India' summary, which matches \"Wear/tear & obsolescence — Ageing (offset by continuous learning)\"?",
+      "optionsHi": [
+        "मूल्यह्रास कारण",
+        "लाभ प्रकृति",
+        "मूर्तता व स्वामित्व",
+        "प्रवास गतिशीलता"
+      ],
+      "optionsEn": [
+        "Depreciation",
+        "Benefits",
+        "Tangibility",
+        "Mobility"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार मूल्यह्रास कारण की विशेषता 'निरंतर उपयोग व तकनीकी बदलाव' (वृद्धावस्था — पर शिक्षा/स्वास्थ्य से घटता है) है।",
+      "explanationEn": "From the table, Depreciation corresponds to 'Wear/tear & obsolescence' (Ageing (offset by continuous learning))."
+    },
+    {
+      "id": 15,
+      "questionHi": "'भारत में मानव पूँजी निर्माण' की मुख्य सारणी के अनुसार \"मुख्यतः निजी लाभ — निजी + व्यापक सामाजिक बाह्य लाभ\" किससे जुड़ा है?",
+      "questionEn": "According to 'Human Capital Formation in India' summary, which matches \"Primarily private returns — Both private & huge social spillovers\"?",
+      "optionsHi": [
+        "मूर्तता व स्वामित्व",
+        "लाभ प्रकृति",
+        "प्रवास गतिशीलता",
+        "मूल्यह्रास कारण"
+      ],
+      "optionsEn": [
+        "Tangibility",
+        "Benefits",
+        "Mobility",
+        "Depreciation"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार लाभ प्रकृति की विशेषता 'मुख्यतः निजी लाभ' (निजी + व्यापक सामाजिक बाह्य लाभ) है।",
+      "explanationEn": "From the table, Benefits corresponds to 'Primarily private returns' (Both private & huge social spillovers)."
+    }
+  ]
+}

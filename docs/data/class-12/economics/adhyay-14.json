@@ -1,0 +1,606 @@
+{
+  "classNumber": 12,
+  "subjectKey": "economics",
+  "adhyayNumber": 14,
+  "labelHi": "अध्याय 14",
+  "labelEn": "Chapter 14",
+  "bookHi": "भारतीय अर्थव्यवस्था का विकास",
+  "bookEn": "Indian Economic Development",
+  "sectionHi": "अध्याय 8 (विकास)",
+  "sectionEn": "IED Ch 8",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "भारत और उसके पड़ोसी देशों के तुलनात्मक विकास अनुभव",
+  "titleEn": "Comparative Development Experiences of India and Its Neighbours",
+  "subtitleHi": "भारत (1951), चीन (1953, GLF, 1978 सुधार) व पाकिस्तान (1956, 1988 सुधार) तुलना",
+  "subtitleEn": "Comparative study of India, China (1958 GLF, 1978 reforms) & Pakistan (mixed economy)",
+  "summaryHi": "तीनों देशों—भारत, पाकिस्तान (1947 आजादी) और चीन (1949 जनवादी गणराज्य)—ने लगभग एक साथ नियोजन शुरू किया। 1978 के बाद चीन के तीव्र सुधारों ने उसे विनिर्माण व मानव विकास में आगे बढ़ाया, जबकि पाकिस्तान मंदी व अस्थिरता से जूझा।",
+  "summaryEn": "India, Pakistan (1947) and China (1949) launched national planning around the same decade. China's 1978 reforms propelled manufacturing and HDI gains, India led in services and democracy, while Pakistan struggled with slower growth and debt.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "विकास पथ (समानताएँ)",
+      "termEn": "Similar Initial Paths",
+      "meaningHi": "भारत (पहली योजना 1951), चीन (1953), पाकिस्तान (1956); तीनों ने शुरू में सार्वजनिक क्षेत्र व आयात प्रतिस्थापन अपनाया",
+      "meaningEn": "India (1951), China (1953) & Pakistan (1956) all started with Five-Year Plans & public-sector dominance"
+    },
+    {
+      "termHi": "चीन का GLF व सांस्कृतिक क्रांति",
+      "termEn": "China's GLF (1958) & Cultural Rev",
+      "meaningHi": "ग्रेट लीप फॉरवर्ड (1958): घर-आँगन इस्पात भट्ठी व कम्यून प्रणाली (3 करोड़ अकाल मृत्यु); 1966–76 सांस्कृतिक क्रांति (माओ)",
+      "meaningEn": "Great Leap Forward (1958) pushed backyard steel & agricultural communes; Cultural Revolution (1966–76)"
+    },
+    {
+      "termHi": "चीन के 1978 के सुधार",
+      "termEn": "China's 1978 Reforms",
+      "meaningHi": "द्वि-चरणीय सुधार: कृषि कम्यून समाप्ति (पट्टा प्रणाली) व उद्योगों में दोहरा मूल्य तंत्र (Dual Pricing) + SEZ द्वारा भारी FDI",
+      "meaningEn": "Two-phase reforms: de-collectivised farming, Dual Pricing, Township Enterprises & SEZs drawing massive FDI"
+    },
+    {
+      "termHi": "चीन की एक-संतान नीति (1979)",
+      "termEn": "One-Child Norm (1979–2016)",
+      "meaningHi": "जनसंख्या वृद्धि दर अत्यंत धीमी (~0.5%) व लिंगानुपात गिरावट, पर अब वृद्ध आबादी ('बुढ़ाती श्रमशक्ति') की चुनौती",
+      "meaningEn": "Slashed population growth (~0.5%) yet caused skewed sex ratio & rapid ageing, ending in 2016"
+    },
+    {
+      "termHi": "पाकिस्तान की अर्थव्यवस्था",
+      "termEn": "Pakistan's Growth & Slowdown",
+      "meaningHi": "1950–60 में हरित क्रांति व मिश्रित मॉडल, 1970 में राष्ट्रीयकरण, 1988 सुधार; कृषि निर्भरता, प्रेषण/विदेशी कर्ज व राजनीतिक अस्थिरता से सुस्ती",
+      "meaningEn": "Mixed growth & 1970s nationalisation -> 1988 reforms; slowed by political instability, low tax & debt dependence"
+    },
+    {
+      "termHi": "मानव विकास तुलना (HDI)",
+      "termEn": "HDI & Sectoral Comparison",
+      "meaningHi": "चीन GDP आकार, औद्योगिक/विनिर्माण हिस्सेदारी, साक्षरता, शिशु मृत्यु दर व HDI में शीर्ष; भारत सेवा क्षेत्र व कुशल युवाओं में अग्रणी; पाकिस्तान तीसरे स्थान पर",
+      "meaningEn": "China leads in GDP, manufacturing & HDI indicators; India excels in IT/services & democratic stability; Pakistan lags"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "तीनों देशों—भारत, पाकिस्तान (1947 आजादी) और चीन (1949 जनवादी गणराज्य)—ने लगभग एक साथ नियोजन शुरू किया। 1978 के बाद चीन के तीव्र सुधारों ने उसे विनिर्माण व मानव विकास में आगे बढ़ाया, जबकि पाकिस्तान मंदी व अस्थिरता से जूझा।",
+        "पुस्तक संदर्भ: 'भारतीय अर्थव्यवस्था का विकास' (अध्याय 8 (विकास)) के अंतर्गत 'भारत और उसके पड़ोसी देशों के तुलनात्मक विकास अनुभव' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: विकास पथ (समानताएँ) — भारत (पहली योजना 1951), चीन (1953), पाकिस्तान (1956); तीनों ने शुरू में सार्वजनिक क्षेत्र व आयात प्रतिस्थापन अपनाया।",
+        "पूरक सिद्धांत: चीन का GLF व सांस्कृतिक क्रांति — ग्रेट लीप फॉरवर्ड (1958): घर-आँगन इस्पात भट्ठी व कम्यून प्रणाली (3 करोड़ अकाल मृत्यु); 1966–76 सांस्कृतिक क्रांति (माओ)।"
+      ],
+      "pointsEn": [
+        "India, Pakistan (1947) and China (1949) launched national planning around the same decade. China's 1978 reforms propelled manufacturing and HDI gains, India led in services and democracy, while Pakistan struggled with slower growth and debt.",
+        "Textbook context: Within 'Indian Economic Development' (IED Ch 8), 'Comparative Development Experiences of India and Its Neighbours' builds foundational mastery.",
+        "Core concept: Similar Initial Paths — India (1951), China (1953) & Pakistan (1956) all started with Five-Year Plans & public-sector dominance.",
+        "Supporting idea: China's GLF (1958) & Cultural Rev — Great Leap Forward (1958) pushed backyard steel & agricultural communes; Cultural Revolution (1966–76)."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "चीन की विकास सफलता के 3 बड़े कारण: 1978 के पूर्व व्यापक बुनियादी शिक्षा व स्वास्थ्य निवेश, 1978 का द्वि-मूल्य तंत्र व SEZ निर्माण, और कम्यून भूमि सुधार।",
+        "आर्थिक संरचना बदलाव: चीन सीधे कृषि से विनिर्माण ('विश्व की फैक्ट्री') की ओर बढ़ा; भारत कृषि से सीधे सेवा क्षेत्र की ओर गया; पाकिस्तान तीनों क्षेत्रों में संतुलित सुधार न कर सका।",
+        "क्षेत्रीय आर्थिक समूह: SAARC, ASEAN, EU और G-20 के माध्यम से देश साझा व्यापार व प्रौद्योगिकी सहयोग करते हैं।",
+        "भारत का 'मुक्ति संकेत' (Liberty Indicator — लोकतांत्रिक भागीदारी, स्वतंत्र न्यायपालिका व प्रेस स्वतंत्रता) मानव विकास मापन में विशेष महत्व रखता है।"
+      ],
+      "pointsEn": [
+        "China's pre-1978 investment in basic literacy, barefoot doctors & land reforms laid foundation for post-1978 industrial boom.",
+        "Structural shift: China jumped from farming to manufacturing ('world's factory'); India leaped toward IT/services.",
+        "Regional blocs like SAARC, BRICS, ASEAN and G-20 bolster cooperative regional growth.",
+        "Democratic Liberty Indicators (free press, elections, courts) distinguish India's development path."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "1980 के दशक तक तीनों देशों की विकास दर लगभग बराबर थी, पर 1990 से चीन 9–10% दर से आगे निकल गया।",
+        "पाकिस्तान की विदेशी मुद्रा आय मुख्यतः मध्य-पूर्व प्रेषण (Remittances) व निर्यात की जगह विदेशी ऋणों पर टिकी रही।",
+        "चीन की जनसंख्या में कार्यशील युवा घटने के कारण 2016 में उसे 'दो-संतान' व फिर 'तीन-संतान' नीति अपनानी पड़ी।",
+        "भारत ने 1991 में सुधार शुरू किए — चीन के 13 वर्ष बाद, फिर भी आज विश्व की सबसे तेजी से बढ़ती बड़ी अर्थव्यवस्थाओं में है।",
+        "सारणी त्वरित बिंदु: प्रथम पंचवर्षीय योजना — 1951 (1953); आर्थिक सुधार प्रारंभ — 1991 (LPG नीति) (1978 (देंग शियाओपिंग)); मुख्य विकास इंजन — सेवा क्षेत्र (IT/BPO) व घरेलू बाजार (विनिर्माण निर्यात व SEZ); जनसांख्यिकी व HDI — युवा श्रमशक्ति, मध्यम HDI (2वां) (अति निम्न वृद्धि, उच्च HDI (1ला))।"
+      ],
+      "pointsEn": [
+        "Until the 1980s all three shared comparable per-capita incomes before China's SEZ boom widened the gap.",
+        "Pakistan's growth depended heavily on overseas remittances and foreign aid rather than industrial exports.",
+        "Ageing demographics forced China to abandon its strict One-Child Policy after 2015.",
+        "India reformed 13 years after China (1991 vs 1978) and now ranks among the fastest-growing major economies.",
+        "Quick table highlight: First Five-Year Plan — 1951 (1953); Major Reforms Year — 1991 (LPG) (1978 (Deng Xiaoping)); Primary Engine — IT/Services & Domestic Market (Manufacturing Exports & SEZs); HDI & Demographics — Young dividend, Rank #2 (Ageing workforce, Rank #1)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "विकास पथ (समानताएँ) — भारत (पहली योजना 1951), चीन (1953), पाकिस्तान (1956); तीनों ने शुरू में सार्वजनिक क्षेत्र व आयात प्रतिस्थापन अपनाया।",
+        "चीन का GLF व सांस्कृतिक क्रांति — ग्रेट लीप फॉरवर्ड (1958): घर-आँगन इस्पात भट्ठी व कम्यून प्रणाली (3 करोड़ अकाल मृत्यु); 1966–76 सांस्कृतिक क्रांति (माओ)।",
+        "चीन के 1978 के सुधार — द्वि-चरणीय सुधार: कृषि कम्यून समाप्ति (पट्टा प्रणाली) व उद्योगों में दोहरा मूल्य तंत्र (Dual Pricing) + SEZ द्वारा भारी FDI।",
+        "चीन की एक-संतान नीति (1979) — जनसंख्या वृद्धि दर अत्यंत धीमी (~0.5%) व लिंगानुपात गिरावट, पर अब वृद्ध आबादी ('बुढ़ाती श्रमशक्ति') की चुनौती।",
+        "पाकिस्तान की अर्थव्यवस्था — 1950–60 में हरित क्रांति व मिश्रित मॉडल, 1970 में राष्ट्रीयकरण, 1988 सुधार; कृषि निर्भरता, प्रेषण/विदेशी कर्ज व राजनीतिक अस्थिरता से सुस्ती।",
+        "मानव विकास तुलना (HDI) — चीन GDP आकार, औद्योगिक/विनिर्माण हिस्सेदारी, साक्षरता, शिशु मृत्यु दर व HDI में शीर्ष; भारत सेवा क्षेत्र व कुशल युवाओं में अग्रणी; पाकिस्तान तीसरे स्थान पर।"
+      ],
+      "pointsEn": [
+        "Similar Initial Paths — India (1951), China (1953) & Pakistan (1956) all started with Five-Year Plans & public-sector dominance.",
+        "China's GLF (1958) & Cultural Rev — Great Leap Forward (1958) pushed backyard steel & agricultural communes; Cultural Revolution (1966–76).",
+        "China's 1978 Reforms — Two-phase reforms: de-collectivised farming, Dual Pricing, Township Enterprises & SEZs drawing massive FDI.",
+        "One-Child Norm (1979–2016) — Slashed population growth (~0.5%) yet caused skewed sex ratio & rapid ageing, ending in 2016.",
+        "Pakistan's Growth & Slowdown — Mixed growth & 1970s nationalisation -> 1988 reforms; slowed by political instability, low tax & debt dependence.",
+        "HDI & Sectoral Comparison — China leads in GDP, manufacturing & HDI indicators; India excels in IT/services & democratic stability; Pakistan lags."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "तुलना तालिका: भारत, चीन व पाकिस्तान के जनसांख्यिकीय (वृद्धि, घनत्व, लिंगानुपात, शहरीकरण) और HDI संकेतकों की तुलना याद करें।",
+        "विश्लेषण: 'चीन की 1978 की दोहरी कीमत नीति (Dual Pricing) और SEZ कैसे सफल हुए?' — 4 बिंदु लिखें।",
+        "प्रोजेक्ट: भारत बनाम चीन के संरचनात्मक परिवर्तन (कृषि -> सेवा vs कृषि -> विनिर्माण) पर तुलना नोट तैयार करें।",
+        "परीक्षा टिप: तिथियाँ स्पष्ट याद रखें — भारत (1951 योजना, 1991 सुधार), चीन (1953 योजना, 1958 GLF, 1978 सुधार, 1979 एक-संतान), पाक (1956, 1988)।"
+      ],
+      "pointsEn": [
+        "Comparison sheet: Demographic & HDI profile across India, China and Pakistan.",
+        "Analysis: Explain China's Dual Pricing and Special Economic Zones (SEZs) post-1978.",
+        "Project: Contrast China's manufacturing surge against India's services-led growth.",
+        "Exam tip: Quote exact milestone years — India (1951/1991), China (1953/1958/1978/1979), Pakistan (1956/1988)."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "भारत, चीन और पाकिस्तान तुलनात्मक संकेतक",
+      "titleEn": "India, China & Pakistan Comparative Profile",
+      "headersHi": [
+        "मानदंड",
+        "भारत",
+        "चीन",
+        "पाकिस्तान"
+      ],
+      "headersEn": [
+        "Indicator",
+        "India",
+        "China",
+        "Pakistan"
+      ],
+      "rowsHi": [
+        [
+          "प्रथम पंचवर्षीय योजना",
+          "1951",
+          "1953",
+          "1956"
+        ],
+        [
+          "आर्थिक सुधार प्रारंभ",
+          "1991 (LPG नीति)",
+          "1978 (देंग शियाओपिंग)",
+          "1988 सुधार"
+        ],
+        [
+          "मुख्य विकास इंजन",
+          "सेवा क्षेत्र (IT/BPO) व घरेलू बाजार",
+          "विनिर्माण निर्यात व SEZ",
+          "कृषि व विदेशी प्रेषण"
+        ],
+        [
+          "जनसांख्यिकी व HDI",
+          "युवा श्रमशक्ति, मध्यम HDI (2वां)",
+          "अति निम्न वृद्धि, उच्च HDI (1ला)",
+          "उच्च जन्म दर, निम्न HDI (3रा)"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "First Five-Year Plan",
+          "1951",
+          "1953",
+          "1956"
+        ],
+        [
+          "Major Reforms Year",
+          "1991 (LPG)",
+          "1978 (Deng Xiaoping)",
+          "1988"
+        ],
+        [
+          "Primary Engine",
+          "IT/Services & Domestic Market",
+          "Manufacturing Exports & SEZs",
+          "Agri & Remittances"
+        ],
+        [
+          "HDI & Demographics",
+          "Young dividend, Rank #2",
+          "Ageing workforce, Rank #1",
+          "High fertility, Rank #3"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'भारत और उसके पड़ोसी देशों के तुलनात्मक विकास अनुभव' अध्याय के संदर्भ में 'विकास पथ (समानताएँ)' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Similar Initial Paths' in the context of 'Comparative Development Experiences of India and Its Neighbours'.",
+      "answerHi": "विकास पथ (समानताएँ): भारत (पहली योजना 1951), चीन (1953), पाकिस्तान (1956); तीनों ने शुरू में सार्वजनिक क्षेत्र व आयात प्रतिस्थापन अपनाया।",
+      "answerEn": "Similar Initial Paths: India (1951), China (1953) & Pakistan (1956) all started with Five-Year Plans & public-sector dominance."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'चीन का GLF व सांस्कृतिक क्रांति' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'China's GLF (1958) & Cultural Rev'?",
+      "answerHi": "चीन का GLF व सांस्कृतिक क्रांति: ग्रेट लीप फॉरवर्ड (1958): घर-आँगन इस्पात भट्ठी व कम्यून प्रणाली (3 करोड़ अकाल मृत्यु); 1966–76 सांस्कृतिक क्रांति (माओ)।",
+      "answerEn": "China's GLF (1958) & Cultural Rev: Great Leap Forward (1958) pushed backyard steel & agricultural communes; Cultural Revolution (1966–76)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'भारत और उसके पड़ोसी देशों के तुलनात्मक विकास अनुभव' में 'चीन के 1978 के सुधार' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'China's 1978 Reforms' in 'Comparative Development Experiences of India and Its Neighbours' in one sentence.",
+      "answerHi": "चीन के 1978 के सुधार का अर्थ द्वि-चरणीय सुधार: कृषि कम्यून समाप्ति (पट्टा प्रणाली) व उद्योगों में दोहरा मूल्य तंत्र (Dual Pricing) + SEZ द्वारा भारी FDI है।",
+      "answerEn": "China's 1978 Reforms refers to Two-phase reforms: de-collectivised farming, Dual Pricing, Township Enterprises & SEZs drawing massive FDI."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'चीन की एक-संतान नीति (1979)' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'One-Child Norm (1979–2016)' used?",
+      "answerHi": "चीन की एक-संतान नीति (1979): जनसंख्या वृद्धि दर अत्यंत धीमी (~0.5%) व लिंगानुपात गिरावट, पर अब वृद्ध आबादी ('बुढ़ाती श्रमशक्ति') की चुनौती।",
+      "answerEn": "One-Child Norm (1979–2016): Slashed population growth (~0.5%) yet caused skewed sex ratio & rapid ageing, ending in 2016."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'भारत और उसके पड़ोसी देशों के तुलनात्मक विकास अनुभव' में 'विकास पथ (समानताएँ)' और 'चीन का GLF व सांस्कृतिक क्रांति' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Similar Initial Paths' and 'China's GLF (1958) & Cultural Rev' in 'Comparative Development Experiences of India and Its Neighbours'.",
+      "answerHi": "(1) विकास पथ (समानताएँ): भारत (पहली योजना 1951), चीन (1953), पाकिस्तान (1956); तीनों ने शुरू में सार्वजनिक क्षेत्र व आयात प्रतिस्थापन अपनाया। (2) चीन का GLF व सांस्कृतिक क्रांति: ग्रेट लीप फॉरवर्ड (1958): घर-आँगन इस्पात भट्ठी व कम्यून प्रणाली (3 करोड़ अकाल मृत्यु); 1966–76 सांस्कृतिक क्रांति (माओ)। (3) चीन की विकास सफलता के 3 बड़े कारण: 1978 के पूर्व व्यापक बुनियादी शिक्षा व स्वास्थ्य निवेश, 1978 का द्वि-मूल्य तंत्र व SEZ निर्माण, और कम्यून भूमि सुधार।",
+      "answerEn": "(1) Similar Initial Paths: India (1951), China (1953) & Pakistan (1956) all started with Five-Year Plans & public-sector dominance. (2) China's GLF (1958) & Cultural Rev: Great Leap Forward (1958) pushed backyard steel & agricultural communes; Cultural Revolution (1966–76). (3) China's pre-1978 investment in basic literacy, barefoot doctors & land reforms laid foundation for post-1978 industrial boom."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'चीन के 1978 के सुधार' तथा 'पाकिस्तान की अर्थव्यवस्था' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'China's 1978 Reforms' and 'Pakistan's Growth & Slowdown'.",
+      "answerHi": "(1) चीन के 1978 के सुधार: द्वि-चरणीय सुधार: कृषि कम्यून समाप्ति (पट्टा प्रणाली) व उद्योगों में दोहरा मूल्य तंत्र (Dual Pricing) + SEZ द्वारा भारी FDI। (2) पाकिस्तान की अर्थव्यवस्था: 1950–60 में हरित क्रांति व मिश्रित मॉडल, 1970 में राष्ट्रीयकरण, 1988 सुधार; कृषि निर्भरता, प्रेषण/विदेशी कर्ज व राजनीतिक अस्थिरता से सुस्ती। (3) व्यावहारिक पक्ष: 1980 के दशक तक तीनों देशों की विकास दर लगभग बराबर थी, पर 1990 से चीन 9–10% दर से आगे निकल गया।",
+      "answerEn": "(1) China's 1978 Reforms: Two-phase reforms: de-collectivised farming, Dual Pricing, Township Enterprises & SEZs drawing massive FDI. (2) Pakistan's Growth & Slowdown: Mixed growth & 1970s nationalisation -> 1988 reforms; slowed by political instability, low tax & debt dependence. (3) Practical relevance: Until the 1980s all three shared comparable per-capita incomes before China's SEZ boom widened the gap."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'भारत और उसके पड़ोसी देशों के तुलनात्मक विकास अनुभव' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Comparative Development Experiences of India and Its Neighbours' in three points.",
+      "answerHi": "(1) 1980 के दशक तक तीनों देशों की विकास दर लगभग बराबर थी, पर 1990 से चीन 9–10% दर से आगे निकल गया। (2) पाकिस्तान की विदेशी मुद्रा आय मुख्यतः मध्य-पूर्व प्रेषण (Remittances) व निर्यात की जगह विदेशी ऋणों पर टिकी रही। (3) चीन की जनसंख्या में कार्यशील युवा घटने के कारण 2016 में उसे 'दो-संतान' व फिर 'तीन-संतान' नीति अपनानी पड़ी।",
+      "answerEn": "(1) Until the 1980s all three shared comparable per-capita incomes before China's SEZ boom widened the gap. (2) Pakistan's growth depended heavily on overseas remittances and foreign aid rather than industrial exports. (3) Ageing demographics forced China to abandon its strict One-Child Policy after 2015."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'भारत और उसके पड़ोसी देशों के तुलनात्मक विकास अनुभव' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Comparative Development Experiences of India and Its Neighbours'.",
+      "answerHi": "(1) तुलना तालिका: भारत, चीन व पाकिस्तान के जनसांख्यिकीय (वृद्धि, घनत्व, लिंगानुपात, शहरीकरण) और HDI संकेतकों की तुलना याद करें। (2) विश्लेषण: 'चीन की 1978 की दोहरी कीमत नीति (Dual Pricing) और SEZ कैसे सफल हुए?' — 4 बिंदु लिखें। (3) प्रोजेक्ट: भारत बनाम चीन के संरचनात्मक परिवर्तन (कृषि -> सेवा vs कृषि -> विनिर्माण) पर तुलना नोट तैयार करें।",
+      "answerEn": "(1) Comparison sheet: Demographic & HDI profile across India, China and Pakistan. (2) Analysis: Explain China's Dual Pricing and Special Economic Zones (SEZs) post-1978. (3) Project: Contrast China's manufacturing surge against India's services-led growth."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'भारत और उसके पड़ोसी देशों के तुलनात्मक विकास अनुभव' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Comparative Development Experiences of India and Its Neighbours'.",
+      "answerHi": "तीनों देशों—भारत, पाकिस्तान (1947 आजादी) और चीन (1949 जनवादी गणराज्य)—ने लगभग एक साथ नियोजन शुरू किया। 1978 के बाद चीन के तीव्र सुधारों ने उसे विनिर्माण व मानव विकास में आगे बढ़ाया, जबकि पाकिस्तान मंदी व अस्थिरता से जूझा। मुख्य घटक: (1) चीन की विकास सफलता के 3 बड़े कारण: 1978 के पूर्व व्यापक बुनियादी शिक्षा व स्वास्थ्य निवेश, 1978 का द्वि-मूल्य तंत्र व SEZ निर्माण, और कम्यून भूमि सुधार। (2) आर्थिक संरचना बदलाव: चीन सीधे कृषि से विनिर्माण ('विश्व की फैक्ट्री') की ओर बढ़ा; भारत कृषि से सीधे सेवा क्षेत्र की ओर गया; पाकिस्तान तीनों क्षेत्रों में संतुलित सुधार न कर सका। (3) क्षेत्रीय आर्थिक समूह: SAARC, ASEAN, EU और G-20 के माध्यम से देश साझा व्यापार व प्रौद्योगिकी सहयोग करते हैं। (4) भारत का 'मुक्ति संकेत' (Liberty Indicator — लोकतांत्रिक भागीदारी, स्वतंत्र न्यायपालिका व प्रेस स्वतंत्रता) मानव विकास मापन में विशेष महत्व रखता है। तुलनात्मक सारणी के अनुसार: प्रथम पंचवर्षीय योजना — 1951 (1953); आर्थिक सुधार प्रारंभ — 1991 (LPG नीति) (1978 (देंग शियाओपिंग)); मुख्य विकास इंजन — सेवा क्षेत्र (IT/BPO) व घरेलू बाजार (विनिर्माण निर्यात व SEZ); जनसांख्यिकी व HDI — युवा श्रमशक्ति, मध्यम HDI (2वां) (अति निम्न वृद्धि, उच्च HDI (1ला))।",
+      "answerEn": "India, Pakistan (1947) and China (1949) launched national planning around the same decade. China's 1978 reforms propelled manufacturing and HDI gains, India led in services and democracy, while Pakistan struggled with slower growth and debt. Core components: (1) China's pre-1978 investment in basic literacy, barefoot doctors & land reforms laid foundation for post-1978 industrial boom. (2) Structural shift: China jumped from farming to manufacturing ('world's factory'); India leaped toward IT/services. (3) Regional blocs like SAARC, BRICS, ASEAN and G-20 bolster cooperative regional growth. (4) Democratic Liberty Indicators (free press, elections, courts) distinguish India's development path. Key comparison: First Five-Year Plan — 1951 (1953); Major Reforms Year — 1991 (LPG) (1978 (Deng Xiaoping)); Primary Engine — IT/Services & Domestic Market (Manufacturing Exports & SEZs); HDI & Demographics — Young dividend, Rank #2 (Ageing workforce, Rank #1)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'भारत और उसके पड़ोसी देशों के तुलनात्मक विकास अनुभव' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Comparative Development Experiences of India and Its Neighbours' with examples.",
+      "answerHi": "तुलनात्मक विवरण (भारत, चीन और पाकिस्तान तुलनात्मक संकेतक): प्रथम पंचवर्षीय योजना — 1951 (1953); आर्थिक सुधार प्रारंभ — 1991 (LPG नीति) (1978 (देंग शियाओपिंग)); मुख्य विकास इंजन — सेवा क्षेत्र (IT/BPO) व घरेलू बाजार (विनिर्माण निर्यात व SEZ); जनसांख्यिकी व HDI — युवा श्रमशक्ति, मध्यम HDI (2वां) (अति निम्न वृद्धि, उच्च HDI (1ला))। इसके अतिरिक्त चीन की एक-संतान नीति (1979) (जनसंख्या वृद्धि दर अत्यंत धीमी (~0.5%) व लिंगानुपात गिरावट, पर अब वृद्ध आबादी ('बुढ़ाती श्रमशक्ति') की चुनौती) तथा मानव विकास तुलना (HDI) (चीन GDP आकार, औद्योगिक/विनिर्माण हिस्सेदारी, साक्षरता, शिशु मृत्यु दर व HDI में शीर्ष; भारत सेवा क्षेत्र व कुशल युवाओं में अग्रणी; पाकिस्तान तीसरे स्थान पर) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (India, China & Pakistan Comparative Profile): First Five-Year Plan — 1951 (1953); Major Reforms Year — 1991 (LPG) (1978 (Deng Xiaoping)); Primary Engine — IT/Services & Domestic Market (Manufacturing Exports & SEZs); HDI & Demographics — Young dividend, Rank #2 (Ageing workforce, Rank #1). Furthermore, One-Child Norm (1979–2016) (Slashed population growth (~0.5%) yet caused skewed sex ratio & rapid ageing, ending in 2016) and HDI & Sectoral Comparison (China leads in GDP, manufacturing & HDI indicators; India excels in IT/services & democratic stability; Pakistan lags) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'भारत और उसके पड़ोसी देशों के तुलनात्मक विकास अनुभव' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Comparative Development Experiences of India and Its Neighbours' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) 1980 के दशक तक तीनों देशों की विकास दर लगभग बराबर थी, पर 1990 से चीन 9–10% दर से आगे निकल गया। (2) पाकिस्तान की विदेशी मुद्रा आय मुख्यतः मध्य-पूर्व प्रेषण (Remittances) व निर्यात की जगह विदेशी ऋणों पर टिकी रही। (3) चीन की जनसंख्या में कार्यशील युवा घटने के कारण 2016 में उसे 'दो-संतान' व फिर 'तीन-संतान' नीति अपनानी पड़ी। (4) पाकिस्तान की अर्थव्यवस्था: 1950–60 में हरित क्रांति व मिश्रित मॉडल, 1970 में राष्ट्रीयकरण, 1988 सुधार; कृषि निर्भरता, प्रेषण/विदेशी कर्ज व राजनीतिक अस्थिरता से सुस्ती। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Until the 1980s all three shared comparable per-capita incomes before China's SEZ boom widened the gap. (2) Pakistan's growth depended heavily on overseas remittances and foreign aid rather than industrial exports. (3) Ageing demographics forced China to abandon its strict One-Child Policy after 2015. (4) Pakistan's Growth & Slowdown: Mixed growth & 1970s nationalisation -> 1988 reforms; slowed by political instability, low tax & debt dependence. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'भारत और उसके पड़ोसी देशों के तुलनात्मक विकास अनुभव' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Comparative Development Experiences of India and Its Neighbours'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) तुलना तालिका: भारत, चीन व पाकिस्तान के जनसांख्यिकीय (वृद्धि, घनत्व, लिंगानुपात, शहरीकरण) और HDI संकेतकों की तुलना याद करें। (2) विश्लेषण: 'चीन की 1978 की दोहरी कीमत नीति (Dual Pricing) और SEZ कैसे सफल हुए?' — 4 बिंदु लिखें। (3) प्रोजेक्ट: भारत बनाम चीन के संरचनात्मक परिवर्तन (कृषि -> सेवा vs कृषि -> विनिर्माण) पर तुलना नोट तैयार करें। (4) परीक्षा टिप: तिथियाँ स्पष्ट याद रखें — भारत (1951 योजना, 1991 सुधार), चीन (1953 योजना, 1958 GLF, 1978 सुधार, 1979 एक-संतान), पाक (1956, 1988)। मौखिकी हेतु सभी मुख्य शब्द (विकास पथ (समानताएँ), चीन का GLF व सांस्कृतिक क्रांति, चीन के 1978 के सुधार) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Comparison sheet: Demographic & HDI profile across India, China and Pakistan. (2) Analysis: Explain China's Dual Pricing and Special Economic Zones (SEZs) post-1978. (3) Project: Contrast China's manufacturing surge against India's services-led growth. (4) Exam tip: Quote exact milestone years — India (1951/1991), China (1953/1958/1978/1979), Pakistan (1956/1988). Keep core terms (Similar Initial Paths, China's GLF (1958) & Cultural Rev, China's 1978 Reforms) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'भारत और उसके पड़ोसी देशों के तुलनात्मक विकास अनुभव' के अंतर्गत किसका अर्थ \"भारत (पहली योजना 1951), चीन (1953), पाकिस्तान (1956); तीनों ने शुरू में सार्वजनिक क्षेत्र व आयात प्रतिस्थापन अपनाया\" है?",
+      "questionEn": "Under 'Comparative Development Experiences of India and Its Neighbours', which concept means \"India (1951), China (1953) & Pakistan (1956) all started with Five-Year Plans & public-sector dominance\"?",
+      "optionsHi": [
+        "चीन का GLF व सांस्कृतिक क्रांति",
+        "चीन के 1978 के सुधार",
+        "विकास पथ (समानताएँ)",
+        "चीन की एक-संतान नीति (1979)"
+      ],
+      "optionsEn": [
+        "China's GLF (1958) & Cultural Rev",
+        "China's 1978 Reforms",
+        "Similar Initial Paths",
+        "One-Child Norm (1979–2016)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "विकास पथ (समानताएँ): भारत (पहली योजना 1951), चीन (1953), पाकिस्तान (1956); तीनों ने शुरू में सार्वजनिक क्षेत्र व आयात प्रतिस्थापन अपनाया।",
+      "explanationEn": "Similar Initial Paths: India (1951), China (1953) & Pakistan (1956) all started with Five-Year Plans & public-sector dominance."
+    },
+    {
+      "id": 2,
+      "questionHi": "'भारत और उसके पड़ोसी देशों के तुलनात्मक विकास अनुभव' के अंतर्गत किसका अर्थ \"ग्रेट लीप फॉरवर्ड (1958): घर-आँगन इस्पात भट्ठी व कम्यून प्रणाली (3 करोड़ अकाल मृत्यु); 1966–76 सांस्कृतिक क्रांति (माओ)\" है?",
+      "questionEn": "Under 'Comparative Development Experiences of India and Its Neighbours', which concept means \"Great Leap Forward (1958) pushed backyard steel & agricultural communes; Cultural Revolution (1966–76)\"?",
+      "optionsHi": [
+        "चीन के 1978 के सुधार",
+        "चीन की एक-संतान नीति (1979)",
+        "पाकिस्तान की अर्थव्यवस्था",
+        "चीन का GLF व सांस्कृतिक क्रांति"
+      ],
+      "optionsEn": [
+        "China's 1978 Reforms",
+        "One-Child Norm (1979–2016)",
+        "Pakistan's Growth & Slowdown",
+        "China's GLF (1958) & Cultural Rev"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "चीन का GLF व सांस्कृतिक क्रांति: ग्रेट लीप फॉरवर्ड (1958): घर-आँगन इस्पात भट्ठी व कम्यून प्रणाली (3 करोड़ अकाल मृत्यु); 1966–76 सांस्कृतिक क्रांति (माओ)।",
+      "explanationEn": "China's GLF (1958) & Cultural Rev: Great Leap Forward (1958) pushed backyard steel & agricultural communes; Cultural Revolution (1966–76)."
+    },
+    {
+      "id": 3,
+      "questionHi": "'भारत और उसके पड़ोसी देशों के तुलनात्मक विकास अनुभव' के अंतर्गत किसका अर्थ \"द्वि-चरणीय सुधार: कृषि कम्यून समाप्ति (पट्टा प्रणाली) व उद्योगों में दोहरा मूल्य तंत्र (Dual Pricing) + SEZ द्वारा भारी FDI\" है?",
+      "questionEn": "Under 'Comparative Development Experiences of India and Its Neighbours', which concept means \"Two-phase reforms: de-collectivised farming, Dual Pricing, Township Enterprises & SEZs drawing massive FDI\"?",
+      "optionsHi": [
+        "चीन के 1978 के सुधार",
+        "चीन की एक-संतान नीति (1979)",
+        "पाकिस्तान की अर्थव्यवस्था",
+        "मानव विकास तुलना (HDI)"
+      ],
+      "optionsEn": [
+        "China's 1978 Reforms",
+        "One-Child Norm (1979–2016)",
+        "Pakistan's Growth & Slowdown",
+        "HDI & Sectoral Comparison"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "चीन के 1978 के सुधार: द्वि-चरणीय सुधार: कृषि कम्यून समाप्ति (पट्टा प्रणाली) व उद्योगों में दोहरा मूल्य तंत्र (Dual Pricing) + SEZ द्वारा भारी FDI।",
+      "explanationEn": "China's 1978 Reforms: Two-phase reforms: de-collectivised farming, Dual Pricing, Township Enterprises & SEZs drawing massive FDI."
+    },
+    {
+      "id": 4,
+      "questionHi": "'भारत और उसके पड़ोसी देशों के तुलनात्मक विकास अनुभव' के अंतर्गत किसका अर्थ \"जनसंख्या वृद्धि दर अत्यंत धीमी (~0.5%) व लिंगानुपात गिरावट, पर अब वृद्ध आबादी ('बुढ़ाती श्रमशक्ति') की चुनौती\" है?",
+      "questionEn": "Under 'Comparative Development Experiences of India and Its Neighbours', which concept means \"Slashed population growth (~0.5%) yet caused skewed sex ratio & rapid ageing, ending in 2016\"?",
+      "optionsHi": [
+        "पाकिस्तान की अर्थव्यवस्था",
+        "चीन की एक-संतान नीति (1979)",
+        "मानव विकास तुलना (HDI)",
+        "विकास पथ (समानताएँ)"
+      ],
+      "optionsEn": [
+        "Pakistan's Growth & Slowdown",
+        "One-Child Norm (1979–2016)",
+        "HDI & Sectoral Comparison",
+        "Similar Initial Paths"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "चीन की एक-संतान नीति (1979): जनसंख्या वृद्धि दर अत्यंत धीमी (~0.5%) व लिंगानुपात गिरावट, पर अब वृद्ध आबादी ('बुढ़ाती श्रमशक्ति') की चुनौती।",
+      "explanationEn": "One-Child Norm (1979–2016): Slashed population growth (~0.5%) yet caused skewed sex ratio & rapid ageing, ending in 2016."
+    },
+    {
+      "id": 5,
+      "questionHi": "'भारत और उसके पड़ोसी देशों के तुलनात्मक विकास अनुभव' के अंतर्गत किसका अर्थ \"1950–60 में हरित क्रांति व मिश्रित मॉडल, 1970 में राष्ट्रीयकरण, 1988 सुधार; कृषि निर्भरता, प्रेषण/विदेशी कर्ज व राजनीतिक अस्थिरता से सुस्ती\" है?",
+      "questionEn": "Under 'Comparative Development Experiences of India and Its Neighbours', which concept means \"Mixed growth & 1970s nationalisation -> 1988 reforms; slowed by political instability, low tax & debt dependence\"?",
+      "optionsHi": [
+        "मानव विकास तुलना (HDI)",
+        "विकास पथ (समानताएँ)",
+        "पाकिस्तान की अर्थव्यवस्था",
+        "चीन का GLF व सांस्कृतिक क्रांति"
+      ],
+      "optionsEn": [
+        "HDI & Sectoral Comparison",
+        "Similar Initial Paths",
+        "Pakistan's Growth & Slowdown",
+        "China's GLF (1958) & Cultural Rev"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "पाकिस्तान की अर्थव्यवस्था: 1950–60 में हरित क्रांति व मिश्रित मॉडल, 1970 में राष्ट्रीयकरण, 1988 सुधार; कृषि निर्भरता, प्रेषण/विदेशी कर्ज व राजनीतिक अस्थिरता से सुस्ती।",
+      "explanationEn": "Pakistan's Growth & Slowdown: Mixed growth & 1970s nationalisation -> 1988 reforms; slowed by political instability, low tax & debt dependence."
+    },
+    {
+      "id": 6,
+      "questionHi": "'भारत और उसके पड़ोसी देशों के तुलनात्मक विकास अनुभव' के अंतर्गत किसका अर्थ \"चीन GDP आकार, औद्योगिक/विनिर्माण हिस्सेदारी, साक्षरता, शिशु मृत्यु दर व HDI में शीर्ष; भारत सेवा क्षेत्र व कुशल युवाओं में अग्रणी; पाकिस्तान तीसरे स्थान पर\" है?",
+      "questionEn": "Under 'Comparative Development Experiences of India and Its Neighbours', which concept means \"China leads in GDP, manufacturing & HDI indicators; India excels in IT/services & democratic stability; Pakistan lags\"?",
+      "optionsHi": [
+        "विकास पथ (समानताएँ)",
+        "चीन का GLF व सांस्कृतिक क्रांति",
+        "चीन के 1978 के सुधार",
+        "मानव विकास तुलना (HDI)"
+      ],
+      "optionsEn": [
+        "Similar Initial Paths",
+        "China's GLF (1958) & Cultural Rev",
+        "China's 1978 Reforms",
+        "HDI & Sectoral Comparison"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "मानव विकास तुलना (HDI): चीन GDP आकार, औद्योगिक/विनिर्माण हिस्सेदारी, साक्षरता, शिशु मृत्यु दर व HDI में शीर्ष; भारत सेवा क्षेत्र व कुशल युवाओं में अग्रणी; पाकिस्तान तीसरे स्थान पर।",
+      "explanationEn": "HDI & Sectoral Comparison: China leads in GDP, manufacturing & HDI indicators; India excels in IT/services & democratic stability; Pakistan lags."
+    },
+    {
+      "id": 7,
+      "questionHi": "'विकास पथ (समानताएँ)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Similar Initial Paths'?",
+      "optionsHi": [
+        "भारत (पहली योजना 1951), चीन (1953), पाकिस्तान (1956); तीनों ने शुरू में सार्वजनिक क्षेत्र व आयात प्रतिस्थापन अपनाया",
+        "ग्रेट लीप फॉरवर्ड (1958): घर-आँगन इस्पात भट्ठी व कम्यून प्रणाली (3 करोड़ अकाल मृत्यु); 1966–76 सांस्कृतिक क्रांति (माओ)",
+        "द्वि-चरणीय सुधार: कृषि कम्यून समाप्ति (पट्टा प्रणाली) व उद्योगों में दोहरा मूल्य तंत्र (Dual Pricing) + SEZ द्वारा भारी FDI",
+        "जनसंख्या वृद्धि दर अत्यंत धीमी (~0.5%) व लिंगानुपात गिरावट, पर अब वृद्ध आबादी ('बुढ़ाती श्रमशक्ति') की चुनौती"
+      ],
+      "optionsEn": [
+        "India (1951), China (1953) & Pakistan (1956) all started with Five-Year Plans & public-sector dominance",
+        "Great Leap Forward (1958) pushed backyard steel & agricultural communes; Cultural Revolution (1966–76)",
+        "Two-phase reforms: de-collectivised farming, Dual Pricing, Township Enterprises & SEZs drawing massive FDI",
+        "Slashed population growth (~0.5%) yet caused skewed sex ratio & rapid ageing, ending in 2016"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: विकास पथ (समानताएँ) का तात्पर्य भारत (पहली योजना 1951), चीन (1953), पाकिस्तान (1956); तीनों ने शुरू में सार्वजनिक क्षेत्र व आयात प्रतिस्थापन अपनाया है।",
+      "explanationEn": "Correct: Similar Initial Paths means India (1951), China (1953) & Pakistan (1956) all started with Five-Year Plans & public-sector dominance."
+    },
+    {
+      "id": 8,
+      "questionHi": "'चीन का GLF व सांस्कृतिक क्रांति' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'China's GLF (1958) & Cultural Rev'?",
+      "optionsHi": [
+        "द्वि-चरणीय सुधार: कृषि कम्यून समाप्ति (पट्टा प्रणाली) व उद्योगों में दोहरा मूल्य तंत्र (Dual Pricing) + SEZ द्वारा भारी FDI",
+        "ग्रेट लीप फॉरवर्ड (1958): घर-आँगन इस्पात भट्ठी व कम्यून प्रणाली (3 करोड़ अकाल मृत्यु); 1966–76 सांस्कृतिक क्रांति (माओ)",
+        "जनसंख्या वृद्धि दर अत्यंत धीमी (~0.5%) व लिंगानुपात गिरावट, पर अब वृद्ध आबादी ('बुढ़ाती श्रमशक्ति') की चुनौती",
+        "1950–60 में हरित क्रांति व मिश्रित मॉडल, 1970 में राष्ट्रीयकरण, 1988 सुधार; कृषि निर्भरता, प्रेषण/विदेशी कर्ज व राजनीतिक अस्थिरता से सुस्ती"
+      ],
+      "optionsEn": [
+        "Two-phase reforms: de-collectivised farming, Dual Pricing, Township Enterprises & SEZs drawing massive FDI",
+        "Great Leap Forward (1958) pushed backyard steel & agricultural communes; Cultural Revolution (1966–76)",
+        "Slashed population growth (~0.5%) yet caused skewed sex ratio & rapid ageing, ending in 2016",
+        "Mixed growth & 1970s nationalisation -> 1988 reforms; slowed by political instability, low tax & debt dependence"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: चीन का GLF व सांस्कृतिक क्रांति का तात्पर्य ग्रेट लीप फॉरवर्ड (1958): घर-आँगन इस्पात भट्ठी व कम्यून प्रणाली (3 करोड़ अकाल मृत्यु); 1966–76 सांस्कृतिक क्रांति (माओ) है।",
+      "explanationEn": "Correct: China's GLF (1958) & Cultural Rev means Great Leap Forward (1958) pushed backyard steel & agricultural communes; Cultural Revolution (1966–76)."
+    },
+    {
+      "id": 9,
+      "questionHi": "'चीन के 1978 के सुधार' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'China's 1978 Reforms'?",
+      "optionsHi": [
+        "जनसंख्या वृद्धि दर अत्यंत धीमी (~0.5%) व लिंगानुपात गिरावट, पर अब वृद्ध आबादी ('बुढ़ाती श्रमशक्ति') की चुनौती",
+        "1950–60 में हरित क्रांति व मिश्रित मॉडल, 1970 में राष्ट्रीयकरण, 1988 सुधार; कृषि निर्भरता, प्रेषण/विदेशी कर्ज व राजनीतिक अस्थिरता से सुस्ती",
+        "द्वि-चरणीय सुधार: कृषि कम्यून समाप्ति (पट्टा प्रणाली) व उद्योगों में दोहरा मूल्य तंत्र (Dual Pricing) + SEZ द्वारा भारी FDI",
+        "चीन GDP आकार, औद्योगिक/विनिर्माण हिस्सेदारी, साक्षरता, शिशु मृत्यु दर व HDI में शीर्ष; भारत सेवा क्षेत्र व कुशल युवाओं में अग्रणी; पाकिस्तान तीसरे स्थान पर"
+      ],
+      "optionsEn": [
+        "Slashed population growth (~0.5%) yet caused skewed sex ratio & rapid ageing, ending in 2016",
+        "Mixed growth & 1970s nationalisation -> 1988 reforms; slowed by political instability, low tax & debt dependence",
+        "Two-phase reforms: de-collectivised farming, Dual Pricing, Township Enterprises & SEZs drawing massive FDI",
+        "China leads in GDP, manufacturing & HDI indicators; India excels in IT/services & democratic stability; Pakistan lags"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: चीन के 1978 के सुधार का तात्पर्य द्वि-चरणीय सुधार: कृषि कम्यून समाप्ति (पट्टा प्रणाली) व उद्योगों में दोहरा मूल्य तंत्र (Dual Pricing) + SEZ द्वारा भारी FDI है।",
+      "explanationEn": "Correct: China's 1978 Reforms means Two-phase reforms: de-collectivised farming, Dual Pricing, Township Enterprises & SEZs drawing massive FDI."
+    },
+    {
+      "id": 10,
+      "questionHi": "'चीन की एक-संतान नीति (1979)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'One-Child Norm (1979–2016)'?",
+      "optionsHi": [
+        "1950–60 में हरित क्रांति व मिश्रित मॉडल, 1970 में राष्ट्रीयकरण, 1988 सुधार; कृषि निर्भरता, प्रेषण/विदेशी कर्ज व राजनीतिक अस्थिरता से सुस्ती",
+        "चीन GDP आकार, औद्योगिक/विनिर्माण हिस्सेदारी, साक्षरता, शिशु मृत्यु दर व HDI में शीर्ष; भारत सेवा क्षेत्र व कुशल युवाओं में अग्रणी; पाकिस्तान तीसरे स्थान पर",
+        "भारत (पहली योजना 1951), चीन (1953), पाकिस्तान (1956); तीनों ने शुरू में सार्वजनिक क्षेत्र व आयात प्रतिस्थापन अपनाया",
+        "जनसंख्या वृद्धि दर अत्यंत धीमी (~0.5%) व लिंगानुपात गिरावट, पर अब वृद्ध आबादी ('बुढ़ाती श्रमशक्ति') की चुनौती"
+      ],
+      "optionsEn": [
+        "Mixed growth & 1970s nationalisation -> 1988 reforms; slowed by political instability, low tax & debt dependence",
+        "China leads in GDP, manufacturing & HDI indicators; India excels in IT/services & democratic stability; Pakistan lags",
+        "India (1951), China (1953) & Pakistan (1956) all started with Five-Year Plans & public-sector dominance",
+        "Slashed population growth (~0.5%) yet caused skewed sex ratio & rapid ageing, ending in 2016"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: चीन की एक-संतान नीति (1979) का तात्पर्य जनसंख्या वृद्धि दर अत्यंत धीमी (~0.5%) व लिंगानुपात गिरावट, पर अब वृद्ध आबादी ('बुढ़ाती श्रमशक्ति') की चुनौती है।",
+      "explanationEn": "Correct: One-Child Norm (1979–2016) means Slashed population growth (~0.5%) yet caused skewed sex ratio & rapid ageing, ending in 2016."
+    },
+    {
+      "id": 11,
+      "questionHi": "'पाकिस्तान की अर्थव्यवस्था' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Pakistan's Growth & Slowdown'?",
+      "optionsHi": [
+        "1950–60 में हरित क्रांति व मिश्रित मॉडल, 1970 में राष्ट्रीयकरण, 1988 सुधार; कृषि निर्भरता, प्रेषण/विदेशी कर्ज व राजनीतिक अस्थिरता से सुस्ती",
+        "चीन GDP आकार, औद्योगिक/विनिर्माण हिस्सेदारी, साक्षरता, शिशु मृत्यु दर व HDI में शीर्ष; भारत सेवा क्षेत्र व कुशल युवाओं में अग्रणी; पाकिस्तान तीसरे स्थान पर",
+        "भारत (पहली योजना 1951), चीन (1953), पाकिस्तान (1956); तीनों ने शुरू में सार्वजनिक क्षेत्र व आयात प्रतिस्थापन अपनाया",
+        "ग्रेट लीप फॉरवर्ड (1958): घर-आँगन इस्पात भट्ठी व कम्यून प्रणाली (3 करोड़ अकाल मृत्यु); 1966–76 सांस्कृतिक क्रांति (माओ)"
+      ],
+      "optionsEn": [
+        "Mixed growth & 1970s nationalisation -> 1988 reforms; slowed by political instability, low tax & debt dependence",
+        "China leads in GDP, manufacturing & HDI indicators; India excels in IT/services & democratic stability; Pakistan lags",
+        "India (1951), China (1953) & Pakistan (1956) all started with Five-Year Plans & public-sector dominance",
+        "Great Leap Forward (1958) pushed backyard steel & agricultural communes; Cultural Revolution (1966–76)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: पाकिस्तान की अर्थव्यवस्था का तात्पर्य 1950–60 में हरित क्रांति व मिश्रित मॉडल, 1970 में राष्ट्रीयकरण, 1988 सुधार; कृषि निर्भरता, प्रेषण/विदेशी कर्ज व राजनीतिक अस्थिरता से सुस्ती है।",
+      "explanationEn": "Correct: Pakistan's Growth & Slowdown means Mixed growth & 1970s nationalisation -> 1988 reforms; slowed by political instability, low tax & debt dependence."
+    },
+    {
+      "id": 12,
+      "questionHi": "'भारत और उसके पड़ोसी देशों के तुलनात्मक विकास अनुभव' की मुख्य सारणी के अनुसार \"1951 — 1953\" किससे जुड़ा है?",
+      "questionEn": "According to 'Comparative Development Experiences of India and Its Neighbours' summary, which matches \"1951 — 1953\"?",
+      "optionsHi": [
+        "आर्थिक सुधार प्रारंभ",
+        "मुख्य विकास इंजन",
+        "प्रथम पंचवर्षीय योजना",
+        "जनसांख्यिकी व HDI"
+      ],
+      "optionsEn": [
+        "Major Reforms Year",
+        "Primary Engine",
+        "First Five-Year Plan",
+        "HDI & Demographics"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार प्रथम पंचवर्षीय योजना की विशेषता '1951' (1953) है।",
+      "explanationEn": "From the table, First Five-Year Plan corresponds to '1951' (1953)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'भारत और उसके पड़ोसी देशों के तुलनात्मक विकास अनुभव' की मुख्य सारणी के अनुसार \"1991 (LPG नीति) — 1978 (देंग शियाओपिंग)\" किससे जुड़ा है?",
+      "questionEn": "According to 'Comparative Development Experiences of India and Its Neighbours' summary, which matches \"1991 (LPG) — 1978 (Deng Xiaoping)\"?",
+      "optionsHi": [
+        "मुख्य विकास इंजन",
+        "जनसांख्यिकी व HDI",
+        "प्रथम पंचवर्षीय योजना",
+        "आर्थिक सुधार प्रारंभ"
+      ],
+      "optionsEn": [
+        "Primary Engine",
+        "HDI & Demographics",
+        "First Five-Year Plan",
+        "Major Reforms Year"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार आर्थिक सुधार प्रारंभ की विशेषता '1991 (LPG नीति)' (1978 (देंग शियाओपिंग)) है।",
+      "explanationEn": "From the table, Major Reforms Year corresponds to '1991 (LPG)' (1978 (Deng Xiaoping))."
+    },
+    {
+      "id": 14,
+      "questionHi": "'भारत और उसके पड़ोसी देशों के तुलनात्मक विकास अनुभव' की मुख्य सारणी के अनुसार \"सेवा क्षेत्र (IT/BPO) व घरेलू बाजार — विनिर्माण निर्यात व SEZ\" किससे जुड़ा है?",
+      "questionEn": "According to 'Comparative Development Experiences of India and Its Neighbours' summary, which matches \"IT/Services & Domestic Market — Manufacturing Exports & SEZs\"?",
+      "optionsHi": [
+        "मुख्य विकास इंजन",
+        "जनसांख्यिकी व HDI",
+        "प्रथम पंचवर्षीय योजना",
+        "आर्थिक सुधार प्रारंभ"
+      ],
+      "optionsEn": [
+        "Primary Engine",
+        "HDI & Demographics",
+        "First Five-Year Plan",
+        "Major Reforms Year"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार मुख्य विकास इंजन की विशेषता 'सेवा क्षेत्र (IT/BPO) व घरेलू बाजार' (विनिर्माण निर्यात व SEZ) है।",
+      "explanationEn": "From the table, Primary Engine corresponds to 'IT/Services & Domestic Market' (Manufacturing Exports & SEZs)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'भारत और उसके पड़ोसी देशों के तुलनात्मक विकास अनुभव' की मुख्य सारणी के अनुसार \"युवा श्रमशक्ति, मध्यम HDI (2वां) — अति निम्न वृद्धि, उच्च HDI (1ला)\" किससे जुड़ा है?",
+      "questionEn": "According to 'Comparative Development Experiences of India and Its Neighbours' summary, which matches \"Young dividend, Rank #2 — Ageing workforce, Rank #1\"?",
+      "optionsHi": [
+        "प्रथम पंचवर्षीय योजना",
+        "जनसांख्यिकी व HDI",
+        "आर्थिक सुधार प्रारंभ",
+        "मुख्य विकास इंजन"
+      ],
+      "optionsEn": [
+        "First Five-Year Plan",
+        "HDI & Demographics",
+        "Major Reforms Year",
+        "Primary Engine"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार जनसांख्यिकी व HDI की विशेषता 'युवा श्रमशक्ति, मध्यम HDI (2वां)' (अति निम्न वृद्धि, उच्च HDI (1ला)) है।",
+      "explanationEn": "From the table, HDI & Demographics corresponds to 'Young dividend, Rank #2' (Ageing workforce, Rank #1)."
+    }
+  ]
+}

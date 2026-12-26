@@ -1,0 +1,596 @@
+{
+  "classNumber": 12,
+  "subjectKey": "sociology",
+  "adhyayNumber": 14,
+  "labelHi": "अध्याय 14",
+  "labelEn": "Chapter 14",
+  "bookHi": "भारत में सामाजिक परिवर्तन एवं विकास",
+  "bookEn": "Social Change and Development in India",
+  "sectionHi": "अध्याय 7 (परिवर्तन)",
+  "sectionEn": "Change Ch 7",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "जनसंपर्क माध्यम और संचार",
+  "titleEn": "Mass Media and Communications",
+  "subtitleHi": "प्रिंट मीडिया (प्रेस व राष्ट्रवाद), आकाशवाणी, दूरदर्शन, सैटेलाइट क्रांति, विज्ञापनीकरण व डिजिटल युग",
+  "subtitleEn": "Print media & nationalism, AIR, Doordarshan, 1991 satellite TV explosion, advertising & social media",
+  "summaryHi": "जनसंपर्क माध्यम (प्रिंट, रेडियो, टीवी, सिनेमा, इंटरनेट) केवल मनोरंजन नहीं बल्कि लोकतंत्र, राष्ट्र-निर्माण, उपभोक्तावाद व जनमत निर्माण की शक्तिशाली संस्थाएँ हैं। 1991 के बाद सरकारी एकाधिकार से निजी सैटेलाइट चैनलों का विस्फोट हुआ।",
+  "summaryEn": "Mass media—print, radio, TV, cinema and internet—actively shape democracy, national identity, consumer habits and public opinion. Post-1991 India transitioned from state-monopoly AIR/Doordarshan to private satellite channels and digital media.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "प्रिंट मीडिया व राष्ट्रवाद",
+      "termEn": "Print Media & Nationalism",
+      "meaningHi": "राजा राममोहन राय ('संवाद कौमुदी' 1821), तिलक ('केसरी') व गांधीजी ('यंग इंडिया', 'हरिजन') ने प्रेस से राष्ट्रीय एकता व सुधार फैलाया (बेनेडिक्ट एंडरसन का 'कल्पित समुदाय')",
+      "meaningEn": "Rammohan Roy, Tilak's Kesari & Gandhi's Young India forged national unity (Anderson's 'Imagined Community')"
+    },
+    {
+      "termHi": "स्वतंत्र भारत में आकाशवाणी व दूरदर्शन",
+      "termEn": "AIR & Doordarshan Era",
+      "meaningHi": "आजादी के बाद ऑल इंडिया रेडियो (AIR) व दूरदर्शन ने विकास, हरित क्रांति (कृषि दर्शन), शिक्षा व राष्ट्रीय एकीकरण ('हम लोग', 'बुनियाद') में प्रमुख भूमिका निभाई",
+      "meaningEn": "State broadcasters AIR and Doordarshan (1959/75 SITE) focused on farm education, unity & iconic TV serials"
+    },
+    {
+      "termHi": "1991 के बाद सैटेलाइट क्रांति",
+      "termEn": "Post-1991 Satellite TV Boom",
+      "meaningHi": "खाड़ी युद्ध (CNN) व स्टार टीवी से निजी/अंतर्राष्ट्रीय चैनलों का आगमन — 'सीरियल मनोरंजन, 24×7 न्यूज़ व क्षेत्रीय भाषा चैनलों' का विशाल विस्तार",
+      "meaningEn": "Private satellite channels (Star, Zee, regional 24×7 news) ended state TV monopoly with fierce TRP rivalry"
+    },
+    {
+      "termHi": "प्रिंट मीडिया में भारतीय भाषा उछाल",
+      "termEn": "Regional Print Explosion",
+      "meaningHi": "टीवी-इंटरनेट आने के बाद भी 'दैनिक भास्कर', 'ईनाडु', 'मलयाला मनोरमा' जैसे क्षेत्रीय/हिंदी समाचारपत्र साक्षरता व स्थानीय संस्करणों से तेजी से बढ़े (रॉबिन जेफ्री अध्ययन)",
+      "meaningEn": "Contrary to Western decline, regional Indian newspapers boomed via literacy, local editions & street sales (Robin Jeffrey)"
+    },
+    {
+      "termHi": "विज्ञापनीकरण व बाजार दबाव",
+      "termEn": "Commercialisation & Advertising",
+      "meaningHi": "मीडिया आय मुख्यतः विज्ञापनों पर निर्भर होने से समाचार के बजाय 'ब्रेकिंग न्यूज़/सनसनी', उपभोक्तावाद व कॉर्पोरेट हितों का प्रभाव बढ़ा",
+      "meaningEn": "Ad-revenue dependence drives TRP sensationalism, celebrity coverage and paid-news ethics concerns"
+    },
+    {
+      "termHi": "डिजिटल व सोशल मीडिया युग",
+      "termEn": "Digital & Social Media",
+      "meaningHi": "इंटरनेट व स्मार्टफोन से नागरिक पत्रकारिता (Citizen Journalism) व तुरंत संवाद, पर फेक न्यूज़ (असत्य सूचना) व डिजिटल ध्रुवीकरण की नई चुनौतियाँ",
+      "meaningEn": "Smartphones democratised content creation & rapid mobilisation while raising fake news and echo-chamber risks"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "जनसंपर्क माध्यम (प्रिंट, रेडियो, टीवी, सिनेमा, इंटरनेट) केवल मनोरंजन नहीं बल्कि लोकतंत्र, राष्ट्र-निर्माण, उपभोक्तावाद व जनमत निर्माण की शक्तिशाली संस्थाएँ हैं। 1991 के बाद सरकारी एकाधिकार से निजी सैटेलाइट चैनलों का विस्फोट हुआ।",
+        "पुस्तक संदर्भ: 'भारत में सामाजिक परिवर्तन एवं विकास' (अध्याय 7 (परिवर्तन)) के अंतर्गत 'जनसंपर्क माध्यम और संचार' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: प्रिंट मीडिया व राष्ट्रवाद — राजा राममोहन राय ('संवाद कौमुदी' 1821), तिलक ('केसरी') व गांधीजी ('यंग इंडिया', 'हरिजन') ने प्रेस से राष्ट्रीय एकता व सुधार फैलाया (बेनेडिक्ट एंडरसन का 'कल्पित समुदाय')।",
+        "पूरक सिद्धांत: स्वतंत्र भारत में आकाशवाणी व दूरदर्शन — आजादी के बाद ऑल इंडिया रेडियो (AIR) व दूरदर्शन ने विकास, हरित क्रांति (कृषि दर्शन), शिक्षा व राष्ट्रीय एकीकरण ('हम लोग', 'बुनियाद') में प्रमुख भूमिका निभाई।"
+      ],
+      "pointsEn": [
+        "Mass media—print, radio, TV, cinema and internet—actively shape democracy, national identity, consumer habits and public opinion. Post-1991 India transitioned from state-monopoly AIR/Doordarshan to private satellite channels and digital media.",
+        "Textbook context: Within 'Social Change and Development in India' (Change Ch 7), 'Mass Media and Communications' builds foundational mastery.",
+        "Core concept: Print Media & Nationalism — Rammohan Roy, Tilak's Kesari & Gandhi's Young India forged national unity (Anderson's 'Imagined Community').",
+        "Supporting idea: AIR & Doordarshan Era — State broadcasters AIR and Doordarshan (1959/75 SITE) focused on farm education, unity & iconic TV serials."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "बेनेडिक्ट एंडरसन ने बताया कि दैनिक समाचार पत्रों ने दूर-दराज के अनजान लोगों को एक ही समय एक ही खबर पढ़कर एक 'कल्पित राष्ट्रीय समुदाय' होने का बोध कराया।",
+        "रॉबिन जेफ्री ने भारत में समाचारपत्र क्रांति के 4 कारण बताए: बढ़ती साक्षरता, बेहतर मुद्रण तकनीक (ऑफसेट/डीटीपी), ग्रामीण क्रय शक्ति व स्थानीय राजनीतिक रुचि।",
+        "1975–76 का SITE (Satellite Instructional Television Experiment) उपग्रह टीवी द्वारा ग्रामीण शिक्षा का विश्व प्रसिद्ध प्रयोग था।",
+        "1975–77 के आपातकाल के दौरान प्रेस सेंसरशिप झेलने के बाद भारतीय मीडिया ने लोकतंत्र के चौथे स्तंभ की महत्ता को और गहराई से समझा।"
+      ],
+      "pointsEn": [
+        "Benedict Anderson showed daily print news makes dispersed citizens feel part of one 'Imagined Community'.",
+        "Robin Jeffrey attributed India's regional newspaper surge to literacy, desktop publishing, rural demand & local news.",
+        "1975–76 SITE programme beamed educational broadcasts directly to remote Indian villages.",
+        "1975–77 censorship underscored press freedom as democracy's vital Fourth Estate."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "स्थानीय समाचार पत्रों ने जिले व तहसील स्तर के मुद्दों (सड़क, मंडी भाव, स्कूल) को कवर कर करोड़ों नए ग्रामीण पाठक जोड़े।",
+        "समुदाय रेडियो (Community Radio) और शैक्षिक यूट्यूब/पॉडकास्ट दूरस्थ विद्यार्थियों व किसानों को निःशुल्क ज्ञान दे रहे हैं।",
+        "सोशल मीडिया पर 'फैक्ट-चेक' (तथ्य जाँच) व मीडिया साक्षरता आज हर छात्र के लिए अनिवार्य नागरिक कौशल बन गई है।",
+        "विज्ञापनों में अक्सर अवास्तविक सौंदर्य व लैंगिक रूढ़ियों को दिखाया जाता है, जिनका आलोचनात्मक विश्लेषण समाजशास्त्र सिखाता है।",
+        "सारणी त्वरित बिंदु: औपनिवेशिक प्रिंट — संवाद कौमुदी (1821), केसरी, यंग इंडिया (राष्ट्रवाद, सती/जाति सुधार व 'कल्पित समुदाय'); सरकारी प्रसारण (1947–90) — AIR, दूरदर्शन (1959), SITE (1975), हम लोग (कृषि-शिक्षा विकास व राष्ट्रीय एकीकरण); क्षेत्रीय प्रिंट उछाल — हिंदी, मलयालम, तेलुगु जिला संस्करण (साक्षरता व जमीनी राजनीतिक सहभागिता (रॉबिन जेफ्री)); सैटेलाइट व डिजिटल युग — 1991 निजी टीवी + स्मार्टफोन/सोशल मीडिया (वैश्विक जुड़ाव, विज्ञापनीकरण व फेक-न्यूज चुनौती)।"
+      ],
+      "pointsEn": [
+        "Hyper-local district supplements gave voice to rural roads, crops and panchayat politics.",
+        "Community Radio and digital classrooms bridge learning gaps for remote students.",
+        "Fact-checking viral misinformation is now an essential democratic literacy skill.",
+        "Sociology helps decode gender stereotypes and status-anxiety hidden inside commercial ads.",
+        "Quick table highlight: Colonial Print — Sambad Kaumudi, Kesari, Young India (Anti-colonial unity & social reform debates); State Broadcast Era — AIR, Doordarshan, 1975 SITE (Farm literacy, nation-building & shared TV icons); Regional Print Boom — Vernacular hyper-local supplements (Democratised grassroots news (Robin Jeffrey)); Satellite & Digital — Post-1991 private TV & smartphones (24×7 market competition, ads & citizen journalism)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "प्रिंट मीडिया व राष्ट्रवाद — राजा राममोहन राय ('संवाद कौमुदी' 1821), तिलक ('केसरी') व गांधीजी ('यंग इंडिया', 'हरिजन') ने प्रेस से राष्ट्रीय एकता व सुधार फैलाया (बेनेडिक्ट एंडरसन का 'कल्पित समुदाय')।",
+        "स्वतंत्र भारत में आकाशवाणी व दूरदर्शन — आजादी के बाद ऑल इंडिया रेडियो (AIR) व दूरदर्शन ने विकास, हरित क्रांति (कृषि दर्शन), शिक्षा व राष्ट्रीय एकीकरण ('हम लोग', 'बुनियाद') में प्रमुख भूमिका निभाई।",
+        "1991 के बाद सैटेलाइट क्रांति — खाड़ी युद्ध (CNN) व स्टार टीवी से निजी/अंतर्राष्ट्रीय चैनलों का आगमन — 'सीरियल मनोरंजन, 24×7 न्यूज़ व क्षेत्रीय भाषा चैनलों' का विशाल विस्तार।",
+        "प्रिंट मीडिया में भारतीय भाषा उछाल — टीवी-इंटरनेट आने के बाद भी 'दैनिक भास्कर', 'ईनाडु', 'मलयाला मनोरमा' जैसे क्षेत्रीय/हिंदी समाचारपत्र साक्षरता व स्थानीय संस्करणों से तेजी से बढ़े (रॉबिन जेफ्री अध्ययन)।",
+        "विज्ञापनीकरण व बाजार दबाव — मीडिया आय मुख्यतः विज्ञापनों पर निर्भर होने से समाचार के बजाय 'ब्रेकिंग न्यूज़/सनसनी', उपभोक्तावाद व कॉर्पोरेट हितों का प्रभाव बढ़ा।",
+        "डिजिटल व सोशल मीडिया युग — इंटरनेट व स्मार्टफोन से नागरिक पत्रकारिता (Citizen Journalism) व तुरंत संवाद, पर फेक न्यूज़ (असत्य सूचना) व डिजिटल ध्रुवीकरण की नई चुनौतियाँ।"
+      ],
+      "pointsEn": [
+        "Print Media & Nationalism — Rammohan Roy, Tilak's Kesari & Gandhi's Young India forged national unity (Anderson's 'Imagined Community').",
+        "AIR & Doordarshan Era — State broadcasters AIR and Doordarshan (1959/75 SITE) focused on farm education, unity & iconic TV serials.",
+        "Post-1991 Satellite TV Boom — Private satellite channels (Star, Zee, regional 24×7 news) ended state TV monopoly with fierce TRP rivalry.",
+        "Regional Print Explosion — Contrary to Western decline, regional Indian newspapers boomed via literacy, local editions & street sales (Robin Jeffrey).",
+        "Commercialisation & Advertising — Ad-revenue dependence drives TRP sensationalism, celebrity coverage and paid-news ethics concerns.",
+        "Digital & Social Media — Smartphones democratised content creation & rapid mobilisation while raising fake news and echo-chamber risks."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "विश्लेषण: 'पश्चिमी देशों के विपरीत भारत में प्रिंट (समाचार पत्र) उद्योग में तेजी क्यों आई?' — रॉबिन जेफ्री के 4 कारण लिखें।",
+        "तुलना: 1991 से पूर्व सरकारी मीडिया (AIR/दूरदर्शन) बनाम 1991 के बाद निजी सैटेलाइट/डिजिटल मीडिया।",
+        "प्रोजेक्ट: किसी टीवी/अखबार के 3 विज्ञापनों का समाजशास्त्रीय विश्लेषण करें (वे किस वर्ग/लिंग/उपभोक्ता छवि को बेचते हैं?)।",
+        "परीक्षा टिप: बेनेडिक्ट एंडरसन (कल्पित समुदाय), रॉबिन जेफ्री, संवाद कौमुदी (1821) व SITE (1975) तथ्य जरूर लिखें।"
+      ],
+      "pointsEn": [
+        "Analysis: Explain 4 reasons behind India's regional newspaper boom (Robin Jeffrey).",
+        "Contrast: Pre-1991 state monopoly (AIR/DD) vs Post-1991 commercial satellite & digital media.",
+        "Project: Critically examine 3 advertisements for subtle gender, class or lifestyle messaging.",
+        "Exam tip: Reference Benedict Anderson ('Imagined Communities'), Rammohan Roy and 1975–76 SITE."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "भारत में जनसंचार माध्यमों का विकास क्रम",
+      "titleEn": "Evolution of Mass Media in India",
+      "headersHi": [
+        "माध्यम / काल",
+        "प्रमुख मील का पत्थर",
+        "सामाजिक भूमिका"
+      ],
+      "headersEn": [
+        "Medium / Era",
+        "Key Milestone",
+        "Sociological Role"
+      ],
+      "rowsHi": [
+        [
+          "औपनिवेशिक प्रिंट",
+          "संवाद कौमुदी (1821), केसरी, यंग इंडिया",
+          "राष्ट्रवाद, सती/जाति सुधार व 'कल्पित समुदाय'"
+        ],
+        [
+          "सरकारी प्रसारण (1947–90)",
+          "AIR, दूरदर्शन (1959), SITE (1975), हम लोग",
+          "कृषि-शिक्षा विकास व राष्ट्रीय एकीकरण"
+        ],
+        [
+          "क्षेत्रीय प्रिंट उछाल",
+          "हिंदी, मलयालम, तेलुगु जिला संस्करण",
+          "साक्षरता व जमीनी राजनीतिक सहभागिता (रॉबिन जेफ्री)"
+        ],
+        [
+          "सैटेलाइट व डिजिटल युग",
+          "1991 निजी टीवी + स्मार्टफोन/सोशल मीडिया",
+          "वैश्विक जुड़ाव, विज्ञापनीकरण व फेक-न्यूज चुनौती"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Colonial Print",
+          "Sambad Kaumudi, Kesari, Young India",
+          "Anti-colonial unity & social reform debates"
+        ],
+        [
+          "State Broadcast Era",
+          "AIR, Doordarshan, 1975 SITE",
+          "Farm literacy, nation-building & shared TV icons"
+        ],
+        [
+          "Regional Print Boom",
+          "Vernacular hyper-local supplements",
+          "Democratised grassroots news (Robin Jeffrey)"
+        ],
+        [
+          "Satellite & Digital",
+          "Post-1991 private TV & smartphones",
+          "24×7 market competition, ads & citizen journalism"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'जनसंपर्क माध्यम और संचार' अध्याय के संदर्भ में 'प्रिंट मीडिया व राष्ट्रवाद' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Print Media & Nationalism' in the context of 'Mass Media and Communications'.",
+      "answerHi": "प्रिंट मीडिया व राष्ट्रवाद: राजा राममोहन राय ('संवाद कौमुदी' 1821), तिलक ('केसरी') व गांधीजी ('यंग इंडिया', 'हरिजन') ने प्रेस से राष्ट्रीय एकता व सुधार फैलाया (बेनेडिक्ट एंडरसन का 'कल्पित समुदाय')।",
+      "answerEn": "Print Media & Nationalism: Rammohan Roy, Tilak's Kesari & Gandhi's Young India forged national unity (Anderson's 'Imagined Community')."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'स्वतंत्र भारत में आकाशवाणी व दूरदर्शन' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'AIR & Doordarshan Era'?",
+      "answerHi": "स्वतंत्र भारत में आकाशवाणी व दूरदर्शन: आजादी के बाद ऑल इंडिया रेडियो (AIR) व दूरदर्शन ने विकास, हरित क्रांति (कृषि दर्शन), शिक्षा व राष्ट्रीय एकीकरण ('हम लोग', 'बुनियाद') में प्रमुख भूमिका निभाई।",
+      "answerEn": "AIR & Doordarshan Era: State broadcasters AIR and Doordarshan (1959/75 SITE) focused on farm education, unity & iconic TV serials."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'जनसंपर्क माध्यम और संचार' में '1991 के बाद सैटेलाइट क्रांति' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Post-1991 Satellite TV Boom' in 'Mass Media and Communications' in one sentence.",
+      "answerHi": "1991 के बाद सैटेलाइट क्रांति का अर्थ खाड़ी युद्ध (CNN) व स्टार टीवी से निजी/अंतर्राष्ट्रीय चैनलों का आगमन — 'सीरियल मनोरंजन, 24×7 न्यूज़ व क्षेत्रीय भाषा चैनलों' का विशाल विस्तार है।",
+      "answerEn": "Post-1991 Satellite TV Boom refers to Private satellite channels (Star, Zee, regional 24×7 news) ended state TV monopoly with fierce TRP rivalry."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'प्रिंट मीडिया में भारतीय भाषा उछाल' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Regional Print Explosion' used?",
+      "answerHi": "प्रिंट मीडिया में भारतीय भाषा उछाल: टीवी-इंटरनेट आने के बाद भी 'दैनिक भास्कर', 'ईनाडु', 'मलयाला मनोरमा' जैसे क्षेत्रीय/हिंदी समाचारपत्र साक्षरता व स्थानीय संस्करणों से तेजी से बढ़े (रॉबिन जेफ्री अध्ययन)।",
+      "answerEn": "Regional Print Explosion: Contrary to Western decline, regional Indian newspapers boomed via literacy, local editions & street sales (Robin Jeffrey)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'जनसंपर्क माध्यम और संचार' में 'प्रिंट मीडिया व राष्ट्रवाद' और 'स्वतंत्र भारत में आकाशवाणी व दूरदर्शन' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Print Media & Nationalism' and 'AIR & Doordarshan Era' in 'Mass Media and Communications'.",
+      "answerHi": "(1) प्रिंट मीडिया व राष्ट्रवाद: राजा राममोहन राय ('संवाद कौमुदी' 1821), तिलक ('केसरी') व गांधीजी ('यंग इंडिया', 'हरिजन') ने प्रेस से राष्ट्रीय एकता व सुधार फैलाया (बेनेडिक्ट एंडरसन का 'कल्पित समुदाय')। (2) स्वतंत्र भारत में आकाशवाणी व दूरदर्शन: आजादी के बाद ऑल इंडिया रेडियो (AIR) व दूरदर्शन ने विकास, हरित क्रांति (कृषि दर्शन), शिक्षा व राष्ट्रीय एकीकरण ('हम लोग', 'बुनियाद') में प्रमुख भूमिका निभाई। (3) बेनेडिक्ट एंडरसन ने बताया कि दैनिक समाचार पत्रों ने दूर-दराज के अनजान लोगों को एक ही समय एक ही खबर पढ़कर एक 'कल्पित राष्ट्रीय समुदाय' होने का बोध कराया।",
+      "answerEn": "(1) Print Media & Nationalism: Rammohan Roy, Tilak's Kesari & Gandhi's Young India forged national unity (Anderson's 'Imagined Community'). (2) AIR & Doordarshan Era: State broadcasters AIR and Doordarshan (1959/75 SITE) focused on farm education, unity & iconic TV serials. (3) Benedict Anderson showed daily print news makes dispersed citizens feel part of one 'Imagined Community'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'1991 के बाद सैटेलाइट क्रांति' तथा 'विज्ञापनीकरण व बाजार दबाव' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Post-1991 Satellite TV Boom' and 'Commercialisation & Advertising'.",
+      "answerHi": "(1) 1991 के बाद सैटेलाइट क्रांति: खाड़ी युद्ध (CNN) व स्टार टीवी से निजी/अंतर्राष्ट्रीय चैनलों का आगमन — 'सीरियल मनोरंजन, 24×7 न्यूज़ व क्षेत्रीय भाषा चैनलों' का विशाल विस्तार। (2) विज्ञापनीकरण व बाजार दबाव: मीडिया आय मुख्यतः विज्ञापनों पर निर्भर होने से समाचार के बजाय 'ब्रेकिंग न्यूज़/सनसनी', उपभोक्तावाद व कॉर्पोरेट हितों का प्रभाव बढ़ा। (3) व्यावहारिक पक्ष: स्थानीय समाचार पत्रों ने जिले व तहसील स्तर के मुद्दों (सड़क, मंडी भाव, स्कूल) को कवर कर करोड़ों नए ग्रामीण पाठक जोड़े।",
+      "answerEn": "(1) Post-1991 Satellite TV Boom: Private satellite channels (Star, Zee, regional 24×7 news) ended state TV monopoly with fierce TRP rivalry. (2) Commercialisation & Advertising: Ad-revenue dependence drives TRP sensationalism, celebrity coverage and paid-news ethics concerns. (3) Practical relevance: Hyper-local district supplements gave voice to rural roads, crops and panchayat politics."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'जनसंपर्क माध्यम और संचार' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Mass Media and Communications' in three points.",
+      "answerHi": "(1) स्थानीय समाचार पत्रों ने जिले व तहसील स्तर के मुद्दों (सड़क, मंडी भाव, स्कूल) को कवर कर करोड़ों नए ग्रामीण पाठक जोड़े। (2) समुदाय रेडियो (Community Radio) और शैक्षिक यूट्यूब/पॉडकास्ट दूरस्थ विद्यार्थियों व किसानों को निःशुल्क ज्ञान दे रहे हैं। (3) सोशल मीडिया पर 'फैक्ट-चेक' (तथ्य जाँच) व मीडिया साक्षरता आज हर छात्र के लिए अनिवार्य नागरिक कौशल बन गई है।",
+      "answerEn": "(1) Hyper-local district supplements gave voice to rural roads, crops and panchayat politics. (2) Community Radio and digital classrooms bridge learning gaps for remote students. (3) Fact-checking viral misinformation is now an essential democratic literacy skill."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'जनसंपर्क माध्यम और संचार' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Mass Media and Communications'.",
+      "answerHi": "(1) विश्लेषण: 'पश्चिमी देशों के विपरीत भारत में प्रिंट (समाचार पत्र) उद्योग में तेजी क्यों आई?' — रॉबिन जेफ्री के 4 कारण लिखें। (2) तुलना: 1991 से पूर्व सरकारी मीडिया (AIR/दूरदर्शन) बनाम 1991 के बाद निजी सैटेलाइट/डिजिटल मीडिया। (3) प्रोजेक्ट: किसी टीवी/अखबार के 3 विज्ञापनों का समाजशास्त्रीय विश्लेषण करें (वे किस वर्ग/लिंग/उपभोक्ता छवि को बेचते हैं?)।",
+      "answerEn": "(1) Analysis: Explain 4 reasons behind India's regional newspaper boom (Robin Jeffrey). (2) Contrast: Pre-1991 state monopoly (AIR/DD) vs Post-1991 commercial satellite & digital media. (3) Project: Critically examine 3 advertisements for subtle gender, class or lifestyle messaging."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'जनसंपर्क माध्यम और संचार' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Mass Media and Communications'.",
+      "answerHi": "जनसंपर्क माध्यम (प्रिंट, रेडियो, टीवी, सिनेमा, इंटरनेट) केवल मनोरंजन नहीं बल्कि लोकतंत्र, राष्ट्र-निर्माण, उपभोक्तावाद व जनमत निर्माण की शक्तिशाली संस्थाएँ हैं। 1991 के बाद सरकारी एकाधिकार से निजी सैटेलाइट चैनलों का विस्फोट हुआ। मुख्य घटक: (1) बेनेडिक्ट एंडरसन ने बताया कि दैनिक समाचार पत्रों ने दूर-दराज के अनजान लोगों को एक ही समय एक ही खबर पढ़कर एक 'कल्पित राष्ट्रीय समुदाय' होने का बोध कराया। (2) रॉबिन जेफ्री ने भारत में समाचारपत्र क्रांति के 4 कारण बताए: बढ़ती साक्षरता, बेहतर मुद्रण तकनीक (ऑफसेट/डीटीपी), ग्रामीण क्रय शक्ति व स्थानीय राजनीतिक रुचि। (3) 1975–76 का SITE (Satellite Instructional Television Experiment) उपग्रह टीवी द्वारा ग्रामीण शिक्षा का विश्व प्रसिद्ध प्रयोग था। (4) 1975–77 के आपातकाल के दौरान प्रेस सेंसरशिप झेलने के बाद भारतीय मीडिया ने लोकतंत्र के चौथे स्तंभ की महत्ता को और गहराई से समझा। तुलनात्मक सारणी के अनुसार: औपनिवेशिक प्रिंट — संवाद कौमुदी (1821), केसरी, यंग इंडिया (राष्ट्रवाद, सती/जाति सुधार व 'कल्पित समुदाय'); सरकारी प्रसारण (1947–90) — AIR, दूरदर्शन (1959), SITE (1975), हम लोग (कृषि-शिक्षा विकास व राष्ट्रीय एकीकरण); क्षेत्रीय प्रिंट उछाल — हिंदी, मलयालम, तेलुगु जिला संस्करण (साक्षरता व जमीनी राजनीतिक सहभागिता (रॉबिन जेफ्री)); सैटेलाइट व डिजिटल युग — 1991 निजी टीवी + स्मार्टफोन/सोशल मीडिया (वैश्विक जुड़ाव, विज्ञापनीकरण व फेक-न्यूज चुनौती)।",
+      "answerEn": "Mass media—print, radio, TV, cinema and internet—actively shape democracy, national identity, consumer habits and public opinion. Post-1991 India transitioned from state-monopoly AIR/Doordarshan to private satellite channels and digital media. Core components: (1) Benedict Anderson showed daily print news makes dispersed citizens feel part of one 'Imagined Community'. (2) Robin Jeffrey attributed India's regional newspaper surge to literacy, desktop publishing, rural demand & local news. (3) 1975–76 SITE programme beamed educational broadcasts directly to remote Indian villages. (4) 1975–77 censorship underscored press freedom as democracy's vital Fourth Estate. Key comparison: Colonial Print — Sambad Kaumudi, Kesari, Young India (Anti-colonial unity & social reform debates); State Broadcast Era — AIR, Doordarshan, 1975 SITE (Farm literacy, nation-building & shared TV icons); Regional Print Boom — Vernacular hyper-local supplements (Democratised grassroots news (Robin Jeffrey)); Satellite & Digital — Post-1991 private TV & smartphones (24×7 market competition, ads & citizen journalism)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'जनसंपर्क माध्यम और संचार' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Mass Media and Communications' with examples.",
+      "answerHi": "तुलनात्मक विवरण (भारत में जनसंचार माध्यमों का विकास क्रम): औपनिवेशिक प्रिंट — संवाद कौमुदी (1821), केसरी, यंग इंडिया (राष्ट्रवाद, सती/जाति सुधार व 'कल्पित समुदाय'); सरकारी प्रसारण (1947–90) — AIR, दूरदर्शन (1959), SITE (1975), हम लोग (कृषि-शिक्षा विकास व राष्ट्रीय एकीकरण); क्षेत्रीय प्रिंट उछाल — हिंदी, मलयालम, तेलुगु जिला संस्करण (साक्षरता व जमीनी राजनीतिक सहभागिता (रॉबिन जेफ्री)); सैटेलाइट व डिजिटल युग — 1991 निजी टीवी + स्मार्टफोन/सोशल मीडिया (वैश्विक जुड़ाव, विज्ञापनीकरण व फेक-न्यूज चुनौती)। इसके अतिरिक्त प्रिंट मीडिया में भारतीय भाषा उछाल (टीवी-इंटरनेट आने के बाद भी 'दैनिक भास्कर', 'ईनाडु', 'मलयाला मनोरमा' जैसे क्षेत्रीय/हिंदी समाचारपत्र साक्षरता व स्थानीय संस्करणों से तेजी से बढ़े (रॉबिन जेफ्री अध्ययन)) तथा डिजिटल व सोशल मीडिया युग (इंटरनेट व स्मार्टफोन से नागरिक पत्रकारिता (Citizen Journalism) व तुरंत संवाद, पर फेक न्यूज़ (असत्य सूचना) व डिजिटल ध्रुवीकरण की नई चुनौतियाँ) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Evolution of Mass Media in India): Colonial Print — Sambad Kaumudi, Kesari, Young India (Anti-colonial unity & social reform debates); State Broadcast Era — AIR, Doordarshan, 1975 SITE (Farm literacy, nation-building & shared TV icons); Regional Print Boom — Vernacular hyper-local supplements (Democratised grassroots news (Robin Jeffrey)); Satellite & Digital — Post-1991 private TV & smartphones (24×7 market competition, ads & citizen journalism). Furthermore, Regional Print Explosion (Contrary to Western decline, regional Indian newspapers boomed via literacy, local editions & street sales (Robin Jeffrey)) and Digital & Social Media (Smartphones democratised content creation & rapid mobilisation while raising fake news and echo-chamber risks) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'जनसंपर्क माध्यम और संचार' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Mass Media and Communications' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) स्थानीय समाचार पत्रों ने जिले व तहसील स्तर के मुद्दों (सड़क, मंडी भाव, स्कूल) को कवर कर करोड़ों नए ग्रामीण पाठक जोड़े। (2) समुदाय रेडियो (Community Radio) और शैक्षिक यूट्यूब/पॉडकास्ट दूरस्थ विद्यार्थियों व किसानों को निःशुल्क ज्ञान दे रहे हैं। (3) सोशल मीडिया पर 'फैक्ट-चेक' (तथ्य जाँच) व मीडिया साक्षरता आज हर छात्र के लिए अनिवार्य नागरिक कौशल बन गई है। (4) विज्ञापनीकरण व बाजार दबाव: मीडिया आय मुख्यतः विज्ञापनों पर निर्भर होने से समाचार के बजाय 'ब्रेकिंग न्यूज़/सनसनी', उपभोक्तावाद व कॉर्पोरेट हितों का प्रभाव बढ़ा। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Hyper-local district supplements gave voice to rural roads, crops and panchayat politics. (2) Community Radio and digital classrooms bridge learning gaps for remote students. (3) Fact-checking viral misinformation is now an essential democratic literacy skill. (4) Commercialisation & Advertising: Ad-revenue dependence drives TRP sensationalism, celebrity coverage and paid-news ethics concerns. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'जनसंपर्क माध्यम और संचार' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Mass Media and Communications'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) विश्लेषण: 'पश्चिमी देशों के विपरीत भारत में प्रिंट (समाचार पत्र) उद्योग में तेजी क्यों आई?' — रॉबिन जेफ्री के 4 कारण लिखें। (2) तुलना: 1991 से पूर्व सरकारी मीडिया (AIR/दूरदर्शन) बनाम 1991 के बाद निजी सैटेलाइट/डिजिटल मीडिया। (3) प्रोजेक्ट: किसी टीवी/अखबार के 3 विज्ञापनों का समाजशास्त्रीय विश्लेषण करें (वे किस वर्ग/लिंग/उपभोक्ता छवि को बेचते हैं?)। (4) परीक्षा टिप: बेनेडिक्ट एंडरसन (कल्पित समुदाय), रॉबिन जेफ्री, संवाद कौमुदी (1821) व SITE (1975) तथ्य जरूर लिखें। मौखिकी हेतु सभी मुख्य शब्द (प्रिंट मीडिया व राष्ट्रवाद, स्वतंत्र भारत में आकाशवाणी व दूरदर्शन, 1991 के बाद सैटेलाइट क्रांति) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Analysis: Explain 4 reasons behind India's regional newspaper boom (Robin Jeffrey). (2) Contrast: Pre-1991 state monopoly (AIR/DD) vs Post-1991 commercial satellite & digital media. (3) Project: Critically examine 3 advertisements for subtle gender, class or lifestyle messaging. (4) Exam tip: Reference Benedict Anderson ('Imagined Communities'), Rammohan Roy and 1975–76 SITE. Keep core terms (Print Media & Nationalism, AIR & Doordarshan Era, Post-1991 Satellite TV Boom) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'जनसंपर्क माध्यम और संचार' के अंतर्गत किसका अर्थ \"राजा राममोहन राय ('संवाद कौमुदी' 1821), तिलक ('केसरी') व गांधीजी ('यंग इंडिया', 'हरिजन') ने प्रेस से राष्ट्रीय एकता व सुधार फैलाया (बेनेडिक्ट एंडरसन का 'कल्पित समुदाय')\" है?",
+      "questionEn": "Under 'Mass Media and Communications', which concept means \"Rammohan Roy, Tilak's Kesari & Gandhi's Young India forged national unity (Anderson's 'Imagined Community')\"?",
+      "optionsHi": [
+        "स्वतंत्र भारत में आकाशवाणी व दूरदर्शन",
+        "1991 के बाद सैटेलाइट क्रांति",
+        "प्रिंट मीडिया व राष्ट्रवाद",
+        "प्रिंट मीडिया में भारतीय भाषा उछाल"
+      ],
+      "optionsEn": [
+        "AIR & Doordarshan Era",
+        "Post-1991 Satellite TV Boom",
+        "Print Media & Nationalism",
+        "Regional Print Explosion"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "प्रिंट मीडिया व राष्ट्रवाद: राजा राममोहन राय ('संवाद कौमुदी' 1821), तिलक ('केसरी') व गांधीजी ('यंग इंडिया', 'हरिजन') ने प्रेस से राष्ट्रीय एकता व सुधार फैलाया (बेनेडिक्ट एंडरसन का 'कल्पित समुदाय')।",
+      "explanationEn": "Print Media & Nationalism: Rammohan Roy, Tilak's Kesari & Gandhi's Young India forged national unity (Anderson's 'Imagined Community')."
+    },
+    {
+      "id": 2,
+      "questionHi": "'जनसंपर्क माध्यम और संचार' के अंतर्गत किसका अर्थ \"आजादी के बाद ऑल इंडिया रेडियो (AIR) व दूरदर्शन ने विकास, हरित क्रांति (कृषि दर्शन), शिक्षा व राष्ट्रीय एकीकरण ('हम लोग', 'बुनियाद') में प्रमुख भूमिका निभाई\" है?",
+      "questionEn": "Under 'Mass Media and Communications', which concept means \"State broadcasters AIR and Doordarshan (1959/75 SITE) focused on farm education, unity & iconic TV serials\"?",
+      "optionsHi": [
+        "1991 के बाद सैटेलाइट क्रांति",
+        "प्रिंट मीडिया में भारतीय भाषा उछाल",
+        "विज्ञापनीकरण व बाजार दबाव",
+        "स्वतंत्र भारत में आकाशवाणी व दूरदर्शन"
+      ],
+      "optionsEn": [
+        "Post-1991 Satellite TV Boom",
+        "Regional Print Explosion",
+        "Commercialisation & Advertising",
+        "AIR & Doordarshan Era"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "स्वतंत्र भारत में आकाशवाणी व दूरदर्शन: आजादी के बाद ऑल इंडिया रेडियो (AIR) व दूरदर्शन ने विकास, हरित क्रांति (कृषि दर्शन), शिक्षा व राष्ट्रीय एकीकरण ('हम लोग', 'बुनियाद') में प्रमुख भूमिका निभाई।",
+      "explanationEn": "AIR & Doordarshan Era: State broadcasters AIR and Doordarshan (1959/75 SITE) focused on farm education, unity & iconic TV serials."
+    },
+    {
+      "id": 3,
+      "questionHi": "'जनसंपर्क माध्यम और संचार' के अंतर्गत किसका अर्थ \"खाड़ी युद्ध (CNN) व स्टार टीवी से निजी/अंतर्राष्ट्रीय चैनलों का आगमन — 'सीरियल मनोरंजन, 24×7 न्यूज़ व क्षेत्रीय भाषा चैनलों' का विशाल विस्तार\" है?",
+      "questionEn": "Under 'Mass Media and Communications', which concept means \"Private satellite channels (Star, Zee, regional 24×7 news) ended state TV monopoly with fierce TRP rivalry\"?",
+      "optionsHi": [
+        "1991 के बाद सैटेलाइट क्रांति",
+        "प्रिंट मीडिया में भारतीय भाषा उछाल",
+        "विज्ञापनीकरण व बाजार दबाव",
+        "डिजिटल व सोशल मीडिया युग"
+      ],
+      "optionsEn": [
+        "Post-1991 Satellite TV Boom",
+        "Regional Print Explosion",
+        "Commercialisation & Advertising",
+        "Digital & Social Media"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "1991 के बाद सैटेलाइट क्रांति: खाड़ी युद्ध (CNN) व स्टार टीवी से निजी/अंतर्राष्ट्रीय चैनलों का आगमन — 'सीरियल मनोरंजन, 24×7 न्यूज़ व क्षेत्रीय भाषा चैनलों' का विशाल विस्तार।",
+      "explanationEn": "Post-1991 Satellite TV Boom: Private satellite channels (Star, Zee, regional 24×7 news) ended state TV monopoly with fierce TRP rivalry."
+    },
+    {
+      "id": 4,
+      "questionHi": "'जनसंपर्क माध्यम और संचार' के अंतर्गत किसका अर्थ \"टीवी-इंटरनेट आने के बाद भी 'दैनिक भास्कर', 'ईनाडु', 'मलयाला मनोरमा' जैसे क्षेत्रीय/हिंदी समाचारपत्र साक्षरता व स्थानीय संस्करणों से तेजी से बढ़े (रॉबिन जेफ्री अध्ययन)\" है?",
+      "questionEn": "Under 'Mass Media and Communications', which concept means \"Contrary to Western decline, regional Indian newspapers boomed via literacy, local editions & street sales (Robin Jeffrey)\"?",
+      "optionsHi": [
+        "विज्ञापनीकरण व बाजार दबाव",
+        "प्रिंट मीडिया में भारतीय भाषा उछाल",
+        "डिजिटल व सोशल मीडिया युग",
+        "प्रिंट मीडिया व राष्ट्रवाद"
+      ],
+      "optionsEn": [
+        "Commercialisation & Advertising",
+        "Regional Print Explosion",
+        "Digital & Social Media",
+        "Print Media & Nationalism"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "प्रिंट मीडिया में भारतीय भाषा उछाल: टीवी-इंटरनेट आने के बाद भी 'दैनिक भास्कर', 'ईनाडु', 'मलयाला मनोरमा' जैसे क्षेत्रीय/हिंदी समाचारपत्र साक्षरता व स्थानीय संस्करणों से तेजी से बढ़े (रॉबिन जेफ्री अध्ययन)।",
+      "explanationEn": "Regional Print Explosion: Contrary to Western decline, regional Indian newspapers boomed via literacy, local editions & street sales (Robin Jeffrey)."
+    },
+    {
+      "id": 5,
+      "questionHi": "'जनसंपर्क माध्यम और संचार' के अंतर्गत किसका अर्थ \"मीडिया आय मुख्यतः विज्ञापनों पर निर्भर होने से समाचार के बजाय 'ब्रेकिंग न्यूज़/सनसनी', उपभोक्तावाद व कॉर्पोरेट हितों का प्रभाव बढ़ा\" है?",
+      "questionEn": "Under 'Mass Media and Communications', which concept means \"Ad-revenue dependence drives TRP sensationalism, celebrity coverage and paid-news ethics concerns\"?",
+      "optionsHi": [
+        "डिजिटल व सोशल मीडिया युग",
+        "प्रिंट मीडिया व राष्ट्रवाद",
+        "विज्ञापनीकरण व बाजार दबाव",
+        "स्वतंत्र भारत में आकाशवाणी व दूरदर्शन"
+      ],
+      "optionsEn": [
+        "Digital & Social Media",
+        "Print Media & Nationalism",
+        "Commercialisation & Advertising",
+        "AIR & Doordarshan Era"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "विज्ञापनीकरण व बाजार दबाव: मीडिया आय मुख्यतः विज्ञापनों पर निर्भर होने से समाचार के बजाय 'ब्रेकिंग न्यूज़/सनसनी', उपभोक्तावाद व कॉर्पोरेट हितों का प्रभाव बढ़ा।",
+      "explanationEn": "Commercialisation & Advertising: Ad-revenue dependence drives TRP sensationalism, celebrity coverage and paid-news ethics concerns."
+    },
+    {
+      "id": 6,
+      "questionHi": "'जनसंपर्क माध्यम और संचार' के अंतर्गत किसका अर्थ \"इंटरनेट व स्मार्टफोन से नागरिक पत्रकारिता (Citizen Journalism) व तुरंत संवाद, पर फेक न्यूज़ (असत्य सूचना) व डिजिटल ध्रुवीकरण की नई चुनौतियाँ\" है?",
+      "questionEn": "Under 'Mass Media and Communications', which concept means \"Smartphones democratised content creation & rapid mobilisation while raising fake news and echo-chamber risks\"?",
+      "optionsHi": [
+        "प्रिंट मीडिया व राष्ट्रवाद",
+        "स्वतंत्र भारत में आकाशवाणी व दूरदर्शन",
+        "1991 के बाद सैटेलाइट क्रांति",
+        "डिजिटल व सोशल मीडिया युग"
+      ],
+      "optionsEn": [
+        "Print Media & Nationalism",
+        "AIR & Doordarshan Era",
+        "Post-1991 Satellite TV Boom",
+        "Digital & Social Media"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "डिजिटल व सोशल मीडिया युग: इंटरनेट व स्मार्टफोन से नागरिक पत्रकारिता (Citizen Journalism) व तुरंत संवाद, पर फेक न्यूज़ (असत्य सूचना) व डिजिटल ध्रुवीकरण की नई चुनौतियाँ।",
+      "explanationEn": "Digital & Social Media: Smartphones democratised content creation & rapid mobilisation while raising fake news and echo-chamber risks."
+    },
+    {
+      "id": 7,
+      "questionHi": "'प्रिंट मीडिया व राष्ट्रवाद' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Print Media & Nationalism'?",
+      "optionsHi": [
+        "राजा राममोहन राय ('संवाद कौमुदी' 1821), तिलक ('केसरी') व गांधीजी ('यंग इंडिया', 'हरिजन') ने प्रेस से राष्ट्रीय एकता व सुधार फैलाया (बेनेडिक्ट एंडरसन का 'कल्पित समुदाय')",
+        "आजादी के बाद ऑल इंडिया रेडियो (AIR) व दूरदर्शन ने विकास, हरित क्रांति (कृषि दर्शन), शिक्षा व राष्ट्रीय एकीकरण ('हम लोग', 'बुनियाद') में प्रमुख भूमिका निभाई",
+        "खाड़ी युद्ध (CNN) व स्टार टीवी से निजी/अंतर्राष्ट्रीय चैनलों का आगमन — 'सीरियल मनोरंजन, 24×7 न्यूज़ व क्षेत्रीय भाषा चैनलों' का विशाल विस्तार",
+        "टीवी-इंटरनेट आने के बाद भी 'दैनिक भास्कर', 'ईनाडु', 'मलयाला मनोरमा' जैसे क्षेत्रीय/हिंदी समाचारपत्र साक्षरता व स्थानीय संस्करणों से तेजी से बढ़े (रॉबिन जेफ्री अध्ययन)"
+      ],
+      "optionsEn": [
+        "Rammohan Roy, Tilak's Kesari & Gandhi's Young India forged national unity (Anderson's 'Imagined Community')",
+        "State broadcasters AIR and Doordarshan (1959/75 SITE) focused on farm education, unity & iconic TV serials",
+        "Private satellite channels (Star, Zee, regional 24×7 news) ended state TV monopoly with fierce TRP rivalry",
+        "Contrary to Western decline, regional Indian newspapers boomed via literacy, local editions & street sales (Robin Jeffrey)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: प्रिंट मीडिया व राष्ट्रवाद का तात्पर्य राजा राममोहन राय ('संवाद कौमुदी' 1821), तिलक ('केसरी') व गांधीजी ('यंग इंडिया', 'हरिजन') ने प्रेस से राष्ट्रीय एकता व सुधार फैलाया (बेनेडिक्ट एंडरसन का 'कल्पित समुदाय') है।",
+      "explanationEn": "Correct: Print Media & Nationalism means Rammohan Roy, Tilak's Kesari & Gandhi's Young India forged national unity (Anderson's 'Imagined Community')."
+    },
+    {
+      "id": 8,
+      "questionHi": "'स्वतंत्र भारत में आकाशवाणी व दूरदर्शन' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'AIR & Doordarshan Era'?",
+      "optionsHi": [
+        "खाड़ी युद्ध (CNN) व स्टार टीवी से निजी/अंतर्राष्ट्रीय चैनलों का आगमन — 'सीरियल मनोरंजन, 24×7 न्यूज़ व क्षेत्रीय भाषा चैनलों' का विशाल विस्तार",
+        "आजादी के बाद ऑल इंडिया रेडियो (AIR) व दूरदर्शन ने विकास, हरित क्रांति (कृषि दर्शन), शिक्षा व राष्ट्रीय एकीकरण ('हम लोग', 'बुनियाद') में प्रमुख भूमिका निभाई",
+        "टीवी-इंटरनेट आने के बाद भी 'दैनिक भास्कर', 'ईनाडु', 'मलयाला मनोरमा' जैसे क्षेत्रीय/हिंदी समाचारपत्र साक्षरता व स्थानीय संस्करणों से तेजी से बढ़े (रॉबिन जेफ्री अध्ययन)",
+        "मीडिया आय मुख्यतः विज्ञापनों पर निर्भर होने से समाचार के बजाय 'ब्रेकिंग न्यूज़/सनसनी', उपभोक्तावाद व कॉर्पोरेट हितों का प्रभाव बढ़ा"
+      ],
+      "optionsEn": [
+        "Private satellite channels (Star, Zee, regional 24×7 news) ended state TV monopoly with fierce TRP rivalry",
+        "State broadcasters AIR and Doordarshan (1959/75 SITE) focused on farm education, unity & iconic TV serials",
+        "Contrary to Western decline, regional Indian newspapers boomed via literacy, local editions & street sales (Robin Jeffrey)",
+        "Ad-revenue dependence drives TRP sensationalism, celebrity coverage and paid-news ethics concerns"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: स्वतंत्र भारत में आकाशवाणी व दूरदर्शन का तात्पर्य आजादी के बाद ऑल इंडिया रेडियो (AIR) व दूरदर्शन ने विकास, हरित क्रांति (कृषि दर्शन), शिक्षा व राष्ट्रीय एकीकरण ('हम लोग', 'बुनियाद') में प्रमुख भूमिका निभाई है।",
+      "explanationEn": "Correct: AIR & Doordarshan Era means State broadcasters AIR and Doordarshan (1959/75 SITE) focused on farm education, unity & iconic TV serials."
+    },
+    {
+      "id": 9,
+      "questionHi": "'1991 के बाद सैटेलाइट क्रांति' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Post-1991 Satellite TV Boom'?",
+      "optionsHi": [
+        "टीवी-इंटरनेट आने के बाद भी 'दैनिक भास्कर', 'ईनाडु', 'मलयाला मनोरमा' जैसे क्षेत्रीय/हिंदी समाचारपत्र साक्षरता व स्थानीय संस्करणों से तेजी से बढ़े (रॉबिन जेफ्री अध्ययन)",
+        "मीडिया आय मुख्यतः विज्ञापनों पर निर्भर होने से समाचार के बजाय 'ब्रेकिंग न्यूज़/सनसनी', उपभोक्तावाद व कॉर्पोरेट हितों का प्रभाव बढ़ा",
+        "खाड़ी युद्ध (CNN) व स्टार टीवी से निजी/अंतर्राष्ट्रीय चैनलों का आगमन — 'सीरियल मनोरंजन, 24×7 न्यूज़ व क्षेत्रीय भाषा चैनलों' का विशाल विस्तार",
+        "इंटरनेट व स्मार्टफोन से नागरिक पत्रकारिता (Citizen Journalism) व तुरंत संवाद, पर फेक न्यूज़ (असत्य सूचना) व डिजिटल ध्रुवीकरण की नई चुनौतियाँ"
+      ],
+      "optionsEn": [
+        "Contrary to Western decline, regional Indian newspapers boomed via literacy, local editions & street sales (Robin Jeffrey)",
+        "Ad-revenue dependence drives TRP sensationalism, celebrity coverage and paid-news ethics concerns",
+        "Private satellite channels (Star, Zee, regional 24×7 news) ended state TV monopoly with fierce TRP rivalry",
+        "Smartphones democratised content creation & rapid mobilisation while raising fake news and echo-chamber risks"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: 1991 के बाद सैटेलाइट क्रांति का तात्पर्य खाड़ी युद्ध (CNN) व स्टार टीवी से निजी/अंतर्राष्ट्रीय चैनलों का आगमन — 'सीरियल मनोरंजन, 24×7 न्यूज़ व क्षेत्रीय भाषा चैनलों' का विशाल विस्तार है।",
+      "explanationEn": "Correct: Post-1991 Satellite TV Boom means Private satellite channels (Star, Zee, regional 24×7 news) ended state TV monopoly with fierce TRP rivalry."
+    },
+    {
+      "id": 10,
+      "questionHi": "'प्रिंट मीडिया में भारतीय भाषा उछाल' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Regional Print Explosion'?",
+      "optionsHi": [
+        "मीडिया आय मुख्यतः विज्ञापनों पर निर्भर होने से समाचार के बजाय 'ब्रेकिंग न्यूज़/सनसनी', उपभोक्तावाद व कॉर्पोरेट हितों का प्रभाव बढ़ा",
+        "इंटरनेट व स्मार्टफोन से नागरिक पत्रकारिता (Citizen Journalism) व तुरंत संवाद, पर फेक न्यूज़ (असत्य सूचना) व डिजिटल ध्रुवीकरण की नई चुनौतियाँ",
+        "राजा राममोहन राय ('संवाद कौमुदी' 1821), तिलक ('केसरी') व गांधीजी ('यंग इंडिया', 'हरिजन') ने प्रेस से राष्ट्रीय एकता व सुधार फैलाया (बेनेडिक्ट एंडरसन का 'कल्पित समुदाय')",
+        "टीवी-इंटरनेट आने के बाद भी 'दैनिक भास्कर', 'ईनाडु', 'मलयाला मनोरमा' जैसे क्षेत्रीय/हिंदी समाचारपत्र साक्षरता व स्थानीय संस्करणों से तेजी से बढ़े (रॉबिन जेफ्री अध्ययन)"
+      ],
+      "optionsEn": [
+        "Ad-revenue dependence drives TRP sensationalism, celebrity coverage and paid-news ethics concerns",
+        "Smartphones democratised content creation & rapid mobilisation while raising fake news and echo-chamber risks",
+        "Rammohan Roy, Tilak's Kesari & Gandhi's Young India forged national unity (Anderson's 'Imagined Community')",
+        "Contrary to Western decline, regional Indian newspapers boomed via literacy, local editions & street sales (Robin Jeffrey)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: प्रिंट मीडिया में भारतीय भाषा उछाल का तात्पर्य टीवी-इंटरनेट आने के बाद भी 'दैनिक भास्कर', 'ईनाडु', 'मलयाला मनोरमा' जैसे क्षेत्रीय/हिंदी समाचारपत्र साक्षरता व स्थानीय संस्करणों से तेजी से बढ़े (रॉबिन जेफ्री अध्ययन) है।",
+      "explanationEn": "Correct: Regional Print Explosion means Contrary to Western decline, regional Indian newspapers boomed via literacy, local editions & street sales (Robin Jeffrey)."
+    },
+    {
+      "id": 11,
+      "questionHi": "'विज्ञापनीकरण व बाजार दबाव' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Commercialisation & Advertising'?",
+      "optionsHi": [
+        "मीडिया आय मुख्यतः विज्ञापनों पर निर्भर होने से समाचार के बजाय 'ब्रेकिंग न्यूज़/सनसनी', उपभोक्तावाद व कॉर्पोरेट हितों का प्रभाव बढ़ा",
+        "इंटरनेट व स्मार्टफोन से नागरिक पत्रकारिता (Citizen Journalism) व तुरंत संवाद, पर फेक न्यूज़ (असत्य सूचना) व डिजिटल ध्रुवीकरण की नई चुनौतियाँ",
+        "राजा राममोहन राय ('संवाद कौमुदी' 1821), तिलक ('केसरी') व गांधीजी ('यंग इंडिया', 'हरिजन') ने प्रेस से राष्ट्रीय एकता व सुधार फैलाया (बेनेडिक्ट एंडरसन का 'कल्पित समुदाय')",
+        "आजादी के बाद ऑल इंडिया रेडियो (AIR) व दूरदर्शन ने विकास, हरित क्रांति (कृषि दर्शन), शिक्षा व राष्ट्रीय एकीकरण ('हम लोग', 'बुनियाद') में प्रमुख भूमिका निभाई"
+      ],
+      "optionsEn": [
+        "Ad-revenue dependence drives TRP sensationalism, celebrity coverage and paid-news ethics concerns",
+        "Smartphones democratised content creation & rapid mobilisation while raising fake news and echo-chamber risks",
+        "Rammohan Roy, Tilak's Kesari & Gandhi's Young India forged national unity (Anderson's 'Imagined Community')",
+        "State broadcasters AIR and Doordarshan (1959/75 SITE) focused on farm education, unity & iconic TV serials"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: विज्ञापनीकरण व बाजार दबाव का तात्पर्य मीडिया आय मुख्यतः विज्ञापनों पर निर्भर होने से समाचार के बजाय 'ब्रेकिंग न्यूज़/सनसनी', उपभोक्तावाद व कॉर्पोरेट हितों का प्रभाव बढ़ा है।",
+      "explanationEn": "Correct: Commercialisation & Advertising means Ad-revenue dependence drives TRP sensationalism, celebrity coverage and paid-news ethics concerns."
+    },
+    {
+      "id": 12,
+      "questionHi": "'जनसंपर्क माध्यम और संचार' की मुख्य सारणी के अनुसार \"संवाद कौमुदी (1821), केसरी, यंग इंडिया — राष्ट्रवाद, सती/जाति सुधार व 'कल्पित समुदाय'\" किससे जुड़ा है?",
+      "questionEn": "According to 'Mass Media and Communications' summary, which matches \"Sambad Kaumudi, Kesari, Young India — Anti-colonial unity & social reform debates\"?",
+      "optionsHi": [
+        "सरकारी प्रसारण (1947–90)",
+        "क्षेत्रीय प्रिंट उछाल",
+        "औपनिवेशिक प्रिंट",
+        "सैटेलाइट व डिजिटल युग"
+      ],
+      "optionsEn": [
+        "State Broadcast Era",
+        "Regional Print Boom",
+        "Colonial Print",
+        "Satellite & Digital"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार औपनिवेशिक प्रिंट की विशेषता 'संवाद कौमुदी (1821), केसरी, यंग इंडिया' (राष्ट्रवाद, सती/जाति सुधार व 'कल्पित समुदाय') है।",
+      "explanationEn": "From the table, Colonial Print corresponds to 'Sambad Kaumudi, Kesari, Young India' (Anti-colonial unity & social reform debates)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'जनसंपर्क माध्यम और संचार' की मुख्य सारणी के अनुसार \"AIR, दूरदर्शन (1959), SITE (1975), हम लोग — कृषि-शिक्षा विकास व राष्ट्रीय एकीकरण\" किससे जुड़ा है?",
+      "questionEn": "According to 'Mass Media and Communications' summary, which matches \"AIR, Doordarshan, 1975 SITE — Farm literacy, nation-building & shared TV icons\"?",
+      "optionsHi": [
+        "क्षेत्रीय प्रिंट उछाल",
+        "सैटेलाइट व डिजिटल युग",
+        "औपनिवेशिक प्रिंट",
+        "सरकारी प्रसारण (1947–90)"
+      ],
+      "optionsEn": [
+        "Regional Print Boom",
+        "Satellite & Digital",
+        "Colonial Print",
+        "State Broadcast Era"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार सरकारी प्रसारण (1947–90) की विशेषता 'AIR, दूरदर्शन (1959), SITE (1975), हम लोग' (कृषि-शिक्षा विकास व राष्ट्रीय एकीकरण) है।",
+      "explanationEn": "From the table, State Broadcast Era corresponds to 'AIR, Doordarshan, 1975 SITE' (Farm literacy, nation-building & shared TV icons)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'जनसंपर्क माध्यम और संचार' की मुख्य सारणी के अनुसार \"हिंदी, मलयालम, तेलुगु जिला संस्करण — साक्षरता व जमीनी राजनीतिक सहभागिता (रॉबिन जेफ्री)\" किससे जुड़ा है?",
+      "questionEn": "According to 'Mass Media and Communications' summary, which matches \"Vernacular hyper-local supplements — Democratised grassroots news (Robin Jeffrey)\"?",
+      "optionsHi": [
+        "क्षेत्रीय प्रिंट उछाल",
+        "सैटेलाइट व डिजिटल युग",
+        "औपनिवेशिक प्रिंट",
+        "सरकारी प्रसारण (1947–90)"
+      ],
+      "optionsEn": [
+        "Regional Print Boom",
+        "Satellite & Digital",
+        "Colonial Print",
+        "State Broadcast Era"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार क्षेत्रीय प्रिंट उछाल की विशेषता 'हिंदी, मलयालम, तेलुगु जिला संस्करण' (साक्षरता व जमीनी राजनीतिक सहभागिता (रॉबिन जेफ्री)) है।",
+      "explanationEn": "From the table, Regional Print Boom corresponds to 'Vernacular hyper-local supplements' (Democratised grassroots news (Robin Jeffrey))."
+    },
+    {
+      "id": 15,
+      "questionHi": "'जनसंपर्क माध्यम और संचार' की मुख्य सारणी के अनुसार \"1991 निजी टीवी + स्मार्टफोन/सोशल मीडिया — वैश्विक जुड़ाव, विज्ञापनीकरण व फेक-न्यूज चुनौती\" किससे जुड़ा है?",
+      "questionEn": "According to 'Mass Media and Communications' summary, which matches \"Post-1991 private TV & smartphones — 24×7 market competition, ads & citizen journalism\"?",
+      "optionsHi": [
+        "औपनिवेशिक प्रिंट",
+        "सैटेलाइट व डिजिटल युग",
+        "सरकारी प्रसारण (1947–90)",
+        "क्षेत्रीय प्रिंट उछाल"
+      ],
+      "optionsEn": [
+        "Colonial Print",
+        "Satellite & Digital",
+        "State Broadcast Era",
+        "Regional Print Boom"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार सैटेलाइट व डिजिटल युग की विशेषता '1991 निजी टीवी + स्मार्टफोन/सोशल मीडिया' (वैश्विक जुड़ाव, विज्ञापनीकरण व फेक-न्यूज चुनौती) है।",
+      "explanationEn": "From the table, Satellite & Digital corresponds to 'Post-1991 private TV & smartphones' (24×7 market competition, ads & citizen journalism)."
+    }
+  ]
+}

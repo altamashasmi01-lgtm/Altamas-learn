@@ -1,0 +1,596 @@
+{
+  "classNumber": 11,
+  "subjectKey": "economics",
+  "adhyayNumber": 13,
+  "labelHi": "अध्याय 13",
+  "labelEn": "Chapter 13",
+  "bookHi": "व्यष्टि अर्थशास्त्र — एक परिचय",
+  "bookEn": "Introductory Microeconomics",
+  "sectionHi": "अध्याय 5 (व्यष्टि)",
+  "sectionEn": "Micro Ch 5",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "बाजार संतुलन",
+  "titleEn": "Market Equilibrium",
+  "subtitleHi": "माँग-पूर्ति संतुलन, अधिमाँग-अधिपूर्ति, कीमत सीमा (Ceiling) व न्यूनतम समर्थन मूल्य (Floor)",
+  "subtitleEn": "Market equilibrium, shifts in D & S, Price Ceiling & Minimum Support Price (Floor)",
+  "summaryHi": "जहाँ बाजार माँग और बाजार पूर्ति बराबर होते हैं, वहाँ 'बाजार संतुलन' (संतुलन कीमत व मात्रा) स्थापित होता है। सरकार उपभोक्ता हित में उच्चतम कीमत सीमा व किसान हित में न्यूनतम समर्थन मूल्य (MSP) लागू करती है।",
+  "summaryEn": "Market equilibrium occurs where Market Demand equals Market Supply. Shifts alter equilibrium price/quantity, while governments intervene using Price Ceilings (rationing) and Price Floors (MSP).",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "बाजार संतुलन",
+      "termEn": "Market Equilibrium",
+      "meaningHi": "वह स्थिति जहाँ दी गई कीमत पर कुल बाजार माँग = कुल बाजार पूर्ति; न अधिमाँग (Excess Demand) न अधिपूर्ति",
+      "meaningEn": "State where Market Demand = Market Supply; no excess demand or surplus pushes price to change"
+    },
+    {
+      "termHi": "अधिमाँग व अधिपूर्ति",
+      "termEn": "Excess Demand & Supply",
+      "meaningHi": "संतुलन से कम कीमत पर अधिमाँग (कीमत ऊपर बढ़ती है); संतुलन से अधिक कीमत पर अधिपूर्ति (कीमत नीचे गिरती है)",
+      "meaningEn": "Below equilibrium: Excess Demand bids prices UP; Above equilibrium: Excess Supply pushes prices DOWN"
+    },
+    {
+      "termHi": "सरकारी उच्चतम कीमत सीमा",
+      "termEn": "Price Ceiling (Maximum Price)",
+      "meaningHi": "आवश्यक वस्तुओं (गेहूँ, दवा, किराया) हेतु संतुलन से 'कम' कीमत तय करना — परिणाम: कमी, राशनिंग व कालाबाजारी का जोखिम",
+      "meaningEn": "Government cap BELOW equilibrium for essentials (wheat, medicines) — causes shortages & rationing needs"
+    },
+    {
+      "termHi": "न्यूनतम निर्धारित कीमत (Price Floor)",
+      "termEn": "Price Floor (MSP)",
+      "meaningHi": "किसानों (MSP) या श्रमिकों (न्यूनतम मजदूरी) की रक्षा हेतु संतुलन से 'ऊपर' कीमत तय करना — परिणाम: बाजार अधिशेष (बफर स्टॉक खरीद)",
+      "meaningEn": "Minimum legal price ABOVE equilibrium (e.g. MSP, minimum wage) — creates surplus bought by govt"
+    },
+    {
+      "termHi": "एक साथ माँग व पूर्ति खिसकाव",
+      "termEn": "Simultaneous D & S Shifts",
+      "meaningHi": "माँग व पूर्ति दोनों समान रूप से दाएँ खिसकें -> मात्रा बढ़ेगी, कीमत स्थिर रहेगी; माँग > पूर्ति वृद्धि -> कीमत व मात्रा दोनों बढ़ेंगी",
+      "meaningEn": "Equal rightward D & S shifts raise quantity with constant price; larger D shift raises both P & Q"
+    },
+    {
+      "termHi": "स्वतंत्र प्रवेश में दीर्घकालीन कीमत",
+      "termEn": "Long-Run Equilibrium Price",
+      "meaningHi": "दीर्घकाल में फर्मों के प्रवेश-निकास से संतुलन कीमत सदैव P = न्यूनतम LAC पर टिक जाती है",
+      "meaningEn": "Long-run entry/exit fixes market price strictly at P = min LAC"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "जहाँ बाजार माँग और बाजार पूर्ति बराबर होते हैं, वहाँ 'बाजार संतुलन' (संतुलन कीमत व मात्रा) स्थापित होता है। सरकार उपभोक्ता हित में उच्चतम कीमत सीमा व किसान हित में न्यूनतम समर्थन मूल्य (MSP) लागू करती है।",
+        "पुस्तक संदर्भ: 'व्यष्टि अर्थशास्त्र — एक परिचय' (अध्याय 5 (व्यष्टि)) के अंतर्गत 'बाजार संतुलन' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: बाजार संतुलन — वह स्थिति जहाँ दी गई कीमत पर कुल बाजार माँग = कुल बाजार पूर्ति; न अधिमाँग (Excess Demand) न अधिपूर्ति।",
+        "पूरक सिद्धांत: अधिमाँग व अधिपूर्ति — संतुलन से कम कीमत पर अधिमाँग (कीमत ऊपर बढ़ती है); संतुलन से अधिक कीमत पर अधिपूर्ति (कीमत नीचे गिरती है)।"
+      ],
+      "pointsEn": [
+        "Market equilibrium occurs where Market Demand equals Market Supply. Shifts alter equilibrium price/quantity, while governments intervene using Price Ceilings (rationing) and Price Floors (MSP).",
+        "Textbook context: Within 'Introductory Microeconomics' (Micro Ch 5), 'Market Equilibrium' builds foundational mastery.",
+        "Core concept: Market Equilibrium — State where Market Demand = Market Supply; no excess demand or surplus pushes price to change.",
+        "Supporting idea: Excess Demand & Supply — Below equilibrium: Excess Demand bids prices UP; Above equilibrium: Excess Supply pushes prices DOWN."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "बाजार माँग में वृद्धि (दाएँ खिसकाव) से संतुलन कीमत व संतुलन मात्रा दोनों बढ़ते हैं।",
+        "बाजार पूर्ति में वृद्धि (दाएँ खिसकाव) से संतुलन मात्रा बढ़ती है पर संतुलन कीमत घटती है।",
+        "उच्चतम कीमत सीमा से उत्पन्न कमी को संभालने के लिए सरकार सार्वजनिक वितरण प्रणाली (PDS / राशन दुकानें) चलाती है।",
+        "न्यूनतम समर्थन मूल्य (MSP) पर सरकार FCI द्वारा अधिशेष अनाज खरीदती है ताकि किसान को नुकसान न हो।"
+      ],
+      "pointsEn": [
+        "Rightward Demand shift raises both equilibrium price and quantity.",
+        "Rightward Supply shift lowers equilibrium price while raising equilibrium quantity.",
+        "Public Distribution System (PDS / fair price shops) accompanies Price Ceilings to prevent hoarding/black markets.",
+        "Government procurement (FCI buffer stocks) absorbs excess farm supply created under MSP Price Floors."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "भारत में कोविड दवाइयों व प्याज-गेहूँ की कीमतों पर सरकार समय-समय पर उच्चतम कीमत व स्टॉक सीमा लगाती है।",
+        "23 फसलों पर घोषित MSP भारतीय कृषि बाजार में 'Price Floor' का सबसे प्रमुख उदाहरण है।",
+        "न्यूनतम मजदूरी कानून (Minimum Wage Act) श्रम बाजार में प्राइस फ्लोर की भाँति कार्य करता है।",
+        "त्योहारों पर मिठाई-फूलों की माँग बढ़ने से संतुलन कीमत व मात्रा दोनों ऊपर जाते हैं।",
+        "सारणी त्वरित बिंदु: संतुलन से स्थिति — संतुलन कीमत P* से नीचे तय (संतुलन कीमत P* से ऊपर तय); मुख्य उद्देश्य — गरीब उपभोक्ताओं को सस्ती वस्तु दिलाना (किसानों/श्रमिकों को उचित आय दिलाना); बाजार परिणाम — अधिमाँग (वस्तु की कमी) (अधिपूर्ति (बफर अधिशेष)); सरकारी व्यवस्था — राशनिंग / PDS व कालाबाजारी रोक (FCI द्वारा न्यूनतम मूल्य पर खरीद)।"
+      ],
+      "pointsEn": [
+        "Essential commodity price caps and buffer stock releases curb sudden food inflation spikes in India.",
+        "Minimum Support Price (MSP) across major crops exemplifies a statutory Price Floor.",
+        "Minimum Wage legislation serves as a Price Floor in labour markets.",
+        "Festive demand surges visibly raise both equilibrium price and quantity sold.",
+        "Quick table highlight: Position vs P* — Set BELOW equilibrium price P* (Set ABOVE equilibrium price P*); Objective — Protect consumers on essentials (Protect farmers/workers' fair income); Market Effect — Excess Demand (shortage) (Excess Supply (surplus)); State Action — Rationing (PDS) & anti-hoarding (Government buffer-stock procurement)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "बाजार संतुलन — वह स्थिति जहाँ दी गई कीमत पर कुल बाजार माँग = कुल बाजार पूर्ति; न अधिमाँग (Excess Demand) न अधिपूर्ति।",
+        "अधिमाँग व अधिपूर्ति — संतुलन से कम कीमत पर अधिमाँग (कीमत ऊपर बढ़ती है); संतुलन से अधिक कीमत पर अधिपूर्ति (कीमत नीचे गिरती है)।",
+        "सरकारी उच्चतम कीमत सीमा — आवश्यक वस्तुओं (गेहूँ, दवा, किराया) हेतु संतुलन से 'कम' कीमत तय करना — परिणाम: कमी, राशनिंग व कालाबाजारी का जोखिम।",
+        "न्यूनतम निर्धारित कीमत (Price Floor) — किसानों (MSP) या श्रमिकों (न्यूनतम मजदूरी) की रक्षा हेतु संतुलन से 'ऊपर' कीमत तय करना — परिणाम: बाजार अधिशेष (बफर स्टॉक खरीद)।",
+        "एक साथ माँग व पूर्ति खिसकाव — माँग व पूर्ति दोनों समान रूप से दाएँ खिसकें -> मात्रा बढ़ेगी, कीमत स्थिर रहेगी; माँग > पूर्ति वृद्धि -> कीमत व मात्रा दोनों बढ़ेंगी।",
+        "स्वतंत्र प्रवेश में दीर्घकालीन कीमत — दीर्घकाल में फर्मों के प्रवेश-निकास से संतुलन कीमत सदैव P = न्यूनतम LAC पर टिक जाती है।"
+      ],
+      "pointsEn": [
+        "Market Equilibrium — State where Market Demand = Market Supply; no excess demand or surplus pushes price to change.",
+        "Excess Demand & Supply — Below equilibrium: Excess Demand bids prices UP; Above equilibrium: Excess Supply pushes prices DOWN.",
+        "Price Ceiling (Maximum Price) — Government cap BELOW equilibrium for essentials (wheat, medicines) — causes shortages & rationing needs.",
+        "Price Floor (MSP) — Minimum legal price ABOVE equilibrium (e.g. MSP, minimum wage) — creates surplus bought by govt.",
+        "Simultaneous D & S Shifts — Equal rightward D & S shifts raise quantity with constant price; larger D shift raises both P & Q.",
+        "Long-Run Equilibrium Price — Long-run entry/exit fixes market price strictly at P = min LAC."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "आरेख अभ्यास: (1) बाजार संतुलन व अधिमाँग/अधिपूर्ति, (2) प्राइस सीलिंग (संतुलन से नीचे), (3) प्राइस फ्लोर/MSP (संतुलन से ऊपर) चित्र बनाएँ।",
+        "बीजगणित अभ्यास: यदि Qd = 100 - 2P और Qs = 20 + 2P हो, तो Qd = Qs से P* = ₹20 और Q* = 60 निकालें।",
+        "तुलना तालिका: उच्चतम कीमत सीमा बनाम न्यूनतम निर्धारित कीमत के उद्देश्य, स्तर व दुष्परिणाम लिखें।",
+        "परीक्षा टिप: 'यदि माँग और पूर्ति दोनों दाईं ओर बढ़ें तो कीमत पर क्या प्रभाव?' — तीनों उप-स्थितियाँ (>, =, <) लिखें।"
+      ],
+      "pointsEn": [
+        "Diagrams: Draw (1) Market equilibrium + excess D/S, (2) Price Ceiling below P*, (3) Price Floor above P*.",
+        "Algebra drill: Solve Qd = 100 - 2P and Qs = 20 + 2P -> P* = ₹20, Q* = 60.",
+        "Contrast sheet: Price Ceiling vs Price Floor (purpose, position vs P*, side-effects).",
+        "Exam tip: Cover all 3 sub-cases when Demand and Supply shift together (ΔD > ΔS, ΔD = ΔS, ΔD < ΔS)."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "कीमत सीमा (Price Ceiling) बनाम कीमत तल (Price Floor)",
+      "titleEn": "Price Ceiling vs Price Floor Comparison",
+      "headersHi": [
+        "आधार",
+        "उच्चतम कीमत सीमा (Ceiling)",
+        "न्यूनतम कीमत तल (Floor / MSP)"
+      ],
+      "headersEn": [
+        "Basis",
+        "Price Ceiling",
+        "Price Floor (MSP)"
+      ],
+      "rowsHi": [
+        [
+          "संतुलन से स्थिति",
+          "संतुलन कीमत P* से नीचे तय",
+          "संतुलन कीमत P* से ऊपर तय"
+        ],
+        [
+          "मुख्य उद्देश्य",
+          "गरीब उपभोक्ताओं को सस्ती वस्तु दिलाना",
+          "किसानों/श्रमिकों को उचित आय दिलाना"
+        ],
+        [
+          "बाजार परिणाम",
+          "अधिमाँग (वस्तु की कमी)",
+          "अधिपूर्ति (बफर अधिशेष)"
+        ],
+        [
+          "सरकारी व्यवस्था",
+          "राशनिंग / PDS व कालाबाजारी रोक",
+          "FCI द्वारा न्यूनतम मूल्य पर खरीद"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Position vs P*",
+          "Set BELOW equilibrium price P*",
+          "Set ABOVE equilibrium price P*"
+        ],
+        [
+          "Objective",
+          "Protect consumers on essentials",
+          "Protect farmers/workers' fair income"
+        ],
+        [
+          "Market Effect",
+          "Excess Demand (shortage)",
+          "Excess Supply (surplus)"
+        ],
+        [
+          "State Action",
+          "Rationing (PDS) & anti-hoarding",
+          "Government buffer-stock procurement"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'बाजार संतुलन' अध्याय के संदर्भ में 'बाजार संतुलन' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Market Equilibrium' in the context of 'Market Equilibrium'.",
+      "answerHi": "बाजार संतुलन: वह स्थिति जहाँ दी गई कीमत पर कुल बाजार माँग = कुल बाजार पूर्ति; न अधिमाँग (Excess Demand) न अधिपूर्ति।",
+      "answerEn": "Market Equilibrium: State where Market Demand = Market Supply; no excess demand or surplus pushes price to change."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'अधिमाँग व अधिपूर्ति' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Excess Demand & Supply'?",
+      "answerHi": "अधिमाँग व अधिपूर्ति: संतुलन से कम कीमत पर अधिमाँग (कीमत ऊपर बढ़ती है); संतुलन से अधिक कीमत पर अधिपूर्ति (कीमत नीचे गिरती है)।",
+      "answerEn": "Excess Demand & Supply: Below equilibrium: Excess Demand bids prices UP; Above equilibrium: Excess Supply pushes prices DOWN."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'बाजार संतुलन' में 'सरकारी उच्चतम कीमत सीमा' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Price Ceiling (Maximum Price)' in 'Market Equilibrium' in one sentence.",
+      "answerHi": "सरकारी उच्चतम कीमत सीमा का अर्थ आवश्यक वस्तुओं (गेहूँ, दवा, किराया) हेतु संतुलन से 'कम' कीमत तय करना — परिणाम: कमी, राशनिंग व कालाबाजारी का जोखिम है।",
+      "answerEn": "Price Ceiling (Maximum Price) refers to Government cap BELOW equilibrium for essentials (wheat, medicines) — causes shortages & rationing needs."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'न्यूनतम निर्धारित कीमत (Price Floor)' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Price Floor (MSP)' used?",
+      "answerHi": "न्यूनतम निर्धारित कीमत (Price Floor): किसानों (MSP) या श्रमिकों (न्यूनतम मजदूरी) की रक्षा हेतु संतुलन से 'ऊपर' कीमत तय करना — परिणाम: बाजार अधिशेष (बफर स्टॉक खरीद)।",
+      "answerEn": "Price Floor (MSP): Minimum legal price ABOVE equilibrium (e.g. MSP, minimum wage) — creates surplus bought by govt."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'बाजार संतुलन' में 'बाजार संतुलन' और 'अधिमाँग व अधिपूर्ति' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Market Equilibrium' and 'Excess Demand & Supply' in 'Market Equilibrium'.",
+      "answerHi": "(1) बाजार संतुलन: वह स्थिति जहाँ दी गई कीमत पर कुल बाजार माँग = कुल बाजार पूर्ति; न अधिमाँग (Excess Demand) न अधिपूर्ति। (2) अधिमाँग व अधिपूर्ति: संतुलन से कम कीमत पर अधिमाँग (कीमत ऊपर बढ़ती है); संतुलन से अधिक कीमत पर अधिपूर्ति (कीमत नीचे गिरती है)। (3) बाजार माँग में वृद्धि (दाएँ खिसकाव) से संतुलन कीमत व संतुलन मात्रा दोनों बढ़ते हैं।",
+      "answerEn": "(1) Market Equilibrium: State where Market Demand = Market Supply; no excess demand or surplus pushes price to change. (2) Excess Demand & Supply: Below equilibrium: Excess Demand bids prices UP; Above equilibrium: Excess Supply pushes prices DOWN. (3) Rightward Demand shift raises both equilibrium price and quantity."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'सरकारी उच्चतम कीमत सीमा' तथा 'एक साथ माँग व पूर्ति खिसकाव' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Price Ceiling (Maximum Price)' and 'Simultaneous D & S Shifts'.",
+      "answerHi": "(1) सरकारी उच्चतम कीमत सीमा: आवश्यक वस्तुओं (गेहूँ, दवा, किराया) हेतु संतुलन से 'कम' कीमत तय करना — परिणाम: कमी, राशनिंग व कालाबाजारी का जोखिम। (2) एक साथ माँग व पूर्ति खिसकाव: माँग व पूर्ति दोनों समान रूप से दाएँ खिसकें -> मात्रा बढ़ेगी, कीमत स्थिर रहेगी; माँग > पूर्ति वृद्धि -> कीमत व मात्रा दोनों बढ़ेंगी। (3) व्यावहारिक पक्ष: भारत में कोविड दवाइयों व प्याज-गेहूँ की कीमतों पर सरकार समय-समय पर उच्चतम कीमत व स्टॉक सीमा लगाती है।",
+      "answerEn": "(1) Price Ceiling (Maximum Price): Government cap BELOW equilibrium for essentials (wheat, medicines) — causes shortages & rationing needs. (2) Simultaneous D & S Shifts: Equal rightward D & S shifts raise quantity with constant price; larger D shift raises both P & Q. (3) Practical relevance: Essential commodity price caps and buffer stock releases curb sudden food inflation spikes in India."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'बाजार संतुलन' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Market Equilibrium' in three points.",
+      "answerHi": "(1) भारत में कोविड दवाइयों व प्याज-गेहूँ की कीमतों पर सरकार समय-समय पर उच्चतम कीमत व स्टॉक सीमा लगाती है। (2) 23 फसलों पर घोषित MSP भारतीय कृषि बाजार में 'Price Floor' का सबसे प्रमुख उदाहरण है। (3) न्यूनतम मजदूरी कानून (Minimum Wage Act) श्रम बाजार में प्राइस फ्लोर की भाँति कार्य करता है।",
+      "answerEn": "(1) Essential commodity price caps and buffer stock releases curb sudden food inflation spikes in India. (2) Minimum Support Price (MSP) across major crops exemplifies a statutory Price Floor. (3) Minimum Wage legislation serves as a Price Floor in labour markets."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'बाजार संतुलन' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Market Equilibrium'.",
+      "answerHi": "(1) आरेख अभ्यास: (1) बाजार संतुलन व अधिमाँग/अधिपूर्ति, (2) प्राइस सीलिंग (संतुलन से नीचे), (3) प्राइस फ्लोर/MSP (संतुलन से ऊपर) चित्र बनाएँ। (2) बीजगणित अभ्यास: यदि Qd = 100 - 2P और Qs = 20 + 2P हो, तो Qd = Qs से P* = ₹20 और Q* = 60 निकालें। (3) तुलना तालिका: उच्चतम कीमत सीमा बनाम न्यूनतम निर्धारित कीमत के उद्देश्य, स्तर व दुष्परिणाम लिखें।",
+      "answerEn": "(1) Diagrams: Draw (1) Market equilibrium + excess D/S, (2) Price Ceiling below P*, (3) Price Floor above P*. (2) Algebra drill: Solve Qd = 100 - 2P and Qs = 20 + 2P -> P* = ₹20, Q* = 60. (3) Contrast sheet: Price Ceiling vs Price Floor (purpose, position vs P*, side-effects)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'बाजार संतुलन' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Market Equilibrium'.",
+      "answerHi": "जहाँ बाजार माँग और बाजार पूर्ति बराबर होते हैं, वहाँ 'बाजार संतुलन' (संतुलन कीमत व मात्रा) स्थापित होता है। सरकार उपभोक्ता हित में उच्चतम कीमत सीमा व किसान हित में न्यूनतम समर्थन मूल्य (MSP) लागू करती है। मुख्य घटक: (1) बाजार माँग में वृद्धि (दाएँ खिसकाव) से संतुलन कीमत व संतुलन मात्रा दोनों बढ़ते हैं। (2) बाजार पूर्ति में वृद्धि (दाएँ खिसकाव) से संतुलन मात्रा बढ़ती है पर संतुलन कीमत घटती है। (3) उच्चतम कीमत सीमा से उत्पन्न कमी को संभालने के लिए सरकार सार्वजनिक वितरण प्रणाली (PDS / राशन दुकानें) चलाती है। (4) न्यूनतम समर्थन मूल्य (MSP) पर सरकार FCI द्वारा अधिशेष अनाज खरीदती है ताकि किसान को नुकसान न हो। तुलनात्मक सारणी के अनुसार: संतुलन से स्थिति — संतुलन कीमत P* से नीचे तय (संतुलन कीमत P* से ऊपर तय); मुख्य उद्देश्य — गरीब उपभोक्ताओं को सस्ती वस्तु दिलाना (किसानों/श्रमिकों को उचित आय दिलाना); बाजार परिणाम — अधिमाँग (वस्तु की कमी) (अधिपूर्ति (बफर अधिशेष)); सरकारी व्यवस्था — राशनिंग / PDS व कालाबाजारी रोक (FCI द्वारा न्यूनतम मूल्य पर खरीद)।",
+      "answerEn": "Market equilibrium occurs where Market Demand equals Market Supply. Shifts alter equilibrium price/quantity, while governments intervene using Price Ceilings (rationing) and Price Floors (MSP). Core components: (1) Rightward Demand shift raises both equilibrium price and quantity. (2) Rightward Supply shift lowers equilibrium price while raising equilibrium quantity. (3) Public Distribution System (PDS / fair price shops) accompanies Price Ceilings to prevent hoarding/black markets. (4) Government procurement (FCI buffer stocks) absorbs excess farm supply created under MSP Price Floors. Key comparison: Position vs P* — Set BELOW equilibrium price P* (Set ABOVE equilibrium price P*); Objective — Protect consumers on essentials (Protect farmers/workers' fair income); Market Effect — Excess Demand (shortage) (Excess Supply (surplus)); State Action — Rationing (PDS) & anti-hoarding (Government buffer-stock procurement)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'बाजार संतुलन' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Market Equilibrium' with examples.",
+      "answerHi": "तुलनात्मक विवरण (कीमत सीमा (Price Ceiling) बनाम कीमत तल (Price Floor)): संतुलन से स्थिति — संतुलन कीमत P* से नीचे तय (संतुलन कीमत P* से ऊपर तय); मुख्य उद्देश्य — गरीब उपभोक्ताओं को सस्ती वस्तु दिलाना (किसानों/श्रमिकों को उचित आय दिलाना); बाजार परिणाम — अधिमाँग (वस्तु की कमी) (अधिपूर्ति (बफर अधिशेष)); सरकारी व्यवस्था — राशनिंग / PDS व कालाबाजारी रोक (FCI द्वारा न्यूनतम मूल्य पर खरीद)। इसके अतिरिक्त न्यूनतम निर्धारित कीमत (Price Floor) (किसानों (MSP) या श्रमिकों (न्यूनतम मजदूरी) की रक्षा हेतु संतुलन से 'ऊपर' कीमत तय करना — परिणाम: बाजार अधिशेष (बफर स्टॉक खरीद)) तथा स्वतंत्र प्रवेश में दीर्घकालीन कीमत (दीर्घकाल में फर्मों के प्रवेश-निकास से संतुलन कीमत सदैव P = न्यूनतम LAC पर टिक जाती है) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Price Ceiling vs Price Floor Comparison): Position vs P* — Set BELOW equilibrium price P* (Set ABOVE equilibrium price P*); Objective — Protect consumers on essentials (Protect farmers/workers' fair income); Market Effect — Excess Demand (shortage) (Excess Supply (surplus)); State Action — Rationing (PDS) & anti-hoarding (Government buffer-stock procurement). Furthermore, Price Floor (MSP) (Minimum legal price ABOVE equilibrium (e.g. MSP, minimum wage) — creates surplus bought by govt) and Long-Run Equilibrium Price (Long-run entry/exit fixes market price strictly at P = min LAC) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'बाजार संतुलन' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Market Equilibrium' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) भारत में कोविड दवाइयों व प्याज-गेहूँ की कीमतों पर सरकार समय-समय पर उच्चतम कीमत व स्टॉक सीमा लगाती है। (2) 23 फसलों पर घोषित MSP भारतीय कृषि बाजार में 'Price Floor' का सबसे प्रमुख उदाहरण है। (3) न्यूनतम मजदूरी कानून (Minimum Wage Act) श्रम बाजार में प्राइस फ्लोर की भाँति कार्य करता है। (4) एक साथ माँग व पूर्ति खिसकाव: माँग व पूर्ति दोनों समान रूप से दाएँ खिसकें -> मात्रा बढ़ेगी, कीमत स्थिर रहेगी; माँग > पूर्ति वृद्धि -> कीमत व मात्रा दोनों बढ़ेंगी। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Essential commodity price caps and buffer stock releases curb sudden food inflation spikes in India. (2) Minimum Support Price (MSP) across major crops exemplifies a statutory Price Floor. (3) Minimum Wage legislation serves as a Price Floor in labour markets. (4) Simultaneous D & S Shifts: Equal rightward D & S shifts raise quantity with constant price; larger D shift raises both P & Q. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'बाजार संतुलन' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Market Equilibrium'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) आरेख अभ्यास: (1) बाजार संतुलन व अधिमाँग/अधिपूर्ति, (2) प्राइस सीलिंग (संतुलन से नीचे), (3) प्राइस फ्लोर/MSP (संतुलन से ऊपर) चित्र बनाएँ। (2) बीजगणित अभ्यास: यदि Qd = 100 - 2P और Qs = 20 + 2P हो, तो Qd = Qs से P* = ₹20 और Q* = 60 निकालें। (3) तुलना तालिका: उच्चतम कीमत सीमा बनाम न्यूनतम निर्धारित कीमत के उद्देश्य, स्तर व दुष्परिणाम लिखें। (4) परीक्षा टिप: 'यदि माँग और पूर्ति दोनों दाईं ओर बढ़ें तो कीमत पर क्या प्रभाव?' — तीनों उप-स्थितियाँ (>, =, <) लिखें। मौखिकी हेतु सभी मुख्य शब्द (बाजार संतुलन, अधिमाँग व अधिपूर्ति, सरकारी उच्चतम कीमत सीमा) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Diagrams: Draw (1) Market equilibrium + excess D/S, (2) Price Ceiling below P*, (3) Price Floor above P*. (2) Algebra drill: Solve Qd = 100 - 2P and Qs = 20 + 2P -> P* = ₹20, Q* = 60. (3) Contrast sheet: Price Ceiling vs Price Floor (purpose, position vs P*, side-effects). (4) Exam tip: Cover all 3 sub-cases when Demand and Supply shift together (ΔD > ΔS, ΔD = ΔS, ΔD < ΔS). Keep core terms (Market Equilibrium, Excess Demand & Supply, Price Ceiling (Maximum Price)) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'बाजार संतुलन' के अंतर्गत किसका अर्थ \"वह स्थिति जहाँ दी गई कीमत पर कुल बाजार माँग = कुल बाजार पूर्ति; न अधिमाँग (Excess Demand) न अधिपूर्ति\" है?",
+      "questionEn": "Under 'Market Equilibrium', which concept means \"State where Market Demand = Market Supply; no excess demand or surplus pushes price to change\"?",
+      "optionsHi": [
+        "अधिमाँग व अधिपूर्ति",
+        "बाजार संतुलन",
+        "सरकारी उच्चतम कीमत सीमा",
+        "न्यूनतम निर्धारित कीमत (Price Floor)"
+      ],
+      "optionsEn": [
+        "Excess Demand & Supply",
+        "Market Equilibrium",
+        "Price Ceiling (Maximum Price)",
+        "Price Floor (MSP)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "बाजार संतुलन: वह स्थिति जहाँ दी गई कीमत पर कुल बाजार माँग = कुल बाजार पूर्ति; न अधिमाँग (Excess Demand) न अधिपूर्ति।",
+      "explanationEn": "Market Equilibrium: State where Market Demand = Market Supply; no excess demand or surplus pushes price to change."
+    },
+    {
+      "id": 2,
+      "questionHi": "'बाजार संतुलन' के अंतर्गत किसका अर्थ \"संतुलन से कम कीमत पर अधिमाँग (कीमत ऊपर बढ़ती है); संतुलन से अधिक कीमत पर अधिपूर्ति (कीमत नीचे गिरती है)\" है?",
+      "questionEn": "Under 'Market Equilibrium', which concept means \"Below equilibrium: Excess Demand bids prices UP; Above equilibrium: Excess Supply pushes prices DOWN\"?",
+      "optionsHi": [
+        "सरकारी उच्चतम कीमत सीमा",
+        "न्यूनतम निर्धारित कीमत (Price Floor)",
+        "अधिमाँग व अधिपूर्ति",
+        "एक साथ माँग व पूर्ति खिसकाव"
+      ],
+      "optionsEn": [
+        "Price Ceiling (Maximum Price)",
+        "Price Floor (MSP)",
+        "Excess Demand & Supply",
+        "Simultaneous D & S Shifts"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "अधिमाँग व अधिपूर्ति: संतुलन से कम कीमत पर अधिमाँग (कीमत ऊपर बढ़ती है); संतुलन से अधिक कीमत पर अधिपूर्ति (कीमत नीचे गिरती है)।",
+      "explanationEn": "Excess Demand & Supply: Below equilibrium: Excess Demand bids prices UP; Above equilibrium: Excess Supply pushes prices DOWN."
+    },
+    {
+      "id": 3,
+      "questionHi": "'बाजार संतुलन' के अंतर्गत किसका अर्थ \"आवश्यक वस्तुओं (गेहूँ, दवा, किराया) हेतु संतुलन से 'कम' कीमत तय करना — परिणाम: कमी, राशनिंग व कालाबाजारी का जोखिम\" है?",
+      "questionEn": "Under 'Market Equilibrium', which concept means \"Government cap BELOW equilibrium for essentials (wheat, medicines) — causes shortages & rationing needs\"?",
+      "optionsHi": [
+        "न्यूनतम निर्धारित कीमत (Price Floor)",
+        "एक साथ माँग व पूर्ति खिसकाव",
+        "स्वतंत्र प्रवेश में दीर्घकालीन कीमत",
+        "सरकारी उच्चतम कीमत सीमा"
+      ],
+      "optionsEn": [
+        "Price Floor (MSP)",
+        "Simultaneous D & S Shifts",
+        "Long-Run Equilibrium Price",
+        "Price Ceiling (Maximum Price)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सरकारी उच्चतम कीमत सीमा: आवश्यक वस्तुओं (गेहूँ, दवा, किराया) हेतु संतुलन से 'कम' कीमत तय करना — परिणाम: कमी, राशनिंग व कालाबाजारी का जोखिम।",
+      "explanationEn": "Price Ceiling (Maximum Price): Government cap BELOW equilibrium for essentials (wheat, medicines) — causes shortages & rationing needs."
+    },
+    {
+      "id": 4,
+      "questionHi": "'बाजार संतुलन' के अंतर्गत किसका अर्थ \"किसानों (MSP) या श्रमिकों (न्यूनतम मजदूरी) की रक्षा हेतु संतुलन से 'ऊपर' कीमत तय करना — परिणाम: बाजार अधिशेष (बफर स्टॉक खरीद)\" है?",
+      "questionEn": "Under 'Market Equilibrium', which concept means \"Minimum legal price ABOVE equilibrium (e.g. MSP, minimum wage) — creates surplus bought by govt\"?",
+      "optionsHi": [
+        "न्यूनतम निर्धारित कीमत (Price Floor)",
+        "एक साथ माँग व पूर्ति खिसकाव",
+        "स्वतंत्र प्रवेश में दीर्घकालीन कीमत",
+        "बाजार संतुलन"
+      ],
+      "optionsEn": [
+        "Price Floor (MSP)",
+        "Simultaneous D & S Shifts",
+        "Long-Run Equilibrium Price",
+        "Market Equilibrium"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "न्यूनतम निर्धारित कीमत (Price Floor): किसानों (MSP) या श्रमिकों (न्यूनतम मजदूरी) की रक्षा हेतु संतुलन से 'ऊपर' कीमत तय करना — परिणाम: बाजार अधिशेष (बफर स्टॉक खरीद)।",
+      "explanationEn": "Price Floor (MSP): Minimum legal price ABOVE equilibrium (e.g. MSP, minimum wage) — creates surplus bought by govt."
+    },
+    {
+      "id": 5,
+      "questionHi": "'बाजार संतुलन' के अंतर्गत किसका अर्थ \"माँग व पूर्ति दोनों समान रूप से दाएँ खिसकें -> मात्रा बढ़ेगी, कीमत स्थिर रहेगी; माँग > पूर्ति वृद्धि -> कीमत व मात्रा दोनों बढ़ेंगी\" है?",
+      "questionEn": "Under 'Market Equilibrium', which concept means \"Equal rightward D & S shifts raise quantity with constant price; larger D shift raises both P & Q\"?",
+      "optionsHi": [
+        "स्वतंत्र प्रवेश में दीर्घकालीन कीमत",
+        "एक साथ माँग व पूर्ति खिसकाव",
+        "बाजार संतुलन",
+        "अधिमाँग व अधिपूर्ति"
+      ],
+      "optionsEn": [
+        "Long-Run Equilibrium Price",
+        "Simultaneous D & S Shifts",
+        "Market Equilibrium",
+        "Excess Demand & Supply"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "एक साथ माँग व पूर्ति खिसकाव: माँग व पूर्ति दोनों समान रूप से दाएँ खिसकें -> मात्रा बढ़ेगी, कीमत स्थिर रहेगी; माँग > पूर्ति वृद्धि -> कीमत व मात्रा दोनों बढ़ेंगी।",
+      "explanationEn": "Simultaneous D & S Shifts: Equal rightward D & S shifts raise quantity with constant price; larger D shift raises both P & Q."
+    },
+    {
+      "id": 6,
+      "questionHi": "'बाजार संतुलन' के अंतर्गत किसका अर्थ \"दीर्घकाल में फर्मों के प्रवेश-निकास से संतुलन कीमत सदैव P = न्यूनतम LAC पर टिक जाती है\" है?",
+      "questionEn": "Under 'Market Equilibrium', which concept means \"Long-run entry/exit fixes market price strictly at P = min LAC\"?",
+      "optionsHi": [
+        "बाजार संतुलन",
+        "अधिमाँग व अधिपूर्ति",
+        "स्वतंत्र प्रवेश में दीर्घकालीन कीमत",
+        "सरकारी उच्चतम कीमत सीमा"
+      ],
+      "optionsEn": [
+        "Market Equilibrium",
+        "Excess Demand & Supply",
+        "Long-Run Equilibrium Price",
+        "Price Ceiling (Maximum Price)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "स्वतंत्र प्रवेश में दीर्घकालीन कीमत: दीर्घकाल में फर्मों के प्रवेश-निकास से संतुलन कीमत सदैव P = न्यूनतम LAC पर टिक जाती है।",
+      "explanationEn": "Long-Run Equilibrium Price: Long-run entry/exit fixes market price strictly at P = min LAC."
+    },
+    {
+      "id": 7,
+      "questionHi": "'बाजार संतुलन' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Market Equilibrium'?",
+      "optionsHi": [
+        "संतुलन से कम कीमत पर अधिमाँग (कीमत ऊपर बढ़ती है); संतुलन से अधिक कीमत पर अधिपूर्ति (कीमत नीचे गिरती है)",
+        "आवश्यक वस्तुओं (गेहूँ, दवा, किराया) हेतु संतुलन से 'कम' कीमत तय करना — परिणाम: कमी, राशनिंग व कालाबाजारी का जोखिम",
+        "किसानों (MSP) या श्रमिकों (न्यूनतम मजदूरी) की रक्षा हेतु संतुलन से 'ऊपर' कीमत तय करना — परिणाम: बाजार अधिशेष (बफर स्टॉक खरीद)",
+        "वह स्थिति जहाँ दी गई कीमत पर कुल बाजार माँग = कुल बाजार पूर्ति; न अधिमाँग (Excess Demand) न अधिपूर्ति"
+      ],
+      "optionsEn": [
+        "Below equilibrium: Excess Demand bids prices UP; Above equilibrium: Excess Supply pushes prices DOWN",
+        "Government cap BELOW equilibrium for essentials (wheat, medicines) — causes shortages & rationing needs",
+        "Minimum legal price ABOVE equilibrium (e.g. MSP, minimum wage) — creates surplus bought by govt",
+        "State where Market Demand = Market Supply; no excess demand or surplus pushes price to change"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: बाजार संतुलन का तात्पर्य वह स्थिति जहाँ दी गई कीमत पर कुल बाजार माँग = कुल बाजार पूर्ति; न अधिमाँग (Excess Demand) न अधिपूर्ति है।",
+      "explanationEn": "Correct: Market Equilibrium means State where Market Demand = Market Supply; no excess demand or surplus pushes price to change."
+    },
+    {
+      "id": 8,
+      "questionHi": "'अधिमाँग व अधिपूर्ति' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Excess Demand & Supply'?",
+      "optionsHi": [
+        "संतुलन से कम कीमत पर अधिमाँग (कीमत ऊपर बढ़ती है); संतुलन से अधिक कीमत पर अधिपूर्ति (कीमत नीचे गिरती है)",
+        "आवश्यक वस्तुओं (गेहूँ, दवा, किराया) हेतु संतुलन से 'कम' कीमत तय करना — परिणाम: कमी, राशनिंग व कालाबाजारी का जोखिम",
+        "किसानों (MSP) या श्रमिकों (न्यूनतम मजदूरी) की रक्षा हेतु संतुलन से 'ऊपर' कीमत तय करना — परिणाम: बाजार अधिशेष (बफर स्टॉक खरीद)",
+        "माँग व पूर्ति दोनों समान रूप से दाएँ खिसकें -> मात्रा बढ़ेगी, कीमत स्थिर रहेगी; माँग > पूर्ति वृद्धि -> कीमत व मात्रा दोनों बढ़ेंगी"
+      ],
+      "optionsEn": [
+        "Below equilibrium: Excess Demand bids prices UP; Above equilibrium: Excess Supply pushes prices DOWN",
+        "Government cap BELOW equilibrium for essentials (wheat, medicines) — causes shortages & rationing needs",
+        "Minimum legal price ABOVE equilibrium (e.g. MSP, minimum wage) — creates surplus bought by govt",
+        "Equal rightward D & S shifts raise quantity with constant price; larger D shift raises both P & Q"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: अधिमाँग व अधिपूर्ति का तात्पर्य संतुलन से कम कीमत पर अधिमाँग (कीमत ऊपर बढ़ती है); संतुलन से अधिक कीमत पर अधिपूर्ति (कीमत नीचे गिरती है) है।",
+      "explanationEn": "Correct: Excess Demand & Supply means Below equilibrium: Excess Demand bids prices UP; Above equilibrium: Excess Supply pushes prices DOWN."
+    },
+    {
+      "id": 9,
+      "questionHi": "'सरकारी उच्चतम कीमत सीमा' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Price Ceiling (Maximum Price)'?",
+      "optionsHi": [
+        "किसानों (MSP) या श्रमिकों (न्यूनतम मजदूरी) की रक्षा हेतु संतुलन से 'ऊपर' कीमत तय करना — परिणाम: बाजार अधिशेष (बफर स्टॉक खरीद)",
+        "आवश्यक वस्तुओं (गेहूँ, दवा, किराया) हेतु संतुलन से 'कम' कीमत तय करना — परिणाम: कमी, राशनिंग व कालाबाजारी का जोखिम",
+        "माँग व पूर्ति दोनों समान रूप से दाएँ खिसकें -> मात्रा बढ़ेगी, कीमत स्थिर रहेगी; माँग > पूर्ति वृद्धि -> कीमत व मात्रा दोनों बढ़ेंगी",
+        "दीर्घकाल में फर्मों के प्रवेश-निकास से संतुलन कीमत सदैव P = न्यूनतम LAC पर टिक जाती है"
+      ],
+      "optionsEn": [
+        "Minimum legal price ABOVE equilibrium (e.g. MSP, minimum wage) — creates surplus bought by govt",
+        "Government cap BELOW equilibrium for essentials (wheat, medicines) — causes shortages & rationing needs",
+        "Equal rightward D & S shifts raise quantity with constant price; larger D shift raises both P & Q",
+        "Long-run entry/exit fixes market price strictly at P = min LAC"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: सरकारी उच्चतम कीमत सीमा का तात्पर्य आवश्यक वस्तुओं (गेहूँ, दवा, किराया) हेतु संतुलन से 'कम' कीमत तय करना — परिणाम: कमी, राशनिंग व कालाबाजारी का जोखिम है।",
+      "explanationEn": "Correct: Price Ceiling (Maximum Price) means Government cap BELOW equilibrium for essentials (wheat, medicines) — causes shortages & rationing needs."
+    },
+    {
+      "id": 10,
+      "questionHi": "'न्यूनतम निर्धारित कीमत (Price Floor)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Price Floor (MSP)'?",
+      "optionsHi": [
+        "माँग व पूर्ति दोनों समान रूप से दाएँ खिसकें -> मात्रा बढ़ेगी, कीमत स्थिर रहेगी; माँग > पूर्ति वृद्धि -> कीमत व मात्रा दोनों बढ़ेंगी",
+        "दीर्घकाल में फर्मों के प्रवेश-निकास से संतुलन कीमत सदैव P = न्यूनतम LAC पर टिक जाती है",
+        "किसानों (MSP) या श्रमिकों (न्यूनतम मजदूरी) की रक्षा हेतु संतुलन से 'ऊपर' कीमत तय करना — परिणाम: बाजार अधिशेष (बफर स्टॉक खरीद)",
+        "वह स्थिति जहाँ दी गई कीमत पर कुल बाजार माँग = कुल बाजार पूर्ति; न अधिमाँग (Excess Demand) न अधिपूर्ति"
+      ],
+      "optionsEn": [
+        "Equal rightward D & S shifts raise quantity with constant price; larger D shift raises both P & Q",
+        "Long-run entry/exit fixes market price strictly at P = min LAC",
+        "Minimum legal price ABOVE equilibrium (e.g. MSP, minimum wage) — creates surplus bought by govt",
+        "State where Market Demand = Market Supply; no excess demand or surplus pushes price to change"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: न्यूनतम निर्धारित कीमत (Price Floor) का तात्पर्य किसानों (MSP) या श्रमिकों (न्यूनतम मजदूरी) की रक्षा हेतु संतुलन से 'ऊपर' कीमत तय करना — परिणाम: बाजार अधिशेष (बफर स्टॉक खरीद) है।",
+      "explanationEn": "Correct: Price Floor (MSP) means Minimum legal price ABOVE equilibrium (e.g. MSP, minimum wage) — creates surplus bought by govt."
+    },
+    {
+      "id": 11,
+      "questionHi": "'एक साथ माँग व पूर्ति खिसकाव' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Simultaneous D & S Shifts'?",
+      "optionsHi": [
+        "दीर्घकाल में फर्मों के प्रवेश-निकास से संतुलन कीमत सदैव P = न्यूनतम LAC पर टिक जाती है",
+        "वह स्थिति जहाँ दी गई कीमत पर कुल बाजार माँग = कुल बाजार पूर्ति; न अधिमाँग (Excess Demand) न अधिपूर्ति",
+        "संतुलन से कम कीमत पर अधिमाँग (कीमत ऊपर बढ़ती है); संतुलन से अधिक कीमत पर अधिपूर्ति (कीमत नीचे गिरती है)",
+        "माँग व पूर्ति दोनों समान रूप से दाएँ खिसकें -> मात्रा बढ़ेगी, कीमत स्थिर रहेगी; माँग > पूर्ति वृद्धि -> कीमत व मात्रा दोनों बढ़ेंगी"
+      ],
+      "optionsEn": [
+        "Long-run entry/exit fixes market price strictly at P = min LAC",
+        "State where Market Demand = Market Supply; no excess demand or surplus pushes price to change",
+        "Below equilibrium: Excess Demand bids prices UP; Above equilibrium: Excess Supply pushes prices DOWN",
+        "Equal rightward D & S shifts raise quantity with constant price; larger D shift raises both P & Q"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: एक साथ माँग व पूर्ति खिसकाव का तात्पर्य माँग व पूर्ति दोनों समान रूप से दाएँ खिसकें -> मात्रा बढ़ेगी, कीमत स्थिर रहेगी; माँग > पूर्ति वृद्धि -> कीमत व मात्रा दोनों बढ़ेंगी है।",
+      "explanationEn": "Correct: Simultaneous D & S Shifts means Equal rightward D & S shifts raise quantity with constant price; larger D shift raises both P & Q."
+    },
+    {
+      "id": 12,
+      "questionHi": "'बाजार संतुलन' की मुख्य सारणी के अनुसार \"संतुलन कीमत P* से नीचे तय — संतुलन कीमत P* से ऊपर तय\" किससे जुड़ा है?",
+      "questionEn": "According to 'Market Equilibrium' summary, which matches \"Set BELOW equilibrium price P* — Set ABOVE equilibrium price P*\"?",
+      "optionsHi": [
+        "मुख्य उद्देश्य",
+        "संतुलन से स्थिति",
+        "बाजार परिणाम",
+        "सरकारी व्यवस्था"
+      ],
+      "optionsEn": [
+        "Objective",
+        "Position vs P*",
+        "Market Effect",
+        "State Action"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार संतुलन से स्थिति की विशेषता 'संतुलन कीमत P* से नीचे तय' (संतुलन कीमत P* से ऊपर तय) है।",
+      "explanationEn": "From the table, Position vs P* corresponds to 'Set BELOW equilibrium price P*' (Set ABOVE equilibrium price P*)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'बाजार संतुलन' की मुख्य सारणी के अनुसार \"गरीब उपभोक्ताओं को सस्ती वस्तु दिलाना — किसानों/श्रमिकों को उचित आय दिलाना\" किससे जुड़ा है?",
+      "questionEn": "According to 'Market Equilibrium' summary, which matches \"Protect consumers on essentials — Protect farmers/workers' fair income\"?",
+      "optionsHi": [
+        "बाजार परिणाम",
+        "सरकारी व्यवस्था",
+        "मुख्य उद्देश्य",
+        "संतुलन से स्थिति"
+      ],
+      "optionsEn": [
+        "Market Effect",
+        "State Action",
+        "Objective",
+        "Position vs P*"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार मुख्य उद्देश्य की विशेषता 'गरीब उपभोक्ताओं को सस्ती वस्तु दिलाना' (किसानों/श्रमिकों को उचित आय दिलाना) है।",
+      "explanationEn": "From the table, Objective corresponds to 'Protect consumers on essentials' (Protect farmers/workers' fair income)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'बाजार संतुलन' की मुख्य सारणी के अनुसार \"अधिमाँग (वस्तु की कमी) — अधिपूर्ति (बफर अधिशेष)\" किससे जुड़ा है?",
+      "questionEn": "According to 'Market Equilibrium' summary, which matches \"Excess Demand (shortage) — Excess Supply (surplus)\"?",
+      "optionsHi": [
+        "सरकारी व्यवस्था",
+        "संतुलन से स्थिति",
+        "मुख्य उद्देश्य",
+        "बाजार परिणाम"
+      ],
+      "optionsEn": [
+        "State Action",
+        "Position vs P*",
+        "Objective",
+        "Market Effect"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार बाजार परिणाम की विशेषता 'अधिमाँग (वस्तु की कमी)' (अधिपूर्ति (बफर अधिशेष)) है।",
+      "explanationEn": "From the table, Market Effect corresponds to 'Excess Demand (shortage)' (Excess Supply (surplus))."
+    },
+    {
+      "id": 15,
+      "questionHi": "'बाजार संतुलन' की मुख्य सारणी के अनुसार \"राशनिंग / PDS व कालाबाजारी रोक — FCI द्वारा न्यूनतम मूल्य पर खरीद\" किससे जुड़ा है?",
+      "questionEn": "According to 'Market Equilibrium' summary, which matches \"Rationing (PDS) & anti-hoarding — Government buffer-stock procurement\"?",
+      "optionsHi": [
+        "सरकारी व्यवस्था",
+        "संतुलन से स्थिति",
+        "मुख्य उद्देश्य",
+        "बाजार परिणाम"
+      ],
+      "optionsEn": [
+        "State Action",
+        "Position vs P*",
+        "Objective",
+        "Market Effect"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार सरकारी व्यवस्था की विशेषता 'राशनिंग / PDS व कालाबाजारी रोक' (FCI द्वारा न्यूनतम मूल्य पर खरीद) है।",
+      "explanationEn": "From the table, State Action corresponds to 'Rationing (PDS) & anti-hoarding' (Government buffer-stock procurement)."
+    }
+  ]
+}

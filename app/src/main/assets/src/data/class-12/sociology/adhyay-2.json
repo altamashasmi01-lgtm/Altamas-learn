@@ -1,0 +1,596 @@
+{
+  "classNumber": 12,
+  "subjectKey": "sociology",
+  "adhyayNumber": 2,
+  "labelHi": "अध्याय 2",
+  "labelEn": "Chapter 2",
+  "bookHi": "भारतीय समाज",
+  "bookEn": "Indian Society",
+  "sectionHi": "अध्याय 2",
+  "sectionEn": "Chapter 2",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "भारतीय समाज की जनसांख्यिकीय संरचना",
+  "titleEn": "The Demographic Structure of the Indian Society",
+  "subtitleHi": "माल्थस व जनसांख्यिकीय संक्रमण, भारत की जन्म-मृत्यु दर, लिंगानुपात, आयु संरचना व जनसांख्यिकीय लाभांश",
+  "subtitleEn": "Malthus, Demographic Transition, Birth/Death rates, Sex Ratio, Age Structure & Demographic Dividend",
+  "summaryHi": "जनसांख्यिकी जनसंख्या का व्यवस्थित अध्ययन है। भारत वर्तमान में कार्यशील युवा आबादी (15–59 वर्ष) की अधिकता के कारण 'जनसांख्यिकीय लाभांश' के दौर में है, जबकि गिरता बाल लिंगानुपात और क्षेत्रीय असंतुलन प्रमुख चिंताएँ हैं।",
+  "summaryEn": "Demography studies population size, composition and trends. India enjoys a rare 'Demographic Dividend' with a bulging working-age cohort (15–59 yrs), alongside regional contrasts in fertility and worrying child sex ratios.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "औपचारिक बनाम सामाजिक जनसांख्यिकी",
+      "termEn": "Formal vs Social Demography",
+      "meaningHi": "औपचारिक (जनसंख्या आकार व घटकों का शुद्ध मात्रात्मक मापन); सामाजिक (जनसंख्या परिवर्तन के सामाजिक, आर्थिक व राजनीतिक कारणों का अध्ययन)",
+      "meaningEn": "Formal quantifies age/sex/rate statistics; Social links population patterns to economy, culture & policy"
+    },
+    {
+      "termHi": "माल्थस व संक्रमण सिद्धांत",
+      "termEn": "Malthus & Transition Model",
+      "meaningHi": "माल्थस (जनसंख्या ज्यामितीय, भोजन अंकगणितीय गति से — अकाल/युद्ध सकारात्मक निरोध); संक्रमण सिद्धांत में मृत्यु दर पहले घटती है और जन्म दर बाद में",
+      "meaningEn": "Malthusian pessimism (positive vs preventive checks) vs 3-stage Demographic Transition Model"
+    },
+    {
+      "termHi": "प्रमुख जनसांख्यिकीय संकेतक",
+      "termEn": "Key Demographic Indicators",
+      "meaningHi": "जन्म दर (CBR), मृत्यु दर (CDR), कुल प्रजनन दर (TFR - प्रतिस्थापन स्तर 2.1), शिशु मृत्यु दर (IMR) व मातृ मृत्यु दर (MMR)",
+      "meaningEn": "CBR, CDR, Total Fertility Rate (TFR; replacement = 2.1), Infant & Maternal Mortality Rates"
+    },
+    {
+      "termHi": "आयु संरचना व जनसांख्यिकीय लाभांश",
+      "termEn": "Age Structure & Demographic Dividend",
+      "meaningHi": "भारत में कार्यशील आयु (15–59) गैर-कार्यशील आश्रितों (<15 व >60) से अधिक है — कौशल व रोजगार मिलने पर आर्थिक तेजी का अवसर",
+      "meaningEn": "Bulge in working-age (15–59) relative to dependents creates growth potential if backed by education & jobs"
+    },
+    {
+      "termHi": "गिरता बाल लिंगानुपात (0–6 वर्ष)",
+      "termEn": "Declining Child Sex Ratio",
+      "meaningHi": "समग्र लिंगानुपात (943/1000) में सुधार के बावजूद समृद्ध राज्यों (पंजाब, हरियाणा, दिल्ली) में 0–6 आयु बाल लिंगानुपात (919) चिंताजनक — कारण: कन्या भ्रूण हत्या व पुत्र वरीयता",
+      "meaningEn": "Overall Sex Ratio 943 vs Child Sex Ratio (0–6) falling to 919 (2011) even in rich states due to son preference & sex-selective abortions"
+    },
+    {
+      "termHi": "राष्ट्रीय जनसंख्या नीति 2000",
+      "termEn": "National Population Policy",
+      "meaningHi": "आपातकाल की बलपूर्वक नसबंदी के बजाय शिक्षा, स्वास्थ्य, महिला सशक्तिकरण व 'हम दो-हमारे दो' स्वैच्छिक स्थिरीकरण पर जोर",
+      "meaningEn": "Shifted from 1975–77 coercive sterilisations toward voluntary healthcare, female schooling & fertility stabilisation"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "जनसांख्यिकी जनसंख्या का व्यवस्थित अध्ययन है। भारत वर्तमान में कार्यशील युवा आबादी (15–59 वर्ष) की अधिकता के कारण 'जनसांख्यिकीय लाभांश' के दौर में है, जबकि गिरता बाल लिंगानुपात और क्षेत्रीय असंतुलन प्रमुख चिंताएँ हैं।",
+        "पुस्तक संदर्भ: 'भारतीय समाज' (अध्याय 2) के अंतर्गत 'भारतीय समाज की जनसांख्यिकीय संरचना' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: औपचारिक बनाम सामाजिक जनसांख्यिकी — औपचारिक (जनसंख्या आकार व घटकों का शुद्ध मात्रात्मक मापन); सामाजिक (जनसंख्या परिवर्तन के सामाजिक, आर्थिक व राजनीतिक कारणों का अध्ययन)।",
+        "पूरक सिद्धांत: माल्थस व संक्रमण सिद्धांत — माल्थस (जनसंख्या ज्यामितीय, भोजन अंकगणितीय गति से — अकाल/युद्ध सकारात्मक निरोध); संक्रमण सिद्धांत में मृत्यु दर पहले घटती है और जन्म दर बाद में।"
+      ],
+      "pointsEn": [
+        "Demography studies population size, composition and trends. India enjoys a rare 'Demographic Dividend' with a bulging working-age cohort (15–59 yrs), alongside regional contrasts in fertility and worrying child sex ratios.",
+        "Textbook context: Within 'Indian Society' (Chapter 2), 'The Demographic Structure of the Indian Society' builds foundational mastery.",
+        "Core concept: Formal vs Social Demography — Formal quantifies age/sex/rate statistics; Social links population patterns to economy, culture & policy.",
+        "Supporting idea: Malthus & Transition Model — Malthusian pessimism (positive vs preventive checks) vs 3-stage Demographic Transition Model."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "भारत में 1918–19 की स्पेनिश इन्फ्लूएंजा महामारी से 1.25 करोड़ से अधिक मौतें हुईं और 1921 में आबादी में ऋणात्मक वृद्धि दर्ज हुई।",
+        "अमर्त्य सेन ने अकालों पर लिखा कि आधुनिक अकाल केवल खाद्यान्न उत्पादन कमी से नहीं बल्कि 'हकदारी/खरीद क्षमता (Entitlements)' की विफलता से होते हैं।",
+        "केरल व तमिलनाडु में TFR 2.1 से नीचे आ चुका है, जबकि बिहार व उत्तर प्रदेश में अभी भी अपेक्षाकृत अधिक जन्म दर होने से भारत की युवा श्रमशक्ति इन्हीं राज्यों से आती है।",
+        "साक्षरता (2011 में 74%; पुरुष 82%, महिला 65%) व ग्रामीण-शहरी प्रवास तेजी से बढ़ रहा है (31.2% शहरीकरण)।"
+      ],
+      "pointsEn": [
+        "1918–19 influenza pandemic caused >12.5M deaths, leading to 1921's negative population growth.",
+        "Amartya Sen proved famines result from entitlement/purchasing-power failures, not merely absolute food shortages.",
+        "Replacement fertility (TFR 2.1) is already met/below in Kerala and TN, creating regional age disparities vs UP/Bihar.",
+        "Urbanisation reached 31.2% (2011) with booming mega-cities alongside persistent female literacy gaps (65% vs 82% male)."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "धनी राज्यों (पंजाब, हरियाणा) में भी बाल लिंगानुपात कम होना सिद्ध करता है कि केवल गरीबी नहीं बल्कि पितृसत्तात्मक मानसिकता व अल्ट्रासाउंड का दुरुपयोग जिम्मेदार है।",
+        "PCPNDT अधिनियम व 'बेटी बचाओ, बेटी पढ़ाओ' अभियान कन्या लिंगानुपात सुधारने के कानूनी-सामाजिक उपाय हैं।",
+        "यदि युवाओं को शिक्षा व रोजगार न मिला, तो 'जनसांख्यिकीय लाभांश' बेरोजगारी संकट में बदल सकता है।",
+        "साल दर साल भारत की जीवन प्रत्याशा बढ़कर लगभग 70 वर्ष के निकट पहुँच गई है।",
+        "सारणी त्वरित बिंदु: प्रतिस्थापन स्तर (TFR 2.1) — माता-पिता की संख्या प्रतिस्थापित करने योग्य जन्म (0.1 अतिरिक्त मृत्यु दर क्षतिपूर्ति हेतु); बाल लिंगानुपात (0–6) — 2011 में घटकर 919/1000 (कन्या भ्रूण हत्या व पुत्र वरीयता का संकेत); जनसांख्यिकीय लाभांश — 15–59 वर्ष कार्यशील आबादी का उभार (कौशल व रोजगार से तेज आर्थिक विकास अवसर); निर्भरता अनुपात — (<15 + >60 आश्रित) / (15–59 कार्यशील) × 100 (घटने पर बचत व उत्पादकता बढ़ती है)।"
+      ],
+      "pointsEn": [
+        "Low child sex ratio in prosperous Punjab/Haryana disproves poverty as sole cause—exposing son preference & misuse of sonography.",
+        "PCPNDT Act & Beti Bachao Beti Padhao counter female foeticide.",
+        "Without quality schooling & jobs, the Demographic Dividend risks turning into a demographic burden.",
+        "Rising life expectancy steadily increases India's elderly care needs.",
+        "Quick table highlight: Replacement Level (TFR 2.1) — 2.1 births per woman (Offsets minor early-age mortality to stabilise population); Child Sex Ratio (0–6 yrs) — Dropped to 919/1,000 (2011) (Exposes sex-selective abortion & son preference); Demographic Dividend — Bulge in 15–59 working-age cohort (Growth opportunity requiring skills & formal jobs); Dependency Ratio — (0–14 + 60+ pop) ÷ (15–59 working pop) (Falling ratio frees savings for investment)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "औपचारिक बनाम सामाजिक जनसांख्यिकी — औपचारिक (जनसंख्या आकार व घटकों का शुद्ध मात्रात्मक मापन); सामाजिक (जनसंख्या परिवर्तन के सामाजिक, आर्थिक व राजनीतिक कारणों का अध्ययन)।",
+        "माल्थस व संक्रमण सिद्धांत — माल्थस (जनसंख्या ज्यामितीय, भोजन अंकगणितीय गति से — अकाल/युद्ध सकारात्मक निरोध); संक्रमण सिद्धांत में मृत्यु दर पहले घटती है और जन्म दर बाद में।",
+        "प्रमुख जनसांख्यिकीय संकेतक — जन्म दर (CBR), मृत्यु दर (CDR), कुल प्रजनन दर (TFR - प्रतिस्थापन स्तर 2.1), शिशु मृत्यु दर (IMR) व मातृ मृत्यु दर (MMR)।",
+        "आयु संरचना व जनसांख्यिकीय लाभांश — भारत में कार्यशील आयु (15–59) गैर-कार्यशील आश्रितों (<15 व >60) से अधिक है — कौशल व रोजगार मिलने पर आर्थिक तेजी का अवसर।",
+        "गिरता बाल लिंगानुपात (0–6 वर्ष) — समग्र लिंगानुपात (943/1000) में सुधार के बावजूद समृद्ध राज्यों (पंजाब, हरियाणा, दिल्ली) में 0–6 आयु बाल लिंगानुपात (919) चिंताजनक — कारण: कन्या भ्रूण हत्या व पुत्र वरीयता।",
+        "राष्ट्रीय जनसंख्या नीति 2000 — आपातकाल की बलपूर्वक नसबंदी के बजाय शिक्षा, स्वास्थ्य, महिला सशक्तिकरण व 'हम दो-हमारे दो' स्वैच्छिक स्थिरीकरण पर जोर।"
+      ],
+      "pointsEn": [
+        "Formal vs Social Demography — Formal quantifies age/sex/rate statistics; Social links population patterns to economy, culture & policy.",
+        "Malthus & Transition Model — Malthusian pessimism (positive vs preventive checks) vs 3-stage Demographic Transition Model.",
+        "Key Demographic Indicators — CBR, CDR, Total Fertility Rate (TFR; replacement = 2.1), Infant & Maternal Mortality Rates.",
+        "Age Structure & Demographic Dividend — Bulge in working-age (15–59) relative to dependents creates growth potential if backed by education & jobs.",
+        "Declining Child Sex Ratio — Overall Sex Ratio 943 vs Child Sex Ratio (0–6) falling to 919 (2011) even in rich states due to son preference & sex-selective abortions.",
+        "National Population Policy — Shifted from 1975–77 coercive sterilisations toward voluntary healthcare, female schooling & fertility stabilisation."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "विश्लेषण: 'समृद्ध राज्यों में भी बाल लिंगानुपात क्यों घटा है?' — समाजशास्त्रीय 4 कारण लिखें।",
+        "अवधारणा अभ्यास: 'जनसांख्यिकीय लाभांश क्या है और भारत इसे आर्थिक शक्ति में कैसे बदल सकता है?'",
+        "तुलना: केरल/तमिलनाडु बनाम उत्तर प्रदेश/बिहार की प्रजनन दर (TFR) व आयु पिरामिड का अंतर समझें।",
+        "परीक्षा टिप: प्रतिस्थापन स्तर (2.1 TFR), निर्भरता अनुपात सूत्र व 1918 इन्फ्लूएंजा महामारी संदर्भ जरूर लिखें।"
+      ],
+      "pointsEn": [
+        "Analysis: Give 4 sociological causes for falling Child Sex Ratio in prosperous states.",
+        "Concept note: Explain Demographic Dividend and 3 policy prerequisites (health, skills, jobs) to harvest it.",
+        "Regional contrast: Why Kerala ages sooner while UP/Bihar supply young future labour.",
+        "Exam tip: Quote Replacement TFR (2.1), Dependency Ratio definition and 1918–19 pandemic accurately."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "भारत की प्रमुख जनसांख्यिकीय अवधारणाएँ व तथ्य",
+      "titleEn": "India's Core Demographic Concepts & Census Indicators",
+      "headersHi": [
+        "संकेतक / अवधारणा",
+        "परिभाषा / तथ्य",
+        "सामाजिक निहितार्थ"
+      ],
+      "headersEn": [
+        "Indicator / Concept",
+        "Definition / Census Fact",
+        "Sociological Implication"
+      ],
+      "rowsHi": [
+        [
+          "प्रतिस्थापन स्तर (TFR 2.1)",
+          "माता-पिता की संख्या प्रतिस्थापित करने योग्य जन्म",
+          "0.1 अतिरिक्त मृत्यु दर क्षतिपूर्ति हेतु"
+        ],
+        [
+          "बाल लिंगानुपात (0–6)",
+          "2011 में घटकर 919/1000",
+          "कन्या भ्रूण हत्या व पुत्र वरीयता का संकेत"
+        ],
+        [
+          "जनसांख्यिकीय लाभांश",
+          "15–59 वर्ष कार्यशील आबादी का उभार",
+          "कौशल व रोजगार से तेज आर्थिक विकास अवसर"
+        ],
+        [
+          "निर्भरता अनुपात",
+          "(<15 + >60 आश्रित) / (15–59 कार्यशील) × 100",
+          "घटने पर बचत व उत्पादकता बढ़ती है"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Replacement Level (TFR 2.1)",
+          "2.1 births per woman",
+          "Offsets minor early-age mortality to stabilise population"
+        ],
+        [
+          "Child Sex Ratio (0–6 yrs)",
+          "Dropped to 919/1,000 (2011)",
+          "Exposes sex-selective abortion & son preference"
+        ],
+        [
+          "Demographic Dividend",
+          "Bulge in 15–59 working-age cohort",
+          "Growth opportunity requiring skills & formal jobs"
+        ],
+        [
+          "Dependency Ratio",
+          "(0–14 + 60+ pop) ÷ (15–59 working pop)",
+          "Falling ratio frees savings for investment"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'भारतीय समाज की जनसांख्यिकीय संरचना' अध्याय के संदर्भ में 'औपचारिक बनाम सामाजिक जनसांख्यिकी' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Formal vs Social Demography' in the context of 'The Demographic Structure of the Indian Society'.",
+      "answerHi": "औपचारिक बनाम सामाजिक जनसांख्यिकी: औपचारिक (जनसंख्या आकार व घटकों का शुद्ध मात्रात्मक मापन); सामाजिक (जनसंख्या परिवर्तन के सामाजिक, आर्थिक व राजनीतिक कारणों का अध्ययन)।",
+      "answerEn": "Formal vs Social Demography: Formal quantifies age/sex/rate statistics; Social links population patterns to economy, culture & policy."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'माल्थस व संक्रमण सिद्धांत' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Malthus & Transition Model'?",
+      "answerHi": "माल्थस व संक्रमण सिद्धांत: माल्थस (जनसंख्या ज्यामितीय, भोजन अंकगणितीय गति से — अकाल/युद्ध सकारात्मक निरोध); संक्रमण सिद्धांत में मृत्यु दर पहले घटती है और जन्म दर बाद में।",
+      "answerEn": "Malthus & Transition Model: Malthusian pessimism (positive vs preventive checks) vs 3-stage Demographic Transition Model."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'भारतीय समाज की जनसांख्यिकीय संरचना' में 'प्रमुख जनसांख्यिकीय संकेतक' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Key Demographic Indicators' in 'The Demographic Structure of the Indian Society' in one sentence.",
+      "answerHi": "प्रमुख जनसांख्यिकीय संकेतक का अर्थ जन्म दर (CBR), मृत्यु दर (CDR), कुल प्रजनन दर (TFR - प्रतिस्थापन स्तर 2.1), शिशु मृत्यु दर (IMR) व मातृ मृत्यु दर (MMR) है।",
+      "answerEn": "Key Demographic Indicators refers to CBR, CDR, Total Fertility Rate (TFR; replacement = 2.1), Infant & Maternal Mortality Rates."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'आयु संरचना व जनसांख्यिकीय लाभांश' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Age Structure & Demographic Dividend' used?",
+      "answerHi": "आयु संरचना व जनसांख्यिकीय लाभांश: भारत में कार्यशील आयु (15–59) गैर-कार्यशील आश्रितों (<15 व >60) से अधिक है — कौशल व रोजगार मिलने पर आर्थिक तेजी का अवसर।",
+      "answerEn": "Age Structure & Demographic Dividend: Bulge in working-age (15–59) relative to dependents creates growth potential if backed by education & jobs."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'भारतीय समाज की जनसांख्यिकीय संरचना' में 'औपचारिक बनाम सामाजिक जनसांख्यिकी' और 'माल्थस व संक्रमण सिद्धांत' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Formal vs Social Demography' and 'Malthus & Transition Model' in 'The Demographic Structure of the Indian Society'.",
+      "answerHi": "(1) औपचारिक बनाम सामाजिक जनसांख्यिकी: औपचारिक (जनसंख्या आकार व घटकों का शुद्ध मात्रात्मक मापन); सामाजिक (जनसंख्या परिवर्तन के सामाजिक, आर्थिक व राजनीतिक कारणों का अध्ययन)। (2) माल्थस व संक्रमण सिद्धांत: माल्थस (जनसंख्या ज्यामितीय, भोजन अंकगणितीय गति से — अकाल/युद्ध सकारात्मक निरोध); संक्रमण सिद्धांत में मृत्यु दर पहले घटती है और जन्म दर बाद में। (3) भारत में 1918–19 की स्पेनिश इन्फ्लूएंजा महामारी से 1.25 करोड़ से अधिक मौतें हुईं और 1921 में आबादी में ऋणात्मक वृद्धि दर्ज हुई।",
+      "answerEn": "(1) Formal vs Social Demography: Formal quantifies age/sex/rate statistics; Social links population patterns to economy, culture & policy. (2) Malthus & Transition Model: Malthusian pessimism (positive vs preventive checks) vs 3-stage Demographic Transition Model. (3) 1918–19 influenza pandemic caused >12.5M deaths, leading to 1921's negative population growth."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'प्रमुख जनसांख्यिकीय संकेतक' तथा 'गिरता बाल लिंगानुपात (0–6 वर्ष)' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Key Demographic Indicators' and 'Declining Child Sex Ratio'.",
+      "answerHi": "(1) प्रमुख जनसांख्यिकीय संकेतक: जन्म दर (CBR), मृत्यु दर (CDR), कुल प्रजनन दर (TFR - प्रतिस्थापन स्तर 2.1), शिशु मृत्यु दर (IMR) व मातृ मृत्यु दर (MMR)। (2) गिरता बाल लिंगानुपात (0–6 वर्ष): समग्र लिंगानुपात (943/1000) में सुधार के बावजूद समृद्ध राज्यों (पंजाब, हरियाणा, दिल्ली) में 0–6 आयु बाल लिंगानुपात (919) चिंताजनक — कारण: कन्या भ्रूण हत्या व पुत्र वरीयता। (3) व्यावहारिक पक्ष: धनी राज्यों (पंजाब, हरियाणा) में भी बाल लिंगानुपात कम होना सिद्ध करता है कि केवल गरीबी नहीं बल्कि पितृसत्तात्मक मानसिकता व अल्ट्रासाउंड का दुरुपयोग जिम्मेदार है।",
+      "answerEn": "(1) Key Demographic Indicators: CBR, CDR, Total Fertility Rate (TFR; replacement = 2.1), Infant & Maternal Mortality Rates. (2) Declining Child Sex Ratio: Overall Sex Ratio 943 vs Child Sex Ratio (0–6) falling to 919 (2011) even in rich states due to son preference & sex-selective abortions. (3) Practical relevance: Low child sex ratio in prosperous Punjab/Haryana disproves poverty as sole cause—exposing son preference & misuse of sonography."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'भारतीय समाज की जनसांख्यिकीय संरचना' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'The Demographic Structure of the Indian Society' in three points.",
+      "answerHi": "(1) धनी राज्यों (पंजाब, हरियाणा) में भी बाल लिंगानुपात कम होना सिद्ध करता है कि केवल गरीबी नहीं बल्कि पितृसत्तात्मक मानसिकता व अल्ट्रासाउंड का दुरुपयोग जिम्मेदार है। (2) PCPNDT अधिनियम व 'बेटी बचाओ, बेटी पढ़ाओ' अभियान कन्या लिंगानुपात सुधारने के कानूनी-सामाजिक उपाय हैं। (3) यदि युवाओं को शिक्षा व रोजगार न मिला, तो 'जनसांख्यिकीय लाभांश' बेरोजगारी संकट में बदल सकता है।",
+      "answerEn": "(1) Low child sex ratio in prosperous Punjab/Haryana disproves poverty as sole cause—exposing son preference & misuse of sonography. (2) PCPNDT Act & Beti Bachao Beti Padhao counter female foeticide. (3) Without quality schooling & jobs, the Demographic Dividend risks turning into a demographic burden."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'भारतीय समाज की जनसांख्यिकीय संरचना' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'The Demographic Structure of the Indian Society'.",
+      "answerHi": "(1) विश्लेषण: 'समृद्ध राज्यों में भी बाल लिंगानुपात क्यों घटा है?' — समाजशास्त्रीय 4 कारण लिखें। (2) अवधारणा अभ्यास: 'जनसांख्यिकीय लाभांश क्या है और भारत इसे आर्थिक शक्ति में कैसे बदल सकता है?' (3) तुलना: केरल/तमिलनाडु बनाम उत्तर प्रदेश/बिहार की प्रजनन दर (TFR) व आयु पिरामिड का अंतर समझें।",
+      "answerEn": "(1) Analysis: Give 4 sociological causes for falling Child Sex Ratio in prosperous states. (2) Concept note: Explain Demographic Dividend and 3 policy prerequisites (health, skills, jobs) to harvest it. (3) Regional contrast: Why Kerala ages sooner while UP/Bihar supply young future labour."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'भारतीय समाज की जनसांख्यिकीय संरचना' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'The Demographic Structure of the Indian Society'.",
+      "answerHi": "जनसांख्यिकी जनसंख्या का व्यवस्थित अध्ययन है। भारत वर्तमान में कार्यशील युवा आबादी (15–59 वर्ष) की अधिकता के कारण 'जनसांख्यिकीय लाभांश' के दौर में है, जबकि गिरता बाल लिंगानुपात और क्षेत्रीय असंतुलन प्रमुख चिंताएँ हैं। मुख्य घटक: (1) भारत में 1918–19 की स्पेनिश इन्फ्लूएंजा महामारी से 1.25 करोड़ से अधिक मौतें हुईं और 1921 में आबादी में ऋणात्मक वृद्धि दर्ज हुई। (2) अमर्त्य सेन ने अकालों पर लिखा कि आधुनिक अकाल केवल खाद्यान्न उत्पादन कमी से नहीं बल्कि 'हकदारी/खरीद क्षमता (Entitlements)' की विफलता से होते हैं। (3) केरल व तमिलनाडु में TFR 2.1 से नीचे आ चुका है, जबकि बिहार व उत्तर प्रदेश में अभी भी अपेक्षाकृत अधिक जन्म दर होने से भारत की युवा श्रमशक्ति इन्हीं राज्यों से आती है। (4) साक्षरता (2011 में 74%; पुरुष 82%, महिला 65%) व ग्रामीण-शहरी प्रवास तेजी से बढ़ रहा है (31.2% शहरीकरण)। तुलनात्मक सारणी के अनुसार: प्रतिस्थापन स्तर (TFR 2.1) — माता-पिता की संख्या प्रतिस्थापित करने योग्य जन्म (0.1 अतिरिक्त मृत्यु दर क्षतिपूर्ति हेतु); बाल लिंगानुपात (0–6) — 2011 में घटकर 919/1000 (कन्या भ्रूण हत्या व पुत्र वरीयता का संकेत); जनसांख्यिकीय लाभांश — 15–59 वर्ष कार्यशील आबादी का उभार (कौशल व रोजगार से तेज आर्थिक विकास अवसर); निर्भरता अनुपात — (<15 + >60 आश्रित) / (15–59 कार्यशील) × 100 (घटने पर बचत व उत्पादकता बढ़ती है)।",
+      "answerEn": "Demography studies population size, composition and trends. India enjoys a rare 'Demographic Dividend' with a bulging working-age cohort (15–59 yrs), alongside regional contrasts in fertility and worrying child sex ratios. Core components: (1) 1918–19 influenza pandemic caused >12.5M deaths, leading to 1921's negative population growth. (2) Amartya Sen proved famines result from entitlement/purchasing-power failures, not merely absolute food shortages. (3) Replacement fertility (TFR 2.1) is already met/below in Kerala and TN, creating regional age disparities vs UP/Bihar. (4) Urbanisation reached 31.2% (2011) with booming mega-cities alongside persistent female literacy gaps (65% vs 82% male). Key comparison: Replacement Level (TFR 2.1) — 2.1 births per woman (Offsets minor early-age mortality to stabilise population); Child Sex Ratio (0–6 yrs) — Dropped to 919/1,000 (2011) (Exposes sex-selective abortion & son preference); Demographic Dividend — Bulge in 15–59 working-age cohort (Growth opportunity requiring skills & formal jobs); Dependency Ratio — (0–14 + 60+ pop) ÷ (15–59 working pop) (Falling ratio frees savings for investment)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'भारतीय समाज की जनसांख्यिकीय संरचना' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'The Demographic Structure of the Indian Society' with examples.",
+      "answerHi": "तुलनात्मक विवरण (भारत की प्रमुख जनसांख्यिकीय अवधारणाएँ व तथ्य): प्रतिस्थापन स्तर (TFR 2.1) — माता-पिता की संख्या प्रतिस्थापित करने योग्य जन्म (0.1 अतिरिक्त मृत्यु दर क्षतिपूर्ति हेतु); बाल लिंगानुपात (0–6) — 2011 में घटकर 919/1000 (कन्या भ्रूण हत्या व पुत्र वरीयता का संकेत); जनसांख्यिकीय लाभांश — 15–59 वर्ष कार्यशील आबादी का उभार (कौशल व रोजगार से तेज आर्थिक विकास अवसर); निर्भरता अनुपात — (<15 + >60 आश्रित) / (15–59 कार्यशील) × 100 (घटने पर बचत व उत्पादकता बढ़ती है)। इसके अतिरिक्त आयु संरचना व जनसांख्यिकीय लाभांश (भारत में कार्यशील आयु (15–59) गैर-कार्यशील आश्रितों (<15 व >60) से अधिक है — कौशल व रोजगार मिलने पर आर्थिक तेजी का अवसर) तथा राष्ट्रीय जनसंख्या नीति 2000 (आपातकाल की बलपूर्वक नसबंदी के बजाय शिक्षा, स्वास्थ्य, महिला सशक्तिकरण व 'हम दो-हमारे दो' स्वैच्छिक स्थिरीकरण पर जोर) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (India's Core Demographic Concepts & Census Indicators): Replacement Level (TFR 2.1) — 2.1 births per woman (Offsets minor early-age mortality to stabilise population); Child Sex Ratio (0–6 yrs) — Dropped to 919/1,000 (2011) (Exposes sex-selective abortion & son preference); Demographic Dividend — Bulge in 15–59 working-age cohort (Growth opportunity requiring skills & formal jobs); Dependency Ratio — (0–14 + 60+ pop) ÷ (15–59 working pop) (Falling ratio frees savings for investment). Furthermore, Age Structure & Demographic Dividend (Bulge in working-age (15–59) relative to dependents creates growth potential if backed by education & jobs) and National Population Policy (Shifted from 1975–77 coercive sterilisations toward voluntary healthcare, female schooling & fertility stabilisation) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'भारतीय समाज की जनसांख्यिकीय संरचना' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'The Demographic Structure of the Indian Society' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) धनी राज्यों (पंजाब, हरियाणा) में भी बाल लिंगानुपात कम होना सिद्ध करता है कि केवल गरीबी नहीं बल्कि पितृसत्तात्मक मानसिकता व अल्ट्रासाउंड का दुरुपयोग जिम्मेदार है। (2) PCPNDT अधिनियम व 'बेटी बचाओ, बेटी पढ़ाओ' अभियान कन्या लिंगानुपात सुधारने के कानूनी-सामाजिक उपाय हैं। (3) यदि युवाओं को शिक्षा व रोजगार न मिला, तो 'जनसांख्यिकीय लाभांश' बेरोजगारी संकट में बदल सकता है। (4) गिरता बाल लिंगानुपात (0–6 वर्ष): समग्र लिंगानुपात (943/1000) में सुधार के बावजूद समृद्ध राज्यों (पंजाब, हरियाणा, दिल्ली) में 0–6 आयु बाल लिंगानुपात (919) चिंताजनक — कारण: कन्या भ्रूण हत्या व पुत्र वरीयता। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Low child sex ratio in prosperous Punjab/Haryana disproves poverty as sole cause—exposing son preference & misuse of sonography. (2) PCPNDT Act & Beti Bachao Beti Padhao counter female foeticide. (3) Without quality schooling & jobs, the Demographic Dividend risks turning into a demographic burden. (4) Declining Child Sex Ratio: Overall Sex Ratio 943 vs Child Sex Ratio (0–6) falling to 919 (2011) even in rich states due to son preference & sex-selective abortions. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'भारतीय समाज की जनसांख्यिकीय संरचना' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'The Demographic Structure of the Indian Society'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) विश्लेषण: 'समृद्ध राज्यों में भी बाल लिंगानुपात क्यों घटा है?' — समाजशास्त्रीय 4 कारण लिखें। (2) अवधारणा अभ्यास: 'जनसांख्यिकीय लाभांश क्या है और भारत इसे आर्थिक शक्ति में कैसे बदल सकता है?' (3) तुलना: केरल/तमिलनाडु बनाम उत्तर प्रदेश/बिहार की प्रजनन दर (TFR) व आयु पिरामिड का अंतर समझें। (4) परीक्षा टिप: प्रतिस्थापन स्तर (2.1 TFR), निर्भरता अनुपात सूत्र व 1918 इन्फ्लूएंजा महामारी संदर्भ जरूर लिखें। मौखिकी हेतु सभी मुख्य शब्द (औपचारिक बनाम सामाजिक जनसांख्यिकी, माल्थस व संक्रमण सिद्धांत, प्रमुख जनसांख्यिकीय संकेतक) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Analysis: Give 4 sociological causes for falling Child Sex Ratio in prosperous states. (2) Concept note: Explain Demographic Dividend and 3 policy prerequisites (health, skills, jobs) to harvest it. (3) Regional contrast: Why Kerala ages sooner while UP/Bihar supply young future labour. (4) Exam tip: Quote Replacement TFR (2.1), Dependency Ratio definition and 1918–19 pandemic accurately. Keep core terms (Formal vs Social Demography, Malthus & Transition Model, Key Demographic Indicators) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'भारतीय समाज की जनसांख्यिकीय संरचना' के अंतर्गत किसका अर्थ \"औपचारिक (जनसंख्या आकार व घटकों का शुद्ध मात्रात्मक मापन); सामाजिक (जनसंख्या परिवर्तन के सामाजिक, आर्थिक व राजनीतिक कारणों का अध्ययन)\" है?",
+      "questionEn": "Under 'The Demographic Structure of the Indian Society', which concept means \"Formal quantifies age/sex/rate statistics; Social links population patterns to economy, culture & policy\"?",
+      "optionsHi": [
+        "माल्थस व संक्रमण सिद्धांत",
+        "प्रमुख जनसांख्यिकीय संकेतक",
+        "औपचारिक बनाम सामाजिक जनसांख्यिकी",
+        "आयु संरचना व जनसांख्यिकीय लाभांश"
+      ],
+      "optionsEn": [
+        "Malthus & Transition Model",
+        "Key Demographic Indicators",
+        "Formal vs Social Demography",
+        "Age Structure & Demographic Dividend"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "औपचारिक बनाम सामाजिक जनसांख्यिकी: औपचारिक (जनसंख्या आकार व घटकों का शुद्ध मात्रात्मक मापन); सामाजिक (जनसंख्या परिवर्तन के सामाजिक, आर्थिक व राजनीतिक कारणों का अध्ययन)।",
+      "explanationEn": "Formal vs Social Demography: Formal quantifies age/sex/rate statistics; Social links population patterns to economy, culture & policy."
+    },
+    {
+      "id": 2,
+      "questionHi": "'भारतीय समाज की जनसांख्यिकीय संरचना' के अंतर्गत किसका अर्थ \"माल्थस (जनसंख्या ज्यामितीय, भोजन अंकगणितीय गति से — अकाल/युद्ध सकारात्मक निरोध); संक्रमण सिद्धांत में मृत्यु दर पहले घटती है और जन्म दर बाद में\" है?",
+      "questionEn": "Under 'The Demographic Structure of the Indian Society', which concept means \"Malthusian pessimism (positive vs preventive checks) vs 3-stage Demographic Transition Model\"?",
+      "optionsHi": [
+        "प्रमुख जनसांख्यिकीय संकेतक",
+        "आयु संरचना व जनसांख्यिकीय लाभांश",
+        "गिरता बाल लिंगानुपात (0–6 वर्ष)",
+        "माल्थस व संक्रमण सिद्धांत"
+      ],
+      "optionsEn": [
+        "Key Demographic Indicators",
+        "Age Structure & Demographic Dividend",
+        "Declining Child Sex Ratio",
+        "Malthus & Transition Model"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "माल्थस व संक्रमण सिद्धांत: माल्थस (जनसंख्या ज्यामितीय, भोजन अंकगणितीय गति से — अकाल/युद्ध सकारात्मक निरोध); संक्रमण सिद्धांत में मृत्यु दर पहले घटती है और जन्म दर बाद में।",
+      "explanationEn": "Malthus & Transition Model: Malthusian pessimism (positive vs preventive checks) vs 3-stage Demographic Transition Model."
+    },
+    {
+      "id": 3,
+      "questionHi": "'भारतीय समाज की जनसांख्यिकीय संरचना' के अंतर्गत किसका अर्थ \"जन्म दर (CBR), मृत्यु दर (CDR), कुल प्रजनन दर (TFR - प्रतिस्थापन स्तर 2.1), शिशु मृत्यु दर (IMR) व मातृ मृत्यु दर (MMR)\" है?",
+      "questionEn": "Under 'The Demographic Structure of the Indian Society', which concept means \"CBR, CDR, Total Fertility Rate (TFR; replacement = 2.1), Infant & Maternal Mortality Rates\"?",
+      "optionsHi": [
+        "प्रमुख जनसांख्यिकीय संकेतक",
+        "आयु संरचना व जनसांख्यिकीय लाभांश",
+        "गिरता बाल लिंगानुपात (0–6 वर्ष)",
+        "राष्ट्रीय जनसंख्या नीति 2000"
+      ],
+      "optionsEn": [
+        "Key Demographic Indicators",
+        "Age Structure & Demographic Dividend",
+        "Declining Child Sex Ratio",
+        "National Population Policy"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "प्रमुख जनसांख्यिकीय संकेतक: जन्म दर (CBR), मृत्यु दर (CDR), कुल प्रजनन दर (TFR - प्रतिस्थापन स्तर 2.1), शिशु मृत्यु दर (IMR) व मातृ मृत्यु दर (MMR)।",
+      "explanationEn": "Key Demographic Indicators: CBR, CDR, Total Fertility Rate (TFR; replacement = 2.1), Infant & Maternal Mortality Rates."
+    },
+    {
+      "id": 4,
+      "questionHi": "'भारतीय समाज की जनसांख्यिकीय संरचना' के अंतर्गत किसका अर्थ \"भारत में कार्यशील आयु (15–59) गैर-कार्यशील आश्रितों (<15 व >60) से अधिक है — कौशल व रोजगार मिलने पर आर्थिक तेजी का अवसर\" है?",
+      "questionEn": "Under 'The Demographic Structure of the Indian Society', which concept means \"Bulge in working-age (15–59) relative to dependents creates growth potential if backed by education & jobs\"?",
+      "optionsHi": [
+        "गिरता बाल लिंगानुपात (0–6 वर्ष)",
+        "आयु संरचना व जनसांख्यिकीय लाभांश",
+        "राष्ट्रीय जनसंख्या नीति 2000",
+        "औपचारिक बनाम सामाजिक जनसांख्यिकी"
+      ],
+      "optionsEn": [
+        "Declining Child Sex Ratio",
+        "Age Structure & Demographic Dividend",
+        "National Population Policy",
+        "Formal vs Social Demography"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "आयु संरचना व जनसांख्यिकीय लाभांश: भारत में कार्यशील आयु (15–59) गैर-कार्यशील आश्रितों (<15 व >60) से अधिक है — कौशल व रोजगार मिलने पर आर्थिक तेजी का अवसर।",
+      "explanationEn": "Age Structure & Demographic Dividend: Bulge in working-age (15–59) relative to dependents creates growth potential if backed by education & jobs."
+    },
+    {
+      "id": 5,
+      "questionHi": "'भारतीय समाज की जनसांख्यिकीय संरचना' के अंतर्गत किसका अर्थ \"समग्र लिंगानुपात (943/1000) में सुधार के बावजूद समृद्ध राज्यों (पंजाब, हरियाणा, दिल्ली) में 0–6 आयु बाल लिंगानुपात (919) चिंताजनक — कारण: कन्या भ्रूण हत्या व पुत्र वरीयता\" है?",
+      "questionEn": "Under 'The Demographic Structure of the Indian Society', which concept means \"Overall Sex Ratio 943 vs Child Sex Ratio (0–6) falling to 919 (2011) even in rich states due to son preference & sex-selective abortions\"?",
+      "optionsHi": [
+        "राष्ट्रीय जनसंख्या नीति 2000",
+        "औपचारिक बनाम सामाजिक जनसांख्यिकी",
+        "गिरता बाल लिंगानुपात (0–6 वर्ष)",
+        "माल्थस व संक्रमण सिद्धांत"
+      ],
+      "optionsEn": [
+        "National Population Policy",
+        "Formal vs Social Demography",
+        "Declining Child Sex Ratio",
+        "Malthus & Transition Model"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "गिरता बाल लिंगानुपात (0–6 वर्ष): समग्र लिंगानुपात (943/1000) में सुधार के बावजूद समृद्ध राज्यों (पंजाब, हरियाणा, दिल्ली) में 0–6 आयु बाल लिंगानुपात (919) चिंताजनक — कारण: कन्या भ्रूण हत्या व पुत्र वरीयता।",
+      "explanationEn": "Declining Child Sex Ratio: Overall Sex Ratio 943 vs Child Sex Ratio (0–6) falling to 919 (2011) even in rich states due to son preference & sex-selective abortions."
+    },
+    {
+      "id": 6,
+      "questionHi": "'भारतीय समाज की जनसांख्यिकीय संरचना' के अंतर्गत किसका अर्थ \"आपातकाल की बलपूर्वक नसबंदी के बजाय शिक्षा, स्वास्थ्य, महिला सशक्तिकरण व 'हम दो-हमारे दो' स्वैच्छिक स्थिरीकरण पर जोर\" है?",
+      "questionEn": "Under 'The Demographic Structure of the Indian Society', which concept means \"Shifted from 1975–77 coercive sterilisations toward voluntary healthcare, female schooling & fertility stabilisation\"?",
+      "optionsHi": [
+        "औपचारिक बनाम सामाजिक जनसांख्यिकी",
+        "माल्थस व संक्रमण सिद्धांत",
+        "प्रमुख जनसांख्यिकीय संकेतक",
+        "राष्ट्रीय जनसंख्या नीति 2000"
+      ],
+      "optionsEn": [
+        "Formal vs Social Demography",
+        "Malthus & Transition Model",
+        "Key Demographic Indicators",
+        "National Population Policy"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "राष्ट्रीय जनसंख्या नीति 2000: आपातकाल की बलपूर्वक नसबंदी के बजाय शिक्षा, स्वास्थ्य, महिला सशक्तिकरण व 'हम दो-हमारे दो' स्वैच्छिक स्थिरीकरण पर जोर।",
+      "explanationEn": "National Population Policy: Shifted from 1975–77 coercive sterilisations toward voluntary healthcare, female schooling & fertility stabilisation."
+    },
+    {
+      "id": 7,
+      "questionHi": "'औपचारिक बनाम सामाजिक जनसांख्यिकी' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Formal vs Social Demography'?",
+      "optionsHi": [
+        "औपचारिक (जनसंख्या आकार व घटकों का शुद्ध मात्रात्मक मापन); सामाजिक (जनसंख्या परिवर्तन के सामाजिक, आर्थिक व राजनीतिक कारणों का अध्ययन)",
+        "माल्थस (जनसंख्या ज्यामितीय, भोजन अंकगणितीय गति से — अकाल/युद्ध सकारात्मक निरोध); संक्रमण सिद्धांत में मृत्यु दर पहले घटती है और जन्म दर बाद में",
+        "जन्म दर (CBR), मृत्यु दर (CDR), कुल प्रजनन दर (TFR - प्रतिस्थापन स्तर 2.1), शिशु मृत्यु दर (IMR) व मातृ मृत्यु दर (MMR)",
+        "भारत में कार्यशील आयु (15–59) गैर-कार्यशील आश्रितों (<15 व >60) से अधिक है — कौशल व रोजगार मिलने पर आर्थिक तेजी का अवसर"
+      ],
+      "optionsEn": [
+        "Formal quantifies age/sex/rate statistics; Social links population patterns to economy, culture & policy",
+        "Malthusian pessimism (positive vs preventive checks) vs 3-stage Demographic Transition Model",
+        "CBR, CDR, Total Fertility Rate (TFR; replacement = 2.1), Infant & Maternal Mortality Rates",
+        "Bulge in working-age (15–59) relative to dependents creates growth potential if backed by education & jobs"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: औपचारिक बनाम सामाजिक जनसांख्यिकी का तात्पर्य औपचारिक (जनसंख्या आकार व घटकों का शुद्ध मात्रात्मक मापन); सामाजिक (जनसंख्या परिवर्तन के सामाजिक, आर्थिक व राजनीतिक कारणों का अध्ययन) है।",
+      "explanationEn": "Correct: Formal vs Social Demography means Formal quantifies age/sex/rate statistics; Social links population patterns to economy, culture & policy."
+    },
+    {
+      "id": 8,
+      "questionHi": "'माल्थस व संक्रमण सिद्धांत' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Malthus & Transition Model'?",
+      "optionsHi": [
+        "जन्म दर (CBR), मृत्यु दर (CDR), कुल प्रजनन दर (TFR - प्रतिस्थापन स्तर 2.1), शिशु मृत्यु दर (IMR) व मातृ मृत्यु दर (MMR)",
+        "माल्थस (जनसंख्या ज्यामितीय, भोजन अंकगणितीय गति से — अकाल/युद्ध सकारात्मक निरोध); संक्रमण सिद्धांत में मृत्यु दर पहले घटती है और जन्म दर बाद में",
+        "भारत में कार्यशील आयु (15–59) गैर-कार्यशील आश्रितों (<15 व >60) से अधिक है — कौशल व रोजगार मिलने पर आर्थिक तेजी का अवसर",
+        "समग्र लिंगानुपात (943/1000) में सुधार के बावजूद समृद्ध राज्यों (पंजाब, हरियाणा, दिल्ली) में 0–6 आयु बाल लिंगानुपात (919) चिंताजनक — कारण: कन्या भ्रूण हत्या व पुत्र वरीयता"
+      ],
+      "optionsEn": [
+        "CBR, CDR, Total Fertility Rate (TFR; replacement = 2.1), Infant & Maternal Mortality Rates",
+        "Malthusian pessimism (positive vs preventive checks) vs 3-stage Demographic Transition Model",
+        "Bulge in working-age (15–59) relative to dependents creates growth potential if backed by education & jobs",
+        "Overall Sex Ratio 943 vs Child Sex Ratio (0–6) falling to 919 (2011) even in rich states due to son preference & sex-selective abortions"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: माल्थस व संक्रमण सिद्धांत का तात्पर्य माल्थस (जनसंख्या ज्यामितीय, भोजन अंकगणितीय गति से — अकाल/युद्ध सकारात्मक निरोध); संक्रमण सिद्धांत में मृत्यु दर पहले घटती है और जन्म दर बाद में है।",
+      "explanationEn": "Correct: Malthus & Transition Model means Malthusian pessimism (positive vs preventive checks) vs 3-stage Demographic Transition Model."
+    },
+    {
+      "id": 9,
+      "questionHi": "'प्रमुख जनसांख्यिकीय संकेतक' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Key Demographic Indicators'?",
+      "optionsHi": [
+        "भारत में कार्यशील आयु (15–59) गैर-कार्यशील आश्रितों (<15 व >60) से अधिक है — कौशल व रोजगार मिलने पर आर्थिक तेजी का अवसर",
+        "समग्र लिंगानुपात (943/1000) में सुधार के बावजूद समृद्ध राज्यों (पंजाब, हरियाणा, दिल्ली) में 0–6 आयु बाल लिंगानुपात (919) चिंताजनक — कारण: कन्या भ्रूण हत्या व पुत्र वरीयता",
+        "जन्म दर (CBR), मृत्यु दर (CDR), कुल प्रजनन दर (TFR - प्रतिस्थापन स्तर 2.1), शिशु मृत्यु दर (IMR) व मातृ मृत्यु दर (MMR)",
+        "आपातकाल की बलपूर्वक नसबंदी के बजाय शिक्षा, स्वास्थ्य, महिला सशक्तिकरण व 'हम दो-हमारे दो' स्वैच्छिक स्थिरीकरण पर जोर"
+      ],
+      "optionsEn": [
+        "Bulge in working-age (15–59) relative to dependents creates growth potential if backed by education & jobs",
+        "Overall Sex Ratio 943 vs Child Sex Ratio (0–6) falling to 919 (2011) even in rich states due to son preference & sex-selective abortions",
+        "CBR, CDR, Total Fertility Rate (TFR; replacement = 2.1), Infant & Maternal Mortality Rates",
+        "Shifted from 1975–77 coercive sterilisations toward voluntary healthcare, female schooling & fertility stabilisation"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: प्रमुख जनसांख्यिकीय संकेतक का तात्पर्य जन्म दर (CBR), मृत्यु दर (CDR), कुल प्रजनन दर (TFR - प्रतिस्थापन स्तर 2.1), शिशु मृत्यु दर (IMR) व मातृ मृत्यु दर (MMR) है।",
+      "explanationEn": "Correct: Key Demographic Indicators means CBR, CDR, Total Fertility Rate (TFR; replacement = 2.1), Infant & Maternal Mortality Rates."
+    },
+    {
+      "id": 10,
+      "questionHi": "'आयु संरचना व जनसांख्यिकीय लाभांश' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Age Structure & Demographic Dividend'?",
+      "optionsHi": [
+        "समग्र लिंगानुपात (943/1000) में सुधार के बावजूद समृद्ध राज्यों (पंजाब, हरियाणा, दिल्ली) में 0–6 आयु बाल लिंगानुपात (919) चिंताजनक — कारण: कन्या भ्रूण हत्या व पुत्र वरीयता",
+        "आपातकाल की बलपूर्वक नसबंदी के बजाय शिक्षा, स्वास्थ्य, महिला सशक्तिकरण व 'हम दो-हमारे दो' स्वैच्छिक स्थिरीकरण पर जोर",
+        "औपचारिक (जनसंख्या आकार व घटकों का शुद्ध मात्रात्मक मापन); सामाजिक (जनसंख्या परिवर्तन के सामाजिक, आर्थिक व राजनीतिक कारणों का अध्ययन)",
+        "भारत में कार्यशील आयु (15–59) गैर-कार्यशील आश्रितों (<15 व >60) से अधिक है — कौशल व रोजगार मिलने पर आर्थिक तेजी का अवसर"
+      ],
+      "optionsEn": [
+        "Overall Sex Ratio 943 vs Child Sex Ratio (0–6) falling to 919 (2011) even in rich states due to son preference & sex-selective abortions",
+        "Shifted from 1975–77 coercive sterilisations toward voluntary healthcare, female schooling & fertility stabilisation",
+        "Formal quantifies age/sex/rate statistics; Social links population patterns to economy, culture & policy",
+        "Bulge in working-age (15–59) relative to dependents creates growth potential if backed by education & jobs"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: आयु संरचना व जनसांख्यिकीय लाभांश का तात्पर्य भारत में कार्यशील आयु (15–59) गैर-कार्यशील आश्रितों (<15 व >60) से अधिक है — कौशल व रोजगार मिलने पर आर्थिक तेजी का अवसर है।",
+      "explanationEn": "Correct: Age Structure & Demographic Dividend means Bulge in working-age (15–59) relative to dependents creates growth potential if backed by education & jobs."
+    },
+    {
+      "id": 11,
+      "questionHi": "'गिरता बाल लिंगानुपात (0–6 वर्ष)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Declining Child Sex Ratio'?",
+      "optionsHi": [
+        "समग्र लिंगानुपात (943/1000) में सुधार के बावजूद समृद्ध राज्यों (पंजाब, हरियाणा, दिल्ली) में 0–6 आयु बाल लिंगानुपात (919) चिंताजनक — कारण: कन्या भ्रूण हत्या व पुत्र वरीयता",
+        "आपातकाल की बलपूर्वक नसबंदी के बजाय शिक्षा, स्वास्थ्य, महिला सशक्तिकरण व 'हम दो-हमारे दो' स्वैच्छिक स्थिरीकरण पर जोर",
+        "औपचारिक (जनसंख्या आकार व घटकों का शुद्ध मात्रात्मक मापन); सामाजिक (जनसंख्या परिवर्तन के सामाजिक, आर्थिक व राजनीतिक कारणों का अध्ययन)",
+        "माल्थस (जनसंख्या ज्यामितीय, भोजन अंकगणितीय गति से — अकाल/युद्ध सकारात्मक निरोध); संक्रमण सिद्धांत में मृत्यु दर पहले घटती है और जन्म दर बाद में"
+      ],
+      "optionsEn": [
+        "Overall Sex Ratio 943 vs Child Sex Ratio (0–6) falling to 919 (2011) even in rich states due to son preference & sex-selective abortions",
+        "Shifted from 1975–77 coercive sterilisations toward voluntary healthcare, female schooling & fertility stabilisation",
+        "Formal quantifies age/sex/rate statistics; Social links population patterns to economy, culture & policy",
+        "Malthusian pessimism (positive vs preventive checks) vs 3-stage Demographic Transition Model"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: गिरता बाल लिंगानुपात (0–6 वर्ष) का तात्पर्य समग्र लिंगानुपात (943/1000) में सुधार के बावजूद समृद्ध राज्यों (पंजाब, हरियाणा, दिल्ली) में 0–6 आयु बाल लिंगानुपात (919) चिंताजनक — कारण: कन्या भ्रूण हत्या व पुत्र वरीयता है।",
+      "explanationEn": "Correct: Declining Child Sex Ratio means Overall Sex Ratio 943 vs Child Sex Ratio (0–6) falling to 919 (2011) even in rich states due to son preference & sex-selective abortions."
+    },
+    {
+      "id": 12,
+      "questionHi": "'भारतीय समाज की जनसांख्यिकीय संरचना' की मुख्य सारणी के अनुसार \"माता-पिता की संख्या प्रतिस्थापित करने योग्य जन्म — 0.1 अतिरिक्त मृत्यु दर क्षतिपूर्ति हेतु\" किससे जुड़ा है?",
+      "questionEn": "According to 'The Demographic Structure of the Indian Society' summary, which matches \"2.1 births per woman — Offsets minor early-age mortality to stabilise population\"?",
+      "optionsHi": [
+        "बाल लिंगानुपात (0–6)",
+        "जनसांख्यिकीय लाभांश",
+        "प्रतिस्थापन स्तर (TFR 2.1)",
+        "निर्भरता अनुपात"
+      ],
+      "optionsEn": [
+        "Child Sex Ratio (0–6 yrs)",
+        "Demographic Dividend",
+        "Replacement Level (TFR 2.1)",
+        "Dependency Ratio"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार प्रतिस्थापन स्तर (TFR 2.1) की विशेषता 'माता-पिता की संख्या प्रतिस्थापित करने योग्य जन्म' (0.1 अतिरिक्त मृत्यु दर क्षतिपूर्ति हेतु) है।",
+      "explanationEn": "From the table, Replacement Level (TFR 2.1) corresponds to '2.1 births per woman' (Offsets minor early-age mortality to stabilise population)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'भारतीय समाज की जनसांख्यिकीय संरचना' की मुख्य सारणी के अनुसार \"2011 में घटकर 919/1000 — कन्या भ्रूण हत्या व पुत्र वरीयता का संकेत\" किससे जुड़ा है?",
+      "questionEn": "According to 'The Demographic Structure of the Indian Society' summary, which matches \"Dropped to 919/1,000 (2011) — Exposes sex-selective abortion & son preference\"?",
+      "optionsHi": [
+        "जनसांख्यिकीय लाभांश",
+        "निर्भरता अनुपात",
+        "प्रतिस्थापन स्तर (TFR 2.1)",
+        "बाल लिंगानुपात (0–6)"
+      ],
+      "optionsEn": [
+        "Demographic Dividend",
+        "Dependency Ratio",
+        "Replacement Level (TFR 2.1)",
+        "Child Sex Ratio (0–6 yrs)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार बाल लिंगानुपात (0–6) की विशेषता '2011 में घटकर 919/1000' (कन्या भ्रूण हत्या व पुत्र वरीयता का संकेत) है।",
+      "explanationEn": "From the table, Child Sex Ratio (0–6 yrs) corresponds to 'Dropped to 919/1,000 (2011)' (Exposes sex-selective abortion & son preference)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'भारतीय समाज की जनसांख्यिकीय संरचना' की मुख्य सारणी के अनुसार \"15–59 वर्ष कार्यशील आबादी का उभार — कौशल व रोजगार से तेज आर्थिक विकास अवसर\" किससे जुड़ा है?",
+      "questionEn": "According to 'The Demographic Structure of the Indian Society' summary, which matches \"Bulge in 15–59 working-age cohort — Growth opportunity requiring skills & formal jobs\"?",
+      "optionsHi": [
+        "जनसांख्यिकीय लाभांश",
+        "निर्भरता अनुपात",
+        "प्रतिस्थापन स्तर (TFR 2.1)",
+        "बाल लिंगानुपात (0–6)"
+      ],
+      "optionsEn": [
+        "Demographic Dividend",
+        "Dependency Ratio",
+        "Replacement Level (TFR 2.1)",
+        "Child Sex Ratio (0–6 yrs)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार जनसांख्यिकीय लाभांश की विशेषता '15–59 वर्ष कार्यशील आबादी का उभार' (कौशल व रोजगार से तेज आर्थिक विकास अवसर) है।",
+      "explanationEn": "From the table, Demographic Dividend corresponds to 'Bulge in 15–59 working-age cohort' (Growth opportunity requiring skills & formal jobs)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'भारतीय समाज की जनसांख्यिकीय संरचना' की मुख्य सारणी के अनुसार \"(<15 + >60 आश्रित) / (15–59 कार्यशील) × 100 — घटने पर बचत व उत्पादकता बढ़ती है\" किससे जुड़ा है?",
+      "questionEn": "According to 'The Demographic Structure of the Indian Society' summary, which matches \"(0–14 + 60+ pop) ÷ (15–59 working pop) — Falling ratio frees savings for investment\"?",
+      "optionsHi": [
+        "प्रतिस्थापन स्तर (TFR 2.1)",
+        "निर्भरता अनुपात",
+        "बाल लिंगानुपात (0–6)",
+        "जनसांख्यिकीय लाभांश"
+      ],
+      "optionsEn": [
+        "Replacement Level (TFR 2.1)",
+        "Dependency Ratio",
+        "Child Sex Ratio (0–6 yrs)",
+        "Demographic Dividend"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार निर्भरता अनुपात की विशेषता '(<15 + >60 आश्रित) / (15–59 कार्यशील) × 100' (घटने पर बचत व उत्पादकता बढ़ती है) है।",
+      "explanationEn": "From the table, Dependency Ratio corresponds to '(0–14 + 60+ pop) ÷ (15–59 working pop)' (Falling ratio frees savings for investment)."
+    }
+  ]
+}

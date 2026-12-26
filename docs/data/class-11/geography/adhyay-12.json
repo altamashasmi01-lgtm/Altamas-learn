@@ -1,0 +1,594 @@
+{
+  "classNumber": 11,
+  "subjectKey": "geography",
+  "adhyayNumber": 12,
+  "labelHi": "अध्याय 12",
+  "labelEn": "Chapter 12",
+  "bookHi": "भौतिक भूगोल के मूल सिद्धांत",
+  "bookEn": "Fundamentals of Physical Geography",
+  "sectionHi": "महासागरीय जल",
+  "sectionEn": "Ocean Water",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "महासागरीय जल",
+  "titleEn": "Water (Oceans)",
+  "subtitleHi": "महासागरीय नितल के उच्चावच, तापमान (थर्मोकलाइन) और लवणता",
+  "subtitleEn": "Ocean floor relief, temperature (thermocline) and salinity",
+  "summaryHi": "महासागर पृथ्वी के 71% भाग पर फैले हैं। महासागरीय नितल चार प्रमुख भागों—महाद्वीपीय मग्नतट, मग्नढाल, गहन सागरीय मैदान तथा महासागरीय गर्त—में बंटा है और इसकी औसत लवणता 35‰ है।",
+  "summaryEn": "Oceans cover 71% of Earth. Ocean floor relief has four main divisions—continental shelf, slope, abyssal plain, and trenches—with an average salinity of 35‰.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "महाद्वीपीय मग्नतट",
+      "termEn": "Continental Shelf",
+      "meaningHi": "महाद्वीपों का 1° से कम ढाल वाला उथला डूबा किनारा जहाँ मछली व खनिज तेल मिलते हैं",
+      "meaningEn": "Shallow submerged continental margin (<1° slope) rich in fisheries and oil"
+    },
+    {
+      "termHi": "महाद्वीपीय मग्नढाल",
+      "termEn": "Continental Slope",
+      "meaningHi": "मग्नतट से गहन समुद्र की ओर 2°–5° का तीव्र ढाल जहाँ अंतःसागरीय कंदराएँ मिलती हैं",
+      "meaningEn": "Steep slope (2°–5°) linking shelf to deep ocean floor with submarine canyons"
+    },
+    {
+      "termHi": "महासागरीय गर्त",
+      "termEn": "Oceanic Trenches",
+      "meaningHi": "नितल के सबसे गहरे संकरे भाग (जैसे प्रशांत में मारियाना गर्त ~11,022 मी)",
+      "meaningEn": "Deepest narrow ocean depressions (e.g., Mariana Trench ~11,022 m)"
+    },
+    {
+      "termHi": "थर्मोकलाइन (Thermocline)",
+      "termEn": "Thermocline",
+      "meaningHi": "300–1000 मी गहराई की परत जहाँ गहराई के साथ तापमान तेजी से गिरता है",
+      "meaningEn": "Depth zone (300–1000 m) marked by rapid vertical drop in temperature"
+    },
+    {
+      "termHi": "लवणता (Salinity)",
+      "termEn": "Salinity",
+      "meaningHi": "1,000 ग्राम समुद्री जल में घुले कुल नमक की ग्राम मात्रा (औसत 35‰)",
+      "meaningEn": "Total grams of dissolved salts in 1,000 g of seawater (average 35‰)"
+    },
+    {
+      "termHi": "हेलोकलाइन (Halocline)",
+      "termEn": "Halocline",
+      "meaningHi": "महासागर में वह गहराई परत जहाँ लवणता में तीव्र परिवर्तन होता है",
+      "meaningEn": "Vertical ocean zone where salinity changes sharply with depth"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "महासागर पृथ्वी के 71% भाग पर फैले हैं। महासागरीय नितल चार प्रमुख भागों—महाद्वीपीय मग्नतट, मग्नढाल, गहन सागरीय मैदान तथा महासागरीय गर्त—में बंटा है और इसकी औसत लवणता 35‰ है।",
+        "पुस्तक संदर्भ: 'भौतिक भूगोल के मूल सिद्धांत' (महासागरीय जल) के अंतर्गत 'महासागरीय जल' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: महाद्वीपीय मग्नतट — महाद्वीपों का 1° से कम ढाल वाला उथला डूबा किनारा जहाँ मछली व खनिज तेल मिलते हैं।",
+        "पूरक सिद्धांत: महाद्वीपीय मग्नढाल — मग्नतट से गहन समुद्र की ओर 2°–5° का तीव्र ढाल जहाँ अंतःसागरीय कंदराएँ मिलती हैं।"
+      ],
+      "pointsEn": [
+        "Oceans cover 71% of Earth. Ocean floor relief has four main divisions—continental shelf, slope, abyssal plain, and trenches—with an average salinity of 35‰.",
+        "Textbook context: Within 'Fundamentals of Physical Geography' (Ocean Water), 'Water (Oceans)' builds foundational mastery.",
+        "Core concept: Continental Shelf — Shallow submerged continental margin (<1° slope) rich in fisheries and oil.",
+        "Supporting idea: Continental Slope — Steep slope (2°–5°) linking shelf to deep ocean floor with submarine canyons."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "गौण उच्चावच: मध्य-महासागरीय कटक, निमग्न द्वीप (Guyots), समुद्री टीले (Seamounts) और प्रवाल द्वीप (Atolls)।",
+        "महासागरीय तापमान कारक: अक्षांश, स्थल-जल वितरण, प्रचलित पवनें और महासागरीय धाराएँ।",
+        "लवणता कारक: वाष्पीकरण व वर्षण का अंतर, नदियों का मीठा जल, पवन और धाराएँ।",
+        "सर्वाधिक लवणता वाले जलनिकाय: वान झील (तुर्की ~330‰), मृत सागर (~238‰), ग्रेट सॉल्ट लेक (~220‰)।"
+      ],
+      "pointsEn": [
+        "Minor relief features: Mid-ocean ridges, Guyots (flat-topped), Seamounts, and Coral Atolls.",
+        "Ocean temperature factors: latitude, land-water contrast, prevailing winds, and currents.",
+        "Salinity depends on evaporation vs precipitation, freshwater river inflow, and circulation.",
+        "Highest salinity water bodies: Lake Van (330‰), Dead Sea (238‰), Great Salt Lake (220‰)."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "अरब सागर (अधिक वाष्पीकरण, कम नदियाँ) की लवणता (~36‰) बंगाल की खाड़ी (~30‰, गंगा-ब्रह्मपुत्र का मीठा जल) से अधिक है।",
+        "भारत का पूर्वी व पश्चिमी महाद्वीपीय मग्नतट (मुंबई हाई) अपतटीय पेट्रोलियम और मत्स्य उत्पादन का प्रमुख केंद्र है।",
+        "भारत का 'गहरा महासागर मिशन' (Deep Ocean Mission / समुद्रयान) सागरीय संसाधनों के अन्वेषण हेतु सक्रिय है।",
+        "सारणी त्वरित बिंदु: महाद्वीपीय मग्नतट — गहराई ~200 मी तक (तेल व मत्स्य क्षेत्र (मुंबई हाई)); महासागरीय गर्त — टेक्टोनिक क्षेपण क्षेत्र (मारियाना गर्त (प्रशांत)); उच्चतम लवणता क्षेत्र — उपोष्ण कटिबंध (~20°–30°) (लाल सागर, वान झील (330‰)); थर्मोकलाइन परत — 300–1,000 मी गहराई (तापमान में तीव्र गिरावट)।"
+      ],
+      "pointsEn": [
+        "Arabian Sea (~36‰) is more saline than Bay of Bengal (~30‰) due to high evaporation and fewer large rivers.",
+        "India's wide western continental shelf (Mumbai High) supports major offshore oil and fisheries.",
+        "India's Deep Ocean Mission (Samudrayaan) explores polymetallic nodules and marine biodiversity.",
+        "Quick table highlight: Continental Shelf — Depth up to ~200 m (Rich fisheries & oil (Mumbai High)); Oceanic Trenches — Subduction zones (Mariana Trench (Pacific)); Highest Open Salinity — Subtropics (~20°–30°) (Red Sea, Lake Van (330‰)); Thermocline Zone — 300–1,000 m depth (Rapid temperature drop)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "महाद्वीपीय मग्नतट — महाद्वीपों का 1° से कम ढाल वाला उथला डूबा किनारा जहाँ मछली व खनिज तेल मिलते हैं।",
+        "महाद्वीपीय मग्नढाल — मग्नतट से गहन समुद्र की ओर 2°–5° का तीव्र ढाल जहाँ अंतःसागरीय कंदराएँ मिलती हैं।",
+        "महासागरीय गर्त — नितल के सबसे गहरे संकरे भाग (जैसे प्रशांत में मारियाना गर्त ~11,022 मी)।",
+        "थर्मोकलाइन (Thermocline) — 300–1000 मी गहराई की परत जहाँ गहराई के साथ तापमान तेजी से गिरता है।",
+        "लवणता (Salinity) — 1,000 ग्राम समुद्री जल में घुले कुल नमक की ग्राम मात्रा (औसत 35‰)।",
+        "हेलोकलाइन (Halocline) — महासागर में वह गहराई परत जहाँ लवणता में तीव्र परिवर्तन होता है।"
+      ],
+      "pointsEn": [
+        "Continental Shelf — Shallow submerged continental margin (<1° slope) rich in fisheries and oil.",
+        "Continental Slope — Steep slope (2°–5°) linking shelf to deep ocean floor with submarine canyons.",
+        "Oceanic Trenches — Deepest narrow ocean depressions (e.g., Mariana Trench ~11,022 m).",
+        "Thermocline — Depth zone (300–1000 m) marked by rapid vertical drop in temperature.",
+        "Salinity — Total grams of dissolved salts in 1,000 g of seawater (average 35‰).",
+        "Halocline — Vertical ocean zone where salinity changes sharply with depth."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "प्रायोगिक कार्य: महाद्वीपीय मग्नतट, मग्नढाल, गहन मैदान और गर्त दर्शाता परिच्छेदिका आरेख बनाएँ।",
+        "प्रोजेक्ट कार्य: गहराई के साथ तापमान वक्र (थर्मोकलाइन) तथा लवणता वक्र (हेलोकलाइन) ग्राफ तैयार करें।",
+        "परीक्षा टिप: बंगाल की खाड़ी में अरब सागर की तुलना में कम लवणता क्यों है—गंगा-ब्रह्मपुत्र नदी प्रवाह का तर्क लिखें।",
+        "मौखिकी बिंदु: समुद्री जल में सर्वाधिक मात्रा किस लवण की होती है (सोडियम क्लोराइड ~77.8%)?"
+      ],
+      "pointsEn": [
+        "Practical activity: Draw an ocean-floor profile showing shelf, slope, abyssal plain, and trench.",
+        "Project work: Graph vertical ocean profiles highlighting the Thermocline and Halocline.",
+        "Exam tip: Explain why Bay of Bengal has lower salinity than Arabian Sea (massive Ganga-Brahmaputra inflow).",
+        "Viva point: Sodium Chloride (~77.8%) is the dominant salt in seawater; average salinity is 35‰."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "महासागरीय नितल व लवणता तथ्य",
+      "titleEn": "Ocean Relief & Salinity Facts",
+      "headersHi": [
+        "विशेषता",
+        "विवरण / मान",
+        "उदाहरण"
+      ],
+      "headersEn": [
+        "Feature",
+        "Detail / Value",
+        "Example"
+      ],
+      "rowsHi": [
+        [
+          "महाद्वीपीय मग्नतट",
+          "गहराई ~200 मी तक",
+          "तेल व मत्स्य क्षेत्र (मुंबई हाई)"
+        ],
+        [
+          "महासागरीय गर्त",
+          "टेक्टोनिक क्षेपण क्षेत्र",
+          "मारियाना गर्त (प्रशांत)"
+        ],
+        [
+          "उच्चतम लवणता क्षेत्र",
+          "उपोष्ण कटिबंध (~20°–30°)",
+          "लाल सागर, वान झील (330‰)"
+        ],
+        [
+          "थर्मोकलाइन परत",
+          "300–1,000 मी गहराई",
+          "तापमान में तीव्र गिरावट"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Continental Shelf",
+          "Depth up to ~200 m",
+          "Rich fisheries & oil (Mumbai High)"
+        ],
+        [
+          "Oceanic Trenches",
+          "Subduction zones",
+          "Mariana Trench (Pacific)"
+        ],
+        [
+          "Highest Open Salinity",
+          "Subtropics (~20°–30°)",
+          "Red Sea, Lake Van (330‰)"
+        ],
+        [
+          "Thermocline Zone",
+          "300–1,000 m depth",
+          "Rapid temperature drop"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'महासागरीय जल' अध्याय के संदर्भ में 'महाद्वीपीय मग्नतट' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Continental Shelf' in the context of 'Water (Oceans)'.",
+      "answerHi": "महाद्वीपीय मग्नतट: महाद्वीपों का 1° से कम ढाल वाला उथला डूबा किनारा जहाँ मछली व खनिज तेल मिलते हैं।",
+      "answerEn": "Continental Shelf: Shallow submerged continental margin (<1° slope) rich in fisheries and oil."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'महाद्वीपीय मग्नढाल' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Continental Slope'?",
+      "answerHi": "महाद्वीपीय मग्नढाल: मग्नतट से गहन समुद्र की ओर 2°–5° का तीव्र ढाल जहाँ अंतःसागरीय कंदराएँ मिलती हैं।",
+      "answerEn": "Continental Slope: Steep slope (2°–5°) linking shelf to deep ocean floor with submarine canyons."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'महासागरीय जल' में 'महासागरीय गर्त' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Oceanic Trenches' in 'Water (Oceans)' in one sentence.",
+      "answerHi": "महासागरीय गर्त का अर्थ नितल के सबसे गहरे संकरे भाग (जैसे प्रशांत में मारियाना गर्त ~11,022 मी) है।",
+      "answerEn": "Oceanic Trenches refers to Deepest narrow ocean depressions (e.g., Mariana Trench ~11,022 m)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'थर्मोकलाइन (Thermocline)' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Thermocline' used?",
+      "answerHi": "थर्मोकलाइन (Thermocline): 300–1000 मी गहराई की परत जहाँ गहराई के साथ तापमान तेजी से गिरता है।",
+      "answerEn": "Thermocline: Depth zone (300–1000 m) marked by rapid vertical drop in temperature."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'महासागरीय जल' में 'महाद्वीपीय मग्नतट' और 'महाद्वीपीय मग्नढाल' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Continental Shelf' and 'Continental Slope' in 'Water (Oceans)'.",
+      "answerHi": "(1) महाद्वीपीय मग्नतट: महाद्वीपों का 1° से कम ढाल वाला उथला डूबा किनारा जहाँ मछली व खनिज तेल मिलते हैं। (2) महाद्वीपीय मग्नढाल: मग्नतट से गहन समुद्र की ओर 2°–5° का तीव्र ढाल जहाँ अंतःसागरीय कंदराएँ मिलती हैं। (3) गौण उच्चावच: मध्य-महासागरीय कटक, निमग्न द्वीप (Guyots), समुद्री टीले (Seamounts) और प्रवाल द्वीप (Atolls)।",
+      "answerEn": "(1) Continental Shelf: Shallow submerged continental margin (<1° slope) rich in fisheries and oil. (2) Continental Slope: Steep slope (2°–5°) linking shelf to deep ocean floor with submarine canyons. (3) Minor relief features: Mid-ocean ridges, Guyots (flat-topped), Seamounts, and Coral Atolls."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'महासागरीय गर्त' तथा 'लवणता (Salinity)' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Oceanic Trenches' and 'Salinity'.",
+      "answerHi": "(1) महासागरीय गर्त: नितल के सबसे गहरे संकरे भाग (जैसे प्रशांत में मारियाना गर्त ~11,022 मी)। (2) लवणता (Salinity): 1,000 ग्राम समुद्री जल में घुले कुल नमक की ग्राम मात्रा (औसत 35‰)। (3) व्यावहारिक पक्ष: अरब सागर (अधिक वाष्पीकरण, कम नदियाँ) की लवणता (~36‰) बंगाल की खाड़ी (~30‰, गंगा-ब्रह्मपुत्र का मीठा जल) से अधिक है।",
+      "answerEn": "(1) Oceanic Trenches: Deepest narrow ocean depressions (e.g., Mariana Trench ~11,022 m). (2) Salinity: Total grams of dissolved salts in 1,000 g of seawater (average 35‰). (3) Practical relevance: Arabian Sea (~36‰) is more saline than Bay of Bengal (~30‰) due to high evaporation and fewer large rivers."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'महासागरीय जल' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Water (Oceans)' in three points.",
+      "answerHi": "(1) अरब सागर (अधिक वाष्पीकरण, कम नदियाँ) की लवणता (~36‰) बंगाल की खाड़ी (~30‰, गंगा-ब्रह्मपुत्र का मीठा जल) से अधिक है। (2) भारत का पूर्वी व पश्चिमी महाद्वीपीय मग्नतट (मुंबई हाई) अपतटीय पेट्रोलियम और मत्स्य उत्पादन का प्रमुख केंद्र है। (3) भारत का 'गहरा महासागर मिशन' (Deep Ocean Mission / समुद्रयान) सागरीय संसाधनों के अन्वेषण हेतु सक्रिय है।",
+      "answerEn": "(1) Arabian Sea (~36‰) is more saline than Bay of Bengal (~30‰) due to high evaporation and fewer large rivers. (2) India's wide western continental shelf (Mumbai High) supports major offshore oil and fisheries. (3) India's Deep Ocean Mission (Samudrayaan) explores polymetallic nodules and marine biodiversity."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'महासागरीय जल' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Water (Oceans)'.",
+      "answerHi": "(1) प्रायोगिक कार्य: महाद्वीपीय मग्नतट, मग्नढाल, गहन मैदान और गर्त दर्शाता परिच्छेदिका आरेख बनाएँ। (2) प्रोजेक्ट कार्य: गहराई के साथ तापमान वक्र (थर्मोकलाइन) तथा लवणता वक्र (हेलोकलाइन) ग्राफ तैयार करें। (3) परीक्षा टिप: बंगाल की खाड़ी में अरब सागर की तुलना में कम लवणता क्यों है—गंगा-ब्रह्मपुत्र नदी प्रवाह का तर्क लिखें।",
+      "answerEn": "(1) Practical activity: Draw an ocean-floor profile showing shelf, slope, abyssal plain, and trench. (2) Project work: Graph vertical ocean profiles highlighting the Thermocline and Halocline. (3) Exam tip: Explain why Bay of Bengal has lower salinity than Arabian Sea (massive Ganga-Brahmaputra inflow)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'महासागरीय जल' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Water (Oceans)'.",
+      "answerHi": "महासागर पृथ्वी के 71% भाग पर फैले हैं। महासागरीय नितल चार प्रमुख भागों—महाद्वीपीय मग्नतट, मग्नढाल, गहन सागरीय मैदान तथा महासागरीय गर्त—में बंटा है और इसकी औसत लवणता 35‰ है। मुख्य घटक: (1) गौण उच्चावच: मध्य-महासागरीय कटक, निमग्न द्वीप (Guyots), समुद्री टीले (Seamounts) और प्रवाल द्वीप (Atolls)। (2) महासागरीय तापमान कारक: अक्षांश, स्थल-जल वितरण, प्रचलित पवनें और महासागरीय धाराएँ। (3) लवणता कारक: वाष्पीकरण व वर्षण का अंतर, नदियों का मीठा जल, पवन और धाराएँ। (4) सर्वाधिक लवणता वाले जलनिकाय: वान झील (तुर्की ~330‰), मृत सागर (~238‰), ग्रेट सॉल्ट लेक (~220‰)। तुलनात्मक सारणी के अनुसार: महाद्वीपीय मग्नतट — गहराई ~200 मी तक (तेल व मत्स्य क्षेत्र (मुंबई हाई)); महासागरीय गर्त — टेक्टोनिक क्षेपण क्षेत्र (मारियाना गर्त (प्रशांत)); उच्चतम लवणता क्षेत्र — उपोष्ण कटिबंध (~20°–30°) (लाल सागर, वान झील (330‰)); थर्मोकलाइन परत — 300–1,000 मी गहराई (तापमान में तीव्र गिरावट)।",
+      "answerEn": "Oceans cover 71% of Earth. Ocean floor relief has four main divisions—continental shelf, slope, abyssal plain, and trenches—with an average salinity of 35‰. Core components: (1) Minor relief features: Mid-ocean ridges, Guyots (flat-topped), Seamounts, and Coral Atolls. (2) Ocean temperature factors: latitude, land-water contrast, prevailing winds, and currents. (3) Salinity depends on evaporation vs precipitation, freshwater river inflow, and circulation. (4) Highest salinity water bodies: Lake Van (330‰), Dead Sea (238‰), Great Salt Lake (220‰). Key comparison: Continental Shelf — Depth up to ~200 m (Rich fisheries & oil (Mumbai High)); Oceanic Trenches — Subduction zones (Mariana Trench (Pacific)); Highest Open Salinity — Subtropics (~20°–30°) (Red Sea, Lake Van (330‰)); Thermocline Zone — 300–1,000 m depth (Rapid temperature drop)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'महासागरीय जल' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Water (Oceans)' with examples.",
+      "answerHi": "तुलनात्मक विवरण (महासागरीय नितल व लवणता तथ्य): महाद्वीपीय मग्नतट — गहराई ~200 मी तक (तेल व मत्स्य क्षेत्र (मुंबई हाई)); महासागरीय गर्त — टेक्टोनिक क्षेपण क्षेत्र (मारियाना गर्त (प्रशांत)); उच्चतम लवणता क्षेत्र — उपोष्ण कटिबंध (~20°–30°) (लाल सागर, वान झील (330‰)); थर्मोकलाइन परत — 300–1,000 मी गहराई (तापमान में तीव्र गिरावट)। इसके अतिरिक्त थर्मोकलाइन (Thermocline) (300–1000 मी गहराई की परत जहाँ गहराई के साथ तापमान तेजी से गिरता है) तथा हेलोकलाइन (Halocline) (महासागर में वह गहराई परत जहाँ लवणता में तीव्र परिवर्तन होता है) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Ocean Relief & Salinity Facts): Continental Shelf — Depth up to ~200 m (Rich fisheries & oil (Mumbai High)); Oceanic Trenches — Subduction zones (Mariana Trench (Pacific)); Highest Open Salinity — Subtropics (~20°–30°) (Red Sea, Lake Van (330‰)); Thermocline Zone — 300–1,000 m depth (Rapid temperature drop). Furthermore, Thermocline (Depth zone (300–1000 m) marked by rapid vertical drop in temperature) and Halocline (Vertical ocean zone where salinity changes sharply with depth) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'महासागरीय जल' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Water (Oceans)' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) अरब सागर (अधिक वाष्पीकरण, कम नदियाँ) की लवणता (~36‰) बंगाल की खाड़ी (~30‰, गंगा-ब्रह्मपुत्र का मीठा जल) से अधिक है। (2) भारत का पूर्वी व पश्चिमी महाद्वीपीय मग्नतट (मुंबई हाई) अपतटीय पेट्रोलियम और मत्स्य उत्पादन का प्रमुख केंद्र है। (3) भारत का 'गहरा महासागर मिशन' (Deep Ocean Mission / समुद्रयान) सागरीय संसाधनों के अन्वेषण हेतु सक्रिय है। (4) लवणता (Salinity): 1,000 ग्राम समुद्री जल में घुले कुल नमक की ग्राम मात्रा (औसत 35‰)। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Arabian Sea (~36‰) is more saline than Bay of Bengal (~30‰) due to high evaporation and fewer large rivers. (2) India's wide western continental shelf (Mumbai High) supports major offshore oil and fisheries. (3) India's Deep Ocean Mission (Samudrayaan) explores polymetallic nodules and marine biodiversity. (4) Salinity: Total grams of dissolved salts in 1,000 g of seawater (average 35‰). Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'महासागरीय जल' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Water (Oceans)'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) प्रायोगिक कार्य: महाद्वीपीय मग्नतट, मग्नढाल, गहन मैदान और गर्त दर्शाता परिच्छेदिका आरेख बनाएँ। (2) प्रोजेक्ट कार्य: गहराई के साथ तापमान वक्र (थर्मोकलाइन) तथा लवणता वक्र (हेलोकलाइन) ग्राफ तैयार करें। (3) परीक्षा टिप: बंगाल की खाड़ी में अरब सागर की तुलना में कम लवणता क्यों है—गंगा-ब्रह्मपुत्र नदी प्रवाह का तर्क लिखें। (4) मौखिकी बिंदु: समुद्री जल में सर्वाधिक मात्रा किस लवण की होती है (सोडियम क्लोराइड ~77.8%)? मौखिकी हेतु सभी मुख्य शब्द (महाद्वीपीय मग्नतट, महाद्वीपीय मग्नढाल, महासागरीय गर्त) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Practical activity: Draw an ocean-floor profile showing shelf, slope, abyssal plain, and trench. (2) Project work: Graph vertical ocean profiles highlighting the Thermocline and Halocline. (3) Exam tip: Explain why Bay of Bengal has lower salinity than Arabian Sea (massive Ganga-Brahmaputra inflow). (4) Viva point: Sodium Chloride (~77.8%) is the dominant salt in seawater; average salinity is 35‰. Keep core terms (Continental Shelf, Continental Slope, Oceanic Trenches) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'महासागरीय जल' के अंतर्गत किसका अर्थ \"महाद्वीपों का 1° से कम ढाल वाला उथला डूबा किनारा जहाँ मछली व खनिज तेल मिलते हैं\" है?",
+      "questionEn": "Under 'Water (Oceans)', which concept means \"Shallow submerged continental margin (<1° slope) rich in fisheries and oil\"?",
+      "optionsHi": [
+        "महाद्वीपीय मग्नतट",
+        "महाद्वीपीय मग्नढाल",
+        "महासागरीय गर्त",
+        "थर्मोकलाइन (Thermocline)"
+      ],
+      "optionsEn": [
+        "Continental Shelf",
+        "Continental Slope",
+        "Oceanic Trenches",
+        "Thermocline"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "महाद्वीपीय मग्नतट: महाद्वीपों का 1° से कम ढाल वाला उथला डूबा किनारा जहाँ मछली व खनिज तेल मिलते हैं।",
+      "explanationEn": "Continental Shelf: Shallow submerged continental margin (<1° slope) rich in fisheries and oil."
+    },
+    {
+      "id": 2,
+      "questionHi": "'महासागरीय जल' के अंतर्गत किसका अर्थ \"मग्नतट से गहन समुद्र की ओर 2°–5° का तीव्र ढाल जहाँ अंतःसागरीय कंदराएँ मिलती हैं\" है?",
+      "questionEn": "Under 'Water (Oceans)', which concept means \"Steep slope (2°–5°) linking shelf to deep ocean floor with submarine canyons\"?",
+      "optionsHi": [
+        "महासागरीय गर्त",
+        "महाद्वीपीय मग्नढाल",
+        "थर्मोकलाइन (Thermocline)",
+        "लवणता (Salinity)"
+      ],
+      "optionsEn": [
+        "Oceanic Trenches",
+        "Continental Slope",
+        "Thermocline",
+        "Salinity"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "महाद्वीपीय मग्नढाल: मग्नतट से गहन समुद्र की ओर 2°–5° का तीव्र ढाल जहाँ अंतःसागरीय कंदराएँ मिलती हैं।",
+      "explanationEn": "Continental Slope: Steep slope (2°–5°) linking shelf to deep ocean floor with submarine canyons."
+    },
+    {
+      "id": 3,
+      "questionHi": "'महासागरीय जल' के अंतर्गत किसका अर्थ \"नितल के सबसे गहरे संकरे भाग (जैसे प्रशांत में मारियाना गर्त ~11,022 मी)\" है?",
+      "questionEn": "Under 'Water (Oceans)', which concept means \"Deepest narrow ocean depressions (e.g., Mariana Trench ~11,022 m)\"?",
+      "optionsHi": [
+        "थर्मोकलाइन (Thermocline)",
+        "लवणता (Salinity)",
+        "महासागरीय गर्त",
+        "हेलोकलाइन (Halocline)"
+      ],
+      "optionsEn": [
+        "Thermocline",
+        "Salinity",
+        "Oceanic Trenches",
+        "Halocline"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "महासागरीय गर्त: नितल के सबसे गहरे संकरे भाग (जैसे प्रशांत में मारियाना गर्त ~11,022 मी)।",
+      "explanationEn": "Oceanic Trenches: Deepest narrow ocean depressions (e.g., Mariana Trench ~11,022 m)."
+    },
+    {
+      "id": 4,
+      "questionHi": "'महासागरीय जल' के अंतर्गत किसका अर्थ \"300–1000 मी गहराई की परत जहाँ गहराई के साथ तापमान तेजी से गिरता है\" है?",
+      "questionEn": "Under 'Water (Oceans)', which concept means \"Depth zone (300–1000 m) marked by rapid vertical drop in temperature\"?",
+      "optionsHi": [
+        "लवणता (Salinity)",
+        "हेलोकलाइन (Halocline)",
+        "महाद्वीपीय मग्नतट",
+        "थर्मोकलाइन (Thermocline)"
+      ],
+      "optionsEn": [
+        "Salinity",
+        "Halocline",
+        "Continental Shelf",
+        "Thermocline"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "थर्मोकलाइन (Thermocline): 300–1000 मी गहराई की परत जहाँ गहराई के साथ तापमान तेजी से गिरता है।",
+      "explanationEn": "Thermocline: Depth zone (300–1000 m) marked by rapid vertical drop in temperature."
+    },
+    {
+      "id": 5,
+      "questionHi": "'महासागरीय जल' के अंतर्गत किसका अर्थ \"1,000 ग्राम समुद्री जल में घुले कुल नमक की ग्राम मात्रा (औसत 35‰)\" है?",
+      "questionEn": "Under 'Water (Oceans)', which concept means \"Total grams of dissolved salts in 1,000 g of seawater (average 35‰)\"?",
+      "optionsHi": [
+        "लवणता (Salinity)",
+        "हेलोकलाइन (Halocline)",
+        "महाद्वीपीय मग्नतट",
+        "महाद्वीपीय मग्नढाल"
+      ],
+      "optionsEn": [
+        "Salinity",
+        "Halocline",
+        "Continental Shelf",
+        "Continental Slope"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "लवणता (Salinity): 1,000 ग्राम समुद्री जल में घुले कुल नमक की ग्राम मात्रा (औसत 35‰)।",
+      "explanationEn": "Salinity: Total grams of dissolved salts in 1,000 g of seawater (average 35‰)."
+    },
+    {
+      "id": 6,
+      "questionHi": "'महासागरीय जल' के अंतर्गत किसका अर्थ \"महासागर में वह गहराई परत जहाँ लवणता में तीव्र परिवर्तन होता है\" है?",
+      "questionEn": "Under 'Water (Oceans)', which concept means \"Vertical ocean zone where salinity changes sharply with depth\"?",
+      "optionsHi": [
+        "महाद्वीपीय मग्नतट",
+        "हेलोकलाइन (Halocline)",
+        "महाद्वीपीय मग्नढाल",
+        "महासागरीय गर्त"
+      ],
+      "optionsEn": [
+        "Continental Shelf",
+        "Halocline",
+        "Continental Slope",
+        "Oceanic Trenches"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "हेलोकलाइन (Halocline): महासागर में वह गहराई परत जहाँ लवणता में तीव्र परिवर्तन होता है।",
+      "explanationEn": "Halocline: Vertical ocean zone where salinity changes sharply with depth."
+    },
+    {
+      "id": 7,
+      "questionHi": "'महाद्वीपीय मग्नतट' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Continental Shelf'?",
+      "optionsHi": [
+        "मग्नतट से गहन समुद्र की ओर 2°–5° का तीव्र ढाल जहाँ अंतःसागरीय कंदराएँ मिलती हैं",
+        "नितल के सबसे गहरे संकरे भाग (जैसे प्रशांत में मारियाना गर्त ~11,022 मी)",
+        "महाद्वीपों का 1° से कम ढाल वाला उथला डूबा किनारा जहाँ मछली व खनिज तेल मिलते हैं",
+        "300–1000 मी गहराई की परत जहाँ गहराई के साथ तापमान तेजी से गिरता है"
+      ],
+      "optionsEn": [
+        "Steep slope (2°–5°) linking shelf to deep ocean floor with submarine canyons",
+        "Deepest narrow ocean depressions (e.g., Mariana Trench ~11,022 m)",
+        "Shallow submerged continental margin (<1° slope) rich in fisheries and oil",
+        "Depth zone (300–1000 m) marked by rapid vertical drop in temperature"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: महाद्वीपीय मग्नतट का तात्पर्य महाद्वीपों का 1° से कम ढाल वाला उथला डूबा किनारा जहाँ मछली व खनिज तेल मिलते हैं है।",
+      "explanationEn": "Correct: Continental Shelf means Shallow submerged continental margin (<1° slope) rich in fisheries and oil."
+    },
+    {
+      "id": 8,
+      "questionHi": "'महाद्वीपीय मग्नढाल' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Continental Slope'?",
+      "optionsHi": [
+        "नितल के सबसे गहरे संकरे भाग (जैसे प्रशांत में मारियाना गर्त ~11,022 मी)",
+        "300–1000 मी गहराई की परत जहाँ गहराई के साथ तापमान तेजी से गिरता है",
+        "1,000 ग्राम समुद्री जल में घुले कुल नमक की ग्राम मात्रा (औसत 35‰)",
+        "मग्नतट से गहन समुद्र की ओर 2°–5° का तीव्र ढाल जहाँ अंतःसागरीय कंदराएँ मिलती हैं"
+      ],
+      "optionsEn": [
+        "Deepest narrow ocean depressions (e.g., Mariana Trench ~11,022 m)",
+        "Depth zone (300–1000 m) marked by rapid vertical drop in temperature",
+        "Total grams of dissolved salts in 1,000 g of seawater (average 35‰)",
+        "Steep slope (2°–5°) linking shelf to deep ocean floor with submarine canyons"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: महाद्वीपीय मग्नढाल का तात्पर्य मग्नतट से गहन समुद्र की ओर 2°–5° का तीव्र ढाल जहाँ अंतःसागरीय कंदराएँ मिलती हैं है।",
+      "explanationEn": "Correct: Continental Slope means Steep slope (2°–5°) linking shelf to deep ocean floor with submarine canyons."
+    },
+    {
+      "id": 9,
+      "questionHi": "'महासागरीय गर्त' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Oceanic Trenches'?",
+      "optionsHi": [
+        "नितल के सबसे गहरे संकरे भाग (जैसे प्रशांत में मारियाना गर्त ~11,022 मी)",
+        "300–1000 मी गहराई की परत जहाँ गहराई के साथ तापमान तेजी से गिरता है",
+        "1,000 ग्राम समुद्री जल में घुले कुल नमक की ग्राम मात्रा (औसत 35‰)",
+        "महासागर में वह गहराई परत जहाँ लवणता में तीव्र परिवर्तन होता है"
+      ],
+      "optionsEn": [
+        "Deepest narrow ocean depressions (e.g., Mariana Trench ~11,022 m)",
+        "Depth zone (300–1000 m) marked by rapid vertical drop in temperature",
+        "Total grams of dissolved salts in 1,000 g of seawater (average 35‰)",
+        "Vertical ocean zone where salinity changes sharply with depth"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: महासागरीय गर्त का तात्पर्य नितल के सबसे गहरे संकरे भाग (जैसे प्रशांत में मारियाना गर्त ~11,022 मी) है।",
+      "explanationEn": "Correct: Oceanic Trenches means Deepest narrow ocean depressions (e.g., Mariana Trench ~11,022 m)."
+    },
+    {
+      "id": 10,
+      "questionHi": "'थर्मोकलाइन (Thermocline)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Thermocline'?",
+      "optionsHi": [
+        "1,000 ग्राम समुद्री जल में घुले कुल नमक की ग्राम मात्रा (औसत 35‰)",
+        "300–1000 मी गहराई की परत जहाँ गहराई के साथ तापमान तेजी से गिरता है",
+        "महासागर में वह गहराई परत जहाँ लवणता में तीव्र परिवर्तन होता है",
+        "महाद्वीपों का 1° से कम ढाल वाला उथला डूबा किनारा जहाँ मछली व खनिज तेल मिलते हैं"
+      ],
+      "optionsEn": [
+        "Total grams of dissolved salts in 1,000 g of seawater (average 35‰)",
+        "Depth zone (300–1000 m) marked by rapid vertical drop in temperature",
+        "Vertical ocean zone where salinity changes sharply with depth",
+        "Shallow submerged continental margin (<1° slope) rich in fisheries and oil"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: थर्मोकलाइन (Thermocline) का तात्पर्य 300–1000 मी गहराई की परत जहाँ गहराई के साथ तापमान तेजी से गिरता है है।",
+      "explanationEn": "Correct: Thermocline means Depth zone (300–1000 m) marked by rapid vertical drop in temperature."
+    },
+    {
+      "id": 11,
+      "questionHi": "'लवणता (Salinity)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Salinity'?",
+      "optionsHi": [
+        "महासागर में वह गहराई परत जहाँ लवणता में तीव्र परिवर्तन होता है",
+        "महाद्वीपों का 1° से कम ढाल वाला उथला डूबा किनारा जहाँ मछली व खनिज तेल मिलते हैं",
+        "1,000 ग्राम समुद्री जल में घुले कुल नमक की ग्राम मात्रा (औसत 35‰)",
+        "मग्नतट से गहन समुद्र की ओर 2°–5° का तीव्र ढाल जहाँ अंतःसागरीय कंदराएँ मिलती हैं"
+      ],
+      "optionsEn": [
+        "Vertical ocean zone where salinity changes sharply with depth",
+        "Shallow submerged continental margin (<1° slope) rich in fisheries and oil",
+        "Total grams of dissolved salts in 1,000 g of seawater (average 35‰)",
+        "Steep slope (2°–5°) linking shelf to deep ocean floor with submarine canyons"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: लवणता (Salinity) का तात्पर्य 1,000 ग्राम समुद्री जल में घुले कुल नमक की ग्राम मात्रा (औसत 35‰) है।",
+      "explanationEn": "Correct: Salinity means Total grams of dissolved salts in 1,000 g of seawater (average 35‰)."
+    },
+    {
+      "id": 12,
+      "questionHi": "'महासागरीय जल' की मुख्य सारणी के अनुसार \"गहराई ~200 मी तक — तेल व मत्स्य क्षेत्र (मुंबई हाई)\" किससे जुड़ा है?",
+      "questionEn": "According to 'Water (Oceans)' summary, which matches \"Depth up to ~200 m — Rich fisheries & oil (Mumbai High)\"?",
+      "optionsHi": [
+        "महाद्वीपीय मग्नतट",
+        "महासागरीय गर्त",
+        "उच्चतम लवणता क्षेत्र",
+        "थर्मोकलाइन परत"
+      ],
+      "optionsEn": [
+        "Continental Shelf",
+        "Oceanic Trenches",
+        "Highest Open Salinity",
+        "Thermocline Zone"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार महाद्वीपीय मग्नतट की विशेषता 'गहराई ~200 मी तक' (तेल व मत्स्य क्षेत्र (मुंबई हाई)) है।",
+      "explanationEn": "From the table, Continental Shelf corresponds to 'Depth up to ~200 m' (Rich fisheries & oil (Mumbai High))."
+    },
+    {
+      "id": 13,
+      "questionHi": "'महासागरीय जल' की मुख्य सारणी के अनुसार \"टेक्टोनिक क्षेपण क्षेत्र — मारियाना गर्त (प्रशांत)\" किससे जुड़ा है?",
+      "questionEn": "According to 'Water (Oceans)' summary, which matches \"Subduction zones — Mariana Trench (Pacific)\"?",
+      "optionsHi": [
+        "उच्चतम लवणता क्षेत्र",
+        "महासागरीय गर्त",
+        "थर्मोकलाइन परत",
+        "महाद्वीपीय मग्नतट"
+      ],
+      "optionsEn": [
+        "Highest Open Salinity",
+        "Oceanic Trenches",
+        "Thermocline Zone",
+        "Continental Shelf"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार महासागरीय गर्त की विशेषता 'टेक्टोनिक क्षेपण क्षेत्र' (मारियाना गर्त (प्रशांत)) है।",
+      "explanationEn": "From the table, Oceanic Trenches corresponds to 'Subduction zones' (Mariana Trench (Pacific))."
+    },
+    {
+      "id": 14,
+      "questionHi": "'महासागरीय जल' की मुख्य सारणी के अनुसार \"उपोष्ण कटिबंध (~20°–30°) — लाल सागर, वान झील (330‰)\" किससे जुड़ा है?",
+      "questionEn": "According to 'Water (Oceans)' summary, which matches \"Subtropics (~20°–30°) — Red Sea, Lake Van (330‰)\"?",
+      "optionsHi": [
+        "थर्मोकलाइन परत",
+        "महाद्वीपीय मग्नतट",
+        "उच्चतम लवणता क्षेत्र",
+        "महासागरीय गर्त"
+      ],
+      "optionsEn": [
+        "Thermocline Zone",
+        "Continental Shelf",
+        "Highest Open Salinity",
+        "Oceanic Trenches"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार उच्चतम लवणता क्षेत्र की विशेषता 'उपोष्ण कटिबंध (~20°–30°)' (लाल सागर, वान झील (330‰)) है।",
+      "explanationEn": "From the table, Highest Open Salinity corresponds to 'Subtropics (~20°–30°)' (Red Sea, Lake Van (330‰))."
+    },
+    {
+      "id": 15,
+      "questionHi": "'महासागरीय जल' की मुख्य सारणी के अनुसार \"300–1,000 मी गहराई — तापमान में तीव्र गिरावट\" किससे जुड़ा है?",
+      "questionEn": "According to 'Water (Oceans)' summary, which matches \"300–1,000 m depth — Rapid temperature drop\"?",
+      "optionsHi": [
+        "महाद्वीपीय मग्नतट",
+        "महासागरीय गर्त",
+        "उच्चतम लवणता क्षेत्र",
+        "थर्मोकलाइन परत"
+      ],
+      "optionsEn": [
+        "Continental Shelf",
+        "Oceanic Trenches",
+        "Highest Open Salinity",
+        "Thermocline Zone"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार थर्मोकलाइन परत की विशेषता '300–1,000 मी गहराई' (तापमान में तीव्र गिरावट) है।",
+      "explanationEn": "From the table, Thermocline Zone corresponds to '300–1,000 m depth' (Rapid temperature drop)."
+    }
+  ]
+}

@@ -1,0 +1,596 @@
+{
+  "classNumber": 12,
+  "subjectKey": "economics",
+  "adhyayNumber": 2,
+  "labelHi": "अध्याय 2",
+  "labelEn": "Chapter 2",
+  "bookHi": "समष्टि अर्थशास्त्र — एक परिचय",
+  "bookEn": "Introductory Macroeconomics",
+  "sectionHi": "अध्याय 2",
+  "sectionEn": "Chapter 2",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "राष्ट्रीय आय का लेखांकन",
+  "titleEn": "National Income Accounting",
+  "subtitleHi": "GDP, GNP, NNP_FC गणना की 3 विधियाँ (मूल्य वर्धित, आय, व्यय) व कल्याण सीमाएँ",
+  "subtitleEn": "GDP, GNP, NNP_FC via Value Added, Income & Expenditure methods & welfare limits",
+  "summaryHi": "राष्ट्रीय आय (NNP_FC) एक लेखा वर्ष में किसी देश के सामान्य निवासियों द्वारा अर्जित साधन आय का कुल योग है। इसे मूल्य वर्धित, आय और व्यय—इन तीन बराबर विधियों से मापा जाता है।",
+  "summaryEn": "National Income (NNP_FC) measures total factor incomes earned by normal residents during an accounting year, calculated identically via Value Added, Income and Expenditure methods.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "तीन प्रमुख सूत्र नियम",
+      "termEn": "3 Golden Conversions",
+      "meaningHi": "सकल - मूल्यह्रास = शुद्ध; घरेलू + NFIA = राष्ट्रीय; बाजार मूल्य - शुद्ध अप्रत्यक्ष कर (NIT) = साधन लागत",
+      "meaningEn": "Gross - Depreciation = Net; Domestic + NFIA = National; Market Price - Net Indirect Tax = Factor Cost"
+    },
+    {
+      "termHi": "मूल्य वर्धित विधि (उत्पाद विधि)",
+      "termEn": "Value Added Method",
+      "meaningHi": "सकल मूल्य वर्धित (GVA_MP) = उत्पाद का मूल्य (बिक्री + स्टॉक परिवर्तन) - मध्यवर्ती उपभोग; दोहरी गणना से बचाव",
+      "meaningEn": "GVA_MP = Value of Output (Sales + ΔStock) - Intermediate Consumption; eliminates double counting"
+    },
+    {
+      "termHi": "आय विधि (Income Method)",
+      "termEn": "Income Method",
+      "meaningHi": "NDP_FC = कर्मचारियों का पारिश्रमिक (COE) + प्रचालन अधिशेष (लगान, ब्याज, रॉयल्टी, लाभ) + स्वनियोजित की मिश्रित आय",
+      "meaningEn": "NDP_FC = Compensation of Employees + Operating Surplus (Rent+Royalty+Interest+Profit) + Mixed Income"
+    },
+    {
+      "termHi": "व्यय विधि (Expenditure Method)",
+      "termEn": "Expenditure Method",
+      "meaningHi": "GDP_MP = निजी अंतिम उपभोग व्यय (C) + सरकारी अंतिम उपभोग व्यय (G) + सकल घरेलू पूँजी निर्माण (I) + शुद्ध निर्यात (X-M)",
+      "meaningEn": "GDP_MP = C + G + I (Gross Fixed Capital Formation + ΔInventory) + Net Exports (X-M)"
+    },
+    {
+      "termHi": "मौद्रिक बनाम वास्तविक GDP",
+      "termEn": "Nominal vs Real GDP",
+      "meaningHi": "मौद्रिक GDP (चालू वर्ष कीमतों पर); वास्तविक GDP (स्थिर आधार वर्ष कीमतों पर — वास्तविक आर्थिक संवृद्धि का सही मापक)",
+      "meaningEn": "Nominal uses current prices; Real uses constant base-year prices; GDP Deflator = (Nominal ÷ Real) × 100"
+    },
+    {
+      "termHi": "GDP और कल्याण की सीमाएँ",
+      "termEn": "GDP & Welfare Limitations",
+      "meaningHi": "आय वितरण असमानता, गैर-मौद्रिक विनिमय (गृहिणी सेवाएँ), बाह्यताएँ (प्रदूषण/सड़क जाम) व जनसंख्या आकार की उपेक्षा",
+      "meaningEn": "Ignores income distribution, non-market services (housework), externalities (pollution), and population growth"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "राष्ट्रीय आय (NNP_FC) एक लेखा वर्ष में किसी देश के सामान्य निवासियों द्वारा अर्जित साधन आय का कुल योग है। इसे मूल्य वर्धित, आय और व्यय—इन तीन बराबर विधियों से मापा जाता है।",
+        "पुस्तक संदर्भ: 'समष्टि अर्थशास्त्र — एक परिचय' (अध्याय 2) के अंतर्गत 'राष्ट्रीय आय का लेखांकन' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: तीन प्रमुख सूत्र नियम — सकल - मूल्यह्रास = शुद्ध; घरेलू + NFIA = राष्ट्रीय; बाजार मूल्य - शुद्ध अप्रत्यक्ष कर (NIT) = साधन लागत।",
+        "पूरक सिद्धांत: मूल्य वर्धित विधि (उत्पाद विधि) — सकल मूल्य वर्धित (GVA_MP) = उत्पाद का मूल्य (बिक्री + स्टॉक परिवर्तन) - मध्यवर्ती उपभोग; दोहरी गणना से बचाव।"
+      ],
+      "pointsEn": [
+        "National Income (NNP_FC) measures total factor incomes earned by normal residents during an accounting year, calculated identically via Value Added, Income and Expenditure methods.",
+        "Textbook context: Within 'Introductory Macroeconomics' (Chapter 2), 'National Income Accounting' builds foundational mastery.",
+        "Core concept: 3 Golden Conversions — Gross - Depreciation = Net; Domestic + NFIA = National; Market Price - Net Indirect Tax = Factor Cost.",
+        "Supporting idea: Value Added Method — GVA_MP = Value of Output (Sales + ΔStock) - Intermediate Consumption; eliminates double counting."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "निर्यात (X) घटाव आयात (M) = शुद्ध निर्यात; विदेश से प्राप्त शुद्ध साधन आय (NFIA) = विदेशों से प्राप्त आय - विदेशों को प्रदत्त आय।",
+        "राष्ट्रीय आय में स्थानांतरण आय (पेंशन, छात्रवृत्ति, दान) व लॉटरी/अवैध आय तथा पुरानी वस्तुओं की पुनः बिक्री मूल्य शामिल नहीं होते।",
+        "सकल घरेलू पूँजी निर्माण = सकल घरेलू स्थिर पूँजी निर्माण + स्टॉक में परिवर्तन (अंतिम - प्रारंभिक स्टॉक)।",
+        "बाह्यताएँ (Externalities) दो प्रकार की होती हैं: धनात्मक (सार्वजनिक पार्क, टीकाकरण) और ऋणात्मक (कारखाना धुआँ, नदी प्रदूषण) जिनका मूल्य GDP में नहीं दिखता।"
+      ],
+      "pointsEn": [
+        "NFIA = Factor income received from abroad minus factor income paid abroad.",
+        "Transfer payments (scholarships, old-age pensions), windfall lotteries and second-hand sales are excluded.",
+        "Gross Domestic Capital Formation = Fixed Capital Formation + Change in Stocks (Closing - Opening).",
+        "Negative externalities (industrial pollution) lower true welfare without reducing GDP."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "भारत में राष्ट्रीय सांख्यिकी कार्यालय (NSO) GDP का अनुमान करता है; वर्तमान में GVA आधार मूल्य तथा GDP बाजार मूल्य पर प्रकाशित होते हैं।",
+        "गृहिणी के घरेलू कार्य और किचन गार्डन उत्पाद का मौद्रिक बाजार लेनदेन न होने से वास्तविक कल्याण GDP से बड़ा होता है।",
+        "मुद्रास्फीति बढ़ने पर बिना उत्पादन बढ़े ही मौद्रिक GDP बढ़ सकती है; इसलिए 'वास्तविक GDP' अधिक सटीक तुलना करती है।",
+        "हरित लेखांकन (Green GDP) पर्यावरणीय क्षरण को घटाकर टिकाऊ आय आकलन का आधुनिक प्रयास है।",
+        "सारणी त्वरित बिंदु: मूल्य वर्धित विधि — सभी क्षेत्रों का (उत्पाद मूल्य - मध्यवर्ती उपभोग) (GDP_MP / GVA_MP); आय विधि — COE + प्रचालन अधिशेष + मिश्रित आय (NDP_FC); व्यय विधि — C + G + सकल निवेश (I) + (X - M) (GDP_MP); NNP_FC रूपांतरण — NDP_FC + NFIA (या GDP_MP - मूल्यह्रास - NIT + NFIA) (राष्ट्रीय आय (NNP_FC))।"
+      ],
+      "pointsEn": [
+        "NSO compiles India's official national accounts using Value Added and Expenditure frameworks.",
+        "Unpaid care and domestic work contribute hugely to welfare though omitted from GDP.",
+        "Real GDP strips out inflation effects so genuine physical output gains are measurable.",
+        "Green GDP adjusts national accounts for natural resource depletion and pollution.",
+        "Quick table highlight: Value Added Method — Sum of (Value of Output - Intermediate Cost) (GDP_MP / GVA_MP); Income Method — COE + Operating Surplus + Mixed Income (NDP_FC); Expenditure Method — C + G + Gross Capital Formation + (X - M) (GDP_MP); To NNP_FC — NDP_FC + NFIA (National Income (NNP_FC))."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "तीन प्रमुख सूत्र नियम — सकल - मूल्यह्रास = शुद्ध; घरेलू + NFIA = राष्ट्रीय; बाजार मूल्य - शुद्ध अप्रत्यक्ष कर (NIT) = साधन लागत।",
+        "मूल्य वर्धित विधि (उत्पाद विधि) — सकल मूल्य वर्धित (GVA_MP) = उत्पाद का मूल्य (बिक्री + स्टॉक परिवर्तन) - मध्यवर्ती उपभोग; दोहरी गणना से बचाव।",
+        "आय विधि (Income Method) — NDP_FC = कर्मचारियों का पारिश्रमिक (COE) + प्रचालन अधिशेष (लगान, ब्याज, रॉयल्टी, लाभ) + स्वनियोजित की मिश्रित आय।",
+        "व्यय विधि (Expenditure Method) — GDP_MP = निजी अंतिम उपभोग व्यय (C) + सरकारी अंतिम उपभोग व्यय (G) + सकल घरेलू पूँजी निर्माण (I) + शुद्ध निर्यात (X-M)।",
+        "मौद्रिक बनाम वास्तविक GDP — मौद्रिक GDP (चालू वर्ष कीमतों पर); वास्तविक GDP (स्थिर आधार वर्ष कीमतों पर — वास्तविक आर्थिक संवृद्धि का सही मापक)।",
+        "GDP और कल्याण की सीमाएँ — आय वितरण असमानता, गैर-मौद्रिक विनिमय (गृहिणी सेवाएँ), बाह्यताएँ (प्रदूषण/सड़क जाम) व जनसंख्या आकार की उपेक्षा।"
+      ],
+      "pointsEn": [
+        "3 Golden Conversions — Gross - Depreciation = Net; Domestic + NFIA = National; Market Price - Net Indirect Tax = Factor Cost.",
+        "Value Added Method — GVA_MP = Value of Output (Sales + ΔStock) - Intermediate Consumption; eliminates double counting.",
+        "Income Method — NDP_FC = Compensation of Employees + Operating Surplus (Rent+Royalty+Interest+Profit) + Mixed Income.",
+        "Expenditure Method — GDP_MP = C + G + I (Gross Fixed Capital Formation + ΔInventory) + Net Exports (X-M).",
+        "Nominal vs Real GDP — Nominal uses current prices; Real uses constant base-year prices; GDP Deflator = (Nominal ÷ Real) × 100.",
+        "GDP & Welfare Limitations — Ignores income distribution, non-market services (housework), externalities (pollution), and population growth."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "संख्यात्मक अभ्यास 1: मूल्य वर्धित, आय व व्यय तीनों विधियों से NNP_FC निकालने के 5-5 प्रश्न हल करें।",
+        "सचेत नियम: 'शामिल होगा या नहीं?' — छात्रवृत्ति (नहीं), शेयर दलाली (हाँ-नई सेवा), पुरानी कार बिक्री (नहीं), पुरानी कार कमीशन (हाँ)।",
+        "सूत्र जांच: GDP अपस्फीतिकारक (Deflator) = (Nominal GDP / Real GDP) × 100 से 2 न्यूमेरिकल करें।",
+        "परीक्षा टिप: आय विधि में 'कर्मचारियों का पारिश्रमिक' में मजदूरी + नियोक्ता का सामाजिक सुरक्षा अंशदान दोनों जोड़ना न भूलें।"
+      ],
+      "pointsEn": [
+        "Numerical drills: Practice NNP_FC calculations under Value Added, Income and Expenditure approaches.",
+        "Inclusion traps: Exclude transfers & second-hand values; include brokerage/commission and imputed own-house rent.",
+        "Formula check: GDP Deflator = (Nominal ÷ Real) × 100.",
+        "Exam tip: Remember Operating Surplus = Rent + Royalty + Interest + Profit (including corporate tax & dividends)."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "राष्ट्रीय आय गणना की तीन विधियाँ",
+      "titleEn": "Three Methods of Measuring National Income",
+      "headersHi": [
+        "विधि",
+        "मुख्य घटक योग",
+        "प्राप्त कुल योग"
+      ],
+      "headersEn": [
+        "Method",
+        "Aggregated Components",
+        "Initial Total"
+      ],
+      "rowsHi": [
+        [
+          "मूल्य वर्धित विधि",
+          "सभी क्षेत्रों का (उत्पाद मूल्य - मध्यवर्ती उपभोग)",
+          "GDP_MP / GVA_MP"
+        ],
+        [
+          "आय विधि",
+          "COE + प्रचालन अधिशेष + मिश्रित आय",
+          "NDP_FC"
+        ],
+        [
+          "व्यय विधि",
+          "C + G + सकल निवेश (I) + (X - M)",
+          "GDP_MP"
+        ],
+        [
+          "NNP_FC रूपांतरण",
+          "NDP_FC + NFIA (या GDP_MP - मूल्यह्रास - NIT + NFIA)",
+          "राष्ट्रीय आय (NNP_FC)"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Value Added Method",
+          "Sum of (Value of Output - Intermediate Cost)",
+          "GDP_MP / GVA_MP"
+        ],
+        [
+          "Income Method",
+          "COE + Operating Surplus + Mixed Income",
+          "NDP_FC"
+        ],
+        [
+          "Expenditure Method",
+          "C + G + Gross Capital Formation + (X - M)",
+          "GDP_MP"
+        ],
+        [
+          "To NNP_FC",
+          "NDP_FC + NFIA",
+          "National Income (NNP_FC)"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'राष्ट्रीय आय का लेखांकन' अध्याय के संदर्भ में 'तीन प्रमुख सूत्र नियम' को परिभाषित कीजिए।",
+      "questionEn": "Define '3 Golden Conversions' in the context of 'National Income Accounting'.",
+      "answerHi": "तीन प्रमुख सूत्र नियम: सकल - मूल्यह्रास = शुद्ध; घरेलू + NFIA = राष्ट्रीय; बाजार मूल्य - शुद्ध अप्रत्यक्ष कर (NIT) = साधन लागत।",
+      "answerEn": "3 Golden Conversions: Gross - Depreciation = Net; Domestic + NFIA = National; Market Price - Net Indirect Tax = Factor Cost."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'मूल्य वर्धित विधि (उत्पाद विधि)' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Value Added Method'?",
+      "answerHi": "मूल्य वर्धित विधि (उत्पाद विधि): सकल मूल्य वर्धित (GVA_MP) = उत्पाद का मूल्य (बिक्री + स्टॉक परिवर्तन) - मध्यवर्ती उपभोग; दोहरी गणना से बचाव।",
+      "answerEn": "Value Added Method: GVA_MP = Value of Output (Sales + ΔStock) - Intermediate Consumption; eliminates double counting."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'राष्ट्रीय आय का लेखांकन' में 'आय विधि (Income Method)' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Income Method' in 'National Income Accounting' in one sentence.",
+      "answerHi": "आय विधि (Income Method) का अर्थ NDP_FC = कर्मचारियों का पारिश्रमिक (COE) + प्रचालन अधिशेष (लगान, ब्याज, रॉयल्टी, लाभ) + स्वनियोजित की मिश्रित आय है।",
+      "answerEn": "Income Method refers to NDP_FC = Compensation of Employees + Operating Surplus (Rent+Royalty+Interest+Profit) + Mixed Income."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'व्यय विधि (Expenditure Method)' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Expenditure Method' used?",
+      "answerHi": "व्यय विधि (Expenditure Method): GDP_MP = निजी अंतिम उपभोग व्यय (C) + सरकारी अंतिम उपभोग व्यय (G) + सकल घरेलू पूँजी निर्माण (I) + शुद्ध निर्यात (X-M)।",
+      "answerEn": "Expenditure Method: GDP_MP = C + G + I (Gross Fixed Capital Formation + ΔInventory) + Net Exports (X-M)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'राष्ट्रीय आय का लेखांकन' में 'तीन प्रमुख सूत्र नियम' और 'मूल्य वर्धित विधि (उत्पाद विधि)' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between '3 Golden Conversions' and 'Value Added Method' in 'National Income Accounting'.",
+      "answerHi": "(1) तीन प्रमुख सूत्र नियम: सकल - मूल्यह्रास = शुद्ध; घरेलू + NFIA = राष्ट्रीय; बाजार मूल्य - शुद्ध अप्रत्यक्ष कर (NIT) = साधन लागत। (2) मूल्य वर्धित विधि (उत्पाद विधि): सकल मूल्य वर्धित (GVA_MP) = उत्पाद का मूल्य (बिक्री + स्टॉक परिवर्तन) - मध्यवर्ती उपभोग; दोहरी गणना से बचाव। (3) निर्यात (X) घटाव आयात (M) = शुद्ध निर्यात; विदेश से प्राप्त शुद्ध साधन आय (NFIA) = विदेशों से प्राप्त आय - विदेशों को प्रदत्त आय।",
+      "answerEn": "(1) 3 Golden Conversions: Gross - Depreciation = Net; Domestic + NFIA = National; Market Price - Net Indirect Tax = Factor Cost. (2) Value Added Method: GVA_MP = Value of Output (Sales + ΔStock) - Intermediate Consumption; eliminates double counting. (3) NFIA = Factor income received from abroad minus factor income paid abroad."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'आय विधि (Income Method)' तथा 'मौद्रिक बनाम वास्तविक GDP' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Income Method' and 'Nominal vs Real GDP'.",
+      "answerHi": "(1) आय विधि (Income Method): NDP_FC = कर्मचारियों का पारिश्रमिक (COE) + प्रचालन अधिशेष (लगान, ब्याज, रॉयल्टी, लाभ) + स्वनियोजित की मिश्रित आय। (2) मौद्रिक बनाम वास्तविक GDP: मौद्रिक GDP (चालू वर्ष कीमतों पर); वास्तविक GDP (स्थिर आधार वर्ष कीमतों पर — वास्तविक आर्थिक संवृद्धि का सही मापक)। (3) व्यावहारिक पक्ष: भारत में राष्ट्रीय सांख्यिकी कार्यालय (NSO) GDP का अनुमान करता है; वर्तमान में GVA आधार मूल्य तथा GDP बाजार मूल्य पर प्रकाशित होते हैं।",
+      "answerEn": "(1) Income Method: NDP_FC = Compensation of Employees + Operating Surplus (Rent+Royalty+Interest+Profit) + Mixed Income. (2) Nominal vs Real GDP: Nominal uses current prices; Real uses constant base-year prices; GDP Deflator = (Nominal ÷ Real) × 100. (3) Practical relevance: NSO compiles India's official national accounts using Value Added and Expenditure frameworks."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'राष्ट्रीय आय का लेखांकन' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'National Income Accounting' in three points.",
+      "answerHi": "(1) भारत में राष्ट्रीय सांख्यिकी कार्यालय (NSO) GDP का अनुमान करता है; वर्तमान में GVA आधार मूल्य तथा GDP बाजार मूल्य पर प्रकाशित होते हैं। (2) गृहिणी के घरेलू कार्य और किचन गार्डन उत्पाद का मौद्रिक बाजार लेनदेन न होने से वास्तविक कल्याण GDP से बड़ा होता है। (3) मुद्रास्फीति बढ़ने पर बिना उत्पादन बढ़े ही मौद्रिक GDP बढ़ सकती है; इसलिए 'वास्तविक GDP' अधिक सटीक तुलना करती है।",
+      "answerEn": "(1) NSO compiles India's official national accounts using Value Added and Expenditure frameworks. (2) Unpaid care and domestic work contribute hugely to welfare though omitted from GDP. (3) Real GDP strips out inflation effects so genuine physical output gains are measurable."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'राष्ट्रीय आय का लेखांकन' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'National Income Accounting'.",
+      "answerHi": "(1) संख्यात्मक अभ्यास 1: मूल्य वर्धित, आय व व्यय तीनों विधियों से NNP_FC निकालने के 5-5 प्रश्न हल करें। (2) सचेत नियम: 'शामिल होगा या नहीं?' — छात्रवृत्ति (नहीं), शेयर दलाली (हाँ-नई सेवा), पुरानी कार बिक्री (नहीं), पुरानी कार कमीशन (हाँ)। (3) सूत्र जांच: GDP अपस्फीतिकारक (Deflator) = (Nominal GDP / Real GDP) × 100 से 2 न्यूमेरिकल करें।",
+      "answerEn": "(1) Numerical drills: Practice NNP_FC calculations under Value Added, Income and Expenditure approaches. (2) Inclusion traps: Exclude transfers & second-hand values; include brokerage/commission and imputed own-house rent. (3) Formula check: GDP Deflator = (Nominal ÷ Real) × 100."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'राष्ट्रीय आय का लेखांकन' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'National Income Accounting'.",
+      "answerHi": "राष्ट्रीय आय (NNP_FC) एक लेखा वर्ष में किसी देश के सामान्य निवासियों द्वारा अर्जित साधन आय का कुल योग है। इसे मूल्य वर्धित, आय और व्यय—इन तीन बराबर विधियों से मापा जाता है। मुख्य घटक: (1) निर्यात (X) घटाव आयात (M) = शुद्ध निर्यात; विदेश से प्राप्त शुद्ध साधन आय (NFIA) = विदेशों से प्राप्त आय - विदेशों को प्रदत्त आय। (2) राष्ट्रीय आय में स्थानांतरण आय (पेंशन, छात्रवृत्ति, दान) व लॉटरी/अवैध आय तथा पुरानी वस्तुओं की पुनः बिक्री मूल्य शामिल नहीं होते। (3) सकल घरेलू पूँजी निर्माण = सकल घरेलू स्थिर पूँजी निर्माण + स्टॉक में परिवर्तन (अंतिम - प्रारंभिक स्टॉक)। (4) बाह्यताएँ (Externalities) दो प्रकार की होती हैं: धनात्मक (सार्वजनिक पार्क, टीकाकरण) और ऋणात्मक (कारखाना धुआँ, नदी प्रदूषण) जिनका मूल्य GDP में नहीं दिखता। तुलनात्मक सारणी के अनुसार: मूल्य वर्धित विधि — सभी क्षेत्रों का (उत्पाद मूल्य - मध्यवर्ती उपभोग) (GDP_MP / GVA_MP); आय विधि — COE + प्रचालन अधिशेष + मिश्रित आय (NDP_FC); व्यय विधि — C + G + सकल निवेश (I) + (X - M) (GDP_MP); NNP_FC रूपांतरण — NDP_FC + NFIA (या GDP_MP - मूल्यह्रास - NIT + NFIA) (राष्ट्रीय आय (NNP_FC))।",
+      "answerEn": "National Income (NNP_FC) measures total factor incomes earned by normal residents during an accounting year, calculated identically via Value Added, Income and Expenditure methods. Core components: (1) NFIA = Factor income received from abroad minus factor income paid abroad. (2) Transfer payments (scholarships, old-age pensions), windfall lotteries and second-hand sales are excluded. (3) Gross Domestic Capital Formation = Fixed Capital Formation + Change in Stocks (Closing - Opening). (4) Negative externalities (industrial pollution) lower true welfare without reducing GDP. Key comparison: Value Added Method — Sum of (Value of Output - Intermediate Cost) (GDP_MP / GVA_MP); Income Method — COE + Operating Surplus + Mixed Income (NDP_FC); Expenditure Method — C + G + Gross Capital Formation + (X - M) (GDP_MP); To NNP_FC — NDP_FC + NFIA (National Income (NNP_FC))."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'राष्ट्रीय आय का लेखांकन' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'National Income Accounting' with examples.",
+      "answerHi": "तुलनात्मक विवरण (राष्ट्रीय आय गणना की तीन विधियाँ): मूल्य वर्धित विधि — सभी क्षेत्रों का (उत्पाद मूल्य - मध्यवर्ती उपभोग) (GDP_MP / GVA_MP); आय विधि — COE + प्रचालन अधिशेष + मिश्रित आय (NDP_FC); व्यय विधि — C + G + सकल निवेश (I) + (X - M) (GDP_MP); NNP_FC रूपांतरण — NDP_FC + NFIA (या GDP_MP - मूल्यह्रास - NIT + NFIA) (राष्ट्रीय आय (NNP_FC))। इसके अतिरिक्त व्यय विधि (Expenditure Method) (GDP_MP = निजी अंतिम उपभोग व्यय (C) + सरकारी अंतिम उपभोग व्यय (G) + सकल घरेलू पूँजी निर्माण (I) + शुद्ध निर्यात (X-M)) तथा GDP और कल्याण की सीमाएँ (आय वितरण असमानता, गैर-मौद्रिक विनिमय (गृहिणी सेवाएँ), बाह्यताएँ (प्रदूषण/सड़क जाम) व जनसंख्या आकार की उपेक्षा) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Three Methods of Measuring National Income): Value Added Method — Sum of (Value of Output - Intermediate Cost) (GDP_MP / GVA_MP); Income Method — COE + Operating Surplus + Mixed Income (NDP_FC); Expenditure Method — C + G + Gross Capital Formation + (X - M) (GDP_MP); To NNP_FC — NDP_FC + NFIA (National Income (NNP_FC)). Furthermore, Expenditure Method (GDP_MP = C + G + I (Gross Fixed Capital Formation + ΔInventory) + Net Exports (X-M)) and GDP & Welfare Limitations (Ignores income distribution, non-market services (housework), externalities (pollution), and population growth) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'राष्ट्रीय आय का लेखांकन' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'National Income Accounting' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) भारत में राष्ट्रीय सांख्यिकी कार्यालय (NSO) GDP का अनुमान करता है; वर्तमान में GVA आधार मूल्य तथा GDP बाजार मूल्य पर प्रकाशित होते हैं। (2) गृहिणी के घरेलू कार्य और किचन गार्डन उत्पाद का मौद्रिक बाजार लेनदेन न होने से वास्तविक कल्याण GDP से बड़ा होता है। (3) मुद्रास्फीति बढ़ने पर बिना उत्पादन बढ़े ही मौद्रिक GDP बढ़ सकती है; इसलिए 'वास्तविक GDP' अधिक सटीक तुलना करती है। (4) मौद्रिक बनाम वास्तविक GDP: मौद्रिक GDP (चालू वर्ष कीमतों पर); वास्तविक GDP (स्थिर आधार वर्ष कीमतों पर — वास्तविक आर्थिक संवृद्धि का सही मापक)। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) NSO compiles India's official national accounts using Value Added and Expenditure frameworks. (2) Unpaid care and domestic work contribute hugely to welfare though omitted from GDP. (3) Real GDP strips out inflation effects so genuine physical output gains are measurable. (4) Nominal vs Real GDP: Nominal uses current prices; Real uses constant base-year prices; GDP Deflator = (Nominal ÷ Real) × 100. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'राष्ट्रीय आय का लेखांकन' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'National Income Accounting'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) संख्यात्मक अभ्यास 1: मूल्य वर्धित, आय व व्यय तीनों विधियों से NNP_FC निकालने के 5-5 प्रश्न हल करें। (2) सचेत नियम: 'शामिल होगा या नहीं?' — छात्रवृत्ति (नहीं), शेयर दलाली (हाँ-नई सेवा), पुरानी कार बिक्री (नहीं), पुरानी कार कमीशन (हाँ)। (3) सूत्र जांच: GDP अपस्फीतिकारक (Deflator) = (Nominal GDP / Real GDP) × 100 से 2 न्यूमेरिकल करें। (4) परीक्षा टिप: आय विधि में 'कर्मचारियों का पारिश्रमिक' में मजदूरी + नियोक्ता का सामाजिक सुरक्षा अंशदान दोनों जोड़ना न भूलें। मौखिकी हेतु सभी मुख्य शब्द (तीन प्रमुख सूत्र नियम, मूल्य वर्धित विधि (उत्पाद विधि), आय विधि (Income Method)) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Numerical drills: Practice NNP_FC calculations under Value Added, Income and Expenditure approaches. (2) Inclusion traps: Exclude transfers & second-hand values; include brokerage/commission and imputed own-house rent. (3) Formula check: GDP Deflator = (Nominal ÷ Real) × 100. (4) Exam tip: Remember Operating Surplus = Rent + Royalty + Interest + Profit (including corporate tax & dividends). Keep core terms (3 Golden Conversions, Value Added Method, Income Method) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'राष्ट्रीय आय का लेखांकन' के अंतर्गत किसका अर्थ \"सकल - मूल्यह्रास = शुद्ध; घरेलू + NFIA = राष्ट्रीय; बाजार मूल्य - शुद्ध अप्रत्यक्ष कर (NIT) = साधन लागत\" है?",
+      "questionEn": "Under 'National Income Accounting', which concept means \"Gross - Depreciation = Net; Domestic + NFIA = National; Market Price - Net Indirect Tax = Factor Cost\"?",
+      "optionsHi": [
+        "मूल्य वर्धित विधि (उत्पाद विधि)",
+        "आय विधि (Income Method)",
+        "तीन प्रमुख सूत्र नियम",
+        "व्यय विधि (Expenditure Method)"
+      ],
+      "optionsEn": [
+        "Value Added Method",
+        "Income Method",
+        "3 Golden Conversions",
+        "Expenditure Method"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "तीन प्रमुख सूत्र नियम: सकल - मूल्यह्रास = शुद्ध; घरेलू + NFIA = राष्ट्रीय; बाजार मूल्य - शुद्ध अप्रत्यक्ष कर (NIT) = साधन लागत।",
+      "explanationEn": "3 Golden Conversions: Gross - Depreciation = Net; Domestic + NFIA = National; Market Price - Net Indirect Tax = Factor Cost."
+    },
+    {
+      "id": 2,
+      "questionHi": "'राष्ट्रीय आय का लेखांकन' के अंतर्गत किसका अर्थ \"सकल मूल्य वर्धित (GVA_MP) = उत्पाद का मूल्य (बिक्री + स्टॉक परिवर्तन) - मध्यवर्ती उपभोग; दोहरी गणना से बचाव\" है?",
+      "questionEn": "Under 'National Income Accounting', which concept means \"GVA_MP = Value of Output (Sales + ΔStock) - Intermediate Consumption; eliminates double counting\"?",
+      "optionsHi": [
+        "आय विधि (Income Method)",
+        "व्यय विधि (Expenditure Method)",
+        "मौद्रिक बनाम वास्तविक GDP",
+        "मूल्य वर्धित विधि (उत्पाद विधि)"
+      ],
+      "optionsEn": [
+        "Income Method",
+        "Expenditure Method",
+        "Nominal vs Real GDP",
+        "Value Added Method"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "मूल्य वर्धित विधि (उत्पाद विधि): सकल मूल्य वर्धित (GVA_MP) = उत्पाद का मूल्य (बिक्री + स्टॉक परिवर्तन) - मध्यवर्ती उपभोग; दोहरी गणना से बचाव।",
+      "explanationEn": "Value Added Method: GVA_MP = Value of Output (Sales + ΔStock) - Intermediate Consumption; eliminates double counting."
+    },
+    {
+      "id": 3,
+      "questionHi": "'राष्ट्रीय आय का लेखांकन' के अंतर्गत किसका अर्थ \"NDP_FC = कर्मचारियों का पारिश्रमिक (COE) + प्रचालन अधिशेष (लगान, ब्याज, रॉयल्टी, लाभ) + स्वनियोजित की मिश्रित आय\" है?",
+      "questionEn": "Under 'National Income Accounting', which concept means \"NDP_FC = Compensation of Employees + Operating Surplus (Rent+Royalty+Interest+Profit) + Mixed Income\"?",
+      "optionsHi": [
+        "आय विधि (Income Method)",
+        "व्यय विधि (Expenditure Method)",
+        "मौद्रिक बनाम वास्तविक GDP",
+        "GDP और कल्याण की सीमाएँ"
+      ],
+      "optionsEn": [
+        "Income Method",
+        "Expenditure Method",
+        "Nominal vs Real GDP",
+        "GDP & Welfare Limitations"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "आय विधि (Income Method): NDP_FC = कर्मचारियों का पारिश्रमिक (COE) + प्रचालन अधिशेष (लगान, ब्याज, रॉयल्टी, लाभ) + स्वनियोजित की मिश्रित आय।",
+      "explanationEn": "Income Method: NDP_FC = Compensation of Employees + Operating Surplus (Rent+Royalty+Interest+Profit) + Mixed Income."
+    },
+    {
+      "id": 4,
+      "questionHi": "'राष्ट्रीय आय का लेखांकन' के अंतर्गत किसका अर्थ \"GDP_MP = निजी अंतिम उपभोग व्यय (C) + सरकारी अंतिम उपभोग व्यय (G) + सकल घरेलू पूँजी निर्माण (I) + शुद्ध निर्यात (X-M)\" है?",
+      "questionEn": "Under 'National Income Accounting', which concept means \"GDP_MP = C + G + I (Gross Fixed Capital Formation + ΔInventory) + Net Exports (X-M)\"?",
+      "optionsHi": [
+        "मौद्रिक बनाम वास्तविक GDP",
+        "व्यय विधि (Expenditure Method)",
+        "GDP और कल्याण की सीमाएँ",
+        "तीन प्रमुख सूत्र नियम"
+      ],
+      "optionsEn": [
+        "Nominal vs Real GDP",
+        "Expenditure Method",
+        "GDP & Welfare Limitations",
+        "3 Golden Conversions"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "व्यय विधि (Expenditure Method): GDP_MP = निजी अंतिम उपभोग व्यय (C) + सरकारी अंतिम उपभोग व्यय (G) + सकल घरेलू पूँजी निर्माण (I) + शुद्ध निर्यात (X-M)।",
+      "explanationEn": "Expenditure Method: GDP_MP = C + G + I (Gross Fixed Capital Formation + ΔInventory) + Net Exports (X-M)."
+    },
+    {
+      "id": 5,
+      "questionHi": "'राष्ट्रीय आय का लेखांकन' के अंतर्गत किसका अर्थ \"मौद्रिक GDP (चालू वर्ष कीमतों पर); वास्तविक GDP (स्थिर आधार वर्ष कीमतों पर — वास्तविक आर्थिक संवृद्धि का सही मापक)\" है?",
+      "questionEn": "Under 'National Income Accounting', which concept means \"Nominal uses current prices; Real uses constant base-year prices; GDP Deflator = (Nominal ÷ Real) × 100\"?",
+      "optionsHi": [
+        "GDP और कल्याण की सीमाएँ",
+        "तीन प्रमुख सूत्र नियम",
+        "मौद्रिक बनाम वास्तविक GDP",
+        "मूल्य वर्धित विधि (उत्पाद विधि)"
+      ],
+      "optionsEn": [
+        "GDP & Welfare Limitations",
+        "3 Golden Conversions",
+        "Nominal vs Real GDP",
+        "Value Added Method"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "मौद्रिक बनाम वास्तविक GDP: मौद्रिक GDP (चालू वर्ष कीमतों पर); वास्तविक GDP (स्थिर आधार वर्ष कीमतों पर — वास्तविक आर्थिक संवृद्धि का सही मापक)।",
+      "explanationEn": "Nominal vs Real GDP: Nominal uses current prices; Real uses constant base-year prices; GDP Deflator = (Nominal ÷ Real) × 100."
+    },
+    {
+      "id": 6,
+      "questionHi": "'राष्ट्रीय आय का लेखांकन' के अंतर्गत किसका अर्थ \"आय वितरण असमानता, गैर-मौद्रिक विनिमय (गृहिणी सेवाएँ), बाह्यताएँ (प्रदूषण/सड़क जाम) व जनसंख्या आकार की उपेक्षा\" है?",
+      "questionEn": "Under 'National Income Accounting', which concept means \"Ignores income distribution, non-market services (housework), externalities (pollution), and population growth\"?",
+      "optionsHi": [
+        "तीन प्रमुख सूत्र नियम",
+        "मूल्य वर्धित विधि (उत्पाद विधि)",
+        "आय विधि (Income Method)",
+        "GDP और कल्याण की सीमाएँ"
+      ],
+      "optionsEn": [
+        "3 Golden Conversions",
+        "Value Added Method",
+        "Income Method",
+        "GDP & Welfare Limitations"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "GDP और कल्याण की सीमाएँ: आय वितरण असमानता, गैर-मौद्रिक विनिमय (गृहिणी सेवाएँ), बाह्यताएँ (प्रदूषण/सड़क जाम) व जनसंख्या आकार की उपेक्षा।",
+      "explanationEn": "GDP & Welfare Limitations: Ignores income distribution, non-market services (housework), externalities (pollution), and population growth."
+    },
+    {
+      "id": 7,
+      "questionHi": "'तीन प्रमुख सूत्र नियम' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes '3 Golden Conversions'?",
+      "optionsHi": [
+        "सकल - मूल्यह्रास = शुद्ध; घरेलू + NFIA = राष्ट्रीय; बाजार मूल्य - शुद्ध अप्रत्यक्ष कर (NIT) = साधन लागत",
+        "सकल मूल्य वर्धित (GVA_MP) = उत्पाद का मूल्य (बिक्री + स्टॉक परिवर्तन) - मध्यवर्ती उपभोग; दोहरी गणना से बचाव",
+        "NDP_FC = कर्मचारियों का पारिश्रमिक (COE) + प्रचालन अधिशेष (लगान, ब्याज, रॉयल्टी, लाभ) + स्वनियोजित की मिश्रित आय",
+        "GDP_MP = निजी अंतिम उपभोग व्यय (C) + सरकारी अंतिम उपभोग व्यय (G) + सकल घरेलू पूँजी निर्माण (I) + शुद्ध निर्यात (X-M)"
+      ],
+      "optionsEn": [
+        "Gross - Depreciation = Net; Domestic + NFIA = National; Market Price - Net Indirect Tax = Factor Cost",
+        "GVA_MP = Value of Output (Sales + ΔStock) - Intermediate Consumption; eliminates double counting",
+        "NDP_FC = Compensation of Employees + Operating Surplus (Rent+Royalty+Interest+Profit) + Mixed Income",
+        "GDP_MP = C + G + I (Gross Fixed Capital Formation + ΔInventory) + Net Exports (X-M)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: तीन प्रमुख सूत्र नियम का तात्पर्य सकल - मूल्यह्रास = शुद्ध; घरेलू + NFIA = राष्ट्रीय; बाजार मूल्य - शुद्ध अप्रत्यक्ष कर (NIT) = साधन लागत है।",
+      "explanationEn": "Correct: 3 Golden Conversions means Gross - Depreciation = Net; Domestic + NFIA = National; Market Price - Net Indirect Tax = Factor Cost."
+    },
+    {
+      "id": 8,
+      "questionHi": "'मूल्य वर्धित विधि (उत्पाद विधि)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Value Added Method'?",
+      "optionsHi": [
+        "NDP_FC = कर्मचारियों का पारिश्रमिक (COE) + प्रचालन अधिशेष (लगान, ब्याज, रॉयल्टी, लाभ) + स्वनियोजित की मिश्रित आय",
+        "सकल मूल्य वर्धित (GVA_MP) = उत्पाद का मूल्य (बिक्री + स्टॉक परिवर्तन) - मध्यवर्ती उपभोग; दोहरी गणना से बचाव",
+        "GDP_MP = निजी अंतिम उपभोग व्यय (C) + सरकारी अंतिम उपभोग व्यय (G) + सकल घरेलू पूँजी निर्माण (I) + शुद्ध निर्यात (X-M)",
+        "मौद्रिक GDP (चालू वर्ष कीमतों पर); वास्तविक GDP (स्थिर आधार वर्ष कीमतों पर — वास्तविक आर्थिक संवृद्धि का सही मापक)"
+      ],
+      "optionsEn": [
+        "NDP_FC = Compensation of Employees + Operating Surplus (Rent+Royalty+Interest+Profit) + Mixed Income",
+        "GVA_MP = Value of Output (Sales + ΔStock) - Intermediate Consumption; eliminates double counting",
+        "GDP_MP = C + G + I (Gross Fixed Capital Formation + ΔInventory) + Net Exports (X-M)",
+        "Nominal uses current prices; Real uses constant base-year prices; GDP Deflator = (Nominal ÷ Real) × 100"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: मूल्य वर्धित विधि (उत्पाद विधि) का तात्पर्य सकल मूल्य वर्धित (GVA_MP) = उत्पाद का मूल्य (बिक्री + स्टॉक परिवर्तन) - मध्यवर्ती उपभोग; दोहरी गणना से बचाव है।",
+      "explanationEn": "Correct: Value Added Method means GVA_MP = Value of Output (Sales + ΔStock) - Intermediate Consumption; eliminates double counting."
+    },
+    {
+      "id": 9,
+      "questionHi": "'आय विधि (Income Method)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Income Method'?",
+      "optionsHi": [
+        "GDP_MP = निजी अंतिम उपभोग व्यय (C) + सरकारी अंतिम उपभोग व्यय (G) + सकल घरेलू पूँजी निर्माण (I) + शुद्ध निर्यात (X-M)",
+        "मौद्रिक GDP (चालू वर्ष कीमतों पर); वास्तविक GDP (स्थिर आधार वर्ष कीमतों पर — वास्तविक आर्थिक संवृद्धि का सही मापक)",
+        "NDP_FC = कर्मचारियों का पारिश्रमिक (COE) + प्रचालन अधिशेष (लगान, ब्याज, रॉयल्टी, लाभ) + स्वनियोजित की मिश्रित आय",
+        "आय वितरण असमानता, गैर-मौद्रिक विनिमय (गृहिणी सेवाएँ), बाह्यताएँ (प्रदूषण/सड़क जाम) व जनसंख्या आकार की उपेक्षा"
+      ],
+      "optionsEn": [
+        "GDP_MP = C + G + I (Gross Fixed Capital Formation + ΔInventory) + Net Exports (X-M)",
+        "Nominal uses current prices; Real uses constant base-year prices; GDP Deflator = (Nominal ÷ Real) × 100",
+        "NDP_FC = Compensation of Employees + Operating Surplus (Rent+Royalty+Interest+Profit) + Mixed Income",
+        "Ignores income distribution, non-market services (housework), externalities (pollution), and population growth"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: आय विधि (Income Method) का तात्पर्य NDP_FC = कर्मचारियों का पारिश्रमिक (COE) + प्रचालन अधिशेष (लगान, ब्याज, रॉयल्टी, लाभ) + स्वनियोजित की मिश्रित आय है।",
+      "explanationEn": "Correct: Income Method means NDP_FC = Compensation of Employees + Operating Surplus (Rent+Royalty+Interest+Profit) + Mixed Income."
+    },
+    {
+      "id": 10,
+      "questionHi": "'व्यय विधि (Expenditure Method)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Expenditure Method'?",
+      "optionsHi": [
+        "मौद्रिक GDP (चालू वर्ष कीमतों पर); वास्तविक GDP (स्थिर आधार वर्ष कीमतों पर — वास्तविक आर्थिक संवृद्धि का सही मापक)",
+        "आय वितरण असमानता, गैर-मौद्रिक विनिमय (गृहिणी सेवाएँ), बाह्यताएँ (प्रदूषण/सड़क जाम) व जनसंख्या आकार की उपेक्षा",
+        "सकल - मूल्यह्रास = शुद्ध; घरेलू + NFIA = राष्ट्रीय; बाजार मूल्य - शुद्ध अप्रत्यक्ष कर (NIT) = साधन लागत",
+        "GDP_MP = निजी अंतिम उपभोग व्यय (C) + सरकारी अंतिम उपभोग व्यय (G) + सकल घरेलू पूँजी निर्माण (I) + शुद्ध निर्यात (X-M)"
+      ],
+      "optionsEn": [
+        "Nominal uses current prices; Real uses constant base-year prices; GDP Deflator = (Nominal ÷ Real) × 100",
+        "Ignores income distribution, non-market services (housework), externalities (pollution), and population growth",
+        "Gross - Depreciation = Net; Domestic + NFIA = National; Market Price - Net Indirect Tax = Factor Cost",
+        "GDP_MP = C + G + I (Gross Fixed Capital Formation + ΔInventory) + Net Exports (X-M)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: व्यय विधि (Expenditure Method) का तात्पर्य GDP_MP = निजी अंतिम उपभोग व्यय (C) + सरकारी अंतिम उपभोग व्यय (G) + सकल घरेलू पूँजी निर्माण (I) + शुद्ध निर्यात (X-M) है।",
+      "explanationEn": "Correct: Expenditure Method means GDP_MP = C + G + I (Gross Fixed Capital Formation + ΔInventory) + Net Exports (X-M)."
+    },
+    {
+      "id": 11,
+      "questionHi": "'मौद्रिक बनाम वास्तविक GDP' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Nominal vs Real GDP'?",
+      "optionsHi": [
+        "मौद्रिक GDP (चालू वर्ष कीमतों पर); वास्तविक GDP (स्थिर आधार वर्ष कीमतों पर — वास्तविक आर्थिक संवृद्धि का सही मापक)",
+        "आय वितरण असमानता, गैर-मौद्रिक विनिमय (गृहिणी सेवाएँ), बाह्यताएँ (प्रदूषण/सड़क जाम) व जनसंख्या आकार की उपेक्षा",
+        "सकल - मूल्यह्रास = शुद्ध; घरेलू + NFIA = राष्ट्रीय; बाजार मूल्य - शुद्ध अप्रत्यक्ष कर (NIT) = साधन लागत",
+        "सकल मूल्य वर्धित (GVA_MP) = उत्पाद का मूल्य (बिक्री + स्टॉक परिवर्तन) - मध्यवर्ती उपभोग; दोहरी गणना से बचाव"
+      ],
+      "optionsEn": [
+        "Nominal uses current prices; Real uses constant base-year prices; GDP Deflator = (Nominal ÷ Real) × 100",
+        "Ignores income distribution, non-market services (housework), externalities (pollution), and population growth",
+        "Gross - Depreciation = Net; Domestic + NFIA = National; Market Price - Net Indirect Tax = Factor Cost",
+        "GVA_MP = Value of Output (Sales + ΔStock) - Intermediate Consumption; eliminates double counting"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: मौद्रिक बनाम वास्तविक GDP का तात्पर्य मौद्रिक GDP (चालू वर्ष कीमतों पर); वास्तविक GDP (स्थिर आधार वर्ष कीमतों पर — वास्तविक आर्थिक संवृद्धि का सही मापक) है।",
+      "explanationEn": "Correct: Nominal vs Real GDP means Nominal uses current prices; Real uses constant base-year prices; GDP Deflator = (Nominal ÷ Real) × 100."
+    },
+    {
+      "id": 12,
+      "questionHi": "'राष्ट्रीय आय का लेखांकन' की मुख्य सारणी के अनुसार \"सभी क्षेत्रों का (उत्पाद मूल्य - मध्यवर्ती उपभोग) — GDP_MP / GVA_MP\" किससे जुड़ा है?",
+      "questionEn": "According to 'National Income Accounting' summary, which matches \"Sum of (Value of Output - Intermediate Cost) — GDP_MP / GVA_MP\"?",
+      "optionsHi": [
+        "आय विधि",
+        "व्यय विधि",
+        "मूल्य वर्धित विधि",
+        "NNP_FC रूपांतरण"
+      ],
+      "optionsEn": [
+        "Income Method",
+        "Expenditure Method",
+        "Value Added Method",
+        "To NNP_FC"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार मूल्य वर्धित विधि की विशेषता 'सभी क्षेत्रों का (उत्पाद मूल्य - मध्यवर्ती उपभोग)' (GDP_MP / GVA_MP) है।",
+      "explanationEn": "From the table, Value Added Method corresponds to 'Sum of (Value of Output - Intermediate Cost)' (GDP_MP / GVA_MP)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'राष्ट्रीय आय का लेखांकन' की मुख्य सारणी के अनुसार \"COE + प्रचालन अधिशेष + मिश्रित आय — NDP_FC\" किससे जुड़ा है?",
+      "questionEn": "According to 'National Income Accounting' summary, which matches \"COE + Operating Surplus + Mixed Income — NDP_FC\"?",
+      "optionsHi": [
+        "व्यय विधि",
+        "NNP_FC रूपांतरण",
+        "मूल्य वर्धित विधि",
+        "आय विधि"
+      ],
+      "optionsEn": [
+        "Expenditure Method",
+        "To NNP_FC",
+        "Value Added Method",
+        "Income Method"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार आय विधि की विशेषता 'COE + प्रचालन अधिशेष + मिश्रित आय' (NDP_FC) है।",
+      "explanationEn": "From the table, Income Method corresponds to 'COE + Operating Surplus + Mixed Income' (NDP_FC)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'राष्ट्रीय आय का लेखांकन' की मुख्य सारणी के अनुसार \"C + G + सकल निवेश (I) + (X - M) — GDP_MP\" किससे जुड़ा है?",
+      "questionEn": "According to 'National Income Accounting' summary, which matches \"C + G + Gross Capital Formation + (X - M) — GDP_MP\"?",
+      "optionsHi": [
+        "व्यय विधि",
+        "NNP_FC रूपांतरण",
+        "मूल्य वर्धित विधि",
+        "आय विधि"
+      ],
+      "optionsEn": [
+        "Expenditure Method",
+        "To NNP_FC",
+        "Value Added Method",
+        "Income Method"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार व्यय विधि की विशेषता 'C + G + सकल निवेश (I) + (X - M)' (GDP_MP) है।",
+      "explanationEn": "From the table, Expenditure Method corresponds to 'C + G + Gross Capital Formation + (X - M)' (GDP_MP)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'राष्ट्रीय आय का लेखांकन' की मुख्य सारणी के अनुसार \"NDP_FC + NFIA (या GDP_MP - मूल्यह्रास - NIT + NFIA) — राष्ट्रीय आय (NNP_FC)\" किससे जुड़ा है?",
+      "questionEn": "According to 'National Income Accounting' summary, which matches \"NDP_FC + NFIA — National Income (NNP_FC)\"?",
+      "optionsHi": [
+        "मूल्य वर्धित विधि",
+        "NNP_FC रूपांतरण",
+        "आय विधि",
+        "व्यय विधि"
+      ],
+      "optionsEn": [
+        "Value Added Method",
+        "To NNP_FC",
+        "Income Method",
+        "Expenditure Method"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार NNP_FC रूपांतरण की विशेषता 'NDP_FC + NFIA (या GDP_MP - मूल्यह्रास - NIT + NFIA)' (राष्ट्रीय आय (NNP_FC)) है।",
+      "explanationEn": "From the table, To NNP_FC corresponds to 'NDP_FC + NFIA' (National Income (NNP_FC))."
+    }
+  ]
+}

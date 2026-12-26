@@ -1,0 +1,596 @@
+{
+  "classNumber": 11,
+  "subjectKey": "psychology",
+  "adhyayNumber": 1,
+  "labelHi": "अध्याय 1",
+  "labelEn": "Chapter 1",
+  "bookHi": "मनोविज्ञान — कक्षा 11",
+  "bookEn": "Psychology — Class XI",
+  "sectionHi": "अध्याय 1",
+  "sectionEn": "Chapter 1",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "मनोविज्ञान क्या है?",
+  "titleEn": "What is Psychology?",
+  "subtitleHi": "मानसिक प्रक्रियाएँ, अनुभव व व्यवहार, मनोविज्ञान का विकास व भारत में शाखाएँ",
+  "subtitleEn": "Mental processes, experiences & behaviour; evolution of psychology, schools & branches",
+  "summaryHi": "मनोविज्ञान मानसिक प्रक्रियाओं, अनुभवों और व्यवहार का औपचारिक वैज्ञानिक अध्ययन है। 1879 में विल्हेम वुंट द्वारा लाइपज़िग (जर्मनी) में प्रथम प्रयोगशाला की स्थापना से आधुनिक मनोविज्ञान का जन्म हुआ।",
+  "summaryEn": "Psychology is the scientific study of mental processes, subjective experiences and overt/covert behaviour. Modern experimental psychology began in 1879 when Wilhelm Wundt established the first lab in Leipzig, Germany.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "मानसिक प्रक्रिया, अनुभव व व्यवहार",
+      "termEn": "Mental Processes, Experience & Behaviour",
+      "meaningHi": "मानसिक प्रक्रियाएँ (मस्तिष्क चिंतन-समस्या समाधान), अनुभव (व्यक्तिगत चेतना व पीड़ा/सुख), व्यवहार (स्पष्ट व अंतर्निहित उद्दीपक-अनुक्रिया)",
+      "meaningEn": "Mental processes (internal cognition), Experiences (subjective feelings) & Behaviour (overt/covert S–R actions)"
+    },
+    {
+      "termHi": "प्रमुख मनोवैज्ञानिक संप्रदाय",
+      "termEn": "Historical Schools",
+      "meaningHi": "संरचनावाद (वुंट — अंतर्निरीक्षण), प्रकार्यवाद (विलियम जेम्स), गेस्टाल्टवाद (संपूर्ण रूप), व्यवहारवाद (वाटसन, स्किनर), मनोविश्लेषण (फ्रायड), मानवतावाद (रोजर्स, मैस्लो)",
+      "meaningEn": "Structuralism (Wundt), Functionalism (W. James), Gestalt ('whole > sum of parts'), Behaviourism (Watson), Psychoanalysis (Freud), Humanism (Rogers/Maslow)"
+    },
+    {
+      "termHi": "संज्ञानात्मक दृष्टिकोण",
+      "termEn": "Cognitive & Constructivism",
+      "meaningHi": "मस्तिष्क को सूचना-प्रसंस्करण कंप्यूटर की तरह देखना (पियाजे व वायगोत्स्की का रचनावाद: ज्ञान का सक्रिय निर्माण)",
+      "meaningEn": "Views mind as active information processor; Piaget & Vygotsky highlighted cognitive constructivism"
+    },
+    {
+      "termHi": "भारत में मनोविज्ञान का विकास",
+      "termEn": "Psychology in India",
+      "meaningHi": "1916 में कलकत्ता विश्वविद्यालय (डॉ. एन.एन. सेनगुप्ता) में प्रथम विभाग; दुर्गानंद सिन्हा के अनुसार 4 चरण; प्रो. जी. बोस ने 1922 में भारतीय मनोविश्लेषण सोसायटी बनाई",
+      "meaningEn": "First department at Calcutta University (1916); Girindrasekhar Bose (1922) & Durganand Sinha's 4 Indian phases"
+    },
+    {
+      "termHi": "प्रमुख शाखाएँ",
+      "termEn": "Major Branches",
+      "meaningHi": "संज्ञानात्मक, जैविक/तंत्रिका, विकासात्मक, सामाजिक, सांस्कृतिक, नैदानिक (Clinical) बनाम परामर्श (Counselling), तथा संगठनात्मक मनोविज्ञान",
+      "meaningEn": "Cognitive, Biological, Developmental, Social, Cross-cultural, Clinical vs Counselling, Educational & Organisational"
+    },
+    {
+      "termHi": "मनोविज्ञान व अन्य विषय",
+      "termEn": "Interdisciplinary Links",
+      "meaningHi": "चिकित्सा (मनोदैहिक रोग), अर्थशास्त्र (निर्णय लेना), कंप्यूटर विज्ञान (AI व तंत्रिका नेटवर्क), विधि व संगीत",
+      "meaningEn": "Connects with Medicine, Economics (behavioural finance), Computer Science (AI/HCI), Law & Mass Communication"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "मनोविज्ञान मानसिक प्रक्रियाओं, अनुभवों और व्यवहार का औपचारिक वैज्ञानिक अध्ययन है। 1879 में विल्हेम वुंट द्वारा लाइपज़िग (जर्मनी) में प्रथम प्रयोगशाला की स्थापना से आधुनिक मनोविज्ञान का जन्म हुआ।",
+        "पुस्तक संदर्भ: 'मनोविज्ञान — कक्षा 11' (अध्याय 1) के अंतर्गत 'मनोविज्ञान क्या है?' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: मानसिक प्रक्रिया, अनुभव व व्यवहार — मानसिक प्रक्रियाएँ (मस्तिष्क चिंतन-समस्या समाधान), अनुभव (व्यक्तिगत चेतना व पीड़ा/सुख), व्यवहार (स्पष्ट व अंतर्निहित उद्दीपक-अनुक्रिया)।",
+        "पूरक सिद्धांत: प्रमुख मनोवैज्ञानिक संप्रदाय — संरचनावाद (वुंट — अंतर्निरीक्षण), प्रकार्यवाद (विलियम जेम्स), गेस्टाल्टवाद (संपूर्ण रूप), व्यवहारवाद (वाटसन, स्किनर), मनोविश्लेषण (फ्रायड), मानवतावाद (रोजर्स, मैस्लो)।"
+      ],
+      "pointsEn": [
+        "Psychology is the scientific study of mental processes, subjective experiences and overt/covert behaviour. Modern experimental psychology began in 1879 when Wilhelm Wundt established the first lab in Leipzig, Germany.",
+        "Textbook context: Within 'Psychology — Class XI' (Chapter 1), 'What is Psychology?' builds foundational mastery.",
+        "Core concept: Mental Processes, Experience & Behaviour — Mental processes (internal cognition), Experiences (subjective feelings) & Behaviour (overt/covert S–R actions).",
+        "Supporting idea: Historical Schools — Structuralism (Wundt), Functionalism (W. James), Gestalt ('whole > sum of parts'), Behaviourism (Watson), Psychoanalysis (Freud), Humanism (Rogers/Maslow)."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "विल्हेम वुंट (1879, लाइपज़िग) ने अंतर्निरीक्षण (Introspection) विधि अपनाई, जिसे जे.बी. वाटसन ने आत्मनिष्ठ मानकर अस्वीकार किया व प्रेक्षणीय व्यवहार (Behaviourism) पर जोर दिया।",
+        "सिगमंड फ्रायड ने 'अचेतन इच्छाओं' (Unconscious) को व्यवहार का चालक बताया; कार्ल रोजर्स व अब्राहम मैस्लो ने स्वतंत्र इच्छा व आत्म-सिद्धि (Humanism) को केंद्र में रखा।",
+        "मनोवैज्ञानिक 'नैदानिक' (गंभीर मानसिक विकार, अस्पताल में) और 'परामर्श' (दैनिक जीवन, करियर व समायोजन समस्याएँ) दो अलग भूमिकाओं में काम करते हैं, जबकि 'मनोरोग चिकित्सक' (Psychiatrist) MBBS डॉक्टर होकर दवा लिख सकते हैं।",
+        "कुर्ट लेविन का समीकरण B = f(P, E) बताता है कि व्यवहार (B) व्यक्ति (P) और उसके पर्यावरण (E) की पारस्परिक अंतःक्रिया का परिणाम है।"
+      ],
+      "pointsEn": [
+        "Wundt's Introspection gave way to James's Functionalism and Watson's observable S–R Behaviourism.",
+        "Freud emphasised unconscious motives; Rogers & Maslow stressed free will and human growth potential.",
+        "Psychiatrists hold medical degrees (prescribe medication); Clinical psychologists hold specialist training in therapy & testing.",
+        "Kurt Lewin's formula B = f(P, E) expresses behaviour as a function of Person and Environment."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "भारत में योग, ध्यान (Mindfulness), आयुर्वेद व भगवद्गीता से प्रेरित 'भारतीय मनोविज्ञान' भी तनाव प्रबंधन व स्वास्थ्य में विश्वभर में लोकप्रिय है।",
+        "परीक्षा तनाव प्रबंधन, खेल प्रदर्शन (Sports Psychology) व उपभोक्ता व्यवहार में भारतीय मनोवैज्ञानिक सक्रिय हैं।",
+        "अंतर-सांस्कृतिक मनोविज्ञान दिखाता है कि भारतीय सामूहिकतावादी समाज में परिवार व समाज निर्णय को प्रभावित करते हैं।",
+        "संगठनात्मक मनोविज्ञान कंपनियों में कर्मचारी कल्याण और कार्य संतुष्टि बढ़ाता है।",
+        "सारणी त्वरित बिंदु: संरचनावाद (1879) — विल्हेम वुंट (अंतर्निरीक्षण द्वारा चेतन मन की संरचना); व्यवहारवाद — जे.बी. वाटसन / बी.एफ. स्किनर (वस्तुनिष्ठ प्रेक्षणीय उद्दीपक-अनुक्रिया (S-R)); मनोविश्लेषण — सिगमंड फ्रायड (अचेतन इच्छाएँ, बचपन के अनुभव व द्वंद्व); मानवतावाद — कार्ल रोजर्स व अब्राहम मैस्लो (स्वतंत्र इच्छा, सकारात्मक विकास व आत्म-सिद्धि)।"
+      ],
+      "pointsEn": [
+        "Indian mindfulness, yoga and indigenous perspectives enrich modern stress and positive psychology.",
+        "Sports, Educational and Consumer Psychologists actively serve schools, athletes and tech UX design in India.",
+        "Cross-cultural studies highlight India's collectivist family bonds compared with Western individualism.",
+        "Industrial/Organisational psychologists improve workplace motivation and mental health.",
+        "Quick table highlight: Structuralism (1879) — Wilhelm Wundt (Analysed conscious structure via Introspection); Behaviourism — J.B. Watson & B.F. Skinner (Observable Stimulus–Response & conditioning); Psychoanalysis — Sigmund Freud (Unconscious motives, repressed conflicts); Humanistic — Carl Rogers & Abraham Maslow (Free will, self-actualisation & personal growth)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "मानसिक प्रक्रिया, अनुभव व व्यवहार — मानसिक प्रक्रियाएँ (मस्तिष्क चिंतन-समस्या समाधान), अनुभव (व्यक्तिगत चेतना व पीड़ा/सुख), व्यवहार (स्पष्ट व अंतर्निहित उद्दीपक-अनुक्रिया)।",
+        "प्रमुख मनोवैज्ञानिक संप्रदाय — संरचनावाद (वुंट — अंतर्निरीक्षण), प्रकार्यवाद (विलियम जेम्स), गेस्टाल्टवाद (संपूर्ण रूप), व्यवहारवाद (वाटसन, स्किनर), मनोविश्लेषण (फ्रायड), मानवतावाद (रोजर्स, मैस्लो)।",
+        "संज्ञानात्मक दृष्टिकोण — मस्तिष्क को सूचना-प्रसंस्करण कंप्यूटर की तरह देखना (पियाजे व वायगोत्स्की का रचनावाद: ज्ञान का सक्रिय निर्माण)।",
+        "भारत में मनोविज्ञान का विकास — 1916 में कलकत्ता विश्वविद्यालय (डॉ. एन.एन. सेनगुप्ता) में प्रथम विभाग; दुर्गानंद सिन्हा के अनुसार 4 चरण; प्रो. जी. बोस ने 1922 में भारतीय मनोविश्लेषण सोसायटी बनाई।",
+        "प्रमुख शाखाएँ — संज्ञानात्मक, जैविक/तंत्रिका, विकासात्मक, सामाजिक, सांस्कृतिक, नैदानिक (Clinical) बनाम परामर्श (Counselling), तथा संगठनात्मक मनोविज्ञान।",
+        "मनोविज्ञान व अन्य विषय — चिकित्सा (मनोदैहिक रोग), अर्थशास्त्र (निर्णय लेना), कंप्यूटर विज्ञान (AI व तंत्रिका नेटवर्क), विधि व संगीत।"
+      ],
+      "pointsEn": [
+        "Mental Processes, Experience & Behaviour — Mental processes (internal cognition), Experiences (subjective feelings) & Behaviour (overt/covert S–R actions).",
+        "Historical Schools — Structuralism (Wundt), Functionalism (W. James), Gestalt ('whole > sum of parts'), Behaviourism (Watson), Psychoanalysis (Freud), Humanism (Rogers/Maslow).",
+        "Cognitive & Constructivism — Views mind as active information processor; Piaget & Vygotsky highlighted cognitive constructivism.",
+        "Psychology in India — First department at Calcutta University (1916); Girindrasekhar Bose (1922) & Durganand Sinha's 4 Indian phases.",
+        "Major Branches — Cognitive, Biological, Developmental, Social, Cross-cultural, Clinical vs Counselling, Educational & Organisational.",
+        "Interdisciplinary Links — Connects with Medicine, Economics (behavioural finance), Computer Science (AI/HCI), Law & Mass Communication."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "समयरेखा चार्ट: 1879 (वुंट), 1890 (विलियम जेम्स), 1916 (कलकत्ता विभाग), 1924 (वाटसन व्यवहारवाद), 1960s (संज्ञानात्मक व मानवतावाद) याद करें।",
+        "तुलना तालिका: नैदानिक मनोवैज्ञानिक, परामर्श मनोवैज्ञानिक व मनोरोग चिकित्सक (Psychiatrist) में 3 अंतर लिखें।",
+        "प्रोजेक्ट: भारत में मनोविज्ञान के विकास के 4 चरण (दुर्गानंद सिन्हा 1986) संक्षेप में लिखें।",
+        "परीक्षा टिप: व्यवहार (स्पष्ट बनाम अंतर्निहित) और B = f(P, E) समीकरण उदाहरण सहित लिखें।"
+      ],
+      "pointsEn": [
+        "Timeline drill: Memorise 1879 (Leipzig Wundt), 1916 (Calcutta), 1922 (G. Bose) & major schools.",
+        "Contrast: Clinical Psychologist vs Counselling Psychologist vs Psychiatrist.",
+        "Note: Summarise Durganand Sinha's 4 phases of modern psychology in India.",
+        "Exam tip: Distinguish Overt vs Covert behaviour and apply Lewin's B = f(P, E)."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "मनोविज्ञान के प्रमुख संप्रदाय एवं भारत में विकास",
+      "titleEn": "Schools of Psychology & Key Milestones",
+      "headersHi": [
+        "संप्रदाय / शाखा",
+        "प्रमुख प्रवर्तक",
+        "मुख्य विचार"
+      ],
+      "headersEn": [
+        "School / Branch",
+        "Key Figure",
+        "Core Focus"
+      ],
+      "rowsHi": [
+        [
+          "संरचनावाद (1879)",
+          "विल्हेम वुंट",
+          "अंतर्निरीक्षण द्वारा चेतन मन की संरचना"
+        ],
+        [
+          "व्यवहारवाद",
+          "जे.बी. वाटसन / बी.एफ. स्किनर",
+          "वस्तुनिष्ठ प्रेक्षणीय उद्दीपक-अनुक्रिया (S-R)"
+        ],
+        [
+          "मनोविश्लेषण",
+          "सिगमंड फ्रायड",
+          "अचेतन इच्छाएँ, बचपन के अनुभव व द्वंद्व"
+        ],
+        [
+          "मानवतावाद",
+          "कार्ल रोजर्स व अब्राहम मैस्लो",
+          "स्वतंत्र इच्छा, सकारात्मक विकास व आत्म-सिद्धि"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Structuralism (1879)",
+          "Wilhelm Wundt",
+          "Analysed conscious structure via Introspection"
+        ],
+        [
+          "Behaviourism",
+          "J.B. Watson & B.F. Skinner",
+          "Observable Stimulus–Response & conditioning"
+        ],
+        [
+          "Psychoanalysis",
+          "Sigmund Freud",
+          "Unconscious motives, repressed conflicts"
+        ],
+        [
+          "Humanistic",
+          "Carl Rogers & Abraham Maslow",
+          "Free will, self-actualisation & personal growth"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'मनोविज्ञान क्या है?' अध्याय के संदर्भ में 'मानसिक प्रक्रिया, अनुभव व व्यवहार' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Mental Processes, Experience & Behaviour' in the context of 'What is Psychology?'.",
+      "answerHi": "मानसिक प्रक्रिया, अनुभव व व्यवहार: मानसिक प्रक्रियाएँ (मस्तिष्क चिंतन-समस्या समाधान), अनुभव (व्यक्तिगत चेतना व पीड़ा/सुख), व्यवहार (स्पष्ट व अंतर्निहित उद्दीपक-अनुक्रिया)।",
+      "answerEn": "Mental Processes, Experience & Behaviour: Mental processes (internal cognition), Experiences (subjective feelings) & Behaviour (overt/covert S–R actions)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'प्रमुख मनोवैज्ञानिक संप्रदाय' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Historical Schools'?",
+      "answerHi": "प्रमुख मनोवैज्ञानिक संप्रदाय: संरचनावाद (वुंट — अंतर्निरीक्षण), प्रकार्यवाद (विलियम जेम्स), गेस्टाल्टवाद (संपूर्ण रूप), व्यवहारवाद (वाटसन, स्किनर), मनोविश्लेषण (फ्रायड), मानवतावाद (रोजर्स, मैस्लो)।",
+      "answerEn": "Historical Schools: Structuralism (Wundt), Functionalism (W. James), Gestalt ('whole > sum of parts'), Behaviourism (Watson), Psychoanalysis (Freud), Humanism (Rogers/Maslow)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'मनोविज्ञान क्या है?' में 'संज्ञानात्मक दृष्टिकोण' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Cognitive & Constructivism' in 'What is Psychology?' in one sentence.",
+      "answerHi": "संज्ञानात्मक दृष्टिकोण का अर्थ मस्तिष्क को सूचना-प्रसंस्करण कंप्यूटर की तरह देखना (पियाजे व वायगोत्स्की का रचनावाद: ज्ञान का सक्रिय निर्माण) है।",
+      "answerEn": "Cognitive & Constructivism refers to Views mind as active information processor; Piaget & Vygotsky highlighted cognitive constructivism."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'भारत में मनोविज्ञान का विकास' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Psychology in India' used?",
+      "answerHi": "भारत में मनोविज्ञान का विकास: 1916 में कलकत्ता विश्वविद्यालय (डॉ. एन.एन. सेनगुप्ता) में प्रथम विभाग; दुर्गानंद सिन्हा के अनुसार 4 चरण; प्रो. जी. बोस ने 1922 में भारतीय मनोविश्लेषण सोसायटी बनाई।",
+      "answerEn": "Psychology in India: First department at Calcutta University (1916); Girindrasekhar Bose (1922) & Durganand Sinha's 4 Indian phases."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'मनोविज्ञान क्या है?' में 'मानसिक प्रक्रिया, अनुभव व व्यवहार' और 'प्रमुख मनोवैज्ञानिक संप्रदाय' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Mental Processes, Experience & Behaviour' and 'Historical Schools' in 'What is Psychology?'.",
+      "answerHi": "(1) मानसिक प्रक्रिया, अनुभव व व्यवहार: मानसिक प्रक्रियाएँ (मस्तिष्क चिंतन-समस्या समाधान), अनुभव (व्यक्तिगत चेतना व पीड़ा/सुख), व्यवहार (स्पष्ट व अंतर्निहित उद्दीपक-अनुक्रिया)। (2) प्रमुख मनोवैज्ञानिक संप्रदाय: संरचनावाद (वुंट — अंतर्निरीक्षण), प्रकार्यवाद (विलियम जेम्स), गेस्टाल्टवाद (संपूर्ण रूप), व्यवहारवाद (वाटसन, स्किनर), मनोविश्लेषण (फ्रायड), मानवतावाद (रोजर्स, मैस्लो)। (3) विल्हेम वुंट (1879, लाइपज़िग) ने अंतर्निरीक्षण (Introspection) विधि अपनाई, जिसे जे.बी. वाटसन ने आत्मनिष्ठ मानकर अस्वीकार किया व प्रेक्षणीय व्यवहार (Behaviourism) पर जोर दिया।",
+      "answerEn": "(1) Mental Processes, Experience & Behaviour: Mental processes (internal cognition), Experiences (subjective feelings) & Behaviour (overt/covert S–R actions). (2) Historical Schools: Structuralism (Wundt), Functionalism (W. James), Gestalt ('whole > sum of parts'), Behaviourism (Watson), Psychoanalysis (Freud), Humanism (Rogers/Maslow). (3) Wundt's Introspection gave way to James's Functionalism and Watson's observable S–R Behaviourism."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'संज्ञानात्मक दृष्टिकोण' तथा 'प्रमुख शाखाएँ' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Cognitive & Constructivism' and 'Major Branches'.",
+      "answerHi": "(1) संज्ञानात्मक दृष्टिकोण: मस्तिष्क को सूचना-प्रसंस्करण कंप्यूटर की तरह देखना (पियाजे व वायगोत्स्की का रचनावाद: ज्ञान का सक्रिय निर्माण)। (2) प्रमुख शाखाएँ: संज्ञानात्मक, जैविक/तंत्रिका, विकासात्मक, सामाजिक, सांस्कृतिक, नैदानिक (Clinical) बनाम परामर्श (Counselling), तथा संगठनात्मक मनोविज्ञान। (3) व्यावहारिक पक्ष: भारत में योग, ध्यान (Mindfulness), आयुर्वेद व भगवद्गीता से प्रेरित 'भारतीय मनोविज्ञान' भी तनाव प्रबंधन व स्वास्थ्य में विश्वभर में लोकप्रिय है।",
+      "answerEn": "(1) Cognitive & Constructivism: Views mind as active information processor; Piaget & Vygotsky highlighted cognitive constructivism. (2) Major Branches: Cognitive, Biological, Developmental, Social, Cross-cultural, Clinical vs Counselling, Educational & Organisational. (3) Practical relevance: Indian mindfulness, yoga and indigenous perspectives enrich modern stress and positive psychology."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'मनोविज्ञान क्या है?' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'What is Psychology?' in three points.",
+      "answerHi": "(1) भारत में योग, ध्यान (Mindfulness), आयुर्वेद व भगवद्गीता से प्रेरित 'भारतीय मनोविज्ञान' भी तनाव प्रबंधन व स्वास्थ्य में विश्वभर में लोकप्रिय है। (2) परीक्षा तनाव प्रबंधन, खेल प्रदर्शन (Sports Psychology) व उपभोक्ता व्यवहार में भारतीय मनोवैज्ञानिक सक्रिय हैं। (3) अंतर-सांस्कृतिक मनोविज्ञान दिखाता है कि भारतीय सामूहिकतावादी समाज में परिवार व समाज निर्णय को प्रभावित करते हैं।",
+      "answerEn": "(1) Indian mindfulness, yoga and indigenous perspectives enrich modern stress and positive psychology. (2) Sports, Educational and Consumer Psychologists actively serve schools, athletes and tech UX design in India. (3) Cross-cultural studies highlight India's collectivist family bonds compared with Western individualism."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'मनोविज्ञान क्या है?' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'What is Psychology?'.",
+      "answerHi": "(1) समयरेखा चार्ट: 1879 (वुंट), 1890 (विलियम जेम्स), 1916 (कलकत्ता विभाग), 1924 (वाटसन व्यवहारवाद), 1960s (संज्ञानात्मक व मानवतावाद) याद करें। (2) तुलना तालिका: नैदानिक मनोवैज्ञानिक, परामर्श मनोवैज्ञानिक व मनोरोग चिकित्सक (Psychiatrist) में 3 अंतर लिखें। (3) प्रोजेक्ट: भारत में मनोविज्ञान के विकास के 4 चरण (दुर्गानंद सिन्हा 1986) संक्षेप में लिखें।",
+      "answerEn": "(1) Timeline drill: Memorise 1879 (Leipzig Wundt), 1916 (Calcutta), 1922 (G. Bose) & major schools. (2) Contrast: Clinical Psychologist vs Counselling Psychologist vs Psychiatrist. (3) Note: Summarise Durganand Sinha's 4 phases of modern psychology in India."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'मनोविज्ञान क्या है?' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'What is Psychology?'.",
+      "answerHi": "मनोविज्ञान मानसिक प्रक्रियाओं, अनुभवों और व्यवहार का औपचारिक वैज्ञानिक अध्ययन है। 1879 में विल्हेम वुंट द्वारा लाइपज़िग (जर्मनी) में प्रथम प्रयोगशाला की स्थापना से आधुनिक मनोविज्ञान का जन्म हुआ। मुख्य घटक: (1) विल्हेम वुंट (1879, लाइपज़िग) ने अंतर्निरीक्षण (Introspection) विधि अपनाई, जिसे जे.बी. वाटसन ने आत्मनिष्ठ मानकर अस्वीकार किया व प्रेक्षणीय व्यवहार (Behaviourism) पर जोर दिया। (2) सिगमंड फ्रायड ने 'अचेतन इच्छाओं' (Unconscious) को व्यवहार का चालक बताया; कार्ल रोजर्स व अब्राहम मैस्लो ने स्वतंत्र इच्छा व आत्म-सिद्धि (Humanism) को केंद्र में रखा। (3) मनोवैज्ञानिक 'नैदानिक' (गंभीर मानसिक विकार, अस्पताल में) और 'परामर्श' (दैनिक जीवन, करियर व समायोजन समस्याएँ) दो अलग भूमिकाओं में काम करते हैं, जबकि 'मनोरोग चिकित्सक' (Psychiatrist) MBBS डॉक्टर होकर दवा लिख सकते हैं। (4) कुर्ट लेविन का समीकरण B = f(P, E) बताता है कि व्यवहार (B) व्यक्ति (P) और उसके पर्यावरण (E) की पारस्परिक अंतःक्रिया का परिणाम है। तुलनात्मक सारणी के अनुसार: संरचनावाद (1879) — विल्हेम वुंट (अंतर्निरीक्षण द्वारा चेतन मन की संरचना); व्यवहारवाद — जे.बी. वाटसन / बी.एफ. स्किनर (वस्तुनिष्ठ प्रेक्षणीय उद्दीपक-अनुक्रिया (S-R)); मनोविश्लेषण — सिगमंड फ्रायड (अचेतन इच्छाएँ, बचपन के अनुभव व द्वंद्व); मानवतावाद — कार्ल रोजर्स व अब्राहम मैस्लो (स्वतंत्र इच्छा, सकारात्मक विकास व आत्म-सिद्धि)।",
+      "answerEn": "Psychology is the scientific study of mental processes, subjective experiences and overt/covert behaviour. Modern experimental psychology began in 1879 when Wilhelm Wundt established the first lab in Leipzig, Germany. Core components: (1) Wundt's Introspection gave way to James's Functionalism and Watson's observable S–R Behaviourism. (2) Freud emphasised unconscious motives; Rogers & Maslow stressed free will and human growth potential. (3) Psychiatrists hold medical degrees (prescribe medication); Clinical psychologists hold specialist training in therapy & testing. (4) Kurt Lewin's formula B = f(P, E) expresses behaviour as a function of Person and Environment. Key comparison: Structuralism (1879) — Wilhelm Wundt (Analysed conscious structure via Introspection); Behaviourism — J.B. Watson & B.F. Skinner (Observable Stimulus–Response & conditioning); Psychoanalysis — Sigmund Freud (Unconscious motives, repressed conflicts); Humanistic — Carl Rogers & Abraham Maslow (Free will, self-actualisation & personal growth)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'मनोविज्ञान क्या है?' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'What is Psychology?' with examples.",
+      "answerHi": "तुलनात्मक विवरण (मनोविज्ञान के प्रमुख संप्रदाय एवं भारत में विकास): संरचनावाद (1879) — विल्हेम वुंट (अंतर्निरीक्षण द्वारा चेतन मन की संरचना); व्यवहारवाद — जे.बी. वाटसन / बी.एफ. स्किनर (वस्तुनिष्ठ प्रेक्षणीय उद्दीपक-अनुक्रिया (S-R)); मनोविश्लेषण — सिगमंड फ्रायड (अचेतन इच्छाएँ, बचपन के अनुभव व द्वंद्व); मानवतावाद — कार्ल रोजर्स व अब्राहम मैस्लो (स्वतंत्र इच्छा, सकारात्मक विकास व आत्म-सिद्धि)। इसके अतिरिक्त भारत में मनोविज्ञान का विकास (1916 में कलकत्ता विश्वविद्यालय (डॉ. एन.एन. सेनगुप्ता) में प्रथम विभाग; दुर्गानंद सिन्हा के अनुसार 4 चरण; प्रो. जी. बोस ने 1922 में भारतीय मनोविश्लेषण सोसायटी बनाई) तथा मनोविज्ञान व अन्य विषय (चिकित्सा (मनोदैहिक रोग), अर्थशास्त्र (निर्णय लेना), कंप्यूटर विज्ञान (AI व तंत्रिका नेटवर्क), विधि व संगीत) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Schools of Psychology & Key Milestones): Structuralism (1879) — Wilhelm Wundt (Analysed conscious structure via Introspection); Behaviourism — J.B. Watson & B.F. Skinner (Observable Stimulus–Response & conditioning); Psychoanalysis — Sigmund Freud (Unconscious motives, repressed conflicts); Humanistic — Carl Rogers & Abraham Maslow (Free will, self-actualisation & personal growth). Furthermore, Psychology in India (First department at Calcutta University (1916); Girindrasekhar Bose (1922) & Durganand Sinha's 4 Indian phases) and Interdisciplinary Links (Connects with Medicine, Economics (behavioural finance), Computer Science (AI/HCI), Law & Mass Communication) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'मनोविज्ञान क्या है?' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'What is Psychology?' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) भारत में योग, ध्यान (Mindfulness), आयुर्वेद व भगवद्गीता से प्रेरित 'भारतीय मनोविज्ञान' भी तनाव प्रबंधन व स्वास्थ्य में विश्वभर में लोकप्रिय है। (2) परीक्षा तनाव प्रबंधन, खेल प्रदर्शन (Sports Psychology) व उपभोक्ता व्यवहार में भारतीय मनोवैज्ञानिक सक्रिय हैं। (3) अंतर-सांस्कृतिक मनोविज्ञान दिखाता है कि भारतीय सामूहिकतावादी समाज में परिवार व समाज निर्णय को प्रभावित करते हैं। (4) प्रमुख शाखाएँ: संज्ञानात्मक, जैविक/तंत्रिका, विकासात्मक, सामाजिक, सांस्कृतिक, नैदानिक (Clinical) बनाम परामर्श (Counselling), तथा संगठनात्मक मनोविज्ञान। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Indian mindfulness, yoga and indigenous perspectives enrich modern stress and positive psychology. (2) Sports, Educational and Consumer Psychologists actively serve schools, athletes and tech UX design in India. (3) Cross-cultural studies highlight India's collectivist family bonds compared with Western individualism. (4) Major Branches: Cognitive, Biological, Developmental, Social, Cross-cultural, Clinical vs Counselling, Educational & Organisational. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'मनोविज्ञान क्या है?' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'What is Psychology?'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) समयरेखा चार्ट: 1879 (वुंट), 1890 (विलियम जेम्स), 1916 (कलकत्ता विभाग), 1924 (वाटसन व्यवहारवाद), 1960s (संज्ञानात्मक व मानवतावाद) याद करें। (2) तुलना तालिका: नैदानिक मनोवैज्ञानिक, परामर्श मनोवैज्ञानिक व मनोरोग चिकित्सक (Psychiatrist) में 3 अंतर लिखें। (3) प्रोजेक्ट: भारत में मनोविज्ञान के विकास के 4 चरण (दुर्गानंद सिन्हा 1986) संक्षेप में लिखें। (4) परीक्षा टिप: व्यवहार (स्पष्ट बनाम अंतर्निहित) और B = f(P, E) समीकरण उदाहरण सहित लिखें। मौखिकी हेतु सभी मुख्य शब्द (मानसिक प्रक्रिया, अनुभव व व्यवहार, प्रमुख मनोवैज्ञानिक संप्रदाय, संज्ञानात्मक दृष्टिकोण) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Timeline drill: Memorise 1879 (Leipzig Wundt), 1916 (Calcutta), 1922 (G. Bose) & major schools. (2) Contrast: Clinical Psychologist vs Counselling Psychologist vs Psychiatrist. (3) Note: Summarise Durganand Sinha's 4 phases of modern psychology in India. (4) Exam tip: Distinguish Overt vs Covert behaviour and apply Lewin's B = f(P, E). Keep core terms (Mental Processes, Experience & Behaviour, Historical Schools, Cognitive & Constructivism) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'मनोविज्ञान क्या है?' के अंतर्गत किसका अर्थ \"मानसिक प्रक्रियाएँ (मस्तिष्क चिंतन-समस्या समाधान), अनुभव (व्यक्तिगत चेतना व पीड़ा/सुख), व्यवहार (स्पष्ट व अंतर्निहित उद्दीपक-अनुक्रिया)\" है?",
+      "questionEn": "Under 'What is Psychology?', which concept means \"Mental processes (internal cognition), Experiences (subjective feelings) & Behaviour (overt/covert S–R actions)\"?",
+      "optionsHi": [
+        "प्रमुख मनोवैज्ञानिक संप्रदाय",
+        "मानसिक प्रक्रिया, अनुभव व व्यवहार",
+        "संज्ञानात्मक दृष्टिकोण",
+        "भारत में मनोविज्ञान का विकास"
+      ],
+      "optionsEn": [
+        "Historical Schools",
+        "Mental Processes, Experience & Behaviour",
+        "Cognitive & Constructivism",
+        "Psychology in India"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "मानसिक प्रक्रिया, अनुभव व व्यवहार: मानसिक प्रक्रियाएँ (मस्तिष्क चिंतन-समस्या समाधान), अनुभव (व्यक्तिगत चेतना व पीड़ा/सुख), व्यवहार (स्पष्ट व अंतर्निहित उद्दीपक-अनुक्रिया)।",
+      "explanationEn": "Mental Processes, Experience & Behaviour: Mental processes (internal cognition), Experiences (subjective feelings) & Behaviour (overt/covert S–R actions)."
+    },
+    {
+      "id": 2,
+      "questionHi": "'मनोविज्ञान क्या है?' के अंतर्गत किसका अर्थ \"संरचनावाद (वुंट — अंतर्निरीक्षण), प्रकार्यवाद (विलियम जेम्स), गेस्टाल्टवाद (संपूर्ण रूप), व्यवहारवाद (वाटसन, स्किनर), मनोविश्लेषण (फ्रायड), मानवतावाद (रोजर्स, मैस्लो)\" है?",
+      "questionEn": "Under 'What is Psychology?', which concept means \"Structuralism (Wundt), Functionalism (W. James), Gestalt ('whole > sum of parts'), Behaviourism (Watson), Psychoanalysis (Freud), Humanism (Rogers/Maslow)\"?",
+      "optionsHi": [
+        "संज्ञानात्मक दृष्टिकोण",
+        "भारत में मनोविज्ञान का विकास",
+        "प्रमुख मनोवैज्ञानिक संप्रदाय",
+        "प्रमुख शाखाएँ"
+      ],
+      "optionsEn": [
+        "Cognitive & Constructivism",
+        "Psychology in India",
+        "Historical Schools",
+        "Major Branches"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "प्रमुख मनोवैज्ञानिक संप्रदाय: संरचनावाद (वुंट — अंतर्निरीक्षण), प्रकार्यवाद (विलियम जेम्स), गेस्टाल्टवाद (संपूर्ण रूप), व्यवहारवाद (वाटसन, स्किनर), मनोविश्लेषण (फ्रायड), मानवतावाद (रोजर्स, मैस्लो)।",
+      "explanationEn": "Historical Schools: Structuralism (Wundt), Functionalism (W. James), Gestalt ('whole > sum of parts'), Behaviourism (Watson), Psychoanalysis (Freud), Humanism (Rogers/Maslow)."
+    },
+    {
+      "id": 3,
+      "questionHi": "'मनोविज्ञान क्या है?' के अंतर्गत किसका अर्थ \"मस्तिष्क को सूचना-प्रसंस्करण कंप्यूटर की तरह देखना (पियाजे व वायगोत्स्की का रचनावाद: ज्ञान का सक्रिय निर्माण)\" है?",
+      "questionEn": "Under 'What is Psychology?', which concept means \"Views mind as active information processor; Piaget & Vygotsky highlighted cognitive constructivism\"?",
+      "optionsHi": [
+        "भारत में मनोविज्ञान का विकास",
+        "प्रमुख शाखाएँ",
+        "मनोविज्ञान व अन्य विषय",
+        "संज्ञानात्मक दृष्टिकोण"
+      ],
+      "optionsEn": [
+        "Psychology in India",
+        "Major Branches",
+        "Interdisciplinary Links",
+        "Cognitive & Constructivism"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "संज्ञानात्मक दृष्टिकोण: मस्तिष्क को सूचना-प्रसंस्करण कंप्यूटर की तरह देखना (पियाजे व वायगोत्स्की का रचनावाद: ज्ञान का सक्रिय निर्माण)।",
+      "explanationEn": "Cognitive & Constructivism: Views mind as active information processor; Piaget & Vygotsky highlighted cognitive constructivism."
+    },
+    {
+      "id": 4,
+      "questionHi": "'मनोविज्ञान क्या है?' के अंतर्गत किसका अर्थ \"1916 में कलकत्ता विश्वविद्यालय (डॉ. एन.एन. सेनगुप्ता) में प्रथम विभाग; दुर्गानंद सिन्हा के अनुसार 4 चरण; प्रो. जी. बोस ने 1922 में भारतीय मनोविश्लेषण सोसायटी बनाई\" है?",
+      "questionEn": "Under 'What is Psychology?', which concept means \"First department at Calcutta University (1916); Girindrasekhar Bose (1922) & Durganand Sinha's 4 Indian phases\"?",
+      "optionsHi": [
+        "भारत में मनोविज्ञान का विकास",
+        "प्रमुख शाखाएँ",
+        "मनोविज्ञान व अन्य विषय",
+        "मानसिक प्रक्रिया, अनुभव व व्यवहार"
+      ],
+      "optionsEn": [
+        "Psychology in India",
+        "Major Branches",
+        "Interdisciplinary Links",
+        "Mental Processes, Experience & Behaviour"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "भारत में मनोविज्ञान का विकास: 1916 में कलकत्ता विश्वविद्यालय (डॉ. एन.एन. सेनगुप्ता) में प्रथम विभाग; दुर्गानंद सिन्हा के अनुसार 4 चरण; प्रो. जी. बोस ने 1922 में भारतीय मनोविश्लेषण सोसायटी बनाई।",
+      "explanationEn": "Psychology in India: First department at Calcutta University (1916); Girindrasekhar Bose (1922) & Durganand Sinha's 4 Indian phases."
+    },
+    {
+      "id": 5,
+      "questionHi": "'मनोविज्ञान क्या है?' के अंतर्गत किसका अर्थ \"संज्ञानात्मक, जैविक/तंत्रिका, विकासात्मक, सामाजिक, सांस्कृतिक, नैदानिक (Clinical) बनाम परामर्श (Counselling), तथा संगठनात्मक मनोविज्ञान\" है?",
+      "questionEn": "Under 'What is Psychology?', which concept means \"Cognitive, Biological, Developmental, Social, Cross-cultural, Clinical vs Counselling, Educational & Organisational\"?",
+      "optionsHi": [
+        "मनोविज्ञान व अन्य विषय",
+        "प्रमुख शाखाएँ",
+        "मानसिक प्रक्रिया, अनुभव व व्यवहार",
+        "प्रमुख मनोवैज्ञानिक संप्रदाय"
+      ],
+      "optionsEn": [
+        "Interdisciplinary Links",
+        "Major Branches",
+        "Mental Processes, Experience & Behaviour",
+        "Historical Schools"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "प्रमुख शाखाएँ: संज्ञानात्मक, जैविक/तंत्रिका, विकासात्मक, सामाजिक, सांस्कृतिक, नैदानिक (Clinical) बनाम परामर्श (Counselling), तथा संगठनात्मक मनोविज्ञान।",
+      "explanationEn": "Major Branches: Cognitive, Biological, Developmental, Social, Cross-cultural, Clinical vs Counselling, Educational & Organisational."
+    },
+    {
+      "id": 6,
+      "questionHi": "'मनोविज्ञान क्या है?' के अंतर्गत किसका अर्थ \"चिकित्सा (मनोदैहिक रोग), अर्थशास्त्र (निर्णय लेना), कंप्यूटर विज्ञान (AI व तंत्रिका नेटवर्क), विधि व संगीत\" है?",
+      "questionEn": "Under 'What is Psychology?', which concept means \"Connects with Medicine, Economics (behavioural finance), Computer Science (AI/HCI), Law & Mass Communication\"?",
+      "optionsHi": [
+        "मानसिक प्रक्रिया, अनुभव व व्यवहार",
+        "प्रमुख मनोवैज्ञानिक संप्रदाय",
+        "मनोविज्ञान व अन्य विषय",
+        "संज्ञानात्मक दृष्टिकोण"
+      ],
+      "optionsEn": [
+        "Mental Processes, Experience & Behaviour",
+        "Historical Schools",
+        "Interdisciplinary Links",
+        "Cognitive & Constructivism"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "मनोविज्ञान व अन्य विषय: चिकित्सा (मनोदैहिक रोग), अर्थशास्त्र (निर्णय लेना), कंप्यूटर विज्ञान (AI व तंत्रिका नेटवर्क), विधि व संगीत।",
+      "explanationEn": "Interdisciplinary Links: Connects with Medicine, Economics (behavioural finance), Computer Science (AI/HCI), Law & Mass Communication."
+    },
+    {
+      "id": 7,
+      "questionHi": "'मानसिक प्रक्रिया, अनुभव व व्यवहार' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Mental Processes, Experience & Behaviour'?",
+      "optionsHi": [
+        "संरचनावाद (वुंट — अंतर्निरीक्षण), प्रकार्यवाद (विलियम जेम्स), गेस्टाल्टवाद (संपूर्ण रूप), व्यवहारवाद (वाटसन, स्किनर), मनोविश्लेषण (फ्रायड), मानवतावाद (रोजर्स, मैस्लो)",
+        "मस्तिष्क को सूचना-प्रसंस्करण कंप्यूटर की तरह देखना (पियाजे व वायगोत्स्की का रचनावाद: ज्ञान का सक्रिय निर्माण)",
+        "1916 में कलकत्ता विश्वविद्यालय (डॉ. एन.एन. सेनगुप्ता) में प्रथम विभाग; दुर्गानंद सिन्हा के अनुसार 4 चरण; प्रो. जी. बोस ने 1922 में भारतीय मनोविश्लेषण सोसायटी बनाई",
+        "मानसिक प्रक्रियाएँ (मस्तिष्क चिंतन-समस्या समाधान), अनुभव (व्यक्तिगत चेतना व पीड़ा/सुख), व्यवहार (स्पष्ट व अंतर्निहित उद्दीपक-अनुक्रिया)"
+      ],
+      "optionsEn": [
+        "Structuralism (Wundt), Functionalism (W. James), Gestalt ('whole > sum of parts'), Behaviourism (Watson), Psychoanalysis (Freud), Humanism (Rogers/Maslow)",
+        "Views mind as active information processor; Piaget & Vygotsky highlighted cognitive constructivism",
+        "First department at Calcutta University (1916); Girindrasekhar Bose (1922) & Durganand Sinha's 4 Indian phases",
+        "Mental processes (internal cognition), Experiences (subjective feelings) & Behaviour (overt/covert S–R actions)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: मानसिक प्रक्रिया, अनुभव व व्यवहार का तात्पर्य मानसिक प्रक्रियाएँ (मस्तिष्क चिंतन-समस्या समाधान), अनुभव (व्यक्तिगत चेतना व पीड़ा/सुख), व्यवहार (स्पष्ट व अंतर्निहित उद्दीपक-अनुक्रिया) है।",
+      "explanationEn": "Correct: Mental Processes, Experience & Behaviour means Mental processes (internal cognition), Experiences (subjective feelings) & Behaviour (overt/covert S–R actions)."
+    },
+    {
+      "id": 8,
+      "questionHi": "'प्रमुख मनोवैज्ञानिक संप्रदाय' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Historical Schools'?",
+      "optionsHi": [
+        "संरचनावाद (वुंट — अंतर्निरीक्षण), प्रकार्यवाद (विलियम जेम्स), गेस्टाल्टवाद (संपूर्ण रूप), व्यवहारवाद (वाटसन, स्किनर), मनोविश्लेषण (फ्रायड), मानवतावाद (रोजर्स, मैस्लो)",
+        "मस्तिष्क को सूचना-प्रसंस्करण कंप्यूटर की तरह देखना (पियाजे व वायगोत्स्की का रचनावाद: ज्ञान का सक्रिय निर्माण)",
+        "1916 में कलकत्ता विश्वविद्यालय (डॉ. एन.एन. सेनगुप्ता) में प्रथम विभाग; दुर्गानंद सिन्हा के अनुसार 4 चरण; प्रो. जी. बोस ने 1922 में भारतीय मनोविश्लेषण सोसायटी बनाई",
+        "संज्ञानात्मक, जैविक/तंत्रिका, विकासात्मक, सामाजिक, सांस्कृतिक, नैदानिक (Clinical) बनाम परामर्श (Counselling), तथा संगठनात्मक मनोविज्ञान"
+      ],
+      "optionsEn": [
+        "Structuralism (Wundt), Functionalism (W. James), Gestalt ('whole > sum of parts'), Behaviourism (Watson), Psychoanalysis (Freud), Humanism (Rogers/Maslow)",
+        "Views mind as active information processor; Piaget & Vygotsky highlighted cognitive constructivism",
+        "First department at Calcutta University (1916); Girindrasekhar Bose (1922) & Durganand Sinha's 4 Indian phases",
+        "Cognitive, Biological, Developmental, Social, Cross-cultural, Clinical vs Counselling, Educational & Organisational"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: प्रमुख मनोवैज्ञानिक संप्रदाय का तात्पर्य संरचनावाद (वुंट — अंतर्निरीक्षण), प्रकार्यवाद (विलियम जेम्स), गेस्टाल्टवाद (संपूर्ण रूप), व्यवहारवाद (वाटसन, स्किनर), मनोविश्लेषण (फ्रायड), मानवतावाद (रोजर्स, मैस्लो) है।",
+      "explanationEn": "Correct: Historical Schools means Structuralism (Wundt), Functionalism (W. James), Gestalt ('whole > sum of parts'), Behaviourism (Watson), Psychoanalysis (Freud), Humanism (Rogers/Maslow)."
+    },
+    {
+      "id": 9,
+      "questionHi": "'संज्ञानात्मक दृष्टिकोण' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Cognitive & Constructivism'?",
+      "optionsHi": [
+        "1916 में कलकत्ता विश्वविद्यालय (डॉ. एन.एन. सेनगुप्ता) में प्रथम विभाग; दुर्गानंद सिन्हा के अनुसार 4 चरण; प्रो. जी. बोस ने 1922 में भारतीय मनोविश्लेषण सोसायटी बनाई",
+        "मस्तिष्क को सूचना-प्रसंस्करण कंप्यूटर की तरह देखना (पियाजे व वायगोत्स्की का रचनावाद: ज्ञान का सक्रिय निर्माण)",
+        "संज्ञानात्मक, जैविक/तंत्रिका, विकासात्मक, सामाजिक, सांस्कृतिक, नैदानिक (Clinical) बनाम परामर्श (Counselling), तथा संगठनात्मक मनोविज्ञान",
+        "चिकित्सा (मनोदैहिक रोग), अर्थशास्त्र (निर्णय लेना), कंप्यूटर विज्ञान (AI व तंत्रिका नेटवर्क), विधि व संगीत"
+      ],
+      "optionsEn": [
+        "First department at Calcutta University (1916); Girindrasekhar Bose (1922) & Durganand Sinha's 4 Indian phases",
+        "Views mind as active information processor; Piaget & Vygotsky highlighted cognitive constructivism",
+        "Cognitive, Biological, Developmental, Social, Cross-cultural, Clinical vs Counselling, Educational & Organisational",
+        "Connects with Medicine, Economics (behavioural finance), Computer Science (AI/HCI), Law & Mass Communication"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: संज्ञानात्मक दृष्टिकोण का तात्पर्य मस्तिष्क को सूचना-प्रसंस्करण कंप्यूटर की तरह देखना (पियाजे व वायगोत्स्की का रचनावाद: ज्ञान का सक्रिय निर्माण) है।",
+      "explanationEn": "Correct: Cognitive & Constructivism means Views mind as active information processor; Piaget & Vygotsky highlighted cognitive constructivism."
+    },
+    {
+      "id": 10,
+      "questionHi": "'भारत में मनोविज्ञान का विकास' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Psychology in India'?",
+      "optionsHi": [
+        "संज्ञानात्मक, जैविक/तंत्रिका, विकासात्मक, सामाजिक, सांस्कृतिक, नैदानिक (Clinical) बनाम परामर्श (Counselling), तथा संगठनात्मक मनोविज्ञान",
+        "चिकित्सा (मनोदैहिक रोग), अर्थशास्त्र (निर्णय लेना), कंप्यूटर विज्ञान (AI व तंत्रिका नेटवर्क), विधि व संगीत",
+        "1916 में कलकत्ता विश्वविद्यालय (डॉ. एन.एन. सेनगुप्ता) में प्रथम विभाग; दुर्गानंद सिन्हा के अनुसार 4 चरण; प्रो. जी. बोस ने 1922 में भारतीय मनोविश्लेषण सोसायटी बनाई",
+        "मानसिक प्रक्रियाएँ (मस्तिष्क चिंतन-समस्या समाधान), अनुभव (व्यक्तिगत चेतना व पीड़ा/सुख), व्यवहार (स्पष्ट व अंतर्निहित उद्दीपक-अनुक्रिया)"
+      ],
+      "optionsEn": [
+        "Cognitive, Biological, Developmental, Social, Cross-cultural, Clinical vs Counselling, Educational & Organisational",
+        "Connects with Medicine, Economics (behavioural finance), Computer Science (AI/HCI), Law & Mass Communication",
+        "First department at Calcutta University (1916); Girindrasekhar Bose (1922) & Durganand Sinha's 4 Indian phases",
+        "Mental processes (internal cognition), Experiences (subjective feelings) & Behaviour (overt/covert S–R actions)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: भारत में मनोविज्ञान का विकास का तात्पर्य 1916 में कलकत्ता विश्वविद्यालय (डॉ. एन.एन. सेनगुप्ता) में प्रथम विभाग; दुर्गानंद सिन्हा के अनुसार 4 चरण; प्रो. जी. बोस ने 1922 में भारतीय मनोविश्लेषण सोसायटी बनाई है।",
+      "explanationEn": "Correct: Psychology in India means First department at Calcutta University (1916); Girindrasekhar Bose (1922) & Durganand Sinha's 4 Indian phases."
+    },
+    {
+      "id": 11,
+      "questionHi": "'प्रमुख शाखाएँ' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Major Branches'?",
+      "optionsHi": [
+        "चिकित्सा (मनोदैहिक रोग), अर्थशास्त्र (निर्णय लेना), कंप्यूटर विज्ञान (AI व तंत्रिका नेटवर्क), विधि व संगीत",
+        "मानसिक प्रक्रियाएँ (मस्तिष्क चिंतन-समस्या समाधान), अनुभव (व्यक्तिगत चेतना व पीड़ा/सुख), व्यवहार (स्पष्ट व अंतर्निहित उद्दीपक-अनुक्रिया)",
+        "संरचनावाद (वुंट — अंतर्निरीक्षण), प्रकार्यवाद (विलियम जेम्स), गेस्टाल्टवाद (संपूर्ण रूप), व्यवहारवाद (वाटसन, स्किनर), मनोविश्लेषण (फ्रायड), मानवतावाद (रोजर्स, मैस्लो)",
+        "संज्ञानात्मक, जैविक/तंत्रिका, विकासात्मक, सामाजिक, सांस्कृतिक, नैदानिक (Clinical) बनाम परामर्श (Counselling), तथा संगठनात्मक मनोविज्ञान"
+      ],
+      "optionsEn": [
+        "Connects with Medicine, Economics (behavioural finance), Computer Science (AI/HCI), Law & Mass Communication",
+        "Mental processes (internal cognition), Experiences (subjective feelings) & Behaviour (overt/covert S–R actions)",
+        "Structuralism (Wundt), Functionalism (W. James), Gestalt ('whole > sum of parts'), Behaviourism (Watson), Psychoanalysis (Freud), Humanism (Rogers/Maslow)",
+        "Cognitive, Biological, Developmental, Social, Cross-cultural, Clinical vs Counselling, Educational & Organisational"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: प्रमुख शाखाएँ का तात्पर्य संज्ञानात्मक, जैविक/तंत्रिका, विकासात्मक, सामाजिक, सांस्कृतिक, नैदानिक (Clinical) बनाम परामर्श (Counselling), तथा संगठनात्मक मनोविज्ञान है।",
+      "explanationEn": "Correct: Major Branches means Cognitive, Biological, Developmental, Social, Cross-cultural, Clinical vs Counselling, Educational & Organisational."
+    },
+    {
+      "id": 12,
+      "questionHi": "'मनोविज्ञान क्या है?' की मुख्य सारणी के अनुसार \"विल्हेम वुंट — अंतर्निरीक्षण द्वारा चेतन मन की संरचना\" किससे जुड़ा है?",
+      "questionEn": "According to 'What is Psychology?' summary, which matches \"Wilhelm Wundt — Analysed conscious structure via Introspection\"?",
+      "optionsHi": [
+        "व्यवहारवाद",
+        "संरचनावाद (1879)",
+        "मनोविश्लेषण",
+        "मानवतावाद"
+      ],
+      "optionsEn": [
+        "Behaviourism",
+        "Structuralism (1879)",
+        "Psychoanalysis",
+        "Humanistic"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार संरचनावाद (1879) की विशेषता 'विल्हेम वुंट' (अंतर्निरीक्षण द्वारा चेतन मन की संरचना) है।",
+      "explanationEn": "From the table, Structuralism (1879) corresponds to 'Wilhelm Wundt' (Analysed conscious structure via Introspection)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'मनोविज्ञान क्या है?' की मुख्य सारणी के अनुसार \"जे.बी. वाटसन / बी.एफ. स्किनर — वस्तुनिष्ठ प्रेक्षणीय उद्दीपक-अनुक्रिया (S-R)\" किससे जुड़ा है?",
+      "questionEn": "According to 'What is Psychology?' summary, which matches \"J.B. Watson & B.F. Skinner — Observable Stimulus–Response & conditioning\"?",
+      "optionsHi": [
+        "मनोविश्लेषण",
+        "मानवतावाद",
+        "व्यवहारवाद",
+        "संरचनावाद (1879)"
+      ],
+      "optionsEn": [
+        "Psychoanalysis",
+        "Humanistic",
+        "Behaviourism",
+        "Structuralism (1879)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार व्यवहारवाद की विशेषता 'जे.बी. वाटसन / बी.एफ. स्किनर' (वस्तुनिष्ठ प्रेक्षणीय उद्दीपक-अनुक्रिया (S-R)) है।",
+      "explanationEn": "From the table, Behaviourism corresponds to 'J.B. Watson & B.F. Skinner' (Observable Stimulus–Response & conditioning)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'मनोविज्ञान क्या है?' की मुख्य सारणी के अनुसार \"सिगमंड फ्रायड — अचेतन इच्छाएँ, बचपन के अनुभव व द्वंद्व\" किससे जुड़ा है?",
+      "questionEn": "According to 'What is Psychology?' summary, which matches \"Sigmund Freud — Unconscious motives, repressed conflicts\"?",
+      "optionsHi": [
+        "मानवतावाद",
+        "संरचनावाद (1879)",
+        "व्यवहारवाद",
+        "मनोविश्लेषण"
+      ],
+      "optionsEn": [
+        "Humanistic",
+        "Structuralism (1879)",
+        "Behaviourism",
+        "Psychoanalysis"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार मनोविश्लेषण की विशेषता 'सिगमंड फ्रायड' (अचेतन इच्छाएँ, बचपन के अनुभव व द्वंद्व) है।",
+      "explanationEn": "From the table, Psychoanalysis corresponds to 'Sigmund Freud' (Unconscious motives, repressed conflicts)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'मनोविज्ञान क्या है?' की मुख्य सारणी के अनुसार \"कार्ल रोजर्स व अब्राहम मैस्लो — स्वतंत्र इच्छा, सकारात्मक विकास व आत्म-सिद्धि\" किससे जुड़ा है?",
+      "questionEn": "According to 'What is Psychology?' summary, which matches \"Carl Rogers & Abraham Maslow — Free will, self-actualisation & personal growth\"?",
+      "optionsHi": [
+        "मानवतावाद",
+        "संरचनावाद (1879)",
+        "व्यवहारवाद",
+        "मनोविश्लेषण"
+      ],
+      "optionsEn": [
+        "Humanistic",
+        "Structuralism (1879)",
+        "Behaviourism",
+        "Psychoanalysis"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार मानवतावाद की विशेषता 'कार्ल रोजर्स व अब्राहम मैस्लो' (स्वतंत्र इच्छा, सकारात्मक विकास व आत्म-सिद्धि) है।",
+      "explanationEn": "From the table, Humanistic corresponds to 'Carl Rogers & Abraham Maslow' (Free will, self-actualisation & personal growth)."
+    }
+  ]
+}

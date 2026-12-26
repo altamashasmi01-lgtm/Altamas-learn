@@ -1,0 +1,594 @@
+{
+  "classNumber": 11,
+  "subjectKey": "geography",
+  "adhyayNumber": 8,
+  "labelHi": "अध्याय 8",
+  "labelEn": "Chapter 8",
+  "bookHi": "भौतिक भूगोल के मूल सिद्धांत",
+  "bookEn": "Fundamentals of Physical Geography",
+  "sectionHi": "सौर विकिरण व तापमान",
+  "sectionEn": "Solar Heat & Temp",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "सौर विकिरण, ऊष्मा संतुलन एवं तापमान",
+  "titleEn": "Solar Radiation, Heat Balance and Temperature",
+  "subtitleHi": "सूर्यातप, ऊष्मा बजट, तापमान वितरण और तापीय व्युत्क्रमण",
+  "subtitleEn": "Insolation, Earth's heat budget, temperature factors and inversion",
+  "summaryHi": "पृथ्वी को प्राप्त होने वाली सौर ऊर्जा को सूर्यातप कहते हैं। पृथ्वी कुल प्राप्त विकिरण (100 भाग मानकर) में से 35 परावर्तित (एल्बिडो) और 65 अवशोषित कर पुनः पार्थिव विकिरण से अंतरिक्ष को लौटाकर ऊष्मा बजट संतुलित रखती है।",
+  "summaryEn": "Incoming solar energy is insolation. Earth reflects 35% (albedo) and absorbs 65% of solar energy, radiating it back as terrestrial radiation to maintain a balanced heat budget.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "सूर्यातप (Insolation)",
+      "termEn": "Insolation",
+      "meaningHi": "लघुतरंगों के रूप में पृथ्वी को प्राप्त होने वाला सौर विकिरण (औसत 1.94 कैलोरी/वर्ग सेमी/मिनट)",
+      "meaningEn": "Incoming short-wave solar radiation received by Earth"
+    },
+    {
+      "termHi": "एल्बिडो (Albedo)",
+      "termEn": "Albedo",
+      "meaningHi": "पृथ्वी व बादलों द्वारा बिना अवशोषित हुए अंतरिक्ष में परावर्तित सौर प्रकाश (लगभग 35%)",
+      "meaningEn": "Fraction of solar energy reflected straight back to space (~35%)"
+    },
+    {
+      "termHi": "पार्थिव विकिरण",
+      "termEn": "Terrestrial Radiation",
+      "meaningHi": "गर्म पृथ्वी द्वारा दीर्घतरंगों के रूप में उत्सर्जित ऊष्मा जो वायुमंडल को नीचे से गर्म करती है",
+      "meaningEn": "Long-wave infrared heat radiated by Earth, heating the atmosphere from below"
+    },
+    {
+      "termHi": "समताप रेखा (Isotherm)",
+      "termEn": "Isotherm",
+      "meaningHi": "मानचित्र पर समान तापमान वाले स्थानों को मिलाने वाली काल्पनिक रेखा",
+      "meaningEn": "Imaginary map line joining places having equal mean temperature"
+    },
+    {
+      "termHi": "तापमान व्युत्क्रमण",
+      "termEn": "Temperature Inversion",
+      "meaningHi": "सामान्य नियम के विपरीत ऊँचाई के साथ तापमान बढ़ने की स्थिति (शांत स्वच्छ सर्द रातों में)",
+      "meaningEn": "Reversal of normal lapse rate where temperature increases with height"
+    },
+    {
+      "termHi": "वायु संहति अभिवहन",
+      "termEn": "Advection",
+      "meaningHi": "पवनों द्वारा क्षैतिज रूप से ऊष्मा का स्थानांतरण (जैसे भारत में 'लू')",
+      "meaningEn": "Horizontal transfer of heat by winds (e.g., Loo winds in North India)"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "पृथ्वी को प्राप्त होने वाली सौर ऊर्जा को सूर्यातप कहते हैं। पृथ्वी कुल प्राप्त विकिरण (100 भाग मानकर) में से 35 परावर्तित (एल्बिडो) और 65 अवशोषित कर पुनः पार्थिव विकिरण से अंतरिक्ष को लौटाकर ऊष्मा बजट संतुलित रखती है।",
+        "पुस्तक संदर्भ: 'भौतिक भूगोल के मूल सिद्धांत' (सौर विकिरण व तापमान) के अंतर्गत 'सौर विकिरण, ऊष्मा संतुलन एवं तापमान' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: सूर्यातप (Insolation) — लघुतरंगों के रूप में पृथ्वी को प्राप्त होने वाला सौर विकिरण (औसत 1.94 कैलोरी/वर्ग सेमी/मिनट)।",
+        "पूरक सिद्धांत: एल्बिडो (Albedo) — पृथ्वी व बादलों द्वारा बिना अवशोषित हुए अंतरिक्ष में परावर्तित सौर प्रकाश (लगभग 35%)।"
+      ],
+      "pointsEn": [
+        "Incoming solar energy is insolation. Earth reflects 35% (albedo) and absorbs 65% of solar energy, radiating it back as terrestrial radiation to maintain a balanced heat budget.",
+        "Textbook context: Within 'Fundamentals of Physical Geography' (Solar Heat & Temp), 'Solar Radiation, Heat Balance and Temperature' builds foundational mastery.",
+        "Core concept: Insolation — Incoming short-wave solar radiation received by Earth.",
+        "Supporting idea: Albedo — Fraction of solar energy reflected straight back to space (~35%)."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "सूर्यातप को प्रभावित करने वाले कारक: पृथ्वी का घूर्णन, सूर्य किरणों का नति कोण, दिन की लंबाई, वायुमंडलीय पारदर्शिता।",
+        "पृथ्वी सूर्य से 3 जनवरी को निकटतम (उपसौर) और 4 जुलाई को अधिकतम दूर (अपसौर) होती है।",
+        "ऊष्मन की 4 विधियाँ: चालन (Conduction), संवहन (Convection), अभिवहन (Advection) और विकिरण।",
+        "तापीय व्युत्क्रमण के कारण पर्वतीय घाटियों में ठंडी हवा नीचे बैठकर पाला (Frost) पैदा करती है।"
+      ],
+      "pointsEn": [
+        "Factors controlling insolation: Earth's rotation, angle of sun rays, day length, atmospheric transparency.",
+        "Earth reaches Perihelion (nearest) on 3 January and Aphelion (farthest) on 4 July.",
+        "Heat transfer modes: Conduction, Convection (vertical), Advection (horizontal), and Radiation.",
+        "Air drainage in mountain valleys creates temperature inversion, causing frost at valley bottoms."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "मई–जून में उत्तर भारत में बहने वाली गर्म शुष्क 'लू' पवनें अभिवहन (Advection) का प्रत्यक्ष उदाहरण हैं।",
+        "थार मरुस्थल (अधिक सूर्यातप) व तटीय मुंबई (समुद्र का समकारी प्रभाव) तापमान अंतर दिखाते हैं।",
+        "हिमाचल व उत्तराखंड के सेब बागान पाले से बचने हेतु घाटी तल के बजाय मध्य ढाल पर लगाए जाते हैं।",
+        "सारणी त्वरित बिंदु: बादल, हिम व धरातल परावर्तन — 35 भाग (एल्बिडो) (वापस अंतरिक्ष में परावर्तित); वायुमंडल द्वारा प्रत्यक्ष अवशोषण — 14 भाग (सूर्यातप से सीधी ऊष्मा); पृथ्वी धरातल द्वारा अवशोषण — 51 भाग (बाद में पार्थिव विकिरण से उत्सर्जित); संवहन, गुप्त ऊष्मा व विकिरण वापसी — 51 + 14 = 65 भाग (अंतरिक्ष को लौटाकर संतुलन)।"
+      ],
+      "pointsEn": [
+        "Hot dry 'Loo' winds across North India in May–June exemplify horizontal advection.",
+        "Mumbai enjoys maritime moderation while Rajasthan shows extreme continental heating.",
+        "Himalayan orchards avoid valley floors to escape cold-air drainage and frost inversion.",
+        "Quick table highlight: Reflected (Clouds/Ice/Earth) — 35 parts (Albedo) (Bounced straight back to space); Atmosphere Direct Absorption — 14 parts (Absorbed directly from insolation); Earth Surface Absorption — 51 parts (Heats surface, later re-radiated); Long-wave Return to Space — 51 + 14 = 65 parts (Maintains net thermal equilibrium)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "सूर्यातप (Insolation) — लघुतरंगों के रूप में पृथ्वी को प्राप्त होने वाला सौर विकिरण (औसत 1.94 कैलोरी/वर्ग सेमी/मिनट)।",
+        "एल्बिडो (Albedo) — पृथ्वी व बादलों द्वारा बिना अवशोषित हुए अंतरिक्ष में परावर्तित सौर प्रकाश (लगभग 35%)।",
+        "पार्थिव विकिरण — गर्म पृथ्वी द्वारा दीर्घतरंगों के रूप में उत्सर्जित ऊष्मा जो वायुमंडल को नीचे से गर्म करती है।",
+        "समताप रेखा (Isotherm) — मानचित्र पर समान तापमान वाले स्थानों को मिलाने वाली काल्पनिक रेखा।",
+        "तापमान व्युत्क्रमण — सामान्य नियम के विपरीत ऊँचाई के साथ तापमान बढ़ने की स्थिति (शांत स्वच्छ सर्द रातों में)।",
+        "वायु संहति अभिवहन — पवनों द्वारा क्षैतिज रूप से ऊष्मा का स्थानांतरण (जैसे भारत में 'लू')।"
+      ],
+      "pointsEn": [
+        "Insolation — Incoming short-wave solar radiation received by Earth.",
+        "Albedo — Fraction of solar energy reflected straight back to space (~35%).",
+        "Terrestrial Radiation — Long-wave infrared heat radiated by Earth, heating the atmosphere from below.",
+        "Isotherm — Imaginary map line joining places having equal mean temperature.",
+        "Temperature Inversion — Reversal of normal lapse rate where temperature increases with height.",
+        "Advection — Horizontal transfer of heat by winds (e.g., Loo winds in North India)."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "प्रायोगिक कार्य: 100-प्रतिशत पृथ्वी ऊष्मा बजट (35% एल्बिडो + 65% अवशोषण व विकिरण) का आरेख बनाएँ।",
+        "प्रोजेक्ट कार्य: जनवरी और जुलाई की विश्व समताप रेखाओं के झुकाव का तुलनात्मक नोट लिखें।",
+        "परीक्षा टिप: 'वायुमंडल सौर विकिरण से नहीं बल्कि पार्थिव विकिरण से गर्म होता है'—स्पष्ट करें।",
+        "मौखिकी बिंदु: उपसौर (3 जनवरी) व अपसौर (4 जुलाई) की तिथियाँ और तापीय व्युत्क्रमण की शर्तें याद रखें।"
+      ],
+      "pointsEn": [
+        "Practical activity: Illustrate Earth's 100% Heat Budget diagram (35% albedo + 65% absorption/radiation).",
+        "Project work: Compare January vs July global isotherm bends over land and oceans.",
+        "Exam tip: Explain why the atmosphere heats mainly from below via long-wave terrestrial radiation.",
+        "Viva point: Recall Perihelion (Jan 3), Aphelion (Jul 4), and conditions for temperature inversion."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "पृथ्वी का ऊष्मा बजट (100 भाग)",
+      "titleEn": "Earth's Heat Budget (100 Parts)",
+      "headersHi": [
+        "घटक",
+        "प्रतिशत भाग",
+        "भूमिका"
+      ],
+      "headersEn": [
+        "Component",
+        "Share (%)",
+        "Role"
+      ],
+      "rowsHi": [
+        [
+          "बादल, हिम व धरातल परावर्तन",
+          "35 भाग (एल्बिडो)",
+          "वापस अंतरिक्ष में परावर्तित"
+        ],
+        [
+          "वायुमंडल द्वारा प्रत्यक्ष अवशोषण",
+          "14 भाग",
+          "सूर्यातप से सीधी ऊष्मा"
+        ],
+        [
+          "पृथ्वी धरातल द्वारा अवशोषण",
+          "51 भाग",
+          "बाद में पार्थिव विकिरण से उत्सर्जित"
+        ],
+        [
+          "संवहन, गुप्त ऊष्मा व विकिरण वापसी",
+          "51 + 14 = 65 भाग",
+          "अंतरिक्ष को लौटाकर संतुलन"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Reflected (Clouds/Ice/Earth)",
+          "35 parts (Albedo)",
+          "Bounced straight back to space"
+        ],
+        [
+          "Atmosphere Direct Absorption",
+          "14 parts",
+          "Absorbed directly from insolation"
+        ],
+        [
+          "Earth Surface Absorption",
+          "51 parts",
+          "Heats surface, later re-radiated"
+        ],
+        [
+          "Long-wave Return to Space",
+          "51 + 14 = 65 parts",
+          "Maintains net thermal equilibrium"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'सौर विकिरण, ऊष्मा संतुलन एवं तापमान' अध्याय के संदर्भ में 'सूर्यातप (Insolation)' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Insolation' in the context of 'Solar Radiation, Heat Balance and Temperature'.",
+      "answerHi": "सूर्यातप (Insolation): लघुतरंगों के रूप में पृथ्वी को प्राप्त होने वाला सौर विकिरण (औसत 1.94 कैलोरी/वर्ग सेमी/मिनट)।",
+      "answerEn": "Insolation: Incoming short-wave solar radiation received by Earth."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'एल्बिडो (Albedo)' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Albedo'?",
+      "answerHi": "एल्बिडो (Albedo): पृथ्वी व बादलों द्वारा बिना अवशोषित हुए अंतरिक्ष में परावर्तित सौर प्रकाश (लगभग 35%)।",
+      "answerEn": "Albedo: Fraction of solar energy reflected straight back to space (~35%)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'सौर विकिरण, ऊष्मा संतुलन एवं तापमान' में 'पार्थिव विकिरण' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Terrestrial Radiation' in 'Solar Radiation, Heat Balance and Temperature' in one sentence.",
+      "answerHi": "पार्थिव विकिरण का अर्थ गर्म पृथ्वी द्वारा दीर्घतरंगों के रूप में उत्सर्जित ऊष्मा जो वायुमंडल को नीचे से गर्म करती है है।",
+      "answerEn": "Terrestrial Radiation refers to Long-wave infrared heat radiated by Earth, heating the atmosphere from below."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'समताप रेखा (Isotherm)' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Isotherm' used?",
+      "answerHi": "समताप रेखा (Isotherm): मानचित्र पर समान तापमान वाले स्थानों को मिलाने वाली काल्पनिक रेखा।",
+      "answerEn": "Isotherm: Imaginary map line joining places having equal mean temperature."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'सौर विकिरण, ऊष्मा संतुलन एवं तापमान' में 'सूर्यातप (Insolation)' और 'एल्बिडो (Albedo)' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Insolation' and 'Albedo' in 'Solar Radiation, Heat Balance and Temperature'.",
+      "answerHi": "(1) सूर्यातप (Insolation): लघुतरंगों के रूप में पृथ्वी को प्राप्त होने वाला सौर विकिरण (औसत 1.94 कैलोरी/वर्ग सेमी/मिनट)। (2) एल्बिडो (Albedo): पृथ्वी व बादलों द्वारा बिना अवशोषित हुए अंतरिक्ष में परावर्तित सौर प्रकाश (लगभग 35%)। (3) सूर्यातप को प्रभावित करने वाले कारक: पृथ्वी का घूर्णन, सूर्य किरणों का नति कोण, दिन की लंबाई, वायुमंडलीय पारदर्शिता।",
+      "answerEn": "(1) Insolation: Incoming short-wave solar radiation received by Earth. (2) Albedo: Fraction of solar energy reflected straight back to space (~35%). (3) Factors controlling insolation: Earth's rotation, angle of sun rays, day length, atmospheric transparency."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'पार्थिव विकिरण' तथा 'तापमान व्युत्क्रमण' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Terrestrial Radiation' and 'Temperature Inversion'.",
+      "answerHi": "(1) पार्थिव विकिरण: गर्म पृथ्वी द्वारा दीर्घतरंगों के रूप में उत्सर्जित ऊष्मा जो वायुमंडल को नीचे से गर्म करती है। (2) तापमान व्युत्क्रमण: सामान्य नियम के विपरीत ऊँचाई के साथ तापमान बढ़ने की स्थिति (शांत स्वच्छ सर्द रातों में)। (3) व्यावहारिक पक्ष: मई–जून में उत्तर भारत में बहने वाली गर्म शुष्क 'लू' पवनें अभिवहन (Advection) का प्रत्यक्ष उदाहरण हैं।",
+      "answerEn": "(1) Terrestrial Radiation: Long-wave infrared heat radiated by Earth, heating the atmosphere from below. (2) Temperature Inversion: Reversal of normal lapse rate where temperature increases with height. (3) Practical relevance: Hot dry 'Loo' winds across North India in May–June exemplify horizontal advection."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'सौर विकिरण, ऊष्मा संतुलन एवं तापमान' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Solar Radiation, Heat Balance and Temperature' in three points.",
+      "answerHi": "(1) मई–जून में उत्तर भारत में बहने वाली गर्म शुष्क 'लू' पवनें अभिवहन (Advection) का प्रत्यक्ष उदाहरण हैं। (2) थार मरुस्थल (अधिक सूर्यातप) व तटीय मुंबई (समुद्र का समकारी प्रभाव) तापमान अंतर दिखाते हैं। (3) हिमाचल व उत्तराखंड के सेब बागान पाले से बचने हेतु घाटी तल के बजाय मध्य ढाल पर लगाए जाते हैं।",
+      "answerEn": "(1) Hot dry 'Loo' winds across North India in May–June exemplify horizontal advection. (2) Mumbai enjoys maritime moderation while Rajasthan shows extreme continental heating. (3) Himalayan orchards avoid valley floors to escape cold-air drainage and frost inversion."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'सौर विकिरण, ऊष्मा संतुलन एवं तापमान' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Solar Radiation, Heat Balance and Temperature'.",
+      "answerHi": "(1) प्रायोगिक कार्य: 100-प्रतिशत पृथ्वी ऊष्मा बजट (35% एल्बिडो + 65% अवशोषण व विकिरण) का आरेख बनाएँ। (2) प्रोजेक्ट कार्य: जनवरी और जुलाई की विश्व समताप रेखाओं के झुकाव का तुलनात्मक नोट लिखें। (3) परीक्षा टिप: 'वायुमंडल सौर विकिरण से नहीं बल्कि पार्थिव विकिरण से गर्म होता है'—स्पष्ट करें।",
+      "answerEn": "(1) Practical activity: Illustrate Earth's 100% Heat Budget diagram (35% albedo + 65% absorption/radiation). (2) Project work: Compare January vs July global isotherm bends over land and oceans. (3) Exam tip: Explain why the atmosphere heats mainly from below via long-wave terrestrial radiation."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'सौर विकिरण, ऊष्मा संतुलन एवं तापमान' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Solar Radiation, Heat Balance and Temperature'.",
+      "answerHi": "पृथ्वी को प्राप्त होने वाली सौर ऊर्जा को सूर्यातप कहते हैं। पृथ्वी कुल प्राप्त विकिरण (100 भाग मानकर) में से 35 परावर्तित (एल्बिडो) और 65 अवशोषित कर पुनः पार्थिव विकिरण से अंतरिक्ष को लौटाकर ऊष्मा बजट संतुलित रखती है। मुख्य घटक: (1) सूर्यातप को प्रभावित करने वाले कारक: पृथ्वी का घूर्णन, सूर्य किरणों का नति कोण, दिन की लंबाई, वायुमंडलीय पारदर्शिता। (2) पृथ्वी सूर्य से 3 जनवरी को निकटतम (उपसौर) और 4 जुलाई को अधिकतम दूर (अपसौर) होती है। (3) ऊष्मन की 4 विधियाँ: चालन (Conduction), संवहन (Convection), अभिवहन (Advection) और विकिरण। (4) तापीय व्युत्क्रमण के कारण पर्वतीय घाटियों में ठंडी हवा नीचे बैठकर पाला (Frost) पैदा करती है। तुलनात्मक सारणी के अनुसार: बादल, हिम व धरातल परावर्तन — 35 भाग (एल्बिडो) (वापस अंतरिक्ष में परावर्तित); वायुमंडल द्वारा प्रत्यक्ष अवशोषण — 14 भाग (सूर्यातप से सीधी ऊष्मा); पृथ्वी धरातल द्वारा अवशोषण — 51 भाग (बाद में पार्थिव विकिरण से उत्सर्जित); संवहन, गुप्त ऊष्मा व विकिरण वापसी — 51 + 14 = 65 भाग (अंतरिक्ष को लौटाकर संतुलन)।",
+      "answerEn": "Incoming solar energy is insolation. Earth reflects 35% (albedo) and absorbs 65% of solar energy, radiating it back as terrestrial radiation to maintain a balanced heat budget. Core components: (1) Factors controlling insolation: Earth's rotation, angle of sun rays, day length, atmospheric transparency. (2) Earth reaches Perihelion (nearest) on 3 January and Aphelion (farthest) on 4 July. (3) Heat transfer modes: Conduction, Convection (vertical), Advection (horizontal), and Radiation. (4) Air drainage in mountain valleys creates temperature inversion, causing frost at valley bottoms. Key comparison: Reflected (Clouds/Ice/Earth) — 35 parts (Albedo) (Bounced straight back to space); Atmosphere Direct Absorption — 14 parts (Absorbed directly from insolation); Earth Surface Absorption — 51 parts (Heats surface, later re-radiated); Long-wave Return to Space — 51 + 14 = 65 parts (Maintains net thermal equilibrium)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'सौर विकिरण, ऊष्मा संतुलन एवं तापमान' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Solar Radiation, Heat Balance and Temperature' with examples.",
+      "answerHi": "तुलनात्मक विवरण (पृथ्वी का ऊष्मा बजट (100 भाग)): बादल, हिम व धरातल परावर्तन — 35 भाग (एल्बिडो) (वापस अंतरिक्ष में परावर्तित); वायुमंडल द्वारा प्रत्यक्ष अवशोषण — 14 भाग (सूर्यातप से सीधी ऊष्मा); पृथ्वी धरातल द्वारा अवशोषण — 51 भाग (बाद में पार्थिव विकिरण से उत्सर्जित); संवहन, गुप्त ऊष्मा व विकिरण वापसी — 51 + 14 = 65 भाग (अंतरिक्ष को लौटाकर संतुलन)। इसके अतिरिक्त समताप रेखा (Isotherm) (मानचित्र पर समान तापमान वाले स्थानों को मिलाने वाली काल्पनिक रेखा) तथा वायु संहति अभिवहन (पवनों द्वारा क्षैतिज रूप से ऊष्मा का स्थानांतरण (जैसे भारत में 'लू')) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Earth's Heat Budget (100 Parts)): Reflected (Clouds/Ice/Earth) — 35 parts (Albedo) (Bounced straight back to space); Atmosphere Direct Absorption — 14 parts (Absorbed directly from insolation); Earth Surface Absorption — 51 parts (Heats surface, later re-radiated); Long-wave Return to Space — 51 + 14 = 65 parts (Maintains net thermal equilibrium). Furthermore, Isotherm (Imaginary map line joining places having equal mean temperature) and Advection (Horizontal transfer of heat by winds (e.g., Loo winds in North India)) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'सौर विकिरण, ऊष्मा संतुलन एवं तापमान' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Solar Radiation, Heat Balance and Temperature' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) मई–जून में उत्तर भारत में बहने वाली गर्म शुष्क 'लू' पवनें अभिवहन (Advection) का प्रत्यक्ष उदाहरण हैं। (2) थार मरुस्थल (अधिक सूर्यातप) व तटीय मुंबई (समुद्र का समकारी प्रभाव) तापमान अंतर दिखाते हैं। (3) हिमाचल व उत्तराखंड के सेब बागान पाले से बचने हेतु घाटी तल के बजाय मध्य ढाल पर लगाए जाते हैं। (4) तापमान व्युत्क्रमण: सामान्य नियम के विपरीत ऊँचाई के साथ तापमान बढ़ने की स्थिति (शांत स्वच्छ सर्द रातों में)। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Hot dry 'Loo' winds across North India in May–June exemplify horizontal advection. (2) Mumbai enjoys maritime moderation while Rajasthan shows extreme continental heating. (3) Himalayan orchards avoid valley floors to escape cold-air drainage and frost inversion. (4) Temperature Inversion: Reversal of normal lapse rate where temperature increases with height. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'सौर विकिरण, ऊष्मा संतुलन एवं तापमान' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Solar Radiation, Heat Balance and Temperature'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) प्रायोगिक कार्य: 100-प्रतिशत पृथ्वी ऊष्मा बजट (35% एल्बिडो + 65% अवशोषण व विकिरण) का आरेख बनाएँ। (2) प्रोजेक्ट कार्य: जनवरी और जुलाई की विश्व समताप रेखाओं के झुकाव का तुलनात्मक नोट लिखें। (3) परीक्षा टिप: 'वायुमंडल सौर विकिरण से नहीं बल्कि पार्थिव विकिरण से गर्म होता है'—स्पष्ट करें। (4) मौखिकी बिंदु: उपसौर (3 जनवरी) व अपसौर (4 जुलाई) की तिथियाँ और तापीय व्युत्क्रमण की शर्तें याद रखें। मौखिकी हेतु सभी मुख्य शब्द (सूर्यातप (Insolation), एल्बिडो (Albedo), पार्थिव विकिरण) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Practical activity: Illustrate Earth's 100% Heat Budget diagram (35% albedo + 65% absorption/radiation). (2) Project work: Compare January vs July global isotherm bends over land and oceans. (3) Exam tip: Explain why the atmosphere heats mainly from below via long-wave terrestrial radiation. (4) Viva point: Recall Perihelion (Jan 3), Aphelion (Jul 4), and conditions for temperature inversion. Keep core terms (Insolation, Albedo, Terrestrial Radiation) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'सौर विकिरण, ऊष्मा संतुलन एवं तापमान' के अंतर्गत किसका अर्थ \"लघुतरंगों के रूप में पृथ्वी को प्राप्त होने वाला सौर विकिरण (औसत 1.94 कैलोरी/वर्ग सेमी/मिनट)\" है?",
+      "questionEn": "Under 'Solar Radiation, Heat Balance and Temperature', which concept means \"Incoming short-wave solar radiation received by Earth\"?",
+      "optionsHi": [
+        "सूर्यातप (Insolation)",
+        "एल्बिडो (Albedo)",
+        "पार्थिव विकिरण",
+        "समताप रेखा (Isotherm)"
+      ],
+      "optionsEn": [
+        "Insolation",
+        "Albedo",
+        "Terrestrial Radiation",
+        "Isotherm"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सूर्यातप (Insolation): लघुतरंगों के रूप में पृथ्वी को प्राप्त होने वाला सौर विकिरण (औसत 1.94 कैलोरी/वर्ग सेमी/मिनट)।",
+      "explanationEn": "Insolation: Incoming short-wave solar radiation received by Earth."
+    },
+    {
+      "id": 2,
+      "questionHi": "'सौर विकिरण, ऊष्मा संतुलन एवं तापमान' के अंतर्गत किसका अर्थ \"पृथ्वी व बादलों द्वारा बिना अवशोषित हुए अंतरिक्ष में परावर्तित सौर प्रकाश (लगभग 35%)\" है?",
+      "questionEn": "Under 'Solar Radiation, Heat Balance and Temperature', which concept means \"Fraction of solar energy reflected straight back to space (~35%)\"?",
+      "optionsHi": [
+        "पार्थिव विकिरण",
+        "एल्बिडो (Albedo)",
+        "समताप रेखा (Isotherm)",
+        "तापमान व्युत्क्रमण"
+      ],
+      "optionsEn": [
+        "Terrestrial Radiation",
+        "Albedo",
+        "Isotherm",
+        "Temperature Inversion"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "एल्बिडो (Albedo): पृथ्वी व बादलों द्वारा बिना अवशोषित हुए अंतरिक्ष में परावर्तित सौर प्रकाश (लगभग 35%)।",
+      "explanationEn": "Albedo: Fraction of solar energy reflected straight back to space (~35%)."
+    },
+    {
+      "id": 3,
+      "questionHi": "'सौर विकिरण, ऊष्मा संतुलन एवं तापमान' के अंतर्गत किसका अर्थ \"गर्म पृथ्वी द्वारा दीर्घतरंगों के रूप में उत्सर्जित ऊष्मा जो वायुमंडल को नीचे से गर्म करती है\" है?",
+      "questionEn": "Under 'Solar Radiation, Heat Balance and Temperature', which concept means \"Long-wave infrared heat radiated by Earth, heating the atmosphere from below\"?",
+      "optionsHi": [
+        "समताप रेखा (Isotherm)",
+        "तापमान व्युत्क्रमण",
+        "पार्थिव विकिरण",
+        "वायु संहति अभिवहन"
+      ],
+      "optionsEn": [
+        "Isotherm",
+        "Temperature Inversion",
+        "Terrestrial Radiation",
+        "Advection"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "पार्थिव विकिरण: गर्म पृथ्वी द्वारा दीर्घतरंगों के रूप में उत्सर्जित ऊष्मा जो वायुमंडल को नीचे से गर्म करती है।",
+      "explanationEn": "Terrestrial Radiation: Long-wave infrared heat radiated by Earth, heating the atmosphere from below."
+    },
+    {
+      "id": 4,
+      "questionHi": "'सौर विकिरण, ऊष्मा संतुलन एवं तापमान' के अंतर्गत किसका अर्थ \"मानचित्र पर समान तापमान वाले स्थानों को मिलाने वाली काल्पनिक रेखा\" है?",
+      "questionEn": "Under 'Solar Radiation, Heat Balance and Temperature', which concept means \"Imaginary map line joining places having equal mean temperature\"?",
+      "optionsHi": [
+        "तापमान व्युत्क्रमण",
+        "वायु संहति अभिवहन",
+        "सूर्यातप (Insolation)",
+        "समताप रेखा (Isotherm)"
+      ],
+      "optionsEn": [
+        "Temperature Inversion",
+        "Advection",
+        "Insolation",
+        "Isotherm"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "समताप रेखा (Isotherm): मानचित्र पर समान तापमान वाले स्थानों को मिलाने वाली काल्पनिक रेखा।",
+      "explanationEn": "Isotherm: Imaginary map line joining places having equal mean temperature."
+    },
+    {
+      "id": 5,
+      "questionHi": "'सौर विकिरण, ऊष्मा संतुलन एवं तापमान' के अंतर्गत किसका अर्थ \"सामान्य नियम के विपरीत ऊँचाई के साथ तापमान बढ़ने की स्थिति (शांत स्वच्छ सर्द रातों में)\" है?",
+      "questionEn": "Under 'Solar Radiation, Heat Balance and Temperature', which concept means \"Reversal of normal lapse rate where temperature increases with height\"?",
+      "optionsHi": [
+        "तापमान व्युत्क्रमण",
+        "वायु संहति अभिवहन",
+        "सूर्यातप (Insolation)",
+        "एल्बिडो (Albedo)"
+      ],
+      "optionsEn": [
+        "Temperature Inversion",
+        "Advection",
+        "Insolation",
+        "Albedo"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "तापमान व्युत्क्रमण: सामान्य नियम के विपरीत ऊँचाई के साथ तापमान बढ़ने की स्थिति (शांत स्वच्छ सर्द रातों में)।",
+      "explanationEn": "Temperature Inversion: Reversal of normal lapse rate where temperature increases with height."
+    },
+    {
+      "id": 6,
+      "questionHi": "'सौर विकिरण, ऊष्मा संतुलन एवं तापमान' के अंतर्गत किसका अर्थ \"पवनों द्वारा क्षैतिज रूप से ऊष्मा का स्थानांतरण (जैसे भारत में 'लू')\" है?",
+      "questionEn": "Under 'Solar Radiation, Heat Balance and Temperature', which concept means \"Horizontal transfer of heat by winds (e.g., Loo winds in North India)\"?",
+      "optionsHi": [
+        "सूर्यातप (Insolation)",
+        "वायु संहति अभिवहन",
+        "एल्बिडो (Albedo)",
+        "पार्थिव विकिरण"
+      ],
+      "optionsEn": [
+        "Insolation",
+        "Advection",
+        "Albedo",
+        "Terrestrial Radiation"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "वायु संहति अभिवहन: पवनों द्वारा क्षैतिज रूप से ऊष्मा का स्थानांतरण (जैसे भारत में 'लू')।",
+      "explanationEn": "Advection: Horizontal transfer of heat by winds (e.g., Loo winds in North India)."
+    },
+    {
+      "id": 7,
+      "questionHi": "'सूर्यातप (Insolation)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Insolation'?",
+      "optionsHi": [
+        "पृथ्वी व बादलों द्वारा बिना अवशोषित हुए अंतरिक्ष में परावर्तित सौर प्रकाश (लगभग 35%)",
+        "गर्म पृथ्वी द्वारा दीर्घतरंगों के रूप में उत्सर्जित ऊष्मा जो वायुमंडल को नीचे से गर्म करती है",
+        "लघुतरंगों के रूप में पृथ्वी को प्राप्त होने वाला सौर विकिरण (औसत 1.94 कैलोरी/वर्ग सेमी/मिनट)",
+        "मानचित्र पर समान तापमान वाले स्थानों को मिलाने वाली काल्पनिक रेखा"
+      ],
+      "optionsEn": [
+        "Fraction of solar energy reflected straight back to space (~35%)",
+        "Long-wave infrared heat radiated by Earth, heating the atmosphere from below",
+        "Incoming short-wave solar radiation received by Earth",
+        "Imaginary map line joining places having equal mean temperature"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: सूर्यातप (Insolation) का तात्पर्य लघुतरंगों के रूप में पृथ्वी को प्राप्त होने वाला सौर विकिरण (औसत 1.94 कैलोरी/वर्ग सेमी/मिनट) है।",
+      "explanationEn": "Correct: Insolation means Incoming short-wave solar radiation received by Earth."
+    },
+    {
+      "id": 8,
+      "questionHi": "'एल्बिडो (Albedo)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Albedo'?",
+      "optionsHi": [
+        "गर्म पृथ्वी द्वारा दीर्घतरंगों के रूप में उत्सर्जित ऊष्मा जो वायुमंडल को नीचे से गर्म करती है",
+        "मानचित्र पर समान तापमान वाले स्थानों को मिलाने वाली काल्पनिक रेखा",
+        "सामान्य नियम के विपरीत ऊँचाई के साथ तापमान बढ़ने की स्थिति (शांत स्वच्छ सर्द रातों में)",
+        "पृथ्वी व बादलों द्वारा बिना अवशोषित हुए अंतरिक्ष में परावर्तित सौर प्रकाश (लगभग 35%)"
+      ],
+      "optionsEn": [
+        "Long-wave infrared heat radiated by Earth, heating the atmosphere from below",
+        "Imaginary map line joining places having equal mean temperature",
+        "Reversal of normal lapse rate where temperature increases with height",
+        "Fraction of solar energy reflected straight back to space (~35%)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: एल्बिडो (Albedo) का तात्पर्य पृथ्वी व बादलों द्वारा बिना अवशोषित हुए अंतरिक्ष में परावर्तित सौर प्रकाश (लगभग 35%) है।",
+      "explanationEn": "Correct: Albedo means Fraction of solar energy reflected straight back to space (~35%)."
+    },
+    {
+      "id": 9,
+      "questionHi": "'पार्थिव विकिरण' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Terrestrial Radiation'?",
+      "optionsHi": [
+        "गर्म पृथ्वी द्वारा दीर्घतरंगों के रूप में उत्सर्जित ऊष्मा जो वायुमंडल को नीचे से गर्म करती है",
+        "मानचित्र पर समान तापमान वाले स्थानों को मिलाने वाली काल्पनिक रेखा",
+        "सामान्य नियम के विपरीत ऊँचाई के साथ तापमान बढ़ने की स्थिति (शांत स्वच्छ सर्द रातों में)",
+        "पवनों द्वारा क्षैतिज रूप से ऊष्मा का स्थानांतरण (जैसे भारत में 'लू')"
+      ],
+      "optionsEn": [
+        "Long-wave infrared heat radiated by Earth, heating the atmosphere from below",
+        "Imaginary map line joining places having equal mean temperature",
+        "Reversal of normal lapse rate where temperature increases with height",
+        "Horizontal transfer of heat by winds (e.g., Loo winds in North India)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: पार्थिव विकिरण का तात्पर्य गर्म पृथ्वी द्वारा दीर्घतरंगों के रूप में उत्सर्जित ऊष्मा जो वायुमंडल को नीचे से गर्म करती है है।",
+      "explanationEn": "Correct: Terrestrial Radiation means Long-wave infrared heat radiated by Earth, heating the atmosphere from below."
+    },
+    {
+      "id": 10,
+      "questionHi": "'समताप रेखा (Isotherm)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Isotherm'?",
+      "optionsHi": [
+        "सामान्य नियम के विपरीत ऊँचाई के साथ तापमान बढ़ने की स्थिति (शांत स्वच्छ सर्द रातों में)",
+        "मानचित्र पर समान तापमान वाले स्थानों को मिलाने वाली काल्पनिक रेखा",
+        "पवनों द्वारा क्षैतिज रूप से ऊष्मा का स्थानांतरण (जैसे भारत में 'लू')",
+        "लघुतरंगों के रूप में पृथ्वी को प्राप्त होने वाला सौर विकिरण (औसत 1.94 कैलोरी/वर्ग सेमी/मिनट)"
+      ],
+      "optionsEn": [
+        "Reversal of normal lapse rate where temperature increases with height",
+        "Imaginary map line joining places having equal mean temperature",
+        "Horizontal transfer of heat by winds (e.g., Loo winds in North India)",
+        "Incoming short-wave solar radiation received by Earth"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: समताप रेखा (Isotherm) का तात्पर्य मानचित्र पर समान तापमान वाले स्थानों को मिलाने वाली काल्पनिक रेखा है।",
+      "explanationEn": "Correct: Isotherm means Imaginary map line joining places having equal mean temperature."
+    },
+    {
+      "id": 11,
+      "questionHi": "'तापमान व्युत्क्रमण' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Temperature Inversion'?",
+      "optionsHi": [
+        "पवनों द्वारा क्षैतिज रूप से ऊष्मा का स्थानांतरण (जैसे भारत में 'लू')",
+        "लघुतरंगों के रूप में पृथ्वी को प्राप्त होने वाला सौर विकिरण (औसत 1.94 कैलोरी/वर्ग सेमी/मिनट)",
+        "सामान्य नियम के विपरीत ऊँचाई के साथ तापमान बढ़ने की स्थिति (शांत स्वच्छ सर्द रातों में)",
+        "पृथ्वी व बादलों द्वारा बिना अवशोषित हुए अंतरिक्ष में परावर्तित सौर प्रकाश (लगभग 35%)"
+      ],
+      "optionsEn": [
+        "Horizontal transfer of heat by winds (e.g., Loo winds in North India)",
+        "Incoming short-wave solar radiation received by Earth",
+        "Reversal of normal lapse rate where temperature increases with height",
+        "Fraction of solar energy reflected straight back to space (~35%)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: तापमान व्युत्क्रमण का तात्पर्य सामान्य नियम के विपरीत ऊँचाई के साथ तापमान बढ़ने की स्थिति (शांत स्वच्छ सर्द रातों में) है।",
+      "explanationEn": "Correct: Temperature Inversion means Reversal of normal lapse rate where temperature increases with height."
+    },
+    {
+      "id": 12,
+      "questionHi": "'सौर विकिरण, ऊष्मा संतुलन एवं तापमान' की मुख्य सारणी के अनुसार \"35 भाग (एल्बिडो) — वापस अंतरिक्ष में परावर्तित\" किससे जुड़ा है?",
+      "questionEn": "According to 'Solar Radiation, Heat Balance and Temperature' summary, which matches \"35 parts (Albedo) — Bounced straight back to space\"?",
+      "optionsHi": [
+        "बादल, हिम व धरातल परावर्तन",
+        "वायुमंडल द्वारा प्रत्यक्ष अवशोषण",
+        "पृथ्वी धरातल द्वारा अवशोषण",
+        "संवहन, गुप्त ऊष्मा व विकिरण वापसी"
+      ],
+      "optionsEn": [
+        "Reflected (Clouds/Ice/Earth)",
+        "Atmosphere Direct Absorption",
+        "Earth Surface Absorption",
+        "Long-wave Return to Space"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार बादल, हिम व धरातल परावर्तन की विशेषता '35 भाग (एल्बिडो)' (वापस अंतरिक्ष में परावर्तित) है।",
+      "explanationEn": "From the table, Reflected (Clouds/Ice/Earth) corresponds to '35 parts (Albedo)' (Bounced straight back to space)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'सौर विकिरण, ऊष्मा संतुलन एवं तापमान' की मुख्य सारणी के अनुसार \"14 भाग — सूर्यातप से सीधी ऊष्मा\" किससे जुड़ा है?",
+      "questionEn": "According to 'Solar Radiation, Heat Balance and Temperature' summary, which matches \"14 parts — Absorbed directly from insolation\"?",
+      "optionsHi": [
+        "पृथ्वी धरातल द्वारा अवशोषण",
+        "वायुमंडल द्वारा प्रत्यक्ष अवशोषण",
+        "संवहन, गुप्त ऊष्मा व विकिरण वापसी",
+        "बादल, हिम व धरातल परावर्तन"
+      ],
+      "optionsEn": [
+        "Earth Surface Absorption",
+        "Atmosphere Direct Absorption",
+        "Long-wave Return to Space",
+        "Reflected (Clouds/Ice/Earth)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार वायुमंडल द्वारा प्रत्यक्ष अवशोषण की विशेषता '14 भाग' (सूर्यातप से सीधी ऊष्मा) है।",
+      "explanationEn": "From the table, Atmosphere Direct Absorption corresponds to '14 parts' (Absorbed directly from insolation)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'सौर विकिरण, ऊष्मा संतुलन एवं तापमान' की मुख्य सारणी के अनुसार \"51 भाग — बाद में पार्थिव विकिरण से उत्सर्जित\" किससे जुड़ा है?",
+      "questionEn": "According to 'Solar Radiation, Heat Balance and Temperature' summary, which matches \"51 parts — Heats surface, later re-radiated\"?",
+      "optionsHi": [
+        "संवहन, गुप्त ऊष्मा व विकिरण वापसी",
+        "बादल, हिम व धरातल परावर्तन",
+        "पृथ्वी धरातल द्वारा अवशोषण",
+        "वायुमंडल द्वारा प्रत्यक्ष अवशोषण"
+      ],
+      "optionsEn": [
+        "Long-wave Return to Space",
+        "Reflected (Clouds/Ice/Earth)",
+        "Earth Surface Absorption",
+        "Atmosphere Direct Absorption"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार पृथ्वी धरातल द्वारा अवशोषण की विशेषता '51 भाग' (बाद में पार्थिव विकिरण से उत्सर्जित) है।",
+      "explanationEn": "From the table, Earth Surface Absorption corresponds to '51 parts' (Heats surface, later re-radiated)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'सौर विकिरण, ऊष्मा संतुलन एवं तापमान' की मुख्य सारणी के अनुसार \"51 + 14 = 65 भाग — अंतरिक्ष को लौटाकर संतुलन\" किससे जुड़ा है?",
+      "questionEn": "According to 'Solar Radiation, Heat Balance and Temperature' summary, which matches \"51 + 14 = 65 parts — Maintains net thermal equilibrium\"?",
+      "optionsHi": [
+        "बादल, हिम व धरातल परावर्तन",
+        "वायुमंडल द्वारा प्रत्यक्ष अवशोषण",
+        "पृथ्वी धरातल द्वारा अवशोषण",
+        "संवहन, गुप्त ऊष्मा व विकिरण वापसी"
+      ],
+      "optionsEn": [
+        "Reflected (Clouds/Ice/Earth)",
+        "Atmosphere Direct Absorption",
+        "Earth Surface Absorption",
+        "Long-wave Return to Space"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार संवहन, गुप्त ऊष्मा व विकिरण वापसी की विशेषता '51 + 14 = 65 भाग' (अंतरिक्ष को लौटाकर संतुलन) है।",
+      "explanationEn": "From the table, Long-wave Return to Space corresponds to '51 + 14 = 65 parts' (Maintains net thermal equilibrium)."
+    }
+  ]
+}

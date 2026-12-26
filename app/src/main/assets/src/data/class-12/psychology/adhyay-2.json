@@ -1,0 +1,596 @@
+{
+  "classNumber": 12,
+  "subjectKey": "psychology",
+  "adhyayNumber": 2,
+  "labelHi": "अध्याय 2",
+  "labelEn": "Chapter 2",
+  "bookHi": "मनोविज्ञान — कक्षा 12",
+  "bookEn": "Psychology — Class XII",
+  "sectionHi": "अध्याय 2",
+  "sectionEn": "Chapter 2",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "आत्म एवं व्यक्तित्व",
+  "titleEn": "Self and Personality",
+  "subtitleHi": "आत्म-संप्रत्यय/आत्म-सम्मान/आत्म-नियमन, व्यक्तित्व प्रकार व शीलगुण (बिग फाइव), फ्रायड व मूल्यांकन",
+  "subtitleEn": "Self-concept/esteem/efficacy, Type & Trait (Big Five), Freud's psychoanalysis & Personality Assessment",
+  "summaryHi": "आत्म (Self) हमारे अनुभवों व पहचान का केंद्र है (व्यक्तिगत व सामाजिक आत्म), जबकि व्यक्तित्व विचार, भाव व व्यवहार के अपेक्षाकृत स्थायी प्रतिमानों का संगठन है। शीलगुण (बिग फाइव), मनोविश्लेषण (इदम्-अहम्-पराहम्) व प्रक्षेपी परीक्षण प्रमुख आधार हैं।",
+  "summaryEn": "Self comprises personal and social identity along with self-esteem, self-efficacy and self-regulation. Personality is studied via Type theories, Trait models (Allport, Cattell, Big Five), Freud's psychoanalysis, Behavioural/Humanistic views and Projective tests.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "आत्म के संज्ञानात्मक-व्यवहार पहलू",
+      "termEn": "Aspects of Self",
+      "meaningHi": "आत्म-सम्मान (Self-Esteem — स्वयं का मूल्य आकलन), आत्म-क्षमता (Self-Efficacy — बंडुरा: कार्य कर सकने का विश्वास), आत्म-नियमन व आत्म-नियंत्रण (इच्छाशक्ति स्थगन)",
+      "meaningEn": "Self-Esteem (self-worth), Self-Efficacy (Bandura: belief in one's ability), Self-Regulation & Self-Control (delay of gratification)"
+    },
+    {
+      "termHi": "भारतीय बनाम पश्चिमी आत्म",
+      "termEn": "Indian vs Western Self",
+      "meaningHi": "पश्चिमी आत्म व्यक्ति-केंद्रित व बाह्य सीमा स्पष्ट (Individualistic) है; भारतीय आत्म परिवार-समाज से जुड़ा लचीला (Relational/Collectivistic) है",
+      "meaningEn": "Western self holds firm individual ego boundaries; Indian self blends smoothly with family, clan and nature"
+    },
+    {
+      "termHi": "प्रकार उपागम (Type Approaches)",
+      "termEn": "Type Theories of Personality",
+      "meaningHi": "आयुर्वेद (त्रिदोष: वात, पित्त, कफ — सत्व/रजस/तमस गुण), शेल्डन (एंडोमॉर्फिक, मेसोमॉर्फिक, एक्टोमॉर्फिक), युंग (अंतर्मुखी-बहिर्मुखी) व फ्रीडमैन-रोसेनमैन (टाइप A/B/C/D)",
+      "meaningEn": "Ayurveda (Tridosha & Triguna), Sheldon's somatotypes, Jung (Introvert/Extravert) & Friedman–Rosenman (Type A heart-risk vs Type B)"
+    },
+    {
+      "termHi": "शीलगुण उपागम (Trait & Big Five)",
+      "termEn": "Trait & Five-Factor Model",
+      "meaningHi": "ऑलपोर्ट (प्रमुख/कार्डिनल, केंद्रीय, गौण); कैटेल (16 PF); आइजेंक (E, N, P); कोस्टा व मैक्रे का बिग फाइव (OCEAN: अनुभव के प्रति खुलापन, कर्तव्यनिष्ठा, बहिर्मुखता, सहमतता, तंत्रिकाताप)",
+      "meaningEn": "Allport (Cardinal, Central, Secondary), Cattell (16 PF), Eysenck (PEN) & Costa–McCrae Big Five (OCEAN)"
+    },
+    {
+      "termHi": "फ्रायड का मनोविश्लेषण",
+      "termEn": "Freud's Psychoanalysis",
+      "meaningHi": "व्यक्तित्व संरचना: इदम् (सुख सिद्धांत), अहम् (वास्तविकता सिद्धांत), पराहम् (नैतिक/आदर्श); अहं रक्षा युक्तियाँ (दमन, प्रक्षेपण, युक्तीकरण, प्रतिक्रिया निर्माण, इनकार); 5 मनोलैंगिक अवस्थाएँ",
+      "meaningEn": "Id (pleasure), Ego (reality) & Superego (morality); Defence Mechanisms (Repression, Projection, Denial, Rationalisation); 5 psychosexual stages"
+    },
+    {
+      "termHi": "व्यक्तित्व मूल्यांकन विधियाँ",
+      "termEn": "Personality Assessment Tools",
+      "meaningHi": "आत्म-प्रतिवेदन (MMPI, EPQ, 16PF — सामाजिक वांछनीयता खतरा); प्रक्षेपी तकनीकें (रॉर्शा स्याही धब्बा, TAT, वाक्य पूर्ति); व्यवहार विश्लेषण (साक्षात्कार, प्रेक्षण, हेलो प्रभाव)",
+      "meaningEn": "Self-Report inventories (MMPI, 16PF, EPQ), Projective tests (Rorschach Inkblot, TAT) & Behavioural ratings (careful of Halo Effect)"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "आत्म (Self) हमारे अनुभवों व पहचान का केंद्र है (व्यक्तिगत व सामाजिक आत्म), जबकि व्यक्तित्व विचार, भाव व व्यवहार के अपेक्षाकृत स्थायी प्रतिमानों का संगठन है। शीलगुण (बिग फाइव), मनोविश्लेषण (इदम्-अहम्-पराहम्) व प्रक्षेपी परीक्षण प्रमुख आधार हैं।",
+        "पुस्तक संदर्भ: 'मनोविज्ञान — कक्षा 12' (अध्याय 2) के अंतर्गत 'आत्म एवं व्यक्तित्व' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: आत्म के संज्ञानात्मक-व्यवहार पहलू — आत्म-सम्मान (Self-Esteem — स्वयं का मूल्य आकलन), आत्म-क्षमता (Self-Efficacy — बंडुरा: कार्य कर सकने का विश्वास), आत्म-नियमन व आत्म-नियंत्रण (इच्छाशक्ति स्थगन)।",
+        "पूरक सिद्धांत: भारतीय बनाम पश्चिमी आत्म — पश्चिमी आत्म व्यक्ति-केंद्रित व बाह्य सीमा स्पष्ट (Individualistic) है; भारतीय आत्म परिवार-समाज से जुड़ा लचीला (Relational/Collectivistic) है।"
+      ],
+      "pointsEn": [
+        "Self comprises personal and social identity along with self-esteem, self-efficacy and self-regulation. Personality is studied via Type theories, Trait models (Allport, Cattell, Big Five), Freud's psychoanalysis, Behavioural/Humanistic views and Projective tests.",
+        "Textbook context: Within 'Psychology — Class XII' (Chapter 2), 'Self and Personality' builds foundational mastery.",
+        "Core concept: Aspects of Self — Self-Esteem (self-worth), Self-Efficacy (Bandura: belief in one's ability), Self-Regulation & Self-Control (delay of gratification).",
+        "Supporting idea: Indian vs Western Self — Western self holds firm individual ego boundaries; Indian self blends smoothly with family, clan and nature."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "अहं रक्षा युक्तियाँ (Defence Mechanisms): अचेतन रूप से चिंता घटाने के उपाय — जैसे परीक्षा में फेल होकर 'पेपर बहुत खराब बना था' कहना 'युक्तीकरण' (Rationalisation) है; अपनी गलती दूसरे पर मढ़ना 'प्रक्षेपण' (Projection) है।",
+        "कार्ल युंग (विश्लेषणात्मक मनोविज्ञान) ने 'सामूहिक अचेतन' (Collective Unconscious) व आदिप्ररूप (Archetypes) बताए, जबकि एडलर ने 'हीनता ग्रंथि' पर जोर दिया।",
+        "मानवतावादी सिद्धांत (कार्ल रोजर्स व मैस्लो): रोजर्स के अनुसार बिना शर्त सकारात्मक सम्मान (Unconditional Positive Regard) से 'वास्तविक आत्म' और 'आदर्श आत्म' में सामंजस्य आता है।",
+        "प्रक्षेपी परीक्षणों (रोर्शा के 10 कार्ड व मरे का TAT) में अस्पष्ट चित्रों पर व्यक्ति अपनी अचेतन इच्छाएँ व द्वंद्व स्वतः 'प्रक्षेपित' कर देता है।"
+      ],
+      "pointsEn": [
+        "Defence Mechanisms reduce anxiety unconsciously: Rationalisation makes excuses; Projection attributes own faults to others; Reaction Formation flips forbidden impulses into opposites.",
+        "Neo-Freudians: Carl Jung (Collective Unconscious & Archetypes), Alfred Adler (Inferiority Complex), Karen Horney (basic anxiety & optimistic growth).",
+        "Carl Rogers stressed Congruence between Real Self and Ideal Self nurtured by Unconditional Positive Regard.",
+        "Projective tests (Rorschach 10 inkblots, Murray's TAT) use ambiguous stimuli to bypass conscious social faking."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "टाइप-A व्यक्तित्व (अधीर, अति-प्रतिस्पर्धी, समय की हड़बड़ी) में हृदय रोग जोखिम अधिक होता है जबकि टाइप-B शांत व सहज रहते हैं; मॉरिस का टाइप-C (भावना दबाने वाला) और टाइप-D अवसाद/कैंसर संवेदनशीलता से जुड़े हैं।",
+        "गांधी जी की अहिंसा व मदर टेरेसा की करुणा ऑलपोर्ट के 'प्रमुख शीलगुण' (Cardinal Trait) के उदाहरण हैं।",
+        "भारत में संयुक्त परिवार या 'आत्मीयता' आत्म-नियमन (व्रत, उपवास, योग-ध्यान द्वारा इच्छाओं पर नियंत्रण) को सुदृढ़ करते हैं।",
+        "रोजगार साक्षात्कार में 'हेलो प्रभाव' (एक अच्छे गुण से पूरे व्यक्तित्व को अच्छा मान लेना) और 'चरम अनुक्रिया पूर्वाग्रह' से बचना चाहिए।",
+        "सारणी त्वरित बिंदु: प्रकार सिद्धांत — चरक संहिता / युंग / फ्रीडमैन (त्रिगुण (सत्व-रजस-तमस); टाइप A/B/C/D; अंतर्मुखी-बहिर्मुखी); शीलगुण (बिग फाइव) — कोस्टा व मैक्रे (OCEAN) (खुलापन, कर्तव्यनिष्ठा, बहिर्मुखता, सहमतता, तंत्रिकाताप); मनोविश्लेषण — सिगमंड फ्रायड (इदम्-अहम्-पराहम्, 5 अवस्थाएँ व रक्षा युक्तियाँ); प्रक्षेपी परीक्षण — हरमन रॉर्शा / हेनरी मरे (अस्पष्ट स्याही धब्बों व TAT चित्रों से अचेतन मापन)।"
+      ],
+      "pointsEn": [
+        "Type-A urgency elevates coronary risk, whereas Type-B relaxes; Type-C suppresses anger & Type-D risks depression.",
+        "Mahatma Gandhi's non-violence and Mother Teresa's compassion exemplify Allport's rare Cardinal Traits.",
+        "Indian fasting (Vrat) and meditation traditions actively cultivate self-regulation and delay of gratification.",
+        "Job interviewers guard against the Halo Effect (judging whole personality from one striking trait).",
+        "Quick table highlight: Type Approach — Charaka / Jung / Friedman (Triguna, Introvert–Extravert, Type A/B/C/D); Big Five Traits — Costa & McCrae (OCEAN) (Openness, Conscientiousness, Extraversion, Agreeableness, Neuroticism); Psychoanalytic — Sigmund Freud (Id–Ego–Superego conflict, 5 stages & Defence Mechanisms); Projective Tests — Rorschach & Murray (TAT) (Ambiguous stimuli revealing unconscious motives)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "आत्म के संज्ञानात्मक-व्यवहार पहलू — आत्म-सम्मान (Self-Esteem — स्वयं का मूल्य आकलन), आत्म-क्षमता (Self-Efficacy — बंडुरा: कार्य कर सकने का विश्वास), आत्म-नियमन व आत्म-नियंत्रण (इच्छाशक्ति स्थगन)।",
+        "भारतीय बनाम पश्चिमी आत्म — पश्चिमी आत्म व्यक्ति-केंद्रित व बाह्य सीमा स्पष्ट (Individualistic) है; भारतीय आत्म परिवार-समाज से जुड़ा लचीला (Relational/Collectivistic) है।",
+        "प्रकार उपागम (Type Approaches) — आयुर्वेद (त्रिदोष: वात, पित्त, कफ — सत्व/रजस/तमस गुण), शेल्डन (एंडोमॉर्फिक, मेसोमॉर्फिक, एक्टोमॉर्फिक), युंग (अंतर्मुखी-बहिर्मुखी) व फ्रीडमैन-रोसेनमैन (टाइप A/B/C/D)।",
+        "शीलगुण उपागम (Trait & Big Five) — ऑलपोर्ट (प्रमुख/कार्डिनल, केंद्रीय, गौण); कैटेल (16 PF); आइजेंक (E, N, P); कोस्टा व मैक्रे का बिग फाइव (OCEAN: अनुभव के प्रति खुलापन, कर्तव्यनिष्ठा, बहिर्मुखता, सहमतता, तंत्रिकाताप)।",
+        "फ्रायड का मनोविश्लेषण — व्यक्तित्व संरचना: इदम् (सुख सिद्धांत), अहम् (वास्तविकता सिद्धांत), पराहम् (नैतिक/आदर्श); अहं रक्षा युक्तियाँ (दमन, प्रक्षेपण, युक्तीकरण, प्रतिक्रिया निर्माण, इनकार); 5 मनोलैंगिक अवस्थाएँ।",
+        "व्यक्तित्व मूल्यांकन विधियाँ — आत्म-प्रतिवेदन (MMPI, EPQ, 16PF — सामाजिक वांछनीयता खतरा); प्रक्षेपी तकनीकें (रॉर्शा स्याही धब्बा, TAT, वाक्य पूर्ति); व्यवहार विश्लेषण (साक्षात्कार, प्रेक्षण, हेलो प्रभाव)।"
+      ],
+      "pointsEn": [
+        "Aspects of Self — Self-Esteem (self-worth), Self-Efficacy (Bandura: belief in one's ability), Self-Regulation & Self-Control (delay of gratification).",
+        "Indian vs Western Self — Western self holds firm individual ego boundaries; Indian self blends smoothly with family, clan and nature.",
+        "Type Theories of Personality — Ayurveda (Tridosha & Triguna), Sheldon's somatotypes, Jung (Introvert/Extravert) & Friedman–Rosenman (Type A heart-risk vs Type B).",
+        "Trait & Five-Factor Model — Allport (Cardinal, Central, Secondary), Cattell (16 PF), Eysenck (PEN) & Costa–McCrae Big Five (OCEAN).",
+        "Freud's Psychoanalysis — Id (pleasure), Ego (reality) & Superego (morality); Defence Mechanisms (Repression, Projection, Denial, Rationalisation); 5 psychosexual stages.",
+        "Personality Assessment Tools — Self-Report inventories (MMPI, 16PF, EPQ), Projective tests (Rorschach Inkblot, TAT) & Behavioural ratings (careful of Halo Effect)."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "अभ्यास: फ्रायड की पाँचों अहं रक्षा युक्तियों (दमन, प्रक्षेपण, इनकार, प्रतिक्रिया निर्माण, युक्तीकरण) के 1-1 दैनिक उदाहरण लिखें।",
+        "तुलना तालिका: आत्म-प्रतिवेदन (MMPI, 16PF) बनाम प्रक्षेपी परीक्षण (रॉर्शा, TAT) के गुण-दोष याद करें।",
+        "स्मृति शब्द: बिग फाइव के लिए 'OCEAN' (Openness, Conscientiousness, Extraversion, Agreeableness, Neuroticism) याद करें।",
+        "परीक्षा टिप: 'ऑडिपस व इलेक्ट्रा कॉम्प्लेक्स' (फैलिक अवस्था) और 'स्थिरीकरण (Fixation)/प्रत्यावर्तन (Regression)' जरूर स्पष्ट करें।"
+      ],
+      "pointsEn": [
+        "Examples drill: Illustrate Repression, Projection, Denial, Rationalisation & Reaction Formation.",
+        "Contrast: Self-report inventories (MMPI, 16PF) vs Projective tests (Rorschach, TAT).",
+        "Acronym check: Master Costa & McCrae's OCEAN Big Five factors.",
+        "Exam tip: Note Freud's Fixation, Regression and Rogers's Real vs Ideal Self congruence."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "व्यक्तित्व के प्रमुख सिद्धांत एवं परीक्षण सारणी",
+      "titleEn": "Personality Theories & Assessment Tools Summary",
+      "headersHi": [
+        "उपागम / परीक्षण",
+        "मनोवैज्ञानिक",
+        "मुख्य अवधारणा"
+      ],
+      "headersEn": [
+        "Approach / Test",
+        "Theorist",
+        "Core Idea"
+      ],
+      "rowsHi": [
+        [
+          "प्रकार सिद्धांत",
+          "चरक संहिता / युंग / फ्रीडमैन",
+          "त्रिगुण (सत्व-रजस-तमस); टाइप A/B/C/D; अंतर्मुखी-बहिर्मुखी"
+        ],
+        [
+          "शीलगुण (बिग फाइव)",
+          "कोस्टा व मैक्रे (OCEAN)",
+          "खुलापन, कर्तव्यनिष्ठा, बहिर्मुखता, सहमतता, तंत्रिकाताप"
+        ],
+        [
+          "मनोविश्लेषण",
+          "सिगमंड फ्रायड",
+          "इदम्-अहम्-पराहम्, 5 अवस्थाएँ व रक्षा युक्तियाँ"
+        ],
+        [
+          "प्रक्षेपी परीक्षण",
+          "हरमन रॉर्शा / हेनरी मरे",
+          "अस्पष्ट स्याही धब्बों व TAT चित्रों से अचेतन मापन"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Type Approach",
+          "Charaka / Jung / Friedman",
+          "Triguna, Introvert–Extravert, Type A/B/C/D"
+        ],
+        [
+          "Big Five Traits",
+          "Costa & McCrae (OCEAN)",
+          "Openness, Conscientiousness, Extraversion, Agreeableness, Neuroticism"
+        ],
+        [
+          "Psychoanalytic",
+          "Sigmund Freud",
+          "Id–Ego–Superego conflict, 5 stages & Defence Mechanisms"
+        ],
+        [
+          "Projective Tests",
+          "Rorschach & Murray (TAT)",
+          "Ambiguous stimuli revealing unconscious motives"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'आत्म एवं व्यक्तित्व' अध्याय के संदर्भ में 'आत्म के संज्ञानात्मक-व्यवहार पहलू' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Aspects of Self' in the context of 'Self and Personality'.",
+      "answerHi": "आत्म के संज्ञानात्मक-व्यवहार पहलू: आत्म-सम्मान (Self-Esteem — स्वयं का मूल्य आकलन), आत्म-क्षमता (Self-Efficacy — बंडुरा: कार्य कर सकने का विश्वास), आत्म-नियमन व आत्म-नियंत्रण (इच्छाशक्ति स्थगन)।",
+      "answerEn": "Aspects of Self: Self-Esteem (self-worth), Self-Efficacy (Bandura: belief in one's ability), Self-Regulation & Self-Control (delay of gratification)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'भारतीय बनाम पश्चिमी आत्म' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Indian vs Western Self'?",
+      "answerHi": "भारतीय बनाम पश्चिमी आत्म: पश्चिमी आत्म व्यक्ति-केंद्रित व बाह्य सीमा स्पष्ट (Individualistic) है; भारतीय आत्म परिवार-समाज से जुड़ा लचीला (Relational/Collectivistic) है।",
+      "answerEn": "Indian vs Western Self: Western self holds firm individual ego boundaries; Indian self blends smoothly with family, clan and nature."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'आत्म एवं व्यक्तित्व' में 'प्रकार उपागम (Type Approaches)' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Type Theories of Personality' in 'Self and Personality' in one sentence.",
+      "answerHi": "प्रकार उपागम (Type Approaches) का अर्थ आयुर्वेद (त्रिदोष: वात, पित्त, कफ — सत्व/रजस/तमस गुण), शेल्डन (एंडोमॉर्फिक, मेसोमॉर्फिक, एक्टोमॉर्फिक), युंग (अंतर्मुखी-बहिर्मुखी) व फ्रीडमैन-रोसेनमैन (टाइप A/B/C/D) है।",
+      "answerEn": "Type Theories of Personality refers to Ayurveda (Tridosha & Triguna), Sheldon's somatotypes, Jung (Introvert/Extravert) & Friedman–Rosenman (Type A heart-risk vs Type B)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'शीलगुण उपागम (Trait & Big Five)' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Trait & Five-Factor Model' used?",
+      "answerHi": "शीलगुण उपागम (Trait & Big Five): ऑलपोर्ट (प्रमुख/कार्डिनल, केंद्रीय, गौण); कैटेल (16 PF); आइजेंक (E, N, P); कोस्टा व मैक्रे का बिग फाइव (OCEAN: अनुभव के प्रति खुलापन, कर्तव्यनिष्ठा, बहिर्मुखता, सहमतता, तंत्रिकाताप)।",
+      "answerEn": "Trait & Five-Factor Model: Allport (Cardinal, Central, Secondary), Cattell (16 PF), Eysenck (PEN) & Costa–McCrae Big Five (OCEAN)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'आत्म एवं व्यक्तित्व' में 'आत्म के संज्ञानात्मक-व्यवहार पहलू' और 'भारतीय बनाम पश्चिमी आत्म' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Aspects of Self' and 'Indian vs Western Self' in 'Self and Personality'.",
+      "answerHi": "(1) आत्म के संज्ञानात्मक-व्यवहार पहलू: आत्म-सम्मान (Self-Esteem — स्वयं का मूल्य आकलन), आत्म-क्षमता (Self-Efficacy — बंडुरा: कार्य कर सकने का विश्वास), आत्म-नियमन व आत्म-नियंत्रण (इच्छाशक्ति स्थगन)। (2) भारतीय बनाम पश्चिमी आत्म: पश्चिमी आत्म व्यक्ति-केंद्रित व बाह्य सीमा स्पष्ट (Individualistic) है; भारतीय आत्म परिवार-समाज से जुड़ा लचीला (Relational/Collectivistic) है। (3) अहं रक्षा युक्तियाँ (Defence Mechanisms): अचेतन रूप से चिंता घटाने के उपाय — जैसे परीक्षा में फेल होकर 'पेपर बहुत खराब बना था' कहना 'युक्तीकरण' (Rationalisation) है; अपनी गलती दूसरे पर मढ़ना 'प्रक्षेपण' (Projection) है।",
+      "answerEn": "(1) Aspects of Self: Self-Esteem (self-worth), Self-Efficacy (Bandura: belief in one's ability), Self-Regulation & Self-Control (delay of gratification). (2) Indian vs Western Self: Western self holds firm individual ego boundaries; Indian self blends smoothly with family, clan and nature. (3) Defence Mechanisms reduce anxiety unconsciously: Rationalisation makes excuses; Projection attributes own faults to others; Reaction Formation flips forbidden impulses into opposites."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'प्रकार उपागम (Type Approaches)' तथा 'फ्रायड का मनोविश्लेषण' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Type Theories of Personality' and 'Freud's Psychoanalysis'.",
+      "answerHi": "(1) प्रकार उपागम (Type Approaches): आयुर्वेद (त्रिदोष: वात, पित्त, कफ — सत्व/रजस/तमस गुण), शेल्डन (एंडोमॉर्फिक, मेसोमॉर्फिक, एक्टोमॉर्फिक), युंग (अंतर्मुखी-बहिर्मुखी) व फ्रीडमैन-रोसेनमैन (टाइप A/B/C/D)। (2) फ्रायड का मनोविश्लेषण: व्यक्तित्व संरचना: इदम् (सुख सिद्धांत), अहम् (वास्तविकता सिद्धांत), पराहम् (नैतिक/आदर्श); अहं रक्षा युक्तियाँ (दमन, प्रक्षेपण, युक्तीकरण, प्रतिक्रिया निर्माण, इनकार); 5 मनोलैंगिक अवस्थाएँ। (3) व्यावहारिक पक्ष: टाइप-A व्यक्तित्व (अधीर, अति-प्रतिस्पर्धी, समय की हड़बड़ी) में हृदय रोग जोखिम अधिक होता है जबकि टाइप-B शांत व सहज रहते हैं; मॉरिस का टाइप-C (भावना दबाने वाला) और टाइप-D अवसाद/कैंसर संवेदनशीलता से जुड़े हैं।",
+      "answerEn": "(1) Type Theories of Personality: Ayurveda (Tridosha & Triguna), Sheldon's somatotypes, Jung (Introvert/Extravert) & Friedman–Rosenman (Type A heart-risk vs Type B). (2) Freud's Psychoanalysis: Id (pleasure), Ego (reality) & Superego (morality); Defence Mechanisms (Repression, Projection, Denial, Rationalisation); 5 psychosexual stages. (3) Practical relevance: Type-A urgency elevates coronary risk, whereas Type-B relaxes; Type-C suppresses anger & Type-D risks depression."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'आत्म एवं व्यक्तित्व' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Self and Personality' in three points.",
+      "answerHi": "(1) टाइप-A व्यक्तित्व (अधीर, अति-प्रतिस्पर्धी, समय की हड़बड़ी) में हृदय रोग जोखिम अधिक होता है जबकि टाइप-B शांत व सहज रहते हैं; मॉरिस का टाइप-C (भावना दबाने वाला) और टाइप-D अवसाद/कैंसर संवेदनशीलता से जुड़े हैं। (2) गांधी जी की अहिंसा व मदर टेरेसा की करुणा ऑलपोर्ट के 'प्रमुख शीलगुण' (Cardinal Trait) के उदाहरण हैं। (3) भारत में संयुक्त परिवार या 'आत्मीयता' आत्म-नियमन (व्रत, उपवास, योग-ध्यान द्वारा इच्छाओं पर नियंत्रण) को सुदृढ़ करते हैं।",
+      "answerEn": "(1) Type-A urgency elevates coronary risk, whereas Type-B relaxes; Type-C suppresses anger & Type-D risks depression. (2) Mahatma Gandhi's non-violence and Mother Teresa's compassion exemplify Allport's rare Cardinal Traits. (3) Indian fasting (Vrat) and meditation traditions actively cultivate self-regulation and delay of gratification."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'आत्म एवं व्यक्तित्व' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Self and Personality'.",
+      "answerHi": "(1) अभ्यास: फ्रायड की पाँचों अहं रक्षा युक्तियों (दमन, प्रक्षेपण, इनकार, प्रतिक्रिया निर्माण, युक्तीकरण) के 1-1 दैनिक उदाहरण लिखें। (2) तुलना तालिका: आत्म-प्रतिवेदन (MMPI, 16PF) बनाम प्रक्षेपी परीक्षण (रॉर्शा, TAT) के गुण-दोष याद करें। (3) स्मृति शब्द: बिग फाइव के लिए 'OCEAN' (Openness, Conscientiousness, Extraversion, Agreeableness, Neuroticism) याद करें।",
+      "answerEn": "(1) Examples drill: Illustrate Repression, Projection, Denial, Rationalisation & Reaction Formation. (2) Contrast: Self-report inventories (MMPI, 16PF) vs Projective tests (Rorschach, TAT). (3) Acronym check: Master Costa & McCrae's OCEAN Big Five factors."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'आत्म एवं व्यक्तित्व' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Self and Personality'.",
+      "answerHi": "आत्म (Self) हमारे अनुभवों व पहचान का केंद्र है (व्यक्तिगत व सामाजिक आत्म), जबकि व्यक्तित्व विचार, भाव व व्यवहार के अपेक्षाकृत स्थायी प्रतिमानों का संगठन है। शीलगुण (बिग फाइव), मनोविश्लेषण (इदम्-अहम्-पराहम्) व प्रक्षेपी परीक्षण प्रमुख आधार हैं। मुख्य घटक: (1) अहं रक्षा युक्तियाँ (Defence Mechanisms): अचेतन रूप से चिंता घटाने के उपाय — जैसे परीक्षा में फेल होकर 'पेपर बहुत खराब बना था' कहना 'युक्तीकरण' (Rationalisation) है; अपनी गलती दूसरे पर मढ़ना 'प्रक्षेपण' (Projection) है। (2) कार्ल युंग (विश्लेषणात्मक मनोविज्ञान) ने 'सामूहिक अचेतन' (Collective Unconscious) व आदिप्ररूप (Archetypes) बताए, जबकि एडलर ने 'हीनता ग्रंथि' पर जोर दिया। (3) मानवतावादी सिद्धांत (कार्ल रोजर्स व मैस्लो): रोजर्स के अनुसार बिना शर्त सकारात्मक सम्मान (Unconditional Positive Regard) से 'वास्तविक आत्म' और 'आदर्श आत्म' में सामंजस्य आता है। (4) प्रक्षेपी परीक्षणों (रोर्शा के 10 कार्ड व मरे का TAT) में अस्पष्ट चित्रों पर व्यक्ति अपनी अचेतन इच्छाएँ व द्वंद्व स्वतः 'प्रक्षेपित' कर देता है। तुलनात्मक सारणी के अनुसार: प्रकार सिद्धांत — चरक संहिता / युंग / फ्रीडमैन (त्रिगुण (सत्व-रजस-तमस); टाइप A/B/C/D; अंतर्मुखी-बहिर्मुखी); शीलगुण (बिग फाइव) — कोस्टा व मैक्रे (OCEAN) (खुलापन, कर्तव्यनिष्ठा, बहिर्मुखता, सहमतता, तंत्रिकाताप); मनोविश्लेषण — सिगमंड फ्रायड (इदम्-अहम्-पराहम्, 5 अवस्थाएँ व रक्षा युक्तियाँ); प्रक्षेपी परीक्षण — हरमन रॉर्शा / हेनरी मरे (अस्पष्ट स्याही धब्बों व TAT चित्रों से अचेतन मापन)।",
+      "answerEn": "Self comprises personal and social identity along with self-esteem, self-efficacy and self-regulation. Personality is studied via Type theories, Trait models (Allport, Cattell, Big Five), Freud's psychoanalysis, Behavioural/Humanistic views and Projective tests. Core components: (1) Defence Mechanisms reduce anxiety unconsciously: Rationalisation makes excuses; Projection attributes own faults to others; Reaction Formation flips forbidden impulses into opposites. (2) Neo-Freudians: Carl Jung (Collective Unconscious & Archetypes), Alfred Adler (Inferiority Complex), Karen Horney (basic anxiety & optimistic growth). (3) Carl Rogers stressed Congruence between Real Self and Ideal Self nurtured by Unconditional Positive Regard. (4) Projective tests (Rorschach 10 inkblots, Murray's TAT) use ambiguous stimuli to bypass conscious social faking. Key comparison: Type Approach — Charaka / Jung / Friedman (Triguna, Introvert–Extravert, Type A/B/C/D); Big Five Traits — Costa & McCrae (OCEAN) (Openness, Conscientiousness, Extraversion, Agreeableness, Neuroticism); Psychoanalytic — Sigmund Freud (Id–Ego–Superego conflict, 5 stages & Defence Mechanisms); Projective Tests — Rorschach & Murray (TAT) (Ambiguous stimuli revealing unconscious motives)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'आत्म एवं व्यक्तित्व' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Self and Personality' with examples.",
+      "answerHi": "तुलनात्मक विवरण (व्यक्तित्व के प्रमुख सिद्धांत एवं परीक्षण सारणी): प्रकार सिद्धांत — चरक संहिता / युंग / फ्रीडमैन (त्रिगुण (सत्व-रजस-तमस); टाइप A/B/C/D; अंतर्मुखी-बहिर्मुखी); शीलगुण (बिग फाइव) — कोस्टा व मैक्रे (OCEAN) (खुलापन, कर्तव्यनिष्ठा, बहिर्मुखता, सहमतता, तंत्रिकाताप); मनोविश्लेषण — सिगमंड फ्रायड (इदम्-अहम्-पराहम्, 5 अवस्थाएँ व रक्षा युक्तियाँ); प्रक्षेपी परीक्षण — हरमन रॉर्शा / हेनरी मरे (अस्पष्ट स्याही धब्बों व TAT चित्रों से अचेतन मापन)। इसके अतिरिक्त शीलगुण उपागम (Trait & Big Five) (ऑलपोर्ट (प्रमुख/कार्डिनल, केंद्रीय, गौण); कैटेल (16 PF); आइजेंक (E, N, P); कोस्टा व मैक्रे का बिग फाइव (OCEAN: अनुभव के प्रति खुलापन, कर्तव्यनिष्ठा, बहिर्मुखता, सहमतता, तंत्रिकाताप)) तथा व्यक्तित्व मूल्यांकन विधियाँ (आत्म-प्रतिवेदन (MMPI, EPQ, 16PF — सामाजिक वांछनीयता खतरा); प्रक्षेपी तकनीकें (रॉर्शा स्याही धब्बा, TAT, वाक्य पूर्ति); व्यवहार विश्लेषण (साक्षात्कार, प्रेक्षण, हेलो प्रभाव)) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Personality Theories & Assessment Tools Summary): Type Approach — Charaka / Jung / Friedman (Triguna, Introvert–Extravert, Type A/B/C/D); Big Five Traits — Costa & McCrae (OCEAN) (Openness, Conscientiousness, Extraversion, Agreeableness, Neuroticism); Psychoanalytic — Sigmund Freud (Id–Ego–Superego conflict, 5 stages & Defence Mechanisms); Projective Tests — Rorschach & Murray (TAT) (Ambiguous stimuli revealing unconscious motives). Furthermore, Trait & Five-Factor Model (Allport (Cardinal, Central, Secondary), Cattell (16 PF), Eysenck (PEN) & Costa–McCrae Big Five (OCEAN)) and Personality Assessment Tools (Self-Report inventories (MMPI, 16PF, EPQ), Projective tests (Rorschach Inkblot, TAT) & Behavioural ratings (careful of Halo Effect)) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'आत्म एवं व्यक्तित्व' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Self and Personality' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) टाइप-A व्यक्तित्व (अधीर, अति-प्रतिस्पर्धी, समय की हड़बड़ी) में हृदय रोग जोखिम अधिक होता है जबकि टाइप-B शांत व सहज रहते हैं; मॉरिस का टाइप-C (भावना दबाने वाला) और टाइप-D अवसाद/कैंसर संवेदनशीलता से जुड़े हैं। (2) गांधी जी की अहिंसा व मदर टेरेसा की करुणा ऑलपोर्ट के 'प्रमुख शीलगुण' (Cardinal Trait) के उदाहरण हैं। (3) भारत में संयुक्त परिवार या 'आत्मीयता' आत्म-नियमन (व्रत, उपवास, योग-ध्यान द्वारा इच्छाओं पर नियंत्रण) को सुदृढ़ करते हैं। (4) फ्रायड का मनोविश्लेषण: व्यक्तित्व संरचना: इदम् (सुख सिद्धांत), अहम् (वास्तविकता सिद्धांत), पराहम् (नैतिक/आदर्श); अहं रक्षा युक्तियाँ (दमन, प्रक्षेपण, युक्तीकरण, प्रतिक्रिया निर्माण, इनकार); 5 मनोलैंगिक अवस्थाएँ। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Type-A urgency elevates coronary risk, whereas Type-B relaxes; Type-C suppresses anger & Type-D risks depression. (2) Mahatma Gandhi's non-violence and Mother Teresa's compassion exemplify Allport's rare Cardinal Traits. (3) Indian fasting (Vrat) and meditation traditions actively cultivate self-regulation and delay of gratification. (4) Freud's Psychoanalysis: Id (pleasure), Ego (reality) & Superego (morality); Defence Mechanisms (Repression, Projection, Denial, Rationalisation); 5 psychosexual stages. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'आत्म एवं व्यक्तित्व' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Self and Personality'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) अभ्यास: फ्रायड की पाँचों अहं रक्षा युक्तियों (दमन, प्रक्षेपण, इनकार, प्रतिक्रिया निर्माण, युक्तीकरण) के 1-1 दैनिक उदाहरण लिखें। (2) तुलना तालिका: आत्म-प्रतिवेदन (MMPI, 16PF) बनाम प्रक्षेपी परीक्षण (रॉर्शा, TAT) के गुण-दोष याद करें। (3) स्मृति शब्द: बिग फाइव के लिए 'OCEAN' (Openness, Conscientiousness, Extraversion, Agreeableness, Neuroticism) याद करें। (4) परीक्षा टिप: 'ऑडिपस व इलेक्ट्रा कॉम्प्लेक्स' (फैलिक अवस्था) और 'स्थिरीकरण (Fixation)/प्रत्यावर्तन (Regression)' जरूर स्पष्ट करें। मौखिकी हेतु सभी मुख्य शब्द (आत्म के संज्ञानात्मक-व्यवहार पहलू, भारतीय बनाम पश्चिमी आत्म, प्रकार उपागम (Type Approaches)) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Examples drill: Illustrate Repression, Projection, Denial, Rationalisation & Reaction Formation. (2) Contrast: Self-report inventories (MMPI, 16PF) vs Projective tests (Rorschach, TAT). (3) Acronym check: Master Costa & McCrae's OCEAN Big Five factors. (4) Exam tip: Note Freud's Fixation, Regression and Rogers's Real vs Ideal Self congruence. Keep core terms (Aspects of Self, Indian vs Western Self, Type Theories of Personality) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'आत्म एवं व्यक्तित्व' के अंतर्गत किसका अर्थ \"आत्म-सम्मान (Self-Esteem — स्वयं का मूल्य आकलन), आत्म-क्षमता (Self-Efficacy — बंडुरा: कार्य कर सकने का विश्वास), आत्म-नियमन व आत्म-नियंत्रण (इच्छाशक्ति स्थगन)\" है?",
+      "questionEn": "Under 'Self and Personality', which concept means \"Self-Esteem (self-worth), Self-Efficacy (Bandura: belief in one's ability), Self-Regulation & Self-Control (delay of gratification)\"?",
+      "optionsHi": [
+        "भारतीय बनाम पश्चिमी आत्म",
+        "प्रकार उपागम (Type Approaches)",
+        "आत्म के संज्ञानात्मक-व्यवहार पहलू",
+        "शीलगुण उपागम (Trait & Big Five)"
+      ],
+      "optionsEn": [
+        "Indian vs Western Self",
+        "Type Theories of Personality",
+        "Aspects of Self",
+        "Trait & Five-Factor Model"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "आत्म के संज्ञानात्मक-व्यवहार पहलू: आत्म-सम्मान (Self-Esteem — स्वयं का मूल्य आकलन), आत्म-क्षमता (Self-Efficacy — बंडुरा: कार्य कर सकने का विश्वास), आत्म-नियमन व आत्म-नियंत्रण (इच्छाशक्ति स्थगन)।",
+      "explanationEn": "Aspects of Self: Self-Esteem (self-worth), Self-Efficacy (Bandura: belief in one's ability), Self-Regulation & Self-Control (delay of gratification)."
+    },
+    {
+      "id": 2,
+      "questionHi": "'आत्म एवं व्यक्तित्व' के अंतर्गत किसका अर्थ \"पश्चिमी आत्म व्यक्ति-केंद्रित व बाह्य सीमा स्पष्ट (Individualistic) है; भारतीय आत्म परिवार-समाज से जुड़ा लचीला (Relational/Collectivistic) है\" है?",
+      "questionEn": "Under 'Self and Personality', which concept means \"Western self holds firm individual ego boundaries; Indian self blends smoothly with family, clan and nature\"?",
+      "optionsHi": [
+        "प्रकार उपागम (Type Approaches)",
+        "शीलगुण उपागम (Trait & Big Five)",
+        "फ्रायड का मनोविश्लेषण",
+        "भारतीय बनाम पश्चिमी आत्म"
+      ],
+      "optionsEn": [
+        "Type Theories of Personality",
+        "Trait & Five-Factor Model",
+        "Freud's Psychoanalysis",
+        "Indian vs Western Self"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "भारतीय बनाम पश्चिमी आत्म: पश्चिमी आत्म व्यक्ति-केंद्रित व बाह्य सीमा स्पष्ट (Individualistic) है; भारतीय आत्म परिवार-समाज से जुड़ा लचीला (Relational/Collectivistic) है।",
+      "explanationEn": "Indian vs Western Self: Western self holds firm individual ego boundaries; Indian self blends smoothly with family, clan and nature."
+    },
+    {
+      "id": 3,
+      "questionHi": "'आत्म एवं व्यक्तित्व' के अंतर्गत किसका अर्थ \"आयुर्वेद (त्रिदोष: वात, पित्त, कफ — सत्व/रजस/तमस गुण), शेल्डन (एंडोमॉर्फिक, मेसोमॉर्फिक, एक्टोमॉर्फिक), युंग (अंतर्मुखी-बहिर्मुखी) व फ्रीडमैन-रोसेनमैन (टाइप A/B/C/D)\" है?",
+      "questionEn": "Under 'Self and Personality', which concept means \"Ayurveda (Tridosha & Triguna), Sheldon's somatotypes, Jung (Introvert/Extravert) & Friedman–Rosenman (Type A heart-risk vs Type B)\"?",
+      "optionsHi": [
+        "प्रकार उपागम (Type Approaches)",
+        "शीलगुण उपागम (Trait & Big Five)",
+        "फ्रायड का मनोविश्लेषण",
+        "व्यक्तित्व मूल्यांकन विधियाँ"
+      ],
+      "optionsEn": [
+        "Type Theories of Personality",
+        "Trait & Five-Factor Model",
+        "Freud's Psychoanalysis",
+        "Personality Assessment Tools"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "प्रकार उपागम (Type Approaches): आयुर्वेद (त्रिदोष: वात, पित्त, कफ — सत्व/रजस/तमस गुण), शेल्डन (एंडोमॉर्फिक, मेसोमॉर्फिक, एक्टोमॉर्फिक), युंग (अंतर्मुखी-बहिर्मुखी) व फ्रीडमैन-रोसेनमैन (टाइप A/B/C/D)।",
+      "explanationEn": "Type Theories of Personality: Ayurveda (Tridosha & Triguna), Sheldon's somatotypes, Jung (Introvert/Extravert) & Friedman–Rosenman (Type A heart-risk vs Type B)."
+    },
+    {
+      "id": 4,
+      "questionHi": "'आत्म एवं व्यक्तित्व' के अंतर्गत किसका अर्थ \"ऑलपोर्ट (प्रमुख/कार्डिनल, केंद्रीय, गौण); कैटेल (16 PF); आइजेंक (E, N, P); कोस्टा व मैक्रे का बिग फाइव (OCEAN: अनुभव के प्रति खुलापन, कर्तव्यनिष्ठा, बहिर्मुखता, सहमतता, तंत्रिकाताप)\" है?",
+      "questionEn": "Under 'Self and Personality', which concept means \"Allport (Cardinal, Central, Secondary), Cattell (16 PF), Eysenck (PEN) & Costa–McCrae Big Five (OCEAN)\"?",
+      "optionsHi": [
+        "फ्रायड का मनोविश्लेषण",
+        "शीलगुण उपागम (Trait & Big Five)",
+        "व्यक्तित्व मूल्यांकन विधियाँ",
+        "आत्म के संज्ञानात्मक-व्यवहार पहलू"
+      ],
+      "optionsEn": [
+        "Freud's Psychoanalysis",
+        "Trait & Five-Factor Model",
+        "Personality Assessment Tools",
+        "Aspects of Self"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "शीलगुण उपागम (Trait & Big Five): ऑलपोर्ट (प्रमुख/कार्डिनल, केंद्रीय, गौण); कैटेल (16 PF); आइजेंक (E, N, P); कोस्टा व मैक्रे का बिग फाइव (OCEAN: अनुभव के प्रति खुलापन, कर्तव्यनिष्ठा, बहिर्मुखता, सहमतता, तंत्रिकाताप)।",
+      "explanationEn": "Trait & Five-Factor Model: Allport (Cardinal, Central, Secondary), Cattell (16 PF), Eysenck (PEN) & Costa–McCrae Big Five (OCEAN)."
+    },
+    {
+      "id": 5,
+      "questionHi": "'आत्म एवं व्यक्तित्व' के अंतर्गत किसका अर्थ \"व्यक्तित्व संरचना: इदम् (सुख सिद्धांत), अहम् (वास्तविकता सिद्धांत), पराहम् (नैतिक/आदर्श); अहं रक्षा युक्तियाँ (दमन, प्रक्षेपण, युक्तीकरण, प्रतिक्रिया निर्माण, इनकार); 5 मनोलैंगिक अवस्थाएँ\" है?",
+      "questionEn": "Under 'Self and Personality', which concept means \"Id (pleasure), Ego (reality) & Superego (morality); Defence Mechanisms (Repression, Projection, Denial, Rationalisation); 5 psychosexual stages\"?",
+      "optionsHi": [
+        "व्यक्तित्व मूल्यांकन विधियाँ",
+        "आत्म के संज्ञानात्मक-व्यवहार पहलू",
+        "फ्रायड का मनोविश्लेषण",
+        "भारतीय बनाम पश्चिमी आत्म"
+      ],
+      "optionsEn": [
+        "Personality Assessment Tools",
+        "Aspects of Self",
+        "Freud's Psychoanalysis",
+        "Indian vs Western Self"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "फ्रायड का मनोविश्लेषण: व्यक्तित्व संरचना: इदम् (सुख सिद्धांत), अहम् (वास्तविकता सिद्धांत), पराहम् (नैतिक/आदर्श); अहं रक्षा युक्तियाँ (दमन, प्रक्षेपण, युक्तीकरण, प्रतिक्रिया निर्माण, इनकार); 5 मनोलैंगिक अवस्थाएँ।",
+      "explanationEn": "Freud's Psychoanalysis: Id (pleasure), Ego (reality) & Superego (morality); Defence Mechanisms (Repression, Projection, Denial, Rationalisation); 5 psychosexual stages."
+    },
+    {
+      "id": 6,
+      "questionHi": "'आत्म एवं व्यक्तित्व' के अंतर्गत किसका अर्थ \"आत्म-प्रतिवेदन (MMPI, EPQ, 16PF — सामाजिक वांछनीयता खतरा); प्रक्षेपी तकनीकें (रॉर्शा स्याही धब्बा, TAT, वाक्य पूर्ति); व्यवहार विश्लेषण (साक्षात्कार, प्रेक्षण, हेलो प्रभाव)\" है?",
+      "questionEn": "Under 'Self and Personality', which concept means \"Self-Report inventories (MMPI, 16PF, EPQ), Projective tests (Rorschach Inkblot, TAT) & Behavioural ratings (careful of Halo Effect)\"?",
+      "optionsHi": [
+        "आत्म के संज्ञानात्मक-व्यवहार पहलू",
+        "भारतीय बनाम पश्चिमी आत्म",
+        "प्रकार उपागम (Type Approaches)",
+        "व्यक्तित्व मूल्यांकन विधियाँ"
+      ],
+      "optionsEn": [
+        "Aspects of Self",
+        "Indian vs Western Self",
+        "Type Theories of Personality",
+        "Personality Assessment Tools"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "व्यक्तित्व मूल्यांकन विधियाँ: आत्म-प्रतिवेदन (MMPI, EPQ, 16PF — सामाजिक वांछनीयता खतरा); प्रक्षेपी तकनीकें (रॉर्शा स्याही धब्बा, TAT, वाक्य पूर्ति); व्यवहार विश्लेषण (साक्षात्कार, प्रेक्षण, हेलो प्रभाव)।",
+      "explanationEn": "Personality Assessment Tools: Self-Report inventories (MMPI, 16PF, EPQ), Projective tests (Rorschach Inkblot, TAT) & Behavioural ratings (careful of Halo Effect)."
+    },
+    {
+      "id": 7,
+      "questionHi": "'आत्म के संज्ञानात्मक-व्यवहार पहलू' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Aspects of Self'?",
+      "optionsHi": [
+        "आत्म-सम्मान (Self-Esteem — स्वयं का मूल्य आकलन), आत्म-क्षमता (Self-Efficacy — बंडुरा: कार्य कर सकने का विश्वास), आत्म-नियमन व आत्म-नियंत्रण (इच्छाशक्ति स्थगन)",
+        "पश्चिमी आत्म व्यक्ति-केंद्रित व बाह्य सीमा स्पष्ट (Individualistic) है; भारतीय आत्म परिवार-समाज से जुड़ा लचीला (Relational/Collectivistic) है",
+        "आयुर्वेद (त्रिदोष: वात, पित्त, कफ — सत्व/रजस/तमस गुण), शेल्डन (एंडोमॉर्फिक, मेसोमॉर्फिक, एक्टोमॉर्फिक), युंग (अंतर्मुखी-बहिर्मुखी) व फ्रीडमैन-रोसेनमैन (टाइप A/B/C/D)",
+        "ऑलपोर्ट (प्रमुख/कार्डिनल, केंद्रीय, गौण); कैटेल (16 PF); आइजेंक (E, N, P); कोस्टा व मैक्रे का बिग फाइव (OCEAN: अनुभव के प्रति खुलापन, कर्तव्यनिष्ठा, बहिर्मुखता, सहमतता, तंत्रिकाताप)"
+      ],
+      "optionsEn": [
+        "Self-Esteem (self-worth), Self-Efficacy (Bandura: belief in one's ability), Self-Regulation & Self-Control (delay of gratification)",
+        "Western self holds firm individual ego boundaries; Indian self blends smoothly with family, clan and nature",
+        "Ayurveda (Tridosha & Triguna), Sheldon's somatotypes, Jung (Introvert/Extravert) & Friedman–Rosenman (Type A heart-risk vs Type B)",
+        "Allport (Cardinal, Central, Secondary), Cattell (16 PF), Eysenck (PEN) & Costa–McCrae Big Five (OCEAN)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: आत्म के संज्ञानात्मक-व्यवहार पहलू का तात्पर्य आत्म-सम्मान (Self-Esteem — स्वयं का मूल्य आकलन), आत्म-क्षमता (Self-Efficacy — बंडुरा: कार्य कर सकने का विश्वास), आत्म-नियमन व आत्म-नियंत्रण (इच्छाशक्ति स्थगन) है।",
+      "explanationEn": "Correct: Aspects of Self means Self-Esteem (self-worth), Self-Efficacy (Bandura: belief in one's ability), Self-Regulation & Self-Control (delay of gratification)."
+    },
+    {
+      "id": 8,
+      "questionHi": "'भारतीय बनाम पश्चिमी आत्म' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Indian vs Western Self'?",
+      "optionsHi": [
+        "आयुर्वेद (त्रिदोष: वात, पित्त, कफ — सत्व/रजस/तमस गुण), शेल्डन (एंडोमॉर्फिक, मेसोमॉर्फिक, एक्टोमॉर्फिक), युंग (अंतर्मुखी-बहिर्मुखी) व फ्रीडमैन-रोसेनमैन (टाइप A/B/C/D)",
+        "पश्चिमी आत्म व्यक्ति-केंद्रित व बाह्य सीमा स्पष्ट (Individualistic) है; भारतीय आत्म परिवार-समाज से जुड़ा लचीला (Relational/Collectivistic) है",
+        "ऑलपोर्ट (प्रमुख/कार्डिनल, केंद्रीय, गौण); कैटेल (16 PF); आइजेंक (E, N, P); कोस्टा व मैक्रे का बिग फाइव (OCEAN: अनुभव के प्रति खुलापन, कर्तव्यनिष्ठा, बहिर्मुखता, सहमतता, तंत्रिकाताप)",
+        "व्यक्तित्व संरचना: इदम् (सुख सिद्धांत), अहम् (वास्तविकता सिद्धांत), पराहम् (नैतिक/आदर्श); अहं रक्षा युक्तियाँ (दमन, प्रक्षेपण, युक्तीकरण, प्रतिक्रिया निर्माण, इनकार); 5 मनोलैंगिक अवस्थाएँ"
+      ],
+      "optionsEn": [
+        "Ayurveda (Tridosha & Triguna), Sheldon's somatotypes, Jung (Introvert/Extravert) & Friedman–Rosenman (Type A heart-risk vs Type B)",
+        "Western self holds firm individual ego boundaries; Indian self blends smoothly with family, clan and nature",
+        "Allport (Cardinal, Central, Secondary), Cattell (16 PF), Eysenck (PEN) & Costa–McCrae Big Five (OCEAN)",
+        "Id (pleasure), Ego (reality) & Superego (morality); Defence Mechanisms (Repression, Projection, Denial, Rationalisation); 5 psychosexual stages"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: भारतीय बनाम पश्चिमी आत्म का तात्पर्य पश्चिमी आत्म व्यक्ति-केंद्रित व बाह्य सीमा स्पष्ट (Individualistic) है; भारतीय आत्म परिवार-समाज से जुड़ा लचीला (Relational/Collectivistic) है है।",
+      "explanationEn": "Correct: Indian vs Western Self means Western self holds firm individual ego boundaries; Indian self blends smoothly with family, clan and nature."
+    },
+    {
+      "id": 9,
+      "questionHi": "'प्रकार उपागम (Type Approaches)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Type Theories of Personality'?",
+      "optionsHi": [
+        "ऑलपोर्ट (प्रमुख/कार्डिनल, केंद्रीय, गौण); कैटेल (16 PF); आइजेंक (E, N, P); कोस्टा व मैक्रे का बिग फाइव (OCEAN: अनुभव के प्रति खुलापन, कर्तव्यनिष्ठा, बहिर्मुखता, सहमतता, तंत्रिकाताप)",
+        "व्यक्तित्व संरचना: इदम् (सुख सिद्धांत), अहम् (वास्तविकता सिद्धांत), पराहम् (नैतिक/आदर्श); अहं रक्षा युक्तियाँ (दमन, प्रक्षेपण, युक्तीकरण, प्रतिक्रिया निर्माण, इनकार); 5 मनोलैंगिक अवस्थाएँ",
+        "आयुर्वेद (त्रिदोष: वात, पित्त, कफ — सत्व/रजस/तमस गुण), शेल्डन (एंडोमॉर्फिक, मेसोमॉर्फिक, एक्टोमॉर्फिक), युंग (अंतर्मुखी-बहिर्मुखी) व फ्रीडमैन-रोसेनमैन (टाइप A/B/C/D)",
+        "आत्म-प्रतिवेदन (MMPI, EPQ, 16PF — सामाजिक वांछनीयता खतरा); प्रक्षेपी तकनीकें (रॉर्शा स्याही धब्बा, TAT, वाक्य पूर्ति); व्यवहार विश्लेषण (साक्षात्कार, प्रेक्षण, हेलो प्रभाव)"
+      ],
+      "optionsEn": [
+        "Allport (Cardinal, Central, Secondary), Cattell (16 PF), Eysenck (PEN) & Costa–McCrae Big Five (OCEAN)",
+        "Id (pleasure), Ego (reality) & Superego (morality); Defence Mechanisms (Repression, Projection, Denial, Rationalisation); 5 psychosexual stages",
+        "Ayurveda (Tridosha & Triguna), Sheldon's somatotypes, Jung (Introvert/Extravert) & Friedman–Rosenman (Type A heart-risk vs Type B)",
+        "Self-Report inventories (MMPI, 16PF, EPQ), Projective tests (Rorschach Inkblot, TAT) & Behavioural ratings (careful of Halo Effect)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: प्रकार उपागम (Type Approaches) का तात्पर्य आयुर्वेद (त्रिदोष: वात, पित्त, कफ — सत्व/रजस/तमस गुण), शेल्डन (एंडोमॉर्फिक, मेसोमॉर्फिक, एक्टोमॉर्फिक), युंग (अंतर्मुखी-बहिर्मुखी) व फ्रीडमैन-रोसेनमैन (टाइप A/B/C/D) है।",
+      "explanationEn": "Correct: Type Theories of Personality means Ayurveda (Tridosha & Triguna), Sheldon's somatotypes, Jung (Introvert/Extravert) & Friedman–Rosenman (Type A heart-risk vs Type B)."
+    },
+    {
+      "id": 10,
+      "questionHi": "'शीलगुण उपागम (Trait & Big Five)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Trait & Five-Factor Model'?",
+      "optionsHi": [
+        "व्यक्तित्व संरचना: इदम् (सुख सिद्धांत), अहम् (वास्तविकता सिद्धांत), पराहम् (नैतिक/आदर्श); अहं रक्षा युक्तियाँ (दमन, प्रक्षेपण, युक्तीकरण, प्रतिक्रिया निर्माण, इनकार); 5 मनोलैंगिक अवस्थाएँ",
+        "आत्म-प्रतिवेदन (MMPI, EPQ, 16PF — सामाजिक वांछनीयता खतरा); प्रक्षेपी तकनीकें (रॉर्शा स्याही धब्बा, TAT, वाक्य पूर्ति); व्यवहार विश्लेषण (साक्षात्कार, प्रेक्षण, हेलो प्रभाव)",
+        "आत्म-सम्मान (Self-Esteem — स्वयं का मूल्य आकलन), आत्म-क्षमता (Self-Efficacy — बंडुरा: कार्य कर सकने का विश्वास), आत्म-नियमन व आत्म-नियंत्रण (इच्छाशक्ति स्थगन)",
+        "ऑलपोर्ट (प्रमुख/कार्डिनल, केंद्रीय, गौण); कैटेल (16 PF); आइजेंक (E, N, P); कोस्टा व मैक्रे का बिग फाइव (OCEAN: अनुभव के प्रति खुलापन, कर्तव्यनिष्ठा, बहिर्मुखता, सहमतता, तंत्रिकाताप)"
+      ],
+      "optionsEn": [
+        "Id (pleasure), Ego (reality) & Superego (morality); Defence Mechanisms (Repression, Projection, Denial, Rationalisation); 5 psychosexual stages",
+        "Self-Report inventories (MMPI, 16PF, EPQ), Projective tests (Rorschach Inkblot, TAT) & Behavioural ratings (careful of Halo Effect)",
+        "Self-Esteem (self-worth), Self-Efficacy (Bandura: belief in one's ability), Self-Regulation & Self-Control (delay of gratification)",
+        "Allport (Cardinal, Central, Secondary), Cattell (16 PF), Eysenck (PEN) & Costa–McCrae Big Five (OCEAN)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: शीलगुण उपागम (Trait & Big Five) का तात्पर्य ऑलपोर्ट (प्रमुख/कार्डिनल, केंद्रीय, गौण); कैटेल (16 PF); आइजेंक (E, N, P); कोस्टा व मैक्रे का बिग फाइव (OCEAN: अनुभव के प्रति खुलापन, कर्तव्यनिष्ठा, बहिर्मुखता, सहमतता, तंत्रिकाताप) है।",
+      "explanationEn": "Correct: Trait & Five-Factor Model means Allport (Cardinal, Central, Secondary), Cattell (16 PF), Eysenck (PEN) & Costa–McCrae Big Five (OCEAN)."
+    },
+    {
+      "id": 11,
+      "questionHi": "'फ्रायड का मनोविश्लेषण' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Freud's Psychoanalysis'?",
+      "optionsHi": [
+        "व्यक्तित्व संरचना: इदम् (सुख सिद्धांत), अहम् (वास्तविकता सिद्धांत), पराहम् (नैतिक/आदर्श); अहं रक्षा युक्तियाँ (दमन, प्रक्षेपण, युक्तीकरण, प्रतिक्रिया निर्माण, इनकार); 5 मनोलैंगिक अवस्थाएँ",
+        "आत्म-प्रतिवेदन (MMPI, EPQ, 16PF — सामाजिक वांछनीयता खतरा); प्रक्षेपी तकनीकें (रॉर्शा स्याही धब्बा, TAT, वाक्य पूर्ति); व्यवहार विश्लेषण (साक्षात्कार, प्रेक्षण, हेलो प्रभाव)",
+        "आत्म-सम्मान (Self-Esteem — स्वयं का मूल्य आकलन), आत्म-क्षमता (Self-Efficacy — बंडुरा: कार्य कर सकने का विश्वास), आत्म-नियमन व आत्म-नियंत्रण (इच्छाशक्ति स्थगन)",
+        "पश्चिमी आत्म व्यक्ति-केंद्रित व बाह्य सीमा स्पष्ट (Individualistic) है; भारतीय आत्म परिवार-समाज से जुड़ा लचीला (Relational/Collectivistic) है"
+      ],
+      "optionsEn": [
+        "Id (pleasure), Ego (reality) & Superego (morality); Defence Mechanisms (Repression, Projection, Denial, Rationalisation); 5 psychosexual stages",
+        "Self-Report inventories (MMPI, 16PF, EPQ), Projective tests (Rorschach Inkblot, TAT) & Behavioural ratings (careful of Halo Effect)",
+        "Self-Esteem (self-worth), Self-Efficacy (Bandura: belief in one's ability), Self-Regulation & Self-Control (delay of gratification)",
+        "Western self holds firm individual ego boundaries; Indian self blends smoothly with family, clan and nature"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: फ्रायड का मनोविश्लेषण का तात्पर्य व्यक्तित्व संरचना: इदम् (सुख सिद्धांत), अहम् (वास्तविकता सिद्धांत), पराहम् (नैतिक/आदर्श); अहं रक्षा युक्तियाँ (दमन, प्रक्षेपण, युक्तीकरण, प्रतिक्रिया निर्माण, इनकार); 5 मनोलैंगिक अवस्थाएँ है।",
+      "explanationEn": "Correct: Freud's Psychoanalysis means Id (pleasure), Ego (reality) & Superego (morality); Defence Mechanisms (Repression, Projection, Denial, Rationalisation); 5 psychosexual stages."
+    },
+    {
+      "id": 12,
+      "questionHi": "'आत्म एवं व्यक्तित्व' की मुख्य सारणी के अनुसार \"चरक संहिता / युंग / फ्रीडमैन — त्रिगुण (सत्व-रजस-तमस); टाइप A/B/C/D; अंतर्मुखी-बहिर्मुखी\" किससे जुड़ा है?",
+      "questionEn": "According to 'Self and Personality' summary, which matches \"Charaka / Jung / Friedman — Triguna, Introvert–Extravert, Type A/B/C/D\"?",
+      "optionsHi": [
+        "शीलगुण (बिग फाइव)",
+        "मनोविश्लेषण",
+        "प्रकार सिद्धांत",
+        "प्रक्षेपी परीक्षण"
+      ],
+      "optionsEn": [
+        "Big Five Traits",
+        "Psychoanalytic",
+        "Type Approach",
+        "Projective Tests"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार प्रकार सिद्धांत की विशेषता 'चरक संहिता / युंग / फ्रीडमैन' (त्रिगुण (सत्व-रजस-तमस); टाइप A/B/C/D; अंतर्मुखी-बहिर्मुखी) है।",
+      "explanationEn": "From the table, Type Approach corresponds to 'Charaka / Jung / Friedman' (Triguna, Introvert–Extravert, Type A/B/C/D)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'आत्म एवं व्यक्तित्व' की मुख्य सारणी के अनुसार \"कोस्टा व मैक्रे (OCEAN) — खुलापन, कर्तव्यनिष्ठा, बहिर्मुखता, सहमतता, तंत्रिकाताप\" किससे जुड़ा है?",
+      "questionEn": "According to 'Self and Personality' summary, which matches \"Costa & McCrae (OCEAN) — Openness, Conscientiousness, Extraversion, Agreeableness, Neuroticism\"?",
+      "optionsHi": [
+        "मनोविश्लेषण",
+        "प्रक्षेपी परीक्षण",
+        "प्रकार सिद्धांत",
+        "शीलगुण (बिग फाइव)"
+      ],
+      "optionsEn": [
+        "Psychoanalytic",
+        "Projective Tests",
+        "Type Approach",
+        "Big Five Traits"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार शीलगुण (बिग फाइव) की विशेषता 'कोस्टा व मैक्रे (OCEAN)' (खुलापन, कर्तव्यनिष्ठा, बहिर्मुखता, सहमतता, तंत्रिकाताप) है।",
+      "explanationEn": "From the table, Big Five Traits corresponds to 'Costa & McCrae (OCEAN)' (Openness, Conscientiousness, Extraversion, Agreeableness, Neuroticism)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'आत्म एवं व्यक्तित्व' की मुख्य सारणी के अनुसार \"सिगमंड फ्रायड — इदम्-अहम्-पराहम्, 5 अवस्थाएँ व रक्षा युक्तियाँ\" किससे जुड़ा है?",
+      "questionEn": "According to 'Self and Personality' summary, which matches \"Sigmund Freud — Id–Ego–Superego conflict, 5 stages & Defence Mechanisms\"?",
+      "optionsHi": [
+        "मनोविश्लेषण",
+        "प्रक्षेपी परीक्षण",
+        "प्रकार सिद्धांत",
+        "शीलगुण (बिग फाइव)"
+      ],
+      "optionsEn": [
+        "Psychoanalytic",
+        "Projective Tests",
+        "Type Approach",
+        "Big Five Traits"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार मनोविश्लेषण की विशेषता 'सिगमंड फ्रायड' (इदम्-अहम्-पराहम्, 5 अवस्थाएँ व रक्षा युक्तियाँ) है।",
+      "explanationEn": "From the table, Psychoanalytic corresponds to 'Sigmund Freud' (Id–Ego–Superego conflict, 5 stages & Defence Mechanisms)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'आत्म एवं व्यक्तित्व' की मुख्य सारणी के अनुसार \"हरमन रॉर्शा / हेनरी मरे — अस्पष्ट स्याही धब्बों व TAT चित्रों से अचेतन मापन\" किससे जुड़ा है?",
+      "questionEn": "According to 'Self and Personality' summary, which matches \"Rorschach & Murray (TAT) — Ambiguous stimuli revealing unconscious motives\"?",
+      "optionsHi": [
+        "प्रकार सिद्धांत",
+        "प्रक्षेपी परीक्षण",
+        "शीलगुण (बिग फाइव)",
+        "मनोविश्लेषण"
+      ],
+      "optionsEn": [
+        "Type Approach",
+        "Projective Tests",
+        "Big Five Traits",
+        "Psychoanalytic"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार प्रक्षेपी परीक्षण की विशेषता 'हरमन रॉर्शा / हेनरी मरे' (अस्पष्ट स्याही धब्बों व TAT चित्रों से अचेतन मापन) है।",
+      "explanationEn": "From the table, Projective Tests corresponds to 'Rorschach & Murray (TAT)' (Ambiguous stimuli revealing unconscious motives)."
+    }
+  ]
+}

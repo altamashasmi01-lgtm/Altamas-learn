@@ -1,0 +1,596 @@
+{
+  "classNumber": 11,
+  "subjectKey": "geography",
+  "adhyayNumber": 24,
+  "labelHi": "अध्याय 24",
+  "labelEn": "Chapter 24",
+  "bookHi": "भूगोल में प्रयोगात्मक कार्य (भाग-1)",
+  "bookEn": "Practical Work in Geography (Part-I)",
+  "sectionHi": "प्रायोगिक अध्याय 4",
+  "sectionEn": "Practical 4",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "मानचित्र प्रक्षेप",
+  "titleEn": "Map Projections",
+  "subtitleHi": "प्रक्षेप के प्रकार (शंक्वाकार, बेलनाकार, खमध्य), गुण व उपयोग",
+  "subtitleEn": "Conical, Cylindrical & Zenithal projections: properties & uses",
+  "summaryHi": "ग्लोब की त्रि-आयामी सतह को बिना विकृति के समतल कागज पर नहीं फैलाया जा सकता; अतः अक्षांश-देशांतर जाल को समतल पर उतारने की ज्यामितीय/गणितीय विधि मानचित्र प्रक्षेप कहलाती है।",
+  "summaryEn": "Earth's 3D curved surface cannot flatten without distortion; Map Projection mathematically/geometrically transfers the graticule onto a flat plane while preserving selected properties.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "प्रक्षेप के 4 गुण",
+      "termEn": "4 Projection Properties",
+      "meaningHi": "सही क्षेत्रफल (समक्षेत्र), सही आकृति (यथाकृतिक), सही दिशा, व सही दूरी — कोई एक प्रक्षेप सभी गुण एक साथ नहीं रख सकता",
+      "meaningEn": "Equal Area (Homolographic), True Shape (Orthomorphic), True Direction, True Distance — no single projection preserves all"
+    },
+    {
+      "termHi": "विकासशील सतहें",
+      "termEn": "Developable Surfaces",
+      "meaningHi": "बेलन (Cylinder), शंकु (Cone) तथा समतल कागज (Plane/Zenithal) जिन्हें मोड़कर व खोलकर समतल बनाया जा सकता है",
+      "meaningEn": "Cylinder, Cone and Flat Plane — curved geometry unrollable without tearing"
+    },
+    {
+      "termHi": "शंक्वाकार प्रक्षेप",
+      "termEn": "Conical Projection",
+      "meaningHi": "शंकु मध्य अक्षांश (जैसे 45°) को स्पर्श करता है; शीतोष्ण देशों व छोटे-मध्य अक्षांशीय क्षेत्रों के लिए उत्तम",
+      "meaningEn": "Cone tangent along middle standard parallel; best for mid-latitude/temperate nations and railways"
+    },
+    {
+      "termHi": "बेलनाकार प्रक्षेप",
+      "termEn": "Cylindrical Projection",
+      "meaningHi": "बेलन भूमध्य रेखा को स्पर्श करता है; सभी अक्षांश-देशांतर समकोण पर सीधी रेखाएँ — मर्केटर नौसंचालन हेतु प्रसिद्ध",
+      "meaningEn": "Cylinder tangent at Equator; straight graticule intersecting at 90° — Mercator excels in navigation"
+    },
+    {
+      "termHi": "खमध्य (Zenithal) प्रक्षेप",
+      "termEn": "Zenithal / Azimuthal Projection",
+      "meaningHi": "समतल सतह ध्रुवों को स्पर्श करती है; ध्रुवीय क्षेत्रों व हवाई मार्ग दिखाने हेतु सर्वोत्तम",
+      "meaningEn": "Plane tangent at Poles; ideal for polar regions and great-circle air routes"
+    },
+    {
+      "termHi": "लघुकृत गोला (R)",
+      "termEn": "Reduced Earth Radius (R)",
+      "meaningHi": "सूत्र: R = पृथ्वी की वास्तविक त्रिज्या (64,00,00,000 सेमी) / R.F. का हर",
+      "meaningEn": "Formula: R = Actual Radius of Earth (640,000,000 cm) ÷ Denominator of R.F."
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "ग्लोब की त्रि-आयामी सतह को बिना विकृति के समतल कागज पर नहीं फैलाया जा सकता; अतः अक्षांश-देशांतर जाल को समतल पर उतारने की ज्यामितीय/गणितीय विधि मानचित्र प्रक्षेप कहलाती है।",
+        "पुस्तक संदर्भ: 'भूगोल में प्रयोगात्मक कार्य (भाग-1)' (प्रायोगिक अध्याय 4) के अंतर्गत 'मानचित्र प्रक्षेप' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: प्रक्षेप के 4 गुण — सही क्षेत्रफल (समक्षेत्र), सही आकृति (यथाकृतिक), सही दिशा, व सही दूरी — कोई एक प्रक्षेप सभी गुण एक साथ नहीं रख सकता।",
+        "पूरक सिद्धांत: विकासशील सतहें — बेलन (Cylinder), शंकु (Cone) तथा समतल कागज (Plane/Zenithal) जिन्हें मोड़कर व खोलकर समतल बनाया जा सकता है।"
+      ],
+      "pointsEn": [
+        "Earth's 3D curved surface cannot flatten without distortion; Map Projection mathematically/geometrically transfers the graticule onto a flat plane while preserving selected properties.",
+        "Textbook context: Within 'Practical Work in Geography (Part-I)' (Practical 4), 'Map Projections' builds foundational mastery.",
+        "Core concept: 4 Projection Properties — Equal Area (Homolographic), True Shape (Orthomorphic), True Direction, True Distance — no single projection preserves all.",
+        "Supporting idea: Developable Surfaces — Cylinder, Cone and Flat Plane — curved geometry unrollable without tearing."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "1 मानक अक्षांश वाला सरल शंक्वाकार प्रक्षेप (One Standard Parallel) ध्रुवीय क्षेत्रों की अपेक्षा मानक अक्षांश के पास अत्यंत शुद्ध होता है।",
+        "समक्षेत्र बेलनाकार प्रक्षेप (Cylindrical Equal Area) में विषुवत वृत्त की लंबाई = 2πR तथा ऊँचाई = 2R होती है, पर ध्रुवों के पास आकृति खिंच जाती है।",
+        "मर्केटर प्रक्षेप में दिशा (Loxodrome/Rhumb line) सदैव शुद्ध रहती है, पर उच्च अक्षांशों (जैसे ग्रीनलैंड) का क्षेत्रफल अत्यधिक बड़ा दिखता है।",
+        "प्रक्षेप चुनते समय 'उद्देश्य' प्रमुख है: जनसंख्या घनत्व के लिए समक्षेत्र प्रक्षेप और समुद्री मार्ग के लिए यथाकृतिक प्रक्षेप लें।"
+      ],
+      "pointsEn": [
+        "Conical projection with one standard parallel stays accurate near the standard parallel but distorts far poles.",
+        "Cylindrical Equal-Area has Equator length 2πR; areas stay true globally though shapes stretch near poles.",
+        "Mercator projection preserves compass bearings (rhumb lines) for sailors but exaggerates Greenland's size.",
+        "Choose Equal-Area for distribution maps (population/crops) and Orthomorphic for navigation/wind charts."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "प्रकाश स्रोत की स्थिति के अनुसार संदर्श (Perspective) प्रक्षेप नोमोनिक (केंद्र), स्टीरियोग्राफिक (विपरीत बिंदु) व ऑर्थोग्राफिक (अनंत) होते हैं।",
+        "सभी अक्षांश शंक्वाकार प्रक्षेप में संकेंद्री चाप होते हैं जबकि देशांतर ध्रुव से निकलती सीधी रेखाएँ होती हैं।",
+        "भारत का मानचित्र बनाने के लिए सामान्यतः बोन (Bonne's) या बहु-शंक्वाकार (Polyconic) प्रक्षेप उपयुक्त माना जाता है।",
+        "रचना हेतु सूत्र: देशांतर अंतराल दूरी = (2πR × अंतराल°) / 360°।",
+        "सारणी त्वरित बिंदु: सरल शंक्वाकार — शंकु (मध्य अक्षांश) (शीतोष्ण देश, रेल/सड़क मार्ग); मर्केटर (बेलनाकार) — बेलन (भूमध्य) (नौसंचालन, पवन व समुद्री धाराएँ); समक्षेत्र बेलनाकार — बेलन (भूमध्य) (विश्व फसल, वन व जनसंख्या वितरण); ध्रुवीय खमध्य — समतल (ध्रुव) (आर्कटिक/अंटार्कटिक, वायुमार्ग)।"
+      ],
+      "pointsEn": [
+        "Perspective projections split into Gnomonic (centre light), Stereographic (antipodal light) and Orthographic (infinity light).",
+        "In Conical projections, parallels are concentric arcs and meridians are straight radiating lines.",
+        "Polyconic or modified conical projections suit India's national topographic series.",
+        "Meridian spacing along Equator uses (2πR × interval°) / 360°.",
+        "Quick table highlight: Simple Conical — Cone (Mid-latitude) (Temperate countries, transport maps); Mercator — Cylinder (Equator) (Marine navigation, wind directions); Cylindrical Equal-Area — Cylinder (Equator) (Global crop, forest & population maps); Polar Zenithal — Plane (Pole) (Polar regions, aviation great circles)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "प्रक्षेप के 4 गुण — सही क्षेत्रफल (समक्षेत्र), सही आकृति (यथाकृतिक), सही दिशा, व सही दूरी — कोई एक प्रक्षेप सभी गुण एक साथ नहीं रख सकता।",
+        "विकासशील सतहें — बेलन (Cylinder), शंकु (Cone) तथा समतल कागज (Plane/Zenithal) जिन्हें मोड़कर व खोलकर समतल बनाया जा सकता है।",
+        "शंक्वाकार प्रक्षेप — शंकु मध्य अक्षांश (जैसे 45°) को स्पर्श करता है; शीतोष्ण देशों व छोटे-मध्य अक्षांशीय क्षेत्रों के लिए उत्तम।",
+        "बेलनाकार प्रक्षेप — बेलन भूमध्य रेखा को स्पर्श करता है; सभी अक्षांश-देशांतर समकोण पर सीधी रेखाएँ — मर्केटर नौसंचालन हेतु प्रसिद्ध।",
+        "खमध्य (Zenithal) प्रक्षेप — समतल सतह ध्रुवों को स्पर्श करती है; ध्रुवीय क्षेत्रों व हवाई मार्ग दिखाने हेतु सर्वोत्तम।",
+        "लघुकृत गोला (R) — सूत्र: R = पृथ्वी की वास्तविक त्रिज्या (64,00,00,000 सेमी) / R.F. का हर।"
+      ],
+      "pointsEn": [
+        "4 Projection Properties — Equal Area (Homolographic), True Shape (Orthomorphic), True Direction, True Distance — no single projection preserves all.",
+        "Developable Surfaces — Cylinder, Cone and Flat Plane — curved geometry unrollable without tearing.",
+        "Conical Projection — Cone tangent along middle standard parallel; best for mid-latitude/temperate nations and railways.",
+        "Cylindrical Projection — Cylinder tangent at Equator; straight graticule intersecting at 90° — Mercator excels in navigation.",
+        "Zenithal / Azimuthal Projection — Plane tangent at Poles; ideal for polar regions and great-circle air routes.",
+        "Reduced Earth Radius (R) — Formula: R = Actual Radius of Earth (640,000,000 cm) ÷ Denominator of R.F.."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "प्रायोगिक अभ्यास: R.F. 1:12,50,00,000, अंतराल 15°, मानक अक्षांश 45° उ. पर सरल शंक्वाकार प्रक्षेप बनाएँ।",
+        "प्रायोगिक अभ्यास: R.F. 1:30,00,00,000 पर समक्षेत्र बेलनाकार प्रक्षेप की ज्यामितीय रचना करें।",
+        "तालिका याद करें: किस प्रक्षेप में क्या शुद्ध है (मर्केटर = दिशा/आकृति, मोलवीड = क्षेत्रफल)।",
+        "वाइवा टिप: 'लघुकृत गोले की त्रिज्या R का मान लगभग 6.4 × 10⁸ सेमी लेकर क्यों निकालते हैं?'"
+      ],
+      "pointsEn": [
+        "Lab construction: Draw Simple Conical Projection (1 Standard Parallel 45° N, 15° interval, R.F. 1:125M).",
+        "Lab construction: Construct Cylindrical Equal-Area Projection at 1:300M scale.",
+        "Compare utility: Mercator (navigation) vs Cylindrical Equal Area (global distribution).",
+        "Viva tip: Be ready to derive R = 640,000,000 cm ÷ R.F. denominator."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "प्रमुख मानचित्र प्रक्षेप व उनके उपयोग",
+      "titleEn": "Common Map Projections & Best Applications",
+      "headersHi": [
+        "प्रक्षेप",
+        "स्पर्श सतह",
+        "सर्वोत्तम उपयोग"
+      ],
+      "headersEn": [
+        "Projection",
+        "Tangent Surface",
+        "Best Application"
+      ],
+      "rowsHi": [
+        [
+          "सरल शंक्वाकार",
+          "शंकु (मध्य अक्षांश)",
+          "शीतोष्ण देश, रेल/सड़क मार्ग"
+        ],
+        [
+          "मर्केटर (बेलनाकार)",
+          "बेलन (भूमध्य)",
+          "नौसंचालन, पवन व समुद्री धाराएँ"
+        ],
+        [
+          "समक्षेत्र बेलनाकार",
+          "बेलन (भूमध्य)",
+          "विश्व फसल, वन व जनसंख्या वितरण"
+        ],
+        [
+          "ध्रुवीय खमध्य",
+          "समतल (ध्रुव)",
+          "आर्कटिक/अंटार्कटिक, वायुमार्ग"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Simple Conical",
+          "Cone (Mid-latitude)",
+          "Temperate countries, transport maps"
+        ],
+        [
+          "Mercator",
+          "Cylinder (Equator)",
+          "Marine navigation, wind directions"
+        ],
+        [
+          "Cylindrical Equal-Area",
+          "Cylinder (Equator)",
+          "Global crop, forest & population maps"
+        ],
+        [
+          "Polar Zenithal",
+          "Plane (Pole)",
+          "Polar regions, aviation great circles"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'मानचित्र प्रक्षेप' अध्याय के संदर्भ में 'प्रक्षेप के 4 गुण' को परिभाषित कीजिए।",
+      "questionEn": "Define '4 Projection Properties' in the context of 'Map Projections'.",
+      "answerHi": "प्रक्षेप के 4 गुण: सही क्षेत्रफल (समक्षेत्र), सही आकृति (यथाकृतिक), सही दिशा, व सही दूरी — कोई एक प्रक्षेप सभी गुण एक साथ नहीं रख सकता।",
+      "answerEn": "4 Projection Properties: Equal Area (Homolographic), True Shape (Orthomorphic), True Direction, True Distance — no single projection preserves all."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'विकासशील सतहें' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Developable Surfaces'?",
+      "answerHi": "विकासशील सतहें: बेलन (Cylinder), शंकु (Cone) तथा समतल कागज (Plane/Zenithal) जिन्हें मोड़कर व खोलकर समतल बनाया जा सकता है।",
+      "answerEn": "Developable Surfaces: Cylinder, Cone and Flat Plane — curved geometry unrollable without tearing."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'मानचित्र प्रक्षेप' में 'शंक्वाकार प्रक्षेप' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Conical Projection' in 'Map Projections' in one sentence.",
+      "answerHi": "शंक्वाकार प्रक्षेप का अर्थ शंकु मध्य अक्षांश (जैसे 45°) को स्पर्श करता है; शीतोष्ण देशों व छोटे-मध्य अक्षांशीय क्षेत्रों के लिए उत्तम है।",
+      "answerEn": "Conical Projection refers to Cone tangent along middle standard parallel; best for mid-latitude/temperate nations and railways."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'बेलनाकार प्रक्षेप' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Cylindrical Projection' used?",
+      "answerHi": "बेलनाकार प्रक्षेप: बेलन भूमध्य रेखा को स्पर्श करता है; सभी अक्षांश-देशांतर समकोण पर सीधी रेखाएँ — मर्केटर नौसंचालन हेतु प्रसिद्ध।",
+      "answerEn": "Cylindrical Projection: Cylinder tangent at Equator; straight graticule intersecting at 90° — Mercator excels in navigation."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'मानचित्र प्रक्षेप' में 'प्रक्षेप के 4 गुण' और 'विकासशील सतहें' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between '4 Projection Properties' and 'Developable Surfaces' in 'Map Projections'.",
+      "answerHi": "(1) प्रक्षेप के 4 गुण: सही क्षेत्रफल (समक्षेत्र), सही आकृति (यथाकृतिक), सही दिशा, व सही दूरी — कोई एक प्रक्षेप सभी गुण एक साथ नहीं रख सकता। (2) विकासशील सतहें: बेलन (Cylinder), शंकु (Cone) तथा समतल कागज (Plane/Zenithal) जिन्हें मोड़कर व खोलकर समतल बनाया जा सकता है। (3) 1 मानक अक्षांश वाला सरल शंक्वाकार प्रक्षेप (One Standard Parallel) ध्रुवीय क्षेत्रों की अपेक्षा मानक अक्षांश के पास अत्यंत शुद्ध होता है।",
+      "answerEn": "(1) 4 Projection Properties: Equal Area (Homolographic), True Shape (Orthomorphic), True Direction, True Distance — no single projection preserves all. (2) Developable Surfaces: Cylinder, Cone and Flat Plane — curved geometry unrollable without tearing. (3) Conical projection with one standard parallel stays accurate near the standard parallel but distorts far poles."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'शंक्वाकार प्रक्षेप' तथा 'खमध्य (Zenithal) प्रक्षेप' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Conical Projection' and 'Zenithal / Azimuthal Projection'.",
+      "answerHi": "(1) शंक्वाकार प्रक्षेप: शंकु मध्य अक्षांश (जैसे 45°) को स्पर्श करता है; शीतोष्ण देशों व छोटे-मध्य अक्षांशीय क्षेत्रों के लिए उत्तम। (2) खमध्य (Zenithal) प्रक्षेप: समतल सतह ध्रुवों को स्पर्श करती है; ध्रुवीय क्षेत्रों व हवाई मार्ग दिखाने हेतु सर्वोत्तम। (3) व्यावहारिक पक्ष: प्रकाश स्रोत की स्थिति के अनुसार संदर्श (Perspective) प्रक्षेप नोमोनिक (केंद्र), स्टीरियोग्राफिक (विपरीत बिंदु) व ऑर्थोग्राफिक (अनंत) होते हैं।",
+      "answerEn": "(1) Conical Projection: Cone tangent along middle standard parallel; best for mid-latitude/temperate nations and railways. (2) Zenithal / Azimuthal Projection: Plane tangent at Poles; ideal for polar regions and great-circle air routes. (3) Practical relevance: Perspective projections split into Gnomonic (centre light), Stereographic (antipodal light) and Orthographic (infinity light)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'मानचित्र प्रक्षेप' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Map Projections' in three points.",
+      "answerHi": "(1) प्रकाश स्रोत की स्थिति के अनुसार संदर्श (Perspective) प्रक्षेप नोमोनिक (केंद्र), स्टीरियोग्राफिक (विपरीत बिंदु) व ऑर्थोग्राफिक (अनंत) होते हैं। (2) सभी अक्षांश शंक्वाकार प्रक्षेप में संकेंद्री चाप होते हैं जबकि देशांतर ध्रुव से निकलती सीधी रेखाएँ होती हैं। (3) भारत का मानचित्र बनाने के लिए सामान्यतः बोन (Bonne's) या बहु-शंक्वाकार (Polyconic) प्रक्षेप उपयुक्त माना जाता है।",
+      "answerEn": "(1) Perspective projections split into Gnomonic (centre light), Stereographic (antipodal light) and Orthographic (infinity light). (2) In Conical projections, parallels are concentric arcs and meridians are straight radiating lines. (3) Polyconic or modified conical projections suit India's national topographic series."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'मानचित्र प्रक्षेप' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Map Projections'.",
+      "answerHi": "(1) प्रायोगिक अभ्यास: R.F. 1:12,50,00,000, अंतराल 15°, मानक अक्षांश 45° उ. पर सरल शंक्वाकार प्रक्षेप बनाएँ। (2) प्रायोगिक अभ्यास: R.F. 1:30,00,00,000 पर समक्षेत्र बेलनाकार प्रक्षेप की ज्यामितीय रचना करें। (3) तालिका याद करें: किस प्रक्षेप में क्या शुद्ध है (मर्केटर = दिशा/आकृति, मोलवीड = क्षेत्रफल)।",
+      "answerEn": "(1) Lab construction: Draw Simple Conical Projection (1 Standard Parallel 45° N, 15° interval, R.F. 1:125M). (2) Lab construction: Construct Cylindrical Equal-Area Projection at 1:300M scale. (3) Compare utility: Mercator (navigation) vs Cylindrical Equal Area (global distribution)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'मानचित्र प्रक्षेप' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Map Projections'.",
+      "answerHi": "ग्लोब की त्रि-आयामी सतह को बिना विकृति के समतल कागज पर नहीं फैलाया जा सकता; अतः अक्षांश-देशांतर जाल को समतल पर उतारने की ज्यामितीय/गणितीय विधि मानचित्र प्रक्षेप कहलाती है। मुख्य घटक: (1) 1 मानक अक्षांश वाला सरल शंक्वाकार प्रक्षेप (One Standard Parallel) ध्रुवीय क्षेत्रों की अपेक्षा मानक अक्षांश के पास अत्यंत शुद्ध होता है। (2) समक्षेत्र बेलनाकार प्रक्षेप (Cylindrical Equal Area) में विषुवत वृत्त की लंबाई = 2πR तथा ऊँचाई = 2R होती है, पर ध्रुवों के पास आकृति खिंच जाती है। (3) मर्केटर प्रक्षेप में दिशा (Loxodrome/Rhumb line) सदैव शुद्ध रहती है, पर उच्च अक्षांशों (जैसे ग्रीनलैंड) का क्षेत्रफल अत्यधिक बड़ा दिखता है। (4) प्रक्षेप चुनते समय 'उद्देश्य' प्रमुख है: जनसंख्या घनत्व के लिए समक्षेत्र प्रक्षेप और समुद्री मार्ग के लिए यथाकृतिक प्रक्षेप लें। तुलनात्मक सारणी के अनुसार: सरल शंक्वाकार — शंकु (मध्य अक्षांश) (शीतोष्ण देश, रेल/सड़क मार्ग); मर्केटर (बेलनाकार) — बेलन (भूमध्य) (नौसंचालन, पवन व समुद्री धाराएँ); समक्षेत्र बेलनाकार — बेलन (भूमध्य) (विश्व फसल, वन व जनसंख्या वितरण); ध्रुवीय खमध्य — समतल (ध्रुव) (आर्कटिक/अंटार्कटिक, वायुमार्ग)।",
+      "answerEn": "Earth's 3D curved surface cannot flatten without distortion; Map Projection mathematically/geometrically transfers the graticule onto a flat plane while preserving selected properties. Core components: (1) Conical projection with one standard parallel stays accurate near the standard parallel but distorts far poles. (2) Cylindrical Equal-Area has Equator length 2πR; areas stay true globally though shapes stretch near poles. (3) Mercator projection preserves compass bearings (rhumb lines) for sailors but exaggerates Greenland's size. (4) Choose Equal-Area for distribution maps (population/crops) and Orthomorphic for navigation/wind charts. Key comparison: Simple Conical — Cone (Mid-latitude) (Temperate countries, transport maps); Mercator — Cylinder (Equator) (Marine navigation, wind directions); Cylindrical Equal-Area — Cylinder (Equator) (Global crop, forest & population maps); Polar Zenithal — Plane (Pole) (Polar regions, aviation great circles)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'मानचित्र प्रक्षेप' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Map Projections' with examples.",
+      "answerHi": "तुलनात्मक विवरण (प्रमुख मानचित्र प्रक्षेप व उनके उपयोग): सरल शंक्वाकार — शंकु (मध्य अक्षांश) (शीतोष्ण देश, रेल/सड़क मार्ग); मर्केटर (बेलनाकार) — बेलन (भूमध्य) (नौसंचालन, पवन व समुद्री धाराएँ); समक्षेत्र बेलनाकार — बेलन (भूमध्य) (विश्व फसल, वन व जनसंख्या वितरण); ध्रुवीय खमध्य — समतल (ध्रुव) (आर्कटिक/अंटार्कटिक, वायुमार्ग)। इसके अतिरिक्त बेलनाकार प्रक्षेप (बेलन भूमध्य रेखा को स्पर्श करता है; सभी अक्षांश-देशांतर समकोण पर सीधी रेखाएँ — मर्केटर नौसंचालन हेतु प्रसिद्ध) तथा लघुकृत गोला (R) (सूत्र: R = पृथ्वी की वास्तविक त्रिज्या (64,00,00,000 सेमी) / R.F. का हर) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Common Map Projections & Best Applications): Simple Conical — Cone (Mid-latitude) (Temperate countries, transport maps); Mercator — Cylinder (Equator) (Marine navigation, wind directions); Cylindrical Equal-Area — Cylinder (Equator) (Global crop, forest & population maps); Polar Zenithal — Plane (Pole) (Polar regions, aviation great circles). Furthermore, Cylindrical Projection (Cylinder tangent at Equator; straight graticule intersecting at 90° — Mercator excels in navigation) and Reduced Earth Radius (R) (Formula: R = Actual Radius of Earth (640,000,000 cm) ÷ Denominator of R.F.) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'मानचित्र प्रक्षेप' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Map Projections' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) प्रकाश स्रोत की स्थिति के अनुसार संदर्श (Perspective) प्रक्षेप नोमोनिक (केंद्र), स्टीरियोग्राफिक (विपरीत बिंदु) व ऑर्थोग्राफिक (अनंत) होते हैं। (2) सभी अक्षांश शंक्वाकार प्रक्षेप में संकेंद्री चाप होते हैं जबकि देशांतर ध्रुव से निकलती सीधी रेखाएँ होती हैं। (3) भारत का मानचित्र बनाने के लिए सामान्यतः बोन (Bonne's) या बहु-शंक्वाकार (Polyconic) प्रक्षेप उपयुक्त माना जाता है। (4) खमध्य (Zenithal) प्रक्षेप: समतल सतह ध्रुवों को स्पर्श करती है; ध्रुवीय क्षेत्रों व हवाई मार्ग दिखाने हेतु सर्वोत्तम। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Perspective projections split into Gnomonic (centre light), Stereographic (antipodal light) and Orthographic (infinity light). (2) In Conical projections, parallels are concentric arcs and meridians are straight radiating lines. (3) Polyconic or modified conical projections suit India's national topographic series. (4) Zenithal / Azimuthal Projection: Plane tangent at Poles; ideal for polar regions and great-circle air routes. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'मानचित्र प्रक्षेप' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Map Projections'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) प्रायोगिक अभ्यास: R.F. 1:12,50,00,000, अंतराल 15°, मानक अक्षांश 45° उ. पर सरल शंक्वाकार प्रक्षेप बनाएँ। (2) प्रायोगिक अभ्यास: R.F. 1:30,00,00,000 पर समक्षेत्र बेलनाकार प्रक्षेप की ज्यामितीय रचना करें। (3) तालिका याद करें: किस प्रक्षेप में क्या शुद्ध है (मर्केटर = दिशा/आकृति, मोलवीड = क्षेत्रफल)। (4) वाइवा टिप: 'लघुकृत गोले की त्रिज्या R का मान लगभग 6.4 × 10⁸ सेमी लेकर क्यों निकालते हैं?' मौखिकी हेतु सभी मुख्य शब्द (प्रक्षेप के 4 गुण, विकासशील सतहें, शंक्वाकार प्रक्षेप) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Lab construction: Draw Simple Conical Projection (1 Standard Parallel 45° N, 15° interval, R.F. 1:125M). (2) Lab construction: Construct Cylindrical Equal-Area Projection at 1:300M scale. (3) Compare utility: Mercator (navigation) vs Cylindrical Equal Area (global distribution). (4) Viva tip: Be ready to derive R = 640,000,000 cm ÷ R.F. denominator. Keep core terms (4 Projection Properties, Developable Surfaces, Conical Projection) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'मानचित्र प्रक्षेप' के अंतर्गत किसका अर्थ \"सही क्षेत्रफल (समक्षेत्र), सही आकृति (यथाकृतिक), सही दिशा, व सही दूरी — कोई एक प्रक्षेप सभी गुण एक साथ नहीं रख सकता\" है?",
+      "questionEn": "Under 'Map Projections', which concept means \"Equal Area (Homolographic), True Shape (Orthomorphic), True Direction, True Distance — no single projection preserves all\"?",
+      "optionsHi": [
+        "प्रक्षेप के 4 गुण",
+        "विकासशील सतहें",
+        "शंक्वाकार प्रक्षेप",
+        "बेलनाकार प्रक्षेप"
+      ],
+      "optionsEn": [
+        "4 Projection Properties",
+        "Developable Surfaces",
+        "Conical Projection",
+        "Cylindrical Projection"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "प्रक्षेप के 4 गुण: सही क्षेत्रफल (समक्षेत्र), सही आकृति (यथाकृतिक), सही दिशा, व सही दूरी — कोई एक प्रक्षेप सभी गुण एक साथ नहीं रख सकता।",
+      "explanationEn": "4 Projection Properties: Equal Area (Homolographic), True Shape (Orthomorphic), True Direction, True Distance — no single projection preserves all."
+    },
+    {
+      "id": 2,
+      "questionHi": "'मानचित्र प्रक्षेप' के अंतर्गत किसका अर्थ \"बेलन (Cylinder), शंकु (Cone) तथा समतल कागज (Plane/Zenithal) जिन्हें मोड़कर व खोलकर समतल बनाया जा सकता है\" है?",
+      "questionEn": "Under 'Map Projections', which concept means \"Cylinder, Cone and Flat Plane — curved geometry unrollable without tearing\"?",
+      "optionsHi": [
+        "शंक्वाकार प्रक्षेप",
+        "विकासशील सतहें",
+        "बेलनाकार प्रक्षेप",
+        "खमध्य (Zenithal) प्रक्षेप"
+      ],
+      "optionsEn": [
+        "Conical Projection",
+        "Developable Surfaces",
+        "Cylindrical Projection",
+        "Zenithal / Azimuthal Projection"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "विकासशील सतहें: बेलन (Cylinder), शंकु (Cone) तथा समतल कागज (Plane/Zenithal) जिन्हें मोड़कर व खोलकर समतल बनाया जा सकता है।",
+      "explanationEn": "Developable Surfaces: Cylinder, Cone and Flat Plane — curved geometry unrollable without tearing."
+    },
+    {
+      "id": 3,
+      "questionHi": "'मानचित्र प्रक्षेप' के अंतर्गत किसका अर्थ \"शंकु मध्य अक्षांश (जैसे 45°) को स्पर्श करता है; शीतोष्ण देशों व छोटे-मध्य अक्षांशीय क्षेत्रों के लिए उत्तम\" है?",
+      "questionEn": "Under 'Map Projections', which concept means \"Cone tangent along middle standard parallel; best for mid-latitude/temperate nations and railways\"?",
+      "optionsHi": [
+        "बेलनाकार प्रक्षेप",
+        "खमध्य (Zenithal) प्रक्षेप",
+        "शंक्वाकार प्रक्षेप",
+        "लघुकृत गोला (R)"
+      ],
+      "optionsEn": [
+        "Cylindrical Projection",
+        "Zenithal / Azimuthal Projection",
+        "Conical Projection",
+        "Reduced Earth Radius (R)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "शंक्वाकार प्रक्षेप: शंकु मध्य अक्षांश (जैसे 45°) को स्पर्श करता है; शीतोष्ण देशों व छोटे-मध्य अक्षांशीय क्षेत्रों के लिए उत्तम।",
+      "explanationEn": "Conical Projection: Cone tangent along middle standard parallel; best for mid-latitude/temperate nations and railways."
+    },
+    {
+      "id": 4,
+      "questionHi": "'मानचित्र प्रक्षेप' के अंतर्गत किसका अर्थ \"बेलन भूमध्य रेखा को स्पर्श करता है; सभी अक्षांश-देशांतर समकोण पर सीधी रेखाएँ — मर्केटर नौसंचालन हेतु प्रसिद्ध\" है?",
+      "questionEn": "Under 'Map Projections', which concept means \"Cylinder tangent at Equator; straight graticule intersecting at 90° — Mercator excels in navigation\"?",
+      "optionsHi": [
+        "खमध्य (Zenithal) प्रक्षेप",
+        "लघुकृत गोला (R)",
+        "प्रक्षेप के 4 गुण",
+        "बेलनाकार प्रक्षेप"
+      ],
+      "optionsEn": [
+        "Zenithal / Azimuthal Projection",
+        "Reduced Earth Radius (R)",
+        "4 Projection Properties",
+        "Cylindrical Projection"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "बेलनाकार प्रक्षेप: बेलन भूमध्य रेखा को स्पर्श करता है; सभी अक्षांश-देशांतर समकोण पर सीधी रेखाएँ — मर्केटर नौसंचालन हेतु प्रसिद्ध।",
+      "explanationEn": "Cylindrical Projection: Cylinder tangent at Equator; straight graticule intersecting at 90° — Mercator excels in navigation."
+    },
+    {
+      "id": 5,
+      "questionHi": "'मानचित्र प्रक्षेप' के अंतर्गत किसका अर्थ \"समतल सतह ध्रुवों को स्पर्श करती है; ध्रुवीय क्षेत्रों व हवाई मार्ग दिखाने हेतु सर्वोत्तम\" है?",
+      "questionEn": "Under 'Map Projections', which concept means \"Plane tangent at Poles; ideal for polar regions and great-circle air routes\"?",
+      "optionsHi": [
+        "खमध्य (Zenithal) प्रक्षेप",
+        "लघुकृत गोला (R)",
+        "प्रक्षेप के 4 गुण",
+        "विकासशील सतहें"
+      ],
+      "optionsEn": [
+        "Zenithal / Azimuthal Projection",
+        "Reduced Earth Radius (R)",
+        "4 Projection Properties",
+        "Developable Surfaces"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "खमध्य (Zenithal) प्रक्षेप: समतल सतह ध्रुवों को स्पर्श करती है; ध्रुवीय क्षेत्रों व हवाई मार्ग दिखाने हेतु सर्वोत्तम।",
+      "explanationEn": "Zenithal / Azimuthal Projection: Plane tangent at Poles; ideal for polar regions and great-circle air routes."
+    },
+    {
+      "id": 6,
+      "questionHi": "'मानचित्र प्रक्षेप' के अंतर्गत किसका अर्थ \"सूत्र: R = पृथ्वी की वास्तविक त्रिज्या (64,00,00,000 सेमी) / R.F. का हर\" है?",
+      "questionEn": "Under 'Map Projections', which concept means \"Formula: R = Actual Radius of Earth (640,000,000 cm) ÷ Denominator of R.F.\"?",
+      "optionsHi": [
+        "प्रक्षेप के 4 गुण",
+        "लघुकृत गोला (R)",
+        "विकासशील सतहें",
+        "शंक्वाकार प्रक्षेप"
+      ],
+      "optionsEn": [
+        "4 Projection Properties",
+        "Reduced Earth Radius (R)",
+        "Developable Surfaces",
+        "Conical Projection"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "लघुकृत गोला (R): सूत्र: R = पृथ्वी की वास्तविक त्रिज्या (64,00,00,000 सेमी) / R.F. का हर।",
+      "explanationEn": "Reduced Earth Radius (R): Formula: R = Actual Radius of Earth (640,000,000 cm) ÷ Denominator of R.F.."
+    },
+    {
+      "id": 7,
+      "questionHi": "'प्रक्षेप के 4 गुण' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes '4 Projection Properties'?",
+      "optionsHi": [
+        "बेलन (Cylinder), शंकु (Cone) तथा समतल कागज (Plane/Zenithal) जिन्हें मोड़कर व खोलकर समतल बनाया जा सकता है",
+        "शंकु मध्य अक्षांश (जैसे 45°) को स्पर्श करता है; शीतोष्ण देशों व छोटे-मध्य अक्षांशीय क्षेत्रों के लिए उत्तम",
+        "सही क्षेत्रफल (समक्षेत्र), सही आकृति (यथाकृतिक), सही दिशा, व सही दूरी — कोई एक प्रक्षेप सभी गुण एक साथ नहीं रख सकता",
+        "बेलन भूमध्य रेखा को स्पर्श करता है; सभी अक्षांश-देशांतर समकोण पर सीधी रेखाएँ — मर्केटर नौसंचालन हेतु प्रसिद्ध"
+      ],
+      "optionsEn": [
+        "Cylinder, Cone and Flat Plane — curved geometry unrollable without tearing",
+        "Cone tangent along middle standard parallel; best for mid-latitude/temperate nations and railways",
+        "Equal Area (Homolographic), True Shape (Orthomorphic), True Direction, True Distance — no single projection preserves all",
+        "Cylinder tangent at Equator; straight graticule intersecting at 90° — Mercator excels in navigation"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: प्रक्षेप के 4 गुण का तात्पर्य सही क्षेत्रफल (समक्षेत्र), सही आकृति (यथाकृतिक), सही दिशा, व सही दूरी — कोई एक प्रक्षेप सभी गुण एक साथ नहीं रख सकता है।",
+      "explanationEn": "Correct: 4 Projection Properties means Equal Area (Homolographic), True Shape (Orthomorphic), True Direction, True Distance — no single projection preserves all."
+    },
+    {
+      "id": 8,
+      "questionHi": "'विकासशील सतहें' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Developable Surfaces'?",
+      "optionsHi": [
+        "शंकु मध्य अक्षांश (जैसे 45°) को स्पर्श करता है; शीतोष्ण देशों व छोटे-मध्य अक्षांशीय क्षेत्रों के लिए उत्तम",
+        "बेलन भूमध्य रेखा को स्पर्श करता है; सभी अक्षांश-देशांतर समकोण पर सीधी रेखाएँ — मर्केटर नौसंचालन हेतु प्रसिद्ध",
+        "समतल सतह ध्रुवों को स्पर्श करती है; ध्रुवीय क्षेत्रों व हवाई मार्ग दिखाने हेतु सर्वोत्तम",
+        "बेलन (Cylinder), शंकु (Cone) तथा समतल कागज (Plane/Zenithal) जिन्हें मोड़कर व खोलकर समतल बनाया जा सकता है"
+      ],
+      "optionsEn": [
+        "Cone tangent along middle standard parallel; best for mid-latitude/temperate nations and railways",
+        "Cylinder tangent at Equator; straight graticule intersecting at 90° — Mercator excels in navigation",
+        "Plane tangent at Poles; ideal for polar regions and great-circle air routes",
+        "Cylinder, Cone and Flat Plane — curved geometry unrollable without tearing"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: विकासशील सतहें का तात्पर्य बेलन (Cylinder), शंकु (Cone) तथा समतल कागज (Plane/Zenithal) जिन्हें मोड़कर व खोलकर समतल बनाया जा सकता है है।",
+      "explanationEn": "Correct: Developable Surfaces means Cylinder, Cone and Flat Plane — curved geometry unrollable without tearing."
+    },
+    {
+      "id": 9,
+      "questionHi": "'शंक्वाकार प्रक्षेप' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Conical Projection'?",
+      "optionsHi": [
+        "शंकु मध्य अक्षांश (जैसे 45°) को स्पर्श करता है; शीतोष्ण देशों व छोटे-मध्य अक्षांशीय क्षेत्रों के लिए उत्तम",
+        "बेलन भूमध्य रेखा को स्पर्श करता है; सभी अक्षांश-देशांतर समकोण पर सीधी रेखाएँ — मर्केटर नौसंचालन हेतु प्रसिद्ध",
+        "समतल सतह ध्रुवों को स्पर्श करती है; ध्रुवीय क्षेत्रों व हवाई मार्ग दिखाने हेतु सर्वोत्तम",
+        "सूत्र: R = पृथ्वी की वास्तविक त्रिज्या (64,00,00,000 सेमी) / R.F. का हर"
+      ],
+      "optionsEn": [
+        "Cone tangent along middle standard parallel; best for mid-latitude/temperate nations and railways",
+        "Cylinder tangent at Equator; straight graticule intersecting at 90° — Mercator excels in navigation",
+        "Plane tangent at Poles; ideal for polar regions and great-circle air routes",
+        "Formula: R = Actual Radius of Earth (640,000,000 cm) ÷ Denominator of R.F."
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: शंक्वाकार प्रक्षेप का तात्पर्य शंकु मध्य अक्षांश (जैसे 45°) को स्पर्श करता है; शीतोष्ण देशों व छोटे-मध्य अक्षांशीय क्षेत्रों के लिए उत्तम है।",
+      "explanationEn": "Correct: Conical Projection means Cone tangent along middle standard parallel; best for mid-latitude/temperate nations and railways."
+    },
+    {
+      "id": 10,
+      "questionHi": "'बेलनाकार प्रक्षेप' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Cylindrical Projection'?",
+      "optionsHi": [
+        "समतल सतह ध्रुवों को स्पर्श करती है; ध्रुवीय क्षेत्रों व हवाई मार्ग दिखाने हेतु सर्वोत्तम",
+        "बेलन भूमध्य रेखा को स्पर्श करता है; सभी अक्षांश-देशांतर समकोण पर सीधी रेखाएँ — मर्केटर नौसंचालन हेतु प्रसिद्ध",
+        "सूत्र: R = पृथ्वी की वास्तविक त्रिज्या (64,00,00,000 सेमी) / R.F. का हर",
+        "सही क्षेत्रफल (समक्षेत्र), सही आकृति (यथाकृतिक), सही दिशा, व सही दूरी — कोई एक प्रक्षेप सभी गुण एक साथ नहीं रख सकता"
+      ],
+      "optionsEn": [
+        "Plane tangent at Poles; ideal for polar regions and great-circle air routes",
+        "Cylinder tangent at Equator; straight graticule intersecting at 90° — Mercator excels in navigation",
+        "Formula: R = Actual Radius of Earth (640,000,000 cm) ÷ Denominator of R.F.",
+        "Equal Area (Homolographic), True Shape (Orthomorphic), True Direction, True Distance — no single projection preserves all"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: बेलनाकार प्रक्षेप का तात्पर्य बेलन भूमध्य रेखा को स्पर्श करता है; सभी अक्षांश-देशांतर समकोण पर सीधी रेखाएँ — मर्केटर नौसंचालन हेतु प्रसिद्ध है।",
+      "explanationEn": "Correct: Cylindrical Projection means Cylinder tangent at Equator; straight graticule intersecting at 90° — Mercator excels in navigation."
+    },
+    {
+      "id": 11,
+      "questionHi": "'खमध्य (Zenithal) प्रक्षेप' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Zenithal / Azimuthal Projection'?",
+      "optionsHi": [
+        "सूत्र: R = पृथ्वी की वास्तविक त्रिज्या (64,00,00,000 सेमी) / R.F. का हर",
+        "सही क्षेत्रफल (समक्षेत्र), सही आकृति (यथाकृतिक), सही दिशा, व सही दूरी — कोई एक प्रक्षेप सभी गुण एक साथ नहीं रख सकता",
+        "समतल सतह ध्रुवों को स्पर्श करती है; ध्रुवीय क्षेत्रों व हवाई मार्ग दिखाने हेतु सर्वोत्तम",
+        "बेलन (Cylinder), शंकु (Cone) तथा समतल कागज (Plane/Zenithal) जिन्हें मोड़कर व खोलकर समतल बनाया जा सकता है"
+      ],
+      "optionsEn": [
+        "Formula: R = Actual Radius of Earth (640,000,000 cm) ÷ Denominator of R.F.",
+        "Equal Area (Homolographic), True Shape (Orthomorphic), True Direction, True Distance — no single projection preserves all",
+        "Plane tangent at Poles; ideal for polar regions and great-circle air routes",
+        "Cylinder, Cone and Flat Plane — curved geometry unrollable without tearing"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: खमध्य (Zenithal) प्रक्षेप का तात्पर्य समतल सतह ध्रुवों को स्पर्श करती है; ध्रुवीय क्षेत्रों व हवाई मार्ग दिखाने हेतु सर्वोत्तम है।",
+      "explanationEn": "Correct: Zenithal / Azimuthal Projection means Plane tangent at Poles; ideal for polar regions and great-circle air routes."
+    },
+    {
+      "id": 12,
+      "questionHi": "'मानचित्र प्रक्षेप' की मुख्य सारणी के अनुसार \"शंकु (मध्य अक्षांश) — शीतोष्ण देश, रेल/सड़क मार्ग\" किससे जुड़ा है?",
+      "questionEn": "According to 'Map Projections' summary, which matches \"Cone (Mid-latitude) — Temperate countries, transport maps\"?",
+      "optionsHi": [
+        "सरल शंक्वाकार",
+        "मर्केटर (बेलनाकार)",
+        "समक्षेत्र बेलनाकार",
+        "ध्रुवीय खमध्य"
+      ],
+      "optionsEn": [
+        "Simple Conical",
+        "Mercator",
+        "Cylindrical Equal-Area",
+        "Polar Zenithal"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार सरल शंक्वाकार की विशेषता 'शंकु (मध्य अक्षांश)' (शीतोष्ण देश, रेल/सड़क मार्ग) है।",
+      "explanationEn": "From the table, Simple Conical corresponds to 'Cone (Mid-latitude)' (Temperate countries, transport maps)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'मानचित्र प्रक्षेप' की मुख्य सारणी के अनुसार \"बेलन (भूमध्य) — नौसंचालन, पवन व समुद्री धाराएँ\" किससे जुड़ा है?",
+      "questionEn": "According to 'Map Projections' summary, which matches \"Cylinder (Equator) — Marine navigation, wind directions\"?",
+      "optionsHi": [
+        "समक्षेत्र बेलनाकार",
+        "मर्केटर (बेलनाकार)",
+        "ध्रुवीय खमध्य",
+        "सरल शंक्वाकार"
+      ],
+      "optionsEn": [
+        "Cylindrical Equal-Area",
+        "Mercator",
+        "Polar Zenithal",
+        "Simple Conical"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार मर्केटर (बेलनाकार) की विशेषता 'बेलन (भूमध्य)' (नौसंचालन, पवन व समुद्री धाराएँ) है।",
+      "explanationEn": "From the table, Mercator corresponds to 'Cylinder (Equator)' (Marine navigation, wind directions)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'मानचित्र प्रक्षेप' की मुख्य सारणी के अनुसार \"बेलन (भूमध्य) — विश्व फसल, वन व जनसंख्या वितरण\" किससे जुड़ा है?",
+      "questionEn": "According to 'Map Projections' summary, which matches \"Cylinder (Equator) — Global crop, forest & population maps\"?",
+      "optionsHi": [
+        "ध्रुवीय खमध्य",
+        "सरल शंक्वाकार",
+        "समक्षेत्र बेलनाकार",
+        "मर्केटर (बेलनाकार)"
+      ],
+      "optionsEn": [
+        "Polar Zenithal",
+        "Simple Conical",
+        "Cylindrical Equal-Area",
+        "Mercator"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार समक्षेत्र बेलनाकार की विशेषता 'बेलन (भूमध्य)' (विश्व फसल, वन व जनसंख्या वितरण) है।",
+      "explanationEn": "From the table, Cylindrical Equal-Area corresponds to 'Cylinder (Equator)' (Global crop, forest & population maps)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'मानचित्र प्रक्षेप' की मुख्य सारणी के अनुसार \"समतल (ध्रुव) — आर्कटिक/अंटार्कटिक, वायुमार्ग\" किससे जुड़ा है?",
+      "questionEn": "According to 'Map Projections' summary, which matches \"Plane (Pole) — Polar regions, aviation great circles\"?",
+      "optionsHi": [
+        "सरल शंक्वाकार",
+        "मर्केटर (बेलनाकार)",
+        "समक्षेत्र बेलनाकार",
+        "ध्रुवीय खमध्य"
+      ],
+      "optionsEn": [
+        "Simple Conical",
+        "Mercator",
+        "Cylindrical Equal-Area",
+        "Polar Zenithal"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार ध्रुवीय खमध्य की विशेषता 'समतल (ध्रुव)' (आर्कटिक/अंटार्कटिक, वायुमार्ग) है।",
+      "explanationEn": "From the table, Polar Zenithal corresponds to 'Plane (Pole)' (Polar regions, aviation great circles)."
+    }
+  ]
+}

@@ -1,0 +1,596 @@
+{
+  "classNumber": 11,
+  "subjectKey": "geography",
+  "adhyayNumber": 15,
+  "labelHi": "अध्याय 15",
+  "labelEn": "Chapter 15",
+  "bookHi": "भारत: भौतिक पर्यावरण",
+  "bookEn": "India: Physical Environment",
+  "sectionHi": "अध्याय 1",
+  "sectionEn": "Chapter 1",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "भारत — स्थिति",
+  "titleEn": "India — Location",
+  "subtitleHi": "भारत का अक्षांशीय-देशांतरीय विस्तार, मानक समय एवं पड़ोसी देश",
+  "subtitleEn": "Latitudinal-longitudinal extent, standard time and neighbours of India",
+  "summaryHi": "भारत उत्तरी व पूर्वी गोलार्द्ध में एशिया के दक्षिण में स्थित है। इसका क्षेत्रफल 32.8 लाख वर्ग किमी (विश्व का 2.4%) है और 82°30' पू. को भारतीय मानक समय (IST, GMT+5:30) माना गया है।",
+  "summaryEn": "India lies in the Northern and Eastern Hemispheres in southern Asia. Covering 3.28 million sq km (2.4% of world area), India adopts 82°30' E as its Standard Meridian (IST = GMT+5:30).",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "अक्षांशीय विस्तार",
+      "termEn": "Latitudinal Extent",
+      "meaningHi": "मुख्य भूमि 8°4' उ. से 37°6' उ. (लगभग 30°); कर्क रेखा 23°30' उ. मध्य से गुजरती है",
+      "meaningEn": "Mainland 8°4' N to 37°6' N (~30° span); Tropic of Cancer 23°30' N bisects India"
+    },
+    {
+      "termHi": "देशांतरीय विस्तार",
+      "termEn": "Longitudinal Extent",
+      "meaningHi": "68°7' पू. (गुजरात) से 97°25' पू. (अरुणाचल); पूर्व-पश्चिम सूर्य समय में ~2 घंटे का अंतर",
+      "meaningEn": "68°7' E (Gujarat) to 97°25' E (Arunachal); ~2 hours local time gap east to west"
+    },
+    {
+      "termHi": "मानक याम्योत्तर (IST)",
+      "termEn": "Standard Meridian (IST)",
+      "meaningHi": "82°30' पू. देशांतर (मिर्जापुर/प्रयागराज के पास), जो GMT से 5 घंटे 30 मिनट आगे है",
+      "meaningEn": "82°30' E longitude (near Mirzapur/Prayagraj), 5 hours 30 minutes ahead of GMT"
+    },
+    {
+      "termHi": "स्थलीय व तटीय सीमा",
+      "termEn": "Land & Coastline Length",
+      "meaningHi": "15,200 किमी स्थलीय सीमा तथा द्वीपों सहित 7,516.6 किमी लंबी तटरेखा",
+      "meaningEn": "15,200 km land frontier and 7,516.6 km coastline including Andaman-Nicobar & Lakshadweep"
+    },
+    {
+      "termHi": "उपमहाद्वीप",
+      "termEn": "Indian Subcontinent",
+      "meaningHi": "उत्तर में हिमालय व दक्षिण में हिंद महासागर से घिरा विशिष्ट भौगोलिक क्षेत्र (भारत, पाक, नेपाल, भूटान, बांग्लादेश)",
+      "meaningEn": "Distinct geographic region bounded by Himalayas and Indian Ocean"
+    },
+    {
+      "termHi": "पड़ोसी देश",
+      "termEn": "Neighbouring Countries",
+      "meaningHi": "7 स्थलीय पड़ोसी (बांग्लादेश सर्वाधिक 4,096 किमी) तथा 2 समुद्री पड़ोसी (श्रीलंका, मालदीव)",
+      "meaningEn": "7 land neighbours (longest with Bangladesh 4,096 km) and 2 maritime neighbours (Sri Lanka, Maldives)"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "भारत उत्तरी व पूर्वी गोलार्द्ध में एशिया के दक्षिण में स्थित है। इसका क्षेत्रफल 32.8 लाख वर्ग किमी (विश्व का 2.4%) है और 82°30' पू. को भारतीय मानक समय (IST, GMT+5:30) माना गया है।",
+        "पुस्तक संदर्भ: 'भारत: भौतिक पर्यावरण' (अध्याय 1) के अंतर्गत 'भारत — स्थिति' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: अक्षांशीय विस्तार — मुख्य भूमि 8°4' उ. से 37°6' उ. (लगभग 30°); कर्क रेखा 23°30' उ. मध्य से गुजरती है।",
+        "पूरक सिद्धांत: देशांतरीय विस्तार — 68°7' पू. (गुजरात) से 97°25' पू. (अरुणाचल); पूर्व-पश्चिम सूर्य समय में ~2 घंटे का अंतर।"
+      ],
+      "pointsEn": [
+        "India lies in the Northern and Eastern Hemispheres in southern Asia. Covering 3.28 million sq km (2.4% of world area), India adopts 82°30' E as its Standard Meridian (IST = GMT+5:30).",
+        "Textbook context: Within 'India: Physical Environment' (Chapter 1), 'India — Location' builds foundational mastery.",
+        "Core concept: Latitudinal Extent — Mainland 8°4' N to 37°6' N (~30° span); Tropic of Cancer 23°30' N bisects India.",
+        "Supporting idea: Longitudinal Extent — 68°7' E (Gujarat) to 97°25' E (Arunachal); ~2 hours local time gap east to west."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "क्षेत्रफल (32,87,263 वर्ग किमी) के आधार पर भारत विश्व का 7वाँ सबसे बड़ा देश है।",
+        "उत्तर-दक्षिण लंबाई 3,214 किमी तथा पूर्व-पश्चिम चौड़ाई 2,933 किमी है।",
+        "कर्क रेखा भारत के 8 राज्यों (गुजरात, राजस्थान, म.प्र., छत्तीसगढ़, झारखंड, प.बंगाल, त्रिपुरा, मिजोरम) से गुजरती है।",
+        "भारत की केंद्रीय हिंद महासागरीय स्थिति इसे स्वेज नहर और मलक्का जलडमरूमध्य के व्यापार मार्गों से जोड़ती है।"
+      ],
+      "pointsEn": [
+        "India ranks 7th globally in area (3,287,263 sq km), accounting for 2.4% of world land.",
+        "North-south extent is 3,214 km while east-west width is 2,933 km due to converging meridians.",
+        "Tropic of Cancer passes through 8 Indian states from Gujarat to Mizoram.",
+        "Central Indian Ocean position links India directly to Suez Canal and Strait of Malacca sea lanes."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "इंदिरा पॉइंट (6°45' उ., ग्रेट निकोबार) दक्षिणतम बिंदु और इंदिरा कॉल उत्तरतम बिंदु है।",
+        "पाक जलसंधि और मन्नार की खाड़ी भारत को श्रीलंका से अलग करती हैं।",
+        "तटीय सीमा के 9 राज्य गुजरात से पश्चिम बंगाल तक फैले हैं (सर्वाधिक गुजरात)।",
+        "7°30' गुणक नियम के अनुसार 82°30' पू. को अंतरराष्ट्रीय सहमति से मानक समय चुना गया।",
+        "सारणी त्वरित बिंदु: कर्क रेखा राज्य — 8 राज्य (गुजरात से मिजोरम तक); मानक याम्योत्तर — 82°30' पू. (5 राज्यों (उ.प्र., म.प्र., छ.ग., ओडिशा, आंध्र)); बांग्लादेश सीमा — 4,096.7 किमी (सबसे लंबी अंतरराष्ट्रीय सीमा); अफगानिस्तान सीमा — 106 किमी (सबसे छोटी सीमा (लद्दाख क्षेत्र))।"
+      ],
+      "pointsEn": [
+        "Indira Point (6°45' N, Great Nicobar) is the southernmost point; Indira Col is the northernmost.",
+        "Palk Strait and Gulf of Mannar separate India from Sri Lanka.",
+        "9 coastal states stretch from Gujarat (longest mainland coast) to West Bengal.",
+        "Standard meridians are selected in multiples of 7°30' (30 minutes), hence 82°30' E.",
+        "Quick table highlight: Tropic of Cancer States — 8 States (Gujarat to Mizoram); Standard Meridian — 82°30' E (UP, MP, Chhattisgarh, Odisha, AP); Bangladesh Border — 4,096.7 km (Longest international border); Afghanistan Border — 106 km (Shortest border (Ladakh sector))."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "अक्षांशीय विस्तार — मुख्य भूमि 8°4' उ. से 37°6' उ. (लगभग 30°); कर्क रेखा 23°30' उ. मध्य से गुजरती है।",
+        "देशांतरीय विस्तार — 68°7' पू. (गुजरात) से 97°25' पू. (अरुणाचल); पूर्व-पश्चिम सूर्य समय में ~2 घंटे का अंतर।",
+        "मानक याम्योत्तर (IST) — 82°30' पू. देशांतर (मिर्जापुर/प्रयागराज के पास), जो GMT से 5 घंटे 30 मिनट आगे है।",
+        "स्थलीय व तटीय सीमा — 15,200 किमी स्थलीय सीमा तथा द्वीपों सहित 7,516.6 किमी लंबी तटरेखा।",
+        "उपमहाद्वीप — उत्तर में हिमालय व दक्षिण में हिंद महासागर से घिरा विशिष्ट भौगोलिक क्षेत्र (भारत, पाक, नेपाल, भूटान, बांग्लादेश)।",
+        "पड़ोसी देश — 7 स्थलीय पड़ोसी (बांग्लादेश सर्वाधिक 4,096 किमी) तथा 2 समुद्री पड़ोसी (श्रीलंका, मालदीव)।"
+      ],
+      "pointsEn": [
+        "Latitudinal Extent — Mainland 8°4' N to 37°6' N (~30° span); Tropic of Cancer 23°30' N bisects India.",
+        "Longitudinal Extent — 68°7' E (Gujarat) to 97°25' E (Arunachal); ~2 hours local time gap east to west.",
+        "Standard Meridian (IST) — 82°30' E longitude (near Mirzapur/Prayagraj), 5 hours 30 minutes ahead of GMT.",
+        "Land & Coastline Length — 15,200 km land frontier and 7,516.6 km coastline including Andaman-Nicobar & Lakshadweep.",
+        "Indian Subcontinent — Distinct geographic region bounded by Himalayas and Indian Ocean.",
+        "Neighbouring Countries — 7 land neighbours (longest with Bangladesh 4,096 km) and 2 maritime neighbours (Sri Lanka, Maldives)."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "मानचित्र अभ्यास: भारत के मानचित्र पर कर्क रेखा, 82°30' पू. याम्योत्तर व 8 राज्य अंकित करें।",
+        "तुलना गणना: अरुणाचल व गुजरात के बीच सूर्योदय अंतर (30° × 4 मिनट = 120 मिनट) सिद्ध करें।",
+        "प्रोजेक्ट: भारत के 7 स्थलीय व 2 जलीय पड़ोसियों की सीमा लंबाई की तालिका बनाएँ।",
+        "परीक्षा टिप: अक्षांश-देशांतर के डिग्री-मिनट मान (8°4' उ. से 37°6' उ.) सटीक याद रखें।"
+      ],
+      "pointsEn": [
+        "Map work: Plot Tropic of Cancer, 82°30' E Standard Meridian and 8 Cancer states on India's map.",
+        "Calculation: Prove ~2 hr sunrise difference between Arunachal and Gujarat (30° × 4 min = 120 min).",
+        "Project: Tabulate border lengths of India's 7 land and 2 maritime neighbours.",
+        "Exam tip: Quote exact degree-minute coordinates (8°4' N–37°6' N; 68°7' E–97°25' E)."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "भारत की सीमाएँ एवं प्रमुख बिंदु",
+      "titleEn": "India's Frontiers & Extreme Points",
+      "headersHi": [
+        "तत्व",
+        "मान / विवरण",
+        "मुख्य तथ्य"
+      ],
+      "headersEn": [
+        "Feature",
+        "Value / Detail",
+        "Key Fact"
+      ],
+      "rowsHi": [
+        [
+          "कर्क रेखा राज्य",
+          "8 राज्य",
+          "गुजरात से मिजोरम तक"
+        ],
+        [
+          "मानक याम्योत्तर",
+          "82°30' पू.",
+          "5 राज्यों (उ.प्र., म.प्र., छ.ग., ओडिशा, आंध्र)"
+        ],
+        [
+          "बांग्लादेश सीमा",
+          "4,096.7 किमी",
+          "सबसे लंबी अंतरराष्ट्रीय सीमा"
+        ],
+        [
+          "अफगानिस्तान सीमा",
+          "106 किमी",
+          "सबसे छोटी सीमा (लद्दाख क्षेत्र)"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Tropic of Cancer States",
+          "8 States",
+          "Gujarat to Mizoram"
+        ],
+        [
+          "Standard Meridian",
+          "82°30' E",
+          "UP, MP, Chhattisgarh, Odisha, AP"
+        ],
+        [
+          "Bangladesh Border",
+          "4,096.7 km",
+          "Longest international border"
+        ],
+        [
+          "Afghanistan Border",
+          "106 km",
+          "Shortest border (Ladakh sector)"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'भारत — स्थिति' अध्याय के संदर्भ में 'अक्षांशीय विस्तार' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Latitudinal Extent' in the context of 'India — Location'.",
+      "answerHi": "अक्षांशीय विस्तार: मुख्य भूमि 8°4' उ. से 37°6' उ. (लगभग 30°); कर्क रेखा 23°30' उ. मध्य से गुजरती है।",
+      "answerEn": "Latitudinal Extent: Mainland 8°4' N to 37°6' N (~30° span); Tropic of Cancer 23°30' N bisects India."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'देशांतरीय विस्तार' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Longitudinal Extent'?",
+      "answerHi": "देशांतरीय विस्तार: 68°7' पू. (गुजरात) से 97°25' पू. (अरुणाचल); पूर्व-पश्चिम सूर्य समय में ~2 घंटे का अंतर।",
+      "answerEn": "Longitudinal Extent: 68°7' E (Gujarat) to 97°25' E (Arunachal); ~2 hours local time gap east to west."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'भारत — स्थिति' में 'मानक याम्योत्तर (IST)' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Standard Meridian (IST)' in 'India — Location' in one sentence.",
+      "answerHi": "मानक याम्योत्तर (IST) का अर्थ 82°30' पू. देशांतर (मिर्जापुर/प्रयागराज के पास), जो GMT से 5 घंटे 30 मिनट आगे है है।",
+      "answerEn": "Standard Meridian (IST) refers to 82°30' E longitude (near Mirzapur/Prayagraj), 5 hours 30 minutes ahead of GMT."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'स्थलीय व तटीय सीमा' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Land & Coastline Length' used?",
+      "answerHi": "स्थलीय व तटीय सीमा: 15,200 किमी स्थलीय सीमा तथा द्वीपों सहित 7,516.6 किमी लंबी तटरेखा।",
+      "answerEn": "Land & Coastline Length: 15,200 km land frontier and 7,516.6 km coastline including Andaman-Nicobar & Lakshadweep."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'भारत — स्थिति' में 'अक्षांशीय विस्तार' और 'देशांतरीय विस्तार' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Latitudinal Extent' and 'Longitudinal Extent' in 'India — Location'.",
+      "answerHi": "(1) अक्षांशीय विस्तार: मुख्य भूमि 8°4' उ. से 37°6' उ. (लगभग 30°); कर्क रेखा 23°30' उ. मध्य से गुजरती है। (2) देशांतरीय विस्तार: 68°7' पू. (गुजरात) से 97°25' पू. (अरुणाचल); पूर्व-पश्चिम सूर्य समय में ~2 घंटे का अंतर। (3) क्षेत्रफल (32,87,263 वर्ग किमी) के आधार पर भारत विश्व का 7वाँ सबसे बड़ा देश है।",
+      "answerEn": "(1) Latitudinal Extent: Mainland 8°4' N to 37°6' N (~30° span); Tropic of Cancer 23°30' N bisects India. (2) Longitudinal Extent: 68°7' E (Gujarat) to 97°25' E (Arunachal); ~2 hours local time gap east to west. (3) India ranks 7th globally in area (3,287,263 sq km), accounting for 2.4% of world land."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'मानक याम्योत्तर (IST)' तथा 'उपमहाद्वीप' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Standard Meridian (IST)' and 'Indian Subcontinent'.",
+      "answerHi": "(1) मानक याम्योत्तर (IST): 82°30' पू. देशांतर (मिर्जापुर/प्रयागराज के पास), जो GMT से 5 घंटे 30 मिनट आगे है। (2) उपमहाद्वीप: उत्तर में हिमालय व दक्षिण में हिंद महासागर से घिरा विशिष्ट भौगोलिक क्षेत्र (भारत, पाक, नेपाल, भूटान, बांग्लादेश)। (3) व्यावहारिक पक्ष: इंदिरा पॉइंट (6°45' उ., ग्रेट निकोबार) दक्षिणतम बिंदु और इंदिरा कॉल उत्तरतम बिंदु है।",
+      "answerEn": "(1) Standard Meridian (IST): 82°30' E longitude (near Mirzapur/Prayagraj), 5 hours 30 minutes ahead of GMT. (2) Indian Subcontinent: Distinct geographic region bounded by Himalayas and Indian Ocean. (3) Practical relevance: Indira Point (6°45' N, Great Nicobar) is the southernmost point; Indira Col is the northernmost."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'भारत — स्थिति' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'India — Location' in three points.",
+      "answerHi": "(1) इंदिरा पॉइंट (6°45' उ., ग्रेट निकोबार) दक्षिणतम बिंदु और इंदिरा कॉल उत्तरतम बिंदु है। (2) पाक जलसंधि और मन्नार की खाड़ी भारत को श्रीलंका से अलग करती हैं। (3) तटीय सीमा के 9 राज्य गुजरात से पश्चिम बंगाल तक फैले हैं (सर्वाधिक गुजरात)।",
+      "answerEn": "(1) Indira Point (6°45' N, Great Nicobar) is the southernmost point; Indira Col is the northernmost. (2) Palk Strait and Gulf of Mannar separate India from Sri Lanka. (3) 9 coastal states stretch from Gujarat (longest mainland coast) to West Bengal."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'भारत — स्थिति' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'India — Location'.",
+      "answerHi": "(1) मानचित्र अभ्यास: भारत के मानचित्र पर कर्क रेखा, 82°30' पू. याम्योत्तर व 8 राज्य अंकित करें। (2) तुलना गणना: अरुणाचल व गुजरात के बीच सूर्योदय अंतर (30° × 4 मिनट = 120 मिनट) सिद्ध करें। (3) प्रोजेक्ट: भारत के 7 स्थलीय व 2 जलीय पड़ोसियों की सीमा लंबाई की तालिका बनाएँ।",
+      "answerEn": "(1) Map work: Plot Tropic of Cancer, 82°30' E Standard Meridian and 8 Cancer states on India's map. (2) Calculation: Prove ~2 hr sunrise difference between Arunachal and Gujarat (30° × 4 min = 120 min). (3) Project: Tabulate border lengths of India's 7 land and 2 maritime neighbours."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'भारत — स्थिति' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'India — Location'.",
+      "answerHi": "भारत उत्तरी व पूर्वी गोलार्द्ध में एशिया के दक्षिण में स्थित है। इसका क्षेत्रफल 32.8 लाख वर्ग किमी (विश्व का 2.4%) है और 82°30' पू. को भारतीय मानक समय (IST, GMT+5:30) माना गया है। मुख्य घटक: (1) क्षेत्रफल (32,87,263 वर्ग किमी) के आधार पर भारत विश्व का 7वाँ सबसे बड़ा देश है। (2) उत्तर-दक्षिण लंबाई 3,214 किमी तथा पूर्व-पश्चिम चौड़ाई 2,933 किमी है। (3) कर्क रेखा भारत के 8 राज्यों (गुजरात, राजस्थान, म.प्र., छत्तीसगढ़, झारखंड, प.बंगाल, त्रिपुरा, मिजोरम) से गुजरती है। (4) भारत की केंद्रीय हिंद महासागरीय स्थिति इसे स्वेज नहर और मलक्का जलडमरूमध्य के व्यापार मार्गों से जोड़ती है। तुलनात्मक सारणी के अनुसार: कर्क रेखा राज्य — 8 राज्य (गुजरात से मिजोरम तक); मानक याम्योत्तर — 82°30' पू. (5 राज्यों (उ.प्र., म.प्र., छ.ग., ओडिशा, आंध्र)); बांग्लादेश सीमा — 4,096.7 किमी (सबसे लंबी अंतरराष्ट्रीय सीमा); अफगानिस्तान सीमा — 106 किमी (सबसे छोटी सीमा (लद्दाख क्षेत्र))।",
+      "answerEn": "India lies in the Northern and Eastern Hemispheres in southern Asia. Covering 3.28 million sq km (2.4% of world area), India adopts 82°30' E as its Standard Meridian (IST = GMT+5:30). Core components: (1) India ranks 7th globally in area (3,287,263 sq km), accounting for 2.4% of world land. (2) North-south extent is 3,214 km while east-west width is 2,933 km due to converging meridians. (3) Tropic of Cancer passes through 8 Indian states from Gujarat to Mizoram. (4) Central Indian Ocean position links India directly to Suez Canal and Strait of Malacca sea lanes. Key comparison: Tropic of Cancer States — 8 States (Gujarat to Mizoram); Standard Meridian — 82°30' E (UP, MP, Chhattisgarh, Odisha, AP); Bangladesh Border — 4,096.7 km (Longest international border); Afghanistan Border — 106 km (Shortest border (Ladakh sector))."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'भारत — स्थिति' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'India — Location' with examples.",
+      "answerHi": "तुलनात्मक विवरण (भारत की सीमाएँ एवं प्रमुख बिंदु): कर्क रेखा राज्य — 8 राज्य (गुजरात से मिजोरम तक); मानक याम्योत्तर — 82°30' पू. (5 राज्यों (उ.प्र., म.प्र., छ.ग., ओडिशा, आंध्र)); बांग्लादेश सीमा — 4,096.7 किमी (सबसे लंबी अंतरराष्ट्रीय सीमा); अफगानिस्तान सीमा — 106 किमी (सबसे छोटी सीमा (लद्दाख क्षेत्र))। इसके अतिरिक्त स्थलीय व तटीय सीमा (15,200 किमी स्थलीय सीमा तथा द्वीपों सहित 7,516.6 किमी लंबी तटरेखा) तथा पड़ोसी देश (7 स्थलीय पड़ोसी (बांग्लादेश सर्वाधिक 4,096 किमी) तथा 2 समुद्री पड़ोसी (श्रीलंका, मालदीव)) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (India's Frontiers & Extreme Points): Tropic of Cancer States — 8 States (Gujarat to Mizoram); Standard Meridian — 82°30' E (UP, MP, Chhattisgarh, Odisha, AP); Bangladesh Border — 4,096.7 km (Longest international border); Afghanistan Border — 106 km (Shortest border (Ladakh sector)). Furthermore, Land & Coastline Length (15,200 km land frontier and 7,516.6 km coastline including Andaman-Nicobar & Lakshadweep) and Neighbouring Countries (7 land neighbours (longest with Bangladesh 4,096 km) and 2 maritime neighbours (Sri Lanka, Maldives)) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'भारत — स्थिति' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'India — Location' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) इंदिरा पॉइंट (6°45' उ., ग्रेट निकोबार) दक्षिणतम बिंदु और इंदिरा कॉल उत्तरतम बिंदु है। (2) पाक जलसंधि और मन्नार की खाड़ी भारत को श्रीलंका से अलग करती हैं। (3) तटीय सीमा के 9 राज्य गुजरात से पश्चिम बंगाल तक फैले हैं (सर्वाधिक गुजरात)। (4) उपमहाद्वीप: उत्तर में हिमालय व दक्षिण में हिंद महासागर से घिरा विशिष्ट भौगोलिक क्षेत्र (भारत, पाक, नेपाल, भूटान, बांग्लादेश)। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Indira Point (6°45' N, Great Nicobar) is the southernmost point; Indira Col is the northernmost. (2) Palk Strait and Gulf of Mannar separate India from Sri Lanka. (3) 9 coastal states stretch from Gujarat (longest mainland coast) to West Bengal. (4) Indian Subcontinent: Distinct geographic region bounded by Himalayas and Indian Ocean. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'भारत — स्थिति' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'India — Location'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) मानचित्र अभ्यास: भारत के मानचित्र पर कर्क रेखा, 82°30' पू. याम्योत्तर व 8 राज्य अंकित करें। (2) तुलना गणना: अरुणाचल व गुजरात के बीच सूर्योदय अंतर (30° × 4 मिनट = 120 मिनट) सिद्ध करें। (3) प्रोजेक्ट: भारत के 7 स्थलीय व 2 जलीय पड़ोसियों की सीमा लंबाई की तालिका बनाएँ। (4) परीक्षा टिप: अक्षांश-देशांतर के डिग्री-मिनट मान (8°4' उ. से 37°6' उ.) सटीक याद रखें। मौखिकी हेतु सभी मुख्य शब्द (अक्षांशीय विस्तार, देशांतरीय विस्तार, मानक याम्योत्तर (IST)) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Map work: Plot Tropic of Cancer, 82°30' E Standard Meridian and 8 Cancer states on India's map. (2) Calculation: Prove ~2 hr sunrise difference between Arunachal and Gujarat (30° × 4 min = 120 min). (3) Project: Tabulate border lengths of India's 7 land and 2 maritime neighbours. (4) Exam tip: Quote exact degree-minute coordinates (8°4' N–37°6' N; 68°7' E–97°25' E). Keep core terms (Latitudinal Extent, Longitudinal Extent, Standard Meridian (IST)) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'भारत — स्थिति' के अंतर्गत किसका अर्थ \"मुख्य भूमि 8°4' उ. से 37°6' उ. (लगभग 30°); कर्क रेखा 23°30' उ. मध्य से गुजरती है\" है?",
+      "questionEn": "Under 'India — Location', which concept means \"Mainland 8°4' N to 37°6' N (~30° span); Tropic of Cancer 23°30' N bisects India\"?",
+      "optionsHi": [
+        "देशांतरीय विस्तार",
+        "मानक याम्योत्तर (IST)",
+        "स्थलीय व तटीय सीमा",
+        "अक्षांशीय विस्तार"
+      ],
+      "optionsEn": [
+        "Longitudinal Extent",
+        "Standard Meridian (IST)",
+        "Land & Coastline Length",
+        "Latitudinal Extent"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "अक्षांशीय विस्तार: मुख्य भूमि 8°4' उ. से 37°6' उ. (लगभग 30°); कर्क रेखा 23°30' उ. मध्य से गुजरती है।",
+      "explanationEn": "Latitudinal Extent: Mainland 8°4' N to 37°6' N (~30° span); Tropic of Cancer 23°30' N bisects India."
+    },
+    {
+      "id": 2,
+      "questionHi": "'भारत — स्थिति' के अंतर्गत किसका अर्थ \"68°7' पू. (गुजरात) से 97°25' पू. (अरुणाचल); पूर्व-पश्चिम सूर्य समय में ~2 घंटे का अंतर\" है?",
+      "questionEn": "Under 'India — Location', which concept means \"68°7' E (Gujarat) to 97°25' E (Arunachal); ~2 hours local time gap east to west\"?",
+      "optionsHi": [
+        "देशांतरीय विस्तार",
+        "मानक याम्योत्तर (IST)",
+        "स्थलीय व तटीय सीमा",
+        "उपमहाद्वीप"
+      ],
+      "optionsEn": [
+        "Longitudinal Extent",
+        "Standard Meridian (IST)",
+        "Land & Coastline Length",
+        "Indian Subcontinent"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "देशांतरीय विस्तार: 68°7' पू. (गुजरात) से 97°25' पू. (अरुणाचल); पूर्व-पश्चिम सूर्य समय में ~2 घंटे का अंतर।",
+      "explanationEn": "Longitudinal Extent: 68°7' E (Gujarat) to 97°25' E (Arunachal); ~2 hours local time gap east to west."
+    },
+    {
+      "id": 3,
+      "questionHi": "'भारत — स्थिति' के अंतर्गत किसका अर्थ \"82°30' पू. देशांतर (मिर्जापुर/प्रयागराज के पास), जो GMT से 5 घंटे 30 मिनट आगे है\" है?",
+      "questionEn": "Under 'India — Location', which concept means \"82°30' E longitude (near Mirzapur/Prayagraj), 5 hours 30 minutes ahead of GMT\"?",
+      "optionsHi": [
+        "स्थलीय व तटीय सीमा",
+        "मानक याम्योत्तर (IST)",
+        "उपमहाद्वीप",
+        "पड़ोसी देश"
+      ],
+      "optionsEn": [
+        "Land & Coastline Length",
+        "Standard Meridian (IST)",
+        "Indian Subcontinent",
+        "Neighbouring Countries"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "मानक याम्योत्तर (IST): 82°30' पू. देशांतर (मिर्जापुर/प्रयागराज के पास), जो GMT से 5 घंटे 30 मिनट आगे है।",
+      "explanationEn": "Standard Meridian (IST): 82°30' E longitude (near Mirzapur/Prayagraj), 5 hours 30 minutes ahead of GMT."
+    },
+    {
+      "id": 4,
+      "questionHi": "'भारत — स्थिति' के अंतर्गत किसका अर्थ \"15,200 किमी स्थलीय सीमा तथा द्वीपों सहित 7,516.6 किमी लंबी तटरेखा\" है?",
+      "questionEn": "Under 'India — Location', which concept means \"15,200 km land frontier and 7,516.6 km coastline including Andaman-Nicobar & Lakshadweep\"?",
+      "optionsHi": [
+        "उपमहाद्वीप",
+        "पड़ोसी देश",
+        "स्थलीय व तटीय सीमा",
+        "अक्षांशीय विस्तार"
+      ],
+      "optionsEn": [
+        "Indian Subcontinent",
+        "Neighbouring Countries",
+        "Land & Coastline Length",
+        "Latitudinal Extent"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "स्थलीय व तटीय सीमा: 15,200 किमी स्थलीय सीमा तथा द्वीपों सहित 7,516.6 किमी लंबी तटरेखा।",
+      "explanationEn": "Land & Coastline Length: 15,200 km land frontier and 7,516.6 km coastline including Andaman-Nicobar & Lakshadweep."
+    },
+    {
+      "id": 5,
+      "questionHi": "'भारत — स्थिति' के अंतर्गत किसका अर्थ \"उत्तर में हिमालय व दक्षिण में हिंद महासागर से घिरा विशिष्ट भौगोलिक क्षेत्र (भारत, पाक, नेपाल, भूटान, बांग्लादेश)\" है?",
+      "questionEn": "Under 'India — Location', which concept means \"Distinct geographic region bounded by Himalayas and Indian Ocean\"?",
+      "optionsHi": [
+        "पड़ोसी देश",
+        "अक्षांशीय विस्तार",
+        "देशांतरीय विस्तार",
+        "उपमहाद्वीप"
+      ],
+      "optionsEn": [
+        "Neighbouring Countries",
+        "Latitudinal Extent",
+        "Longitudinal Extent",
+        "Indian Subcontinent"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "उपमहाद्वीप: उत्तर में हिमालय व दक्षिण में हिंद महासागर से घिरा विशिष्ट भौगोलिक क्षेत्र (भारत, पाक, नेपाल, भूटान, बांग्लादेश)।",
+      "explanationEn": "Indian Subcontinent: Distinct geographic region bounded by Himalayas and Indian Ocean."
+    },
+    {
+      "id": 6,
+      "questionHi": "'भारत — स्थिति' के अंतर्गत किसका अर्थ \"7 स्थलीय पड़ोसी (बांग्लादेश सर्वाधिक 4,096 किमी) तथा 2 समुद्री पड़ोसी (श्रीलंका, मालदीव)\" है?",
+      "questionEn": "Under 'India — Location', which concept means \"7 land neighbours (longest with Bangladesh 4,096 km) and 2 maritime neighbours (Sri Lanka, Maldives)\"?",
+      "optionsHi": [
+        "पड़ोसी देश",
+        "अक्षांशीय विस्तार",
+        "देशांतरीय विस्तार",
+        "मानक याम्योत्तर (IST)"
+      ],
+      "optionsEn": [
+        "Neighbouring Countries",
+        "Latitudinal Extent",
+        "Longitudinal Extent",
+        "Standard Meridian (IST)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "पड़ोसी देश: 7 स्थलीय पड़ोसी (बांग्लादेश सर्वाधिक 4,096 किमी) तथा 2 समुद्री पड़ोसी (श्रीलंका, मालदीव)।",
+      "explanationEn": "Neighbouring Countries: 7 land neighbours (longest with Bangladesh 4,096 km) and 2 maritime neighbours (Sri Lanka, Maldives)."
+    },
+    {
+      "id": 7,
+      "questionHi": "'अक्षांशीय विस्तार' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Latitudinal Extent'?",
+      "optionsHi": [
+        "68°7' पू. (गुजरात) से 97°25' पू. (अरुणाचल); पूर्व-पश्चिम सूर्य समय में ~2 घंटे का अंतर",
+        "मुख्य भूमि 8°4' उ. से 37°6' उ. (लगभग 30°); कर्क रेखा 23°30' उ. मध्य से गुजरती है",
+        "82°30' पू. देशांतर (मिर्जापुर/प्रयागराज के पास), जो GMT से 5 घंटे 30 मिनट आगे है",
+        "15,200 किमी स्थलीय सीमा तथा द्वीपों सहित 7,516.6 किमी लंबी तटरेखा"
+      ],
+      "optionsEn": [
+        "68°7' E (Gujarat) to 97°25' E (Arunachal); ~2 hours local time gap east to west",
+        "Mainland 8°4' N to 37°6' N (~30° span); Tropic of Cancer 23°30' N bisects India",
+        "82°30' E longitude (near Mirzapur/Prayagraj), 5 hours 30 minutes ahead of GMT",
+        "15,200 km land frontier and 7,516.6 km coastline including Andaman-Nicobar & Lakshadweep"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: अक्षांशीय विस्तार का तात्पर्य मुख्य भूमि 8°4' उ. से 37°6' उ. (लगभग 30°); कर्क रेखा 23°30' उ. मध्य से गुजरती है है।",
+      "explanationEn": "Correct: Latitudinal Extent means Mainland 8°4' N to 37°6' N (~30° span); Tropic of Cancer 23°30' N bisects India."
+    },
+    {
+      "id": 8,
+      "questionHi": "'देशांतरीय विस्तार' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Longitudinal Extent'?",
+      "optionsHi": [
+        "82°30' पू. देशांतर (मिर्जापुर/प्रयागराज के पास), जो GMT से 5 घंटे 30 मिनट आगे है",
+        "15,200 किमी स्थलीय सीमा तथा द्वीपों सहित 7,516.6 किमी लंबी तटरेखा",
+        "68°7' पू. (गुजरात) से 97°25' पू. (अरुणाचल); पूर्व-पश्चिम सूर्य समय में ~2 घंटे का अंतर",
+        "उत्तर में हिमालय व दक्षिण में हिंद महासागर से घिरा विशिष्ट भौगोलिक क्षेत्र (भारत, पाक, नेपाल, भूटान, बांग्लादेश)"
+      ],
+      "optionsEn": [
+        "82°30' E longitude (near Mirzapur/Prayagraj), 5 hours 30 minutes ahead of GMT",
+        "15,200 km land frontier and 7,516.6 km coastline including Andaman-Nicobar & Lakshadweep",
+        "68°7' E (Gujarat) to 97°25' E (Arunachal); ~2 hours local time gap east to west",
+        "Distinct geographic region bounded by Himalayas and Indian Ocean"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: देशांतरीय विस्तार का तात्पर्य 68°7' पू. (गुजरात) से 97°25' पू. (अरुणाचल); पूर्व-पश्चिम सूर्य समय में ~2 घंटे का अंतर है।",
+      "explanationEn": "Correct: Longitudinal Extent means 68°7' E (Gujarat) to 97°25' E (Arunachal); ~2 hours local time gap east to west."
+    },
+    {
+      "id": 9,
+      "questionHi": "'मानक याम्योत्तर (IST)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Standard Meridian (IST)'?",
+      "optionsHi": [
+        "15,200 किमी स्थलीय सीमा तथा द्वीपों सहित 7,516.6 किमी लंबी तटरेखा",
+        "उत्तर में हिमालय व दक्षिण में हिंद महासागर से घिरा विशिष्ट भौगोलिक क्षेत्र (भारत, पाक, नेपाल, भूटान, बांग्लादेश)",
+        "7 स्थलीय पड़ोसी (बांग्लादेश सर्वाधिक 4,096 किमी) तथा 2 समुद्री पड़ोसी (श्रीलंका, मालदीव)",
+        "82°30' पू. देशांतर (मिर्जापुर/प्रयागराज के पास), जो GMT से 5 घंटे 30 मिनट आगे है"
+      ],
+      "optionsEn": [
+        "15,200 km land frontier and 7,516.6 km coastline including Andaman-Nicobar & Lakshadweep",
+        "Distinct geographic region bounded by Himalayas and Indian Ocean",
+        "7 land neighbours (longest with Bangladesh 4,096 km) and 2 maritime neighbours (Sri Lanka, Maldives)",
+        "82°30' E longitude (near Mirzapur/Prayagraj), 5 hours 30 minutes ahead of GMT"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: मानक याम्योत्तर (IST) का तात्पर्य 82°30' पू. देशांतर (मिर्जापुर/प्रयागराज के पास), जो GMT से 5 घंटे 30 मिनट आगे है है।",
+      "explanationEn": "Correct: Standard Meridian (IST) means 82°30' E longitude (near Mirzapur/Prayagraj), 5 hours 30 minutes ahead of GMT."
+    },
+    {
+      "id": 10,
+      "questionHi": "'स्थलीय व तटीय सीमा' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Land & Coastline Length'?",
+      "optionsHi": [
+        "15,200 किमी स्थलीय सीमा तथा द्वीपों सहित 7,516.6 किमी लंबी तटरेखा",
+        "उत्तर में हिमालय व दक्षिण में हिंद महासागर से घिरा विशिष्ट भौगोलिक क्षेत्र (भारत, पाक, नेपाल, भूटान, बांग्लादेश)",
+        "7 स्थलीय पड़ोसी (बांग्लादेश सर्वाधिक 4,096 किमी) तथा 2 समुद्री पड़ोसी (श्रीलंका, मालदीव)",
+        "मुख्य भूमि 8°4' उ. से 37°6' उ. (लगभग 30°); कर्क रेखा 23°30' उ. मध्य से गुजरती है"
+      ],
+      "optionsEn": [
+        "15,200 km land frontier and 7,516.6 km coastline including Andaman-Nicobar & Lakshadweep",
+        "Distinct geographic region bounded by Himalayas and Indian Ocean",
+        "7 land neighbours (longest with Bangladesh 4,096 km) and 2 maritime neighbours (Sri Lanka, Maldives)",
+        "Mainland 8°4' N to 37°6' N (~30° span); Tropic of Cancer 23°30' N bisects India"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: स्थलीय व तटीय सीमा का तात्पर्य 15,200 किमी स्थलीय सीमा तथा द्वीपों सहित 7,516.6 किमी लंबी तटरेखा है।",
+      "explanationEn": "Correct: Land & Coastline Length means 15,200 km land frontier and 7,516.6 km coastline including Andaman-Nicobar & Lakshadweep."
+    },
+    {
+      "id": 11,
+      "questionHi": "'उपमहाद्वीप' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Indian Subcontinent'?",
+      "optionsHi": [
+        "7 स्थलीय पड़ोसी (बांग्लादेश सर्वाधिक 4,096 किमी) तथा 2 समुद्री पड़ोसी (श्रीलंका, मालदीव)",
+        "उत्तर में हिमालय व दक्षिण में हिंद महासागर से घिरा विशिष्ट भौगोलिक क्षेत्र (भारत, पाक, नेपाल, भूटान, बांग्लादेश)",
+        "मुख्य भूमि 8°4' उ. से 37°6' उ. (लगभग 30°); कर्क रेखा 23°30' उ. मध्य से गुजरती है",
+        "68°7' पू. (गुजरात) से 97°25' पू. (अरुणाचल); पूर्व-पश्चिम सूर्य समय में ~2 घंटे का अंतर"
+      ],
+      "optionsEn": [
+        "7 land neighbours (longest with Bangladesh 4,096 km) and 2 maritime neighbours (Sri Lanka, Maldives)",
+        "Distinct geographic region bounded by Himalayas and Indian Ocean",
+        "Mainland 8°4' N to 37°6' N (~30° span); Tropic of Cancer 23°30' N bisects India",
+        "68°7' E (Gujarat) to 97°25' E (Arunachal); ~2 hours local time gap east to west"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: उपमहाद्वीप का तात्पर्य उत्तर में हिमालय व दक्षिण में हिंद महासागर से घिरा विशिष्ट भौगोलिक क्षेत्र (भारत, पाक, नेपाल, भूटान, बांग्लादेश) है।",
+      "explanationEn": "Correct: Indian Subcontinent means Distinct geographic region bounded by Himalayas and Indian Ocean."
+    },
+    {
+      "id": 12,
+      "questionHi": "'भारत — स्थिति' की मुख्य सारणी के अनुसार \"8 राज्य — गुजरात से मिजोरम तक\" किससे जुड़ा है?",
+      "questionEn": "According to 'India — Location' summary, which matches \"8 States — Gujarat to Mizoram\"?",
+      "optionsHi": [
+        "मानक याम्योत्तर",
+        "बांग्लादेश सीमा",
+        "अफगानिस्तान सीमा",
+        "कर्क रेखा राज्य"
+      ],
+      "optionsEn": [
+        "Standard Meridian",
+        "Bangladesh Border",
+        "Afghanistan Border",
+        "Tropic of Cancer States"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार कर्क रेखा राज्य की विशेषता '8 राज्य' (गुजरात से मिजोरम तक) है।",
+      "explanationEn": "From the table, Tropic of Cancer States corresponds to '8 States' (Gujarat to Mizoram)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'भारत — स्थिति' की मुख्य सारणी के अनुसार \"82°30' पू. — 5 राज्यों (उ.प्र., म.प्र., छ.ग., ओडिशा, आंध्र)\" किससे जुड़ा है?",
+      "questionEn": "According to 'India — Location' summary, which matches \"82°30' E — UP, MP, Chhattisgarh, Odisha, AP\"?",
+      "optionsHi": [
+        "मानक याम्योत्तर",
+        "बांग्लादेश सीमा",
+        "अफगानिस्तान सीमा",
+        "कर्क रेखा राज्य"
+      ],
+      "optionsEn": [
+        "Standard Meridian",
+        "Bangladesh Border",
+        "Afghanistan Border",
+        "Tropic of Cancer States"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार मानक याम्योत्तर की विशेषता '82°30' पू.' (5 राज्यों (उ.प्र., म.प्र., छ.ग., ओडिशा, आंध्र)) है।",
+      "explanationEn": "From the table, Standard Meridian corresponds to '82°30' E' (UP, MP, Chhattisgarh, Odisha, AP)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'भारत — स्थिति' की मुख्य सारणी के अनुसार \"4,096.7 किमी — सबसे लंबी अंतरराष्ट्रीय सीमा\" किससे जुड़ा है?",
+      "questionEn": "According to 'India — Location' summary, which matches \"4,096.7 km — Longest international border\"?",
+      "optionsHi": [
+        "अफगानिस्तान सीमा",
+        "बांग्लादेश सीमा",
+        "कर्क रेखा राज्य",
+        "मानक याम्योत्तर"
+      ],
+      "optionsEn": [
+        "Afghanistan Border",
+        "Bangladesh Border",
+        "Tropic of Cancer States",
+        "Standard Meridian"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार बांग्लादेश सीमा की विशेषता '4,096.7 किमी' (सबसे लंबी अंतरराष्ट्रीय सीमा) है।",
+      "explanationEn": "From the table, Bangladesh Border corresponds to '4,096.7 km' (Longest international border)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'भारत — स्थिति' की मुख्य सारणी के अनुसार \"106 किमी — सबसे छोटी सीमा (लद्दाख क्षेत्र)\" किससे जुड़ा है?",
+      "questionEn": "According to 'India — Location' summary, which matches \"106 km — Shortest border (Ladakh sector)\"?",
+      "optionsHi": [
+        "कर्क रेखा राज्य",
+        "मानक याम्योत्तर",
+        "अफगानिस्तान सीमा",
+        "बांग्लादेश सीमा"
+      ],
+      "optionsEn": [
+        "Tropic of Cancer States",
+        "Standard Meridian",
+        "Afghanistan Border",
+        "Bangladesh Border"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार अफगानिस्तान सीमा की विशेषता '106 किमी' (सबसे छोटी सीमा (लद्दाख क्षेत्र)) है।",
+      "explanationEn": "From the table, Afghanistan Border corresponds to '106 km' (Shortest border (Ladakh sector))."
+    }
+  ]
+}

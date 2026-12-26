@@ -1,0 +1,596 @@
+{
+  "classNumber": 12,
+  "subjectKey": "economics",
+  "adhyayNumber": 8,
+  "labelHi": "अध्याय 8",
+  "labelEn": "Chapter 8",
+  "bookHi": "भारतीय अर्थव्यवस्था का विकास",
+  "bookEn": "Indian Economic Development",
+  "sectionHi": "अध्याय 2 (विकास)",
+  "sectionEn": "IED Ch 2",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "भारतीय अर्थव्यवस्था 1950–1990",
+  "titleEn": "Indian Economy 1950–1990",
+  "subtitleHi": "पंचवर्षीय योजनाएँ (महालनोबिस मॉडल), भूमि सुधार, हरित क्रांति, IPR 1956 व आयात प्रतिस्थापन",
+  "subtitleEn": "Five-Year Plans (Mahalanobis), Land Reforms, Green Revolution, IPR 1956 & Import Substitution",
+  "summaryHi": "1950–1990 के दौरान भारत ने समाजवादी झुकाव वाली मिश्रित अर्थव्यवस्था अपनाई। पंचवर्षीय योजनाओं के 4 लक्ष्य—संवृद्धि, आधुनिकीकरण, आत्मनिर्भरता व समता—भूमि सुधार, हरित क्रांति व सार्वजनिक क्षेत्र (IPR 1956) के माध्यम से लागू हुए।",
+  "summaryEn": "From 1950 to 1990, India followed a Mixed Economy leaning on Five-Year Plans guided by four goals: Growth, Modernisation, Self-Reliance and Equity—pursued via Land Reforms, Green Revolution, IPR 1956 and Import Substitution.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "पंचवर्षीय योजनाओं के 4 लक्ष्य",
+      "termEn": "4 Goals of Five-Year Plans",
+      "meaningHi": "1. संवृद्धि (GDP वृद्धि), 2. आधुनिकीकरण (नई तकनीक व सामाजिक दृष्टिकोण), 3. आत्मनिर्भरता (विदेशी खाद्यान्न-तकनीक निर्भरता घटाना), 4. समता (गरीबों तक विकास लाभ)",
+      "meaningEn": "1. Growth, 2. Modernisation (tech + gender/social outlook), 3. Self-Reliance, 4. Equity"
+    },
+    {
+      "termHi": "भूमि सुधार व जोत सीमा",
+      "termEn": "Land Reforms & Land Ceiling",
+      "meaningHi": "बिचौलियों (जमींदारों) का उन्मूलन व भूमि जोत की अधिकतम सीमा तय कर अतिरिक्त भूमि भूमिहीनों में बाँटना — केरल व प. बंगाल में सर्वाधिक सफल",
+      "meaningEn": "Abolition of intermediaries (Zamindars) and Land Ceilings redistributing surplus plots; most successful in Kerala & WB"
+    },
+    {
+      "termHi": "हरित क्रांति (1960s–70s)",
+      "termEn": "Green Revolution",
+      "meaningHi": "HYV बीज, रासायनिक उर्वरक व सुनिश्चित सिंचाई से गेहूँ-चावल उत्पादन में भारी उछाल; एम.एस. स्वामीनाथन इसके भारतीय जनक; भारत खाद्यान्न में आत्मनिर्भर बना",
+      "meaningEn": "HYV seeds, irrigation & fertilisers drove wheat/rice breakthrough (M.S. Swaminathan), achieving food self-sufficiency"
+    },
+    {
+      "termHi": "औद्योगिक नीति प्रस्ताव 1956",
+      "termEn": "IPR 1956 (Economic Constitution)",
+      "meaningHi": "उद्योगों के 3 वर्ग: अनुसूची-A (पूर्णतः राज्य: रक्षा, परमाणु, रेल), अनुसूची-B (राज्य प्रमुख + निजी सहयोग), अनुसूची-C (लाइसेंस के अधीन निजी क्षेत्र)",
+      "meaningEn": "3 schedules: A (exclusive State), B (State-led + private supplement), C (private under strict licensing)"
+    },
+    {
+      "termHi": "लघु उद्योग (कार्वे समिति 1955)",
+      "termEn": "Small-Scale Industries (Karve 1955)",
+      "meaningHi": "अधिक रोजगार सृजन व ग्रामीण विकास हेतु छोटे उद्योगों के लिए वस्तु आरक्षण व कर-रियायतें",
+      "meaningEn": "Karve Committee reserved specific goods & tax breaks for labour-intensive SSIs to spread rural jobs"
+    },
+    {
+      "termHi": "आयात प्रतिस्थापन (अंतर्मुखी नीति)",
+      "termEn": "Import Substitution (Inward Trade)",
+      "meaningHi": "घरेलू शिशु उद्योगों को विदेशी प्रतिस्पर्धा से बचाने हेतु भारी प्रशुल्क (Tariffs) व आयात कोटा (Quotas) लगाना",
+      "meaningEn": "Protected infant domestic industries behind steep Tariffs and import Quotas rather than export promotion"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "1950–1990 के दौरान भारत ने समाजवादी झुकाव वाली मिश्रित अर्थव्यवस्था अपनाई। पंचवर्षीय योजनाओं के 4 लक्ष्य—संवृद्धि, आधुनिकीकरण, आत्मनिर्भरता व समता—भूमि सुधार, हरित क्रांति व सार्वजनिक क्षेत्र (IPR 1956) के माध्यम से लागू हुए।",
+        "पुस्तक संदर्भ: 'भारतीय अर्थव्यवस्था का विकास' (अध्याय 2 (विकास)) के अंतर्गत 'भारतीय अर्थव्यवस्था 1950–1990' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: पंचवर्षीय योजनाओं के 4 लक्ष्य — 1. संवृद्धि (GDP वृद्धि), 2. आधुनिकीकरण (नई तकनीक व सामाजिक दृष्टिकोण), 3. आत्मनिर्भरता (विदेशी खाद्यान्न-तकनीक निर्भरता घटाना), 4. समता (गरीबों तक विकास लाभ)।",
+        "पूरक सिद्धांत: भूमि सुधार व जोत सीमा — बिचौलियों (जमींदारों) का उन्मूलन व भूमि जोत की अधिकतम सीमा तय कर अतिरिक्त भूमि भूमिहीनों में बाँटना — केरल व प. बंगाल में सर्वाधिक सफल।"
+      ],
+      "pointsEn": [
+        "From 1950 to 1990, India followed a Mixed Economy leaning on Five-Year Plans guided by four goals: Growth, Modernisation, Self-Reliance and Equity—pursued via Land Reforms, Green Revolution, IPR 1956 and Import Substitution.",
+        "Textbook context: Within 'Indian Economic Development' (IED Ch 2), 'Indian Economy 1950–1990' builds foundational mastery.",
+        "Core concept: 4 Goals of Five-Year Plans — 1. Growth, 2. Modernisation (tech + gender/social outlook), 3. Self-Reliance, 4. Equity.",
+        "Supporting idea: Land Reforms & Land Ceiling — Abolition of intermediaries (Zamindars) and Land Ceilings redistributing surplus plots; most successful in Kerala & WB."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "पी.सी. महालनोबिस को भारतीय आर्थिक नियोजन का वास्तुकार कहा जाता है; दूसरी पंचवर्षीय योजना (1956–61) उनके भारी उद्योग मॉडल पर आधारित थी।",
+        "हरित क्रांति से 'विक्रय अधिशेष' (Marketed Surplus) बढ़ा जिससे अनाज कीमतें घटीं व बफर स्टॉक बना, पर अमीर-गरीब व क्षेत्रीय अंतर बढ़ा तथा उर्वरक-सब्सिडी भार बढ़ा।",
+        "'लाइसेंस-परमिट राज' के कारण उद्योगों को नया संयंत्र लगाने, विस्तार करने या उत्पादन बदलने हेतु सरकारी लाइसेंस लेना पड़ता था, जिससे भ्रष्टाचार व अक्षमता आई।",
+        "सार्वजनिक क्षेत्र (PSUs) ने इस्पात, बिजली व दूरसंचार का आधार बनाया पर कई सरकारी कंपनियाँ भारी घाटे के बावजूद बंद नहीं की गईं।"
+      ],
+      "pointsEn": [
+        "P.C. Mahalanobis architected India's Second Plan strategy favouring heavy capital goods and public enterprises.",
+        "Green Revolution generated vital Marketed Surplus and buffer stocks, though raising regional inequality and subsidy dependence.",
+        "Strict industrial licensing ('Permit-Licence Raj') bred rent-seeking, delays and lack of global competitiveness.",
+        "PSUs built industrial foundations yet many loss-making state firms drained public budgets."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "1950–1990 के बीच कृषि का GDP हिस्सा तेजी से घटा, पर कार्यबल की कृषि पर निर्भरता (~65%+) बहुत धीमी घटी।",
+        "विदेशी मुद्रा बचाने के लिए आयात प्रतिस्थापन ने देशी उद्योग तो खड़े किए, पर गुणवत्ता व तकनीकी नवाचार में भारत पिछड़ गया।",
+        "हरित क्रांति के दूसरे चरण (1970 के मध्य से 80) में यह अधिक राज्यों और चावल जैसी फसलों तक फैली।",
+        "सब्सिडी बहस: गरीब किसानों हेतु आवश्यक बनाम अमीर किसानों व उर्वरक कारखानों द्वारा अधिक लाभ उठाने का विवाद।",
+        "सारणी त्वरित बिंदु: भूमि सुधार व जोत सीमा — जमींदारी अंत व भूमि समता (केरल/प.बंगाल में सफल; अन्यत्र कानूनी खामियाँ); हरित क्रांति — HYV बीजों से खाद्यान्न आत्मनिर्भरता (बंपर उपज व बफर स्टॉक; पर क्षेत्रीय असमानता); IPR 1956 व लाइसेंस राज — सार्वजनिक क्षेत्र नेतृत्व व क्षेत्रीय संतुलन (मजबूत आधार उद्योग; पर लाइसेंस देरी व अक्षमता); आयात प्रतिस्थापन (प्रशुल्क/कोटा) — घरेलू उद्योगों की विदेशी स्पर्धा से रक्षा (विविध उद्योग बने; पर निर्यात व गुणवत्ता पिछड़े)।"
+      ],
+      "pointsEn": [
+        "Agriculture's GDP share fell faster than its workforce share, showing slow industrial job absorption.",
+        "Import substitution nurtured domestic self-reliance yet sheltered inefficient monopolies from global quality standards.",
+        "Phase II of Green Revolution spread HYV technology beyond Punjab-Haryana into eastern rice belts.",
+        "Subsidy debate weighs farmer affordability against fiscal burden and distorted fertiliser ratios.",
+        "Quick table highlight: Land Reforms — Abolish Zamindars & cap holdings (Succeeded in Kerala/WB; loopholes elsewhere); Green Revolution — HYV foodgrain self-reliance (Ended PL-480 imports; raised regional gaps); IPR 1956 & Licensing — PSU command of key industries (Built steel/power base; bred red-tape); Import Substitution — Tariffs/quotas shielding local firms (Built broad industry; hurt export efficiency)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "पंचवर्षीय योजनाओं के 4 लक्ष्य — 1. संवृद्धि (GDP वृद्धि), 2. आधुनिकीकरण (नई तकनीक व सामाजिक दृष्टिकोण), 3. आत्मनिर्भरता (विदेशी खाद्यान्न-तकनीक निर्भरता घटाना), 4. समता (गरीबों तक विकास लाभ)।",
+        "भूमि सुधार व जोत सीमा — बिचौलियों (जमींदारों) का उन्मूलन व भूमि जोत की अधिकतम सीमा तय कर अतिरिक्त भूमि भूमिहीनों में बाँटना — केरल व प. बंगाल में सर्वाधिक सफल।",
+        "हरित क्रांति (1960s–70s) — HYV बीज, रासायनिक उर्वरक व सुनिश्चित सिंचाई से गेहूँ-चावल उत्पादन में भारी उछाल; एम.एस. स्वामीनाथन इसके भारतीय जनक; भारत खाद्यान्न में आत्मनिर्भर बना।",
+        "औद्योगिक नीति प्रस्ताव 1956 — उद्योगों के 3 वर्ग: अनुसूची-A (पूर्णतः राज्य: रक्षा, परमाणु, रेल), अनुसूची-B (राज्य प्रमुख + निजी सहयोग), अनुसूची-C (लाइसेंस के अधीन निजी क्षेत्र)।",
+        "लघु उद्योग (कार्वे समिति 1955) — अधिक रोजगार सृजन व ग्रामीण विकास हेतु छोटे उद्योगों के लिए वस्तु आरक्षण व कर-रियायतें।",
+        "आयात प्रतिस्थापन (अंतर्मुखी नीति) — घरेलू शिशु उद्योगों को विदेशी प्रतिस्पर्धा से बचाने हेतु भारी प्रशुल्क (Tariffs) व आयात कोटा (Quotas) लगाना।"
+      ],
+      "pointsEn": [
+        "4 Goals of Five-Year Plans — 1. Growth, 2. Modernisation (tech + gender/social outlook), 3. Self-Reliance, 4. Equity.",
+        "Land Reforms & Land Ceiling — Abolition of intermediaries (Zamindars) and Land Ceilings redistributing surplus plots; most successful in Kerala & WB.",
+        "Green Revolution — HYV seeds, irrigation & fertilisers drove wheat/rice breakthrough (M.S. Swaminathan), achieving food self-sufficiency.",
+        "IPR 1956 (Economic Constitution) — 3 schedules: A (exclusive State), B (State-led + private supplement), C (private under strict licensing).",
+        "Small-Scale Industries (Karve 1955) — Karve Committee reserved specific goods & tax breaks for labour-intensive SSIs to spread rural jobs.",
+        "Import Substitution (Inward Trade) — Protected infant domestic industries behind steep Tariffs and import Quotas rather than export promotion."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "विश्लेषण प्रश्न: 'क्या गरीब किसानों को खाद-बिजली सब्सिडी जारी रखनी चाहिए?' — पक्ष व विपक्ष दोनों के 3-3 तर्क लिखें।",
+        "तुलना: IPR 1956 की अनुसूची A, B व C स्पष्ट तालिका में याद करें।",
+        "प्रोजेक्ट: हरित क्रांति के लाभ (बफर स्टॉक, सस्ता अनाज) व जोखिम (कीट प्रकोप, जल स्तर गिरावट) की तुलना करें।",
+        "परीक्षा टिप: 'विक्रय अधिशेष' (Marketed Surplus = कुल उत्पादन में से स्व-उपभोग के बाद बाजार में बेचा गया भाग) की परिभाषा अवश्य लिखें।"
+      ],
+      "pointsEn": [
+        "Debate drill: Present 3 arguments FOR and 3 AGAINST continuing agricultural input subsidies.",
+        "Policy table: Memorise IPR 1956 Schedules A, B and C.",
+        "Analysis: Contrast Green Revolution benefits (buffer stocks, marketed surplus) vs ecological/equity risks.",
+        "Exam tip: Define 'Marketed Surplus' and explain Karve Committee (1955) cleanly."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "1950–1990 नियोजन युग की प्रमुख नीतियाँ",
+      "titleEn": "Key Economic Policies of the 1950–1990 Era",
+      "headersHi": [
+        "नीति / कदम",
+        "मुख्य उद्देश्य",
+        "सफलता व सीमा"
+      ],
+      "headersEn": [
+        "Policy / Step",
+        "Core Aim",
+        "Outcome & Limit"
+      ],
+      "rowsHi": [
+        [
+          "भूमि सुधार व जोत सीमा",
+          "जमींदारी अंत व भूमि समता",
+          "केरल/प.बंगाल में सफल; अन्यत्र कानूनी खामियाँ"
+        ],
+        [
+          "हरित क्रांति",
+          "HYV बीजों से खाद्यान्न आत्मनिर्भरता",
+          "बंपर उपज व बफर स्टॉक; पर क्षेत्रीय असमानता"
+        ],
+        [
+          "IPR 1956 व लाइसेंस राज",
+          "सार्वजनिक क्षेत्र नेतृत्व व क्षेत्रीय संतुलन",
+          "मजबूत आधार उद्योग; पर लाइसेंस देरी व अक्षमता"
+        ],
+        [
+          "आयात प्रतिस्थापन (प्रशुल्क/कोटा)",
+          "घरेलू उद्योगों की विदेशी स्पर्धा से रक्षा",
+          "विविध उद्योग बने; पर निर्यात व गुणवत्ता पिछड़े"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Land Reforms",
+          "Abolish Zamindars & cap holdings",
+          "Succeeded in Kerala/WB; loopholes elsewhere"
+        ],
+        [
+          "Green Revolution",
+          "HYV foodgrain self-reliance",
+          "Ended PL-480 imports; raised regional gaps"
+        ],
+        [
+          "IPR 1956 & Licensing",
+          "PSU command of key industries",
+          "Built steel/power base; bred red-tape"
+        ],
+        [
+          "Import Substitution",
+          "Tariffs/quotas shielding local firms",
+          "Built broad industry; hurt export efficiency"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'भारतीय अर्थव्यवस्था 1950–1990' अध्याय के संदर्भ में 'पंचवर्षीय योजनाओं के 4 लक्ष्य' को परिभाषित कीजिए।",
+      "questionEn": "Define '4 Goals of Five-Year Plans' in the context of 'Indian Economy 1950–1990'.",
+      "answerHi": "पंचवर्षीय योजनाओं के 4 लक्ष्य: 1. संवृद्धि (GDP वृद्धि), 2. आधुनिकीकरण (नई तकनीक व सामाजिक दृष्टिकोण), 3. आत्मनिर्भरता (विदेशी खाद्यान्न-तकनीक निर्भरता घटाना), 4. समता (गरीबों तक विकास लाभ)।",
+      "answerEn": "4 Goals of Five-Year Plans: 1. Growth, 2. Modernisation (tech + gender/social outlook), 3. Self-Reliance, 4. Equity."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'भूमि सुधार व जोत सीमा' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Land Reforms & Land Ceiling'?",
+      "answerHi": "भूमि सुधार व जोत सीमा: बिचौलियों (जमींदारों) का उन्मूलन व भूमि जोत की अधिकतम सीमा तय कर अतिरिक्त भूमि भूमिहीनों में बाँटना — केरल व प. बंगाल में सर्वाधिक सफल।",
+      "answerEn": "Land Reforms & Land Ceiling: Abolition of intermediaries (Zamindars) and Land Ceilings redistributing surplus plots; most successful in Kerala & WB."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'भारतीय अर्थव्यवस्था 1950–1990' में 'हरित क्रांति (1960s–70s)' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Green Revolution' in 'Indian Economy 1950–1990' in one sentence.",
+      "answerHi": "हरित क्रांति (1960s–70s) का अर्थ HYV बीज, रासायनिक उर्वरक व सुनिश्चित सिंचाई से गेहूँ-चावल उत्पादन में भारी उछाल; एम.एस. स्वामीनाथन इसके भारतीय जनक; भारत खाद्यान्न में आत्मनिर्भर बना है।",
+      "answerEn": "Green Revolution refers to HYV seeds, irrigation & fertilisers drove wheat/rice breakthrough (M.S. Swaminathan), achieving food self-sufficiency."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'औद्योगिक नीति प्रस्ताव 1956' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'IPR 1956 (Economic Constitution)' used?",
+      "answerHi": "औद्योगिक नीति प्रस्ताव 1956: उद्योगों के 3 वर्ग: अनुसूची-A (पूर्णतः राज्य: रक्षा, परमाणु, रेल), अनुसूची-B (राज्य प्रमुख + निजी सहयोग), अनुसूची-C (लाइसेंस के अधीन निजी क्षेत्र)।",
+      "answerEn": "IPR 1956 (Economic Constitution): 3 schedules: A (exclusive State), B (State-led + private supplement), C (private under strict licensing)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'भारतीय अर्थव्यवस्था 1950–1990' में 'पंचवर्षीय योजनाओं के 4 लक्ष्य' और 'भूमि सुधार व जोत सीमा' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between '4 Goals of Five-Year Plans' and 'Land Reforms & Land Ceiling' in 'Indian Economy 1950–1990'.",
+      "answerHi": "(1) पंचवर्षीय योजनाओं के 4 लक्ष्य: 1. संवृद्धि (GDP वृद्धि), 2. आधुनिकीकरण (नई तकनीक व सामाजिक दृष्टिकोण), 3. आत्मनिर्भरता (विदेशी खाद्यान्न-तकनीक निर्भरता घटाना), 4. समता (गरीबों तक विकास लाभ)। (2) भूमि सुधार व जोत सीमा: बिचौलियों (जमींदारों) का उन्मूलन व भूमि जोत की अधिकतम सीमा तय कर अतिरिक्त भूमि भूमिहीनों में बाँटना — केरल व प. बंगाल में सर्वाधिक सफल। (3) पी.सी. महालनोबिस को भारतीय आर्थिक नियोजन का वास्तुकार कहा जाता है; दूसरी पंचवर्षीय योजना (1956–61) उनके भारी उद्योग मॉडल पर आधारित थी।",
+      "answerEn": "(1) 4 Goals of Five-Year Plans: 1. Growth, 2. Modernisation (tech + gender/social outlook), 3. Self-Reliance, 4. Equity. (2) Land Reforms & Land Ceiling: Abolition of intermediaries (Zamindars) and Land Ceilings redistributing surplus plots; most successful in Kerala & WB. (3) P.C. Mahalanobis architected India's Second Plan strategy favouring heavy capital goods and public enterprises."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'हरित क्रांति (1960s–70s)' तथा 'लघु उद्योग (कार्वे समिति 1955)' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Green Revolution' and 'Small-Scale Industries (Karve 1955)'.",
+      "answerHi": "(1) हरित क्रांति (1960s–70s): HYV बीज, रासायनिक उर्वरक व सुनिश्चित सिंचाई से गेहूँ-चावल उत्पादन में भारी उछाल; एम.एस. स्वामीनाथन इसके भारतीय जनक; भारत खाद्यान्न में आत्मनिर्भर बना। (2) लघु उद्योग (कार्वे समिति 1955): अधिक रोजगार सृजन व ग्रामीण विकास हेतु छोटे उद्योगों के लिए वस्तु आरक्षण व कर-रियायतें। (3) व्यावहारिक पक्ष: 1950–1990 के बीच कृषि का GDP हिस्सा तेजी से घटा, पर कार्यबल की कृषि पर निर्भरता (~65%+) बहुत धीमी घटी।",
+      "answerEn": "(1) Green Revolution: HYV seeds, irrigation & fertilisers drove wheat/rice breakthrough (M.S. Swaminathan), achieving food self-sufficiency. (2) Small-Scale Industries (Karve 1955): Karve Committee reserved specific goods & tax breaks for labour-intensive SSIs to spread rural jobs. (3) Practical relevance: Agriculture's GDP share fell faster than its workforce share, showing slow industrial job absorption."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'भारतीय अर्थव्यवस्था 1950–1990' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Indian Economy 1950–1990' in three points.",
+      "answerHi": "(1) 1950–1990 के बीच कृषि का GDP हिस्सा तेजी से घटा, पर कार्यबल की कृषि पर निर्भरता (~65%+) बहुत धीमी घटी। (2) विदेशी मुद्रा बचाने के लिए आयात प्रतिस्थापन ने देशी उद्योग तो खड़े किए, पर गुणवत्ता व तकनीकी नवाचार में भारत पिछड़ गया। (3) हरित क्रांति के दूसरे चरण (1970 के मध्य से 80) में यह अधिक राज्यों और चावल जैसी फसलों तक फैली।",
+      "answerEn": "(1) Agriculture's GDP share fell faster than its workforce share, showing slow industrial job absorption. (2) Import substitution nurtured domestic self-reliance yet sheltered inefficient monopolies from global quality standards. (3) Phase II of Green Revolution spread HYV technology beyond Punjab-Haryana into eastern rice belts."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'भारतीय अर्थव्यवस्था 1950–1990' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Indian Economy 1950–1990'.",
+      "answerHi": "(1) विश्लेषण प्रश्न: 'क्या गरीब किसानों को खाद-बिजली सब्सिडी जारी रखनी चाहिए?' — पक्ष व विपक्ष दोनों के 3-3 तर्क लिखें। (2) तुलना: IPR 1956 की अनुसूची A, B व C स्पष्ट तालिका में याद करें। (3) प्रोजेक्ट: हरित क्रांति के लाभ (बफर स्टॉक, सस्ता अनाज) व जोखिम (कीट प्रकोप, जल स्तर गिरावट) की तुलना करें।",
+      "answerEn": "(1) Debate drill: Present 3 arguments FOR and 3 AGAINST continuing agricultural input subsidies. (2) Policy table: Memorise IPR 1956 Schedules A, B and C. (3) Analysis: Contrast Green Revolution benefits (buffer stocks, marketed surplus) vs ecological/equity risks."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'भारतीय अर्थव्यवस्था 1950–1990' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Indian Economy 1950–1990'.",
+      "answerHi": "1950–1990 के दौरान भारत ने समाजवादी झुकाव वाली मिश्रित अर्थव्यवस्था अपनाई। पंचवर्षीय योजनाओं के 4 लक्ष्य—संवृद्धि, आधुनिकीकरण, आत्मनिर्भरता व समता—भूमि सुधार, हरित क्रांति व सार्वजनिक क्षेत्र (IPR 1956) के माध्यम से लागू हुए। मुख्य घटक: (1) पी.सी. महालनोबिस को भारतीय आर्थिक नियोजन का वास्तुकार कहा जाता है; दूसरी पंचवर्षीय योजना (1956–61) उनके भारी उद्योग मॉडल पर आधारित थी। (2) हरित क्रांति से 'विक्रय अधिशेष' (Marketed Surplus) बढ़ा जिससे अनाज कीमतें घटीं व बफर स्टॉक बना, पर अमीर-गरीब व क्षेत्रीय अंतर बढ़ा तथा उर्वरक-सब्सिडी भार बढ़ा। (3) 'लाइसेंस-परमिट राज' के कारण उद्योगों को नया संयंत्र लगाने, विस्तार करने या उत्पादन बदलने हेतु सरकारी लाइसेंस लेना पड़ता था, जिससे भ्रष्टाचार व अक्षमता आई। (4) सार्वजनिक क्षेत्र (PSUs) ने इस्पात, बिजली व दूरसंचार का आधार बनाया पर कई सरकारी कंपनियाँ भारी घाटे के बावजूद बंद नहीं की गईं। तुलनात्मक सारणी के अनुसार: भूमि सुधार व जोत सीमा — जमींदारी अंत व भूमि समता (केरल/प.बंगाल में सफल; अन्यत्र कानूनी खामियाँ); हरित क्रांति — HYV बीजों से खाद्यान्न आत्मनिर्भरता (बंपर उपज व बफर स्टॉक; पर क्षेत्रीय असमानता); IPR 1956 व लाइसेंस राज — सार्वजनिक क्षेत्र नेतृत्व व क्षेत्रीय संतुलन (मजबूत आधार उद्योग; पर लाइसेंस देरी व अक्षमता); आयात प्रतिस्थापन (प्रशुल्क/कोटा) — घरेलू उद्योगों की विदेशी स्पर्धा से रक्षा (विविध उद्योग बने; पर निर्यात व गुणवत्ता पिछड़े)।",
+      "answerEn": "From 1950 to 1990, India followed a Mixed Economy leaning on Five-Year Plans guided by four goals: Growth, Modernisation, Self-Reliance and Equity—pursued via Land Reforms, Green Revolution, IPR 1956 and Import Substitution. Core components: (1) P.C. Mahalanobis architected India's Second Plan strategy favouring heavy capital goods and public enterprises. (2) Green Revolution generated vital Marketed Surplus and buffer stocks, though raising regional inequality and subsidy dependence. (3) Strict industrial licensing ('Permit-Licence Raj') bred rent-seeking, delays and lack of global competitiveness. (4) PSUs built industrial foundations yet many loss-making state firms drained public budgets. Key comparison: Land Reforms — Abolish Zamindars & cap holdings (Succeeded in Kerala/WB; loopholes elsewhere); Green Revolution — HYV foodgrain self-reliance (Ended PL-480 imports; raised regional gaps); IPR 1956 & Licensing — PSU command of key industries (Built steel/power base; bred red-tape); Import Substitution — Tariffs/quotas shielding local firms (Built broad industry; hurt export efficiency)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'भारतीय अर्थव्यवस्था 1950–1990' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Indian Economy 1950–1990' with examples.",
+      "answerHi": "तुलनात्मक विवरण (1950–1990 नियोजन युग की प्रमुख नीतियाँ): भूमि सुधार व जोत सीमा — जमींदारी अंत व भूमि समता (केरल/प.बंगाल में सफल; अन्यत्र कानूनी खामियाँ); हरित क्रांति — HYV बीजों से खाद्यान्न आत्मनिर्भरता (बंपर उपज व बफर स्टॉक; पर क्षेत्रीय असमानता); IPR 1956 व लाइसेंस राज — सार्वजनिक क्षेत्र नेतृत्व व क्षेत्रीय संतुलन (मजबूत आधार उद्योग; पर लाइसेंस देरी व अक्षमता); आयात प्रतिस्थापन (प्रशुल्क/कोटा) — घरेलू उद्योगों की विदेशी स्पर्धा से रक्षा (विविध उद्योग बने; पर निर्यात व गुणवत्ता पिछड़े)। इसके अतिरिक्त औद्योगिक नीति प्रस्ताव 1956 (उद्योगों के 3 वर्ग: अनुसूची-A (पूर्णतः राज्य: रक्षा, परमाणु, रेल), अनुसूची-B (राज्य प्रमुख + निजी सहयोग), अनुसूची-C (लाइसेंस के अधीन निजी क्षेत्र)) तथा आयात प्रतिस्थापन (अंतर्मुखी नीति) (घरेलू शिशु उद्योगों को विदेशी प्रतिस्पर्धा से बचाने हेतु भारी प्रशुल्क (Tariffs) व आयात कोटा (Quotas) लगाना) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Key Economic Policies of the 1950–1990 Era): Land Reforms — Abolish Zamindars & cap holdings (Succeeded in Kerala/WB; loopholes elsewhere); Green Revolution — HYV foodgrain self-reliance (Ended PL-480 imports; raised regional gaps); IPR 1956 & Licensing — PSU command of key industries (Built steel/power base; bred red-tape); Import Substitution — Tariffs/quotas shielding local firms (Built broad industry; hurt export efficiency). Furthermore, IPR 1956 (Economic Constitution) (3 schedules: A (exclusive State), B (State-led + private supplement), C (private under strict licensing)) and Import Substitution (Inward Trade) (Protected infant domestic industries behind steep Tariffs and import Quotas rather than export promotion) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'भारतीय अर्थव्यवस्था 1950–1990' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Indian Economy 1950–1990' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) 1950–1990 के बीच कृषि का GDP हिस्सा तेजी से घटा, पर कार्यबल की कृषि पर निर्भरता (~65%+) बहुत धीमी घटी। (2) विदेशी मुद्रा बचाने के लिए आयात प्रतिस्थापन ने देशी उद्योग तो खड़े किए, पर गुणवत्ता व तकनीकी नवाचार में भारत पिछड़ गया। (3) हरित क्रांति के दूसरे चरण (1970 के मध्य से 80) में यह अधिक राज्यों और चावल जैसी फसलों तक फैली। (4) लघु उद्योग (कार्वे समिति 1955): अधिक रोजगार सृजन व ग्रामीण विकास हेतु छोटे उद्योगों के लिए वस्तु आरक्षण व कर-रियायतें। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Agriculture's GDP share fell faster than its workforce share, showing slow industrial job absorption. (2) Import substitution nurtured domestic self-reliance yet sheltered inefficient monopolies from global quality standards. (3) Phase II of Green Revolution spread HYV technology beyond Punjab-Haryana into eastern rice belts. (4) Small-Scale Industries (Karve 1955): Karve Committee reserved specific goods & tax breaks for labour-intensive SSIs to spread rural jobs. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'भारतीय अर्थव्यवस्था 1950–1990' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Indian Economy 1950–1990'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) विश्लेषण प्रश्न: 'क्या गरीब किसानों को खाद-बिजली सब्सिडी जारी रखनी चाहिए?' — पक्ष व विपक्ष दोनों के 3-3 तर्क लिखें। (2) तुलना: IPR 1956 की अनुसूची A, B व C स्पष्ट तालिका में याद करें। (3) प्रोजेक्ट: हरित क्रांति के लाभ (बफर स्टॉक, सस्ता अनाज) व जोखिम (कीट प्रकोप, जल स्तर गिरावट) की तुलना करें। (4) परीक्षा टिप: 'विक्रय अधिशेष' (Marketed Surplus = कुल उत्पादन में से स्व-उपभोग के बाद बाजार में बेचा गया भाग) की परिभाषा अवश्य लिखें। मौखिकी हेतु सभी मुख्य शब्द (पंचवर्षीय योजनाओं के 4 लक्ष्य, भूमि सुधार व जोत सीमा, हरित क्रांति (1960s–70s)) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Debate drill: Present 3 arguments FOR and 3 AGAINST continuing agricultural input subsidies. (2) Policy table: Memorise IPR 1956 Schedules A, B and C. (3) Analysis: Contrast Green Revolution benefits (buffer stocks, marketed surplus) vs ecological/equity risks. (4) Exam tip: Define 'Marketed Surplus' and explain Karve Committee (1955) cleanly. Keep core terms (4 Goals of Five-Year Plans, Land Reforms & Land Ceiling, Green Revolution) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'भारतीय अर्थव्यवस्था 1950–1990' के अंतर्गत किसका अर्थ \"1. संवृद्धि (GDP वृद्धि), 2. आधुनिकीकरण (नई तकनीक व सामाजिक दृष्टिकोण), 3. आत्मनिर्भरता (विदेशी खाद्यान्न-तकनीक निर्भरता घटाना), 4. समता (गरीबों तक विकास लाभ)\" है?",
+      "questionEn": "Under 'Indian Economy 1950–1990', which concept means \"1. Growth, 2. Modernisation (tech + gender/social outlook), 3. Self-Reliance, 4. Equity\"?",
+      "optionsHi": [
+        "पंचवर्षीय योजनाओं के 4 लक्ष्य",
+        "भूमि सुधार व जोत सीमा",
+        "हरित क्रांति (1960s–70s)",
+        "औद्योगिक नीति प्रस्ताव 1956"
+      ],
+      "optionsEn": [
+        "4 Goals of Five-Year Plans",
+        "Land Reforms & Land Ceiling",
+        "Green Revolution",
+        "IPR 1956 (Economic Constitution)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "पंचवर्षीय योजनाओं के 4 लक्ष्य: 1. संवृद्धि (GDP वृद्धि), 2. आधुनिकीकरण (नई तकनीक व सामाजिक दृष्टिकोण), 3. आत्मनिर्भरता (विदेशी खाद्यान्न-तकनीक निर्भरता घटाना), 4. समता (गरीबों तक विकास लाभ)।",
+      "explanationEn": "4 Goals of Five-Year Plans: 1. Growth, 2. Modernisation (tech + gender/social outlook), 3. Self-Reliance, 4. Equity."
+    },
+    {
+      "id": 2,
+      "questionHi": "'भारतीय अर्थव्यवस्था 1950–1990' के अंतर्गत किसका अर्थ \"बिचौलियों (जमींदारों) का उन्मूलन व भूमि जोत की अधिकतम सीमा तय कर अतिरिक्त भूमि भूमिहीनों में बाँटना — केरल व प. बंगाल में सर्वाधिक सफल\" है?",
+      "questionEn": "Under 'Indian Economy 1950–1990', which concept means \"Abolition of intermediaries (Zamindars) and Land Ceilings redistributing surplus plots; most successful in Kerala & WB\"?",
+      "optionsHi": [
+        "हरित क्रांति (1960s–70s)",
+        "भूमि सुधार व जोत सीमा",
+        "औद्योगिक नीति प्रस्ताव 1956",
+        "लघु उद्योग (कार्वे समिति 1955)"
+      ],
+      "optionsEn": [
+        "Green Revolution",
+        "Land Reforms & Land Ceiling",
+        "IPR 1956 (Economic Constitution)",
+        "Small-Scale Industries (Karve 1955)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "भूमि सुधार व जोत सीमा: बिचौलियों (जमींदारों) का उन्मूलन व भूमि जोत की अधिकतम सीमा तय कर अतिरिक्त भूमि भूमिहीनों में बाँटना — केरल व प. बंगाल में सर्वाधिक सफल।",
+      "explanationEn": "Land Reforms & Land Ceiling: Abolition of intermediaries (Zamindars) and Land Ceilings redistributing surplus plots; most successful in Kerala & WB."
+    },
+    {
+      "id": 3,
+      "questionHi": "'भारतीय अर्थव्यवस्था 1950–1990' के अंतर्गत किसका अर्थ \"HYV बीज, रासायनिक उर्वरक व सुनिश्चित सिंचाई से गेहूँ-चावल उत्पादन में भारी उछाल; एम.एस. स्वामीनाथन इसके भारतीय जनक; भारत खाद्यान्न में आत्मनिर्भर बना\" है?",
+      "questionEn": "Under 'Indian Economy 1950–1990', which concept means \"HYV seeds, irrigation & fertilisers drove wheat/rice breakthrough (M.S. Swaminathan), achieving food self-sufficiency\"?",
+      "optionsHi": [
+        "औद्योगिक नीति प्रस्ताव 1956",
+        "लघु उद्योग (कार्वे समिति 1955)",
+        "हरित क्रांति (1960s–70s)",
+        "आयात प्रतिस्थापन (अंतर्मुखी नीति)"
+      ],
+      "optionsEn": [
+        "IPR 1956 (Economic Constitution)",
+        "Small-Scale Industries (Karve 1955)",
+        "Green Revolution",
+        "Import Substitution (Inward Trade)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "हरित क्रांति (1960s–70s): HYV बीज, रासायनिक उर्वरक व सुनिश्चित सिंचाई से गेहूँ-चावल उत्पादन में भारी उछाल; एम.एस. स्वामीनाथन इसके भारतीय जनक; भारत खाद्यान्न में आत्मनिर्भर बना।",
+      "explanationEn": "Green Revolution: HYV seeds, irrigation & fertilisers drove wheat/rice breakthrough (M.S. Swaminathan), achieving food self-sufficiency."
+    },
+    {
+      "id": 4,
+      "questionHi": "'भारतीय अर्थव्यवस्था 1950–1990' के अंतर्गत किसका अर्थ \"उद्योगों के 3 वर्ग: अनुसूची-A (पूर्णतः राज्य: रक्षा, परमाणु, रेल), अनुसूची-B (राज्य प्रमुख + निजी सहयोग), अनुसूची-C (लाइसेंस के अधीन निजी क्षेत्र)\" है?",
+      "questionEn": "Under 'Indian Economy 1950–1990', which concept means \"3 schedules: A (exclusive State), B (State-led + private supplement), C (private under strict licensing)\"?",
+      "optionsHi": [
+        "लघु उद्योग (कार्वे समिति 1955)",
+        "आयात प्रतिस्थापन (अंतर्मुखी नीति)",
+        "पंचवर्षीय योजनाओं के 4 लक्ष्य",
+        "औद्योगिक नीति प्रस्ताव 1956"
+      ],
+      "optionsEn": [
+        "Small-Scale Industries (Karve 1955)",
+        "Import Substitution (Inward Trade)",
+        "4 Goals of Five-Year Plans",
+        "IPR 1956 (Economic Constitution)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "औद्योगिक नीति प्रस्ताव 1956: उद्योगों के 3 वर्ग: अनुसूची-A (पूर्णतः राज्य: रक्षा, परमाणु, रेल), अनुसूची-B (राज्य प्रमुख + निजी सहयोग), अनुसूची-C (लाइसेंस के अधीन निजी क्षेत्र)।",
+      "explanationEn": "IPR 1956 (Economic Constitution): 3 schedules: A (exclusive State), B (State-led + private supplement), C (private under strict licensing)."
+    },
+    {
+      "id": 5,
+      "questionHi": "'भारतीय अर्थव्यवस्था 1950–1990' के अंतर्गत किसका अर्थ \"अधिक रोजगार सृजन व ग्रामीण विकास हेतु छोटे उद्योगों के लिए वस्तु आरक्षण व कर-रियायतें\" है?",
+      "questionEn": "Under 'Indian Economy 1950–1990', which concept means \"Karve Committee reserved specific goods & tax breaks for labour-intensive SSIs to spread rural jobs\"?",
+      "optionsHi": [
+        "लघु उद्योग (कार्वे समिति 1955)",
+        "आयात प्रतिस्थापन (अंतर्मुखी नीति)",
+        "पंचवर्षीय योजनाओं के 4 लक्ष्य",
+        "भूमि सुधार व जोत सीमा"
+      ],
+      "optionsEn": [
+        "Small-Scale Industries (Karve 1955)",
+        "Import Substitution (Inward Trade)",
+        "4 Goals of Five-Year Plans",
+        "Land Reforms & Land Ceiling"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "लघु उद्योग (कार्वे समिति 1955): अधिक रोजगार सृजन व ग्रामीण विकास हेतु छोटे उद्योगों के लिए वस्तु आरक्षण व कर-रियायतें।",
+      "explanationEn": "Small-Scale Industries (Karve 1955): Karve Committee reserved specific goods & tax breaks for labour-intensive SSIs to spread rural jobs."
+    },
+    {
+      "id": 6,
+      "questionHi": "'भारतीय अर्थव्यवस्था 1950–1990' के अंतर्गत किसका अर्थ \"घरेलू शिशु उद्योगों को विदेशी प्रतिस्पर्धा से बचाने हेतु भारी प्रशुल्क (Tariffs) व आयात कोटा (Quotas) लगाना\" है?",
+      "questionEn": "Under 'Indian Economy 1950–1990', which concept means \"Protected infant domestic industries behind steep Tariffs and import Quotas rather than export promotion\"?",
+      "optionsHi": [
+        "पंचवर्षीय योजनाओं के 4 लक्ष्य",
+        "आयात प्रतिस्थापन (अंतर्मुखी नीति)",
+        "भूमि सुधार व जोत सीमा",
+        "हरित क्रांति (1960s–70s)"
+      ],
+      "optionsEn": [
+        "4 Goals of Five-Year Plans",
+        "Import Substitution (Inward Trade)",
+        "Land Reforms & Land Ceiling",
+        "Green Revolution"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "आयात प्रतिस्थापन (अंतर्मुखी नीति): घरेलू शिशु उद्योगों को विदेशी प्रतिस्पर्धा से बचाने हेतु भारी प्रशुल्क (Tariffs) व आयात कोटा (Quotas) लगाना।",
+      "explanationEn": "Import Substitution (Inward Trade): Protected infant domestic industries behind steep Tariffs and import Quotas rather than export promotion."
+    },
+    {
+      "id": 7,
+      "questionHi": "'पंचवर्षीय योजनाओं के 4 लक्ष्य' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes '4 Goals of Five-Year Plans'?",
+      "optionsHi": [
+        "बिचौलियों (जमींदारों) का उन्मूलन व भूमि जोत की अधिकतम सीमा तय कर अतिरिक्त भूमि भूमिहीनों में बाँटना — केरल व प. बंगाल में सर्वाधिक सफल",
+        "HYV बीज, रासायनिक उर्वरक व सुनिश्चित सिंचाई से गेहूँ-चावल उत्पादन में भारी उछाल; एम.एस. स्वामीनाथन इसके भारतीय जनक; भारत खाद्यान्न में आत्मनिर्भर बना",
+        "1. संवृद्धि (GDP वृद्धि), 2. आधुनिकीकरण (नई तकनीक व सामाजिक दृष्टिकोण), 3. आत्मनिर्भरता (विदेशी खाद्यान्न-तकनीक निर्भरता घटाना), 4. समता (गरीबों तक विकास लाभ)",
+        "उद्योगों के 3 वर्ग: अनुसूची-A (पूर्णतः राज्य: रक्षा, परमाणु, रेल), अनुसूची-B (राज्य प्रमुख + निजी सहयोग), अनुसूची-C (लाइसेंस के अधीन निजी क्षेत्र)"
+      ],
+      "optionsEn": [
+        "Abolition of intermediaries (Zamindars) and Land Ceilings redistributing surplus plots; most successful in Kerala & WB",
+        "HYV seeds, irrigation & fertilisers drove wheat/rice breakthrough (M.S. Swaminathan), achieving food self-sufficiency",
+        "1. Growth, 2. Modernisation (tech + gender/social outlook), 3. Self-Reliance, 4. Equity",
+        "3 schedules: A (exclusive State), B (State-led + private supplement), C (private under strict licensing)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: पंचवर्षीय योजनाओं के 4 लक्ष्य का तात्पर्य 1. संवृद्धि (GDP वृद्धि), 2. आधुनिकीकरण (नई तकनीक व सामाजिक दृष्टिकोण), 3. आत्मनिर्भरता (विदेशी खाद्यान्न-तकनीक निर्भरता घटाना), 4. समता (गरीबों तक विकास लाभ) है।",
+      "explanationEn": "Correct: 4 Goals of Five-Year Plans means 1. Growth, 2. Modernisation (tech + gender/social outlook), 3. Self-Reliance, 4. Equity."
+    },
+    {
+      "id": 8,
+      "questionHi": "'भूमि सुधार व जोत सीमा' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Land Reforms & Land Ceiling'?",
+      "optionsHi": [
+        "HYV बीज, रासायनिक उर्वरक व सुनिश्चित सिंचाई से गेहूँ-चावल उत्पादन में भारी उछाल; एम.एस. स्वामीनाथन इसके भारतीय जनक; भारत खाद्यान्न में आत्मनिर्भर बना",
+        "उद्योगों के 3 वर्ग: अनुसूची-A (पूर्णतः राज्य: रक्षा, परमाणु, रेल), अनुसूची-B (राज्य प्रमुख + निजी सहयोग), अनुसूची-C (लाइसेंस के अधीन निजी क्षेत्र)",
+        "अधिक रोजगार सृजन व ग्रामीण विकास हेतु छोटे उद्योगों के लिए वस्तु आरक्षण व कर-रियायतें",
+        "बिचौलियों (जमींदारों) का उन्मूलन व भूमि जोत की अधिकतम सीमा तय कर अतिरिक्त भूमि भूमिहीनों में बाँटना — केरल व प. बंगाल में सर्वाधिक सफल"
+      ],
+      "optionsEn": [
+        "HYV seeds, irrigation & fertilisers drove wheat/rice breakthrough (M.S. Swaminathan), achieving food self-sufficiency",
+        "3 schedules: A (exclusive State), B (State-led + private supplement), C (private under strict licensing)",
+        "Karve Committee reserved specific goods & tax breaks for labour-intensive SSIs to spread rural jobs",
+        "Abolition of intermediaries (Zamindars) and Land Ceilings redistributing surplus plots; most successful in Kerala & WB"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: भूमि सुधार व जोत सीमा का तात्पर्य बिचौलियों (जमींदारों) का उन्मूलन व भूमि जोत की अधिकतम सीमा तय कर अतिरिक्त भूमि भूमिहीनों में बाँटना — केरल व प. बंगाल में सर्वाधिक सफल है।",
+      "explanationEn": "Correct: Land Reforms & Land Ceiling means Abolition of intermediaries (Zamindars) and Land Ceilings redistributing surplus plots; most successful in Kerala & WB."
+    },
+    {
+      "id": 9,
+      "questionHi": "'हरित क्रांति (1960s–70s)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Green Revolution'?",
+      "optionsHi": [
+        "HYV बीज, रासायनिक उर्वरक व सुनिश्चित सिंचाई से गेहूँ-चावल उत्पादन में भारी उछाल; एम.एस. स्वामीनाथन इसके भारतीय जनक; भारत खाद्यान्न में आत्मनिर्भर बना",
+        "उद्योगों के 3 वर्ग: अनुसूची-A (पूर्णतः राज्य: रक्षा, परमाणु, रेल), अनुसूची-B (राज्य प्रमुख + निजी सहयोग), अनुसूची-C (लाइसेंस के अधीन निजी क्षेत्र)",
+        "अधिक रोजगार सृजन व ग्रामीण विकास हेतु छोटे उद्योगों के लिए वस्तु आरक्षण व कर-रियायतें",
+        "घरेलू शिशु उद्योगों को विदेशी प्रतिस्पर्धा से बचाने हेतु भारी प्रशुल्क (Tariffs) व आयात कोटा (Quotas) लगाना"
+      ],
+      "optionsEn": [
+        "HYV seeds, irrigation & fertilisers drove wheat/rice breakthrough (M.S. Swaminathan), achieving food self-sufficiency",
+        "3 schedules: A (exclusive State), B (State-led + private supplement), C (private under strict licensing)",
+        "Karve Committee reserved specific goods & tax breaks for labour-intensive SSIs to spread rural jobs",
+        "Protected infant domestic industries behind steep Tariffs and import Quotas rather than export promotion"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: हरित क्रांति (1960s–70s) का तात्पर्य HYV बीज, रासायनिक उर्वरक व सुनिश्चित सिंचाई से गेहूँ-चावल उत्पादन में भारी उछाल; एम.एस. स्वामीनाथन इसके भारतीय जनक; भारत खाद्यान्न में आत्मनिर्भर बना है।",
+      "explanationEn": "Correct: Green Revolution means HYV seeds, irrigation & fertilisers drove wheat/rice breakthrough (M.S. Swaminathan), achieving food self-sufficiency."
+    },
+    {
+      "id": 10,
+      "questionHi": "'औद्योगिक नीति प्रस्ताव 1956' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'IPR 1956 (Economic Constitution)'?",
+      "optionsHi": [
+        "अधिक रोजगार सृजन व ग्रामीण विकास हेतु छोटे उद्योगों के लिए वस्तु आरक्षण व कर-रियायतें",
+        "उद्योगों के 3 वर्ग: अनुसूची-A (पूर्णतः राज्य: रक्षा, परमाणु, रेल), अनुसूची-B (राज्य प्रमुख + निजी सहयोग), अनुसूची-C (लाइसेंस के अधीन निजी क्षेत्र)",
+        "घरेलू शिशु उद्योगों को विदेशी प्रतिस्पर्धा से बचाने हेतु भारी प्रशुल्क (Tariffs) व आयात कोटा (Quotas) लगाना",
+        "1. संवृद्धि (GDP वृद्धि), 2. आधुनिकीकरण (नई तकनीक व सामाजिक दृष्टिकोण), 3. आत्मनिर्भरता (विदेशी खाद्यान्न-तकनीक निर्भरता घटाना), 4. समता (गरीबों तक विकास लाभ)"
+      ],
+      "optionsEn": [
+        "Karve Committee reserved specific goods & tax breaks for labour-intensive SSIs to spread rural jobs",
+        "3 schedules: A (exclusive State), B (State-led + private supplement), C (private under strict licensing)",
+        "Protected infant domestic industries behind steep Tariffs and import Quotas rather than export promotion",
+        "1. Growth, 2. Modernisation (tech + gender/social outlook), 3. Self-Reliance, 4. Equity"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: औद्योगिक नीति प्रस्ताव 1956 का तात्पर्य उद्योगों के 3 वर्ग: अनुसूची-A (पूर्णतः राज्य: रक्षा, परमाणु, रेल), अनुसूची-B (राज्य प्रमुख + निजी सहयोग), अनुसूची-C (लाइसेंस के अधीन निजी क्षेत्र) है।",
+      "explanationEn": "Correct: IPR 1956 (Economic Constitution) means 3 schedules: A (exclusive State), B (State-led + private supplement), C (private under strict licensing)."
+    },
+    {
+      "id": 11,
+      "questionHi": "'लघु उद्योग (कार्वे समिति 1955)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Small-Scale Industries (Karve 1955)'?",
+      "optionsHi": [
+        "घरेलू शिशु उद्योगों को विदेशी प्रतिस्पर्धा से बचाने हेतु भारी प्रशुल्क (Tariffs) व आयात कोटा (Quotas) लगाना",
+        "1. संवृद्धि (GDP वृद्धि), 2. आधुनिकीकरण (नई तकनीक व सामाजिक दृष्टिकोण), 3. आत्मनिर्भरता (विदेशी खाद्यान्न-तकनीक निर्भरता घटाना), 4. समता (गरीबों तक विकास लाभ)",
+        "अधिक रोजगार सृजन व ग्रामीण विकास हेतु छोटे उद्योगों के लिए वस्तु आरक्षण व कर-रियायतें",
+        "बिचौलियों (जमींदारों) का उन्मूलन व भूमि जोत की अधिकतम सीमा तय कर अतिरिक्त भूमि भूमिहीनों में बाँटना — केरल व प. बंगाल में सर्वाधिक सफल"
+      ],
+      "optionsEn": [
+        "Protected infant domestic industries behind steep Tariffs and import Quotas rather than export promotion",
+        "1. Growth, 2. Modernisation (tech + gender/social outlook), 3. Self-Reliance, 4. Equity",
+        "Karve Committee reserved specific goods & tax breaks for labour-intensive SSIs to spread rural jobs",
+        "Abolition of intermediaries (Zamindars) and Land Ceilings redistributing surplus plots; most successful in Kerala & WB"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: लघु उद्योग (कार्वे समिति 1955) का तात्पर्य अधिक रोजगार सृजन व ग्रामीण विकास हेतु छोटे उद्योगों के लिए वस्तु आरक्षण व कर-रियायतें है।",
+      "explanationEn": "Correct: Small-Scale Industries (Karve 1955) means Karve Committee reserved specific goods & tax breaks for labour-intensive SSIs to spread rural jobs."
+    },
+    {
+      "id": 12,
+      "questionHi": "'भारतीय अर्थव्यवस्था 1950–1990' की मुख्य सारणी के अनुसार \"जमींदारी अंत व भूमि समता — केरल/प.बंगाल में सफल; अन्यत्र कानूनी खामियाँ\" किससे जुड़ा है?",
+      "questionEn": "According to 'Indian Economy 1950–1990' summary, which matches \"Abolish Zamindars & cap holdings — Succeeded in Kerala/WB; loopholes elsewhere\"?",
+      "optionsHi": [
+        "भूमि सुधार व जोत सीमा",
+        "हरित क्रांति",
+        "IPR 1956 व लाइसेंस राज",
+        "आयात प्रतिस्थापन (प्रशुल्क/कोटा)"
+      ],
+      "optionsEn": [
+        "Land Reforms",
+        "Green Revolution",
+        "IPR 1956 & Licensing",
+        "Import Substitution"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार भूमि सुधार व जोत सीमा की विशेषता 'जमींदारी अंत व भूमि समता' (केरल/प.बंगाल में सफल; अन्यत्र कानूनी खामियाँ) है।",
+      "explanationEn": "From the table, Land Reforms corresponds to 'Abolish Zamindars & cap holdings' (Succeeded in Kerala/WB; loopholes elsewhere)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'भारतीय अर्थव्यवस्था 1950–1990' की मुख्य सारणी के अनुसार \"HYV बीजों से खाद्यान्न आत्मनिर्भरता — बंपर उपज व बफर स्टॉक; पर क्षेत्रीय असमानता\" किससे जुड़ा है?",
+      "questionEn": "According to 'Indian Economy 1950–1990' summary, which matches \"HYV foodgrain self-reliance — Ended PL-480 imports; raised regional gaps\"?",
+      "optionsHi": [
+        "IPR 1956 व लाइसेंस राज",
+        "हरित क्रांति",
+        "आयात प्रतिस्थापन (प्रशुल्क/कोटा)",
+        "भूमि सुधार व जोत सीमा"
+      ],
+      "optionsEn": [
+        "IPR 1956 & Licensing",
+        "Green Revolution",
+        "Import Substitution",
+        "Land Reforms"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार हरित क्रांति की विशेषता 'HYV बीजों से खाद्यान्न आत्मनिर्भरता' (बंपर उपज व बफर स्टॉक; पर क्षेत्रीय असमानता) है।",
+      "explanationEn": "From the table, Green Revolution corresponds to 'HYV foodgrain self-reliance' (Ended PL-480 imports; raised regional gaps)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'भारतीय अर्थव्यवस्था 1950–1990' की मुख्य सारणी के अनुसार \"सार्वजनिक क्षेत्र नेतृत्व व क्षेत्रीय संतुलन — मजबूत आधार उद्योग; पर लाइसेंस देरी व अक्षमता\" किससे जुड़ा है?",
+      "questionEn": "According to 'Indian Economy 1950–1990' summary, which matches \"PSU command of key industries — Built steel/power base; bred red-tape\"?",
+      "optionsHi": [
+        "आयात प्रतिस्थापन (प्रशुल्क/कोटा)",
+        "भूमि सुधार व जोत सीमा",
+        "IPR 1956 व लाइसेंस राज",
+        "हरित क्रांति"
+      ],
+      "optionsEn": [
+        "Import Substitution",
+        "Land Reforms",
+        "IPR 1956 & Licensing",
+        "Green Revolution"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार IPR 1956 व लाइसेंस राज की विशेषता 'सार्वजनिक क्षेत्र नेतृत्व व क्षेत्रीय संतुलन' (मजबूत आधार उद्योग; पर लाइसेंस देरी व अक्षमता) है।",
+      "explanationEn": "From the table, IPR 1956 & Licensing corresponds to 'PSU command of key industries' (Built steel/power base; bred red-tape)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'भारतीय अर्थव्यवस्था 1950–1990' की मुख्य सारणी के अनुसार \"घरेलू उद्योगों की विदेशी स्पर्धा से रक्षा — विविध उद्योग बने; पर निर्यात व गुणवत्ता पिछड़े\" किससे जुड़ा है?",
+      "questionEn": "According to 'Indian Economy 1950–1990' summary, which matches \"Tariffs/quotas shielding local firms — Built broad industry; hurt export efficiency\"?",
+      "optionsHi": [
+        "भूमि सुधार व जोत सीमा",
+        "हरित क्रांति",
+        "IPR 1956 व लाइसेंस राज",
+        "आयात प्रतिस्थापन (प्रशुल्क/कोटा)"
+      ],
+      "optionsEn": [
+        "Land Reforms",
+        "Green Revolution",
+        "IPR 1956 & Licensing",
+        "Import Substitution"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार आयात प्रतिस्थापन (प्रशुल्क/कोटा) की विशेषता 'घरेलू उद्योगों की विदेशी स्पर्धा से रक्षा' (विविध उद्योग बने; पर निर्यात व गुणवत्ता पिछड़े) है।",
+      "explanationEn": "From the table, Import Substitution corresponds to 'Tariffs/quotas shielding local firms' (Built broad industry; hurt export efficiency)."
+    }
+  ]
+}

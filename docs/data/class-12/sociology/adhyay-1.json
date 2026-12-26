@@ -1,0 +1,596 @@
+{
+  "classNumber": 12,
+  "subjectKey": "sociology",
+  "adhyayNumber": 1,
+  "labelHi": "अध्याय 1",
+  "labelEn": "Chapter 1",
+  "bookHi": "भारतीय समाज",
+  "bookEn": "Indian Society",
+  "sectionHi": "अध्याय 1",
+  "sectionEn": "Chapter 1",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "भारतीय समाज — एक परिचय",
+  "titleEn": "Introducing Indian Society",
+  "subtitleHi": "पूर्व-ज्ञान बनाम समाजशास्त्रीय दृष्टि, आत्म-निरीक्षण, उपनिवेशवाद व राष्ट्रवाद",
+  "subtitleEn": "Prior knowledge vs sociology, self-reflexivity, colonialism & Indian nationalism",
+  "summaryHi": "अन्य विषयों के विपरीत हम समाज के सदस्य होने के कारण 'भारतीय समाज' के बारे में पहले से बहुत कुछ जानते हैं; पर समाजशास्त्र हमें पूर्वाग्रहों को भूलकर (Unlearning) व स्वयं का आलोचनात्मक मूल्यांकन (आत्म-निरीक्षण) कर यथार्थ देखना सिखाता है।",
+  "summaryEn": "Unlike unfamiliar subjects, learners carry prior intuitive knowledge of Indian society; Sociology helps unlearn biases via critical 'self-reflexivity', exploring how colonialism inadvertently forged pan-Indian national consciousness.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "पूर्व-ज्ञान व अनलर्निंग",
+      "termEn": "Prior Knowledge & Unlearning",
+      "meaningHi": "समाज में पले-बढ़े होने से प्राप्त अधूरा ज्ञान — समाजशास्त्र इसमें से रूढ़िवादी पूर्वाग्रहों को हटाकर वैज्ञानिक नक्शा देता है",
+      "meaningEn": "Intuitive everyday views shaped by one's own group; Sociology requires unlearning stereotypes for objective insight"
+    },
+    {
+      "termHi": "आत्म-निरीक्षण (Self-Reflexivity)",
+      "termEn": "Self-Reflexivity",
+      "meaningHi": "समाज को देखते समय स्वयं अपनी सामाजिक स्थिति (जाति, वर्ग, लिंग) व पूर्वाग्रहों को बाहर से आलोचनात्मक रूप से परखना",
+      "meaningEn": "Examining oneself objectively from outside to recognise how one's own privilege or bias shapes judgement"
+    },
+    {
+      "termHi": "उपनिवेशवाद व राष्ट्र-निर्माण",
+      "termEn": "Colonialism & Nationhood",
+      "meaningHi": "ब्रिटिश शासन ने शोषण के साथ-साथ एकीकृत प्रशासन, रेल, डाक व अंग्रेजी शिक्षा से पहली बार अखिल भारतीय राष्ट्रीय चेतना भी पैदा की",
+      "meaningEn": "British rule united India administratively and spurred anti-colonial Indian nationalism across regions"
+    },
+    {
+      "termHi": "सामाजिक नक्शा (Social Map)",
+      "termEn": "Locating Oneself on Social Map",
+      "meaningHi": "जाति, क्षेत्र, वर्ग, भाषा और धर्म मिलकर प्रत्येक व्यक्ति को भारतीय समाज के बहु-स्तरीय नक्शे पर एक विशिष्ट स्थान देते हैं",
+      "meaningEn": "Age, caste, class, gender, language and region position every Indian within overlapping social identities"
+    },
+    {
+      "termHi": "व्यक्तिगत बनाम सार्वजनिक मुद्दे",
+      "termEn": "Personal vs Public Links",
+      "meaningHi": "सी. राइट मिल्स की समाजशास्त्रीय कल्पना से दहेज, बेरोजगारी या आरक्षण जैसे विषयों को निजी समस्या के बजाय सामूहिक संरचना में देखना",
+      "meaningEn": "Connecting private experiences (job stress, dowry) to structural caste/gender/economic institutions"
+    },
+    {
+      "termHi": "विविधता में एकता",
+      "termEn": "Unity Amidst Diversity",
+      "meaningHi": "विशाल क्षेत्रीय, भाषाई व सांस्कृतिक विविधता के बावजूद साझा ऐतिहासिक, संवैधानिक व आर्थिक सूत्र भारतीय समाज को जोड़ते हैं",
+      "meaningEn": "Linguistic, religious and caste plurality unified through shared constitutional values and interdependence"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "अन्य विषयों के विपरीत हम समाज के सदस्य होने के कारण 'भारतीय समाज' के बारे में पहले से बहुत कुछ जानते हैं; पर समाजशास्त्र हमें पूर्वाग्रहों को भूलकर (Unlearning) व स्वयं का आलोचनात्मक मूल्यांकन (आत्म-निरीक्षण) कर यथार्थ देखना सिखाता है।",
+        "पुस्तक संदर्भ: 'भारतीय समाज' (अध्याय 1) के अंतर्गत 'भारतीय समाज — एक परिचय' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: पूर्व-ज्ञान व अनलर्निंग — समाज में पले-बढ़े होने से प्राप्त अधूरा ज्ञान — समाजशास्त्र इसमें से रूढ़िवादी पूर्वाग्रहों को हटाकर वैज्ञानिक नक्शा देता है।",
+        "पूरक सिद्धांत: आत्म-निरीक्षण (Self-Reflexivity) — समाज को देखते समय स्वयं अपनी सामाजिक स्थिति (जाति, वर्ग, लिंग) व पूर्वाग्रहों को बाहर से आलोचनात्मक रूप से परखना।"
+      ],
+      "pointsEn": [
+        "Unlike unfamiliar subjects, learners carry prior intuitive knowledge of Indian society; Sociology helps unlearn biases via critical 'self-reflexivity', exploring how colonialism inadvertently forged pan-Indian national consciousness.",
+        "Textbook context: Within 'Indian Society' (Chapter 1), 'Introducing Indian Society' builds foundational mastery.",
+        "Core concept: Prior Knowledge & Unlearning — Intuitive everyday views shaped by one's own group; Sociology requires unlearning stereotypes for objective insight.",
+        "Supporting idea: Self-Reflexivity — Examining oneself objectively from outside to recognise how one's own privilege or bias shapes judgement."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "भारतीय समाज पर तीन ऐतिहासिक शक्तियों का गहरा प्रभाव पड़ा: औपनिवेशिक शोषण, स्वतंत्रता संग्राम व संवैधानिक लोकतंत्र।",
+        "सांप्रदायिकता और जातिवाद जैसे विभाजन भी औपनिवेशिक 'फूट डालो और राज करो' नीति तथा आधुनिक चुनावी लामबंदी के कारण तीखे हुए।",
+        "समाजशास्त्रीय परिप्रेक्ष्य हमें सिखाता है कि अलग भाषा या क्षेत्र वाले भारतीयों की समस्याएँ भी हमारी अपनी संरचना से जुड़ी हैं।",
+        "युवा पीढ़ी को पुरानी रूढ़ियों और आधुनिक समानता के बीच संतुलन बनाने हेतु समालोचनात्मक दृष्टि आवश्यक है।"
+      ],
+      "pointsEn": [
+        "Three forces shaped modern India: Colonialism, Nationalist struggle and Constitutional democracy.",
+        "Colonial enumeration and Divide-and-Rule politicised caste and religious identities.",
+        "Sociology exposes inequalities often invisible to those inside privileged circles.",
+        "Self-reflexivity fosters empathy across India's diverse linguistic, regional and caste groups."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "भारत की विविधता (22 अनुसूचित भाषाएँ, सैकड़ों बोलियाँ व विभिन्न धर्म) दुनिया के किसी भी देश से अनूठी है।",
+        "जनरेशन गैप व पुराने-नए विचारों का टकराव परिवार में रोजमर्रा की समाजशास्त्रीय घटना है।",
+        "मीडिया और विज्ञापन भी भारतीय समाज की बदलती आकांक्षाओं (वर्ग, उपभोक्तावाद) को दर्शाते हैं।",
+        "अन्य विषयों से समाजशास्त्र का मुख्य अंतर यही है कि छात्र यहाँ स्वयं अध्ययन का विषय (Subject & Object) होता है।",
+        "सारणी त्वरित बिंदु: दृष्टिकोण आधार — अपनी जाति/वर्ग/परिवार का सीमित अनुभव (समग्र तुलनात्मक व साक्ष्य-आधारित अध्ययन); पूर्वाग्रह जोखिम — रूढ़िवादिता व पक्षपात गहरा रहता है (आत्म-निरीक्षण द्वारा पूर्वाग्रहों की पहचान); निजी समस्याएँ — व्यक्तिगत भाग्य या आलस्य मानी जाती हैं (सामाजिक-आर्थिक संरचना का परिणाम मानी जाती हैं); परिवर्तन समझ — तात्कालिक व सतही विचार (औपनिवेशिक इतिहास व संस्थागत संदर्भ से व्याख्या)।"
+      ],
+      "pointsEn": [
+        "India's 22 scheduled languages and multi-faith mosaic create unmatched social richness.",
+        "Inter-generational clashes over career or marriage highlight rapid normative shifts.",
+        "Indian media reflects evolving aspirations alongside persistent gender and caste hierarchies.",
+        "Students studying Indian society are both observers and participants inside the phenomenon.",
+        "Quick table highlight: Basis — Limited personal family/community bubble (Systematic, comparative evidence); Bias Risk — Treats local customs as natural/universal (Uses Self-Reflexivity to unlearn bias); Personal Troubles — Blamed purely on individual luck/effort (Linked to class, caste & policy structures); Historical View — Ahistorical everyday assumptions (Traced through colonialism & social movements)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "पूर्व-ज्ञान व अनलर्निंग — समाज में पले-बढ़े होने से प्राप्त अधूरा ज्ञान — समाजशास्त्र इसमें से रूढ़िवादी पूर्वाग्रहों को हटाकर वैज्ञानिक नक्शा देता है।",
+        "आत्म-निरीक्षण (Self-Reflexivity) — समाज को देखते समय स्वयं अपनी सामाजिक स्थिति (जाति, वर्ग, लिंग) व पूर्वाग्रहों को बाहर से आलोचनात्मक रूप से परखना।",
+        "उपनिवेशवाद व राष्ट्र-निर्माण — ब्रिटिश शासन ने शोषण के साथ-साथ एकीकृत प्रशासन, रेल, डाक व अंग्रेजी शिक्षा से पहली बार अखिल भारतीय राष्ट्रीय चेतना भी पैदा की।",
+        "सामाजिक नक्शा (Social Map) — जाति, क्षेत्र, वर्ग, भाषा और धर्म मिलकर प्रत्येक व्यक्ति को भारतीय समाज के बहु-स्तरीय नक्शे पर एक विशिष्ट स्थान देते हैं।",
+        "व्यक्तिगत बनाम सार्वजनिक मुद्दे — सी. राइट मिल्स की समाजशास्त्रीय कल्पना से दहेज, बेरोजगारी या आरक्षण जैसे विषयों को निजी समस्या के बजाय सामूहिक संरचना में देखना।",
+        "विविधता में एकता — विशाल क्षेत्रीय, भाषाई व सांस्कृतिक विविधता के बावजूद साझा ऐतिहासिक, संवैधानिक व आर्थिक सूत्र भारतीय समाज को जोड़ते हैं।"
+      ],
+      "pointsEn": [
+        "Prior Knowledge & Unlearning — Intuitive everyday views shaped by one's own group; Sociology requires unlearning stereotypes for objective insight.",
+        "Self-Reflexivity — Examining oneself objectively from outside to recognise how one's own privilege or bias shapes judgement.",
+        "Colonialism & Nationhood — British rule united India administratively and spurred anti-colonial Indian nationalism across regions.",
+        "Locating Oneself on Social Map — Age, caste, class, gender, language and region position every Indian within overlapping social identities.",
+        "Personal vs Public Links — Connecting private experiences (job stress, dowry) to structural caste/gender/economic institutions.",
+        "Unity Amidst Diversity — Linguistic, religious and caste plurality unified through shared constitutional values and interdependence."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "आत्म-चिंतन अभ्यास: समाज के प्रति अपनी किसी एक पुरानी धारणा को लिखें जिसे समाजशास्त्र पढ़कर आपने बदला।",
+        "विश्लेषण: 'भारतीय समाजशास्त्र में पहले से जानने का लाभ और नुकसान क्या है?' — 4 बिंदु लिखें।",
+        "प्रोजेक्ट: 'उपनिवेशवाद ने एक तरफ शोषण किया और दूसरी तरफ आधुनिक राष्ट्रवाद को जन्म कैसे दिया?'",
+        "परीक्षा टिप: 'आत्म-निरीक्षण' (Self-Reflexivity) और सी. राइट मिल्स की परिभाषा अवश्य स्पष्ट करें।"
+      ],
+      "pointsEn": [
+        "Reflection drill: Note one common stereotype challenged by sociological analysis.",
+        "Analysis: Weigh 2 advantages and 2 pitfalls of prior intuitive familiarity with Indian society.",
+        "Short note: Explain how British administration unintentionally aided pan-Indian anti-colonial unity.",
+        "Exam tip: Define Self-Reflexivity crisply with an example from caste/gender privilege."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "भारतीय समाजशास्त्र: सामान्य बोध बनाम वैज्ञानिक दृष्टि",
+      "titleEn": "Common Sense vs Sociological Perspective on India",
+      "headersHi": [
+        "पहलू",
+        "सामान्य बोध / पूर्व-ज्ञान",
+        "समाजशास्त्रीय दृष्टि"
+      ],
+      "headersEn": [
+        "Aspect",
+        "Everyday Prior Knowledge",
+        "Sociological Perspective"
+      ],
+      "rowsHi": [
+        [
+          "दृष्टिकोण आधार",
+          "अपनी जाति/वर्ग/परिवार का सीमित अनुभव",
+          "समग्र तुलनात्मक व साक्ष्य-आधारित अध्ययन"
+        ],
+        [
+          "पूर्वाग्रह जोखिम",
+          "रूढ़िवादिता व पक्षपात गहरा रहता है",
+          "आत्म-निरीक्षण द्वारा पूर्वाग्रहों की पहचान"
+        ],
+        [
+          "निजी समस्याएँ",
+          "व्यक्तिगत भाग्य या आलस्य मानी जाती हैं",
+          "सामाजिक-आर्थिक संरचना का परिणाम मानी जाती हैं"
+        ],
+        [
+          "परिवर्तन समझ",
+          "तात्कालिक व सतही विचार",
+          "औपनिवेशिक इतिहास व संस्थागत संदर्भ से व्याख्या"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Basis",
+          "Limited personal family/community bubble",
+          "Systematic, comparative evidence"
+        ],
+        [
+          "Bias Risk",
+          "Treats local customs as natural/universal",
+          "Uses Self-Reflexivity to unlearn bias"
+        ],
+        [
+          "Personal Troubles",
+          "Blamed purely on individual luck/effort",
+          "Linked to class, caste & policy structures"
+        ],
+        [
+          "Historical View",
+          "Ahistorical everyday assumptions",
+          "Traced through colonialism & social movements"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'भारतीय समाज — एक परिचय' अध्याय के संदर्भ में 'पूर्व-ज्ञान व अनलर्निंग' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Prior Knowledge & Unlearning' in the context of 'Introducing Indian Society'.",
+      "answerHi": "पूर्व-ज्ञान व अनलर्निंग: समाज में पले-बढ़े होने से प्राप्त अधूरा ज्ञान — समाजशास्त्र इसमें से रूढ़िवादी पूर्वाग्रहों को हटाकर वैज्ञानिक नक्शा देता है।",
+      "answerEn": "Prior Knowledge & Unlearning: Intuitive everyday views shaped by one's own group; Sociology requires unlearning stereotypes for objective insight."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'आत्म-निरीक्षण (Self-Reflexivity)' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Self-Reflexivity'?",
+      "answerHi": "आत्म-निरीक्षण (Self-Reflexivity): समाज को देखते समय स्वयं अपनी सामाजिक स्थिति (जाति, वर्ग, लिंग) व पूर्वाग्रहों को बाहर से आलोचनात्मक रूप से परखना।",
+      "answerEn": "Self-Reflexivity: Examining oneself objectively from outside to recognise how one's own privilege or bias shapes judgement."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'भारतीय समाज — एक परिचय' में 'उपनिवेशवाद व राष्ट्र-निर्माण' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Colonialism & Nationhood' in 'Introducing Indian Society' in one sentence.",
+      "answerHi": "उपनिवेशवाद व राष्ट्र-निर्माण का अर्थ ब्रिटिश शासन ने शोषण के साथ-साथ एकीकृत प्रशासन, रेल, डाक व अंग्रेजी शिक्षा से पहली बार अखिल भारतीय राष्ट्रीय चेतना भी पैदा की है।",
+      "answerEn": "Colonialism & Nationhood refers to British rule united India administratively and spurred anti-colonial Indian nationalism across regions."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'सामाजिक नक्शा (Social Map)' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Locating Oneself on Social Map' used?",
+      "answerHi": "सामाजिक नक्शा (Social Map): जाति, क्षेत्र, वर्ग, भाषा और धर्म मिलकर प्रत्येक व्यक्ति को भारतीय समाज के बहु-स्तरीय नक्शे पर एक विशिष्ट स्थान देते हैं।",
+      "answerEn": "Locating Oneself on Social Map: Age, caste, class, gender, language and region position every Indian within overlapping social identities."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'भारतीय समाज — एक परिचय' में 'पूर्व-ज्ञान व अनलर्निंग' और 'आत्म-निरीक्षण (Self-Reflexivity)' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Prior Knowledge & Unlearning' and 'Self-Reflexivity' in 'Introducing Indian Society'.",
+      "answerHi": "(1) पूर्व-ज्ञान व अनलर्निंग: समाज में पले-बढ़े होने से प्राप्त अधूरा ज्ञान — समाजशास्त्र इसमें से रूढ़िवादी पूर्वाग्रहों को हटाकर वैज्ञानिक नक्शा देता है। (2) आत्म-निरीक्षण (Self-Reflexivity): समाज को देखते समय स्वयं अपनी सामाजिक स्थिति (जाति, वर्ग, लिंग) व पूर्वाग्रहों को बाहर से आलोचनात्मक रूप से परखना। (3) भारतीय समाज पर तीन ऐतिहासिक शक्तियों का गहरा प्रभाव पड़ा: औपनिवेशिक शोषण, स्वतंत्रता संग्राम व संवैधानिक लोकतंत्र।",
+      "answerEn": "(1) Prior Knowledge & Unlearning: Intuitive everyday views shaped by one's own group; Sociology requires unlearning stereotypes for objective insight. (2) Self-Reflexivity: Examining oneself objectively from outside to recognise how one's own privilege or bias shapes judgement. (3) Three forces shaped modern India: Colonialism, Nationalist struggle and Constitutional democracy."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'उपनिवेशवाद व राष्ट्र-निर्माण' तथा 'व्यक्तिगत बनाम सार्वजनिक मुद्दे' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Colonialism & Nationhood' and 'Personal vs Public Links'.",
+      "answerHi": "(1) उपनिवेशवाद व राष्ट्र-निर्माण: ब्रिटिश शासन ने शोषण के साथ-साथ एकीकृत प्रशासन, रेल, डाक व अंग्रेजी शिक्षा से पहली बार अखिल भारतीय राष्ट्रीय चेतना भी पैदा की। (2) व्यक्तिगत बनाम सार्वजनिक मुद्दे: सी. राइट मिल्स की समाजशास्त्रीय कल्पना से दहेज, बेरोजगारी या आरक्षण जैसे विषयों को निजी समस्या के बजाय सामूहिक संरचना में देखना। (3) व्यावहारिक पक्ष: भारत की विविधता (22 अनुसूचित भाषाएँ, सैकड़ों बोलियाँ व विभिन्न धर्म) दुनिया के किसी भी देश से अनूठी है।",
+      "answerEn": "(1) Colonialism & Nationhood: British rule united India administratively and spurred anti-colonial Indian nationalism across regions. (2) Personal vs Public Links: Connecting private experiences (job stress, dowry) to structural caste/gender/economic institutions. (3) Practical relevance: India's 22 scheduled languages and multi-faith mosaic create unmatched social richness."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'भारतीय समाज — एक परिचय' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Introducing Indian Society' in three points.",
+      "answerHi": "(1) भारत की विविधता (22 अनुसूचित भाषाएँ, सैकड़ों बोलियाँ व विभिन्न धर्म) दुनिया के किसी भी देश से अनूठी है। (2) जनरेशन गैप व पुराने-नए विचारों का टकराव परिवार में रोजमर्रा की समाजशास्त्रीय घटना है। (3) मीडिया और विज्ञापन भी भारतीय समाज की बदलती आकांक्षाओं (वर्ग, उपभोक्तावाद) को दर्शाते हैं।",
+      "answerEn": "(1) India's 22 scheduled languages and multi-faith mosaic create unmatched social richness. (2) Inter-generational clashes over career or marriage highlight rapid normative shifts. (3) Indian media reflects evolving aspirations alongside persistent gender and caste hierarchies."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'भारतीय समाज — एक परिचय' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Introducing Indian Society'.",
+      "answerHi": "(1) आत्म-चिंतन अभ्यास: समाज के प्रति अपनी किसी एक पुरानी धारणा को लिखें जिसे समाजशास्त्र पढ़कर आपने बदला। (2) विश्लेषण: 'भारतीय समाजशास्त्र में पहले से जानने का लाभ और नुकसान क्या है?' — 4 बिंदु लिखें। (3) प्रोजेक्ट: 'उपनिवेशवाद ने एक तरफ शोषण किया और दूसरी तरफ आधुनिक राष्ट्रवाद को जन्म कैसे दिया?'",
+      "answerEn": "(1) Reflection drill: Note one common stereotype challenged by sociological analysis. (2) Analysis: Weigh 2 advantages and 2 pitfalls of prior intuitive familiarity with Indian society. (3) Short note: Explain how British administration unintentionally aided pan-Indian anti-colonial unity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'भारतीय समाज — एक परिचय' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Introducing Indian Society'.",
+      "answerHi": "अन्य विषयों के विपरीत हम समाज के सदस्य होने के कारण 'भारतीय समाज' के बारे में पहले से बहुत कुछ जानते हैं; पर समाजशास्त्र हमें पूर्वाग्रहों को भूलकर (Unlearning) व स्वयं का आलोचनात्मक मूल्यांकन (आत्म-निरीक्षण) कर यथार्थ देखना सिखाता है। मुख्य घटक: (1) भारतीय समाज पर तीन ऐतिहासिक शक्तियों का गहरा प्रभाव पड़ा: औपनिवेशिक शोषण, स्वतंत्रता संग्राम व संवैधानिक लोकतंत्र। (2) सांप्रदायिकता और जातिवाद जैसे विभाजन भी औपनिवेशिक 'फूट डालो और राज करो' नीति तथा आधुनिक चुनावी लामबंदी के कारण तीखे हुए। (3) समाजशास्त्रीय परिप्रेक्ष्य हमें सिखाता है कि अलग भाषा या क्षेत्र वाले भारतीयों की समस्याएँ भी हमारी अपनी संरचना से जुड़ी हैं। (4) युवा पीढ़ी को पुरानी रूढ़ियों और आधुनिक समानता के बीच संतुलन बनाने हेतु समालोचनात्मक दृष्टि आवश्यक है। तुलनात्मक सारणी के अनुसार: दृष्टिकोण आधार — अपनी जाति/वर्ग/परिवार का सीमित अनुभव (समग्र तुलनात्मक व साक्ष्य-आधारित अध्ययन); पूर्वाग्रह जोखिम — रूढ़िवादिता व पक्षपात गहरा रहता है (आत्म-निरीक्षण द्वारा पूर्वाग्रहों की पहचान); निजी समस्याएँ — व्यक्तिगत भाग्य या आलस्य मानी जाती हैं (सामाजिक-आर्थिक संरचना का परिणाम मानी जाती हैं); परिवर्तन समझ — तात्कालिक व सतही विचार (औपनिवेशिक इतिहास व संस्थागत संदर्भ से व्याख्या)।",
+      "answerEn": "Unlike unfamiliar subjects, learners carry prior intuitive knowledge of Indian society; Sociology helps unlearn biases via critical 'self-reflexivity', exploring how colonialism inadvertently forged pan-Indian national consciousness. Core components: (1) Three forces shaped modern India: Colonialism, Nationalist struggle and Constitutional democracy. (2) Colonial enumeration and Divide-and-Rule politicised caste and religious identities. (3) Sociology exposes inequalities often invisible to those inside privileged circles. (4) Self-reflexivity fosters empathy across India's diverse linguistic, regional and caste groups. Key comparison: Basis — Limited personal family/community bubble (Systematic, comparative evidence); Bias Risk — Treats local customs as natural/universal (Uses Self-Reflexivity to unlearn bias); Personal Troubles — Blamed purely on individual luck/effort (Linked to class, caste & policy structures); Historical View — Ahistorical everyday assumptions (Traced through colonialism & social movements)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'भारतीय समाज — एक परिचय' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Introducing Indian Society' with examples.",
+      "answerHi": "तुलनात्मक विवरण (भारतीय समाजशास्त्र: सामान्य बोध बनाम वैज्ञानिक दृष्टि): दृष्टिकोण आधार — अपनी जाति/वर्ग/परिवार का सीमित अनुभव (समग्र तुलनात्मक व साक्ष्य-आधारित अध्ययन); पूर्वाग्रह जोखिम — रूढ़िवादिता व पक्षपात गहरा रहता है (आत्म-निरीक्षण द्वारा पूर्वाग्रहों की पहचान); निजी समस्याएँ — व्यक्तिगत भाग्य या आलस्य मानी जाती हैं (सामाजिक-आर्थिक संरचना का परिणाम मानी जाती हैं); परिवर्तन समझ — तात्कालिक व सतही विचार (औपनिवेशिक इतिहास व संस्थागत संदर्भ से व्याख्या)। इसके अतिरिक्त सामाजिक नक्शा (Social Map) (जाति, क्षेत्र, वर्ग, भाषा और धर्म मिलकर प्रत्येक व्यक्ति को भारतीय समाज के बहु-स्तरीय नक्शे पर एक विशिष्ट स्थान देते हैं) तथा विविधता में एकता (विशाल क्षेत्रीय, भाषाई व सांस्कृतिक विविधता के बावजूद साझा ऐतिहासिक, संवैधानिक व आर्थिक सूत्र भारतीय समाज को जोड़ते हैं) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Common Sense vs Sociological Perspective on India): Basis — Limited personal family/community bubble (Systematic, comparative evidence); Bias Risk — Treats local customs as natural/universal (Uses Self-Reflexivity to unlearn bias); Personal Troubles — Blamed purely on individual luck/effort (Linked to class, caste & policy structures); Historical View — Ahistorical everyday assumptions (Traced through colonialism & social movements). Furthermore, Locating Oneself on Social Map (Age, caste, class, gender, language and region position every Indian within overlapping social identities) and Unity Amidst Diversity (Linguistic, religious and caste plurality unified through shared constitutional values and interdependence) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'भारतीय समाज — एक परिचय' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Introducing Indian Society' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) भारत की विविधता (22 अनुसूचित भाषाएँ, सैकड़ों बोलियाँ व विभिन्न धर्म) दुनिया के किसी भी देश से अनूठी है। (2) जनरेशन गैप व पुराने-नए विचारों का टकराव परिवार में रोजमर्रा की समाजशास्त्रीय घटना है। (3) मीडिया और विज्ञापन भी भारतीय समाज की बदलती आकांक्षाओं (वर्ग, उपभोक्तावाद) को दर्शाते हैं। (4) व्यक्तिगत बनाम सार्वजनिक मुद्दे: सी. राइट मिल्स की समाजशास्त्रीय कल्पना से दहेज, बेरोजगारी या आरक्षण जैसे विषयों को निजी समस्या के बजाय सामूहिक संरचना में देखना। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) India's 22 scheduled languages and multi-faith mosaic create unmatched social richness. (2) Inter-generational clashes over career or marriage highlight rapid normative shifts. (3) Indian media reflects evolving aspirations alongside persistent gender and caste hierarchies. (4) Personal vs Public Links: Connecting private experiences (job stress, dowry) to structural caste/gender/economic institutions. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'भारतीय समाज — एक परिचय' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Introducing Indian Society'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) आत्म-चिंतन अभ्यास: समाज के प्रति अपनी किसी एक पुरानी धारणा को लिखें जिसे समाजशास्त्र पढ़कर आपने बदला। (2) विश्लेषण: 'भारतीय समाजशास्त्र में पहले से जानने का लाभ और नुकसान क्या है?' — 4 बिंदु लिखें। (3) प्रोजेक्ट: 'उपनिवेशवाद ने एक तरफ शोषण किया और दूसरी तरफ आधुनिक राष्ट्रवाद को जन्म कैसे दिया?' (4) परीक्षा टिप: 'आत्म-निरीक्षण' (Self-Reflexivity) और सी. राइट मिल्स की परिभाषा अवश्य स्पष्ट करें। मौखिकी हेतु सभी मुख्य शब्द (पूर्व-ज्ञान व अनलर्निंग, आत्म-निरीक्षण (Self-Reflexivity), उपनिवेशवाद व राष्ट्र-निर्माण) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Reflection drill: Note one common stereotype challenged by sociological analysis. (2) Analysis: Weigh 2 advantages and 2 pitfalls of prior intuitive familiarity with Indian society. (3) Short note: Explain how British administration unintentionally aided pan-Indian anti-colonial unity. (4) Exam tip: Define Self-Reflexivity crisply with an example from caste/gender privilege. Keep core terms (Prior Knowledge & Unlearning, Self-Reflexivity, Colonialism & Nationhood) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'भारतीय समाज — एक परिचय' के अंतर्गत किसका अर्थ \"समाज में पले-बढ़े होने से प्राप्त अधूरा ज्ञान — समाजशास्त्र इसमें से रूढ़िवादी पूर्वाग्रहों को हटाकर वैज्ञानिक नक्शा देता है\" है?",
+      "questionEn": "Under 'Introducing Indian Society', which concept means \"Intuitive everyday views shaped by one's own group; Sociology requires unlearning stereotypes for objective insight\"?",
+      "optionsHi": [
+        "आत्म-निरीक्षण (Self-Reflexivity)",
+        "पूर्व-ज्ञान व अनलर्निंग",
+        "उपनिवेशवाद व राष्ट्र-निर्माण",
+        "सामाजिक नक्शा (Social Map)"
+      ],
+      "optionsEn": [
+        "Self-Reflexivity",
+        "Prior Knowledge & Unlearning",
+        "Colonialism & Nationhood",
+        "Locating Oneself on Social Map"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "पूर्व-ज्ञान व अनलर्निंग: समाज में पले-बढ़े होने से प्राप्त अधूरा ज्ञान — समाजशास्त्र इसमें से रूढ़िवादी पूर्वाग्रहों को हटाकर वैज्ञानिक नक्शा देता है।",
+      "explanationEn": "Prior Knowledge & Unlearning: Intuitive everyday views shaped by one's own group; Sociology requires unlearning stereotypes for objective insight."
+    },
+    {
+      "id": 2,
+      "questionHi": "'भारतीय समाज — एक परिचय' के अंतर्गत किसका अर्थ \"समाज को देखते समय स्वयं अपनी सामाजिक स्थिति (जाति, वर्ग, लिंग) व पूर्वाग्रहों को बाहर से आलोचनात्मक रूप से परखना\" है?",
+      "questionEn": "Under 'Introducing Indian Society', which concept means \"Examining oneself objectively from outside to recognise how one's own privilege or bias shapes judgement\"?",
+      "optionsHi": [
+        "उपनिवेशवाद व राष्ट्र-निर्माण",
+        "सामाजिक नक्शा (Social Map)",
+        "आत्म-निरीक्षण (Self-Reflexivity)",
+        "व्यक्तिगत बनाम सार्वजनिक मुद्दे"
+      ],
+      "optionsEn": [
+        "Colonialism & Nationhood",
+        "Locating Oneself on Social Map",
+        "Self-Reflexivity",
+        "Personal vs Public Links"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "आत्म-निरीक्षण (Self-Reflexivity): समाज को देखते समय स्वयं अपनी सामाजिक स्थिति (जाति, वर्ग, लिंग) व पूर्वाग्रहों को बाहर से आलोचनात्मक रूप से परखना।",
+      "explanationEn": "Self-Reflexivity: Examining oneself objectively from outside to recognise how one's own privilege or bias shapes judgement."
+    },
+    {
+      "id": 3,
+      "questionHi": "'भारतीय समाज — एक परिचय' के अंतर्गत किसका अर्थ \"ब्रिटिश शासन ने शोषण के साथ-साथ एकीकृत प्रशासन, रेल, डाक व अंग्रेजी शिक्षा से पहली बार अखिल भारतीय राष्ट्रीय चेतना भी पैदा की\" है?",
+      "questionEn": "Under 'Introducing Indian Society', which concept means \"British rule united India administratively and spurred anti-colonial Indian nationalism across regions\"?",
+      "optionsHi": [
+        "सामाजिक नक्शा (Social Map)",
+        "व्यक्तिगत बनाम सार्वजनिक मुद्दे",
+        "विविधता में एकता",
+        "उपनिवेशवाद व राष्ट्र-निर्माण"
+      ],
+      "optionsEn": [
+        "Locating Oneself on Social Map",
+        "Personal vs Public Links",
+        "Unity Amidst Diversity",
+        "Colonialism & Nationhood"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "उपनिवेशवाद व राष्ट्र-निर्माण: ब्रिटिश शासन ने शोषण के साथ-साथ एकीकृत प्रशासन, रेल, डाक व अंग्रेजी शिक्षा से पहली बार अखिल भारतीय राष्ट्रीय चेतना भी पैदा की।",
+      "explanationEn": "Colonialism & Nationhood: British rule united India administratively and spurred anti-colonial Indian nationalism across regions."
+    },
+    {
+      "id": 4,
+      "questionHi": "'भारतीय समाज — एक परिचय' के अंतर्गत किसका अर्थ \"जाति, क्षेत्र, वर्ग, भाषा और धर्म मिलकर प्रत्येक व्यक्ति को भारतीय समाज के बहु-स्तरीय नक्शे पर एक विशिष्ट स्थान देते हैं\" है?",
+      "questionEn": "Under 'Introducing Indian Society', which concept means \"Age, caste, class, gender, language and region position every Indian within overlapping social identities\"?",
+      "optionsHi": [
+        "सामाजिक नक्शा (Social Map)",
+        "व्यक्तिगत बनाम सार्वजनिक मुद्दे",
+        "विविधता में एकता",
+        "पूर्व-ज्ञान व अनलर्निंग"
+      ],
+      "optionsEn": [
+        "Locating Oneself on Social Map",
+        "Personal vs Public Links",
+        "Unity Amidst Diversity",
+        "Prior Knowledge & Unlearning"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सामाजिक नक्शा (Social Map): जाति, क्षेत्र, वर्ग, भाषा और धर्म मिलकर प्रत्येक व्यक्ति को भारतीय समाज के बहु-स्तरीय नक्शे पर एक विशिष्ट स्थान देते हैं।",
+      "explanationEn": "Locating Oneself on Social Map: Age, caste, class, gender, language and region position every Indian within overlapping social identities."
+    },
+    {
+      "id": 5,
+      "questionHi": "'भारतीय समाज — एक परिचय' के अंतर्गत किसका अर्थ \"सी. राइट मिल्स की समाजशास्त्रीय कल्पना से दहेज, बेरोजगारी या आरक्षण जैसे विषयों को निजी समस्या के बजाय सामूहिक संरचना में देखना\" है?",
+      "questionEn": "Under 'Introducing Indian Society', which concept means \"Connecting private experiences (job stress, dowry) to structural caste/gender/economic institutions\"?",
+      "optionsHi": [
+        "विविधता में एकता",
+        "व्यक्तिगत बनाम सार्वजनिक मुद्दे",
+        "पूर्व-ज्ञान व अनलर्निंग",
+        "आत्म-निरीक्षण (Self-Reflexivity)"
+      ],
+      "optionsEn": [
+        "Unity Amidst Diversity",
+        "Personal vs Public Links",
+        "Prior Knowledge & Unlearning",
+        "Self-Reflexivity"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "व्यक्तिगत बनाम सार्वजनिक मुद्दे: सी. राइट मिल्स की समाजशास्त्रीय कल्पना से दहेज, बेरोजगारी या आरक्षण जैसे विषयों को निजी समस्या के बजाय सामूहिक संरचना में देखना।",
+      "explanationEn": "Personal vs Public Links: Connecting private experiences (job stress, dowry) to structural caste/gender/economic institutions."
+    },
+    {
+      "id": 6,
+      "questionHi": "'भारतीय समाज — एक परिचय' के अंतर्गत किसका अर्थ \"विशाल क्षेत्रीय, भाषाई व सांस्कृतिक विविधता के बावजूद साझा ऐतिहासिक, संवैधानिक व आर्थिक सूत्र भारतीय समाज को जोड़ते हैं\" है?",
+      "questionEn": "Under 'Introducing Indian Society', which concept means \"Linguistic, religious and caste plurality unified through shared constitutional values and interdependence\"?",
+      "optionsHi": [
+        "पूर्व-ज्ञान व अनलर्निंग",
+        "आत्म-निरीक्षण (Self-Reflexivity)",
+        "विविधता में एकता",
+        "उपनिवेशवाद व राष्ट्र-निर्माण"
+      ],
+      "optionsEn": [
+        "Prior Knowledge & Unlearning",
+        "Self-Reflexivity",
+        "Unity Amidst Diversity",
+        "Colonialism & Nationhood"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "विविधता में एकता: विशाल क्षेत्रीय, भाषाई व सांस्कृतिक विविधता के बावजूद साझा ऐतिहासिक, संवैधानिक व आर्थिक सूत्र भारतीय समाज को जोड़ते हैं।",
+      "explanationEn": "Unity Amidst Diversity: Linguistic, religious and caste plurality unified through shared constitutional values and interdependence."
+    },
+    {
+      "id": 7,
+      "questionHi": "'पूर्व-ज्ञान व अनलर्निंग' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Prior Knowledge & Unlearning'?",
+      "optionsHi": [
+        "समाज को देखते समय स्वयं अपनी सामाजिक स्थिति (जाति, वर्ग, लिंग) व पूर्वाग्रहों को बाहर से आलोचनात्मक रूप से परखना",
+        "ब्रिटिश शासन ने शोषण के साथ-साथ एकीकृत प्रशासन, रेल, डाक व अंग्रेजी शिक्षा से पहली बार अखिल भारतीय राष्ट्रीय चेतना भी पैदा की",
+        "जाति, क्षेत्र, वर्ग, भाषा और धर्म मिलकर प्रत्येक व्यक्ति को भारतीय समाज के बहु-स्तरीय नक्शे पर एक विशिष्ट स्थान देते हैं",
+        "समाज में पले-बढ़े होने से प्राप्त अधूरा ज्ञान — समाजशास्त्र इसमें से रूढ़िवादी पूर्वाग्रहों को हटाकर वैज्ञानिक नक्शा देता है"
+      ],
+      "optionsEn": [
+        "Examining oneself objectively from outside to recognise how one's own privilege or bias shapes judgement",
+        "British rule united India administratively and spurred anti-colonial Indian nationalism across regions",
+        "Age, caste, class, gender, language and region position every Indian within overlapping social identities",
+        "Intuitive everyday views shaped by one's own group; Sociology requires unlearning stereotypes for objective insight"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: पूर्व-ज्ञान व अनलर्निंग का तात्पर्य समाज में पले-बढ़े होने से प्राप्त अधूरा ज्ञान — समाजशास्त्र इसमें से रूढ़िवादी पूर्वाग्रहों को हटाकर वैज्ञानिक नक्शा देता है है।",
+      "explanationEn": "Correct: Prior Knowledge & Unlearning means Intuitive everyday views shaped by one's own group; Sociology requires unlearning stereotypes for objective insight."
+    },
+    {
+      "id": 8,
+      "questionHi": "'आत्म-निरीक्षण (Self-Reflexivity)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Self-Reflexivity'?",
+      "optionsHi": [
+        "समाज को देखते समय स्वयं अपनी सामाजिक स्थिति (जाति, वर्ग, लिंग) व पूर्वाग्रहों को बाहर से आलोचनात्मक रूप से परखना",
+        "ब्रिटिश शासन ने शोषण के साथ-साथ एकीकृत प्रशासन, रेल, डाक व अंग्रेजी शिक्षा से पहली बार अखिल भारतीय राष्ट्रीय चेतना भी पैदा की",
+        "जाति, क्षेत्र, वर्ग, भाषा और धर्म मिलकर प्रत्येक व्यक्ति को भारतीय समाज के बहु-स्तरीय नक्शे पर एक विशिष्ट स्थान देते हैं",
+        "सी. राइट मिल्स की समाजशास्त्रीय कल्पना से दहेज, बेरोजगारी या आरक्षण जैसे विषयों को निजी समस्या के बजाय सामूहिक संरचना में देखना"
+      ],
+      "optionsEn": [
+        "Examining oneself objectively from outside to recognise how one's own privilege or bias shapes judgement",
+        "British rule united India administratively and spurred anti-colonial Indian nationalism across regions",
+        "Age, caste, class, gender, language and region position every Indian within overlapping social identities",
+        "Connecting private experiences (job stress, dowry) to structural caste/gender/economic institutions"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: आत्म-निरीक्षण (Self-Reflexivity) का तात्पर्य समाज को देखते समय स्वयं अपनी सामाजिक स्थिति (जाति, वर्ग, लिंग) व पूर्वाग्रहों को बाहर से आलोचनात्मक रूप से परखना है।",
+      "explanationEn": "Correct: Self-Reflexivity means Examining oneself objectively from outside to recognise how one's own privilege or bias shapes judgement."
+    },
+    {
+      "id": 9,
+      "questionHi": "'उपनिवेशवाद व राष्ट्र-निर्माण' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Colonialism & Nationhood'?",
+      "optionsHi": [
+        "जाति, क्षेत्र, वर्ग, भाषा और धर्म मिलकर प्रत्येक व्यक्ति को भारतीय समाज के बहु-स्तरीय नक्शे पर एक विशिष्ट स्थान देते हैं",
+        "ब्रिटिश शासन ने शोषण के साथ-साथ एकीकृत प्रशासन, रेल, डाक व अंग्रेजी शिक्षा से पहली बार अखिल भारतीय राष्ट्रीय चेतना भी पैदा की",
+        "सी. राइट मिल्स की समाजशास्त्रीय कल्पना से दहेज, बेरोजगारी या आरक्षण जैसे विषयों को निजी समस्या के बजाय सामूहिक संरचना में देखना",
+        "विशाल क्षेत्रीय, भाषाई व सांस्कृतिक विविधता के बावजूद साझा ऐतिहासिक, संवैधानिक व आर्थिक सूत्र भारतीय समाज को जोड़ते हैं"
+      ],
+      "optionsEn": [
+        "Age, caste, class, gender, language and region position every Indian within overlapping social identities",
+        "British rule united India administratively and spurred anti-colonial Indian nationalism across regions",
+        "Connecting private experiences (job stress, dowry) to structural caste/gender/economic institutions",
+        "Linguistic, religious and caste plurality unified through shared constitutional values and interdependence"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: उपनिवेशवाद व राष्ट्र-निर्माण का तात्पर्य ब्रिटिश शासन ने शोषण के साथ-साथ एकीकृत प्रशासन, रेल, डाक व अंग्रेजी शिक्षा से पहली बार अखिल भारतीय राष्ट्रीय चेतना भी पैदा की है।",
+      "explanationEn": "Correct: Colonialism & Nationhood means British rule united India administratively and spurred anti-colonial Indian nationalism across regions."
+    },
+    {
+      "id": 10,
+      "questionHi": "'सामाजिक नक्शा (Social Map)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Locating Oneself on Social Map'?",
+      "optionsHi": [
+        "सी. राइट मिल्स की समाजशास्त्रीय कल्पना से दहेज, बेरोजगारी या आरक्षण जैसे विषयों को निजी समस्या के बजाय सामूहिक संरचना में देखना",
+        "विशाल क्षेत्रीय, भाषाई व सांस्कृतिक विविधता के बावजूद साझा ऐतिहासिक, संवैधानिक व आर्थिक सूत्र भारतीय समाज को जोड़ते हैं",
+        "जाति, क्षेत्र, वर्ग, भाषा और धर्म मिलकर प्रत्येक व्यक्ति को भारतीय समाज के बहु-स्तरीय नक्शे पर एक विशिष्ट स्थान देते हैं",
+        "समाज में पले-बढ़े होने से प्राप्त अधूरा ज्ञान — समाजशास्त्र इसमें से रूढ़िवादी पूर्वाग्रहों को हटाकर वैज्ञानिक नक्शा देता है"
+      ],
+      "optionsEn": [
+        "Connecting private experiences (job stress, dowry) to structural caste/gender/economic institutions",
+        "Linguistic, religious and caste plurality unified through shared constitutional values and interdependence",
+        "Age, caste, class, gender, language and region position every Indian within overlapping social identities",
+        "Intuitive everyday views shaped by one's own group; Sociology requires unlearning stereotypes for objective insight"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: सामाजिक नक्शा (Social Map) का तात्पर्य जाति, क्षेत्र, वर्ग, भाषा और धर्म मिलकर प्रत्येक व्यक्ति को भारतीय समाज के बहु-स्तरीय नक्शे पर एक विशिष्ट स्थान देते हैं है।",
+      "explanationEn": "Correct: Locating Oneself on Social Map means Age, caste, class, gender, language and region position every Indian within overlapping social identities."
+    },
+    {
+      "id": 11,
+      "questionHi": "'व्यक्तिगत बनाम सार्वजनिक मुद्दे' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Personal vs Public Links'?",
+      "optionsHi": [
+        "विशाल क्षेत्रीय, भाषाई व सांस्कृतिक विविधता के बावजूद साझा ऐतिहासिक, संवैधानिक व आर्थिक सूत्र भारतीय समाज को जोड़ते हैं",
+        "समाज में पले-बढ़े होने से प्राप्त अधूरा ज्ञान — समाजशास्त्र इसमें से रूढ़िवादी पूर्वाग्रहों को हटाकर वैज्ञानिक नक्शा देता है",
+        "समाज को देखते समय स्वयं अपनी सामाजिक स्थिति (जाति, वर्ग, लिंग) व पूर्वाग्रहों को बाहर से आलोचनात्मक रूप से परखना",
+        "सी. राइट मिल्स की समाजशास्त्रीय कल्पना से दहेज, बेरोजगारी या आरक्षण जैसे विषयों को निजी समस्या के बजाय सामूहिक संरचना में देखना"
+      ],
+      "optionsEn": [
+        "Linguistic, religious and caste plurality unified through shared constitutional values and interdependence",
+        "Intuitive everyday views shaped by one's own group; Sociology requires unlearning stereotypes for objective insight",
+        "Examining oneself objectively from outside to recognise how one's own privilege or bias shapes judgement",
+        "Connecting private experiences (job stress, dowry) to structural caste/gender/economic institutions"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: व्यक्तिगत बनाम सार्वजनिक मुद्दे का तात्पर्य सी. राइट मिल्स की समाजशास्त्रीय कल्पना से दहेज, बेरोजगारी या आरक्षण जैसे विषयों को निजी समस्या के बजाय सामूहिक संरचना में देखना है।",
+      "explanationEn": "Correct: Personal vs Public Links means Connecting private experiences (job stress, dowry) to structural caste/gender/economic institutions."
+    },
+    {
+      "id": 12,
+      "questionHi": "'भारतीय समाज — एक परिचय' की मुख्य सारणी के अनुसार \"अपनी जाति/वर्ग/परिवार का सीमित अनुभव — समग्र तुलनात्मक व साक्ष्य-आधारित अध्ययन\" किससे जुड़ा है?",
+      "questionEn": "According to 'Introducing Indian Society' summary, which matches \"Limited personal family/community bubble — Systematic, comparative evidence\"?",
+      "optionsHi": [
+        "पूर्वाग्रह जोखिम",
+        "दृष्टिकोण आधार",
+        "निजी समस्याएँ",
+        "परिवर्तन समझ"
+      ],
+      "optionsEn": [
+        "Bias Risk",
+        "Basis",
+        "Personal Troubles",
+        "Historical View"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार दृष्टिकोण आधार की विशेषता 'अपनी जाति/वर्ग/परिवार का सीमित अनुभव' (समग्र तुलनात्मक व साक्ष्य-आधारित अध्ययन) है।",
+      "explanationEn": "From the table, Basis corresponds to 'Limited personal family/community bubble' (Systematic, comparative evidence)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'भारतीय समाज — एक परिचय' की मुख्य सारणी के अनुसार \"रूढ़िवादिता व पक्षपात गहरा रहता है — आत्म-निरीक्षण द्वारा पूर्वाग्रहों की पहचान\" किससे जुड़ा है?",
+      "questionEn": "According to 'Introducing Indian Society' summary, which matches \"Treats local customs as natural/universal — Uses Self-Reflexivity to unlearn bias\"?",
+      "optionsHi": [
+        "निजी समस्याएँ",
+        "परिवर्तन समझ",
+        "पूर्वाग्रह जोखिम",
+        "दृष्टिकोण आधार"
+      ],
+      "optionsEn": [
+        "Personal Troubles",
+        "Historical View",
+        "Bias Risk",
+        "Basis"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार पूर्वाग्रह जोखिम की विशेषता 'रूढ़िवादिता व पक्षपात गहरा रहता है' (आत्म-निरीक्षण द्वारा पूर्वाग्रहों की पहचान) है।",
+      "explanationEn": "From the table, Bias Risk corresponds to 'Treats local customs as natural/universal' (Uses Self-Reflexivity to unlearn bias)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'भारतीय समाज — एक परिचय' की मुख्य सारणी के अनुसार \"व्यक्तिगत भाग्य या आलस्य मानी जाती हैं — सामाजिक-आर्थिक संरचना का परिणाम मानी जाती हैं\" किससे जुड़ा है?",
+      "questionEn": "According to 'Introducing Indian Society' summary, which matches \"Blamed purely on individual luck/effort — Linked to class, caste & policy structures\"?",
+      "optionsHi": [
+        "परिवर्तन समझ",
+        "दृष्टिकोण आधार",
+        "पूर्वाग्रह जोखिम",
+        "निजी समस्याएँ"
+      ],
+      "optionsEn": [
+        "Historical View",
+        "Basis",
+        "Bias Risk",
+        "Personal Troubles"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार निजी समस्याएँ की विशेषता 'व्यक्तिगत भाग्य या आलस्य मानी जाती हैं' (सामाजिक-आर्थिक संरचना का परिणाम मानी जाती हैं) है।",
+      "explanationEn": "From the table, Personal Troubles corresponds to 'Blamed purely on individual luck/effort' (Linked to class, caste & policy structures)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'भारतीय समाज — एक परिचय' की मुख्य सारणी के अनुसार \"तात्कालिक व सतही विचार — औपनिवेशिक इतिहास व संस्थागत संदर्भ से व्याख्या\" किससे जुड़ा है?",
+      "questionEn": "According to 'Introducing Indian Society' summary, which matches \"Ahistorical everyday assumptions — Traced through colonialism & social movements\"?",
+      "optionsHi": [
+        "परिवर्तन समझ",
+        "दृष्टिकोण आधार",
+        "पूर्वाग्रह जोखिम",
+        "निजी समस्याएँ"
+      ],
+      "optionsEn": [
+        "Historical View",
+        "Basis",
+        "Bias Risk",
+        "Personal Troubles"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार परिवर्तन समझ की विशेषता 'तात्कालिक व सतही विचार' (औपनिवेशिक इतिहास व संस्थागत संदर्भ से व्याख्या) है।",
+      "explanationEn": "From the table, Historical View corresponds to 'Ahistorical everyday assumptions' (Traced through colonialism & social movements)."
+    }
+  ]
+}

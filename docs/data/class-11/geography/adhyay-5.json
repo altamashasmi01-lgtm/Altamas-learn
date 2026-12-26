@@ -1,0 +1,594 @@
+{
+  "classNumber": 11,
+  "subjectKey": "geography",
+  "adhyayNumber": 5,
+  "labelHi": "अध्याय 5",
+  "labelEn": "Chapter 5",
+  "bookHi": "भौतिक भूगोल के मूल सिद्धांत",
+  "bookEn": "Fundamentals of Physical Geography",
+  "sectionHi": "भू-आकृतिक प्रक्रियाएँ",
+  "sectionEn": "Geomorphic Processes",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "भू-आकृतिक प्रक्रियाएँ",
+  "titleEn": "Geomorphic Processes",
+  "subtitleHi": "अंतर्जनित व बहिर्जनित बल, अपक्षय, वृहत् संचलन और मृदा निर्माण",
+  "subtitleEn": "Endogenic & exogenic forces, weathering, mass movement and soils",
+  "summaryHi": "पृथ्वी के धरातल में परिवर्तन लाने वाली शक्तियाँ अंतर्जनित (ज्वालामुखी, भूकंप, पटल-विरूपण) तथा बहिर्जनित (अपक्षय, अपरदन, निक्षेपण, वृहत् संचलन) होती हैं। अनाच्छादन इन सभी बहिर्जनित क्रियाओं का सम्मिलित रूप है।",
+  "summaryEn": "Earth's surface is sculpted by endogenic forces (diastrophism, volcanism) and exogenic forces (weathering, mass movement, erosion, deposition), collectively termed denudation.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "अनाच्छादन (Denudation)",
+      "termEn": "Denudation",
+      "meaningHi": "अपक्षय, वृहत् संचलन और अपरदन द्वारा धरातल के आवरण को हटाने की सम्मिलित क्रिया",
+      "meaningEn": "Combined exogenic actions of weathering, mass wasting, and erosion"
+    },
+    {
+      "termHi": "पटल-विरूपण",
+      "termEn": "Diastrophism",
+      "meaningHi": "भूपर्पटी को उठाने या मोड़ने वाली पर्वत-निर्माण व महाद्वीप-निर्माण प्रक्रियाएँ",
+      "meaningEn": "All internal processes that move, elevate, or build portions of Earth's crust"
+    },
+    {
+      "termHi": "रासायनिक अपक्षय",
+      "termEn": "Chemical Weathering",
+      "meaningHi": "विलयन, कार्बोनेशन, जलयोजन और ऑक्सीकरण द्वारा चट्टानों का अपघटन",
+      "meaningEn": "Rock decomposition via solution, carbonation, hydration, and oxidation"
+    },
+    {
+      "termHi": "भौतिक अपक्षय",
+      "termEn": "Physical Weathering",
+      "meaningHi": "ताप-परिवर्तन, तुषार वेजिंग और अपशल्कन (Exfoliation) से चट्टानों का विखंडन",
+      "meaningEn": "Mechanical disintegration by thermal expansion, frost wedging, and exfoliation"
+    },
+    {
+      "termHi": "वृहत् संचलन",
+      "termEn": "Mass Movement",
+      "meaningHi": "गुरुत्वाकर्षण के सीधे प्रभाव से ढाल के सहारे चट्टान-मलबे का खिसकना (भूस्खलन/मृदा सर्पण)",
+      "meaningEn": "Downslope movement of rock debris under direct gravity (landslides, creep)"
+    },
+    {
+      "termHi": "मृदा जनन (Pedogenesis)",
+      "termEn": "Pedogenesis",
+      "meaningHi": "जनक सामग्री, जलवायु, स्थलाकृति, जैविक क्रिया और समय से मृदा बनने की प्रक्रिया",
+      "meaningEn": "Soil formation governed by parent material, climate, topography, organisms, and time"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "पृथ्वी के धरातल में परिवर्तन लाने वाली शक्तियाँ अंतर्जनित (ज्वालामुखी, भूकंप, पटल-विरूपण) तथा बहिर्जनित (अपक्षय, अपरदन, निक्षेपण, वृहत् संचलन) होती हैं। अनाच्छादन इन सभी बहिर्जनित क्रियाओं का सम्मिलित रूप है।",
+        "पुस्तक संदर्भ: 'भौतिक भूगोल के मूल सिद्धांत' (भू-आकृतिक प्रक्रियाएँ) के अंतर्गत 'भू-आकृतिक प्रक्रियाएँ' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: अनाच्छादन (Denudation) — अपक्षय, वृहत् संचलन और अपरदन द्वारा धरातल के आवरण को हटाने की सम्मिलित क्रिया।",
+        "पूरक सिद्धांत: पटल-विरूपण — भूपर्पटी को उठाने या मोड़ने वाली पर्वत-निर्माण व महाद्वीप-निर्माण प्रक्रियाएँ।"
+      ],
+      "pointsEn": [
+        "Earth's surface is sculpted by endogenic forces (diastrophism, volcanism) and exogenic forces (weathering, mass movement, erosion, deposition), collectively termed denudation.",
+        "Textbook context: Within 'Fundamentals of Physical Geography' (Geomorphic Processes), 'Geomorphic Processes' builds foundational mastery.",
+        "Core concept: Denudation — Combined exogenic actions of weathering, mass wasting, and erosion.",
+        "Supporting idea: Diastrophism — All internal processes that move, elevate, or build portions of Earth's crust."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "अपक्षय (Weathering) एक स्व-स्थाने (in-situ) प्रक्रिया है जिसमें पदार्थ का परिवहन नहीं होता।",
+        "जैविक अपक्षय में पौधों की जड़ें, बिल बनाने वाले जीव तथा ह्यूमिक अम्ल चट्टानों को तोड़ते हैं।",
+        "अपरदन के कारक: प्रवाहित जल, हिमानी, पवन, भूमिगत जल और समुद्री तरंगें।",
+        "मृदा निर्माण के 5 कारक: जनक शैल व स्थलाकृति (निष्क्रिय) तथा जलवायु व जैविक क्रिया (सक्रिय) + समय।"
+      ],
+      "pointsEn": [
+        "Weathering is an in-situ process involving negligible transport of weathered material.",
+        "Biological weathering breaks rocks via plant roots, burrowing organisms, and humic acids.",
+        "Agents of erosion include running water, glaciers, wind, groundwater, and sea waves.",
+        "Five soil-forming factors: passive (parent rock, topography) and active (climate, biota) over time."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "हिमालय और पश्चिमी घाट में मानसूनी वर्षा व खड़ी ढाल के कारण भूस्खलन (Landslides) आम हैं।",
+        "प्रायद्वीपीय भारत की लाल-पीली मिट्टी तथा काली रेगुर मिट्टी अपक्षय व जनक बेसाल्ट के परिणाम हैं।",
+        "चूना पत्थर क्षेत्रों (गुप्तधाम, बोरा गुफाएँ) में कार्बोनेशन व विलयन अपक्षय स्पष्ट दिखता है।",
+        "सारणी त्वरित बिंदु: ऑक्सीकरण — ऑक्सीजन व नमी (लौह खनिजों पर जंग व लाल रंग); अपशल्कन (Exfoliation) — ताप एवं दाब मोचन (ग्रेनाइट गुंबदों की परत उतरना); भूस्खलन (Landslide) — तीव्र गुरुत्वाकर्षण (हिमालयी सड़कों पर मलबा खिसकना); मृदा जनन — जलवायु व ह्यूमस (उपजाऊ मृदा परिच्छेदिका का विकास)।"
+      ],
+      "pointsEn": [
+        "Steep slopes and heavy monsoon rains trigger frequent landslides in Himalayas and Western Ghats.",
+        "Peninsular India's Black Regur soil reflects basaltic parent rock weathering.",
+        "Karst caves like Borra Caves showcase active carbonation and solution weathering.",
+        "Quick table highlight: Oxidation — Oxygen + moisture (Rusting of iron minerals); Exfoliation — Unloading & thermal stress (Onion-peel spalling on granite); Landslide — Gravity on steep slopes (Rapid Himalayan slope failures); Pedogenesis — Climate + organisms + time (Mature layered soil profile)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "अनाच्छादन (Denudation) — अपक्षय, वृहत् संचलन और अपरदन द्वारा धरातल के आवरण को हटाने की सम्मिलित क्रिया।",
+        "पटल-विरूपण — भूपर्पटी को उठाने या मोड़ने वाली पर्वत-निर्माण व महाद्वीप-निर्माण प्रक्रियाएँ।",
+        "रासायनिक अपक्षय — विलयन, कार्बोनेशन, जलयोजन और ऑक्सीकरण द्वारा चट्टानों का अपघटन।",
+        "भौतिक अपक्षय — ताप-परिवर्तन, तुषार वेजिंग और अपशल्कन (Exfoliation) से चट्टानों का विखंडन।",
+        "वृहत् संचलन — गुरुत्वाकर्षण के सीधे प्रभाव से ढाल के सहारे चट्टान-मलबे का खिसकना (भूस्खलन/मृदा सर्पण)।",
+        "मृदा जनन (Pedogenesis) — जनक सामग्री, जलवायु, स्थलाकृति, जैविक क्रिया और समय से मृदा बनने की प्रक्रिया।"
+      ],
+      "pointsEn": [
+        "Denudation — Combined exogenic actions of weathering, mass wasting, and erosion.",
+        "Diastrophism — All internal processes that move, elevate, or build portions of Earth's crust.",
+        "Chemical Weathering — Rock decomposition via solution, carbonation, hydration, and oxidation.",
+        "Physical Weathering — Mechanical disintegration by thermal expansion, frost wedging, and exfoliation.",
+        "Mass Movement — Downslope movement of rock debris under direct gravity (landslides, creep).",
+        "Pedogenesis — Soil formation governed by parent material, climate, topography, organisms, and time."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "प्रायोगिक कार्य: अंतर्जनित बनाम बहिर्जनित बलों का एक स्पष्ट वृक्ष आरेख (Tree Diagram) तैयार करें।",
+        "प्रोजेक्ट कार्य: अपने क्षेत्र की मिट्टी के रंग, कण-आकार और नमी का अवलोकन कर रिपोर्ट लिखें।",
+        "परीक्षा टिप: अपक्षय (स्व-स्थाने) व अपरदन (परिवहन सहित) के 3 अंतर बिंदुवार अवश्य लिखें।",
+        "मौखिकी बिंदु: मृदा निर्माण के 2 सक्रिय और 2 निष्क्रिय कारक बताइए।"
+      ],
+      "pointsEn": [
+        "Practical activity: Create a tree diagram classifying Endogenic and Exogenic geomorphic processes.",
+        "Project work: Observe local soil texture, colour, and moisture to write a short pedogenesis note.",
+        "Exam tip: Contrast Weathering (in-situ) vs Erosion (involves transport) in 3 crisp points.",
+        "Viva point: Name the 2 active (climate, biological) and 2 passive (parent rock, relief) soil factors."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "अपक्षय एवं वृहत् संचलन",
+      "titleEn": "Weathering & Mass Movement",
+      "headersHi": [
+        "प्रक्रिया",
+        "मुख्य कारक",
+        "उदाहरण / परिणाम"
+      ],
+      "headersEn": [
+        "Process",
+        "Key Agent",
+        "Example / Result"
+      ],
+      "rowsHi": [
+        [
+          "ऑक्सीकरण",
+          "ऑक्सीजन व नमी",
+          "लौह खनिजों पर जंग व लाल रंग"
+        ],
+        [
+          "अपशल्कन (Exfoliation)",
+          "ताप एवं दाब मोचन",
+          "ग्रेनाइट गुंबदों की परत उतरना"
+        ],
+        [
+          "भूस्खलन (Landslide)",
+          "तीव्र गुरुत्वाकर्षण",
+          "हिमालयी सड़कों पर मलबा खिसकना"
+        ],
+        [
+          "मृदा जनन",
+          "जलवायु व ह्यूमस",
+          "उपजाऊ मृदा परिच्छेदिका का विकास"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Oxidation",
+          "Oxygen + moisture",
+          "Rusting of iron minerals"
+        ],
+        [
+          "Exfoliation",
+          "Unloading & thermal stress",
+          "Onion-peel spalling on granite"
+        ],
+        [
+          "Landslide",
+          "Gravity on steep slopes",
+          "Rapid Himalayan slope failures"
+        ],
+        [
+          "Pedogenesis",
+          "Climate + organisms + time",
+          "Mature layered soil profile"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'भू-आकृतिक प्रक्रियाएँ' अध्याय के संदर्भ में 'अनाच्छादन (Denudation)' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Denudation' in the context of 'Geomorphic Processes'.",
+      "answerHi": "अनाच्छादन (Denudation): अपक्षय, वृहत् संचलन और अपरदन द्वारा धरातल के आवरण को हटाने की सम्मिलित क्रिया।",
+      "answerEn": "Denudation: Combined exogenic actions of weathering, mass wasting, and erosion."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'पटल-विरूपण' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Diastrophism'?",
+      "answerHi": "पटल-विरूपण: भूपर्पटी को उठाने या मोड़ने वाली पर्वत-निर्माण व महाद्वीप-निर्माण प्रक्रियाएँ।",
+      "answerEn": "Diastrophism: All internal processes that move, elevate, or build portions of Earth's crust."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'भू-आकृतिक प्रक्रियाएँ' में 'रासायनिक अपक्षय' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Chemical Weathering' in 'Geomorphic Processes' in one sentence.",
+      "answerHi": "रासायनिक अपक्षय का अर्थ विलयन, कार्बोनेशन, जलयोजन और ऑक्सीकरण द्वारा चट्टानों का अपघटन है।",
+      "answerEn": "Chemical Weathering refers to Rock decomposition via solution, carbonation, hydration, and oxidation."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'भौतिक अपक्षय' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Physical Weathering' used?",
+      "answerHi": "भौतिक अपक्षय: ताप-परिवर्तन, तुषार वेजिंग और अपशल्कन (Exfoliation) से चट्टानों का विखंडन।",
+      "answerEn": "Physical Weathering: Mechanical disintegration by thermal expansion, frost wedging, and exfoliation."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'भू-आकृतिक प्रक्रियाएँ' में 'अनाच्छादन (Denudation)' और 'पटल-विरूपण' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Denudation' and 'Diastrophism' in 'Geomorphic Processes'.",
+      "answerHi": "(1) अनाच्छादन (Denudation): अपक्षय, वृहत् संचलन और अपरदन द्वारा धरातल के आवरण को हटाने की सम्मिलित क्रिया। (2) पटल-विरूपण: भूपर्पटी को उठाने या मोड़ने वाली पर्वत-निर्माण व महाद्वीप-निर्माण प्रक्रियाएँ। (3) अपक्षय (Weathering) एक स्व-स्थाने (in-situ) प्रक्रिया है जिसमें पदार्थ का परिवहन नहीं होता।",
+      "answerEn": "(1) Denudation: Combined exogenic actions of weathering, mass wasting, and erosion. (2) Diastrophism: All internal processes that move, elevate, or build portions of Earth's crust. (3) Weathering is an in-situ process involving negligible transport of weathered material."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'रासायनिक अपक्षय' तथा 'वृहत् संचलन' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Chemical Weathering' and 'Mass Movement'.",
+      "answerHi": "(1) रासायनिक अपक्षय: विलयन, कार्बोनेशन, जलयोजन और ऑक्सीकरण द्वारा चट्टानों का अपघटन। (2) वृहत् संचलन: गुरुत्वाकर्षण के सीधे प्रभाव से ढाल के सहारे चट्टान-मलबे का खिसकना (भूस्खलन/मृदा सर्पण)। (3) व्यावहारिक पक्ष: हिमालय और पश्चिमी घाट में मानसूनी वर्षा व खड़ी ढाल के कारण भूस्खलन (Landslides) आम हैं।",
+      "answerEn": "(1) Chemical Weathering: Rock decomposition via solution, carbonation, hydration, and oxidation. (2) Mass Movement: Downslope movement of rock debris under direct gravity (landslides, creep). (3) Practical relevance: Steep slopes and heavy monsoon rains trigger frequent landslides in Himalayas and Western Ghats."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'भू-आकृतिक प्रक्रियाएँ' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Geomorphic Processes' in three points.",
+      "answerHi": "(1) हिमालय और पश्चिमी घाट में मानसूनी वर्षा व खड़ी ढाल के कारण भूस्खलन (Landslides) आम हैं। (2) प्रायद्वीपीय भारत की लाल-पीली मिट्टी तथा काली रेगुर मिट्टी अपक्षय व जनक बेसाल्ट के परिणाम हैं। (3) चूना पत्थर क्षेत्रों (गुप्तधाम, बोरा गुफाएँ) में कार्बोनेशन व विलयन अपक्षय स्पष्ट दिखता है।",
+      "answerEn": "(1) Steep slopes and heavy monsoon rains trigger frequent landslides in Himalayas and Western Ghats. (2) Peninsular India's Black Regur soil reflects basaltic parent rock weathering. (3) Karst caves like Borra Caves showcase active carbonation and solution weathering."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'भू-आकृतिक प्रक्रियाएँ' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Geomorphic Processes'.",
+      "answerHi": "(1) प्रायोगिक कार्य: अंतर्जनित बनाम बहिर्जनित बलों का एक स्पष्ट वृक्ष आरेख (Tree Diagram) तैयार करें। (2) प्रोजेक्ट कार्य: अपने क्षेत्र की मिट्टी के रंग, कण-आकार और नमी का अवलोकन कर रिपोर्ट लिखें। (3) परीक्षा टिप: अपक्षय (स्व-स्थाने) व अपरदन (परिवहन सहित) के 3 अंतर बिंदुवार अवश्य लिखें।",
+      "answerEn": "(1) Practical activity: Create a tree diagram classifying Endogenic and Exogenic geomorphic processes. (2) Project work: Observe local soil texture, colour, and moisture to write a short pedogenesis note. (3) Exam tip: Contrast Weathering (in-situ) vs Erosion (involves transport) in 3 crisp points."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'भू-आकृतिक प्रक्रियाएँ' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Geomorphic Processes'.",
+      "answerHi": "पृथ्वी के धरातल में परिवर्तन लाने वाली शक्तियाँ अंतर्जनित (ज्वालामुखी, भूकंप, पटल-विरूपण) तथा बहिर्जनित (अपक्षय, अपरदन, निक्षेपण, वृहत् संचलन) होती हैं। अनाच्छादन इन सभी बहिर्जनित क्रियाओं का सम्मिलित रूप है। मुख्य घटक: (1) अपक्षय (Weathering) एक स्व-स्थाने (in-situ) प्रक्रिया है जिसमें पदार्थ का परिवहन नहीं होता। (2) जैविक अपक्षय में पौधों की जड़ें, बिल बनाने वाले जीव तथा ह्यूमिक अम्ल चट्टानों को तोड़ते हैं। (3) अपरदन के कारक: प्रवाहित जल, हिमानी, पवन, भूमिगत जल और समुद्री तरंगें। (4) मृदा निर्माण के 5 कारक: जनक शैल व स्थलाकृति (निष्क्रिय) तथा जलवायु व जैविक क्रिया (सक्रिय) + समय। तुलनात्मक सारणी के अनुसार: ऑक्सीकरण — ऑक्सीजन व नमी (लौह खनिजों पर जंग व लाल रंग); अपशल्कन (Exfoliation) — ताप एवं दाब मोचन (ग्रेनाइट गुंबदों की परत उतरना); भूस्खलन (Landslide) — तीव्र गुरुत्वाकर्षण (हिमालयी सड़कों पर मलबा खिसकना); मृदा जनन — जलवायु व ह्यूमस (उपजाऊ मृदा परिच्छेदिका का विकास)।",
+      "answerEn": "Earth's surface is sculpted by endogenic forces (diastrophism, volcanism) and exogenic forces (weathering, mass movement, erosion, deposition), collectively termed denudation. Core components: (1) Weathering is an in-situ process involving negligible transport of weathered material. (2) Biological weathering breaks rocks via plant roots, burrowing organisms, and humic acids. (3) Agents of erosion include running water, glaciers, wind, groundwater, and sea waves. (4) Five soil-forming factors: passive (parent rock, topography) and active (climate, biota) over time. Key comparison: Oxidation — Oxygen + moisture (Rusting of iron minerals); Exfoliation — Unloading & thermal stress (Onion-peel spalling on granite); Landslide — Gravity on steep slopes (Rapid Himalayan slope failures); Pedogenesis — Climate + organisms + time (Mature layered soil profile)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'भू-आकृतिक प्रक्रियाएँ' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Geomorphic Processes' with examples.",
+      "answerHi": "तुलनात्मक विवरण (अपक्षय एवं वृहत् संचलन): ऑक्सीकरण — ऑक्सीजन व नमी (लौह खनिजों पर जंग व लाल रंग); अपशल्कन (Exfoliation) — ताप एवं दाब मोचन (ग्रेनाइट गुंबदों की परत उतरना); भूस्खलन (Landslide) — तीव्र गुरुत्वाकर्षण (हिमालयी सड़कों पर मलबा खिसकना); मृदा जनन — जलवायु व ह्यूमस (उपजाऊ मृदा परिच्छेदिका का विकास)। इसके अतिरिक्त भौतिक अपक्षय (ताप-परिवर्तन, तुषार वेजिंग और अपशल्कन (Exfoliation) से चट्टानों का विखंडन) तथा मृदा जनन (Pedogenesis) (जनक सामग्री, जलवायु, स्थलाकृति, जैविक क्रिया और समय से मृदा बनने की प्रक्रिया) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Weathering & Mass Movement): Oxidation — Oxygen + moisture (Rusting of iron minerals); Exfoliation — Unloading & thermal stress (Onion-peel spalling on granite); Landslide — Gravity on steep slopes (Rapid Himalayan slope failures); Pedogenesis — Climate + organisms + time (Mature layered soil profile). Furthermore, Physical Weathering (Mechanical disintegration by thermal expansion, frost wedging, and exfoliation) and Pedogenesis (Soil formation governed by parent material, climate, topography, organisms, and time) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'भू-आकृतिक प्रक्रियाएँ' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Geomorphic Processes' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) हिमालय और पश्चिमी घाट में मानसूनी वर्षा व खड़ी ढाल के कारण भूस्खलन (Landslides) आम हैं। (2) प्रायद्वीपीय भारत की लाल-पीली मिट्टी तथा काली रेगुर मिट्टी अपक्षय व जनक बेसाल्ट के परिणाम हैं। (3) चूना पत्थर क्षेत्रों (गुप्तधाम, बोरा गुफाएँ) में कार्बोनेशन व विलयन अपक्षय स्पष्ट दिखता है। (4) वृहत् संचलन: गुरुत्वाकर्षण के सीधे प्रभाव से ढाल के सहारे चट्टान-मलबे का खिसकना (भूस्खलन/मृदा सर्पण)। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Steep slopes and heavy monsoon rains trigger frequent landslides in Himalayas and Western Ghats. (2) Peninsular India's Black Regur soil reflects basaltic parent rock weathering. (3) Karst caves like Borra Caves showcase active carbonation and solution weathering. (4) Mass Movement: Downslope movement of rock debris under direct gravity (landslides, creep). Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'भू-आकृतिक प्रक्रियाएँ' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Geomorphic Processes'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) प्रायोगिक कार्य: अंतर्जनित बनाम बहिर्जनित बलों का एक स्पष्ट वृक्ष आरेख (Tree Diagram) तैयार करें। (2) प्रोजेक्ट कार्य: अपने क्षेत्र की मिट्टी के रंग, कण-आकार और नमी का अवलोकन कर रिपोर्ट लिखें। (3) परीक्षा टिप: अपक्षय (स्व-स्थाने) व अपरदन (परिवहन सहित) के 3 अंतर बिंदुवार अवश्य लिखें। (4) मौखिकी बिंदु: मृदा निर्माण के 2 सक्रिय और 2 निष्क्रिय कारक बताइए। मौखिकी हेतु सभी मुख्य शब्द (अनाच्छादन (Denudation), पटल-विरूपण, रासायनिक अपक्षय) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Practical activity: Create a tree diagram classifying Endogenic and Exogenic geomorphic processes. (2) Project work: Observe local soil texture, colour, and moisture to write a short pedogenesis note. (3) Exam tip: Contrast Weathering (in-situ) vs Erosion (involves transport) in 3 crisp points. (4) Viva point: Name the 2 active (climate, biological) and 2 passive (parent rock, relief) soil factors. Keep core terms (Denudation, Diastrophism, Chemical Weathering) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'भू-आकृतिक प्रक्रियाएँ' के अंतर्गत किसका अर्थ \"अपक्षय, वृहत् संचलन और अपरदन द्वारा धरातल के आवरण को हटाने की सम्मिलित क्रिया\" है?",
+      "questionEn": "Under 'Geomorphic Processes', which concept means \"Combined exogenic actions of weathering, mass wasting, and erosion\"?",
+      "optionsHi": [
+        "पटल-विरूपण",
+        "अनाच्छादन (Denudation)",
+        "रासायनिक अपक्षय",
+        "भौतिक अपक्षय"
+      ],
+      "optionsEn": [
+        "Diastrophism",
+        "Denudation",
+        "Chemical Weathering",
+        "Physical Weathering"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "अनाच्छादन (Denudation): अपक्षय, वृहत् संचलन और अपरदन द्वारा धरातल के आवरण को हटाने की सम्मिलित क्रिया।",
+      "explanationEn": "Denudation: Combined exogenic actions of weathering, mass wasting, and erosion."
+    },
+    {
+      "id": 2,
+      "questionHi": "'भू-आकृतिक प्रक्रियाएँ' के अंतर्गत किसका अर्थ \"भूपर्पटी को उठाने या मोड़ने वाली पर्वत-निर्माण व महाद्वीप-निर्माण प्रक्रियाएँ\" है?",
+      "questionEn": "Under 'Geomorphic Processes', which concept means \"All internal processes that move, elevate, or build portions of Earth's crust\"?",
+      "optionsHi": [
+        "रासायनिक अपक्षय",
+        "भौतिक अपक्षय",
+        "पटल-विरूपण",
+        "वृहत् संचलन"
+      ],
+      "optionsEn": [
+        "Chemical Weathering",
+        "Physical Weathering",
+        "Diastrophism",
+        "Mass Movement"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "पटल-विरूपण: भूपर्पटी को उठाने या मोड़ने वाली पर्वत-निर्माण व महाद्वीप-निर्माण प्रक्रियाएँ।",
+      "explanationEn": "Diastrophism: All internal processes that move, elevate, or build portions of Earth's crust."
+    },
+    {
+      "id": 3,
+      "questionHi": "'भू-आकृतिक प्रक्रियाएँ' के अंतर्गत किसका अर्थ \"विलयन, कार्बोनेशन, जलयोजन और ऑक्सीकरण द्वारा चट्टानों का अपघटन\" है?",
+      "questionEn": "Under 'Geomorphic Processes', which concept means \"Rock decomposition via solution, carbonation, hydration, and oxidation\"?",
+      "optionsHi": [
+        "भौतिक अपक्षय",
+        "वृहत् संचलन",
+        "मृदा जनन (Pedogenesis)",
+        "रासायनिक अपक्षय"
+      ],
+      "optionsEn": [
+        "Physical Weathering",
+        "Mass Movement",
+        "Pedogenesis",
+        "Chemical Weathering"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "रासायनिक अपक्षय: विलयन, कार्बोनेशन, जलयोजन और ऑक्सीकरण द्वारा चट्टानों का अपघटन।",
+      "explanationEn": "Chemical Weathering: Rock decomposition via solution, carbonation, hydration, and oxidation."
+    },
+    {
+      "id": 4,
+      "questionHi": "'भू-आकृतिक प्रक्रियाएँ' के अंतर्गत किसका अर्थ \"ताप-परिवर्तन, तुषार वेजिंग और अपशल्कन (Exfoliation) से चट्टानों का विखंडन\" है?",
+      "questionEn": "Under 'Geomorphic Processes', which concept means \"Mechanical disintegration by thermal expansion, frost wedging, and exfoliation\"?",
+      "optionsHi": [
+        "भौतिक अपक्षय",
+        "वृहत् संचलन",
+        "मृदा जनन (Pedogenesis)",
+        "अनाच्छादन (Denudation)"
+      ],
+      "optionsEn": [
+        "Physical Weathering",
+        "Mass Movement",
+        "Pedogenesis",
+        "Denudation"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "भौतिक अपक्षय: ताप-परिवर्तन, तुषार वेजिंग और अपशल्कन (Exfoliation) से चट्टानों का विखंडन।",
+      "explanationEn": "Physical Weathering: Mechanical disintegration by thermal expansion, frost wedging, and exfoliation."
+    },
+    {
+      "id": 5,
+      "questionHi": "'भू-आकृतिक प्रक्रियाएँ' के अंतर्गत किसका अर्थ \"गुरुत्वाकर्षण के सीधे प्रभाव से ढाल के सहारे चट्टान-मलबे का खिसकना (भूस्खलन/मृदा सर्पण)\" है?",
+      "questionEn": "Under 'Geomorphic Processes', which concept means \"Downslope movement of rock debris under direct gravity (landslides, creep)\"?",
+      "optionsHi": [
+        "मृदा जनन (Pedogenesis)",
+        "वृहत् संचलन",
+        "अनाच्छादन (Denudation)",
+        "पटल-विरूपण"
+      ],
+      "optionsEn": [
+        "Pedogenesis",
+        "Mass Movement",
+        "Denudation",
+        "Diastrophism"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "वृहत् संचलन: गुरुत्वाकर्षण के सीधे प्रभाव से ढाल के सहारे चट्टान-मलबे का खिसकना (भूस्खलन/मृदा सर्पण)।",
+      "explanationEn": "Mass Movement: Downslope movement of rock debris under direct gravity (landslides, creep)."
+    },
+    {
+      "id": 6,
+      "questionHi": "'भू-आकृतिक प्रक्रियाएँ' के अंतर्गत किसका अर्थ \"जनक सामग्री, जलवायु, स्थलाकृति, जैविक क्रिया और समय से मृदा बनने की प्रक्रिया\" है?",
+      "questionEn": "Under 'Geomorphic Processes', which concept means \"Soil formation governed by parent material, climate, topography, organisms, and time\"?",
+      "optionsHi": [
+        "अनाच्छादन (Denudation)",
+        "पटल-विरूपण",
+        "मृदा जनन (Pedogenesis)",
+        "रासायनिक अपक्षय"
+      ],
+      "optionsEn": [
+        "Denudation",
+        "Diastrophism",
+        "Pedogenesis",
+        "Chemical Weathering"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "मृदा जनन (Pedogenesis): जनक सामग्री, जलवायु, स्थलाकृति, जैविक क्रिया और समय से मृदा बनने की प्रक्रिया।",
+      "explanationEn": "Pedogenesis: Soil formation governed by parent material, climate, topography, organisms, and time."
+    },
+    {
+      "id": 7,
+      "questionHi": "'अनाच्छादन (Denudation)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Denudation'?",
+      "optionsHi": [
+        "भूपर्पटी को उठाने या मोड़ने वाली पर्वत-निर्माण व महाद्वीप-निर्माण प्रक्रियाएँ",
+        "विलयन, कार्बोनेशन, जलयोजन और ऑक्सीकरण द्वारा चट्टानों का अपघटन",
+        "ताप-परिवर्तन, तुषार वेजिंग और अपशल्कन (Exfoliation) से चट्टानों का विखंडन",
+        "अपक्षय, वृहत् संचलन और अपरदन द्वारा धरातल के आवरण को हटाने की सम्मिलित क्रिया"
+      ],
+      "optionsEn": [
+        "All internal processes that move, elevate, or build portions of Earth's crust",
+        "Rock decomposition via solution, carbonation, hydration, and oxidation",
+        "Mechanical disintegration by thermal expansion, frost wedging, and exfoliation",
+        "Combined exogenic actions of weathering, mass wasting, and erosion"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: अनाच्छादन (Denudation) का तात्पर्य अपक्षय, वृहत् संचलन और अपरदन द्वारा धरातल के आवरण को हटाने की सम्मिलित क्रिया है।",
+      "explanationEn": "Correct: Denudation means Combined exogenic actions of weathering, mass wasting, and erosion."
+    },
+    {
+      "id": 8,
+      "questionHi": "'पटल-विरूपण' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Diastrophism'?",
+      "optionsHi": [
+        "भूपर्पटी को उठाने या मोड़ने वाली पर्वत-निर्माण व महाद्वीप-निर्माण प्रक्रियाएँ",
+        "विलयन, कार्बोनेशन, जलयोजन और ऑक्सीकरण द्वारा चट्टानों का अपघटन",
+        "ताप-परिवर्तन, तुषार वेजिंग और अपशल्कन (Exfoliation) से चट्टानों का विखंडन",
+        "गुरुत्वाकर्षण के सीधे प्रभाव से ढाल के सहारे चट्टान-मलबे का खिसकना (भूस्खलन/मृदा सर्पण)"
+      ],
+      "optionsEn": [
+        "All internal processes that move, elevate, or build portions of Earth's crust",
+        "Rock decomposition via solution, carbonation, hydration, and oxidation",
+        "Mechanical disintegration by thermal expansion, frost wedging, and exfoliation",
+        "Downslope movement of rock debris under direct gravity (landslides, creep)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: पटल-विरूपण का तात्पर्य भूपर्पटी को उठाने या मोड़ने वाली पर्वत-निर्माण व महाद्वीप-निर्माण प्रक्रियाएँ है।",
+      "explanationEn": "Correct: Diastrophism means All internal processes that move, elevate, or build portions of Earth's crust."
+    },
+    {
+      "id": 9,
+      "questionHi": "'रासायनिक अपक्षय' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Chemical Weathering'?",
+      "optionsHi": [
+        "ताप-परिवर्तन, तुषार वेजिंग और अपशल्कन (Exfoliation) से चट्टानों का विखंडन",
+        "विलयन, कार्बोनेशन, जलयोजन और ऑक्सीकरण द्वारा चट्टानों का अपघटन",
+        "गुरुत्वाकर्षण के सीधे प्रभाव से ढाल के सहारे चट्टान-मलबे का खिसकना (भूस्खलन/मृदा सर्पण)",
+        "जनक सामग्री, जलवायु, स्थलाकृति, जैविक क्रिया और समय से मृदा बनने की प्रक्रिया"
+      ],
+      "optionsEn": [
+        "Mechanical disintegration by thermal expansion, frost wedging, and exfoliation",
+        "Rock decomposition via solution, carbonation, hydration, and oxidation",
+        "Downslope movement of rock debris under direct gravity (landslides, creep)",
+        "Soil formation governed by parent material, climate, topography, organisms, and time"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: रासायनिक अपक्षय का तात्पर्य विलयन, कार्बोनेशन, जलयोजन और ऑक्सीकरण द्वारा चट्टानों का अपघटन है।",
+      "explanationEn": "Correct: Chemical Weathering means Rock decomposition via solution, carbonation, hydration, and oxidation."
+    },
+    {
+      "id": 10,
+      "questionHi": "'भौतिक अपक्षय' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Physical Weathering'?",
+      "optionsHi": [
+        "गुरुत्वाकर्षण के सीधे प्रभाव से ढाल के सहारे चट्टान-मलबे का खिसकना (भूस्खलन/मृदा सर्पण)",
+        "जनक सामग्री, जलवायु, स्थलाकृति, जैविक क्रिया और समय से मृदा बनने की प्रक्रिया",
+        "ताप-परिवर्तन, तुषार वेजिंग और अपशल्कन (Exfoliation) से चट्टानों का विखंडन",
+        "अपक्षय, वृहत् संचलन और अपरदन द्वारा धरातल के आवरण को हटाने की सम्मिलित क्रिया"
+      ],
+      "optionsEn": [
+        "Downslope movement of rock debris under direct gravity (landslides, creep)",
+        "Soil formation governed by parent material, climate, topography, organisms, and time",
+        "Mechanical disintegration by thermal expansion, frost wedging, and exfoliation",
+        "Combined exogenic actions of weathering, mass wasting, and erosion"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: भौतिक अपक्षय का तात्पर्य ताप-परिवर्तन, तुषार वेजिंग और अपशल्कन (Exfoliation) से चट्टानों का विखंडन है।",
+      "explanationEn": "Correct: Physical Weathering means Mechanical disintegration by thermal expansion, frost wedging, and exfoliation."
+    },
+    {
+      "id": 11,
+      "questionHi": "'वृहत् संचलन' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Mass Movement'?",
+      "optionsHi": [
+        "जनक सामग्री, जलवायु, स्थलाकृति, जैविक क्रिया और समय से मृदा बनने की प्रक्रिया",
+        "अपक्षय, वृहत् संचलन और अपरदन द्वारा धरातल के आवरण को हटाने की सम्मिलित क्रिया",
+        "भूपर्पटी को उठाने या मोड़ने वाली पर्वत-निर्माण व महाद्वीप-निर्माण प्रक्रियाएँ",
+        "गुरुत्वाकर्षण के सीधे प्रभाव से ढाल के सहारे चट्टान-मलबे का खिसकना (भूस्खलन/मृदा सर्पण)"
+      ],
+      "optionsEn": [
+        "Soil formation governed by parent material, climate, topography, organisms, and time",
+        "Combined exogenic actions of weathering, mass wasting, and erosion",
+        "All internal processes that move, elevate, or build portions of Earth's crust",
+        "Downslope movement of rock debris under direct gravity (landslides, creep)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: वृहत् संचलन का तात्पर्य गुरुत्वाकर्षण के सीधे प्रभाव से ढाल के सहारे चट्टान-मलबे का खिसकना (भूस्खलन/मृदा सर्पण) है।",
+      "explanationEn": "Correct: Mass Movement means Downslope movement of rock debris under direct gravity (landslides, creep)."
+    },
+    {
+      "id": 12,
+      "questionHi": "'भू-आकृतिक प्रक्रियाएँ' की मुख्य सारणी के अनुसार \"ऑक्सीजन व नमी — लौह खनिजों पर जंग व लाल रंग\" किससे जुड़ा है?",
+      "questionEn": "According to 'Geomorphic Processes' summary, which matches \"Oxygen + moisture — Rusting of iron minerals\"?",
+      "optionsHi": [
+        "अपशल्कन (Exfoliation)",
+        "ऑक्सीकरण",
+        "भूस्खलन (Landslide)",
+        "मृदा जनन"
+      ],
+      "optionsEn": [
+        "Exfoliation",
+        "Oxidation",
+        "Landslide",
+        "Pedogenesis"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार ऑक्सीकरण की विशेषता 'ऑक्सीजन व नमी' (लौह खनिजों पर जंग व लाल रंग) है।",
+      "explanationEn": "From the table, Oxidation corresponds to 'Oxygen + moisture' (Rusting of iron minerals)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'भू-आकृतिक प्रक्रियाएँ' की मुख्य सारणी के अनुसार \"ताप एवं दाब मोचन — ग्रेनाइट गुंबदों की परत उतरना\" किससे जुड़ा है?",
+      "questionEn": "According to 'Geomorphic Processes' summary, which matches \"Unloading & thermal stress — Onion-peel spalling on granite\"?",
+      "optionsHi": [
+        "भूस्खलन (Landslide)",
+        "मृदा जनन",
+        "अपशल्कन (Exfoliation)",
+        "ऑक्सीकरण"
+      ],
+      "optionsEn": [
+        "Landslide",
+        "Pedogenesis",
+        "Exfoliation",
+        "Oxidation"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार अपशल्कन (Exfoliation) की विशेषता 'ताप एवं दाब मोचन' (ग्रेनाइट गुंबदों की परत उतरना) है।",
+      "explanationEn": "From the table, Exfoliation corresponds to 'Unloading & thermal stress' (Onion-peel spalling on granite)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'भू-आकृतिक प्रक्रियाएँ' की मुख्य सारणी के अनुसार \"तीव्र गुरुत्वाकर्षण — हिमालयी सड़कों पर मलबा खिसकना\" किससे जुड़ा है?",
+      "questionEn": "According to 'Geomorphic Processes' summary, which matches \"Gravity on steep slopes — Rapid Himalayan slope failures\"?",
+      "optionsHi": [
+        "मृदा जनन",
+        "ऑक्सीकरण",
+        "अपशल्कन (Exfoliation)",
+        "भूस्खलन (Landslide)"
+      ],
+      "optionsEn": [
+        "Pedogenesis",
+        "Oxidation",
+        "Exfoliation",
+        "Landslide"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार भूस्खलन (Landslide) की विशेषता 'तीव्र गुरुत्वाकर्षण' (हिमालयी सड़कों पर मलबा खिसकना) है।",
+      "explanationEn": "From the table, Landslide corresponds to 'Gravity on steep slopes' (Rapid Himalayan slope failures)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'भू-आकृतिक प्रक्रियाएँ' की मुख्य सारणी के अनुसार \"जलवायु व ह्यूमस — उपजाऊ मृदा परिच्छेदिका का विकास\" किससे जुड़ा है?",
+      "questionEn": "According to 'Geomorphic Processes' summary, which matches \"Climate + organisms + time — Mature layered soil profile\"?",
+      "optionsHi": [
+        "मृदा जनन",
+        "ऑक्सीकरण",
+        "अपशल्कन (Exfoliation)",
+        "भूस्खलन (Landslide)"
+      ],
+      "optionsEn": [
+        "Pedogenesis",
+        "Oxidation",
+        "Exfoliation",
+        "Landslide"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार मृदा जनन की विशेषता 'जलवायु व ह्यूमस' (उपजाऊ मृदा परिच्छेदिका का विकास) है।",
+      "explanationEn": "From the table, Pedogenesis corresponds to 'Climate + organisms + time' (Mature layered soil profile)."
+    }
+  ]
+}

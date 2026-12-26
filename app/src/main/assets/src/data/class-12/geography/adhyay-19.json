@@ -1,0 +1,596 @@
+{
+  "classNumber": 12,
+  "subjectKey": "geography",
+  "adhyayNumber": 19,
+  "labelHi": "अध्याय 19",
+  "labelEn": "Chapter 19",
+  "bookHi": "भूगोल में प्रयोगात्मक कार्य (भाग-2)",
+  "bookEn": "Practical Work in Geography (Part-II)",
+  "sectionHi": "प्रायोगिक अध्याय 2",
+  "sectionEn": "Practical 2",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "आँकड़ों का प्रक्रमण",
+  "titleEn": "Data Processing",
+  "subtitleHi": "केंद्रीय प्रवृत्ति के माप (माध्य, माध्यिका, बहुलक), प्रकीर्णन व सहसंबंध",
+  "subtitleEn": "Measures of central tendency (Mean, Median, Mode), dispersion & rank correlation",
+  "summaryHi": "कच्चे आँकड़ों से सार निकालने की प्रक्रिया आँकड़ा प्रक्रमण कहलाती है। केंद्रीय प्रवृत्ति के तीन माप—समानांतर माध्य (Mean), माध्यिका (Median) और बहुलक (Mode)—तथा मानक विचलन व कोटि सहसंबंध प्रमुख सांख्यिकीय उपकरण हैं।",
+  "summaryEn": "Data processing summarises raw numbers into representative averages and spreads. Central tendency (Mean, Median, Mode), Standard Deviation and Spearman's Rank Correlation form core statistical tools.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "समानांतर माध्य (Mean)",
+      "termEn": "Arithmetic Mean (x̄)",
+      "meaningHi": "सभी मानों का योग / मदों की संख्या (x̄ = Σx / N); वर्गीकृत आँकड़ों में Σfx / Σf",
+      "meaningEn": "Sum of observations divided by count (x̄ = Σx / N; grouped Σfx / Σf) — affected by extreme outliers"
+    },
+    {
+      "termHi": "माध्यिका (Median)",
+      "termEn": "Median (M)",
+      "meaningHi": "बढ़ते/घटते क्रम में व्यवस्थित आँकड़ों का बिल्कुल मध्य मान; चरम मूल्यों से अप्रभावित",
+      "meaningEn": "Exact middle value in sorted order; unaffected by extreme values — ideal for skewed incomes"
+    },
+    {
+      "termHi": "बहुलक (Mode)",
+      "termEn": "Mode (Z)",
+      "meaningHi": "श्रेणी में सबसे अधिक बार (अधिकतम आवृत्ति) आने वाला मान; सरल त्वरित औसत",
+      "meaningEn": "Most frequently occurring value in a dataset; quick indicator for modal crop/size"
+    },
+    {
+      "termHi": "परिसर व मानक विचलन (SD)",
+      "termEn": "Range & Standard Deviation",
+      "meaningHi": "परिसर = अधिकतम - न्यूनतम; मानक विचलन (σ = √[Σ(x-x̄)²/N]) आँकड़ों का माध्य से औसत फैलाव मापता है",
+      "meaningEn": "Range = Max - Min; Standard Deviation (σ) measures root-mean-square spread around the mean"
+    },
+    {
+      "termHi": "विचरण गुणांक (CV)",
+      "termEn": "Coefficient of Variation (CV)",
+      "meaningHi": "सूत्र: CV = (σ / x̄) × 100 — दो भिन्न क्षेत्रों (जैसे दो शहरों की वर्षा) की अस्थिरता तुलना हेतु",
+      "meaningEn": "Formula: CV = (σ / x̄) × 100 — compares relative variability across two datasets"
+    },
+    {
+      "termHi": "स्पीयरमैन कोटि सहसंबंध (ρ)",
+      "termEn": "Spearman Rank Correlation (ρ)",
+      "meaningHi": "सूत्र: ρ = 1 - [6 Σd² / N(N² - 1)]; इसका मान -1 (पूर्ण ऋणात्मक) से +1 (पूर्ण धनात्मक) के बीच रहता है",
+      "meaningEn": "Formula: ρ = 1 - [6 Σd² / N(N² - 1)], ranging from -1 (inverse) to +1 (perfect positive)"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "कच्चे आँकड़ों से सार निकालने की प्रक्रिया आँकड़ा प्रक्रमण कहलाती है। केंद्रीय प्रवृत्ति के तीन माप—समानांतर माध्य (Mean), माध्यिका (Median) और बहुलक (Mode)—तथा मानक विचलन व कोटि सहसंबंध प्रमुख सांख्यिकीय उपकरण हैं।",
+        "पुस्तक संदर्भ: 'भूगोल में प्रयोगात्मक कार्य (भाग-2)' (प्रायोगिक अध्याय 2) के अंतर्गत 'आँकड़ों का प्रक्रमण' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: समानांतर माध्य (Mean) — सभी मानों का योग / मदों की संख्या (x̄ = Σx / N); वर्गीकृत आँकड़ों में Σfx / Σf।",
+        "पूरक सिद्धांत: माध्यिका (Median) — बढ़ते/घटते क्रम में व्यवस्थित आँकड़ों का बिल्कुल मध्य मान; चरम मूल्यों से अप्रभावित।"
+      ],
+      "pointsEn": [
+        "Data processing summarises raw numbers into representative averages and spreads. Central tendency (Mean, Median, Mode), Standard Deviation and Spearman's Rank Correlation form core statistical tools.",
+        "Textbook context: Within 'Practical Work in Geography (Part-II)' (Practical 2), 'Data Processing' builds foundational mastery.",
+        "Core concept: Arithmetic Mean (x̄) — Sum of observations divided by count (x̄ = Σx / N; grouped Σfx / Σf) — affected by extreme outliers.",
+        "Supporting idea: Median (M) — Exact middle value in sorted order; unaffected by extreme values — ideal for skewed incomes."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "वर्गीकृत माध्यिका सूत्र: M = l + [(N/2 - cf) / f] × i (जहाँ l निम्न सीमा, cf पूर्व संचयी आवृत्ति, f वर्ग आवृत्ति, i वर्ग चौड़ाई)।",
+        "बहुलक सूत्र (वर्गीकृत): Z = l + [(f₁ - f₀) / (2f₁ - f₀ - f₂)] × i।",
+        "अनुभवजन्य संबंध (Empirical Relation): Mode ≈ 3 Median - 2 Mean।",
+        "जब श्रेणी में कोई एक अति-विशाल मान (Outlier) हो, तो माध्य के बजाय माध्यिका अधिक उपयुक्त प्रतिनिधित्व करती है।"
+      ],
+      "pointsEn": [
+        "Grouped Median: M = l + [(N/2 - cf) / f] × i.",
+        "Grouped Mode: Z = l + [(f₁ - f₀) / (2f₁ - f₀ - f₂)] × i.",
+        "Empirical formula for moderately skewed curves: Mode ≈ 3 Median - 2 Mean.",
+        "Use Median instead of Mean when extreme high/low values skew the distribution."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "कृषि भूगोल में दो राज्यों की औसत वर्षा समान होने पर भी CV (विचरण गुणांक) बताता है कि किस राज्य में सूखा जोखिम अधिक है।",
+        "स्पीयरमैन कोटि सहसंबंध से साक्षरता दर बनाम जन्म दर या आय बनाम नगरीकरण के संबंध का परीक्षण होता है।",
+        "साधारण आवृत्ति बहुभुज या आयतचित्र से बहुलक का ग्राफीय अनुमान भी लगाया जा सकता है।",
+        "प्रत्येक माध्य की अपनी सीमा है, अतः डेटा स्वभाव देखकर चयन करें।",
+        "सारणी त्वरित बिंदु: समानांतर माध्य — x̄ = Σfx / Σf (औसत वर्षा, औसत तापमान, औसत उपज); माध्यिका (वर्गीकृत) — l + [(N/2 - cf)/f] × i (आय या भूमि जोत का मध्य मान); मानक विचलन (SD) — σ = √[Σf(x - x̄)² / N] (माध्य से वर्षा या तापमान का विचलन); स्पीयरमैन सहसंबंध — 1 - [6 Σd² / N(N² - 1)] (साक्षरता व शिशु मृत्यु दर में संबंध)।"
+      ],
+      "pointsEn": [
+        "Lower CV means higher reliability (vital when comparing annual monsoon rainfall variability).",
+        "Spearman's rank correlation tests links like female literacy vs fertility rate across Indian states.",
+        "Median can be read graphically from intersecting less-than and more-than ogives.",
+        "Selecting the right central measure depends on skewness and study objective.",
+        "Quick table highlight: Arithmetic Mean — x̄ = Σfx / Σf (Average rainfall, temperature or crop yield); Grouped Median — l + [(N/2 - cf)/f] × i (Median household income or landholding); Standard Deviation — σ = √[Σf(x - x̄)² / N] (Dispersion around climatic average); Rank Correlation — 1 - [6 Σd² / N(N² - 1)] (Association between literacy & birth rates)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "समानांतर माध्य (Mean) — सभी मानों का योग / मदों की संख्या (x̄ = Σx / N); वर्गीकृत आँकड़ों में Σfx / Σf।",
+        "माध्यिका (Median) — बढ़ते/घटते क्रम में व्यवस्थित आँकड़ों का बिल्कुल मध्य मान; चरम मूल्यों से अप्रभावित।",
+        "बहुलक (Mode) — श्रेणी में सबसे अधिक बार (अधिकतम आवृत्ति) आने वाला मान; सरल त्वरित औसत।",
+        "परिसर व मानक विचलन (SD) — परिसर = अधिकतम - न्यूनतम; मानक विचलन (σ = √[Σ(x-x̄)²/N]) आँकड़ों का माध्य से औसत फैलाव मापता है।",
+        "विचरण गुणांक (CV) — सूत्र: CV = (σ / x̄) × 100 — दो भिन्न क्षेत्रों (जैसे दो शहरों की वर्षा) की अस्थिरता तुलना हेतु।",
+        "स्पीयरमैन कोटि सहसंबंध (ρ) — सूत्र: ρ = 1 - [6 Σd² / N(N² - 1)]; इसका मान -1 (पूर्ण ऋणात्मक) से +1 (पूर्ण धनात्मक) के बीच रहता है।"
+      ],
+      "pointsEn": [
+        "Arithmetic Mean (x̄) — Sum of observations divided by count (x̄ = Σx / N; grouped Σfx / Σf) — affected by extreme outliers.",
+        "Median (M) — Exact middle value in sorted order; unaffected by extreme values — ideal for skewed incomes.",
+        "Mode (Z) — Most frequently occurring value in a dataset; quick indicator for modal crop/size.",
+        "Range & Standard Deviation — Range = Max - Min; Standard Deviation (σ) measures root-mean-square spread around the mean.",
+        "Coefficient of Variation (CV) — Formula: CV = (σ / x̄) × 100 — compares relative variability across two datasets.",
+        "Spearman Rank Correlation (ρ) — Formula: ρ = 1 - [6 Σd² / N(N² - 1)], ranging from -1 (inverse) to +1 (perfect positive)."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "प्रायोगिक गणना 1: 10 जिलों के वर्षा आँकड़ों से माध्य, माध्यिका व मानक विचलन की पूरी गणना पुस्तिका में करें।",
+        "प्रायोगिक गणना 2: 8 राज्यों की साक्षरता व प्रति व्यक्ति आय से स्पीयरमैन कोटि सहसंबंध (ρ) निकालें।",
+        "सूत्र पत्र: माध्य, माध्यिका, बहुलक, SD, CV व कोटि सहसंबंध के 6 सूत्र एक कार्ड पर लिखकर याद करें।",
+        "वाइवा टिप: 'रैंक सहसंबंध मान सदैव किस सीमा में होता है?' — उत्तर: -1 से +1 के बीच।"
+      ],
+      "pointsEn": [
+        "Lab calculation 1: Compute Mean, Median and Standard Deviation for 10 district rainfall records.",
+        "Lab calculation 2: Compute Spearman Rank Correlation between state literacy and urbanisation ranks.",
+        "Formula sheet: Memorise all 6 equations (Grouped Mean/Median/Mode, SD, CV, Spearman ρ).",
+        "Viva tip: Spearman ρ always lies strictly within [-1, +1]."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "सांख्यिकीय सूत्र एवं भूगोल में उपयोग",
+      "titleEn": "Statistical Formulae & Geographic Applications",
+      "headersHi": [
+        "माप / सूत्र",
+        "गणितीय सूत्र",
+        "भौगोलिक उपयोग"
+      ],
+      "headersEn": [
+        "Measure",
+        "Formula",
+        "Geographic Use"
+      ],
+      "rowsHi": [
+        [
+          "समानांतर माध्य",
+          "x̄ = Σfx / Σf",
+          "औसत वर्षा, औसत तापमान, औसत उपज"
+        ],
+        [
+          "माध्यिका (वर्गीकृत)",
+          "l + [(N/2 - cf)/f] × i",
+          "आय या भूमि जोत का मध्य मान"
+        ],
+        [
+          "मानक विचलन (SD)",
+          "σ = √[Σf(x - x̄)² / N]",
+          "माध्य से वर्षा या तापमान का विचलन"
+        ],
+        [
+          "स्पीयरमैन सहसंबंध",
+          "1 - [6 Σd² / N(N² - 1)]",
+          "साक्षरता व शिशु मृत्यु दर में संबंध"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Arithmetic Mean",
+          "x̄ = Σfx / Σf",
+          "Average rainfall, temperature or crop yield"
+        ],
+        [
+          "Grouped Median",
+          "l + [(N/2 - cf)/f] × i",
+          "Median household income or landholding"
+        ],
+        [
+          "Standard Deviation",
+          "σ = √[Σf(x - x̄)² / N]",
+          "Dispersion around climatic average"
+        ],
+        [
+          "Rank Correlation",
+          "1 - [6 Σd² / N(N² - 1)]",
+          "Association between literacy & birth rates"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'आँकड़ों का प्रक्रमण' अध्याय के संदर्भ में 'समानांतर माध्य (Mean)' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Arithmetic Mean (x̄)' in the context of 'Data Processing'.",
+      "answerHi": "समानांतर माध्य (Mean): सभी मानों का योग / मदों की संख्या (x̄ = Σx / N); वर्गीकृत आँकड़ों में Σfx / Σf।",
+      "answerEn": "Arithmetic Mean (x̄): Sum of observations divided by count (x̄ = Σx / N; grouped Σfx / Σf) — affected by extreme outliers."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'माध्यिका (Median)' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Median (M)'?",
+      "answerHi": "माध्यिका (Median): बढ़ते/घटते क्रम में व्यवस्थित आँकड़ों का बिल्कुल मध्य मान; चरम मूल्यों से अप्रभावित।",
+      "answerEn": "Median (M): Exact middle value in sorted order; unaffected by extreme values — ideal for skewed incomes."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'आँकड़ों का प्रक्रमण' में 'बहुलक (Mode)' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Mode (Z)' in 'Data Processing' in one sentence.",
+      "answerHi": "बहुलक (Mode) का अर्थ श्रेणी में सबसे अधिक बार (अधिकतम आवृत्ति) आने वाला मान; सरल त्वरित औसत है।",
+      "answerEn": "Mode (Z) refers to Most frequently occurring value in a dataset; quick indicator for modal crop/size."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'परिसर व मानक विचलन (SD)' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Range & Standard Deviation' used?",
+      "answerHi": "परिसर व मानक विचलन (SD): परिसर = अधिकतम - न्यूनतम; मानक विचलन (σ = √[Σ(x-x̄)²/N]) आँकड़ों का माध्य से औसत फैलाव मापता है।",
+      "answerEn": "Range & Standard Deviation: Range = Max - Min; Standard Deviation (σ) measures root-mean-square spread around the mean."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'आँकड़ों का प्रक्रमण' में 'समानांतर माध्य (Mean)' और 'माध्यिका (Median)' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Arithmetic Mean (x̄)' and 'Median (M)' in 'Data Processing'.",
+      "answerHi": "(1) समानांतर माध्य (Mean): सभी मानों का योग / मदों की संख्या (x̄ = Σx / N); वर्गीकृत आँकड़ों में Σfx / Σf। (2) माध्यिका (Median): बढ़ते/घटते क्रम में व्यवस्थित आँकड़ों का बिल्कुल मध्य मान; चरम मूल्यों से अप्रभावित। (3) वर्गीकृत माध्यिका सूत्र: M = l + [(N/2 - cf) / f] × i (जहाँ l निम्न सीमा, cf पूर्व संचयी आवृत्ति, f वर्ग आवृत्ति, i वर्ग चौड़ाई)।",
+      "answerEn": "(1) Arithmetic Mean (x̄): Sum of observations divided by count (x̄ = Σx / N; grouped Σfx / Σf) — affected by extreme outliers. (2) Median (M): Exact middle value in sorted order; unaffected by extreme values — ideal for skewed incomes. (3) Grouped Median: M = l + [(N/2 - cf) / f] × i."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'बहुलक (Mode)' तथा 'विचरण गुणांक (CV)' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Mode (Z)' and 'Coefficient of Variation (CV)'.",
+      "answerHi": "(1) बहुलक (Mode): श्रेणी में सबसे अधिक बार (अधिकतम आवृत्ति) आने वाला मान; सरल त्वरित औसत। (2) विचरण गुणांक (CV): सूत्र: CV = (σ / x̄) × 100 — दो भिन्न क्षेत्रों (जैसे दो शहरों की वर्षा) की अस्थिरता तुलना हेतु। (3) व्यावहारिक पक्ष: कृषि भूगोल में दो राज्यों की औसत वर्षा समान होने पर भी CV (विचरण गुणांक) बताता है कि किस राज्य में सूखा जोखिम अधिक है।",
+      "answerEn": "(1) Mode (Z): Most frequently occurring value in a dataset; quick indicator for modal crop/size. (2) Coefficient of Variation (CV): Formula: CV = (σ / x̄) × 100 — compares relative variability across two datasets. (3) Practical relevance: Lower CV means higher reliability (vital when comparing annual monsoon rainfall variability)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'आँकड़ों का प्रक्रमण' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Data Processing' in three points.",
+      "answerHi": "(1) कृषि भूगोल में दो राज्यों की औसत वर्षा समान होने पर भी CV (विचरण गुणांक) बताता है कि किस राज्य में सूखा जोखिम अधिक है। (2) स्पीयरमैन कोटि सहसंबंध से साक्षरता दर बनाम जन्म दर या आय बनाम नगरीकरण के संबंध का परीक्षण होता है। (3) साधारण आवृत्ति बहुभुज या आयतचित्र से बहुलक का ग्राफीय अनुमान भी लगाया जा सकता है।",
+      "answerEn": "(1) Lower CV means higher reliability (vital when comparing annual monsoon rainfall variability). (2) Spearman's rank correlation tests links like female literacy vs fertility rate across Indian states. (3) Median can be read graphically from intersecting less-than and more-than ogives."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'आँकड़ों का प्रक्रमण' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Data Processing'.",
+      "answerHi": "(1) प्रायोगिक गणना 1: 10 जिलों के वर्षा आँकड़ों से माध्य, माध्यिका व मानक विचलन की पूरी गणना पुस्तिका में करें। (2) प्रायोगिक गणना 2: 8 राज्यों की साक्षरता व प्रति व्यक्ति आय से स्पीयरमैन कोटि सहसंबंध (ρ) निकालें। (3) सूत्र पत्र: माध्य, माध्यिका, बहुलक, SD, CV व कोटि सहसंबंध के 6 सूत्र एक कार्ड पर लिखकर याद करें।",
+      "answerEn": "(1) Lab calculation 1: Compute Mean, Median and Standard Deviation for 10 district rainfall records. (2) Lab calculation 2: Compute Spearman Rank Correlation between state literacy and urbanisation ranks. (3) Formula sheet: Memorise all 6 equations (Grouped Mean/Median/Mode, SD, CV, Spearman ρ)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'आँकड़ों का प्रक्रमण' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Data Processing'.",
+      "answerHi": "कच्चे आँकड़ों से सार निकालने की प्रक्रिया आँकड़ा प्रक्रमण कहलाती है। केंद्रीय प्रवृत्ति के तीन माप—समानांतर माध्य (Mean), माध्यिका (Median) और बहुलक (Mode)—तथा मानक विचलन व कोटि सहसंबंध प्रमुख सांख्यिकीय उपकरण हैं। मुख्य घटक: (1) वर्गीकृत माध्यिका सूत्र: M = l + [(N/2 - cf) / f] × i (जहाँ l निम्न सीमा, cf पूर्व संचयी आवृत्ति, f वर्ग आवृत्ति, i वर्ग चौड़ाई)। (2) बहुलक सूत्र (वर्गीकृत): Z = l + [(f₁ - f₀) / (2f₁ - f₀ - f₂)] × i। (3) अनुभवजन्य संबंध (Empirical Relation): Mode ≈ 3 Median - 2 Mean। (4) जब श्रेणी में कोई एक अति-विशाल मान (Outlier) हो, तो माध्य के बजाय माध्यिका अधिक उपयुक्त प्रतिनिधित्व करती है। तुलनात्मक सारणी के अनुसार: समानांतर माध्य — x̄ = Σfx / Σf (औसत वर्षा, औसत तापमान, औसत उपज); माध्यिका (वर्गीकृत) — l + [(N/2 - cf)/f] × i (आय या भूमि जोत का मध्य मान); मानक विचलन (SD) — σ = √[Σf(x - x̄)² / N] (माध्य से वर्षा या तापमान का विचलन); स्पीयरमैन सहसंबंध — 1 - [6 Σd² / N(N² - 1)] (साक्षरता व शिशु मृत्यु दर में संबंध)।",
+      "answerEn": "Data processing summarises raw numbers into representative averages and spreads. Central tendency (Mean, Median, Mode), Standard Deviation and Spearman's Rank Correlation form core statistical tools. Core components: (1) Grouped Median: M = l + [(N/2 - cf) / f] × i. (2) Grouped Mode: Z = l + [(f₁ - f₀) / (2f₁ - f₀ - f₂)] × i. (3) Empirical formula for moderately skewed curves: Mode ≈ 3 Median - 2 Mean. (4) Use Median instead of Mean when extreme high/low values skew the distribution. Key comparison: Arithmetic Mean — x̄ = Σfx / Σf (Average rainfall, temperature or crop yield); Grouped Median — l + [(N/2 - cf)/f] × i (Median household income or landholding); Standard Deviation — σ = √[Σf(x - x̄)² / N] (Dispersion around climatic average); Rank Correlation — 1 - [6 Σd² / N(N² - 1)] (Association between literacy & birth rates)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'आँकड़ों का प्रक्रमण' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Data Processing' with examples.",
+      "answerHi": "तुलनात्मक विवरण (सांख्यिकीय सूत्र एवं भूगोल में उपयोग): समानांतर माध्य — x̄ = Σfx / Σf (औसत वर्षा, औसत तापमान, औसत उपज); माध्यिका (वर्गीकृत) — l + [(N/2 - cf)/f] × i (आय या भूमि जोत का मध्य मान); मानक विचलन (SD) — σ = √[Σf(x - x̄)² / N] (माध्य से वर्षा या तापमान का विचलन); स्पीयरमैन सहसंबंध — 1 - [6 Σd² / N(N² - 1)] (साक्षरता व शिशु मृत्यु दर में संबंध)। इसके अतिरिक्त परिसर व मानक विचलन (SD) (परिसर = अधिकतम - न्यूनतम; मानक विचलन (σ = √[Σ(x-x̄)²/N]) आँकड़ों का माध्य से औसत फैलाव मापता है) तथा स्पीयरमैन कोटि सहसंबंध (ρ) (सूत्र: ρ = 1 - [6 Σd² / N(N² - 1)]; इसका मान -1 (पूर्ण ऋणात्मक) से +1 (पूर्ण धनात्मक) के बीच रहता है) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Statistical Formulae & Geographic Applications): Arithmetic Mean — x̄ = Σfx / Σf (Average rainfall, temperature or crop yield); Grouped Median — l + [(N/2 - cf)/f] × i (Median household income or landholding); Standard Deviation — σ = √[Σf(x - x̄)² / N] (Dispersion around climatic average); Rank Correlation — 1 - [6 Σd² / N(N² - 1)] (Association between literacy & birth rates). Furthermore, Range & Standard Deviation (Range = Max - Min; Standard Deviation (σ) measures root-mean-square spread around the mean) and Spearman Rank Correlation (ρ) (Formula: ρ = 1 - [6 Σd² / N(N² - 1)], ranging from -1 (inverse) to +1 (perfect positive)) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'आँकड़ों का प्रक्रमण' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Data Processing' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) कृषि भूगोल में दो राज्यों की औसत वर्षा समान होने पर भी CV (विचरण गुणांक) बताता है कि किस राज्य में सूखा जोखिम अधिक है। (2) स्पीयरमैन कोटि सहसंबंध से साक्षरता दर बनाम जन्म दर या आय बनाम नगरीकरण के संबंध का परीक्षण होता है। (3) साधारण आवृत्ति बहुभुज या आयतचित्र से बहुलक का ग्राफीय अनुमान भी लगाया जा सकता है। (4) विचरण गुणांक (CV): सूत्र: CV = (σ / x̄) × 100 — दो भिन्न क्षेत्रों (जैसे दो शहरों की वर्षा) की अस्थिरता तुलना हेतु। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Lower CV means higher reliability (vital when comparing annual monsoon rainfall variability). (2) Spearman's rank correlation tests links like female literacy vs fertility rate across Indian states. (3) Median can be read graphically from intersecting less-than and more-than ogives. (4) Coefficient of Variation (CV): Formula: CV = (σ / x̄) × 100 — compares relative variability across two datasets. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'आँकड़ों का प्रक्रमण' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Data Processing'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) प्रायोगिक गणना 1: 10 जिलों के वर्षा आँकड़ों से माध्य, माध्यिका व मानक विचलन की पूरी गणना पुस्तिका में करें। (2) प्रायोगिक गणना 2: 8 राज्यों की साक्षरता व प्रति व्यक्ति आय से स्पीयरमैन कोटि सहसंबंध (ρ) निकालें। (3) सूत्र पत्र: माध्य, माध्यिका, बहुलक, SD, CV व कोटि सहसंबंध के 6 सूत्र एक कार्ड पर लिखकर याद करें। (4) वाइवा टिप: 'रैंक सहसंबंध मान सदैव किस सीमा में होता है?' — उत्तर: -1 से +1 के बीच। मौखिकी हेतु सभी मुख्य शब्द (समानांतर माध्य (Mean), माध्यिका (Median), बहुलक (Mode)) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Lab calculation 1: Compute Mean, Median and Standard Deviation for 10 district rainfall records. (2) Lab calculation 2: Compute Spearman Rank Correlation between state literacy and urbanisation ranks. (3) Formula sheet: Memorise all 6 equations (Grouped Mean/Median/Mode, SD, CV, Spearman ρ). (4) Viva tip: Spearman ρ always lies strictly within [-1, +1]. Keep core terms (Arithmetic Mean (x̄), Median (M), Mode (Z)) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'आँकड़ों का प्रक्रमण' के अंतर्गत किसका अर्थ \"सभी मानों का योग / मदों की संख्या (x̄ = Σx / N); वर्गीकृत आँकड़ों में Σfx / Σf\" है?",
+      "questionEn": "Under 'Data Processing', which concept means \"Sum of observations divided by count (x̄ = Σx / N; grouped Σfx / Σf) — affected by extreme outliers\"?",
+      "optionsHi": [
+        "माध्यिका (Median)",
+        "बहुलक (Mode)",
+        "परिसर व मानक विचलन (SD)",
+        "समानांतर माध्य (Mean)"
+      ],
+      "optionsEn": [
+        "Median (M)",
+        "Mode (Z)",
+        "Range & Standard Deviation",
+        "Arithmetic Mean (x̄)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "समानांतर माध्य (Mean): सभी मानों का योग / मदों की संख्या (x̄ = Σx / N); वर्गीकृत आँकड़ों में Σfx / Σf।",
+      "explanationEn": "Arithmetic Mean (x̄): Sum of observations divided by count (x̄ = Σx / N; grouped Σfx / Σf) — affected by extreme outliers."
+    },
+    {
+      "id": 2,
+      "questionHi": "'आँकड़ों का प्रक्रमण' के अंतर्गत किसका अर्थ \"बढ़ते/घटते क्रम में व्यवस्थित आँकड़ों का बिल्कुल मध्य मान; चरम मूल्यों से अप्रभावित\" है?",
+      "questionEn": "Under 'Data Processing', which concept means \"Exact middle value in sorted order; unaffected by extreme values — ideal for skewed incomes\"?",
+      "optionsHi": [
+        "माध्यिका (Median)",
+        "बहुलक (Mode)",
+        "परिसर व मानक विचलन (SD)",
+        "विचरण गुणांक (CV)"
+      ],
+      "optionsEn": [
+        "Median (M)",
+        "Mode (Z)",
+        "Range & Standard Deviation",
+        "Coefficient of Variation (CV)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "माध्यिका (Median): बढ़ते/घटते क्रम में व्यवस्थित आँकड़ों का बिल्कुल मध्य मान; चरम मूल्यों से अप्रभावित।",
+      "explanationEn": "Median (M): Exact middle value in sorted order; unaffected by extreme values — ideal for skewed incomes."
+    },
+    {
+      "id": 3,
+      "questionHi": "'आँकड़ों का प्रक्रमण' के अंतर्गत किसका अर्थ \"श्रेणी में सबसे अधिक बार (अधिकतम आवृत्ति) आने वाला मान; सरल त्वरित औसत\" है?",
+      "questionEn": "Under 'Data Processing', which concept means \"Most frequently occurring value in a dataset; quick indicator for modal crop/size\"?",
+      "optionsHi": [
+        "परिसर व मानक विचलन (SD)",
+        "बहुलक (Mode)",
+        "विचरण गुणांक (CV)",
+        "स्पीयरमैन कोटि सहसंबंध (ρ)"
+      ],
+      "optionsEn": [
+        "Range & Standard Deviation",
+        "Mode (Z)",
+        "Coefficient of Variation (CV)",
+        "Spearman Rank Correlation (ρ)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "बहुलक (Mode): श्रेणी में सबसे अधिक बार (अधिकतम आवृत्ति) आने वाला मान; सरल त्वरित औसत।",
+      "explanationEn": "Mode (Z): Most frequently occurring value in a dataset; quick indicator for modal crop/size."
+    },
+    {
+      "id": 4,
+      "questionHi": "'आँकड़ों का प्रक्रमण' के अंतर्गत किसका अर्थ \"परिसर = अधिकतम - न्यूनतम; मानक विचलन (σ = √[Σ(x-x̄)²/N]) आँकड़ों का माध्य से औसत फैलाव मापता है\" है?",
+      "questionEn": "Under 'Data Processing', which concept means \"Range = Max - Min; Standard Deviation (σ) measures root-mean-square spread around the mean\"?",
+      "optionsHi": [
+        "विचरण गुणांक (CV)",
+        "स्पीयरमैन कोटि सहसंबंध (ρ)",
+        "परिसर व मानक विचलन (SD)",
+        "समानांतर माध्य (Mean)"
+      ],
+      "optionsEn": [
+        "Coefficient of Variation (CV)",
+        "Spearman Rank Correlation (ρ)",
+        "Range & Standard Deviation",
+        "Arithmetic Mean (x̄)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "परिसर व मानक विचलन (SD): परिसर = अधिकतम - न्यूनतम; मानक विचलन (σ = √[Σ(x-x̄)²/N]) आँकड़ों का माध्य से औसत फैलाव मापता है।",
+      "explanationEn": "Range & Standard Deviation: Range = Max - Min; Standard Deviation (σ) measures root-mean-square spread around the mean."
+    },
+    {
+      "id": 5,
+      "questionHi": "'आँकड़ों का प्रक्रमण' के अंतर्गत किसका अर्थ \"सूत्र: CV = (σ / x̄) × 100 — दो भिन्न क्षेत्रों (जैसे दो शहरों की वर्षा) की अस्थिरता तुलना हेतु\" है?",
+      "questionEn": "Under 'Data Processing', which concept means \"Formula: CV = (σ / x̄) × 100 — compares relative variability across two datasets\"?",
+      "optionsHi": [
+        "स्पीयरमैन कोटि सहसंबंध (ρ)",
+        "समानांतर माध्य (Mean)",
+        "माध्यिका (Median)",
+        "विचरण गुणांक (CV)"
+      ],
+      "optionsEn": [
+        "Spearman Rank Correlation (ρ)",
+        "Arithmetic Mean (x̄)",
+        "Median (M)",
+        "Coefficient of Variation (CV)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "विचरण गुणांक (CV): सूत्र: CV = (σ / x̄) × 100 — दो भिन्न क्षेत्रों (जैसे दो शहरों की वर्षा) की अस्थिरता तुलना हेतु।",
+      "explanationEn": "Coefficient of Variation (CV): Formula: CV = (σ / x̄) × 100 — compares relative variability across two datasets."
+    },
+    {
+      "id": 6,
+      "questionHi": "'आँकड़ों का प्रक्रमण' के अंतर्गत किसका अर्थ \"सूत्र: ρ = 1 - [6 Σd² / N(N² - 1)]; इसका मान -1 (पूर्ण ऋणात्मक) से +1 (पूर्ण धनात्मक) के बीच रहता है\" है?",
+      "questionEn": "Under 'Data Processing', which concept means \"Formula: ρ = 1 - [6 Σd² / N(N² - 1)], ranging from -1 (inverse) to +1 (perfect positive)\"?",
+      "optionsHi": [
+        "स्पीयरमैन कोटि सहसंबंध (ρ)",
+        "समानांतर माध्य (Mean)",
+        "माध्यिका (Median)",
+        "बहुलक (Mode)"
+      ],
+      "optionsEn": [
+        "Spearman Rank Correlation (ρ)",
+        "Arithmetic Mean (x̄)",
+        "Median (M)",
+        "Mode (Z)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "स्पीयरमैन कोटि सहसंबंध (ρ): सूत्र: ρ = 1 - [6 Σd² / N(N² - 1)]; इसका मान -1 (पूर्ण ऋणात्मक) से +1 (पूर्ण धनात्मक) के बीच रहता है।",
+      "explanationEn": "Spearman Rank Correlation (ρ): Formula: ρ = 1 - [6 Σd² / N(N² - 1)], ranging from -1 (inverse) to +1 (perfect positive)."
+    },
+    {
+      "id": 7,
+      "questionHi": "'समानांतर माध्य (Mean)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Arithmetic Mean (x̄)'?",
+      "optionsHi": [
+        "बढ़ते/घटते क्रम में व्यवस्थित आँकड़ों का बिल्कुल मध्य मान; चरम मूल्यों से अप्रभावित",
+        "सभी मानों का योग / मदों की संख्या (x̄ = Σx / N); वर्गीकृत आँकड़ों में Σfx / Σf",
+        "श्रेणी में सबसे अधिक बार (अधिकतम आवृत्ति) आने वाला मान; सरल त्वरित औसत",
+        "परिसर = अधिकतम - न्यूनतम; मानक विचलन (σ = √[Σ(x-x̄)²/N]) आँकड़ों का माध्य से औसत फैलाव मापता है"
+      ],
+      "optionsEn": [
+        "Exact middle value in sorted order; unaffected by extreme values — ideal for skewed incomes",
+        "Sum of observations divided by count (x̄ = Σx / N; grouped Σfx / Σf) — affected by extreme outliers",
+        "Most frequently occurring value in a dataset; quick indicator for modal crop/size",
+        "Range = Max - Min; Standard Deviation (σ) measures root-mean-square spread around the mean"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: समानांतर माध्य (Mean) का तात्पर्य सभी मानों का योग / मदों की संख्या (x̄ = Σx / N); वर्गीकृत आँकड़ों में Σfx / Σf है।",
+      "explanationEn": "Correct: Arithmetic Mean (x̄) means Sum of observations divided by count (x̄ = Σx / N; grouped Σfx / Σf) — affected by extreme outliers."
+    },
+    {
+      "id": 8,
+      "questionHi": "'माध्यिका (Median)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Median (M)'?",
+      "optionsHi": [
+        "श्रेणी में सबसे अधिक बार (अधिकतम आवृत्ति) आने वाला मान; सरल त्वरित औसत",
+        "परिसर = अधिकतम - न्यूनतम; मानक विचलन (σ = √[Σ(x-x̄)²/N]) आँकड़ों का माध्य से औसत फैलाव मापता है",
+        "बढ़ते/घटते क्रम में व्यवस्थित आँकड़ों का बिल्कुल मध्य मान; चरम मूल्यों से अप्रभावित",
+        "सूत्र: CV = (σ / x̄) × 100 — दो भिन्न क्षेत्रों (जैसे दो शहरों की वर्षा) की अस्थिरता तुलना हेतु"
+      ],
+      "optionsEn": [
+        "Most frequently occurring value in a dataset; quick indicator for modal crop/size",
+        "Range = Max - Min; Standard Deviation (σ) measures root-mean-square spread around the mean",
+        "Exact middle value in sorted order; unaffected by extreme values — ideal for skewed incomes",
+        "Formula: CV = (σ / x̄) × 100 — compares relative variability across two datasets"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: माध्यिका (Median) का तात्पर्य बढ़ते/घटते क्रम में व्यवस्थित आँकड़ों का बिल्कुल मध्य मान; चरम मूल्यों से अप्रभावित है।",
+      "explanationEn": "Correct: Median (M) means Exact middle value in sorted order; unaffected by extreme values — ideal for skewed incomes."
+    },
+    {
+      "id": 9,
+      "questionHi": "'बहुलक (Mode)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Mode (Z)'?",
+      "optionsHi": [
+        "परिसर = अधिकतम - न्यूनतम; मानक विचलन (σ = √[Σ(x-x̄)²/N]) आँकड़ों का माध्य से औसत फैलाव मापता है",
+        "सूत्र: CV = (σ / x̄) × 100 — दो भिन्न क्षेत्रों (जैसे दो शहरों की वर्षा) की अस्थिरता तुलना हेतु",
+        "सूत्र: ρ = 1 - [6 Σd² / N(N² - 1)]; इसका मान -1 (पूर्ण ऋणात्मक) से +1 (पूर्ण धनात्मक) के बीच रहता है",
+        "श्रेणी में सबसे अधिक बार (अधिकतम आवृत्ति) आने वाला मान; सरल त्वरित औसत"
+      ],
+      "optionsEn": [
+        "Range = Max - Min; Standard Deviation (σ) measures root-mean-square spread around the mean",
+        "Formula: CV = (σ / x̄) × 100 — compares relative variability across two datasets",
+        "Formula: ρ = 1 - [6 Σd² / N(N² - 1)], ranging from -1 (inverse) to +1 (perfect positive)",
+        "Most frequently occurring value in a dataset; quick indicator for modal crop/size"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: बहुलक (Mode) का तात्पर्य श्रेणी में सबसे अधिक बार (अधिकतम आवृत्ति) आने वाला मान; सरल त्वरित औसत है।",
+      "explanationEn": "Correct: Mode (Z) means Most frequently occurring value in a dataset; quick indicator for modal crop/size."
+    },
+    {
+      "id": 10,
+      "questionHi": "'परिसर व मानक विचलन (SD)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Range & Standard Deviation'?",
+      "optionsHi": [
+        "परिसर = अधिकतम - न्यूनतम; मानक विचलन (σ = √[Σ(x-x̄)²/N]) आँकड़ों का माध्य से औसत फैलाव मापता है",
+        "सूत्र: CV = (σ / x̄) × 100 — दो भिन्न क्षेत्रों (जैसे दो शहरों की वर्षा) की अस्थिरता तुलना हेतु",
+        "सूत्र: ρ = 1 - [6 Σd² / N(N² - 1)]; इसका मान -1 (पूर्ण ऋणात्मक) से +1 (पूर्ण धनात्मक) के बीच रहता है",
+        "सभी मानों का योग / मदों की संख्या (x̄ = Σx / N); वर्गीकृत आँकड़ों में Σfx / Σf"
+      ],
+      "optionsEn": [
+        "Range = Max - Min; Standard Deviation (σ) measures root-mean-square spread around the mean",
+        "Formula: CV = (σ / x̄) × 100 — compares relative variability across two datasets",
+        "Formula: ρ = 1 - [6 Σd² / N(N² - 1)], ranging from -1 (inverse) to +1 (perfect positive)",
+        "Sum of observations divided by count (x̄ = Σx / N; grouped Σfx / Σf) — affected by extreme outliers"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: परिसर व मानक विचलन (SD) का तात्पर्य परिसर = अधिकतम - न्यूनतम; मानक विचलन (σ = √[Σ(x-x̄)²/N]) आँकड़ों का माध्य से औसत फैलाव मापता है है।",
+      "explanationEn": "Correct: Range & Standard Deviation means Range = Max - Min; Standard Deviation (σ) measures root-mean-square spread around the mean."
+    },
+    {
+      "id": 11,
+      "questionHi": "'विचरण गुणांक (CV)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Coefficient of Variation (CV)'?",
+      "optionsHi": [
+        "सूत्र: ρ = 1 - [6 Σd² / N(N² - 1)]; इसका मान -1 (पूर्ण ऋणात्मक) से +1 (पूर्ण धनात्मक) के बीच रहता है",
+        "सूत्र: CV = (σ / x̄) × 100 — दो भिन्न क्षेत्रों (जैसे दो शहरों की वर्षा) की अस्थिरता तुलना हेतु",
+        "सभी मानों का योग / मदों की संख्या (x̄ = Σx / N); वर्गीकृत आँकड़ों में Σfx / Σf",
+        "बढ़ते/घटते क्रम में व्यवस्थित आँकड़ों का बिल्कुल मध्य मान; चरम मूल्यों से अप्रभावित"
+      ],
+      "optionsEn": [
+        "Formula: ρ = 1 - [6 Σd² / N(N² - 1)], ranging from -1 (inverse) to +1 (perfect positive)",
+        "Formula: CV = (σ / x̄) × 100 — compares relative variability across two datasets",
+        "Sum of observations divided by count (x̄ = Σx / N; grouped Σfx / Σf) — affected by extreme outliers",
+        "Exact middle value in sorted order; unaffected by extreme values — ideal for skewed incomes"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: विचरण गुणांक (CV) का तात्पर्य सूत्र: CV = (σ / x̄) × 100 — दो भिन्न क्षेत्रों (जैसे दो शहरों की वर्षा) की अस्थिरता तुलना हेतु है।",
+      "explanationEn": "Correct: Coefficient of Variation (CV) means Formula: CV = (σ / x̄) × 100 — compares relative variability across two datasets."
+    },
+    {
+      "id": 12,
+      "questionHi": "'आँकड़ों का प्रक्रमण' की मुख्य सारणी के अनुसार \"x̄ = Σfx / Σf — औसत वर्षा, औसत तापमान, औसत उपज\" किससे जुड़ा है?",
+      "questionEn": "According to 'Data Processing' summary, which matches \"x̄ = Σfx / Σf — Average rainfall, temperature or crop yield\"?",
+      "optionsHi": [
+        "माध्यिका (वर्गीकृत)",
+        "मानक विचलन (SD)",
+        "स्पीयरमैन सहसंबंध",
+        "समानांतर माध्य"
+      ],
+      "optionsEn": [
+        "Grouped Median",
+        "Standard Deviation",
+        "Rank Correlation",
+        "Arithmetic Mean"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार समानांतर माध्य की विशेषता 'x̄ = Σfx / Σf' (औसत वर्षा, औसत तापमान, औसत उपज) है।",
+      "explanationEn": "From the table, Arithmetic Mean corresponds to 'x̄ = Σfx / Σf' (Average rainfall, temperature or crop yield)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'आँकड़ों का प्रक्रमण' की मुख्य सारणी के अनुसार \"l + [(N/2 - cf)/f] × i — आय या भूमि जोत का मध्य मान\" किससे जुड़ा है?",
+      "questionEn": "According to 'Data Processing' summary, which matches \"l + [(N/2 - cf)/f] × i — Median household income or landholding\"?",
+      "optionsHi": [
+        "माध्यिका (वर्गीकृत)",
+        "मानक विचलन (SD)",
+        "स्पीयरमैन सहसंबंध",
+        "समानांतर माध्य"
+      ],
+      "optionsEn": [
+        "Grouped Median",
+        "Standard Deviation",
+        "Rank Correlation",
+        "Arithmetic Mean"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार माध्यिका (वर्गीकृत) की विशेषता 'l + [(N/2 - cf)/f] × i' (आय या भूमि जोत का मध्य मान) है।",
+      "explanationEn": "From the table, Grouped Median corresponds to 'l + [(N/2 - cf)/f] × i' (Median household income or landholding)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'आँकड़ों का प्रक्रमण' की मुख्य सारणी के अनुसार \"σ = √[Σf(x - x̄)² / N] — माध्य से वर्षा या तापमान का विचलन\" किससे जुड़ा है?",
+      "questionEn": "According to 'Data Processing' summary, which matches \"σ = √[Σf(x - x̄)² / N] — Dispersion around climatic average\"?",
+      "optionsHi": [
+        "स्पीयरमैन सहसंबंध",
+        "मानक विचलन (SD)",
+        "समानांतर माध्य",
+        "माध्यिका (वर्गीकृत)"
+      ],
+      "optionsEn": [
+        "Rank Correlation",
+        "Standard Deviation",
+        "Arithmetic Mean",
+        "Grouped Median"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार मानक विचलन (SD) की विशेषता 'σ = √[Σf(x - x̄)² / N]' (माध्य से वर्षा या तापमान का विचलन) है।",
+      "explanationEn": "From the table, Standard Deviation corresponds to 'σ = √[Σf(x - x̄)² / N]' (Dispersion around climatic average)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'आँकड़ों का प्रक्रमण' की मुख्य सारणी के अनुसार \"1 - [6 Σd² / N(N² - 1)] — साक्षरता व शिशु मृत्यु दर में संबंध\" किससे जुड़ा है?",
+      "questionEn": "According to 'Data Processing' summary, which matches \"1 - [6 Σd² / N(N² - 1)] — Association between literacy & birth rates\"?",
+      "optionsHi": [
+        "समानांतर माध्य",
+        "माध्यिका (वर्गीकृत)",
+        "स्पीयरमैन सहसंबंध",
+        "मानक विचलन (SD)"
+      ],
+      "optionsEn": [
+        "Arithmetic Mean",
+        "Grouped Median",
+        "Rank Correlation",
+        "Standard Deviation"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार स्पीयरमैन सहसंबंध की विशेषता '1 - [6 Σd² / N(N² - 1)]' (साक्षरता व शिशु मृत्यु दर में संबंध) है।",
+      "explanationEn": "From the table, Rank Correlation corresponds to '1 - [6 Σd² / N(N² - 1)]' (Association between literacy & birth rates)."
+    }
+  ]
+}

@@ -1,0 +1,596 @@
+{
+  "classNumber": 12,
+  "subjectKey": "economics",
+  "adhyayNumber": 6,
+  "labelHi": "अध्याय 6",
+  "labelEn": "Chapter 6",
+  "bookHi": "समष्टि अर्थशास्त्र — एक परिचय",
+  "bookEn": "Introductory Macroeconomics",
+  "sectionHi": "अध्याय 6",
+  "sectionEn": "Chapter 6",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "खुली अर्थव्यवस्था — समष्टि अर्थशास्त्र",
+  "titleEn": "Open Economy Macroeconomics",
+  "subtitleHi": "भुगतान संतुलन (BOP) खाते, व्यापार शेष, विनिमय दर (स्थिर, लोचशील व प्रबंधित)",
+  "subtitleEn": "Balance of Payments (Current vs Capital Account), BOT & Exchange Rate Regimes",
+  "summaryHi": "खुली अर्थव्यवस्था शेष विश्व के साथ वस्तु-सेवा व्यापार, वित्तीय पूँजी व श्रम प्रवाह से जुड़ी होती है। भुगतान संतुलन (BOP) चालू व पूँजीगत खातों का विवरण है और विदेशी विनिमय दर मुद्राओं का सापेक्ष मूल्य तय करती है।",
+  "summaryEn": "An open economy trades goods, services and financial assets globally. The Balance of Payments (Current and Capital Accounts) tracks all external transactions, while Exchange Rate regimes price currencies.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "भुगतान संतुलन (BOP)",
+      "termEn": "Balance of Payments (BOP)",
+      "meaningHi": "एक वर्ष में किसी देश के निवासियों व शेष विश्व के बीच सभी आर्थिक लेनदेनों का व्यवस्थित लेखा-जोखा",
+      "meaningEn": "Systematic record of all economic transactions between domestic residents and the rest of world over one year"
+    },
+    {
+      "termHi": "चालू खाता (Current Account)",
+      "termEn": "Current Account",
+      "meaningHi": "दृश्य व्यापार (वस्तु निर्यात-आयात = BOT), अदृश्य व्यापार (सेवाएँ, निवेश आय) तथा एकपक्षीय अंतरण (उपहार, प्रेषण/Remittances)",
+      "meaningEn": "Visible trade (goods = BOT), Invisibles (IT/tourism services, factor income) and Unilateral transfers (remittances)"
+    },
+    {
+      "termHi": "पूँजीगत खाता (Capital Account)",
+      "termEn": "Capital Account",
+      "meaningHi": "देश की परिसंपत्तियों व देयताओं को बदलने वाले लेनदेन: FDI, FPI/पोर्टफोलियो निवेश, विदेशी ऋण व बैंकिंग पूँजी",
+      "meaningEn": "Transactions altering international assets/liabilities: FDI, FPI, external loans & banking capital"
+    },
+    {
+      "termHi": "स्वायत्त बनाम समायोजक मद",
+      "termEn": "Autonomous vs Accommodating",
+      "meaningHi": "स्वायत्त ('रेखा से ऊपर' — लाभ कमाने हेतु, BOP घाटा/अधिशेष तय करें); समायोजक ('रेखा से नीचे' — BOP संतुलन हेतु RBI रिजर्व परिवर्तन)",
+      "meaningEn": "Autonomous ('above the line' profit motives causing BOP gap); Accommodating ('below the line' reserve adjustments)"
+    },
+    {
+      "termHi": "विनिमय दर प्रणालियाँ",
+      "termEn": "Exchange Rate Systems",
+      "meaningHi": "स्थिर दर (सरकार/केंद्रीय बैंक तय करे — अवमूल्यन/अधिमूल्यन); लोचशील/तैरती दर (माँग-पूर्ति से — मूल्यह्रास/मूल्यवृद्धि); प्रबंधित तैरती (Dirty Floating)",
+      "meaningEn": "Fixed (pegged by govt -> Devaluation/Revaluation); Flexible (market D&S -> Depreciation/Appreciation); Managed Floating"
+    },
+    {
+      "termHi": "मुद्रा मूल्यह्रास बनाम अवमूल्यन",
+      "termEn": "Depreciation vs Devaluation",
+      "meaningHi": "मूल्यह्रास बाजार माँग-पूर्ति से घरेलू मुद्रा का गिरना; अवमूल्यन स्थिर प्रणाली में सरकार द्वारा जानबूझकर मूल्य घटाना — दोनों से निर्यात सस्ता व आयात महंगा होता है",
+      "meaningEn": "Depreciation is market-driven currency fall; Devaluation is deliberate state cut; both boost exports and curb imports"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "खुली अर्थव्यवस्था शेष विश्व के साथ वस्तु-सेवा व्यापार, वित्तीय पूँजी व श्रम प्रवाह से जुड़ी होती है। भुगतान संतुलन (BOP) चालू व पूँजीगत खातों का विवरण है और विदेशी विनिमय दर मुद्राओं का सापेक्ष मूल्य तय करती है।",
+        "पुस्तक संदर्भ: 'समष्टि अर्थशास्त्र — एक परिचय' (अध्याय 6) के अंतर्गत 'खुली अर्थव्यवस्था — समष्टि अर्थशास्त्र' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: भुगतान संतुलन (BOP) — एक वर्ष में किसी देश के निवासियों व शेष विश्व के बीच सभी आर्थिक लेनदेनों का व्यवस्थित लेखा-जोखा।",
+        "पूरक सिद्धांत: चालू खाता (Current Account) — दृश्य व्यापार (वस्तु निर्यात-आयात = BOT), अदृश्य व्यापार (सेवाएँ, निवेश आय) तथा एकपक्षीय अंतरण (उपहार, प्रेषण/Remittances)।"
+      ],
+      "pointsEn": [
+        "An open economy trades goods, services and financial assets globally. The Balance of Payments (Current and Capital Accounts) tracks all external transactions, while Exchange Rate regimes price currencies.",
+        "Textbook context: Within 'Introductory Macroeconomics' (Chapter 6), 'Open Economy Macroeconomics' builds foundational mastery.",
+        "Core concept: Balance of Payments (BOP) — Systematic record of all economic transactions between domestic residents and the rest of world over one year.",
+        "Supporting idea: Current Account — Visible trade (goods = BOT), Invisibles (IT/tourism services, factor income) and Unilateral transfers (remittances)."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "व्यापार संतुलन (BOT) केवल दृश्य वस्तुओं के निर्यात व आयात का अंतर है, जबकि चालू खाता में सेवाएँ और प्रेषण भी शामिल होते हैं।",
+        "BOP लेखांकन दृष्टि से सदैव संतुलित होता है (क्योंकि आधिकारिक रिजर्व खाता घाटे या अधिशेष को बराबर कर देता है)।",
+        "विदेशी मुद्रा की माँग के स्रोत: आयात भुगतान, विदेश यात्रा/शिक्षा, विदेश में निवेश व एकपक्षीय सहायता भेजना।",
+        "विदेशी मुद्रा की पूर्ति के स्रोत: वस्तु-सेवा निर्यात, FDI/FPI निवेश, विदेशी पर्यटक व प्रवासी भारतीयों द्वारा प्रेषण।"
+      ],
+      "pointsEn": [
+        "BOT covers only merchandise goods; Current Account adds services, income and transfers.",
+        "In accounting terms BOP always balances once Official Reserve changes accommodate any autonomous imbalance.",
+        "Forex Demand arises from imports, foreign travel/study and outward capital transfers.",
+        "Forex Supply stems from exports, tourism inflows, remittances and inward FDI/FPI."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "भारत का व्यापार खाता (BOT) कच्चे तेल-सोने के कारण प्रायः घाटे में रहता है, पर IT/सॉफ्टवेयर सेवा निर्यात व खाड़ी प्रेषण से चालू खाते को सहारा मिलता है।",
+        "भारत वर्तमान में 'प्रबंधित तैरती विनिमय दर' (Managed Floating) अपनाता है जिसमें बाजार दर तय करता है और RBI अत्यधिक उतार-चढ़ाव पर हस्तक्षेप करता है।",
+        "जब ₹1 डॉलर = ₹80 से ₹85 हो जाए, तो रुपये का मूल्यह्रास (Depreciation) हुआ — इससे भारतीय कपड़े/IT निर्यात सस्ते व आकर्षक हो जाते हैं।",
+        "FDI (स्थायी कारखाना स्वामित्व) की तुलना में FPI ('हॉट मनी' शेयर बाजार निवेश) अधिक अस्थिर होता है।",
+        "सारणी त्वरित बिंदु: चालू खाता (Current) — दृश्य वस्तुएँ, सेवाएँ, आय, प्रेषण (परिसंपत्ति/देयता नहीं बदलती (प्रवाह)); पूँजीगत खाता (Capital) — FDI, FPI, विदेशी कर्ज, बैंकिंग पूँजी (देश की विदेशी देयता/परिसंपत्ति बदलती है); मूल्यह्रास (Depreciation) — बाजार में विदेशी मुद्रा महंगी होना (निर्यात सस्ते होकर बढ़ते हैं, आयात घटते हैं); प्रबंधित तैरती दर — बाजार दर + RBI का सीमा हस्तक्षेप (भारत द्वारा अपनाई गई आधुनिक व्यवस्था)।"
+      ],
+      "pointsEn": [
+        "India's merchandise BOT deficit is partly cushioned by world-leading IT service exports and diaspora remittances.",
+        "India uses Managed Floating: market forces set the Rupee rate while RBI steps in to curb wild volatility.",
+        "If ₹/$ moves from ₹80 to ₹85, Rupee depreciated — aiding Indian exporters while making crude oil costlier.",
+        "FDI represents durable productive ownership, whereas FPI/FII can reverse rapidly during global shocks.",
+        "Quick table highlight: Current Account — Goods (BOT), services, factor income, transfers (No future debt/asset change); Capital Account — FDI, FPI, ECB loans, banking capital (Alters international assets & liabilities); Currency Depreciation — Market-driven fall in home currency value (Boosts exports, makes imports expensive); Managed Floating — Market determination + RBI smoothing (India's active forex regime)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "भुगतान संतुलन (BOP) — एक वर्ष में किसी देश के निवासियों व शेष विश्व के बीच सभी आर्थिक लेनदेनों का व्यवस्थित लेखा-जोखा।",
+        "चालू खाता (Current Account) — दृश्य व्यापार (वस्तु निर्यात-आयात = BOT), अदृश्य व्यापार (सेवाएँ, निवेश आय) तथा एकपक्षीय अंतरण (उपहार, प्रेषण/Remittances)।",
+        "पूँजीगत खाता (Capital Account) — देश की परिसंपत्तियों व देयताओं को बदलने वाले लेनदेन: FDI, FPI/पोर्टफोलियो निवेश, विदेशी ऋण व बैंकिंग पूँजी।",
+        "स्वायत्त बनाम समायोजक मद — स्वायत्त ('रेखा से ऊपर' — लाभ कमाने हेतु, BOP घाटा/अधिशेष तय करें); समायोजक ('रेखा से नीचे' — BOP संतुलन हेतु RBI रिजर्व परिवर्तन)।",
+        "विनिमय दर प्रणालियाँ — स्थिर दर (सरकार/केंद्रीय बैंक तय करे — अवमूल्यन/अधिमूल्यन); लोचशील/तैरती दर (माँग-पूर्ति से — मूल्यह्रास/मूल्यवृद्धि); प्रबंधित तैरती (Dirty Floating)।",
+        "मुद्रा मूल्यह्रास बनाम अवमूल्यन — मूल्यह्रास बाजार माँग-पूर्ति से घरेलू मुद्रा का गिरना; अवमूल्यन स्थिर प्रणाली में सरकार द्वारा जानबूझकर मूल्य घटाना — दोनों से निर्यात सस्ता व आयात महंगा होता है।"
+      ],
+      "pointsEn": [
+        "Balance of Payments (BOP) — Systematic record of all economic transactions between domestic residents and the rest of world over one year.",
+        "Current Account — Visible trade (goods = BOT), Invisibles (IT/tourism services, factor income) and Unilateral transfers (remittances).",
+        "Capital Account — Transactions altering international assets/liabilities: FDI, FPI, external loans & banking capital.",
+        "Autonomous vs Accommodating — Autonomous ('above the line' profit motives causing BOP gap); Accommodating ('below the line' reserve adjustments).",
+        "Exchange Rate Systems — Fixed (pegged by govt -> Devaluation/Revaluation); Flexible (market D&S -> Depreciation/Appreciation); Managed Floating.",
+        "Depreciation vs Devaluation — Depreciation is market-driven currency fall; Devaluation is deliberate state cut; both boost exports and curb imports."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "आरेख अभ्यास: विदेशी मुद्रा बाजार में माँग-पूर्ति संतुलन व डॉलर के लिए माँग बढ़ने पर विनिमय दर वृद्धि दर्शाएँ।",
+        "तुलना तालिका: BOT बनाम BOP, चालू बनाम पूँजीगत खाता, तथा मूल्यह्रास बनाम अवमूल्यन के 4 अंतर लिखें।",
+        "वर्गीकरण: सॉफ्टवेयर निर्यात, मशीनरी आयात, विदेश से उपहार, भारत में कारखाना निवेश (FDI) को सही BOP खाते में रखें।",
+        "परीक्षा टिप: 'स्वायत्त बनाम समायोजक लेनदेन' 3 या 4 अंक प्रश्न में बार-बार पूछा जाता है।"
+      ],
+      "pointsEn": [
+        "Diagram drill: Plot Forex Demand & Supply curves showing Rupee depreciation when import demand jumps.",
+        "Contrast sheet: BOT vs Current Account; Autonomous vs Accommodating items; Depreciation vs Devaluation.",
+        "Classify drill: Map Software exports, Machinery imports, Remittances & FDI into Current or Capital accounts.",
+        "Exam tip: Remember 'Above the Line' (Autonomous) vs 'Below the Line' (Accommodating reserve entries)."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "भुगतान संतुलन (BOP) खाता एवं विनिमय दर सारणी",
+      "titleEn": "BOP Accounts & Exchange Rate Regimes",
+      "headersHi": [
+        "खाता / अवधारणा",
+        "शामिल मदें",
+        "प्रभाव / पहचान"
+      ],
+      "headersEn": [
+        "Account / Concept",
+        "Included Items",
+        "Impact / Key Note"
+      ],
+      "rowsHi": [
+        [
+          "चालू खाता (Current)",
+          "दृश्य वस्तुएँ, सेवाएँ, आय, प्रेषण",
+          "परिसंपत्ति/देयता नहीं बदलती (प्रवाह)"
+        ],
+        [
+          "पूँजीगत खाता (Capital)",
+          "FDI, FPI, विदेशी कर्ज, बैंकिंग पूँजी",
+          "देश की विदेशी देयता/परिसंपत्ति बदलती है"
+        ],
+        [
+          "मूल्यह्रास (Depreciation)",
+          "बाजार में विदेशी मुद्रा महंगी होना",
+          "निर्यात सस्ते होकर बढ़ते हैं, आयात घटते हैं"
+        ],
+        [
+          "प्रबंधित तैरती दर",
+          "बाजार दर + RBI का सीमा हस्तक्षेप",
+          "भारत द्वारा अपनाई गई आधुनिक व्यवस्था"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Current Account",
+          "Goods (BOT), services, factor income, transfers",
+          "No future debt/asset change"
+        ],
+        [
+          "Capital Account",
+          "FDI, FPI, ECB loans, banking capital",
+          "Alters international assets & liabilities"
+        ],
+        [
+          "Currency Depreciation",
+          "Market-driven fall in home currency value",
+          "Boosts exports, makes imports expensive"
+        ],
+        [
+          "Managed Floating",
+          "Market determination + RBI smoothing",
+          "India's active forex regime"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'खुली अर्थव्यवस्था — समष्टि अर्थशास्त्र' अध्याय के संदर्भ में 'भुगतान संतुलन (BOP)' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Balance of Payments (BOP)' in the context of 'Open Economy Macroeconomics'.",
+      "answerHi": "भुगतान संतुलन (BOP): एक वर्ष में किसी देश के निवासियों व शेष विश्व के बीच सभी आर्थिक लेनदेनों का व्यवस्थित लेखा-जोखा।",
+      "answerEn": "Balance of Payments (BOP): Systematic record of all economic transactions between domestic residents and the rest of world over one year."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'चालू खाता (Current Account)' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Current Account'?",
+      "answerHi": "चालू खाता (Current Account): दृश्य व्यापार (वस्तु निर्यात-आयात = BOT), अदृश्य व्यापार (सेवाएँ, निवेश आय) तथा एकपक्षीय अंतरण (उपहार, प्रेषण/Remittances)।",
+      "answerEn": "Current Account: Visible trade (goods = BOT), Invisibles (IT/tourism services, factor income) and Unilateral transfers (remittances)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'खुली अर्थव्यवस्था — समष्टि अर्थशास्त्र' में 'पूँजीगत खाता (Capital Account)' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Capital Account' in 'Open Economy Macroeconomics' in one sentence.",
+      "answerHi": "पूँजीगत खाता (Capital Account) का अर्थ देश की परिसंपत्तियों व देयताओं को बदलने वाले लेनदेन: FDI, FPI/पोर्टफोलियो निवेश, विदेशी ऋण व बैंकिंग पूँजी है।",
+      "answerEn": "Capital Account refers to Transactions altering international assets/liabilities: FDI, FPI, external loans & banking capital."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'स्वायत्त बनाम समायोजक मद' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Autonomous vs Accommodating' used?",
+      "answerHi": "स्वायत्त बनाम समायोजक मद: स्वायत्त ('रेखा से ऊपर' — लाभ कमाने हेतु, BOP घाटा/अधिशेष तय करें); समायोजक ('रेखा से नीचे' — BOP संतुलन हेतु RBI रिजर्व परिवर्तन)।",
+      "answerEn": "Autonomous vs Accommodating: Autonomous ('above the line' profit motives causing BOP gap); Accommodating ('below the line' reserve adjustments)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'खुली अर्थव्यवस्था — समष्टि अर्थशास्त्र' में 'भुगतान संतुलन (BOP)' और 'चालू खाता (Current Account)' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Balance of Payments (BOP)' and 'Current Account' in 'Open Economy Macroeconomics'.",
+      "answerHi": "(1) भुगतान संतुलन (BOP): एक वर्ष में किसी देश के निवासियों व शेष विश्व के बीच सभी आर्थिक लेनदेनों का व्यवस्थित लेखा-जोखा। (2) चालू खाता (Current Account): दृश्य व्यापार (वस्तु निर्यात-आयात = BOT), अदृश्य व्यापार (सेवाएँ, निवेश आय) तथा एकपक्षीय अंतरण (उपहार, प्रेषण/Remittances)। (3) व्यापार संतुलन (BOT) केवल दृश्य वस्तुओं के निर्यात व आयात का अंतर है, जबकि चालू खाता में सेवाएँ और प्रेषण भी शामिल होते हैं।",
+      "answerEn": "(1) Balance of Payments (BOP): Systematic record of all economic transactions between domestic residents and the rest of world over one year. (2) Current Account: Visible trade (goods = BOT), Invisibles (IT/tourism services, factor income) and Unilateral transfers (remittances). (3) BOT covers only merchandise goods; Current Account adds services, income and transfers."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'पूँजीगत खाता (Capital Account)' तथा 'विनिमय दर प्रणालियाँ' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Capital Account' and 'Exchange Rate Systems'.",
+      "answerHi": "(1) पूँजीगत खाता (Capital Account): देश की परिसंपत्तियों व देयताओं को बदलने वाले लेनदेन: FDI, FPI/पोर्टफोलियो निवेश, विदेशी ऋण व बैंकिंग पूँजी। (2) विनिमय दर प्रणालियाँ: स्थिर दर (सरकार/केंद्रीय बैंक तय करे — अवमूल्यन/अधिमूल्यन); लोचशील/तैरती दर (माँग-पूर्ति से — मूल्यह्रास/मूल्यवृद्धि); प्रबंधित तैरती (Dirty Floating)। (3) व्यावहारिक पक्ष: भारत का व्यापार खाता (BOT) कच्चे तेल-सोने के कारण प्रायः घाटे में रहता है, पर IT/सॉफ्टवेयर सेवा निर्यात व खाड़ी प्रेषण से चालू खाते को सहारा मिलता है।",
+      "answerEn": "(1) Capital Account: Transactions altering international assets/liabilities: FDI, FPI, external loans & banking capital. (2) Exchange Rate Systems: Fixed (pegged by govt -> Devaluation/Revaluation); Flexible (market D&S -> Depreciation/Appreciation); Managed Floating. (3) Practical relevance: India's merchandise BOT deficit is partly cushioned by world-leading IT service exports and diaspora remittances."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'खुली अर्थव्यवस्था — समष्टि अर्थशास्त्र' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Open Economy Macroeconomics' in three points.",
+      "answerHi": "(1) भारत का व्यापार खाता (BOT) कच्चे तेल-सोने के कारण प्रायः घाटे में रहता है, पर IT/सॉफ्टवेयर सेवा निर्यात व खाड़ी प्रेषण से चालू खाते को सहारा मिलता है। (2) भारत वर्तमान में 'प्रबंधित तैरती विनिमय दर' (Managed Floating) अपनाता है जिसमें बाजार दर तय करता है और RBI अत्यधिक उतार-चढ़ाव पर हस्तक्षेप करता है। (3) जब ₹1 डॉलर = ₹80 से ₹85 हो जाए, तो रुपये का मूल्यह्रास (Depreciation) हुआ — इससे भारतीय कपड़े/IT निर्यात सस्ते व आकर्षक हो जाते हैं।",
+      "answerEn": "(1) India's merchandise BOT deficit is partly cushioned by world-leading IT service exports and diaspora remittances. (2) India uses Managed Floating: market forces set the Rupee rate while RBI steps in to curb wild volatility. (3) If ₹/$ moves from ₹80 to ₹85, Rupee depreciated — aiding Indian exporters while making crude oil costlier."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'खुली अर्थव्यवस्था — समष्टि अर्थशास्त्र' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Open Economy Macroeconomics'.",
+      "answerHi": "(1) आरेख अभ्यास: विदेशी मुद्रा बाजार में माँग-पूर्ति संतुलन व डॉलर के लिए माँग बढ़ने पर विनिमय दर वृद्धि दर्शाएँ। (2) तुलना तालिका: BOT बनाम BOP, चालू बनाम पूँजीगत खाता, तथा मूल्यह्रास बनाम अवमूल्यन के 4 अंतर लिखें। (3) वर्गीकरण: सॉफ्टवेयर निर्यात, मशीनरी आयात, विदेश से उपहार, भारत में कारखाना निवेश (FDI) को सही BOP खाते में रखें।",
+      "answerEn": "(1) Diagram drill: Plot Forex Demand & Supply curves showing Rupee depreciation when import demand jumps. (2) Contrast sheet: BOT vs Current Account; Autonomous vs Accommodating items; Depreciation vs Devaluation. (3) Classify drill: Map Software exports, Machinery imports, Remittances & FDI into Current or Capital accounts."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'खुली अर्थव्यवस्था — समष्टि अर्थशास्त्र' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Open Economy Macroeconomics'.",
+      "answerHi": "खुली अर्थव्यवस्था शेष विश्व के साथ वस्तु-सेवा व्यापार, वित्तीय पूँजी व श्रम प्रवाह से जुड़ी होती है। भुगतान संतुलन (BOP) चालू व पूँजीगत खातों का विवरण है और विदेशी विनिमय दर मुद्राओं का सापेक्ष मूल्य तय करती है। मुख्य घटक: (1) व्यापार संतुलन (BOT) केवल दृश्य वस्तुओं के निर्यात व आयात का अंतर है, जबकि चालू खाता में सेवाएँ और प्रेषण भी शामिल होते हैं। (2) BOP लेखांकन दृष्टि से सदैव संतुलित होता है (क्योंकि आधिकारिक रिजर्व खाता घाटे या अधिशेष को बराबर कर देता है)। (3) विदेशी मुद्रा की माँग के स्रोत: आयात भुगतान, विदेश यात्रा/शिक्षा, विदेश में निवेश व एकपक्षीय सहायता भेजना। (4) विदेशी मुद्रा की पूर्ति के स्रोत: वस्तु-सेवा निर्यात, FDI/FPI निवेश, विदेशी पर्यटक व प्रवासी भारतीयों द्वारा प्रेषण। तुलनात्मक सारणी के अनुसार: चालू खाता (Current) — दृश्य वस्तुएँ, सेवाएँ, आय, प्रेषण (परिसंपत्ति/देयता नहीं बदलती (प्रवाह)); पूँजीगत खाता (Capital) — FDI, FPI, विदेशी कर्ज, बैंकिंग पूँजी (देश की विदेशी देयता/परिसंपत्ति बदलती है); मूल्यह्रास (Depreciation) — बाजार में विदेशी मुद्रा महंगी होना (निर्यात सस्ते होकर बढ़ते हैं, आयात घटते हैं); प्रबंधित तैरती दर — बाजार दर + RBI का सीमा हस्तक्षेप (भारत द्वारा अपनाई गई आधुनिक व्यवस्था)।",
+      "answerEn": "An open economy trades goods, services and financial assets globally. The Balance of Payments (Current and Capital Accounts) tracks all external transactions, while Exchange Rate regimes price currencies. Core components: (1) BOT covers only merchandise goods; Current Account adds services, income and transfers. (2) In accounting terms BOP always balances once Official Reserve changes accommodate any autonomous imbalance. (3) Forex Demand arises from imports, foreign travel/study and outward capital transfers. (4) Forex Supply stems from exports, tourism inflows, remittances and inward FDI/FPI. Key comparison: Current Account — Goods (BOT), services, factor income, transfers (No future debt/asset change); Capital Account — FDI, FPI, ECB loans, banking capital (Alters international assets & liabilities); Currency Depreciation — Market-driven fall in home currency value (Boosts exports, makes imports expensive); Managed Floating — Market determination + RBI smoothing (India's active forex regime)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'खुली अर्थव्यवस्था — समष्टि अर्थशास्त्र' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Open Economy Macroeconomics' with examples.",
+      "answerHi": "तुलनात्मक विवरण (भुगतान संतुलन (BOP) खाता एवं विनिमय दर सारणी): चालू खाता (Current) — दृश्य वस्तुएँ, सेवाएँ, आय, प्रेषण (परिसंपत्ति/देयता नहीं बदलती (प्रवाह)); पूँजीगत खाता (Capital) — FDI, FPI, विदेशी कर्ज, बैंकिंग पूँजी (देश की विदेशी देयता/परिसंपत्ति बदलती है); मूल्यह्रास (Depreciation) — बाजार में विदेशी मुद्रा महंगी होना (निर्यात सस्ते होकर बढ़ते हैं, आयात घटते हैं); प्रबंधित तैरती दर — बाजार दर + RBI का सीमा हस्तक्षेप (भारत द्वारा अपनाई गई आधुनिक व्यवस्था)। इसके अतिरिक्त स्वायत्त बनाम समायोजक मद (स्वायत्त ('रेखा से ऊपर' — लाभ कमाने हेतु, BOP घाटा/अधिशेष तय करें); समायोजक ('रेखा से नीचे' — BOP संतुलन हेतु RBI रिजर्व परिवर्तन)) तथा मुद्रा मूल्यह्रास बनाम अवमूल्यन (मूल्यह्रास बाजार माँग-पूर्ति से घरेलू मुद्रा का गिरना; अवमूल्यन स्थिर प्रणाली में सरकार द्वारा जानबूझकर मूल्य घटाना — दोनों से निर्यात सस्ता व आयात महंगा होता है) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (BOP Accounts & Exchange Rate Regimes): Current Account — Goods (BOT), services, factor income, transfers (No future debt/asset change); Capital Account — FDI, FPI, ECB loans, banking capital (Alters international assets & liabilities); Currency Depreciation — Market-driven fall in home currency value (Boosts exports, makes imports expensive); Managed Floating — Market determination + RBI smoothing (India's active forex regime). Furthermore, Autonomous vs Accommodating (Autonomous ('above the line' profit motives causing BOP gap); Accommodating ('below the line' reserve adjustments)) and Depreciation vs Devaluation (Depreciation is market-driven currency fall; Devaluation is deliberate state cut; both boost exports and curb imports) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'खुली अर्थव्यवस्था — समष्टि अर्थशास्त्र' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Open Economy Macroeconomics' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) भारत का व्यापार खाता (BOT) कच्चे तेल-सोने के कारण प्रायः घाटे में रहता है, पर IT/सॉफ्टवेयर सेवा निर्यात व खाड़ी प्रेषण से चालू खाते को सहारा मिलता है। (2) भारत वर्तमान में 'प्रबंधित तैरती विनिमय दर' (Managed Floating) अपनाता है जिसमें बाजार दर तय करता है और RBI अत्यधिक उतार-चढ़ाव पर हस्तक्षेप करता है। (3) जब ₹1 डॉलर = ₹80 से ₹85 हो जाए, तो रुपये का मूल्यह्रास (Depreciation) हुआ — इससे भारतीय कपड़े/IT निर्यात सस्ते व आकर्षक हो जाते हैं। (4) विनिमय दर प्रणालियाँ: स्थिर दर (सरकार/केंद्रीय बैंक तय करे — अवमूल्यन/अधिमूल्यन); लोचशील/तैरती दर (माँग-पूर्ति से — मूल्यह्रास/मूल्यवृद्धि); प्रबंधित तैरती (Dirty Floating)। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) India's merchandise BOT deficit is partly cushioned by world-leading IT service exports and diaspora remittances. (2) India uses Managed Floating: market forces set the Rupee rate while RBI steps in to curb wild volatility. (3) If ₹/$ moves from ₹80 to ₹85, Rupee depreciated — aiding Indian exporters while making crude oil costlier. (4) Exchange Rate Systems: Fixed (pegged by govt -> Devaluation/Revaluation); Flexible (market D&S -> Depreciation/Appreciation); Managed Floating. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'खुली अर्थव्यवस्था — समष्टि अर्थशास्त्र' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Open Economy Macroeconomics'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) आरेख अभ्यास: विदेशी मुद्रा बाजार में माँग-पूर्ति संतुलन व डॉलर के लिए माँग बढ़ने पर विनिमय दर वृद्धि दर्शाएँ। (2) तुलना तालिका: BOT बनाम BOP, चालू बनाम पूँजीगत खाता, तथा मूल्यह्रास बनाम अवमूल्यन के 4 अंतर लिखें। (3) वर्गीकरण: सॉफ्टवेयर निर्यात, मशीनरी आयात, विदेश से उपहार, भारत में कारखाना निवेश (FDI) को सही BOP खाते में रखें। (4) परीक्षा टिप: 'स्वायत्त बनाम समायोजक लेनदेन' 3 या 4 अंक प्रश्न में बार-बार पूछा जाता है। मौखिकी हेतु सभी मुख्य शब्द (भुगतान संतुलन (BOP), चालू खाता (Current Account), पूँजीगत खाता (Capital Account)) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Diagram drill: Plot Forex Demand & Supply curves showing Rupee depreciation when import demand jumps. (2) Contrast sheet: BOT vs Current Account; Autonomous vs Accommodating items; Depreciation vs Devaluation. (3) Classify drill: Map Software exports, Machinery imports, Remittances & FDI into Current or Capital accounts. (4) Exam tip: Remember 'Above the Line' (Autonomous) vs 'Below the Line' (Accommodating reserve entries). Keep core terms (Balance of Payments (BOP), Current Account, Capital Account) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'खुली अर्थव्यवस्था — समष्टि अर्थशास्त्र' के अंतर्गत किसका अर्थ \"एक वर्ष में किसी देश के निवासियों व शेष विश्व के बीच सभी आर्थिक लेनदेनों का व्यवस्थित लेखा-जोखा\" है?",
+      "questionEn": "Under 'Open Economy Macroeconomics', which concept means \"Systematic record of all economic transactions between domestic residents and the rest of world over one year\"?",
+      "optionsHi": [
+        "चालू खाता (Current Account)",
+        "पूँजीगत खाता (Capital Account)",
+        "भुगतान संतुलन (BOP)",
+        "स्वायत्त बनाम समायोजक मद"
+      ],
+      "optionsEn": [
+        "Current Account",
+        "Capital Account",
+        "Balance of Payments (BOP)",
+        "Autonomous vs Accommodating"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "भुगतान संतुलन (BOP): एक वर्ष में किसी देश के निवासियों व शेष विश्व के बीच सभी आर्थिक लेनदेनों का व्यवस्थित लेखा-जोखा।",
+      "explanationEn": "Balance of Payments (BOP): Systematic record of all economic transactions between domestic residents and the rest of world over one year."
+    },
+    {
+      "id": 2,
+      "questionHi": "'खुली अर्थव्यवस्था — समष्टि अर्थशास्त्र' के अंतर्गत किसका अर्थ \"दृश्य व्यापार (वस्तु निर्यात-आयात = BOT), अदृश्य व्यापार (सेवाएँ, निवेश आय) तथा एकपक्षीय अंतरण (उपहार, प्रेषण/Remittances)\" है?",
+      "questionEn": "Under 'Open Economy Macroeconomics', which concept means \"Visible trade (goods = BOT), Invisibles (IT/tourism services, factor income) and Unilateral transfers (remittances)\"?",
+      "optionsHi": [
+        "पूँजीगत खाता (Capital Account)",
+        "स्वायत्त बनाम समायोजक मद",
+        "विनिमय दर प्रणालियाँ",
+        "चालू खाता (Current Account)"
+      ],
+      "optionsEn": [
+        "Capital Account",
+        "Autonomous vs Accommodating",
+        "Exchange Rate Systems",
+        "Current Account"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "चालू खाता (Current Account): दृश्य व्यापार (वस्तु निर्यात-आयात = BOT), अदृश्य व्यापार (सेवाएँ, निवेश आय) तथा एकपक्षीय अंतरण (उपहार, प्रेषण/Remittances)।",
+      "explanationEn": "Current Account: Visible trade (goods = BOT), Invisibles (IT/tourism services, factor income) and Unilateral transfers (remittances)."
+    },
+    {
+      "id": 3,
+      "questionHi": "'खुली अर्थव्यवस्था — समष्टि अर्थशास्त्र' के अंतर्गत किसका अर्थ \"देश की परिसंपत्तियों व देयताओं को बदलने वाले लेनदेन: FDI, FPI/पोर्टफोलियो निवेश, विदेशी ऋण व बैंकिंग पूँजी\" है?",
+      "questionEn": "Under 'Open Economy Macroeconomics', which concept means \"Transactions altering international assets/liabilities: FDI, FPI, external loans & banking capital\"?",
+      "optionsHi": [
+        "पूँजीगत खाता (Capital Account)",
+        "स्वायत्त बनाम समायोजक मद",
+        "विनिमय दर प्रणालियाँ",
+        "मुद्रा मूल्यह्रास बनाम अवमूल्यन"
+      ],
+      "optionsEn": [
+        "Capital Account",
+        "Autonomous vs Accommodating",
+        "Exchange Rate Systems",
+        "Depreciation vs Devaluation"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "पूँजीगत खाता (Capital Account): देश की परिसंपत्तियों व देयताओं को बदलने वाले लेनदेन: FDI, FPI/पोर्टफोलियो निवेश, विदेशी ऋण व बैंकिंग पूँजी।",
+      "explanationEn": "Capital Account: Transactions altering international assets/liabilities: FDI, FPI, external loans & banking capital."
+    },
+    {
+      "id": 4,
+      "questionHi": "'खुली अर्थव्यवस्था — समष्टि अर्थशास्त्र' के अंतर्गत किसका अर्थ \"स्वायत्त ('रेखा से ऊपर' — लाभ कमाने हेतु, BOP घाटा/अधिशेष तय करें); समायोजक ('रेखा से नीचे' — BOP संतुलन हेतु RBI रिजर्व परिवर्तन)\" है?",
+      "questionEn": "Under 'Open Economy Macroeconomics', which concept means \"Autonomous ('above the line' profit motives causing BOP gap); Accommodating ('below the line' reserve adjustments)\"?",
+      "optionsHi": [
+        "विनिमय दर प्रणालियाँ",
+        "स्वायत्त बनाम समायोजक मद",
+        "मुद्रा मूल्यह्रास बनाम अवमूल्यन",
+        "भुगतान संतुलन (BOP)"
+      ],
+      "optionsEn": [
+        "Exchange Rate Systems",
+        "Autonomous vs Accommodating",
+        "Depreciation vs Devaluation",
+        "Balance of Payments (BOP)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "स्वायत्त बनाम समायोजक मद: स्वायत्त ('रेखा से ऊपर' — लाभ कमाने हेतु, BOP घाटा/अधिशेष तय करें); समायोजक ('रेखा से नीचे' — BOP संतुलन हेतु RBI रिजर्व परिवर्तन)।",
+      "explanationEn": "Autonomous vs Accommodating: Autonomous ('above the line' profit motives causing BOP gap); Accommodating ('below the line' reserve adjustments)."
+    },
+    {
+      "id": 5,
+      "questionHi": "'खुली अर्थव्यवस्था — समष्टि अर्थशास्त्र' के अंतर्गत किसका अर्थ \"स्थिर दर (सरकार/केंद्रीय बैंक तय करे — अवमूल्यन/अधिमूल्यन); लोचशील/तैरती दर (माँग-पूर्ति से — मूल्यह्रास/मूल्यवृद्धि); प्रबंधित तैरती (Dirty Floating)\" है?",
+      "questionEn": "Under 'Open Economy Macroeconomics', which concept means \"Fixed (pegged by govt -> Devaluation/Revaluation); Flexible (market D&S -> Depreciation/Appreciation); Managed Floating\"?",
+      "optionsHi": [
+        "मुद्रा मूल्यह्रास बनाम अवमूल्यन",
+        "भुगतान संतुलन (BOP)",
+        "विनिमय दर प्रणालियाँ",
+        "चालू खाता (Current Account)"
+      ],
+      "optionsEn": [
+        "Depreciation vs Devaluation",
+        "Balance of Payments (BOP)",
+        "Exchange Rate Systems",
+        "Current Account"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "विनिमय दर प्रणालियाँ: स्थिर दर (सरकार/केंद्रीय बैंक तय करे — अवमूल्यन/अधिमूल्यन); लोचशील/तैरती दर (माँग-पूर्ति से — मूल्यह्रास/मूल्यवृद्धि); प्रबंधित तैरती (Dirty Floating)।",
+      "explanationEn": "Exchange Rate Systems: Fixed (pegged by govt -> Devaluation/Revaluation); Flexible (market D&S -> Depreciation/Appreciation); Managed Floating."
+    },
+    {
+      "id": 6,
+      "questionHi": "'खुली अर्थव्यवस्था — समष्टि अर्थशास्त्र' के अंतर्गत किसका अर्थ \"मूल्यह्रास बाजार माँग-पूर्ति से घरेलू मुद्रा का गिरना; अवमूल्यन स्थिर प्रणाली में सरकार द्वारा जानबूझकर मूल्य घटाना — दोनों से निर्यात सस्ता व आयात महंगा होता है\" है?",
+      "questionEn": "Under 'Open Economy Macroeconomics', which concept means \"Depreciation is market-driven currency fall; Devaluation is deliberate state cut; both boost exports and curb imports\"?",
+      "optionsHi": [
+        "भुगतान संतुलन (BOP)",
+        "चालू खाता (Current Account)",
+        "पूँजीगत खाता (Capital Account)",
+        "मुद्रा मूल्यह्रास बनाम अवमूल्यन"
+      ],
+      "optionsEn": [
+        "Balance of Payments (BOP)",
+        "Current Account",
+        "Capital Account",
+        "Depreciation vs Devaluation"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "मुद्रा मूल्यह्रास बनाम अवमूल्यन: मूल्यह्रास बाजार माँग-पूर्ति से घरेलू मुद्रा का गिरना; अवमूल्यन स्थिर प्रणाली में सरकार द्वारा जानबूझकर मूल्य घटाना — दोनों से निर्यात सस्ता व आयात महंगा होता है।",
+      "explanationEn": "Depreciation vs Devaluation: Depreciation is market-driven currency fall; Devaluation is deliberate state cut; both boost exports and curb imports."
+    },
+    {
+      "id": 7,
+      "questionHi": "'भुगतान संतुलन (BOP)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Balance of Payments (BOP)'?",
+      "optionsHi": [
+        "एक वर्ष में किसी देश के निवासियों व शेष विश्व के बीच सभी आर्थिक लेनदेनों का व्यवस्थित लेखा-जोखा",
+        "दृश्य व्यापार (वस्तु निर्यात-आयात = BOT), अदृश्य व्यापार (सेवाएँ, निवेश आय) तथा एकपक्षीय अंतरण (उपहार, प्रेषण/Remittances)",
+        "देश की परिसंपत्तियों व देयताओं को बदलने वाले लेनदेन: FDI, FPI/पोर्टफोलियो निवेश, विदेशी ऋण व बैंकिंग पूँजी",
+        "स्वायत्त ('रेखा से ऊपर' — लाभ कमाने हेतु, BOP घाटा/अधिशेष तय करें); समायोजक ('रेखा से नीचे' — BOP संतुलन हेतु RBI रिजर्व परिवर्तन)"
+      ],
+      "optionsEn": [
+        "Systematic record of all economic transactions between domestic residents and the rest of world over one year",
+        "Visible trade (goods = BOT), Invisibles (IT/tourism services, factor income) and Unilateral transfers (remittances)",
+        "Transactions altering international assets/liabilities: FDI, FPI, external loans & banking capital",
+        "Autonomous ('above the line' profit motives causing BOP gap); Accommodating ('below the line' reserve adjustments)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: भुगतान संतुलन (BOP) का तात्पर्य एक वर्ष में किसी देश के निवासियों व शेष विश्व के बीच सभी आर्थिक लेनदेनों का व्यवस्थित लेखा-जोखा है।",
+      "explanationEn": "Correct: Balance of Payments (BOP) means Systematic record of all economic transactions between domestic residents and the rest of world over one year."
+    },
+    {
+      "id": 8,
+      "questionHi": "'चालू खाता (Current Account)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Current Account'?",
+      "optionsHi": [
+        "देश की परिसंपत्तियों व देयताओं को बदलने वाले लेनदेन: FDI, FPI/पोर्टफोलियो निवेश, विदेशी ऋण व बैंकिंग पूँजी",
+        "दृश्य व्यापार (वस्तु निर्यात-आयात = BOT), अदृश्य व्यापार (सेवाएँ, निवेश आय) तथा एकपक्षीय अंतरण (उपहार, प्रेषण/Remittances)",
+        "स्वायत्त ('रेखा से ऊपर' — लाभ कमाने हेतु, BOP घाटा/अधिशेष तय करें); समायोजक ('रेखा से नीचे' — BOP संतुलन हेतु RBI रिजर्व परिवर्तन)",
+        "स्थिर दर (सरकार/केंद्रीय बैंक तय करे — अवमूल्यन/अधिमूल्यन); लोचशील/तैरती दर (माँग-पूर्ति से — मूल्यह्रास/मूल्यवृद्धि); प्रबंधित तैरती (Dirty Floating)"
+      ],
+      "optionsEn": [
+        "Transactions altering international assets/liabilities: FDI, FPI, external loans & banking capital",
+        "Visible trade (goods = BOT), Invisibles (IT/tourism services, factor income) and Unilateral transfers (remittances)",
+        "Autonomous ('above the line' profit motives causing BOP gap); Accommodating ('below the line' reserve adjustments)",
+        "Fixed (pegged by govt -> Devaluation/Revaluation); Flexible (market D&S -> Depreciation/Appreciation); Managed Floating"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: चालू खाता (Current Account) का तात्पर्य दृश्य व्यापार (वस्तु निर्यात-आयात = BOT), अदृश्य व्यापार (सेवाएँ, निवेश आय) तथा एकपक्षीय अंतरण (उपहार, प्रेषण/Remittances) है।",
+      "explanationEn": "Correct: Current Account means Visible trade (goods = BOT), Invisibles (IT/tourism services, factor income) and Unilateral transfers (remittances)."
+    },
+    {
+      "id": 9,
+      "questionHi": "'पूँजीगत खाता (Capital Account)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Capital Account'?",
+      "optionsHi": [
+        "स्वायत्त ('रेखा से ऊपर' — लाभ कमाने हेतु, BOP घाटा/अधिशेष तय करें); समायोजक ('रेखा से नीचे' — BOP संतुलन हेतु RBI रिजर्व परिवर्तन)",
+        "स्थिर दर (सरकार/केंद्रीय बैंक तय करे — अवमूल्यन/अधिमूल्यन); लोचशील/तैरती दर (माँग-पूर्ति से — मूल्यह्रास/मूल्यवृद्धि); प्रबंधित तैरती (Dirty Floating)",
+        "देश की परिसंपत्तियों व देयताओं को बदलने वाले लेनदेन: FDI, FPI/पोर्टफोलियो निवेश, विदेशी ऋण व बैंकिंग पूँजी",
+        "मूल्यह्रास बाजार माँग-पूर्ति से घरेलू मुद्रा का गिरना; अवमूल्यन स्थिर प्रणाली में सरकार द्वारा जानबूझकर मूल्य घटाना — दोनों से निर्यात सस्ता व आयात महंगा होता है"
+      ],
+      "optionsEn": [
+        "Autonomous ('above the line' profit motives causing BOP gap); Accommodating ('below the line' reserve adjustments)",
+        "Fixed (pegged by govt -> Devaluation/Revaluation); Flexible (market D&S -> Depreciation/Appreciation); Managed Floating",
+        "Transactions altering international assets/liabilities: FDI, FPI, external loans & banking capital",
+        "Depreciation is market-driven currency fall; Devaluation is deliberate state cut; both boost exports and curb imports"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: पूँजीगत खाता (Capital Account) का तात्पर्य देश की परिसंपत्तियों व देयताओं को बदलने वाले लेनदेन: FDI, FPI/पोर्टफोलियो निवेश, विदेशी ऋण व बैंकिंग पूँजी है।",
+      "explanationEn": "Correct: Capital Account means Transactions altering international assets/liabilities: FDI, FPI, external loans & banking capital."
+    },
+    {
+      "id": 10,
+      "questionHi": "'स्वायत्त बनाम समायोजक मद' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Autonomous vs Accommodating'?",
+      "optionsHi": [
+        "स्थिर दर (सरकार/केंद्रीय बैंक तय करे — अवमूल्यन/अधिमूल्यन); लोचशील/तैरती दर (माँग-पूर्ति से — मूल्यह्रास/मूल्यवृद्धि); प्रबंधित तैरती (Dirty Floating)",
+        "मूल्यह्रास बाजार माँग-पूर्ति से घरेलू मुद्रा का गिरना; अवमूल्यन स्थिर प्रणाली में सरकार द्वारा जानबूझकर मूल्य घटाना — दोनों से निर्यात सस्ता व आयात महंगा होता है",
+        "एक वर्ष में किसी देश के निवासियों व शेष विश्व के बीच सभी आर्थिक लेनदेनों का व्यवस्थित लेखा-जोखा",
+        "स्वायत्त ('रेखा से ऊपर' — लाभ कमाने हेतु, BOP घाटा/अधिशेष तय करें); समायोजक ('रेखा से नीचे' — BOP संतुलन हेतु RBI रिजर्व परिवर्तन)"
+      ],
+      "optionsEn": [
+        "Fixed (pegged by govt -> Devaluation/Revaluation); Flexible (market D&S -> Depreciation/Appreciation); Managed Floating",
+        "Depreciation is market-driven currency fall; Devaluation is deliberate state cut; both boost exports and curb imports",
+        "Systematic record of all economic transactions between domestic residents and the rest of world over one year",
+        "Autonomous ('above the line' profit motives causing BOP gap); Accommodating ('below the line' reserve adjustments)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: स्वायत्त बनाम समायोजक मद का तात्पर्य स्वायत्त ('रेखा से ऊपर' — लाभ कमाने हेतु, BOP घाटा/अधिशेष तय करें); समायोजक ('रेखा से नीचे' — BOP संतुलन हेतु RBI रिजर्व परिवर्तन) है।",
+      "explanationEn": "Correct: Autonomous vs Accommodating means Autonomous ('above the line' profit motives causing BOP gap); Accommodating ('below the line' reserve adjustments)."
+    },
+    {
+      "id": 11,
+      "questionHi": "'विनिमय दर प्रणालियाँ' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Exchange Rate Systems'?",
+      "optionsHi": [
+        "स्थिर दर (सरकार/केंद्रीय बैंक तय करे — अवमूल्यन/अधिमूल्यन); लोचशील/तैरती दर (माँग-पूर्ति से — मूल्यह्रास/मूल्यवृद्धि); प्रबंधित तैरती (Dirty Floating)",
+        "मूल्यह्रास बाजार माँग-पूर्ति से घरेलू मुद्रा का गिरना; अवमूल्यन स्थिर प्रणाली में सरकार द्वारा जानबूझकर मूल्य घटाना — दोनों से निर्यात सस्ता व आयात महंगा होता है",
+        "एक वर्ष में किसी देश के निवासियों व शेष विश्व के बीच सभी आर्थिक लेनदेनों का व्यवस्थित लेखा-जोखा",
+        "दृश्य व्यापार (वस्तु निर्यात-आयात = BOT), अदृश्य व्यापार (सेवाएँ, निवेश आय) तथा एकपक्षीय अंतरण (उपहार, प्रेषण/Remittances)"
+      ],
+      "optionsEn": [
+        "Fixed (pegged by govt -> Devaluation/Revaluation); Flexible (market D&S -> Depreciation/Appreciation); Managed Floating",
+        "Depreciation is market-driven currency fall; Devaluation is deliberate state cut; both boost exports and curb imports",
+        "Systematic record of all economic transactions between domestic residents and the rest of world over one year",
+        "Visible trade (goods = BOT), Invisibles (IT/tourism services, factor income) and Unilateral transfers (remittances)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: विनिमय दर प्रणालियाँ का तात्पर्य स्थिर दर (सरकार/केंद्रीय बैंक तय करे — अवमूल्यन/अधिमूल्यन); लोचशील/तैरती दर (माँग-पूर्ति से — मूल्यह्रास/मूल्यवृद्धि); प्रबंधित तैरती (Dirty Floating) है।",
+      "explanationEn": "Correct: Exchange Rate Systems means Fixed (pegged by govt -> Devaluation/Revaluation); Flexible (market D&S -> Depreciation/Appreciation); Managed Floating."
+    },
+    {
+      "id": 12,
+      "questionHi": "'खुली अर्थव्यवस्था — समष्टि अर्थशास्त्र' की मुख्य सारणी के अनुसार \"दृश्य वस्तुएँ, सेवाएँ, आय, प्रेषण — परिसंपत्ति/देयता नहीं बदलती (प्रवाह)\" किससे जुड़ा है?",
+      "questionEn": "According to 'Open Economy Macroeconomics' summary, which matches \"Goods (BOT), services, factor income, transfers — No future debt/asset change\"?",
+      "optionsHi": [
+        "पूँजीगत खाता (Capital)",
+        "मूल्यह्रास (Depreciation)",
+        "चालू खाता (Current)",
+        "प्रबंधित तैरती दर"
+      ],
+      "optionsEn": [
+        "Capital Account",
+        "Currency Depreciation",
+        "Current Account",
+        "Managed Floating"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार चालू खाता (Current) की विशेषता 'दृश्य वस्तुएँ, सेवाएँ, आय, प्रेषण' (परिसंपत्ति/देयता नहीं बदलती (प्रवाह)) है।",
+      "explanationEn": "From the table, Current Account corresponds to 'Goods (BOT), services, factor income, transfers' (No future debt/asset change)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'खुली अर्थव्यवस्था — समष्टि अर्थशास्त्र' की मुख्य सारणी के अनुसार \"FDI, FPI, विदेशी कर्ज, बैंकिंग पूँजी — देश की विदेशी देयता/परिसंपत्ति बदलती है\" किससे जुड़ा है?",
+      "questionEn": "According to 'Open Economy Macroeconomics' summary, which matches \"FDI, FPI, ECB loans, banking capital — Alters international assets & liabilities\"?",
+      "optionsHi": [
+        "मूल्यह्रास (Depreciation)",
+        "प्रबंधित तैरती दर",
+        "चालू खाता (Current)",
+        "पूँजीगत खाता (Capital)"
+      ],
+      "optionsEn": [
+        "Currency Depreciation",
+        "Managed Floating",
+        "Current Account",
+        "Capital Account"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार पूँजीगत खाता (Capital) की विशेषता 'FDI, FPI, विदेशी कर्ज, बैंकिंग पूँजी' (देश की विदेशी देयता/परिसंपत्ति बदलती है) है।",
+      "explanationEn": "From the table, Capital Account corresponds to 'FDI, FPI, ECB loans, banking capital' (Alters international assets & liabilities)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'खुली अर्थव्यवस्था — समष्टि अर्थशास्त्र' की मुख्य सारणी के अनुसार \"बाजार में विदेशी मुद्रा महंगी होना — निर्यात सस्ते होकर बढ़ते हैं, आयात घटते हैं\" किससे जुड़ा है?",
+      "questionEn": "According to 'Open Economy Macroeconomics' summary, which matches \"Market-driven fall in home currency value — Boosts exports, makes imports expensive\"?",
+      "optionsHi": [
+        "मूल्यह्रास (Depreciation)",
+        "प्रबंधित तैरती दर",
+        "चालू खाता (Current)",
+        "पूँजीगत खाता (Capital)"
+      ],
+      "optionsEn": [
+        "Currency Depreciation",
+        "Managed Floating",
+        "Current Account",
+        "Capital Account"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार मूल्यह्रास (Depreciation) की विशेषता 'बाजार में विदेशी मुद्रा महंगी होना' (निर्यात सस्ते होकर बढ़ते हैं, आयात घटते हैं) है।",
+      "explanationEn": "From the table, Currency Depreciation corresponds to 'Market-driven fall in home currency value' (Boosts exports, makes imports expensive)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'खुली अर्थव्यवस्था — समष्टि अर्थशास्त्र' की मुख्य सारणी के अनुसार \"बाजार दर + RBI का सीमा हस्तक्षेप — भारत द्वारा अपनाई गई आधुनिक व्यवस्था\" किससे जुड़ा है?",
+      "questionEn": "According to 'Open Economy Macroeconomics' summary, which matches \"Market determination + RBI smoothing — India's active forex regime\"?",
+      "optionsHi": [
+        "चालू खाता (Current)",
+        "प्रबंधित तैरती दर",
+        "पूँजीगत खाता (Capital)",
+        "मूल्यह्रास (Depreciation)"
+      ],
+      "optionsEn": [
+        "Current Account",
+        "Managed Floating",
+        "Capital Account",
+        "Currency Depreciation"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार प्रबंधित तैरती दर की विशेषता 'बाजार दर + RBI का सीमा हस्तक्षेप' (भारत द्वारा अपनाई गई आधुनिक व्यवस्था) है।",
+      "explanationEn": "From the table, Managed Floating corresponds to 'Market determination + RBI smoothing' (India's active forex regime)."
+    }
+  ]
+}

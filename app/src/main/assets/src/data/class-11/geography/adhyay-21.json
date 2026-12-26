@@ -1,0 +1,596 @@
+{
+  "classNumber": 11,
+  "subjectKey": "geography",
+  "adhyayNumber": 21,
+  "labelHi": "अध्याय 21",
+  "labelEn": "Chapter 21",
+  "bookHi": "भूगोल में प्रयोगात्मक कार्य (भाग-1)",
+  "bookEn": "Practical Work in Geography (Part-I)",
+  "sectionHi": "प्रायोगिक अध्याय 1",
+  "sectionEn": "Practical 1",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "मानचित्र का परिचय",
+  "titleEn": "Introduction to Maps",
+  "subtitleHi": "मानचित्र के आवश्यक तत्व, प्रकार (स्थलाकृतिक, विषयगत) व निर्माण",
+  "subtitleEn": "Essential map elements, classification & map reading",
+  "summaryHi": "मानचित्र पृथ्वी की पूरी या आंशिक सतह का किसी मापनी पर समतल कागज पर प्रतीकात्मक चित्रण है। इसमें मापनी, प्रक्षेप, दिशा, रूढ़ चिह्न और सामान्यीकरण पाँच प्रमुख तत्व हैं।",
+  "summaryEn": "A map is a simplified, scaled representation of Earth's curved surface on a flat plane. Essential elements include scale, projection, direction, conventional symbols and generalisation.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "मापनी (Scale)",
+      "termEn": "Map Scale",
+      "meaningHi": "मानचित्र पर दो बिंदुओं की दूरी तथा धरातल पर उन्हीं की वास्तविक दूरी का अनुपात",
+      "meaningEn": "Ratio between distance on a map and actual ground distance"
+    },
+    {
+      "termHi": "प्रक्षेप (Projection)",
+      "termEn": "Map Projection",
+      "meaningHi": "गोलाकार पृथ्वी के अक्षांश-देशांतर जाल को समतल सतह पर स्थानांतरित करने की विधि",
+      "meaningEn": "Mathematical transformation of spherical graticule onto a flat surface"
+    },
+    {
+      "termHi": "सामान्यीकरण",
+      "termEn": "Map Generalisation",
+      "meaningHi": "उद्देश्य व मापनी के अनुसार अनावश्यक विवरण छोड़कर प्रमुख लक्षणों का सरल चयन",
+      "meaningEn": "Selective simplification of real-world features according to map scale and purpose"
+    },
+    {
+      "termHi": "वृहद व लघु मापनी मानचित्र",
+      "termEn": "Large vs Small Scale Maps",
+      "meaningHi": "वृहद मापनी (कडैस्ट्रल, स्थलाकृतिक: छोटा क्षेत्र, विस्तृत विवरण); लघु मापनी (दीवार, एटलस: बड़ा क्षेत्र, कम विवरण)",
+      "meaningEn": "Large scale (cadastral/topo: small area, rich detail); Small scale (atlas/wall: large area, less detail)"
+    },
+    {
+      "termHi": "विषयगत मानचित्र",
+      "termEn": "Thematic Maps",
+      "meaningHi": "किसी विशिष्ट विषय जैसे वर्षा, जनसंख्या, फसल या खनिज वितरण दिखाने वाले मानचित्र",
+      "meaningEn": "Maps illustrating specific themes like rainfall, population density, crops or minerals"
+    },
+    {
+      "termHi": "रूढ़ चिह्न (Symbols)",
+      "termEn": "Conventional Signs",
+      "meaningHi": "मानचित्र पर नदी, सड़क, मंदिर, पुल आदि दर्शाने के अंतरराष्ट्रीय स्तर पर मान्य मानक प्रतीक",
+      "meaningEn": "Standardised symbols depicting rivers, roads, bridges, settlements across maps"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "मानचित्र पृथ्वी की पूरी या आंशिक सतह का किसी मापनी पर समतल कागज पर प्रतीकात्मक चित्रण है। इसमें मापनी, प्रक्षेप, दिशा, रूढ़ चिह्न और सामान्यीकरण पाँच प्रमुख तत्व हैं।",
+        "पुस्तक संदर्भ: 'भूगोल में प्रयोगात्मक कार्य (भाग-1)' (प्रायोगिक अध्याय 1) के अंतर्गत 'मानचित्र का परिचय' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: मापनी (Scale) — मानचित्र पर दो बिंदुओं की दूरी तथा धरातल पर उन्हीं की वास्तविक दूरी का अनुपात।",
+        "पूरक सिद्धांत: प्रक्षेप (Projection) — गोलाकार पृथ्वी के अक्षांश-देशांतर जाल को समतल सतह पर स्थानांतरित करने की विधि।"
+      ],
+      "pointsEn": [
+        "A map is a simplified, scaled representation of Earth's curved surface on a flat plane. Essential elements include scale, projection, direction, conventional symbols and generalisation.",
+        "Textbook context: Within 'Practical Work in Geography (Part-I)' (Practical 1), 'Introduction to Maps' builds foundational mastery.",
+        "Core concept: Map Scale — Ratio between distance on a map and actual ground distance.",
+        "Supporting idea: Map Projection — Mathematical transformation of spherical graticule onto a flat surface."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "मानचित्र, रेखाचित्र (Sketch बिना मापनी) और खाका (Plan अति-वृहद मापनी पर भवन आदि) एक-दूसरे से भिन्न हैं।",
+        "भारतीय सर्वेक्षण विभाग (Survey of India, देहरादून) भारत के मानक स्थलाकृतिक मानचित्र प्रकाशित करता है।",
+        "मानचित्र निर्माण के चरण: आँकड़ा संग्रह, प्रक्षेप चयन, मापनी निर्धारण, प्रारूपण और रूढ़ चिह्नों द्वारा अंकन।",
+        "मानचित्र में सदैव उत्तर दिशा ऊपर की ओर तीर (North Arrow) द्वारा दर्शाई जाती है।"
+      ],
+      "pointsEn": [
+        "Maps differ from sketches (no scale) and plans (very large scale for buildings/rooms).",
+        "Survey of India (Dehradun) is the national mapping agency publishing official topographic sheets.",
+        "Map-making involves data collection, scale & projection choice, generalisation and cartographic symbolisation.",
+        "Orientation is fixed using a North arrow and geographic graticule."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "1:4,000 जैसे भू-संपत्ति (Cadastral) मानचित्र गाँव के खेतों व प्लॉट सीमाओं को दिखाते हैं।",
+        "1:25,000 से 1:50,000 के स्थलाकृतिक मानचित्र समोच्च रेखाओं (Contours) से उच्चावच दिखाते हैं।",
+        "बिंदु (Dot), वर्णमात्री (Choropleth) और सममान (Isopleth) प्रमुख मात्रात्मक विषयगत मानचित्र हैं।",
+        "राष्ट्रीय एटलस एवं विषयगत मानचित्रण संगठन (NATMO, कोलकाता) भारत के विषयगत एटलस बनाता है।",
+        "सारणी त्वरित बिंदु: भू-संपत्ति (Cadastral) — 1:500 से 1:4,000 (खेत, भूखंड व राजस्व अभिलेख); स्थलाकृतिक (Topo) — 1:25,000 व 1:50,000 (ऊँचाई, ढाल, बस्ती व सड़क सर्वेक्षण); दीवार मानचित्र — 1:1,00,000 से कम (कक्षा शिक्षण, महाद्वीप/देश प्रदर्शन); एटलस मानचित्र — अति लघु मापनी (वैश्विक जलवायु, जनसंख्या व संसाधन)।"
+      ],
+      "pointsEn": [
+        "Cadastral maps (e.g., 1:4,000) record village field boundaries and property plots.",
+        "Topographical sheets (1:25,000 / 1:50,000) depict terrain elevation via contour lines.",
+        "Dot, Choropleth and Isopleth maps are key quantitative thematic mapping techniques.",
+        "NATMO (Kolkata) produces thematic atlases of India.",
+        "Quick table highlight: Cadastral Map — 1:500 to 1:4,000 (Revenue records, plot boundaries); Topographical Map — 1:25,000 & 1:50,000 (Relief contours, drainage, roads, settlements); Wall Map — Small scale (Classroom teaching of countries/continents); Atlas Map — Very small scale (Global themes, climate and macro patterns)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "मापनी (Scale) — मानचित्र पर दो बिंदुओं की दूरी तथा धरातल पर उन्हीं की वास्तविक दूरी का अनुपात।",
+        "प्रक्षेप (Projection) — गोलाकार पृथ्वी के अक्षांश-देशांतर जाल को समतल सतह पर स्थानांतरित करने की विधि।",
+        "सामान्यीकरण — उद्देश्य व मापनी के अनुसार अनावश्यक विवरण छोड़कर प्रमुख लक्षणों का सरल चयन।",
+        "वृहद व लघु मापनी मानचित्र — वृहद मापनी (कडैस्ट्रल, स्थलाकृतिक: छोटा क्षेत्र, विस्तृत विवरण); लघु मापनी (दीवार, एटलस: बड़ा क्षेत्र, कम विवरण)।",
+        "विषयगत मानचित्र — किसी विशिष्ट विषय जैसे वर्षा, जनसंख्या, फसल या खनिज वितरण दिखाने वाले मानचित्र।",
+        "रूढ़ चिह्न (Symbols) — मानचित्र पर नदी, सड़क, मंदिर, पुल आदि दर्शाने के अंतरराष्ट्रीय स्तर पर मान्य मानक प्रतीक।"
+      ],
+      "pointsEn": [
+        "Map Scale — Ratio between distance on a map and actual ground distance.",
+        "Map Projection — Mathematical transformation of spherical graticule onto a flat surface.",
+        "Map Generalisation — Selective simplification of real-world features according to map scale and purpose.",
+        "Large vs Small Scale Maps — Large scale (cadastral/topo: small area, rich detail); Small scale (atlas/wall: large area, less detail).",
+        "Thematic Maps — Maps illustrating specific themes like rainfall, population density, crops or minerals.",
+        "Conventional Signs — Standardised symbols depicting rivers, roads, bridges, settlements across maps."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "प्रायोगिक अभ्यास: अपनी प्रायोगिक पुस्तिका में 10 प्रमुख Survey of India रूढ़ चिह्न रंग सहित बनाएँ।",
+        "गतिविधि: स्कूल परिसर का एक खाका (Plan) और घर से स्कूल का एक रेखाचित्र (Sketch) तैयार करें।",
+        "अंतर समझें: वृहद मापनी (1:10,000) सदैव लघु मापनी (1:10,00,000) से बड़ा भिन्न होता है।",
+        "वाइवा टिप: 'भौगोलिक सूचना तंत्र (GIS)' और डिजिटल मैपिंग की भूमिका भी स्पष्ट रखें।"
+      ],
+      "pointsEn": [
+        "Lab record: Draw 10 Survey of India conventional symbols with standard colours (blue water, green forest, brown contours).",
+        "Activity: Prepare a scaled Plan of your classroom and a Sketch of your route to school.",
+        "Concept check: Remember 1:10,000 is a LARGER scale than 1:1,000,000.",
+        "Viva tip: Mention GIS and NATMO/Survey of India roles clearly."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "मानचित्र के प्रकार एवं विशेषताएँ",
+      "titleEn": "Classification of Maps by Scale & Function",
+      "headersHi": [
+        "प्रकार",
+        "विशिष्ट मापनी",
+        "उपयोग"
+      ],
+      "headersEn": [
+        "Map Type",
+        "Typical Scale",
+        "Primary Use"
+      ],
+      "rowsHi": [
+        [
+          "भू-संपत्ति (Cadastral)",
+          "1:500 से 1:4,000",
+          "खेत, भूखंड व राजस्व अभिलेख"
+        ],
+        [
+          "स्थलाकृतिक (Topo)",
+          "1:25,000 व 1:50,000",
+          "ऊँचाई, ढाल, बस्ती व सड़क सर्वेक्षण"
+        ],
+        [
+          "दीवार मानचित्र",
+          "1:1,00,000 से कम",
+          "कक्षा शिक्षण, महाद्वीप/देश प्रदर्शन"
+        ],
+        [
+          "एटलस मानचित्र",
+          "अति लघु मापनी",
+          "वैश्विक जलवायु, जनसंख्या व संसाधन"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Cadastral Map",
+          "1:500 to 1:4,000",
+          "Revenue records, plot boundaries"
+        ],
+        [
+          "Topographical Map",
+          "1:25,000 & 1:50,000",
+          "Relief contours, drainage, roads, settlements"
+        ],
+        [
+          "Wall Map",
+          "Small scale",
+          "Classroom teaching of countries/continents"
+        ],
+        [
+          "Atlas Map",
+          "Very small scale",
+          "Global themes, climate and macro patterns"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'मानचित्र का परिचय' अध्याय के संदर्भ में 'मापनी (Scale)' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Map Scale' in the context of 'Introduction to Maps'.",
+      "answerHi": "मापनी (Scale): मानचित्र पर दो बिंदुओं की दूरी तथा धरातल पर उन्हीं की वास्तविक दूरी का अनुपात।",
+      "answerEn": "Map Scale: Ratio between distance on a map and actual ground distance."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'प्रक्षेप (Projection)' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Map Projection'?",
+      "answerHi": "प्रक्षेप (Projection): गोलाकार पृथ्वी के अक्षांश-देशांतर जाल को समतल सतह पर स्थानांतरित करने की विधि।",
+      "answerEn": "Map Projection: Mathematical transformation of spherical graticule onto a flat surface."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'मानचित्र का परिचय' में 'सामान्यीकरण' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Map Generalisation' in 'Introduction to Maps' in one sentence.",
+      "answerHi": "सामान्यीकरण का अर्थ उद्देश्य व मापनी के अनुसार अनावश्यक विवरण छोड़कर प्रमुख लक्षणों का सरल चयन है।",
+      "answerEn": "Map Generalisation refers to Selective simplification of real-world features according to map scale and purpose."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'वृहद व लघु मापनी मानचित्र' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Large vs Small Scale Maps' used?",
+      "answerHi": "वृहद व लघु मापनी मानचित्र: वृहद मापनी (कडैस्ट्रल, स्थलाकृतिक: छोटा क्षेत्र, विस्तृत विवरण); लघु मापनी (दीवार, एटलस: बड़ा क्षेत्र, कम विवरण)।",
+      "answerEn": "Large vs Small Scale Maps: Large scale (cadastral/topo: small area, rich detail); Small scale (atlas/wall: large area, less detail)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'मानचित्र का परिचय' में 'मापनी (Scale)' और 'प्रक्षेप (Projection)' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Map Scale' and 'Map Projection' in 'Introduction to Maps'.",
+      "answerHi": "(1) मापनी (Scale): मानचित्र पर दो बिंदुओं की दूरी तथा धरातल पर उन्हीं की वास्तविक दूरी का अनुपात। (2) प्रक्षेप (Projection): गोलाकार पृथ्वी के अक्षांश-देशांतर जाल को समतल सतह पर स्थानांतरित करने की विधि। (3) मानचित्र, रेखाचित्र (Sketch बिना मापनी) और खाका (Plan अति-वृहद मापनी पर भवन आदि) एक-दूसरे से भिन्न हैं।",
+      "answerEn": "(1) Map Scale: Ratio between distance on a map and actual ground distance. (2) Map Projection: Mathematical transformation of spherical graticule onto a flat surface. (3) Maps differ from sketches (no scale) and plans (very large scale for buildings/rooms)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'सामान्यीकरण' तथा 'विषयगत मानचित्र' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Map Generalisation' and 'Thematic Maps'.",
+      "answerHi": "(1) सामान्यीकरण: उद्देश्य व मापनी के अनुसार अनावश्यक विवरण छोड़कर प्रमुख लक्षणों का सरल चयन। (2) विषयगत मानचित्र: किसी विशिष्ट विषय जैसे वर्षा, जनसंख्या, फसल या खनिज वितरण दिखाने वाले मानचित्र। (3) व्यावहारिक पक्ष: 1:4,000 जैसे भू-संपत्ति (Cadastral) मानचित्र गाँव के खेतों व प्लॉट सीमाओं को दिखाते हैं।",
+      "answerEn": "(1) Map Generalisation: Selective simplification of real-world features according to map scale and purpose. (2) Thematic Maps: Maps illustrating specific themes like rainfall, population density, crops or minerals. (3) Practical relevance: Cadastral maps (e.g., 1:4,000) record village field boundaries and property plots."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'मानचित्र का परिचय' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Introduction to Maps' in three points.",
+      "answerHi": "(1) 1:4,000 जैसे भू-संपत्ति (Cadastral) मानचित्र गाँव के खेतों व प्लॉट सीमाओं को दिखाते हैं। (2) 1:25,000 से 1:50,000 के स्थलाकृतिक मानचित्र समोच्च रेखाओं (Contours) से उच्चावच दिखाते हैं। (3) बिंदु (Dot), वर्णमात्री (Choropleth) और सममान (Isopleth) प्रमुख मात्रात्मक विषयगत मानचित्र हैं।",
+      "answerEn": "(1) Cadastral maps (e.g., 1:4,000) record village field boundaries and property plots. (2) Topographical sheets (1:25,000 / 1:50,000) depict terrain elevation via contour lines. (3) Dot, Choropleth and Isopleth maps are key quantitative thematic mapping techniques."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'मानचित्र का परिचय' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Introduction to Maps'.",
+      "answerHi": "(1) प्रायोगिक अभ्यास: अपनी प्रायोगिक पुस्तिका में 10 प्रमुख Survey of India रूढ़ चिह्न रंग सहित बनाएँ। (2) गतिविधि: स्कूल परिसर का एक खाका (Plan) और घर से स्कूल का एक रेखाचित्र (Sketch) तैयार करें। (3) अंतर समझें: वृहद मापनी (1:10,000) सदैव लघु मापनी (1:10,00,000) से बड़ा भिन्न होता है।",
+      "answerEn": "(1) Lab record: Draw 10 Survey of India conventional symbols with standard colours (blue water, green forest, brown contours). (2) Activity: Prepare a scaled Plan of your classroom and a Sketch of your route to school. (3) Concept check: Remember 1:10,000 is a LARGER scale than 1:1,000,000."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'मानचित्र का परिचय' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Introduction to Maps'.",
+      "answerHi": "मानचित्र पृथ्वी की पूरी या आंशिक सतह का किसी मापनी पर समतल कागज पर प्रतीकात्मक चित्रण है। इसमें मापनी, प्रक्षेप, दिशा, रूढ़ चिह्न और सामान्यीकरण पाँच प्रमुख तत्व हैं। मुख्य घटक: (1) मानचित्र, रेखाचित्र (Sketch बिना मापनी) और खाका (Plan अति-वृहद मापनी पर भवन आदि) एक-दूसरे से भिन्न हैं। (2) भारतीय सर्वेक्षण विभाग (Survey of India, देहरादून) भारत के मानक स्थलाकृतिक मानचित्र प्रकाशित करता है। (3) मानचित्र निर्माण के चरण: आँकड़ा संग्रह, प्रक्षेप चयन, मापनी निर्धारण, प्रारूपण और रूढ़ चिह्नों द्वारा अंकन। (4) मानचित्र में सदैव उत्तर दिशा ऊपर की ओर तीर (North Arrow) द्वारा दर्शाई जाती है। तुलनात्मक सारणी के अनुसार: भू-संपत्ति (Cadastral) — 1:500 से 1:4,000 (खेत, भूखंड व राजस्व अभिलेख); स्थलाकृतिक (Topo) — 1:25,000 व 1:50,000 (ऊँचाई, ढाल, बस्ती व सड़क सर्वेक्षण); दीवार मानचित्र — 1:1,00,000 से कम (कक्षा शिक्षण, महाद्वीप/देश प्रदर्शन); एटलस मानचित्र — अति लघु मापनी (वैश्विक जलवायु, जनसंख्या व संसाधन)।",
+      "answerEn": "A map is a simplified, scaled representation of Earth's curved surface on a flat plane. Essential elements include scale, projection, direction, conventional symbols and generalisation. Core components: (1) Maps differ from sketches (no scale) and plans (very large scale for buildings/rooms). (2) Survey of India (Dehradun) is the national mapping agency publishing official topographic sheets. (3) Map-making involves data collection, scale & projection choice, generalisation and cartographic symbolisation. (4) Orientation is fixed using a North arrow and geographic graticule. Key comparison: Cadastral Map — 1:500 to 1:4,000 (Revenue records, plot boundaries); Topographical Map — 1:25,000 & 1:50,000 (Relief contours, drainage, roads, settlements); Wall Map — Small scale (Classroom teaching of countries/continents); Atlas Map — Very small scale (Global themes, climate and macro patterns)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'मानचित्र का परिचय' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Introduction to Maps' with examples.",
+      "answerHi": "तुलनात्मक विवरण (मानचित्र के प्रकार एवं विशेषताएँ): भू-संपत्ति (Cadastral) — 1:500 से 1:4,000 (खेत, भूखंड व राजस्व अभिलेख); स्थलाकृतिक (Topo) — 1:25,000 व 1:50,000 (ऊँचाई, ढाल, बस्ती व सड़क सर्वेक्षण); दीवार मानचित्र — 1:1,00,000 से कम (कक्षा शिक्षण, महाद्वीप/देश प्रदर्शन); एटलस मानचित्र — अति लघु मापनी (वैश्विक जलवायु, जनसंख्या व संसाधन)। इसके अतिरिक्त वृहद व लघु मापनी मानचित्र (वृहद मापनी (कडैस्ट्रल, स्थलाकृतिक: छोटा क्षेत्र, विस्तृत विवरण); लघु मापनी (दीवार, एटलस: बड़ा क्षेत्र, कम विवरण)) तथा रूढ़ चिह्न (Symbols) (मानचित्र पर नदी, सड़क, मंदिर, पुल आदि दर्शाने के अंतरराष्ट्रीय स्तर पर मान्य मानक प्रतीक) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Classification of Maps by Scale & Function): Cadastral Map — 1:500 to 1:4,000 (Revenue records, plot boundaries); Topographical Map — 1:25,000 & 1:50,000 (Relief contours, drainage, roads, settlements); Wall Map — Small scale (Classroom teaching of countries/continents); Atlas Map — Very small scale (Global themes, climate and macro patterns). Furthermore, Large vs Small Scale Maps (Large scale (cadastral/topo: small area, rich detail); Small scale (atlas/wall: large area, less detail)) and Conventional Signs (Standardised symbols depicting rivers, roads, bridges, settlements across maps) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'मानचित्र का परिचय' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Introduction to Maps' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) 1:4,000 जैसे भू-संपत्ति (Cadastral) मानचित्र गाँव के खेतों व प्लॉट सीमाओं को दिखाते हैं। (2) 1:25,000 से 1:50,000 के स्थलाकृतिक मानचित्र समोच्च रेखाओं (Contours) से उच्चावच दिखाते हैं। (3) बिंदु (Dot), वर्णमात्री (Choropleth) और सममान (Isopleth) प्रमुख मात्रात्मक विषयगत मानचित्र हैं। (4) विषयगत मानचित्र: किसी विशिष्ट विषय जैसे वर्षा, जनसंख्या, फसल या खनिज वितरण दिखाने वाले मानचित्र। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Cadastral maps (e.g., 1:4,000) record village field boundaries and property plots. (2) Topographical sheets (1:25,000 / 1:50,000) depict terrain elevation via contour lines. (3) Dot, Choropleth and Isopleth maps are key quantitative thematic mapping techniques. (4) Thematic Maps: Maps illustrating specific themes like rainfall, population density, crops or minerals. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'मानचित्र का परिचय' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Introduction to Maps'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) प्रायोगिक अभ्यास: अपनी प्रायोगिक पुस्तिका में 10 प्रमुख Survey of India रूढ़ चिह्न रंग सहित बनाएँ। (2) गतिविधि: स्कूल परिसर का एक खाका (Plan) और घर से स्कूल का एक रेखाचित्र (Sketch) तैयार करें। (3) अंतर समझें: वृहद मापनी (1:10,000) सदैव लघु मापनी (1:10,00,000) से बड़ा भिन्न होता है। (4) वाइवा टिप: 'भौगोलिक सूचना तंत्र (GIS)' और डिजिटल मैपिंग की भूमिका भी स्पष्ट रखें। मौखिकी हेतु सभी मुख्य शब्द (मापनी (Scale), प्रक्षेप (Projection), सामान्यीकरण) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Lab record: Draw 10 Survey of India conventional symbols with standard colours (blue water, green forest, brown contours). (2) Activity: Prepare a scaled Plan of your classroom and a Sketch of your route to school. (3) Concept check: Remember 1:10,000 is a LARGER scale than 1:1,000,000. (4) Viva tip: Mention GIS and NATMO/Survey of India roles clearly. Keep core terms (Map Scale, Map Projection, Map Generalisation) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'मानचित्र का परिचय' के अंतर्गत किसका अर्थ \"मानचित्र पर दो बिंदुओं की दूरी तथा धरातल पर उन्हीं की वास्तविक दूरी का अनुपात\" है?",
+      "questionEn": "Under 'Introduction to Maps', which concept means \"Ratio between distance on a map and actual ground distance\"?",
+      "optionsHi": [
+        "प्रक्षेप (Projection)",
+        "मापनी (Scale)",
+        "सामान्यीकरण",
+        "वृहद व लघु मापनी मानचित्र"
+      ],
+      "optionsEn": [
+        "Map Projection",
+        "Map Scale",
+        "Map Generalisation",
+        "Large vs Small Scale Maps"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "मापनी (Scale): मानचित्र पर दो बिंदुओं की दूरी तथा धरातल पर उन्हीं की वास्तविक दूरी का अनुपात।",
+      "explanationEn": "Map Scale: Ratio between distance on a map and actual ground distance."
+    },
+    {
+      "id": 2,
+      "questionHi": "'मानचित्र का परिचय' के अंतर्गत किसका अर्थ \"गोलाकार पृथ्वी के अक्षांश-देशांतर जाल को समतल सतह पर स्थानांतरित करने की विधि\" है?",
+      "questionEn": "Under 'Introduction to Maps', which concept means \"Mathematical transformation of spherical graticule onto a flat surface\"?",
+      "optionsHi": [
+        "सामान्यीकरण",
+        "वृहद व लघु मापनी मानचित्र",
+        "प्रक्षेप (Projection)",
+        "विषयगत मानचित्र"
+      ],
+      "optionsEn": [
+        "Map Generalisation",
+        "Large vs Small Scale Maps",
+        "Map Projection",
+        "Thematic Maps"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "प्रक्षेप (Projection): गोलाकार पृथ्वी के अक्षांश-देशांतर जाल को समतल सतह पर स्थानांतरित करने की विधि।",
+      "explanationEn": "Map Projection: Mathematical transformation of spherical graticule onto a flat surface."
+    },
+    {
+      "id": 3,
+      "questionHi": "'मानचित्र का परिचय' के अंतर्गत किसका अर्थ \"उद्देश्य व मापनी के अनुसार अनावश्यक विवरण छोड़कर प्रमुख लक्षणों का सरल चयन\" है?",
+      "questionEn": "Under 'Introduction to Maps', which concept means \"Selective simplification of real-world features according to map scale and purpose\"?",
+      "optionsHi": [
+        "वृहद व लघु मापनी मानचित्र",
+        "विषयगत मानचित्र",
+        "रूढ़ चिह्न (Symbols)",
+        "सामान्यीकरण"
+      ],
+      "optionsEn": [
+        "Large vs Small Scale Maps",
+        "Thematic Maps",
+        "Conventional Signs",
+        "Map Generalisation"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सामान्यीकरण: उद्देश्य व मापनी के अनुसार अनावश्यक विवरण छोड़कर प्रमुख लक्षणों का सरल चयन।",
+      "explanationEn": "Map Generalisation: Selective simplification of real-world features according to map scale and purpose."
+    },
+    {
+      "id": 4,
+      "questionHi": "'मानचित्र का परिचय' के अंतर्गत किसका अर्थ \"वृहद मापनी (कडैस्ट्रल, स्थलाकृतिक: छोटा क्षेत्र, विस्तृत विवरण); लघु मापनी (दीवार, एटलस: बड़ा क्षेत्र, कम विवरण)\" है?",
+      "questionEn": "Under 'Introduction to Maps', which concept means \"Large scale (cadastral/topo: small area, rich detail); Small scale (atlas/wall: large area, less detail)\"?",
+      "optionsHi": [
+        "वृहद व लघु मापनी मानचित्र",
+        "विषयगत मानचित्र",
+        "रूढ़ चिह्न (Symbols)",
+        "मापनी (Scale)"
+      ],
+      "optionsEn": [
+        "Large vs Small Scale Maps",
+        "Thematic Maps",
+        "Conventional Signs",
+        "Map Scale"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "वृहद व लघु मापनी मानचित्र: वृहद मापनी (कडैस्ट्रल, स्थलाकृतिक: छोटा क्षेत्र, विस्तृत विवरण); लघु मापनी (दीवार, एटलस: बड़ा क्षेत्र, कम विवरण)।",
+      "explanationEn": "Large vs Small Scale Maps: Large scale (cadastral/topo: small area, rich detail); Small scale (atlas/wall: large area, less detail)."
+    },
+    {
+      "id": 5,
+      "questionHi": "'मानचित्र का परिचय' के अंतर्गत किसका अर्थ \"किसी विशिष्ट विषय जैसे वर्षा, जनसंख्या, फसल या खनिज वितरण दिखाने वाले मानचित्र\" है?",
+      "questionEn": "Under 'Introduction to Maps', which concept means \"Maps illustrating specific themes like rainfall, population density, crops or minerals\"?",
+      "optionsHi": [
+        "रूढ़ चिह्न (Symbols)",
+        "विषयगत मानचित्र",
+        "मापनी (Scale)",
+        "प्रक्षेप (Projection)"
+      ],
+      "optionsEn": [
+        "Conventional Signs",
+        "Thematic Maps",
+        "Map Scale",
+        "Map Projection"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "विषयगत मानचित्र: किसी विशिष्ट विषय जैसे वर्षा, जनसंख्या, फसल या खनिज वितरण दिखाने वाले मानचित्र।",
+      "explanationEn": "Thematic Maps: Maps illustrating specific themes like rainfall, population density, crops or minerals."
+    },
+    {
+      "id": 6,
+      "questionHi": "'मानचित्र का परिचय' के अंतर्गत किसका अर्थ \"मानचित्र पर नदी, सड़क, मंदिर, पुल आदि दर्शाने के अंतरराष्ट्रीय स्तर पर मान्य मानक प्रतीक\" है?",
+      "questionEn": "Under 'Introduction to Maps', which concept means \"Standardised symbols depicting rivers, roads, bridges, settlements across maps\"?",
+      "optionsHi": [
+        "मापनी (Scale)",
+        "प्रक्षेप (Projection)",
+        "रूढ़ चिह्न (Symbols)",
+        "सामान्यीकरण"
+      ],
+      "optionsEn": [
+        "Map Scale",
+        "Map Projection",
+        "Conventional Signs",
+        "Map Generalisation"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "रूढ़ चिह्न (Symbols): मानचित्र पर नदी, सड़क, मंदिर, पुल आदि दर्शाने के अंतरराष्ट्रीय स्तर पर मान्य मानक प्रतीक।",
+      "explanationEn": "Conventional Signs: Standardised symbols depicting rivers, roads, bridges, settlements across maps."
+    },
+    {
+      "id": 7,
+      "questionHi": "'मापनी (Scale)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Map Scale'?",
+      "optionsHi": [
+        "गोलाकार पृथ्वी के अक्षांश-देशांतर जाल को समतल सतह पर स्थानांतरित करने की विधि",
+        "उद्देश्य व मापनी के अनुसार अनावश्यक विवरण छोड़कर प्रमुख लक्षणों का सरल चयन",
+        "वृहद मापनी (कडैस्ट्रल, स्थलाकृतिक: छोटा क्षेत्र, विस्तृत विवरण); लघु मापनी (दीवार, एटलस: बड़ा क्षेत्र, कम विवरण)",
+        "मानचित्र पर दो बिंदुओं की दूरी तथा धरातल पर उन्हीं की वास्तविक दूरी का अनुपात"
+      ],
+      "optionsEn": [
+        "Mathematical transformation of spherical graticule onto a flat surface",
+        "Selective simplification of real-world features according to map scale and purpose",
+        "Large scale (cadastral/topo: small area, rich detail); Small scale (atlas/wall: large area, less detail)",
+        "Ratio between distance on a map and actual ground distance"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: मापनी (Scale) का तात्पर्य मानचित्र पर दो बिंदुओं की दूरी तथा धरातल पर उन्हीं की वास्तविक दूरी का अनुपात है।",
+      "explanationEn": "Correct: Map Scale means Ratio between distance on a map and actual ground distance."
+    },
+    {
+      "id": 8,
+      "questionHi": "'प्रक्षेप (Projection)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Map Projection'?",
+      "optionsHi": [
+        "गोलाकार पृथ्वी के अक्षांश-देशांतर जाल को समतल सतह पर स्थानांतरित करने की विधि",
+        "उद्देश्य व मापनी के अनुसार अनावश्यक विवरण छोड़कर प्रमुख लक्षणों का सरल चयन",
+        "वृहद मापनी (कडैस्ट्रल, स्थलाकृतिक: छोटा क्षेत्र, विस्तृत विवरण); लघु मापनी (दीवार, एटलस: बड़ा क्षेत्र, कम विवरण)",
+        "किसी विशिष्ट विषय जैसे वर्षा, जनसंख्या, फसल या खनिज वितरण दिखाने वाले मानचित्र"
+      ],
+      "optionsEn": [
+        "Mathematical transformation of spherical graticule onto a flat surface",
+        "Selective simplification of real-world features according to map scale and purpose",
+        "Large scale (cadastral/topo: small area, rich detail); Small scale (atlas/wall: large area, less detail)",
+        "Maps illustrating specific themes like rainfall, population density, crops or minerals"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: प्रक्षेप (Projection) का तात्पर्य गोलाकार पृथ्वी के अक्षांश-देशांतर जाल को समतल सतह पर स्थानांतरित करने की विधि है।",
+      "explanationEn": "Correct: Map Projection means Mathematical transformation of spherical graticule onto a flat surface."
+    },
+    {
+      "id": 9,
+      "questionHi": "'सामान्यीकरण' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Map Generalisation'?",
+      "optionsHi": [
+        "वृहद मापनी (कडैस्ट्रल, स्थलाकृतिक: छोटा क्षेत्र, विस्तृत विवरण); लघु मापनी (दीवार, एटलस: बड़ा क्षेत्र, कम विवरण)",
+        "उद्देश्य व मापनी के अनुसार अनावश्यक विवरण छोड़कर प्रमुख लक्षणों का सरल चयन",
+        "किसी विशिष्ट विषय जैसे वर्षा, जनसंख्या, फसल या खनिज वितरण दिखाने वाले मानचित्र",
+        "मानचित्र पर नदी, सड़क, मंदिर, पुल आदि दर्शाने के अंतरराष्ट्रीय स्तर पर मान्य मानक प्रतीक"
+      ],
+      "optionsEn": [
+        "Large scale (cadastral/topo: small area, rich detail); Small scale (atlas/wall: large area, less detail)",
+        "Selective simplification of real-world features according to map scale and purpose",
+        "Maps illustrating specific themes like rainfall, population density, crops or minerals",
+        "Standardised symbols depicting rivers, roads, bridges, settlements across maps"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: सामान्यीकरण का तात्पर्य उद्देश्य व मापनी के अनुसार अनावश्यक विवरण छोड़कर प्रमुख लक्षणों का सरल चयन है।",
+      "explanationEn": "Correct: Map Generalisation means Selective simplification of real-world features according to map scale and purpose."
+    },
+    {
+      "id": 10,
+      "questionHi": "'वृहद व लघु मापनी मानचित्र' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Large vs Small Scale Maps'?",
+      "optionsHi": [
+        "किसी विशिष्ट विषय जैसे वर्षा, जनसंख्या, फसल या खनिज वितरण दिखाने वाले मानचित्र",
+        "मानचित्र पर नदी, सड़क, मंदिर, पुल आदि दर्शाने के अंतरराष्ट्रीय स्तर पर मान्य मानक प्रतीक",
+        "वृहद मापनी (कडैस्ट्रल, स्थलाकृतिक: छोटा क्षेत्र, विस्तृत विवरण); लघु मापनी (दीवार, एटलस: बड़ा क्षेत्र, कम विवरण)",
+        "मानचित्र पर दो बिंदुओं की दूरी तथा धरातल पर उन्हीं की वास्तविक दूरी का अनुपात"
+      ],
+      "optionsEn": [
+        "Maps illustrating specific themes like rainfall, population density, crops or minerals",
+        "Standardised symbols depicting rivers, roads, bridges, settlements across maps",
+        "Large scale (cadastral/topo: small area, rich detail); Small scale (atlas/wall: large area, less detail)",
+        "Ratio between distance on a map and actual ground distance"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: वृहद व लघु मापनी मानचित्र का तात्पर्य वृहद मापनी (कडैस्ट्रल, स्थलाकृतिक: छोटा क्षेत्र, विस्तृत विवरण); लघु मापनी (दीवार, एटलस: बड़ा क्षेत्र, कम विवरण) है।",
+      "explanationEn": "Correct: Large vs Small Scale Maps means Large scale (cadastral/topo: small area, rich detail); Small scale (atlas/wall: large area, less detail)."
+    },
+    {
+      "id": 11,
+      "questionHi": "'विषयगत मानचित्र' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Thematic Maps'?",
+      "optionsHi": [
+        "मानचित्र पर नदी, सड़क, मंदिर, पुल आदि दर्शाने के अंतरराष्ट्रीय स्तर पर मान्य मानक प्रतीक",
+        "मानचित्र पर दो बिंदुओं की दूरी तथा धरातल पर उन्हीं की वास्तविक दूरी का अनुपात",
+        "गोलाकार पृथ्वी के अक्षांश-देशांतर जाल को समतल सतह पर स्थानांतरित करने की विधि",
+        "किसी विशिष्ट विषय जैसे वर्षा, जनसंख्या, फसल या खनिज वितरण दिखाने वाले मानचित्र"
+      ],
+      "optionsEn": [
+        "Standardised symbols depicting rivers, roads, bridges, settlements across maps",
+        "Ratio between distance on a map and actual ground distance",
+        "Mathematical transformation of spherical graticule onto a flat surface",
+        "Maps illustrating specific themes like rainfall, population density, crops or minerals"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: विषयगत मानचित्र का तात्पर्य किसी विशिष्ट विषय जैसे वर्षा, जनसंख्या, फसल या खनिज वितरण दिखाने वाले मानचित्र है।",
+      "explanationEn": "Correct: Thematic Maps means Maps illustrating specific themes like rainfall, population density, crops or minerals."
+    },
+    {
+      "id": 12,
+      "questionHi": "'मानचित्र का परिचय' की मुख्य सारणी के अनुसार \"1:500 से 1:4,000 — खेत, भूखंड व राजस्व अभिलेख\" किससे जुड़ा है?",
+      "questionEn": "According to 'Introduction to Maps' summary, which matches \"1:500 to 1:4,000 — Revenue records, plot boundaries\"?",
+      "optionsHi": [
+        "स्थलाकृतिक (Topo)",
+        "भू-संपत्ति (Cadastral)",
+        "दीवार मानचित्र",
+        "एटलस मानचित्र"
+      ],
+      "optionsEn": [
+        "Topographical Map",
+        "Cadastral Map",
+        "Wall Map",
+        "Atlas Map"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार भू-संपत्ति (Cadastral) की विशेषता '1:500 से 1:4,000' (खेत, भूखंड व राजस्व अभिलेख) है।",
+      "explanationEn": "From the table, Cadastral Map corresponds to '1:500 to 1:4,000' (Revenue records, plot boundaries)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'मानचित्र का परिचय' की मुख्य सारणी के अनुसार \"1:25,000 व 1:50,000 — ऊँचाई, ढाल, बस्ती व सड़क सर्वेक्षण\" किससे जुड़ा है?",
+      "questionEn": "According to 'Introduction to Maps' summary, which matches \"1:25,000 & 1:50,000 — Relief contours, drainage, roads, settlements\"?",
+      "optionsHi": [
+        "दीवार मानचित्र",
+        "एटलस मानचित्र",
+        "स्थलाकृतिक (Topo)",
+        "भू-संपत्ति (Cadastral)"
+      ],
+      "optionsEn": [
+        "Wall Map",
+        "Atlas Map",
+        "Topographical Map",
+        "Cadastral Map"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार स्थलाकृतिक (Topo) की विशेषता '1:25,000 व 1:50,000' (ऊँचाई, ढाल, बस्ती व सड़क सर्वेक्षण) है।",
+      "explanationEn": "From the table, Topographical Map corresponds to '1:25,000 & 1:50,000' (Relief contours, drainage, roads, settlements)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'मानचित्र का परिचय' की मुख्य सारणी के अनुसार \"1:1,00,000 से कम — कक्षा शिक्षण, महाद्वीप/देश प्रदर्शन\" किससे जुड़ा है?",
+      "questionEn": "According to 'Introduction to Maps' summary, which matches \"Small scale — Classroom teaching of countries/continents\"?",
+      "optionsHi": [
+        "एटलस मानचित्र",
+        "भू-संपत्ति (Cadastral)",
+        "स्थलाकृतिक (Topo)",
+        "दीवार मानचित्र"
+      ],
+      "optionsEn": [
+        "Atlas Map",
+        "Cadastral Map",
+        "Topographical Map",
+        "Wall Map"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार दीवार मानचित्र की विशेषता '1:1,00,000 से कम' (कक्षा शिक्षण, महाद्वीप/देश प्रदर्शन) है।",
+      "explanationEn": "From the table, Wall Map corresponds to 'Small scale' (Classroom teaching of countries/continents)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'मानचित्र का परिचय' की मुख्य सारणी के अनुसार \"अति लघु मापनी — वैश्विक जलवायु, जनसंख्या व संसाधन\" किससे जुड़ा है?",
+      "questionEn": "According to 'Introduction to Maps' summary, which matches \"Very small scale — Global themes, climate and macro patterns\"?",
+      "optionsHi": [
+        "एटलस मानचित्र",
+        "भू-संपत्ति (Cadastral)",
+        "स्थलाकृतिक (Topo)",
+        "दीवार मानचित्र"
+      ],
+      "optionsEn": [
+        "Atlas Map",
+        "Cadastral Map",
+        "Topographical Map",
+        "Wall Map"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार एटलस मानचित्र की विशेषता 'अति लघु मापनी' (वैश्विक जलवायु, जनसंख्या व संसाधन) है।",
+      "explanationEn": "From the table, Atlas Map corresponds to 'Very small scale' (Global themes, climate and macro patterns)."
+    }
+  ]
+}

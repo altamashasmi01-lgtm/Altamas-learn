@@ -1,0 +1,596 @@
+{
+  "classNumber": 11,
+  "subjectKey": "psychology",
+  "adhyayNumber": 3,
+  "labelHi": "अध्याय 3",
+  "labelEn": "Chapter 3",
+  "bookHi": "मनोविज्ञान — कक्षा 11",
+  "bookEn": "Psychology — Class XI",
+  "sectionHi": "अध्याय 3",
+  "sectionEn": "Chapter 3",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "मानव व्यवहार के आधार",
+  "titleEn": "The Bases of Human Behaviour",
+  "subtitleHi": "विकासवाद, तंत्रिका कोशिका (न्यूरॉन), मस्तिष्क भाग, अंतःस्रावी ग्रंथियाँ, आनुवंशिकता व संस्कृति",
+  "subtitleEn": "Evolution, Neuron & Synapse, Brain Lobes, Endocrine Glands, Heredity & Enculturation",
+  "summaryHi": "मानव व्यवहार जैविक (मस्तिष्क, न्यूरॉन, हार्मोन, जीन) और सांस्कृतिक-सामाजिक (समाजीकरण, परसंस्कृतिग्रहण) दोनों आधारों पर टिका है। केंद्रीय व स्वायत्त तंत्रिका तंत्र तथा अंतःस्रावी ग्रंथियाँ अनुभव व संवेग नियंत्रित करती हैं।",
+  "summaryEn": "Human behaviour rests on biological foundations (evolution, neurons, central/autonomic nervous system, endocrine hormones, genes) intertwined with cultural enculturation and socialisation.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "न्यूरॉन व सिनैप्स (Synapse)",
+      "termEn": "Neuron & Nerve Impulse",
+      "meaningHi": "तंत्रिका तंत्र की मूल कोशिका (डेंड्राइट -> कोशिकाकाय -> एक्सॉन); दो न्यूरॉनों के बीच के सूक्ष्म अंतराल (सिनैप्स) पर रासायनिक न्यूरोट्रांसमीटर से संदेश प्रवाह",
+      "meaningEn": "Basic nerve cell (dendrite -> soma -> axon); transmits all-or-none impulses via chemical neurotransmitters across synapses"
+    },
+    {
+      "termHi": "मस्तिष्क के 3 प्रमुख भाग",
+      "termEn": "Brain Regions & Lobes",
+      "meaningHi": "पश्चमस्तिष्क (मेडुला-श्वसन/हृदय, पोंस-निद्रा, सेरिबैलम-संतुलन), मध्यमस्तिष्क, अग्रमस्तिष्क (हाइपोथैलेमस-भूख/तापांतर, लिंबिक तंत्र-संवेग, प्रमस्तिष्क के 4 लोब)",
+      "meaningEn": "Hindbrain (Medulla, Pons, Cerebellum), Midbrain, Forebrain (Thalamus, Hypothalamus, Limbic system & 4 Cerebral Lobes)"
+    },
+    {
+      "termHi": "प्रमस्तिष्क के 4 लोब",
+      "termEn": "4 Cerebral Cortex Lobes",
+      "meaningHi": "फ्रंटल (चिंतन, निर्णय, गतिक), पैराइटल (स्पर्श, दाब, ताप), टेम्पोरल (श्रवण, भाषा-स्मृति), ऑसीपिटल (दृष्टि)",
+      "meaningEn": "Frontal (planning, reasoning, motor), Parietal (touch/somaesthetic), Temporal (hearing/language), Occipital (vision)"
+    },
+    {
+      "termHi": "स्वायत्त तंत्रिका तंत्र (ANS)",
+      "termEn": "Autonomic Nervous System",
+      "meaningHi": "अनुकंपी तंत्र ('लड़ो या भागो' — संकट में हृदय गति/ऊर्जा बढ़ाए); परानुकंपी तंत्र (संकट के बाद शरीर को शांत व सामान्य करे)",
+      "meaningEn": "Sympathetic ('Fight-or-Flight' adrenaline arousal) vs Parasympathetic ('Rest-and-Digest' calming recovery)"
+    },
+    {
+      "termHi": "अंतःस्रावी ग्रंथियाँ (Endocrine)",
+      "termEn": "Endocrine Glands (Hormones)",
+      "meaningHi": "नलिकाविहीन ग्रंथियाँ जो सीधे रक्त में हार्मोन छोड़ती हैं: पीयूष/पिट्यूटरी ('मास्टर ग्रंथि'), थायरॉयड (थायरॉक्सिन-चयापचय), एड्रिनल (एड्रेनालिन), अग्नाशय (इंसुलिन)",
+      "meaningEn": "Ductless glands releasing blood hormones: Pituitary (master), Thyroid (thyroxine), Adrenal (epinephrine), Pancreas (insulin), Gonads"
+    },
+    {
+      "termHi": "संस्कृतिग्रहण व परसंस्कृतिग्रहण",
+      "termEn": "Enculturation & Acculturation",
+      "meaningHi": "संस्कृतिग्रहण (अपने समाज की संस्कृति को देखकर सीखना); परसंस्कृतिग्रहण (बाहरी संस्कृति के संपर्क से बदलाव की 4 रणनीतियाँ: एकीकरण, आत्मसातीकरण, पृथक्करण, हाशियाकरण)",
+      "meaningEn": "Enculturation (learning native culture naturally) vs Acculturation (John Berry's 4 paths: Integration, Assimilation, Separation, Marginalisation)"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "मानव व्यवहार जैविक (मस्तिष्क, न्यूरॉन, हार्मोन, जीन) और सांस्कृतिक-सामाजिक (समाजीकरण, परसंस्कृतिग्रहण) दोनों आधारों पर टिका है। केंद्रीय व स्वायत्त तंत्रिका तंत्र तथा अंतःस्रावी ग्रंथियाँ अनुभव व संवेग नियंत्रित करती हैं।",
+        "पुस्तक संदर्भ: 'मनोविज्ञान — कक्षा 11' (अध्याय 3) के अंतर्गत 'मानव व्यवहार के आधार' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: न्यूरॉन व सिनैप्स (Synapse) — तंत्रिका तंत्र की मूल कोशिका (डेंड्राइट -> कोशिकाकाय -> एक्सॉन); दो न्यूरॉनों के बीच के सूक्ष्म अंतराल (सिनैप्स) पर रासायनिक न्यूरोट्रांसमीटर से संदेश प्रवाह।",
+        "पूरक सिद्धांत: मस्तिष्क के 3 प्रमुख भाग — पश्चमस्तिष्क (मेडुला-श्वसन/हृदय, पोंस-निद्रा, सेरिबैलम-संतुलन), मध्यमस्तिष्क, अग्रमस्तिष्क (हाइपोथैलेमस-भूख/तापांतर, लिंबिक तंत्र-संवेग, प्रमस्तिष्क के 4 लोब)।"
+      ],
+      "pointsEn": [
+        "Human behaviour rests on biological foundations (evolution, neurons, central/autonomic nervous system, endocrine hormones, genes) intertwined with cultural enculturation and socialisation.",
+        "Textbook context: Within 'Psychology — Class XI' (Chapter 3), 'The Bases of Human Behaviour' builds foundational mastery.",
+        "Core concept: Neuron & Nerve Impulse — Basic nerve cell (dendrite -> soma -> axon); transmits all-or-none impulses via chemical neurotransmitters across synapses.",
+        "Supporting idea: Brain Regions & Lobes — Hindbrain (Medulla, Pons, Cerebellum), Midbrain, Forebrain (Thalamus, Hypothalamus, Limbic system & 4 Cerebral Lobes)."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "द्विपाद चालन (Bipedalism), मुक्त हाथ व बड़ा प्रमस्तिष्क कॉर्टेक्स (Cerebral Cortex) मानव विकास के तीन जैविक लाभ हैं जिन्होंने औजार निर्माण व भाषा संभव बनाई।",
+        "मेरुदंड (Spinal Cord) मस्तिष्क के हस्तक्षेप के बिना त्वरित प्रतिवर्ती क्रियाओं (Reflex Actions — जैसे गरम तवे से हाथ झटकना) का संचालन करता है।",
+        "लिंबिक तंत्र (हिप्पोकैम्पस स्मृति निर्माण हेतु, एमिग्डाला भय/क्रोध संवेग हेतु) व हाइपोथैलेमस जीवन रक्षा कार्यों से जुड़े हैं।",
+        "जॉन बेरी की 4 परसंस्कृतिग्रहण रणनीतियाँ प्रवासी और अल्पसंख्यक समूहों के मनोवैज्ञानिक समायोजन को दर्शाती हैं ('एकीकरण' मानसिक स्वास्थ्य हेतु सर्वोत्तम है)।"
+      ],
+      "pointsEn": [
+        "Bipedal upright posture, opposable thumbs and enlarged cerebral cortex enabled toolmaking, language and complex culture.",
+        "Spinal cord mediates rapid Reflex Actions before sensory pain even reaches conscious brain cortex.",
+        "Hippocampus encodes new memories; Amygdala drives fear/aggression inside the Limbic System.",
+        "John Berry found Integration (keeping heritage while joining host society) yields best psychological wellbeing."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "भारत में परीक्षा या स्टेज पर बोलने से पहले दिल धड़कना अनुकंपी तंत्र व एड्रेनालिन स्राव का उदाहरण है; प्रस्तुति के बाद सामान्य होना परानुकंपी तंत्र है।",
+        "माता-पिता से प्राप्त जीन (जीनोटाइप) और पर्यावरण की अंतःक्रिया मिलकर वास्तविक लक्षण (फीनोटाइप) बनाते हैं।",
+        "आयोडीन की कमी से थायरॉक्सिन कम होने पर सुस्ती और मानसिक विकास में बाधा (Glandular imbalance) आ सकती है।",
+        "विविध भाषाओं व राज्यों के बीच प्रवास पर कई भारतीय परिवार 'एकीकरण' (अपनी बोली घर में + स्थानीय भाषा बाहर) अपनाते हैं।",
+        "सारणी त्वरित बिंदु: सेरिबैलम (अनुमस्तिष्क) — पश्चमस्तिष्क (शारीरिक संतुलन, मुद्रा व सूक्ष्म गतिक समन्वय); हाइपोथैलेमस व लिंबिक तंत्र — अग्रमस्तिष्क (भूख, प्यास, ताप नियंत्रण तथा भय-क्रोध संवेग); फ्रंटल व ऑसीपिटल लोब — प्रमस्तिष्क कॉर्टेक्स (नियोजन/तर्क (फ्रंटल) व दृष्टि प्रसंस्करण (ऑसीपिटल)); एड्रिनल व पीयूष ग्रंथि — अंतःस्रावी तंत्र (तनाव प्रतिक्रिया (एड्रेनालिन) व अन्य ग्रंथि नियंत्रण (पीयूष))।"
+      ],
+      "pointsEn": [
+        "Stage-fright racing heart = Sympathetic + Adrenal activation; relaxing afterward = Parasympathetic balance.",
+        "Genotype (inherited DNA) interacts continuously with nutrition/schooling to express Phenotype.",
+        "Hypothyroidism causes lethargy and metabolic slowing, highlighting mind–hormone unity.",
+        "Indian internal migrants balancing home dialect with host city culture illustrate Berry's Integration.",
+        "Quick table highlight: Cerebellum — Hindbrain (Posture, balance & smooth motor coordination); Hypothalamus & Limbic — Forebrain (Hunger, thirst, temperature, fear & memory); Frontal & Occipital Lobes — Cerebral Cortex (Executive reasoning (Frontal) & vision (Occipital)); Adrenal & Pituitary — Endocrine System (Fight-or-flight arousal & master hormonal regulation)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "न्यूरॉन व सिनैप्स (Synapse) — तंत्रिका तंत्र की मूल कोशिका (डेंड्राइट -> कोशिकाकाय -> एक्सॉन); दो न्यूरॉनों के बीच के सूक्ष्म अंतराल (सिनैप्स) पर रासायनिक न्यूरोट्रांसमीटर से संदेश प्रवाह।",
+        "मस्तिष्क के 3 प्रमुख भाग — पश्चमस्तिष्क (मेडुला-श्वसन/हृदय, पोंस-निद्रा, सेरिबैलम-संतुलन), मध्यमस्तिष्क, अग्रमस्तिष्क (हाइपोथैलेमस-भूख/तापांतर, लिंबिक तंत्र-संवेग, प्रमस्तिष्क के 4 लोब)।",
+        "प्रमस्तिष्क के 4 लोब — फ्रंटल (चिंतन, निर्णय, गतिक), पैराइटल (स्पर्श, दाब, ताप), टेम्पोरल (श्रवण, भाषा-स्मृति), ऑसीपिटल (दृष्टि)।",
+        "स्वायत्त तंत्रिका तंत्र (ANS) — अनुकंपी तंत्र ('लड़ो या भागो' — संकट में हृदय गति/ऊर्जा बढ़ाए); परानुकंपी तंत्र (संकट के बाद शरीर को शांत व सामान्य करे)।",
+        "अंतःस्रावी ग्रंथियाँ (Endocrine) — नलिकाविहीन ग्रंथियाँ जो सीधे रक्त में हार्मोन छोड़ती हैं: पीयूष/पिट्यूटरी ('मास्टर ग्रंथि'), थायरॉयड (थायरॉक्सिन-चयापचय), एड्रिनल (एड्रेनालिन), अग्नाशय (इंसुलिन)।",
+        "संस्कृतिग्रहण व परसंस्कृतिग्रहण — संस्कृतिग्रहण (अपने समाज की संस्कृति को देखकर सीखना); परसंस्कृतिग्रहण (बाहरी संस्कृति के संपर्क से बदलाव की 4 रणनीतियाँ: एकीकरण, आत्मसातीकरण, पृथक्करण, हाशियाकरण)।"
+      ],
+      "pointsEn": [
+        "Neuron & Nerve Impulse — Basic nerve cell (dendrite -> soma -> axon); transmits all-or-none impulses via chemical neurotransmitters across synapses.",
+        "Brain Regions & Lobes — Hindbrain (Medulla, Pons, Cerebellum), Midbrain, Forebrain (Thalamus, Hypothalamus, Limbic system & 4 Cerebral Lobes).",
+        "4 Cerebral Cortex Lobes — Frontal (planning, reasoning, motor), Parietal (touch/somaesthetic), Temporal (hearing/language), Occipital (vision).",
+        "Autonomic Nervous System — Sympathetic ('Fight-or-Flight' adrenaline arousal) vs Parasympathetic ('Rest-and-Digest' calming recovery).",
+        "Endocrine Glands (Hormones) — Ductless glands releasing blood hormones: Pituitary (master), Thyroid (thyroxine), Adrenal (epinephrine), Pancreas (insulin), Gonads.",
+        "Enculturation & Acculturation — Enculturation (learning native culture naturally) vs Acculturation (John Berry's 4 paths: Integration, Assimilation, Separation, Marginalisation)."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "आरेख अभ्यास: न्यूरॉन के मुख्य भाग (डेंड्राइट, सोमा, एक्सॉन, मायलिन शीथ, टर्मिनल बटन) तथा मस्तिष्क के 4 लोब का चित्र बनाएँ।",
+        "तुलना तालिका: अनुकंपी बनाम परानुकंपी तंत्रिका तंत्र तथा पीयूष बनाम एड्रिनल बनाम थायरॉयड ग्रंथि।",
+        "अभ्यास: जॉन बेरी के परसंस्कृतिग्रहण के 4 प्रकार (एकीकरण, आत्मसातीकरण, पृथक्करण, हाशियाकरण) लिखें।",
+        "परीक्षा टिप: 'ऑल-ऑर-नन लॉ' (न्यूरॉन या तो पूर्ण वेग से फायर करता है या नहीं) और 'मास्टर ग्रंथि' (पिट्यूटरी) जरूर याद रखें।"
+      ],
+      "pointsEn": [
+        "Diagrams: Sketch a Neuron (dendrites, soma, axon, myelin, synapse) and the 4 Cerebral Lobes.",
+        "Contrast sheet: Sympathetic vs Parasympathetic divisions; Pituitary vs Thyroid vs Adrenal glands.",
+        "Concepts: Summarise John Berry's 4 Acculturation strategies clearly.",
+        "Exam tip: Remember 'All-or-None Law' of nerve conduction and Pituitary as the Master Gland."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "मस्तिष्क भाग एवं प्रमुख अंतःस्रावी ग्रंथियाँ",
+      "titleEn": "Brain Structures & Endocrine Glands Summary",
+      "headersHi": [
+        "संरचना / ग्रंथि",
+        "स्थान / प्रकार",
+        "प्रमुख कार्य"
+      ],
+      "headersEn": [
+        "Structure / Gland",
+        "Division",
+        "Primary Function"
+      ],
+      "rowsHi": [
+        [
+          "सेरिबैलम (अनुमस्तिष्क)",
+          "पश्चमस्तिष्क",
+          "शारीरिक संतुलन, मुद्रा व सूक्ष्म गतिक समन्वय"
+        ],
+        [
+          "हाइपोथैलेमस व लिंबिक तंत्र",
+          "अग्रमस्तिष्क",
+          "भूख, प्यास, ताप नियंत्रण तथा भय-क्रोध संवेग"
+        ],
+        [
+          "फ्रंटल व ऑसीपिटल लोब",
+          "प्रमस्तिष्क कॉर्टेक्स",
+          "नियोजन/तर्क (फ्रंटल) व दृष्टि प्रसंस्करण (ऑसीपिटल)"
+        ],
+        [
+          "एड्रिनल व पीयूष ग्रंथि",
+          "अंतःस्रावी तंत्र",
+          "तनाव प्रतिक्रिया (एड्रेनालिन) व अन्य ग्रंथि नियंत्रण (पीयूष)"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Cerebellum",
+          "Hindbrain",
+          "Posture, balance & smooth motor coordination"
+        ],
+        [
+          "Hypothalamus & Limbic",
+          "Forebrain",
+          "Hunger, thirst, temperature, fear & memory"
+        ],
+        [
+          "Frontal & Occipital Lobes",
+          "Cerebral Cortex",
+          "Executive reasoning (Frontal) & vision (Occipital)"
+        ],
+        [
+          "Adrenal & Pituitary",
+          "Endocrine System",
+          "Fight-or-flight arousal & master hormonal regulation"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'मानव व्यवहार के आधार' अध्याय के संदर्भ में 'न्यूरॉन व सिनैप्स (Synapse)' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Neuron & Nerve Impulse' in the context of 'The Bases of Human Behaviour'.",
+      "answerHi": "न्यूरॉन व सिनैप्स (Synapse): तंत्रिका तंत्र की मूल कोशिका (डेंड्राइट -> कोशिकाकाय -> एक्सॉन); दो न्यूरॉनों के बीच के सूक्ष्म अंतराल (सिनैप्स) पर रासायनिक न्यूरोट्रांसमीटर से संदेश प्रवाह।",
+      "answerEn": "Neuron & Nerve Impulse: Basic nerve cell (dendrite -> soma -> axon); transmits all-or-none impulses via chemical neurotransmitters across synapses."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'मस्तिष्क के 3 प्रमुख भाग' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Brain Regions & Lobes'?",
+      "answerHi": "मस्तिष्क के 3 प्रमुख भाग: पश्चमस्तिष्क (मेडुला-श्वसन/हृदय, पोंस-निद्रा, सेरिबैलम-संतुलन), मध्यमस्तिष्क, अग्रमस्तिष्क (हाइपोथैलेमस-भूख/तापांतर, लिंबिक तंत्र-संवेग, प्रमस्तिष्क के 4 लोब)।",
+      "answerEn": "Brain Regions & Lobes: Hindbrain (Medulla, Pons, Cerebellum), Midbrain, Forebrain (Thalamus, Hypothalamus, Limbic system & 4 Cerebral Lobes)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'मानव व्यवहार के आधार' में 'प्रमस्तिष्क के 4 लोब' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of '4 Cerebral Cortex Lobes' in 'The Bases of Human Behaviour' in one sentence.",
+      "answerHi": "प्रमस्तिष्क के 4 लोब का अर्थ फ्रंटल (चिंतन, निर्णय, गतिक), पैराइटल (स्पर्श, दाब, ताप), टेम्पोरल (श्रवण, भाषा-स्मृति), ऑसीपिटल (दृष्टि) है।",
+      "answerEn": "4 Cerebral Cortex Lobes refers to Frontal (planning, reasoning, motor), Parietal (touch/somaesthetic), Temporal (hearing/language), Occipital (vision)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'स्वायत्त तंत्रिका तंत्र (ANS)' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Autonomic Nervous System' used?",
+      "answerHi": "स्वायत्त तंत्रिका तंत्र (ANS): अनुकंपी तंत्र ('लड़ो या भागो' — संकट में हृदय गति/ऊर्जा बढ़ाए); परानुकंपी तंत्र (संकट के बाद शरीर को शांत व सामान्य करे)।",
+      "answerEn": "Autonomic Nervous System: Sympathetic ('Fight-or-Flight' adrenaline arousal) vs Parasympathetic ('Rest-and-Digest' calming recovery)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'मानव व्यवहार के आधार' में 'न्यूरॉन व सिनैप्स (Synapse)' और 'मस्तिष्क के 3 प्रमुख भाग' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Neuron & Nerve Impulse' and 'Brain Regions & Lobes' in 'The Bases of Human Behaviour'.",
+      "answerHi": "(1) न्यूरॉन व सिनैप्स (Synapse): तंत्रिका तंत्र की मूल कोशिका (डेंड्राइट -> कोशिकाकाय -> एक्सॉन); दो न्यूरॉनों के बीच के सूक्ष्म अंतराल (सिनैप्स) पर रासायनिक न्यूरोट्रांसमीटर से संदेश प्रवाह। (2) मस्तिष्क के 3 प्रमुख भाग: पश्चमस्तिष्क (मेडुला-श्वसन/हृदय, पोंस-निद्रा, सेरिबैलम-संतुलन), मध्यमस्तिष्क, अग्रमस्तिष्क (हाइपोथैलेमस-भूख/तापांतर, लिंबिक तंत्र-संवेग, प्रमस्तिष्क के 4 लोब)। (3) द्विपाद चालन (Bipedalism), मुक्त हाथ व बड़ा प्रमस्तिष्क कॉर्टेक्स (Cerebral Cortex) मानव विकास के तीन जैविक लाभ हैं जिन्होंने औजार निर्माण व भाषा संभव बनाई।",
+      "answerEn": "(1) Neuron & Nerve Impulse: Basic nerve cell (dendrite -> soma -> axon); transmits all-or-none impulses via chemical neurotransmitters across synapses. (2) Brain Regions & Lobes: Hindbrain (Medulla, Pons, Cerebellum), Midbrain, Forebrain (Thalamus, Hypothalamus, Limbic system & 4 Cerebral Lobes). (3) Bipedal upright posture, opposable thumbs and enlarged cerebral cortex enabled toolmaking, language and complex culture."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'प्रमस्तिष्क के 4 लोब' तथा 'अंतःस्रावी ग्रंथियाँ (Endocrine)' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of '4 Cerebral Cortex Lobes' and 'Endocrine Glands (Hormones)'.",
+      "answerHi": "(1) प्रमस्तिष्क के 4 लोब: फ्रंटल (चिंतन, निर्णय, गतिक), पैराइटल (स्पर्श, दाब, ताप), टेम्पोरल (श्रवण, भाषा-स्मृति), ऑसीपिटल (दृष्टि)। (2) अंतःस्रावी ग्रंथियाँ (Endocrine): नलिकाविहीन ग्रंथियाँ जो सीधे रक्त में हार्मोन छोड़ती हैं: पीयूष/पिट्यूटरी ('मास्टर ग्रंथि'), थायरॉयड (थायरॉक्सिन-चयापचय), एड्रिनल (एड्रेनालिन), अग्नाशय (इंसुलिन)। (3) व्यावहारिक पक्ष: भारत में परीक्षा या स्टेज पर बोलने से पहले दिल धड़कना अनुकंपी तंत्र व एड्रेनालिन स्राव का उदाहरण है; प्रस्तुति के बाद सामान्य होना परानुकंपी तंत्र है।",
+      "answerEn": "(1) 4 Cerebral Cortex Lobes: Frontal (planning, reasoning, motor), Parietal (touch/somaesthetic), Temporal (hearing/language), Occipital (vision). (2) Endocrine Glands (Hormones): Ductless glands releasing blood hormones: Pituitary (master), Thyroid (thyroxine), Adrenal (epinephrine), Pancreas (insulin), Gonads. (3) Practical relevance: Stage-fright racing heart = Sympathetic + Adrenal activation; relaxing afterward = Parasympathetic balance."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'मानव व्यवहार के आधार' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'The Bases of Human Behaviour' in three points.",
+      "answerHi": "(1) भारत में परीक्षा या स्टेज पर बोलने से पहले दिल धड़कना अनुकंपी तंत्र व एड्रेनालिन स्राव का उदाहरण है; प्रस्तुति के बाद सामान्य होना परानुकंपी तंत्र है। (2) माता-पिता से प्राप्त जीन (जीनोटाइप) और पर्यावरण की अंतःक्रिया मिलकर वास्तविक लक्षण (फीनोटाइप) बनाते हैं। (3) आयोडीन की कमी से थायरॉक्सिन कम होने पर सुस्ती और मानसिक विकास में बाधा (Glandular imbalance) आ सकती है।",
+      "answerEn": "(1) Stage-fright racing heart = Sympathetic + Adrenal activation; relaxing afterward = Parasympathetic balance. (2) Genotype (inherited DNA) interacts continuously with nutrition/schooling to express Phenotype. (3) Hypothyroidism causes lethargy and metabolic slowing, highlighting mind–hormone unity."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'मानव व्यवहार के आधार' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'The Bases of Human Behaviour'.",
+      "answerHi": "(1) आरेख अभ्यास: न्यूरॉन के मुख्य भाग (डेंड्राइट, सोमा, एक्सॉन, मायलिन शीथ, टर्मिनल बटन) तथा मस्तिष्क के 4 लोब का चित्र बनाएँ। (2) तुलना तालिका: अनुकंपी बनाम परानुकंपी तंत्रिका तंत्र तथा पीयूष बनाम एड्रिनल बनाम थायरॉयड ग्रंथि। (3) अभ्यास: जॉन बेरी के परसंस्कृतिग्रहण के 4 प्रकार (एकीकरण, आत्मसातीकरण, पृथक्करण, हाशियाकरण) लिखें।",
+      "answerEn": "(1) Diagrams: Sketch a Neuron (dendrites, soma, axon, myelin, synapse) and the 4 Cerebral Lobes. (2) Contrast sheet: Sympathetic vs Parasympathetic divisions; Pituitary vs Thyroid vs Adrenal glands. (3) Concepts: Summarise John Berry's 4 Acculturation strategies clearly."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'मानव व्यवहार के आधार' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'The Bases of Human Behaviour'.",
+      "answerHi": "मानव व्यवहार जैविक (मस्तिष्क, न्यूरॉन, हार्मोन, जीन) और सांस्कृतिक-सामाजिक (समाजीकरण, परसंस्कृतिग्रहण) दोनों आधारों पर टिका है। केंद्रीय व स्वायत्त तंत्रिका तंत्र तथा अंतःस्रावी ग्रंथियाँ अनुभव व संवेग नियंत्रित करती हैं। मुख्य घटक: (1) द्विपाद चालन (Bipedalism), मुक्त हाथ व बड़ा प्रमस्तिष्क कॉर्टेक्स (Cerebral Cortex) मानव विकास के तीन जैविक लाभ हैं जिन्होंने औजार निर्माण व भाषा संभव बनाई। (2) मेरुदंड (Spinal Cord) मस्तिष्क के हस्तक्षेप के बिना त्वरित प्रतिवर्ती क्रियाओं (Reflex Actions — जैसे गरम तवे से हाथ झटकना) का संचालन करता है। (3) लिंबिक तंत्र (हिप्पोकैम्पस स्मृति निर्माण हेतु, एमिग्डाला भय/क्रोध संवेग हेतु) व हाइपोथैलेमस जीवन रक्षा कार्यों से जुड़े हैं। (4) जॉन बेरी की 4 परसंस्कृतिग्रहण रणनीतियाँ प्रवासी और अल्पसंख्यक समूहों के मनोवैज्ञानिक समायोजन को दर्शाती हैं ('एकीकरण' मानसिक स्वास्थ्य हेतु सर्वोत्तम है)। तुलनात्मक सारणी के अनुसार: सेरिबैलम (अनुमस्तिष्क) — पश्चमस्तिष्क (शारीरिक संतुलन, मुद्रा व सूक्ष्म गतिक समन्वय); हाइपोथैलेमस व लिंबिक तंत्र — अग्रमस्तिष्क (भूख, प्यास, ताप नियंत्रण तथा भय-क्रोध संवेग); फ्रंटल व ऑसीपिटल लोब — प्रमस्तिष्क कॉर्टेक्स (नियोजन/तर्क (फ्रंटल) व दृष्टि प्रसंस्करण (ऑसीपिटल)); एड्रिनल व पीयूष ग्रंथि — अंतःस्रावी तंत्र (तनाव प्रतिक्रिया (एड्रेनालिन) व अन्य ग्रंथि नियंत्रण (पीयूष))।",
+      "answerEn": "Human behaviour rests on biological foundations (evolution, neurons, central/autonomic nervous system, endocrine hormones, genes) intertwined with cultural enculturation and socialisation. Core components: (1) Bipedal upright posture, opposable thumbs and enlarged cerebral cortex enabled toolmaking, language and complex culture. (2) Spinal cord mediates rapid Reflex Actions before sensory pain even reaches conscious brain cortex. (3) Hippocampus encodes new memories; Amygdala drives fear/aggression inside the Limbic System. (4) John Berry found Integration (keeping heritage while joining host society) yields best psychological wellbeing. Key comparison: Cerebellum — Hindbrain (Posture, balance & smooth motor coordination); Hypothalamus & Limbic — Forebrain (Hunger, thirst, temperature, fear & memory); Frontal & Occipital Lobes — Cerebral Cortex (Executive reasoning (Frontal) & vision (Occipital)); Adrenal & Pituitary — Endocrine System (Fight-or-flight arousal & master hormonal regulation)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'मानव व्यवहार के आधार' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'The Bases of Human Behaviour' with examples.",
+      "answerHi": "तुलनात्मक विवरण (मस्तिष्क भाग एवं प्रमुख अंतःस्रावी ग्रंथियाँ): सेरिबैलम (अनुमस्तिष्क) — पश्चमस्तिष्क (शारीरिक संतुलन, मुद्रा व सूक्ष्म गतिक समन्वय); हाइपोथैलेमस व लिंबिक तंत्र — अग्रमस्तिष्क (भूख, प्यास, ताप नियंत्रण तथा भय-क्रोध संवेग); फ्रंटल व ऑसीपिटल लोब — प्रमस्तिष्क कॉर्टेक्स (नियोजन/तर्क (फ्रंटल) व दृष्टि प्रसंस्करण (ऑसीपिटल)); एड्रिनल व पीयूष ग्रंथि — अंतःस्रावी तंत्र (तनाव प्रतिक्रिया (एड्रेनालिन) व अन्य ग्रंथि नियंत्रण (पीयूष))। इसके अतिरिक्त स्वायत्त तंत्रिका तंत्र (ANS) (अनुकंपी तंत्र ('लड़ो या भागो' — संकट में हृदय गति/ऊर्जा बढ़ाए); परानुकंपी तंत्र (संकट के बाद शरीर को शांत व सामान्य करे)) तथा संस्कृतिग्रहण व परसंस्कृतिग्रहण (संस्कृतिग्रहण (अपने समाज की संस्कृति को देखकर सीखना); परसंस्कृतिग्रहण (बाहरी संस्कृति के संपर्क से बदलाव की 4 रणनीतियाँ: एकीकरण, आत्मसातीकरण, पृथक्करण, हाशियाकरण)) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Brain Structures & Endocrine Glands Summary): Cerebellum — Hindbrain (Posture, balance & smooth motor coordination); Hypothalamus & Limbic — Forebrain (Hunger, thirst, temperature, fear & memory); Frontal & Occipital Lobes — Cerebral Cortex (Executive reasoning (Frontal) & vision (Occipital)); Adrenal & Pituitary — Endocrine System (Fight-or-flight arousal & master hormonal regulation). Furthermore, Autonomic Nervous System (Sympathetic ('Fight-or-Flight' adrenaline arousal) vs Parasympathetic ('Rest-and-Digest' calming recovery)) and Enculturation & Acculturation (Enculturation (learning native culture naturally) vs Acculturation (John Berry's 4 paths: Integration, Assimilation, Separation, Marginalisation)) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'मानव व्यवहार के आधार' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'The Bases of Human Behaviour' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) भारत में परीक्षा या स्टेज पर बोलने से पहले दिल धड़कना अनुकंपी तंत्र व एड्रेनालिन स्राव का उदाहरण है; प्रस्तुति के बाद सामान्य होना परानुकंपी तंत्र है। (2) माता-पिता से प्राप्त जीन (जीनोटाइप) और पर्यावरण की अंतःक्रिया मिलकर वास्तविक लक्षण (फीनोटाइप) बनाते हैं। (3) आयोडीन की कमी से थायरॉक्सिन कम होने पर सुस्ती और मानसिक विकास में बाधा (Glandular imbalance) आ सकती है। (4) अंतःस्रावी ग्रंथियाँ (Endocrine): नलिकाविहीन ग्रंथियाँ जो सीधे रक्त में हार्मोन छोड़ती हैं: पीयूष/पिट्यूटरी ('मास्टर ग्रंथि'), थायरॉयड (थायरॉक्सिन-चयापचय), एड्रिनल (एड्रेनालिन), अग्नाशय (इंसुलिन)। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Stage-fright racing heart = Sympathetic + Adrenal activation; relaxing afterward = Parasympathetic balance. (2) Genotype (inherited DNA) interacts continuously with nutrition/schooling to express Phenotype. (3) Hypothyroidism causes lethargy and metabolic slowing, highlighting mind–hormone unity. (4) Endocrine Glands (Hormones): Ductless glands releasing blood hormones: Pituitary (master), Thyroid (thyroxine), Adrenal (epinephrine), Pancreas (insulin), Gonads. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'मानव व्यवहार के आधार' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'The Bases of Human Behaviour'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) आरेख अभ्यास: न्यूरॉन के मुख्य भाग (डेंड्राइट, सोमा, एक्सॉन, मायलिन शीथ, टर्मिनल बटन) तथा मस्तिष्क के 4 लोब का चित्र बनाएँ। (2) तुलना तालिका: अनुकंपी बनाम परानुकंपी तंत्रिका तंत्र तथा पीयूष बनाम एड्रिनल बनाम थायरॉयड ग्रंथि। (3) अभ्यास: जॉन बेरी के परसंस्कृतिग्रहण के 4 प्रकार (एकीकरण, आत्मसातीकरण, पृथक्करण, हाशियाकरण) लिखें। (4) परीक्षा टिप: 'ऑल-ऑर-नन लॉ' (न्यूरॉन या तो पूर्ण वेग से फायर करता है या नहीं) और 'मास्टर ग्रंथि' (पिट्यूटरी) जरूर याद रखें। मौखिकी हेतु सभी मुख्य शब्द (न्यूरॉन व सिनैप्स (Synapse), मस्तिष्क के 3 प्रमुख भाग, प्रमस्तिष्क के 4 लोब) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Diagrams: Sketch a Neuron (dendrites, soma, axon, myelin, synapse) and the 4 Cerebral Lobes. (2) Contrast sheet: Sympathetic vs Parasympathetic divisions; Pituitary vs Thyroid vs Adrenal glands. (3) Concepts: Summarise John Berry's 4 Acculturation strategies clearly. (4) Exam tip: Remember 'All-or-None Law' of nerve conduction and Pituitary as the Master Gland. Keep core terms (Neuron & Nerve Impulse, Brain Regions & Lobes, 4 Cerebral Cortex Lobes) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'मानव व्यवहार के आधार' के अंतर्गत किसका अर्थ \"तंत्रिका तंत्र की मूल कोशिका (डेंड्राइट -> कोशिकाकाय -> एक्सॉन); दो न्यूरॉनों के बीच के सूक्ष्म अंतराल (सिनैप्स) पर रासायनिक न्यूरोट्रांसमीटर से संदेश प्रवाह\" है?",
+      "questionEn": "Under 'The Bases of Human Behaviour', which concept means \"Basic nerve cell (dendrite -> soma -> axon); transmits all-or-none impulses via chemical neurotransmitters across synapses\"?",
+      "optionsHi": [
+        "मस्तिष्क के 3 प्रमुख भाग",
+        "प्रमस्तिष्क के 4 लोब",
+        "स्वायत्त तंत्रिका तंत्र (ANS)",
+        "न्यूरॉन व सिनैप्स (Synapse)"
+      ],
+      "optionsEn": [
+        "Brain Regions & Lobes",
+        "4 Cerebral Cortex Lobes",
+        "Autonomic Nervous System",
+        "Neuron & Nerve Impulse"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "न्यूरॉन व सिनैप्स (Synapse): तंत्रिका तंत्र की मूल कोशिका (डेंड्राइट -> कोशिकाकाय -> एक्सॉन); दो न्यूरॉनों के बीच के सूक्ष्म अंतराल (सिनैप्स) पर रासायनिक न्यूरोट्रांसमीटर से संदेश प्रवाह।",
+      "explanationEn": "Neuron & Nerve Impulse: Basic nerve cell (dendrite -> soma -> axon); transmits all-or-none impulses via chemical neurotransmitters across synapses."
+    },
+    {
+      "id": 2,
+      "questionHi": "'मानव व्यवहार के आधार' के अंतर्गत किसका अर्थ \"पश्चमस्तिष्क (मेडुला-श्वसन/हृदय, पोंस-निद्रा, सेरिबैलम-संतुलन), मध्यमस्तिष्क, अग्रमस्तिष्क (हाइपोथैलेमस-भूख/तापांतर, लिंबिक तंत्र-संवेग, प्रमस्तिष्क के 4 लोब)\" है?",
+      "questionEn": "Under 'The Bases of Human Behaviour', which concept means \"Hindbrain (Medulla, Pons, Cerebellum), Midbrain, Forebrain (Thalamus, Hypothalamus, Limbic system & 4 Cerebral Lobes)\"?",
+      "optionsHi": [
+        "मस्तिष्क के 3 प्रमुख भाग",
+        "प्रमस्तिष्क के 4 लोब",
+        "स्वायत्त तंत्रिका तंत्र (ANS)",
+        "अंतःस्रावी ग्रंथियाँ (Endocrine)"
+      ],
+      "optionsEn": [
+        "Brain Regions & Lobes",
+        "4 Cerebral Cortex Lobes",
+        "Autonomic Nervous System",
+        "Endocrine Glands (Hormones)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "मस्तिष्क के 3 प्रमुख भाग: पश्चमस्तिष्क (मेडुला-श्वसन/हृदय, पोंस-निद्रा, सेरिबैलम-संतुलन), मध्यमस्तिष्क, अग्रमस्तिष्क (हाइपोथैलेमस-भूख/तापांतर, लिंबिक तंत्र-संवेग, प्रमस्तिष्क के 4 लोब)।",
+      "explanationEn": "Brain Regions & Lobes: Hindbrain (Medulla, Pons, Cerebellum), Midbrain, Forebrain (Thalamus, Hypothalamus, Limbic system & 4 Cerebral Lobes)."
+    },
+    {
+      "id": 3,
+      "questionHi": "'मानव व्यवहार के आधार' के अंतर्गत किसका अर्थ \"फ्रंटल (चिंतन, निर्णय, गतिक), पैराइटल (स्पर्श, दाब, ताप), टेम्पोरल (श्रवण, भाषा-स्मृति), ऑसीपिटल (दृष्टि)\" है?",
+      "questionEn": "Under 'The Bases of Human Behaviour', which concept means \"Frontal (planning, reasoning, motor), Parietal (touch/somaesthetic), Temporal (hearing/language), Occipital (vision)\"?",
+      "optionsHi": [
+        "स्वायत्त तंत्रिका तंत्र (ANS)",
+        "प्रमस्तिष्क के 4 लोब",
+        "अंतःस्रावी ग्रंथियाँ (Endocrine)",
+        "संस्कृतिग्रहण व परसंस्कृतिग्रहण"
+      ],
+      "optionsEn": [
+        "Autonomic Nervous System",
+        "4 Cerebral Cortex Lobes",
+        "Endocrine Glands (Hormones)",
+        "Enculturation & Acculturation"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "प्रमस्तिष्क के 4 लोब: फ्रंटल (चिंतन, निर्णय, गतिक), पैराइटल (स्पर्श, दाब, ताप), टेम्पोरल (श्रवण, भाषा-स्मृति), ऑसीपिटल (दृष्टि)।",
+      "explanationEn": "4 Cerebral Cortex Lobes: Frontal (planning, reasoning, motor), Parietal (touch/somaesthetic), Temporal (hearing/language), Occipital (vision)."
+    },
+    {
+      "id": 4,
+      "questionHi": "'मानव व्यवहार के आधार' के अंतर्गत किसका अर्थ \"अनुकंपी तंत्र ('लड़ो या भागो' — संकट में हृदय गति/ऊर्जा बढ़ाए); परानुकंपी तंत्र (संकट के बाद शरीर को शांत व सामान्य करे)\" है?",
+      "questionEn": "Under 'The Bases of Human Behaviour', which concept means \"Sympathetic ('Fight-or-Flight' adrenaline arousal) vs Parasympathetic ('Rest-and-Digest' calming recovery)\"?",
+      "optionsHi": [
+        "अंतःस्रावी ग्रंथियाँ (Endocrine)",
+        "संस्कृतिग्रहण व परसंस्कृतिग्रहण",
+        "स्वायत्त तंत्रिका तंत्र (ANS)",
+        "न्यूरॉन व सिनैप्स (Synapse)"
+      ],
+      "optionsEn": [
+        "Endocrine Glands (Hormones)",
+        "Enculturation & Acculturation",
+        "Autonomic Nervous System",
+        "Neuron & Nerve Impulse"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "स्वायत्त तंत्रिका तंत्र (ANS): अनुकंपी तंत्र ('लड़ो या भागो' — संकट में हृदय गति/ऊर्जा बढ़ाए); परानुकंपी तंत्र (संकट के बाद शरीर को शांत व सामान्य करे)।",
+      "explanationEn": "Autonomic Nervous System: Sympathetic ('Fight-or-Flight' adrenaline arousal) vs Parasympathetic ('Rest-and-Digest' calming recovery)."
+    },
+    {
+      "id": 5,
+      "questionHi": "'मानव व्यवहार के आधार' के अंतर्गत किसका अर्थ \"नलिकाविहीन ग्रंथियाँ जो सीधे रक्त में हार्मोन छोड़ती हैं: पीयूष/पिट्यूटरी ('मास्टर ग्रंथि'), थायरॉयड (थायरॉक्सिन-चयापचय), एड्रिनल (एड्रेनालिन), अग्नाशय (इंसुलिन)\" है?",
+      "questionEn": "Under 'The Bases of Human Behaviour', which concept means \"Ductless glands releasing blood hormones: Pituitary (master), Thyroid (thyroxine), Adrenal (epinephrine), Pancreas (insulin), Gonads\"?",
+      "optionsHi": [
+        "संस्कृतिग्रहण व परसंस्कृतिग्रहण",
+        "न्यूरॉन व सिनैप्स (Synapse)",
+        "मस्तिष्क के 3 प्रमुख भाग",
+        "अंतःस्रावी ग्रंथियाँ (Endocrine)"
+      ],
+      "optionsEn": [
+        "Enculturation & Acculturation",
+        "Neuron & Nerve Impulse",
+        "Brain Regions & Lobes",
+        "Endocrine Glands (Hormones)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "अंतःस्रावी ग्रंथियाँ (Endocrine): नलिकाविहीन ग्रंथियाँ जो सीधे रक्त में हार्मोन छोड़ती हैं: पीयूष/पिट्यूटरी ('मास्टर ग्रंथि'), थायरॉयड (थायरॉक्सिन-चयापचय), एड्रिनल (एड्रेनालिन), अग्नाशय (इंसुलिन)।",
+      "explanationEn": "Endocrine Glands (Hormones): Ductless glands releasing blood hormones: Pituitary (master), Thyroid (thyroxine), Adrenal (epinephrine), Pancreas (insulin), Gonads."
+    },
+    {
+      "id": 6,
+      "questionHi": "'मानव व्यवहार के आधार' के अंतर्गत किसका अर्थ \"संस्कृतिग्रहण (अपने समाज की संस्कृति को देखकर सीखना); परसंस्कृतिग्रहण (बाहरी संस्कृति के संपर्क से बदलाव की 4 रणनीतियाँ: एकीकरण, आत्मसातीकरण, पृथक्करण, हाशियाकरण)\" है?",
+      "questionEn": "Under 'The Bases of Human Behaviour', which concept means \"Enculturation (learning native culture naturally) vs Acculturation (John Berry's 4 paths: Integration, Assimilation, Separation, Marginalisation)\"?",
+      "optionsHi": [
+        "संस्कृतिग्रहण व परसंस्कृतिग्रहण",
+        "न्यूरॉन व सिनैप्स (Synapse)",
+        "मस्तिष्क के 3 प्रमुख भाग",
+        "प्रमस्तिष्क के 4 लोब"
+      ],
+      "optionsEn": [
+        "Enculturation & Acculturation",
+        "Neuron & Nerve Impulse",
+        "Brain Regions & Lobes",
+        "4 Cerebral Cortex Lobes"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "संस्कृतिग्रहण व परसंस्कृतिग्रहण: संस्कृतिग्रहण (अपने समाज की संस्कृति को देखकर सीखना); परसंस्कृतिग्रहण (बाहरी संस्कृति के संपर्क से बदलाव की 4 रणनीतियाँ: एकीकरण, आत्मसातीकरण, पृथक्करण, हाशियाकरण)।",
+      "explanationEn": "Enculturation & Acculturation: Enculturation (learning native culture naturally) vs Acculturation (John Berry's 4 paths: Integration, Assimilation, Separation, Marginalisation)."
+    },
+    {
+      "id": 7,
+      "questionHi": "'न्यूरॉन व सिनैप्स (Synapse)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Neuron & Nerve Impulse'?",
+      "optionsHi": [
+        "पश्चमस्तिष्क (मेडुला-श्वसन/हृदय, पोंस-निद्रा, सेरिबैलम-संतुलन), मध्यमस्तिष्क, अग्रमस्तिष्क (हाइपोथैलेमस-भूख/तापांतर, लिंबिक तंत्र-संवेग, प्रमस्तिष्क के 4 लोब)",
+        "तंत्रिका तंत्र की मूल कोशिका (डेंड्राइट -> कोशिकाकाय -> एक्सॉन); दो न्यूरॉनों के बीच के सूक्ष्म अंतराल (सिनैप्स) पर रासायनिक न्यूरोट्रांसमीटर से संदेश प्रवाह",
+        "फ्रंटल (चिंतन, निर्णय, गतिक), पैराइटल (स्पर्श, दाब, ताप), टेम्पोरल (श्रवण, भाषा-स्मृति), ऑसीपिटल (दृष्टि)",
+        "अनुकंपी तंत्र ('लड़ो या भागो' — संकट में हृदय गति/ऊर्जा बढ़ाए); परानुकंपी तंत्र (संकट के बाद शरीर को शांत व सामान्य करे)"
+      ],
+      "optionsEn": [
+        "Hindbrain (Medulla, Pons, Cerebellum), Midbrain, Forebrain (Thalamus, Hypothalamus, Limbic system & 4 Cerebral Lobes)",
+        "Basic nerve cell (dendrite -> soma -> axon); transmits all-or-none impulses via chemical neurotransmitters across synapses",
+        "Frontal (planning, reasoning, motor), Parietal (touch/somaesthetic), Temporal (hearing/language), Occipital (vision)",
+        "Sympathetic ('Fight-or-Flight' adrenaline arousal) vs Parasympathetic ('Rest-and-Digest' calming recovery)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: न्यूरॉन व सिनैप्स (Synapse) का तात्पर्य तंत्रिका तंत्र की मूल कोशिका (डेंड्राइट -> कोशिकाकाय -> एक्सॉन); दो न्यूरॉनों के बीच के सूक्ष्म अंतराल (सिनैप्स) पर रासायनिक न्यूरोट्रांसमीटर से संदेश प्रवाह है।",
+      "explanationEn": "Correct: Neuron & Nerve Impulse means Basic nerve cell (dendrite -> soma -> axon); transmits all-or-none impulses via chemical neurotransmitters across synapses."
+    },
+    {
+      "id": 8,
+      "questionHi": "'मस्तिष्क के 3 प्रमुख भाग' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Brain Regions & Lobes'?",
+      "optionsHi": [
+        "फ्रंटल (चिंतन, निर्णय, गतिक), पैराइटल (स्पर्श, दाब, ताप), टेम्पोरल (श्रवण, भाषा-स्मृति), ऑसीपिटल (दृष्टि)",
+        "अनुकंपी तंत्र ('लड़ो या भागो' — संकट में हृदय गति/ऊर्जा बढ़ाए); परानुकंपी तंत्र (संकट के बाद शरीर को शांत व सामान्य करे)",
+        "पश्चमस्तिष्क (मेडुला-श्वसन/हृदय, पोंस-निद्रा, सेरिबैलम-संतुलन), मध्यमस्तिष्क, अग्रमस्तिष्क (हाइपोथैलेमस-भूख/तापांतर, लिंबिक तंत्र-संवेग, प्रमस्तिष्क के 4 लोब)",
+        "नलिकाविहीन ग्रंथियाँ जो सीधे रक्त में हार्मोन छोड़ती हैं: पीयूष/पिट्यूटरी ('मास्टर ग्रंथि'), थायरॉयड (थायरॉक्सिन-चयापचय), एड्रिनल (एड्रेनालिन), अग्नाशय (इंसुलिन)"
+      ],
+      "optionsEn": [
+        "Frontal (planning, reasoning, motor), Parietal (touch/somaesthetic), Temporal (hearing/language), Occipital (vision)",
+        "Sympathetic ('Fight-or-Flight' adrenaline arousal) vs Parasympathetic ('Rest-and-Digest' calming recovery)",
+        "Hindbrain (Medulla, Pons, Cerebellum), Midbrain, Forebrain (Thalamus, Hypothalamus, Limbic system & 4 Cerebral Lobes)",
+        "Ductless glands releasing blood hormones: Pituitary (master), Thyroid (thyroxine), Adrenal (epinephrine), Pancreas (insulin), Gonads"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: मस्तिष्क के 3 प्रमुख भाग का तात्पर्य पश्चमस्तिष्क (मेडुला-श्वसन/हृदय, पोंस-निद्रा, सेरिबैलम-संतुलन), मध्यमस्तिष्क, अग्रमस्तिष्क (हाइपोथैलेमस-भूख/तापांतर, लिंबिक तंत्र-संवेग, प्रमस्तिष्क के 4 लोब) है।",
+      "explanationEn": "Correct: Brain Regions & Lobes means Hindbrain (Medulla, Pons, Cerebellum), Midbrain, Forebrain (Thalamus, Hypothalamus, Limbic system & 4 Cerebral Lobes)."
+    },
+    {
+      "id": 9,
+      "questionHi": "'प्रमस्तिष्क के 4 लोब' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes '4 Cerebral Cortex Lobes'?",
+      "optionsHi": [
+        "अनुकंपी तंत्र ('लड़ो या भागो' — संकट में हृदय गति/ऊर्जा बढ़ाए); परानुकंपी तंत्र (संकट के बाद शरीर को शांत व सामान्य करे)",
+        "नलिकाविहीन ग्रंथियाँ जो सीधे रक्त में हार्मोन छोड़ती हैं: पीयूष/पिट्यूटरी ('मास्टर ग्रंथि'), थायरॉयड (थायरॉक्सिन-चयापचय), एड्रिनल (एड्रेनालिन), अग्नाशय (इंसुलिन)",
+        "संस्कृतिग्रहण (अपने समाज की संस्कृति को देखकर सीखना); परसंस्कृतिग्रहण (बाहरी संस्कृति के संपर्क से बदलाव की 4 रणनीतियाँ: एकीकरण, आत्मसातीकरण, पृथक्करण, हाशियाकरण)",
+        "फ्रंटल (चिंतन, निर्णय, गतिक), पैराइटल (स्पर्श, दाब, ताप), टेम्पोरल (श्रवण, भाषा-स्मृति), ऑसीपिटल (दृष्टि)"
+      ],
+      "optionsEn": [
+        "Sympathetic ('Fight-or-Flight' adrenaline arousal) vs Parasympathetic ('Rest-and-Digest' calming recovery)",
+        "Ductless glands releasing blood hormones: Pituitary (master), Thyroid (thyroxine), Adrenal (epinephrine), Pancreas (insulin), Gonads",
+        "Enculturation (learning native culture naturally) vs Acculturation (John Berry's 4 paths: Integration, Assimilation, Separation, Marginalisation)",
+        "Frontal (planning, reasoning, motor), Parietal (touch/somaesthetic), Temporal (hearing/language), Occipital (vision)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: प्रमस्तिष्क के 4 लोब का तात्पर्य फ्रंटल (चिंतन, निर्णय, गतिक), पैराइटल (स्पर्श, दाब, ताप), टेम्पोरल (श्रवण, भाषा-स्मृति), ऑसीपिटल (दृष्टि) है।",
+      "explanationEn": "Correct: 4 Cerebral Cortex Lobes means Frontal (planning, reasoning, motor), Parietal (touch/somaesthetic), Temporal (hearing/language), Occipital (vision)."
+    },
+    {
+      "id": 10,
+      "questionHi": "'स्वायत्त तंत्रिका तंत्र (ANS)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Autonomic Nervous System'?",
+      "optionsHi": [
+        "अनुकंपी तंत्र ('लड़ो या भागो' — संकट में हृदय गति/ऊर्जा बढ़ाए); परानुकंपी तंत्र (संकट के बाद शरीर को शांत व सामान्य करे)",
+        "नलिकाविहीन ग्रंथियाँ जो सीधे रक्त में हार्मोन छोड़ती हैं: पीयूष/पिट्यूटरी ('मास्टर ग्रंथि'), थायरॉयड (थायरॉक्सिन-चयापचय), एड्रिनल (एड्रेनालिन), अग्नाशय (इंसुलिन)",
+        "संस्कृतिग्रहण (अपने समाज की संस्कृति को देखकर सीखना); परसंस्कृतिग्रहण (बाहरी संस्कृति के संपर्क से बदलाव की 4 रणनीतियाँ: एकीकरण, आत्मसातीकरण, पृथक्करण, हाशियाकरण)",
+        "तंत्रिका तंत्र की मूल कोशिका (डेंड्राइट -> कोशिकाकाय -> एक्सॉन); दो न्यूरॉनों के बीच के सूक्ष्म अंतराल (सिनैप्स) पर रासायनिक न्यूरोट्रांसमीटर से संदेश प्रवाह"
+      ],
+      "optionsEn": [
+        "Sympathetic ('Fight-or-Flight' adrenaline arousal) vs Parasympathetic ('Rest-and-Digest' calming recovery)",
+        "Ductless glands releasing blood hormones: Pituitary (master), Thyroid (thyroxine), Adrenal (epinephrine), Pancreas (insulin), Gonads",
+        "Enculturation (learning native culture naturally) vs Acculturation (John Berry's 4 paths: Integration, Assimilation, Separation, Marginalisation)",
+        "Basic nerve cell (dendrite -> soma -> axon); transmits all-or-none impulses via chemical neurotransmitters across synapses"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: स्वायत्त तंत्रिका तंत्र (ANS) का तात्पर्य अनुकंपी तंत्र ('लड़ो या भागो' — संकट में हृदय गति/ऊर्जा बढ़ाए); परानुकंपी तंत्र (संकट के बाद शरीर को शांत व सामान्य करे) है।",
+      "explanationEn": "Correct: Autonomic Nervous System means Sympathetic ('Fight-or-Flight' adrenaline arousal) vs Parasympathetic ('Rest-and-Digest' calming recovery)."
+    },
+    {
+      "id": 11,
+      "questionHi": "'अंतःस्रावी ग्रंथियाँ (Endocrine)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Endocrine Glands (Hormones)'?",
+      "optionsHi": [
+        "संस्कृतिग्रहण (अपने समाज की संस्कृति को देखकर सीखना); परसंस्कृतिग्रहण (बाहरी संस्कृति के संपर्क से बदलाव की 4 रणनीतियाँ: एकीकरण, आत्मसातीकरण, पृथक्करण, हाशियाकरण)",
+        "नलिकाविहीन ग्रंथियाँ जो सीधे रक्त में हार्मोन छोड़ती हैं: पीयूष/पिट्यूटरी ('मास्टर ग्रंथि'), थायरॉयड (थायरॉक्सिन-चयापचय), एड्रिनल (एड्रेनालिन), अग्नाशय (इंसुलिन)",
+        "तंत्रिका तंत्र की मूल कोशिका (डेंड्राइट -> कोशिकाकाय -> एक्सॉन); दो न्यूरॉनों के बीच के सूक्ष्म अंतराल (सिनैप्स) पर रासायनिक न्यूरोट्रांसमीटर से संदेश प्रवाह",
+        "पश्चमस्तिष्क (मेडुला-श्वसन/हृदय, पोंस-निद्रा, सेरिबैलम-संतुलन), मध्यमस्तिष्क, अग्रमस्तिष्क (हाइपोथैलेमस-भूख/तापांतर, लिंबिक तंत्र-संवेग, प्रमस्तिष्क के 4 लोब)"
+      ],
+      "optionsEn": [
+        "Enculturation (learning native culture naturally) vs Acculturation (John Berry's 4 paths: Integration, Assimilation, Separation, Marginalisation)",
+        "Ductless glands releasing blood hormones: Pituitary (master), Thyroid (thyroxine), Adrenal (epinephrine), Pancreas (insulin), Gonads",
+        "Basic nerve cell (dendrite -> soma -> axon); transmits all-or-none impulses via chemical neurotransmitters across synapses",
+        "Hindbrain (Medulla, Pons, Cerebellum), Midbrain, Forebrain (Thalamus, Hypothalamus, Limbic system & 4 Cerebral Lobes)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: अंतःस्रावी ग्रंथियाँ (Endocrine) का तात्पर्य नलिकाविहीन ग्रंथियाँ जो सीधे रक्त में हार्मोन छोड़ती हैं: पीयूष/पिट्यूटरी ('मास्टर ग्रंथि'), थायरॉयड (थायरॉक्सिन-चयापचय), एड्रिनल (एड्रेनालिन), अग्नाशय (इंसुलिन) है।",
+      "explanationEn": "Correct: Endocrine Glands (Hormones) means Ductless glands releasing blood hormones: Pituitary (master), Thyroid (thyroxine), Adrenal (epinephrine), Pancreas (insulin), Gonads."
+    },
+    {
+      "id": 12,
+      "questionHi": "'मानव व्यवहार के आधार' की मुख्य सारणी के अनुसार \"पश्चमस्तिष्क — शारीरिक संतुलन, मुद्रा व सूक्ष्म गतिक समन्वय\" किससे जुड़ा है?",
+      "questionEn": "According to 'The Bases of Human Behaviour' summary, which matches \"Hindbrain — Posture, balance & smooth motor coordination\"?",
+      "optionsHi": [
+        "हाइपोथैलेमस व लिंबिक तंत्र",
+        "फ्रंटल व ऑसीपिटल लोब",
+        "एड्रिनल व पीयूष ग्रंथि",
+        "सेरिबैलम (अनुमस्तिष्क)"
+      ],
+      "optionsEn": [
+        "Hypothalamus & Limbic",
+        "Frontal & Occipital Lobes",
+        "Adrenal & Pituitary",
+        "Cerebellum"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार सेरिबैलम (अनुमस्तिष्क) की विशेषता 'पश्चमस्तिष्क' (शारीरिक संतुलन, मुद्रा व सूक्ष्म गतिक समन्वय) है।",
+      "explanationEn": "From the table, Cerebellum corresponds to 'Hindbrain' (Posture, balance & smooth motor coordination)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'मानव व्यवहार के आधार' की मुख्य सारणी के अनुसार \"अग्रमस्तिष्क — भूख, प्यास, ताप नियंत्रण तथा भय-क्रोध संवेग\" किससे जुड़ा है?",
+      "questionEn": "According to 'The Bases of Human Behaviour' summary, which matches \"Forebrain — Hunger, thirst, temperature, fear & memory\"?",
+      "optionsHi": [
+        "हाइपोथैलेमस व लिंबिक तंत्र",
+        "फ्रंटल व ऑसीपिटल लोब",
+        "एड्रिनल व पीयूष ग्रंथि",
+        "सेरिबैलम (अनुमस्तिष्क)"
+      ],
+      "optionsEn": [
+        "Hypothalamus & Limbic",
+        "Frontal & Occipital Lobes",
+        "Adrenal & Pituitary",
+        "Cerebellum"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार हाइपोथैलेमस व लिंबिक तंत्र की विशेषता 'अग्रमस्तिष्क' (भूख, प्यास, ताप नियंत्रण तथा भय-क्रोध संवेग) है।",
+      "explanationEn": "From the table, Hypothalamus & Limbic corresponds to 'Forebrain' (Hunger, thirst, temperature, fear & memory)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'मानव व्यवहार के आधार' की मुख्य सारणी के अनुसार \"प्रमस्तिष्क कॉर्टेक्स — नियोजन/तर्क (फ्रंटल) व दृष्टि प्रसंस्करण (ऑसीपिटल)\" किससे जुड़ा है?",
+      "questionEn": "According to 'The Bases of Human Behaviour' summary, which matches \"Cerebral Cortex — Executive reasoning (Frontal) & vision (Occipital)\"?",
+      "optionsHi": [
+        "एड्रिनल व पीयूष ग्रंथि",
+        "फ्रंटल व ऑसीपिटल लोब",
+        "सेरिबैलम (अनुमस्तिष्क)",
+        "हाइपोथैलेमस व लिंबिक तंत्र"
+      ],
+      "optionsEn": [
+        "Adrenal & Pituitary",
+        "Frontal & Occipital Lobes",
+        "Cerebellum",
+        "Hypothalamus & Limbic"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार फ्रंटल व ऑसीपिटल लोब की विशेषता 'प्रमस्तिष्क कॉर्टेक्स' (नियोजन/तर्क (फ्रंटल) व दृष्टि प्रसंस्करण (ऑसीपिटल)) है।",
+      "explanationEn": "From the table, Frontal & Occipital Lobes corresponds to 'Cerebral Cortex' (Executive reasoning (Frontal) & vision (Occipital))."
+    },
+    {
+      "id": 15,
+      "questionHi": "'मानव व्यवहार के आधार' की मुख्य सारणी के अनुसार \"अंतःस्रावी तंत्र — तनाव प्रतिक्रिया (एड्रेनालिन) व अन्य ग्रंथि नियंत्रण (पीयूष)\" किससे जुड़ा है?",
+      "questionEn": "According to 'The Bases of Human Behaviour' summary, which matches \"Endocrine System — Fight-or-flight arousal & master hormonal regulation\"?",
+      "optionsHi": [
+        "सेरिबैलम (अनुमस्तिष्क)",
+        "हाइपोथैलेमस व लिंबिक तंत्र",
+        "एड्रिनल व पीयूष ग्रंथि",
+        "फ्रंटल व ऑसीपिटल लोब"
+      ],
+      "optionsEn": [
+        "Cerebellum",
+        "Hypothalamus & Limbic",
+        "Adrenal & Pituitary",
+        "Frontal & Occipital Lobes"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार एड्रिनल व पीयूष ग्रंथि की विशेषता 'अंतःस्रावी तंत्र' (तनाव प्रतिक्रिया (एड्रेनालिन) व अन्य ग्रंथि नियंत्रण (पीयूष)) है।",
+      "explanationEn": "From the table, Adrenal & Pituitary corresponds to 'Endocrine System' (Fight-or-flight arousal & master hormonal regulation)."
+    }
+  ]
+}

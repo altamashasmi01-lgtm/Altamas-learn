@@ -1,0 +1,596 @@
+{
+  "classNumber": 12,
+  "subjectKey": "psychology",
+  "adhyayNumber": 1,
+  "labelHi": "अध्याय 1",
+  "labelEn": "Chapter 1",
+  "bookHi": "मनोविज्ञान — कक्षा 12",
+  "bookEn": "Psychology — Class XII",
+  "sectionHi": "अध्याय 1",
+  "sectionEn": "Chapter 1",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "मनोवैज्ञानिक गुणों में विभिन्नताएँ",
+  "titleEn": "Variations in Psychological Attributes",
+  "subtitleHi": "बुद्धि (स्पियरमैन, गिलफोर्ड, गार्डनर, स्टर्नबर्ग, जे.पी. दास PASS), IQ वक्र, संवेगात्मक बुद्धि व अभिक्षमता",
+  "subtitleEn": "Intelligence theories (Gardner, Sternberg, PASS), IQ bell curve, Emotional Intelligence, Aptitude & Creativity",
+  "summaryHi": "मनोवैज्ञानिक गुणों (बुद्धि, अभिक्षमता, रुचि, व्यक्तित्व व मूल्य) में व्यक्तिगत विभिन्नताएँ आनुवंशिकता व वातावरण की अंतःक्रिया से उत्पन्न होती हैं। गार्डनर के 8 बहु-बुद्धि प्रकार, स्टर्नबर्ग का त्रितंत्र सिद्धांत व जे.पी. दास का PASS मॉडल प्रमुख हैं।",
+  "summaryEn": "Individual differences across intelligence, aptitude, interests, personality and values arise from nature–nurture interaction. Major frameworks include Spearman's g, Gardner's 8 Multiple Intelligences, Sternberg's Triarchic Theory and Das–Naglieri's PASS Model.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "बुद्धि की परिभाषाएँ व IQ सूत्र",
+      "termEn": "Intelligence & IQ Formula",
+      "meaningHi": "वेक्सलर (सउद्देश्य कार्य, तार्किक चिंतन, प्रभावी समायोजन); स्टर्न (1912): IQ = (मानसिक आयु MA / कालानुक्रमिक आयु CA) × 100 (औसत 90–109)",
+      "meaningEn": "Wechsler (purposeful action, rational thought, adaptation); Stern's IQ = (MA ÷ CA) × 100 (Normal curve mean 100)"
+    },
+    {
+      "termHi": "स्पियरमैन, थर्स्टन व गिलफोर्ड",
+      "termEn": "Psychometric Theories",
+      "meaningHi": "स्पियरमैन (द्विकारक: सामान्य 'g' + विशिष्ट 's'); थर्स्टन (7 प्राथमिक मानसिक योग्यताएँ); गिलफोर्ड (संक्रिया, विषयवस्तु, उत्पाद — 180 कोष्ठक SOI मॉडल)",
+      "meaningEn": "Spearman (Two-factor g + s); Thurstone (7 Primary Mental Abilities); Guilford's Structure-of-Intellect (Operations × Contents × Products)"
+    },
+    {
+      "termHi": "गार्डनर के 8 बहु-बुद्धि प्रकार",
+      "termEn": "Gardner's 8 Intelligences",
+      "meaningHi": "भाषायी, तार्किक-गणितीय, स्थानिक, संगीतात्मक, शारीरिक-गतिक, अंतर-वैयक्तिक (दूसरों को समझना), अंतःवैयक्तिक (स्वयं को) व प्रकृतिवादी",
+      "meaningEn": "Linguistic, Logical-Mathematical, Spatial, Musical, Bodily-Kinaesthetic, Interpersonal, Intrapersonal & Naturalistic"
+    },
+    {
+      "termHi": "स्टर्नबर्ग का त्रितंत्र व PASS मॉडल",
+      "termEn": "Sternberg Triarchic & PASS Model",
+      "meaningHi": "स्टर्नबर्ग: घटकीय/विश्लेषणात्मक, आनुभविक/सृजनात्मक, संदर्भीय/व्यावहारिक ('स्ट्रीट स्मार्ट'); जे.पी. दास-नाग्लिएरी: नियोजन (Planning), अवधान-उत्तेजन (Arousal), समकालिक-अनुक्रमिक (Simultaneous-Successive)",
+      "meaningEn": "Sternberg (Componential, Experiential, Contextual); Das & Naglieri PASS (Arousal-Attention, Simultaneous/Successive, Planning)"
+    },
+    {
+      "termHi": "संवेगात्मक बुद्धि (EQ)",
+      "termEn": "Emotional Intelligence (EQ)",
+      "meaningHi": "सलोवी व मेयर (डैनियल गोलमैन द्वारा लोकप्रिय) — स्वयं व दूसरों के संवेगों को पहचानना, समझना व प्रबंधित करना; सफलता में IQ से भी महत्वपूर्ण",
+      "meaningEn": "Salovey & Mayer (popularised by Goleman): perceiving, managing and harnessing emotions — vital for leadership & empathy"
+    },
+    {
+      "termHi": "अभिक्षमता बनाम बुद्धि व सृजनात्मकता",
+      "termEn": "Aptitude, Interest & Creativity",
+      "meaningHi": "अभिक्षमता (विशेष प्रशिक्षण से कौशल सीखने की अंतर्निहित क्षमता — DAT); सृजनात्मकता हेतु न्यूनतम IQ (~120) आवश्यक पर उच्च IQ सृजनात्मकता की गारंटी नहीं",
+      "meaningEn": "Aptitude predicts trainability (DAT); Creativity requires threshold IQ (~120) beyond which correlation drops"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "मनोवैज्ञानिक गुणों (बुद्धि, अभिक्षमता, रुचि, व्यक्तित्व व मूल्य) में व्यक्तिगत विभिन्नताएँ आनुवंशिकता व वातावरण की अंतःक्रिया से उत्पन्न होती हैं। गार्डनर के 8 बहु-बुद्धि प्रकार, स्टर्नबर्ग का त्रितंत्र सिद्धांत व जे.पी. दास का PASS मॉडल प्रमुख हैं।",
+        "पुस्तक संदर्भ: 'मनोविज्ञान — कक्षा 12' (अध्याय 1) के अंतर्गत 'मनोवैज्ञानिक गुणों में विभिन्नताएँ' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: बुद्धि की परिभाषाएँ व IQ सूत्र — वेक्सलर (सउद्देश्य कार्य, तार्किक चिंतन, प्रभावी समायोजन); स्टर्न (1912): IQ = (मानसिक आयु MA / कालानुक्रमिक आयु CA) × 100 (औसत 90–109)।",
+        "पूरक सिद्धांत: स्पियरमैन, थर्स्टन व गिलफोर्ड — स्पियरमैन (द्विकारक: सामान्य 'g' + विशिष्ट 's'); थर्स्टन (7 प्राथमिक मानसिक योग्यताएँ); गिलफोर्ड (संक्रिया, विषयवस्तु, उत्पाद — 180 कोष्ठक SOI मॉडल)।"
+      ],
+      "pointsEn": [
+        "Individual differences across intelligence, aptitude, interests, personality and values arise from nature–nurture interaction. Major frameworks include Spearman's g, Gardner's 8 Multiple Intelligences, Sternberg's Triarchic Theory and Das–Naglieri's PASS Model.",
+        "Textbook context: Within 'Psychology — Class XII' (Chapter 1), 'Variations in Psychological Attributes' builds foundational mastery.",
+        "Core concept: Intelligence & IQ Formula — Wechsler (purposeful action, rational thought, adaptation); Stern's IQ = (MA ÷ CA) × 100 (Normal curve mean 100).",
+        "Supporting idea: Psychometric Theories — Spearman (Two-factor g + s); Thurstone (7 Primary Mental Abilities); Guilford's Structure-of-Intellect (Operations × Contents × Products)."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "जेनसन का पदानुक्रम मॉडल: स्तर-I (साहचर्यात्मक रटंत स्मृति) व स्तर-II (संज्ञानात्मक उच्च चिंतन)।",
+        "सामान्य संभाव्यता घंटाकार वक्र (Bell Curve) में ~68% लोग 85–115 IQ सीमा में, >130 प्रतिभाशाली (प्रथम 2%) व <70 बौद्धिक अक्षमता (हल्का, मध्यम, गंभीर, अति-गंभीर) में आते हैं।",
+        "भारतीय परंपरा में 'बुद्धि' (संज्ञानात्मक + संवेगात्मक + सामाजिक + उद्यमी सक्षमता — जे.पी. दास) पश्चिमी केवल तकनीकी गति-केंद्रित दृष्टिकोण से अधिक समग्र ('समाकलित बुद्धि') है।",
+        "गैर-शाब्दिक व संस्कृति-निष्पक्ष परीक्षण (जैसे रेवेन का प्रोग्रेसिव मैट्रिसेज - RPM, भाटिया बैटरी) भाषाई व सांस्कृतिक पक्षपात कम करते हैं।"
+      ],
+      "pointsEn": [
+        "Arthur Jensen's Level I (associative rote recall) vs Level II (higher cognitive reasoning).",
+        "On the Bell Curve, IQ 90–109 is average, >130 marks Intellectual Giftedness, and <70 indicates Intellectual Deficiency.",
+        "Indian tradition defines 'Buddhi' holistically (cognitive, social, emotional & entrepreneurial competence), unlike narrow Western speed-bias.",
+        "Culture-fair & Performance tests (Raven's Progressive Matrices, Bhatia's Battery) reduce linguistic bias."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "भारत में कई सफल नेता, शिक्षक व उद्यमी औसत शैक्षिक अंकों के बावजूद उच्च 'संदर्भीय/व्यावहारिक बुद्धि' और उच्च EQ से असाधारण सफल होते हैं।",
+        "करियर मार्गदर्शन में केवल बुद्धि (IQ) नहीं बल्कि अभिक्षमता (जैसे इंजीनियरिंग/डिजाइन/संगीत) व रुचि का मिलान आवश्यक है।",
+        "सरकारी परीक्षाओं व स्कूल प्रवेश में रटंत मूल्यांकन के बजाय 'समाकलित बुद्धि' (सृजनात्मकता + आलोचनात्मक सोच) को बढ़ावा देना NEP 2020 का लक्ष्य है।",
+        "बौद्धिक अक्षमता वाले बच्चों हेतु प्रारंभिक पहचान व समावेशी शिक्षा आत्मनिर्भरता बढ़ाती है।",
+        "सारणी त्वरित बिंदु: बहु-बुद्धि सिद्धांत — हॉवर्ड गार्डनर (8 स्वतंत्र बुद्धि प्रकार (भाषायी से प्रकृतिवादी तक)); त्रितंत्र सिद्धांत — रॉबर्ट स्टर्नबर्ग (विश्लेषणात्मक, सृजनात्मक व संदर्भीय (व्यावहारिक) बुद्धि); PASS मॉडल — जे.पी. दास व नाग्लिएरी (नियोजन, अवधान-उत्तेजन, समकालिक-अनुक्रमिक प्रक्रमण); समाकलित भारतीय बुद्धि — जे.पी. दास / भारतीय दर्शन (संज्ञानात्मक, सामाजिक, संवेगात्मक व उद्यमी सक्षमता)।"
+      ],
+      "pointsEn": [
+        "High Contextual Intelligence and EQ often distinguish effective leaders beyond textbook test marks.",
+        "Career counselling aligns Aptitude (DAT), Interest and Personality rather than IQ scores alone.",
+        "NEP 2020 shifts classrooms from Level-I rote recall toward Level-II analytical & creative learning.",
+        "Inclusive education unlocks practical daily independence for mildly intellectually challenged youth.",
+        "Quick table highlight: Multiple Intelligences — Howard Gardner (8 independent faculties (Linguistic to Naturalistic)); Triarchic Theory — Robert Sternberg (Componential, Experiential & Contextual intelligence); PASS Model — Das, Naglieri & Kirby (Planning, Arousal-Attention, Simultaneous-Successive); Integral Intelligence — Indian Tradition (Buddhi) (Blends cognitive, social, emotional & entrepreneurial skills)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "बुद्धि की परिभाषाएँ व IQ सूत्र — वेक्सलर (सउद्देश्य कार्य, तार्किक चिंतन, प्रभावी समायोजन); स्टर्न (1912): IQ = (मानसिक आयु MA / कालानुक्रमिक आयु CA) × 100 (औसत 90–109)।",
+        "स्पियरमैन, थर्स्टन व गिलफोर्ड — स्पियरमैन (द्विकारक: सामान्य 'g' + विशिष्ट 's'); थर्स्टन (7 प्राथमिक मानसिक योग्यताएँ); गिलफोर्ड (संक्रिया, विषयवस्तु, उत्पाद — 180 कोष्ठक SOI मॉडल)।",
+        "गार्डनर के 8 बहु-बुद्धि प्रकार — भाषायी, तार्किक-गणितीय, स्थानिक, संगीतात्मक, शारीरिक-गतिक, अंतर-वैयक्तिक (दूसरों को समझना), अंतःवैयक्तिक (स्वयं को) व प्रकृतिवादी।",
+        "स्टर्नबर्ग का त्रितंत्र व PASS मॉडल — स्टर्नबर्ग: घटकीय/विश्लेषणात्मक, आनुभविक/सृजनात्मक, संदर्भीय/व्यावहारिक ('स्ट्रीट स्मार्ट'); जे.पी. दास-नाग्लिएरी: नियोजन (Planning), अवधान-उत्तेजन (Arousal), समकालिक-अनुक्रमिक (Simultaneous-Successive)।",
+        "संवेगात्मक बुद्धि (EQ) — सलोवी व मेयर (डैनियल गोलमैन द्वारा लोकप्रिय) — स्वयं व दूसरों के संवेगों को पहचानना, समझना व प्रबंधित करना; सफलता में IQ से भी महत्वपूर्ण।",
+        "अभिक्षमता बनाम बुद्धि व सृजनात्मकता — अभिक्षमता (विशेष प्रशिक्षण से कौशल सीखने की अंतर्निहित क्षमता — DAT); सृजनात्मकता हेतु न्यूनतम IQ (~120) आवश्यक पर उच्च IQ सृजनात्मकता की गारंटी नहीं।"
+      ],
+      "pointsEn": [
+        "Intelligence & IQ Formula — Wechsler (purposeful action, rational thought, adaptation); Stern's IQ = (MA ÷ CA) × 100 (Normal curve mean 100).",
+        "Psychometric Theories — Spearman (Two-factor g + s); Thurstone (7 Primary Mental Abilities); Guilford's Structure-of-Intellect (Operations × Contents × Products).",
+        "Gardner's 8 Intelligences — Linguistic, Logical-Mathematical, Spatial, Musical, Bodily-Kinaesthetic, Interpersonal, Intrapersonal & Naturalistic.",
+        "Sternberg Triarchic & PASS Model — Sternberg (Componential, Experiential, Contextual); Das & Naglieri PASS (Arousal-Attention, Simultaneous/Successive, Planning).",
+        "Emotional Intelligence (EQ) — Salovey & Mayer (popularised by Goleman): perceiving, managing and harnessing emotions — vital for leadership & empathy.",
+        "Aptitude, Interest & Creativity — Aptitude predicts trainability (DAT); Creativity requires threshold IQ (~120) beyond which correlation drops."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "तुलना तालिका: गार्डनर के 8 बुद्धि प्रकारों में प्रत्येक के 2-2 पेशेवर उदाहरण (कवि, वास्तुकार, शल्य चिकित्सक, परामर्शदाता) लिखें।",
+        "गणना अभ्यास: यदि 10 वर्षीय बच्चे की मानसिक आयु 12 वर्ष हो, तो IQ = (12/10) × 100 = 120 (श्रेष्ठ वर्ग) निकालें।",
+        "अंतर लिखें: बुद्धि बनाम अभिक्षमता बनाम रुचि, तथा पश्चिमी तकनीकी बुद्धि बनाम भारतीय समाकलित बुद्धि।",
+        "परीक्षा टिप: जे.पी. दास का PASS मॉडल (तंत्रिका आधार सहित) व टर्मन के प्रतिभाशाली लक्षण अवश्य याद रखें।"
+      ],
+      "pointsEn": [
+        "Master sheet: Pair each of Gardner's 8 intelligences with 2 Indian careers.",
+        "Calculation: MA = 12, CA = 10 => IQ = (12 ÷ 10) × 100 = 120.",
+        "Contrast: Intelligence vs Aptitude vs Interest; Technological vs Integral Intelligence.",
+        "Exam tip: Trace Das & Naglieri's PASS Model and explain why high IQ does not guarantee Creativity."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "बुद्धि के प्रमुख सिद्धांत एवं भारतीय समाकलित दृष्टिकोण",
+      "titleEn": "Major Intelligence Theories & Integral Buddhi",
+      "headersHi": [
+        "सिद्धांत / मॉडल",
+        "प्रवर्तक",
+        "मुख्य योगदान"
+      ],
+      "headersEn": [
+        "Theory / Model",
+        "Theorist",
+        "Core Contribution"
+      ],
+      "rowsHi": [
+        [
+          "बहु-बुद्धि सिद्धांत",
+          "हॉवर्ड गार्डनर",
+          "8 स्वतंत्र बुद्धि प्रकार (भाषायी से प्रकृतिवादी तक)"
+        ],
+        [
+          "त्रितंत्र सिद्धांत",
+          "रॉबर्ट स्टर्नबर्ग",
+          "विश्लेषणात्मक, सृजनात्मक व संदर्भीय (व्यावहारिक) बुद्धि"
+        ],
+        [
+          "PASS मॉडल",
+          "जे.पी. दास व नाग्लिएरी",
+          "नियोजन, अवधान-उत्तेजन, समकालिक-अनुक्रमिक प्रक्रमण"
+        ],
+        [
+          "समाकलित भारतीय बुद्धि",
+          "जे.पी. दास / भारतीय दर्शन",
+          "संज्ञानात्मक, सामाजिक, संवेगात्मक व उद्यमी सक्षमता"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Multiple Intelligences",
+          "Howard Gardner",
+          "8 independent faculties (Linguistic to Naturalistic)"
+        ],
+        [
+          "Triarchic Theory",
+          "Robert Sternberg",
+          "Componential, Experiential & Contextual intelligence"
+        ],
+        [
+          "PASS Model",
+          "Das, Naglieri & Kirby",
+          "Planning, Arousal-Attention, Simultaneous-Successive"
+        ],
+        [
+          "Integral Intelligence",
+          "Indian Tradition (Buddhi)",
+          "Blends cognitive, social, emotional & entrepreneurial skills"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'मनोवैज्ञानिक गुणों में विभिन्नताएँ' अध्याय के संदर्भ में 'बुद्धि की परिभाषाएँ व IQ सूत्र' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Intelligence & IQ Formula' in the context of 'Variations in Psychological Attributes'.",
+      "answerHi": "बुद्धि की परिभाषाएँ व IQ सूत्र: वेक्सलर (सउद्देश्य कार्य, तार्किक चिंतन, प्रभावी समायोजन); स्टर्न (1912): IQ = (मानसिक आयु MA / कालानुक्रमिक आयु CA) × 100 (औसत 90–109)।",
+      "answerEn": "Intelligence & IQ Formula: Wechsler (purposeful action, rational thought, adaptation); Stern's IQ = (MA ÷ CA) × 100 (Normal curve mean 100)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'स्पियरमैन, थर्स्टन व गिलफोर्ड' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Psychometric Theories'?",
+      "answerHi": "स्पियरमैन, थर्स्टन व गिलफोर्ड: स्पियरमैन (द्विकारक: सामान्य 'g' + विशिष्ट 's'); थर्स्टन (7 प्राथमिक मानसिक योग्यताएँ); गिलफोर्ड (संक्रिया, विषयवस्तु, उत्पाद — 180 कोष्ठक SOI मॉडल)।",
+      "answerEn": "Psychometric Theories: Spearman (Two-factor g + s); Thurstone (7 Primary Mental Abilities); Guilford's Structure-of-Intellect (Operations × Contents × Products)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'मनोवैज्ञानिक गुणों में विभिन्नताएँ' में 'गार्डनर के 8 बहु-बुद्धि प्रकार' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Gardner's 8 Intelligences' in 'Variations in Psychological Attributes' in one sentence.",
+      "answerHi": "गार्डनर के 8 बहु-बुद्धि प्रकार का अर्थ भाषायी, तार्किक-गणितीय, स्थानिक, संगीतात्मक, शारीरिक-गतिक, अंतर-वैयक्तिक (दूसरों को समझना), अंतःवैयक्तिक (स्वयं को) व प्रकृतिवादी है।",
+      "answerEn": "Gardner's 8 Intelligences refers to Linguistic, Logical-Mathematical, Spatial, Musical, Bodily-Kinaesthetic, Interpersonal, Intrapersonal & Naturalistic."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'स्टर्नबर्ग का त्रितंत्र व PASS मॉडल' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Sternberg Triarchic & PASS Model' used?",
+      "answerHi": "स्टर्नबर्ग का त्रितंत्र व PASS मॉडल: स्टर्नबर्ग: घटकीय/विश्लेषणात्मक, आनुभविक/सृजनात्मक, संदर्भीय/व्यावहारिक ('स्ट्रीट स्मार्ट'); जे.पी. दास-नाग्लिएरी: नियोजन (Planning), अवधान-उत्तेजन (Arousal), समकालिक-अनुक्रमिक (Simultaneous-Successive)।",
+      "answerEn": "Sternberg Triarchic & PASS Model: Sternberg (Componential, Experiential, Contextual); Das & Naglieri PASS (Arousal-Attention, Simultaneous/Successive, Planning)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'मनोवैज्ञानिक गुणों में विभिन्नताएँ' में 'बुद्धि की परिभाषाएँ व IQ सूत्र' और 'स्पियरमैन, थर्स्टन व गिलफोर्ड' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Intelligence & IQ Formula' and 'Psychometric Theories' in 'Variations in Psychological Attributes'.",
+      "answerHi": "(1) बुद्धि की परिभाषाएँ व IQ सूत्र: वेक्सलर (सउद्देश्य कार्य, तार्किक चिंतन, प्रभावी समायोजन); स्टर्न (1912): IQ = (मानसिक आयु MA / कालानुक्रमिक आयु CA) × 100 (औसत 90–109)। (2) स्पियरमैन, थर्स्टन व गिलफोर्ड: स्पियरमैन (द्विकारक: सामान्य 'g' + विशिष्ट 's'); थर्स्टन (7 प्राथमिक मानसिक योग्यताएँ); गिलफोर्ड (संक्रिया, विषयवस्तु, उत्पाद — 180 कोष्ठक SOI मॉडल)। (3) जेनसन का पदानुक्रम मॉडल: स्तर-I (साहचर्यात्मक रटंत स्मृति) व स्तर-II (संज्ञानात्मक उच्च चिंतन)।",
+      "answerEn": "(1) Intelligence & IQ Formula: Wechsler (purposeful action, rational thought, adaptation); Stern's IQ = (MA ÷ CA) × 100 (Normal curve mean 100). (2) Psychometric Theories: Spearman (Two-factor g + s); Thurstone (7 Primary Mental Abilities); Guilford's Structure-of-Intellect (Operations × Contents × Products). (3) Arthur Jensen's Level I (associative rote recall) vs Level II (higher cognitive reasoning)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'गार्डनर के 8 बहु-बुद्धि प्रकार' तथा 'संवेगात्मक बुद्धि (EQ)' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Gardner's 8 Intelligences' and 'Emotional Intelligence (EQ)'.",
+      "answerHi": "(1) गार्डनर के 8 बहु-बुद्धि प्रकार: भाषायी, तार्किक-गणितीय, स्थानिक, संगीतात्मक, शारीरिक-गतिक, अंतर-वैयक्तिक (दूसरों को समझना), अंतःवैयक्तिक (स्वयं को) व प्रकृतिवादी। (2) संवेगात्मक बुद्धि (EQ): सलोवी व मेयर (डैनियल गोलमैन द्वारा लोकप्रिय) — स्वयं व दूसरों के संवेगों को पहचानना, समझना व प्रबंधित करना; सफलता में IQ से भी महत्वपूर्ण। (3) व्यावहारिक पक्ष: भारत में कई सफल नेता, शिक्षक व उद्यमी औसत शैक्षिक अंकों के बावजूद उच्च 'संदर्भीय/व्यावहारिक बुद्धि' और उच्च EQ से असाधारण सफल होते हैं।",
+      "answerEn": "(1) Gardner's 8 Intelligences: Linguistic, Logical-Mathematical, Spatial, Musical, Bodily-Kinaesthetic, Interpersonal, Intrapersonal & Naturalistic. (2) Emotional Intelligence (EQ): Salovey & Mayer (popularised by Goleman): perceiving, managing and harnessing emotions — vital for leadership & empathy. (3) Practical relevance: High Contextual Intelligence and EQ often distinguish effective leaders beyond textbook test marks."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'मनोवैज्ञानिक गुणों में विभिन्नताएँ' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Variations in Psychological Attributes' in three points.",
+      "answerHi": "(1) भारत में कई सफल नेता, शिक्षक व उद्यमी औसत शैक्षिक अंकों के बावजूद उच्च 'संदर्भीय/व्यावहारिक बुद्धि' और उच्च EQ से असाधारण सफल होते हैं। (2) करियर मार्गदर्शन में केवल बुद्धि (IQ) नहीं बल्कि अभिक्षमता (जैसे इंजीनियरिंग/डिजाइन/संगीत) व रुचि का मिलान आवश्यक है। (3) सरकारी परीक्षाओं व स्कूल प्रवेश में रटंत मूल्यांकन के बजाय 'समाकलित बुद्धि' (सृजनात्मकता + आलोचनात्मक सोच) को बढ़ावा देना NEP 2020 का लक्ष्य है।",
+      "answerEn": "(1) High Contextual Intelligence and EQ often distinguish effective leaders beyond textbook test marks. (2) Career counselling aligns Aptitude (DAT), Interest and Personality rather than IQ scores alone. (3) NEP 2020 shifts classrooms from Level-I rote recall toward Level-II analytical & creative learning."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'मनोवैज्ञानिक गुणों में विभिन्नताएँ' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Variations in Psychological Attributes'.",
+      "answerHi": "(1) तुलना तालिका: गार्डनर के 8 बुद्धि प्रकारों में प्रत्येक के 2-2 पेशेवर उदाहरण (कवि, वास्तुकार, शल्य चिकित्सक, परामर्शदाता) लिखें। (2) गणना अभ्यास: यदि 10 वर्षीय बच्चे की मानसिक आयु 12 वर्ष हो, तो IQ = (12/10) × 100 = 120 (श्रेष्ठ वर्ग) निकालें। (3) अंतर लिखें: बुद्धि बनाम अभिक्षमता बनाम रुचि, तथा पश्चिमी तकनीकी बुद्धि बनाम भारतीय समाकलित बुद्धि।",
+      "answerEn": "(1) Master sheet: Pair each of Gardner's 8 intelligences with 2 Indian careers. (2) Calculation: MA = 12, CA = 10 => IQ = (12 ÷ 10) × 100 = 120. (3) Contrast: Intelligence vs Aptitude vs Interest; Technological vs Integral Intelligence."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'मनोवैज्ञानिक गुणों में विभिन्नताएँ' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Variations in Psychological Attributes'.",
+      "answerHi": "मनोवैज्ञानिक गुणों (बुद्धि, अभिक्षमता, रुचि, व्यक्तित्व व मूल्य) में व्यक्तिगत विभिन्नताएँ आनुवंशिकता व वातावरण की अंतःक्रिया से उत्पन्न होती हैं। गार्डनर के 8 बहु-बुद्धि प्रकार, स्टर्नबर्ग का त्रितंत्र सिद्धांत व जे.पी. दास का PASS मॉडल प्रमुख हैं। मुख्य घटक: (1) जेनसन का पदानुक्रम मॉडल: स्तर-I (साहचर्यात्मक रटंत स्मृति) व स्तर-II (संज्ञानात्मक उच्च चिंतन)। (2) सामान्य संभाव्यता घंटाकार वक्र (Bell Curve) में ~68% लोग 85–115 IQ सीमा में, >130 प्रतिभाशाली (प्रथम 2%) व <70 बौद्धिक अक्षमता (हल्का, मध्यम, गंभीर, अति-गंभीर) में आते हैं। (3) भारतीय परंपरा में 'बुद्धि' (संज्ञानात्मक + संवेगात्मक + सामाजिक + उद्यमी सक्षमता — जे.पी. दास) पश्चिमी केवल तकनीकी गति-केंद्रित दृष्टिकोण से अधिक समग्र ('समाकलित बुद्धि') है। (4) गैर-शाब्दिक व संस्कृति-निष्पक्ष परीक्षण (जैसे रेवेन का प्रोग्रेसिव मैट्रिसेज - RPM, भाटिया बैटरी) भाषाई व सांस्कृतिक पक्षपात कम करते हैं। तुलनात्मक सारणी के अनुसार: बहु-बुद्धि सिद्धांत — हॉवर्ड गार्डनर (8 स्वतंत्र बुद्धि प्रकार (भाषायी से प्रकृतिवादी तक)); त्रितंत्र सिद्धांत — रॉबर्ट स्टर्नबर्ग (विश्लेषणात्मक, सृजनात्मक व संदर्भीय (व्यावहारिक) बुद्धि); PASS मॉडल — जे.पी. दास व नाग्लिएरी (नियोजन, अवधान-उत्तेजन, समकालिक-अनुक्रमिक प्रक्रमण); समाकलित भारतीय बुद्धि — जे.पी. दास / भारतीय दर्शन (संज्ञानात्मक, सामाजिक, संवेगात्मक व उद्यमी सक्षमता)।",
+      "answerEn": "Individual differences across intelligence, aptitude, interests, personality and values arise from nature–nurture interaction. Major frameworks include Spearman's g, Gardner's 8 Multiple Intelligences, Sternberg's Triarchic Theory and Das–Naglieri's PASS Model. Core components: (1) Arthur Jensen's Level I (associative rote recall) vs Level II (higher cognitive reasoning). (2) On the Bell Curve, IQ 90–109 is average, >130 marks Intellectual Giftedness, and <70 indicates Intellectual Deficiency. (3) Indian tradition defines 'Buddhi' holistically (cognitive, social, emotional & entrepreneurial competence), unlike narrow Western speed-bias. (4) Culture-fair & Performance tests (Raven's Progressive Matrices, Bhatia's Battery) reduce linguistic bias. Key comparison: Multiple Intelligences — Howard Gardner (8 independent faculties (Linguistic to Naturalistic)); Triarchic Theory — Robert Sternberg (Componential, Experiential & Contextual intelligence); PASS Model — Das, Naglieri & Kirby (Planning, Arousal-Attention, Simultaneous-Successive); Integral Intelligence — Indian Tradition (Buddhi) (Blends cognitive, social, emotional & entrepreneurial skills)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'मनोवैज्ञानिक गुणों में विभिन्नताएँ' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Variations in Psychological Attributes' with examples.",
+      "answerHi": "तुलनात्मक विवरण (बुद्धि के प्रमुख सिद्धांत एवं भारतीय समाकलित दृष्टिकोण): बहु-बुद्धि सिद्धांत — हॉवर्ड गार्डनर (8 स्वतंत्र बुद्धि प्रकार (भाषायी से प्रकृतिवादी तक)); त्रितंत्र सिद्धांत — रॉबर्ट स्टर्नबर्ग (विश्लेषणात्मक, सृजनात्मक व संदर्भीय (व्यावहारिक) बुद्धि); PASS मॉडल — जे.पी. दास व नाग्लिएरी (नियोजन, अवधान-उत्तेजन, समकालिक-अनुक्रमिक प्रक्रमण); समाकलित भारतीय बुद्धि — जे.पी. दास / भारतीय दर्शन (संज्ञानात्मक, सामाजिक, संवेगात्मक व उद्यमी सक्षमता)। इसके अतिरिक्त स्टर्नबर्ग का त्रितंत्र व PASS मॉडल (स्टर्नबर्ग: घटकीय/विश्लेषणात्मक, आनुभविक/सृजनात्मक, संदर्भीय/व्यावहारिक ('स्ट्रीट स्मार्ट'); जे.पी. दास-नाग्लिएरी: नियोजन (Planning), अवधान-उत्तेजन (Arousal), समकालिक-अनुक्रमिक (Simultaneous-Successive)) तथा अभिक्षमता बनाम बुद्धि व सृजनात्मकता (अभिक्षमता (विशेष प्रशिक्षण से कौशल सीखने की अंतर्निहित क्षमता — DAT); सृजनात्मकता हेतु न्यूनतम IQ (~120) आवश्यक पर उच्च IQ सृजनात्मकता की गारंटी नहीं) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Major Intelligence Theories & Integral Buddhi): Multiple Intelligences — Howard Gardner (8 independent faculties (Linguistic to Naturalistic)); Triarchic Theory — Robert Sternberg (Componential, Experiential & Contextual intelligence); PASS Model — Das, Naglieri & Kirby (Planning, Arousal-Attention, Simultaneous-Successive); Integral Intelligence — Indian Tradition (Buddhi) (Blends cognitive, social, emotional & entrepreneurial skills). Furthermore, Sternberg Triarchic & PASS Model (Sternberg (Componential, Experiential, Contextual); Das & Naglieri PASS (Arousal-Attention, Simultaneous/Successive, Planning)) and Aptitude, Interest & Creativity (Aptitude predicts trainability (DAT); Creativity requires threshold IQ (~120) beyond which correlation drops) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'मनोवैज्ञानिक गुणों में विभिन्नताएँ' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Variations in Psychological Attributes' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) भारत में कई सफल नेता, शिक्षक व उद्यमी औसत शैक्षिक अंकों के बावजूद उच्च 'संदर्भीय/व्यावहारिक बुद्धि' और उच्च EQ से असाधारण सफल होते हैं। (2) करियर मार्गदर्शन में केवल बुद्धि (IQ) नहीं बल्कि अभिक्षमता (जैसे इंजीनियरिंग/डिजाइन/संगीत) व रुचि का मिलान आवश्यक है। (3) सरकारी परीक्षाओं व स्कूल प्रवेश में रटंत मूल्यांकन के बजाय 'समाकलित बुद्धि' (सृजनात्मकता + आलोचनात्मक सोच) को बढ़ावा देना NEP 2020 का लक्ष्य है। (4) संवेगात्मक बुद्धि (EQ): सलोवी व मेयर (डैनियल गोलमैन द्वारा लोकप्रिय) — स्वयं व दूसरों के संवेगों को पहचानना, समझना व प्रबंधित करना; सफलता में IQ से भी महत्वपूर्ण। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) High Contextual Intelligence and EQ often distinguish effective leaders beyond textbook test marks. (2) Career counselling aligns Aptitude (DAT), Interest and Personality rather than IQ scores alone. (3) NEP 2020 shifts classrooms from Level-I rote recall toward Level-II analytical & creative learning. (4) Emotional Intelligence (EQ): Salovey & Mayer (popularised by Goleman): perceiving, managing and harnessing emotions — vital for leadership & empathy. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'मनोवैज्ञानिक गुणों में विभिन्नताएँ' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Variations in Psychological Attributes'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) तुलना तालिका: गार्डनर के 8 बुद्धि प्रकारों में प्रत्येक के 2-2 पेशेवर उदाहरण (कवि, वास्तुकार, शल्य चिकित्सक, परामर्शदाता) लिखें। (2) गणना अभ्यास: यदि 10 वर्षीय बच्चे की मानसिक आयु 12 वर्ष हो, तो IQ = (12/10) × 100 = 120 (श्रेष्ठ वर्ग) निकालें। (3) अंतर लिखें: बुद्धि बनाम अभिक्षमता बनाम रुचि, तथा पश्चिमी तकनीकी बुद्धि बनाम भारतीय समाकलित बुद्धि। (4) परीक्षा टिप: जे.पी. दास का PASS मॉडल (तंत्रिका आधार सहित) व टर्मन के प्रतिभाशाली लक्षण अवश्य याद रखें। मौखिकी हेतु सभी मुख्य शब्द (बुद्धि की परिभाषाएँ व IQ सूत्र, स्पियरमैन, थर्स्टन व गिलफोर्ड, गार्डनर के 8 बहु-बुद्धि प्रकार) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Master sheet: Pair each of Gardner's 8 intelligences with 2 Indian careers. (2) Calculation: MA = 12, CA = 10 => IQ = (12 ÷ 10) × 100 = 120. (3) Contrast: Intelligence vs Aptitude vs Interest; Technological vs Integral Intelligence. (4) Exam tip: Trace Das & Naglieri's PASS Model and explain why high IQ does not guarantee Creativity. Keep core terms (Intelligence & IQ Formula, Psychometric Theories, Gardner's 8 Intelligences) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'मनोवैज्ञानिक गुणों में विभिन्नताएँ' के अंतर्गत किसका अर्थ \"वेक्सलर (सउद्देश्य कार्य, तार्किक चिंतन, प्रभावी समायोजन); स्टर्न (1912): IQ = (मानसिक आयु MA / कालानुक्रमिक आयु CA) × 100 (औसत 90–109)\" है?",
+      "questionEn": "Under 'Variations in Psychological Attributes', which concept means \"Wechsler (purposeful action, rational thought, adaptation); Stern's IQ = (MA ÷ CA) × 100 (Normal curve mean 100)\"?",
+      "optionsHi": [
+        "स्पियरमैन, थर्स्टन व गिलफोर्ड",
+        "बुद्धि की परिभाषाएँ व IQ सूत्र",
+        "गार्डनर के 8 बहु-बुद्धि प्रकार",
+        "स्टर्नबर्ग का त्रितंत्र व PASS मॉडल"
+      ],
+      "optionsEn": [
+        "Psychometric Theories",
+        "Intelligence & IQ Formula",
+        "Gardner's 8 Intelligences",
+        "Sternberg Triarchic & PASS Model"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "बुद्धि की परिभाषाएँ व IQ सूत्र: वेक्सलर (सउद्देश्य कार्य, तार्किक चिंतन, प्रभावी समायोजन); स्टर्न (1912): IQ = (मानसिक आयु MA / कालानुक्रमिक आयु CA) × 100 (औसत 90–109)।",
+      "explanationEn": "Intelligence & IQ Formula: Wechsler (purposeful action, rational thought, adaptation); Stern's IQ = (MA ÷ CA) × 100 (Normal curve mean 100)."
+    },
+    {
+      "id": 2,
+      "questionHi": "'मनोवैज्ञानिक गुणों में विभिन्नताएँ' के अंतर्गत किसका अर्थ \"स्पियरमैन (द्विकारक: सामान्य 'g' + विशिष्ट 's'); थर्स्टन (7 प्राथमिक मानसिक योग्यताएँ); गिलफोर्ड (संक्रिया, विषयवस्तु, उत्पाद — 180 कोष्ठक SOI मॉडल)\" है?",
+      "questionEn": "Under 'Variations in Psychological Attributes', which concept means \"Spearman (Two-factor g + s); Thurstone (7 Primary Mental Abilities); Guilford's Structure-of-Intellect (Operations × Contents × Products)\"?",
+      "optionsHi": [
+        "गार्डनर के 8 बहु-बुद्धि प्रकार",
+        "स्टर्नबर्ग का त्रितंत्र व PASS मॉडल",
+        "स्पियरमैन, थर्स्टन व गिलफोर्ड",
+        "संवेगात्मक बुद्धि (EQ)"
+      ],
+      "optionsEn": [
+        "Gardner's 8 Intelligences",
+        "Sternberg Triarchic & PASS Model",
+        "Psychometric Theories",
+        "Emotional Intelligence (EQ)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "स्पियरमैन, थर्स्टन व गिलफोर्ड: स्पियरमैन (द्विकारक: सामान्य 'g' + विशिष्ट 's'); थर्स्टन (7 प्राथमिक मानसिक योग्यताएँ); गिलफोर्ड (संक्रिया, विषयवस्तु, उत्पाद — 180 कोष्ठक SOI मॉडल)।",
+      "explanationEn": "Psychometric Theories: Spearman (Two-factor g + s); Thurstone (7 Primary Mental Abilities); Guilford's Structure-of-Intellect (Operations × Contents × Products)."
+    },
+    {
+      "id": 3,
+      "questionHi": "'मनोवैज्ञानिक गुणों में विभिन्नताएँ' के अंतर्गत किसका अर्थ \"भाषायी, तार्किक-गणितीय, स्थानिक, संगीतात्मक, शारीरिक-गतिक, अंतर-वैयक्तिक (दूसरों को समझना), अंतःवैयक्तिक (स्वयं को) व प्रकृतिवादी\" है?",
+      "questionEn": "Under 'Variations in Psychological Attributes', which concept means \"Linguistic, Logical-Mathematical, Spatial, Musical, Bodily-Kinaesthetic, Interpersonal, Intrapersonal & Naturalistic\"?",
+      "optionsHi": [
+        "स्टर्नबर्ग का त्रितंत्र व PASS मॉडल",
+        "संवेगात्मक बुद्धि (EQ)",
+        "अभिक्षमता बनाम बुद्धि व सृजनात्मकता",
+        "गार्डनर के 8 बहु-बुद्धि प्रकार"
+      ],
+      "optionsEn": [
+        "Sternberg Triarchic & PASS Model",
+        "Emotional Intelligence (EQ)",
+        "Aptitude, Interest & Creativity",
+        "Gardner's 8 Intelligences"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "गार्डनर के 8 बहु-बुद्धि प्रकार: भाषायी, तार्किक-गणितीय, स्थानिक, संगीतात्मक, शारीरिक-गतिक, अंतर-वैयक्तिक (दूसरों को समझना), अंतःवैयक्तिक (स्वयं को) व प्रकृतिवादी।",
+      "explanationEn": "Gardner's 8 Intelligences: Linguistic, Logical-Mathematical, Spatial, Musical, Bodily-Kinaesthetic, Interpersonal, Intrapersonal & Naturalistic."
+    },
+    {
+      "id": 4,
+      "questionHi": "'मनोवैज्ञानिक गुणों में विभिन्नताएँ' के अंतर्गत किसका अर्थ \"स्टर्नबर्ग: घटकीय/विश्लेषणात्मक, आनुभविक/सृजनात्मक, संदर्भीय/व्यावहारिक ('स्ट्रीट स्मार्ट'); जे.पी. दास-नाग्लिएरी: नियोजन (Planning), अवधान-उत्तेजन (Arousal), समकालिक-अनुक्रमिक (Simultaneous-Successive)\" है?",
+      "questionEn": "Under 'Variations in Psychological Attributes', which concept means \"Sternberg (Componential, Experiential, Contextual); Das & Naglieri PASS (Arousal-Attention, Simultaneous/Successive, Planning)\"?",
+      "optionsHi": [
+        "स्टर्नबर्ग का त्रितंत्र व PASS मॉडल",
+        "संवेगात्मक बुद्धि (EQ)",
+        "अभिक्षमता बनाम बुद्धि व सृजनात्मकता",
+        "बुद्धि की परिभाषाएँ व IQ सूत्र"
+      ],
+      "optionsEn": [
+        "Sternberg Triarchic & PASS Model",
+        "Emotional Intelligence (EQ)",
+        "Aptitude, Interest & Creativity",
+        "Intelligence & IQ Formula"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "स्टर्नबर्ग का त्रितंत्र व PASS मॉडल: स्टर्नबर्ग: घटकीय/विश्लेषणात्मक, आनुभविक/सृजनात्मक, संदर्भीय/व्यावहारिक ('स्ट्रीट स्मार्ट'); जे.पी. दास-नाग्लिएरी: नियोजन (Planning), अवधान-उत्तेजन (Arousal), समकालिक-अनुक्रमिक (Simultaneous-Successive)।",
+      "explanationEn": "Sternberg Triarchic & PASS Model: Sternberg (Componential, Experiential, Contextual); Das & Naglieri PASS (Arousal-Attention, Simultaneous/Successive, Planning)."
+    },
+    {
+      "id": 5,
+      "questionHi": "'मनोवैज्ञानिक गुणों में विभिन्नताएँ' के अंतर्गत किसका अर्थ \"सलोवी व मेयर (डैनियल गोलमैन द्वारा लोकप्रिय) — स्वयं व दूसरों के संवेगों को पहचानना, समझना व प्रबंधित करना; सफलता में IQ से भी महत्वपूर्ण\" है?",
+      "questionEn": "Under 'Variations in Psychological Attributes', which concept means \"Salovey & Mayer (popularised by Goleman): perceiving, managing and harnessing emotions — vital for leadership & empathy\"?",
+      "optionsHi": [
+        "अभिक्षमता बनाम बुद्धि व सृजनात्मकता",
+        "संवेगात्मक बुद्धि (EQ)",
+        "बुद्धि की परिभाषाएँ व IQ सूत्र",
+        "स्पियरमैन, थर्स्टन व गिलफोर्ड"
+      ],
+      "optionsEn": [
+        "Aptitude, Interest & Creativity",
+        "Emotional Intelligence (EQ)",
+        "Intelligence & IQ Formula",
+        "Psychometric Theories"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "संवेगात्मक बुद्धि (EQ): सलोवी व मेयर (डैनियल गोलमैन द्वारा लोकप्रिय) — स्वयं व दूसरों के संवेगों को पहचानना, समझना व प्रबंधित करना; सफलता में IQ से भी महत्वपूर्ण।",
+      "explanationEn": "Emotional Intelligence (EQ): Salovey & Mayer (popularised by Goleman): perceiving, managing and harnessing emotions — vital for leadership & empathy."
+    },
+    {
+      "id": 6,
+      "questionHi": "'मनोवैज्ञानिक गुणों में विभिन्नताएँ' के अंतर्गत किसका अर्थ \"अभिक्षमता (विशेष प्रशिक्षण से कौशल सीखने की अंतर्निहित क्षमता — DAT); सृजनात्मकता हेतु न्यूनतम IQ (~120) आवश्यक पर उच्च IQ सृजनात्मकता की गारंटी नहीं\" है?",
+      "questionEn": "Under 'Variations in Psychological Attributes', which concept means \"Aptitude predicts trainability (DAT); Creativity requires threshold IQ (~120) beyond which correlation drops\"?",
+      "optionsHi": [
+        "बुद्धि की परिभाषाएँ व IQ सूत्र",
+        "स्पियरमैन, थर्स्टन व गिलफोर्ड",
+        "अभिक्षमता बनाम बुद्धि व सृजनात्मकता",
+        "गार्डनर के 8 बहु-बुद्धि प्रकार"
+      ],
+      "optionsEn": [
+        "Intelligence & IQ Formula",
+        "Psychometric Theories",
+        "Aptitude, Interest & Creativity",
+        "Gardner's 8 Intelligences"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "अभिक्षमता बनाम बुद्धि व सृजनात्मकता: अभिक्षमता (विशेष प्रशिक्षण से कौशल सीखने की अंतर्निहित क्षमता — DAT); सृजनात्मकता हेतु न्यूनतम IQ (~120) आवश्यक पर उच्च IQ सृजनात्मकता की गारंटी नहीं।",
+      "explanationEn": "Aptitude, Interest & Creativity: Aptitude predicts trainability (DAT); Creativity requires threshold IQ (~120) beyond which correlation drops."
+    },
+    {
+      "id": 7,
+      "questionHi": "'बुद्धि की परिभाषाएँ व IQ सूत्र' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Intelligence & IQ Formula'?",
+      "optionsHi": [
+        "स्पियरमैन (द्विकारक: सामान्य 'g' + विशिष्ट 's'); थर्स्टन (7 प्राथमिक मानसिक योग्यताएँ); गिलफोर्ड (संक्रिया, विषयवस्तु, उत्पाद — 180 कोष्ठक SOI मॉडल)",
+        "भाषायी, तार्किक-गणितीय, स्थानिक, संगीतात्मक, शारीरिक-गतिक, अंतर-वैयक्तिक (दूसरों को समझना), अंतःवैयक्तिक (स्वयं को) व प्रकृतिवादी",
+        "स्टर्नबर्ग: घटकीय/विश्लेषणात्मक, आनुभविक/सृजनात्मक, संदर्भीय/व्यावहारिक ('स्ट्रीट स्मार्ट'); जे.पी. दास-नाग्लिएरी: नियोजन (Planning), अवधान-उत्तेजन (Arousal), समकालिक-अनुक्रमिक (Simultaneous-Successive)",
+        "वेक्सलर (सउद्देश्य कार्य, तार्किक चिंतन, प्रभावी समायोजन); स्टर्न (1912): IQ = (मानसिक आयु MA / कालानुक्रमिक आयु CA) × 100 (औसत 90–109)"
+      ],
+      "optionsEn": [
+        "Spearman (Two-factor g + s); Thurstone (7 Primary Mental Abilities); Guilford's Structure-of-Intellect (Operations × Contents × Products)",
+        "Linguistic, Logical-Mathematical, Spatial, Musical, Bodily-Kinaesthetic, Interpersonal, Intrapersonal & Naturalistic",
+        "Sternberg (Componential, Experiential, Contextual); Das & Naglieri PASS (Arousal-Attention, Simultaneous/Successive, Planning)",
+        "Wechsler (purposeful action, rational thought, adaptation); Stern's IQ = (MA ÷ CA) × 100 (Normal curve mean 100)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: बुद्धि की परिभाषाएँ व IQ सूत्र का तात्पर्य वेक्सलर (सउद्देश्य कार्य, तार्किक चिंतन, प्रभावी समायोजन); स्टर्न (1912): IQ = (मानसिक आयु MA / कालानुक्रमिक आयु CA) × 100 (औसत 90–109) है।",
+      "explanationEn": "Correct: Intelligence & IQ Formula means Wechsler (purposeful action, rational thought, adaptation); Stern's IQ = (MA ÷ CA) × 100 (Normal curve mean 100)."
+    },
+    {
+      "id": 8,
+      "questionHi": "'स्पियरमैन, थर्स्टन व गिलफोर्ड' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Psychometric Theories'?",
+      "optionsHi": [
+        "स्पियरमैन (द्विकारक: सामान्य 'g' + विशिष्ट 's'); थर्स्टन (7 प्राथमिक मानसिक योग्यताएँ); गिलफोर्ड (संक्रिया, विषयवस्तु, उत्पाद — 180 कोष्ठक SOI मॉडल)",
+        "भाषायी, तार्किक-गणितीय, स्थानिक, संगीतात्मक, शारीरिक-गतिक, अंतर-वैयक्तिक (दूसरों को समझना), अंतःवैयक्तिक (स्वयं को) व प्रकृतिवादी",
+        "स्टर्नबर्ग: घटकीय/विश्लेषणात्मक, आनुभविक/सृजनात्मक, संदर्भीय/व्यावहारिक ('स्ट्रीट स्मार्ट'); जे.पी. दास-नाग्लिएरी: नियोजन (Planning), अवधान-उत्तेजन (Arousal), समकालिक-अनुक्रमिक (Simultaneous-Successive)",
+        "सलोवी व मेयर (डैनियल गोलमैन द्वारा लोकप्रिय) — स्वयं व दूसरों के संवेगों को पहचानना, समझना व प्रबंधित करना; सफलता में IQ से भी महत्वपूर्ण"
+      ],
+      "optionsEn": [
+        "Spearman (Two-factor g + s); Thurstone (7 Primary Mental Abilities); Guilford's Structure-of-Intellect (Operations × Contents × Products)",
+        "Linguistic, Logical-Mathematical, Spatial, Musical, Bodily-Kinaesthetic, Interpersonal, Intrapersonal & Naturalistic",
+        "Sternberg (Componential, Experiential, Contextual); Das & Naglieri PASS (Arousal-Attention, Simultaneous/Successive, Planning)",
+        "Salovey & Mayer (popularised by Goleman): perceiving, managing and harnessing emotions — vital for leadership & empathy"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: स्पियरमैन, थर्स्टन व गिलफोर्ड का तात्पर्य स्पियरमैन (द्विकारक: सामान्य 'g' + विशिष्ट 's'); थर्स्टन (7 प्राथमिक मानसिक योग्यताएँ); गिलफोर्ड (संक्रिया, विषयवस्तु, उत्पाद — 180 कोष्ठक SOI मॉडल) है।",
+      "explanationEn": "Correct: Psychometric Theories means Spearman (Two-factor g + s); Thurstone (7 Primary Mental Abilities); Guilford's Structure-of-Intellect (Operations × Contents × Products)."
+    },
+    {
+      "id": 9,
+      "questionHi": "'गार्डनर के 8 बहु-बुद्धि प्रकार' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Gardner's 8 Intelligences'?",
+      "optionsHi": [
+        "स्टर्नबर्ग: घटकीय/विश्लेषणात्मक, आनुभविक/सृजनात्मक, संदर्भीय/व्यावहारिक ('स्ट्रीट स्मार्ट'); जे.पी. दास-नाग्लिएरी: नियोजन (Planning), अवधान-उत्तेजन (Arousal), समकालिक-अनुक्रमिक (Simultaneous-Successive)",
+        "भाषायी, तार्किक-गणितीय, स्थानिक, संगीतात्मक, शारीरिक-गतिक, अंतर-वैयक्तिक (दूसरों को समझना), अंतःवैयक्तिक (स्वयं को) व प्रकृतिवादी",
+        "सलोवी व मेयर (डैनियल गोलमैन द्वारा लोकप्रिय) — स्वयं व दूसरों के संवेगों को पहचानना, समझना व प्रबंधित करना; सफलता में IQ से भी महत्वपूर्ण",
+        "अभिक्षमता (विशेष प्रशिक्षण से कौशल सीखने की अंतर्निहित क्षमता — DAT); सृजनात्मकता हेतु न्यूनतम IQ (~120) आवश्यक पर उच्च IQ सृजनात्मकता की गारंटी नहीं"
+      ],
+      "optionsEn": [
+        "Sternberg (Componential, Experiential, Contextual); Das & Naglieri PASS (Arousal-Attention, Simultaneous/Successive, Planning)",
+        "Linguistic, Logical-Mathematical, Spatial, Musical, Bodily-Kinaesthetic, Interpersonal, Intrapersonal & Naturalistic",
+        "Salovey & Mayer (popularised by Goleman): perceiving, managing and harnessing emotions — vital for leadership & empathy",
+        "Aptitude predicts trainability (DAT); Creativity requires threshold IQ (~120) beyond which correlation drops"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: गार्डनर के 8 बहु-बुद्धि प्रकार का तात्पर्य भाषायी, तार्किक-गणितीय, स्थानिक, संगीतात्मक, शारीरिक-गतिक, अंतर-वैयक्तिक (दूसरों को समझना), अंतःवैयक्तिक (स्वयं को) व प्रकृतिवादी है।",
+      "explanationEn": "Correct: Gardner's 8 Intelligences means Linguistic, Logical-Mathematical, Spatial, Musical, Bodily-Kinaesthetic, Interpersonal, Intrapersonal & Naturalistic."
+    },
+    {
+      "id": 10,
+      "questionHi": "'स्टर्नबर्ग का त्रितंत्र व PASS मॉडल' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Sternberg Triarchic & PASS Model'?",
+      "optionsHi": [
+        "सलोवी व मेयर (डैनियल गोलमैन द्वारा लोकप्रिय) — स्वयं व दूसरों के संवेगों को पहचानना, समझना व प्रबंधित करना; सफलता में IQ से भी महत्वपूर्ण",
+        "अभिक्षमता (विशेष प्रशिक्षण से कौशल सीखने की अंतर्निहित क्षमता — DAT); सृजनात्मकता हेतु न्यूनतम IQ (~120) आवश्यक पर उच्च IQ सृजनात्मकता की गारंटी नहीं",
+        "स्टर्नबर्ग: घटकीय/विश्लेषणात्मक, आनुभविक/सृजनात्मक, संदर्भीय/व्यावहारिक ('स्ट्रीट स्मार्ट'); जे.पी. दास-नाग्लिएरी: नियोजन (Planning), अवधान-उत्तेजन (Arousal), समकालिक-अनुक्रमिक (Simultaneous-Successive)",
+        "वेक्सलर (सउद्देश्य कार्य, तार्किक चिंतन, प्रभावी समायोजन); स्टर्न (1912): IQ = (मानसिक आयु MA / कालानुक्रमिक आयु CA) × 100 (औसत 90–109)"
+      ],
+      "optionsEn": [
+        "Salovey & Mayer (popularised by Goleman): perceiving, managing and harnessing emotions — vital for leadership & empathy",
+        "Aptitude predicts trainability (DAT); Creativity requires threshold IQ (~120) beyond which correlation drops",
+        "Sternberg (Componential, Experiential, Contextual); Das & Naglieri PASS (Arousal-Attention, Simultaneous/Successive, Planning)",
+        "Wechsler (purposeful action, rational thought, adaptation); Stern's IQ = (MA ÷ CA) × 100 (Normal curve mean 100)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: स्टर्नबर्ग का त्रितंत्र व PASS मॉडल का तात्पर्य स्टर्नबर्ग: घटकीय/विश्लेषणात्मक, आनुभविक/सृजनात्मक, संदर्भीय/व्यावहारिक ('स्ट्रीट स्मार्ट'); जे.पी. दास-नाग्लिएरी: नियोजन (Planning), अवधान-उत्तेजन (Arousal), समकालिक-अनुक्रमिक (Simultaneous-Successive) है।",
+      "explanationEn": "Correct: Sternberg Triarchic & PASS Model means Sternberg (Componential, Experiential, Contextual); Das & Naglieri PASS (Arousal-Attention, Simultaneous/Successive, Planning)."
+    },
+    {
+      "id": 11,
+      "questionHi": "'संवेगात्मक बुद्धि (EQ)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Emotional Intelligence (EQ)'?",
+      "optionsHi": [
+        "अभिक्षमता (विशेष प्रशिक्षण से कौशल सीखने की अंतर्निहित क्षमता — DAT); सृजनात्मकता हेतु न्यूनतम IQ (~120) आवश्यक पर उच्च IQ सृजनात्मकता की गारंटी नहीं",
+        "वेक्सलर (सउद्देश्य कार्य, तार्किक चिंतन, प्रभावी समायोजन); स्टर्न (1912): IQ = (मानसिक आयु MA / कालानुक्रमिक आयु CA) × 100 (औसत 90–109)",
+        "स्पियरमैन (द्विकारक: सामान्य 'g' + विशिष्ट 's'); थर्स्टन (7 प्राथमिक मानसिक योग्यताएँ); गिलफोर्ड (संक्रिया, विषयवस्तु, उत्पाद — 180 कोष्ठक SOI मॉडल)",
+        "सलोवी व मेयर (डैनियल गोलमैन द्वारा लोकप्रिय) — स्वयं व दूसरों के संवेगों को पहचानना, समझना व प्रबंधित करना; सफलता में IQ से भी महत्वपूर्ण"
+      ],
+      "optionsEn": [
+        "Aptitude predicts trainability (DAT); Creativity requires threshold IQ (~120) beyond which correlation drops",
+        "Wechsler (purposeful action, rational thought, adaptation); Stern's IQ = (MA ÷ CA) × 100 (Normal curve mean 100)",
+        "Spearman (Two-factor g + s); Thurstone (7 Primary Mental Abilities); Guilford's Structure-of-Intellect (Operations × Contents × Products)",
+        "Salovey & Mayer (popularised by Goleman): perceiving, managing and harnessing emotions — vital for leadership & empathy"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: संवेगात्मक बुद्धि (EQ) का तात्पर्य सलोवी व मेयर (डैनियल गोलमैन द्वारा लोकप्रिय) — स्वयं व दूसरों के संवेगों को पहचानना, समझना व प्रबंधित करना; सफलता में IQ से भी महत्वपूर्ण है।",
+      "explanationEn": "Correct: Emotional Intelligence (EQ) means Salovey & Mayer (popularised by Goleman): perceiving, managing and harnessing emotions — vital for leadership & empathy."
+    },
+    {
+      "id": 12,
+      "questionHi": "'मनोवैज्ञानिक गुणों में विभिन्नताएँ' की मुख्य सारणी के अनुसार \"हॉवर्ड गार्डनर — 8 स्वतंत्र बुद्धि प्रकार (भाषायी से प्रकृतिवादी तक)\" किससे जुड़ा है?",
+      "questionEn": "According to 'Variations in Psychological Attributes' summary, which matches \"Howard Gardner — 8 independent faculties (Linguistic to Naturalistic)\"?",
+      "optionsHi": [
+        "त्रितंत्र सिद्धांत",
+        "बहु-बुद्धि सिद्धांत",
+        "PASS मॉडल",
+        "समाकलित भारतीय बुद्धि"
+      ],
+      "optionsEn": [
+        "Triarchic Theory",
+        "Multiple Intelligences",
+        "PASS Model",
+        "Integral Intelligence"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार बहु-बुद्धि सिद्धांत की विशेषता 'हॉवर्ड गार्डनर' (8 स्वतंत्र बुद्धि प्रकार (भाषायी से प्रकृतिवादी तक)) है।",
+      "explanationEn": "From the table, Multiple Intelligences corresponds to 'Howard Gardner' (8 independent faculties (Linguistic to Naturalistic))."
+    },
+    {
+      "id": 13,
+      "questionHi": "'मनोवैज्ञानिक गुणों में विभिन्नताएँ' की मुख्य सारणी के अनुसार \"रॉबर्ट स्टर्नबर्ग — विश्लेषणात्मक, सृजनात्मक व संदर्भीय (व्यावहारिक) बुद्धि\" किससे जुड़ा है?",
+      "questionEn": "According to 'Variations in Psychological Attributes' summary, which matches \"Robert Sternberg — Componential, Experiential & Contextual intelligence\"?",
+      "optionsHi": [
+        "PASS मॉडल",
+        "समाकलित भारतीय बुद्धि",
+        "त्रितंत्र सिद्धांत",
+        "बहु-बुद्धि सिद्धांत"
+      ],
+      "optionsEn": [
+        "PASS Model",
+        "Integral Intelligence",
+        "Triarchic Theory",
+        "Multiple Intelligences"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार त्रितंत्र सिद्धांत की विशेषता 'रॉबर्ट स्टर्नबर्ग' (विश्लेषणात्मक, सृजनात्मक व संदर्भीय (व्यावहारिक) बुद्धि) है।",
+      "explanationEn": "From the table, Triarchic Theory corresponds to 'Robert Sternberg' (Componential, Experiential & Contextual intelligence)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'मनोवैज्ञानिक गुणों में विभिन्नताएँ' की मुख्य सारणी के अनुसार \"जे.पी. दास व नाग्लिएरी — नियोजन, अवधान-उत्तेजन, समकालिक-अनुक्रमिक प्रक्रमण\" किससे जुड़ा है?",
+      "questionEn": "According to 'Variations in Psychological Attributes' summary, which matches \"Das, Naglieri & Kirby — Planning, Arousal-Attention, Simultaneous-Successive\"?",
+      "optionsHi": [
+        "समाकलित भारतीय बुद्धि",
+        "बहु-बुद्धि सिद्धांत",
+        "त्रितंत्र सिद्धांत",
+        "PASS मॉडल"
+      ],
+      "optionsEn": [
+        "Integral Intelligence",
+        "Multiple Intelligences",
+        "Triarchic Theory",
+        "PASS Model"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार PASS मॉडल की विशेषता 'जे.पी. दास व नाग्लिएरी' (नियोजन, अवधान-उत्तेजन, समकालिक-अनुक्रमिक प्रक्रमण) है।",
+      "explanationEn": "From the table, PASS Model corresponds to 'Das, Naglieri & Kirby' (Planning, Arousal-Attention, Simultaneous-Successive)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'मनोवैज्ञानिक गुणों में विभिन्नताएँ' की मुख्य सारणी के अनुसार \"जे.पी. दास / भारतीय दर्शन — संज्ञानात्मक, सामाजिक, संवेगात्मक व उद्यमी सक्षमता\" किससे जुड़ा है?",
+      "questionEn": "According to 'Variations in Psychological Attributes' summary, which matches \"Indian Tradition (Buddhi) — Blends cognitive, social, emotional & entrepreneurial skills\"?",
+      "optionsHi": [
+        "समाकलित भारतीय बुद्धि",
+        "बहु-बुद्धि सिद्धांत",
+        "त्रितंत्र सिद्धांत",
+        "PASS मॉडल"
+      ],
+      "optionsEn": [
+        "Integral Intelligence",
+        "Multiple Intelligences",
+        "Triarchic Theory",
+        "PASS Model"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार समाकलित भारतीय बुद्धि की विशेषता 'जे.पी. दास / भारतीय दर्शन' (संज्ञानात्मक, सामाजिक, संवेगात्मक व उद्यमी सक्षमता) है।",
+      "explanationEn": "From the table, Integral Intelligence corresponds to 'Indian Tradition (Buddhi)' (Blends cognitive, social, emotional & entrepreneurial skills)."
+    }
+  ]
+}

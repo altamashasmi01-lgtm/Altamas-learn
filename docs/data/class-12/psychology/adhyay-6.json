@@ -1,0 +1,596 @@
+{
+  "classNumber": 12,
+  "subjectKey": "psychology",
+  "adhyayNumber": 6,
+  "labelHi": "अध्याय 6",
+  "labelEn": "Chapter 6",
+  "bookHi": "मनोविज्ञान — कक्षा 12",
+  "bookEn": "Psychology — Class XII",
+  "sectionHi": "अध्याय 6",
+  "sectionEn": "Chapter 6",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "अभिवृत्ति एवं सामाजिक संज्ञान",
+  "titleEn": "Attitude and Social Cognition",
+  "subtitleHi": "अभिवृत्ति के ABC घटक, संज्ञानात्मक विसंगति (फेस्टिंगर), पूर्वाग्रह, स्कीमा व गुणारोपण",
+  "subtitleEn": "ABC model of attitude, Cognitive Dissonance (Festinger), Heider Balance, Prejudice, Schemas & Attribution",
+  "summaryHi": "अभिवृत्ति किसी व्यक्ति, वस्तु या विचार के प्रति मूल्यांकनात्मक दृष्टिकोण (संज्ञानात्मक-भाव-व्यवहार या ABC घटक) है। सामाजिक संज्ञान बताता है कि हम स्कीमा, गुणारोपण (Attribution), पूर्वाग्रह तथा परोपकारी व्यवहार कैसे विकसित करते हैं।",
+  "summaryEn": "Attitude is a learned evaluative state comprising Affective, Behavioural and Cognitive (ABC) components. Social Cognition investigates how schemas, Heider's Balance, Festinger's Cognitive Dissonance, attribution biases and prejudice shape social judgement.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "अभिवृत्ति के 3 घटक (ABC)",
+      "termEn": "ABC Components of Attitude",
+      "meaningHi": "A (Affective — भावनात्मक पसंद/नापसंद), B (Behavioural — कार्य करने की प्रवृत्ति), C (Cognitive — विश्वास व विचार); लक्षण: संयुजता (Valence), चरम सीमा, सरलता-जटिलता व केंद्रिकता",
+      "meaningEn": "Affective (feeling), Behavioural (action tendency) & Cognitive (beliefs); properties: Valence, Extremeness, Complexity & Centrality"
+    },
+    {
+      "termHi": "संतुलन व संज्ञानात्मक विसंगति",
+      "termEn": "Balance & Cognitive Dissonance",
+      "meaningHi": "हाइडर का P-O-X संतुलन सिद्धांत (तीनों या एक सकारात्मक = संतुलन); लियोन फेस्टिंगर की 'संज्ञानात्मक विसंगति' (दो विचारों में टकराव होने पर बेचैनी घटाने हेतु अभिवृत्ति बदलना)",
+      "meaningEn": "Heider's P-O-X Balance Theory; Festinger's Cognitive Dissonance (discomfort from conflicting thoughts/actions alters attitude)"
+    },
+    {
+      "termHi": "दो-चरणीय अवधारणा (मोहसिन)",
+      "termEn": "S.M. Mohsin's Two-Step Concept",
+      "meaningHi": "भारतीय मनोवैज्ञानिक एस.एम. मोहसिन: चरण 1 (लक्ष्य व्यक्ति द्वारा स्रोत से तादात्म्य), चरण 2 (स्रोत स्वयं व्यवहार बदलकर लक्ष्य में परिवर्तन लाता है)",
+      "meaningEn": "Prof. S.M. Mohsin: Step 1 target identifies with source; Step 2 source models new attitude for target to adopt"
+    },
+    {
+      "termHi": "पूर्वाग्रह बनाम रूढ़िबद्ध धारणा",
+      "termEn": "Prejudice vs Stereotype",
+      "meaningHi": "रूढ़िबद्ध धारणा (किसी समूह के प्रति संज्ञानात्मक पूर्व-धारणा); पूर्वाग्रह (नकारात्मक भावना/अभिवृत्ति); भेदभाव (व्यवहार में अनुचित बर्ताव)",
+      "meaningEn": "Stereotype = rigid cognitive belief; Prejudice = hostile emotional attitude; Discrimination = unfair overt behaviour"
+    },
+    {
+      "termHi": "स्कीमा व आद्यप्ररूप (Schemas)",
+      "termEn": "Schemas, Impressions & Attribution",
+      "meaningHi": "स्कीमा (सामाजिक जानकारी व्यवस्थित करने की मानसिक संरचना); गुणारोपण (हाइडर: आंतरिक बनाम बाह्य कारण; मौलिक गुणारोपण त्रुटि: दूसरों की गलती उनके स्वभाव पर और अपनी परिस्थिति पर मढ़ना)",
+      "meaningEn": "Social Schemas organise impressions (Primacy/Recency); Fundamental Attribution Error over-blames others' traits vs situations"
+    },
+    {
+      "termHi": "सामाजिक सुगमीकरण व परोपकार",
+      "termEn": "Facilitation & Prosocial Behaviour",
+      "meaningHi": "सामाजिक सुगमीकरण (जायोंक: दर्शकों के सामने सरल काम तेज पर जटिल काम धीमा); परोपकार (सहानुभूति, सामाजिक उत्तरदायित्व मानदंड, बायस्टैंडर उदासीनता से बचाव)",
+      "meaningEn": "Social Facilitation (Zajonc arousal helps easy tasks, hinders hard ones); Prosocial empathy vs Diffusion of Responsibility"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "अभिवृत्ति किसी व्यक्ति, वस्तु या विचार के प्रति मूल्यांकनात्मक दृष्टिकोण (संज्ञानात्मक-भाव-व्यवहार या ABC घटक) है। सामाजिक संज्ञान बताता है कि हम स्कीमा, गुणारोपण (Attribution), पूर्वाग्रह तथा परोपकारी व्यवहार कैसे विकसित करते हैं।",
+        "पुस्तक संदर्भ: 'मनोविज्ञान — कक्षा 12' (अध्याय 6) के अंतर्गत 'अभिवृत्ति एवं सामाजिक संज्ञान' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: अभिवृत्ति के 3 घटक (ABC) — A (Affective — भावनात्मक पसंद/नापसंद), B (Behavioural — कार्य करने की प्रवृत्ति), C (Cognitive — विश्वास व विचार); लक्षण: संयुजता (Valence), चरम सीमा, सरलता-जटिलता व केंद्रिकता।",
+        "पूरक सिद्धांत: संतुलन व संज्ञानात्मक विसंगति — हाइडर का P-O-X संतुलन सिद्धांत (तीनों या एक सकारात्मक = संतुलन); लियोन फेस्टिंगर की 'संज्ञानात्मक विसंगति' (दो विचारों में टकराव होने पर बेचैनी घटाने हेतु अभिवृत्ति बदलना)।"
+      ],
+      "pointsEn": [
+        "Attitude is a learned evaluative state comprising Affective, Behavioural and Cognitive (ABC) components. Social Cognition investigates how schemas, Heider's Balance, Festinger's Cognitive Dissonance, attribution biases and prejudice shape social judgement.",
+        "Textbook context: Within 'Psychology — Class XII' (Chapter 6), 'Attitude and Social Cognition' builds foundational mastery.",
+        "Core concept: ABC Components of Attitude — Affective (feeling), Behavioural (action tendency) & Cognitive (beliefs); properties: Valence, Extremeness, Complexity & Centrality.",
+        "Supporting idea: Balance & Cognitive Dissonance — Heider's P-O-X Balance Theory; Festinger's Cognitive Dissonance (discomfort from conflicting thoughts/actions alters attitude)."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "अभिवृत्ति निर्माण के कारक: परिवार व स्कूल, संदर्भ समूह, व्यक्तिगत अनुभव व मीडिया प्रभाव (सहज अनुबंधन, क्रियाप्रसूत व मॉडलिंग द्वारा सीखना)।",
+        "स्रोत की विश्वसनीयता व आकर्षण, संदेश की तार्किकता बनाम भावनात्मक अपील (मध्यम भय प्रभावी, अत्यधिक भय अप्रभावी) अभिवृत्ति परिवर्तन तय करते हैं।",
+        "अभिवृत्ति और व्यवहार में सदैव संगति (Consistency) तभी होती है जब अभिवृत्ति केंद्रीय/मजबूत हो, बाहरी सामाजिक दबाव न हो व व्यक्ति सजग हो (लापिएरे का चीनी युगल अध्ययन)।",
+        "पूर्वाग्रह घटाने के उपाय: अंतर-समूह संपर्क बढ़ाना (समान स्थिति पर), शिक्षा व सूचना, तथा अति-समूह पहचान ('हम भारतीय' जैसी साझा पहचान) बनाना।"
+      ],
+      "pointsEn": [
+        "Attitudes form via association, reward/punishment, modelling, family/reference groups and media exposure.",
+        "Persuasion depends on Source credibility/attractiveness, Moderate fear appeals and one- vs two-sided messages.",
+        "Richard LaPiere's study proved strong situational norms sometimes override stated attitudes in behaviour.",
+        "Reducing prejudice requires equal-status intergroup contact, education, highlighting shared identities & empathy."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "स्वच्छ भारत या हेलमेट सुरक्षा अभियानों में तार्किक + भावनात्मक संदेश और विश्वसनीय रोल-मॉडल (मोहसिन के 2-चरण) अभिवृत्ति बदलते हैं।",
+        "धूम्रपान हानिकारक है (C1) फिर भी मैं पीता हूँ (C2) — यह संज्ञानात्मक विसंगति है; व्यक्ति या तो सिगरेट छोड़ता है या 'मेरे दादा 90 साल जिए' कहकर खुद को समझाता है।",
+        "कक्षा में किसी नए छात्र के पहले दिन की अच्छी छवि (Primacy Effect) पूरे साल के मूल्यांकन को प्रभावित कर सकती है।",
+        "सड़क दुर्घटना में भीड़ द्वारा वीडियो बनाने के बजाय मदद के लिए आगे आना 'दायित्व के विसरण' (Diffusion of Responsibility) को तोड़ना है।",
+        "सारणी त्वरित बिंदु: ABC मॉडल — सामाजिक मनोविज्ञान (भावना (A), व्यवहार प्रवृत्ति (B) व विचार (C)); P-O-X संतुलन सिद्धांत — फ्रिट्ज हाइडर (तीनों सकारात्मक या दो नकारात्मक+एक सकारात्मक = संतुलन); संज्ञानात्मक विसंगति — लियोन फेस्टिंगर (विरोधी विचारों का तनाव घटने हेतु विचार बदलना); दो-चरणीय परिवर्तन — एस.एम. मोहसिन (पहले स्रोत से तादात्म्य, फिर स्रोत स्वयं बदले)।"
+      ],
+      "pointsEn": [
+        "Traffic-safety campaigns apply Mohsin's credible role-modelling to transform habits.",
+        "Smokers rationalising health warnings ('stress would kill me anyway') vividly demonstrate Cognitive Dissonance reduction.",
+        "Classroom first impressions showcase Primacy and Halo Effects.",
+        "Educating citizens about the Bystander Effect empowers proactive emergency help on Indian roads.",
+        "Quick table highlight: ABC Model — Standard Social Psych (Affective, Behavioural & Cognitive triad); P-O-X Balance — Fritz Heider (Mind seeks harmonious triad of sentiments); Cognitive Dissonance — Leon Festinger (Tension from conflicting beliefs shifts attitude); Two-Step Concept — S.M. Mohsin (Identification with source followed by behaviour shift)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "अभिवृत्ति के 3 घटक (ABC) — A (Affective — भावनात्मक पसंद/नापसंद), B (Behavioural — कार्य करने की प्रवृत्ति), C (Cognitive — विश्वास व विचार); लक्षण: संयुजता (Valence), चरम सीमा, सरलता-जटिलता व केंद्रिकता।",
+        "संतुलन व संज्ञानात्मक विसंगति — हाइडर का P-O-X संतुलन सिद्धांत (तीनों या एक सकारात्मक = संतुलन); लियोन फेस्टिंगर की 'संज्ञानात्मक विसंगति' (दो विचारों में टकराव होने पर बेचैनी घटाने हेतु अभिवृत्ति बदलना)।",
+        "दो-चरणीय अवधारणा (मोहसिन) — भारतीय मनोवैज्ञानिक एस.एम. मोहसिन: चरण 1 (लक्ष्य व्यक्ति द्वारा स्रोत से तादात्म्य), चरण 2 (स्रोत स्वयं व्यवहार बदलकर लक्ष्य में परिवर्तन लाता है)।",
+        "पूर्वाग्रह बनाम रूढ़िबद्ध धारणा — रूढ़िबद्ध धारणा (किसी समूह के प्रति संज्ञानात्मक पूर्व-धारणा); पूर्वाग्रह (नकारात्मक भावना/अभिवृत्ति); भेदभाव (व्यवहार में अनुचित बर्ताव)।",
+        "स्कीमा व आद्यप्ररूप (Schemas) — स्कीमा (सामाजिक जानकारी व्यवस्थित करने की मानसिक संरचना); गुणारोपण (हाइडर: आंतरिक बनाम बाह्य कारण; मौलिक गुणारोपण त्रुटि: दूसरों की गलती उनके स्वभाव पर और अपनी परिस्थिति पर मढ़ना)।",
+        "सामाजिक सुगमीकरण व परोपकार — सामाजिक सुगमीकरण (जायोंक: दर्शकों के सामने सरल काम तेज पर जटिल काम धीमा); परोपकार (सहानुभूति, सामाजिक उत्तरदायित्व मानदंड, बायस्टैंडर उदासीनता से बचाव)।"
+      ],
+      "pointsEn": [
+        "ABC Components of Attitude — Affective (feeling), Behavioural (action tendency) & Cognitive (beliefs); properties: Valence, Extremeness, Complexity & Centrality.",
+        "Balance & Cognitive Dissonance — Heider's P-O-X Balance Theory; Festinger's Cognitive Dissonance (discomfort from conflicting thoughts/actions alters attitude).",
+        "S.M. Mohsin's Two-Step Concept — Prof. S.M. Mohsin: Step 1 target identifies with source; Step 2 source models new attitude for target to adopt.",
+        "Prejudice vs Stereotype — Stereotype = rigid cognitive belief; Prejudice = hostile emotional attitude; Discrimination = unfair overt behaviour.",
+        "Schemas, Impressions & Attribution — Social Schemas organise impressions (Primacy/Recency); Fundamental Attribution Error over-blames others' traits vs situations.",
+        "Facilitation & Prosocial Behaviour — Social Facilitation (Zajonc arousal helps easy tasks, hinders hard ones); Prosocial empathy vs Diffusion of Responsibility."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "आरेख अभ्यास: (1) फ्रिट्ज हाइड्रर का P-O-X त्रिभुज (संतुलित बनाम असंतुलित) व (2) संज्ञानात्मक विसंगति चक्र बनाएँ।",
+        "अभ्यास: 'मौलिक गुणारोपण त्रुटि' (Fundamental Attribution Error) व 'अभिनेता-प्रेक्षक प्रभाव' में अंतर उदाहरण सहित लिखें।",
+        "प्रोजेक्ट: भारत में जाति/लिंग पूर्वाग्रह कम करने के 5 मनोवैज्ञानिक सुझाव लिखें।",
+        "परीक्षा टिप: एस.एम. मोहसिन की 2-चरणीय अवधारणा व पूर्वाग्रह के 4 स्रोत (सीखना, बलि का बकरा बनाना, आत्म-पूरक भविष्यवाणी, अंतःसमूह पूर्वाग्रह) याद रखें।"
+      ],
+      "pointsEn": [
+        "Diagrams: Sketch Heider's P-O-X Balance triangles (balanced vs imbalanced).",
+        "Concept check: Contrast Fundamental Attribution Error vs Actor–Observer Bias cleanly.",
+        "Essay prep: List 5 proven strategies to dismantle caste/gender prejudice.",
+        "Exam tip: Cite S.M. Mohsin's Two-Step Attitude Change, Festinger (1957) and LaPiere's study."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "अभिवृत्ति परिवर्तन एवं सामाजिक संज्ञान सिद्धांत",
+      "titleEn": "Attitude Change & Social Cognition Frameworks",
+      "headersHi": [
+        "सिद्धांत / अवधारणा",
+        "मनोवैज्ञानिक",
+        "मुख्य विचार"
+      ],
+      "headersEn": [
+        "Theory / Concept",
+        "Psychologist",
+        "Core Insight"
+      ],
+      "rowsHi": [
+        [
+          "ABC मॉडल",
+          "सामाजिक मनोविज्ञान",
+          "भावना (A), व्यवहार प्रवृत्ति (B) व विचार (C)"
+        ],
+        [
+          "P-O-X संतुलन सिद्धांत",
+          "फ्रिट्ज हाइडर",
+          "तीनों सकारात्मक या दो नकारात्मक+एक सकारात्मक = संतुलन"
+        ],
+        [
+          "संज्ञानात्मक विसंगति",
+          "लियोन फेस्टिंगर",
+          "विरोधी विचारों का तनाव घटने हेतु विचार बदलना"
+        ],
+        [
+          "दो-चरणीय परिवर्तन",
+          "एस.एम. मोहसिन",
+          "पहले स्रोत से तादात्म्य, फिर स्रोत स्वयं बदले"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "ABC Model",
+          "Standard Social Psych",
+          "Affective, Behavioural & Cognitive triad"
+        ],
+        [
+          "P-O-X Balance",
+          "Fritz Heider",
+          "Mind seeks harmonious triad of sentiments"
+        ],
+        [
+          "Cognitive Dissonance",
+          "Leon Festinger",
+          "Tension from conflicting beliefs shifts attitude"
+        ],
+        [
+          "Two-Step Concept",
+          "S.M. Mohsin",
+          "Identification with source followed by behaviour shift"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'अभिवृत्ति एवं सामाजिक संज्ञान' अध्याय के संदर्भ में 'अभिवृत्ति के 3 घटक (ABC)' को परिभाषित कीजिए।",
+      "questionEn": "Define 'ABC Components of Attitude' in the context of 'Attitude and Social Cognition'.",
+      "answerHi": "अभिवृत्ति के 3 घटक (ABC): A (Affective — भावनात्मक पसंद/नापसंद), B (Behavioural — कार्य करने की प्रवृत्ति), C (Cognitive — विश्वास व विचार); लक्षण: संयुजता (Valence), चरम सीमा, सरलता-जटिलता व केंद्रिकता।",
+      "answerEn": "ABC Components of Attitude: Affective (feeling), Behavioural (action tendency) & Cognitive (beliefs); properties: Valence, Extremeness, Complexity & Centrality."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'संतुलन व संज्ञानात्मक विसंगति' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Balance & Cognitive Dissonance'?",
+      "answerHi": "संतुलन व संज्ञानात्मक विसंगति: हाइडर का P-O-X संतुलन सिद्धांत (तीनों या एक सकारात्मक = संतुलन); लियोन फेस्टिंगर की 'संज्ञानात्मक विसंगति' (दो विचारों में टकराव होने पर बेचैनी घटाने हेतु अभिवृत्ति बदलना)।",
+      "answerEn": "Balance & Cognitive Dissonance: Heider's P-O-X Balance Theory; Festinger's Cognitive Dissonance (discomfort from conflicting thoughts/actions alters attitude)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'अभिवृत्ति एवं सामाजिक संज्ञान' में 'दो-चरणीय अवधारणा (मोहसिन)' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'S.M. Mohsin's Two-Step Concept' in 'Attitude and Social Cognition' in one sentence.",
+      "answerHi": "दो-चरणीय अवधारणा (मोहसिन) का अर्थ भारतीय मनोवैज्ञानिक एस.एम. मोहसिन: चरण 1 (लक्ष्य व्यक्ति द्वारा स्रोत से तादात्म्य), चरण 2 (स्रोत स्वयं व्यवहार बदलकर लक्ष्य में परिवर्तन लाता है) है।",
+      "answerEn": "S.M. Mohsin's Two-Step Concept refers to Prof. S.M. Mohsin: Step 1 target identifies with source; Step 2 source models new attitude for target to adopt."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'पूर्वाग्रह बनाम रूढ़िबद्ध धारणा' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Prejudice vs Stereotype' used?",
+      "answerHi": "पूर्वाग्रह बनाम रूढ़िबद्ध धारणा: रूढ़िबद्ध धारणा (किसी समूह के प्रति संज्ञानात्मक पूर्व-धारणा); पूर्वाग्रह (नकारात्मक भावना/अभिवृत्ति); भेदभाव (व्यवहार में अनुचित बर्ताव)।",
+      "answerEn": "Prejudice vs Stereotype: Stereotype = rigid cognitive belief; Prejudice = hostile emotional attitude; Discrimination = unfair overt behaviour."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'अभिवृत्ति एवं सामाजिक संज्ञान' में 'अभिवृत्ति के 3 घटक (ABC)' और 'संतुलन व संज्ञानात्मक विसंगति' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'ABC Components of Attitude' and 'Balance & Cognitive Dissonance' in 'Attitude and Social Cognition'.",
+      "answerHi": "(1) अभिवृत्ति के 3 घटक (ABC): A (Affective — भावनात्मक पसंद/नापसंद), B (Behavioural — कार्य करने की प्रवृत्ति), C (Cognitive — विश्वास व विचार); लक्षण: संयुजता (Valence), चरम सीमा, सरलता-जटिलता व केंद्रिकता। (2) संतुलन व संज्ञानात्मक विसंगति: हाइडर का P-O-X संतुलन सिद्धांत (तीनों या एक सकारात्मक = संतुलन); लियोन फेस्टिंगर की 'संज्ञानात्मक विसंगति' (दो विचारों में टकराव होने पर बेचैनी घटाने हेतु अभिवृत्ति बदलना)। (3) अभिवृत्ति निर्माण के कारक: परिवार व स्कूल, संदर्भ समूह, व्यक्तिगत अनुभव व मीडिया प्रभाव (सहज अनुबंधन, क्रियाप्रसूत व मॉडलिंग द्वारा सीखना)।",
+      "answerEn": "(1) ABC Components of Attitude: Affective (feeling), Behavioural (action tendency) & Cognitive (beliefs); properties: Valence, Extremeness, Complexity & Centrality. (2) Balance & Cognitive Dissonance: Heider's P-O-X Balance Theory; Festinger's Cognitive Dissonance (discomfort from conflicting thoughts/actions alters attitude). (3) Attitudes form via association, reward/punishment, modelling, family/reference groups and media exposure."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'दो-चरणीय अवधारणा (मोहसिन)' तथा 'स्कीमा व आद्यप्ररूप (Schemas)' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'S.M. Mohsin's Two-Step Concept' and 'Schemas, Impressions & Attribution'.",
+      "answerHi": "(1) दो-चरणीय अवधारणा (मोहसिन): भारतीय मनोवैज्ञानिक एस.एम. मोहसिन: चरण 1 (लक्ष्य व्यक्ति द्वारा स्रोत से तादात्म्य), चरण 2 (स्रोत स्वयं व्यवहार बदलकर लक्ष्य में परिवर्तन लाता है)। (2) स्कीमा व आद्यप्ररूप (Schemas): स्कीमा (सामाजिक जानकारी व्यवस्थित करने की मानसिक संरचना); गुणारोपण (हाइडर: आंतरिक बनाम बाह्य कारण; मौलिक गुणारोपण त्रुटि: दूसरों की गलती उनके स्वभाव पर और अपनी परिस्थिति पर मढ़ना)। (3) व्यावहारिक पक्ष: स्वच्छ भारत या हेलमेट सुरक्षा अभियानों में तार्किक + भावनात्मक संदेश और विश्वसनीय रोल-मॉडल (मोहसिन के 2-चरण) अभिवृत्ति बदलते हैं।",
+      "answerEn": "(1) S.M. Mohsin's Two-Step Concept: Prof. S.M. Mohsin: Step 1 target identifies with source; Step 2 source models new attitude for target to adopt. (2) Schemas, Impressions & Attribution: Social Schemas organise impressions (Primacy/Recency); Fundamental Attribution Error over-blames others' traits vs situations. (3) Practical relevance: Traffic-safety campaigns apply Mohsin's credible role-modelling to transform habits."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'अभिवृत्ति एवं सामाजिक संज्ञान' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Attitude and Social Cognition' in three points.",
+      "answerHi": "(1) स्वच्छ भारत या हेलमेट सुरक्षा अभियानों में तार्किक + भावनात्मक संदेश और विश्वसनीय रोल-मॉडल (मोहसिन के 2-चरण) अभिवृत्ति बदलते हैं। (2) धूम्रपान हानिकारक है (C1) फिर भी मैं पीता हूँ (C2) — यह संज्ञानात्मक विसंगति है; व्यक्ति या तो सिगरेट छोड़ता है या 'मेरे दादा 90 साल जिए' कहकर खुद को समझाता है। (3) कक्षा में किसी नए छात्र के पहले दिन की अच्छी छवि (Primacy Effect) पूरे साल के मूल्यांकन को प्रभावित कर सकती है।",
+      "answerEn": "(1) Traffic-safety campaigns apply Mohsin's credible role-modelling to transform habits. (2) Smokers rationalising health warnings ('stress would kill me anyway') vividly demonstrate Cognitive Dissonance reduction. (3) Classroom first impressions showcase Primacy and Halo Effects."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'अभिवृत्ति एवं सामाजिक संज्ञान' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Attitude and Social Cognition'.",
+      "answerHi": "(1) आरेख अभ्यास: (1) फ्रिट्ज हाइड्रर का P-O-X त्रिभुज (संतुलित बनाम असंतुलित) व (2) संज्ञानात्मक विसंगति चक्र बनाएँ। (2) अभ्यास: 'मौलिक गुणारोपण त्रुटि' (Fundamental Attribution Error) व 'अभिनेता-प्रेक्षक प्रभाव' में अंतर उदाहरण सहित लिखें। (3) प्रोजेक्ट: भारत में जाति/लिंग पूर्वाग्रह कम करने के 5 मनोवैज्ञानिक सुझाव लिखें।",
+      "answerEn": "(1) Diagrams: Sketch Heider's P-O-X Balance triangles (balanced vs imbalanced). (2) Concept check: Contrast Fundamental Attribution Error vs Actor–Observer Bias cleanly. (3) Essay prep: List 5 proven strategies to dismantle caste/gender prejudice."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'अभिवृत्ति एवं सामाजिक संज्ञान' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Attitude and Social Cognition'.",
+      "answerHi": "अभिवृत्ति किसी व्यक्ति, वस्तु या विचार के प्रति मूल्यांकनात्मक दृष्टिकोण (संज्ञानात्मक-भाव-व्यवहार या ABC घटक) है। सामाजिक संज्ञान बताता है कि हम स्कीमा, गुणारोपण (Attribution), पूर्वाग्रह तथा परोपकारी व्यवहार कैसे विकसित करते हैं। मुख्य घटक: (1) अभिवृत्ति निर्माण के कारक: परिवार व स्कूल, संदर्भ समूह, व्यक्तिगत अनुभव व मीडिया प्रभाव (सहज अनुबंधन, क्रियाप्रसूत व मॉडलिंग द्वारा सीखना)। (2) स्रोत की विश्वसनीयता व आकर्षण, संदेश की तार्किकता बनाम भावनात्मक अपील (मध्यम भय प्रभावी, अत्यधिक भय अप्रभावी) अभिवृत्ति परिवर्तन तय करते हैं। (3) अभिवृत्ति और व्यवहार में सदैव संगति (Consistency) तभी होती है जब अभिवृत्ति केंद्रीय/मजबूत हो, बाहरी सामाजिक दबाव न हो व व्यक्ति सजग हो (लापिएरे का चीनी युगल अध्ययन)। (4) पूर्वाग्रह घटाने के उपाय: अंतर-समूह संपर्क बढ़ाना (समान स्थिति पर), शिक्षा व सूचना, तथा अति-समूह पहचान ('हम भारतीय' जैसी साझा पहचान) बनाना। तुलनात्मक सारणी के अनुसार: ABC मॉडल — सामाजिक मनोविज्ञान (भावना (A), व्यवहार प्रवृत्ति (B) व विचार (C)); P-O-X संतुलन सिद्धांत — फ्रिट्ज हाइडर (तीनों सकारात्मक या दो नकारात्मक+एक सकारात्मक = संतुलन); संज्ञानात्मक विसंगति — लियोन फेस्टिंगर (विरोधी विचारों का तनाव घटने हेतु विचार बदलना); दो-चरणीय परिवर्तन — एस.एम. मोहसिन (पहले स्रोत से तादात्म्य, फिर स्रोत स्वयं बदले)।",
+      "answerEn": "Attitude is a learned evaluative state comprising Affective, Behavioural and Cognitive (ABC) components. Social Cognition investigates how schemas, Heider's Balance, Festinger's Cognitive Dissonance, attribution biases and prejudice shape social judgement. Core components: (1) Attitudes form via association, reward/punishment, modelling, family/reference groups and media exposure. (2) Persuasion depends on Source credibility/attractiveness, Moderate fear appeals and one- vs two-sided messages. (3) Richard LaPiere's study proved strong situational norms sometimes override stated attitudes in behaviour. (4) Reducing prejudice requires equal-status intergroup contact, education, highlighting shared identities & empathy. Key comparison: ABC Model — Standard Social Psych (Affective, Behavioural & Cognitive triad); P-O-X Balance — Fritz Heider (Mind seeks harmonious triad of sentiments); Cognitive Dissonance — Leon Festinger (Tension from conflicting beliefs shifts attitude); Two-Step Concept — S.M. Mohsin (Identification with source followed by behaviour shift)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'अभिवृत्ति एवं सामाजिक संज्ञान' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Attitude and Social Cognition' with examples.",
+      "answerHi": "तुलनात्मक विवरण (अभिवृत्ति परिवर्तन एवं सामाजिक संज्ञान सिद्धांत): ABC मॉडल — सामाजिक मनोविज्ञान (भावना (A), व्यवहार प्रवृत्ति (B) व विचार (C)); P-O-X संतुलन सिद्धांत — फ्रिट्ज हाइडर (तीनों सकारात्मक या दो नकारात्मक+एक सकारात्मक = संतुलन); संज्ञानात्मक विसंगति — लियोन फेस्टिंगर (विरोधी विचारों का तनाव घटने हेतु विचार बदलना); दो-चरणीय परिवर्तन — एस.एम. मोहसिन (पहले स्रोत से तादात्म्य, फिर स्रोत स्वयं बदले)। इसके अतिरिक्त पूर्वाग्रह बनाम रूढ़िबद्ध धारणा (रूढ़िबद्ध धारणा (किसी समूह के प्रति संज्ञानात्मक पूर्व-धारणा); पूर्वाग्रह (नकारात्मक भावना/अभिवृत्ति); भेदभाव (व्यवहार में अनुचित बर्ताव)) तथा सामाजिक सुगमीकरण व परोपकार (सामाजिक सुगमीकरण (जायोंक: दर्शकों के सामने सरल काम तेज पर जटिल काम धीमा); परोपकार (सहानुभूति, सामाजिक उत्तरदायित्व मानदंड, बायस्टैंडर उदासीनता से बचाव)) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Attitude Change & Social Cognition Frameworks): ABC Model — Standard Social Psych (Affective, Behavioural & Cognitive triad); P-O-X Balance — Fritz Heider (Mind seeks harmonious triad of sentiments); Cognitive Dissonance — Leon Festinger (Tension from conflicting beliefs shifts attitude); Two-Step Concept — S.M. Mohsin (Identification with source followed by behaviour shift). Furthermore, Prejudice vs Stereotype (Stereotype = rigid cognitive belief; Prejudice = hostile emotional attitude; Discrimination = unfair overt behaviour) and Facilitation & Prosocial Behaviour (Social Facilitation (Zajonc arousal helps easy tasks, hinders hard ones); Prosocial empathy vs Diffusion of Responsibility) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'अभिवृत्ति एवं सामाजिक संज्ञान' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Attitude and Social Cognition' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) स्वच्छ भारत या हेलमेट सुरक्षा अभियानों में तार्किक + भावनात्मक संदेश और विश्वसनीय रोल-मॉडल (मोहसिन के 2-चरण) अभिवृत्ति बदलते हैं। (2) धूम्रपान हानिकारक है (C1) फिर भी मैं पीता हूँ (C2) — यह संज्ञानात्मक विसंगति है; व्यक्ति या तो सिगरेट छोड़ता है या 'मेरे दादा 90 साल जिए' कहकर खुद को समझाता है। (3) कक्षा में किसी नए छात्र के पहले दिन की अच्छी छवि (Primacy Effect) पूरे साल के मूल्यांकन को प्रभावित कर सकती है। (4) स्कीमा व आद्यप्ररूप (Schemas): स्कीमा (सामाजिक जानकारी व्यवस्थित करने की मानसिक संरचना); गुणारोपण (हाइडर: आंतरिक बनाम बाह्य कारण; मौलिक गुणारोपण त्रुटि: दूसरों की गलती उनके स्वभाव पर और अपनी परिस्थिति पर मढ़ना)। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Traffic-safety campaigns apply Mohsin's credible role-modelling to transform habits. (2) Smokers rationalising health warnings ('stress would kill me anyway') vividly demonstrate Cognitive Dissonance reduction. (3) Classroom first impressions showcase Primacy and Halo Effects. (4) Schemas, Impressions & Attribution: Social Schemas organise impressions (Primacy/Recency); Fundamental Attribution Error over-blames others' traits vs situations. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'अभिवृत्ति एवं सामाजिक संज्ञान' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Attitude and Social Cognition'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) आरेख अभ्यास: (1) फ्रिट्ज हाइड्रर का P-O-X त्रिभुज (संतुलित बनाम असंतुलित) व (2) संज्ञानात्मक विसंगति चक्र बनाएँ। (2) अभ्यास: 'मौलिक गुणारोपण त्रुटि' (Fundamental Attribution Error) व 'अभिनेता-प्रेक्षक प्रभाव' में अंतर उदाहरण सहित लिखें। (3) प्रोजेक्ट: भारत में जाति/लिंग पूर्वाग्रह कम करने के 5 मनोवैज्ञानिक सुझाव लिखें। (4) परीक्षा टिप: एस.एम. मोहसिन की 2-चरणीय अवधारणा व पूर्वाग्रह के 4 स्रोत (सीखना, बलि का बकरा बनाना, आत्म-पूरक भविष्यवाणी, अंतःसमूह पूर्वाग्रह) याद रखें। मौखिकी हेतु सभी मुख्य शब्द (अभिवृत्ति के 3 घटक (ABC), संतुलन व संज्ञानात्मक विसंगति, दो-चरणीय अवधारणा (मोहसिन)) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Diagrams: Sketch Heider's P-O-X Balance triangles (balanced vs imbalanced). (2) Concept check: Contrast Fundamental Attribution Error vs Actor–Observer Bias cleanly. (3) Essay prep: List 5 proven strategies to dismantle caste/gender prejudice. (4) Exam tip: Cite S.M. Mohsin's Two-Step Attitude Change, Festinger (1957) and LaPiere's study. Keep core terms (ABC Components of Attitude, Balance & Cognitive Dissonance, S.M. Mohsin's Two-Step Concept) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'अभिवृत्ति एवं सामाजिक संज्ञान' के अंतर्गत किसका अर्थ \"A (Affective — भावनात्मक पसंद/नापसंद), B (Behavioural — कार्य करने की प्रवृत्ति), C (Cognitive — विश्वास व विचार); लक्षण: संयुजता (Valence), चरम सीमा, सरलता-जटिलता व केंद्रिकता\" है?",
+      "questionEn": "Under 'Attitude and Social Cognition', which concept means \"Affective (feeling), Behavioural (action tendency) & Cognitive (beliefs); properties: Valence, Extremeness, Complexity & Centrality\"?",
+      "optionsHi": [
+        "संतुलन व संज्ञानात्मक विसंगति",
+        "दो-चरणीय अवधारणा (मोहसिन)",
+        "अभिवृत्ति के 3 घटक (ABC)",
+        "पूर्वाग्रह बनाम रूढ़िबद्ध धारणा"
+      ],
+      "optionsEn": [
+        "Balance & Cognitive Dissonance",
+        "S.M. Mohsin's Two-Step Concept",
+        "ABC Components of Attitude",
+        "Prejudice vs Stereotype"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "अभिवृत्ति के 3 घटक (ABC): A (Affective — भावनात्मक पसंद/नापसंद), B (Behavioural — कार्य करने की प्रवृत्ति), C (Cognitive — विश्वास व विचार); लक्षण: संयुजता (Valence), चरम सीमा, सरलता-जटिलता व केंद्रिकता।",
+      "explanationEn": "ABC Components of Attitude: Affective (feeling), Behavioural (action tendency) & Cognitive (beliefs); properties: Valence, Extremeness, Complexity & Centrality."
+    },
+    {
+      "id": 2,
+      "questionHi": "'अभिवृत्ति एवं सामाजिक संज्ञान' के अंतर्गत किसका अर्थ \"हाइडर का P-O-X संतुलन सिद्धांत (तीनों या एक सकारात्मक = संतुलन); लियोन फेस्टिंगर की 'संज्ञानात्मक विसंगति' (दो विचारों में टकराव होने पर बेचैनी घटाने हेतु अभिवृत्ति बदलना)\" है?",
+      "questionEn": "Under 'Attitude and Social Cognition', which concept means \"Heider's P-O-X Balance Theory; Festinger's Cognitive Dissonance (discomfort from conflicting thoughts/actions alters attitude)\"?",
+      "optionsHi": [
+        "दो-चरणीय अवधारणा (मोहसिन)",
+        "पूर्वाग्रह बनाम रूढ़िबद्ध धारणा",
+        "स्कीमा व आद्यप्ररूप (Schemas)",
+        "संतुलन व संज्ञानात्मक विसंगति"
+      ],
+      "optionsEn": [
+        "S.M. Mohsin's Two-Step Concept",
+        "Prejudice vs Stereotype",
+        "Schemas, Impressions & Attribution",
+        "Balance & Cognitive Dissonance"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "संतुलन व संज्ञानात्मक विसंगति: हाइडर का P-O-X संतुलन सिद्धांत (तीनों या एक सकारात्मक = संतुलन); लियोन फेस्टिंगर की 'संज्ञानात्मक विसंगति' (दो विचारों में टकराव होने पर बेचैनी घटाने हेतु अभिवृत्ति बदलना)।",
+      "explanationEn": "Balance & Cognitive Dissonance: Heider's P-O-X Balance Theory; Festinger's Cognitive Dissonance (discomfort from conflicting thoughts/actions alters attitude)."
+    },
+    {
+      "id": 3,
+      "questionHi": "'अभिवृत्ति एवं सामाजिक संज्ञान' के अंतर्गत किसका अर्थ \"भारतीय मनोवैज्ञानिक एस.एम. मोहसिन: चरण 1 (लक्ष्य व्यक्ति द्वारा स्रोत से तादात्म्य), चरण 2 (स्रोत स्वयं व्यवहार बदलकर लक्ष्य में परिवर्तन लाता है)\" है?",
+      "questionEn": "Under 'Attitude and Social Cognition', which concept means \"Prof. S.M. Mohsin: Step 1 target identifies with source; Step 2 source models new attitude for target to adopt\"?",
+      "optionsHi": [
+        "दो-चरणीय अवधारणा (मोहसिन)",
+        "पूर्वाग्रह बनाम रूढ़िबद्ध धारणा",
+        "स्कीमा व आद्यप्ररूप (Schemas)",
+        "सामाजिक सुगमीकरण व परोपकार"
+      ],
+      "optionsEn": [
+        "S.M. Mohsin's Two-Step Concept",
+        "Prejudice vs Stereotype",
+        "Schemas, Impressions & Attribution",
+        "Facilitation & Prosocial Behaviour"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "दो-चरणीय अवधारणा (मोहसिन): भारतीय मनोवैज्ञानिक एस.एम. मोहसिन: चरण 1 (लक्ष्य व्यक्ति द्वारा स्रोत से तादात्म्य), चरण 2 (स्रोत स्वयं व्यवहार बदलकर लक्ष्य में परिवर्तन लाता है)।",
+      "explanationEn": "S.M. Mohsin's Two-Step Concept: Prof. S.M. Mohsin: Step 1 target identifies with source; Step 2 source models new attitude for target to adopt."
+    },
+    {
+      "id": 4,
+      "questionHi": "'अभिवृत्ति एवं सामाजिक संज्ञान' के अंतर्गत किसका अर्थ \"रूढ़िबद्ध धारणा (किसी समूह के प्रति संज्ञानात्मक पूर्व-धारणा); पूर्वाग्रह (नकारात्मक भावना/अभिवृत्ति); भेदभाव (व्यवहार में अनुचित बर्ताव)\" है?",
+      "questionEn": "Under 'Attitude and Social Cognition', which concept means \"Stereotype = rigid cognitive belief; Prejudice = hostile emotional attitude; Discrimination = unfair overt behaviour\"?",
+      "optionsHi": [
+        "स्कीमा व आद्यप्ररूप (Schemas)",
+        "पूर्वाग्रह बनाम रूढ़िबद्ध धारणा",
+        "सामाजिक सुगमीकरण व परोपकार",
+        "अभिवृत्ति के 3 घटक (ABC)"
+      ],
+      "optionsEn": [
+        "Schemas, Impressions & Attribution",
+        "Prejudice vs Stereotype",
+        "Facilitation & Prosocial Behaviour",
+        "ABC Components of Attitude"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "पूर्वाग्रह बनाम रूढ़िबद्ध धारणा: रूढ़िबद्ध धारणा (किसी समूह के प्रति संज्ञानात्मक पूर्व-धारणा); पूर्वाग्रह (नकारात्मक भावना/अभिवृत्ति); भेदभाव (व्यवहार में अनुचित बर्ताव)।",
+      "explanationEn": "Prejudice vs Stereotype: Stereotype = rigid cognitive belief; Prejudice = hostile emotional attitude; Discrimination = unfair overt behaviour."
+    },
+    {
+      "id": 5,
+      "questionHi": "'अभिवृत्ति एवं सामाजिक संज्ञान' के अंतर्गत किसका अर्थ \"स्कीमा (सामाजिक जानकारी व्यवस्थित करने की मानसिक संरचना); गुणारोपण (हाइडर: आंतरिक बनाम बाह्य कारण; मौलिक गुणारोपण त्रुटि: दूसरों की गलती उनके स्वभाव पर और अपनी परिस्थिति पर मढ़ना)\" है?",
+      "questionEn": "Under 'Attitude and Social Cognition', which concept means \"Social Schemas organise impressions (Primacy/Recency); Fundamental Attribution Error over-blames others' traits vs situations\"?",
+      "optionsHi": [
+        "सामाजिक सुगमीकरण व परोपकार",
+        "अभिवृत्ति के 3 घटक (ABC)",
+        "स्कीमा व आद्यप्ररूप (Schemas)",
+        "संतुलन व संज्ञानात्मक विसंगति"
+      ],
+      "optionsEn": [
+        "Facilitation & Prosocial Behaviour",
+        "ABC Components of Attitude",
+        "Schemas, Impressions & Attribution",
+        "Balance & Cognitive Dissonance"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "स्कीमा व आद्यप्ररूप (Schemas): स्कीमा (सामाजिक जानकारी व्यवस्थित करने की मानसिक संरचना); गुणारोपण (हाइडर: आंतरिक बनाम बाह्य कारण; मौलिक गुणारोपण त्रुटि: दूसरों की गलती उनके स्वभाव पर और अपनी परिस्थिति पर मढ़ना)।",
+      "explanationEn": "Schemas, Impressions & Attribution: Social Schemas organise impressions (Primacy/Recency); Fundamental Attribution Error over-blames others' traits vs situations."
+    },
+    {
+      "id": 6,
+      "questionHi": "'अभिवृत्ति एवं सामाजिक संज्ञान' के अंतर्गत किसका अर्थ \"सामाजिक सुगमीकरण (जायोंक: दर्शकों के सामने सरल काम तेज पर जटिल काम धीमा); परोपकार (सहानुभूति, सामाजिक उत्तरदायित्व मानदंड, बायस्टैंडर उदासीनता से बचाव)\" है?",
+      "questionEn": "Under 'Attitude and Social Cognition', which concept means \"Social Facilitation (Zajonc arousal helps easy tasks, hinders hard ones); Prosocial empathy vs Diffusion of Responsibility\"?",
+      "optionsHi": [
+        "अभिवृत्ति के 3 घटक (ABC)",
+        "संतुलन व संज्ञानात्मक विसंगति",
+        "दो-चरणीय अवधारणा (मोहसिन)",
+        "सामाजिक सुगमीकरण व परोपकार"
+      ],
+      "optionsEn": [
+        "ABC Components of Attitude",
+        "Balance & Cognitive Dissonance",
+        "S.M. Mohsin's Two-Step Concept",
+        "Facilitation & Prosocial Behaviour"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सामाजिक सुगमीकरण व परोपकार: सामाजिक सुगमीकरण (जायोंक: दर्शकों के सामने सरल काम तेज पर जटिल काम धीमा); परोपकार (सहानुभूति, सामाजिक उत्तरदायित्व मानदंड, बायस्टैंडर उदासीनता से बचाव)।",
+      "explanationEn": "Facilitation & Prosocial Behaviour: Social Facilitation (Zajonc arousal helps easy tasks, hinders hard ones); Prosocial empathy vs Diffusion of Responsibility."
+    },
+    {
+      "id": 7,
+      "questionHi": "'अभिवृत्ति के 3 घटक (ABC)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'ABC Components of Attitude'?",
+      "optionsHi": [
+        "A (Affective — भावनात्मक पसंद/नापसंद), B (Behavioural — कार्य करने की प्रवृत्ति), C (Cognitive — विश्वास व विचार); लक्षण: संयुजता (Valence), चरम सीमा, सरलता-जटिलता व केंद्रिकता",
+        "हाइडर का P-O-X संतुलन सिद्धांत (तीनों या एक सकारात्मक = संतुलन); लियोन फेस्टिंगर की 'संज्ञानात्मक विसंगति' (दो विचारों में टकराव होने पर बेचैनी घटाने हेतु अभिवृत्ति बदलना)",
+        "भारतीय मनोवैज्ञानिक एस.एम. मोहसिन: चरण 1 (लक्ष्य व्यक्ति द्वारा स्रोत से तादात्म्य), चरण 2 (स्रोत स्वयं व्यवहार बदलकर लक्ष्य में परिवर्तन लाता है)",
+        "रूढ़िबद्ध धारणा (किसी समूह के प्रति संज्ञानात्मक पूर्व-धारणा); पूर्वाग्रह (नकारात्मक भावना/अभिवृत्ति); भेदभाव (व्यवहार में अनुचित बर्ताव)"
+      ],
+      "optionsEn": [
+        "Affective (feeling), Behavioural (action tendency) & Cognitive (beliefs); properties: Valence, Extremeness, Complexity & Centrality",
+        "Heider's P-O-X Balance Theory; Festinger's Cognitive Dissonance (discomfort from conflicting thoughts/actions alters attitude)",
+        "Prof. S.M. Mohsin: Step 1 target identifies with source; Step 2 source models new attitude for target to adopt",
+        "Stereotype = rigid cognitive belief; Prejudice = hostile emotional attitude; Discrimination = unfair overt behaviour"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: अभिवृत्ति के 3 घटक (ABC) का तात्पर्य A (Affective — भावनात्मक पसंद/नापसंद), B (Behavioural — कार्य करने की प्रवृत्ति), C (Cognitive — विश्वास व विचार); लक्षण: संयुजता (Valence), चरम सीमा, सरलता-जटिलता व केंद्रिकता है।",
+      "explanationEn": "Correct: ABC Components of Attitude means Affective (feeling), Behavioural (action tendency) & Cognitive (beliefs); properties: Valence, Extremeness, Complexity & Centrality."
+    },
+    {
+      "id": 8,
+      "questionHi": "'संतुलन व संज्ञानात्मक विसंगति' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Balance & Cognitive Dissonance'?",
+      "optionsHi": [
+        "भारतीय मनोवैज्ञानिक एस.एम. मोहसिन: चरण 1 (लक्ष्य व्यक्ति द्वारा स्रोत से तादात्म्य), चरण 2 (स्रोत स्वयं व्यवहार बदलकर लक्ष्य में परिवर्तन लाता है)",
+        "हाइडर का P-O-X संतुलन सिद्धांत (तीनों या एक सकारात्मक = संतुलन); लियोन फेस्टिंगर की 'संज्ञानात्मक विसंगति' (दो विचारों में टकराव होने पर बेचैनी घटाने हेतु अभिवृत्ति बदलना)",
+        "रूढ़िबद्ध धारणा (किसी समूह के प्रति संज्ञानात्मक पूर्व-धारणा); पूर्वाग्रह (नकारात्मक भावना/अभिवृत्ति); भेदभाव (व्यवहार में अनुचित बर्ताव)",
+        "स्कीमा (सामाजिक जानकारी व्यवस्थित करने की मानसिक संरचना); गुणारोपण (हाइडर: आंतरिक बनाम बाह्य कारण; मौलिक गुणारोपण त्रुटि: दूसरों की गलती उनके स्वभाव पर और अपनी परिस्थिति पर मढ़ना)"
+      ],
+      "optionsEn": [
+        "Prof. S.M. Mohsin: Step 1 target identifies with source; Step 2 source models new attitude for target to adopt",
+        "Heider's P-O-X Balance Theory; Festinger's Cognitive Dissonance (discomfort from conflicting thoughts/actions alters attitude)",
+        "Stereotype = rigid cognitive belief; Prejudice = hostile emotional attitude; Discrimination = unfair overt behaviour",
+        "Social Schemas organise impressions (Primacy/Recency); Fundamental Attribution Error over-blames others' traits vs situations"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: संतुलन व संज्ञानात्मक विसंगति का तात्पर्य हाइडर का P-O-X संतुलन सिद्धांत (तीनों या एक सकारात्मक = संतुलन); लियोन फेस्टिंगर की 'संज्ञानात्मक विसंगति' (दो विचारों में टकराव होने पर बेचैनी घटाने हेतु अभिवृत्ति बदलना) है।",
+      "explanationEn": "Correct: Balance & Cognitive Dissonance means Heider's P-O-X Balance Theory; Festinger's Cognitive Dissonance (discomfort from conflicting thoughts/actions alters attitude)."
+    },
+    {
+      "id": 9,
+      "questionHi": "'दो-चरणीय अवधारणा (मोहसिन)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'S.M. Mohsin's Two-Step Concept'?",
+      "optionsHi": [
+        "रूढ़िबद्ध धारणा (किसी समूह के प्रति संज्ञानात्मक पूर्व-धारणा); पूर्वाग्रह (नकारात्मक भावना/अभिवृत्ति); भेदभाव (व्यवहार में अनुचित बर्ताव)",
+        "स्कीमा (सामाजिक जानकारी व्यवस्थित करने की मानसिक संरचना); गुणारोपण (हाइडर: आंतरिक बनाम बाह्य कारण; मौलिक गुणारोपण त्रुटि: दूसरों की गलती उनके स्वभाव पर और अपनी परिस्थिति पर मढ़ना)",
+        "भारतीय मनोवैज्ञानिक एस.एम. मोहसिन: चरण 1 (लक्ष्य व्यक्ति द्वारा स्रोत से तादात्म्य), चरण 2 (स्रोत स्वयं व्यवहार बदलकर लक्ष्य में परिवर्तन लाता है)",
+        "सामाजिक सुगमीकरण (जायोंक: दर्शकों के सामने सरल काम तेज पर जटिल काम धीमा); परोपकार (सहानुभूति, सामाजिक उत्तरदायित्व मानदंड, बायस्टैंडर उदासीनता से बचाव)"
+      ],
+      "optionsEn": [
+        "Stereotype = rigid cognitive belief; Prejudice = hostile emotional attitude; Discrimination = unfair overt behaviour",
+        "Social Schemas organise impressions (Primacy/Recency); Fundamental Attribution Error over-blames others' traits vs situations",
+        "Prof. S.M. Mohsin: Step 1 target identifies with source; Step 2 source models new attitude for target to adopt",
+        "Social Facilitation (Zajonc arousal helps easy tasks, hinders hard ones); Prosocial empathy vs Diffusion of Responsibility"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: दो-चरणीय अवधारणा (मोहसिन) का तात्पर्य भारतीय मनोवैज्ञानिक एस.एम. मोहसिन: चरण 1 (लक्ष्य व्यक्ति द्वारा स्रोत से तादात्म्य), चरण 2 (स्रोत स्वयं व्यवहार बदलकर लक्ष्य में परिवर्तन लाता है) है।",
+      "explanationEn": "Correct: S.M. Mohsin's Two-Step Concept means Prof. S.M. Mohsin: Step 1 target identifies with source; Step 2 source models new attitude for target to adopt."
+    },
+    {
+      "id": 10,
+      "questionHi": "'पूर्वाग्रह बनाम रूढ़िबद्ध धारणा' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Prejudice vs Stereotype'?",
+      "optionsHi": [
+        "स्कीमा (सामाजिक जानकारी व्यवस्थित करने की मानसिक संरचना); गुणारोपण (हाइडर: आंतरिक बनाम बाह्य कारण; मौलिक गुणारोपण त्रुटि: दूसरों की गलती उनके स्वभाव पर और अपनी परिस्थिति पर मढ़ना)",
+        "सामाजिक सुगमीकरण (जायोंक: दर्शकों के सामने सरल काम तेज पर जटिल काम धीमा); परोपकार (सहानुभूति, सामाजिक उत्तरदायित्व मानदंड, बायस्टैंडर उदासीनता से बचाव)",
+        "A (Affective — भावनात्मक पसंद/नापसंद), B (Behavioural — कार्य करने की प्रवृत्ति), C (Cognitive — विश्वास व विचार); लक्षण: संयुजता (Valence), चरम सीमा, सरलता-जटिलता व केंद्रिकता",
+        "रूढ़िबद्ध धारणा (किसी समूह के प्रति संज्ञानात्मक पूर्व-धारणा); पूर्वाग्रह (नकारात्मक भावना/अभिवृत्ति); भेदभाव (व्यवहार में अनुचित बर्ताव)"
+      ],
+      "optionsEn": [
+        "Social Schemas organise impressions (Primacy/Recency); Fundamental Attribution Error over-blames others' traits vs situations",
+        "Social Facilitation (Zajonc arousal helps easy tasks, hinders hard ones); Prosocial empathy vs Diffusion of Responsibility",
+        "Affective (feeling), Behavioural (action tendency) & Cognitive (beliefs); properties: Valence, Extremeness, Complexity & Centrality",
+        "Stereotype = rigid cognitive belief; Prejudice = hostile emotional attitude; Discrimination = unfair overt behaviour"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: पूर्वाग्रह बनाम रूढ़िबद्ध धारणा का तात्पर्य रूढ़िबद्ध धारणा (किसी समूह के प्रति संज्ञानात्मक पूर्व-धारणा); पूर्वाग्रह (नकारात्मक भावना/अभिवृत्ति); भेदभाव (व्यवहार में अनुचित बर्ताव) है।",
+      "explanationEn": "Correct: Prejudice vs Stereotype means Stereotype = rigid cognitive belief; Prejudice = hostile emotional attitude; Discrimination = unfair overt behaviour."
+    },
+    {
+      "id": 11,
+      "questionHi": "'स्कीमा व आद्यप्ररूप (Schemas)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Schemas, Impressions & Attribution'?",
+      "optionsHi": [
+        "स्कीमा (सामाजिक जानकारी व्यवस्थित करने की मानसिक संरचना); गुणारोपण (हाइडर: आंतरिक बनाम बाह्य कारण; मौलिक गुणारोपण त्रुटि: दूसरों की गलती उनके स्वभाव पर और अपनी परिस्थिति पर मढ़ना)",
+        "सामाजिक सुगमीकरण (जायोंक: दर्शकों के सामने सरल काम तेज पर जटिल काम धीमा); परोपकार (सहानुभूति, सामाजिक उत्तरदायित्व मानदंड, बायस्टैंडर उदासीनता से बचाव)",
+        "A (Affective — भावनात्मक पसंद/नापसंद), B (Behavioural — कार्य करने की प्रवृत्ति), C (Cognitive — विश्वास व विचार); लक्षण: संयुजता (Valence), चरम सीमा, सरलता-जटिलता व केंद्रिकता",
+        "हाइडर का P-O-X संतुलन सिद्धांत (तीनों या एक सकारात्मक = संतुलन); लियोन फेस्टिंगर की 'संज्ञानात्मक विसंगति' (दो विचारों में टकराव होने पर बेचैनी घटाने हेतु अभिवृत्ति बदलना)"
+      ],
+      "optionsEn": [
+        "Social Schemas organise impressions (Primacy/Recency); Fundamental Attribution Error over-blames others' traits vs situations",
+        "Social Facilitation (Zajonc arousal helps easy tasks, hinders hard ones); Prosocial empathy vs Diffusion of Responsibility",
+        "Affective (feeling), Behavioural (action tendency) & Cognitive (beliefs); properties: Valence, Extremeness, Complexity & Centrality",
+        "Heider's P-O-X Balance Theory; Festinger's Cognitive Dissonance (discomfort from conflicting thoughts/actions alters attitude)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: स्कीमा व आद्यप्ररूप (Schemas) का तात्पर्य स्कीमा (सामाजिक जानकारी व्यवस्थित करने की मानसिक संरचना); गुणारोपण (हाइडर: आंतरिक बनाम बाह्य कारण; मौलिक गुणारोपण त्रुटि: दूसरों की गलती उनके स्वभाव पर और अपनी परिस्थिति पर मढ़ना) है।",
+      "explanationEn": "Correct: Schemas, Impressions & Attribution means Social Schemas organise impressions (Primacy/Recency); Fundamental Attribution Error over-blames others' traits vs situations."
+    },
+    {
+      "id": 12,
+      "questionHi": "'अभिवृत्ति एवं सामाजिक संज्ञान' की मुख्य सारणी के अनुसार \"सामाजिक मनोविज्ञान — भावना (A), व्यवहार प्रवृत्ति (B) व विचार (C)\" किससे जुड़ा है?",
+      "questionEn": "According to 'Attitude and Social Cognition' summary, which matches \"Standard Social Psych — Affective, Behavioural & Cognitive triad\"?",
+      "optionsHi": [
+        "P-O-X संतुलन सिद्धांत",
+        "संज्ञानात्मक विसंगति",
+        "ABC मॉडल",
+        "दो-चरणीय परिवर्तन"
+      ],
+      "optionsEn": [
+        "P-O-X Balance",
+        "Cognitive Dissonance",
+        "ABC Model",
+        "Two-Step Concept"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार ABC मॉडल की विशेषता 'सामाजिक मनोविज्ञान' (भावना (A), व्यवहार प्रवृत्ति (B) व विचार (C)) है।",
+      "explanationEn": "From the table, ABC Model corresponds to 'Standard Social Psych' (Affective, Behavioural & Cognitive triad)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'अभिवृत्ति एवं सामाजिक संज्ञान' की मुख्य सारणी के अनुसार \"फ्रिट्ज हाइडर — तीनों सकारात्मक या दो नकारात्मक+एक सकारात्मक = संतुलन\" किससे जुड़ा है?",
+      "questionEn": "According to 'Attitude and Social Cognition' summary, which matches \"Fritz Heider — Mind seeks harmonious triad of sentiments\"?",
+      "optionsHi": [
+        "संज्ञानात्मक विसंगति",
+        "दो-चरणीय परिवर्तन",
+        "ABC मॉडल",
+        "P-O-X संतुलन सिद्धांत"
+      ],
+      "optionsEn": [
+        "Cognitive Dissonance",
+        "Two-Step Concept",
+        "ABC Model",
+        "P-O-X Balance"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार P-O-X संतुलन सिद्धांत की विशेषता 'फ्रिट्ज हाइडर' (तीनों सकारात्मक या दो नकारात्मक+एक सकारात्मक = संतुलन) है।",
+      "explanationEn": "From the table, P-O-X Balance corresponds to 'Fritz Heider' (Mind seeks harmonious triad of sentiments)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'अभिवृत्ति एवं सामाजिक संज्ञान' की मुख्य सारणी के अनुसार \"लियोन फेस्टिंगर — विरोधी विचारों का तनाव घटने हेतु विचार बदलना\" किससे जुड़ा है?",
+      "questionEn": "According to 'Attitude and Social Cognition' summary, which matches \"Leon Festinger — Tension from conflicting beliefs shifts attitude\"?",
+      "optionsHi": [
+        "संज्ञानात्मक विसंगति",
+        "दो-चरणीय परिवर्तन",
+        "ABC मॉडल",
+        "P-O-X संतुलन सिद्धांत"
+      ],
+      "optionsEn": [
+        "Cognitive Dissonance",
+        "Two-Step Concept",
+        "ABC Model",
+        "P-O-X Balance"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार संज्ञानात्मक विसंगति की विशेषता 'लियोन फेस्टिंगर' (विरोधी विचारों का तनाव घटने हेतु विचार बदलना) है।",
+      "explanationEn": "From the table, Cognitive Dissonance corresponds to 'Leon Festinger' (Tension from conflicting beliefs shifts attitude)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'अभिवृत्ति एवं सामाजिक संज्ञान' की मुख्य सारणी के अनुसार \"एस.एम. मोहसिन — पहले स्रोत से तादात्म्य, फिर स्रोत स्वयं बदले\" किससे जुड़ा है?",
+      "questionEn": "According to 'Attitude and Social Cognition' summary, which matches \"S.M. Mohsin — Identification with source followed by behaviour shift\"?",
+      "optionsHi": [
+        "ABC मॉडल",
+        "दो-चरणीय परिवर्तन",
+        "P-O-X संतुलन सिद्धांत",
+        "संज्ञानात्मक विसंगति"
+      ],
+      "optionsEn": [
+        "ABC Model",
+        "Two-Step Concept",
+        "P-O-X Balance",
+        "Cognitive Dissonance"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार दो-चरणीय परिवर्तन की विशेषता 'एस.एम. मोहसिन' (पहले स्रोत से तादात्म्य, फिर स्रोत स्वयं बदले) है।",
+      "explanationEn": "From the table, Two-Step Concept corresponds to 'S.M. Mohsin' (Identification with source followed by behaviour shift)."
+    }
+  ]
+}

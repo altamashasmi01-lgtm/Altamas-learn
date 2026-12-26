@@ -1,0 +1,596 @@
+{
+  "classNumber": 11,
+  "subjectKey": "psychology",
+  "adhyayNumber": 4,
+  "labelHi": "अध्याय 4",
+  "labelEn": "Chapter 4",
+  "bookHi": "मनोविज्ञान — कक्षा 11",
+  "bookEn": "Psychology — Class XI",
+  "sectionHi": "अध्याय 4",
+  "sectionEn": "Chapter 4",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "मानव विकास",
+  "titleEn": "Human Development",
+  "subtitleHi": "वृद्धि-परिपक्वता-विकास, ब्रोंफेनब्रेनर पारिस्थितिक मॉडल, पियाजे की 4 अवस्थाएँ, किशोरावस्था व वृद्धावस्था",
+  "subtitleEn": "Growth/maturation, Bronfenbrenner's ecological model, Piaget's 4 stages, Adolescence & Ageing",
+  "summaryHi": "मानव विकास गर्भाधान से मृत्यु तक चलने वाली जीवन-पर्यंत प्रक्रिया है (आनुवंशिकता व पर्यावरण की अंतःक्रिया)। ब्रोंफेनब्रेनर का पारिस्थितिक मॉडल, जीन पियाजे का संज्ञानात्मक विकास व कोहलबर्ग का नैतिक विकास इसकी आधारशिला हैं।",
+  "summaryEn": "Human development is a lifelong, multidirectional process driven by biological, cognitive and socio-emotional changes. Core frameworks include Bronfenbrenner's ecological system, Jean Piaget's cognitive stages, Kohlberg's moral stages and Erikson's adolescence identity crisis.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "विकास के नियम व सिद्धांत",
+      "termEn": "Life-Span Development Principles",
+      "meaningHi": "जीवनपर्यंत, बहु-आयामी (जैविक, संज्ञानात्मक, सामाजिक-संवेगात्मक), बहु-दिशात्मक व लचीला (Plasticity); शीर्षपदीय (सिर से पैर) व निकट-दूर (केंद्र से बाहर) दिशा",
+      "meaningEn": "Lifelong, multidimensional, multidirectional & plastic; follows Cephalocaudal (head-to-toe) and Proximodistal (centre-outward) sequences"
+    },
+    {
+      "termHi": "ब्रोंफेनब्रेनर पारिस्थितिक तंत्र",
+      "termEn": "Bronfenbrenner's 5 Systems",
+      "meaningHi": "सूक्ष्ममंडल (परिवार/स्कूल), मध्यमंडल (माता-पिता-शिक्षक संबंध), बाह्यमंडल (अभिभावक कार्यस्थल), वृहदमंडल (संस्कृति/मूल्य) व घटकमंडल/कालमंडल (Chronosystem)",
+      "meaningEn": "Microsystem (family/school), Mesosystem, Exosystem (parent workplace), Macrosystem (culture) & Chronosystem (historical events)"
+    },
+    {
+      "termHi": "पियाजे की 4 संज्ञानात्मक अवस्थाएँ",
+      "termEn": "Piaget's 4 Cognitive Stages",
+      "meaningHi": "1. संवेदी-पेशीय (0–2 वर्ष: वस्तु स्थायित्व), 2. पूर्व-संक्रियात्मक (2–7: अहंकेन्द्रित, जीववाद), 3. मूर्त संक्रियात्मक (7–11: संरक्षण), 4. औपचारिक संक्रियात्मक (11–15+: अमूर्त व परिकल्पित तर्क)",
+      "meaningEn": "1. Sensorimotor (0–2: object permanence), 2. Preoperational (2–7: egocentrism), 3. Concrete Operational (7–11: conservation), 4. Formal Operational (11+: abstract logic)"
+    },
+    {
+      "termHi": "कोहलबर्ग नैतिक विकास",
+      "termEn": "Kohlberg's Moral Development",
+      "meaningHi": "पूर्व-परंपरागत (दंड से बचाव/स्वार्थ), परंपरागत ('अच्छा लड़का-लड़की' व नियम पालन), उत्तर-परंपरागत (सार्वभौमिक न्याय व विवेक)",
+      "meaningEn": "Pre-conventional (reward/punishment), Conventional (social approval & law/order) & Post-conventional (universal ethics)"
+    },
+    {
+      "termHi": "लगातार (Attachment) व प्रारंभिक प्रतिवर्ती",
+      "termEn": "Infant Reflexes & Attachment",
+      "meaningHi": "रूटिंग, मोरो, पकड़ने (Grasp) व बाबिंस्की प्रतिवर्ती; हैरी हार्लो के बंदर प्रयोग ने सिद्ध किया कि केवल भोजन नहीं बल्कि 'संपर्क आराम' (Contact Comfort) लगाव बनाता है",
+      "meaningEn": "Rooting, Moro, Grasping & Babinski reflexes; Harlow's cloth-mother monkey study proved Contact Comfort drives attachment"
+    },
+    {
+      "termHi": "किशोरावस्था चुनौतियाँ व वृद्धावस्था",
+      "termEn": "Adolescence & Old Age",
+      "meaningHi": "किशोरावस्था में यौवनारंभ, पहचान निर्माण बनाम भूमिका भ्रम (एरिक्सन), काल्पनिक श्रोता व व्यक्तिगत दंतकथा (एल्किंड), तथा मादक पदार्थ/आहार विकार (Anorexia/Bulimia)",
+      "meaningEn": "Puberty, Erikson's Identity vs Role Confusion, Elkind's Imaginary Audience & Personal Fable, eating disorders & ageing"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "मानव विकास गर्भाधान से मृत्यु तक चलने वाली जीवन-पर्यंत प्रक्रिया है (आनुवंशिकता व पर्यावरण की अंतःक्रिया)। ब्रोंफेनब्रेनर का पारिस्थितिक मॉडल, जीन पियाजे का संज्ञानात्मक विकास व कोहलबर्ग का नैतिक विकास इसकी आधारशिला हैं।",
+        "पुस्तक संदर्भ: 'मनोविज्ञान — कक्षा 11' (अध्याय 4) के अंतर्गत 'मानव विकास' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: विकास के नियम व सिद्धांत — जीवनपर्यंत, बहु-आयामी (जैविक, संज्ञानात्मक, सामाजिक-संवेगात्मक), बहु-दिशात्मक व लचीला (Plasticity); शीर्षपदीय (सिर से पैर) व निकट-दूर (केंद्र से बाहर) दिशा।",
+        "पूरक सिद्धांत: ब्रोंफेनब्रेनर पारिस्थितिक तंत्र — सूक्ष्ममंडल (परिवार/स्कूल), मध्यमंडल (माता-पिता-शिक्षक संबंध), बाह्यमंडल (अभिभावक कार्यस्थल), वृहदमंडल (संस्कृति/मूल्य) व घटकमंडल/कालमंडल (Chronosystem)।"
+      ],
+      "pointsEn": [
+        "Human development is a lifelong, multidirectional process driven by biological, cognitive and socio-emotional changes. Core frameworks include Bronfenbrenner's ecological system, Jean Piaget's cognitive stages, Kohlberg's moral stages and Erikson's adolescence identity crisis.",
+        "Textbook context: Within 'Psychology — Class XI' (Chapter 4), 'Human Development' builds foundational mastery.",
+        "Core concept: Life-Span Development Principles — Lifelong, multidimensional, multidirectional & plastic; follows Cephalocaudal (head-to-toe) and Proximodistal (centre-outward) sequences.",
+        "Supporting idea: Bronfenbrenner's 5 Systems — Microsystem (family/school), Mesosystem, Exosystem (parent workplace), Macrosystem (culture) & Chronosystem (historical events)."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "दुर्गानंद सिन्हा का भारतीय संदर्भ मॉडल दो संकेंद्रित वृत्त दिखाता है: भीतरी परत (घर, स्कूल, साथी) व बाहरी परत (जाति, वर्ग, सुविधाएँ व भौगोलिक स्थिति)।",
+        "पूर्व-संक्रियात्मक बच्चे 'अहंकेन्द्रवाद' (अपना दृष्टिकोण ही सबका मानना) और 'संरक्षण अभाव' (लंबे गिलास में अधिक पानी मानना) दर्शाते हैं, जो 7 वर्ष के बाद 'मूर्त संक्रियात्मक' अवस्था में ठीक हो जाता है।",
+        "डेविड एल्किंड का 'काल्पनिक श्रोता' (सब लोग मुझे ही देख-आंक रहे हैं) और 'व्यक्तिगत दंतकथा' (मैं अद्वितीय हूँ, मुझे कोई खतरा नहीं हो सकता) किशोर जोखिम व्यवहार समझाते हैं।",
+        "बुलिमिया नर्वोसा (अधिक खाकर उल्टी करना) व एनोरेक्सिया नर्वोसा (भूखे रहकर अति दुबला होने का जुनून) किशोर आहार विकार हैं।"
+      ],
+      "pointsEn": [
+        "Durganand Sinha's Indian ecological model nests immediate family/school inside caste, class and regional infrastructure.",
+        "Preoperational egocentrism & lack of conservation give way to logical reversibility in Concrete Operational stage (7–11).",
+        "Elkind's Imaginary Audience ('everyone is watching my pimple') & Personal Fable ('accidents happen to others, not me') mark adolescence.",
+        "Anorexia Nervosa (starvation) and Bulimia Nervosa (binge–purge) stem from media body-image pressures."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "भारत में संयुक्त परिवार व दादा-दादी का स्नेह शिशु के सुरक्षित लगाव (Secure Attachment) को मजबूत आधार देता है।",
+        "बोर्ड परीक्षा दबाव, करियर चयन और सोशल मीडिया तुलना भारतीय किशोरों में पहचान संकट व चिंता बढ़ा सकते हैं — परामर्श इसमें सहायक है।",
+        "शहरों में एकल परिवार बढ़ने से वृद्धावस्था में अकेलेपन व सेवानिवृत्ति समायोजन की चुनौतियाँ बढ़ी हैं।",
+        "आजीवन सीखना, मित्र समूह व पोषण वृद्धावस्था में संज्ञानात्मक सक्रियता बनाए रखते हैं।",
+        "सारणी त्वरित बिंदु: संवेदी-पेशीय अवस्था — 0–2 वर्ष (पियाजे) (इंद्रियों से सीखना व 'वस्तु स्थायित्व'); पूर्व-संक्रियात्मक अवस्था — 2–7 वर्ष (पियाजे) (अहंकेन्द्रवाद, जीववाद व संरक्षण का अभाव); मूर्त व औपचारिक संक्रिया — 7–11 व 11–15+ वर्ष (संरक्षण/प्रतिवर्तिता (7–11) व अमूर्त परिकल्पना (11+)); किशोर आत्मकेन्द्रवाद — डेविड एल्किंड (काल्पनिक श्रोता व व्यक्तिगत दंतकथा)।"
+      ],
+      "pointsEn": [
+        "Extended Indian family care fosters secure early infant attachment.",
+        "Board exam pressure and peer comparison heightens adolescent stress in India.",
+        "Growing nuclearisation highlights elder isolation and active-ageing care needs.",
+        "Supportive parenting (authoritative warmth + clear rules) builds resilient adolescent identity.",
+        "Quick table highlight: Sensorimotor — 0–2 yrs (Piaget) (Sensory exploration & Object Permanence); Preoperational — 2–7 yrs (Piaget) (Egocentrism, animism & centration); Concrete & Formal Ops — 7–11 & 11+ yrs (Conservation (7–11) & hypothetical deductive logic (11+)); Adolescent Egocentrism — David Elkind (Imaginary Audience & Personal Fable)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "विकास के नियम व सिद्धांत — जीवनपर्यंत, बहु-आयामी (जैविक, संज्ञानात्मक, सामाजिक-संवेगात्मक), बहु-दिशात्मक व लचीला (Plasticity); शीर्षपदीय (सिर से पैर) व निकट-दूर (केंद्र से बाहर) दिशा।",
+        "ब्रोंफेनब्रेनर पारिस्थितिक तंत्र — सूक्ष्ममंडल (परिवार/स्कूल), मध्यमंडल (माता-पिता-शिक्षक संबंध), बाह्यमंडल (अभिभावक कार्यस्थल), वृहदमंडल (संस्कृति/मूल्य) व घटकमंडल/कालमंडल (Chronosystem)।",
+        "पियाजे की 4 संज्ञानात्मक अवस्थाएँ — 1. संवेदी-पेशीय (0–2 वर्ष: वस्तु स्थायित्व), 2. पूर्व-संक्रियात्मक (2–7: अहंकेन्द्रित, जीववाद), 3. मूर्त संक्रियात्मक (7–11: संरक्षण), 4. औपचारिक संक्रियात्मक (11–15+: अमूर्त व परिकल्पित तर्क)।",
+        "कोहलबर्ग नैतिक विकास — पूर्व-परंपरागत (दंड से बचाव/स्वार्थ), परंपरागत ('अच्छा लड़का-लड़की' व नियम पालन), उत्तर-परंपरागत (सार्वभौमिक न्याय व विवेक)।",
+        "लगातार (Attachment) व प्रारंभिक प्रतिवर्ती — रूटिंग, मोरो, पकड़ने (Grasp) व बाबिंस्की प्रतिवर्ती; हैरी हार्लो के बंदर प्रयोग ने सिद्ध किया कि केवल भोजन नहीं बल्कि 'संपर्क आराम' (Contact Comfort) लगाव बनाता है।",
+        "किशोरावस्था चुनौतियाँ व वृद्धावस्था — किशोरावस्था में यौवनारंभ, पहचान निर्माण बनाम भूमिका भ्रम (एरिक्सन), काल्पनिक श्रोता व व्यक्तिगत दंतकथा (एल्किंड), तथा मादक पदार्थ/आहार विकार (Anorexia/Bulimia)।"
+      ],
+      "pointsEn": [
+        "Life-Span Development Principles — Lifelong, multidimensional, multidirectional & plastic; follows Cephalocaudal (head-to-toe) and Proximodistal (centre-outward) sequences.",
+        "Bronfenbrenner's 5 Systems — Microsystem (family/school), Mesosystem, Exosystem (parent workplace), Macrosystem (culture) & Chronosystem (historical events).",
+        "Piaget's 4 Cognitive Stages — 1. Sensorimotor (0–2: object permanence), 2. Preoperational (2–7: egocentrism), 3. Concrete Operational (7–11: conservation), 4. Formal Operational (11+: abstract logic).",
+        "Kohlberg's Moral Development — Pre-conventional (reward/punishment), Conventional (social approval & law/order) & Post-conventional (universal ethics).",
+        "Infant Reflexes & Attachment — Rooting, Moro, Grasping & Babinski reflexes; Harlow's cloth-mother monkey study proved Contact Comfort drives attachment.",
+        "Adolescence & Old Age — Puberty, Erikson's Identity vs Role Confusion, Elkind's Imaginary Audience & Personal Fable, eating disorders & ageing."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "अवस्था तालिका: पियाजे की चारों अवस्थाओं की आयु, मुख्य उपलब्धि (वस्तु स्थायित्व, संरक्षण, अमूर्त तर्क) व सीमाएँ लिखें।",
+        "आरेख अभ्यास: ब्रोंफेनब्रेनर के 5 संकेंद्रित वृत्तों (सूक्ष्म से कालमंडल) का स्वच्छ आरेख बनाएँ।",
+        "केस प्रश्न: 'एल्किंड का काल्पनिक श्रोता और व्यक्तिगत दंतकथा किशोरों में लापरवाह ड्राइविंग का कारण कैसे बनते हैं?'",
+        "परीक्षा टिप: हैरी हार्लो (कपड़ा-माँ प्रयोग), शीर्षपदीय-निकटदूर क्रम व एनोरेक्सिया/बुलिमिया भेद जरूर याद रखें।"
+      ],
+      "pointsEn": [
+        "Master chart: Tabulate Piaget's 4 stages with age ranges, breakthroughs & limitations.",
+        "Diagram: Sketch Bronfenbrenner's 5 nested concentric rings.",
+        "Application: Explain Elkind's Imaginary Audience & Personal Fable in adolescent risk-taking.",
+        "Exam tip: Cite Harlow's cloth-mother experiment, Cephalocaudal/Proximodistal laws and Sinha's Indian model."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "पियाजे का संज्ञानात्मक विकास एवं किशोर अवधारणाएँ",
+      "titleEn": "Piaget's Cognitive Stages & Key Developmental Terms",
+      "headersHi": [
+        "अवस्था / अवधारणा",
+        "आयु / प्रवर्तक",
+        "प्रमुख विशेषता"
+      ],
+      "headersEn": [
+        "Stage / Concept",
+        "Age / Theorist",
+        "Core Hallmark"
+      ],
+      "rowsHi": [
+        [
+          "संवेदी-पेशीय अवस्था",
+          "0–2 वर्ष (पियाजे)",
+          "इंद्रियों से सीखना व 'वस्तु स्थायित्व'"
+        ],
+        [
+          "पूर्व-संक्रियात्मक अवस्था",
+          "2–7 वर्ष (पियाजे)",
+          "अहंकेन्द्रवाद, जीववाद व संरक्षण का अभाव"
+        ],
+        [
+          "मूर्त व औपचारिक संक्रिया",
+          "7–11 व 11–15+ वर्ष",
+          "संरक्षण/प्रतिवर्तिता (7–11) व अमूर्त परिकल्पना (11+)"
+        ],
+        [
+          "किशोर आत्मकेन्द्रवाद",
+          "डेविड एल्किंड",
+          "काल्पनिक श्रोता व व्यक्तिगत दंतकथा"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Sensorimotor",
+          "0–2 yrs (Piaget)",
+          "Sensory exploration & Object Permanence"
+        ],
+        [
+          "Preoperational",
+          "2–7 yrs (Piaget)",
+          "Egocentrism, animism & centration"
+        ],
+        [
+          "Concrete & Formal Ops",
+          "7–11 & 11+ yrs",
+          "Conservation (7–11) & hypothetical deductive logic (11+)"
+        ],
+        [
+          "Adolescent Egocentrism",
+          "David Elkind",
+          "Imaginary Audience & Personal Fable"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'मानव विकास' अध्याय के संदर्भ में 'विकास के नियम व सिद्धांत' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Life-Span Development Principles' in the context of 'Human Development'.",
+      "answerHi": "विकास के नियम व सिद्धांत: जीवनपर्यंत, बहु-आयामी (जैविक, संज्ञानात्मक, सामाजिक-संवेगात्मक), बहु-दिशात्मक व लचीला (Plasticity); शीर्षपदीय (सिर से पैर) व निकट-दूर (केंद्र से बाहर) दिशा।",
+      "answerEn": "Life-Span Development Principles: Lifelong, multidimensional, multidirectional & plastic; follows Cephalocaudal (head-to-toe) and Proximodistal (centre-outward) sequences."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'ब्रोंफेनब्रेनर पारिस्थितिक तंत्र' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Bronfenbrenner's 5 Systems'?",
+      "answerHi": "ब्रोंफेनब्रेनर पारिस्थितिक तंत्र: सूक्ष्ममंडल (परिवार/स्कूल), मध्यमंडल (माता-पिता-शिक्षक संबंध), बाह्यमंडल (अभिभावक कार्यस्थल), वृहदमंडल (संस्कृति/मूल्य) व घटकमंडल/कालमंडल (Chronosystem)।",
+      "answerEn": "Bronfenbrenner's 5 Systems: Microsystem (family/school), Mesosystem, Exosystem (parent workplace), Macrosystem (culture) & Chronosystem (historical events)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'मानव विकास' में 'पियाजे की 4 संज्ञानात्मक अवस्थाएँ' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Piaget's 4 Cognitive Stages' in 'Human Development' in one sentence.",
+      "answerHi": "पियाजे की 4 संज्ञानात्मक अवस्थाएँ का अर्थ 1. संवेदी-पेशीय (0–2 वर्ष: वस्तु स्थायित्व), 2. पूर्व-संक्रियात्मक (2–7: अहंकेन्द्रित, जीववाद), 3. मूर्त संक्रियात्मक (7–11: संरक्षण), 4. औपचारिक संक्रियात्मक (11–15+: अमूर्त व परिकल्पित तर्क) है।",
+      "answerEn": "Piaget's 4 Cognitive Stages refers to 1. Sensorimotor (0–2: object permanence), 2. Preoperational (2–7: egocentrism), 3. Concrete Operational (7–11: conservation), 4. Formal Operational (11+: abstract logic)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'कोहलबर्ग नैतिक विकास' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Kohlberg's Moral Development' used?",
+      "answerHi": "कोहलबर्ग नैतिक विकास: पूर्व-परंपरागत (दंड से बचाव/स्वार्थ), परंपरागत ('अच्छा लड़का-लड़की' व नियम पालन), उत्तर-परंपरागत (सार्वभौमिक न्याय व विवेक)।",
+      "answerEn": "Kohlberg's Moral Development: Pre-conventional (reward/punishment), Conventional (social approval & law/order) & Post-conventional (universal ethics)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'मानव विकास' में 'विकास के नियम व सिद्धांत' और 'ब्रोंफेनब्रेनर पारिस्थितिक तंत्र' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Life-Span Development Principles' and 'Bronfenbrenner's 5 Systems' in 'Human Development'.",
+      "answerHi": "(1) विकास के नियम व सिद्धांत: जीवनपर्यंत, बहु-आयामी (जैविक, संज्ञानात्मक, सामाजिक-संवेगात्मक), बहु-दिशात्मक व लचीला (Plasticity); शीर्षपदीय (सिर से पैर) व निकट-दूर (केंद्र से बाहर) दिशा। (2) ब्रोंफेनब्रेनर पारिस्थितिक तंत्र: सूक्ष्ममंडल (परिवार/स्कूल), मध्यमंडल (माता-पिता-शिक्षक संबंध), बाह्यमंडल (अभिभावक कार्यस्थल), वृहदमंडल (संस्कृति/मूल्य) व घटकमंडल/कालमंडल (Chronosystem)। (3) दुर्गानंद सिन्हा का भारतीय संदर्भ मॉडल दो संकेंद्रित वृत्त दिखाता है: भीतरी परत (घर, स्कूल, साथी) व बाहरी परत (जाति, वर्ग, सुविधाएँ व भौगोलिक स्थिति)।",
+      "answerEn": "(1) Life-Span Development Principles: Lifelong, multidimensional, multidirectional & plastic; follows Cephalocaudal (head-to-toe) and Proximodistal (centre-outward) sequences. (2) Bronfenbrenner's 5 Systems: Microsystem (family/school), Mesosystem, Exosystem (parent workplace), Macrosystem (culture) & Chronosystem (historical events). (3) Durganand Sinha's Indian ecological model nests immediate family/school inside caste, class and regional infrastructure."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'पियाजे की 4 संज्ञानात्मक अवस्थाएँ' तथा 'लगातार (Attachment) व प्रारंभिक प्रतिवर्ती' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Piaget's 4 Cognitive Stages' and 'Infant Reflexes & Attachment'.",
+      "answerHi": "(1) पियाजे की 4 संज्ञानात्मक अवस्थाएँ: 1. संवेदी-पेशीय (0–2 वर्ष: वस्तु स्थायित्व), 2. पूर्व-संक्रियात्मक (2–7: अहंकेन्द्रित, जीववाद), 3. मूर्त संक्रियात्मक (7–11: संरक्षण), 4. औपचारिक संक्रियात्मक (11–15+: अमूर्त व परिकल्पित तर्क)। (2) लगातार (Attachment) व प्रारंभिक प्रतिवर्ती: रूटिंग, मोरो, पकड़ने (Grasp) व बाबिंस्की प्रतिवर्ती; हैरी हार्लो के बंदर प्रयोग ने सिद्ध किया कि केवल भोजन नहीं बल्कि 'संपर्क आराम' (Contact Comfort) लगाव बनाता है। (3) व्यावहारिक पक्ष: भारत में संयुक्त परिवार व दादा-दादी का स्नेह शिशु के सुरक्षित लगाव (Secure Attachment) को मजबूत आधार देता है।",
+      "answerEn": "(1) Piaget's 4 Cognitive Stages: 1. Sensorimotor (0–2: object permanence), 2. Preoperational (2–7: egocentrism), 3. Concrete Operational (7–11: conservation), 4. Formal Operational (11+: abstract logic). (2) Infant Reflexes & Attachment: Rooting, Moro, Grasping & Babinski reflexes; Harlow's cloth-mother monkey study proved Contact Comfort drives attachment. (3) Practical relevance: Extended Indian family care fosters secure early infant attachment."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'मानव विकास' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Human Development' in three points.",
+      "answerHi": "(1) भारत में संयुक्त परिवार व दादा-दादी का स्नेह शिशु के सुरक्षित लगाव (Secure Attachment) को मजबूत आधार देता है। (2) बोर्ड परीक्षा दबाव, करियर चयन और सोशल मीडिया तुलना भारतीय किशोरों में पहचान संकट व चिंता बढ़ा सकते हैं — परामर्श इसमें सहायक है। (3) शहरों में एकल परिवार बढ़ने से वृद्धावस्था में अकेलेपन व सेवानिवृत्ति समायोजन की चुनौतियाँ बढ़ी हैं।",
+      "answerEn": "(1) Extended Indian family care fosters secure early infant attachment. (2) Board exam pressure and peer comparison heightens adolescent stress in India. (3) Growing nuclearisation highlights elder isolation and active-ageing care needs."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'मानव विकास' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Human Development'.",
+      "answerHi": "(1) अवस्था तालिका: पियाजे की चारों अवस्थाओं की आयु, मुख्य उपलब्धि (वस्तु स्थायित्व, संरक्षण, अमूर्त तर्क) व सीमाएँ लिखें। (2) आरेख अभ्यास: ब्रोंफेनब्रेनर के 5 संकेंद्रित वृत्तों (सूक्ष्म से कालमंडल) का स्वच्छ आरेख बनाएँ। (3) केस प्रश्न: 'एल्किंड का काल्पनिक श्रोता और व्यक्तिगत दंतकथा किशोरों में लापरवाह ड्राइविंग का कारण कैसे बनते हैं?'",
+      "answerEn": "(1) Master chart: Tabulate Piaget's 4 stages with age ranges, breakthroughs & limitations. (2) Diagram: Sketch Bronfenbrenner's 5 nested concentric rings. (3) Application: Explain Elkind's Imaginary Audience & Personal Fable in adolescent risk-taking."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'मानव विकास' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Human Development'.",
+      "answerHi": "मानव विकास गर्भाधान से मृत्यु तक चलने वाली जीवन-पर्यंत प्रक्रिया है (आनुवंशिकता व पर्यावरण की अंतःक्रिया)। ब्रोंफेनब्रेनर का पारिस्थितिक मॉडल, जीन पियाजे का संज्ञानात्मक विकास व कोहलबर्ग का नैतिक विकास इसकी आधारशिला हैं। मुख्य घटक: (1) दुर्गानंद सिन्हा का भारतीय संदर्भ मॉडल दो संकेंद्रित वृत्त दिखाता है: भीतरी परत (घर, स्कूल, साथी) व बाहरी परत (जाति, वर्ग, सुविधाएँ व भौगोलिक स्थिति)। (2) पूर्व-संक्रियात्मक बच्चे 'अहंकेन्द्रवाद' (अपना दृष्टिकोण ही सबका मानना) और 'संरक्षण अभाव' (लंबे गिलास में अधिक पानी मानना) दर्शाते हैं, जो 7 वर्ष के बाद 'मूर्त संक्रियात्मक' अवस्था में ठीक हो जाता है। (3) डेविड एल्किंड का 'काल्पनिक श्रोता' (सब लोग मुझे ही देख-आंक रहे हैं) और 'व्यक्तिगत दंतकथा' (मैं अद्वितीय हूँ, मुझे कोई खतरा नहीं हो सकता) किशोर जोखिम व्यवहार समझाते हैं। (4) बुलिमिया नर्वोसा (अधिक खाकर उल्टी करना) व एनोरेक्सिया नर्वोसा (भूखे रहकर अति दुबला होने का जुनून) किशोर आहार विकार हैं। तुलनात्मक सारणी के अनुसार: संवेदी-पेशीय अवस्था — 0–2 वर्ष (पियाजे) (इंद्रियों से सीखना व 'वस्तु स्थायित्व'); पूर्व-संक्रियात्मक अवस्था — 2–7 वर्ष (पियाजे) (अहंकेन्द्रवाद, जीववाद व संरक्षण का अभाव); मूर्त व औपचारिक संक्रिया — 7–11 व 11–15+ वर्ष (संरक्षण/प्रतिवर्तिता (7–11) व अमूर्त परिकल्पना (11+)); किशोर आत्मकेन्द्रवाद — डेविड एल्किंड (काल्पनिक श्रोता व व्यक्तिगत दंतकथा)।",
+      "answerEn": "Human development is a lifelong, multidirectional process driven by biological, cognitive and socio-emotional changes. Core frameworks include Bronfenbrenner's ecological system, Jean Piaget's cognitive stages, Kohlberg's moral stages and Erikson's adolescence identity crisis. Core components: (1) Durganand Sinha's Indian ecological model nests immediate family/school inside caste, class and regional infrastructure. (2) Preoperational egocentrism & lack of conservation give way to logical reversibility in Concrete Operational stage (7–11). (3) Elkind's Imaginary Audience ('everyone is watching my pimple') & Personal Fable ('accidents happen to others, not me') mark adolescence. (4) Anorexia Nervosa (starvation) and Bulimia Nervosa (binge–purge) stem from media body-image pressures. Key comparison: Sensorimotor — 0–2 yrs (Piaget) (Sensory exploration & Object Permanence); Preoperational — 2–7 yrs (Piaget) (Egocentrism, animism & centration); Concrete & Formal Ops — 7–11 & 11+ yrs (Conservation (7–11) & hypothetical deductive logic (11+)); Adolescent Egocentrism — David Elkind (Imaginary Audience & Personal Fable)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'मानव विकास' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Human Development' with examples.",
+      "answerHi": "तुलनात्मक विवरण (पियाजे का संज्ञानात्मक विकास एवं किशोर अवधारणाएँ): संवेदी-पेशीय अवस्था — 0–2 वर्ष (पियाजे) (इंद्रियों से सीखना व 'वस्तु स्थायित्व'); पूर्व-संक्रियात्मक अवस्था — 2–7 वर्ष (पियाजे) (अहंकेन्द्रवाद, जीववाद व संरक्षण का अभाव); मूर्त व औपचारिक संक्रिया — 7–11 व 11–15+ वर्ष (संरक्षण/प्रतिवर्तिता (7–11) व अमूर्त परिकल्पना (11+)); किशोर आत्मकेन्द्रवाद — डेविड एल्किंड (काल्पनिक श्रोता व व्यक्तिगत दंतकथा)। इसके अतिरिक्त कोहलबर्ग नैतिक विकास (पूर्व-परंपरागत (दंड से बचाव/स्वार्थ), परंपरागत ('अच्छा लड़का-लड़की' व नियम पालन), उत्तर-परंपरागत (सार्वभौमिक न्याय व विवेक)) तथा किशोरावस्था चुनौतियाँ व वृद्धावस्था (किशोरावस्था में यौवनारंभ, पहचान निर्माण बनाम भूमिका भ्रम (एरिक्सन), काल्पनिक श्रोता व व्यक्तिगत दंतकथा (एल्किंड), तथा मादक पदार्थ/आहार विकार (Anorexia/Bulimia)) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Piaget's Cognitive Stages & Key Developmental Terms): Sensorimotor — 0–2 yrs (Piaget) (Sensory exploration & Object Permanence); Preoperational — 2–7 yrs (Piaget) (Egocentrism, animism & centration); Concrete & Formal Ops — 7–11 & 11+ yrs (Conservation (7–11) & hypothetical deductive logic (11+)); Adolescent Egocentrism — David Elkind (Imaginary Audience & Personal Fable). Furthermore, Kohlberg's Moral Development (Pre-conventional (reward/punishment), Conventional (social approval & law/order) & Post-conventional (universal ethics)) and Adolescence & Old Age (Puberty, Erikson's Identity vs Role Confusion, Elkind's Imaginary Audience & Personal Fable, eating disorders & ageing) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'मानव विकास' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Human Development' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) भारत में संयुक्त परिवार व दादा-दादी का स्नेह शिशु के सुरक्षित लगाव (Secure Attachment) को मजबूत आधार देता है। (2) बोर्ड परीक्षा दबाव, करियर चयन और सोशल मीडिया तुलना भारतीय किशोरों में पहचान संकट व चिंता बढ़ा सकते हैं — परामर्श इसमें सहायक है। (3) शहरों में एकल परिवार बढ़ने से वृद्धावस्था में अकेलेपन व सेवानिवृत्ति समायोजन की चुनौतियाँ बढ़ी हैं। (4) लगातार (Attachment) व प्रारंभिक प्रतिवर्ती: रूटिंग, मोरो, पकड़ने (Grasp) व बाबिंस्की प्रतिवर्ती; हैरी हार्लो के बंदर प्रयोग ने सिद्ध किया कि केवल भोजन नहीं बल्कि 'संपर्क आराम' (Contact Comfort) लगाव बनाता है। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Extended Indian family care fosters secure early infant attachment. (2) Board exam pressure and peer comparison heightens adolescent stress in India. (3) Growing nuclearisation highlights elder isolation and active-ageing care needs. (4) Infant Reflexes & Attachment: Rooting, Moro, Grasping & Babinski reflexes; Harlow's cloth-mother monkey study proved Contact Comfort drives attachment. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'मानव विकास' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Human Development'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) अवस्था तालिका: पियाजे की चारों अवस्थाओं की आयु, मुख्य उपलब्धि (वस्तु स्थायित्व, संरक्षण, अमूर्त तर्क) व सीमाएँ लिखें। (2) आरेख अभ्यास: ब्रोंफेनब्रेनर के 5 संकेंद्रित वृत्तों (सूक्ष्म से कालमंडल) का स्वच्छ आरेख बनाएँ। (3) केस प्रश्न: 'एल्किंड का काल्पनिक श्रोता और व्यक्तिगत दंतकथा किशोरों में लापरवाह ड्राइविंग का कारण कैसे बनते हैं?' (4) परीक्षा टिप: हैरी हार्लो (कपड़ा-माँ प्रयोग), शीर्षपदीय-निकटदूर क्रम व एनोरेक्सिया/बुलिमिया भेद जरूर याद रखें। मौखिकी हेतु सभी मुख्य शब्द (विकास के नियम व सिद्धांत, ब्रोंफेनब्रेनर पारिस्थितिक तंत्र, पियाजे की 4 संज्ञानात्मक अवस्थाएँ) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Master chart: Tabulate Piaget's 4 stages with age ranges, breakthroughs & limitations. (2) Diagram: Sketch Bronfenbrenner's 5 nested concentric rings. (3) Application: Explain Elkind's Imaginary Audience & Personal Fable in adolescent risk-taking. (4) Exam tip: Cite Harlow's cloth-mother experiment, Cephalocaudal/Proximodistal laws and Sinha's Indian model. Keep core terms (Life-Span Development Principles, Bronfenbrenner's 5 Systems, Piaget's 4 Cognitive Stages) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'मानव विकास' के अंतर्गत किसका अर्थ \"जीवनपर्यंत, बहु-आयामी (जैविक, संज्ञानात्मक, सामाजिक-संवेगात्मक), बहु-दिशात्मक व लचीला (Plasticity); शीर्षपदीय (सिर से पैर) व निकट-दूर (केंद्र से बाहर) दिशा\" है?",
+      "questionEn": "Under 'Human Development', which concept means \"Lifelong, multidimensional, multidirectional & plastic; follows Cephalocaudal (head-to-toe) and Proximodistal (centre-outward) sequences\"?",
+      "optionsHi": [
+        "विकास के नियम व सिद्धांत",
+        "ब्रोंफेनब्रेनर पारिस्थितिक तंत्र",
+        "पियाजे की 4 संज्ञानात्मक अवस्थाएँ",
+        "कोहलबर्ग नैतिक विकास"
+      ],
+      "optionsEn": [
+        "Life-Span Development Principles",
+        "Bronfenbrenner's 5 Systems",
+        "Piaget's 4 Cognitive Stages",
+        "Kohlberg's Moral Development"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "विकास के नियम व सिद्धांत: जीवनपर्यंत, बहु-आयामी (जैविक, संज्ञानात्मक, सामाजिक-संवेगात्मक), बहु-दिशात्मक व लचीला (Plasticity); शीर्षपदीय (सिर से पैर) व निकट-दूर (केंद्र से बाहर) दिशा।",
+      "explanationEn": "Life-Span Development Principles: Lifelong, multidimensional, multidirectional & plastic; follows Cephalocaudal (head-to-toe) and Proximodistal (centre-outward) sequences."
+    },
+    {
+      "id": 2,
+      "questionHi": "'मानव विकास' के अंतर्गत किसका अर्थ \"सूक्ष्ममंडल (परिवार/स्कूल), मध्यमंडल (माता-पिता-शिक्षक संबंध), बाह्यमंडल (अभिभावक कार्यस्थल), वृहदमंडल (संस्कृति/मूल्य) व घटकमंडल/कालमंडल (Chronosystem)\" है?",
+      "questionEn": "Under 'Human Development', which concept means \"Microsystem (family/school), Mesosystem, Exosystem (parent workplace), Macrosystem (culture) & Chronosystem (historical events)\"?",
+      "optionsHi": [
+        "पियाजे की 4 संज्ञानात्मक अवस्थाएँ",
+        "ब्रोंफेनब्रेनर पारिस्थितिक तंत्र",
+        "कोहलबर्ग नैतिक विकास",
+        "लगातार (Attachment) व प्रारंभिक प्रतिवर्ती"
+      ],
+      "optionsEn": [
+        "Piaget's 4 Cognitive Stages",
+        "Bronfenbrenner's 5 Systems",
+        "Kohlberg's Moral Development",
+        "Infant Reflexes & Attachment"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "ब्रोंफेनब्रेनर पारिस्थितिक तंत्र: सूक्ष्ममंडल (परिवार/स्कूल), मध्यमंडल (माता-पिता-शिक्षक संबंध), बाह्यमंडल (अभिभावक कार्यस्थल), वृहदमंडल (संस्कृति/मूल्य) व घटकमंडल/कालमंडल (Chronosystem)।",
+      "explanationEn": "Bronfenbrenner's 5 Systems: Microsystem (family/school), Mesosystem, Exosystem (parent workplace), Macrosystem (culture) & Chronosystem (historical events)."
+    },
+    {
+      "id": 3,
+      "questionHi": "'मानव विकास' के अंतर्गत किसका अर्थ \"1. संवेदी-पेशीय (0–2 वर्ष: वस्तु स्थायित्व), 2. पूर्व-संक्रियात्मक (2–7: अहंकेन्द्रित, जीववाद), 3. मूर्त संक्रियात्मक (7–11: संरक्षण), 4. औपचारिक संक्रियात्मक (11–15+: अमूर्त व परिकल्पित तर्क)\" है?",
+      "questionEn": "Under 'Human Development', which concept means \"1. Sensorimotor (0–2: object permanence), 2. Preoperational (2–7: egocentrism), 3. Concrete Operational (7–11: conservation), 4. Formal Operational (11+: abstract logic)\"?",
+      "optionsHi": [
+        "कोहलबर्ग नैतिक विकास",
+        "लगातार (Attachment) व प्रारंभिक प्रतिवर्ती",
+        "पियाजे की 4 संज्ञानात्मक अवस्थाएँ",
+        "किशोरावस्था चुनौतियाँ व वृद्धावस्था"
+      ],
+      "optionsEn": [
+        "Kohlberg's Moral Development",
+        "Infant Reflexes & Attachment",
+        "Piaget's 4 Cognitive Stages",
+        "Adolescence & Old Age"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "पियाजे की 4 संज्ञानात्मक अवस्थाएँ: 1. संवेदी-पेशीय (0–2 वर्ष: वस्तु स्थायित्व), 2. पूर्व-संक्रियात्मक (2–7: अहंकेन्द्रित, जीववाद), 3. मूर्त संक्रियात्मक (7–11: संरक्षण), 4. औपचारिक संक्रियात्मक (11–15+: अमूर्त व परिकल्पित तर्क)।",
+      "explanationEn": "Piaget's 4 Cognitive Stages: 1. Sensorimotor (0–2: object permanence), 2. Preoperational (2–7: egocentrism), 3. Concrete Operational (7–11: conservation), 4. Formal Operational (11+: abstract logic)."
+    },
+    {
+      "id": 4,
+      "questionHi": "'मानव विकास' के अंतर्गत किसका अर्थ \"पूर्व-परंपरागत (दंड से बचाव/स्वार्थ), परंपरागत ('अच्छा लड़का-लड़की' व नियम पालन), उत्तर-परंपरागत (सार्वभौमिक न्याय व विवेक)\" है?",
+      "questionEn": "Under 'Human Development', which concept means \"Pre-conventional (reward/punishment), Conventional (social approval & law/order) & Post-conventional (universal ethics)\"?",
+      "optionsHi": [
+        "लगातार (Attachment) व प्रारंभिक प्रतिवर्ती",
+        "किशोरावस्था चुनौतियाँ व वृद्धावस्था",
+        "विकास के नियम व सिद्धांत",
+        "कोहलबर्ग नैतिक विकास"
+      ],
+      "optionsEn": [
+        "Infant Reflexes & Attachment",
+        "Adolescence & Old Age",
+        "Life-Span Development Principles",
+        "Kohlberg's Moral Development"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "कोहलबर्ग नैतिक विकास: पूर्व-परंपरागत (दंड से बचाव/स्वार्थ), परंपरागत ('अच्छा लड़का-लड़की' व नियम पालन), उत्तर-परंपरागत (सार्वभौमिक न्याय व विवेक)।",
+      "explanationEn": "Kohlberg's Moral Development: Pre-conventional (reward/punishment), Conventional (social approval & law/order) & Post-conventional (universal ethics)."
+    },
+    {
+      "id": 5,
+      "questionHi": "'मानव विकास' के अंतर्गत किसका अर्थ \"रूटिंग, मोरो, पकड़ने (Grasp) व बाबिंस्की प्रतिवर्ती; हैरी हार्लो के बंदर प्रयोग ने सिद्ध किया कि केवल भोजन नहीं बल्कि 'संपर्क आराम' (Contact Comfort) लगाव बनाता है\" है?",
+      "questionEn": "Under 'Human Development', which concept means \"Rooting, Moro, Grasping & Babinski reflexes; Harlow's cloth-mother monkey study proved Contact Comfort drives attachment\"?",
+      "optionsHi": [
+        "लगातार (Attachment) व प्रारंभिक प्रतिवर्ती",
+        "किशोरावस्था चुनौतियाँ व वृद्धावस्था",
+        "विकास के नियम व सिद्धांत",
+        "ब्रोंफेनब्रेनर पारिस्थितिक तंत्र"
+      ],
+      "optionsEn": [
+        "Infant Reflexes & Attachment",
+        "Adolescence & Old Age",
+        "Life-Span Development Principles",
+        "Bronfenbrenner's 5 Systems"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "लगातार (Attachment) व प्रारंभिक प्रतिवर्ती: रूटिंग, मोरो, पकड़ने (Grasp) व बाबिंस्की प्रतिवर्ती; हैरी हार्लो के बंदर प्रयोग ने सिद्ध किया कि केवल भोजन नहीं बल्कि 'संपर्क आराम' (Contact Comfort) लगाव बनाता है।",
+      "explanationEn": "Infant Reflexes & Attachment: Rooting, Moro, Grasping & Babinski reflexes; Harlow's cloth-mother monkey study proved Contact Comfort drives attachment."
+    },
+    {
+      "id": 6,
+      "questionHi": "'मानव विकास' के अंतर्गत किसका अर्थ \"किशोरावस्था में यौवनारंभ, पहचान निर्माण बनाम भूमिका भ्रम (एरिक्सन), काल्पनिक श्रोता व व्यक्तिगत दंतकथा (एल्किंड), तथा मादक पदार्थ/आहार विकार (Anorexia/Bulimia)\" है?",
+      "questionEn": "Under 'Human Development', which concept means \"Puberty, Erikson's Identity vs Role Confusion, Elkind's Imaginary Audience & Personal Fable, eating disorders & ageing\"?",
+      "optionsHi": [
+        "विकास के नियम व सिद्धांत",
+        "किशोरावस्था चुनौतियाँ व वृद्धावस्था",
+        "ब्रोंफेनब्रेनर पारिस्थितिक तंत्र",
+        "पियाजे की 4 संज्ञानात्मक अवस्थाएँ"
+      ],
+      "optionsEn": [
+        "Life-Span Development Principles",
+        "Adolescence & Old Age",
+        "Bronfenbrenner's 5 Systems",
+        "Piaget's 4 Cognitive Stages"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "किशोरावस्था चुनौतियाँ व वृद्धावस्था: किशोरावस्था में यौवनारंभ, पहचान निर्माण बनाम भूमिका भ्रम (एरिक्सन), काल्पनिक श्रोता व व्यक्तिगत दंतकथा (एल्किंड), तथा मादक पदार्थ/आहार विकार (Anorexia/Bulimia)।",
+      "explanationEn": "Adolescence & Old Age: Puberty, Erikson's Identity vs Role Confusion, Elkind's Imaginary Audience & Personal Fable, eating disorders & ageing."
+    },
+    {
+      "id": 7,
+      "questionHi": "'विकास के नियम व सिद्धांत' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Life-Span Development Principles'?",
+      "optionsHi": [
+        "सूक्ष्ममंडल (परिवार/स्कूल), मध्यमंडल (माता-पिता-शिक्षक संबंध), बाह्यमंडल (अभिभावक कार्यस्थल), वृहदमंडल (संस्कृति/मूल्य) व घटकमंडल/कालमंडल (Chronosystem)",
+        "1. संवेदी-पेशीय (0–2 वर्ष: वस्तु स्थायित्व), 2. पूर्व-संक्रियात्मक (2–7: अहंकेन्द्रित, जीववाद), 3. मूर्त संक्रियात्मक (7–11: संरक्षण), 4. औपचारिक संक्रियात्मक (11–15+: अमूर्त व परिकल्पित तर्क)",
+        "जीवनपर्यंत, बहु-आयामी (जैविक, संज्ञानात्मक, सामाजिक-संवेगात्मक), बहु-दिशात्मक व लचीला (Plasticity); शीर्षपदीय (सिर से पैर) व निकट-दूर (केंद्र से बाहर) दिशा",
+        "पूर्व-परंपरागत (दंड से बचाव/स्वार्थ), परंपरागत ('अच्छा लड़का-लड़की' व नियम पालन), उत्तर-परंपरागत (सार्वभौमिक न्याय व विवेक)"
+      ],
+      "optionsEn": [
+        "Microsystem (family/school), Mesosystem, Exosystem (parent workplace), Macrosystem (culture) & Chronosystem (historical events)",
+        "1. Sensorimotor (0–2: object permanence), 2. Preoperational (2–7: egocentrism), 3. Concrete Operational (7–11: conservation), 4. Formal Operational (11+: abstract logic)",
+        "Lifelong, multidimensional, multidirectional & plastic; follows Cephalocaudal (head-to-toe) and Proximodistal (centre-outward) sequences",
+        "Pre-conventional (reward/punishment), Conventional (social approval & law/order) & Post-conventional (universal ethics)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: विकास के नियम व सिद्धांत का तात्पर्य जीवनपर्यंत, बहु-आयामी (जैविक, संज्ञानात्मक, सामाजिक-संवेगात्मक), बहु-दिशात्मक व लचीला (Plasticity); शीर्षपदीय (सिर से पैर) व निकट-दूर (केंद्र से बाहर) दिशा है।",
+      "explanationEn": "Correct: Life-Span Development Principles means Lifelong, multidimensional, multidirectional & plastic; follows Cephalocaudal (head-to-toe) and Proximodistal (centre-outward) sequences."
+    },
+    {
+      "id": 8,
+      "questionHi": "'ब्रोंफेनब्रेनर पारिस्थितिक तंत्र' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Bronfenbrenner's 5 Systems'?",
+      "optionsHi": [
+        "1. संवेदी-पेशीय (0–2 वर्ष: वस्तु स्थायित्व), 2. पूर्व-संक्रियात्मक (2–7: अहंकेन्द्रित, जीववाद), 3. मूर्त संक्रियात्मक (7–11: संरक्षण), 4. औपचारिक संक्रियात्मक (11–15+: अमूर्त व परिकल्पित तर्क)",
+        "पूर्व-परंपरागत (दंड से बचाव/स्वार्थ), परंपरागत ('अच्छा लड़का-लड़की' व नियम पालन), उत्तर-परंपरागत (सार्वभौमिक न्याय व विवेक)",
+        "रूटिंग, मोरो, पकड़ने (Grasp) व बाबिंस्की प्रतिवर्ती; हैरी हार्लो के बंदर प्रयोग ने सिद्ध किया कि केवल भोजन नहीं बल्कि 'संपर्क आराम' (Contact Comfort) लगाव बनाता है",
+        "सूक्ष्ममंडल (परिवार/स्कूल), मध्यमंडल (माता-पिता-शिक्षक संबंध), बाह्यमंडल (अभिभावक कार्यस्थल), वृहदमंडल (संस्कृति/मूल्य) व घटकमंडल/कालमंडल (Chronosystem)"
+      ],
+      "optionsEn": [
+        "1. Sensorimotor (0–2: object permanence), 2. Preoperational (2–7: egocentrism), 3. Concrete Operational (7–11: conservation), 4. Formal Operational (11+: abstract logic)",
+        "Pre-conventional (reward/punishment), Conventional (social approval & law/order) & Post-conventional (universal ethics)",
+        "Rooting, Moro, Grasping & Babinski reflexes; Harlow's cloth-mother monkey study proved Contact Comfort drives attachment",
+        "Microsystem (family/school), Mesosystem, Exosystem (parent workplace), Macrosystem (culture) & Chronosystem (historical events)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: ब्रोंफेनब्रेनर पारिस्थितिक तंत्र का तात्पर्य सूक्ष्ममंडल (परिवार/स्कूल), मध्यमंडल (माता-पिता-शिक्षक संबंध), बाह्यमंडल (अभिभावक कार्यस्थल), वृहदमंडल (संस्कृति/मूल्य) व घटकमंडल/कालमंडल (Chronosystem) है।",
+      "explanationEn": "Correct: Bronfenbrenner's 5 Systems means Microsystem (family/school), Mesosystem, Exosystem (parent workplace), Macrosystem (culture) & Chronosystem (historical events)."
+    },
+    {
+      "id": 9,
+      "questionHi": "'पियाजे की 4 संज्ञानात्मक अवस्थाएँ' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Piaget's 4 Cognitive Stages'?",
+      "optionsHi": [
+        "1. संवेदी-पेशीय (0–2 वर्ष: वस्तु स्थायित्व), 2. पूर्व-संक्रियात्मक (2–7: अहंकेन्द्रित, जीववाद), 3. मूर्त संक्रियात्मक (7–11: संरक्षण), 4. औपचारिक संक्रियात्मक (11–15+: अमूर्त व परिकल्पित तर्क)",
+        "पूर्व-परंपरागत (दंड से बचाव/स्वार्थ), परंपरागत ('अच्छा लड़का-लड़की' व नियम पालन), उत्तर-परंपरागत (सार्वभौमिक न्याय व विवेक)",
+        "रूटिंग, मोरो, पकड़ने (Grasp) व बाबिंस्की प्रतिवर्ती; हैरी हार्लो के बंदर प्रयोग ने सिद्ध किया कि केवल भोजन नहीं बल्कि 'संपर्क आराम' (Contact Comfort) लगाव बनाता है",
+        "किशोरावस्था में यौवनारंभ, पहचान निर्माण बनाम भूमिका भ्रम (एरिक्सन), काल्पनिक श्रोता व व्यक्तिगत दंतकथा (एल्किंड), तथा मादक पदार्थ/आहार विकार (Anorexia/Bulimia)"
+      ],
+      "optionsEn": [
+        "1. Sensorimotor (0–2: object permanence), 2. Preoperational (2–7: egocentrism), 3. Concrete Operational (7–11: conservation), 4. Formal Operational (11+: abstract logic)",
+        "Pre-conventional (reward/punishment), Conventional (social approval & law/order) & Post-conventional (universal ethics)",
+        "Rooting, Moro, Grasping & Babinski reflexes; Harlow's cloth-mother monkey study proved Contact Comfort drives attachment",
+        "Puberty, Erikson's Identity vs Role Confusion, Elkind's Imaginary Audience & Personal Fable, eating disorders & ageing"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: पियाजे की 4 संज्ञानात्मक अवस्थाएँ का तात्पर्य 1. संवेदी-पेशीय (0–2 वर्ष: वस्तु स्थायित्व), 2. पूर्व-संक्रियात्मक (2–7: अहंकेन्द्रित, जीववाद), 3. मूर्त संक्रियात्मक (7–11: संरक्षण), 4. औपचारिक संक्रियात्मक (11–15+: अमूर्त व परिकल्पित तर्क) है।",
+      "explanationEn": "Correct: Piaget's 4 Cognitive Stages means 1. Sensorimotor (0–2: object permanence), 2. Preoperational (2–7: egocentrism), 3. Concrete Operational (7–11: conservation), 4. Formal Operational (11+: abstract logic)."
+    },
+    {
+      "id": 10,
+      "questionHi": "'कोहलबर्ग नैतिक विकास' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Kohlberg's Moral Development'?",
+      "optionsHi": [
+        "रूटिंग, मोरो, पकड़ने (Grasp) व बाबिंस्की प्रतिवर्ती; हैरी हार्लो के बंदर प्रयोग ने सिद्ध किया कि केवल भोजन नहीं बल्कि 'संपर्क आराम' (Contact Comfort) लगाव बनाता है",
+        "पूर्व-परंपरागत (दंड से बचाव/स्वार्थ), परंपरागत ('अच्छा लड़का-लड़की' व नियम पालन), उत्तर-परंपरागत (सार्वभौमिक न्याय व विवेक)",
+        "किशोरावस्था में यौवनारंभ, पहचान निर्माण बनाम भूमिका भ्रम (एरिक्सन), काल्पनिक श्रोता व व्यक्तिगत दंतकथा (एल्किंड), तथा मादक पदार्थ/आहार विकार (Anorexia/Bulimia)",
+        "जीवनपर्यंत, बहु-आयामी (जैविक, संज्ञानात्मक, सामाजिक-संवेगात्मक), बहु-दिशात्मक व लचीला (Plasticity); शीर्षपदीय (सिर से पैर) व निकट-दूर (केंद्र से बाहर) दिशा"
+      ],
+      "optionsEn": [
+        "Rooting, Moro, Grasping & Babinski reflexes; Harlow's cloth-mother monkey study proved Contact Comfort drives attachment",
+        "Pre-conventional (reward/punishment), Conventional (social approval & law/order) & Post-conventional (universal ethics)",
+        "Puberty, Erikson's Identity vs Role Confusion, Elkind's Imaginary Audience & Personal Fable, eating disorders & ageing",
+        "Lifelong, multidimensional, multidirectional & plastic; follows Cephalocaudal (head-to-toe) and Proximodistal (centre-outward) sequences"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: कोहलबर्ग नैतिक विकास का तात्पर्य पूर्व-परंपरागत (दंड से बचाव/स्वार्थ), परंपरागत ('अच्छा लड़का-लड़की' व नियम पालन), उत्तर-परंपरागत (सार्वभौमिक न्याय व विवेक) है।",
+      "explanationEn": "Correct: Kohlberg's Moral Development means Pre-conventional (reward/punishment), Conventional (social approval & law/order) & Post-conventional (universal ethics)."
+    },
+    {
+      "id": 11,
+      "questionHi": "'लगातार (Attachment) व प्रारंभिक प्रतिवर्ती' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Infant Reflexes & Attachment'?",
+      "optionsHi": [
+        "किशोरावस्था में यौवनारंभ, पहचान निर्माण बनाम भूमिका भ्रम (एरिक्सन), काल्पनिक श्रोता व व्यक्तिगत दंतकथा (एल्किंड), तथा मादक पदार्थ/आहार विकार (Anorexia/Bulimia)",
+        "जीवनपर्यंत, बहु-आयामी (जैविक, संज्ञानात्मक, सामाजिक-संवेगात्मक), बहु-दिशात्मक व लचीला (Plasticity); शीर्षपदीय (सिर से पैर) व निकट-दूर (केंद्र से बाहर) दिशा",
+        "रूटिंग, मोरो, पकड़ने (Grasp) व बाबिंस्की प्रतिवर्ती; हैरी हार्लो के बंदर प्रयोग ने सिद्ध किया कि केवल भोजन नहीं बल्कि 'संपर्क आराम' (Contact Comfort) लगाव बनाता है",
+        "सूक्ष्ममंडल (परिवार/स्कूल), मध्यमंडल (माता-पिता-शिक्षक संबंध), बाह्यमंडल (अभिभावक कार्यस्थल), वृहदमंडल (संस्कृति/मूल्य) व घटकमंडल/कालमंडल (Chronosystem)"
+      ],
+      "optionsEn": [
+        "Puberty, Erikson's Identity vs Role Confusion, Elkind's Imaginary Audience & Personal Fable, eating disorders & ageing",
+        "Lifelong, multidimensional, multidirectional & plastic; follows Cephalocaudal (head-to-toe) and Proximodistal (centre-outward) sequences",
+        "Rooting, Moro, Grasping & Babinski reflexes; Harlow's cloth-mother monkey study proved Contact Comfort drives attachment",
+        "Microsystem (family/school), Mesosystem, Exosystem (parent workplace), Macrosystem (culture) & Chronosystem (historical events)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: लगातार (Attachment) व प्रारंभिक प्रतिवर्ती का तात्पर्य रूटिंग, मोरो, पकड़ने (Grasp) व बाबिंस्की प्रतिवर्ती; हैरी हार्लो के बंदर प्रयोग ने सिद्ध किया कि केवल भोजन नहीं बल्कि 'संपर्क आराम' (Contact Comfort) लगाव बनाता है है।",
+      "explanationEn": "Correct: Infant Reflexes & Attachment means Rooting, Moro, Grasping & Babinski reflexes; Harlow's cloth-mother monkey study proved Contact Comfort drives attachment."
+    },
+    {
+      "id": 12,
+      "questionHi": "'मानव विकास' की मुख्य सारणी के अनुसार \"0–2 वर्ष (पियाजे) — इंद्रियों से सीखना व 'वस्तु स्थायित्व'\" किससे जुड़ा है?",
+      "questionEn": "According to 'Human Development' summary, which matches \"0–2 yrs (Piaget) — Sensory exploration & Object Permanence\"?",
+      "optionsHi": [
+        "संवेदी-पेशीय अवस्था",
+        "पूर्व-संक्रियात्मक अवस्था",
+        "मूर्त व औपचारिक संक्रिया",
+        "किशोर आत्मकेन्द्रवाद"
+      ],
+      "optionsEn": [
+        "Sensorimotor",
+        "Preoperational",
+        "Concrete & Formal Ops",
+        "Adolescent Egocentrism"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार संवेदी-पेशीय अवस्था की विशेषता '0–2 वर्ष (पियाजे)' (इंद्रियों से सीखना व 'वस्तु स्थायित्व') है।",
+      "explanationEn": "From the table, Sensorimotor corresponds to '0–2 yrs (Piaget)' (Sensory exploration & Object Permanence)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'मानव विकास' की मुख्य सारणी के अनुसार \"2–7 वर्ष (पियाजे) — अहंकेन्द्रवाद, जीववाद व संरक्षण का अभाव\" किससे जुड़ा है?",
+      "questionEn": "According to 'Human Development' summary, which matches \"2–7 yrs (Piaget) — Egocentrism, animism & centration\"?",
+      "optionsHi": [
+        "मूर्त व औपचारिक संक्रिया",
+        "पूर्व-संक्रियात्मक अवस्था",
+        "किशोर आत्मकेन्द्रवाद",
+        "संवेदी-पेशीय अवस्था"
+      ],
+      "optionsEn": [
+        "Concrete & Formal Ops",
+        "Preoperational",
+        "Adolescent Egocentrism",
+        "Sensorimotor"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार पूर्व-संक्रियात्मक अवस्था की विशेषता '2–7 वर्ष (पियाजे)' (अहंकेन्द्रवाद, जीववाद व संरक्षण का अभाव) है।",
+      "explanationEn": "From the table, Preoperational corresponds to '2–7 yrs (Piaget)' (Egocentrism, animism & centration)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'मानव विकास' की मुख्य सारणी के अनुसार \"7–11 व 11–15+ वर्ष — संरक्षण/प्रतिवर्तिता (7–11) व अमूर्त परिकल्पना (11+)\" किससे जुड़ा है?",
+      "questionEn": "According to 'Human Development' summary, which matches \"7–11 & 11+ yrs — Conservation (7–11) & hypothetical deductive logic (11+)\"?",
+      "optionsHi": [
+        "किशोर आत्मकेन्द्रवाद",
+        "संवेदी-पेशीय अवस्था",
+        "मूर्त व औपचारिक संक्रिया",
+        "पूर्व-संक्रियात्मक अवस्था"
+      ],
+      "optionsEn": [
+        "Adolescent Egocentrism",
+        "Sensorimotor",
+        "Concrete & Formal Ops",
+        "Preoperational"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार मूर्त व औपचारिक संक्रिया की विशेषता '7–11 व 11–15+ वर्ष' (संरक्षण/प्रतिवर्तिता (7–11) व अमूर्त परिकल्पना (11+)) है।",
+      "explanationEn": "From the table, Concrete & Formal Ops corresponds to '7–11 & 11+ yrs' (Conservation (7–11) & hypothetical deductive logic (11+))."
+    },
+    {
+      "id": 15,
+      "questionHi": "'मानव विकास' की मुख्य सारणी के अनुसार \"डेविड एल्किंड — काल्पनिक श्रोता व व्यक्तिगत दंतकथा\" किससे जुड़ा है?",
+      "questionEn": "According to 'Human Development' summary, which matches \"David Elkind — Imaginary Audience & Personal Fable\"?",
+      "optionsHi": [
+        "संवेदी-पेशीय अवस्था",
+        "पूर्व-संक्रियात्मक अवस्था",
+        "मूर्त व औपचारिक संक्रिया",
+        "किशोर आत्मकेन्द्रवाद"
+      ],
+      "optionsEn": [
+        "Sensorimotor",
+        "Preoperational",
+        "Concrete & Formal Ops",
+        "Adolescent Egocentrism"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार किशोर आत्मकेन्द्रवाद की विशेषता 'डेविड एल्किंड' (काल्पनिक श्रोता व व्यक्तिगत दंतकथा) है।",
+      "explanationEn": "From the table, Adolescent Egocentrism corresponds to 'David Elkind' (Imaginary Audience & Personal Fable)."
+    }
+  ]
+}

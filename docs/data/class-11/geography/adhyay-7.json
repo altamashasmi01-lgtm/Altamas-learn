@@ -1,0 +1,594 @@
+{
+  "classNumber": 11,
+  "subjectKey": "geography",
+  "adhyayNumber": 7,
+  "labelHi": "अध्याय 7",
+  "labelEn": "Chapter 7",
+  "bookHi": "भौतिक भूगोल के मूल सिद्धांत",
+  "bookEn": "Fundamentals of Physical Geography",
+  "sectionHi": "वायुमंडल संघटन",
+  "sectionEn": "Atmosphere Structure",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "वायुमंडल का संघटन तथा संरचना",
+  "titleEn": "Composition and Structure of Atmosphere",
+  "subtitleHi": "गैसों का अनुपात, जलवाष्प, धूल कण और वायुमंडल की पाँच परतें",
+  "subtitleEn": "Gas composition, water vapour, dust particles and 5 atmospheric layers",
+  "summaryHi": "वायुमंडल पृथ्वी को घेरे हुए गैसों, जलवाष्प और धूल कणों का आवरण है। इसमें नाइट्रोजन (78.08%) और ऑक्सीजन (20.95%) मुख्य हैं तथा तापमान के आधार पर क्षोभमंडल से बहिर्मंडल तक पाँच परतें पाई जाती हैं।",
+  "summaryEn": "The atmosphere is a blanket of gases, water vapour, and aerosols around Earth. Nitrogen (78.08%) and Oxygen (20.95%) dominate, structured into five thermal layers from Troposphere to Exosphere.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "वायुमंडलीय गैसें",
+      "termEn": "Atmospheric Gases",
+      "meaningHi": "नाइट्रोजन 78.08%, ऑक्सीजन 20.95%, आर्गन 0.93%, कार्बन डाइऑक्साइड 0.036%",
+      "meaningEn": "Nitrogen 78.08%, Oxygen 20.95%, Argon 0.93%, Carbon dioxide 0.036%"
+    },
+    {
+      "termHi": "क्षोभमंडल (Troposphere)",
+      "termEn": "Troposphere",
+      "meaningHi": "सबसे निचली परत (ध्रुव 8 किमी, विषुवत 18 किमी) जहाँ सभी मौसमी घटनाएँ होती हैं",
+      "meaningEn": "Lowest layer (8 km poles, 18 km equator) where all weather occurs"
+    },
+    {
+      "termHi": "सामान्य ह्रास दर",
+      "termEn": "Normal Lapse Rate",
+      "meaningHi": "क्षोभमंडल में प्रति 165 मीटर ऊँचाई पर तापमान में 1°C (6.5°C/किमी) की गिरावट",
+      "meaningEn": "Temperature decrease of 1°C per 165 m ascent (6.5°C/km) in Troposphere"
+    },
+    {
+      "termHi": "समतापमंडल (Stratosphere)",
+      "termEn": "Stratosphere",
+      "meaningHi": "50 किमी तक फैला शांत क्षेत्र जिसमें हानिकारक UV किरणें रोकने वाली ओज़ोन परत है",
+      "meaningEn": "Stable layer up to 50 km containing UV-absorbing Ozone layer"
+    },
+    {
+      "termHi": "मध्यमंडल (Mesosphere)",
+      "termEn": "Mesosphere",
+      "meaningHi": "50–80 किमी की सबसे ठंडी परत (-100°C तक) जहाँ उल्कापिंड जलते हैं",
+      "meaningEn": "Coldest layer (50–80 km, down to -100°C) where meteors burn up"
+    },
+    {
+      "termHi": "आयनमंडल (Ionosphere)",
+      "termEn": "Ionosphere",
+      "meaningHi": "80–400 किमी के बीच विद्युत आवेशित परत जो रेडियो तरंगों को पृथ्वी पर परावर्तित करती है",
+      "meaningEn": "Electrically charged layer (80–400 km) reflecting radio waves back to Earth"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "वायुमंडल पृथ्वी को घेरे हुए गैसों, जलवाष्प और धूल कणों का आवरण है। इसमें नाइट्रोजन (78.08%) और ऑक्सीजन (20.95%) मुख्य हैं तथा तापमान के आधार पर क्षोभमंडल से बहिर्मंडल तक पाँच परतें पाई जाती हैं।",
+        "पुस्तक संदर्भ: 'भौतिक भूगोल के मूल सिद्धांत' (वायुमंडल संघटन) के अंतर्गत 'वायुमंडल का संघटन तथा संरचना' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: वायुमंडलीय गैसें — नाइट्रोजन 78.08%, ऑक्सीजन 20.95%, आर्गन 0.93%, कार्बन डाइऑक्साइड 0.036%।",
+        "पूरक सिद्धांत: क्षोभमंडल (Troposphere) — सबसे निचली परत (ध्रुव 8 किमी, विषुवत 18 किमी) जहाँ सभी मौसमी घटनाएँ होती हैं।"
+      ],
+      "pointsEn": [
+        "The atmosphere is a blanket of gases, water vapour, and aerosols around Earth. Nitrogen (78.08%) and Oxygen (20.95%) dominate, structured into five thermal layers from Troposphere to Exosphere.",
+        "Textbook context: Within 'Fundamentals of Physical Geography' (Atmosphere Structure), 'Composition and Structure of Atmosphere' builds foundational mastery.",
+        "Core concept: Atmospheric Gases — Nitrogen 78.08%, Oxygen 20.95%, Argon 0.93%, Carbon dioxide 0.036%.",
+        "Supporting idea: Troposphere — Lowest layer (8 km poles, 18 km equator) where all weather occurs."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "जलवाष्प (0–4%): विषुवत से ध्रुवों की ओर घटती है तथा पार्थिव विकिरण रोककर कंबल जैसा कार्य करती है।",
+        "धूल कण: आर्द्रताग्राही नाभिक (Hygroscopic nuclei) बनकर बादल व कोहरा निर्माण में सहायक होते हैं।",
+        "क्षोभसीमा (Tropopause) पर विषुवत के ऊपर तापमान -80°C तथा ध्रुवों के ऊपर -45°C होता है।",
+        "कार्बन डाइऑक्साइड व मीथेन जैसी ग्रीनहाउस गैसों की वृद्धि भूमंडलीय तापन का कारण बनती है।"
+      ],
+      "pointsEn": [
+        "Water vapour (0–4%) decreases poleward and acts as a thermal blanket absorbing terrestrial heat.",
+        "Dust particles act as hygroscopic nuclei essential for condensation, fog, and cloud formation.",
+        "Tropopause temperature reaches -80°C over the equator and -45°C over the poles.",
+        "Rising greenhouse gases like CO2 and methane drive global warming."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "भारत के महानगरों में सर्दियों में धूल कण व धुएँ (Smog) से वायु गुणवत्ता सूचकांक (AQI) प्रभावित होता है।",
+        "मॉन्ट्रियल प्रोटोकॉल (1987) के पालन में भारत ने CFC पर नियंत्रण कर समतापमंडलीय ओज़ोन की रक्षा की है।",
+        "जेट विमान सामान्यतः शांत मौसम के कारण निचले समतापमंडल में उड़ान भरते हैं।",
+        "सारणी त्वरित बिंदु: क्षोभमंडल — 0 – 8/18 किमी (वर्षा, बादल, आँधी व सामान्य ह्रास दर); समतापमंडल — 18 – 50 किमी (ओज़ोन परत, जेट उड़ान हेतु उपयुक्त); मध्यमंडल — 50 – 80 किमी (न्यूनतम तापमान, उल्का दहन); आयनमंडल / तापमंडल — 80 – 400 किमी (रेडियो संचार, ध्रुवीय ज्योति (Aurora))।"
+      ],
+      "pointsEn": [
+        "Winter dust and pollutants worsen Air Quality Index (AQI) and smog in Indian metros.",
+        "Under the Montreal Protocol (1987), India phased out ozone-depleting CFCs.",
+        "Commercial jets fly in the lower stratosphere to avoid tropospheric turbulence.",
+        "Quick table highlight: Troposphere — 0 – 8/18 km (Weather events, normal lapse rate); Stratosphere — 18 – 50 km (Ozone layer, ideal for jet flights); Mesosphere — 50 – 80 km (Coldest zone (-100°C), meteor burn-up); Thermosphere / Ionosphere — 80 – 400 km (Radio reflection, Aurora lights)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "वायुमंडलीय गैसें — नाइट्रोजन 78.08%, ऑक्सीजन 20.95%, आर्गन 0.93%, कार्बन डाइऑक्साइड 0.036%।",
+        "क्षोभमंडल (Troposphere) — सबसे निचली परत (ध्रुव 8 किमी, विषुवत 18 किमी) जहाँ सभी मौसमी घटनाएँ होती हैं।",
+        "सामान्य ह्रास दर — क्षोभमंडल में प्रति 165 मीटर ऊँचाई पर तापमान में 1°C (6.5°C/किमी) की गिरावट।",
+        "समतापमंडल (Stratosphere) — 50 किमी तक फैला शांत क्षेत्र जिसमें हानिकारक UV किरणें रोकने वाली ओज़ोन परत है।",
+        "मध्यमंडल (Mesosphere) — 50–80 किमी की सबसे ठंडी परत (-100°C तक) जहाँ उल्कापिंड जलते हैं।",
+        "आयनमंडल (Ionosphere) — 80–400 किमी के बीच विद्युत आवेशित परत जो रेडियो तरंगों को पृथ्वी पर परावर्तित करती है।"
+      ],
+      "pointsEn": [
+        "Atmospheric Gases — Nitrogen 78.08%, Oxygen 20.95%, Argon 0.93%, Carbon dioxide 0.036%.",
+        "Troposphere — Lowest layer (8 km poles, 18 km equator) where all weather occurs.",
+        "Normal Lapse Rate — Temperature decrease of 1°C per 165 m ascent (6.5°C/km) in Troposphere.",
+        "Stratosphere — Stable layer up to 50 km containing UV-absorbing Ozone layer.",
+        "Mesosphere — Coldest layer (50–80 km, down to -100°C) where meteors burn up.",
+        "Ionosphere — Electrically charged layer (80–400 km) reflecting radio waves back to Earth."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "प्रायोगिक कार्य: 0 से 400 किमी तक वायुमंडल की परतों व तापमान वक्र का ग्राफ फ़ाइल में बनाएँ।",
+        "प्रोजेक्ट कार्य: वायुमंडल की प्रमुख गैसों का पाई-चार्ट (Pie Chart) तैयार करें।",
+        "परीक्षा टिप: क्षोभमंडल की ऊँचाई विषुवत पर अधिक (18 किमी) क्यों है—संवहन धाराओं का कारण लिखें।",
+        "मौखिकी बिंदु: ओज़ोन परत किस मंडल में पाई जाती है और किस पैमाने (डॉब्सन) में मापी जाती है?"
+      ],
+      "pointsEn": [
+        "Practical activity: Plot atmospheric layers and vertical temperature profile from 0 to 400 km.",
+        "Project work: Draw a neat pie chart showing atmospheric gas percentages.",
+        "Exam tip: Explain why Troposphere is thicker at the equator (18 km) due to strong thermal convection.",
+        "Viva point: Ozone resides in the Stratosphere and is measured in Dobson Scale (DU)."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "वायुमंडल की पाँच परतें",
+      "titleEn": "Five Layers of Atmosphere",
+      "headersHi": [
+        "परत",
+        "ऊँचाई सीमा",
+        "प्रमुख विशेषता"
+      ],
+      "headersEn": [
+        "Layer",
+        "Altitude",
+        "Key Feature"
+      ],
+      "rowsHi": [
+        [
+          "क्षोभमंडल",
+          "0 – 8/18 किमी",
+          "वर्षा, बादल, आँधी व सामान्य ह्रास दर"
+        ],
+        [
+          "समतापमंडल",
+          "18 – 50 किमी",
+          "ओज़ोन परत, जेट उड़ान हेतु उपयुक्त"
+        ],
+        [
+          "मध्यमंडल",
+          "50 – 80 किमी",
+          "न्यूनतम तापमान, उल्का दहन"
+        ],
+        [
+          "आयनमंडल / तापमंडल",
+          "80 – 400 किमी",
+          "रेडियो संचार, ध्रुवीय ज्योति (Aurora)"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Troposphere",
+          "0 – 8/18 km",
+          "Weather events, normal lapse rate"
+        ],
+        [
+          "Stratosphere",
+          "18 – 50 km",
+          "Ozone layer, ideal for jet flights"
+        ],
+        [
+          "Mesosphere",
+          "50 – 80 km",
+          "Coldest zone (-100°C), meteor burn-up"
+        ],
+        [
+          "Thermosphere / Ionosphere",
+          "80 – 400 km",
+          "Radio reflection, Aurora lights"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'वायुमंडल का संघटन तथा संरचना' अध्याय के संदर्भ में 'वायुमंडलीय गैसें' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Atmospheric Gases' in the context of 'Composition and Structure of Atmosphere'.",
+      "answerHi": "वायुमंडलीय गैसें: नाइट्रोजन 78.08%, ऑक्सीजन 20.95%, आर्गन 0.93%, कार्बन डाइऑक्साइड 0.036%।",
+      "answerEn": "Atmospheric Gases: Nitrogen 78.08%, Oxygen 20.95%, Argon 0.93%, Carbon dioxide 0.036%."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'क्षोभमंडल (Troposphere)' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Troposphere'?",
+      "answerHi": "क्षोभमंडल (Troposphere): सबसे निचली परत (ध्रुव 8 किमी, विषुवत 18 किमी) जहाँ सभी मौसमी घटनाएँ होती हैं।",
+      "answerEn": "Troposphere: Lowest layer (8 km poles, 18 km equator) where all weather occurs."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'वायुमंडल का संघटन तथा संरचना' में 'सामान्य ह्रास दर' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Normal Lapse Rate' in 'Composition and Structure of Atmosphere' in one sentence.",
+      "answerHi": "सामान्य ह्रास दर का अर्थ क्षोभमंडल में प्रति 165 मीटर ऊँचाई पर तापमान में 1°C (6.5°C/किमी) की गिरावट है।",
+      "answerEn": "Normal Lapse Rate refers to Temperature decrease of 1°C per 165 m ascent (6.5°C/km) in Troposphere."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'समतापमंडल (Stratosphere)' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Stratosphere' used?",
+      "answerHi": "समतापमंडल (Stratosphere): 50 किमी तक फैला शांत क्षेत्र जिसमें हानिकारक UV किरणें रोकने वाली ओज़ोन परत है।",
+      "answerEn": "Stratosphere: Stable layer up to 50 km containing UV-absorbing Ozone layer."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'वायुमंडल का संघटन तथा संरचना' में 'वायुमंडलीय गैसें' और 'क्षोभमंडल (Troposphere)' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Atmospheric Gases' and 'Troposphere' in 'Composition and Structure of Atmosphere'.",
+      "answerHi": "(1) वायुमंडलीय गैसें: नाइट्रोजन 78.08%, ऑक्सीजन 20.95%, आर्गन 0.93%, कार्बन डाइऑक्साइड 0.036%। (2) क्षोभमंडल (Troposphere): सबसे निचली परत (ध्रुव 8 किमी, विषुवत 18 किमी) जहाँ सभी मौसमी घटनाएँ होती हैं। (3) जलवाष्प (0–4%): विषुवत से ध्रुवों की ओर घटती है तथा पार्थिव विकिरण रोककर कंबल जैसा कार्य करती है।",
+      "answerEn": "(1) Atmospheric Gases: Nitrogen 78.08%, Oxygen 20.95%, Argon 0.93%, Carbon dioxide 0.036%. (2) Troposphere: Lowest layer (8 km poles, 18 km equator) where all weather occurs. (3) Water vapour (0–4%) decreases poleward and acts as a thermal blanket absorbing terrestrial heat."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'सामान्य ह्रास दर' तथा 'मध्यमंडल (Mesosphere)' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Normal Lapse Rate' and 'Mesosphere'.",
+      "answerHi": "(1) सामान्य ह्रास दर: क्षोभमंडल में प्रति 165 मीटर ऊँचाई पर तापमान में 1°C (6.5°C/किमी) की गिरावट। (2) मध्यमंडल (Mesosphere): 50–80 किमी की सबसे ठंडी परत (-100°C तक) जहाँ उल्कापिंड जलते हैं। (3) व्यावहारिक पक्ष: भारत के महानगरों में सर्दियों में धूल कण व धुएँ (Smog) से वायु गुणवत्ता सूचकांक (AQI) प्रभावित होता है।",
+      "answerEn": "(1) Normal Lapse Rate: Temperature decrease of 1°C per 165 m ascent (6.5°C/km) in Troposphere. (2) Mesosphere: Coldest layer (50–80 km, down to -100°C) where meteors burn up. (3) Practical relevance: Winter dust and pollutants worsen Air Quality Index (AQI) and smog in Indian metros."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'वायुमंडल का संघटन तथा संरचना' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Composition and Structure of Atmosphere' in three points.",
+      "answerHi": "(1) भारत के महानगरों में सर्दियों में धूल कण व धुएँ (Smog) से वायु गुणवत्ता सूचकांक (AQI) प्रभावित होता है। (2) मॉन्ट्रियल प्रोटोकॉल (1987) के पालन में भारत ने CFC पर नियंत्रण कर समतापमंडलीय ओज़ोन की रक्षा की है। (3) जेट विमान सामान्यतः शांत मौसम के कारण निचले समतापमंडल में उड़ान भरते हैं।",
+      "answerEn": "(1) Winter dust and pollutants worsen Air Quality Index (AQI) and smog in Indian metros. (2) Under the Montreal Protocol (1987), India phased out ozone-depleting CFCs. (3) Commercial jets fly in the lower stratosphere to avoid tropospheric turbulence."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'वायुमंडल का संघटन तथा संरचना' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Composition and Structure of Atmosphere'.",
+      "answerHi": "(1) प्रायोगिक कार्य: 0 से 400 किमी तक वायुमंडल की परतों व तापमान वक्र का ग्राफ फ़ाइल में बनाएँ। (2) प्रोजेक्ट कार्य: वायुमंडल की प्रमुख गैसों का पाई-चार्ट (Pie Chart) तैयार करें। (3) परीक्षा टिप: क्षोभमंडल की ऊँचाई विषुवत पर अधिक (18 किमी) क्यों है—संवहन धाराओं का कारण लिखें।",
+      "answerEn": "(1) Practical activity: Plot atmospheric layers and vertical temperature profile from 0 to 400 km. (2) Project work: Draw a neat pie chart showing atmospheric gas percentages. (3) Exam tip: Explain why Troposphere is thicker at the equator (18 km) due to strong thermal convection."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'वायुमंडल का संघटन तथा संरचना' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Composition and Structure of Atmosphere'.",
+      "answerHi": "वायुमंडल पृथ्वी को घेरे हुए गैसों, जलवाष्प और धूल कणों का आवरण है। इसमें नाइट्रोजन (78.08%) और ऑक्सीजन (20.95%) मुख्य हैं तथा तापमान के आधार पर क्षोभमंडल से बहिर्मंडल तक पाँच परतें पाई जाती हैं। मुख्य घटक: (1) जलवाष्प (0–4%): विषुवत से ध्रुवों की ओर घटती है तथा पार्थिव विकिरण रोककर कंबल जैसा कार्य करती है। (2) धूल कण: आर्द्रताग्राही नाभिक (Hygroscopic nuclei) बनकर बादल व कोहरा निर्माण में सहायक होते हैं। (3) क्षोभसीमा (Tropopause) पर विषुवत के ऊपर तापमान -80°C तथा ध्रुवों के ऊपर -45°C होता है। (4) कार्बन डाइऑक्साइड व मीथेन जैसी ग्रीनहाउस गैसों की वृद्धि भूमंडलीय तापन का कारण बनती है। तुलनात्मक सारणी के अनुसार: क्षोभमंडल — 0 – 8/18 किमी (वर्षा, बादल, आँधी व सामान्य ह्रास दर); समतापमंडल — 18 – 50 किमी (ओज़ोन परत, जेट उड़ान हेतु उपयुक्त); मध्यमंडल — 50 – 80 किमी (न्यूनतम तापमान, उल्का दहन); आयनमंडल / तापमंडल — 80 – 400 किमी (रेडियो संचार, ध्रुवीय ज्योति (Aurora))।",
+      "answerEn": "The atmosphere is a blanket of gases, water vapour, and aerosols around Earth. Nitrogen (78.08%) and Oxygen (20.95%) dominate, structured into five thermal layers from Troposphere to Exosphere. Core components: (1) Water vapour (0–4%) decreases poleward and acts as a thermal blanket absorbing terrestrial heat. (2) Dust particles act as hygroscopic nuclei essential for condensation, fog, and cloud formation. (3) Tropopause temperature reaches -80°C over the equator and -45°C over the poles. (4) Rising greenhouse gases like CO2 and methane drive global warming. Key comparison: Troposphere — 0 – 8/18 km (Weather events, normal lapse rate); Stratosphere — 18 – 50 km (Ozone layer, ideal for jet flights); Mesosphere — 50 – 80 km (Coldest zone (-100°C), meteor burn-up); Thermosphere / Ionosphere — 80 – 400 km (Radio reflection, Aurora lights)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'वायुमंडल का संघटन तथा संरचना' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Composition and Structure of Atmosphere' with examples.",
+      "answerHi": "तुलनात्मक विवरण (वायुमंडल की पाँच परतें): क्षोभमंडल — 0 – 8/18 किमी (वर्षा, बादल, आँधी व सामान्य ह्रास दर); समतापमंडल — 18 – 50 किमी (ओज़ोन परत, जेट उड़ान हेतु उपयुक्त); मध्यमंडल — 50 – 80 किमी (न्यूनतम तापमान, उल्का दहन); आयनमंडल / तापमंडल — 80 – 400 किमी (रेडियो संचार, ध्रुवीय ज्योति (Aurora))। इसके अतिरिक्त समतापमंडल (Stratosphere) (50 किमी तक फैला शांत क्षेत्र जिसमें हानिकारक UV किरणें रोकने वाली ओज़ोन परत है) तथा आयनमंडल (Ionosphere) (80–400 किमी के बीच विद्युत आवेशित परत जो रेडियो तरंगों को पृथ्वी पर परावर्तित करती है) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Five Layers of Atmosphere): Troposphere — 0 – 8/18 km (Weather events, normal lapse rate); Stratosphere — 18 – 50 km (Ozone layer, ideal for jet flights); Mesosphere — 50 – 80 km (Coldest zone (-100°C), meteor burn-up); Thermosphere / Ionosphere — 80 – 400 km (Radio reflection, Aurora lights). Furthermore, Stratosphere (Stable layer up to 50 km containing UV-absorbing Ozone layer) and Ionosphere (Electrically charged layer (80–400 km) reflecting radio waves back to Earth) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'वायुमंडल का संघटन तथा संरचना' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Composition and Structure of Atmosphere' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) भारत के महानगरों में सर्दियों में धूल कण व धुएँ (Smog) से वायु गुणवत्ता सूचकांक (AQI) प्रभावित होता है। (2) मॉन्ट्रियल प्रोटोकॉल (1987) के पालन में भारत ने CFC पर नियंत्रण कर समतापमंडलीय ओज़ोन की रक्षा की है। (3) जेट विमान सामान्यतः शांत मौसम के कारण निचले समतापमंडल में उड़ान भरते हैं। (4) मध्यमंडल (Mesosphere): 50–80 किमी की सबसे ठंडी परत (-100°C तक) जहाँ उल्कापिंड जलते हैं। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Winter dust and pollutants worsen Air Quality Index (AQI) and smog in Indian metros. (2) Under the Montreal Protocol (1987), India phased out ozone-depleting CFCs. (3) Commercial jets fly in the lower stratosphere to avoid tropospheric turbulence. (4) Mesosphere: Coldest layer (50–80 km, down to -100°C) where meteors burn up. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'वायुमंडल का संघटन तथा संरचना' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Composition and Structure of Atmosphere'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) प्रायोगिक कार्य: 0 से 400 किमी तक वायुमंडल की परतों व तापमान वक्र का ग्राफ फ़ाइल में बनाएँ। (2) प्रोजेक्ट कार्य: वायुमंडल की प्रमुख गैसों का पाई-चार्ट (Pie Chart) तैयार करें। (3) परीक्षा टिप: क्षोभमंडल की ऊँचाई विषुवत पर अधिक (18 किमी) क्यों है—संवहन धाराओं का कारण लिखें। (4) मौखिकी बिंदु: ओज़ोन परत किस मंडल में पाई जाती है और किस पैमाने (डॉब्सन) में मापी जाती है? मौखिकी हेतु सभी मुख्य शब्द (वायुमंडलीय गैसें, क्षोभमंडल (Troposphere), सामान्य ह्रास दर) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Practical activity: Plot atmospheric layers and vertical temperature profile from 0 to 400 km. (2) Project work: Draw a neat pie chart showing atmospheric gas percentages. (3) Exam tip: Explain why Troposphere is thicker at the equator (18 km) due to strong thermal convection. (4) Viva point: Ozone resides in the Stratosphere and is measured in Dobson Scale (DU). Keep core terms (Atmospheric Gases, Troposphere, Normal Lapse Rate) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'वायुमंडल का संघटन तथा संरचना' के अंतर्गत किसका अर्थ \"नाइट्रोजन 78.08%, ऑक्सीजन 20.95%, आर्गन 0.93%, कार्बन डाइऑक्साइड 0.036%\" है?",
+      "questionEn": "Under 'Composition and Structure of Atmosphere', which concept means \"Nitrogen 78.08%, Oxygen 20.95%, Argon 0.93%, Carbon dioxide 0.036%\"?",
+      "optionsHi": [
+        "क्षोभमंडल (Troposphere)",
+        "सामान्य ह्रास दर",
+        "समतापमंडल (Stratosphere)",
+        "वायुमंडलीय गैसें"
+      ],
+      "optionsEn": [
+        "Troposphere",
+        "Normal Lapse Rate",
+        "Stratosphere",
+        "Atmospheric Gases"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "वायुमंडलीय गैसें: नाइट्रोजन 78.08%, ऑक्सीजन 20.95%, आर्गन 0.93%, कार्बन डाइऑक्साइड 0.036%।",
+      "explanationEn": "Atmospheric Gases: Nitrogen 78.08%, Oxygen 20.95%, Argon 0.93%, Carbon dioxide 0.036%."
+    },
+    {
+      "id": 2,
+      "questionHi": "'वायुमंडल का संघटन तथा संरचना' के अंतर्गत किसका अर्थ \"सबसे निचली परत (ध्रुव 8 किमी, विषुवत 18 किमी) जहाँ सभी मौसमी घटनाएँ होती हैं\" है?",
+      "questionEn": "Under 'Composition and Structure of Atmosphere', which concept means \"Lowest layer (8 km poles, 18 km equator) where all weather occurs\"?",
+      "optionsHi": [
+        "क्षोभमंडल (Troposphere)",
+        "सामान्य ह्रास दर",
+        "समतापमंडल (Stratosphere)",
+        "मध्यमंडल (Mesosphere)"
+      ],
+      "optionsEn": [
+        "Troposphere",
+        "Normal Lapse Rate",
+        "Stratosphere",
+        "Mesosphere"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "क्षोभमंडल (Troposphere): सबसे निचली परत (ध्रुव 8 किमी, विषुवत 18 किमी) जहाँ सभी मौसमी घटनाएँ होती हैं।",
+      "explanationEn": "Troposphere: Lowest layer (8 km poles, 18 km equator) where all weather occurs."
+    },
+    {
+      "id": 3,
+      "questionHi": "'वायुमंडल का संघटन तथा संरचना' के अंतर्गत किसका अर्थ \"क्षोभमंडल में प्रति 165 मीटर ऊँचाई पर तापमान में 1°C (6.5°C/किमी) की गिरावट\" है?",
+      "questionEn": "Under 'Composition and Structure of Atmosphere', which concept means \"Temperature decrease of 1°C per 165 m ascent (6.5°C/km) in Troposphere\"?",
+      "optionsHi": [
+        "समतापमंडल (Stratosphere)",
+        "सामान्य ह्रास दर",
+        "मध्यमंडल (Mesosphere)",
+        "आयनमंडल (Ionosphere)"
+      ],
+      "optionsEn": [
+        "Stratosphere",
+        "Normal Lapse Rate",
+        "Mesosphere",
+        "Ionosphere"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सामान्य ह्रास दर: क्षोभमंडल में प्रति 165 मीटर ऊँचाई पर तापमान में 1°C (6.5°C/किमी) की गिरावट।",
+      "explanationEn": "Normal Lapse Rate: Temperature decrease of 1°C per 165 m ascent (6.5°C/km) in Troposphere."
+    },
+    {
+      "id": 4,
+      "questionHi": "'वायुमंडल का संघटन तथा संरचना' के अंतर्गत किसका अर्थ \"50 किमी तक फैला शांत क्षेत्र जिसमें हानिकारक UV किरणें रोकने वाली ओज़ोन परत है\" है?",
+      "questionEn": "Under 'Composition and Structure of Atmosphere', which concept means \"Stable layer up to 50 km containing UV-absorbing Ozone layer\"?",
+      "optionsHi": [
+        "मध्यमंडल (Mesosphere)",
+        "आयनमंडल (Ionosphere)",
+        "समतापमंडल (Stratosphere)",
+        "वायुमंडलीय गैसें"
+      ],
+      "optionsEn": [
+        "Mesosphere",
+        "Ionosphere",
+        "Stratosphere",
+        "Atmospheric Gases"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "समतापमंडल (Stratosphere): 50 किमी तक फैला शांत क्षेत्र जिसमें हानिकारक UV किरणें रोकने वाली ओज़ोन परत है।",
+      "explanationEn": "Stratosphere: Stable layer up to 50 km containing UV-absorbing Ozone layer."
+    },
+    {
+      "id": 5,
+      "questionHi": "'वायुमंडल का संघटन तथा संरचना' के अंतर्गत किसका अर्थ \"50–80 किमी की सबसे ठंडी परत (-100°C तक) जहाँ उल्कापिंड जलते हैं\" है?",
+      "questionEn": "Under 'Composition and Structure of Atmosphere', which concept means \"Coldest layer (50–80 km, down to -100°C) where meteors burn up\"?",
+      "optionsHi": [
+        "आयनमंडल (Ionosphere)",
+        "वायुमंडलीय गैसें",
+        "क्षोभमंडल (Troposphere)",
+        "मध्यमंडल (Mesosphere)"
+      ],
+      "optionsEn": [
+        "Ionosphere",
+        "Atmospheric Gases",
+        "Troposphere",
+        "Mesosphere"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "मध्यमंडल (Mesosphere): 50–80 किमी की सबसे ठंडी परत (-100°C तक) जहाँ उल्कापिंड जलते हैं।",
+      "explanationEn": "Mesosphere: Coldest layer (50–80 km, down to -100°C) where meteors burn up."
+    },
+    {
+      "id": 6,
+      "questionHi": "'वायुमंडल का संघटन तथा संरचना' के अंतर्गत किसका अर्थ \"80–400 किमी के बीच विद्युत आवेशित परत जो रेडियो तरंगों को पृथ्वी पर परावर्तित करती है\" है?",
+      "questionEn": "Under 'Composition and Structure of Atmosphere', which concept means \"Electrically charged layer (80–400 km) reflecting radio waves back to Earth\"?",
+      "optionsHi": [
+        "आयनमंडल (Ionosphere)",
+        "वायुमंडलीय गैसें",
+        "क्षोभमंडल (Troposphere)",
+        "सामान्य ह्रास दर"
+      ],
+      "optionsEn": [
+        "Ionosphere",
+        "Atmospheric Gases",
+        "Troposphere",
+        "Normal Lapse Rate"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "आयनमंडल (Ionosphere): 80–400 किमी के बीच विद्युत आवेशित परत जो रेडियो तरंगों को पृथ्वी पर परावर्तित करती है।",
+      "explanationEn": "Ionosphere: Electrically charged layer (80–400 km) reflecting radio waves back to Earth."
+    },
+    {
+      "id": 7,
+      "questionHi": "'वायुमंडलीय गैसें' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Atmospheric Gases'?",
+      "optionsHi": [
+        "सबसे निचली परत (ध्रुव 8 किमी, विषुवत 18 किमी) जहाँ सभी मौसमी घटनाएँ होती हैं",
+        "नाइट्रोजन 78.08%, ऑक्सीजन 20.95%, आर्गन 0.93%, कार्बन डाइऑक्साइड 0.036%",
+        "क्षोभमंडल में प्रति 165 मीटर ऊँचाई पर तापमान में 1°C (6.5°C/किमी) की गिरावट",
+        "50 किमी तक फैला शांत क्षेत्र जिसमें हानिकारक UV किरणें रोकने वाली ओज़ोन परत है"
+      ],
+      "optionsEn": [
+        "Lowest layer (8 km poles, 18 km equator) where all weather occurs",
+        "Nitrogen 78.08%, Oxygen 20.95%, Argon 0.93%, Carbon dioxide 0.036%",
+        "Temperature decrease of 1°C per 165 m ascent (6.5°C/km) in Troposphere",
+        "Stable layer up to 50 km containing UV-absorbing Ozone layer"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: वायुमंडलीय गैसें का तात्पर्य नाइट्रोजन 78.08%, ऑक्सीजन 20.95%, आर्गन 0.93%, कार्बन डाइऑक्साइड 0.036% है।",
+      "explanationEn": "Correct: Atmospheric Gases means Nitrogen 78.08%, Oxygen 20.95%, Argon 0.93%, Carbon dioxide 0.036%."
+    },
+    {
+      "id": 8,
+      "questionHi": "'क्षोभमंडल (Troposphere)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Troposphere'?",
+      "optionsHi": [
+        "क्षोभमंडल में प्रति 165 मीटर ऊँचाई पर तापमान में 1°C (6.5°C/किमी) की गिरावट",
+        "50 किमी तक फैला शांत क्षेत्र जिसमें हानिकारक UV किरणें रोकने वाली ओज़ोन परत है",
+        "सबसे निचली परत (ध्रुव 8 किमी, विषुवत 18 किमी) जहाँ सभी मौसमी घटनाएँ होती हैं",
+        "50–80 किमी की सबसे ठंडी परत (-100°C तक) जहाँ उल्कापिंड जलते हैं"
+      ],
+      "optionsEn": [
+        "Temperature decrease of 1°C per 165 m ascent (6.5°C/km) in Troposphere",
+        "Stable layer up to 50 km containing UV-absorbing Ozone layer",
+        "Lowest layer (8 km poles, 18 km equator) where all weather occurs",
+        "Coldest layer (50–80 km, down to -100°C) where meteors burn up"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: क्षोभमंडल (Troposphere) का तात्पर्य सबसे निचली परत (ध्रुव 8 किमी, विषुवत 18 किमी) जहाँ सभी मौसमी घटनाएँ होती हैं है।",
+      "explanationEn": "Correct: Troposphere means Lowest layer (8 km poles, 18 km equator) where all weather occurs."
+    },
+    {
+      "id": 9,
+      "questionHi": "'सामान्य ह्रास दर' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Normal Lapse Rate'?",
+      "optionsHi": [
+        "50 किमी तक फैला शांत क्षेत्र जिसमें हानिकारक UV किरणें रोकने वाली ओज़ोन परत है",
+        "50–80 किमी की सबसे ठंडी परत (-100°C तक) जहाँ उल्कापिंड जलते हैं",
+        "80–400 किमी के बीच विद्युत आवेशित परत जो रेडियो तरंगों को पृथ्वी पर परावर्तित करती है",
+        "क्षोभमंडल में प्रति 165 मीटर ऊँचाई पर तापमान में 1°C (6.5°C/किमी) की गिरावट"
+      ],
+      "optionsEn": [
+        "Stable layer up to 50 km containing UV-absorbing Ozone layer",
+        "Coldest layer (50–80 km, down to -100°C) where meteors burn up",
+        "Electrically charged layer (80–400 km) reflecting radio waves back to Earth",
+        "Temperature decrease of 1°C per 165 m ascent (6.5°C/km) in Troposphere"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: सामान्य ह्रास दर का तात्पर्य क्षोभमंडल में प्रति 165 मीटर ऊँचाई पर तापमान में 1°C (6.5°C/किमी) की गिरावट है।",
+      "explanationEn": "Correct: Normal Lapse Rate means Temperature decrease of 1°C per 165 m ascent (6.5°C/km) in Troposphere."
+    },
+    {
+      "id": 10,
+      "questionHi": "'समतापमंडल (Stratosphere)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Stratosphere'?",
+      "optionsHi": [
+        "50 किमी तक फैला शांत क्षेत्र जिसमें हानिकारक UV किरणें रोकने वाली ओज़ोन परत है",
+        "50–80 किमी की सबसे ठंडी परत (-100°C तक) जहाँ उल्कापिंड जलते हैं",
+        "80–400 किमी के बीच विद्युत आवेशित परत जो रेडियो तरंगों को पृथ्वी पर परावर्तित करती है",
+        "नाइट्रोजन 78.08%, ऑक्सीजन 20.95%, आर्गन 0.93%, कार्बन डाइऑक्साइड 0.036%"
+      ],
+      "optionsEn": [
+        "Stable layer up to 50 km containing UV-absorbing Ozone layer",
+        "Coldest layer (50–80 km, down to -100°C) where meteors burn up",
+        "Electrically charged layer (80–400 km) reflecting radio waves back to Earth",
+        "Nitrogen 78.08%, Oxygen 20.95%, Argon 0.93%, Carbon dioxide 0.036%"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: समतापमंडल (Stratosphere) का तात्पर्य 50 किमी तक फैला शांत क्षेत्र जिसमें हानिकारक UV किरणें रोकने वाली ओज़ोन परत है है।",
+      "explanationEn": "Correct: Stratosphere means Stable layer up to 50 km containing UV-absorbing Ozone layer."
+    },
+    {
+      "id": 11,
+      "questionHi": "'मध्यमंडल (Mesosphere)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Mesosphere'?",
+      "optionsHi": [
+        "80–400 किमी के बीच विद्युत आवेशित परत जो रेडियो तरंगों को पृथ्वी पर परावर्तित करती है",
+        "50–80 किमी की सबसे ठंडी परत (-100°C तक) जहाँ उल्कापिंड जलते हैं",
+        "नाइट्रोजन 78.08%, ऑक्सीजन 20.95%, आर्गन 0.93%, कार्बन डाइऑक्साइड 0.036%",
+        "सबसे निचली परत (ध्रुव 8 किमी, विषुवत 18 किमी) जहाँ सभी मौसमी घटनाएँ होती हैं"
+      ],
+      "optionsEn": [
+        "Electrically charged layer (80–400 km) reflecting radio waves back to Earth",
+        "Coldest layer (50–80 km, down to -100°C) where meteors burn up",
+        "Nitrogen 78.08%, Oxygen 20.95%, Argon 0.93%, Carbon dioxide 0.036%",
+        "Lowest layer (8 km poles, 18 km equator) where all weather occurs"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: मध्यमंडल (Mesosphere) का तात्पर्य 50–80 किमी की सबसे ठंडी परत (-100°C तक) जहाँ उल्कापिंड जलते हैं है।",
+      "explanationEn": "Correct: Mesosphere means Coldest layer (50–80 km, down to -100°C) where meteors burn up."
+    },
+    {
+      "id": 12,
+      "questionHi": "'वायुमंडल का संघटन तथा संरचना' की मुख्य सारणी के अनुसार \"0 – 8/18 किमी — वर्षा, बादल, आँधी व सामान्य ह्रास दर\" किससे जुड़ा है?",
+      "questionEn": "According to 'Composition and Structure of Atmosphere' summary, which matches \"0 – 8/18 km — Weather events, normal lapse rate\"?",
+      "optionsHi": [
+        "समतापमंडल",
+        "मध्यमंडल",
+        "आयनमंडल / तापमंडल",
+        "क्षोभमंडल"
+      ],
+      "optionsEn": [
+        "Stratosphere",
+        "Mesosphere",
+        "Thermosphere / Ionosphere",
+        "Troposphere"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार क्षोभमंडल की विशेषता '0 – 8/18 किमी' (वर्षा, बादल, आँधी व सामान्य ह्रास दर) है।",
+      "explanationEn": "From the table, Troposphere corresponds to '0 – 8/18 km' (Weather events, normal lapse rate)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'वायुमंडल का संघटन तथा संरचना' की मुख्य सारणी के अनुसार \"18 – 50 किमी — ओज़ोन परत, जेट उड़ान हेतु उपयुक्त\" किससे जुड़ा है?",
+      "questionEn": "According to 'Composition and Structure of Atmosphere' summary, which matches \"18 – 50 km — Ozone layer, ideal for jet flights\"?",
+      "optionsHi": [
+        "समतापमंडल",
+        "मध्यमंडल",
+        "आयनमंडल / तापमंडल",
+        "क्षोभमंडल"
+      ],
+      "optionsEn": [
+        "Stratosphere",
+        "Mesosphere",
+        "Thermosphere / Ionosphere",
+        "Troposphere"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार समतापमंडल की विशेषता '18 – 50 किमी' (ओज़ोन परत, जेट उड़ान हेतु उपयुक्त) है।",
+      "explanationEn": "From the table, Stratosphere corresponds to '18 – 50 km' (Ozone layer, ideal for jet flights)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'वायुमंडल का संघटन तथा संरचना' की मुख्य सारणी के अनुसार \"50 – 80 किमी — न्यूनतम तापमान, उल्का दहन\" किससे जुड़ा है?",
+      "questionEn": "According to 'Composition and Structure of Atmosphere' summary, which matches \"50 – 80 km — Coldest zone (-100°C), meteor burn-up\"?",
+      "optionsHi": [
+        "आयनमंडल / तापमंडल",
+        "मध्यमंडल",
+        "क्षोभमंडल",
+        "समतापमंडल"
+      ],
+      "optionsEn": [
+        "Thermosphere / Ionosphere",
+        "Mesosphere",
+        "Troposphere",
+        "Stratosphere"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार मध्यमंडल की विशेषता '50 – 80 किमी' (न्यूनतम तापमान, उल्का दहन) है।",
+      "explanationEn": "From the table, Mesosphere corresponds to '50 – 80 km' (Coldest zone (-100°C), meteor burn-up)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'वायुमंडल का संघटन तथा संरचना' की मुख्य सारणी के अनुसार \"80 – 400 किमी — रेडियो संचार, ध्रुवीय ज्योति (Aurora)\" किससे जुड़ा है?",
+      "questionEn": "According to 'Composition and Structure of Atmosphere' summary, which matches \"80 – 400 km — Radio reflection, Aurora lights\"?",
+      "optionsHi": [
+        "क्षोभमंडल",
+        "समतापमंडल",
+        "आयनमंडल / तापमंडल",
+        "मध्यमंडल"
+      ],
+      "optionsEn": [
+        "Troposphere",
+        "Stratosphere",
+        "Thermosphere / Ionosphere",
+        "Mesosphere"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार आयनमंडल / तापमंडल की विशेषता '80 – 400 किमी' (रेडियो संचार, ध्रुवीय ज्योति (Aurora)) है।",
+      "explanationEn": "From the table, Thermosphere / Ionosphere corresponds to '80 – 400 km' (Radio reflection, Aurora lights)."
+    }
+  ]
+}

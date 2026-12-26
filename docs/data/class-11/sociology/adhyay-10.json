@@ -1,0 +1,596 @@
+{
+  "classNumber": 11,
+  "subjectKey": "sociology",
+  "adhyayNumber": 10,
+  "labelHi": "अध्याय 10",
+  "labelEn": "Chapter 10",
+  "bookHi": "समाज का बोध",
+  "bookEn": "Understanding Society",
+  "sectionHi": "अध्याय 5 (बोध)",
+  "sectionEn": "Understanding Ch 5",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "भारतीय समाजशास्त्री",
+  "titleEn": "Indian Sociologists",
+  "subtitleHi": "एल.के. अनंतकृष्ण अय्यर, शरत चंद्र रॉय, जी.एस. घुर्ये, डी.पी. मुखर्जी, ए.आर. देसाई व एम.एन. श्रीनिवास",
+  "subtitleEn": "G.S. Ghurye, D.P. Mukerji, A.R. Desai & M.N. Srinivas on Indian society",
+  "summaryHi": "भारतीय समाजशास्त्र के अग्रदूतों ने भारतीय जाति, जनजाति, परंपरा-आधुनिकता द्वंद्व, कल्याणकारी राज्य और ग्रामीण जीवन का गहन विश्लेषण किया। जी.एस. घुर्ये, डी.पी. मुखर्जी, ए.आर. देसाई व एम.एन. श्रीनिवास इसके चार प्रमुख स्तंभ हैं।",
+  "summaryEn": "Pioneering Indian sociologists analysed caste, tribes, tradition–modernity synthesis, the welfare state and rural villages through indigenous fieldwork. Key figures include G.S. Ghurye, D.P. Mukerji, A.R. Desai and M.N. Srinivas.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "अग्रदूत: अय्यर व रॉय",
+      "termEn": "Pioneers: Iyer & S.C. Roy",
+      "meaningHi": "एल.के. अनंतकृष्ण अय्यर (भारत में नृविज्ञान के प्रारंभिक शिक्षक) व शरत चंद्र रॉय ('Man in India' के संस्थापक; छोटा नागपुर की ओरांव-मुंडा-बिरहोर जनजातियों का अध्ययन)",
+      "meaningEn": "L.K. Ananthakrishna Iyer & S.C. Roy (pioneering tribal ethnographer of Oraon, Munda, Kharia; founded 'Man in India')"
+    },
+    {
+      "termHi": "जी.एस. घुर्ये (भारतीय समाजशास्त्र जनक)",
+      "termEn": "G.S. Ghurye (Caste & Tribes)",
+      "meaningHi": "बॉम्बे वि.वि. में समाजशास्त्र के संस्थापक; 'जाति की 6 विशेषताएँ' (खंडात्मक विभाजन, सोपान, भोजन-स्पर्श प्रतिबंध, नागरिक/धार्मिक अक्षमता, पेशा चयन अभाव, अंतर्विवाह) व 'पिछड़े हिंदू' जनजाति बहस",
+      "meaningEn": "Defined 6 features of Caste (segmental division, hierarchy, commensality restrictions, unequal rights, occupational limits, endogamy); debated Elwin calling tribes 'Backward Hindus'"
+    },
+    {
+      "termHi": "डी.पी. मुखर्जी (परंपरा और परिवर्तन)",
+      "termEn": "D.P. Mukerji (Tradition & Modernity)",
+      "meaningHi": "मार्क्सवादी विचार से प्रभावित 'जीवंत परंपरा' (Living Tradition) दृष्टिकोण — भारतीय परिवर्तन भीतर के द्वंद्व ('परंपरा से जुड़े आधुनिकता') से समझना होगा; श्रुति, स्मृति व अनुभव तीनों आधार",
+      "meaningEn": "Marxologist advocating study of 'Living Tradition' (synthesis of Shruti, Smriti & Anubhava) rather than blind Western imitation"
+    },
+    {
+      "termHi": "ए.आर. देसाई (मार्क्सवादी व राज्य)",
+      "termEn": "A.R. Desai (Nationalism & Welfare State)",
+      "meaningHi": "'सोशल बैकग्राउंड ऑफ इंडियन नेशनलिज्म' के लेखक; आधुनिक कल्याणकारी राज्य (Welfare State) के 3 परीक्षण और पूँजीवादी सीमाओं की आलोचना",
+      "meaningEn": "Marxist sociologist analysing Indian Nationalism's social roots and critically assessing the capitalist Welfare State"
+    },
+    {
+      "termHi": "एम.एन. श्रीनिवास (ग्राम अध्ययन)",
+      "termEn": "M.N. Srinivas (Fieldwork & Villages)",
+      "meaningHi": "किताबी (Book View) के बजाय क्षेत्रीय अध्ययन (Field View — रामपुरा गाँव); संस्कृतिकरण, पश्चिमीकरण व 'प्रभु जाति' (Dominant Caste) अवधारणाएँ",
+      "meaningEn": "Championed Field View over Book View via Rampura village study; coined Sanskritisation, Westernisation & Dominant Caste"
+    },
+    {
+      "termHi": "प्रभु जाति (Dominant Caste)",
+      "termEn": "Dominant Caste Criteria",
+      "meaningHi": "श्रीनिवास के अनुसार वह जाति जो गाँव में: 1. संख्या में बड़ी हो, 2. भूमि स्वामित्व रखती हो, और 3. स्थानीय राजनीति में शक्तिशाली हो (भले ही कर्मकांडी क्रम में शीर्ष न हो)",
+      "meaningEn": "Numerically large, economically land-owning and politically influential caste shaping village order (e.g. Okkaligas, Jats, Patels)"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "भारतीय समाजशास्त्र के अग्रदूतों ने भारतीय जाति, जनजाति, परंपरा-आधुनिकता द्वंद्व, कल्याणकारी राज्य और ग्रामीण जीवन का गहन विश्लेषण किया। जी.एस. घुर्ये, डी.पी. मुखर्जी, ए.आर. देसाई व एम.एन. श्रीनिवास इसके चार प्रमुख स्तंभ हैं।",
+        "पुस्तक संदर्भ: 'समाज का बोध' (अध्याय 5 (बोध)) के अंतर्गत 'भारतीय समाजशास्त्री' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: अग्रदूत: अय्यर व रॉय — एल.के. अनंतकृष्ण अय्यर (भारत में नृविज्ञान के प्रारंभिक शिक्षक) व शरत चंद्र रॉय ('Man in India' के संस्थापक; छोटा नागपुर की ओरांव-मुंडा-बिरहोर जनजातियों का अध्ययन)।",
+        "पूरक सिद्धांत: जी.एस. घुर्ये (भारतीय समाजशास्त्र जनक) — बॉम्बे वि.वि. में समाजशास्त्र के संस्थापक; 'जाति की 6 विशेषताएँ' (खंडात्मक विभाजन, सोपान, भोजन-स्पर्श प्रतिबंध, नागरिक/धार्मिक अक्षमता, पेशा चयन अभाव, अंतर्विवाह) व 'पिछड़े हिंदू' जनजाति बहस।"
+      ],
+      "pointsEn": [
+        "Pioneering Indian sociologists analysed caste, tribes, tradition–modernity synthesis, the welfare state and rural villages through indigenous fieldwork. Key figures include G.S. Ghurye, D.P. Mukerji, A.R. Desai and M.N. Srinivas.",
+        "Textbook context: Within 'Understanding Society' (Understanding Ch 5), 'Indian Sociologists' builds foundational mastery.",
+        "Core concept: Pioneers: Iyer & S.C. Roy — L.K. Ananthakrishna Iyer & S.C. Roy (pioneering tribal ethnographer of Oraon, Munda, Kharia; founded 'Man in India').",
+        "Supporting idea: G.S. Ghurye (Caste & Tribes) — Defined 6 features of Caste (segmental division, hierarchy, commensality restrictions, unequal rights, occupational limits, endogamy); debated Elwin calling tribes 'Backward Hindus'."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "घुर्ये बनाम वेरियर एल्विन जनजाति बहस: एल्विन जनजातियों की संस्कृति बचाने हेतु अलगाव ('राष्ट्रीय उद्यान' नीति) चाहते थे जबकि घुर्ये ने उन्हें व्यापक हिंदू समाज में एकीकृत करने की बात कही।",
+        "ए.आर. देसाई ने बताया कि सच्चा कल्याणकारी राज्य गरीबी मिटाने, रोजगार देने व सामाजिक सुरक्षा की गारंटी देता है — जिसे पूँजीवादी बाजार बाधा पहुँचाता है।",
+        "एम.एन. श्रीनिवास ने 'ग्राम की आत्मनिर्भरता' के औपनिवेशिक मिथक को तोड़कर दिखाया कि भारतीय गाँव बाहरी दुनिया, बाजार व राष्ट्रीय राजनीति से गहराई से जुड़े थे।",
+        "श्रीनिवास का 'प्रभु जाति' विचार आधुनिक भारतीय चुनावी राजनीति व पंचायती राज को समझने में आज भी अत्यंत उपयोगी है।"
+      ],
+      "pointsEn": [
+        "Ghurye vs Verrier Elwin debate: Elwin urged tribal protection/isolation to stop exploitation; Ghurye urged cultural assimilation.",
+        "A.R. Desai tested Welfare States by poverty reduction, income security and democratic state ownership.",
+        "Srinivas refuted British stereotypes of static 'village republics' (Metcalfe), proving villages evolved dynamically.",
+        "D.P. Mukerji emphasised studying Indian culture, music and history before importing Western sociology."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "जी.एस. घुर्ये द्वारा बताई गई जाति की 6 विशेषताएँ आज भी आरक्षण, वैवाहिक विज्ञापनों व सामाजिक गतिशीलता के अध्ययन में मानक हैं।",
+        "ए.आर. देसाई की कल्याणकारी राज्य आलोचना मनरेगा, राशन, मुफ्त स्वास्थ्य व निजीकरण विवादों के विश्लेषण में प्रासंगिक है।",
+        "रामपुरा (मैसूर) जैसे ग्राम अध्ययन ने दिखाया कि आजादी के बाद भूमि सुधार व मताधिकार से मध्य किसान जातियाँ प्रमुख बनीं।",
+        "डिजिटल व शहरी भारत में डी.पी. मुखर्जी का परंपरा-आधुनिकता संवाद त्योहारों, पारिवारिक व्यवसाय व खानपान में साफ दिखता है।",
+        "सारणी त्वरित बिंदु: जी.एस. घुर्ये — जाति की 6 विशेषताएँ, जनजातीय बहस (जाति संरचना व 'पिछड़े हिंदू' दृष्टिकोण); डी.पी. मुखर्जी — जीवंत परंपरा (श्रुति, स्मृति, अनुभव) (परंपरा व आधुनिकता के द्वंद्व से भारतीय परिवर्तन); ए.आर. देसाई — भारतीय राष्ट्रवाद, कल्याणकारी राज्य आलोचना (मार्क्सवादी विश्लेषण व पूँजीवादी राज्य सीमाएँ); एम.एन. श्रीनिवास — प्रभु जाति, संस्कृतिकरण, क्षेत्रीय दृष्टिकोण (रामपुरा ग्राम फील्डवर्क; गतिशील भारतीय गाँव)।"
+      ],
+      "pointsEn": [
+        "Ghurye's 6 caste features remain benchmark criteria for studying endogamy and modern matrimonial patterns.",
+        "Desai's Welfare State test helps evaluate MGNREGA, PDS and public health vs market privatisation.",
+        "Srinivas's Dominant Caste illuminates regional agrarian politics across Indian states.",
+        "Mukerji's Living Tradition explains why Indian modernity blends ancestral customs with new tech.",
+        "Quick table highlight: G.S. Ghurye — 6 features of Caste, Tribal assimilation (Defined structural rules of traditional caste); D.P. Mukerji — Living Tradition (Shruti, Smriti, Anubhava) (Indian change grows through internal tradition–modernity dialectics); A.R. Desai — Social Background of Nationalism, Welfare State (Marxist critique testing state welfare claims); M.N. Srinivas — Dominant Caste, Sanskritisation, Field View (Rampura village study challenging static village myth)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "अग्रदूत: अय्यर व रॉय — एल.के. अनंतकृष्ण अय्यर (भारत में नृविज्ञान के प्रारंभिक शिक्षक) व शरत चंद्र रॉय ('Man in India' के संस्थापक; छोटा नागपुर की ओरांव-मुंडा-बिरहोर जनजातियों का अध्ययन)।",
+        "जी.एस. घुर्ये (भारतीय समाजशास्त्र जनक) — बॉम्बे वि.वि. में समाजशास्त्र के संस्थापक; 'जाति की 6 विशेषताएँ' (खंडात्मक विभाजन, सोपान, भोजन-स्पर्श प्रतिबंध, नागरिक/धार्मिक अक्षमता, पेशा चयन अभाव, अंतर्विवाह) व 'पिछड़े हिंदू' जनजाति बहस।",
+        "डी.पी. मुखर्जी (परंपरा और परिवर्तन) — मार्क्सवादी विचार से प्रभावित 'जीवंत परंपरा' (Living Tradition) दृष्टिकोण — भारतीय परिवर्तन भीतर के द्वंद्व ('परंपरा से जुड़े आधुनिकता') से समझना होगा; श्रुति, स्मृति व अनुभव तीनों आधार।",
+        "ए.आर. देसाई (मार्क्सवादी व राज्य) — 'सोशल बैकग्राउंड ऑफ इंडियन नेशनलिज्म' के लेखक; आधुनिक कल्याणकारी राज्य (Welfare State) के 3 परीक्षण और पूँजीवादी सीमाओं की आलोचना।",
+        "एम.एन. श्रीनिवास (ग्राम अध्ययन) — किताबी (Book View) के बजाय क्षेत्रीय अध्ययन (Field View — रामपुरा गाँव); संस्कृतिकरण, पश्चिमीकरण व 'प्रभु जाति' (Dominant Caste) अवधारणाएँ।",
+        "प्रभु जाति (Dominant Caste) — श्रीनिवास के अनुसार वह जाति जो गाँव में: 1. संख्या में बड़ी हो, 2. भूमि स्वामित्व रखती हो, और 3. स्थानीय राजनीति में शक्तिशाली हो (भले ही कर्मकांडी क्रम में शीर्ष न हो)।"
+      ],
+      "pointsEn": [
+        "Pioneers: Iyer & S.C. Roy — L.K. Ananthakrishna Iyer & S.C. Roy (pioneering tribal ethnographer of Oraon, Munda, Kharia; founded 'Man in India').",
+        "G.S. Ghurye (Caste & Tribes) — Defined 6 features of Caste (segmental division, hierarchy, commensality restrictions, unequal rights, occupational limits, endogamy); debated Elwin calling tribes 'Backward Hindus'.",
+        "D.P. Mukerji (Tradition & Modernity) — Marxologist advocating study of 'Living Tradition' (synthesis of Shruti, Smriti & Anubhava) rather than blind Western imitation.",
+        "A.R. Desai (Nationalism & Welfare State) — Marxist sociologist analysing Indian Nationalism's social roots and critically assessing the capitalist Welfare State.",
+        "M.N. Srinivas (Fieldwork & Villages) — Championed Field View over Book View via Rampura village study; coined Sanskritisation, Westernisation & Dominant Caste.",
+        "Dominant Caste Criteria — Numerically large, economically land-owning and politically influential caste shaping village order (e.g. Okkaligas, Jats, Patels)."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "स्मृति तालिका: चारों मुख्य भारतीय समाजशास्त्रियों (घुर्ये, मुखर्जी, देसाई, श्रीनिवास) के नाम, पुस्तकें व मुख्य सिद्धांत याद करें।",
+        "प्रमुख प्रश्न: 'जी.एस. घुर्ये द्वारा वर्णित जाति की 6 विशेषताएँ लिखिए' — 6-अंक प्रश्न हेतु अनिवार्य तैयारी करें।",
+        "वाद-विवाद लिखें: जनजातीय नीति पर वेरियर एल्विन बनाम जी.एस. घुर्ये के मतभेद।",
+        "परीक्षा टिप: 'किताबी दृष्टिकोण (Book View) बनाम क्षेत्रीय दृष्टिकोण (Field View)' का अंतर एम.एन. श्रीनिवास के संदर्भ में स्पष्ट लिखें।"
+      ],
+      "pointsEn": [
+        "Master sheet: Pair Ghurye, Mukerji, Desai and Srinivas with their landmark books and concepts.",
+        "Long answer prep: Memorise all 6 features of Caste formulated by G.S. Ghurye.",
+        "Debate drill: Contrast Verrier Elwin vs G.S. Ghurye on Tribal policy.",
+        "Exam tip: Distinguish Srinivas's 'Field View' from colonial/Indological 'Book View'."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "चार प्रमुख भारतीय समाजशास्त्री एवं उनके योगदान",
+      "titleEn": "Four Leading Indian Sociologists & Core Contributions",
+      "headersHi": [
+        "समाजशास्त्री",
+        "प्रमुख अवधारणाएँ",
+        "मुख्य तर्क / विशेषता"
+      ],
+      "headersEn": [
+        "Sociologist",
+        "Key Concepts",
+        "Core Argument"
+      ],
+      "rowsHi": [
+        [
+          "जी.एस. घुर्ये",
+          "जाति की 6 विशेषताएँ, जनजातीय बहस",
+          "जाति संरचना व 'पिछड़े हिंदू' दृष्टिकोण"
+        ],
+        [
+          "डी.पी. मुखर्जी",
+          "जीवंत परंपरा (श्रुति, स्मृति, अनुभव)",
+          "परंपरा व आधुनिकता के द्वंद्व से भारतीय परिवर्तन"
+        ],
+        [
+          "ए.आर. देसाई",
+          "भारतीय राष्ट्रवाद, कल्याणकारी राज्य आलोचना",
+          "मार्क्सवादी विश्लेषण व पूँजीवादी राज्य सीमाएँ"
+        ],
+        [
+          "एम.एन. श्रीनिवास",
+          "प्रभु जाति, संस्कृतिकरण, क्षेत्रीय दृष्टिकोण",
+          "रामपुरा ग्राम फील्डवर्क; गतिशील भारतीय गाँव"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "G.S. Ghurye",
+          "6 features of Caste, Tribal assimilation",
+          "Defined structural rules of traditional caste"
+        ],
+        [
+          "D.P. Mukerji",
+          "Living Tradition (Shruti, Smriti, Anubhava)",
+          "Indian change grows through internal tradition–modernity dialectics"
+        ],
+        [
+          "A.R. Desai",
+          "Social Background of Nationalism, Welfare State",
+          "Marxist critique testing state welfare claims"
+        ],
+        [
+          "M.N. Srinivas",
+          "Dominant Caste, Sanskritisation, Field View",
+          "Rampura village study challenging static village myth"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'भारतीय समाजशास्त्री' अध्याय के संदर्भ में 'अग्रदूत: अय्यर व रॉय' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Pioneers: Iyer & S.C. Roy' in the context of 'Indian Sociologists'.",
+      "answerHi": "अग्रदूत: अय्यर व रॉय: एल.के. अनंतकृष्ण अय्यर (भारत में नृविज्ञान के प्रारंभिक शिक्षक) व शरत चंद्र रॉय ('Man in India' के संस्थापक; छोटा नागपुर की ओरांव-मुंडा-बिरहोर जनजातियों का अध्ययन)।",
+      "answerEn": "Pioneers: Iyer & S.C. Roy: L.K. Ananthakrishna Iyer & S.C. Roy (pioneering tribal ethnographer of Oraon, Munda, Kharia; founded 'Man in India')."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'जी.एस. घुर्ये (भारतीय समाजशास्त्र जनक)' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'G.S. Ghurye (Caste & Tribes)'?",
+      "answerHi": "जी.एस. घुर्ये (भारतीय समाजशास्त्र जनक): बॉम्बे वि.वि. में समाजशास्त्र के संस्थापक; 'जाति की 6 विशेषताएँ' (खंडात्मक विभाजन, सोपान, भोजन-स्पर्श प्रतिबंध, नागरिक/धार्मिक अक्षमता, पेशा चयन अभाव, अंतर्विवाह) व 'पिछड़े हिंदू' जनजाति बहस।",
+      "answerEn": "G.S. Ghurye (Caste & Tribes): Defined 6 features of Caste (segmental division, hierarchy, commensality restrictions, unequal rights, occupational limits, endogamy); debated Elwin calling tribes 'Backward Hindus'."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'भारतीय समाजशास्त्री' में 'डी.पी. मुखर्जी (परंपरा और परिवर्तन)' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'D.P. Mukerji (Tradition & Modernity)' in 'Indian Sociologists' in one sentence.",
+      "answerHi": "डी.पी. मुखर्जी (परंपरा और परिवर्तन) का अर्थ मार्क्सवादी विचार से प्रभावित 'जीवंत परंपरा' (Living Tradition) दृष्टिकोण — भारतीय परिवर्तन भीतर के द्वंद्व ('परंपरा से जुड़े आधुनिकता') से समझना होगा; श्रुति, स्मृति व अनुभव तीनों आधार है।",
+      "answerEn": "D.P. Mukerji (Tradition & Modernity) refers to Marxologist advocating study of 'Living Tradition' (synthesis of Shruti, Smriti & Anubhava) rather than blind Western imitation."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'ए.आर. देसाई (मार्क्सवादी व राज्य)' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'A.R. Desai (Nationalism & Welfare State)' used?",
+      "answerHi": "ए.आर. देसाई (मार्क्सवादी व राज्य): 'सोशल बैकग्राउंड ऑफ इंडियन नेशनलिज्म' के लेखक; आधुनिक कल्याणकारी राज्य (Welfare State) के 3 परीक्षण और पूँजीवादी सीमाओं की आलोचना।",
+      "answerEn": "A.R. Desai (Nationalism & Welfare State): Marxist sociologist analysing Indian Nationalism's social roots and critically assessing the capitalist Welfare State."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'भारतीय समाजशास्त्री' में 'अग्रदूत: अय्यर व रॉय' और 'जी.एस. घुर्ये (भारतीय समाजशास्त्र जनक)' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Pioneers: Iyer & S.C. Roy' and 'G.S. Ghurye (Caste & Tribes)' in 'Indian Sociologists'.",
+      "answerHi": "(1) अग्रदूत: अय्यर व रॉय: एल.के. अनंतकृष्ण अय्यर (भारत में नृविज्ञान के प्रारंभिक शिक्षक) व शरत चंद्र रॉय ('Man in India' के संस्थापक; छोटा नागपुर की ओरांव-मुंडा-बिरहोर जनजातियों का अध्ययन)। (2) जी.एस. घुर्ये (भारतीय समाजशास्त्र जनक): बॉम्बे वि.वि. में समाजशास्त्र के संस्थापक; 'जाति की 6 विशेषताएँ' (खंडात्मक विभाजन, सोपान, भोजन-स्पर्श प्रतिबंध, नागरिक/धार्मिक अक्षमता, पेशा चयन अभाव, अंतर्विवाह) व 'पिछड़े हिंदू' जनजाति बहस। (3) घुर्ये बनाम वेरियर एल्विन जनजाति बहस: एल्विन जनजातियों की संस्कृति बचाने हेतु अलगाव ('राष्ट्रीय उद्यान' नीति) चाहते थे जबकि घुर्ये ने उन्हें व्यापक हिंदू समाज में एकीकृत करने की बात कही।",
+      "answerEn": "(1) Pioneers: Iyer & S.C. Roy: L.K. Ananthakrishna Iyer & S.C. Roy (pioneering tribal ethnographer of Oraon, Munda, Kharia; founded 'Man in India'). (2) G.S. Ghurye (Caste & Tribes): Defined 6 features of Caste (segmental division, hierarchy, commensality restrictions, unequal rights, occupational limits, endogamy); debated Elwin calling tribes 'Backward Hindus'. (3) Ghurye vs Verrier Elwin debate: Elwin urged tribal protection/isolation to stop exploitation; Ghurye urged cultural assimilation."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'डी.पी. मुखर्जी (परंपरा और परिवर्तन)' तथा 'एम.एन. श्रीनिवास (ग्राम अध्ययन)' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'D.P. Mukerji (Tradition & Modernity)' and 'M.N. Srinivas (Fieldwork & Villages)'.",
+      "answerHi": "(1) डी.पी. मुखर्जी (परंपरा और परिवर्तन): मार्क्सवादी विचार से प्रभावित 'जीवंत परंपरा' (Living Tradition) दृष्टिकोण — भारतीय परिवर्तन भीतर के द्वंद्व ('परंपरा से जुड़े आधुनिकता') से समझना होगा; श्रुति, स्मृति व अनुभव तीनों आधार। (2) एम.एन. श्रीनिवास (ग्राम अध्ययन): किताबी (Book View) के बजाय क्षेत्रीय अध्ययन (Field View — रामपुरा गाँव); संस्कृतिकरण, पश्चिमीकरण व 'प्रभु जाति' (Dominant Caste) अवधारणाएँ। (3) व्यावहारिक पक्ष: जी.एस. घुर्ये द्वारा बताई गई जाति की 6 विशेषताएँ आज भी आरक्षण, वैवाहिक विज्ञापनों व सामाजिक गतिशीलता के अध्ययन में मानक हैं।",
+      "answerEn": "(1) D.P. Mukerji (Tradition & Modernity): Marxologist advocating study of 'Living Tradition' (synthesis of Shruti, Smriti & Anubhava) rather than blind Western imitation. (2) M.N. Srinivas (Fieldwork & Villages): Championed Field View over Book View via Rampura village study; coined Sanskritisation, Westernisation & Dominant Caste. (3) Practical relevance: Ghurye's 6 caste features remain benchmark criteria for studying endogamy and modern matrimonial patterns."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'भारतीय समाजशास्त्री' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Indian Sociologists' in three points.",
+      "answerHi": "(1) जी.एस. घुर्ये द्वारा बताई गई जाति की 6 विशेषताएँ आज भी आरक्षण, वैवाहिक विज्ञापनों व सामाजिक गतिशीलता के अध्ययन में मानक हैं। (2) ए.आर. देसाई की कल्याणकारी राज्य आलोचना मनरेगा, राशन, मुफ्त स्वास्थ्य व निजीकरण विवादों के विश्लेषण में प्रासंगिक है। (3) रामपुरा (मैसूर) जैसे ग्राम अध्ययन ने दिखाया कि आजादी के बाद भूमि सुधार व मताधिकार से मध्य किसान जातियाँ प्रमुख बनीं।",
+      "answerEn": "(1) Ghurye's 6 caste features remain benchmark criteria for studying endogamy and modern matrimonial patterns. (2) Desai's Welfare State test helps evaluate MGNREGA, PDS and public health vs market privatisation. (3) Srinivas's Dominant Caste illuminates regional agrarian politics across Indian states."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'भारतीय समाजशास्त्री' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Indian Sociologists'.",
+      "answerHi": "(1) स्मृति तालिका: चारों मुख्य भारतीय समाजशास्त्रियों (घुर्ये, मुखर्जी, देसाई, श्रीनिवास) के नाम, पुस्तकें व मुख्य सिद्धांत याद करें। (2) प्रमुख प्रश्न: 'जी.एस. घुर्ये द्वारा वर्णित जाति की 6 विशेषताएँ लिखिए' — 6-अंक प्रश्न हेतु अनिवार्य तैयारी करें। (3) वाद-विवाद लिखें: जनजातीय नीति पर वेरियर एल्विन बनाम जी.एस. घुर्ये के मतभेद।",
+      "answerEn": "(1) Master sheet: Pair Ghurye, Mukerji, Desai and Srinivas with their landmark books and concepts. (2) Long answer prep: Memorise all 6 features of Caste formulated by G.S. Ghurye. (3) Debate drill: Contrast Verrier Elwin vs G.S. Ghurye on Tribal policy."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'भारतीय समाजशास्त्री' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Indian Sociologists'.",
+      "answerHi": "भारतीय समाजशास्त्र के अग्रदूतों ने भारतीय जाति, जनजाति, परंपरा-आधुनिकता द्वंद्व, कल्याणकारी राज्य और ग्रामीण जीवन का गहन विश्लेषण किया। जी.एस. घुर्ये, डी.पी. मुखर्जी, ए.आर. देसाई व एम.एन. श्रीनिवास इसके चार प्रमुख स्तंभ हैं। मुख्य घटक: (1) घुर्ये बनाम वेरियर एल्विन जनजाति बहस: एल्विन जनजातियों की संस्कृति बचाने हेतु अलगाव ('राष्ट्रीय उद्यान' नीति) चाहते थे जबकि घुर्ये ने उन्हें व्यापक हिंदू समाज में एकीकृत करने की बात कही। (2) ए.आर. देसाई ने बताया कि सच्चा कल्याणकारी राज्य गरीबी मिटाने, रोजगार देने व सामाजिक सुरक्षा की गारंटी देता है — जिसे पूँजीवादी बाजार बाधा पहुँचाता है। (3) एम.एन. श्रीनिवास ने 'ग्राम की आत्मनिर्भरता' के औपनिवेशिक मिथक को तोड़कर दिखाया कि भारतीय गाँव बाहरी दुनिया, बाजार व राष्ट्रीय राजनीति से गहराई से जुड़े थे। (4) श्रीनिवास का 'प्रभु जाति' विचार आधुनिक भारतीय चुनावी राजनीति व पंचायती राज को समझने में आज भी अत्यंत उपयोगी है। तुलनात्मक सारणी के अनुसार: जी.एस. घुर्ये — जाति की 6 विशेषताएँ, जनजातीय बहस (जाति संरचना व 'पिछड़े हिंदू' दृष्टिकोण); डी.पी. मुखर्जी — जीवंत परंपरा (श्रुति, स्मृति, अनुभव) (परंपरा व आधुनिकता के द्वंद्व से भारतीय परिवर्तन); ए.आर. देसाई — भारतीय राष्ट्रवाद, कल्याणकारी राज्य आलोचना (मार्क्सवादी विश्लेषण व पूँजीवादी राज्य सीमाएँ); एम.एन. श्रीनिवास — प्रभु जाति, संस्कृतिकरण, क्षेत्रीय दृष्टिकोण (रामपुरा ग्राम फील्डवर्क; गतिशील भारतीय गाँव)।",
+      "answerEn": "Pioneering Indian sociologists analysed caste, tribes, tradition–modernity synthesis, the welfare state and rural villages through indigenous fieldwork. Key figures include G.S. Ghurye, D.P. Mukerji, A.R. Desai and M.N. Srinivas. Core components: (1) Ghurye vs Verrier Elwin debate: Elwin urged tribal protection/isolation to stop exploitation; Ghurye urged cultural assimilation. (2) A.R. Desai tested Welfare States by poverty reduction, income security and democratic state ownership. (3) Srinivas refuted British stereotypes of static 'village republics' (Metcalfe), proving villages evolved dynamically. (4) D.P. Mukerji emphasised studying Indian culture, music and history before importing Western sociology. Key comparison: G.S. Ghurye — 6 features of Caste, Tribal assimilation (Defined structural rules of traditional caste); D.P. Mukerji — Living Tradition (Shruti, Smriti, Anubhava) (Indian change grows through internal tradition–modernity dialectics); A.R. Desai — Social Background of Nationalism, Welfare State (Marxist critique testing state welfare claims); M.N. Srinivas — Dominant Caste, Sanskritisation, Field View (Rampura village study challenging static village myth)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'भारतीय समाजशास्त्री' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Indian Sociologists' with examples.",
+      "answerHi": "तुलनात्मक विवरण (चार प्रमुख भारतीय समाजशास्त्री एवं उनके योगदान): जी.एस. घुर्ये — जाति की 6 विशेषताएँ, जनजातीय बहस (जाति संरचना व 'पिछड़े हिंदू' दृष्टिकोण); डी.पी. मुखर्जी — जीवंत परंपरा (श्रुति, स्मृति, अनुभव) (परंपरा व आधुनिकता के द्वंद्व से भारतीय परिवर्तन); ए.आर. देसाई — भारतीय राष्ट्रवाद, कल्याणकारी राज्य आलोचना (मार्क्सवादी विश्लेषण व पूँजीवादी राज्य सीमाएँ); एम.एन. श्रीनिवास — प्रभु जाति, संस्कृतिकरण, क्षेत्रीय दृष्टिकोण (रामपुरा ग्राम फील्डवर्क; गतिशील भारतीय गाँव)। इसके अतिरिक्त ए.आर. देसाई (मार्क्सवादी व राज्य) ('सोशल बैकग्राउंड ऑफ इंडियन नेशनलिज्म' के लेखक; आधुनिक कल्याणकारी राज्य (Welfare State) के 3 परीक्षण और पूँजीवादी सीमाओं की आलोचना) तथा प्रभु जाति (Dominant Caste) (श्रीनिवास के अनुसार वह जाति जो गाँव में: 1. संख्या में बड़ी हो, 2. भूमि स्वामित्व रखती हो, और 3. स्थानीय राजनीति में शक्तिशाली हो (भले ही कर्मकांडी क्रम में शीर्ष न हो)) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Four Leading Indian Sociologists & Core Contributions): G.S. Ghurye — 6 features of Caste, Tribal assimilation (Defined structural rules of traditional caste); D.P. Mukerji — Living Tradition (Shruti, Smriti, Anubhava) (Indian change grows through internal tradition–modernity dialectics); A.R. Desai — Social Background of Nationalism, Welfare State (Marxist critique testing state welfare claims); M.N. Srinivas — Dominant Caste, Sanskritisation, Field View (Rampura village study challenging static village myth). Furthermore, A.R. Desai (Nationalism & Welfare State) (Marxist sociologist analysing Indian Nationalism's social roots and critically assessing the capitalist Welfare State) and Dominant Caste Criteria (Numerically large, economically land-owning and politically influential caste shaping village order (e.g. Okkaligas, Jats, Patels)) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'भारतीय समाजशास्त्री' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Indian Sociologists' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) जी.एस. घुर्ये द्वारा बताई गई जाति की 6 विशेषताएँ आज भी आरक्षण, वैवाहिक विज्ञापनों व सामाजिक गतिशीलता के अध्ययन में मानक हैं। (2) ए.आर. देसाई की कल्याणकारी राज्य आलोचना मनरेगा, राशन, मुफ्त स्वास्थ्य व निजीकरण विवादों के विश्लेषण में प्रासंगिक है। (3) रामपुरा (मैसूर) जैसे ग्राम अध्ययन ने दिखाया कि आजादी के बाद भूमि सुधार व मताधिकार से मध्य किसान जातियाँ प्रमुख बनीं। (4) एम.एन. श्रीनिवास (ग्राम अध्ययन): किताबी (Book View) के बजाय क्षेत्रीय अध्ययन (Field View — रामपुरा गाँव); संस्कृतिकरण, पश्चिमीकरण व 'प्रभु जाति' (Dominant Caste) अवधारणाएँ। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) Ghurye's 6 caste features remain benchmark criteria for studying endogamy and modern matrimonial patterns. (2) Desai's Welfare State test helps evaluate MGNREGA, PDS and public health vs market privatisation. (3) Srinivas's Dominant Caste illuminates regional agrarian politics across Indian states. (4) M.N. Srinivas (Fieldwork & Villages): Championed Field View over Book View via Rampura village study; coined Sanskritisation, Westernisation & Dominant Caste. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'भारतीय समाजशास्त्री' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Indian Sociologists'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) स्मृति तालिका: चारों मुख्य भारतीय समाजशास्त्रियों (घुर्ये, मुखर्जी, देसाई, श्रीनिवास) के नाम, पुस्तकें व मुख्य सिद्धांत याद करें। (2) प्रमुख प्रश्न: 'जी.एस. घुर्ये द्वारा वर्णित जाति की 6 विशेषताएँ लिखिए' — 6-अंक प्रश्न हेतु अनिवार्य तैयारी करें। (3) वाद-विवाद लिखें: जनजातीय नीति पर वेरियर एल्विन बनाम जी.एस. घुर्ये के मतभेद। (4) परीक्षा टिप: 'किताबी दृष्टिकोण (Book View) बनाम क्षेत्रीय दृष्टिकोण (Field View)' का अंतर एम.एन. श्रीनिवास के संदर्भ में स्पष्ट लिखें। मौखिकी हेतु सभी मुख्य शब्द (अग्रदूत: अय्यर व रॉय, जी.एस. घुर्ये (भारतीय समाजशास्त्र जनक), डी.पी. मुखर्जी (परंपरा और परिवर्तन)) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Master sheet: Pair Ghurye, Mukerji, Desai and Srinivas with their landmark books and concepts. (2) Long answer prep: Memorise all 6 features of Caste formulated by G.S. Ghurye. (3) Debate drill: Contrast Verrier Elwin vs G.S. Ghurye on Tribal policy. (4) Exam tip: Distinguish Srinivas's 'Field View' from colonial/Indological 'Book View'. Keep core terms (Pioneers: Iyer & S.C. Roy, G.S. Ghurye (Caste & Tribes), D.P. Mukerji (Tradition & Modernity)) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'भारतीय समाजशास्त्री' के अंतर्गत किसका अर्थ \"एल.के. अनंतकृष्ण अय्यर (भारत में नृविज्ञान के प्रारंभिक शिक्षक) व शरत चंद्र रॉय ('Man in India' के संस्थापक; छोटा नागपुर की ओरांव-मुंडा-बिरहोर जनजातियों का अध्ययन)\" है?",
+      "questionEn": "Under 'Indian Sociologists', which concept means \"L.K. Ananthakrishna Iyer & S.C. Roy (pioneering tribal ethnographer of Oraon, Munda, Kharia; founded 'Man in India')\"?",
+      "optionsHi": [
+        "जी.एस. घुर्ये (भारतीय समाजशास्त्र जनक)",
+        "डी.पी. मुखर्जी (परंपरा और परिवर्तन)",
+        "अग्रदूत: अय्यर व रॉय",
+        "ए.आर. देसाई (मार्क्सवादी व राज्य)"
+      ],
+      "optionsEn": [
+        "G.S. Ghurye (Caste & Tribes)",
+        "D.P. Mukerji (Tradition & Modernity)",
+        "Pioneers: Iyer & S.C. Roy",
+        "A.R. Desai (Nationalism & Welfare State)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "अग्रदूत: अय्यर व रॉय: एल.के. अनंतकृष्ण अय्यर (भारत में नृविज्ञान के प्रारंभिक शिक्षक) व शरत चंद्र रॉय ('Man in India' के संस्थापक; छोटा नागपुर की ओरांव-मुंडा-बिरहोर जनजातियों का अध्ययन)।",
+      "explanationEn": "Pioneers: Iyer & S.C. Roy: L.K. Ananthakrishna Iyer & S.C. Roy (pioneering tribal ethnographer of Oraon, Munda, Kharia; founded 'Man in India')."
+    },
+    {
+      "id": 2,
+      "questionHi": "'भारतीय समाजशास्त्री' के अंतर्गत किसका अर्थ \"बॉम्बे वि.वि. में समाजशास्त्र के संस्थापक; 'जाति की 6 विशेषताएँ' (खंडात्मक विभाजन, सोपान, भोजन-स्पर्श प्रतिबंध, नागरिक/धार्मिक अक्षमता, पेशा चयन अभाव, अंतर्विवाह) व 'पिछड़े हिंदू' जनजाति बहस\" है?",
+      "questionEn": "Under 'Indian Sociologists', which concept means \"Defined 6 features of Caste (segmental division, hierarchy, commensality restrictions, unequal rights, occupational limits, endogamy); debated Elwin calling tribes 'Backward Hindus'\"?",
+      "optionsHi": [
+        "डी.पी. मुखर्जी (परंपरा और परिवर्तन)",
+        "ए.आर. देसाई (मार्क्सवादी व राज्य)",
+        "एम.एन. श्रीनिवास (ग्राम अध्ययन)",
+        "जी.एस. घुर्ये (भारतीय समाजशास्त्र जनक)"
+      ],
+      "optionsEn": [
+        "D.P. Mukerji (Tradition & Modernity)",
+        "A.R. Desai (Nationalism & Welfare State)",
+        "M.N. Srinivas (Fieldwork & Villages)",
+        "G.S. Ghurye (Caste & Tribes)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "जी.एस. घुर्ये (भारतीय समाजशास्त्र जनक): बॉम्बे वि.वि. में समाजशास्त्र के संस्थापक; 'जाति की 6 विशेषताएँ' (खंडात्मक विभाजन, सोपान, भोजन-स्पर्श प्रतिबंध, नागरिक/धार्मिक अक्षमता, पेशा चयन अभाव, अंतर्विवाह) व 'पिछड़े हिंदू' जनजाति बहस।",
+      "explanationEn": "G.S. Ghurye (Caste & Tribes): Defined 6 features of Caste (segmental division, hierarchy, commensality restrictions, unequal rights, occupational limits, endogamy); debated Elwin calling tribes 'Backward Hindus'."
+    },
+    {
+      "id": 3,
+      "questionHi": "'भारतीय समाजशास्त्री' के अंतर्गत किसका अर्थ \"मार्क्सवादी विचार से प्रभावित 'जीवंत परंपरा' (Living Tradition) दृष्टिकोण — भारतीय परिवर्तन भीतर के द्वंद्व ('परंपरा से जुड़े आधुनिकता') से समझना होगा; श्रुति, स्मृति व अनुभव तीनों आधार\" है?",
+      "questionEn": "Under 'Indian Sociologists', which concept means \"Marxologist advocating study of 'Living Tradition' (synthesis of Shruti, Smriti & Anubhava) rather than blind Western imitation\"?",
+      "optionsHi": [
+        "डी.पी. मुखर्जी (परंपरा और परिवर्तन)",
+        "ए.आर. देसाई (मार्क्सवादी व राज्य)",
+        "एम.एन. श्रीनिवास (ग्राम अध्ययन)",
+        "प्रभु जाति (Dominant Caste)"
+      ],
+      "optionsEn": [
+        "D.P. Mukerji (Tradition & Modernity)",
+        "A.R. Desai (Nationalism & Welfare State)",
+        "M.N. Srinivas (Fieldwork & Villages)",
+        "Dominant Caste Criteria"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "डी.पी. मुखर्जी (परंपरा और परिवर्तन): मार्क्सवादी विचार से प्रभावित 'जीवंत परंपरा' (Living Tradition) दृष्टिकोण — भारतीय परिवर्तन भीतर के द्वंद्व ('परंपरा से जुड़े आधुनिकता') से समझना होगा; श्रुति, स्मृति व अनुभव तीनों आधार।",
+      "explanationEn": "D.P. Mukerji (Tradition & Modernity): Marxologist advocating study of 'Living Tradition' (synthesis of Shruti, Smriti & Anubhava) rather than blind Western imitation."
+    },
+    {
+      "id": 4,
+      "questionHi": "'भारतीय समाजशास्त्री' के अंतर्गत किसका अर्थ \"'सोशल बैकग्राउंड ऑफ इंडियन नेशनलिज्म' के लेखक; आधुनिक कल्याणकारी राज्य (Welfare State) के 3 परीक्षण और पूँजीवादी सीमाओं की आलोचना\" है?",
+      "questionEn": "Under 'Indian Sociologists', which concept means \"Marxist sociologist analysing Indian Nationalism's social roots and critically assessing the capitalist Welfare State\"?",
+      "optionsHi": [
+        "एम.एन. श्रीनिवास (ग्राम अध्ययन)",
+        "ए.आर. देसाई (मार्क्सवादी व राज्य)",
+        "प्रभु जाति (Dominant Caste)",
+        "अग्रदूत: अय्यर व रॉय"
+      ],
+      "optionsEn": [
+        "M.N. Srinivas (Fieldwork & Villages)",
+        "A.R. Desai (Nationalism & Welfare State)",
+        "Dominant Caste Criteria",
+        "Pioneers: Iyer & S.C. Roy"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "ए.आर. देसाई (मार्क्सवादी व राज्य): 'सोशल बैकग्राउंड ऑफ इंडियन नेशनलिज्म' के लेखक; आधुनिक कल्याणकारी राज्य (Welfare State) के 3 परीक्षण और पूँजीवादी सीमाओं की आलोचना।",
+      "explanationEn": "A.R. Desai (Nationalism & Welfare State): Marxist sociologist analysing Indian Nationalism's social roots and critically assessing the capitalist Welfare State."
+    },
+    {
+      "id": 5,
+      "questionHi": "'भारतीय समाजशास्त्री' के अंतर्गत किसका अर्थ \"किताबी (Book View) के बजाय क्षेत्रीय अध्ययन (Field View — रामपुरा गाँव); संस्कृतिकरण, पश्चिमीकरण व 'प्रभु जाति' (Dominant Caste) अवधारणाएँ\" है?",
+      "questionEn": "Under 'Indian Sociologists', which concept means \"Championed Field View over Book View via Rampura village study; coined Sanskritisation, Westernisation & Dominant Caste\"?",
+      "optionsHi": [
+        "प्रभु जाति (Dominant Caste)",
+        "अग्रदूत: अय्यर व रॉय",
+        "एम.एन. श्रीनिवास (ग्राम अध्ययन)",
+        "जी.एस. घुर्ये (भारतीय समाजशास्त्र जनक)"
+      ],
+      "optionsEn": [
+        "Dominant Caste Criteria",
+        "Pioneers: Iyer & S.C. Roy",
+        "M.N. Srinivas (Fieldwork & Villages)",
+        "G.S. Ghurye (Caste & Tribes)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "एम.एन. श्रीनिवास (ग्राम अध्ययन): किताबी (Book View) के बजाय क्षेत्रीय अध्ययन (Field View — रामपुरा गाँव); संस्कृतिकरण, पश्चिमीकरण व 'प्रभु जाति' (Dominant Caste) अवधारणाएँ।",
+      "explanationEn": "M.N. Srinivas (Fieldwork & Villages): Championed Field View over Book View via Rampura village study; coined Sanskritisation, Westernisation & Dominant Caste."
+    },
+    {
+      "id": 6,
+      "questionHi": "'भारतीय समाजशास्त्री' के अंतर्गत किसका अर्थ \"श्रीनिवास के अनुसार वह जाति जो गाँव में: 1. संख्या में बड़ी हो, 2. भूमि स्वामित्व रखती हो, और 3. स्थानीय राजनीति में शक्तिशाली हो (भले ही कर्मकांडी क्रम में शीर्ष न हो)\" है?",
+      "questionEn": "Under 'Indian Sociologists', which concept means \"Numerically large, economically land-owning and politically influential caste shaping village order (e.g. Okkaligas, Jats, Patels)\"?",
+      "optionsHi": [
+        "अग्रदूत: अय्यर व रॉय",
+        "जी.एस. घुर्ये (भारतीय समाजशास्त्र जनक)",
+        "डी.पी. मुखर्जी (परंपरा और परिवर्तन)",
+        "प्रभु जाति (Dominant Caste)"
+      ],
+      "optionsEn": [
+        "Pioneers: Iyer & S.C. Roy",
+        "G.S. Ghurye (Caste & Tribes)",
+        "D.P. Mukerji (Tradition & Modernity)",
+        "Dominant Caste Criteria"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "प्रभु जाति (Dominant Caste): श्रीनिवास के अनुसार वह जाति जो गाँव में: 1. संख्या में बड़ी हो, 2. भूमि स्वामित्व रखती हो, और 3. स्थानीय राजनीति में शक्तिशाली हो (भले ही कर्मकांडी क्रम में शीर्ष न हो)।",
+      "explanationEn": "Dominant Caste Criteria: Numerically large, economically land-owning and politically influential caste shaping village order (e.g. Okkaligas, Jats, Patels)."
+    },
+    {
+      "id": 7,
+      "questionHi": "'अग्रदूत: अय्यर व रॉय' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Pioneers: Iyer & S.C. Roy'?",
+      "optionsHi": [
+        "एल.के. अनंतकृष्ण अय्यर (भारत में नृविज्ञान के प्रारंभिक शिक्षक) व शरत चंद्र रॉय ('Man in India' के संस्थापक; छोटा नागपुर की ओरांव-मुंडा-बिरहोर जनजातियों का अध्ययन)",
+        "बॉम्बे वि.वि. में समाजशास्त्र के संस्थापक; 'जाति की 6 विशेषताएँ' (खंडात्मक विभाजन, सोपान, भोजन-स्पर्श प्रतिबंध, नागरिक/धार्मिक अक्षमता, पेशा चयन अभाव, अंतर्विवाह) व 'पिछड़े हिंदू' जनजाति बहस",
+        "मार्क्सवादी विचार से प्रभावित 'जीवंत परंपरा' (Living Tradition) दृष्टिकोण — भारतीय परिवर्तन भीतर के द्वंद्व ('परंपरा से जुड़े आधुनिकता') से समझना होगा; श्रुति, स्मृति व अनुभव तीनों आधार",
+        "'सोशल बैकग्राउंड ऑफ इंडियन नेशनलिज्म' के लेखक; आधुनिक कल्याणकारी राज्य (Welfare State) के 3 परीक्षण और पूँजीवादी सीमाओं की आलोचना"
+      ],
+      "optionsEn": [
+        "L.K. Ananthakrishna Iyer & S.C. Roy (pioneering tribal ethnographer of Oraon, Munda, Kharia; founded 'Man in India')",
+        "Defined 6 features of Caste (segmental division, hierarchy, commensality restrictions, unequal rights, occupational limits, endogamy); debated Elwin calling tribes 'Backward Hindus'",
+        "Marxologist advocating study of 'Living Tradition' (synthesis of Shruti, Smriti & Anubhava) rather than blind Western imitation",
+        "Marxist sociologist analysing Indian Nationalism's social roots and critically assessing the capitalist Welfare State"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: अग्रदूत: अय्यर व रॉय का तात्पर्य एल.के. अनंतकृष्ण अय्यर (भारत में नृविज्ञान के प्रारंभिक शिक्षक) व शरत चंद्र रॉय ('Man in India' के संस्थापक; छोटा नागपुर की ओरांव-मुंडा-बिरहोर जनजातियों का अध्ययन) है।",
+      "explanationEn": "Correct: Pioneers: Iyer & S.C. Roy means L.K. Ananthakrishna Iyer & S.C. Roy (pioneering tribal ethnographer of Oraon, Munda, Kharia; founded 'Man in India')."
+    },
+    {
+      "id": 8,
+      "questionHi": "'जी.एस. घुर्ये (भारतीय समाजशास्त्र जनक)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'G.S. Ghurye (Caste & Tribes)'?",
+      "optionsHi": [
+        "मार्क्सवादी विचार से प्रभावित 'जीवंत परंपरा' (Living Tradition) दृष्टिकोण — भारतीय परिवर्तन भीतर के द्वंद्व ('परंपरा से जुड़े आधुनिकता') से समझना होगा; श्रुति, स्मृति व अनुभव तीनों आधार",
+        "बॉम्बे वि.वि. में समाजशास्त्र के संस्थापक; 'जाति की 6 विशेषताएँ' (खंडात्मक विभाजन, सोपान, भोजन-स्पर्श प्रतिबंध, नागरिक/धार्मिक अक्षमता, पेशा चयन अभाव, अंतर्विवाह) व 'पिछड़े हिंदू' जनजाति बहस",
+        "'सोशल बैकग्राउंड ऑफ इंडियन नेशनलिज्म' के लेखक; आधुनिक कल्याणकारी राज्य (Welfare State) के 3 परीक्षण और पूँजीवादी सीमाओं की आलोचना",
+        "किताबी (Book View) के बजाय क्षेत्रीय अध्ययन (Field View — रामपुरा गाँव); संस्कृतिकरण, पश्चिमीकरण व 'प्रभु जाति' (Dominant Caste) अवधारणाएँ"
+      ],
+      "optionsEn": [
+        "Marxologist advocating study of 'Living Tradition' (synthesis of Shruti, Smriti & Anubhava) rather than blind Western imitation",
+        "Defined 6 features of Caste (segmental division, hierarchy, commensality restrictions, unequal rights, occupational limits, endogamy); debated Elwin calling tribes 'Backward Hindus'",
+        "Marxist sociologist analysing Indian Nationalism's social roots and critically assessing the capitalist Welfare State",
+        "Championed Field View over Book View via Rampura village study; coined Sanskritisation, Westernisation & Dominant Caste"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: जी.एस. घुर्ये (भारतीय समाजशास्त्र जनक) का तात्पर्य बॉम्बे वि.वि. में समाजशास्त्र के संस्थापक; 'जाति की 6 विशेषताएँ' (खंडात्मक विभाजन, सोपान, भोजन-स्पर्श प्रतिबंध, नागरिक/धार्मिक अक्षमता, पेशा चयन अभाव, अंतर्विवाह) व 'पिछड़े हिंदू' जनजाति बहस है।",
+      "explanationEn": "Correct: G.S. Ghurye (Caste & Tribes) means Defined 6 features of Caste (segmental division, hierarchy, commensality restrictions, unequal rights, occupational limits, endogamy); debated Elwin calling tribes 'Backward Hindus'."
+    },
+    {
+      "id": 9,
+      "questionHi": "'डी.पी. मुखर्जी (परंपरा और परिवर्तन)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'D.P. Mukerji (Tradition & Modernity)'?",
+      "optionsHi": [
+        "'सोशल बैकग्राउंड ऑफ इंडियन नेशनलिज्म' के लेखक; आधुनिक कल्याणकारी राज्य (Welfare State) के 3 परीक्षण और पूँजीवादी सीमाओं की आलोचना",
+        "किताबी (Book View) के बजाय क्षेत्रीय अध्ययन (Field View — रामपुरा गाँव); संस्कृतिकरण, पश्चिमीकरण व 'प्रभु जाति' (Dominant Caste) अवधारणाएँ",
+        "मार्क्सवादी विचार से प्रभावित 'जीवंत परंपरा' (Living Tradition) दृष्टिकोण — भारतीय परिवर्तन भीतर के द्वंद्व ('परंपरा से जुड़े आधुनिकता') से समझना होगा; श्रुति, स्मृति व अनुभव तीनों आधार",
+        "श्रीनिवास के अनुसार वह जाति जो गाँव में: 1. संख्या में बड़ी हो, 2. भूमि स्वामित्व रखती हो, और 3. स्थानीय राजनीति में शक्तिशाली हो (भले ही कर्मकांडी क्रम में शीर्ष न हो)"
+      ],
+      "optionsEn": [
+        "Marxist sociologist analysing Indian Nationalism's social roots and critically assessing the capitalist Welfare State",
+        "Championed Field View over Book View via Rampura village study; coined Sanskritisation, Westernisation & Dominant Caste",
+        "Marxologist advocating study of 'Living Tradition' (synthesis of Shruti, Smriti & Anubhava) rather than blind Western imitation",
+        "Numerically large, economically land-owning and politically influential caste shaping village order (e.g. Okkaligas, Jats, Patels)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: डी.पी. मुखर्जी (परंपरा और परिवर्तन) का तात्पर्य मार्क्सवादी विचार से प्रभावित 'जीवंत परंपरा' (Living Tradition) दृष्टिकोण — भारतीय परिवर्तन भीतर के द्वंद्व ('परंपरा से जुड़े आधुनिकता') से समझना होगा; श्रुति, स्मृति व अनुभव तीनों आधार है।",
+      "explanationEn": "Correct: D.P. Mukerji (Tradition & Modernity) means Marxologist advocating study of 'Living Tradition' (synthesis of Shruti, Smriti & Anubhava) rather than blind Western imitation."
+    },
+    {
+      "id": 10,
+      "questionHi": "'ए.आर. देसाई (मार्क्सवादी व राज्य)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'A.R. Desai (Nationalism & Welfare State)'?",
+      "optionsHi": [
+        "किताबी (Book View) के बजाय क्षेत्रीय अध्ययन (Field View — रामपुरा गाँव); संस्कृतिकरण, पश्चिमीकरण व 'प्रभु जाति' (Dominant Caste) अवधारणाएँ",
+        "श्रीनिवास के अनुसार वह जाति जो गाँव में: 1. संख्या में बड़ी हो, 2. भूमि स्वामित्व रखती हो, और 3. स्थानीय राजनीति में शक्तिशाली हो (भले ही कर्मकांडी क्रम में शीर्ष न हो)",
+        "एल.के. अनंतकृष्ण अय्यर (भारत में नृविज्ञान के प्रारंभिक शिक्षक) व शरत चंद्र रॉय ('Man in India' के संस्थापक; छोटा नागपुर की ओरांव-मुंडा-बिरहोर जनजातियों का अध्ययन)",
+        "'सोशल बैकग्राउंड ऑफ इंडियन नेशनलिज्म' के लेखक; आधुनिक कल्याणकारी राज्य (Welfare State) के 3 परीक्षण और पूँजीवादी सीमाओं की आलोचना"
+      ],
+      "optionsEn": [
+        "Championed Field View over Book View via Rampura village study; coined Sanskritisation, Westernisation & Dominant Caste",
+        "Numerically large, economically land-owning and politically influential caste shaping village order (e.g. Okkaligas, Jats, Patels)",
+        "L.K. Ananthakrishna Iyer & S.C. Roy (pioneering tribal ethnographer of Oraon, Munda, Kharia; founded 'Man in India')",
+        "Marxist sociologist analysing Indian Nationalism's social roots and critically assessing the capitalist Welfare State"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: ए.आर. देसाई (मार्क्सवादी व राज्य) का तात्पर्य 'सोशल बैकग्राउंड ऑफ इंडियन नेशनलिज्म' के लेखक; आधुनिक कल्याणकारी राज्य (Welfare State) के 3 परीक्षण और पूँजीवादी सीमाओं की आलोचना है।",
+      "explanationEn": "Correct: A.R. Desai (Nationalism & Welfare State) means Marxist sociologist analysing Indian Nationalism's social roots and critically assessing the capitalist Welfare State."
+    },
+    {
+      "id": 11,
+      "questionHi": "'एम.एन. श्रीनिवास (ग्राम अध्ययन)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'M.N. Srinivas (Fieldwork & Villages)'?",
+      "optionsHi": [
+        "किताबी (Book View) के बजाय क्षेत्रीय अध्ययन (Field View — रामपुरा गाँव); संस्कृतिकरण, पश्चिमीकरण व 'प्रभु जाति' (Dominant Caste) अवधारणाएँ",
+        "श्रीनिवास के अनुसार वह जाति जो गाँव में: 1. संख्या में बड़ी हो, 2. भूमि स्वामित्व रखती हो, और 3. स्थानीय राजनीति में शक्तिशाली हो (भले ही कर्मकांडी क्रम में शीर्ष न हो)",
+        "एल.के. अनंतकृष्ण अय्यर (भारत में नृविज्ञान के प्रारंभिक शिक्षक) व शरत चंद्र रॉय ('Man in India' के संस्थापक; छोटा नागपुर की ओरांव-मुंडा-बिरहोर जनजातियों का अध्ययन)",
+        "बॉम्बे वि.वि. में समाजशास्त्र के संस्थापक; 'जाति की 6 विशेषताएँ' (खंडात्मक विभाजन, सोपान, भोजन-स्पर्श प्रतिबंध, नागरिक/धार्मिक अक्षमता, पेशा चयन अभाव, अंतर्विवाह) व 'पिछड़े हिंदू' जनजाति बहस"
+      ],
+      "optionsEn": [
+        "Championed Field View over Book View via Rampura village study; coined Sanskritisation, Westernisation & Dominant Caste",
+        "Numerically large, economically land-owning and politically influential caste shaping village order (e.g. Okkaligas, Jats, Patels)",
+        "L.K. Ananthakrishna Iyer & S.C. Roy (pioneering tribal ethnographer of Oraon, Munda, Kharia; founded 'Man in India')",
+        "Defined 6 features of Caste (segmental division, hierarchy, commensality restrictions, unequal rights, occupational limits, endogamy); debated Elwin calling tribes 'Backward Hindus'"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: एम.एन. श्रीनिवास (ग्राम अध्ययन) का तात्पर्य किताबी (Book View) के बजाय क्षेत्रीय अध्ययन (Field View — रामपुरा गाँव); संस्कृतिकरण, पश्चिमीकरण व 'प्रभु जाति' (Dominant Caste) अवधारणाएँ है।",
+      "explanationEn": "Correct: M.N. Srinivas (Fieldwork & Villages) means Championed Field View over Book View via Rampura village study; coined Sanskritisation, Westernisation & Dominant Caste."
+    },
+    {
+      "id": 12,
+      "questionHi": "'भारतीय समाजशास्त्री' की मुख्य सारणी के अनुसार \"जाति की 6 विशेषताएँ, जनजातीय बहस — जाति संरचना व 'पिछड़े हिंदू' दृष्टिकोण\" किससे जुड़ा है?",
+      "questionEn": "According to 'Indian Sociologists' summary, which matches \"6 features of Caste, Tribal assimilation — Defined structural rules of traditional caste\"?",
+      "optionsHi": [
+        "डी.पी. मुखर्जी",
+        "ए.आर. देसाई",
+        "जी.एस. घुर्ये",
+        "एम.एन. श्रीनिवास"
+      ],
+      "optionsEn": [
+        "D.P. Mukerji",
+        "A.R. Desai",
+        "G.S. Ghurye",
+        "M.N. Srinivas"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार जी.एस. घुर्ये की विशेषता 'जाति की 6 विशेषताएँ, जनजातीय बहस' (जाति संरचना व 'पिछड़े हिंदू' दृष्टिकोण) है।",
+      "explanationEn": "From the table, G.S. Ghurye corresponds to '6 features of Caste, Tribal assimilation' (Defined structural rules of traditional caste)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'भारतीय समाजशास्त्री' की मुख्य सारणी के अनुसार \"जीवंत परंपरा (श्रुति, स्मृति, अनुभव) — परंपरा व आधुनिकता के द्वंद्व से भारतीय परिवर्तन\" किससे जुड़ा है?",
+      "questionEn": "According to 'Indian Sociologists' summary, which matches \"Living Tradition (Shruti, Smriti, Anubhava) — Indian change grows through internal tradition–modernity dialectics\"?",
+      "optionsHi": [
+        "ए.आर. देसाई",
+        "एम.एन. श्रीनिवास",
+        "जी.एस. घुर्ये",
+        "डी.पी. मुखर्जी"
+      ],
+      "optionsEn": [
+        "A.R. Desai",
+        "M.N. Srinivas",
+        "G.S. Ghurye",
+        "D.P. Mukerji"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार डी.पी. मुखर्जी की विशेषता 'जीवंत परंपरा (श्रुति, स्मृति, अनुभव)' (परंपरा व आधुनिकता के द्वंद्व से भारतीय परिवर्तन) है।",
+      "explanationEn": "From the table, D.P. Mukerji corresponds to 'Living Tradition (Shruti, Smriti, Anubhava)' (Indian change grows through internal tradition–modernity dialectics)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'भारतीय समाजशास्त्री' की मुख्य सारणी के अनुसार \"भारतीय राष्ट्रवाद, कल्याणकारी राज्य आलोचना — मार्क्सवादी विश्लेषण व पूँजीवादी राज्य सीमाएँ\" किससे जुड़ा है?",
+      "questionEn": "According to 'Indian Sociologists' summary, which matches \"Social Background of Nationalism, Welfare State — Marxist critique testing state welfare claims\"?",
+      "optionsHi": [
+        "ए.आर. देसाई",
+        "एम.एन. श्रीनिवास",
+        "जी.एस. घुर्ये",
+        "डी.पी. मुखर्जी"
+      ],
+      "optionsEn": [
+        "A.R. Desai",
+        "M.N. Srinivas",
+        "G.S. Ghurye",
+        "D.P. Mukerji"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार ए.आर. देसाई की विशेषता 'भारतीय राष्ट्रवाद, कल्याणकारी राज्य आलोचना' (मार्क्सवादी विश्लेषण व पूँजीवादी राज्य सीमाएँ) है।",
+      "explanationEn": "From the table, A.R. Desai corresponds to 'Social Background of Nationalism, Welfare State' (Marxist critique testing state welfare claims)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'भारतीय समाजशास्त्री' की मुख्य सारणी के अनुसार \"प्रभु जाति, संस्कृतिकरण, क्षेत्रीय दृष्टिकोण — रामपुरा ग्राम फील्डवर्क; गतिशील भारतीय गाँव\" किससे जुड़ा है?",
+      "questionEn": "According to 'Indian Sociologists' summary, which matches \"Dominant Caste, Sanskritisation, Field View — Rampura village study challenging static village myth\"?",
+      "optionsHi": [
+        "जी.एस. घुर्ये",
+        "एम.एन. श्रीनिवास",
+        "डी.पी. मुखर्जी",
+        "ए.आर. देसाई"
+      ],
+      "optionsEn": [
+        "G.S. Ghurye",
+        "M.N. Srinivas",
+        "D.P. Mukerji",
+        "A.R. Desai"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार एम.एन. श्रीनिवास की विशेषता 'प्रभु जाति, संस्कृतिकरण, क्षेत्रीय दृष्टिकोण' (रामपुरा ग्राम फील्डवर्क; गतिशील भारतीय गाँव) है।",
+      "explanationEn": "From the table, M.N. Srinivas corresponds to 'Dominant Caste, Sanskritisation, Field View' (Rampura village study challenging static village myth)."
+    }
+  ]
+}

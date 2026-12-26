@@ -1,0 +1,596 @@
+{
+  "classNumber": 12,
+  "subjectKey": "sociology",
+  "adhyayNumber": 12,
+  "labelHi": "अध्याय 12",
+  "labelEn": "Chapter 12",
+  "bookHi": "भारत में सामाजिक परिवर्तन एवं विकास",
+  "bookEn": "Social Change and Development in India",
+  "sectionHi": "अध्याय 5 (परिवर्तन)",
+  "sectionEn": "Change Ch 5",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "औद्योगिक समाज में परिवर्तन और विकास",
+  "titleEn": "Change and Development in Industrial Society",
+  "subtitleHi": "संगठित-असंगठित रोजगार, 1991 के बाद कार्य बदलाव, वैज्ञानिक प्रबंधन व हड़तालें",
+  "subtitleEn": "Organised vs unorganised industry, Taylorism/Fordism, working conditions & 1982 Bombay Textile Strike",
+  "summaryHi": "औद्योगिक समाज में काम का स्वरूप श्रम विभाजन व मशीनों से तय होता है। भारत में 90% श्रमिक असंगठित क्षेत्र (बिना सुरक्षा) में हैं; 1991 के बाद आउटसोर्सिंग व संविदा कार्य बढ़े जबकि खनन-गृह आधारित कार्य में जोखिम बने रहे।",
+  "summaryEn": "Industrial work centres on mechanised division of labour. Over 90% of India's industrial workers labour in the insecure unorganised sector, facing Taylorism, outsourcing and precarious contracts (e.g. 1982 Bombay Textile Strike).",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "संगठित बनाम असंगठित उद्योग",
+      "termEn": "Organised vs Unorganised Sector",
+      "meaningHi": "संगठित (≥10 श्रमिक पंजीकृत, नियमित वेतन, PF, पेंशन — <10% श्रमिक); असंगठित (छोटे कारखाने, दिहाड़ी, कोई सुरक्षा नहीं — ~90%+ श्रमिक)",
+      "meaningEn": "Organised (registered ≥10 workers, PF/pension — <10%); Unorganised (small workshops, zero job/social security — ~90%+)"
+    },
+    {
+      "termHi": "टेलरवाद व वैज्ञानिक प्रबंधन",
+      "termEn": "Taylorism & Scientific Management",
+      "meaningHi": "फ्रेडरिक टेलर की समय-गति (Time-Motion) प्रणाली — काम को छोटे दोहराव वाले टुकड़ों में बाँटकर श्रमिक गति को मशीन (असेंबली लाइन/फोर्डवाद) से नियंत्रित करना",
+      "meaningEn": "F.W. Taylor's time-motion system breaking tasks into repetitive timed steps driven by assembly-line pace (Fordism)"
+    },
+    {
+      "termHi": "मार्क्स का अलगाव (Alienation)",
+      "termEn": "Marx on Worker Alienation",
+      "meaningHi": "मशीनों के नियंत्रण, काम के दोहराव व उत्पाद पर स्वामित्व न होने से श्रमिक अपने काम, उत्पाद व सहकर्मियों से विमुख (Alienated) हो जाता है",
+      "meaningEn": "Workers lose creativity and autonomy when paced by assembly lines and cut off from finished goods"
+    },
+    {
+      "termHi": "1991 व बाह्यस्रोतन (Outsourcing)",
+      "termEn": "Post-1991 Outsourcing & IT",
+      "meaningHi": "स्थायी नौकरी की जगह ठेका श्रमिक (Contract Workers); दूसरी ओर IT व BPO में नाइट शिफ्ट, 'टाइम स्लेवरी' व पेशेवर पहचान की नई कार्य संस्कृति",
+      "meaningEn": "Permanent factory roles replaced by contract/outsourced labour; IT/BPO brings night shifts & 'time slavery'"
+    },
+    {
+      "termHi": "गृह-आधारित उद्योग (बीड़ी/जरी)",
+      "termEn": "Home-Based Industry (Beedi/Zari)",
+      "meaningHi": "लाखों महिलाएँ व बच्चे घर पर टुकड़ा-दर (Piece-rate) पर बीड़ी लपेटने, जरी, चूड़ी व अगरबत्ती का कार्य करते हैं — सस्ता व अदृश्य श्रम, स्वास्थ्य हानि",
+      "meaningEn": "Women & children paid low piece-rates at home for beedi rolling, jari & carpets via contractors"
+    },
+    {
+      "termHi": "1982 बॉम्बे कपड़ा मिल हड़ताल",
+      "termEn": "1982 Bombay Textile Strike",
+      "meaningHi": "डॉ. दत्ता सामंत के नेतृत्व में 2.5 लाख मिल मजदूरों की 2-वर्षीय ऐतिहासिक हड़ताल — बेहतर वेतन व ट्रेड यूनियन मान्यता की माँग; अंततः मिलें बंद व पावरलूम उभरे",
+      "meaningEn": "Led by Dr. Datta Samant involving 250,000 workers; lasted nearly 2 years before mills shut & shifted to powerlooms"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "औद्योगिक समाज में काम का स्वरूप श्रम विभाजन व मशीनों से तय होता है। भारत में 90% श्रमिक असंगठित क्षेत्र (बिना सुरक्षा) में हैं; 1991 के बाद आउटसोर्सिंग व संविदा कार्य बढ़े जबकि खनन-गृह आधारित कार्य में जोखिम बने रहे।",
+        "पुस्तक संदर्भ: 'भारत में सामाजिक परिवर्तन एवं विकास' (अध्याय 5 (परिवर्तन)) के अंतर्गत 'औद्योगिक समाज में परिवर्तन और विकास' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: संगठित बनाम असंगठित उद्योग — संगठित (≥10 श्रमिक पंजीकृत, नियमित वेतन, PF, पेंशन — <10% श्रमिक); असंगठित (छोटे कारखाने, दिहाड़ी, कोई सुरक्षा नहीं — ~90%+ श्रमिक)।",
+        "पूरक सिद्धांत: टेलरवाद व वैज्ञानिक प्रबंधन — फ्रेडरिक टेलर की समय-गति (Time-Motion) प्रणाली — काम को छोटे दोहराव वाले टुकड़ों में बाँटकर श्रमिक गति को मशीन (असेंबली लाइन/फोर्डवाद) से नियंत्रित करना।"
+      ],
+      "pointsEn": [
+        "Industrial work centres on mechanised division of labour. Over 90% of India's industrial workers labour in the insecure unorganised sector, facing Taylorism, outsourcing and precarious contracts (e.g. 1982 Bombay Textile Strike).",
+        "Textbook context: Within 'Social Change and Development in India' (Change Ch 5), 'Change and Development in Industrial Society' builds foundational mastery.",
+        "Core concept: Organised vs Unorganised Sector — Organised (registered ≥10 workers, PF/pension — <10%); Unorganised (small workshops, zero job/social security — ~90%+).",
+        "Supporting idea: Taylorism & Scientific Management — F.W. Taylor's time-motion system breaking tasks into repetitive timed steps driven by assembly-line pace (Fordism)."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "हैरी ब्रेवरमैन ने दिखाया कि मशीनीकरण और 'डिस्किलिंग' (Deskilling) श्रमिकों के पारंपरिक कौशल को छीनकर काम को उबाऊ बना देते हैं।",
+        "खदानों (कोयला व अभ्रक खनन) में भूमिगत छत गिरने, बाढ़, गैस विस्फोट व फेफड़ों के रोग (Silicosis) भारी कार्य-जोखिम हैं।",
+        "मत्स्य प्रसंस्करण व आईटी-कॉल सेंटर में युवा कार्यबल (विशेषकर महिलाएं) रात की शिफ्ट व सख्त लक्ष्य दबाव ('Burnout') झेलते हैं।",
+        "सरकारी कारखानों (जैसे भिलाई, BHEL) में स्थायी आवास व चिकित्सा थी, पर निजीकरण व ठेका प्रथा से ये लाभ सिकुड़ रहे हैं।"
+      ],
+      "pointsEn": [
+        "Harry Braverman warned automated Taylorism causes 'deskilling', stripping craft pride from factory hands.",
+        "Underground coal and open-cast mines pose lethal roof-collapse, flooding and silicosis hazards.",
+        "Call-centre shifts aligned to US/UK time zones reshape urban family clocks and youth lifestyles.",
+        "Informal subcontracting lets big brands lower wage bills while shifting risks to tiny sweatshops."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "भारत की GDP में उद्योग व निर्माण की बड़ी हिस्सेदारी होने के बावजूद स्थायी औपचारिक रोजगार नहीं बढ़ा।",
+        "बीड़ी उद्योग में ठेकेदार तेंदू पत्ता व तंबाकू देकर कम मजदूरी पर घर बैठी महिलाओं से श्रम करवाता है; स्वास्थ्य बीमा प्रायः नदारद रहता है।",
+        "सॉफ्टवेयर इंजीनियर व गिग डिलीवरी कर्मी दोनों 'लचीलेपन' (Flexibility) के नाम पर अनिश्चित कार्य घंटों से जूझते हैं।",
+        "ट्रेड यूनियनें (जैसे INTUC, AITUC, SEWA) असंगठित श्रमिकों के अधिकारों हेतु संघर्ष कर रही हैं।",
+        "सारणी त्वरित बिंदु: संगठित कारखाना (PSU/निजी) — स्थायी वेतन, PF, श्रम कानून व यूनियन (ठेकाकरण (Contract) से स्थायी पद घटना); टेलरवाद / असेंबली लाइन — मशीन चालित तीव्र समयबद्ध दोहराव (कौशल ह्रास (Deskilling) व अलगाव); गृह-आधारित कार्य (बीड़ी) — ठेकेदार द्वारा घर पर पीस-रेट भुगतान (अति निम्न आय, बाल श्रम व तंबाकू रोग); IT / BPO सेवा उद्योग — कंप्यूटर आधारित, वैश्विक ग्राहक शिफ्ट (रात्रि पाली, समय दासता व लक्ष्य तनाव)।"
+      ],
+      "pointsEn": [
+        "India's gig economy and contractualisation reflect ongoing informalisation despite modern factories.",
+        "Piece-rate home workers lack minimum wage enforcement and ergonomic safeguards.",
+        "Organisations like SEWA unionise informal self-employed and home-based women workers.",
+        "Strict enforcement of industrial safety codes is vital for mining and construction labour.",
+        "Quick table highlight: Organised Factory — Regular pay, PF, pensions & unions (Shrinking due to contract hiring); Taylorism / Fordism — Assembly-line timed repetition (Deskilling & worker alienation); Home-Based Work (Beedi) — Contractor piece-rate in rural/slum homes (Sub-minimum pay, invisible child labour & illness); IT / BPO Hubs — Global outsourcing & flexible shifts (Night-shift burnout & 'time slavery')."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "संगठित बनाम असंगठित उद्योग — संगठित (≥10 श्रमिक पंजीकृत, नियमित वेतन, PF, पेंशन — <10% श्रमिक); असंगठित (छोटे कारखाने, दिहाड़ी, कोई सुरक्षा नहीं — ~90%+ श्रमिक)।",
+        "टेलरवाद व वैज्ञानिक प्रबंधन — फ्रेडरिक टेलर की समय-गति (Time-Motion) प्रणाली — काम को छोटे दोहराव वाले टुकड़ों में बाँटकर श्रमिक गति को मशीन (असेंबली लाइन/फोर्डवाद) से नियंत्रित करना।",
+        "मार्क्स का अलगाव (Alienation) — मशीनों के नियंत्रण, काम के दोहराव व उत्पाद पर स्वामित्व न होने से श्रमिक अपने काम, उत्पाद व सहकर्मियों से विमुख (Alienated) हो जाता है।",
+        "1991 व बाह्यस्रोतन (Outsourcing) — स्थायी नौकरी की जगह ठेका श्रमिक (Contract Workers); दूसरी ओर IT व BPO में नाइट शिफ्ट, 'टाइम स्लेवरी' व पेशेवर पहचान की नई कार्य संस्कृति।",
+        "गृह-आधारित उद्योग (बीड़ी/जरी) — लाखों महिलाएँ व बच्चे घर पर टुकड़ा-दर (Piece-rate) पर बीड़ी लपेटने, जरी, चूड़ी व अगरबत्ती का कार्य करते हैं — सस्ता व अदृश्य श्रम, स्वास्थ्य हानि।",
+        "1982 बॉम्बे कपड़ा मिल हड़ताल — डॉ. दत्ता सामंत के नेतृत्व में 2.5 लाख मिल मजदूरों की 2-वर्षीय ऐतिहासिक हड़ताल — बेहतर वेतन व ट्रेड यूनियन मान्यता की माँग; अंततः मिलें बंद व पावरलूम उभरे।"
+      ],
+      "pointsEn": [
+        "Organised vs Unorganised Sector — Organised (registered ≥10 workers, PF/pension — <10%); Unorganised (small workshops, zero job/social security — ~90%+).",
+        "Taylorism & Scientific Management — F.W. Taylor's time-motion system breaking tasks into repetitive timed steps driven by assembly-line pace (Fordism).",
+        "Marx on Worker Alienation — Workers lose creativity and autonomy when paced by assembly lines and cut off from finished goods.",
+        "Post-1991 Outsourcing & IT — Permanent factory roles replaced by contract/outsourced labour; IT/BPO brings night shifts & 'time slavery'.",
+        "Home-Based Industry (Beedi/Zari) — Women & children paid low piece-rates at home for beedi rolling, jari & carpets via contractors.",
+        "1982 Bombay Textile Strike — Led by Dr. Datta Samant involving 250,000 workers; lasted nearly 2 years before mills shut & shifted to powerlooms."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "विश्लेषण: 'औद्योगीकरण से समानता आती है या नई असमानताएँ पैदा होती हैं?' — भारत के संदर्भ में लिखें।",
+        "केस अभ्यास: 1982 की बॉम्बे कपड़ा मिल हड़ताल के कारण व दीर्घकालीन परिणाम (मिल बंद, पावरलूम बदलाव) लिखें।",
+        "तुलना: टेलरवाद (असेंबली लाइन) बनाम आधुनिक ज्ञान-आधारित/BPO कार्य संस्कृति।",
+        "परीक्षा टिप: बीड़ी लपेटने वाली महिलाओं की 'टुकड़ा-दर' (Piece-rate) प्रणाली व खनन जोखिम (Silicosis) जरूर लिखें।"
+      ],
+      "pointsEn": [
+        "Essay prep: Evaluate how industrialisation reduces some barriers yet creates new class & contract divides.",
+        "Case note: Causes and long-term impact of the 1982 Bombay Textile Strike (Dr. Datta Samant).",
+        "Compare: Traditional assembly-line Taylorism vs modern BPO/IT 'flexitime & night-shift' culture.",
+        "Exam tip: Highlight Home-based piece-rate labour (beedi industry) and underground mining hazards."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "औद्योगिक कार्य व्यवस्था के रूप एवं चुनौतियाँ",
+      "titleEn": "Industrial Work Forms & Labour Challenges",
+      "headersHi": [
+        "कार्य क्षेत्र",
+        "प्रमुख विशेषता",
+        "श्रमिक चुनौती"
+      ],
+      "headersEn": [
+        "Work Sector",
+        "Key Characteristics",
+        "Labour Challenge"
+      ],
+      "rowsHi": [
+        [
+          "संगठित कारखाना (PSU/निजी)",
+          "स्थायी वेतन, PF, श्रम कानून व यूनियन",
+          "ठेकाकरण (Contract) से स्थायी पद घटना"
+        ],
+        [
+          "टेलरवाद / असेंबली लाइन",
+          "मशीन चालित तीव्र समयबद्ध दोहराव",
+          "कौशल ह्रास (Deskilling) व अलगाव"
+        ],
+        [
+          "गृह-आधारित कार्य (बीड़ी)",
+          "ठेकेदार द्वारा घर पर पीस-रेट भुगतान",
+          "अति निम्न आय, बाल श्रम व तंबाकू रोग"
+        ],
+        [
+          "IT / BPO सेवा उद्योग",
+          "कंप्यूटर आधारित, वैश्विक ग्राहक शिफ्ट",
+          "रात्रि पाली, समय दासता व लक्ष्य तनाव"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Organised Factory",
+          "Regular pay, PF, pensions & unions",
+          "Shrinking due to contract hiring"
+        ],
+        [
+          "Taylorism / Fordism",
+          "Assembly-line timed repetition",
+          "Deskilling & worker alienation"
+        ],
+        [
+          "Home-Based Work (Beedi)",
+          "Contractor piece-rate in rural/slum homes",
+          "Sub-minimum pay, invisible child labour & illness"
+        ],
+        [
+          "IT / BPO Hubs",
+          "Global outsourcing & flexible shifts",
+          "Night-shift burnout & 'time slavery'"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'औद्योगिक समाज में परिवर्तन और विकास' अध्याय के संदर्भ में 'संगठित बनाम असंगठित उद्योग' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Organised vs Unorganised Sector' in the context of 'Change and Development in Industrial Society'.",
+      "answerHi": "संगठित बनाम असंगठित उद्योग: संगठित (≥10 श्रमिक पंजीकृत, नियमित वेतन, PF, पेंशन — <10% श्रमिक); असंगठित (छोटे कारखाने, दिहाड़ी, कोई सुरक्षा नहीं — ~90%+ श्रमिक)।",
+      "answerEn": "Organised vs Unorganised Sector: Organised (registered ≥10 workers, PF/pension — <10%); Unorganised (small workshops, zero job/social security — ~90%+)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'टेलरवाद व वैज्ञानिक प्रबंधन' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'Taylorism & Scientific Management'?",
+      "answerHi": "टेलरवाद व वैज्ञानिक प्रबंधन: फ्रेडरिक टेलर की समय-गति (Time-Motion) प्रणाली — काम को छोटे दोहराव वाले टुकड़ों में बाँटकर श्रमिक गति को मशीन (असेंबली लाइन/फोर्डवाद) से नियंत्रित करना।",
+      "answerEn": "Taylorism & Scientific Management: F.W. Taylor's time-motion system breaking tasks into repetitive timed steps driven by assembly-line pace (Fordism)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'औद्योगिक समाज में परिवर्तन और विकास' में 'मार्क्स का अलगाव (Alienation)' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Marx on Worker Alienation' in 'Change and Development in Industrial Society' in one sentence.",
+      "answerHi": "मार्क्स का अलगाव (Alienation) का अर्थ मशीनों के नियंत्रण, काम के दोहराव व उत्पाद पर स्वामित्व न होने से श्रमिक अपने काम, उत्पाद व सहकर्मियों से विमुख (Alienated) हो जाता है है।",
+      "answerEn": "Marx on Worker Alienation refers to Workers lose creativity and autonomy when paced by assembly lines and cut off from finished goods."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'1991 व बाह्यस्रोतन (Outsourcing)' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Post-1991 Outsourcing & IT' used?",
+      "answerHi": "1991 व बाह्यस्रोतन (Outsourcing): स्थायी नौकरी की जगह ठेका श्रमिक (Contract Workers); दूसरी ओर IT व BPO में नाइट शिफ्ट, 'टाइम स्लेवरी' व पेशेवर पहचान की नई कार्य संस्कृति।",
+      "answerEn": "Post-1991 Outsourcing & IT: Permanent factory roles replaced by contract/outsourced labour; IT/BPO brings night shifts & 'time slavery'."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'औद्योगिक समाज में परिवर्तन और विकास' में 'संगठित बनाम असंगठित उद्योग' और 'टेलरवाद व वैज्ञानिक प्रबंधन' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Organised vs Unorganised Sector' and 'Taylorism & Scientific Management' in 'Change and Development in Industrial Society'.",
+      "answerHi": "(1) संगठित बनाम असंगठित उद्योग: संगठित (≥10 श्रमिक पंजीकृत, नियमित वेतन, PF, पेंशन — <10% श्रमिक); असंगठित (छोटे कारखाने, दिहाड़ी, कोई सुरक्षा नहीं — ~90%+ श्रमिक)। (2) टेलरवाद व वैज्ञानिक प्रबंधन: फ्रेडरिक टेलर की समय-गति (Time-Motion) प्रणाली — काम को छोटे दोहराव वाले टुकड़ों में बाँटकर श्रमिक गति को मशीन (असेंबली लाइन/फोर्डवाद) से नियंत्रित करना। (3) हैरी ब्रेवरमैन ने दिखाया कि मशीनीकरण और 'डिस्किलिंग' (Deskilling) श्रमिकों के पारंपरिक कौशल को छीनकर काम को उबाऊ बना देते हैं।",
+      "answerEn": "(1) Organised vs Unorganised Sector: Organised (registered ≥10 workers, PF/pension — <10%); Unorganised (small workshops, zero job/social security — ~90%+). (2) Taylorism & Scientific Management: F.W. Taylor's time-motion system breaking tasks into repetitive timed steps driven by assembly-line pace (Fordism). (3) Harry Braverman warned automated Taylorism causes 'deskilling', stripping craft pride from factory hands."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'मार्क्स का अलगाव (Alienation)' तथा 'गृह-आधारित उद्योग (बीड़ी/जरी)' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Marx on Worker Alienation' and 'Home-Based Industry (Beedi/Zari)'.",
+      "answerHi": "(1) मार्क्स का अलगाव (Alienation): मशीनों के नियंत्रण, काम के दोहराव व उत्पाद पर स्वामित्व न होने से श्रमिक अपने काम, उत्पाद व सहकर्मियों से विमुख (Alienated) हो जाता है। (2) गृह-आधारित उद्योग (बीड़ी/जरी): लाखों महिलाएँ व बच्चे घर पर टुकड़ा-दर (Piece-rate) पर बीड़ी लपेटने, जरी, चूड़ी व अगरबत्ती का कार्य करते हैं — सस्ता व अदृश्य श्रम, स्वास्थ्य हानि। (3) व्यावहारिक पक्ष: भारत की GDP में उद्योग व निर्माण की बड़ी हिस्सेदारी होने के बावजूद स्थायी औपचारिक रोजगार नहीं बढ़ा।",
+      "answerEn": "(1) Marx on Worker Alienation: Workers lose creativity and autonomy when paced by assembly lines and cut off from finished goods. (2) Home-Based Industry (Beedi/Zari): Women & children paid low piece-rates at home for beedi rolling, jari & carpets via contractors. (3) Practical relevance: India's gig economy and contractualisation reflect ongoing informalisation despite modern factories."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'औद्योगिक समाज में परिवर्तन और विकास' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Change and Development in Industrial Society' in three points.",
+      "answerHi": "(1) भारत की GDP में उद्योग व निर्माण की बड़ी हिस्सेदारी होने के बावजूद स्थायी औपचारिक रोजगार नहीं बढ़ा। (2) बीड़ी उद्योग में ठेकेदार तेंदू पत्ता व तंबाकू देकर कम मजदूरी पर घर बैठी महिलाओं से श्रम करवाता है; स्वास्थ्य बीमा प्रायः नदारद रहता है। (3) सॉफ्टवेयर इंजीनियर व गिग डिलीवरी कर्मी दोनों 'लचीलेपन' (Flexibility) के नाम पर अनिश्चित कार्य घंटों से जूझते हैं।",
+      "answerEn": "(1) India's gig economy and contractualisation reflect ongoing informalisation despite modern factories. (2) Piece-rate home workers lack minimum wage enforcement and ergonomic safeguards. (3) Organisations like SEWA unionise informal self-employed and home-based women workers."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'औद्योगिक समाज में परिवर्तन और विकास' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Change and Development in Industrial Society'.",
+      "answerHi": "(1) विश्लेषण: 'औद्योगीकरण से समानता आती है या नई असमानताएँ पैदा होती हैं?' — भारत के संदर्भ में लिखें। (2) केस अभ्यास: 1982 की बॉम्बे कपड़ा मिल हड़ताल के कारण व दीर्घकालीन परिणाम (मिल बंद, पावरलूम बदलाव) लिखें। (3) तुलना: टेलरवाद (असेंबली लाइन) बनाम आधुनिक ज्ञान-आधारित/BPO कार्य संस्कृति।",
+      "answerEn": "(1) Essay prep: Evaluate how industrialisation reduces some barriers yet creates new class & contract divides. (2) Case note: Causes and long-term impact of the 1982 Bombay Textile Strike (Dr. Datta Samant). (3) Compare: Traditional assembly-line Taylorism vs modern BPO/IT 'flexitime & night-shift' culture."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'औद्योगिक समाज में परिवर्तन और विकास' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Change and Development in Industrial Society'.",
+      "answerHi": "औद्योगिक समाज में काम का स्वरूप श्रम विभाजन व मशीनों से तय होता है। भारत में 90% श्रमिक असंगठित क्षेत्र (बिना सुरक्षा) में हैं; 1991 के बाद आउटसोर्सिंग व संविदा कार्य बढ़े जबकि खनन-गृह आधारित कार्य में जोखिम बने रहे। मुख्य घटक: (1) हैरी ब्रेवरमैन ने दिखाया कि मशीनीकरण और 'डिस्किलिंग' (Deskilling) श्रमिकों के पारंपरिक कौशल को छीनकर काम को उबाऊ बना देते हैं। (2) खदानों (कोयला व अभ्रक खनन) में भूमिगत छत गिरने, बाढ़, गैस विस्फोट व फेफड़ों के रोग (Silicosis) भारी कार्य-जोखिम हैं। (3) मत्स्य प्रसंस्करण व आईटी-कॉल सेंटर में युवा कार्यबल (विशेषकर महिलाएं) रात की शिफ्ट व सख्त लक्ष्य दबाव ('Burnout') झेलते हैं। (4) सरकारी कारखानों (जैसे भिलाई, BHEL) में स्थायी आवास व चिकित्सा थी, पर निजीकरण व ठेका प्रथा से ये लाभ सिकुड़ रहे हैं। तुलनात्मक सारणी के अनुसार: संगठित कारखाना (PSU/निजी) — स्थायी वेतन, PF, श्रम कानून व यूनियन (ठेकाकरण (Contract) से स्थायी पद घटना); टेलरवाद / असेंबली लाइन — मशीन चालित तीव्र समयबद्ध दोहराव (कौशल ह्रास (Deskilling) व अलगाव); गृह-आधारित कार्य (बीड़ी) — ठेकेदार द्वारा घर पर पीस-रेट भुगतान (अति निम्न आय, बाल श्रम व तंबाकू रोग); IT / BPO सेवा उद्योग — कंप्यूटर आधारित, वैश्विक ग्राहक शिफ्ट (रात्रि पाली, समय दासता व लक्ष्य तनाव)।",
+      "answerEn": "Industrial work centres on mechanised division of labour. Over 90% of India's industrial workers labour in the insecure unorganised sector, facing Taylorism, outsourcing and precarious contracts (e.g. 1982 Bombay Textile Strike). Core components: (1) Harry Braverman warned automated Taylorism causes 'deskilling', stripping craft pride from factory hands. (2) Underground coal and open-cast mines pose lethal roof-collapse, flooding and silicosis hazards. (3) Call-centre shifts aligned to US/UK time zones reshape urban family clocks and youth lifestyles. (4) Informal subcontracting lets big brands lower wage bills while shifting risks to tiny sweatshops. Key comparison: Organised Factory — Regular pay, PF, pensions & unions (Shrinking due to contract hiring); Taylorism / Fordism — Assembly-line timed repetition (Deskilling & worker alienation); Home-Based Work (Beedi) — Contractor piece-rate in rural/slum homes (Sub-minimum pay, invisible child labour & illness); IT / BPO Hubs — Global outsourcing & flexible shifts (Night-shift burnout & 'time slavery')."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'औद्योगिक समाज में परिवर्तन और विकास' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Change and Development in Industrial Society' with examples.",
+      "answerHi": "तुलनात्मक विवरण (औद्योगिक कार्य व्यवस्था के रूप एवं चुनौतियाँ): संगठित कारखाना (PSU/निजी) — स्थायी वेतन, PF, श्रम कानून व यूनियन (ठेकाकरण (Contract) से स्थायी पद घटना); टेलरवाद / असेंबली लाइन — मशीन चालित तीव्र समयबद्ध दोहराव (कौशल ह्रास (Deskilling) व अलगाव); गृह-आधारित कार्य (बीड़ी) — ठेकेदार द्वारा घर पर पीस-रेट भुगतान (अति निम्न आय, बाल श्रम व तंबाकू रोग); IT / BPO सेवा उद्योग — कंप्यूटर आधारित, वैश्विक ग्राहक शिफ्ट (रात्रि पाली, समय दासता व लक्ष्य तनाव)। इसके अतिरिक्त 1991 व बाह्यस्रोतन (Outsourcing) (स्थायी नौकरी की जगह ठेका श्रमिक (Contract Workers); दूसरी ओर IT व BPO में नाइट शिफ्ट, 'टाइम स्लेवरी' व पेशेवर पहचान की नई कार्य संस्कृति) तथा 1982 बॉम्बे कपड़ा मिल हड़ताल (डॉ. दत्ता सामंत के नेतृत्व में 2.5 लाख मिल मजदूरों की 2-वर्षीय ऐतिहासिक हड़ताल — बेहतर वेतन व ट्रेड यूनियन मान्यता की माँग; अंततः मिलें बंद व पावरलूम उभरे) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Industrial Work Forms & Labour Challenges): Organised Factory — Regular pay, PF, pensions & unions (Shrinking due to contract hiring); Taylorism / Fordism — Assembly-line timed repetition (Deskilling & worker alienation); Home-Based Work (Beedi) — Contractor piece-rate in rural/slum homes (Sub-minimum pay, invisible child labour & illness); IT / BPO Hubs — Global outsourcing & flexible shifts (Night-shift burnout & 'time slavery'). Furthermore, Post-1991 Outsourcing & IT (Permanent factory roles replaced by contract/outsourced labour; IT/BPO brings night shifts & 'time slavery') and 1982 Bombay Textile Strike (Led by Dr. Datta Samant involving 250,000 workers; lasted nearly 2 years before mills shut & shifted to powerlooms) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'औद्योगिक समाज में परिवर्तन और विकास' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Change and Development in Industrial Society' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) भारत की GDP में उद्योग व निर्माण की बड़ी हिस्सेदारी होने के बावजूद स्थायी औपचारिक रोजगार नहीं बढ़ा। (2) बीड़ी उद्योग में ठेकेदार तेंदू पत्ता व तंबाकू देकर कम मजदूरी पर घर बैठी महिलाओं से श्रम करवाता है; स्वास्थ्य बीमा प्रायः नदारद रहता है। (3) सॉफ्टवेयर इंजीनियर व गिग डिलीवरी कर्मी दोनों 'लचीलेपन' (Flexibility) के नाम पर अनिश्चित कार्य घंटों से जूझते हैं। (4) गृह-आधारित उद्योग (बीड़ी/जरी): लाखों महिलाएँ व बच्चे घर पर टुकड़ा-दर (Piece-rate) पर बीड़ी लपेटने, जरी, चूड़ी व अगरबत्ती का कार्य करते हैं — सस्ता व अदृश्य श्रम, स्वास्थ्य हानि। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) India's gig economy and contractualisation reflect ongoing informalisation despite modern factories. (2) Piece-rate home workers lack minimum wage enforcement and ergonomic safeguards. (3) Organisations like SEWA unionise informal self-employed and home-based women workers. (4) Home-Based Industry (Beedi/Zari): Women & children paid low piece-rates at home for beedi rolling, jari & carpets via contractors. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'औद्योगिक समाज में परिवर्तन और विकास' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Change and Development in Industrial Society'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) विश्लेषण: 'औद्योगीकरण से समानता आती है या नई असमानताएँ पैदा होती हैं?' — भारत के संदर्भ में लिखें। (2) केस अभ्यास: 1982 की बॉम्बे कपड़ा मिल हड़ताल के कारण व दीर्घकालीन परिणाम (मिल बंद, पावरलूम बदलाव) लिखें। (3) तुलना: टेलरवाद (असेंबली लाइन) बनाम आधुनिक ज्ञान-आधारित/BPO कार्य संस्कृति। (4) परीक्षा टिप: बीड़ी लपेटने वाली महिलाओं की 'टुकड़ा-दर' (Piece-rate) प्रणाली व खनन जोखिम (Silicosis) जरूर लिखें। मौखिकी हेतु सभी मुख्य शब्द (संगठित बनाम असंगठित उद्योग, टेलरवाद व वैज्ञानिक प्रबंधन, मार्क्स का अलगाव (Alienation)) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Essay prep: Evaluate how industrialisation reduces some barriers yet creates new class & contract divides. (2) Case note: Causes and long-term impact of the 1982 Bombay Textile Strike (Dr. Datta Samant). (3) Compare: Traditional assembly-line Taylorism vs modern BPO/IT 'flexitime & night-shift' culture. (4) Exam tip: Highlight Home-based piece-rate labour (beedi industry) and underground mining hazards. Keep core terms (Organised vs Unorganised Sector, Taylorism & Scientific Management, Marx on Worker Alienation) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'औद्योगिक समाज में परिवर्तन और विकास' के अंतर्गत किसका अर्थ \"संगठित (≥10 श्रमिक पंजीकृत, नियमित वेतन, PF, पेंशन — <10% श्रमिक); असंगठित (छोटे कारखाने, दिहाड़ी, कोई सुरक्षा नहीं — ~90%+ श्रमिक)\" है?",
+      "questionEn": "Under 'Change and Development in Industrial Society', which concept means \"Organised (registered ≥10 workers, PF/pension — <10%); Unorganised (small workshops, zero job/social security — ~90%+)\"?",
+      "optionsHi": [
+        "संगठित बनाम असंगठित उद्योग",
+        "टेलरवाद व वैज्ञानिक प्रबंधन",
+        "मार्क्स का अलगाव (Alienation)",
+        "1991 व बाह्यस्रोतन (Outsourcing)"
+      ],
+      "optionsEn": [
+        "Organised vs Unorganised Sector",
+        "Taylorism & Scientific Management",
+        "Marx on Worker Alienation",
+        "Post-1991 Outsourcing & IT"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "संगठित बनाम असंगठित उद्योग: संगठित (≥10 श्रमिक पंजीकृत, नियमित वेतन, PF, पेंशन — <10% श्रमिक); असंगठित (छोटे कारखाने, दिहाड़ी, कोई सुरक्षा नहीं — ~90%+ श्रमिक)।",
+      "explanationEn": "Organised vs Unorganised Sector: Organised (registered ≥10 workers, PF/pension — <10%); Unorganised (small workshops, zero job/social security — ~90%+)."
+    },
+    {
+      "id": 2,
+      "questionHi": "'औद्योगिक समाज में परिवर्तन और विकास' के अंतर्गत किसका अर्थ \"फ्रेडरिक टेलर की समय-गति (Time-Motion) प्रणाली — काम को छोटे दोहराव वाले टुकड़ों में बाँटकर श्रमिक गति को मशीन (असेंबली लाइन/फोर्डवाद) से नियंत्रित करना\" है?",
+      "questionEn": "Under 'Change and Development in Industrial Society', which concept means \"F.W. Taylor's time-motion system breaking tasks into repetitive timed steps driven by assembly-line pace (Fordism)\"?",
+      "optionsHi": [
+        "मार्क्स का अलगाव (Alienation)",
+        "टेलरवाद व वैज्ञानिक प्रबंधन",
+        "1991 व बाह्यस्रोतन (Outsourcing)",
+        "गृह-आधारित उद्योग (बीड़ी/जरी)"
+      ],
+      "optionsEn": [
+        "Marx on Worker Alienation",
+        "Taylorism & Scientific Management",
+        "Post-1991 Outsourcing & IT",
+        "Home-Based Industry (Beedi/Zari)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "टेलरवाद व वैज्ञानिक प्रबंधन: फ्रेडरिक टेलर की समय-गति (Time-Motion) प्रणाली — काम को छोटे दोहराव वाले टुकड़ों में बाँटकर श्रमिक गति को मशीन (असेंबली लाइन/फोर्डवाद) से नियंत्रित करना।",
+      "explanationEn": "Taylorism & Scientific Management: F.W. Taylor's time-motion system breaking tasks into repetitive timed steps driven by assembly-line pace (Fordism)."
+    },
+    {
+      "id": 3,
+      "questionHi": "'औद्योगिक समाज में परिवर्तन और विकास' के अंतर्गत किसका अर्थ \"मशीनों के नियंत्रण, काम के दोहराव व उत्पाद पर स्वामित्व न होने से श्रमिक अपने काम, उत्पाद व सहकर्मियों से विमुख (Alienated) हो जाता है\" है?",
+      "questionEn": "Under 'Change and Development in Industrial Society', which concept means \"Workers lose creativity and autonomy when paced by assembly lines and cut off from finished goods\"?",
+      "optionsHi": [
+        "1991 व बाह्यस्रोतन (Outsourcing)",
+        "गृह-आधारित उद्योग (बीड़ी/जरी)",
+        "मार्क्स का अलगाव (Alienation)",
+        "1982 बॉम्बे कपड़ा मिल हड़ताल"
+      ],
+      "optionsEn": [
+        "Post-1991 Outsourcing & IT",
+        "Home-Based Industry (Beedi/Zari)",
+        "Marx on Worker Alienation",
+        "1982 Bombay Textile Strike"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "मार्क्स का अलगाव (Alienation): मशीनों के नियंत्रण, काम के दोहराव व उत्पाद पर स्वामित्व न होने से श्रमिक अपने काम, उत्पाद व सहकर्मियों से विमुख (Alienated) हो जाता है।",
+      "explanationEn": "Marx on Worker Alienation: Workers lose creativity and autonomy when paced by assembly lines and cut off from finished goods."
+    },
+    {
+      "id": 4,
+      "questionHi": "'औद्योगिक समाज में परिवर्तन और विकास' के अंतर्गत किसका अर्थ \"स्थायी नौकरी की जगह ठेका श्रमिक (Contract Workers); दूसरी ओर IT व BPO में नाइट शिफ्ट, 'टाइम स्लेवरी' व पेशेवर पहचान की नई कार्य संस्कृति\" है?",
+      "questionEn": "Under 'Change and Development in Industrial Society', which concept means \"Permanent factory roles replaced by contract/outsourced labour; IT/BPO brings night shifts & 'time slavery'\"?",
+      "optionsHi": [
+        "गृह-आधारित उद्योग (बीड़ी/जरी)",
+        "1982 बॉम्बे कपड़ा मिल हड़ताल",
+        "संगठित बनाम असंगठित उद्योग",
+        "1991 व बाह्यस्रोतन (Outsourcing)"
+      ],
+      "optionsEn": [
+        "Home-Based Industry (Beedi/Zari)",
+        "1982 Bombay Textile Strike",
+        "Organised vs Unorganised Sector",
+        "Post-1991 Outsourcing & IT"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "1991 व बाह्यस्रोतन (Outsourcing): स्थायी नौकरी की जगह ठेका श्रमिक (Contract Workers); दूसरी ओर IT व BPO में नाइट शिफ्ट, 'टाइम स्लेवरी' व पेशेवर पहचान की नई कार्य संस्कृति।",
+      "explanationEn": "Post-1991 Outsourcing & IT: Permanent factory roles replaced by contract/outsourced labour; IT/BPO brings night shifts & 'time slavery'."
+    },
+    {
+      "id": 5,
+      "questionHi": "'औद्योगिक समाज में परिवर्तन और विकास' के अंतर्गत किसका अर्थ \"लाखों महिलाएँ व बच्चे घर पर टुकड़ा-दर (Piece-rate) पर बीड़ी लपेटने, जरी, चूड़ी व अगरबत्ती का कार्य करते हैं — सस्ता व अदृश्य श्रम, स्वास्थ्य हानि\" है?",
+      "questionEn": "Under 'Change and Development in Industrial Society', which concept means \"Women & children paid low piece-rates at home for beedi rolling, jari & carpets via contractors\"?",
+      "optionsHi": [
+        "गृह-आधारित उद्योग (बीड़ी/जरी)",
+        "1982 बॉम्बे कपड़ा मिल हड़ताल",
+        "संगठित बनाम असंगठित उद्योग",
+        "टेलरवाद व वैज्ञानिक प्रबंधन"
+      ],
+      "optionsEn": [
+        "Home-Based Industry (Beedi/Zari)",
+        "1982 Bombay Textile Strike",
+        "Organised vs Unorganised Sector",
+        "Taylorism & Scientific Management"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "गृह-आधारित उद्योग (बीड़ी/जरी): लाखों महिलाएँ व बच्चे घर पर टुकड़ा-दर (Piece-rate) पर बीड़ी लपेटने, जरी, चूड़ी व अगरबत्ती का कार्य करते हैं — सस्ता व अदृश्य श्रम, स्वास्थ्य हानि।",
+      "explanationEn": "Home-Based Industry (Beedi/Zari): Women & children paid low piece-rates at home for beedi rolling, jari & carpets via contractors."
+    },
+    {
+      "id": 6,
+      "questionHi": "'औद्योगिक समाज में परिवर्तन और विकास' के अंतर्गत किसका अर्थ \"डॉ. दत्ता सामंत के नेतृत्व में 2.5 लाख मिल मजदूरों की 2-वर्षीय ऐतिहासिक हड़ताल — बेहतर वेतन व ट्रेड यूनियन मान्यता की माँग; अंततः मिलें बंद व पावरलूम उभरे\" है?",
+      "questionEn": "Under 'Change and Development in Industrial Society', which concept means \"Led by Dr. Datta Samant involving 250,000 workers; lasted nearly 2 years before mills shut & shifted to powerlooms\"?",
+      "optionsHi": [
+        "संगठित बनाम असंगठित उद्योग",
+        "1982 बॉम्बे कपड़ा मिल हड़ताल",
+        "टेलरवाद व वैज्ञानिक प्रबंधन",
+        "मार्क्स का अलगाव (Alienation)"
+      ],
+      "optionsEn": [
+        "Organised vs Unorganised Sector",
+        "1982 Bombay Textile Strike",
+        "Taylorism & Scientific Management",
+        "Marx on Worker Alienation"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "1982 बॉम्बे कपड़ा मिल हड़ताल: डॉ. दत्ता सामंत के नेतृत्व में 2.5 लाख मिल मजदूरों की 2-वर्षीय ऐतिहासिक हड़ताल — बेहतर वेतन व ट्रेड यूनियन मान्यता की माँग; अंततः मिलें बंद व पावरलूम उभरे।",
+      "explanationEn": "1982 Bombay Textile Strike: Led by Dr. Datta Samant involving 250,000 workers; lasted nearly 2 years before mills shut & shifted to powerlooms."
+    },
+    {
+      "id": 7,
+      "questionHi": "'संगठित बनाम असंगठित उद्योग' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Organised vs Unorganised Sector'?",
+      "optionsHi": [
+        "फ्रेडरिक टेलर की समय-गति (Time-Motion) प्रणाली — काम को छोटे दोहराव वाले टुकड़ों में बाँटकर श्रमिक गति को मशीन (असेंबली लाइन/फोर्डवाद) से नियंत्रित करना",
+        "मशीनों के नियंत्रण, काम के दोहराव व उत्पाद पर स्वामित्व न होने से श्रमिक अपने काम, उत्पाद व सहकर्मियों से विमुख (Alienated) हो जाता है",
+        "संगठित (≥10 श्रमिक पंजीकृत, नियमित वेतन, PF, पेंशन — <10% श्रमिक); असंगठित (छोटे कारखाने, दिहाड़ी, कोई सुरक्षा नहीं — ~90%+ श्रमिक)",
+        "स्थायी नौकरी की जगह ठेका श्रमिक (Contract Workers); दूसरी ओर IT व BPO में नाइट शिफ्ट, 'टाइम स्लेवरी' व पेशेवर पहचान की नई कार्य संस्कृति"
+      ],
+      "optionsEn": [
+        "F.W. Taylor's time-motion system breaking tasks into repetitive timed steps driven by assembly-line pace (Fordism)",
+        "Workers lose creativity and autonomy when paced by assembly lines and cut off from finished goods",
+        "Organised (registered ≥10 workers, PF/pension — <10%); Unorganised (small workshops, zero job/social security — ~90%+)",
+        "Permanent factory roles replaced by contract/outsourced labour; IT/BPO brings night shifts & 'time slavery'"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: संगठित बनाम असंगठित उद्योग का तात्पर्य संगठित (≥10 श्रमिक पंजीकृत, नियमित वेतन, PF, पेंशन — <10% श्रमिक); असंगठित (छोटे कारखाने, दिहाड़ी, कोई सुरक्षा नहीं — ~90%+ श्रमिक) है।",
+      "explanationEn": "Correct: Organised vs Unorganised Sector means Organised (registered ≥10 workers, PF/pension — <10%); Unorganised (small workshops, zero job/social security — ~90%+)."
+    },
+    {
+      "id": 8,
+      "questionHi": "'टेलरवाद व वैज्ञानिक प्रबंधन' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Taylorism & Scientific Management'?",
+      "optionsHi": [
+        "मशीनों के नियंत्रण, काम के दोहराव व उत्पाद पर स्वामित्व न होने से श्रमिक अपने काम, उत्पाद व सहकर्मियों से विमुख (Alienated) हो जाता है",
+        "स्थायी नौकरी की जगह ठेका श्रमिक (Contract Workers); दूसरी ओर IT व BPO में नाइट शिफ्ट, 'टाइम स्लेवरी' व पेशेवर पहचान की नई कार्य संस्कृति",
+        "लाखों महिलाएँ व बच्चे घर पर टुकड़ा-दर (Piece-rate) पर बीड़ी लपेटने, जरी, चूड़ी व अगरबत्ती का कार्य करते हैं — सस्ता व अदृश्य श्रम, स्वास्थ्य हानि",
+        "फ्रेडरिक टेलर की समय-गति (Time-Motion) प्रणाली — काम को छोटे दोहराव वाले टुकड़ों में बाँटकर श्रमिक गति को मशीन (असेंबली लाइन/फोर्डवाद) से नियंत्रित करना"
+      ],
+      "optionsEn": [
+        "Workers lose creativity and autonomy when paced by assembly lines and cut off from finished goods",
+        "Permanent factory roles replaced by contract/outsourced labour; IT/BPO brings night shifts & 'time slavery'",
+        "Women & children paid low piece-rates at home for beedi rolling, jari & carpets via contractors",
+        "F.W. Taylor's time-motion system breaking tasks into repetitive timed steps driven by assembly-line pace (Fordism)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: टेलरवाद व वैज्ञानिक प्रबंधन का तात्पर्य फ्रेडरिक टेलर की समय-गति (Time-Motion) प्रणाली — काम को छोटे दोहराव वाले टुकड़ों में बाँटकर श्रमिक गति को मशीन (असेंबली लाइन/फोर्डवाद) से नियंत्रित करना है।",
+      "explanationEn": "Correct: Taylorism & Scientific Management means F.W. Taylor's time-motion system breaking tasks into repetitive timed steps driven by assembly-line pace (Fordism)."
+    },
+    {
+      "id": 9,
+      "questionHi": "'मार्क्स का अलगाव (Alienation)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Marx on Worker Alienation'?",
+      "optionsHi": [
+        "मशीनों के नियंत्रण, काम के दोहराव व उत्पाद पर स्वामित्व न होने से श्रमिक अपने काम, उत्पाद व सहकर्मियों से विमुख (Alienated) हो जाता है",
+        "स्थायी नौकरी की जगह ठेका श्रमिक (Contract Workers); दूसरी ओर IT व BPO में नाइट शिफ्ट, 'टाइम स्लेवरी' व पेशेवर पहचान की नई कार्य संस्कृति",
+        "लाखों महिलाएँ व बच्चे घर पर टुकड़ा-दर (Piece-rate) पर बीड़ी लपेटने, जरी, चूड़ी व अगरबत्ती का कार्य करते हैं — सस्ता व अदृश्य श्रम, स्वास्थ्य हानि",
+        "डॉ. दत्ता सामंत के नेतृत्व में 2.5 लाख मिल मजदूरों की 2-वर्षीय ऐतिहासिक हड़ताल — बेहतर वेतन व ट्रेड यूनियन मान्यता की माँग; अंततः मिलें बंद व पावरलूम उभरे"
+      ],
+      "optionsEn": [
+        "Workers lose creativity and autonomy when paced by assembly lines and cut off from finished goods",
+        "Permanent factory roles replaced by contract/outsourced labour; IT/BPO brings night shifts & 'time slavery'",
+        "Women & children paid low piece-rates at home for beedi rolling, jari & carpets via contractors",
+        "Led by Dr. Datta Samant involving 250,000 workers; lasted nearly 2 years before mills shut & shifted to powerlooms"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: मार्क्स का अलगाव (Alienation) का तात्पर्य मशीनों के नियंत्रण, काम के दोहराव व उत्पाद पर स्वामित्व न होने से श्रमिक अपने काम, उत्पाद व सहकर्मियों से विमुख (Alienated) हो जाता है है।",
+      "explanationEn": "Correct: Marx on Worker Alienation means Workers lose creativity and autonomy when paced by assembly lines and cut off from finished goods."
+    },
+    {
+      "id": 10,
+      "questionHi": "'1991 व बाह्यस्रोतन (Outsourcing)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Post-1991 Outsourcing & IT'?",
+      "optionsHi": [
+        "लाखों महिलाएँ व बच्चे घर पर टुकड़ा-दर (Piece-rate) पर बीड़ी लपेटने, जरी, चूड़ी व अगरबत्ती का कार्य करते हैं — सस्ता व अदृश्य श्रम, स्वास्थ्य हानि",
+        "स्थायी नौकरी की जगह ठेका श्रमिक (Contract Workers); दूसरी ओर IT व BPO में नाइट शिफ्ट, 'टाइम स्लेवरी' व पेशेवर पहचान की नई कार्य संस्कृति",
+        "डॉ. दत्ता सामंत के नेतृत्व में 2.5 लाख मिल मजदूरों की 2-वर्षीय ऐतिहासिक हड़ताल — बेहतर वेतन व ट्रेड यूनियन मान्यता की माँग; अंततः मिलें बंद व पावरलूम उभरे",
+        "संगठित (≥10 श्रमिक पंजीकृत, नियमित वेतन, PF, पेंशन — <10% श्रमिक); असंगठित (छोटे कारखाने, दिहाड़ी, कोई सुरक्षा नहीं — ~90%+ श्रमिक)"
+      ],
+      "optionsEn": [
+        "Women & children paid low piece-rates at home for beedi rolling, jari & carpets via contractors",
+        "Permanent factory roles replaced by contract/outsourced labour; IT/BPO brings night shifts & 'time slavery'",
+        "Led by Dr. Datta Samant involving 250,000 workers; lasted nearly 2 years before mills shut & shifted to powerlooms",
+        "Organised (registered ≥10 workers, PF/pension — <10%); Unorganised (small workshops, zero job/social security — ~90%+)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: 1991 व बाह्यस्रोतन (Outsourcing) का तात्पर्य स्थायी नौकरी की जगह ठेका श्रमिक (Contract Workers); दूसरी ओर IT व BPO में नाइट शिफ्ट, 'टाइम स्लेवरी' व पेशेवर पहचान की नई कार्य संस्कृति है।",
+      "explanationEn": "Correct: Post-1991 Outsourcing & IT means Permanent factory roles replaced by contract/outsourced labour; IT/BPO brings night shifts & 'time slavery'."
+    },
+    {
+      "id": 11,
+      "questionHi": "'गृह-आधारित उद्योग (बीड़ी/जरी)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Home-Based Industry (Beedi/Zari)'?",
+      "optionsHi": [
+        "डॉ. दत्ता सामंत के नेतृत्व में 2.5 लाख मिल मजदूरों की 2-वर्षीय ऐतिहासिक हड़ताल — बेहतर वेतन व ट्रेड यूनियन मान्यता की माँग; अंततः मिलें बंद व पावरलूम उभरे",
+        "संगठित (≥10 श्रमिक पंजीकृत, नियमित वेतन, PF, पेंशन — <10% श्रमिक); असंगठित (छोटे कारखाने, दिहाड़ी, कोई सुरक्षा नहीं — ~90%+ श्रमिक)",
+        "लाखों महिलाएँ व बच्चे घर पर टुकड़ा-दर (Piece-rate) पर बीड़ी लपेटने, जरी, चूड़ी व अगरबत्ती का कार्य करते हैं — सस्ता व अदृश्य श्रम, स्वास्थ्य हानि",
+        "फ्रेडरिक टेलर की समय-गति (Time-Motion) प्रणाली — काम को छोटे दोहराव वाले टुकड़ों में बाँटकर श्रमिक गति को मशीन (असेंबली लाइन/फोर्डवाद) से नियंत्रित करना"
+      ],
+      "optionsEn": [
+        "Led by Dr. Datta Samant involving 250,000 workers; lasted nearly 2 years before mills shut & shifted to powerlooms",
+        "Organised (registered ≥10 workers, PF/pension — <10%); Unorganised (small workshops, zero job/social security — ~90%+)",
+        "Women & children paid low piece-rates at home for beedi rolling, jari & carpets via contractors",
+        "F.W. Taylor's time-motion system breaking tasks into repetitive timed steps driven by assembly-line pace (Fordism)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: गृह-आधारित उद्योग (बीड़ी/जरी) का तात्पर्य लाखों महिलाएँ व बच्चे घर पर टुकड़ा-दर (Piece-rate) पर बीड़ी लपेटने, जरी, चूड़ी व अगरबत्ती का कार्य करते हैं — सस्ता व अदृश्य श्रम, स्वास्थ्य हानि है।",
+      "explanationEn": "Correct: Home-Based Industry (Beedi/Zari) means Women & children paid low piece-rates at home for beedi rolling, jari & carpets via contractors."
+    },
+    {
+      "id": 12,
+      "questionHi": "'औद्योगिक समाज में परिवर्तन और विकास' की मुख्य सारणी के अनुसार \"स्थायी वेतन, PF, श्रम कानून व यूनियन — ठेकाकरण (Contract) से स्थायी पद घटना\" किससे जुड़ा है?",
+      "questionEn": "According to 'Change and Development in Industrial Society' summary, which matches \"Regular pay, PF, pensions & unions — Shrinking due to contract hiring\"?",
+      "optionsHi": [
+        "संगठित कारखाना (PSU/निजी)",
+        "टेलरवाद / असेंबली लाइन",
+        "गृह-आधारित कार्य (बीड़ी)",
+        "IT / BPO सेवा उद्योग"
+      ],
+      "optionsEn": [
+        "Organised Factory",
+        "Taylorism / Fordism",
+        "Home-Based Work (Beedi)",
+        "IT / BPO Hubs"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार संगठित कारखाना (PSU/निजी) की विशेषता 'स्थायी वेतन, PF, श्रम कानून व यूनियन' (ठेकाकरण (Contract) से स्थायी पद घटना) है।",
+      "explanationEn": "From the table, Organised Factory corresponds to 'Regular pay, PF, pensions & unions' (Shrinking due to contract hiring)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'औद्योगिक समाज में परिवर्तन और विकास' की मुख्य सारणी के अनुसार \"मशीन चालित तीव्र समयबद्ध दोहराव — कौशल ह्रास (Deskilling) व अलगाव\" किससे जुड़ा है?",
+      "questionEn": "According to 'Change and Development in Industrial Society' summary, which matches \"Assembly-line timed repetition — Deskilling & worker alienation\"?",
+      "optionsHi": [
+        "गृह-आधारित कार्य (बीड़ी)",
+        "टेलरवाद / असेंबली लाइन",
+        "IT / BPO सेवा उद्योग",
+        "संगठित कारखाना (PSU/निजी)"
+      ],
+      "optionsEn": [
+        "Home-Based Work (Beedi)",
+        "Taylorism / Fordism",
+        "IT / BPO Hubs",
+        "Organised Factory"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार टेलरवाद / असेंबली लाइन की विशेषता 'मशीन चालित तीव्र समयबद्ध दोहराव' (कौशल ह्रास (Deskilling) व अलगाव) है।",
+      "explanationEn": "From the table, Taylorism / Fordism corresponds to 'Assembly-line timed repetition' (Deskilling & worker alienation)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'औद्योगिक समाज में परिवर्तन और विकास' की मुख्य सारणी के अनुसार \"ठेकेदार द्वारा घर पर पीस-रेट भुगतान — अति निम्न आय, बाल श्रम व तंबाकू रोग\" किससे जुड़ा है?",
+      "questionEn": "According to 'Change and Development in Industrial Society' summary, which matches \"Contractor piece-rate in rural/slum homes — Sub-minimum pay, invisible child labour & illness\"?",
+      "optionsHi": [
+        "IT / BPO सेवा उद्योग",
+        "संगठित कारखाना (PSU/निजी)",
+        "गृह-आधारित कार्य (बीड़ी)",
+        "टेलरवाद / असेंबली लाइन"
+      ],
+      "optionsEn": [
+        "IT / BPO Hubs",
+        "Organised Factory",
+        "Home-Based Work (Beedi)",
+        "Taylorism / Fordism"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार गृह-आधारित कार्य (बीड़ी) की विशेषता 'ठेकेदार द्वारा घर पर पीस-रेट भुगतान' (अति निम्न आय, बाल श्रम व तंबाकू रोग) है।",
+      "explanationEn": "From the table, Home-Based Work (Beedi) corresponds to 'Contractor piece-rate in rural/slum homes' (Sub-minimum pay, invisible child labour & illness)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'औद्योगिक समाज में परिवर्तन और विकास' की मुख्य सारणी के अनुसार \"कंप्यूटर आधारित, वैश्विक ग्राहक शिफ्ट — रात्रि पाली, समय दासता व लक्ष्य तनाव\" किससे जुड़ा है?",
+      "questionEn": "According to 'Change and Development in Industrial Society' summary, which matches \"Global outsourcing & flexible shifts — Night-shift burnout & 'time slavery'\"?",
+      "optionsHi": [
+        "संगठित कारखाना (PSU/निजी)",
+        "टेलरवाद / असेंबली लाइन",
+        "गृह-आधारित कार्य (बीड़ी)",
+        "IT / BPO सेवा उद्योग"
+      ],
+      "optionsEn": [
+        "Organised Factory",
+        "Taylorism / Fordism",
+        "Home-Based Work (Beedi)",
+        "IT / BPO Hubs"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार IT / BPO सेवा उद्योग की विशेषता 'कंप्यूटर आधारित, वैश्विक ग्राहक शिफ्ट' (रात्रि पाली, समय दासता व लक्ष्य तनाव) है।",
+      "explanationEn": "From the table, IT / BPO Hubs corresponds to 'Global outsourcing & flexible shifts' (Night-shift burnout & 'time slavery')."
+    }
+  ]
+}

@@ -1,0 +1,596 @@
+{
+  "classNumber": 12,
+  "subjectKey": "economics",
+  "adhyayNumber": 1,
+  "labelHi": "अध्याय 1",
+  "labelEn": "Chapter 1",
+  "bookHi": "समष्टि अर्थशास्त्र — एक परिचय",
+  "bookEn": "Introductory Macroeconomics",
+  "sectionHi": "अध्याय 1",
+  "sectionEn": "Chapter 1",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "समष्टि अर्थशास्त्र — परिचय",
+  "titleEn": "Introduction to Macroeconomics",
+  "subtitleHi": "1929 की महामंदी, कीन्स का उदय, समष्टि एजेंट व आय का चक्रीय प्रवाह",
+  "subtitleEn": "Great Depression 1929, Keynes, macro agents & Circular Flow of Income",
+  "summaryHi": "समष्टि अर्थशास्त्र समग्र अर्थव्यवस्था (राष्ट्रीय आय, कुल रोजगार, सामान्य मूल्य स्तर व भुगतान संतुलन) का अध्ययन करता है। जॉन मेनार्ड कीन्स की 1936 की पुस्तक 'द जनरल थ्योरी' ने आधुनिक समष्टि अर्थशास्त्र की नींव रखी।",
+  "summaryEn": "Macroeconomics studies economy-wide aggregates—GDP, employment, inflation and balance of payments. J.M. Keynes's 1936 General Theory launched modern macroeconomics after the 1929 Great Depression.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "1929 की महामंदी",
+      "termEn": "Great Depression (1929)",
+      "meaningHi": "वैश्विक मांग गिरावट व बेरोजगारी (USA बेरोजगारी 3% से 25%) जिसने प्रतिष्ठित सिद्धांत की 'स्वतः संतुलन' धारणा तोड़ दी",
+      "meaningEn": "Severe global slump (US unemployment jumped 3% to 25%) disproving classical self-correction"
+    },
+    {
+      "termHi": "जॉन मेनार्ड कीन्स",
+      "termEn": "J.M. Keynes (1936)",
+      "meaningHi": "'द जनरल थ्योरी ऑफ एम्प्लॉयमेंट, इंटरेस्ट एंड मनी' के लेखक — सरकारी व्यय व प्रभावी माँग से मंदी दूर करने का सिद्धांत",
+      "meaningEn": "Author of The General Theory (1936); advocated active fiscal demand management during recessions"
+    },
+    {
+      "termHi": "अंतिम बनाम मध्यवर्ती वस्तु",
+      "termEn": "Final vs Intermediate Goods",
+      "meaningHi": "अंतिम वस्तु (उपभोग या निवेश हेतु अंतिम उपयोग); मध्यवर्ती वस्तु (कच्चा माल या पुनः बिक्री हेतु, राष्ट्रीय आय में सीधे नहीं जुड़ती)",
+      "meaningEn": "Final goods go to end consumption/investment; Intermediate goods are resold or further processed (excluded from GDP to prevent double counting)"
+    },
+    {
+      "termHi": "उपभोग बनाम पूँजीगत वस्तु",
+      "termEn": "Consumer vs Capital Goods",
+      "meaningHi": "उपभोग (सीधी संतुष्टि: दूध, शर्ट, फ्रिज); पूँजीगत (उत्पादन में प्रयुक्त टिकाऊ मशीन, ट्रैक्टर)",
+      "meaningEn": "Consumer goods satisfy wants directly; Capital goods (machines, tools) aid further production"
+    },
+    {
+      "termHi": "स्टॉक बनाम प्रवाह चर",
+      "termEn": "Stock vs Flow Variables",
+      "meaningHi": "स्टॉक (निश्चित समय बिंदु पर माप: संपत्ति, मुद्रा भंडार, पूँजी); प्रवाह (निश्चित समयावधि में माप: आय, बचत, निवेश, GDP)",
+      "meaningEn": "Stock measured at a point in time (wealth, capital); Flow measured over a time period (income, investment, GDP)"
+    },
+    {
+      "termHi": "मूल्यह्रास (Depreciation)",
+      "termEn": "Depreciation",
+      "meaningHi": "उत्पादन के दौरान स्थिर पूँजी की सामान्य टूट-फूट, घिसावट व प्रत्याशित अप्रचलन; सकल - मूल्यह्रास = शुद्ध",
+      "meaningEn": "Wear, tear and expected obsolescence of fixed capital; Gross - Depreciation = Net"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "समष्टि अर्थशास्त्र समग्र अर्थव्यवस्था (राष्ट्रीय आय, कुल रोजगार, सामान्य मूल्य स्तर व भुगतान संतुलन) का अध्ययन करता है। जॉन मेनार्ड कीन्स की 1936 की पुस्तक 'द जनरल थ्योरी' ने आधुनिक समष्टि अर्थशास्त्र की नींव रखी।",
+        "पुस्तक संदर्भ: 'समष्टि अर्थशास्त्र — एक परिचय' (अध्याय 1) के अंतर्गत 'समष्टि अर्थशास्त्र — परिचय' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: 1929 की महामंदी — वैश्विक मांग गिरावट व बेरोजगारी (USA बेरोजगारी 3% से 25%) जिसने प्रतिष्ठित सिद्धांत की 'स्वतः संतुलन' धारणा तोड़ दी।",
+        "पूरक सिद्धांत: जॉन मेनार्ड कीन्स — 'द जनरल थ्योरी ऑफ एम्प्लॉयमेंट, इंटरेस्ट एंड मनी' के लेखक — सरकारी व्यय व प्रभावी माँग से मंदी दूर करने का सिद्धांत।"
+      ],
+      "pointsEn": [
+        "Macroeconomics studies economy-wide aggregates—GDP, employment, inflation and balance of payments. J.M. Keynes's 1936 General Theory launched modern macroeconomics after the 1929 Great Depression.",
+        "Textbook context: Within 'Introductory Macroeconomics' (Chapter 1), 'Introduction to Macroeconomics' builds foundational mastery.",
+        "Core concept: Great Depression (1929) — Severe global slump (US unemployment jumped 3% to 25%) disproving classical self-correction.",
+        "Supporting idea: J.M. Keynes (1936) — Author of The General Theory (1936); advocated active fiscal demand management during recessions."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "चक्रीय प्रवाह के 2 रूप: वास्तविक प्रवाह (फर्म से परिवार को वस्तु-सेवा व परिवार से फर्म को साधन सेवाएँ) तथा मौद्रिक प्रवाह (साधन आय व उपभोग व्यय)।",
+        "अर्थव्यवस्था के 4 समष्टि क्षेत्र: परिवार (Households), फर्म (Firms), सरकार (Government) व शेष विश्व (External Sector)।",
+        "सकल निवेश = शुद्ध निवेश + मूल्यह्रास (प्रतिस्थापन व्यय)।",
+        "नियोजित (Unplanned) व अनियोजित मालसूची संचय का अंतर कुल माँग-पूर्ति असंतुलन दर्शाता है।"
+      ],
+      "pointsEn": [
+        "Circular Flow splits into Real Flow (factor services & goods) and Money Flow (factor incomes & spending).",
+        "Four macro sectors: Households, Firms, Government and External Sector (Rest of World).",
+        "Gross Investment = Net Investment + Depreciation (replacement of worn capital).",
+        "Accidental fall in business inventories signals unanticipated excess demand in the economy."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "एक ही वस्तु उपयोगकर्ता के अनुसार अंतिम या मध्यवर्ती हो सकती है (जैसे किसान की चीनी घरेलू उपयोग में अंतिम, मिठाई दुकान पर मध्यवर्ती)।",
+        "कोविड-19 मंदी के दौरान भारत सरकार के 'आत्मनिर्भर भारत' राजकोषीय पैकेज में कीन्सवादी सरकारी प्रोत्साहन की झलक दिखी।",
+        "भारत में RBI मुद्रा आपूर्ति (स्टॉक) की माप किसी निश्चित शुक्रवार को और राष्ट्रीय आय (प्रवाह) एक वित्त वर्ष (1 अप्रैल–31 मार्च) में करता है।",
+        "समष्टि अर्थशास्त्र में समूहीकरण की समस्या (Aggregation Paradox: एक व्यक्ति की बचत अच्छी पर सभी की बचत से मंदी) महत्वपूर्ण है।",
+        "सारणी त्वरित बिंदु: अंतिम बनाम मध्यवर्ती — GDP गणना में अंतिम शामिल, मध्यवर्ती नहीं (गृहिणी द्वारा आटा vs बेकरी द्वारा आटा); स्टॉक बनाम प्रवाह — समय बिंदु पर माप vs अवधि में माप (31 मार्च को बैंक बैलेंस vs मासिक वेतन); उपभोग बनाम पूँजीगत — प्रत्यक्ष संतुष्टि vs उत्पादन सहायता (परिवार का रेफ्रिजरेटर vs कारखाना मशीन); वास्तविक बनाम मौद्रिक — भौतिक वस्तु-श्रम प्रवाह vs मुद्रा प्रवाह (श्रम सेवाएँ vs मजदूरी व किराया भुगतान)।"
+      ],
+      "pointsEn": [
+        "A good's classification depends on end use: flour bought by a household is Final; bought by a bakery is Intermediate.",
+        "Fiscal stimulus packages during downturns exemplify Keynesian demand-side intervention.",
+        "Money supply is recorded at a point in time (Stock); GDP is measured over April 1–March 31 (Flow).",
+        "Paradox of Thrift: Individual saving helps families, but collective saving cuts aggregate spending.",
+        "Quick table highlight: Final vs Intermediate — Counted in GDP vs excluded to avoid double count (Household sugar vs sweet-shop sugar); Stock vs Flow — At a point in time vs over a period (Wealth/Water tank vs Income/GDP); Consumer vs Capital — Direct satisfaction vs aids further production (Family laptop vs factory CNC lathe); Real vs Money Flow — Physical goods/services vs monetary payments (Labour hours vs wage payouts)."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "1929 की महामंदी — वैश्विक मांग गिरावट व बेरोजगारी (USA बेरोजगारी 3% से 25%) जिसने प्रतिष्ठित सिद्धांत की 'स्वतः संतुलन' धारणा तोड़ दी।",
+        "जॉन मेनार्ड कीन्स — 'द जनरल थ्योरी ऑफ एम्प्लॉयमेंट, इंटरेस्ट एंड मनी' के लेखक — सरकारी व्यय व प्रभावी माँग से मंदी दूर करने का सिद्धांत।",
+        "अंतिम बनाम मध्यवर्ती वस्तु — अंतिम वस्तु (उपभोग या निवेश हेतु अंतिम उपयोग); मध्यवर्ती वस्तु (कच्चा माल या पुनः बिक्री हेतु, राष्ट्रीय आय में सीधे नहीं जुड़ती)।",
+        "उपभोग बनाम पूँजीगत वस्तु — उपभोग (सीधी संतुष्टि: दूध, शर्ट, फ्रिज); पूँजीगत (उत्पादन में प्रयुक्त टिकाऊ मशीन, ट्रैक्टर)।",
+        "स्टॉक बनाम प्रवाह चर — स्टॉक (निश्चित समय बिंदु पर माप: संपत्ति, मुद्रा भंडार, पूँजी); प्रवाह (निश्चित समयावधि में माप: आय, बचत, निवेश, GDP)।",
+        "मूल्यह्रास (Depreciation) — उत्पादन के दौरान स्थिर पूँजी की सामान्य टूट-फूट, घिसावट व प्रत्याशित अप्रचलन; सकल - मूल्यह्रास = शुद्ध।"
+      ],
+      "pointsEn": [
+        "Great Depression (1929) — Severe global slump (US unemployment jumped 3% to 25%) disproving classical self-correction.",
+        "J.M. Keynes (1936) — Author of The General Theory (1936); advocated active fiscal demand management during recessions.",
+        "Final vs Intermediate Goods — Final goods go to end consumption/investment; Intermediate goods are resold or further processed (excluded from GDP to prevent double counting).",
+        "Consumer vs Capital Goods — Consumer goods satisfy wants directly; Capital goods (machines, tools) aid further production.",
+        "Stock vs Flow Variables — Stock measured at a point in time (wealth, capital); Flow measured over a time period (income, investment, GDP).",
+        "Depreciation — Wear, tear and expected obsolescence of fixed capital; Gross - Depreciation = Net."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "तुलना तालिका: स्टॉक बनाम प्रवाह तथा अंतिम बनाम मध्यवर्ती वस्तु के 4-4 उदाहरण तैयार करें।",
+        "आरेख: दो-क्षेत्रीय अर्थव्यवस्था में आय के चक्रीय प्रवाह (वास्तविक व मौद्रिक) का स्पष्ट आरेख बनाएँ।",
+        "प्रोजेक्ट: 1929 की महामंदी के कारण व कीन्स के नीतिगत सुझावों पर 100 शब्दों का सार लिखें।",
+        "परीक्षा टिप: 'सकल निवेश से शुद्ध निवेश निकालने का सूत्र' (मूल्यह्रास घटाना) सदैव स्पष्ट लिखें।"
+      ],
+      "pointsEn": [
+        "Contrast sheet: Stock vs Flow and Final vs Intermediate goods with 4 examples each.",
+        "Diagram: Draw Two-Sector Circular Flow separating Real Flow and Money Flow.",
+        "Note: Summarise why 1929 Great Depression challenged laissez-faire classical economics.",
+        "Exam tip: Remember Gross - Depreciation = Net applies universally across GDP/Investment."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "प्रमुख समष्टि आर्थिक वर्गीकरण",
+      "titleEn": "Core Macroeconomic Classifications",
+      "headersHi": [
+        "वर्गीकरण युग्म",
+        "प्रमुख अंतर",
+        "उदाहरण"
+      ],
+      "headersEn": [
+        "Concept Pair",
+        "Core Difference",
+        "Example"
+      ],
+      "rowsHi": [
+        [
+          "अंतिम बनाम मध्यवर्ती",
+          "GDP गणना में अंतिम शामिल, मध्यवर्ती नहीं",
+          "गृहिणी द्वारा आटा vs बेकरी द्वारा आटा"
+        ],
+        [
+          "स्टॉक बनाम प्रवाह",
+          "समय बिंदु पर माप vs अवधि में माप",
+          "31 मार्च को बैंक बैलेंस vs मासिक वेतन"
+        ],
+        [
+          "उपभोग बनाम पूँजीगत",
+          "प्रत्यक्ष संतुष्टि vs उत्पादन सहायता",
+          "परिवार का रेफ्रिजरेटर vs कारखाना मशीन"
+        ],
+        [
+          "वास्तविक बनाम मौद्रिक",
+          "भौतिक वस्तु-श्रम प्रवाह vs मुद्रा प्रवाह",
+          "श्रम सेवाएँ vs मजदूरी व किराया भुगतान"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Final vs Intermediate",
+          "Counted in GDP vs excluded to avoid double count",
+          "Household sugar vs sweet-shop sugar"
+        ],
+        [
+          "Stock vs Flow",
+          "At a point in time vs over a period",
+          "Wealth/Water tank vs Income/GDP"
+        ],
+        [
+          "Consumer vs Capital",
+          "Direct satisfaction vs aids further production",
+          "Family laptop vs factory CNC lathe"
+        ],
+        [
+          "Real vs Money Flow",
+          "Physical goods/services vs monetary payments",
+          "Labour hours vs wage payouts"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'समष्टि अर्थशास्त्र — परिचय' अध्याय के संदर्भ में '1929 की महामंदी' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Great Depression (1929)' in the context of 'Introduction to Macroeconomics'.",
+      "answerHi": "1929 की महामंदी: वैश्विक मांग गिरावट व बेरोजगारी (USA बेरोजगारी 3% से 25%) जिसने प्रतिष्ठित सिद्धांत की 'स्वतः संतुलन' धारणा तोड़ दी।",
+      "answerEn": "Great Depression (1929): Severe global slump (US unemployment jumped 3% to 25%) disproving classical self-correction."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'जॉन मेनार्ड कीन्स' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by 'J.M. Keynes (1936)'?",
+      "answerHi": "जॉन मेनार्ड कीन्स: 'द जनरल थ्योरी ऑफ एम्प्लॉयमेंट, इंटरेस्ट एंड मनी' के लेखक — सरकारी व्यय व प्रभावी माँग से मंदी दूर करने का सिद्धांत।",
+      "answerEn": "J.M. Keynes (1936): Author of The General Theory (1936); advocated active fiscal demand management during recessions."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'समष्टि अर्थशास्त्र — परिचय' में 'अंतिम बनाम मध्यवर्ती वस्तु' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Final vs Intermediate Goods' in 'Introduction to Macroeconomics' in one sentence.",
+      "answerHi": "अंतिम बनाम मध्यवर्ती वस्तु का अर्थ अंतिम वस्तु (उपभोग या निवेश हेतु अंतिम उपयोग); मध्यवर्ती वस्तु (कच्चा माल या पुनः बिक्री हेतु, राष्ट्रीय आय में सीधे नहीं जुड़ती) है।",
+      "answerEn": "Final vs Intermediate Goods refers to Final goods go to end consumption/investment; Intermediate goods are resold or further processed (excluded from GDP to prevent double counting)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'उपभोग बनाम पूँजीगत वस्तु' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Consumer vs Capital Goods' used?",
+      "answerHi": "उपभोग बनाम पूँजीगत वस्तु: उपभोग (सीधी संतुष्टि: दूध, शर्ट, फ्रिज); पूँजीगत (उत्पादन में प्रयुक्त टिकाऊ मशीन, ट्रैक्टर)।",
+      "answerEn": "Consumer vs Capital Goods: Consumer goods satisfy wants directly; Capital goods (machines, tools) aid further production."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'समष्टि अर्थशास्त्र — परिचय' में '1929 की महामंदी' और 'जॉन मेनार्ड कीन्स' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Great Depression (1929)' and 'J.M. Keynes (1936)' in 'Introduction to Macroeconomics'.",
+      "answerHi": "(1) 1929 की महामंदी: वैश्विक मांग गिरावट व बेरोजगारी (USA बेरोजगारी 3% से 25%) जिसने प्रतिष्ठित सिद्धांत की 'स्वतः संतुलन' धारणा तोड़ दी। (2) जॉन मेनार्ड कीन्स: 'द जनरल थ्योरी ऑफ एम्प्लॉयमेंट, इंटरेस्ट एंड मनी' के लेखक — सरकारी व्यय व प्रभावी माँग से मंदी दूर करने का सिद्धांत। (3) चक्रीय प्रवाह के 2 रूप: वास्तविक प्रवाह (फर्म से परिवार को वस्तु-सेवा व परिवार से फर्म को साधन सेवाएँ) तथा मौद्रिक प्रवाह (साधन आय व उपभोग व्यय)।",
+      "answerEn": "(1) Great Depression (1929): Severe global slump (US unemployment jumped 3% to 25%) disproving classical self-correction. (2) J.M. Keynes (1936): Author of The General Theory (1936); advocated active fiscal demand management during recessions. (3) Circular Flow splits into Real Flow (factor services & goods) and Money Flow (factor incomes & spending)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'अंतिम बनाम मध्यवर्ती वस्तु' तथा 'स्टॉक बनाम प्रवाह चर' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Final vs Intermediate Goods' and 'Stock vs Flow Variables'.",
+      "answerHi": "(1) अंतिम बनाम मध्यवर्ती वस्तु: अंतिम वस्तु (उपभोग या निवेश हेतु अंतिम उपयोग); मध्यवर्ती वस्तु (कच्चा माल या पुनः बिक्री हेतु, राष्ट्रीय आय में सीधे नहीं जुड़ती)। (2) स्टॉक बनाम प्रवाह चर: स्टॉक (निश्चित समय बिंदु पर माप: संपत्ति, मुद्रा भंडार, पूँजी); प्रवाह (निश्चित समयावधि में माप: आय, बचत, निवेश, GDP)। (3) व्यावहारिक पक्ष: एक ही वस्तु उपयोगकर्ता के अनुसार अंतिम या मध्यवर्ती हो सकती है (जैसे किसान की चीनी घरेलू उपयोग में अंतिम, मिठाई दुकान पर मध्यवर्ती)।",
+      "answerEn": "(1) Final vs Intermediate Goods: Final goods go to end consumption/investment; Intermediate goods are resold or further processed (excluded from GDP to prevent double counting). (2) Stock vs Flow Variables: Stock measured at a point in time (wealth, capital); Flow measured over a time period (income, investment, GDP). (3) Practical relevance: A good's classification depends on end use: flour bought by a household is Final; bought by a bakery is Intermediate."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'समष्टि अर्थशास्त्र — परिचय' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Introduction to Macroeconomics' in three points.",
+      "answerHi": "(1) एक ही वस्तु उपयोगकर्ता के अनुसार अंतिम या मध्यवर्ती हो सकती है (जैसे किसान की चीनी घरेलू उपयोग में अंतिम, मिठाई दुकान पर मध्यवर्ती)। (2) कोविड-19 मंदी के दौरान भारत सरकार के 'आत्मनिर्भर भारत' राजकोषीय पैकेज में कीन्सवादी सरकारी प्रोत्साहन की झलक दिखी। (3) भारत में RBI मुद्रा आपूर्ति (स्टॉक) की माप किसी निश्चित शुक्रवार को और राष्ट्रीय आय (प्रवाह) एक वित्त वर्ष (1 अप्रैल–31 मार्च) में करता है।",
+      "answerEn": "(1) A good's classification depends on end use: flour bought by a household is Final; bought by a bakery is Intermediate. (2) Fiscal stimulus packages during downturns exemplify Keynesian demand-side intervention. (3) Money supply is recorded at a point in time (Stock); GDP is measured over April 1–March 31 (Flow)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'समष्टि अर्थशास्त्र — परिचय' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Introduction to Macroeconomics'.",
+      "answerHi": "(1) तुलना तालिका: स्टॉक बनाम प्रवाह तथा अंतिम बनाम मध्यवर्ती वस्तु के 4-4 उदाहरण तैयार करें। (2) आरेख: दो-क्षेत्रीय अर्थव्यवस्था में आय के चक्रीय प्रवाह (वास्तविक व मौद्रिक) का स्पष्ट आरेख बनाएँ। (3) प्रोजेक्ट: 1929 की महामंदी के कारण व कीन्स के नीतिगत सुझावों पर 100 शब्दों का सार लिखें।",
+      "answerEn": "(1) Contrast sheet: Stock vs Flow and Final vs Intermediate goods with 4 examples each. (2) Diagram: Draw Two-Sector Circular Flow separating Real Flow and Money Flow. (3) Note: Summarise why 1929 Great Depression challenged laissez-faire classical economics."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'समष्टि अर्थशास्त्र — परिचय' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Introduction to Macroeconomics'.",
+      "answerHi": "समष्टि अर्थशास्त्र समग्र अर्थव्यवस्था (राष्ट्रीय आय, कुल रोजगार, सामान्य मूल्य स्तर व भुगतान संतुलन) का अध्ययन करता है। जॉन मेनार्ड कीन्स की 1936 की पुस्तक 'द जनरल थ्योरी' ने आधुनिक समष्टि अर्थशास्त्र की नींव रखी। मुख्य घटक: (1) चक्रीय प्रवाह के 2 रूप: वास्तविक प्रवाह (फर्म से परिवार को वस्तु-सेवा व परिवार से फर्म को साधन सेवाएँ) तथा मौद्रिक प्रवाह (साधन आय व उपभोग व्यय)। (2) अर्थव्यवस्था के 4 समष्टि क्षेत्र: परिवार (Households), फर्म (Firms), सरकार (Government) व शेष विश्व (External Sector)। (3) सकल निवेश = शुद्ध निवेश + मूल्यह्रास (प्रतिस्थापन व्यय)। (4) नियोजित (Unplanned) व अनियोजित मालसूची संचय का अंतर कुल माँग-पूर्ति असंतुलन दर्शाता है। तुलनात्मक सारणी के अनुसार: अंतिम बनाम मध्यवर्ती — GDP गणना में अंतिम शामिल, मध्यवर्ती नहीं (गृहिणी द्वारा आटा vs बेकरी द्वारा आटा); स्टॉक बनाम प्रवाह — समय बिंदु पर माप vs अवधि में माप (31 मार्च को बैंक बैलेंस vs मासिक वेतन); उपभोग बनाम पूँजीगत — प्रत्यक्ष संतुष्टि vs उत्पादन सहायता (परिवार का रेफ्रिजरेटर vs कारखाना मशीन); वास्तविक बनाम मौद्रिक — भौतिक वस्तु-श्रम प्रवाह vs मुद्रा प्रवाह (श्रम सेवाएँ vs मजदूरी व किराया भुगतान)।",
+      "answerEn": "Macroeconomics studies economy-wide aggregates—GDP, employment, inflation and balance of payments. J.M. Keynes's 1936 General Theory launched modern macroeconomics after the 1929 Great Depression. Core components: (1) Circular Flow splits into Real Flow (factor services & goods) and Money Flow (factor incomes & spending). (2) Four macro sectors: Households, Firms, Government and External Sector (Rest of World). (3) Gross Investment = Net Investment + Depreciation (replacement of worn capital). (4) Accidental fall in business inventories signals unanticipated excess demand in the economy. Key comparison: Final vs Intermediate — Counted in GDP vs excluded to avoid double count (Household sugar vs sweet-shop sugar); Stock vs Flow — At a point in time vs over a period (Wealth/Water tank vs Income/GDP); Consumer vs Capital — Direct satisfaction vs aids further production (Family laptop vs factory CNC lathe); Real vs Money Flow — Physical goods/services vs monetary payments (Labour hours vs wage payouts)."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'समष्टि अर्थशास्त्र — परिचय' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Introduction to Macroeconomics' with examples.",
+      "answerHi": "तुलनात्मक विवरण (प्रमुख समष्टि आर्थिक वर्गीकरण): अंतिम बनाम मध्यवर्ती — GDP गणना में अंतिम शामिल, मध्यवर्ती नहीं (गृहिणी द्वारा आटा vs बेकरी द्वारा आटा); स्टॉक बनाम प्रवाह — समय बिंदु पर माप vs अवधि में माप (31 मार्च को बैंक बैलेंस vs मासिक वेतन); उपभोग बनाम पूँजीगत — प्रत्यक्ष संतुष्टि vs उत्पादन सहायता (परिवार का रेफ्रिजरेटर vs कारखाना मशीन); वास्तविक बनाम मौद्रिक — भौतिक वस्तु-श्रम प्रवाह vs मुद्रा प्रवाह (श्रम सेवाएँ vs मजदूरी व किराया भुगतान)। इसके अतिरिक्त उपभोग बनाम पूँजीगत वस्तु (उपभोग (सीधी संतुष्टि: दूध, शर्ट, फ्रिज); पूँजीगत (उत्पादन में प्रयुक्त टिकाऊ मशीन, ट्रैक्टर)) तथा मूल्यह्रास (Depreciation) (उत्पादन के दौरान स्थिर पूँजी की सामान्य टूट-फूट, घिसावट व प्रत्याशित अप्रचलन; सकल - मूल्यह्रास = शुद्ध) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (Core Macroeconomic Classifications): Final vs Intermediate — Counted in GDP vs excluded to avoid double count (Household sugar vs sweet-shop sugar); Stock vs Flow — At a point in time vs over a period (Wealth/Water tank vs Income/GDP); Consumer vs Capital — Direct satisfaction vs aids further production (Family laptop vs factory CNC lathe); Real vs Money Flow — Physical goods/services vs monetary payments (Labour hours vs wage payouts). Furthermore, Consumer vs Capital Goods (Consumer goods satisfy wants directly; Capital goods (machines, tools) aid further production) and Depreciation (Wear, tear and expected obsolescence of fixed capital; Gross - Depreciation = Net) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'समष्टि अर्थशास्त्र — परिचय' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Introduction to Macroeconomics' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) एक ही वस्तु उपयोगकर्ता के अनुसार अंतिम या मध्यवर्ती हो सकती है (जैसे किसान की चीनी घरेलू उपयोग में अंतिम, मिठाई दुकान पर मध्यवर्ती)। (2) कोविड-19 मंदी के दौरान भारत सरकार के 'आत्मनिर्भर भारत' राजकोषीय पैकेज में कीन्सवादी सरकारी प्रोत्साहन की झलक दिखी। (3) भारत में RBI मुद्रा आपूर्ति (स्टॉक) की माप किसी निश्चित शुक्रवार को और राष्ट्रीय आय (प्रवाह) एक वित्त वर्ष (1 अप्रैल–31 मार्च) में करता है। (4) स्टॉक बनाम प्रवाह चर: स्टॉक (निश्चित समय बिंदु पर माप: संपत्ति, मुद्रा भंडार, पूँजी); प्रवाह (निश्चित समयावधि में माप: आय, बचत, निवेश, GDP)। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) A good's classification depends on end use: flour bought by a household is Final; bought by a bakery is Intermediate. (2) Fiscal stimulus packages during downturns exemplify Keynesian demand-side intervention. (3) Money supply is recorded at a point in time (Stock); GDP is measured over April 1–March 31 (Flow). (4) Stock vs Flow Variables: Stock measured at a point in time (wealth, capital); Flow measured over a time period (income, investment, GDP). Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'समष्टि अर्थशास्त्र — परिचय' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Introduction to Macroeconomics'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) तुलना तालिका: स्टॉक बनाम प्रवाह तथा अंतिम बनाम मध्यवर्ती वस्तु के 4-4 उदाहरण तैयार करें। (2) आरेख: दो-क्षेत्रीय अर्थव्यवस्था में आय के चक्रीय प्रवाह (वास्तविक व मौद्रिक) का स्पष्ट आरेख बनाएँ। (3) प्रोजेक्ट: 1929 की महामंदी के कारण व कीन्स के नीतिगत सुझावों पर 100 शब्दों का सार लिखें। (4) परीक्षा टिप: 'सकल निवेश से शुद्ध निवेश निकालने का सूत्र' (मूल्यह्रास घटाना) सदैव स्पष्ट लिखें। मौखिकी हेतु सभी मुख्य शब्द (1929 की महामंदी, जॉन मेनार्ड कीन्स, अंतिम बनाम मध्यवर्ती वस्तु) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Contrast sheet: Stock vs Flow and Final vs Intermediate goods with 4 examples each. (2) Diagram: Draw Two-Sector Circular Flow separating Real Flow and Money Flow. (3) Note: Summarise why 1929 Great Depression challenged laissez-faire classical economics. (4) Exam tip: Remember Gross - Depreciation = Net applies universally across GDP/Investment. Keep core terms (Great Depression (1929), J.M. Keynes (1936), Final vs Intermediate Goods) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'समष्टि अर्थशास्त्र — परिचय' के अंतर्गत किसका अर्थ \"वैश्विक मांग गिरावट व बेरोजगारी (USA बेरोजगारी 3% से 25%) जिसने प्रतिष्ठित सिद्धांत की 'स्वतः संतुलन' धारणा तोड़ दी\" है?",
+      "questionEn": "Under 'Introduction to Macroeconomics', which concept means \"Severe global slump (US unemployment jumped 3% to 25%) disproving classical self-correction\"?",
+      "optionsHi": [
+        "जॉन मेनार्ड कीन्स",
+        "1929 की महामंदी",
+        "अंतिम बनाम मध्यवर्ती वस्तु",
+        "उपभोग बनाम पूँजीगत वस्तु"
+      ],
+      "optionsEn": [
+        "J.M. Keynes (1936)",
+        "Great Depression (1929)",
+        "Final vs Intermediate Goods",
+        "Consumer vs Capital Goods"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "1929 की महामंदी: वैश्विक मांग गिरावट व बेरोजगारी (USA बेरोजगारी 3% से 25%) जिसने प्रतिष्ठित सिद्धांत की 'स्वतः संतुलन' धारणा तोड़ दी।",
+      "explanationEn": "Great Depression (1929): Severe global slump (US unemployment jumped 3% to 25%) disproving classical self-correction."
+    },
+    {
+      "id": 2,
+      "questionHi": "'समष्टि अर्थशास्त्र — परिचय' के अंतर्गत किसका अर्थ \"'द जनरल थ्योरी ऑफ एम्प्लॉयमेंट, इंटरेस्ट एंड मनी' के लेखक — सरकारी व्यय व प्रभावी माँग से मंदी दूर करने का सिद्धांत\" है?",
+      "questionEn": "Under 'Introduction to Macroeconomics', which concept means \"Author of The General Theory (1936); advocated active fiscal demand management during recessions\"?",
+      "optionsHi": [
+        "अंतिम बनाम मध्यवर्ती वस्तु",
+        "उपभोग बनाम पूँजीगत वस्तु",
+        "जॉन मेनार्ड कीन्स",
+        "स्टॉक बनाम प्रवाह चर"
+      ],
+      "optionsEn": [
+        "Final vs Intermediate Goods",
+        "Consumer vs Capital Goods",
+        "J.M. Keynes (1936)",
+        "Stock vs Flow Variables"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "जॉन मेनार्ड कीन्स: 'द जनरल थ्योरी ऑफ एम्प्लॉयमेंट, इंटरेस्ट एंड मनी' के लेखक — सरकारी व्यय व प्रभावी माँग से मंदी दूर करने का सिद्धांत।",
+      "explanationEn": "J.M. Keynes (1936): Author of The General Theory (1936); advocated active fiscal demand management during recessions."
+    },
+    {
+      "id": 3,
+      "questionHi": "'समष्टि अर्थशास्त्र — परिचय' के अंतर्गत किसका अर्थ \"अंतिम वस्तु (उपभोग या निवेश हेतु अंतिम उपयोग); मध्यवर्ती वस्तु (कच्चा माल या पुनः बिक्री हेतु, राष्ट्रीय आय में सीधे नहीं जुड़ती)\" है?",
+      "questionEn": "Under 'Introduction to Macroeconomics', which concept means \"Final goods go to end consumption/investment; Intermediate goods are resold or further processed (excluded from GDP to prevent double counting)\"?",
+      "optionsHi": [
+        "उपभोग बनाम पूँजीगत वस्तु",
+        "स्टॉक बनाम प्रवाह चर",
+        "मूल्यह्रास (Depreciation)",
+        "अंतिम बनाम मध्यवर्ती वस्तु"
+      ],
+      "optionsEn": [
+        "Consumer vs Capital Goods",
+        "Stock vs Flow Variables",
+        "Depreciation",
+        "Final vs Intermediate Goods"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "अंतिम बनाम मध्यवर्ती वस्तु: अंतिम वस्तु (उपभोग या निवेश हेतु अंतिम उपयोग); मध्यवर्ती वस्तु (कच्चा माल या पुनः बिक्री हेतु, राष्ट्रीय आय में सीधे नहीं जुड़ती)।",
+      "explanationEn": "Final vs Intermediate Goods: Final goods go to end consumption/investment; Intermediate goods are resold or further processed (excluded from GDP to prevent double counting)."
+    },
+    {
+      "id": 4,
+      "questionHi": "'समष्टि अर्थशास्त्र — परिचय' के अंतर्गत किसका अर्थ \"उपभोग (सीधी संतुष्टि: दूध, शर्ट, फ्रिज); पूँजीगत (उत्पादन में प्रयुक्त टिकाऊ मशीन, ट्रैक्टर)\" है?",
+      "questionEn": "Under 'Introduction to Macroeconomics', which concept means \"Consumer goods satisfy wants directly; Capital goods (machines, tools) aid further production\"?",
+      "optionsHi": [
+        "उपभोग बनाम पूँजीगत वस्तु",
+        "स्टॉक बनाम प्रवाह चर",
+        "मूल्यह्रास (Depreciation)",
+        "1929 की महामंदी"
+      ],
+      "optionsEn": [
+        "Consumer vs Capital Goods",
+        "Stock vs Flow Variables",
+        "Depreciation",
+        "Great Depression (1929)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "उपभोग बनाम पूँजीगत वस्तु: उपभोग (सीधी संतुष्टि: दूध, शर्ट, फ्रिज); पूँजीगत (उत्पादन में प्रयुक्त टिकाऊ मशीन, ट्रैक्टर)।",
+      "explanationEn": "Consumer vs Capital Goods: Consumer goods satisfy wants directly; Capital goods (machines, tools) aid further production."
+    },
+    {
+      "id": 5,
+      "questionHi": "'समष्टि अर्थशास्त्र — परिचय' के अंतर्गत किसका अर्थ \"स्टॉक (निश्चित समय बिंदु पर माप: संपत्ति, मुद्रा भंडार, पूँजी); प्रवाह (निश्चित समयावधि में माप: आय, बचत, निवेश, GDP)\" है?",
+      "questionEn": "Under 'Introduction to Macroeconomics', which concept means \"Stock measured at a point in time (wealth, capital); Flow measured over a time period (income, investment, GDP)\"?",
+      "optionsHi": [
+        "मूल्यह्रास (Depreciation)",
+        "स्टॉक बनाम प्रवाह चर",
+        "1929 की महामंदी",
+        "जॉन मेनार्ड कीन्स"
+      ],
+      "optionsEn": [
+        "Depreciation",
+        "Stock vs Flow Variables",
+        "Great Depression (1929)",
+        "J.M. Keynes (1936)"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "स्टॉक बनाम प्रवाह चर: स्टॉक (निश्चित समय बिंदु पर माप: संपत्ति, मुद्रा भंडार, पूँजी); प्रवाह (निश्चित समयावधि में माप: आय, बचत, निवेश, GDP)।",
+      "explanationEn": "Stock vs Flow Variables: Stock measured at a point in time (wealth, capital); Flow measured over a time period (income, investment, GDP)."
+    },
+    {
+      "id": 6,
+      "questionHi": "'समष्टि अर्थशास्त्र — परिचय' के अंतर्गत किसका अर्थ \"उत्पादन के दौरान स्थिर पूँजी की सामान्य टूट-फूट, घिसावट व प्रत्याशित अप्रचलन; सकल - मूल्यह्रास = शुद्ध\" है?",
+      "questionEn": "Under 'Introduction to Macroeconomics', which concept means \"Wear, tear and expected obsolescence of fixed capital; Gross - Depreciation = Net\"?",
+      "optionsHi": [
+        "1929 की महामंदी",
+        "जॉन मेनार्ड कीन्स",
+        "मूल्यह्रास (Depreciation)",
+        "अंतिम बनाम मध्यवर्ती वस्तु"
+      ],
+      "optionsEn": [
+        "Great Depression (1929)",
+        "J.M. Keynes (1936)",
+        "Depreciation",
+        "Final vs Intermediate Goods"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "मूल्यह्रास (Depreciation): उत्पादन के दौरान स्थिर पूँजी की सामान्य टूट-फूट, घिसावट व प्रत्याशित अप्रचलन; सकल - मूल्यह्रास = शुद्ध।",
+      "explanationEn": "Depreciation: Wear, tear and expected obsolescence of fixed capital; Gross - Depreciation = Net."
+    },
+    {
+      "id": 7,
+      "questionHi": "'1929 की महामंदी' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Great Depression (1929)'?",
+      "optionsHi": [
+        "'द जनरल थ्योरी ऑफ एम्प्लॉयमेंट, इंटरेस्ट एंड मनी' के लेखक — सरकारी व्यय व प्रभावी माँग से मंदी दूर करने का सिद्धांत",
+        "अंतिम वस्तु (उपभोग या निवेश हेतु अंतिम उपयोग); मध्यवर्ती वस्तु (कच्चा माल या पुनः बिक्री हेतु, राष्ट्रीय आय में सीधे नहीं जुड़ती)",
+        "उपभोग (सीधी संतुष्टि: दूध, शर्ट, फ्रिज); पूँजीगत (उत्पादन में प्रयुक्त टिकाऊ मशीन, ट्रैक्टर)",
+        "वैश्विक मांग गिरावट व बेरोजगारी (USA बेरोजगारी 3% से 25%) जिसने प्रतिष्ठित सिद्धांत की 'स्वतः संतुलन' धारणा तोड़ दी"
+      ],
+      "optionsEn": [
+        "Author of The General Theory (1936); advocated active fiscal demand management during recessions",
+        "Final goods go to end consumption/investment; Intermediate goods are resold or further processed (excluded from GDP to prevent double counting)",
+        "Consumer goods satisfy wants directly; Capital goods (machines, tools) aid further production",
+        "Severe global slump (US unemployment jumped 3% to 25%) disproving classical self-correction"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: 1929 की महामंदी का तात्पर्य वैश्विक मांग गिरावट व बेरोजगारी (USA बेरोजगारी 3% से 25%) जिसने प्रतिष्ठित सिद्धांत की 'स्वतः संतुलन' धारणा तोड़ दी है।",
+      "explanationEn": "Correct: Great Depression (1929) means Severe global slump (US unemployment jumped 3% to 25%) disproving classical self-correction."
+    },
+    {
+      "id": 8,
+      "questionHi": "'जॉन मेनार्ड कीन्स' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'J.M. Keynes (1936)'?",
+      "optionsHi": [
+        "'द जनरल थ्योरी ऑफ एम्प्लॉयमेंट, इंटरेस्ट एंड मनी' के लेखक — सरकारी व्यय व प्रभावी माँग से मंदी दूर करने का सिद्धांत",
+        "अंतिम वस्तु (उपभोग या निवेश हेतु अंतिम उपयोग); मध्यवर्ती वस्तु (कच्चा माल या पुनः बिक्री हेतु, राष्ट्रीय आय में सीधे नहीं जुड़ती)",
+        "उपभोग (सीधी संतुष्टि: दूध, शर्ट, फ्रिज); पूँजीगत (उत्पादन में प्रयुक्त टिकाऊ मशीन, ट्रैक्टर)",
+        "स्टॉक (निश्चित समय बिंदु पर माप: संपत्ति, मुद्रा भंडार, पूँजी); प्रवाह (निश्चित समयावधि में माप: आय, बचत, निवेश, GDP)"
+      ],
+      "optionsEn": [
+        "Author of The General Theory (1936); advocated active fiscal demand management during recessions",
+        "Final goods go to end consumption/investment; Intermediate goods are resold or further processed (excluded from GDP to prevent double counting)",
+        "Consumer goods satisfy wants directly; Capital goods (machines, tools) aid further production",
+        "Stock measured at a point in time (wealth, capital); Flow measured over a time period (income, investment, GDP)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: जॉन मेनार्ड कीन्स का तात्पर्य 'द जनरल थ्योरी ऑफ एम्प्लॉयमेंट, इंटरेस्ट एंड मनी' के लेखक — सरकारी व्यय व प्रभावी माँग से मंदी दूर करने का सिद्धांत है।",
+      "explanationEn": "Correct: J.M. Keynes (1936) means Author of The General Theory (1936); advocated active fiscal demand management during recessions."
+    },
+    {
+      "id": 9,
+      "questionHi": "'अंतिम बनाम मध्यवर्ती वस्तु' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Final vs Intermediate Goods'?",
+      "optionsHi": [
+        "उपभोग (सीधी संतुष्टि: दूध, शर्ट, फ्रिज); पूँजीगत (उत्पादन में प्रयुक्त टिकाऊ मशीन, ट्रैक्टर)",
+        "अंतिम वस्तु (उपभोग या निवेश हेतु अंतिम उपयोग); मध्यवर्ती वस्तु (कच्चा माल या पुनः बिक्री हेतु, राष्ट्रीय आय में सीधे नहीं जुड़ती)",
+        "स्टॉक (निश्चित समय बिंदु पर माप: संपत्ति, मुद्रा भंडार, पूँजी); प्रवाह (निश्चित समयावधि में माप: आय, बचत, निवेश, GDP)",
+        "उत्पादन के दौरान स्थिर पूँजी की सामान्य टूट-फूट, घिसावट व प्रत्याशित अप्रचलन; सकल - मूल्यह्रास = शुद्ध"
+      ],
+      "optionsEn": [
+        "Consumer goods satisfy wants directly; Capital goods (machines, tools) aid further production",
+        "Final goods go to end consumption/investment; Intermediate goods are resold or further processed (excluded from GDP to prevent double counting)",
+        "Stock measured at a point in time (wealth, capital); Flow measured over a time period (income, investment, GDP)",
+        "Wear, tear and expected obsolescence of fixed capital; Gross - Depreciation = Net"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: अंतिम बनाम मध्यवर्ती वस्तु का तात्पर्य अंतिम वस्तु (उपभोग या निवेश हेतु अंतिम उपयोग); मध्यवर्ती वस्तु (कच्चा माल या पुनः बिक्री हेतु, राष्ट्रीय आय में सीधे नहीं जुड़ती) है।",
+      "explanationEn": "Correct: Final vs Intermediate Goods means Final goods go to end consumption/investment; Intermediate goods are resold or further processed (excluded from GDP to prevent double counting)."
+    },
+    {
+      "id": 10,
+      "questionHi": "'उपभोग बनाम पूँजीगत वस्तु' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Consumer vs Capital Goods'?",
+      "optionsHi": [
+        "स्टॉक (निश्चित समय बिंदु पर माप: संपत्ति, मुद्रा भंडार, पूँजी); प्रवाह (निश्चित समयावधि में माप: आय, बचत, निवेश, GDP)",
+        "उत्पादन के दौरान स्थिर पूँजी की सामान्य टूट-फूट, घिसावट व प्रत्याशित अप्रचलन; सकल - मूल्यह्रास = शुद्ध",
+        "उपभोग (सीधी संतुष्टि: दूध, शर्ट, फ्रिज); पूँजीगत (उत्पादन में प्रयुक्त टिकाऊ मशीन, ट्रैक्टर)",
+        "वैश्विक मांग गिरावट व बेरोजगारी (USA बेरोजगारी 3% से 25%) जिसने प्रतिष्ठित सिद्धांत की 'स्वतः संतुलन' धारणा तोड़ दी"
+      ],
+      "optionsEn": [
+        "Stock measured at a point in time (wealth, capital); Flow measured over a time period (income, investment, GDP)",
+        "Wear, tear and expected obsolescence of fixed capital; Gross - Depreciation = Net",
+        "Consumer goods satisfy wants directly; Capital goods (machines, tools) aid further production",
+        "Severe global slump (US unemployment jumped 3% to 25%) disproving classical self-correction"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: उपभोग बनाम पूँजीगत वस्तु का तात्पर्य उपभोग (सीधी संतुष्टि: दूध, शर्ट, फ्रिज); पूँजीगत (उत्पादन में प्रयुक्त टिकाऊ मशीन, ट्रैक्टर) है।",
+      "explanationEn": "Correct: Consumer vs Capital Goods means Consumer goods satisfy wants directly; Capital goods (machines, tools) aid further production."
+    },
+    {
+      "id": 11,
+      "questionHi": "'स्टॉक बनाम प्रवाह चर' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Stock vs Flow Variables'?",
+      "optionsHi": [
+        "उत्पादन के दौरान स्थिर पूँजी की सामान्य टूट-फूट, घिसावट व प्रत्याशित अप्रचलन; सकल - मूल्यह्रास = शुद्ध",
+        "वैश्विक मांग गिरावट व बेरोजगारी (USA बेरोजगारी 3% से 25%) जिसने प्रतिष्ठित सिद्धांत की 'स्वतः संतुलन' धारणा तोड़ दी",
+        "'द जनरल थ्योरी ऑफ एम्प्लॉयमेंट, इंटरेस्ट एंड मनी' के लेखक — सरकारी व्यय व प्रभावी माँग से मंदी दूर करने का सिद्धांत",
+        "स्टॉक (निश्चित समय बिंदु पर माप: संपत्ति, मुद्रा भंडार, पूँजी); प्रवाह (निश्चित समयावधि में माप: आय, बचत, निवेश, GDP)"
+      ],
+      "optionsEn": [
+        "Wear, tear and expected obsolescence of fixed capital; Gross - Depreciation = Net",
+        "Severe global slump (US unemployment jumped 3% to 25%) disproving classical self-correction",
+        "Author of The General Theory (1936); advocated active fiscal demand management during recessions",
+        "Stock measured at a point in time (wealth, capital); Flow measured over a time period (income, investment, GDP)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: स्टॉक बनाम प्रवाह चर का तात्पर्य स्टॉक (निश्चित समय बिंदु पर माप: संपत्ति, मुद्रा भंडार, पूँजी); प्रवाह (निश्चित समयावधि में माप: आय, बचत, निवेश, GDP) है।",
+      "explanationEn": "Correct: Stock vs Flow Variables means Stock measured at a point in time (wealth, capital); Flow measured over a time period (income, investment, GDP)."
+    },
+    {
+      "id": 12,
+      "questionHi": "'समष्टि अर्थशास्त्र — परिचय' की मुख्य सारणी के अनुसार \"GDP गणना में अंतिम शामिल, मध्यवर्ती नहीं — गृहिणी द्वारा आटा vs बेकरी द्वारा आटा\" किससे जुड़ा है?",
+      "questionEn": "According to 'Introduction to Macroeconomics' summary, which matches \"Counted in GDP vs excluded to avoid double count — Household sugar vs sweet-shop sugar\"?",
+      "optionsHi": [
+        "स्टॉक बनाम प्रवाह",
+        "अंतिम बनाम मध्यवर्ती",
+        "उपभोग बनाम पूँजीगत",
+        "वास्तविक बनाम मौद्रिक"
+      ],
+      "optionsEn": [
+        "Stock vs Flow",
+        "Final vs Intermediate",
+        "Consumer vs Capital",
+        "Real vs Money Flow"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार अंतिम बनाम मध्यवर्ती की विशेषता 'GDP गणना में अंतिम शामिल, मध्यवर्ती नहीं' (गृहिणी द्वारा आटा vs बेकरी द्वारा आटा) है।",
+      "explanationEn": "From the table, Final vs Intermediate corresponds to 'Counted in GDP vs excluded to avoid double count' (Household sugar vs sweet-shop sugar)."
+    },
+    {
+      "id": 13,
+      "questionHi": "'समष्टि अर्थशास्त्र — परिचय' की मुख्य सारणी के अनुसार \"समय बिंदु पर माप vs अवधि में माप — 31 मार्च को बैंक बैलेंस vs मासिक वेतन\" किससे जुड़ा है?",
+      "questionEn": "According to 'Introduction to Macroeconomics' summary, which matches \"At a point in time vs over a period — Wealth/Water tank vs Income/GDP\"?",
+      "optionsHi": [
+        "उपभोग बनाम पूँजीगत",
+        "वास्तविक बनाम मौद्रिक",
+        "स्टॉक बनाम प्रवाह",
+        "अंतिम बनाम मध्यवर्ती"
+      ],
+      "optionsEn": [
+        "Consumer vs Capital",
+        "Real vs Money Flow",
+        "Stock vs Flow",
+        "Final vs Intermediate"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार स्टॉक बनाम प्रवाह की विशेषता 'समय बिंदु पर माप vs अवधि में माप' (31 मार्च को बैंक बैलेंस vs मासिक वेतन) है।",
+      "explanationEn": "From the table, Stock vs Flow corresponds to 'At a point in time vs over a period' (Wealth/Water tank vs Income/GDP)."
+    },
+    {
+      "id": 14,
+      "questionHi": "'समष्टि अर्थशास्त्र — परिचय' की मुख्य सारणी के अनुसार \"प्रत्यक्ष संतुष्टि vs उत्पादन सहायता — परिवार का रेफ्रिजरेटर vs कारखाना मशीन\" किससे जुड़ा है?",
+      "questionEn": "According to 'Introduction to Macroeconomics' summary, which matches \"Direct satisfaction vs aids further production — Family laptop vs factory CNC lathe\"?",
+      "optionsHi": [
+        "वास्तविक बनाम मौद्रिक",
+        "अंतिम बनाम मध्यवर्ती",
+        "स्टॉक बनाम प्रवाह",
+        "उपभोग बनाम पूँजीगत"
+      ],
+      "optionsEn": [
+        "Real vs Money Flow",
+        "Final vs Intermediate",
+        "Stock vs Flow",
+        "Consumer vs Capital"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार उपभोग बनाम पूँजीगत की विशेषता 'प्रत्यक्ष संतुष्टि vs उत्पादन सहायता' (परिवार का रेफ्रिजरेटर vs कारखाना मशीन) है।",
+      "explanationEn": "From the table, Consumer vs Capital corresponds to 'Direct satisfaction vs aids further production' (Family laptop vs factory CNC lathe)."
+    },
+    {
+      "id": 15,
+      "questionHi": "'समष्टि अर्थशास्त्र — परिचय' की मुख्य सारणी के अनुसार \"भौतिक वस्तु-श्रम प्रवाह vs मुद्रा प्रवाह — श्रम सेवाएँ vs मजदूरी व किराया भुगतान\" किससे जुड़ा है?",
+      "questionEn": "According to 'Introduction to Macroeconomics' summary, which matches \"Physical goods/services vs monetary payments — Labour hours vs wage payouts\"?",
+      "optionsHi": [
+        "वास्तविक बनाम मौद्रिक",
+        "अंतिम बनाम मध्यवर्ती",
+        "स्टॉक बनाम प्रवाह",
+        "उपभोग बनाम पूँजीगत"
+      ],
+      "optionsEn": [
+        "Real vs Money Flow",
+        "Final vs Intermediate",
+        "Stock vs Flow",
+        "Consumer vs Capital"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार वास्तविक बनाम मौद्रिक की विशेषता 'भौतिक वस्तु-श्रम प्रवाह vs मुद्रा प्रवाह' (श्रम सेवाएँ vs मजदूरी व किराया भुगतान) है।",
+      "explanationEn": "From the table, Real vs Money Flow corresponds to 'Physical goods/services vs monetary payments' (Labour hours vs wage payouts)."
+    }
+  ]
+}

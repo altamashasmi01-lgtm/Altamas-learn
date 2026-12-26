@@ -56,14 +56,19 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.example.data.SubjectType
+import com.example.data.SubjectUiModel
 import com.example.data.UserRole
 import com.example.data.UserSession
 import com.example.ui.theme.AppThemeMode
+import com.example.ui.theme.EconomicsAccent
+import com.example.ui.theme.GeographyAccent
 import com.example.ui.theme.HindiAccent
 import com.example.ui.theme.HistoryAccent
 import com.example.ui.theme.LocalAdhyayanTokens
 import com.example.ui.theme.PhysicalEdAccent
 import com.example.ui.theme.PolSciAccent
+import com.example.ui.theme.PsychologyAccent
+import com.example.ui.theme.SociologyAccent
 
 @Composable
 fun AuroraBackground(
@@ -391,4 +396,34 @@ fun subjectAccentColor(subject: SubjectType): Color = when (subject) {
     SubjectType.HINDI -> HindiAccent
     SubjectType.PE -> PhysicalEdAccent
     SubjectType.POLSCI -> PolSciAccent
+    SubjectType.SOCIOLOGY -> SociologyAccent
+    SubjectType.PSYCHOLOGY -> PsychologyAccent
+    SubjectType.GEOGRAPHY -> GeographyAccent
+    SubjectType.ECONOMICS -> EconomicsAccent
 }
+
+fun subjectAccentColor(accentKey: String): Color = when (accentKey) {
+    "history", "amber" -> HistoryAccent
+    "hindi", "pink" -> HindiAccent
+    "pe", "teal" -> PhysicalEdAccent
+    "polsci", "violet" -> PolSciAccent
+    "sociology", "cyan" -> SociologyAccent
+    "psychology", "rose" -> PsychologyAccent
+    "geography", "emerald" -> GeographyAccent
+    "economics", "indigo" -> EconomicsAccent
+    else -> PhysicalEdAccent
+}
+
+fun subjectAccentColor(subject: SubjectUiModel): Color =
+    subject.builtInType?.let(::subjectAccentColor) ?: subjectAccentColor(subject.accentKey)
+
+val subjectAccentSwatches: List<Triple<String, String, String>> = listOf(
+    Triple("emerald", "हरा", "Emerald"),
+    Triple("indigo", "नीला", "Indigo"),
+    Triple("cyan", "आसमानी", "Cyan"),
+    Triple("rose", "गुलाबी लाल", "Rose"),
+    Triple("amber", "सुनहरा", "Amber"),
+    Triple("pink", "मजेंटा", "Pink"),
+    Triple("teal", "टीएल", "Teal"),
+    Triple("violet", "बैंगनी", "Violet"),
+)

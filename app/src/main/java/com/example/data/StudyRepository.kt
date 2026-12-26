@@ -135,6 +135,50 @@ class StudyRepository(private val context: Context) {
         readCustomStore()
     }
 
+    suspend fun getChapterOverlay(uniqueKey: String): ChapterOverlay? = withContext(Dispatchers.IO) {
+        readCustomStore().chapterOverlays[uniqueKey]
+    }
+
+    suspend fun saveCloudCacheSnapshot(
+        subjects: List<CustomSubject>? = null,
+        chapters: List<ChapterContent>? = null,
+        overlays: Map<String, ChapterOverlay>? = null,
+        notices: List<AdminNotice>? = null,
+    ) = withContext(Dispatchers.IO) {
+        val current = readCustomStore()
+        val updated = current.copy(
+            customSubjects = subjects ?: current.customSubjects,
+            customChapters = chapters ?: current.customChapters,
+            chapterOverlays = overlays ?: current.chapterOverlays,
+            notices = notices ?: current.notices,
+        )
+        writeCustomStore(updated)
+    }
+
+    suspend fun addCustomSubject(subject: CustomSubject) = withContext(Dispatchers.IO) {
+        val store = readCustomStore()
+        val filtered = store.customSubjects.filterNot { it.key == subject.key }
+        writeCustomStore(store.copy(customSubjects = filtered + subject))
+    }
+
+    suspend fun deleteCustomSubject(subjectKey: String) = withContext(Dispatchers.IO) {
+        val store = readCustomStore()
+        val filteredSubjects = store.customSubjects.filterNot { it.key == subjectKey }
+        val removedChapterKeys = store.customChapters
+            .filter { it.subjectKey == subjectKey }
+            .map { "c${it.classNumber}_${it.subjectKey}_${it.adhyayNumber}" }
+            .toSet()
+        val filteredChapters = store.customChapters.filterNot { it.subjectKey == subjectKey }
+        val filteredOverlays = store.chapterOverlays.filterKeys { it !in removedChapterKeys }
+        writeCustomStore(
+            store.copy(
+                customSubjects = filteredSubjects,
+                customChapters = filteredChapters,
+                chapterOverlays = filteredOverlays,
+            )
+        )
+    }
+
     suspend fun addCustomChapter(chapter: ChapterContent) = withContext(Dispatchers.IO) {
         val store = readCustomStore()
         val targetKey = "c${chapter.classNumber}_${chapter.subjectKey}_${chapter.adhyayNumber}"

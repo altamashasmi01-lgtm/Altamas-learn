@@ -28,10 +28,15 @@ import androidx.compose.material.icons.rounded.AdminPanelSettings
 import androidx.compose.material.icons.rounded.Bookmark
 import androidx.compose.material.icons.rounded.Campaign
 import androidx.compose.material.icons.rounded.Close
+import androidx.compose.material.icons.rounded.CloudDone
+import androidx.compose.material.icons.rounded.CloudSync
 import androidx.compose.material.icons.rounded.PlayArrow
 import androidx.compose.material.icons.rounded.Quiz
 import androidx.compose.material.icons.rounded.School
 import androidx.compose.material.icons.rounded.Search
+import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
@@ -56,7 +61,7 @@ import androidx.compose.ui.unit.dp
 import coil.compose.AsyncImage
 import com.example.R
 import com.example.data.ChapterMeta
-import com.example.data.SubjectType
+import com.example.data.SubjectUiModel
 import com.example.data.UserRole
 import com.example.ui.StudyUiState
 import com.example.ui.components.GlassCard
@@ -66,6 +71,10 @@ import com.example.ui.theme.LocalAdhyayanTokens
 @Composable
 fun HomeScreen(
     state: StudyUiState,
+    isGoogleSigningIn: Boolean,
+    googleAuthError: String?,
+    onGoogleSignIn: () -> Unit,
+    onDismissAuthBanner: () -> Unit,
     onSearchChange: (String) -> Unit,
     onOpenClass: (Int) -> Unit,
     onResumeChapter: () -> Unit,
@@ -179,9 +188,9 @@ fun HomeScreen(
                             Spacer(Modifier.height(4.dp))
                             Text(
                                 text = if (isHindi) {
-                                    "4 विषय • ${state.catalog.size} अध्याय • $totalQuestions प्रश्न • $totalQuiz MCQ"
+                                    "${state.allSubjects.size} विषय • ${state.catalog.size} अध्याय • $totalQuestions प्रश्न • $totalQuiz MCQ"
                                 } else {
-                                    "4 Subjects • ${state.catalog.size} Chapters • $totalQuestions Q&A • $totalQuiz MCQs"
+                                    "${state.allSubjects.size} Subjects • ${state.catalog.size} Chapters • $totalQuestions Q&A • $totalQuiz MCQs"
                                 },
                                 style = MaterialTheme.typography.labelMedium,
                                 color = Color(0xFFE2E8F0),
@@ -275,12 +284,113 @@ fun HomeScreen(
                     items(searchResults, key = { it.uniqueKey() }) { meta ->
                         SearchResultCard(
                             meta = meta,
+                            subject = state.subjectFor(meta.subjectKey),
                             isHindi = isHindi,
                             onClick = { onOpenChapter(meta) },
                         )
                     }
                 }
             } else {
+                // Cloud Sync Google Sign-In Banner (when not signed in and not dismissed)
+                if (!state.cloudAuth.isSignedIn && !state.authBannerDismissed) {
+                    item {
+                        GlassCard(
+                            accentBorder = tokens.secondaryGlow,
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .testTag("home_cloud_sync_card"),
+                        ) {
+                            Column(
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .padding(14.dp),
+                                verticalArrangement = Arrangement.spacedBy(8.dp),
+                            ) {
+                                Row(
+                                    modifier = Modifier.fillMaxWidth(),
+                                    verticalAlignment = Alignment.CenterVertically,
+                                ) {
+                                    Box(
+                                        modifier = Modifier
+                                            .size(38.dp)
+                                            .clip(RoundedCornerShape(10.dp))
+                                            .background(tokens.secondaryGlow.copy(alpha = 0.2f)),
+                                        contentAlignment = Alignment.Center,
+                                    ) {
+                                        Icon(
+                                            imageVector = Icons.Rounded.CloudSync,
+                                            contentDescription = null,
+                                            tint = tokens.secondaryGlow,
+                                            modifier = Modifier.size(20.dp),
+                                        )
+                                    }
+                                    Spacer(Modifier.width(10.dp))
+                                    Column(modifier = Modifier.weight(1f)) {
+                                        Text(
+                                            text = if (isHindi) "नए नोट्स अपने-आप पाएँ (क्लाउड सिंक)" else "Get Live Notes & Updates",
+                                            style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.Bold),
+                                            color = tokens.textPrimary,
+                                        )
+                                        Text(
+                                            text = if (isHindi) "एक बार Google साइन-इन करें; डाउनलोड नोट्स ऑफ़लाइन भी चलेंगे" else "Sign in with Google once; synced notes stay saved offline",
+                                            style = MaterialTheme.typography.bodySmall,
+                                            color = tokens.textSecondary,
+                                        )
+                                    }
+                                    IconButton(
+                                        onClick = onDismissAuthBanner,
+                                        modifier = Modifier.testTag("dismiss_cloud_sync_banner"),
+                                    ) {
+                                        Icon(
+                                            imageVector = Icons.Rounded.Close,
+                                            contentDescription = if (isHindi) "हटाएँ" else "Dismiss",
+                                            tint = tokens.textSecondary,
+                                        )
+                                    }
+                                }
+                                if (!googleAuthError.isNullOrBlank()) {
+                                    Text(
+                                        text = googleAuthError,
+                                        style = MaterialTheme.typography.labelSmall,
+                                        color = tokens.wrong,
+                                    )
+                                }
+                                Button(
+                                    onClick = onGoogleSignIn,
+                                    enabled = !isGoogleSigningIn,
+                                    colors = ButtonDefaults.buttonColors(containerColor = tokens.secondaryGlow),
+                                    shape = RoundedCornerShape(12.dp),
+                                    modifier = Modifier
+                                        .fillMaxWidth()
+                                        .height(48.dp)
+                                        .testTag("home_google_sign_in_button"),
+                                ) {
+                                    if (isGoogleSigningIn) {
+                                        CircularProgressIndicator(
+                                            modifier = Modifier.size(20.dp),
+                                            color = Color.White,
+                                            strokeWidth = 2.dp,
+                                        )
+                                    } else {
+                                        Icon(
+                                            imageVector = Icons.Rounded.CloudSync,
+                                            contentDescription = null,
+                                            tint = Color.White,
+                                            modifier = Modifier.size(18.dp),
+                                        )
+                                        Spacer(Modifier.width(8.dp))
+                                        Text(
+                                            text = if (isHindi) "Google से साइन-इन करें" else "Sign in with Google",
+                                            style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),
+                                            color = Color.White,
+                                        )
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+
                 // Account / Admin Status Card
                 if (state.userSession.role == UserRole.ADMIN) {
                     item {
@@ -411,7 +521,7 @@ fun HomeScreen(
                 val lastMeta = state.continueChapterMeta
                 if (lastMeta != null) {
                     item {
-                        val subject = SubjectType.fromKey(lastMeta.subjectKey)
+                        val subject = state.subjectFor(lastMeta.subjectKey)
                         val accent = subjectAccentColor(subject)
                         val tabLabel = when (state.continueReading?.tabIndex ?: 0) {
                             1 -> if (isHindi) "महत्वपूर्ण प्रश्न" else "Important Questions"
@@ -497,9 +607,12 @@ fun HomeScreen(
 
                 // Class 11 Card
                 item {
+                    val c11Subjects = state.subjectsForClass(11)
                     ClassHeroCard(
                         classNumber = 11,
                         chapterCount = c11Count,
+                        subjectNames = c11Subjects.joinToString(" • ") { if (isHindi) it.titleHi else it.titleEn },
+                        subjectCount = c11Subjects.size,
                         isHindi = isHindi,
                         accent = tokens.primaryGlow,
                         onClick = { onOpenClass(11) },
@@ -509,9 +622,12 @@ fun HomeScreen(
 
                 // Class 12 Card
                 item {
+                    val c12Subjects = state.subjectsForClass(12)
                     ClassHeroCard(
                         classNumber = 12,
                         chapterCount = c12Count,
+                        subjectNames = c12Subjects.joinToString(" • ") { if (isHindi) it.titleHi else it.titleEn },
+                        subjectCount = c12Subjects.size,
                         isHindi = isHindi,
                         accent = tokens.secondaryGlow,
                         onClick = { onOpenClass(12) },
@@ -521,6 +637,9 @@ fun HomeScreen(
 
                 // Included subjects & offline note strip
                 item {
+                    val subjNamesList = state.allSubjects.joinToString(" • ") {
+                        if (isHindi) it.titleHi else it.titleEn
+                    }
                     GlassCard(modifier = Modifier.fillMaxWidth()) {
                         Column(
                             modifier = Modifier.padding(16.dp),
@@ -535,16 +654,16 @@ fun HomeScreen(
                                 )
                                 Spacer(Modifier.width(8.dp))
                                 Text(
-                                    text = if (isHindi) "शामिल 4 विषय (पूर्ण ऑफ़लाइन)" else "4 Focused Subjects (100% Offline)",
+                                    text = if (isHindi) "शामिल ${state.allSubjects.size} विषय (पूर्ण ऑफ़लाइन)" else "${state.allSubjects.size} Core Subjects (100% Offline)",
                                     style = MaterialTheme.typography.titleSmall,
                                     color = tokens.textPrimary,
                                 )
                             }
                             Text(
                                 text = if (isHindi) {
-                                    "इतिहास • हिंदी ऐच्छिक (अंतरा एवं अंतराल) • शारीरिक शिक्षा (कोड 048) • राजनीति विज्ञान — हर अध्याय में मुख्य नोट्स, 1/3/5 अंक के प्रश्न और 15 MCQ क्विज़।"
+                                    "$subjNamesList — हर अध्याय में मुख्य नोट्स, 1/3/5 अंक के प्रश्न, प्रैक्टिकल/प्रोजेक्ट एवं MCQ क्विज़।"
                                 } else {
-                                    "History • Hindi Elective (Antra & Antral) • Physical Education (Code 048) • Political Science — each chapter packed with structured notes, 1/3/5-mark answers & 15 unique MCQs."
+                                    "$subjNamesList — each chapter packed with structured notes, 1/3/5-mark answers, practicals & MCQs."
                                 },
                                 style = MaterialTheme.typography.bodySmall,
                                 color = tokens.textSecondary,
@@ -563,6 +682,13 @@ fun HomeScreen(
                                     label = if (isHindi) "${state.catalog.size} अध्याय" else "${state.catalog.size} Chapters",
                                     accent = tokens.warmGlow,
                                 )
+                                if (state.cloudAuth.isSignedIn) {
+                                    StatPill(
+                                        icon = Icons.Rounded.CloudDone,
+                                        label = if (isHindi) "सिंक चालू" else "Cloud On",
+                                        accent = tokens.correct,
+                                    )
+                                }
                             }
                         }
                     }
@@ -578,6 +704,8 @@ fun HomeScreen(
 private fun ClassHeroCard(
     classNumber: Int,
     chapterCount: Int,
+    subjectNames: String,
+    subjectCount: Int,
     isHindi: Boolean,
     accent: Color,
     onClick: () -> Unit,
@@ -624,14 +752,11 @@ private fun ClassHeroCard(
                 )
                 Spacer(Modifier.height(2.dp))
                 Text(
-                    text = if (isHindi) {
-                        "इतिहास • हिंदी ऐच्छिक • शारीरिक शिक्षा • राजनीति विज्ञान"
-                    } else {
-                        "History • Hindi Elective • Physical Ed • Pol. Science"
-                    },
+                    text = subjectNames,
                     style = MaterialTheme.typography.bodySmall,
                     color = tokens.textSecondary,
                     maxLines = 2,
+                    overflow = TextOverflow.Ellipsis,
                 )
                 Spacer(Modifier.height(8.dp))
                 Row(
@@ -658,7 +783,7 @@ private fun ClassHeroCard(
                         )
                         Spacer(Modifier.width(4.dp))
                         Text(
-                            text = if (isHindi) "अंतरा एवं अंतराल" else "Antra & Antral",
+                            text = if (isHindi) "$subjectCount विषय" else "$subjectCount Subjects",
                             style = MaterialTheme.typography.labelSmall,
                             color = tokens.textSecondary,
                         )
@@ -678,11 +803,11 @@ private fun ClassHeroCard(
 @Composable
 private fun SearchResultCard(
     meta: ChapterMeta,
+    subject: SubjectUiModel,
     isHindi: Boolean,
     onClick: () -> Unit,
 ) {
     val tokens = LocalAdhyayanTokens.current
-    val subject = SubjectType.fromKey(meta.subjectKey)
     val accent = subjectAccentColor(subject)
 
     GlassCard(

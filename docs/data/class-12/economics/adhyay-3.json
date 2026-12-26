@@ -1,0 +1,596 @@
+{
+  "classNumber": 12,
+  "subjectKey": "economics",
+  "adhyayNumber": 3,
+  "labelHi": "अध्याय 3",
+  "labelEn": "Chapter 3",
+  "bookHi": "समष्टि अर्थशास्त्र — एक परिचय",
+  "bookEn": "Introductory Macroeconomics",
+  "sectionHi": "अध्याय 3",
+  "sectionEn": "Chapter 3",
+  "authorHi": "",
+  "authorEn": "",
+  "titleHi": "मुद्रा और बैंकिंग",
+  "titleEn": "Money and Banking",
+  "subtitleHi": "मुद्रा के कार्य, मुद्रा आपूर्ति (M1–M4), वाणिज्यिक बैंक साख सृजन व RBI के उपकरण",
+  "subtitleEn": "Functions of money, money supply (M1–M4), commercial bank credit creation & RBI tools",
+  "summaryHi": "मुद्रा वस्तु विनिमय प्रणाली की 'दोहरे संयोग' की कठिनाई समाप्त करती है। वाणिज्यिक बैंक जमाओं से कई गुना साख सृजन (1/LRR) करते हैं, जबकि केंद्रीय बैंक (RBI) रेपो, CRR, SLR व खुले बाजार की क्रियाओं से मुद्रा आपूर्ति नियंत्रित करता है।",
+  "summaryEn": "Money overcomes barter's double coincidence of wants. Commercial banks create credit via the money multiplier (1/LRR), while the Central Bank (RBI) regulates money supply using Repo, CRR, SLR and Open Market Operations.",
+  "bhavarthHi": "",
+  "bhavarthEn": "",
+  "shabdarth": [],
+  "keyDefinitions": [
+    {
+      "termHi": "वस्तु विनिमय की कठिनाइयाँ",
+      "termEn": "Barter Limitations",
+      "meaningHi": "आवश्यकताओं के दोहरे संयोग का अभाव, मूल्य के सर्वमान्य मापक की कमी, विभाज्यता व भविष्य भुगतान में बाधा",
+      "meaningEn": "Lack of double coincidence of wants, no common measure of value, indivisibility & deferred payment friction"
+    },
+    {
+      "termHi": "मुद्रा के 4 कार्य",
+      "termEn": "4 Functions of Money",
+      "meaningHi": "प्राथमिक: विनिमय का माध्यम व मूल्य मापक; द्वितीयक: मूल्य का संचय व स्थगित भुगतानों का मान",
+      "meaningEn": "Primary: Medium of exchange & Measure of value; Secondary: Store of value & Standard of deferred payments"
+    },
+    {
+      "termHi": "मुद्रा आपूर्ति (M1)",
+      "termEn": "Money Supply (M1)",
+      "meaningHi": "जनता के पास मुद्रा (CU) + वाणिज्यिक बैंकों में माँग जमाएँ (DD) + RBI के पास अन्य जमाएँ — संकीर्ण मुद्रा (उच्चतर तरलता)",
+      "meaningEn": "M1 = Currency with Public (CU) + Demand Deposits (DD) + Other Deposits with RBI (highest liquidity)"
+    },
+    {
+      "termHi": "वाणिज्यिक बैंक साख सृजन",
+      "termEn": "Credit Creation & Multiplier",
+      "meaningHi": "साख गुणक = 1 / LRR (कानूनी आरक्षित अनुपात); ₹1,000 प्रारंभिक जमा व 20% LRR पर कुल जमा = ₹5,000",
+      "meaningEn": "Money Multiplier = 1 ÷ LRR; ₹1,000 primary deposit with 20% LRR generates ₹5,000 total deposits"
+    },
+    {
+      "termHi": "केंद्रीय बैंक (RBI) के कार्य",
+      "termEn": "Central Bank (RBI) Functions",
+      "meaningHi": "नोट जारी करना (एकाधिकार), सरकार का बैंक, बैंकों का बैंक व अंतिम ऋणदाता, विदेशी मुद्रा संरक्षक, साख नियंत्रक",
+      "meaningEn": "Currency issuer, Banker to Govt, Banker's Bank & Lender of Last Resort, Forex custodian, Credit Controller"
+    },
+    {
+      "termHi": "साख नियंत्रण उपकरण",
+      "termEn": "Monetary Policy Instruments",
+      "meaningHi": "मात्रात्मक: बैंक दर, रेपो/रिवर्स रेपो, खुले बाजार की क्रियाएँ (OMO), CRR व SLR; गुणात्मक: सीमांत आवश्यकता (Margin), नैतिक दबाव",
+      "meaningEn": "Quantitative: Bank Rate, Repo/Reverse Repo, OMO, CRR, SLR; Qualitative: Margin requirements, Moral Suasion"
+    }
+  ],
+  "notes": [
+    {
+      "headingHi": "1. अध्याय परिचय एवं मूल अवधारणा",
+      "headingEn": "1. Chapter Overview & Core Concepts",
+      "pointsHi": [
+        "मुद्रा वस्तु विनिमय प्रणाली की 'दोहरे संयोग' की कठिनाई समाप्त करती है। वाणिज्यिक बैंक जमाओं से कई गुना साख सृजन (1/LRR) करते हैं, जबकि केंद्रीय बैंक (RBI) रेपो, CRR, SLR व खुले बाजार की क्रियाओं से मुद्रा आपूर्ति नियंत्रित करता है।",
+        "पुस्तक संदर्भ: 'समष्टि अर्थशास्त्र — एक परिचय' (अध्याय 3) के अंतर्गत 'मुद्रा और बैंकिंग' विषय की आधारभूत समझ विकसित करता है।",
+        "मुख्य संकल्पना: वस्तु विनिमय की कठिनाइयाँ — आवश्यकताओं के दोहरे संयोग का अभाव, मूल्य के सर्वमान्य मापक की कमी, विभाज्यता व भविष्य भुगतान में बाधा।",
+        "पूरक सिद्धांत: मुद्रा के 4 कार्य — प्राथमिक: विनिमय का माध्यम व मूल्य मापक; द्वितीयक: मूल्य का संचय व स्थगित भुगतानों का मान।"
+      ],
+      "pointsEn": [
+        "Money overcomes barter's double coincidence of wants. Commercial banks create credit via the money multiplier (1/LRR), while the Central Bank (RBI) regulates money supply using Repo, CRR, SLR and Open Market Operations.",
+        "Textbook context: Within 'Introductory Macroeconomics' (Chapter 3), 'Money and Banking' builds foundational mastery.",
+        "Core concept: Barter Limitations — Lack of double coincidence of wants, no common measure of value, indivisibility & deferred payment friction.",
+        "Supporting idea: 4 Functions of Money — Primary: Medium of exchange & Measure of value; Secondary: Store of value & Standard of deferred payments."
+      ]
+    },
+    {
+      "headingHi": "2. प्रमुख सिद्धांत, प्रक्रियाएँ एवं मुख्य बिंदु",
+      "headingEn": "2. Key Theories, Processes & Detailed Study Notes",
+      "pointsHi": [
+        "CRR (नकद आरक्षित अनुपात): जमा का वह हिस्सा जो बैंकों को अनिवार्यतः RBI के पास नकद रखना होता है।",
+        "SLR (वैधानिक तरलता अनुपात): जमा का वह हिस्सा जो बैंक स्वयं के पास नकद, सोना या सरकारी प्रतिभूति के रूप में रखते हैं।",
+        "मुद्रास्फीति (तेजी) में RBI रेपो दर, CRR/SLR बढ़ाता है और सरकारी प्रतिभूतियाँ बेचता (OMO) है ताकि तरलता घटे।",
+        "अवस्फीति (मंदी) में RBI रेपो दर, CRR/SLR घटाता है और बाजार से प्रतिभूतियाँ खरीदता है ताकि ऋण सस्ता व सुलभ हो।"
+      ],
+      "pointsEn": [
+        "CRR is the fraction of deposits commercial banks must hold as cash reserves with RBI.",
+        "SLR is the fraction banks must keep internally in liquid cash, gold or approved government securities.",
+        "To curb inflation, RBI HIKES Repo rate, CRR/SLR and SELLS government securities in OMO.",
+        "To fight recession, RBI CUTS Repo rate, CRR/SLR and BUYS securities to inject liquidity."
+      ]
+    },
+    {
+      "headingHi": "3. भारतीय संदर्भ, विश्लेषण एवं तुलनात्मक सार",
+      "headingEn": "3. Applied Context, Case Insights & Comparative Summary",
+      "pointsHi": [
+        "भारतीय रिज़र्व बैंक (RBI) की स्थापना 1 अप्रैल 1935 को हुई थी; यह ₹1 के नोट/सिक्कों (वित्त मंत्रालय) को छोड़कर सभी नोट छापता है।",
+        "व्यावसायिक बैंक जनता से जमा स्वीकार कर निवेश/ऋण देते हैं और उधार की ब्याज दर व जमा की ब्याज दर का अंतर (Spread) कमाते हैं।",
+        "UPI और डिजिटल मुद्रा (e-Rupee CBDC) आधुनिक लेनदेन में नकद-निर्भरता घटा रही हैं।",
+        "बँटवारा/मंदी संकट में जब किसी बैंक के पास तरलता खत्म हो जाए, तब RBI 'अंतिम ऋणदाता' बनकर उसकी रक्षा करता है।",
+        "सारणी त्वरित बिंदु: रेपो / बैंक दर — बढ़ाई जाती है (ऋण महंगा) (घटाई जाती है (ऋण सस्ता)); CRR एवं SLR — बढ़ाया जाता है (अधिक फंड लॉक) (घटाया जाता है (अधिक ऋण क्षमता)); खुले बाजार की क्रिया (OMO) — सरकारी प्रतिभूतियाँ बेची जाती हैं (सरकारी प्रतिभूतियाँ खरीदी जाती हैं); सीमांत आवश्यकता (Margin) — बढ़ाई जाती है (कम कर्ज) (घटाई जाती है (अधिक कर्ज))।"
+      ],
+      "pointsEn": [
+        "RBI (est. 1935) issues all Indian currency notes except ₹1 notes & coins (Ministry of Finance).",
+        "Commercial banks earn a profit Spread between lending interest rates and deposit interest rates.",
+        "UPI and Digital Rupee (CBDC) streamline M1 payment velocity across India.",
+        "As Lender of Last Resort, RBI rescues solvent banks facing temporary liquidity squeezes.",
+        "Quick table highlight: Repo / Bank Rate — Raised (costlier loans) (Cut (cheaper credit)); CRR & SLR — Raised (less lendable cash) (Lowered (more lendable funds)); Open Market Ops (OMO) — RBI SELLS securities (drains cash) (RBI BUYS securities (pumps cash)); Margin Requirement — Increased (restricts loans) (Reduced (encourages borrowing))."
+      ]
+    },
+    {
+      "headingHi": "4. आवश्यक परिभाषाएँ एवं शब्दावली",
+      "headingEn": "4. Essential Definitions & Terminology",
+      "pointsHi": [
+        "वस्तु विनिमय की कठिनाइयाँ — आवश्यकताओं के दोहरे संयोग का अभाव, मूल्य के सर्वमान्य मापक की कमी, विभाज्यता व भविष्य भुगतान में बाधा।",
+        "मुद्रा के 4 कार्य — प्राथमिक: विनिमय का माध्यम व मूल्य मापक; द्वितीयक: मूल्य का संचय व स्थगित भुगतानों का मान।",
+        "मुद्रा आपूर्ति (M1) — जनता के पास मुद्रा (CU) + वाणिज्यिक बैंकों में माँग जमाएँ (DD) + RBI के पास अन्य जमाएँ — संकीर्ण मुद्रा (उच्चतर तरलता)।",
+        "वाणिज्यिक बैंक साख सृजन — साख गुणक = 1 / LRR (कानूनी आरक्षित अनुपात); ₹1,000 प्रारंभिक जमा व 20% LRR पर कुल जमा = ₹5,000।",
+        "केंद्रीय बैंक (RBI) के कार्य — नोट जारी करना (एकाधिकार), सरकार का बैंक, बैंकों का बैंक व अंतिम ऋणदाता, विदेशी मुद्रा संरक्षक, साख नियंत्रक।",
+        "साख नियंत्रण उपकरण — मात्रात्मक: बैंक दर, रेपो/रिवर्स रेपो, खुले बाजार की क्रियाएँ (OMO), CRR व SLR; गुणात्मक: सीमांत आवश्यकता (Margin), नैतिक दबाव।"
+      ],
+      "pointsEn": [
+        "Barter Limitations — Lack of double coincidence of wants, no common measure of value, indivisibility & deferred payment friction.",
+        "4 Functions of Money — Primary: Medium of exchange & Measure of value; Secondary: Store of value & Standard of deferred payments.",
+        "Money Supply (M1) — M1 = Currency with Public (CU) + Demand Deposits (DD) + Other Deposits with RBI (highest liquidity).",
+        "Credit Creation & Multiplier — Money Multiplier = 1 ÷ LRR; ₹1,000 primary deposit with 20% LRR generates ₹5,000 total deposits.",
+        "Central Bank (RBI) Functions — Currency issuer, Banker to Govt, Banker's Bank & Lender of Last Resort, Forex custodian, Credit Controller.",
+        "Monetary Policy Instruments — Quantitative: Bank Rate, Repo/Reverse Repo, OMO, CRR, SLR; Qualitative: Margin requirements, Moral Suasion."
+      ]
+    },
+    {
+      "headingHi": "5. प्रायोगिक, प्रोजेक्ट कार्य एवं परीक्षा रणनीति",
+      "headingEn": "5. Practical, Project Work & Board Exam Strategy",
+      "pointsHi": [
+        "संख्यात्मक अभ्यास: ₹10,000 प्रारंभिक जमा और 10% LRR के साथ 4 दौरों तक साख सृजन तालिका बनाकर कुल ₹1,00,000 सिद्ध करें।",
+        "तुलना चार्ट: CRR बनाम SLR तथा रेपो दर बनाम बैंक दर के 3 अंतर लिखें।",
+        "नीति अभ्यास: 'मुद्रास्फीति नियंत्रित करने में खुले बाजार की क्रियाएँ (OMO) कैसे काम करती हैं?' — 4-अंक उत्तर लिखें।",
+        "परीक्षा टिप: 'मुद्रा आपूर्ति एक स्टॉक चर है जिसमें केवल जनता के पास मुद्रा शामिल होती है, बैंकों/सरकार की नकदी नहीं'।"
+      ],
+      "pointsEn": [
+        "Table drill: Trace 4 rounds of credit creation starting with ₹10,000 primary deposit at 10% LRR (= ₹1,00,000).",
+        "Contrast: CRR vs SLR; Repo Rate vs Bank Rate.",
+        "Policy drill: Explain step-by-step how OMO sale reduces commercial bank lending capacity.",
+        "Exam tip: Specify that Money Supply (M1) is a Stock held by the PUBLIC (excludes govt & inter-bank cash)."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "titleHi": "RBI के साख नियंत्रण उपकरण व प्रभाव",
+      "titleEn": "RBI Monetary Tools & Anti-Inflation / Anti-Deflation Actions",
+      "headersHi": [
+        "उपकरण",
+        "मुद्रास्फीति (माँग अधिक) में",
+        "मंदी / अवस्फीति में"
+      ],
+      "headersEn": [
+        "Instrument",
+        "During Inflation",
+        "During Deflation"
+      ],
+      "rowsHi": [
+        [
+          "रेपो / बैंक दर",
+          "बढ़ाई जाती है (ऋण महंगा)",
+          "घटाई जाती है (ऋण सस्ता)"
+        ],
+        [
+          "CRR एवं SLR",
+          "बढ़ाया जाता है (अधिक फंड लॉक)",
+          "घटाया जाता है (अधिक ऋण क्षमता)"
+        ],
+        [
+          "खुले बाजार की क्रिया (OMO)",
+          "सरकारी प्रतिभूतियाँ बेची जाती हैं",
+          "सरकारी प्रतिभूतियाँ खरीदी जाती हैं"
+        ],
+        [
+          "सीमांत आवश्यकता (Margin)",
+          "बढ़ाई जाती है (कम कर्ज)",
+          "घटाई जाती है (अधिक कर्ज)"
+        ]
+      ],
+      "rowsEn": [
+        [
+          "Repo / Bank Rate",
+          "Raised (costlier loans)",
+          "Cut (cheaper credit)"
+        ],
+        [
+          "CRR & SLR",
+          "Raised (less lendable cash)",
+          "Lowered (more lendable funds)"
+        ],
+        [
+          "Open Market Ops (OMO)",
+          "RBI SELLS securities (drains cash)",
+          "RBI BUYS securities (pumps cash)"
+        ],
+        [
+          "Margin Requirement",
+          "Increased (restricts loans)",
+          "Reduced (encourages borrowing)"
+        ]
+      ]
+    }
+  ],
+  "importantQuestions": [
+    {
+      "marks": 1,
+      "questionHi": "'मुद्रा और बैंकिंग' अध्याय के संदर्भ में 'वस्तु विनिमय की कठिनाइयाँ' को परिभाषित कीजिए।",
+      "questionEn": "Define 'Barter Limitations' in the context of 'Money and Banking'.",
+      "answerHi": "वस्तु विनिमय की कठिनाइयाँ: आवश्यकताओं के दोहरे संयोग का अभाव, मूल्य के सर्वमान्य मापक की कमी, विभाज्यता व भविष्य भुगतान में बाधा।",
+      "answerEn": "Barter Limitations: Lack of double coincidence of wants, no common measure of value, indivisibility & deferred payment friction."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'मुद्रा के 4 कार्य' से क्या अभिप्राय है?",
+      "questionEn": "What is meant by '4 Functions of Money'?",
+      "answerHi": "मुद्रा के 4 कार्य: प्राथमिक: विनिमय का माध्यम व मूल्य मापक; द्वितीयक: मूल्य का संचय व स्थगित भुगतानों का मान।",
+      "answerEn": "4 Functions of Money: Primary: Medium of exchange & Measure of value; Secondary: Store of value & Standard of deferred payments."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'मुद्रा और बैंकिंग' में 'मुद्रा आपूर्ति (M1)' की मुख्य भूमिका एक वाक्य में लिखिए।",
+      "questionEn": "State the main role of 'Money Supply (M1)' in 'Money and Banking' in one sentence.",
+      "answerHi": "मुद्रा आपूर्ति (M1) का अर्थ जनता के पास मुद्रा (CU) + वाणिज्यिक बैंकों में माँग जमाएँ (DD) + RBI के पास अन्य जमाएँ — संकीर्ण मुद्रा (उच्चतर तरलता) है।",
+      "answerEn": "Money Supply (M1) refers to M1 = Currency with Public (CU) + Demand Deposits (DD) + Other Deposits with RBI (highest liquidity)."
+    },
+    {
+      "marks": 1,
+      "questionHi": "'वाणिज्यिक बैंक साख सृजन' किस संदर्भ में प्रयुक्त होता है?",
+      "questionEn": "In what context is 'Credit Creation & Multiplier' used?",
+      "answerHi": "वाणिज्यिक बैंक साख सृजन: साख गुणक = 1 / LRR (कानूनी आरक्षित अनुपात); ₹1,000 प्रारंभिक जमा व 20% LRR पर कुल जमा = ₹5,000।",
+      "answerEn": "Credit Creation & Multiplier: Money Multiplier = 1 ÷ LRR; ₹1,000 primary deposit with 20% LRR generates ₹5,000 total deposits."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'मुद्रा और बैंकिंग' में 'वस्तु विनिमय की कठिनाइयाँ' और 'मुद्रा के 4 कार्य' के बीच संबंध स्पष्ट कीजिए।",
+      "questionEn": "Explain the relationship between 'Barter Limitations' and '4 Functions of Money' in 'Money and Banking'.",
+      "answerHi": "(1) वस्तु विनिमय की कठिनाइयाँ: आवश्यकताओं के दोहरे संयोग का अभाव, मूल्य के सर्वमान्य मापक की कमी, विभाज्यता व भविष्य भुगतान में बाधा। (2) मुद्रा के 4 कार्य: प्राथमिक: विनिमय का माध्यम व मूल्य मापक; द्वितीयक: मूल्य का संचय व स्थगित भुगतानों का मान। (3) CRR (नकद आरक्षित अनुपात): जमा का वह हिस्सा जो बैंकों को अनिवार्यतः RBI के पास नकद रखना होता है।",
+      "answerEn": "(1) Barter Limitations: Lack of double coincidence of wants, no common measure of value, indivisibility & deferred payment friction. (2) 4 Functions of Money: Primary: Medium of exchange & Measure of value; Secondary: Store of value & Standard of deferred payments. (3) CRR is the fraction of deposits commercial banks must hold as cash reserves with RBI."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'मुद्रा आपूर्ति (M1)' तथा 'केंद्रीय बैंक (RBI) के कार्य' की तीन प्रमुख विशेषताएँ लिखिए।",
+      "questionEn": "Describe three key features of 'Money Supply (M1)' and 'Central Bank (RBI) Functions'.",
+      "answerHi": "(1) मुद्रा आपूर्ति (M1): जनता के पास मुद्रा (CU) + वाणिज्यिक बैंकों में माँग जमाएँ (DD) + RBI के पास अन्य जमाएँ — संकीर्ण मुद्रा (उच्चतर तरलता)। (2) केंद्रीय बैंक (RBI) के कार्य: नोट जारी करना (एकाधिकार), सरकार का बैंक, बैंकों का बैंक व अंतिम ऋणदाता, विदेशी मुद्रा संरक्षक, साख नियंत्रक। (3) व्यावहारिक पक्ष: भारतीय रिज़र्व बैंक (RBI) की स्थापना 1 अप्रैल 1935 को हुई थी; यह ₹1 के नोट/सिक्कों (वित्त मंत्रालय) को छोड़कर सभी नोट छापता है।",
+      "answerEn": "(1) Money Supply (M1): M1 = Currency with Public (CU) + Demand Deposits (DD) + Other Deposits with RBI (highest liquidity). (2) Central Bank (RBI) Functions: Currency issuer, Banker to Govt, Banker's Bank & Lender of Last Resort, Forex custodian, Credit Controller. (3) Practical relevance: RBI (est. 1935) issues all Indian currency notes except ₹1 notes & coins (Ministry of Finance)."
+    },
+    {
+      "marks": 3,
+      "questionHi": "'मुद्रा और बैंकिंग' का व्यावहारिक/भारतीय संदर्भ में क्या महत्व है? तीन बिंदु लिखिए।",
+      "questionEn": "Explain the applied/Indian significance of 'Money and Banking' in three points.",
+      "answerHi": "(1) भारतीय रिज़र्व बैंक (RBI) की स्थापना 1 अप्रैल 1935 को हुई थी; यह ₹1 के नोट/सिक्कों (वित्त मंत्रालय) को छोड़कर सभी नोट छापता है। (2) व्यावसायिक बैंक जनता से जमा स्वीकार कर निवेश/ऋण देते हैं और उधार की ब्याज दर व जमा की ब्याज दर का अंतर (Spread) कमाते हैं। (3) UPI और डिजिटल मुद्रा (e-Rupee CBDC) आधुनिक लेनदेन में नकद-निर्भरता घटा रही हैं।",
+      "answerEn": "(1) RBI (est. 1935) issues all Indian currency notes except ₹1 notes & coins (Ministry of Finance). (2) Commercial banks earn a profit Spread between lending interest rates and deposit interest rates. (3) UPI and Digital Rupee (CBDC) streamline M1 payment velocity across India."
+    },
+    {
+      "marks": 3,
+      "questionHi": "प्रायोगिक व प्रोजेक्ट कार्य के अंतर्गत 'मुद्रा और बैंकिंग' से जुड़े तीन प्रमुख कार्य लिखिए।",
+      "questionEn": "List three key practical or project activities related to 'Money and Banking'.",
+      "answerHi": "(1) संख्यात्मक अभ्यास: ₹10,000 प्रारंभिक जमा और 10% LRR के साथ 4 दौरों तक साख सृजन तालिका बनाकर कुल ₹1,00,000 सिद्ध करें। (2) तुलना चार्ट: CRR बनाम SLR तथा रेपो दर बनाम बैंक दर के 3 अंतर लिखें। (3) नीति अभ्यास: 'मुद्रास्फीति नियंत्रित करने में खुले बाजार की क्रियाएँ (OMO) कैसे काम करती हैं?' — 4-अंक उत्तर लिखें।",
+      "answerEn": "(1) Table drill: Trace 4 rounds of credit creation starting with ₹10,000 primary deposit at 10% LRR (= ₹1,00,000). (2) Contrast: CRR vs SLR; Repo Rate vs Bank Rate. (3) Policy drill: Explain step-by-step how OMO sale reduces commercial bank lending capacity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'मुद्रा और बैंकिंग' अध्याय के केंद्रीय सिद्धांत, प्रमुख घटकों एवं निष्कर्ष का विस्तृत वर्णन कीजिए।",
+      "questionEn": "Give a comprehensive explanation of the core principles, elements, and conclusions of 'Money and Banking'.",
+      "answerHi": "मुद्रा वस्तु विनिमय प्रणाली की 'दोहरे संयोग' की कठिनाई समाप्त करती है। वाणिज्यिक बैंक जमाओं से कई गुना साख सृजन (1/LRR) करते हैं, जबकि केंद्रीय बैंक (RBI) रेपो, CRR, SLR व खुले बाजार की क्रियाओं से मुद्रा आपूर्ति नियंत्रित करता है। मुख्य घटक: (1) CRR (नकद आरक्षित अनुपात): जमा का वह हिस्सा जो बैंकों को अनिवार्यतः RBI के पास नकद रखना होता है। (2) SLR (वैधानिक तरलता अनुपात): जमा का वह हिस्सा जो बैंक स्वयं के पास नकद, सोना या सरकारी प्रतिभूति के रूप में रखते हैं। (3) मुद्रास्फीति (तेजी) में RBI रेपो दर, CRR/SLR बढ़ाता है और सरकारी प्रतिभूतियाँ बेचता (OMO) है ताकि तरलता घटे। (4) अवस्फीति (मंदी) में RBI रेपो दर, CRR/SLR घटाता है और बाजार से प्रतिभूतियाँ खरीदता है ताकि ऋण सस्ता व सुलभ हो। तुलनात्मक सारणी के अनुसार: रेपो / बैंक दर — बढ़ाई जाती है (ऋण महंगा) (घटाई जाती है (ऋण सस्ता)); CRR एवं SLR — बढ़ाया जाता है (अधिक फंड लॉक) (घटाया जाता है (अधिक ऋण क्षमता)); खुले बाजार की क्रिया (OMO) — सरकारी प्रतिभूतियाँ बेची जाती हैं (सरकारी प्रतिभूतियाँ खरीदी जाती हैं); सीमांत आवश्यकता (Margin) — बढ़ाई जाती है (कम कर्ज) (घटाई जाती है (अधिक कर्ज))।",
+      "answerEn": "Money overcomes barter's double coincidence of wants. Commercial banks create credit via the money multiplier (1/LRR), while the Central Bank (RBI) regulates money supply using Repo, CRR, SLR and Open Market Operations. Core components: (1) CRR is the fraction of deposits commercial banks must hold as cash reserves with RBI. (2) SLR is the fraction banks must keep internally in liquid cash, gold or approved government securities. (3) To curb inflation, RBI HIKES Repo rate, CRR/SLR and SELLS government securities in OMO. (4) To fight recession, RBI CUTS Repo rate, CRR/SLR and BUYS securities to inject liquidity. Key comparison: Repo / Bank Rate — Raised (costlier loans) (Cut (cheaper credit)); CRR & SLR — Raised (less lendable cash) (Lowered (more lendable funds)); Open Market Ops (OMO) — RBI SELLS securities (drains cash) (RBI BUYS securities (pumps cash)); Margin Requirement — Increased (restricts loans) (Reduced (encourages borrowing))."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'मुद्रा और बैंकिंग' के प्रमुख प्रकारों/चरणों की तुलना सारणी एवं उदाहरणों सहित कीजिए।",
+      "questionEn": "Compare the major types or stages in 'Money and Banking' with examples.",
+      "answerHi": "तुलनात्मक विवरण (RBI के साख नियंत्रण उपकरण व प्रभाव): रेपो / बैंक दर — बढ़ाई जाती है (ऋण महंगा) (घटाई जाती है (ऋण सस्ता)); CRR एवं SLR — बढ़ाया जाता है (अधिक फंड लॉक) (घटाया जाता है (अधिक ऋण क्षमता)); खुले बाजार की क्रिया (OMO) — सरकारी प्रतिभूतियाँ बेची जाती हैं (सरकारी प्रतिभूतियाँ खरीदी जाती हैं); सीमांत आवश्यकता (Margin) — बढ़ाई जाती है (कम कर्ज) (घटाई जाती है (अधिक कर्ज))। इसके अतिरिक्त वाणिज्यिक बैंक साख सृजन (साख गुणक = 1 / LRR (कानूनी आरक्षित अनुपात); ₹1,000 प्रारंभिक जमा व 20% LRR पर कुल जमा = ₹5,000) तथा साख नियंत्रण उपकरण (मात्रात्मक: बैंक दर, रेपो/रिवर्स रेपो, खुले बाजार की क्रियाएँ (OMO), CRR व SLR; गुणात्मक: सीमांत आवश्यकता (Margin), नैतिक दबाव) परीक्षा एवं वास्तविक विश्लेषण में विशेष उपयोगी हैं।",
+      "answerEn": "Comparative overview (RBI Monetary Tools & Anti-Inflation / Anti-Deflation Actions): Repo / Bank Rate — Raised (costlier loans) (Cut (cheaper credit)); CRR & SLR — Raised (less lendable cash) (Lowered (more lendable funds)); Open Market Ops (OMO) — RBI SELLS securities (drains cash) (RBI BUYS securities (pumps cash)); Margin Requirement — Increased (restricts loans) (Reduced (encourages borrowing)). Furthermore, Credit Creation & Multiplier (Money Multiplier = 1 ÷ LRR; ₹1,000 primary deposit with 20% LRR generates ₹5,000 total deposits) and Monetary Policy Instruments (Quantitative: Bank Rate, Repo/Reverse Repo, OMO, CRR, SLR; Qualitative: Margin requirements, Moral Suasion) provide critical analytical clarity."
+    },
+    {
+      "marks": 5,
+      "questionHi": "भारतीय परिप्रेक्ष्य और समकालीन समस्याओं के समाधान में 'मुद्रा और बैंकिंग' की भूमिका की समीक्षा कीजिए।",
+      "questionEn": "Evaluate the role of 'Money and Banking' in the Indian context and contemporary problem-solving.",
+      "answerHi": "(1) भारतीय रिज़र्व बैंक (RBI) की स्थापना 1 अप्रैल 1935 को हुई थी; यह ₹1 के नोट/सिक्कों (वित्त मंत्रालय) को छोड़कर सभी नोट छापता है। (2) व्यावसायिक बैंक जनता से जमा स्वीकार कर निवेश/ऋण देते हैं और उधार की ब्याज दर व जमा की ब्याज दर का अंतर (Spread) कमाते हैं। (3) UPI और डिजिटल मुद्रा (e-Rupee CBDC) आधुनिक लेनदेन में नकद-निर्भरता घटा रही हैं। (4) केंद्रीय बैंक (RBI) के कार्य: नोट जारी करना (एकाधिकार), सरकार का बैंक, बैंकों का बैंक व अंतिम ऋणदाता, विदेशी मुद्रा संरक्षक, साख नियंत्रक। निष्कर्षतः यह विषय सैद्धांतिक व व्यावहारिक दोनों स्तरों पर अत्यंत प्रासंगिक है।",
+      "answerEn": "(1) RBI (est. 1935) issues all Indian currency notes except ₹1 notes & coins (Ministry of Finance). (2) Commercial banks earn a profit Spread between lending interest rates and deposit interest rates. (3) UPI and Digital Rupee (CBDC) streamline M1 payment velocity across India. (4) Central Bank (RBI) Functions: Currency issuer, Banker to Govt, Banker's Bank & Lender of Last Resort, Forex custodian, Credit Controller. Overall, this chapter bridges theory with real-world Indian applications."
+    },
+    {
+      "marks": 5,
+      "questionHi": "'मुद्रा और बैंकिंग' पर आधारित एक पूर्ण प्रायोगिक/प्रोजेक्ट रूपरेखा तथा मौखिकी (Viva) की तैयारी के बिंदु लिखिए।",
+      "questionEn": "Outline a complete practical/project plan and viva-voce preparation strategy for 'Money and Banking'.",
+      "answerHi": "प्रोजेक्ट एवं प्रायोगिक रूपरेखा: (1) संख्यात्मक अभ्यास: ₹10,000 प्रारंभिक जमा और 10% LRR के साथ 4 दौरों तक साख सृजन तालिका बनाकर कुल ₹1,00,000 सिद्ध करें। (2) तुलना चार्ट: CRR बनाम SLR तथा रेपो दर बनाम बैंक दर के 3 अंतर लिखें। (3) नीति अभ्यास: 'मुद्रास्फीति नियंत्रित करने में खुले बाजार की क्रियाएँ (OMO) कैसे काम करती हैं?' — 4-अंक उत्तर लिखें। (4) परीक्षा टिप: 'मुद्रा आपूर्ति एक स्टॉक चर है जिसमें केवल जनता के पास मुद्रा शामिल होती है, बैंकों/सरकार की नकदी नहीं'। मौखिकी हेतु सभी मुख्य शब्द (वस्तु विनिमय की कठिनाइयाँ, मुद्रा के 4 कार्य, मुद्रा आपूर्ति (M1)) स्पष्ट रखें।",
+      "answerEn": "Project & Practical Plan: (1) Table drill: Trace 4 rounds of credit creation starting with ₹10,000 primary deposit at 10% LRR (= ₹1,00,000). (2) Contrast: CRR vs SLR; Repo Rate vs Bank Rate. (3) Policy drill: Explain step-by-step how OMO sale reduces commercial bank lending capacity. (4) Exam tip: Specify that Money Supply (M1) is a Stock held by the PUBLIC (excludes govt & inter-bank cash). Keep core terms (Barter Limitations, 4 Functions of Money, Money Supply (M1)) ready for viva."
+    }
+  ],
+  "quiz": [
+    {
+      "id": 1,
+      "questionHi": "'मुद्रा और बैंकिंग' के अंतर्गत किसका अर्थ \"आवश्यकताओं के दोहरे संयोग का अभाव, मूल्य के सर्वमान्य मापक की कमी, विभाज्यता व भविष्य भुगतान में बाधा\" है?",
+      "questionEn": "Under 'Money and Banking', which concept means \"Lack of double coincidence of wants, no common measure of value, indivisibility & deferred payment friction\"?",
+      "optionsHi": [
+        "मुद्रा के 4 कार्य",
+        "मुद्रा आपूर्ति (M1)",
+        "वाणिज्यिक बैंक साख सृजन",
+        "वस्तु विनिमय की कठिनाइयाँ"
+      ],
+      "optionsEn": [
+        "4 Functions of Money",
+        "Money Supply (M1)",
+        "Credit Creation & Multiplier",
+        "Barter Limitations"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "वस्तु विनिमय की कठिनाइयाँ: आवश्यकताओं के दोहरे संयोग का अभाव, मूल्य के सर्वमान्य मापक की कमी, विभाज्यता व भविष्य भुगतान में बाधा।",
+      "explanationEn": "Barter Limitations: Lack of double coincidence of wants, no common measure of value, indivisibility & deferred payment friction."
+    },
+    {
+      "id": 2,
+      "questionHi": "'मुद्रा और बैंकिंग' के अंतर्गत किसका अर्थ \"प्राथमिक: विनिमय का माध्यम व मूल्य मापक; द्वितीयक: मूल्य का संचय व स्थगित भुगतानों का मान\" है?",
+      "questionEn": "Under 'Money and Banking', which concept means \"Primary: Medium of exchange & Measure of value; Secondary: Store of value & Standard of deferred payments\"?",
+      "optionsHi": [
+        "मुद्रा के 4 कार्य",
+        "मुद्रा आपूर्ति (M1)",
+        "वाणिज्यिक बैंक साख सृजन",
+        "केंद्रीय बैंक (RBI) के कार्य"
+      ],
+      "optionsEn": [
+        "4 Functions of Money",
+        "Money Supply (M1)",
+        "Credit Creation & Multiplier",
+        "Central Bank (RBI) Functions"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "मुद्रा के 4 कार्य: प्राथमिक: विनिमय का माध्यम व मूल्य मापक; द्वितीयक: मूल्य का संचय व स्थगित भुगतानों का मान।",
+      "explanationEn": "4 Functions of Money: Primary: Medium of exchange & Measure of value; Secondary: Store of value & Standard of deferred payments."
+    },
+    {
+      "id": 3,
+      "questionHi": "'मुद्रा और बैंकिंग' के अंतर्गत किसका अर्थ \"जनता के पास मुद्रा (CU) + वाणिज्यिक बैंकों में माँग जमाएँ (DD) + RBI के पास अन्य जमाएँ — संकीर्ण मुद्रा (उच्चतर तरलता)\" है?",
+      "questionEn": "Under 'Money and Banking', which concept means \"M1 = Currency with Public (CU) + Demand Deposits (DD) + Other Deposits with RBI (highest liquidity)\"?",
+      "optionsHi": [
+        "वाणिज्यिक बैंक साख सृजन",
+        "मुद्रा आपूर्ति (M1)",
+        "केंद्रीय बैंक (RBI) के कार्य",
+        "साख नियंत्रण उपकरण"
+      ],
+      "optionsEn": [
+        "Credit Creation & Multiplier",
+        "Money Supply (M1)",
+        "Central Bank (RBI) Functions",
+        "Monetary Policy Instruments"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "मुद्रा आपूर्ति (M1): जनता के पास मुद्रा (CU) + वाणिज्यिक बैंकों में माँग जमाएँ (DD) + RBI के पास अन्य जमाएँ — संकीर्ण मुद्रा (उच्चतर तरलता)।",
+      "explanationEn": "Money Supply (M1): M1 = Currency with Public (CU) + Demand Deposits (DD) + Other Deposits with RBI (highest liquidity)."
+    },
+    {
+      "id": 4,
+      "questionHi": "'मुद्रा और बैंकिंग' के अंतर्गत किसका अर्थ \"साख गुणक = 1 / LRR (कानूनी आरक्षित अनुपात); ₹1,000 प्रारंभिक जमा व 20% LRR पर कुल जमा = ₹5,000\" है?",
+      "questionEn": "Under 'Money and Banking', which concept means \"Money Multiplier = 1 ÷ LRR; ₹1,000 primary deposit with 20% LRR generates ₹5,000 total deposits\"?",
+      "optionsHi": [
+        "केंद्रीय बैंक (RBI) के कार्य",
+        "साख नियंत्रण उपकरण",
+        "वाणिज्यिक बैंक साख सृजन",
+        "वस्तु विनिमय की कठिनाइयाँ"
+      ],
+      "optionsEn": [
+        "Central Bank (RBI) Functions",
+        "Monetary Policy Instruments",
+        "Credit Creation & Multiplier",
+        "Barter Limitations"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "वाणिज्यिक बैंक साख सृजन: साख गुणक = 1 / LRR (कानूनी आरक्षित अनुपात); ₹1,000 प्रारंभिक जमा व 20% LRR पर कुल जमा = ₹5,000।",
+      "explanationEn": "Credit Creation & Multiplier: Money Multiplier = 1 ÷ LRR; ₹1,000 primary deposit with 20% LRR generates ₹5,000 total deposits."
+    },
+    {
+      "id": 5,
+      "questionHi": "'मुद्रा और बैंकिंग' के अंतर्गत किसका अर्थ \"नोट जारी करना (एकाधिकार), सरकार का बैंक, बैंकों का बैंक व अंतिम ऋणदाता, विदेशी मुद्रा संरक्षक, साख नियंत्रक\" है?",
+      "questionEn": "Under 'Money and Banking', which concept means \"Currency issuer, Banker to Govt, Banker's Bank & Lender of Last Resort, Forex custodian, Credit Controller\"?",
+      "optionsHi": [
+        "साख नियंत्रण उपकरण",
+        "वस्तु विनिमय की कठिनाइयाँ",
+        "मुद्रा के 4 कार्य",
+        "केंद्रीय बैंक (RBI) के कार्य"
+      ],
+      "optionsEn": [
+        "Monetary Policy Instruments",
+        "Barter Limitations",
+        "4 Functions of Money",
+        "Central Bank (RBI) Functions"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "केंद्रीय बैंक (RBI) के कार्य: नोट जारी करना (एकाधिकार), सरकार का बैंक, बैंकों का बैंक व अंतिम ऋणदाता, विदेशी मुद्रा संरक्षक, साख नियंत्रक।",
+      "explanationEn": "Central Bank (RBI) Functions: Currency issuer, Banker to Govt, Banker's Bank & Lender of Last Resort, Forex custodian, Credit Controller."
+    },
+    {
+      "id": 6,
+      "questionHi": "'मुद्रा और बैंकिंग' के अंतर्गत किसका अर्थ \"मात्रात्मक: बैंक दर, रेपो/रिवर्स रेपो, खुले बाजार की क्रियाएँ (OMO), CRR व SLR; गुणात्मक: सीमांत आवश्यकता (Margin), नैतिक दबाव\" है?",
+      "questionEn": "Under 'Money and Banking', which concept means \"Quantitative: Bank Rate, Repo/Reverse Repo, OMO, CRR, SLR; Qualitative: Margin requirements, Moral Suasion\"?",
+      "optionsHi": [
+        "साख नियंत्रण उपकरण",
+        "वस्तु विनिमय की कठिनाइयाँ",
+        "मुद्रा के 4 कार्य",
+        "मुद्रा आपूर्ति (M1)"
+      ],
+      "optionsEn": [
+        "Monetary Policy Instruments",
+        "Barter Limitations",
+        "4 Functions of Money",
+        "Money Supply (M1)"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "साख नियंत्रण उपकरण: मात्रात्मक: बैंक दर, रेपो/रिवर्स रेपो, खुले बाजार की क्रियाएँ (OMO), CRR व SLR; गुणात्मक: सीमांत आवश्यकता (Margin), नैतिक दबाव।",
+      "explanationEn": "Monetary Policy Instruments: Quantitative: Bank Rate, Repo/Reverse Repo, OMO, CRR, SLR; Qualitative: Margin requirements, Moral Suasion."
+    },
+    {
+      "id": 7,
+      "questionHi": "'वस्तु विनिमय की कठिनाइयाँ' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Barter Limitations'?",
+      "optionsHi": [
+        "प्राथमिक: विनिमय का माध्यम व मूल्य मापक; द्वितीयक: मूल्य का संचय व स्थगित भुगतानों का मान",
+        "आवश्यकताओं के दोहरे संयोग का अभाव, मूल्य के सर्वमान्य मापक की कमी, विभाज्यता व भविष्य भुगतान में बाधा",
+        "जनता के पास मुद्रा (CU) + वाणिज्यिक बैंकों में माँग जमाएँ (DD) + RBI के पास अन्य जमाएँ — संकीर्ण मुद्रा (उच्चतर तरलता)",
+        "साख गुणक = 1 / LRR (कानूनी आरक्षित अनुपात); ₹1,000 प्रारंभिक जमा व 20% LRR पर कुल जमा = ₹5,000"
+      ],
+      "optionsEn": [
+        "Primary: Medium of exchange & Measure of value; Secondary: Store of value & Standard of deferred payments",
+        "Lack of double coincidence of wants, no common measure of value, indivisibility & deferred payment friction",
+        "M1 = Currency with Public (CU) + Demand Deposits (DD) + Other Deposits with RBI (highest liquidity)",
+        "Money Multiplier = 1 ÷ LRR; ₹1,000 primary deposit with 20% LRR generates ₹5,000 total deposits"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: वस्तु विनिमय की कठिनाइयाँ का तात्पर्य आवश्यकताओं के दोहरे संयोग का अभाव, मूल्य के सर्वमान्य मापक की कमी, विभाज्यता व भविष्य भुगतान में बाधा है।",
+      "explanationEn": "Correct: Barter Limitations means Lack of double coincidence of wants, no common measure of value, indivisibility & deferred payment friction."
+    },
+    {
+      "id": 8,
+      "questionHi": "'मुद्रा के 4 कार्य' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes '4 Functions of Money'?",
+      "optionsHi": [
+        "जनता के पास मुद्रा (CU) + वाणिज्यिक बैंकों में माँग जमाएँ (DD) + RBI के पास अन्य जमाएँ — संकीर्ण मुद्रा (उच्चतर तरलता)",
+        "साख गुणक = 1 / LRR (कानूनी आरक्षित अनुपात); ₹1,000 प्रारंभिक जमा व 20% LRR पर कुल जमा = ₹5,000",
+        "प्राथमिक: विनिमय का माध्यम व मूल्य मापक; द्वितीयक: मूल्य का संचय व स्थगित भुगतानों का मान",
+        "नोट जारी करना (एकाधिकार), सरकार का बैंक, बैंकों का बैंक व अंतिम ऋणदाता, विदेशी मुद्रा संरक्षक, साख नियंत्रक"
+      ],
+      "optionsEn": [
+        "M1 = Currency with Public (CU) + Demand Deposits (DD) + Other Deposits with RBI (highest liquidity)",
+        "Money Multiplier = 1 ÷ LRR; ₹1,000 primary deposit with 20% LRR generates ₹5,000 total deposits",
+        "Primary: Medium of exchange & Measure of value; Secondary: Store of value & Standard of deferred payments",
+        "Currency issuer, Banker to Govt, Banker's Bank & Lender of Last Resort, Forex custodian, Credit Controller"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सही उत्तर: मुद्रा के 4 कार्य का तात्पर्य प्राथमिक: विनिमय का माध्यम व मूल्य मापक; द्वितीयक: मूल्य का संचय व स्थगित भुगतानों का मान है।",
+      "explanationEn": "Correct: 4 Functions of Money means Primary: Medium of exchange & Measure of value; Secondary: Store of value & Standard of deferred payments."
+    },
+    {
+      "id": 9,
+      "questionHi": "'मुद्रा आपूर्ति (M1)' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Money Supply (M1)'?",
+      "optionsHi": [
+        "साख गुणक = 1 / LRR (कानूनी आरक्षित अनुपात); ₹1,000 प्रारंभिक जमा व 20% LRR पर कुल जमा = ₹5,000",
+        "नोट जारी करना (एकाधिकार), सरकार का बैंक, बैंकों का बैंक व अंतिम ऋणदाता, विदेशी मुद्रा संरक्षक, साख नियंत्रक",
+        "मात्रात्मक: बैंक दर, रेपो/रिवर्स रेपो, खुले बाजार की क्रियाएँ (OMO), CRR व SLR; गुणात्मक: सीमांत आवश्यकता (Margin), नैतिक दबाव",
+        "जनता के पास मुद्रा (CU) + वाणिज्यिक बैंकों में माँग जमाएँ (DD) + RBI के पास अन्य जमाएँ — संकीर्ण मुद्रा (उच्चतर तरलता)"
+      ],
+      "optionsEn": [
+        "Money Multiplier = 1 ÷ LRR; ₹1,000 primary deposit with 20% LRR generates ₹5,000 total deposits",
+        "Currency issuer, Banker to Govt, Banker's Bank & Lender of Last Resort, Forex custodian, Credit Controller",
+        "Quantitative: Bank Rate, Repo/Reverse Repo, OMO, CRR, SLR; Qualitative: Margin requirements, Moral Suasion",
+        "M1 = Currency with Public (CU) + Demand Deposits (DD) + Other Deposits with RBI (highest liquidity)"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सही उत्तर: मुद्रा आपूर्ति (M1) का तात्पर्य जनता के पास मुद्रा (CU) + वाणिज्यिक बैंकों में माँग जमाएँ (DD) + RBI के पास अन्य जमाएँ — संकीर्ण मुद्रा (उच्चतर तरलता) है।",
+      "explanationEn": "Correct: Money Supply (M1) means M1 = Currency with Public (CU) + Demand Deposits (DD) + Other Deposits with RBI (highest liquidity)."
+    },
+    {
+      "id": 10,
+      "questionHi": "'वाणिज्यिक बैंक साख सृजन' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Credit Creation & Multiplier'?",
+      "optionsHi": [
+        "साख गुणक = 1 / LRR (कानूनी आरक्षित अनुपात); ₹1,000 प्रारंभिक जमा व 20% LRR पर कुल जमा = ₹5,000",
+        "नोट जारी करना (एकाधिकार), सरकार का बैंक, बैंकों का बैंक व अंतिम ऋणदाता, विदेशी मुद्रा संरक्षक, साख नियंत्रक",
+        "मात्रात्मक: बैंक दर, रेपो/रिवर्स रेपो, खुले बाजार की क्रियाएँ (OMO), CRR व SLR; गुणात्मक: सीमांत आवश्यकता (Margin), नैतिक दबाव",
+        "आवश्यकताओं के दोहरे संयोग का अभाव, मूल्य के सर्वमान्य मापक की कमी, विभाज्यता व भविष्य भुगतान में बाधा"
+      ],
+      "optionsEn": [
+        "Money Multiplier = 1 ÷ LRR; ₹1,000 primary deposit with 20% LRR generates ₹5,000 total deposits",
+        "Currency issuer, Banker to Govt, Banker's Bank & Lender of Last Resort, Forex custodian, Credit Controller",
+        "Quantitative: Bank Rate, Repo/Reverse Repo, OMO, CRR, SLR; Qualitative: Margin requirements, Moral Suasion",
+        "Lack of double coincidence of wants, no common measure of value, indivisibility & deferred payment friction"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सही उत्तर: वाणिज्यिक बैंक साख सृजन का तात्पर्य साख गुणक = 1 / LRR (कानूनी आरक्षित अनुपात); ₹1,000 प्रारंभिक जमा व 20% LRR पर कुल जमा = ₹5,000 है।",
+      "explanationEn": "Correct: Credit Creation & Multiplier means Money Multiplier = 1 ÷ LRR; ₹1,000 primary deposit with 20% LRR generates ₹5,000 total deposits."
+    },
+    {
+      "id": 11,
+      "questionHi": "'केंद्रीय बैंक (RBI) के कार्य' के संबंध में कौन-सा कथन सही है?",
+      "questionEn": "Which statement accurately describes 'Central Bank (RBI) Functions'?",
+      "optionsHi": [
+        "मात्रात्मक: बैंक दर, रेपो/रिवर्स रेपो, खुले बाजार की क्रियाएँ (OMO), CRR व SLR; गुणात्मक: सीमांत आवश्यकता (Margin), नैतिक दबाव",
+        "नोट जारी करना (एकाधिकार), सरकार का बैंक, बैंकों का बैंक व अंतिम ऋणदाता, विदेशी मुद्रा संरक्षक, साख नियंत्रक",
+        "आवश्यकताओं के दोहरे संयोग का अभाव, मूल्य के सर्वमान्य मापक की कमी, विभाज्यता व भविष्य भुगतान में बाधा",
+        "प्राथमिक: विनिमय का माध्यम व मूल्य मापक; द्वितीयक: मूल्य का संचय व स्थगित भुगतानों का मान"
+      ],
+      "optionsEn": [
+        "Quantitative: Bank Rate, Repo/Reverse Repo, OMO, CRR, SLR; Qualitative: Margin requirements, Moral Suasion",
+        "Currency issuer, Banker to Govt, Banker's Bank & Lender of Last Resort, Forex custodian, Credit Controller",
+        "Lack of double coincidence of wants, no common measure of value, indivisibility & deferred payment friction",
+        "Primary: Medium of exchange & Measure of value; Secondary: Store of value & Standard of deferred payments"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सही उत्तर: केंद्रीय बैंक (RBI) के कार्य का तात्पर्य नोट जारी करना (एकाधिकार), सरकार का बैंक, बैंकों का बैंक व अंतिम ऋणदाता, विदेशी मुद्रा संरक्षक, साख नियंत्रक है।",
+      "explanationEn": "Correct: Central Bank (RBI) Functions means Currency issuer, Banker to Govt, Banker's Bank & Lender of Last Resort, Forex custodian, Credit Controller."
+    },
+    {
+      "id": 12,
+      "questionHi": "'मुद्रा और बैंकिंग' की मुख्य सारणी के अनुसार \"बढ़ाई जाती है (ऋण महंगा) — घटाई जाती है (ऋण सस्ता)\" किससे जुड़ा है?",
+      "questionEn": "According to 'Money and Banking' summary, which matches \"Raised (costlier loans) — Cut (cheaper credit)\"?",
+      "optionsHi": [
+        "CRR एवं SLR",
+        "खुले बाजार की क्रिया (OMO)",
+        "सीमांत आवश्यकता (Margin)",
+        "रेपो / बैंक दर"
+      ],
+      "optionsEn": [
+        "CRR & SLR",
+        "Open Market Ops (OMO)",
+        "Margin Requirement",
+        "Repo / Bank Rate"
+      ],
+      "correctIndex": 3,
+      "explanationHi": "सारणी के अनुसार रेपो / बैंक दर की विशेषता 'बढ़ाई जाती है (ऋण महंगा)' (घटाई जाती है (ऋण सस्ता)) है।",
+      "explanationEn": "From the table, Repo / Bank Rate corresponds to 'Raised (costlier loans)' (Cut (cheaper credit))."
+    },
+    {
+      "id": 13,
+      "questionHi": "'मुद्रा और बैंकिंग' की मुख्य सारणी के अनुसार \"बढ़ाया जाता है (अधिक फंड लॉक) — घटाया जाता है (अधिक ऋण क्षमता)\" किससे जुड़ा है?",
+      "questionEn": "According to 'Money and Banking' summary, which matches \"Raised (less lendable cash) — Lowered (more lendable funds)\"?",
+      "optionsHi": [
+        "CRR एवं SLR",
+        "खुले बाजार की क्रिया (OMO)",
+        "सीमांत आवश्यकता (Margin)",
+        "रेपो / बैंक दर"
+      ],
+      "optionsEn": [
+        "CRR & SLR",
+        "Open Market Ops (OMO)",
+        "Margin Requirement",
+        "Repo / Bank Rate"
+      ],
+      "correctIndex": 0,
+      "explanationHi": "सारणी के अनुसार CRR एवं SLR की विशेषता 'बढ़ाया जाता है (अधिक फंड लॉक)' (घटाया जाता है (अधिक ऋण क्षमता)) है।",
+      "explanationEn": "From the table, CRR & SLR corresponds to 'Raised (less lendable cash)' (Lowered (more lendable funds))."
+    },
+    {
+      "id": 14,
+      "questionHi": "'मुद्रा और बैंकिंग' की मुख्य सारणी के अनुसार \"सरकारी प्रतिभूतियाँ बेची जाती हैं — सरकारी प्रतिभूतियाँ खरीदी जाती हैं\" किससे जुड़ा है?",
+      "questionEn": "According to 'Money and Banking' summary, which matches \"RBI SELLS securities (drains cash) — RBI BUYS securities (pumps cash)\"?",
+      "optionsHi": [
+        "सीमांत आवश्यकता (Margin)",
+        "खुले बाजार की क्रिया (OMO)",
+        "रेपो / बैंक दर",
+        "CRR एवं SLR"
+      ],
+      "optionsEn": [
+        "Margin Requirement",
+        "Open Market Ops (OMO)",
+        "Repo / Bank Rate",
+        "CRR & SLR"
+      ],
+      "correctIndex": 1,
+      "explanationHi": "सारणी के अनुसार खुले बाजार की क्रिया (OMO) की विशेषता 'सरकारी प्रतिभूतियाँ बेची जाती हैं' (सरकारी प्रतिभूतियाँ खरीदी जाती हैं) है।",
+      "explanationEn": "From the table, Open Market Ops (OMO) corresponds to 'RBI SELLS securities (drains cash)' (RBI BUYS securities (pumps cash))."
+    },
+    {
+      "id": 15,
+      "questionHi": "'मुद्रा और बैंकिंग' की मुख्य सारणी के अनुसार \"बढ़ाई जाती है (कम कर्ज) — घटाई जाती है (अधिक कर्ज)\" किससे जुड़ा है?",
+      "questionEn": "According to 'Money and Banking' summary, which matches \"Increased (restricts loans) — Reduced (encourages borrowing)\"?",
+      "optionsHi": [
+        "रेपो / बैंक दर",
+        "CRR एवं SLR",
+        "सीमांत आवश्यकता (Margin)",
+        "खुले बाजार की क्रिया (OMO)"
+      ],
+      "optionsEn": [
+        "Repo / Bank Rate",
+        "CRR & SLR",
+        "Margin Requirement",
+        "Open Market Ops (OMO)"
+      ],
+      "correctIndex": 2,
+      "explanationHi": "सारणी के अनुसार सीमांत आवश्यकता (Margin) की विशेषता 'बढ़ाई जाती है (कम कर्ज)' (घटाई जाती है (अधिक कर्ज)) है।",
+      "explanationEn": "From the table, Margin Requirement corresponds to 'Increased (restricts loans)' (Reduced (encourages borrowing))."
+    }
+  ]
+}
