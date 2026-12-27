@@ -1,4 +1,4 @@
-name: Build Altamash Learn APK
+name: Build CBSE HUB APK
 
 on:
   push:
@@ -6,7 +6,9 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
+  pages: write
+  id-token: write
 
 jobs:
   build-apk:
@@ -69,7 +71,7 @@ jobs:
               -keyalg RSA \
               -keysize 2048 \
               -validity 10000 \
-              -dname "CN=Altamash Learn,O=Altamash Learn,C=IN"
+              -dname "CN=CBSE HUB 11th 12th ONLY,O=CBSE HUB,C=IN"
           fi
 
           {
@@ -135,10 +137,10 @@ jobs:
             exit "$BUILD_EXIT"
           fi
 
-      - name: Upload Release APK (for Indus Appstore / Direct Install)
+      - name: Upload Release APK (for App Stores / Direct Install)
         uses: actions/upload-artifact@v4
         with:
-          name: Altamash-Learn-Release-APK
+          name: CBSE-HUB-Release-APK
           path: app/build/outputs/apk/release/app-release.apk
           if-no-files-found: error
           retention-days: 30
@@ -146,7 +148,7 @@ jobs:
       - name: Upload Release AAB (for App Stores)
         uses: actions/upload-artifact@v4
         with:
-          name: Altamash-Learn-Release-AAB
+          name: CBSE-HUB-Release-AAB
           path: app/build/outputs/bundle/release/app-release.aab
           if-no-files-found: error
           retention-days: 30
@@ -154,10 +156,72 @@ jobs:
       - name: Upload Debug APK
         uses: actions/upload-artifact@v4
         with:
-          name: Altamash-Learn-Debug-APK
+          name: CBSE-HUB-Debug-APK
           path: app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
           retention-days: 30
+
+      - name: Publish Public APK Release (No Login Required for Students)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          VERSION_NAME="$(grep -m1 'versionName' app/build.gradle.kts | sed -E 's/.*"([^"]+)".*/\1/')"
+          VERSION_NAME="${VERSION_NAME:-6.0}"
+          APK_VERSIONED="CBSE-HUB-11th-12th-v${VERSION_NAME}.apk"
+          APK_LATEST="CBSE-HUB-11th-12th-latest.apk"
+          cp app/build/outputs/apk/release/app-release.apk "$APK_VERSIONED"
+          cp app/build/outputs/apk/release/app-release.apk "$APK_LATEST"
+          TAG="v${VERSION_NAME}"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" "$APK_VERSIONED" "$APK_LATEST" --clobber
+          else
+            gh release create "$TAG" "$APK_VERSIONED" "$APK_LATEST" \
+              --title "CBSE HUB 11th 12th ONLY v${VERSION_NAME}" \
+              --notes "Official Release APK (v${VERSION_NAME}) — Class 11 & 12 Arts (All 8 Subjects)."
+          fi
+          DIRECT_APK_URL="https://github.com/${{ github.repository }}/releases/latest/download/${APK_LATEST}"
+          {
+            echo "## Direct Public Student Download Link (No GitHub Login Needed)"
+            echo "$DIRECT_APK_URL"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Build Official Study Website Bundle
+        run: |
+          VERSION_NAME="$(grep -m1 'versionName' app/build.gradle.kts | sed -E 's/.*"([^"]+)".*/\1/')"
+          VERSION_NAME="${VERSION_NAME:-6.0}"
+          rm -rf _site
+          mkdir -p _site/src
+          cp -r docs/* _site/
+          cp app/src/main/res/drawable/ic_cbse_hub_icon.png _site/icon.png
+          cp -r app/src/main/assets/src/* _site/src/
+          cat > _site/site-config.json <<EOF
+          {
+            "version": "${VERSION_NAME}",
+            "apkUrl": "https://github.com/${{ github.repository }}/releases/latest/download/CBSE-HUB-11th-12th-latest.apk",
+            "releasesUrl": "https://github.com/${{ github.repository }}/releases/latest"
+          }
+          EOF
+
+      - name: Upload GitHub Pages Artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy Official Website to GitHub Pages
+        id: deployment
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      - name: Record Website URL
+        run: |
+          SITE_URL="${{ steps.deployment.outputs.page_url }}"
+          if [ -n "$SITE_URL" ]; then
+            echo "## Official Study Website URL" >> "$GITHUB_STEP_SUMMARY"
+            echo "$SITE_URL" >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "## Enable GitHub Pages Once" >> "$GITHUB_STEP_SUMMARY"
+            echo "Go to Repo Settings -> Pages -> Source: **GitHub Actions**, then re-run this workflow to publish your live website." >> "$GITHUB_STEP_SUMMARY"
+          fi
 
       - name: Clean up generated release keystore
         if: always()

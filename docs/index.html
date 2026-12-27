@@ -1,27 +1,165 @@
-<!doctype html>
-<html lang="hi" data-theme="aurora_dark">
-  <head>
-    <meta charset="UTF-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
-    />
-    <meta name="theme-color" content="#070b1a" />
-    <title>अलतमश लर्न | Altamash Learn</title>
-    <link rel="icon" type="image/jpeg" href="assets/icon.jpg" />
-    <link rel="apple-touch-icon" href="assets/icon.jpg" />
-    <link rel="manifest" href="manifest.json" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body class="lang-hi">
-    <div class="aurora-bg" aria-hidden="true"></div>
-    <div id="app" class="app-shell"></div>
-    <script src="app.js" defer></script>
-  </body>
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CBSE HUB 11th 12th ONLY — NCERT Arts Study App & Online Portal</title>
+  <meta name="description" content="Official CBSE Class 11 & 12 Arts bilingual (Hindi & English) NCERT notes, glossary, exam Q&A and 3,435+ MCQ quizzes across all 8 subjects." />
+  <meta name="theme-color" content="#070B19" />
+  <link rel="icon" type="image/png" href="icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="aurora-bg" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand">
+        <img src="icon.png" alt="CBSE HUB 11th 12th ONLY" class="brand-icon" onerror="this.style.display='none'" />
+        <div>
+          <span class="brand-title">CBSE HUB 11th 12th ONLY</span>
+          <span class="brand-sub" data-i18n="brandSub">NCERT कक्षा 11 एवं 12 • सभी 8 विषय</span>
+        </div>
+      </a>
+      <div class="topbar-actions">
+        <button id="langToggle" class="btn-ghost" type="button" aria-label="Switch Language">
+          <span id="langLabel">EN / हिं</span>
+        </button>
+        <a id="navDownloadBtn" href="#download-section" class="btn-primary-sm" data-i18n="navDownload">App डाउनलोड</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero container">
+      <div class="hero-card glass-strong">
+        <div class="hero-badge">
+          <span class="dot"></span>
+          <span data-i18n="heroBadge">Official Study Portal • 100% Free & Verified</span>
+        </div>
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <h1>CBSE HUB 11th 12th ONLY</h1>
+            <p class="hero-desc" data-i18n="heroDesc">
+              कक्षा 11 और 12 (Arts / Humanities) के सभी 8 विषयों के साफ़ और सटीक NCERT नोट्स, शब्दावली, महत्वपूर्ण प्रश्न-उत्तर और 3,435+ MCQ क्विज़ — हिंदी व English दोनों में। बिना डाउनलोड किए नीचे ऑनलाइन पढ़ें या ऑफ़लाइन पढ़ने के लिए Android App इंस्टॉल करें।
+            </p>
+            <div class="hero-cta-row">
+              <a id="heroDownloadLink" href="#download-section" class="btn-gold">
+                <span data-i18n="downloadCta">Android App डाउनलोड करें</span>
+                <span id="versionPill" class="pill-dark">v6.0</span>
+              </a>
+              <a href="#study-portal" class="btn-outline" data-i18n="studyOnlineCta">ब्राउज़र में अभी पढ़ें ↓</a>
+            </div>
+            <div class="trust-chips">
+              <span class="chip" data-i18n="chip1">✓ 100% निःशुल्क • कोई विज्ञापन नहीं</span>
+              <span class="chip" data-i18n="chip2">✓ 229 अध्याय • 3,435 MCQ • 2,748 प्रश्न</span>
+              <span class="chip" data-i18n="chip3">✓ इंटरनेट के बिना भी काम करे</span>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <img src="icon.png" alt="App Logo" class="hero-logo" onerror="this.style.display='none'" />
+            <div class="stats-grid">
+              <div class="stat-box">
+                <strong id="statChapters">229</strong>
+                <span data-i18n="statChapters">अध्याय</span>
+              </div>
+              <div class="stat-box">
+                <strong>8</strong>
+                <span data-i18n="statSubjects">विषय</span>
+              </div>
+              <div class="stat-box">
+                <strong id="statMcq">3,435</strong>
+                <span data-i18n="statMcq">MCQ क्विज़</span>
+              </div>
+              <div class="stat-box">
+                <strong id="statQa">2,748</strong>
+                <span data-i18n="statQa">प्रश्न-उत्तर</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download & Safe Install Guide -->
+    <section id="download-section" class="container section-block">
+      <div class="glass-card download-panel">
+        <div class="download-info">
+          <h2 data-i18n="installTitle">Android App सुरक्षित रूप से कैसे इंस्टॉल करें?</h2>
+          <p data-i18n="installDesc">
+            यह ऐप सीधे आधिकारिक GitHub Release से मिलता है (Play Store के बाहर होने के कारण फ़ोन पहली बार सामान्य चेतावनी दिखाता है — यह पूरी तरह सुरक्षित है)।
+          </p>
+          <ol class="install-steps">
+            <li data-i18n="step1">ऊपर <strong>Android App डाउनलोड करें</strong> बटन दबाएँ (कोई लॉगिन ज़रूरी नहीं)।</li>
+            <li data-i18n="step2">फ़ाइल डाउनलोड होने के बाद उसे खोलें और <strong>“Install anyway” / “Allow from this source”</strong> चुनें।</li>
+            <li data-i18n="step3">ऐप खोलकर Google से साइन-इन करें ताकि शिक्षक द्वारा जोड़े गए नए नोट्स व प्रश्न अपने-आप मिलते रहें।</li>
+          </ol>
+          <div class="download-meta-row">
+            <a id="directApkBtn" href="#" class="btn-primary" style="display:none;" data-i18n="directApkBtn">सीधा APK डाउनलोड करें</a>
+            <a id="releasePageLink" href="#" target="_blank" rel="noopener noreferrer" class="btn-outline" style="display:none;" data-i18n="releasePageBtn">सभी रिलीज़ देखें (GitHub)</a>
+            <span id="pendingReleaseMsg" class="muted-note" data-i18n="pendingRelease">GitHub Workflow चलते ही यहाँ सीधा डाउनलोड लिंक अपने-आप सक्रिय हो जाएगा।</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Online Interactive Study Portal -->
+    <section id="study-portal" class="container section-block">
+      <div class="section-head">
+        <div>
+          <h2 data-i18n="portalTitle">ऑनलाइन अध्ययन केंद्र (वेब पोर्टल)</h2>
+          <p class="muted-note" data-i18n="portalSub">ऐप डाउनलोड किए बिना किसी भी अध्याय के नोट्स, शब्दावली, प्रश्न-उत्तर और MCQ क्विज़ यहीं देखें।</p>
+        </div>
+      </div>
+
+      <div class="controls-bar glass-card">
+        <div class="class-tabs" role="tablist" aria-label="Class selector">
+          <button type="button" class="class-btn active" data-class="12" data-i18n="class12">कक्षा 12 (Class 12)</button>
+          <button type="button" class="class-btn" data-class="11" data-i18n="class11">कक्षा 11 (Class 11)</button>
+        </div>
+        <div class="search-wrap">
+          <input id="searchInput" type="search" placeholder="अध्याय या विषय खोजें..." aria-label="Search chapters" />
+        </div>
+      </div>
+
+      <div id="subjectChips" class="subject-chips" aria-label="Subjects"></div>
+
+      <div id="chapterStatus" class="status-banner" style="display:none;"></div>
+      <div id="chapterGrid" class="chapter-grid"></div>
+    </section>
+  </main>
+
+  <!-- Chapter Reader Modal -->
+  <div id="readerModal" class="modal-backdrop" hidden>
+    <div class="modal-sheet glass-strong" role="dialog" aria-modal="true" aria-labelledby="readerTitle">
+      <div class="modal-header">
+        <div>
+          <div id="readerMeta" class="reader-meta"></div>
+          <h2 id="readerTitle"></h2>
+        </div>
+        <button id="closeReader" class="btn-icon" type="button" aria-label="Close">✕</button>
+      </div>
+      <div class="reader-tabs" role="tablist">
+        <button type="button" class="r-tab active" data-rtab="notes" data-i18n="tabNotes">नोट्स व शब्दावली</button>
+        <button type="button" class="r-tab" data-rtab="qa" data-i18n="tabQa">प्रश्न-उत्तर</button>
+        <button type="button" class="r-tab" data-rtab="quiz" data-i18n="tabQuiz">MCQ क्विज़</button>
+      </div>
+      <div id="readerBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <footer class="footer container">
+    <p><strong>CBSE HUB 11th 12th ONLY</strong> • <span data-i18n="footerNote">NCERT कक्षा 11 एवं 12 Arts के छात्रों के लिए निःशुल्क अध्ययन पोर्टल</span></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
 </html>

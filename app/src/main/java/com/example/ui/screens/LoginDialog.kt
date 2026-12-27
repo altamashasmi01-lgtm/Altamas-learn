@@ -175,7 +175,7 @@ fun LoginDialog(
                                     color = tokens.textPrimary,
                                 )
                                 Text(
-                                    text = if (isHindi) "अलतमश लर्न • उपयोगकर्ता एवं एडमिन" else "Altamash Learn • Student & Admin",
+                                    text = if (isHindi) "CBSE HUB 11th 12th ONLY • उपयोगकर्ता एवं एडमिन" else "CBSE HUB 11th 12th ONLY • Student & Admin",
                                     style = MaterialTheme.typography.labelSmall,
                                     color = tokens.textSecondary,
                                 )
