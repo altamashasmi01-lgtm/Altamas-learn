@@ -558,7 +558,7 @@ fun AdminPanelScreen(
                                     val json = onExportJson()
                                     val sendIntent = Intent(Intent.ACTION_SEND).apply {
                                         type = "text/plain"
-                                        putExtra(Intent.EXTRA_SUBJECT, "CBSE HUB 11th 12th ONLY - Custom Study Pack")
+                                        putExtra(Intent.EXTRA_SUBJECT, "Altamash Learn - Custom Study Pack")
                                         putExtra(Intent.EXTRA_TEXT, json)
                                     }
                                     context.startActivity(

@@ -187,10 +187,13 @@ fun HomeScreen(
                             )
                             Spacer(Modifier.height(4.dp))
                             Text(
-                                text = if (isHindi) {
-                                    "${state.allSubjects.size} विषय • ${state.catalog.size} अध्याय • $totalQuestions प्रश्न • $totalQuiz MCQ"
-                                } else {
-                                    "${state.allSubjects.size} Subjects • ${state.catalog.size} Chapters • $totalQuestions Q&A • $totalQuiz MCQs"
+                                text = when {
+                                    state.isLoadingCatalog && state.catalog.isEmpty() ->
+                                        if (isHindi) "अध्ययन सामग्री लोड हो रही है..." else "Loading study catalog..."
+                                    isHindi ->
+                                        "${state.allSubjects.size} विषय • ${state.catalog.size} अध्याय • $totalQuestions प्रश्न • $totalQuiz MCQ"
+                                    else ->
+                                        "${state.allSubjects.size} Subjects • ${state.catalog.size} Chapters • $totalQuestions Q&A • $totalQuiz MCQs"
                                 },
                                 style = MaterialTheme.typography.labelMedium,
                                 color = Color(0xFFE2E8F0),
@@ -608,9 +611,11 @@ fun HomeScreen(
                 // Class 11 Card
                 item {
                     val c11Subjects = state.subjectsForClass(11)
+                    val isCatalogPending = state.isLoadingCatalog && state.catalog.isEmpty()
                     ClassHeroCard(
                         classNumber = 11,
                         chapterCount = c11Count,
+                        isLoadingCount = isCatalogPending,
                         subjectNames = c11Subjects.joinToString(" • ") { if (isHindi) it.titleHi else it.titleEn },
                         subjectCount = c11Subjects.size,
                         isHindi = isHindi,
@@ -623,9 +628,11 @@ fun HomeScreen(
                 // Class 12 Card
                 item {
                     val c12Subjects = state.subjectsForClass(12)
+                    val isCatalogPending = state.isLoadingCatalog && state.catalog.isEmpty()
                     ClassHeroCard(
                         classNumber = 12,
                         chapterCount = c12Count,
+                        isLoadingCount = isCatalogPending,
                         subjectNames = c12Subjects.joinToString(" • ") { if (isHindi) it.titleHi else it.titleEn },
                         subjectCount = c12Subjects.size,
                         isHindi = isHindi,
@@ -672,14 +679,23 @@ fun HomeScreen(
                                 horizontalArrangement = Arrangement.spacedBy(8.dp),
                                 modifier = Modifier.fillMaxWidth(),
                             ) {
+                                val isCatalogPending = state.isLoadingCatalog && state.catalog.isEmpty()
                                 StatPill(
                                     icon = Icons.Rounded.Quiz,
-                                    label = if (isHindi) "$totalQuiz MCQ" else "$totalQuiz MCQs",
+                                    label = when {
+                                        isCatalogPending -> if (isHindi) "लोड..." else "Loading..."
+                                        isHindi -> "$totalQuiz MCQ"
+                                        else -> "$totalQuiz MCQs"
+                                    },
                                     accent = tokens.primaryGlow,
                                 )
                                 StatPill(
                                     icon = Icons.AutoMirrored.Rounded.MenuBook,
-                                    label = if (isHindi) "${state.catalog.size} अध्याय" else "${state.catalog.size} Chapters",
+                                    label = when {
+                                        isCatalogPending -> if (isHindi) "लोड..." else "Loading..."
+                                        isHindi -> "${state.catalog.size} अध्याय"
+                                        else -> "${state.catalog.size} Chapters"
+                                    },
                                     accent = tokens.warmGlow,
                                 )
                                 if (state.cloudAuth.isSignedIn) {
@@ -704,6 +720,7 @@ fun HomeScreen(
 private fun ClassHeroCard(
     classNumber: Int,
     chapterCount: Int,
+    isLoadingCount: Boolean = false,
     subjectNames: String,
     subjectCount: Int,
     isHindi: Boolean,
@@ -768,7 +785,11 @@ private fun ClassHeroCard(
                         color = accent.copy(alpha = 0.16f),
                     ) {
                         Text(
-                            text = if (isHindi) "$chapterCount अध्याय" else "$chapterCount Chapters",
+                            text = when {
+                                isLoadingCount -> if (isHindi) "लोड..." else "Loading..."
+                                isHindi -> "$chapterCount अध्याय"
+                                else -> "$chapterCount Chapters"
+                            },
                             style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.SemiBold),
                             color = accent,
                             modifier = Modifier.padding(horizontal = 10.dp, vertical = 4.dp),

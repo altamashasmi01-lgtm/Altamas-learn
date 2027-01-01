@@ -99,6 +99,7 @@ class StudyViewModel(application: Application) : AndroidViewModel(application) {
     private val cloudRepository = CloudSyncRepository(application)
     private val store = PreferencesStore(application)
     private val syncJobs = mutableListOf<Job>()
+    private var refreshJob: Job? = null
     private var activeCloudUid: String = ""
 
     private val _uiState = MutableStateFlow(
@@ -112,7 +113,33 @@ class StudyViewModel(application: Application) : AndroidViewModel(application) {
     val uiState: StateFlow<StudyUiState> = _uiState.asStateFlow()
 
     init {
-        refreshCatalogAndCustomData()
+        loadInstantStartupCatalog()
+    }
+
+    private fun loadInstantStartupCatalog() {
+        viewModelScope.launch {
+            val bundled = repository.loadBundledCatalogOnly()
+            if (bundled.isNotEmpty() && _uiState.value.catalog.isEmpty()) {
+                val quickScores = buildMap {
+                    for (item in bundled) {
+                        val s = store.getBestQuizScore(item.uniqueKey())
+                        if (s >= 0) put(item.uniqueKey(), s)
+                    }
+                }
+                _uiState.update {
+                    if (it.catalog.isEmpty()) {
+                        it.copy(
+                            isLoadingCatalog = false,
+                            catalog = bundled,
+                            quizScores = quickScores,
+                        )
+                    } else {
+                        it
+                    }
+                }
+            }
+            refreshCatalogAndCustomData()
+        }
     }
 
     fun onCloudAuthChanged(authState: CloudAuthState) {
@@ -177,8 +204,8 @@ class StudyViewModel(application: Application) : AndroidViewModel(application) {
                 }
                 .collect { subjects ->
                     // Save synced Admin subjects locally so they stay readable offline
-                    repository.saveCloudCacheSnapshot(subjects = subjects)
-                    refreshCatalogAndCustomData()
+                    val changed = repository.saveCloudCacheSnapshot(subjects = subjects)
+                    if (changed) refreshCatalogAndCustomData()
                     _uiState.update { it.copy(isSyncingCloud = false, lastSyncedAtMs = System.currentTimeMillis()) }
                 }
         }
@@ -189,8 +216,8 @@ class StudyViewModel(application: Application) : AndroidViewModel(application) {
                     if (handleStreamError(e, _uiState.value.isHindi)) throw e
                 }
                 .collect { chapters ->
-                    repository.saveCloudCacheSnapshot(chapters = chapters)
-                    refreshCatalogAndCustomData()
+                    val changed = repository.saveCloudCacheSnapshot(chapters = chapters)
+                    if (changed) refreshCatalogAndCustomData()
                     _uiState.update { it.copy(isSyncingCloud = false, lastSyncedAtMs = System.currentTimeMillis()) }
                 }
         }
@@ -201,8 +228,8 @@ class StudyViewModel(application: Application) : AndroidViewModel(application) {
                     if (handleStreamError(e, _uiState.value.isHindi)) throw e
                 }
                 .collect { overlays ->
-                    repository.saveCloudCacheSnapshot(overlays = overlays)
-                    refreshCatalogAndCustomData()
+                    val changed = repository.saveCloudCacheSnapshot(overlays = overlays)
+                    if (changed) refreshCatalogAndCustomData()
                     _uiState.update { it.copy(isSyncingCloud = false, lastSyncedAtMs = System.currentTimeMillis()) }
                 }
         }
@@ -213,8 +240,8 @@ class StudyViewModel(application: Application) : AndroidViewModel(application) {
                     if (handleStreamError(e, _uiState.value.isHindi)) throw e
                 }
                 .collect { notices ->
-                    repository.saveCloudCacheSnapshot(notices = notices)
-                    refreshCatalogAndCustomData()
+                    val changed = repository.saveCloudCacheSnapshot(notices = notices)
+                    if (changed) refreshCatalogAndCustomData()
                     _uiState.update { it.copy(isSyncingCloud = false, lastSyncedAtMs = System.currentTimeMillis()) }
                 }
         }
@@ -222,14 +249,15 @@ class StudyViewModel(application: Application) : AndroidViewModel(application) {
 
     override fun onCleared() {
         cancelCloudListeners()
+        refreshJob?.cancel()
         super.onCleared()
     }
 
     private fun refreshCatalogAndCustomData() {
-        viewModelScope.launch {
-            val items = repository.loadCatalog()
-            val notices = repository.loadNotices()
-            val snapshot = repository.loadCustomStoreSnapshot()
+        refreshJob?.cancel()
+        refreshJob = viewModelScope.launch {
+            val snap = repository.loadCatalogSnapshot()
+            val items = snap.catalog
             val scores = buildMap {
                 for (item in items) {
                     val s = store.getBestQuizScore(item.uniqueKey())
@@ -245,8 +273,8 @@ class StudyViewModel(application: Application) : AndroidViewModel(application) {
                 it.copy(
                     isLoadingCatalog = false,
                     catalog = items,
-                    notices = notices,
-                    customStore = snapshot,
+                    notices = snap.notices,
+                    customStore = snap.customStore,
                     quizScores = scores,
                     activeChapter = refreshedActive ?: it.activeChapter,
                 )

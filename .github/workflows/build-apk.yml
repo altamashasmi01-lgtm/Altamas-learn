@@ -1,4 +1,4 @@
-name: Build CBSE HUB APK
+name: Build Altamash Learn APK
 
 on:
   push:
@@ -71,7 +71,7 @@ jobs:
               -keyalg RSA \
               -keysize 2048 \
               -validity 10000 \
-              -dname "CN=CBSE HUB 11th 12th ONLY,O=CBSE HUB,C=IN"
+              -dname "CN=Altamash Learn,O=Altamash Learn,C=IN"
           fi
 
           {
@@ -140,7 +140,7 @@ jobs:
       - name: Upload Release APK (for App Stores / Direct Install)
         uses: actions/upload-artifact@v4
         with:
-          name: CBSE-HUB-Release-APK
+          name: Altamash-Learn-Release-APK
           path: app/build/outputs/apk/release/app-release.apk
           if-no-files-found: error
           retention-days: 30
@@ -148,7 +148,7 @@ jobs:
       - name: Upload Release AAB (for App Stores)
         uses: actions/upload-artifact@v4
         with:
-          name: CBSE-HUB-Release-AAB
+          name: Altamash-Learn-Release-AAB
           path: app/build/outputs/bundle/release/app-release.aab
           if-no-files-found: error
           retention-days: 30
@@ -156,7 +156,7 @@ jobs:
       - name: Upload Debug APK
         uses: actions/upload-artifact@v4
         with:
-          name: CBSE-HUB-Debug-APK
+          name: Altamash-Learn-Debug-APK
           path: app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
           retention-days: 30
@@ -166,9 +166,9 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           VERSION_NAME="$(grep -m1 'versionName' app/build.gradle.kts | sed -E 's/.*"([^"]+)".*/\1/')"
-          VERSION_NAME="${VERSION_NAME:-6.0}"
-          APK_VERSIONED="CBSE-HUB-11th-12th-v${VERSION_NAME}.apk"
-          APK_LATEST="CBSE-HUB-11th-12th-latest.apk"
+          VERSION_NAME="${VERSION_NAME:-5.0}"
+          APK_VERSIONED="Altamash-Learn-v${VERSION_NAME}.apk"
+          APK_LATEST="Altamash-Learn-latest.apk"
           cp app/build/outputs/apk/release/app-release.apk "$APK_VERSIONED"
           cp app/build/outputs/apk/release/app-release.apk "$APK_LATEST"
           TAG="v${VERSION_NAME}"
@@ -176,7 +176,7 @@ jobs:
             gh release upload "$TAG" "$APK_VERSIONED" "$APK_LATEST" --clobber
           else
             gh release create "$TAG" "$APK_VERSIONED" "$APK_LATEST" \
-              --title "CBSE HUB 11th 12th ONLY v${VERSION_NAME}" \
+              --title "Altamash Learn v${VERSION_NAME}" \
               --notes "Official Release APK (v${VERSION_NAME}) — Class 11 & 12 Arts (All 8 Subjects)."
           fi
           DIRECT_APK_URL="https://github.com/${{ github.repository }}/releases/latest/download/${APK_LATEST}"
@@ -188,7 +188,7 @@ jobs:
       - name: Build Official Study Website Bundle
         run: |
           VERSION_NAME="$(grep -m1 'versionName' app/build.gradle.kts | sed -E 's/.*"([^"]+)".*/\1/')"
-          VERSION_NAME="${VERSION_NAME:-6.0}"
+          VERSION_NAME="${VERSION_NAME:-5.0}"
           rm -rf _site
           mkdir -p _site/src
           cp -r docs/* _site/
@@ -197,7 +197,7 @@ jobs:
           cat > _site/site-config.json <<EOF
           {
             "version": "${VERSION_NAME}",
-            "apkUrl": "https://github.com/${{ github.repository }}/releases/latest/download/CBSE-HUB-11th-12th-latest.apk",
+            "apkUrl": "https://github.com/${{ github.repository }}/releases/latest/download/Altamash-Learn-latest.apk",
             "releasesUrl": "https://github.com/${{ github.repository }}/releases/latest"
           }
           EOF

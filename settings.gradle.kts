@@ -22,6 +22,6 @@ dependencyResolutionManagement {
   }
 }
 
-rootProject.name = "CBSE HUB 11th 12th ONLY"
+rootProject.name = "Altamash Learn"
 
 include(":app")

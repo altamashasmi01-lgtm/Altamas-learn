@@ -17,28 +17,51 @@ class StudyRepository(private val context: Context) {
 
     private val catalogAdapter = moshi.adapter(CatalogWrapper::class.java)
     private val chapterAdapter = moshi.adapter(ChapterContent::class.java)
-    private val adminStoreAdapter = moshi.adapter(AdminCustomStore::class.java).indent("  ")
+    private val adminStoreAdapter = moshi.adapter(AdminCustomStore::class.java)
+    private val exportStoreAdapter = moshi.adapter(AdminCustomStore::class.java).indent("  ")
 
     private var cachedBundledCatalog: List<ChapterMeta>? = null
+    private var cachedCustomStore: AdminCustomStore? = null
     private val chapterCache = mutableMapOf<String, ChapterContent>()
     private val storeMutex = Mutex()
+
+    data class CatalogSnapshot(
+        val catalog: List<ChapterMeta>,
+        val notices: List<AdminNotice>,
+        val customStore: AdminCustomStore,
+    )
 
     private val customFile: File
         get() = File(context.filesDir, CUSTOM_STORE_FILENAME)
 
     private fun readCustomStore(): AdminCustomStore {
-        if (!customFile.exists()) return AdminCustomStore()
-        return runCatching {
-            val raw = customFile.readText()
-            adminStoreAdapter.fromJson(raw) ?: AdminCustomStore()
-        }.getOrDefault(AdminCustomStore())
+        cachedCustomStore?.let { return it }
+        val loaded = if (!customFile.exists()) {
+            AdminCustomStore()
+        } else {
+            runCatching {
+                val raw = customFile.readText()
+                adminStoreAdapter.fromJson(raw) ?: AdminCustomStore()
+            }.getOrDefault(AdminCustomStore())
+        }
+        cachedCustomStore = loaded
+        return loaded
     }
 
-    private fun writeCustomStore(store: AdminCustomStore) {
+    private fun writeCustomStore(store: AdminCustomStore, invalidateChapterCache: Boolean = true) {
+        cachedCustomStore = store
         runCatching {
-            customFile.writeText(adminStoreAdapter.toJson(store))
+            val json = adminStoreAdapter.toJson(store)
+            val tmpFile = File(context.filesDir, "$CUSTOM_STORE_FILENAME.tmp")
+            tmpFile.writeText(json)
+            if (!tmpFile.renameTo(customFile)) {
+                customFile.writeText(json)
+                tmpFile.delete()
+            }
         }
-        chapterCache.clear()
+        if (invalidateChapterCache) {
+            chapterCache.clear()
+        }
     }
 
     private fun loadBundledCatalog(): List<ChapterMeta> {
@@ -49,9 +72,25 @@ class StudyRepository(private val context: Context) {
         return parsed
     }
 
+    suspend fun loadBundledCatalogOnly(): List<ChapterMeta> = withContext(Dispatchers.IO) {
+        loadBundledCatalog()
+    }
+
+    suspend fun loadCatalogSnapshot(): CatalogSnapshot = withContext(Dispatchers.IO) {
+        val bundled = loadBundledCatalog()
+        val store = storeMutex.withLock { readCustomStore() }
+        val merged = buildMergedCatalog(bundled, store)
+        val sortedNotices = store.notices.sortedByDescending { it.createdAtMs }
+        CatalogSnapshot(catalog = merged, notices = sortedNotices, customStore = store)
+    }
+
     suspend fun loadCatalog(): List<ChapterMeta> = withContext(Dispatchers.IO) {
         val bundled = loadBundledCatalog()
         val store = storeMutex.withLock { readCustomStore() }
+        buildMergedCatalog(bundled, store)
+    }
+
+    private fun buildMergedCatalog(bundled: List<ChapterMeta>, store: AdminCustomStore): List<ChapterMeta> {
         val cloudByKey = store.customChapters.associateBy {
             "c${it.classNumber}_${it.subjectKey}_${it.adhyayNumber}"
         }
@@ -120,7 +159,7 @@ class StudyRepository(private val context: Context) {
             .distinctBy { it.uniqueKey() }
             .sortedWith(compareBy<ChapterMeta> { it.classNumber }.thenBy { it.subjectKey }.thenBy { it.adhyayNumber })
 
-        merged
+        return merged
     }
 
     suspend fun loadChapter(meta: ChapterMeta): ChapterContent? = withContext(Dispatchers.IO) {
@@ -218,7 +257,7 @@ class StudyRepository(private val context: Context) {
         chapters: List<ChapterContent>? = null,
         overlays: Map<String, ChapterOverlay>? = null,
         notices: List<AdminNotice>? = null,
-    ) = withContext(Dispatchers.IO) {
+    ): Boolean = withContext(Dispatchers.IO) {
         storeMutex.withLock {
             val current = readCustomStore()
             val updated = current.copy(
@@ -227,7 +266,12 @@ class StudyRepository(private val context: Context) {
                 chapterOverlays = overlays ?: current.chapterOverlays,
                 notices = notices ?: current.notices,
             )
-            writeCustomStore(updated)
+            if (updated == current) return@withLock false
+            val chapterDataChanged =
+                updated.customChapters != current.customChapters ||
+                    updated.chapterOverlays != current.chapterOverlays
+            writeCustomStore(updated, invalidateChapterCache = chapterDataChanged)
+            true
         }
     }
 
@@ -363,7 +407,7 @@ class StudyRepository(private val context: Context) {
     }
 
     suspend fun exportCustomStoreJson(): String = withContext(Dispatchers.IO) {
-        storeMutex.withLock { adminStoreAdapter.toJson(readCustomStore()) }
+        storeMutex.withLock { exportStoreAdapter.toJson(readCustomStore()) }
     }
 
     companion object {

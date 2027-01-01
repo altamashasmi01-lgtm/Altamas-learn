@@ -133,8 +133,8 @@ fun AdhyayanApp(viewModel: StudyViewModel) {
 
     val (barTitle, barSubtitle) = when (current) {
         is StudyScreen.Home -> {
-            if (isHindi) "CBSE HUB 11th 12th ONLY" to "NCERT कक्षा 11 एवं 12"
-            else "CBSE HUB 11th 12th ONLY" to "NCERT Class 11 & 12"
+            if (isHindi) "Altamash Learn" to "NCERT कक्षा 11 एवं 12"
+            else "Altamash Learn" to "NCERT Class 11 & 12"
         }
         is StudyScreen.SubjectList -> {
             val count = state.subjectsForClass(current.classNumber).size
